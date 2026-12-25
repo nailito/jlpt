@@ -18,12 +18,47 @@ const pageActuelle = (): Page => PAGES.find((p) => location.hash.split('/')[1] =
 
 interface Proprietes { progression: Progression; mots: Mot[]; kanji: Record<string, FicheKanji>; grammaire: PointGrammaire[]; questions: Question[] }
 
+function memoriser(cle: string, valeur: string) {
+  try {
+    localStorage.setItem(cle, valeur)
+  } catch { /* La préférence reste active pour cette session. */ }
+}
+
+function BoutonTheme({ nuit, changer }: { nuit: boolean; changer: () => void }) {
+  const action = nuit ? 'Passer en mode clair' : 'Passer en mode nuit'
+  return (
+    <button className="theme" type="button" onClick={changer} aria-label={action} title={action}>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        {nuit ? (
+          <>
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+          </>
+        ) : (
+          <path d="M21 13A9.1 9.1 0 1 1 11 3a7.4 7.4 0 0 0 10 10Z" />
+        )}
+      </svg>
+    </button>
+  )
+}
+
 export function Application({ progression, mots, kanji, grammaire, questions }: Proprietes) {
   const [page, setPage] = useState(pageActuelle)
+  const [nuit, setNuit] = useState(() => document.documentElement.dataset.theme === 'nuit')
   const [synchro, setSynchro] = useState<EtatSynchro>({ etat: distant ? 'en_cours' : 'non_configure' })
-  const [sansSon, setSansSon] = useState(() => localStorage.getItem('sansSon') === 'oui')
+  const [sansSon, setSansSon] = useState(() => {
+    try { return localStorage.getItem('sansSon') === 'oui' } catch { return false }
+  })
   const voix = useChargerVoix()
   const file = useRef<Promise<void>>(Promise.resolve())
+
+  function changerTheme() {
+    const theme = nuit ? 'clair' : 'nuit'
+    document.documentElement.dataset.theme = theme
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', nuit ? '#ffffff' : '#0c2337')
+    setNuit(!nuit)
+    memoriser('jlpt-theme', theme)
+  }
 
   // Une seule synchronisation à la fois, dans l'ordre des demandes.
   const synchroniserMaintenant = useCallback(() => {
@@ -56,7 +91,7 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
   }, [progression, synchroniserMaintenant])
 
   const changerSansSon = useCallback((v: boolean) => {
-    localStorage.setItem('sansSon', v ? 'oui' : 'non')
+    memoriser('sansSon', v ? 'oui' : 'non')
     setSansSon(v)
   }, [])
 
@@ -73,8 +108,8 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
   return (
     <ContexteApplication.Provider value={valeur}>
       <picture className="paysage" aria-hidden="true">
-        <source media="(max-width: 650px)" srcSet={`${import.meta.env.BASE_URL}fuji-baie-mobile.png`} />
-        <img src={`${import.meta.env.BASE_URL}fuji-baie.png`} alt="" />
+        {!nuit && <source media="(max-width: 650px)" srcSet={`${import.meta.env.BASE_URL}fuji-baie-mobile.png`} />}
+        <img src={`${import.meta.env.BASE_URL}${nuit ? 'miyajima-lanternes-torii.png' : 'fuji-baie.png'}`} alt="" />
       </picture>
       {page !== 'bloc' && (
         <header className="entete" data-role="parties">
@@ -91,6 +126,7 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
             {lien('aujourdhui', 'Aujourd’hui')}
             {lien('progres', 'Progrès')}
             {lien('examen', 'Examen blanc')}
+            <BoutonTheme nuit={nuit} changer={changerTheme} />
             <a href="#/reglages" aria-label="Réglages" aria-current={page === 'reglages' ? 'page' : undefined}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" aria-hidden="true">
                 <path d="M10 2h4l.7 2.5 2 .9 2.4-1.1 2.6 3.5-1.8 2.1v3.7l1.8 2.1-2.6 3.6-2.5-1.1-1.9.9L14 22h-4l-.7-2.9-2-.9-2.4 1.1-2.6-3.6 1.8-2.1V9.9L2.3 7.8l2.6-3.5 2.4 1.1 2-.9Z" />

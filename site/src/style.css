@@ -1,7 +1,11 @@
 :root {
   color-scheme: only light;
   --encre: #163956;
-  --bleu: #124f85;
+  --accent: #124f85;
+  --bouton: var(--accent);
+  --texte-bouton: #fff;
+  --focus: #498dc7;
+  --ombre: 0 8px 36px #08375d1c;
   --secondaire: #345a78;
   --clair: #eaf4fb;
   --papier: #fff;
@@ -20,6 +24,25 @@
   background: var(--papier);
 }
 
+:root[data-theme="nuit"] {
+  color-scheme: only dark;
+  --encre: #fff5e3;
+  --accent: #ffbc7b;
+  --bouton: #ffb373;
+  --texte-bouton: #132536;
+  --focus: #ffd5a5;
+  --ombre: 0 12px 36px #00162752;
+  --secondaire: #d2e0e8;
+  --clair: #18384d;
+  --papier: #0c2337;
+  --surface: rgb(9 31 49 / 92%);
+  --trait: rgb(172 203 220 / 26%);
+  --vide: #35526a;
+  --actif: #533626;
+  --danger: #ffac9f;
+  --alerte: #532e2b;
+}
+
 * { box-sizing: border-box }
 body, h1, h2, p, figure, blockquote, dl, dd, ol { margin: 0 }
 body { font-size: .9375rem; overflow-wrap: anywhere }
@@ -27,7 +50,7 @@ body { font-size: .9375rem; overflow-wrap: anywhere }
 h1, h2 { font: 400 2.5rem/1.12 var(--serif); letter-spacing: -.035em }
 h2 { font-size: 1.56rem; letter-spacing: -.02em }
 svg { flex: none; display: block }
-a { color: var(--bleu); text-underline-offset: .2em }
+a { color: var(--accent); text-underline-offset: .2em }
 button, input, select { font: inherit; color: inherit; max-width: 100% }
 button, [data-role="action-principale"], .entete a, [data-page="bloc"] > a {
   display: inline-flex;
@@ -36,7 +59,7 @@ button, [data-role="action-principale"], .entete a, [data-page="bloc"] > a {
   min-height: 44px;
   padding: 0;
   gap: .5rem;
-  color: var(--bleu);
+  color: var(--accent);
   font-weight: 550;
   line-height: 1.3;
   cursor: pointer;
@@ -45,7 +68,7 @@ button, [data-role="action-principale"], .entete a, [data-page="bloc"] > a {
   background: none;
   touch-action: manipulation;
 }
-:focus-visible { outline: 3px solid #498dc7; outline-offset: 3px }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px }
 button:disabled { opacity: .6; cursor: default }
 .masque { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
 #racine {
@@ -86,11 +109,13 @@ button:disabled { opacity: .6; cursor: default }
   border-bottom: 1px solid var(--trait);
 }
 .entete .logo { font: 700 1.5625rem/1 var(--serif); letter-spacing: .025em; color: var(--encre) }
-.logo svg { width: 38px; height: 40px; color: var(--bleu) }
+.logo svg { width: 38px; height: 40px; color: var(--accent) }
 .entete nav { gap: clamp(1rem, 3vw, 2.625rem); font-size: .875rem }
 .entete nav a { min-height: 64px; color: var(--encre); font-weight: 400 }
 .entete nav a:last-child { min-width: 44px; margin-right: -10px }
-.entete nav [aria-current] { color: var(--bleu); font-weight: 600; box-shadow: inset 0 -2px }
+.entete .theme { width: 44px; border-radius: 50%; margin-inline: -8px -16px }
+.entete .theme:hover { background: var(--clair) }
+.entete nav [aria-current] { color: var(--accent); font-weight: 600; box-shadow: inset 0 -2px }
 .entete nav a:hover, button:hover:not(:disabled) { text-decoration: underline; text-underline-offset: .25em }
 
 /* Accueil */
@@ -110,10 +135,10 @@ main[data-page="aujourdhui"] {
 }
 .jour h1 { font-size: clamp(2.8125rem, 5.5vw, 5.125rem); line-height: 1.04; letter-spacing: -.043em; color: var(--encre); margin: 5px 0 6px }
 .jour p { text-wrap: balance; text-shadow: 0 0 4px var(--papier), 0 0 8px var(--papier) }
-[data-role="echeance"] { font-size: .6875rem; letter-spacing: .15em; text-transform: uppercase; font-weight: 600; color: var(--bleu) }
+[data-role="echeance"] { font-size: .6875rem; letter-spacing: .15em; text-transform: uppercase; font-weight: 600; color: var(--accent) }
 .panneau, main:not([data-page="aujourdhui"]), dialog {
   background: var(--surface);
-  box-shadow: 0 8px 36px #08375d1c, inset 0 0 0 1px var(--trait);
+  box-shadow: var(--ombre), inset 0 0 0 1px var(--trait);
   border-radius: 18px;
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
@@ -142,17 +167,17 @@ main[data-page="aujourdhui"] {
 }
 .son input { appearance: none; margin: 0; border: 1px solid #91afc8; border-radius: 18px; width: 33px; height: 19px; padding: 3px; cursor: pointer; background: var(--papier) }
 .son input::before { content: ""; display: block; width: 11px; height: 11px; background: #7697af; border-radius: 50% }
-.son input:checked { background: var(--bleu); border-color: var(--bleu) }
+.son input:checked { background: var(--accent); border-color: var(--accent) }
 .son input:checked::before { background: var(--papier); transform: translateX(14px) }
 .info, [data-role="synchro"] { font-size: .8125rem; color: var(--secondaire); text-align: center }
 [data-role="objectif"] { padding-left: 30px; border-left: 1px solid var(--trait); color: var(--secondaire); font-size: .8125rem }
 [data-role="objectif"] h2 { font-size: 1.3125rem; color: var(--encre) }
-[data-role="objectif"] strong { font-size: .875rem; font-weight: 600; color: var(--bleu) }
+[data-role="objectif"] strong { font-size: .875rem; font-weight: 600; color: var(--accent) }
 [data-role="objectif"] button { gap: 6px }
 [data-role="objectif"] button svg:last-child { width: 15px }
 .jauge { display: flex; gap: 5px; margin: 9px 0 2px }
 .jauge span { flex: 1; background: var(--vide); border-radius: 1px; height: 6px }
-.jauge [data-case="pleine"] { background: var(--bleu) }
+.jauge [data-case="pleine"] { background: var(--accent) }
 .semaine { list-style: none; padding: 0; gap: 4px; margin-top: 2px }
 .semaine li { display: grid; justify-items: center; gap: 3px; font-size: .6875rem; text-transform: capitalize }
 .semaine li > span:first-child {
@@ -164,10 +189,10 @@ main[data-page="aujourdhui"] {
   display: grid;
   place-items: center;
 }
-.semaine [data-actif="true"] span { background: var(--actif); color: var(--bleu); font-weight: 600 }
-.semaine [aria-current] { color: var(--bleu); font-weight: 700 }
-.semaine [aria-current] span { border: 1px solid var(--bleu) }
-.semaine [data-actif="true"][aria-current] span { background: var(--bleu); color: var(--papier) }
+.semaine [data-actif="true"] span { background: var(--actif); color: var(--accent); font-weight: 600 }
+.semaine [aria-current] { color: var(--accent); font-weight: 700 }
+.semaine [aria-current] span { border: 1px solid var(--accent) }
+.semaine [data-actif="true"][aria-current] span { background: var(--accent); color: var(--papier) }
 
 /* Calendrier et écrans secondaires */
 dialog { width: min(90%, 28rem); max-height: 80svh; border: 0; padding: 0 1.25rem 1rem; color: inherit; background: var(--papier) }
@@ -177,7 +202,7 @@ dialog h2::first-letter { text-transform: uppercase }
 table { width: 100%; text-align: left; border-collapse: collapse; font-variant-numeric: tabular-nums }
 th, td { padding: .65rem 0; border-bottom: 1px solid var(--trait); font-weight: 500 }
 th:last-child, td:last-child { text-align: right }
-td [data-case] { color: var(--bleu); letter-spacing: .12em }
+td [data-case] { color: var(--accent); letter-spacing: .12em }
 dialog [role="status"] { margin-top: 1rem }
 main:not([data-page="aujourdhui"]) { width: min(100%, 660px); margin: auto; padding: clamp(20px, 4vw, 42px) }
 #racine:has(main:not([data-page="aujourdhui"])) { gap: 1.875rem }
@@ -219,11 +244,11 @@ progress {
   appearance: none;
   border: none;
   background: var(--vide);
-  accent-color: var(--bleu);
+  accent-color: var(--accent);
 }
 progress::-webkit-progress-bar { background: var(--vide) }
-progress::-webkit-progress-value { background: var(--bleu) }
-progress::-moz-progress-bar { background: var(--bleu) }
+progress::-webkit-progress-value { background: var(--accent) }
+progress::-moz-progress-bar { background: var(--accent) }
 [data-role="question"]:not(:empty), [data-role="fiche"] {
   min-height: 270px;
   display: grid;
@@ -233,7 +258,7 @@ progress::-moz-progress-bar { background: var(--bleu) }
   padding-block: 1.25rem;
 }
 [data-role="mot"] { font-size: clamp(2.875rem, 5vw, 4.5rem); line-height: 1.3; font-weight: 500; text-wrap: balance }
-[data-role="lecture"] { font-size: 1.3125rem; color: var(--bleu) }
+[data-role="lecture"] { font-size: 1.3125rem; color: var(--accent) }
 [data-role="sens"] { font: 1.5rem/1.35 var(--serif); margin-top: .375rem }
 [data-role="phrase"], [data-role="kanji"] { width: 100%; margin-top: 1rem; padding-top: .875rem; border-top: 1px solid var(--trait) }
 blockquote, [data-role="indice"] { font-size: 1.125rem }
@@ -246,15 +271,15 @@ figcaption a { font-size: .8125rem }
 [data-role="signaler"] { font-size: .8125rem; color: var(--secondaire) }
 [data-role="action-principale"], [data-role="reveler"], [data-note],
 [data-page="bloc"] > a, [data-page="reglages"] button, #racine > button {
-  color: #fff;
-  background: #124f85;
+  color: var(--texte-bouton);
+  background: var(--bouton);
   font-weight: 600;
   min-height: 54px;
   padding: .5rem 1.375rem;
   border-radius: 9px;
 }
 [data-note="difficile"], [data-note="a_apprendre"], [data-page="bloc"] > a,
-[data-page="reglages"] button:not([type="submit"]) { background: var(--clair); color: var(--bleu) }
+[data-page="reglages"] button:not([type="submit"]) { background: var(--clair); color: var(--accent) }
 [data-note="rate"], [data-page="reglages"] button:is([data-role="effacer"], [role="alertdialog"] button:first-of-type) {
   color: var(--danger);
   background: var(--alerte);
@@ -277,12 +302,12 @@ figcaption a { font-size: .8125rem }
   :root { --marge: 24px }
   /* Laisser plus de ciel au-dessus de la baie quand le texte est agrandi. */
   .paysage img { top: auto; right: 0; bottom: 0; width: 105%; height: clamp(100%, 118% + 160px - 10rem, 118%); transform: none; mask-image: none }
-  #racine:has(main:not([data-page="aujourdhui"])) .paysage img { bottom: 6%; mask-image: linear-gradient(black 88%, transparent) }
+  :where(:root:not([data-theme="nuit"])) #racine:has(main:not([data-page="aujourdhui"])) .paysage img { bottom: 6%; mask-image: linear-gradient(black 88%, transparent) }
   .entete { gap: 6px }
   .entete .logo { font-size: 1.375rem; gap: 6px }
   .logo svg { width: 32px }
   .entete nav { gap: 12px; font-size: .8125rem }
-  .entete nav a:last-child { min-width: 38px }
+  .entete .theme { margin-inline: -4px -12px }
   main[data-page="aujourdhui"] { gap: clamp(8rem, 25svh, 14rem) }
   .jour { padding-top: clamp(10px, 10vw + 64px - 4rem, 62px) }
   .jour h1 { font-size: clamp(2rem, 12.5vw + .5rem - 8px, 3.8125rem); margin: 9px 0 }
@@ -305,16 +330,25 @@ figcaption a { font-size: .8125rem }
   [data-role="reponses"] { gap: 7px; margin-top: 6px }
   [data-role="reponses"] button { min-height: 48px; font-size: .875rem }
 }
-@media (max-width: 490px) {
+@media (max-width: 530px) {
   .entete nav a[href="#/aujourdhui"] { display: none }
+}
+@media (max-width: 490px) {
   [data-role="niveaux"] { font-size: .8125rem }
   h1 { font-size: 2.1875rem }
+}
+@media (max-width: 390px) {
+  .entete .logo { font-size: 1.25rem; gap: 4px }
+  .entete nav { gap: 8px }
+  .entete .theme { margin-inline: -4px -8px }
+}
+@media (max-width: 365px) {
+  .entete .logo { font-size: 0; gap: 0; min-width: 44px }
 }
 @media (max-width: 350px) {
   .panneau { padding: 14px }
   .ligne { gap: 5px }
   [data-role="objectif"] h2 { font-size: 1.1875rem }
-  .entete nav { gap: .5rem }
 }
 @media (max-height: 720px) and (max-width: 650px) {
   .jour { padding-top: 14px }
@@ -334,8 +368,8 @@ figcaption a { font-size: .8125rem }
   line-height: 1.65;
   text-wrap: balance;
 }
-mark { background: var(--actif); color: var(--bleu); text-decoration: underline; text-underline-offset: .2em }
-[data-role="trou"], [data-role="etoile"] { color: var(--bleu); white-space: nowrap }
+mark { background: var(--actif); color: var(--accent); text-decoration: underline; text-underline-offset: .2em }
+[data-role="trou"], [data-role="etoile"] { color: var(--accent); white-space: nowrap }
 [data-role="dialogue"] { font-size: .875rem; margin-block: .5rem }
 [data-role="ecouter"] { padding-inline: 1rem; background: var(--clair); border-radius: 9px; margin-top: .35rem }
 [data-role="choix"] { display: grid; min-width: 0; margin: 0; padding: 0; gap: .5rem; border: 0 }
@@ -353,7 +387,7 @@ mark { background: var(--actif); color: var(--bleu); text-decoration: underline;
   cursor: pointer;
 }
 [data-role="choix"] input { position: absolute; width: 1px; height: 1px; opacity: 0 }
-[data-role="choix"] label:has(:focus-visible) { outline: 3px solid #498dc7 }
+[data-role="choix"] label:has(:focus-visible) { outline: 3px solid var(--focus) }
 [data-role="numero"] {
   flex: none;
   border: 1px solid currentColor;
@@ -364,18 +398,18 @@ mark { background: var(--actif); color: var(--bleu); text-decoration: underline;
   width: 1.875rem;
   aspect-ratio: 1;
 }
-[data-role="choix"] label:has(:checked), [data-role="choix"] [data-etat="juste"] { background: var(--actif); border-color: var(--bleu) }
+[data-role="choix"] label:has(:checked), [data-role="choix"] [data-etat="juste"] { background: var(--actif); border-color: var(--accent) }
 [data-role="choix"] :checked + span { background: var(--encre); color: var(--papier) }
 [data-role="choix"] label[data-etat="faux"]:has(:checked) { background: var(--alerte); color: var(--danger); border-color: currentColor }
 [data-role="choix"]:disabled label { cursor: default }
 [data-role="choix"] [data-etat="juste"] [data-role="numero"] { outline: 2px solid #cf3a2e; outline-offset: 2px }
 [data-role="correction"] { text-align: left; margin-top: .875rem; padding: .875rem; background: var(--clair); border-radius: 9px }
-[data-role="correction"] h2 { font-size: 1.3125rem; color: var(--bleu) }
+[data-role="correction"] h2 { font-size: 1.3125rem; color: var(--accent) }
 [data-resultat="faux"] h2 { color: var(--danger) }
 [data-role="correction"] p, [data-role="formation"], [data-role="explication"] { margin-top: .375rem }
-[data-role="formation"] { color: var(--bleu); font-weight: 600 }
+[data-role="formation"] { color: var(--accent); font-weight: 600 }
 [data-genre="grammaire"] [data-role="mot"] { font-size: clamp(2rem, 5vw, 3rem) }
-summary { padding: .625rem 0; cursor: pointer; color: var(--bleu) }
+summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
 [data-role="script"] dt, [data-role="reussites"] { font-size: .8125rem; color: var(--secondaire) }
 [data-role="script"] dd { margin-bottom: .5rem }
 [data-role="erreurs"] summary p[data-role="phrase"] { display: inline; border: none; padding: 0; margin: 0 }
@@ -390,4 +424,73 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--bleu) }
   [data-role="question"] p[data-role="phrase"] { font-size: 1.25rem }
   [data-role="choix"] label { font-size: 1rem }
   [data-role="resultat-test"] table { font-size: .8125rem }
+}
+
+/* Miyajima. La lune se place sous le titre, le torii au-dessus du panneau. */
+[data-theme="nuit"] .paysage { background: linear-gradient(#08233a, #0f2c42 60%, #0b2132) }
+[data-theme="nuit"] .paysage img {
+  left: 0;
+  top: 33svh;
+  transform: translateY(-30.47%);
+  width: clamp(100%, 150svh, 126%);
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  mask-image: linear-gradient(transparent, black 6%, black 98%, transparent);
+}
+[data-theme="nuit"] .jour { color: #e1e9ec }
+[data-theme="nuit"] main[data-page="aujourdhui"] { gap: 12svh }
+[data-theme="nuit"] [data-role="suivant"] a span { border-color: #67370e55 }
+[data-theme="nuit"] .son input:not(:checked) { background: #19364c; border-color: #7892a6 }
+[data-theme="nuit"] .son input:not(:checked)::before { background: #d6e2eb }
+[data-theme="nuit"] [data-role="objectif"] button { color: #f9c99c }
+
+@media (min-width: 651px) {
+  :root[data-theme="nuit"] { --marge: clamp(22px, 4svh, 46px) }
+  [data-theme="nuit"] .jour { padding-top: clamp(9px, 7svh - 40px, 32px) }
+  [data-theme="nuit"] .jour h1 { font-size: clamp(2.5rem, min(7.7svh, 5.6vw), 5.125rem) }
+}
+@media (min-width: 950px) and (min-aspect-ratio: 4/3) {
+  [data-theme="nuit"] #racine:has([data-page="bloc"]) .paysage img {
+    width: 90%;
+    top: 4%;
+    transform: none;
+    mask-image: linear-gradient(transparent, black 9%, black 89%, transparent), linear-gradient(to right, black 78%, transparent);
+    mask-composite: intersect;
+  }
+}
+@media (max-width: 650px), (max-aspect-ratio: 4/3) {
+  [data-theme="nuit"] .paysage img {
+    width: 126%;
+    top: calc(50svh - 44vw);
+    bottom: auto;
+    right: auto;
+    transform: none;
+    mask-image: linear-gradient(transparent, black 15%, black 87%, transparent);
+  }
+}
+@media (max-width: 650px) {
+  [data-theme="nuit"] #racine:has([data-page="bloc"]) .paysage img { top: max(0px, 40svh - 84vw) }
+  [data-theme="nuit"] .jour { padding-top: clamp(15px, 4svh, 46px) }
+  [data-theme="nuit"] .jour h1 { font-size: clamp(2.375rem, 12.5vw, 3.5rem) }
+  [data-theme="nuit"] .entete nav a { min-height: 56px }
+  [data-theme="nuit"] .panneau { background: #0b2439f5 }
+}
+@media (max-height: 750px) and (max-width: 650px) {
+  :root[data-theme="nuit"] { --marge: 14px }
+  [data-theme="nuit"] .jour { padding-top: 12px }
+  [data-theme="nuit"] .jour h1 { font-size: 2.4375rem; margin: 6px 0 }
+  [data-theme="nuit"] .paysage img { top: calc(47svh - 44vw) }
+  [data-theme="nuit"] .panneau { padding-block: 10px }
+}
+@media (max-height: 610px) and (max-width: 650px) {
+  [data-theme="nuit"] main[data-page="aujourdhui"] { gap: 9rem }
+}
+@media (max-height: 740px) and (min-width: 651px) {
+  [data-theme="nuit"] .panneau { padding-block: 13px }
+  [data-theme="nuit"] .jour h1 { font-size: max(2rem, 6.8svh) }
+  [data-theme="nuit"] .entete nav a { min-height: 50px }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  [data-theme="nuit"] .paysage img { width: 100%; top: 8svh; transform: translateY(-30.47%) }
 }
