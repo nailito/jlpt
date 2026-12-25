@@ -10,9 +10,9 @@ export function entree(element: string, resultat: Resultat, t: number, plus: Par
   return { id: uuid(), appareil: 'mac', date: new Date(t).toISOString(), bloc: uuid(), typeBloc, element, resultat, duree: 5000, ...plus }
 }
 
-export const mots = (nb: number, niveau: 5 | 4 = 5): Mot[] =>
+export const mots = (nb: number, niveau: 5 | 4 | 3 = 5): Mot[] =>
   Array.from({ length: nb }, (_, i) => ({ id: `m${niveau}-${i}|m`, ecriture: `m${niveau}-${i}`, lecture: 'm', niveau, sens: ['x'], kanji: [] }))
 
-export const point = (id: string, niveau: 5 | 4 = 5): PointGrammaire => ({ id, titre: id, niveau, sens: 'x', formation: 'x', explication: 'x' })
+export const point = (id: string, niveau: 5 | 4 | 3 = 5): PointGrammaire => ({ id, titre: id, niveau, sens: 'x', formation: 'x', explication: 'x' })
 export const question = (id: string, plus: Partial<Question> = {}): Question =>
   ({ id, type: 'contexte', niveau: 4, phrase: 'x', choix: ['a', 'b', 'c', 'd'], raisons: ['x', 'x', 'x'], explication: 'x', ...plus })

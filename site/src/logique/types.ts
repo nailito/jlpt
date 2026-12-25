@@ -4,7 +4,7 @@ export interface Mot {
   id: string
   ecriture: string
   lecture: string
-  niveau: 5 | 4
+  niveau: 5 | 4 | 3
   sens: string[]
   kanji: string[]
   affixe?: true
@@ -12,19 +12,20 @@ export interface Mot {
   phrase?: Phrase
 }
 
-export interface FicheKanji { sens: string[]; on: string[]; kun: string[]; niveau: 5 | 4; traits: number }
+export interface FicheKanji { sens: string[]; on: string[]; kun: string[]; niveau: 5 | 4 | 3; traits: number }
 
 /**
  * Types d'exercice, avec le nom donné dans le vrai test :
  * vocabulaire 漢字読み, 表記, 文脈規定, 言い換え, 用法 ; grammaire 文の文法, 文の組み立て, 文章の文法 ;
- * lecture 短文, 中文, 情報検索 ; écoute 課題理解, ポイント理解, 発話表現, 即時応答.
+ * lecture 短文, 中文, 長文, 情報検索 ; écoute 課題理解, ポイント理解, 概要理解, 発話表現, 即時応答.
+ * 長文 et 概要理解 n'existent qu'à partir du N3.
  * « lecture » et « ecoute » tout court ne servent qu'au test de niveau.
  */
 export type TypeQuestion =
   | 'lecture_kanji' | 'orthographe' | 'contexte' | 'paraphrase' | 'usage'
   | 'forme' | 'ordre' | 'texte_trous'
-  | 'lecture' | 'lecture_courte' | 'lecture_moyenne' | 'lecture_info'
-  | 'ecoute' | 'ecoute_tache' | 'ecoute_points' | 'ecoute_expression' | 'ecoute_reponse'
+  | 'lecture' | 'lecture_courte' | 'lecture_moyenne' | 'lecture_longue' | 'lecture_info'
+  | 'ecoute' | 'ecoute_tache' | 'ecoute_points' | 'ecoute_generale' | 'ecoute_expression' | 'ecoute_reponse'
 
 export interface Question {
   id: string
@@ -55,7 +56,7 @@ export interface Question {
   test?: true
 }
 
-export interface PointGrammaire { id: string; titre: string; niveau: 5 | 4; sens: string; formation: string; explication: string }
+export interface PointGrammaire { id: string; titre: string; niveau: 5 | 4 | 3; sens: string; formation: string; explication: string }
 
 export type TypeBloc = 'revisions' | 'nouveaux' | 'tri' | 'grammaire' | 'questions' | 'lecture' | 'ecoute' | 'test'
 export type Note = 'rate' | 'difficile' | 'su'

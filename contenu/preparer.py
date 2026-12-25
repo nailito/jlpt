@@ -1,6 +1,6 @@
-"""Prépare les mots et kanji N5-N4 pour le site.
+"""Prépare les mots et kanji N5 à N3 pour le site.
 
-Usage : python3 -I contenu/preparer.py [--rapport]
+Usage : python3 -I contenu/preparer.py [--rapport N]
 Entrées : contenu/sources/ et contenu/traductions.json
 Sorties : site/public/contenu/mots.json, kanji.json
 """
@@ -11,6 +11,7 @@ ICI = Path(__file__).resolve().parent
 SRC = ICI / "sources"
 SORTIE = ICI.parent / "site" / "public" / "contenu"
 KANJI = re.compile(r"[一-龯々]")
+NIVEAUX = (5, 4, 3)
 
 
 # Coquilles relevées dans la liste d'origine : écriture|lecture -> forme correcte.
@@ -23,7 +24,32 @@ CORRECTIONS = {
     "堅|かたい": ("堅い", "かたい"),
     "建て|だて": ("建て", "だて"),
     "毎月|まいげつ": ("毎月", "まいつき"),
+    "擦る|する": ("擦る", "こする"),
+    "唯|たった": ("たった", "たった"),
+    "支払|しはらい": ("支払い", "しはらい"),
+    "引越し|ひっこし": ("引っ越し", "ひっこし"),
+    "釣|つり": ("釣り", "つり"),
+    "祭|まつり": ("祭り", "まつり"),
+    "年寄|としより": ("年寄り", "としより"),
+    "知合い|しりあい": ("知り合い", "しりあい"),
+    "付合う|つきあう": ("付き合う", "つきあう"),
+    "可愛そう|かわいそう": ("かわいそう", "かわいそう"),
+    "代る|かわる": ("代わる", "かわる"),
+    "当り|あたり": ("当たり", "あたり"),
+    "押える|おさえる": ("押さえる", "おさえる"),
+    "申し訳|もうしわけ": ("申し訳ない", "もうしわけない"),
+    "塵|ごみ": ("ごみ", "ごみ"),
+    "所為|せい": ("せい", "せい"),
+    "或|ある": ("ある", "ある"),
+    "尤も|もっとも": ("もっとも", "もっとも"),
+    "具体|ぐたい": ("具体的", "ぐたいてき"),
 }
+# Mots de la liste N3 laissés de côté : doublons d'un autre mot, ou bien trop rares pour ce niveau.
+MOTS_ECARTES = set("""為る|する 為る|なる 否|いや 異|い 意|い 加味|かみ 慣行|かんこう 季刊|きかん 苦|く 計器|けいき 形態|けいたい 決行|けっこう 衆|しゅう 住|じゅう
+膳|ぜん 先行|せんこう 隊|たい 敗|はい 碑|ひ 優|ゆう 音|おん 清む|すむ 粗|あら 直|じき 反る|かえる 酌む|くむ 注す|さす 射す|さす 可|か 計|けい 偶|たま 具える|そなえる 円|まる 濠|ほり
+頬|ほほ 日本|にっぽん 文字|もんじ 無|ぶ 不|ぶ 分|ぶ 魚|うお 上|うわ 行き|ゆき 得る|うる 出合い|であい 中味|なかみ 年月|としつき 生る|なる 添う|そう 女史|じょし 享受|きょうじゅ
+丘陵|きゅうりょう 唯|ただ 只|ただ 磁気|じき 磁器|じき 盾|たて 露|つゆ 接ぐ|つぐ 諮る|はかる 年鑑|ねんかん 梅雨|ばいう 酸化|さんか 真理|しんり タイプライター|タイプライター 殖やす|ふやす 放れる|はなれる
+生長|せいちょう 同志|どうし 銅貨|どうか""".split())
 # Phrases de Tatoeba peu naturelles ou trop obscures, relevées à la relecture.
 PHRASES_ECARTEES = {"5765380", "1106414", "74036", "79060", "137483", "193882", "233545", "235158", "738506", "1106413", "3697648", "5765378"}
 
@@ -49,7 +75,7 @@ def variantes(texte):
 
 def lire_mots():
     vus = {}
-    for niveau in (5, 4):
+    for niveau in NIVEAUX:
         with open(SRC / f"n{niveau}.csv", encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 ecritures, lectures = variantes(r["expression"]), variantes(r["reading"])
@@ -58,10 +84,10 @@ def lire_mots():
                 e = ecritures[0]
                 l = lectures[0] if lectures else e
                 e, l = CORRECTIONS.get(f"{e}|{l}", (e, l))
-                if l.endswith("する") and not e.endswith("する"):
+                if len(l) > 2 and l.endswith("する") and not e.endswith("する"):
                     l = l[:-2]
                 cle = f"{e}|{l}"
-                if cle not in vus:
+                if cle not in vus and not (niveau == 3 and cle in MOTS_ECARTES):
                     vus[cle] = dict(id=cle, ecriture=e, lecture=l, niveau=niveau, anglais=r["meaning"],
                                     affixe=bool(re.search(r"[～~〜]", r["expression"])))
     return list(vus.values())
@@ -98,7 +124,7 @@ def trouver_sens(mot, index):
 
 def lire_kanji():
     niveaux = json.loads((SRC / "kanji-niveaux.json").read_text(encoding="utf-8"))
-    voulus = {k: v["jlpt_new"] for k, v in niveaux.items() if v.get("jlpt_new") in (5, 4)}
+    voulus = {k: v["jlpt_new"] for k, v in niveaux.items() if v.get("jlpt_new") in NIVEAUX}
     res = {}
     for c in lire_tgz("kanjidic2-all.tgz")["characters"]:
         k = c["literal"]
@@ -129,6 +155,13 @@ SUITES = {"う": "わいうえおっ", "く": "かきくけこいっ", "ぐ": "�
 SANS_PHRASE = {"まずい", "それに", "すると", "かける", "はいる", "おわる", "あげる", "やすい", "にくい", "ばかり", "ゆっくりと", "よると", "ついて"}
 
 
+# Mots N3 dont la phrase trouvée montre un autre mot, ou est mal traduite, relevés à la relecture.
+SANS_PHRASE_N3 = set("""去る 芝居 したがって しまった 自身 食物 食糧 性質 性格 スタイル スケート 少しも 積極的 空き 揚げる 当たる 悪魔 著す 現れ 一時 一生 行き いただきます 今に うがい うなる 得る 大家 思い出
+下す 代える 限る 掻く 嗅ぐ 加減 貸し 数える 片付く 語る 楽器 感じ 感じる 代わる 考え 切れ 食う 腐る 下り 決まり 暮らす 暮れ 断る 知らせ 刺さる 挿す 指す 裂く 後輩 交際 切り 怒り 遅れ 教え 欠く 負う 片付け 戦う 建つ
+だけど たった だって たとえ 平ら 叩く 試し 違い 散る 疲れ 付く 付ける 着ける 続き 勤め 務め 積む 連れ 突く ですから 解く 解ける 溶く ところが ところで もしも もっとも 留める 取れる 飛ばす 眺め 何で 日光 日中 抜く 抜ける 願う
+望み 計る 量る 始まり 働き 吐く 引っ越し 含む 含める 振る 別に マイク 負け 擦る 断つ 問う 例え 向く 結ぶ 嫌う 離す お前 祝い 読み 別れ 割る そこで 経る 生まれ 借り 老い 手伝い 倒す 支払い 延ばす 巻く""".split())
+
+
 def motif(mot):
     """Expression qui trouve le mot, conjugué ou non, sans le confondre avec un mot plus long."""
     e = mot["ecriture"]
@@ -143,7 +176,7 @@ def motif(mot):
 
 
 def trouver_phrase(mot, phrases, connus, ambigus):
-    m = None if mot["affixe"] or mot["ecriture"] in ambigus else motif(mot)
+    m = None if mot["affixe"] or (mot["niveau"] == 3 and mot["ecriture"] in SANS_PHRASE_N3) or mot["ecriture"] in ambigus else motif(mot)
     if not m:
         return None
     permis = connus | set(KANJI.findall(mot["ecriture"]))
@@ -160,8 +193,9 @@ def main():
     inconnus = set(ajouts) - {m["id"] for m in mots}
     if inconnus:
         sys.exit(f"traductions.json contient des mots absents de la liste : {sorted(inconnus)}")
-    compte = collections.Counter(m["ecriture"] for m in mots)
-    ambigus = {e for e, n in compte.items() if n > 1}
+    # Pour chaque niveau, seulement ce qui est appris jusque-là : le N3 ne change rien aux phrases N5-N4.
+    connus = {n: {k for k, v in kanji.items() if v["niveau"] >= n} for n in NIVEAUX}
+    ambigus = {n: {e for e, x in collections.Counter(m["ecriture"] for m in mots if m["niveau"] >= n).items() if x > 1} for n in NIVEAUX}
     sorties, manquants, doutes, revue = [], [], [], []
     for m in mots:
         sens, n = trouver_sens(m, index)
@@ -181,11 +215,13 @@ def main():
             d["affixe"] = True
         if a:
             d["traductionAjoutee"] = True
-        p = trouver_phrase(m, phrases, set(kanji), ambigus)
+        p = trouver_phrase(m, phrases, connus[4 if m["niveau"] > 3 else 3], ambigus[4 if m["niveau"] > 3 else 3])
         if p:
             d["phrase"] = p
         sorties.append(d)
     if "--rapport" in sys.argv:
+        n = int(sys.argv[-1])
+        manquants, revue = [m for m in manquants if m["niveau"] == n], [x for x in revue if x[0]["niveau"] == n]
         print("MANQUANTS", len(manquants))
         for m in manquants: print(m["id"], "#", m["anglais"], "~" if m["affixe"] else "")
         vus = {m["id"] for m, _ in doutes}

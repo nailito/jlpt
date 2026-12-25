@@ -1,5 +1,5 @@
 import { causeDe, REPONSES_PRET, suisJePret, type EtatPartie } from '../logique/questions'
-import { pluriel, useApplication, useProgression } from './contexte'
+import { niveauDe, pluriel, useApplication, useProgression } from './contexte'
 import { NOMS_PARTIES } from './ResultatTest'
 
 const NOMS_ETATS: Record<EtatPartie, string> = { trop_tot: 'Trop tôt', fragile: 'Fragile', pret: 'Prêt' }
@@ -8,7 +8,7 @@ const NOMS_ETATS: Record<EtatPartie, string> = { trop_tot: 'Trop tôt', fragile:
 export function Pret() {
   const { questions } = useApplication()
   const { journal, reglages } = useProgression()
-  const niveau = reglages.niveauVise === 'N3' ? 3 : 4
+  const niveau = niveauDe(reglages)
   const { parties, global } = suisJePret(questions, journal, niveau)
   // Hors test de niveau : sans exercices de lecture et d'écoute, le tableau resterait à « Trop tôt » pour toujours.
   const causes = new Set(questions.filter((q) => q.niveau === niveau && !q.test).map(causeDe))

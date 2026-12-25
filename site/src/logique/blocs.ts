@@ -35,6 +35,8 @@ export interface Contexte {
   son: boolean
   /** Faux en mode « Sans le son ». Les dialogues n'ont pas besoin de la voix de l'appareil. */
   audio: boolean
+  /** Niveau visé dans les réglages : il choisit les textes et les dialogues. */
+  niveauVise: 4 | 3
 }
 
 export type Element = { genre: 'voir' | 'question' | 'tri' | 'qcm'; cle: string }
@@ -56,7 +58,7 @@ export function cartesDues({ cartes, maintenant, son, mots, grammaire }: Context
   return dues.filter((c) => !pris.has(baseDe(c.cle)) && pris.add(baseDe(c.cle)))
 }
 
-/** N5 avant N4, puis dans un ordre mélangé mais identique partout : la liste d'origine regroupe les mots qui se ressemblent. */
+/** N5, N4 puis N3, et ensuite dans un ordre mélangé mais identique partout : la liste d'origine regroupe les mots qui se ressemblent. */
 const ordre = (a: Mot, b: Mot) => b.niveau - a.niveau || empreinte(a.id) - empreinte(b.id)
 
 export const motsAApprendre = ({ mots, cartes }: Contexte) => mots.filter((m) => cartes.get(cleLire(m.id))?.etat === 'a_apprendre').sort(ordre)

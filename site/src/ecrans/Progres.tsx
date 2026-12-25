@@ -22,7 +22,7 @@ export function Progres() {
       <table data-role="niveaux">
         <thead><tr><th scope="col">Niveau</th><th scope="col">Mots acquis</th><th scope="col">Mots triés</th><th scope="col">Kanji vus</th></tr></thead>
         <tbody>
-          {([5, 4] as const).map((n) => {
+          {([5, 4, 3] as const).map((n) => {
             const m = mots.filter((x) => x.niveau === n)
             const k = Object.keys(kanji).filter((x) => kanji[x].niveau === n)
             return (

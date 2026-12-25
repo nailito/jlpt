@@ -12,8 +12,8 @@ export const CAUSES: Cause[] = ['mot', 'kanji', 'grammaire', 'comprehension', 'e
 const CAUSE: Record<TypeQuestion, Cause> = {
   contexte: 'mot', paraphrase: 'mot', usage: 'mot', lecture_kanji: 'kanji', orthographe: 'kanji',
   forme: 'grammaire', ordre: 'grammaire', texte_trous: 'grammaire',
-  lecture: 'comprehension', lecture_courte: 'comprehension', lecture_moyenne: 'comprehension', lecture_info: 'comprehension',
-  ecoute: 'ecoute', ecoute_tache: 'ecoute', ecoute_points: 'ecoute', ecoute_expression: 'ecoute', ecoute_reponse: 'ecoute',
+  lecture: 'comprehension', lecture_courte: 'comprehension', lecture_moyenne: 'comprehension', lecture_longue: 'comprehension', lecture_info: 'comprehension',
+  ecoute: 'ecoute', ecoute_tache: 'ecoute', ecoute_points: 'ecoute', ecoute_generale: 'ecoute', ecoute_expression: 'ecoute', ecoute_reponse: 'ecoute',
 }
 export const causeDe = (q: Question) => CAUSE[q.type]
 const aEcouter = (q: Question) => causeDe(q) === 'ecoute'
@@ -32,8 +32,9 @@ export const SERIE: Record<Cause, number> = { mot: 8, kanji: 8, grammaire: 8, co
 /** Types à lire ou à écouter : leur bloc, et le nombre de textes ou de dialogues pour tenir en trois minutes. */
 const TEXTES: Partial<Record<TypeQuestion, { bloc: 'lecture' | 'ecoute'; nombre: number }>> = {
   lecture_courte: { bloc: 'lecture', nombre: 2 }, lecture_moyenne: { bloc: 'lecture', nombre: 1 },
-  lecture_info: { bloc: 'lecture', nombre: 1 }, texte_trous: { bloc: 'lecture', nombre: 1 },
-  ecoute_tache: { bloc: 'ecoute', nombre: 2 }, ecoute_points: { bloc: 'ecoute', nombre: 2 },
+  lecture_longue: { bloc: 'lecture', nombre: 1 }, lecture_info: { bloc: 'lecture', nombre: 1 },
+  texte_trous: { bloc: 'lecture', nombre: 1 },
+  ecoute_tache: { bloc: 'ecoute', nombre: 2 }, ecoute_points: { bloc: 'ecoute', nombre: 2 }, ecoute_generale: { bloc: 'ecoute', nombre: 2 },
   ecoute_expression: { bloc: 'ecoute', nombre: 5 }, ecoute_reponse: { bloc: 'ecoute', nombre: 5 },
 }
 /** Réponses regardées pour dire si une partie est prête, et parts de réussite demandées. */
@@ -141,14 +142,17 @@ export function choisirQuestions({ questions, journal, cartes, maintenant }: Con
 
 /** Textes ou dialogues du bloc suivant, d'un seul type et avec toutes leurs questions restantes. */
 export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question[] {
-  const { questions, journal, maintenant, audio } = c
+  const { questions, journal, maintenant, audio, niveauVise } = c
   if (bloc === 'ecoute' && !audio) return []
   // Le test de niveau d'abord, au moins pour cette partie.
   if (questionsTest(c).some((q) => COMPETENCE[causeDe(q)] === bloc)) return []
+  // Au niveau visé. En visant le N4, les textes N3 s'ouvrent quand la partie est prête.
+  const n3 = niveauVise === 3 || suisJePret(questions, journal, 4).parties.some((p) => p.competence === bloc && p.etat === 'pret')
+  const auNiveau = (q: Question) => q.niveau === niveauVise || (n3 && q.niveau === 3)
   const h = historique(journal)
   const aujourdhui = jourDe(maintenant)
   const derniere = (q: Question) => h.reponses.get(q.id)?.at(-1)?.date ?? ''
-  const possibles = questions.filter((q) => !q.test && TEXTES[q.type]?.bloc === bloc && !h.douteuses.has(q.id) && (!derniere(q) || jourDe(new Date(derniere(q))) !== aujourdhui))
+  const possibles = questions.filter((q) => !q.test && TEXTES[q.type]?.bloc === bloc && auNiveau(q) && !h.douteuses.has(q.id) && (!derniere(q) || jourDe(new Date(derniere(q))) !== aujourdhui))
 
   const parId = new Map(questions.map((q) => [q.id, q]))
   const precedente = journal.filter((e) => e.typeBloc === bloc && estQuestion(e.element)).sort(comparer).at(-1)

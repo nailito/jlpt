@@ -1,0 +1,812 @@
+@ うちに : « pendant que », « avant que cela change »
+@ 間に : « pendant », dans un intervalle de temps
+@ おかげで : « grâce à », pour un bon résultat
+@ せいで : « à cause de », pour un mauvais résultat
+@ かわりに : « à la place de », « en échange de »
+@ ついでに : « en profiter pour faire »
+@ たびに : « chaque fois que »
+@ とたんに : « à l'instant où », après la forme en た
+@ とたん : « à l'instant où », après la forme en た
+@ 最中に : « en plein milieu de »
+@ として : « en tant que »
+@ にとって : « pour », du point de vue de quelqu'un
+@ に対して : « envers », « face à »
+@ によって : « selon », « au moyen de », « à cause de »
+@ によると : « d'après », pour une source d'information
+@ について : « au sujet de »
+@ に関して : « au sujet de », plus écrit
+@ において : « dans », « à », pour un lieu ou un domaine
+@ に比べて : « en comparaison de »
+@ につれて : « à mesure que »
+@ にしては : « pour », quand le résultat surprend
+@ にもかかわらず : « malgré »
+@ に反して : « contrairement à »
+@ に基づいて : « en se basant sur »
+@ にかわって : « à la place de quelqu'un »
+@ をはじめ : « à commencer par »
+@ を中心に : « autour de », « surtout »
+@ を通じて : « par l'intermédiaire de », « tout au long de »
+@ とともに : « avec », « en même temps que »
+@ とおりに : « comme », « exactement selon »
+@ からには : « puisque », suivi d'une décision ou d'un devoir
+@ くせに : « alors que », pour un reproche
+@ わりに : « par rapport à ce qu'on attendrait »
+@ ほど : « au point de », « autant que »
+@ ばかり : « ne faire que », « venir de »
+@ だけ : « seulement »
+@ しか : « rien que », toujours avec une négation
+@ さえ : « même », « il suffit de »
+@ こそ : insiste sur le mot qui précède
+@ まで : « jusqu'à »
+@ なら : « si », « s'agissant de »
+@ のに : « bien que »
+@ ので : « parce que »
+@ から : « parce que », « à partir de »
+@ ために : « pour », « à cause de »
+@ ように : « de sorte que », « comme »
+@ はずだ : « cela devrait être », d'après ce qu'on sait
+@ べきだ : « on doit », pour un devoir moral
+@ わけだ : « pas étonnant que », « c'est donc que »
+@ ものだ : « c'est dans la nature des choses », ou un souvenir
+@ ことだ : « il faut », pour un conseil
+@ ところだ : « être sur le point de », « en train de »
+@ に違いない : « sans aucun doute »
+@ わけがない : « impossible que »
+@ わけではない : « cela ne veut pas dire que »
+@ わけにはいかない : « on ne peut pas se permettre de »
+@ とは限らない : « pas forcément »
+@ ことはない : « pas la peine de »
+@ しかない : « il n'y a plus qu'à »
+@ ようがない : « il n'y a aucun moyen de »
+@ おそれがある : « il y a un risque que »
+@ だらけ : « couvert de », « plein de » choses désagréables
+@ っぽい : « qui fait », « qui a tendance à »
+@ がち : « avoir souvent tendance à »
+@ ぎみ : « un peu », pour un état léger
+@ 向け : « destiné à »
+@ という : « appelé », « dire que »
+
+# uchi-ni | 〜うちに | 3 | pendant que, avant que
+= V-る / V-ている / V-ない / い-adj / な-adj + な / nom + の → うちに
+On agit tant que la situation dure, car elle va changer. Avec la négation : « avant que ».
+- 熱い（うちに）、スープを飲んでください。 / とたんに / たびに / ついでに / Buvez la soupe pendant qu'elle est chaude.
+- 忘れない（うちに）、メモしておこう。 / 最中に / ついでに / とたんに / Je vais le noter avant d'oublier.
+- 雨が降らない（うちに）、早く帰りましょう。 / たびに / 最中に / とたんに / Rentrons vite avant qu'il ne pleuve.
+- 若い（うちに）、いろいろな国を旅行したい。 / とたんに / 最中に / ついでに / Je veux voyager dans divers pays tant que je suis jeune.
+
+# okage-sei | 〜おかげで、〜せいで | 3 | grâce à, à cause de
+= forme neutre / な-adj + な / nom + の → おかげで ／ せいで
+おかげで pour un bon résultat, せいで pour un mauvais. おかげだ et せいだ terminent la phrase.
+- 先生が丁寧に教えてくださった（おかげで）、合格できました。 / せいで / くせに / かわりに / J'ai réussi grâce au professeur qui m'a expliqué avec soin.
+- 事故の（せいで）、電車が一時間も遅れた。 / おかげで / かわりに / わりに / À cause d'un accident, le train a eu une heure de retard.
+- 昨日あまり寝なかった（せいで）、今日は頭が痛い。 / おかげで / くせに / かわりに / J'ai mal à la tête parce que j'ai peu dormi hier.
+- 駅の近くに引っ越した（おかげで）、通勤がとても楽になった。 / せいで / くせに / うちに / Grâce à mon déménagement près de la gare, le trajet est devenu très facile.
+
+# tame-cause | 〜ため（に） | 3 | à cause de, en raison de
+= forme neutre / nom + の → ため（に）
+Donne une cause, dans un style sérieux : annonces, informations. Au N4, ために exprime surtout un but.
+- 大雪の（ため）、飛行機は全部止まっています。 / まま / くせに / つもり / Tous les avions sont arrêtés à cause de la neige.
+! まま : « tel quel », « sans rien changer » ; つもり : « avoir l'intention de »
+- 店長が病気になった（ため）、店は一週間休みます。 / まま / くせに / つもりで / Le patron étant malade, la boutique ferme une semaine.
+! つもりで : « avec l'intention de »
+- 台風が近づいている（ために）、花火大会は中止になりました。 / ように / くせに / ついでに / Le feu d'artifice est annulé à cause du typhon qui approche.
+- 工事の（ため）、この道は通れません。 / まま / くせに / ところ / Cette route est fermée pour travaux.
+! ところ : « au moment où », « l'endroit »
+
+# kawari-ni | 〜かわりに | 3 | à la place de, en échange de
+= V-る / V-た / nom + の → かわりに
+Remplacement ou échange. 〜にかわって s'emploie pour une personne qui en remplace une autre, plus écrit.
+- コーヒーの（かわりに）、お茶を飲むことにした。 / おかげで / たびに / 最中に / J'ai décidé de boire du thé à la place du café.
+- 英語を教えてもらう（かわりに）、日本語を教えてあげています。 / うちに / たびに / せいで / On m'apprend l'anglais et, en échange, j'enseigne le japonais.
+- 映画館に行く（かわりに）、家でビデオを見た。 / たびに / おかげで / うちに / Au lieu d'aller au cinéma, j'ai regardé une vidéo à la maison.
+- 社長（にかわって）、私がごあいさついたします。 / に比べて / に反して / にしては / Je prends la parole au nom du président.
+
+# saichuu | 〜最中に | 3 | en plein milieu de
+= V-ている / nom + の → 最中（に）
+Quelque chose interrompt une action en cours.
+- 会議をしている（最中に）、携帯電話が鳴った。 / たびに / ついでに / とおりに / Un portable a sonné en pleine réunion.
+- 食事の（最中に）、地震が起きた。 / ついでに / かわりに / とおりに / Il y a eu un tremblement de terre en plein repas.
+- シャワーを浴びている（最中に）、だれかが来た。 / とおりに / ついでに / かわりに / Quelqu'un est venu pendant que je prenais ma douche.
+- 今、考えている（最中）だから、ちょっと待って。 / とおり / ついで / かわり / Je suis en train de réfléchir, attends un peu.
+! とおり : « exactement comme » ; ついで : « en même temps », pour en profiter ; かわり : « remplacement »
+
+# tabi-ni | 〜たびに | 3 | chaque fois que
+= V-る / nom + の → たびに
+La même chose se répète à chaque occasion.
+- この歌を聞く（たびに）、国のことを思い出す。 / うちに / とたんに / かわりに / Chaque fois que j'entends cette chanson, je pense à mon pays.
+- 父は出張の（たびに）、お土産を買ってきてくれる。 / 最中に / かわりに / せいで / Mon père me rapporte un cadeau à chaque voyage d'affaires.
+- 会う（たびに）、あの子は背が高くなっている。 / うちに / かわりに / とたんに / Cet enfant a grandi chaque fois que je le vois.
+- 引っ越しの（たびに）、本を捨てなければならない。 / かわりに / とおりに / わりに / À chaque déménagement, je dois jeter des livres.
+
+# totan | 〜たとたん（に） | 3 | à l'instant même où
+= V-た → とたん（に）
+La suite arrive aussitôt et surprend. On ne l'emploie pas pour une décision de celui qui parle.
+- 窓を開けた（とたん）、鳥が飛び込んできた。 / うちに / たびに / まで / À peine la fenêtre ouverte, un oiseau est entré.
+- 立ち上がった（とたんに）、気分が悪くなった。 / うちに / たびに / ついでに / Je me suis senti mal à l'instant où je me suis levé.
+- 彼は私の顔を見た（とたん）、泣き出した。 / たびに / うちに / まで / Il a fondu en larmes en voyant mon visage.
+- ドアを（開けた）とたん、猫が外に出ていった。 / 開ける / 開けて / 開けている / Le chat est sorti dès que j'ai ouvert la porte.
+! 開ける : とたん suit la forme en た ; 開けて : とたん suit la forme en た ; 開けている : とたん suit la forme en た
+
+# tsuide-ni | 〜ついでに | 3 | en profiter pour
+= V-る / V-た / nom + の → ついでに
+On ajoute une action à une autre, prévue au départ.
+- スーパーに行く（ついでに）、この手紙を出してきて。 / たびに / おかげで / とたんに / Puisque tu vas au supermarché, poste cette lettre au passage.
+- 散歩の（ついでに）、パンを買ってきた。 / せいで / おかげで / とおりに / J'ai profité de ma promenade pour acheter du pain.
+- 京都へ出張した（ついでに）、友達に会ってきた。 / くせに / とたんに / とおりに / J'ai profité d'un voyage d'affaires à Kyoto pour voir un ami.
+- 自分の部屋を掃除する（ついでに）、弟の部屋も片付けた。 / せいで / たびに / くせに / En nettoyant ma chambre, j'ai aussi rangé celle de mon frère.
+
+# toori-ni | 〜とおりに、〜どおりに | 3 | exactement comme
+= V-る / V-た / nom + の → とおりに ／ nom + どおりに
+どおり se colle au nom : 予定どおり, « comme prévu ».
+- 私が言う（とおりに）、書いてください。 / ついでに / くせに / 最中に / Écrivez exactement ce que je dis.
+- 説明書の（とおりに）作ったのに、うまく動かない。 / ついでに / せいで / 最中に / J'ai suivi la notice, mais ça ne marche pas.
+- 会議は予定（どおり）三時に始まった。 / どころ / ついで / ばかり / La réunion a commencé à trois heures, comme prévu.
+! どころ : « loin de », « bien plus que » ; ついで : « en même temps », pour en profiter
+- 先生に教わった（とおりに）発音してみた。 / 最中に / うちに / くせに / J'ai essayé de prononcer comme le professeur me l'a appris.
+
+# zu-ni | 〜ずに | 3 | sans faire
+= V-ない sans ない + ずに ／ する → せずに
+Même sens que 〜ないで, plus écrit.
+! 食べなく : il faut 食べないで ou 食べずに ; 食べなくて : donne une cause, « comme je n'ai pas mangé » ; 食べない : il faut で ensuite ; しずに : する devient せずに ; さずに : する devient せずに ; すずに : する devient せずに ; 使うずに : ずに suit la base en ない : 使わ ; 使いずに : ずに suit la base en ない : 使わ ; 使えずに : « sans pouvoir utiliser » ; 言うずに : ずに suit la base en ない : 言わ ; 言いずに : ずに suit la base en ない : 言わ ; 言えに : cette forme n'existe pas
+- 寝坊して、朝ご飯を（食べずに）家を出た。 / 食べなく / 食べに / 食べる / Je me suis levé en retard et je suis parti sans petit déjeuner.
+! 食べに : « pour manger », avant un verbe de déplacement ; 食べる : « manger », il faut une forme qui relie les deux actions
+- 彼は連絡も（せずに）、会社を休んだ。 / しずに / さずに / すずに / Il s'est absenté sans même prévenir.
+- 辞書を（使わずに）、この本を読んでみよう。 / 使うずに / 使いずに / 使わなくて / Essayons de lire ce livre sans dictionnaire.
+! 使わなくて : donne une cause, « comme je n'utilise pas »
+- 妹は何も（言わずに）、部屋を出ていった。 / 言うずに / 言いずに / 言えに / Ma sœur est sortie de la pièce sans rien dire.
+
+# dake-de-naku | 〜だけでなく、〜ばかりでなく | 3 | non seulement… mais aussi
+= forme neutre / nom → だけでなく ／ ばかりでなく 〜も
+La suite contient souvent も.
+- この店は安い（だけでなく）、味もいい。 / とおりに / かわりに / せいで / Ce restaurant est non seulement bon marché, mais aussi bon.
+- 彼は英語（だけでなく）、中国語も話せる。 / にとって / によると / に比べて / Il parle non seulement anglais, mais aussi chinois.
+- 子供（ばかりでなく）、大人もこのゲームに夢中だ。 / にとって / に対して / によると / Pas seulement les enfants : les adultes aussi sont fous de ce jeu.
+- この薬は苦い（ばかりでなく）、値段も高い。 / くせに / かわりに / おかげで / Ce médicament est non seulement amer, mais cher.
+
+# sae | 〜さえ、〜でさえ | 3 | même
+= nom + さえ ／ nom + でさえ
+On cite un cas extrême : le reste va de soi. La particule が ou を disparaît.
+- 忙しくて、食事をする時間（さえ）ない。 / だけ / ばかり / ほど / Je suis si occupé que je n'ai même pas le temps de manger.
+- この問題は、先生（でさえ）答えられなかった。 / ばかり / ほど / なら / Même le professeur n'a pas su répondre à cette question.
+- 彼は自分の名前（さえ）漢字で書けない。 / ほど / ばかり / こそ / Il ne sait même pas écrire son nom en kanji.
+- 歩くこと（さえ）できないほど、足が痛い。 / だけ / ばかり / こそ / J'ai si mal au pied que je ne peux même pas marcher.
+
+# sae-ba | 〜さえ〜ば | 3 | il suffit que
+= nom + さえ + 〜ば ／ V-ます sans ます + さえすれば
+Une seule condition suffit.
+- お金（さえ）あれば、すぐに旅行に行くのに。 / しか / ばかり / ほど / Si seulement j'avais de l'argent, je partirais tout de suite.
+- 練習し（さえ）すれば、だれでもできるようになります。 / だけ / しか / ほど / Il suffit de s'entraîner pour que chacun y arrive.
+- 住所さえ（分かれば）、一人で行けます。 / 分かって / 分かるのに / 分かったり / Il me suffit de connaître l'adresse pour y aller seul.
+! 分かって : さえ demande une condition en ば ; 分かるのに : « alors que je sais » ; 分かったり : cite un exemple parmi d'autres
+- 静か（でさえあれば）、どんな部屋でもかまいません。 / でさえあって / だけでは / でさえも / N'importe quelle chambre me va, du moment qu'elle est calme.
+! でさえあって : il faut une condition en ば ; だけでは : « seulement avec » ; でさえも : « même », sans condition
+
+# koso | 〜こそ、〜からこそ | 3 | justement, précisément
+= nom + こそ ／ forme neutre + からこそ
+Met un mot ou une cause en valeur.
+- 今年（こそ）、絶対に合格したい。 / しか / さえ / ばかり / Cette année, cette fois, je veux réussir.
+- 「ありがとうございます。」「いいえ、こちら（こそ）。」 / さえ / だけ / まで / « Merci. — Mais non, c'est moi. »
+- あなたのことを心配している（からこそ）、言っているんです。 / からには / くせに / せいで / C'est justement parce que je m'inquiète pour toi que je le dis.
+- 健康だ（からこそ）、好きな仕事ができる。 / くせに / わりに / せいで / C'est justement parce qu'on est en bonne santé qu'on peut faire un travail qu'on aime.
+
+# hodo-degre | 〜ほど、〜くらい | 3 | au point de, tellement que
+= V-る / V-ない / い-adj / nom → ほど ／ くらい
+Donne le degré par une image. 〜くらい s'emploie aussi pour une chose légère.
+- 涙が出る（ほど）、うれしかった。 / ところ / ために / わりに / J'étais heureux à en pleurer.
+! ところ : « au moment où », « l'endroit »
+- 昨日は立っていられない（ほど）疲れていた。 / うちに / わりに / ところ / Hier, j'étais fatigué au point de ne plus tenir debout.
+! ところ : « au moment où », « l'endroit »
+- 今年の冬は、川が凍る（くらい）寒い。 / まで / だけ / ために / Cet hiver, il fait froid au point que la rivière gèle.
+- 死ぬ（ほど）おなかがすいた。 / だけ / わりに / ところ / Je meurs de faim.
+! ところ : « au moment où », « l'endroit »
+
+# hodo-wa-nai | 〜ほど〜はない、〜くらい〜はない | 3 | rien n'est plus… que
+= nom + ほど / くらい 〜はない
+Superlatif : la chose citée est la première.
+- 東京（ほど）家賃の高い町はない。 / ばかり / だけ / まで / Aucune ville n'a des loyers aussi élevés que Tokyo.
+- 試験（くらい）いやなものはない。 / だけ / なら / まで / Rien n'est plus désagréable qu'un examen.
+- 母の料理（ほど）おいしいものはない。 / だけ / ばかり / さえ / Rien n'est aussi bon que la cuisine de ma mère.
+- 夏に飲む冷たいビールほど、うまい（ものはない）。 / ことはない / わけではない / はずだ / Rien n'est meilleur qu'une bière fraîche en été.
+
+# ba-hodo | 〜ば〜ほど | 3 | plus… plus…
+= V-ば + V-る + ほど ／ い-adj sans い + ければ + い-adj + ほど
+Le même mot est répété. な-adjectif : 静かなら静かなほど.
+! 考えると : la première partie prend ば ; 考えて : la première partie prend ば ; 考えても : « même si je réfléchis » ; 早いのに : « bien que ce soit tôt » ; 早いと : ce tour demande 早ければ ; 早くて : ce tour demande 早ければ
+- この本は、読めば読む（ほど）おもしろくなる。 / だけに / まで / ばかり / Plus on lit ce livre, plus il devient intéressant.
+! だけに : « justement parce que »
+- （考えれば）考えるほど、分からなくなる。 / 考えると / 考えて / 考えても / Plus j'y réfléchis, moins je comprends.
+- 申し込みは、（早ければ）早いほどいいです。 / 早いのに / 早いと / 早くて / Pour l'inscription, le plus tôt sera le mieux.
+- 日本語は、勉強すれば（する）ほど、難しくなる気がする。 / した / して / しない / Plus j'étudie le japonais, plus j'ai l'impression que c'est difficile.
+! した : ほど suit ici la forme du dictionnaire ; して : ほど suit ici la forme du dictionnaire ; しない : « ne pas étudier », le verbe doit rester le même
+
+# ba-yokatta | 〜ばよかった、〜たらよかった | 3 | j'aurais dû
+= V-ば / V-た + ら → よかった
+Regret. Avec の ou のに : reproche ou regret plus fort.
+- バスに乗り遅れた。もっと早く起きれば（よかった）。 / よくなる / ほしい / いけない / J'ai raté le bus. J'aurais dû me lever plus tôt.
+! よくなる : « cela s'améliorera », pas un regret ; ほしい : ne suit pas ば ; いけない : ne suit pas ば
+- お金がなくなった。あんなに高いかばん、（買わなければ）よかった。 / 買えば / 買うと / 買わないと / Je n'ai plus d'argent. Je n'aurais pas dû acheter un sac aussi cher.
+! 買えば : « j'aurais dû l'acheter », le contraire ; 買うと : ce tour demande ば ou たら ; 買わないと : ce tour demande ば ou たら
+- 学生のとき、もっと（勉強すれば）よかった。 / 勉強すると / 勉強して / 勉強したり / J'aurais dû étudier davantage quand j'étais étudiant.
+! 勉強すると : ce tour demande ば ou たら ; 勉強して : « heureusement que j'ai étudié » ; 勉強したり : cite un exemple parmi d'autres
+- 分からなかったのなら、聞けば（よかったのに）。 / ほしいのに / いけないのに / なるのに / Si tu ne comprenais pas, tu aurais dû demander.
+! ほしいのに : ne suit pas ば ; いけないのに : ne suit pas ば ; なるのに : ne suit pas ば ici
+
+# to-shitara | 〜としたら、〜とすれば | 3 | si on suppose que
+= forme neutre → としたら ／ とすれば ／ とすると
+On fait une supposition, même imaginaire.
+- もし一億円もらえる（としたら）、何に使いますか。 / からには / とおりに / くせに / Si on te donnait cent millions de yens, qu'en ferais-tu ?
+- 彼の話が本当だ（とすれば）、大変なことになる。 / からには / わりに / くせに / Si ce qu'il dit est vrai, c'est très grave.
+- 生まれ変わる（としたら）、鳥になりたい。 / とたんに / ついでに / おかげで / Si je devais renaître, j'aimerais être un oiseau.
+- 行く（としたら）、いつがいいですか。 / わりに / たびに / くせに / À supposer qu'on y aille, quand serait-ce le mieux ?
+
+# toshite | 〜として | 3 | en tant que
+= nom + として
+Rôle, titre ou fonction.
+- 彼は医者（として）、アフリカで働いている。 / にとって / に対して / によって / Il travaille en Afrique comme médecin.
+- 京都は古い町（として）有名だ。 / に比べて / によって / にとって / Kyoto est célèbre comme ville ancienne.
+- 私は留学生（として）日本に来ました。 / に対して / にとって / によって / Je suis venu au Japon comme étudiant étranger.
+- この部屋は、物を置く場所（として）使っています。 / にとって / に比べて / に対して / Cette pièce me sert d'endroit pour ranger des affaires.
+
+# ni-totte | 〜にとって | 3 | pour (du point de vue de)
+= nom (personne, groupe) + にとって
+La suite est un jugement : important, difficile, nécessaire…
+- 私（にとって）、家族は一番大切なものです。 / に対して / について / によって / Pour moi, la famille est ce qu'il y a de plus important.
+- 外国人（にとって）、漢字を覚えるのは大変だ。 / に対して / によると / によって / Pour un étranger, retenir les kanji est difficile.
+- この町の人々（にとって）、祭りは特別な日だ。 / について / によると / に反して / Pour les gens de cette ville, la fête est un jour à part.
+- 魚（にとって）、水はなくてはならないものだ。 / として / に対して / によって / Pour un poisson, l'eau est indispensable.
+
+# ni-taishite | 〜に対して | 3 | envers, face à, contrairement à
+= nom + に対して ／ nom + に対する + nom
+Cible d'une attitude ou d'une action. Marque aussi un contraste entre deux choses.
+- 店員は、お客様（に対して）、失礼なことを言ってはいけない。 / にとって / によって / として / Un vendeur ne doit pas être impoli envers les clients.
+- 政府の計画（に対して）、反対の声が上がった。 / にとって / として / をはじめ / Des voix se sont élevées contre le projet du gouvernement.
+- 兄はおしゃべりなの（に対して）、弟は静かだ。 / によって / として / にとって / L'aîné est bavard, alors que le cadet est calme.
+- 彼は、お年寄り（に対する）話し方がとてもていねいだ。 / にとっての / としての / による / Sa façon de parler aux personnes âgées est très polie.
+! にとっての : « aux yeux de », « du point de vue de » ; としての : « en tant que » ; による : « causé par », « fait par »
+
+# ni-yotte | 〜によって、〜によると | 3 | selon, par, d'après
+= nom + によって ／ nom + によると 〜そうだ
+によって : selon le cas, moyen, cause, auteur. によると : source d'une information.
+- 国（によって）、習慣が違います。 / によると / にとって / に対して / Les habitudes diffèrent selon les pays.
+- 天気予報（によると）、明日は雪が降るそうだ。 / によって / に対して / について / D'après la météo, il neigera demain.
+- この橋は、有名な建築家（によって）作られた。 / によると / にとって / に対して / Ce pont a été construit par un architecte célèbre.
+- ニュース（によると）、昨日大きな地震があったということだ。 / によって / として / にとって / D'après les informations, il y a eu hier un fort séisme.
+
+# ni-kanshite | 〜に関して、〜について | 3 | au sujet de
+= nom + に関して ／ nom + に関する + nom
+Même sens que について, plus formel. について ne se place pas directement devant un nom.
+- この事件（に関して）、何か知っていることはありませんか。 / にとって / によって / として / Savez-vous quelque chose au sujet de cette affaire ?
+- 日本の経済（に関する）本を読んでいる。 / による / にとっての / としての / Je lis un livre sur l'économie du Japon.
+! による : « écrit par », « causé par » ; にとっての : « aux yeux de » ; としての : « en tant que »
+- 環境問題（について）、みんなで話し合いました。 / にとって / によって / によると / Nous avons discuté ensemble des problèmes d'environnement.
+- 入学試験（に関する）お知らせは、こちらです。 / による / にとっての / に対して / Les informations sur l'examen d'entrée sont ici.
+! による : « causé par », « fait par » ; にとっての : « aux yeux de »
+
+# ni-kurabete | 〜に比べて | 3 | en comparaison de
+= nom + に比べて ／ に比べると
+On compare deux choses ou deux moments.
+- 去年（に比べて）、今年の夏は涼しい。 / によって / にしては / につれて / Cet été est plus frais que l'année dernière.
+- 東京（に比べると）、私の町は物価が安い。 / によると / に関すると / にすると / Comparée à Tokyo, ma ville est bon marché.
+! によると : « d'après », pour une source d'information ; に関すると : cette forme ne s'emploie pas ; にすると : « si on choisit »
+- 若いころ（に比べて）、体力がなくなった。 / にとって / にしては / につれて / J'ai moins d'endurance que dans ma jeunesse.
+- バス（に比べて）、電車のほうが時間に正確だ。 / によって / について / として / Par rapport au bus, le train est plus ponctuel.
+
+# ni-tsurete | 〜につれて、〜にしたがって | 3 | à mesure que
+= V-る / nom → につれて ／ にしたがって
+Deux changements avancent ensemble.
+- 年を取る（につれて）、体が弱くなってきた。 / にしては / に比べて / に対して / Mon corps s'affaiblit à mesure que je vieillis.
+- 時間がたつ（につれて）、悲しみは小さくなっていった。 / に比べて / にしては / に反して / Le chagrin a diminué avec le temps.
+- 山を高く登る（にしたがって）、気温が下がってきた。 / にしては / に対して / に関して / La température baissait à mesure que l'on montait.
+- 町が大きくなるにつれて、交通事故も（増えてきた）。 / 増えない / 増えよう / 増えたい / Les accidents ont augmenté à mesure que la ville grandissait.
+! 増えない : il faut un changement qui avance peu à peu ; 増えよう : « augmentons ! », une volonté ; 増えたい : « vouloir augmenter », ne va pas avec des accidents
+
+# ni-shite-wa | 〜にしては、〜わりに | 3 | pour, compte tenu de
+= nom / forme neutre → にしては ／ forme neutre / nom + の → わりに
+Le résultat surprend par rapport à ce qu'on attend.
+- 彼は外国人（にしては）、漢字をよく知っている。 / にとって / に対して / によって / Pour un étranger, il connaît bien les kanji.
+- このかばんは、値段の（わりに）丈夫だ。 / おかげで / とおりに / たびに / Ce sac est solide pour son prix.
+- 初めて作った（にしては）、おいしくできた。 / に比べて / に対して / につれて / Pour une première fois, c'était réussi.
+- よく食べる（わりに）、彼は太らない。 / たびに / おかげで / ために / Il ne grossit pas, vu ce qu'il mange.
+
+# ni-oite | 〜において、〜における | 3 | dans, à, en matière de
+= nom + において ／ nom + における + nom
+Équivalent écrit de で, pour un lieu, une époque ou un domaine.
+- 会議は大ホール（において）行われます。 / にとって / として / に対して / La réunion se tiendra dans la grande salle.
+- 現代（において）、インターネットは欠かせない。 / に対して / によると / に比べて / À l'époque actuelle, Internet est indispensable.
+- 日本（における）外国人の数は増えている。 / にとって / に対して / によって / Le nombre d'étrangers au Japon augmente.
+- 教育（において）、最も大切なのは何だろうか。 / をはじめ / によると / に反して / En matière d'éducation, qu'est-ce qui compte le plus ?
+
+# ni-motozuite | 〜に基づいて、〜に反して | 3 | en se basant sur, contrairement à
+= nom + に基づいて ／ nom + に反して
+に反して suit souvent 予想, 期待, 規則.
+- この映画は、本当にあった話（に基づいて）作られた。 / に反して / にとって / に対して / Ce film est basé sur une histoire vraie.
+- 調査の結果（に基づいて）、計画を立てましょう。 / に反して / にしては / にとって / Établissons un plan à partir des résultats de l'enquête.
+- 予想（に反して）、弱いチームが勝った。 / に基づいて / によって / として / Contre toute attente, l'équipe la plus faible a gagné.
+- 親の期待（に反して）、彼は大学をやめてしまった。 / に基づいて / によると / をはじめ / Contrairement aux espoirs de ses parents, il a quitté l'université.
+
+# nimo-kakawarazu | 〜にもかかわらず、〜くせに | 3 | malgré, alors que
+= forme neutre / nom → にもかかわらず ／ forme neutre / nom + の → くせに
+にもかかわらず est neutre et écrit. くせに exprime un reproche ou une moquerie.
+- 雨（にもかかわらず）、花火大会には大勢の人が集まった。 / によって / のせいで / に基づいて / Beaucoup de monde est venu voir le feu d'artifice malgré la pluie.
+! のせいで : « à cause de », pour un mauvais résultat
+- 知っている（くせに）、彼は何も教えてくれない。 / おかげで / たびに / うちに / Il sait, mais il ne dit rien.
+- お忙しい（にもかかわらず）、手伝ってくださって、ありがとうございます。 / からには / せいで / おかげで / Merci de m'avoir aidé alors que vous êtes occupé.
+- 子供の（くせに）、生意気なことを言うな。 / おかげで / たびに / かわりに / Ne sois pas insolent, tu n'es qu'un gamin.
+
+# kara-ni-wa | 〜からには、〜以上（は） | 3 | puisque, du moment que
+= forme neutre → からには ／ 以上（は）
+La suite est un devoir, une décision ou une demande.
+- 約束した（からには）、守らなければならない。 / くせに / わりに / とたんに / Puisqu'on a promis, il faut tenir parole.
+- 日本に来た（からには）、日本語が上手になりたい。 / せいで / わりに / くせに / Puisque je suis au Japon, je veux bien parler japonais.
+- 明日の試合に出る（以上は）、絶対に勝ちたい。 / くせに / わりに / たびに / Du moment que je participe au match de demain, je veux absolument gagner.
+- 引き受けたからには、最後まで（やるつもりだ）。 / やらなかった / やったそうだ / やるかもしれない / Puisque j'ai accepté, j'irai jusqu'au bout.
+! やらなかった : la suite doit être une décision ou un devoir ; やったそうだ : la suite doit être une décision ou un devoir ; やるかもしれない : trop incertain après からには
+
+# shika-nai-v | 〜しかない、〜ようがない | 3 | il n'y a plus qu'à, aucun moyen de
+= V-る + しかない ／ V-ます sans ます + ようがない
+しかない : une seule solution. ようがない : aucun moyen, même si on voulait.
+- 終電に乗り遅れたから、歩いて帰る（しかない）。 / わけがない / ようがない / おそれがある / J'ai raté le dernier train : il ne reste qu'à rentrer à pied.
+- 電話番号も住所も分からないので、連絡し（ようがない）。 / しかない / ことはない / つもりだ / Sans numéro ni adresse, impossible de le joindre.
+! つもりだ : « avoir l'intention de », après la forme du dictionnaire
+- だれも手伝ってくれないなら、自分でやる（しかない）。 / ようがない / わけがない / べきではない / Si personne ne m'aide, je n'ai plus qu'à le faire moi-même.
+! べきではない : « il ne faut pas »
+- このパソコンは古すぎて、直し（ようがない）。 / しかない / ことはない / べきだ / Cet ordinateur est trop vieux, il est irréparable.
+
+# koto-da | 〜ことだ、〜ことはない | 3 | il faut, pas la peine de
+= V-る / V-ない → ことだ ／ V-る + ことはない
+Conseil donné à quelqu'un. ことはない rassure : ce n'est pas nécessaire.
+- 上手になりたければ、毎日練習する（ことだ）。 / ものか / ところだ / ばかりだ / Si tu veux progresser, entraîne-toi tous les jours.
+! ものか : « jamais je ne… » ; ばかりだ : « ne faire que », « de plus en plus »
+- ただの風邪だから、心配する（ことはない）。 / しかない / に違いない / べきだ / Ce n'est qu'un rhume, inutile de s'inquiéter.
+- 熱があるときは、無理をしない（ことだ）。 / ところだ / ものか / ばかりだ / Quand on a de la fièvre, il ne faut pas forcer.
+! ものか : « jamais je ne… » ; ばかりだ : « ne faire que », « de plus en plus »
+- 君が悪いのではないから、謝る（ことはない）よ。 / しかない / べきだ / に違いない / Ce n'est pas ta faute, tu n'as pas à t'excuser.
+
+# koto-ni-natte-iru | 〜ことになっている | 3 | il est prévu que, c'est la règle
+= V-る / V-ない → ことになっている
+Règle ou programme fixé par d'autres. À distinguer de ことにしている, une habitude choisie.
+- この学校では、制服を着る（ことになっている）。 / ところだった / わけがない / ようがない / Dans cette école, l'uniforme est de règle.
+! ところだった : « j'ai failli »
+- 明日、社長に会う（ことになっています）。 / ところでした / ばかりです / ようがありません / Il est prévu que je rencontre le président demain.
+! ところでした : « j'ai failli » ; ばかりです : « ne faire que » ; ようがありません : « il n'y a aucun moyen de »
+- 健康のために、去年から毎朝走る（ことにしている）。 / ことになる / わけがない / ところだった / Pour ma santé, je cours chaque matin depuis l'an dernier.
+! ことになる : « il va être décidé que », la décision vient d'ailleurs ; ところだった : « j'ai failli »
+- ここではたばこを吸ってはいけない（ことになっている）。 / ようがない / ところだった / つもりだ / Ici, le règlement interdit de fumer.
+! ところだった : « j'ai failli » ; つもりだ : « avoir l'intention de »
+
+# beki-da | 〜べきだ | 3 | on doit
+= V-る + べきだ ／ べきではない ／ する → するべき / すべき
+Devoir moral, avis fort. Pas pour un règlement : on emploie alors なければならない.
+! 謝って : べき suit la forme du dictionnaire ; 謝った : べき suit la forme du dictionnaire ; 謝り : べき suit la forme du dictionnaire
+- 悪いことをしたら、（謝る）べきだ。 / 謝って / 謝った / 謝り / Quand on a mal agi, on doit s'excuser.
+- 人の手紙を勝手に読む（べきではない）。 / ものがない / ところではない / ばかりではない / On ne doit pas lire le courrier d'autrui sans permission.
+! ものがない : « il n'y a rien à » ; ところではない : « ce n'est pas le moment », on dirait どころではない ; ばかりではない : « pas seulement »
+- 学生はもっと本を読む（べきだ）と思う。 / そうだ / ようだ / たいだ / Je pense que les étudiants devraient lire davantage.
+! そうだ : « il paraît que », ne va pas avec と思う ; ようだ : « il semble que », ne va pas avec と思う ; たいだ : たい suit la base en ます, sans だ
+- 彼に本当のことを言う（べきだった）。 / そうだった / ものがあった / つもりがあった / J'aurais dû lui dire la vérité.
+! そうだった : « il paraît que » ne se met pas au passé ; ものがあった : « il y avait quelque chose de » ; つもりがあった : on dit つもりだった
+
+# wake-da | 〜わけだ | 3 | pas étonnant que, c'est donc que
+= forme neutre → わけだ ／ な-adj + な + わけだ
+On comprend enfin la raison, ou on tire une conclusion logique.
+- あ、窓が開いている。それで寒い（わけだ）。 / べきだ / ことだ / つもりだ / La fenêtre est ouverte. Pas étonnant qu'il fasse froid.
+! つもりだ : « avoir l'intention de »
+- 十年も日本に住んでいるのか。日本語が上手な（わけだ）。 / ことだ / べきだ / ところだ / Dix ans au Japon ? Pas étonnant que son japonais soit bon.
+- 一日十ページ読めば、三十日で三百ページ読める（わけだ）。 / べきだ / ところだった / つもりだ / Dix pages par jour, cela fait donc trois cents pages en trente jours.
+! ところだった : « j'ai failli » ; つもりだ : « avoir l'intention de »
+- 二人は兄弟だったのか。どうりで似ている（わけだ）。 / べきだ / ことだ / ところだ / Ils sont frères ? Voilà pourquoi ils se ressemblent.
+
+# wake-ga-nai | 〜わけがない、〜はずがない | 3 | impossible que
+= forme neutre → わけがない ／ はずがない ／ な-adj + な
+Certitude que c'est faux.
+- あんなに練習したのだから、負ける（わけがない）。 / ことにする / しかない / に違いない / On s'est tellement entraînés : impossible de perdre.
+! ことにする : « décider de »
+- 彼は今アメリカにいるから、ここに来る（はずがない）。 / べきだ / しかない / ことにする / Il est aux États-Unis : il ne peut pas venir ici.
+! ことにする : « décider de »
+- こんな難しい問題、子供に分かる（わけがない）。 / に違いない / べきだ / ことだ / Un problème aussi difficile, un enfant ne peut pas le comprendre.
+- 正直な彼が、うそをつく（はずがない）。 / に決まっている / しかない / ことになる / Lui si honnête, il ne peut pas mentir.
+! に決まっている : « c'est sûr que », le contraire ; ことになる : « il va être décidé que »
+
+# wake-dewa-nai | 〜わけではない、〜とは限らない | 3 | cela ne veut pas dire que, pas forcément
+= forme neutre → わけではない ／ とは限らない ／ からといって〜わけではない
+Nie une partie seulement. Souvent avec いつも, 全部, 必ずしも.
+- 料理が嫌いな（わけではない）が、忙しくてなかなか作れない。 / わけだ / わけがない / わけにはいかない / Ce n'est pas que je n'aime pas cuisiner, mais je n'ai pas le temps.
+- 値段が高いものが、いつもいい（とは限らない）。 / に限る / に違いない / わけだ / Ce qui est cher n'est pas toujours bon.
+! に限る : « rien ne vaut »
+- 日本人なら、だれでもすしが好きな（わけではない）。 / わけだ / わけにはいかない / に違いない / Tous les Japonais n'aiment pas forcément les sushis.
+- 努力すれば必ず成功する（とは限らない）。 / に限る / わけにはいかない / ことにする / Faire des efforts ne garantit pas la réussite.
+! に限る : « rien ne vaut » ; ことにする : « décider de »
+
+# wake-ni-wa-ikanai | 〜わけにはいかない | 3 | on ne peut pas se permettre de
+= V-る / V-ない → わけにはいかない
+Une raison morale ou sociale empêche. V-ない + わけにはいかない : on est obligé de.
+- 明日は大事な試験があるから、休む（わけにはいかない）。 / わけだ / とは限らない / ようがない / J'ai un examen important demain, je ne peux pas être absent.
+- だれにも言わないと友達に約束したので、ほかの人に話す（わけにはいかない）。 / しかない / とは限らない / わけだ / J'ai promis à un ami de garder le secret, je ne peux pas en parler à d'autres.
+- 車で来たから、お酒を飲む（わけにはいかない）。 / しかない / とは限らない / わけだ / Je suis venu en voiture, je ne peux pas boire.
+- みんなが働いているのに、私だけ（帰る）わけにはいかない。 / 帰らない / 帰って / 帰ろう / Tout le monde travaille, je ne peux pas être le seul à rentrer.
+! 帰らない : « je suis obligé de rentrer », le contraire ; 帰って : わけ suit la forme du dictionnaire ; 帰ろう : わけ suit la forme du dictionnaire
+
+# ni-chigainai | 〜に違いない、〜に決まっている | 3 | sans aucun doute
+= forme neutre / nom → に違いない ／ に決まっている
+Forte conviction. に決まっている est plus oral et plus catégorique.
+- 電気がついている。彼は家にいる（に違いない）。 / に限る / わけがない / ことだ / La lumière est allumée. Il est sûrement chez lui.
+! に限る : « rien ne vaut »
+- あの人は有名な歌手（に違いない）。 / に限る / わけがない / べきだ / Cette personne est sûrement un chanteur célèbre.
+! に限る : « rien ne vaut »
+- 一人でそんなにたくさん食べたら、おなかをこわす（に決まっている）よ。 / わけがない / ことにしている / に限る / Si tu manges tout ça, tu vas forcément être malade.
+! ことにしている : « avoir pour habitude de » ; に限る : « rien ne vaut »
+- かぎがない。どこかで落とした（に違いない）。 / べきだ / ことにする / に限る / Je n'ai plus ma clé. J'ai dû la perdre quelque part.
+! ことにする : « décider de » ; に限る : « rien ne vaut »
+
+# to-iu-koto-da | 〜ということだ、〜とのことだ | 3 | il paraît que, cela veut dire que
+= forme neutre → ということだ ／ とのことだ
+Rapporte une information, ou explique ce qu'une chose signifie.
+- ニュースによると、物価がまた上がる（ということだ）。 / つもりだ / べきだ / ところだった / D'après les informations, les prix vont encore augmenter.
+! つもりだ : « avoir l'intention de » ; ところだった : « j'ai failli »
+- 田中さんから電話があって、少し遅れる（とのことです）。 / ところでした / べきです / つもりです / M. Tanaka a appelé : il aura un peu de retard.
+! ところでした : « j'ai failli » ; べきです : « on doit » ; つもりです : « avoir l'intention de », pour soi
+- 返事がないのは、来られない（ということ）でしょう。 / べきこと / つもり / ところ / Pas de réponse, cela veut sans doute dire qu'il ne peut pas venir.
+! べきこと : « ce qu'on doit faire » ; つもり : « avoir l'intention de » ; ところ : « au moment où », « l'endroit »
+- 赤い印は、危ない（という）意味です。 / による / における / にとって / La marque rouge veut dire « dangereux ».
+! による : « causé par », « fait par » ; における : « dans », pour un lieu ou un domaine
+
+# to-iu-yori | 〜というより | 3 | plutôt que
+= forme neutre / nom → というより
+Le second mot décrit mieux la réalité.
+- 彼は先生（というより）、友達のような人だ。 / によると / に比べて / にとって / Il est moins un professeur qu'une sorte d'ami.
+- 今日は涼しい（というより）、寒いくらいだ。 / とともに / からには / おかげで / Aujourd'hui, il fait plutôt froid que frais.
+- この絵は上手（というより）、個性的だ。 / によって / として / において / Ce tableau est moins bien fait qu'original.
+- これは料理（というより）、芸術ですね。 / について / によると / に対して / Ce n'est plus de la cuisine, c'est de l'art.
+
+# mono-da | 〜ものだ、〜たものだ | 3 | c'est ainsi, on avait l'habitude de
+= V-る / い-adj → ものだ ／ V-た + ものだ
+Vérité générale, ou souvenir d'une habitude avec la forme en た.
+- 子供のころ、よくこの川で遊んだ（ものだ）。 / ばかりだ / ところだ / べきだ / Enfant, je jouais souvent dans cette rivière.
+- 人の心は変わりやすい（ものだ）。 / つもりだ / べきだ / ところだ / Le cœur des hommes est changeant.
+! つもりだ : « avoir l'intention de »
+- 学生のころは、朝まで友達と話した（ものです）。 / ばかりです / べきです / ところです / Étudiant, je parlais avec mes amis jusqu'au matin.
+! ばかりです : « je viens de », pour un fait tout récent ; べきです : « on doit », après la forme du dictionnaire ; ところです : « je viens juste de », pour un fait tout récent
+- 失敗は、だれにでもある（ものだ）。 / つもりだ / ばかりだ / べきだ / Les échecs, cela arrive à tout le monde.
+! つもりだ : « avoir l'intention de » ; ばかりだ : « ne faire que », « de plus en plus »
+
+# mono-mon | 〜もの、〜もん、〜んだもの | 3 | parce que (oral)
+= forme neutre → もの ／ もん ／ んだもの ／ んだもん
+Se met en fin de phrase pour se justifier. Familier, un peu enfantin.
+- 「どうして食べないの。」「だって、おいしくないんだ（もん）。」 / っけ / こと / ほど / « Pourquoi tu ne manges pas ? — Ben, c'est pas bon. »
+! っけ : « déjà ? », pour retrouver un souvenir ; こと : « le fait de »
+- 「また買ったの。」「だって、安かったんだ（もの）。」 / こと / まで / っけ / « Tu en as encore acheté ? — Mais c'était pas cher. »
+! っけ : « déjà ? », pour retrouver un souvenir ; こと : « le fait de »
+- 「もう帰るの。」「うん。明日早いんだ（もん）。」 / べき / こと / だけ / « Tu rentres déjà ? — Oui, je me lève tôt demain. »
+! べき : « on doit », après la forme du dictionnaire ; こと : « le fait de »
+- 行きたくないよ。（だって）、雨が降っているんだもん。 / それで / すると / だが / Je ne veux pas y aller. Il pleut, quoi.
+! それで : « du coup », annonce une conséquence ; すると : « alors », annonce ce qui suit ; だが : « mais », écrit
+
+# you-to-suru | 〜（よ）うとする | 3 | essayer de, être sur le point de
+= V-volitif + とする
+Tentative, ou moment juste avant l'action. À la négative : « refuser de ».
+! 出ると : とする suit ici la forme en よう ; 出て : とする suit ici la forme en よう ; 出たと : とする suit ici la forme en よう ; 起きると : とする suit ici la forme en よう ; 起きて : とする suit ici la forme en よう ; 起きたと : とする suit ici la forme en よう
+- 出かけ（ようとした）とき、電話が鳴った。 / たいとした / るとした / そうとした / J'allais sortir quand le téléphone a sonné.
+! たいとした : とする suit la forme en よう ; るとした : « à supposer que je sorte » ; そうとした : とする suit la forme en よう
+- 子供は、薬を（飲もうと）しない。 / 飲むと / 飲んで / 飲みたいと / L'enfant refuse de prendre son médicament.
+! 飲むと : とする suit ici la forme en よう ; 飲んで : とする suit ici la forme en よう ; 飲みたいと : on dirait 飲みたがらない
+- いくら（起きようと）しても、体が動かなかった。 / 起きると / 起きて / 起きたと / J'avais beau essayer de me lever, mon corps ne bougeait pas.
+- 猫が、窓から外に（出ようと）している。 / 出ると / 出て / 出たと / Le chat essaie de sortir par la fenêtre.
+
+# tokoro-datta | 〜ところだった、〜たところ | 3 | j'ai failli, quand j'ai…
+= V-る + ところだった ／ V-た + ところ
+ところだった : cela a failli arriver. V-たところ : résultat découvert après l'action.
+- 危ない！もう少しで車にぶつかる（ところだった）。 / ことだった / べきだった / ものだった / Attention ! On a failli heurter une voiture.
+! ことだった : « c'était que » ; べきだった : « on aurait dû » ; ものだった : un souvenir, après la forme en た
+- 寝坊して、試験に遅れる（ところでした）。 / ことでした / べきでした / つもりでした / Je me suis réveillé tard et j'ai failli être en retard à l'examen.
+! ことでした : « c'était que » ; べきでした : « on aurait dû » ; つもりでした : « j'avais l'intention de »
+- 店に電話した（ところ）、今日は休みだと言われた。 / くせに / まで / ほど / J'ai téléphoné au magasin, et on m'a dit que c'était fermé.
+- 先生に相談した（ところ）、いいアドバイスをもらえた。 / くせに / わりに / まで / J'ai consulté le professeur, et il m'a donné de bons conseils.
+
+# te-tamaranai | 〜てたまらない、〜てしかたがない | 3 | terriblement, à n'en plus pouvoir
+= V-て / い-adj sans い + くて / な-adj + で → たまらない ／ しかたがない ／ ならない
+Sentiment ou sensation de celui qui parle, très fort.
+! 会いたいで : たい donne たくて ; 会いたいと : たい donne たくて ici ; 会いたく : il manque て ; 心配に : il faut で devant ならない ; 心配と : il faut で devant ならない ; 心配な : il faut で devant ならない
+- 国の家族に（会いたくて）たまらない。 / 会いたいで / 会いたいと / 会いたく / Ma famille au pays me manque terriblement.
+- 昨日寝ていないので、眠くて（しかたがない）。 / しかない / わけがない / ようがない / Je n'ai pas dormi hier, je tombe de sommeil.
+- 試験の結果が（心配で）ならない。 / 心配に / 心配と / 心配な / Je suis terriblement inquiet pour les résultats de l'examen.
+- エアコンが壊れて、暑くて（たまらない）。 / かまわない / 限らない / 違いない / La climatisation est en panne, il fait une chaleur insupportable.
+! かまわない : « cela ne fait rien », après ても ; 限らない : suit とは ; 違いない : suit に
+
+# te-hajimete | 〜てはじめて、〜て以来 | 3 | ce n'est qu'après, depuis que
+= V-て + はじめて ／ V-て + 以来
+はじめて : on comprend seulement après. 以来 : l'état dure depuis.
+! なった : はじめて suit la forme en て ; なる : はじめて suit la forme en て ; なり : はじめて suit la forme en て
+- 病気に（なって）はじめて、健康の大切さが分かった。 / なった / なる / なり / Il a fallu que je tombe malade pour comprendre la valeur de la santé.
+- 日本に来て（以来）、一度も国に帰っていない。 / 最中 / とたん / うちに / Je ne suis pas rentré une seule fois depuis mon arrivée au Japon.
+! 最中 : « en plein milieu de », après ている
+- 一人で暮らして（はじめて）、親のありがたさを知った。 / 以上 / とたん / ほど / C'est en vivant seul que j'ai compris ce que je devais à mes parents.
+! 以上 : « puisque », après une forme neutre
+- 大学を卒業して（以来）、彼とは会っていない。 / ほど / とたん / まで / Je ne l'ai pas revu depuis la fin de l'université.
+
+# temo-kamawanai | 〜てもかまわない | 3 | cela ne fait rien si
+= V-て / い-adj sans い + くて / nom + で → もかまわない
+Permission, comme てもいい, un peu plus poli ou plus détaché.
+- 辞書を（使っても）かまいません。 / 使っては / 使うと / 使ったら / Vous pouvez utiliser un dictionnaire.
+! 使っては : demande いけません ensuite ; 使うと : « si vous utilisez », il faut la forme en て + も ; 使ったら : « si vous utilisez », il faut la forme en て + も
+- 少しくらい（遅れても）かまいませんよ。 / 遅れては / 遅れると / 遅れたら / Un petit retard ne fait rien.
+! 遅れては : demande いけません ensuite ; 遅れると : « si vous êtes en retard » ; 遅れたら : « si vous êtes en retard »
+- 返事は明日で（も）かまわない。 / は / が / に / Vous pouvez répondre demain, cela ne fait rien.
+! は : では demande いけない ensuite ; が : ne suit pas で ; に : ne suit pas で
+- 高くても（かまわない）から、丈夫なのがほしい。 / たまらない / いけない / ならない / Peu importe si c'est cher, je veux du solide.
+! たまらない : « ne plus en pouvoir de », après て ; いけない : une interdiction, après ては ; ならない : une obligation, après なければ
+
+# tatte | 〜たって、〜ても | 3 | même si (oral)
+= V-た + って ／ い-adj sans い + くたって ／ nom + だって
+Forme orale de ても. Souvent avec いくら ou どんなに.
+- いくら（泣いたって）、もう遅いよ。 / 泣くって / 泣いてって / 泣きって / Tu as beau pleurer, il est trop tard.
+! 泣くって : « il dit qu'il pleure » ; 泣いてって : たって vient de la forme en た ; 泣きって : たって vient de la forme en た
+- 今から（走ったって）、間に合わない。 / 走るって / 走ってって / 走らって / Même en courant, on n'y sera pas à temps.
+! 走るって : « il dit qu'il court » ; 走ってって : たって vient de la forme en た ; 走らって : たって vient de la forme en た
+- どんなに（高くたって）、買うつもりだ。 / 高いって / 高かって / 高くって / Même si c'est très cher, je compte l'acheter.
+! 高いって : « on dit que c'est cher » ; 高かって : cette forme n'existe pas ; 高くって : « parce que c'est cher », forme orale de 高くて
+- そんなこと、子供（だって）知っているよ。 / ので / のに / ほど / Ça, même un enfant le sait.
+
+# tara-dou | 〜たらどう、〜たらいかが | 3 | et si tu… ?
+= V-た + らどう（ですか） ／ らいかがですか
+Suggestion directe. いかが est plus poli.
+- 疲れているなら、少し（休んだら）どうですか。 / 休むと / 休んで / 休むなら / Si vous êtes fatigué, pourquoi ne pas vous reposer un peu ?
+! 休むと : la suggestion se dit たらどう ; 休んで : la suggestion se dit たらどう ; 休むなら : « si tu comptes te reposer »
+- 分からないなら、先生に聞いてみたら（どう）？ / こう / ああ / そう / Si tu ne comprends pas, pourquoi ne pas demander au professeur ?
+! こう : « comme ceci » ; ああ : « comme cela là-bas » ; そう : « ainsi »
+- 一度お医者さんに行ったら（いかがですか）。 / いくらですか / どちらですか / どなたですか / Et si vous alliez une fois chez le médecin ?
+! いくらですか : « combien est-ce ? » ; どちらですか : « lequel est-ce ? » ; どなたですか : « qui est-ce ? »
+- 彼に直接（話したら）どう？ / 話すと / 話して / 話すなら / Et si tu lui parlais directement ?
+! 話すと : la suggestion se dit たらどう ; 話して : la suggestion se dit たらどう ; 話すなら : « si tu comptes parler »
+
+# wo-chuushin | 〜を中心に、〜をはじめ | 3 | autour de, à commencer par
+= nom + を中心に ／ nom + をはじめ（として）
+を中心に : ce qui est au centre. をはじめ : le premier exemple d'une série.
+- 駅（を中心に）、新しい店が増えている。 / に対して / によると / にしては / De nouvelles boutiques ouvrent, surtout autour de la gare.
+- 京都には、金閣寺（をはじめ）、有名なお寺がたくさんある。 / に比べて / によって / にとって / Il y a beaucoup de temples célèbres à Kyoto, à commencer par le Kinkaku-ji.
+- この番組は、若い人（を中心に）人気がある。 / によって / によると / に反して / Cette émission est populaire surtout chez les jeunes.
+- 社長（をはじめ）、会社の全員がパーティーに参加した。 / を通じて / によると / に反して / Toute l'entreprise, à commencer par le président, a participé à la fête.
+
+# wo-tsuujite | 〜を通じて、〜を通して | 3 | par l'intermédiaire de, tout au long de
+= nom + を通じて ／ を通して
+Intermédiaire ou période entière.
+- 友人（を通じて）、今の妻と知り合った。 / に対して / をはじめ / において / J'ai connu ma femme par l'intermédiaire d'un ami.
+- この島は、一年（を通じて）暖かい。 / に対して / にとって / によると / Il fait doux toute l'année sur cette île.
+- インターネット（を通じて）、世界中の人と話せる。 / にとって / に比べて / にしては / Par Internet, on peut parler avec le monde entier.
+- スポーツ（を通して）、友達がたくさんできた。 / に対して / にとって / に反して / Grâce au sport, je me suis fait beaucoup d'amis.
+
+# kake | 〜かけ、〜かける | 3 | à moitié fait
+= V-ます sans ます + かけの + nom ／ かけだ ／ かける
+Action commencée et pas finie.
+! 食べたきり : « je n'ai rien mangé depuis » ; 読みだらけ : だらけ suit un nom ; 読みがち : « qui lit trop souvent » ; 読みたて : たて ne va pas avec 読む ; やりがち : « avoir tendance à faire » ; やりだらけ : だらけ suit un nom ; やりぎみ : ぎみ ne va pas avec やる ; 言いきって : « affirmer jusqu'au bout », le contraire de s'arrêter ; 言いすぎて : « en disant trop » ; 言いなおして : « en reformulant »
+- テーブルの上に、（食べかけ）のパンが置いてある。 / 食べたきり / 食べ向け / 食べだらけ / Il y a un pain entamé sur la table.
+! 食べ向け : 向け suit un nom ; 食べだらけ : だらけ suit un nom
+- （読みかけ）の本を、電車に忘れてしまった。 / 読みだらけ / 読みがち / 読みたて / J'ai oublié dans le train le livre que j'étais en train de lire.
+- 彼は何か（言いかけて）、急に黙った。 / 言いきって / 言いすぎて / 言いなおして / Il a commencé à dire quelque chose, puis s'est tu.
+- 宿題がまだ（やりかけ）だから、遊びに行けない。 / やりがち / やりだらけ / やりぎみ / Mes devoirs ne sont pas finis, je ne peux pas sortir m'amuser.
+
+# kiru | 〜きる、〜きれない | 3 | jusqu'au bout, trop pour
+= V-ます sans ます + きる ／ きれない
+Action menée à son terme. きれない : c'est trop pour tout faire.
+! 食べかけない : « ne pas commencer à manger » ; 食べなおさない : « ne pas remanger » ; 食べはじめない : « ne pas commencer à manger » ; 走りかけた : « il a commencé à courir » ; 走りすぎた : « il a trop couru » ; 走りだした : « il s'est mis à courir » ; 数えかけない : « ne pas commencer à compter » ; 数えなおさない : « ne pas recompter » ; 数えださない : « ne pas se mettre à compter » ; 使いかけて : « en commençant à utiliser » ; 使いなおして : « en réutilisant » ; 使いたがって : « en voulant utiliser »
+- こんなにたくさんの料理は、一人では（食べきれない）。 / 食べかけない / 食べなおさない / 食べはじめない / Je ne peux pas finir seul autant de plats.
+- 彼はマラソンを最後まで（走りきった）。 / 走りかけた / 走りすぎた / 走りだした / Il a couru le marathon jusqu'au bout.
+- 空には、（数えきれない）ほどの星が見えた。 / 数えかけない / 数えなおさない / 数えださない / On voyait dans le ciel d'innombrables étoiles.
+- 今月のお金は、もう全部（使いきって）しまった。 / 使いかけて / 使いなおして / 使いたがって / J'ai déjà dépensé tout l'argent du mois.
+
+# gachi-gimi | 〜がち、〜ぎみ | 3 | avoir tendance à, un peu
+= V-ます sans ます / nom → がち ／ ぎみ
+がち : cela arrive souvent, plutôt en mal. ぎみ : léger état présent.
+- 彼は子供のころ、病気（がち）だった。 / 向け / っぱなし / たて / Enfant, il était souvent malade.
+! っぱなし : « laissé tel quel », après un verbe
+! たて : « tout juste fait », après un verbe
+- 今日はちょっと風邪（ぎみ）なので、早く帰ります。 / だらけ / 向け / たて / Je suis un peu enrhumé, je rentre tôt aujourd'hui.
+! たて : « tout juste fait », après un verbe
+- 一人暮らしをすると、野菜が不足し（がち）だ。 / たて / だらけ / 向け / Quand on vit seul, on a tendance à manquer de légumes.
+! たて : « tout juste fait », ne va pas avec 不足する
+- 最近忙しくて、少し疲れ（ぎみ）だ。 / 向け / だらけ / たて / Je suis occupé ces temps-ci, et un peu fatigué.
+! たて : « tout juste fait », ne va pas avec 疲れる
+
+# ppoi | 〜っぽい、〜だらけ | 3 | qui fait, plein de
+= nom / V-ます sans ます → っぽい ／ nom + だらけ
+っぽい : qui ressemble à, qui a tendance à. だらけ : couvert de quelque chose de désagréable.
+- 彼女はもう二十歳なのに、考え方が子供（っぽい）。 / だらけ / がち / ぎみ / Elle a déjà vingt ans, mais elle pense comme une enfant.
+- 雨の中でサッカーをして、服が泥（だらけ）になった。 / がち / 向け / っぽさ / Il a joué au foot sous la pluie, ses habits sont couverts de boue.
+! っぽさ : « le côté », forme un nom : 子供っぽさ
+- この作文は間違い（だらけ）だ。 / がち / 向け / ぎみ / Cette rédaction est pleine d'erreurs.
+- 年を取って、忘れ（っぽく）なった。 / だらけに / 向けに / ばかりに / Avec l'âge, je suis devenu tête en l'air.
+! だらけに : だらけ suit un nom ; 向けに : 向け suit un nom ; ばかりに : « juste parce que »
+
+# ppanashi | 〜っぱなし | 3 | laisser tel quel
+= V-ます sans ます + っぱなし
+On laisse une chose dans un état, souvent par négligence, ou une action dure sans pause.
+! つけっぽい : « qui a tendance à allumer », n'a pas de sens ici ; つけがち : « avoir tendance à allumer », ne va pas avec にして ; つけかけ : « à moitié allumé » ; 開けっぽい : n'a pas de sens ici ; 開けがち : ne va pas avec にして ; 開けたて : « tout juste ouvert » ; 立ちかけ : « à moitié levé » ; 立ちっぽい : n'a pas de sens ici ; 立ちたて : « tout juste levé » ; 出しがち : ne va pas avec にする ; 出したて : « tout juste sorti » ; 出しっぽい : n'a pas de sens ici
+- 電気を（つけっぱなし）にして寝てしまった。 / つけっぽい / つけがち / つけかけ / Je me suis endormi en laissant la lumière allumée.
+- 窓を（開けっぱなし）にして出かけないでください。 / 開けっぽい / 開けがち / 開けたて / Ne sortez pas en laissant la fenêtre ouverte.
+- 電車が混んでいて、二時間（立ちっぱなし）だった。 / 立ちかけ / 立ちっぽい / 立ちたて / Le train était bondé, je suis resté debout deux heures.
+- 弟は、いつもおもちゃを（出しっぱなし）にする。 / 出しがち / 出したて / 出しっぽい / Mon petit frère laisse toujours traîner ses jouets.
+
+# muke-muki | 〜向け、〜向き | 3 | destiné à, qui convient à
+= nom + 向け ／ 向き
+向け : fait exprès pour. 向き : qui va bien, même si ce n'était pas le but.
+- これは、子供（向け）に書かれた本です。 / がち / だらけ / ぎみ / C'est un livre écrit pour les enfants.
+- この坂は急ではないから、初心者（向き）だ。 / だらけ / がち / っぱなし / Cette piste n'est pas raide, elle convient aux débutants.
+! っぱなし : « laissé tel quel », après un verbe
+- 日本に住む外国人（向け）の雑誌を作っている。 / だらけ / ぎみ / 気分 / Je fais un magazine destiné aux étrangers vivant au Japon.
+! 気分 : « humeur »
+- 南（向き）の部屋は、冬でも暖かい。 / 向け / だらけ / がち / Une chambre exposée au sud est chaude même en hiver.
+! 向け : « destiné à », une direction se dit avec 向き
+
+# mitai-ni | 〜みたいに、〜みたいな、〜のように | 3 | comme
+= nom / forme neutre → みたいに ／ みたいな + nom ／ nom + の + ように
+Comparaison. みたい est oral, よう plus neutre.
+- 彼女は歌手（みたいに）歌が上手だ。 / ように / らしいに / そうに / Elle chante bien, comme une chanteuse.
+! ように : il faudrait 歌手のように ; らしいに : cette forme n'existe pas ; そうに : ne suit pas un nom
+- 父（のような）人になりたい。 / みたいに / そうな / ような / Je veux devenir quelqu'un comme mon père.
+! みたいに : devant un nom, il faut みたいな ; そうな : ne suit pas un nom ; ような : il faut の après un nom
+- 夢（みたいな）話ですね。 / みたいの / ように / そうな / C'est une histoire de rêve.
+! みたいの : devant un nom, il faut みたいな ; ように : il faudrait 夢のような ; そうな : ne suit pas un nom
+- 今日はまるで夏（のように）暑い。 / そうに / みたいな / ように / Il fait chaud aujourd'hui, comme en été.
+! そうに : ne suit pas un nom ; みたいな : devant un adjectif, il faut みたいに ; ように : il faut の après un nom
+
+# nanka-nante | 〜なんか、〜なんて | 3 | un truc comme, quelle idée de
+= nom + なんか ／ なんて ／ forme neutre + なんて
+Diminue ce dont on parle, ou marque la surprise. Oral.
+- 納豆（なんか）、大嫌いだ。 / までに / しか / ほど / Le nattō, j'ai horreur de ça.
+- 一人で全部食べる（なんて）、信じられない。 / なんか / しか / ばかり / Tout manger tout seul, je n'arrive pas à le croire.
+! なんか : suit un nom, pas une phrase entière
+- 忙しくて、テレビ（なんか）見ている時間はない。 / こそ / ほど / までに / Je suis occupé, je n'ai pas le temps de regarder la télé.
+! までに : « avant », pour une limite
+- こんなところで会う（なんて）、びっくりした。 / なんか / ほど / だけ / Se croiser dans un endroit pareil, quelle surprise.
+! なんか : suit un nom, pas une phrase entière
+
+# osore-ippou | 〜おそれがある、〜一方だ | 3 | il y a un risque que, ne faire que
+= V-る / nom + の → おそれがある ／ V-る + 一方だ
+おそれがある : danger possible, dans les annonces. 一方だ : le changement continue dans le même sens.
+- 今晩、台風が九州に上陸する（おそれがあります）。 / べきです / ようにします / つもりです / Un typhon risque de toucher Kyushu ce soir.
+! べきです : « on doit » ; ようにします : « faire en sorte de » ; つもりです : « avoir l'intention de »
+- 物価は上がる（一方だ）。 / 最中だ / つもりだ / うちだ / Les prix ne font qu'augmenter.
+! 最中だ : suit ている ou un nom ; つもりだ : « avoir l'intention de » ; うちだ : « pendant que » ne termine pas la phrase
+- この鳥は、いなくなる（おそれがある）と言われている。 / べきだ / ことにする / ものがある / On dit que cet oiseau risque de disparaître.
+! ことにする : « décider de » ; ものがある : « il y a quelque chose de », pour une impression
+- 手術をしたのに、父の病気は悪くなる（一方だ）。 / 最中だ / つもりだ / べきだ / Malgré l'opération, la maladie de mon père ne fait qu'empirer.
+! 最中だ : suit ている ou un nom ; つもりだ : « avoir l'intention de »
+
+# to-tomo-ni | 〜とともに、〜と同時に | 3 | avec, en même temps que
+= nom / V-る → とともに ／ と同時に
+Ensemble, ou deux faits qui avancent ou arrivent en même temps. Plutôt écrit.
+- 家族（とともに）、海外で暮らしている。 / によって / に対して / にしては / Je vis à l'étranger avec ma famille.
+- 年を取る（とともに）、考え方も変わってきた。 / わりに / にしては / うえは / Ma façon de penser a changé avec l'âge.
+! うえは : « puisque », après une décision
+- ベルが鳴る（と同時に）、学生たちは教室を飛び出した。 / に比べて / うちに / わりに / Les élèves ont bondi hors de la classe au moment où la cloche sonnait.
+- 技術の進歩（とともに）、生活は便利になった。 / にしては / に反して / に対して / La vie est devenue pratique avec les progrès techniques.
+
+# kagiri | 〜限り、〜かぎりでは | 3 | tant que, autant que
+= V-る / V-ている / V-ない → 限り ／ V-た + 限りでは
+Condition qui dure, limite de ce qu'on sait ou de ce qu'on peut.
+- 体が動く（限り）、仕事を続けたい。 / とたん / たび / ついでに / Je veux continuer à travailler tant que mon corps suit.
+! たび : « chaque fois que »
+- 私が知っている（限り）、彼は結婚していない。 / たび / ついでに / くせに / À ma connaissance, il n'est pas marié.
+! たび : « chaque fois que » ; とおり : « exactement comme »
+- 謝らない（限り）、許しません。 / とたん / おかげで / とおり / Tant que tu ne t'excuses pas, je ne te pardonne pas.
+! とおり : « exactement comme »
+- できる（限り）早く返事をください。 / とおり / わりに / たび / Répondez-moi aussi vite que possible.
+! とおり : « exactement comme » ; たび : « chaque fois que »
+
+# kke | 〜っけ | 3 | c'était quoi, déjà ?
+= forme neutre → っけ ／ nom / な-adj + だ(った) + っけ
+Pour retrouver un souvenir ou vérifier. Oral.
+- 明日の会議は何時からだ（っけ）。 / もん / なんて / とか / La réunion de demain, c'est à quelle heure, déjà ?
+! もん : « parce que », pour se justifier ; なんて : « quelle idée de » ; とか : « par exemple », « ou bien »
+- あの人の名前、なんだった（っけ）。 / もの / とか / しか / Comment s'appelle cette personne, déjà ?
+! もの : « parce que », pour se justifier ; とか : « par exemple », « ou bien »
+- 昨日、薬を（飲んだっけ）。 / 飲むだっけ / 飲んでっけ / 飲みっけ / Est-ce que j'ai pris mon médicament hier ?
+! 飲むだっけ : pas de だ après un verbe ; 飲んでっけ : っけ suit une forme neutre ; 飲みっけ : っけ suit une forme neutre
+- ここ、前にも（来たっけ）？ / 来てっけ / 来っけ / 来ようっけ / On est déjà venus ici, non ?
+! 来てっけ : っけ suit une forme neutre ; 来っけ : っけ suit une forme neutre ; 来ようっけ : っけ ne suit pas la forme en よう
+
+# formes-orales | 〜ちゃう、〜とく、〜なきゃ | 3 | formes orales courantes
+= てしまう → ちゃう ／ ておく → とく ／ なければ → なきゃ ／ ては → ちゃ
+À reconnaître à l'écoute. でしまう donne じゃう, でおく donne どく.
+! 忘れとく : « oublier exprès, à l'avance » ; 忘れてて : « en ayant oublié » ; 忘れなきゃ : « il faut que j'oublie » ; 冷やしちゃう : « refroidir par erreur » ; 冷やしてちゃ : « si tu laisses refroidir », annonce une interdiction ; 冷やしてる : « je suis en train de refroidir » ; 行っちゃ : « il ne faut pas y aller », le contraire ; 行ってちゃ : cette forme ne va pas ici ; 行っとく : « y aller à l'avance » ; 飲んどく : « boire à l'avance » ; 飲んでちゃ : « si tu restes à boire » ; 飲まなきゃ : « il faut boire »
+- かさを電車に（忘れちゃった）。 / 忘れときた / 忘れなきゃた / 忘れちゃきた / J'ai oublié mon parapluie dans le train.
+! 忘れときた : とく donne といた au passé, « oublier à l'avance » ; 忘れなきゃた : なきゃ ne se met pas au passé ; 忘れちゃきた : ちゃう donne ちゃった au passé
+- ビール、冷蔵庫で（冷やしとく）ね。 / 冷やしちゃ / 冷やしてちゃ / 冷やすとく / Je mets la bière au frais, d'accord ?
+! 冷やしちゃ : « si tu refroidis », annonce une interdiction ; 冷やすとく : とく vient de la forme en て
+- もう八時だ。早く（行かなきゃ）。 / 行っちゃ / 行ってちゃ / 行かなくちゃう / Il est déjà huit heures, il faut que j'y aille vite.
+! 行かなくちゃう : on dit 行かなくちゃ
+- ここは禁煙だよ。たばこを（吸っちゃ）だめだよ。 / 吸っとく / 吸わなきゃ / 吸っちゃう / C'est non-fumeurs ici. Il ne faut pas fumer.
+! 吸っとく : « fumer à l'avance » ; 吸わなきゃ : « il faut fumer », le contraire ; 吸っちゃう : ne va pas devant だめ
+
+# connecteurs-n3 | ところが、つまり、ただし、それとも | 3 | liens entre les phrases
+= phrase 1。＋ mot de liaison ＋ phrase 2
+ところが : surprise. つまり : c'est-à-dire. ただし : restriction. それとも : ou bien, dans une question.
+! ところで : « au fait », change de sujet ; つまり : « c'est-à-dire » ; ただし : « toutefois », pose une restriction ; それとも : « ou bien », dans une question ; そのうえ : « en plus » ; ところが : « or », annonce une surprise ; なぜなら : « car », donne une raison ; したがって : « par conséquent » ; または : « ou bien », dans une affirmation ; たとえば : « par exemple »
+- 今日は晴れると言っていた。（ところが）、午後から大雨になった。 / つまり / したがって / それとも / On annonçait du beau temps. Or il est tombé une forte pluie l'après-midi.
+- 彼は母の弟、（つまり）私のおじです。 / ただし / ところが / それとも / C'est le frère de ma mère, c'est-à-dire mon oncle.
+- 入場は無料です。（ただし）、予約が必要です。 / たとえば / つまり / なぜなら / L'entrée est gratuite. Il faut toutefois réserver.
+- コーヒーにしますか。（それとも）、紅茶にしますか。 / つまり / ところが / ただし / Vous prendrez un café ? Ou plutôt un thé ?
+
+# sasete-kudasai | 〜させてください、〜させていただく | 3 | laissez-moi faire
+= V-causatif en て → ください ／ いただけませんか ／ いただきます
+Celui qui parle demande la permission de faire lui-même.
+! 休んで : « reposez-vous », c'est l'autre qui se repose ; 休まれて : le passif ne demande pas la permission ; 休みて : cette forme n'existe pas ; 考えて : « réfléchissez », c'est l'autre qui réfléchit ; 考えられて : le passif ne demande pas la permission ; 考えさせられて : « être amené à réfléchir » ; やって : « faites-le », c'est l'autre qui agit ; やられて : le passif ne demande pas la permission ; やらせられて : « être forcé de faire » ; 使わせて : « laisser utiliser »
+- 私は頭が痛いので、今日は（休ませて）ください。 / 休んで / 休まれて / 休みて / J'ai mal à la tête, permettez-moi d'être absent aujourd'hui.
+- 私一人では決められません。明日まで（考えさせて）ください。 / 考えて / 考えられて / 考えさせられて / Je ne peux pas décider seul. Laissez-moi réfléchir jusqu'à demain.
+- この仕事は得意です。ぜひ私に（やらせて）ください。 / やって / やられて / やらせられて / Je suis fort pour ce travail. Laissez-moi le faire.
+- すみません、写真を（撮らせて）いただけませんか。 / 撮られて / 撮らせられて / 撮りて / Excusez-moi, pourrais-je prendre une photo ?
+! 撮られて : le passif ne demande pas la permission ; 撮らせられて : « être forcé de prendre » ; 撮りて : cette forme n'existe pas
+
+# keigo-n3 | ございます、伺う、ご覧になる | 3 | politesse au travail
+= respect : なさる、ご覧になる、ご存じだ、おいでになる ／ modestie : 伺う、拝見する、存じる
+Respect pour l'action de l'autre, modestie pour la sienne. ございます : あります très poli.
+! 拝見しました : modestie, pour sa propre action ; 拝見し : modestie, pour sa propre action ; ご覧になります : respect, pour l'action de l'autre ; いらっしゃいます : respect, pour l'action de l'autre ; ご存じです : respect, pour l'action de l'autre ; 伺います : modestie, pour sa propre action
+- 先生はこの絵をもう（ご覧になりました）か。 / 拝見しました / お見えしました / ご覧しました / Avez-vous déjà vu ce tableau, professeur ?
+! お見えしました : お見えになる veut dire « venir » ; ご覧しました : on dit ご覧になる
+- お手洗いは二階に（ございます）。 / いらっしゃいます / なさいます / おります / Les toilettes sont au premier étage.
+! なさいます : « faire », respect ; おります : « être », modestie, pour une personne
+- 明日の三時に、私がそちらへ（伺います）。 / いらっしゃいます / おいでになります / ご覧になります / Je passerai chez vous demain à trois heures.
+! おいでになります : respect, pour l'action de l'autre
+- お客様のお荷物は、私が（お持ちします）。 / お持ちになります / お持ちなさいます / 持たれます / Je porte vos bagages, cher client.
+! お持ちになります : respect, pour l'action de l'autre ; お持ちなさいます : respect, pour l'action de l'autre ; 持たれます : respect, pour l'action de l'autre
+
+# toka | 〜とか、〜やら | 3 | des choses comme
+= nom / forme neutre → とか 〜とか ／ 〜やら 〜やら
+Exemples parmi d'autres. とか est oral ; やら ajoute une impression de désordre.
+- 休みの日は、本を読む（とか）音楽を聞くとかしています。 / でも / こそ / まで / Les jours de repos, je lis ou j'écoute de la musique.
+! でも : « même », « ou autre », ne relie pas deux verbes
+- りんご（とか）バナナとか、果物をよく食べます。 / しか / ほど / さえ / Je mange souvent des fruits, comme des pommes ou des bananes.
+- 泣く（やら）笑うやら、みんな大騒ぎだった。 / なら / ほど / まで / Entre les pleurs et les rires, c'était une sacrée agitation.
+- 宿題やらアルバイト（やら）で、毎日忙しい。 / とも / しか / さえ / Entre les devoirs et le petit boulot, je suis occupé tous les jours.
+! とも : « tous les deux », « même si »
+
+# to-ittemo | 〜といっても | 3 | bien que je dise
+= forme neutre / nom → といっても
+On corrige l'image que le mot précédent pourrait donner.
+- 料理ができる（といっても）、簡単なものだけです。 / からには / とともに / おかげで / Je sais cuisiner, enfin, seulement des plats simples.
+- 庭がある（といっても）、とても小さいんです。 / からこそ / たびに / ついでに / J'ai un jardin, mais il est tout petit.
+! からこそ : « justement parce que »
+- 社長（といっても）、社員は二人しかいない。 / にとって / によると / をはじめ / Je suis patron, mais je n'ai que deux employés.
+- 旅行した（といっても）、一晩だけだ。 / とおりに / とたんに / からには / J'ai voyagé, si l'on peut dire : une nuit seulement.
+
+# ni-kakete | 〜から〜にかけて、〜ごとに | 3 | de… jusqu'à…, tous les…
+= nom + から + nom + にかけて ／ nom / V-る → ごとに
+にかけて : zone ou période aux limites vagues. ごとに : à chaque intervalle.
+- 今夜から明日の朝（にかけて）、雪が降るでしょう。 / に比べて / に対して / によって / Il neigera de cette nuit à demain matin.
+- 肩から背中（にかけて）、痛みがある。 / において / によって / として / J'ai mal des épaules jusqu'au dos.
+- このバスは、十五分（ごとに）来ます。 / までに / うちに / ばかりに / Ce bus passe toutes les quinze minutes.
+! までに : « avant », pour une limite ; ばかりに : « juste parce que »
+- 一課終わる（ごとに）、小さいテストがあります。 / とたんに / うちに / ばかりに / Il y a un petit test à la fin de chaque leçon.
+! までに : « avant que » ; ばかりに : « juste parce que »
+
+# te-bakari-iru | 〜てばかりいる | 3 | ne faire que
+= V-て + ばかりいる
+Reproche : la même action, tout le temps.
+! 寝る : ばかりいる suit la forme en て ; 寝た : ばかりいる suit la forme en て ; 寝 : ばかりいる suit la forme en て ; 文句を言った : ばかりいる suit la forme en て ; 文句を言う : ばかりいる suit la forme en て ; 文句を言い : ばかりいる suit la forme en て
+- 弟は休みの日、（寝て）ばかりいる。 / 寝る / 寝た / 寝 / Mon petit frère ne fait que dormir les jours de repos.
+- ゲームをして（ばかり）いないで、勉強しなさい。 / だけ / しか / ほど / Arrête de ne faire que jouer, et travaille.
+! だけ : ne se met pas entre て et いる
+- あの人は、いつも（文句を言って）ばかりいる。 / 文句を言った / 文句を言う / 文句を言い / Cette personne ne fait que se plaindre.
+- 赤ちゃんは泣いてばかり（いて）、困っている。 / あって / して / なって / Le bébé ne fait que pleurer, on ne sait plus quoi faire.
+! あって : ばかり demande ici いる ; して : ばかり demande ici いる ; なって : ばかり demande ici いる
+
+# you-ni-negai | 〜ますように | 3 | pourvu que
+= V-ます / V-ません → ように
+Souhait ou prière, dit seul en fin de phrase.
+! 合格する : le souhait suit la forme en ます ; 合格した : le souhait suit la forme en ます ; 合格して : le souhait suit la forme en ます ; 治りたい : たい est pour soi, 治る n'a pas de volonté ; 治ろう : ne se met pas devant ように ; 治り : il manque ます
+- どうか試験に合格でき（ますように）。 / ますから / ますので / ますほど / Pourvu que je réussisse l'examen.
+! ますから : donne une raison ; ますので : donne une raison ; ますほど : ほど ne suit pas ます
+- 早く病気が（治ります）ように。 / 治りたい / 治ろう / 治り / Pourvu que la maladie guérisse vite.
+- 明日は海へ行く。雨が降り（ませんように）。 / ますように / ませんので / ませんまで / Demain, je vais à la mer. Pourvu qu'il ne pleuve pas.
+! ますように : « pourvu qu'il pleuve » ; ませんので : donne une raison ; ませんまで : まで ne suit pas ません
+- 今年もいい年になります（ように）。 / ほど / まで / なら / Que cette année soit bonne, elle aussi.
+
+# dokoro-dewa-nai | 〜どころではない、〜どころか | 3 | ce n'est pas le moment, loin de
+= nom / V-る → どころではない ／ nom / forme neutre → どころか
+どころではない : la situation ne le permet pas. どころか : la réalité est bien au-delà, ou à l'opposé.
+- 仕事が忙しくて、旅行（どころではない）。 / に違いない / とは限らない / に決まっている / Je suis trop occupé par le travail pour penser à voyager.
+! に決まっている : « c'est sûr que »
+- 彼は漢字（どころか）、ひらがなも読めない。 / にとって / によって / として / Loin de lire les kanji, il ne lit même pas les hiragana.
+- 隣の工事がうるさくて、勉強（どころではなかった）。 / に違いなかった / とは限らなかった / に決まっていた / Avec le bruit des travaux d'à côté, impossible de travailler.
+! に違いなかった : « c'était sans aucun doute » ; とは限らなかった : « ce n'était pas forcément » ; に決まっていた : « c'était sûr que »
+- 風は弱まる（どころか）、ますます強くなった。 / ついでに / たびに / ところで / Loin de faiblir, le vent a encore forci.
+! ところで : « au fait »

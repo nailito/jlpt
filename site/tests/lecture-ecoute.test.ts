@@ -7,7 +7,7 @@ import type { Entree, Question, TypeBloc, TypeQuestion } from '../src/logique/ty
 import { entree, JOUR, question, T0 } from './outils'
 
 const ctx = (c: Partial<Contexte>): Contexte =>
-  ({ maintenant: new Date(T0), mots: [], grammaire: [], questions: [], journal: [], son: true, audio: true, cartes: new Map<string, Carte>(), ...c })
+  ({ maintenant: new Date(T0), mots: [], grammaire: [], questions: [], journal: [], son: true, audio: true, niveauVise: 4, cartes: new Map<string, Carte>(), ...c })
 const rep = (id: string, juste: boolean, t: number, typeBloc: TypeBloc = 'lecture', plus: Partial<Entree> = {}) => entree(cleQuestion(id), juste ? 'juste' : 'faux', t, { typeBloc, ...plus })
 const texte = (type: TypeQuestion, nom: string, n: number) => Array.from({ length: n }, (_, i) => question(`${type}:${nom}:${i}`, { type, groupe: `${type}:${nom}` }))
 const ids = (l: Question[]) => l.map((q) => q.id)
@@ -111,5 +111,35 @@ describe('suis-je prêt ?', () => {
     const journal = [...serie('usage', 5, 5), entree('q:usage-0', 'signale', T0 + 99)]
     expect(etat(journal, 'vocabulaire').reponses).toBe(4)
     expect(suisJePret(questions, journal, 3).parties.map((p) => p.reponses)).toEqual([0, 0, 0, 0])
+  })
+})
+
+describe('textes du N3', () => {
+  const n3 = [question('longue', { type: 'lecture_longue', niveau: 3 }), question('courte3', { type: 'lecture_courte', niveau: 3 })]
+  const generale = Array.from({ length: 4 }, (_, i) => question(`g${i}`, { type: 'ecoute_generale', niveau: 3 }))
+  const n4 = Array.from({ length: 50 }, (_, i) => question(`courte4-${i}`, { type: 'lecture_courte' }))
+  const questions = [...n4, ...n3, ...generale]
+  const reussies = (nb: number) => n4.slice(0, 40).map((q, i) => rep(q.id, i < nb, T0 - 2 * JOUR + i))
+
+  it('n’apparaissent pas en visant le N4', () => {
+    expect(choisirTextes('lecture', ctx({ questions })).every((q) => q.niveau === 4)).toBe(true)
+    expect(choisirTextes('lecture', ctx({ questions: n3 }))).toEqual([])
+    expect(choisirTextes('ecoute', ctx({ questions }))).toEqual([])
+    expect(choisirTextes('lecture', ctx({ questions, journal: reussies(27) })).every((q) => q.niveau === 4)).toBe(true)
+  })
+  it('s’ouvrent quand la partie est prête au N4, sans ouvrir l’autre', () => {
+    const c = ctx({ questions, journal: reussies(28) })
+    expect(ids(choisirTextes('lecture', c))).toEqual(['longue'])
+    expect(choisirTextes('ecoute', c)).toEqual([])
+  })
+  it('sont les seuls en visant le N3', () => {
+    const c = ctx({ questions, niveauVise: 3 })
+    const vus = [...choisirTextes('lecture', c), ...choisirTextes('ecoute', c)]
+    expect(vus.length).toBeGreaterThan(2)
+    expect(vus.every((q) => q.niveau === 3)).toBe(true)
+  })
+  it('comptent seuls pour « Suis-je prêt ? » au N3', () => {
+    const lecture = (n: 4 | 3) => suisJePret(questions, reussies(40), n).parties.find((p) => p.competence === 'lecture')!.reponses
+    expect([lecture(4), lecture(3)]).toEqual([40, 0])
   })
 })

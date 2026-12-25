@@ -14,10 +14,12 @@ const CONSEILS: Record<TypeQuestion, string> = {
   lecture: 'Lis d’abord la question, puis repère dans le texte le passage qui justifie ta réponse.',
   lecture_courte: 'Repère qui écrit, à qui et dans quel but. Vérifie ta réponse dans le texte.',
   lecture_moyenne: 'Lis la question avant le texte pour savoir quelle information chercher.',
+  lecture_longue: 'Repère l’idée de chaque paragraphe. Les questions suivent souvent l’ordre du texte.',
   lecture_info: 'Repère les conditions de la question, puis vérifie que ton choix les respecte toutes.',
   ecoute: 'Lis les choix avant de lancer le dialogue. Tu ne pourras l’écouter qu’une fois pendant le test.',
   ecoute_tache: 'Écoute ce que la personne doit faire ensuite. Son programme peut changer pendant la discussion.',
   ecoute_points: 'Retiens la question posée au début, puis repère le détail demandé dans le dialogue.',
+  ecoute_generale: 'Ne cherche pas les détails. Demande-toi de quoi on parle et ce que la personne veut dire. La question et les choix sont lus à la fin.',
   ecoute_expression: 'Imagine ce que tu dirais dans cette situation. Écoute les propositions et choisis le numéro qui convient.',
   ecoute_reponse: 'Écoute la phrase, puis les réponses proposées. Choisis le numéro de la réplique la plus naturelle.',
 }

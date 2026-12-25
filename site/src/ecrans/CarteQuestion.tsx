@@ -16,10 +16,12 @@ const CONSIGNES: Record<TypeQuestion, string> = {
   lecture: 'Lis le texte, puis réponds.',
   lecture_courte: 'Lis le texte, puis réponds.',
   lecture_moyenne: 'Lis le texte, puis réponds.',
+  lecture_longue: 'Lis le texte, puis réponds.',
   lecture_info: 'Cherche la réponse dans le document.',
   ecoute: 'Écoute, puis réponds.',
   ecoute_tache: 'Écoute ce qu’il faut faire, puis réponds.',
   ecoute_points: 'Écoute la question, puis cherche la réponse dans le dialogue.',
+  ecoute_generale: 'Écoute l’idée générale. La question et les choix ne sont lus qu’à la fin.',
   ecoute_expression: 'Que dit-on dans cette situation ?',
   ecoute_reponse: 'Écoute la phrase, puis choisis la bonne réponse.',
 }
@@ -42,7 +44,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
   const [signalee, setSignalee] = useState(false)
   const bon = q.choix[0]
   const juste = choisi === bon
-  // Comme au vrai test, la question est seulement dite. Dans deux exercices, les choix aussi.
+  // Comme au vrai test, la question est seulement dite. Dans trois exercices, les choix aussi.
   const phraseCachee = q.type.startsWith('ecoute_') && !corrige
   const choixCaches = !!q.ordre && !corrige
 

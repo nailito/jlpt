@@ -1,7 +1,7 @@
 """Prépare la grammaire et les questions pour le site, après preparer.py.
 
 Usage : python3 -I contenu/questions.py [--rapport]
-Entrées : grammaire-n5.txt, grammaire-n4.txt, questions.txt, lecture-n4.txt, ecoute-n4.txt, test.txt, mots.json, kanji.json, sources/
+Entrées : grammaire-n5.txt à n3, questions.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, mots.json, kanji.json, sources/
 Sorties : site/public/contenu/grammaire.json, questions.json
 """
 import collections, json, re, sys, zlib
@@ -11,9 +11,9 @@ ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
 from preparer import KANJI, SORTIE, lire_tgz, motif  # noqa: E402
 
-TYPES_LECTURE = {"texte_trous", "lecture_courte", "lecture_moyenne", "lecture_info"}
-# Dialogue avec quatre choix écrits, ou trois choix entendus.
-TYPES_DIALOGUE, TYPES_ORAUX = {"ecoute_tache", "ecoute_points"}, {"ecoute_expression", "ecoute_reponse"}
+TYPES_LECTURE = {"texte_trous", "lecture_courte", "lecture_moyenne", "lecture_longue", "lecture_info"}
+# Dialogue avec quatre choix (entendus pour ecoute_generale), ou trois choix entendus.
+TYPES_DIALOGUE, TYPES_ORAUX = {"ecoute_tache", "ecoute_points", "ecoute_generale"}, {"ecoute_expression", "ecoute_reponse"}
 # Exercices où un kanji hors de la liste du site reçoit sa lecture, comme au vrai N4.
 AVEC_LECTURES = TYPES_LECTURE | TYPES_DIALOGUE | {"usage"}
 TYPES_TEXTE = {"contexte", "paraphrase", "usage", "ordre", "lecture_kanji", "orthographe", "forme", "lecture", "ecoute"} | TYPES_DIALOGUE | TYPES_ORAUX
@@ -122,8 +122,14 @@ def lire_questions(chemin, mots, test=False):
             q["explication"] = f"{m[1]}{''.join(morceaux)}{m[3]}\n{q['explication']}"
         q["choix"], q["raisons"] = [bon, *faux], raisons
         if type_ in TYPES_DIALOGUE:
-            # La question est dite avant et après, comme dans le vrai test.
-            script = [f"{script[0]}{q['phrase']}", *script[1:], f"N: {q['phrase']}"]
+            # La question est dite avant et après, comme dans le vrai test ; seulement après pour ecoute_generale.
+            avant = "" if type_ == "ecoute_generale" else q["phrase"]
+            script = [f"{script[0]}{avant}", *script[1:], f"N: {q['phrase']}"]
+            if type_ == "ecoute_generale":
+                # Rien n'est écrit au vrai test : le narrateur lit aussi les quatre choix.
+                q["ordre"] = melange(ident, 4)
+                for n, i in enumerate(q["ordre"], 1):
+                    script += [f"N: {n}", f"N: {q['choix'][i]}"]
         elif type_ in TYPES_ORAUX:
             q["phrase"] = script[0][3:]
             q["ordre"] = melange(ident)
@@ -143,31 +149,45 @@ LECTURES = """[全部]ぜんぶ [顔]かお [昨日]きのう [練習]れんし�
 [近所]きんじょ [村]むら [受付]うけつけ [受]け:う [遠]とお [短]みじか [回]かい [返事]へんじ [返]し:かえ [返]せ:かえ [野菜]やさい [自由]じゆう [相手]あいて [便利]べんり
 [本当]ほんとう 物[園]:えん [市]し [暑]い:あつ [合]わ:あ [飛行機]ひこうき [牛乳]ぎゅうにゅう [最近]さいきん [寒]い:さむ [弱]い:よわ""".split()
 
+# En plus pour le N3. Les mots longs d'abord.
+LECTURES_N3 = """[国際交流奨学金]こくさいこうりゅうしょうがくきん [地域奨学金]ちいきしょうがくきん [奨学金]しょうがくきん [在学証明書]ざいがくしょうめいしょ [証明書]しょうめいしょ [学生証]がくせいしょう
+[学生課]がくせいか [運転免許証]うんてんめんきょしょう [営業時間]えいぎょうじかん [営業部]えいぎょうぶ [喫茶店]きっさてん [結婚式]けっこんしき [冷蔵庫]れいぞうこ [地下鉄]ちかてつ [商店街]しょうてんがい [誕生日]たんじょうび [具体的]ぐたいてき [比較的]ひかくてき [教科書]きょうかしょ
+[大丈夫]だいじょうぶ [十分]に:じゅうぶん [十分]です:じゅうぶん [分]け:わ [何分]なんぷん 人[分]:ぶん の[分]:ぶん [半額]はんがく 百[字]:じ [駐車場]ちゅうしゃじょう [祝日]しゅくじつ [普通]ふつう [普段]ふだん
+[慌]て:あわ [延期]えんき [修理]しゅうり [卵]たまご [厳]し:きび [扱]い:あつか [扱]っ:あつか [扱]う:あつか [振]っ:ふ [星]ほし [比較]ひかく [温度]おんど [温]か:あたた [温]ま:あたた [暖]ま:あたた [貯金]ちょきん [皿]さら [紫]むらさき [自分]じぶん [荷物]にもつ [規則]きそく [請求]せいきゅう
+[趣味]しゅみ [野菜]やさい [階段]かいだん [風邪]かぜ [久]し:ひさ [包装]ほうそう [包]み:つつ [孫]まご [届]い:とど [届]け:とど [捨]て:す [授業]じゅぎょう [機械]きかい [簡単]かんたん [菓子]かし [手袋]てぶくろ ごみ[袋]:ぶくろ [袋]ふくろ [謝]る:あやま [謝]ら:あやま [贈]り:おく [飼]い:か [飼]わ:か [驚]い:おどろ [驚]く:おどろ
+[一枚]いちまい [並]べ:なら [並]ん:なら [健康]けんこう [出張]しゅっちょう [周]り:まわ [延]び:の [撮]っ:と [撮]る:と [文句]もんく [文章]ぶんしょう [木村]きむら [林]さ:はやし [林]様:はやし [池]いけ [減]る:へ [減]っ:へ [減]ら:へ [無料]むりょう [燃]え:も [目標]もくひょう [眺]め:なが [第]だい [筆者]ひっしゃ [缶]かん [調査]ちょうさ [連絡]れんらく [量]りょう [雑誌]ざっし [黙]っ:だま
+[一階]いっかい [二階]にかい [毎回]まいかい [丸一日]まるいちにち [壊]れ:こわ [尋]ね:たず [涙]なみだ [節約]せつやく [紹介]しょうかい [結]ぶ:むす [薄]か:うす [薄]く:うす [計算]けいさん [避]け:さ [離]れ:はな
+[一冊]いっさつ [先輩]せんぱい [後輩]こうはい [囲]ま:かこ [嫌]い:きら [寮]りょう [床]ゆか [想像]そうぞう [掃除]そうじ [机]つくえ [準備]じゅんび [片付]け:かたづ [狭]い:せま [玄関]げんかん [田舎]いなか [目的]もくてき [祭]り:まつ [結局]けっきょく [結果]けっか [編]み:あ [編]ん:あ [義務]ぎむ [軽]く:かる [隣]となり [順番]じゅんばん [頑張]がんば [食器]しょっき
+[一日券]いちにちけん [券]けん [中央]ちゅうおう [東橋]ひがしばし [西橋]にしばし [低]い:ひく [募集]ぼしゅう [各自]かくじ [平均]へいきん [成績]せいせき [村上]むらかみ [条件]じょうけん [案内]あんない [森]さ:もり [楽器]がっき [汚]れ:よご [泊]ま:と [練習]れんしゅう [郵便]ゆうびん [金額]きんがく [面接]めんせつ
+[弁当]べんとう [換]え:か [歴史]れきし [湯]ゆ [塩]しお [短]く:みじか [詰]ま:つ [家賃]やちん [弾]く:ひ [俳優]はいゆう [演技]えんぎ [材料]ざいりょう [課長]かちょう [香]り:かお [二倍]にばい [就職]しゅうしょく [弱]く:よわ [植]え:う [緊張]きんちょう [誘]い:さそ [退屈]たいくつ""".split()
 
-def regles_lectures():
-    for l in LECTURES:
+
+def regles_lectures(liste):
+    for l in liste:
         avant, kanji, reste = re.fullmatch(r"(.*)\[(.+)\](.+)", l).groups()
         apres, s, lecture = reste.partition(":")
         yield re.compile(f"(?<={avant}){kanji}(?={apres if s else ''})(?![^｛]*｝)"), f"｛{kanji}|{lecture if s else reste}｝"
 
 
-REGLES = list(regles_lectures())
+REGLES = list(regles_lectures(LECTURES))
 
 
-def annoter(texte):
+def annoter(texte, regles):
     """Ajoute les lectures : 全部 devient ｛全部|ぜんぶ｝, que le site affiche au-dessus du mot."""
-    for m, r in REGLES:
+    for m, r in regles:
         texte = m.sub(r, texte)
     return texte
 
 
-def melange(ident):
-    """Ordre des trois choix entendus, toujours le même pour une question."""
+def melange(ident, nombre=3):
+    """Ordre des choix entendus, toujours le même pour une question."""
+    if nombre > 3:
+        return sorted(range(nombre), key=lambda i: zlib.crc32(f"{ident}{i}".encode()))
     ordres = [[0, 1, 2], [1, 0, 2], [1, 2, 0], [0, 2, 1], [2, 0, 1], [2, 1, 0]]
     return ordres[zlib.crc32(ident.encode()) % 6]
 
 
-def lire_lecture(chemin):
+def lire_lecture(chemin, niveau):
     """Un texte, puis ses questions. Dans un texte à trous, la question « ? 2 | gram:… » porte sur 〔2〕."""
     res = []
     for bloc in re.split(r"\n(?=# )", "\n" + chemin.read_text(encoding="utf-8"))[1:]:
@@ -178,7 +198,7 @@ def lire_lecture(chemin):
             raise Erreur(f"{ident} : type inconnu {type_}")
         questions = []
         for n, partie in enumerate(parties):
-            q = dict(id=f"{type_}:{ident}:{n}", type=type_, niveau=4, groupe=f"{type_}:{ident}", texte=texte.strip(), choix=[], raisons=[])
+            q = dict(id=f"{type_}:{ident}:{n}", type=type_, niveau=niveau, groupe=f"{type_}:{ident}", texte=texte.strip(), choix=[], raisons=[])
             for l in partie.splitlines():
                 signe, _, reste = l.strip().partition(" ")
                 if signe == "?": q["phrase"] = reste
@@ -215,13 +235,28 @@ RESSEMBLANCES = """待持特時 話語読説 聞問間開 休体作住 大犬太
 買売読 通近遠道週運送 古右吉 安室家宅 京高 先生売 名夕多外 少小 母毎海 金銀鉄 町男田 夏冬 春青 朝明時 夜友 電雨雪 校林村 花茶薬 着者若 思意急悪 使便他仕 強弱引
 何河 使作 病院 楽薬 早草 北比 南両 西四 書画建 紙絵終 後役 洋洗注 店広度 歩走足 手毛 出山 心必 真具 歌飲 集進 青赤 始姉好妹 兄元見 答合 林森 旅族 転軽 動働重
 知和短 理野 料科 色魚 国図回 門問 同円 週近 前育 発登 力刀万 工土 文父交 走起 物特 別分 院員 味妹 品質員 堂室 屋室 週過 考者 代貸化 町野 黒里 正止 事書 計訂 試議""".split()
-CANDIDATS = collections.defaultdict(list)
-for groupe in RESSEMBLANCES:
-    for a in groupe:
-        CANDIDATS[a] += [b for b in groupe if b != a and b not in CANDIDATS[a]]
+RESSEMBLANCES_N3 = """愛受授 暗晴明 位泣倍 偉違緯 易場湯 育盲背 因困団 引弱強 泳永氷 園遠困 演寅満 煙湮燃 押抽抻 横黄構 王玉主 加功助 化代他 果課菓 過渦適 解触角 回固困 絵給絡
+格各客路 確難催 覚賞学 掛排街 割害憲 活話舌 寒塞実 完官宗 感慣関観 慣貫情 観勧歓 顔頭願額 危厄免 喜善嬉 寄奇宿 幾機磯 期朝勘欺 規視親 記起紀訂 議義儀 疑凝擬 吸扱級 求救球 給絵結 供洪共
+許訴評 恐悲怒怖 局居屋 勤勘動 苦若古 具貝真 偶遇隅 君郡群 係孫系 形刑型 景影京 経軽径 警驚敬 迎仰抑 欠次決 決快沢 険検験剣 原源願 現規視 限根眼 呼吸乎 互五瓦 御卸衛 候侯修 誤娯語 交校郊 光米先 向同何 好妹始
+幸辛達 更便硬 構講溝 港湾湖巷 号呉弓 刻該核 告吉造 込辺迷 困因囚 婚姻昏 座庫麻 差着美 才寸木 妻要妾 歳成威 済斉剤 際祭察 在存左 財材貯 罪罰非 昨作咋 察祭蔡 雑難離 参惨修 産彦座 散故敬 賛替賀 残浅銭
+市布姉 師帥追 指脂持 支技枝 資貸賃貨 歯齢菌 似以位 治冶始 次吹欠 示宗祭 耳目取 辞話乱 式武弐 識織職 失矢夫 室至屋 実美宝 若苦右 取最敢 守宇宅寺 種重動 酒配酔 首道自 受愛授 収取叔 宿縮寝 術街衛 処拠外 初祝衿 所戸近 緒結締 助勤功 除徐余
+勝券騰 商適滴 招紹昭 消硝稍 笑答符 乗垂剰 常党賞堂 情静晴清 状壮然 職識織 信言仰 寝浸侵 深探浅 申甲由 神伸祈 進集準 吹次炊 数教類 制製刷 性姓生 成城威 政攻致 晴清情 精清請 声戸肩 静争浄 席度庶 昔借惜 石右岩 積績責 責貴青 折析祈 説設脱 雪雲電 絶線継
+戦単戟 洗浣流 船般航 選遷撰 然燃熱 全金会 祖組相 組祖細 想息恩 争急浄 相想目 窓忽総 草早花 増僧贈 側則測 息思恩 束東速 続緒統 存在孝 他地池 太犬大 打折投 対村討 退遅返 宅完字 達遠幸 探深採 断継段 段殿投 単草戦 談説誰 値植直 恥取聴
+置直罰 遅退達 調週詞 頂項預 直真値 追造迫 痛病疲 定走宝 庭廷度 程種税 適滴敵 点店黒 伝転云 徒従走 渡度席 登発豆 途除徐 都者部 努怒奴 投役没 盗益次 当雪尚 到倒至 逃兆桃 倒到例 頭顔豆 働動勤 得待特 突空究 内肉丙 難離勤 任仕住 認忍誌 猫描苗 熱然勢 念今忘
+能態熊 破波被 馬駅鳥 敗散販 杯林否 背肯骨 配酒記 箱籍築 髪長愛 抜技抵 判伴刊 反友返 犯氾妃 晩勉免 番審米 否不杯 彼被徒 悲非怒 疲病被 費貴質 非悲罪 飛升風 備構情 美差着 必心密 表麦衣 貧貨分 付村何 夫失天 婦帰掃 富福副 怖布怪 浮乳泳 負貝員 舞無無 部都郎 福富副 腹復複 払仏私
+平半年 閉問開 米来番 変恋赤 返近迷 便更使 捕補浦 暮墓募 報服幸 抱泡包 放訪族 法去汰 訪放計 亡忘忙 忘忙亡 忙忘亡 望盟忘 末未本 満両漏 未末味 眠眼民 民眠氏 務勢努 夢蒙茂 娘嬢良 命令念 迷米返 鳴鳥島 面固首 戻涙房 役投没 約的糸 薬楽草 優憂傷 由申田 遊游族 予矛子
+余途除 与写号 容浴欲 様洋樣 葉棄草 要妻票 陽場湯 欲浴容 頼瀬頭 落絡洛 利和別 流洗統 留貿番 両雨画 良食浪 類数頼 例列別 冷令次 礼札社 列例別 連運達 路格略 労学営 老考者 論輪倫 和私利""".split()
+
+
+def candidats(groupes):
+    res = collections.defaultdict(list)
+    for groupe in groupes:
+        for a in groupe:
+            res[a] += [b for b in groupe if b != a and b not in res[a]]
+    return res
 
 # Phrases correctes mais peu claires pour une question, relevées à la relecture.
-SANS_QUESTION = {"上手|じょうず"}
+SANS_QUESTION = {"上手|じょうず", "自殺|じさつ"}
 
 VOISE = dict(zip("かきくけこさしすせそたちつてとはひふへほ", "がぎぐげござじずぜぞだぢづでどばびぶべぼ"))
 LONGUE = {**{c: "う" for c in "こごそぞとどのほぼもよろゅょくぐすずつぬふぶむゆる"}, "せ": "い", "て": "い", "め": "い", "れ": "い", "け": "い", "え": "い"}
@@ -300,13 +335,17 @@ def mots_proches(mot, mots):
         yield m["lecture"], f"{m['ecriture']} : « {m['sens'][0]} »"
 
 
-def questions_kanji(mots, fiches):
+def questions_kanji(mots, fiches, ressemblances, niveaux):
+    """Questions sur les mots des niveaux demandés. « mots » et « fiches » servent aussi à trouver les mauvais choix."""
     lectures, ecritures, kanji = lire_dictionnaires()
+    proches = candidats(ressemblances)
     par_lecture = {}
     for m in mots:
         par_lecture.setdefault(m["lecture"], m)
     res = []
     for m in mots:
+        if m["niveau"] not in niveaux:
+            continue
         e, l, p = m["ecriture"], m["lecture"], m.get("phrase")
         cibles = KANJI.findall(e)
         if m["id"] in SANS_QUESTION or not p or not cibles or any(k not in fiches for k in cibles) or e not in lectures or l not in lectures[e] or not motif(m):
@@ -343,7 +382,7 @@ def questions_kanji(mots, fiches):
 
         faux = {}
         for i, c in enumerate(e):
-            for autre in CANDIDATS.get(c, []) if KANJI.match(c) else []:
+            for autre in proches.get(c, []) if KANJI.match(c) else []:
                 f = e[:i] + autre + e[i + 1:]
                 s = (fiches.get(autre) or kanji.get(autre, {})).get("sens")
                 # Une autre écriture correcte du même son ne peut pas servir de mauvais choix.
@@ -361,18 +400,26 @@ def main():
     mots, fiches = (json.loads((SORTIE / f"{n}.json").read_text(encoding="utf-8")) for n in ("mots", "kanji"))
     try:
         points, questions = [], []
-        for n in (5, 4):
+        for n in (5, 4, 3):
             p, q = lire_grammaire(ICI / f"grammaire-n{n}.txt")
             points += p
             questions += q
-        questions += lire_questions(ICI / "questions.txt", mots) + questions_kanji(mots, fiches)
-        questions += lire_lecture(ICI / "lecture-n4.txt") + lire_questions(ICI / "ecoute-n4.txt", mots) + lire_questions(ICI / "test.txt", mots, test=True)
+        # Le N5 et le N4 sont fabriqués sans regarder le N3 : leurs questions ne changent pas.
+        questions += lire_questions(ICI / "questions.txt", mots)
+        questions += questions_kanji([m for m in mots if m["niveau"] > 3], {k: f for k, f in fiches.items() if f["niveau"] > 3}, RESSEMBLANCES, (5, 4))
+        questions += questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES, (3,))
+        for n in (4, 3):
+            questions += lire_lecture(ICI / f"lecture-n{n}.txt", n) + lire_questions(ICI / f"ecoute-n{n}.txt", mots)
+        questions += lire_questions(ICI / "test.txt", mots, test=True)
     except Erreur as e:
         sys.exit(str(e))
+    # Au N3, un mot dont tous les kanji sont dans le site n'a pas besoin de lecture.
+    regles_n3 = list(regles_lectures([l for l in LECTURES_N3 + LECTURES if any(k not in fiches for k in KANJI.findall(l))]))
     for q in questions:
         if q["type"] in AVEC_LECTURES:
-            q["choix"] = [annoter(c) for c in q["choix"]]
-            q.update({k: annoter(q[k]) for k in ("texte", "phrase") if k in q and q["type"] not in TYPES_DIALOGUE})
+            regles = regles_n3 if q["niveau"] == 3 else REGLES
+            q["choix"] = [annoter(c, regles) for c in q["choix"]]
+            q.update({k: annoter(q[k], regles) for k in ("texte", "phrase") if k in q and q["type"] not in TYPES_DIALOGUE})
     for nom, x in (("grammaire", points), ("questions", questions)):
         (SORTIE / f"{nom}.json").write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("'", "’"), encoding="utf-8")
     if "--rapport" in sys.argv:

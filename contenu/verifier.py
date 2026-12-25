@@ -18,12 +18,14 @@ def sans_lectures(t):
 
 
 ORAUX = {"ecoute_expression", "ecoute_reponse"}
-ECOUTE = {"ecoute", "ecoute_tache", "ecoute_points"} | ORAUX
-# Longueur des textes, en caractères, autour de celle annoncée pour le N4.
-LONGUEURS = {"lecture_courte": (90, 230), "lecture_moyenne": (350, 520), "lecture_info": (180, 450), "texte_trous": (180, 420)}
-LECTURE = {"lecture", "lecture_courte", "lecture_moyenne", "lecture_info"}
-# Exercices du N4 qui ne sont pas fabriqués à partir des mots : 15 questions au moins de chaque.
+ECOUTE = {"ecoute", "ecoute_tache", "ecoute_points", "ecoute_generale"} | ORAUX
+# Longueur des textes, en caractères, autour de celle annoncée pour chaque niveau.
+LONGUEURS = {4: {"lecture_courte": (90, 230), "lecture_moyenne": (350, 520), "lecture_info": (180, 450), "texte_trous": (180, 420)},
+             3: {"lecture_courte": (130, 250), "lecture_moyenne": (330, 450), "lecture_longue": (500, 720), "lecture_info": (330, 650), "texte_trous": (250, 450)}}
+LECTURE = {"lecture", "lecture_courte", "lecture_moyenne", "lecture_longue", "lecture_info"}
+# Exercices qui ne sont pas fabriqués à partir des mots : 15 questions au moins de chaque.
 MINIMUM = {"contexte", "paraphrase", "usage", "ordre", "texte_trous", "lecture_courte", "lecture_moyenne", "lecture_info", "ecoute_tache", "ecoute_points"} | ORAUX
+MINIMUM = {4: MINIMUM, 3: MINIMUM | {"lecture_longue", "ecoute_generale"}}
 sons = json.loads((ICI / "audio.json").read_text()) if (ICI / "audio.json").exists() else {}
 for m in mots:
     i = m["id"]
@@ -32,18 +34,18 @@ for m in mots:
     if i != f"{m['ecriture']}|{m['lecture']}": erreurs.append(f"{i} : identifiant incohérent")
     if not KANA.fullmatch(m["lecture"]): erreurs.append(f"{i} : lecture pas en kana")
     if not m["sens"] or any(not s.strip() for s in m["sens"]): erreurs.append(f"{i} : sens vide")
-    if m["niveau"] not in (4, 5): erreurs.append(f"{i} : niveau inconnu")
+    if m["niveau"] not in (3, 4, 5): erreurs.append(f"{i} : niveau inconnu")
     if any(k not in kanji for k in m["kanji"]): erreurs.append(f"{i} : kanji sans fiche")
     p = m.get("phrase")
     if p and not (p["jp"] and p["fr"] and p["id"]): erreurs.append(f"{i} : phrase incomplète")
 for k, v in kanji.items():
     if not v["sens"] or not (v["on"] or v["kun"]): erreurs.append(f"{k} : fiche incomplète")
-if len(mots) < 1300 or len(kanji) != 245: erreurs.append(f"volume inattendu : {len(mots)} mots, {len(kanji)} kanji")
+if len(mots) < 3400 or len(kanji) != 612: erreurs.append(f"volume inattendu : {len(mots)} mots, {len(kanji)} kanji")
 liens = {f"mot:{m['id']}" for m in mots} | {f"gram:{g['id']}" for g in grammaire}
 ids = [g["id"] for g in grammaire] + [q["id"] for q in questions]
 erreurs += [f"{i} : en double" for i, n in collections.Counter(ids).items() if n > 1]
 for g in grammaire:
-    if any(not str(g[c]).strip() for c in ("titre", "sens", "formation", "explication")) or g["niveau"] not in (4, 5): erreurs.append(f"{g['id']} : fiche incomplète")
+    if any(not str(g[c]).strip() for c in ("titre", "sens", "formation", "explication")) or g["niveau"] not in (3, 4, 5): erreurs.append(f"{g['id']} : fiche incomplète")
     n = sum(q.get("lien") == f"gram:{g['id']}" and q["type"] == "forme" and not q.get("test") for q in questions)
     if n < 4: erreurs.append(f"{g['id']} : {n} phrases au lieu de 4")
 for q in questions:
@@ -56,25 +58,27 @@ for q in questions:
     if not q.get("lien") and not q.get("test") and q["type"] not in LECTURE | ECOUTE: erreurs.append(f"{i} : sans carte liée")
     marque = {"forme": "（　）", "contexte": "（　）", "ordre": "★", "lecture_kanji": "【", "orthographe": "【", "paraphrase": "【", "usage": "【", "texte_trous": "（　）"}.get(q["type"], "")
     if q["phrase"].count(marque) != 1 and marque: erreurs.append(f"{i} : repère {marque} attendu une fois")
+    if q.get("audio") and sum(x.get("audio") == q["audio"] for x in questions) > 1: erreurs.append(f"{i} : fichier audio partagé avec une autre question")
     if len(i) > 190: erreurs.append(f"{i} : identifiant trop long")
     if q["type"] in ECOUTE:
         if not (D / "audio" / f"{q['audio']}.mp3").is_file(): erreurs.append(f"{i} : audio absent")
         elif sons.get(q["audio"]) != empreinte(q): erreurs.append(f"{i} : audio à refaire, le texte a changé")
     if q["type"] in LECTURE | {"texte_trous"} and not q.get("texte"): erreurs.append(f"{i} : texte à lire absent")
-    if q["type"] in ORAUX and sorted(q["ordre"]) != [0, 1, 2]: erreurs.append(f"{i} : ordre des choix invalide")
+    if q["type"] in ORAUX | {"ecoute_generale"} and sorted(q["ordre"]) != list(range(nb)): erreurs.append(f"{i} : ordre des choix invalide")
     if (q["type"] == "ecoute_expression") != bool(q.get("situation")): erreurs.append(f"{i} : situation absente ou de trop")
     if q["type"] == "texte_trous" and q["texte"].count("（　）") != 1: erreurs.append(f"{i} : un seul trou attendu dans le texte")
-    if q["type"] in LONGUEURS:
-        bas, haut = LONGUEURS[q["type"]]
+    if q["type"] in LONGUEURS.get(q["niveau"], {}):
+        bas, haut = LONGUEURS[q["niveau"]][q["type"]]
         n = len(re.sub(r"[\s｜●　]", "", sans_lectures(q["texte"])))
         if not bas <= n <= haut: erreurs.append(f"{i} : {n} caractères, {bas} à {haut} attendus")
-    # Au N4, un kanji d'un autre niveau est écrit en kana ou porte sa lecture : ｛全部|ぜんぶ｝.
-    if not q.get("test") and q["type"] in MINIMUM - ORAUX - {"contexte", "paraphrase", "ordre"}:
+    # Un kanji d'un niveau plus difficile est écrit en kana ou porte sa lecture : ｛全部|ぜんぶ｝.
+    if not q.get("test") and q["type"] in MINIMUM[3] - ORAUX - {"contexte", "paraphrase", "ordre"}:
         lu = "".join([q.get("texte", ""), *q["choix"], "" if q["type"] in ECOUTE | {"usage"} else q["phrase"]])
-        hors = sorted(set(re.findall(r"[㐀-鿿]", re.sub(r"｛.+?｝", "", lu))) - set(kanji))
+        hors = sorted(set(re.findall(r"[㐀-鿿]", re.sub(r"｛.+?｝", "", lu))) - {k for k, f in kanji.items() if f["niveau"] >= q["niveau"]})
         if hors: erreurs.append(f"{i} : kanji hors niveau {''.join(hors)}")
-volumes = collections.Counter(q["type"] for q in questions if not q.get("test") and q["niveau"] == 4)
-erreurs += [f"{t} : {volumes[t]} questions N4 au lieu de 15" for t in sorted(MINIMUM) if volumes[t] < 15]
+for n, types in MINIMUM.items():
+    volumes = collections.Counter(q["type"] for q in questions if not q.get("test") and q["niveau"] == n)
+    erreurs += [f"{t} : {volumes[t]} questions N{n} au lieu de 15" for t in sorted(types) if volumes[t] < 15]
 # Répartition prévue pour le test : par niveau, 4 vocabulaire et kanji, 3 grammaire, 2 lecture, 3 écoute.
 PARTIE = {"lecture_kanji": "v", "orthographe": "v", "contexte": "v", "paraphrase": "v", "forme": "g", "ordre": "g", "lecture": "l", "ecoute": "e"}
 for n in (5, 4, 3):

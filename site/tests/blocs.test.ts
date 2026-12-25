@@ -6,7 +6,7 @@ import { entree, JOUR, mots, T0 } from './outils'
 const carte = (cle: string, etat: Etat, due: number | null, intervalle = 5): Carte =>
   ({ cle, etat, due, intervalle, rates: 0, difficile: false, ecouteDepuis: null, controles: 0, controlesReussis: 0 })
 const ctx = (c: Partial<Contexte> & { liste?: Carte[] }): Contexte =>
-  ({ maintenant: new Date(T0), mots: mots(100), grammaire: [], questions: [], journal: [], son: true, audio: true, ...c, cartes: new Map((c.liste ?? []).map((x) => [x.cle, x])) })
+  ({ maintenant: new Date(T0), mots: mots(100), grammaire: [], questions: [], journal: [], son: true, audio: true, niveauVise: 4, ...c, cartes: new Map((c.liste ?? []).map((x) => [x.cle, x])) })
 const dues = (n: number, de = 0) => mots(100).slice(de, de + n).map((m) => carte(cleLire(m.id), 'en_revision', T0 - 1000))
 const neufs = (n: number, de = 50) => mots(100).slice(de, de + n).map((m) => carte(cleLire(m.id), 'a_apprendre', null))
 const fait = (typeBloc: 'revisions' | 'nouveaux' | 'tri', t: number) => entree('mot:z|z', 'su', t, { typeBloc })

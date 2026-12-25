@@ -529,3 +529,435 @@
 - スープがさかんなうちに、飲んでください。 = Il faut あつい, « chaud »
 - このへやは、まどが大きくてさかんです。 = Il faut 明るい, « lumineux »
 = 盛ん（さかん） : très pratiqué, florissant. Le football est très pratiqué dans cette ville.
+
+# n3-jutai | contexte | 3 | 渋滞|じゅうたい
+? 道が（　）していて、約束の時間に三十分も遅れてしまった。
++ 渋滞
+- 混乱
+- 衝突
+- 停止 = 停止 : « arrêt » d'une machine ou d'un véhicule, pas d'une route
+= Il y avait des embouteillages, je suis arrivé avec trente minutes de retard.
+
+# n3-kincho | contexte | 3 | 緊張|きんちょう
+? 大勢の前で話すときは、いつも（　）して声が小さくなる。
++ 緊張
+- 感動
+- 満足
+- 集中
+= Quand je parle devant beaucoup de monde, je suis toujours tendu et ma voix baisse.
+
+# n3-shuchu | contexte | 3 | 集中|しゅうちゅう
+? 隣の部屋がうるさくて、勉強に（　）できない。
++ 集中
+- 成功
+- 参加
+- 反対
+= La pièce d'à côté est bruyante, je n'arrive pas à me concentrer sur mon travail.
+
+# n3-jiman | contexte | 3 | 自慢|じまん
+? 彼は新しい車を買って、会う人みんなに（　）している。
++ 自慢
+- 我慢
+- 反省
+- 想像
+= Il a acheté une nouvelle voiture et s'en vante à tous ceux qu'il croise.
+
+# n3-gaman | contexte | 3 | 我慢|がまん
+? 歯が痛かったが、仕事が終わるまで（　）した。
++ 我慢
+- 自慢
+- 解決
+- 感謝
+= J'avais mal aux dents, mais j'ai tenu bon jusqu'à la fin du travail.
+
+# n3-fudan | contexte | 3 | 普段|ふだん
+? （　）は電車で通っているが、今日は雨なので父に車で送ってもらった。
++ 普段
+- 最初
+- 突然
+- 将来
+= D'habitude je prends le train, mais comme il pleuvait, mon père m'a conduit.
+
+# n3-shinsen | contexte | 3 | 新鮮|しんせん
+? この店の魚は、今朝とれたばかりで、とても（　）だ。
++ 新鮮
+- 正確
+- 清潔
+- 重要
+= Le poisson de ce magasin, pêché ce matin, est très frais.
+
+# n3-mottainai | contexte | 3 | もったいない|もったいない
+? まだ使えるのに捨てるなんて、（　）ですよ。
++ もったいない
+- くだらない = « sans intérêt »
+- うらやましい
+- おとなしい
+= Jeter ça alors que ça marche encore, quel gaspillage.
+
+# n3-urayamashii | contexte | 3 | 羨ましい|うらやましい
+? 毎年海外旅行に行けるなんて、本当に（　）。私も行きたいなあ。
++ うらやましい
+- 恐ろしい = « effrayant »
+- もったいない = « quel gaspillage »
+- 恥ずかしい = « avoir honte »
+= Partir à l'étranger tous les ans, je t'envie vraiment. J'aimerais bien aussi.
+
+# n3-sukkari | contexte | 3 | すっかり|すっかり
+? 友達との約束を（　）忘れて、家で寝ていた。
++ すっかり
+- はっきり
+- ぴったり
+- しっかり
+= J'avais complètement oublié mon rendez-vous avec un ami, et je dormais chez moi.
+
+# n3-pittari | contexte | 3 | ぴったり|ぴったり
+? このくつは、私の足に（　）で、とても歩きやすい。
++ ぴったり
+- うっかり
+- がっかり
+- ぐっすり
+= Ces chaussures vont parfaitement à mes pieds, on y marche très bien.
+
+# n3-ukkari | contexte | 3 | うっかり|うっかり
+? （　）して、財布を家に忘れてきてしまった。
++ うっかり
+- すっきり = « l'esprit léger », « bien net »
+- のんびり
+- ゆっくり = « lentement », « tranquillement »
+= Par étourderie, j'ai oublié mon portefeuille à la maison.
+
+# n3-kotowaru | contexte | 3 | 断る|ことわる
+? 飲み会に誘われたが、翌日早いので（　）ことにした。
++ 断る
+- 疑う
+- 信じる
+- 頼る
+= On m'a invité à boire un verre, mais je me lève tôt le lendemain, j'ai décidé de refuser.
+
+# n3-tashikameru | contexte | 3 | 確かめる|たしかめる
+? 出かける前に、窓が閉まっているかどうか、もう一度（　）ください。
++ 確かめて
+- 認めて = « reconnaître », « admettre »
+- 求めて = « demander », « rechercher »
+- 勧めて = « conseiller »
+= Avant de sortir, vérifiez encore une fois que les fenêtres sont fermées.
+
+# n3-taikutsu | contexte | 3 | 退屈|たいくつ
+? 映画の話が（　）で、途中で寝てしまった。
++ 退屈
+- 愉快
+- 新鮮
+- 確実
+= L'histoire du film était ennuyeuse, je me suis endormi au milieu.
+
+# n3-kigen | contexte | 3 | 期限|きげん
+? このレポートの提出（　）は金曜日だから、あと二日しかない。
++ 期限
+- 見本 = « échantillon », « modèle »
+- 目的
+- 広告
+= Le rapport est à rendre vendredi au plus tard, il ne reste que deux jours.
+
+# n3-p-jojoni | paraphrase | 3 | 徐々に|じょじょに
+? 【病気は徐々によくなっている。】
++ 病気は少しずつよくなっている。
+- 病気は急によくなっている。 = 急に : « soudain », le contraire
+- 病気はもうすっかりよくなった。 = « Il est déjà tout à fait guéri. »
+- 病気はなかなかよくならない。 = « Il a du mal à guérir. »
+= 徐々に et 少しずつ : peu à peu. La maladie s'améliore petit à petit.
+
+# n3-p-kashikoi | paraphrase | 3 | 賢い|かしこい
+? 【この犬はとても賢い。】
++ この犬はとても頭がいい。
+- この犬はとても体が大きい。 = « Ce chien est très grand. »
+- この犬はとても足が速い。 = « Ce chien court très vite. »
+- この犬はとても元気がいい。 = « Ce chien est plein d'énergie. »
+= 賢い（かしこい） et 頭がいい : intelligent. Ce chien est très intelligent.
+
+# n3-p-konzatsu | paraphrase | 3 | 混雑|こんざつ
+? 【朝の駅は混雑している。】
++ 朝の駅は人がたくさんいて、込んでいる。
+- 朝の駅は人が少なくて、静かだ。 = « peu de monde, calme », le contraire
+- 朝の駅は掃除したばかりで、きれいだ。 = « propre, on vient de la nettoyer »
+- 朝の駅は暖房がなくて、寒い。 = « froide, sans chauffage »
+= 混雑（こんざつ）する : être bondé. La gare est bondée le matin.
+
+# n3-p-osoroshii | paraphrase | 3 | 恐ろしい|おそろしい
+? 【昨日、恐ろしい夢を見た。】
++ 昨日、とてもこわい夢を見た。
+- 昨日、とても楽しい夢を見た。 = « un rêve très amusant »
+- 昨日、とても長い夢を見た。 = « un rêve très long »
+- 昨日、とても悲しい夢を見た。 = « un rêve très triste »
+= 恐ろしい（おそろしい） et こわい : effrayant. J'ai fait un cauchemar hier.
+
+# n3-p-guzen | paraphrase | 3 | 偶然|ぐうぜん
+? 【駅で偶然、昔の友人に会った。】
++ 駅でたまたま、昔の友人に会った。
+- 駅でときどき、昔の友人に会った。 = ときどき : « parfois »
+- 駅で久しぶりに、昔の友人に会った。 = 久しぶりに : « après longtemps »
+- 駅で約束して、昔の友人に会った。 = « en ayant pris rendez-vous », le contraire
+= 偶然（ぐうぜん） et たまたま : par hasard. J'ai croisé un vieil ami à la gare par hasard.
+
+# n3-p-sukunakutomo | paraphrase | 3 | すくなくとも|すくなくとも
+? 【駅まで少なくとも二十分かかる。】
++ 駅まで二十分か、それ以上かかる。
+- 駅まで二十分もかからない。 = « Il ne faut même pas vingt minutes. »
+- 駅までちょうど二十分かかる。 = ちょうど : « exactement »
+- 駅まで長くても二十分で着く。 = 長くても : « au plus », le contraire
+= 少なくとも : au moins. Il faut au moins vingt minutes jusqu'à la gare.
+
+# n3-p-jimi | paraphrase | 3 | 地味|じみ
+? 【彼女はいつも地味な服を着ている。】
++ 彼女はいつも目立たない服を着ている。
+- 彼女はいつも高そうな服を着ている。 = « des vêtements qui ont l'air chers »
+- 彼女はいつも派手な服を着ている。 = 派手 : « voyant », le contraire
+- 彼女はいつも同じ服を着ている。 = « les mêmes vêtements »
+= 地味（じみ） : sobre, qui ne se remarque pas. Elle porte toujours des vêtements discrets.
+
+# n3-p-shikyu | paraphrase | 3 | 至急|しきゅう
+? 【至急、会社に電話してください。】
++ できるだけ早く、会社に電話してください。
+- 時間があるときに、会社に電話してください。 = « quand vous aurez le temps »
+- あとでもう一度、会社に電話してください。 = « encore une fois plus tard »
+- 朝になってから、会社に電話してください。 = « une fois le matin venu »
+= 至急（しきゅう） : de toute urgence. Appelez l'entreprise au plus vite.
+
+# n3-p-sansei | paraphrase | 3 | 賛成|さんせい
+? 【私はその意見に賛成だ。】
++ 私もその意見がいいと思う。
+- 私はその意見がよく分からない。 = « Je ne comprends pas bien cet avis. »
+- 私はその意見に反対だ。 = 反対 : « contre », le contraire
+- 私はその意見を初めて聞いた。 = « J'entends cet avis pour la première fois. »
+= 賛成（さんせい） : être d'accord. Je suis d'accord avec cet avis.
+
+# n3-p-kyoryoku | paraphrase | 3 | 協力|きょうりょく
+? 【みんなで協力して、部屋を片付けた。】
++ みんなで力を合わせて、部屋を片付けた。
+- みんなで順番に、部屋を片付けた。 = 順番に : « chacun son tour »
+- みんなで競争して、部屋を片付けた。 = 競争して : « en faisant la course »
+- みんなで相談して、部屋を片付けた。 = 相談して : « en se consultant »
+= 協力する : coopérer. Nous avons rangé la pièce tous ensemble.
+
+# n3-p-ketten | paraphrase | 3 | 欠点|けってん
+? 【この車には、欠点がある。】
++ この車には、悪いところがある。
+- この車には、いいところがある。 = « des qualités », le contraire
+- この車には、新しいところがある。 = « des nouveautés »
+- この車には、珍しいところがある。 = « des particularités rares »
+= 欠点（けってん） : défaut. Cette voiture a un défaut.
+
+# n3-p-aikawarazu | paraphrase | 3 | 相変わらず|あいかわらず
+? 【彼は相変わらず忙しそうだ。】
++ 彼は前と同じように忙しそうだ。
+- 彼は前より忙しそうだ。 = « plus occupé qu'avant »
+- 彼は前ほど忙しくなさそうだ。 = « moins occupé qu'avant »
+- 彼は急に忙しくなったようだ。 = « soudain devenu occupé »
+= 相変わらず : comme toujours, sans changement. Il a l'air toujours aussi occupé.
+
+# n3-p-kasegu | paraphrase | 3 | 稼ぐ|かせぐ
+? 【彼は一人で生活費を稼いでいる。】
++ 彼は一人で働いて、生活のためのお金を得ている。
+- 彼は一人で生活のためのお金を借りている。 = 借りる : « emprunter »
+- 彼は一人で生活のためのお金を貯めている。 = 貯める : « économiser »
+- 彼は一人で生活のためのお金を計算している。 = 計算する : « calculer »
+= 稼ぐ（かせぐ） : gagner de l'argent en travaillant. Il gagne seul de quoi vivre.
+
+# n3-p-tozen | paraphrase | 3 | 当然|とうぜん
+? 【彼が怒るのは当然だ。】
++ 彼が怒るのは当たり前だ。
+- 彼が怒るのは珍しい。 = « Il est rare qu'il se fâche. »
+- 彼が怒るのはおかしい。 = « C'est bizarre qu'il se fâche. »
+- 彼が怒るのは初めてだ。 = « C'est la première fois qu'il se fâche. »
+= 当然（とうぜん） et 当たり前 : normal, évident. C'est normal qu'il se fâche.
+
+# n3-p-akirameru | paraphrase | 3 | 諦める|あきらめる
+? 【彼は留学をあきらめた。】
++ 彼は留学したかったが、やめることにした。
+- 彼は留学を来年に延ばした。 = 延ばす : « repousser »
+- 彼は留学がとても楽しかった。 = « Il a adoré son séjour. »
+- 彼は留学を終えて、帰ってきた。 = « Il est rentré après son séjour. »
+= あきらめる : renoncer. Il a renoncé à partir étudier à l'étranger.
+
+# n3-u-sodateru | usage | 3 | 育てる|そだてる
+? 【育てる】
++ 庭で花を育てるのが、祖母の楽しみです。
+- 新しい建物を育てる計画があります。 = Un bâtiment se construit : 建てる
+- 毎日運動して、体重を育てています。 = Le poids augmente : 増やす
+- 寒いので、部屋の温度を育ててください。 = La température se monte : 上げる
+= 育てる（そだてる） : élever, faire pousser. Ma grand-mère prend plaisir à cultiver des fleurs dans le jardin.
+
+# n3-u-kaiketsu | usage | 3 | 解決|かいけつ
+? 【解決】
++ 話し合って、二人の間の問題を解決した。
+- 雨がやんで、天気が解決した。 = Le temps s'améliore : 回復する
+- 薬を飲んで、病気を解決した。 = Une maladie se soigne : 治す
+- 三年間勉強して、学校を解決した。 = L'école se termine : 卒業する
+= 解決（かいけつ） : résoudre un problème. Ils ont réglé leur problème en discutant.
+
+# n3-u-sokkuri | usage | 3 | そっくり|そっくり
+? 【そっくり】
++ 彼女は、声もしゃべり方も母親にそっくりだ。
+- 時計を見たら、三時そっくりだった。 = Pour une heure exacte : ちょうど
+- 今日は疲れたので、そっくり眠れそうだ。 = Pour bien dormir : ぐっすり
+- 知らない人に、急にそっくり話しかけられた。 = Le mot n'a pas de sens ici : すっと、突然
+= そっくり : tout à fait semblable. Sa voix et sa façon de parler sont celles de sa mère.
+
+# n3-u-kibishii | usage | 3 | 厳しい|きびしい
+? 【厳しい】
++ この学校は規則がとても厳しい。
+- このかばんは厳しくて、一人では持てない。 = Un sac est lourd : 重い
+- このケーキは厳しくて、とてもおいしい。 = Un gâteau est sucré : 甘い
+- 駅前の道は厳しくて、車が通れない。 = Une rue est étroite : 狭い
+= 厳しい（きびしい） : strict, sévère. Le règlement de cette école est très strict.
+
+# n3-u-chokin | usage | 3 | 貯金|ちょきん
+? 【貯金】
++ 車を買うために、毎月三万円ずつ貯金している。
+- 冷蔵庫に、野菜をたくさん貯金している。 = Des légumes se conservent : 保存する
+- 昔の切手を貯金するのが、父の趣味だ。 = Des timbres se collectionnent : 集める
+- 試験のために、漢字を百字貯金した。 = Des kanji s'apprennent : 覚える
+= 貯金（ちょきん） : mettre de l'argent de côté. J'économise trente mille yens par mois pour une voiture.
+
+# n3-u-nigate | usage | 3 | 苦手|にがて
+? 【苦手】
++ 私は人前で話すのが苦手です。
+- この薬は苦手くて、飲みにくい。 = Un médicament est amer : 苦い
+- 昨日から頭が苦手なので、病院へ行く。 = On a mal à la tête : 痛い
+- 今年の夏は、去年より苦手だった。 = Un été est chaud, pénible : 暑い、つらい
+= 苦手（にがて） : ce qu'on fait mal ou qu'on n'aime pas. Je ne suis pas à l'aise pour parler en public.
+
+# n3-u-atsukau | usage | 3 | 扱う|あつかう
+? 【扱う】
++ このグラスは割れやすいので、ていねいに扱ってください。
+- 荷物が重いので、手で扱ってもらえますか。 = Pour porter ensemble : 持つ、手伝う
+- 朝ご飯にパンと卵を扱いました。 = On mange : 食べる
+- 会議に遅れないように、時間を扱ってください。 = On respecte l'heure : 守る
+= 扱う（あつかう） : manier, traiter. Ce verre est fragile, manipulez-le avec soin.
+
+# n3-u-enki | usage | 3 | 延期|えんき
+? 【延期】
++ 大雨のため、運動会は来週に延期された。
+- 電車が三十分延期して、会社に遅刻した。 = Un train a du retard : 遅れる
+- ズボンが短いので、五センチ延期した。 = Un vêtement se rallonge : 伸ばす、長くする
+- 来月から、店の営業時間が一時間延期される。 = Une durée se prolonge : 延長する
+= 延期（えんき） : repousser à une autre date. La fête sportive est reportée à la semaine prochaine à cause de la pluie.
+
+# n3-u-awateru | usage | 3 | 慌てる|あわてる
+? 【慌てる】
++ 目が覚めたら九時だったので、慌てて家を出た。
+- この道は危ないから、慌てて歩いてください。 = Il faut faire attention : 気をつけて
+- 休みの日は、一日中慌ててテレビを見る。 = On prend son temps : のんびり
+- 明日は大事な試験だから、慌てて寝よう。 = On se couche tôt : 早く
+= 慌てる（あわてる） : se précipiter, paniquer. Je me suis réveillé à neuf heures et je suis parti en catastrophe.
+
+# n3-u-manzoku | usage | 3 | 満足|まんぞく
+? 【満足】
++ サービスがよくて、このホテルには満足している。
+- 電車は人で満足していて、乗れなかった。 = Un train est plein : 満員
+- 今夜はきれいな満足が見える。 = La pleine lune : 満月
+- コップに水を満足に入れてください。 = Remplir : いっぱいに
+= 満足（まんぞく） : être satisfait. Le service est bon, je suis content de cet hôtel.
+
+# n3-u-seikyu | usage | 3 | 請求|せいきゅう
+? 【請求】
++ 修理のあとで、二万円を請求された。
+- 先生に、もっと勉強するように請求された。 = Un professeur conseille : 注意する、勧める
+- 友達に、結婚式に来てほしいと請求された。 = On est invité : 招待する
+- 店で水を請求したら、すぐ持ってきてくれた。 = On demande de l'eau : 頼む
+= 請求（せいきゅう） : réclamer un paiement. On m'a facturé vingt mille yens après la réparation.
+
+# n3-u-mukaeru | usage | 3 | 迎える|むかえる
+? 【迎える】
++ 空港まで、国から来る両親を迎えに行った。
+- 家に帰る友達を、駅で手を振って迎えた。 = Quand quelqu'un part : 見送る
+- 道で、偶然先生を迎えた。 = On croise quelqu'un : 会う
+- 風邪を引いたので、薬を迎えに行った。 = On va chercher un médicament : 取りに行く
+= 迎える（むかえる） : accueillir, aller chercher. Je suis allé chercher à l'aéroport mes parents qui arrivaient du pays.
+
+# n3-u-hakken | usage | 3 | 発見|はっけん
+? 【発見】
++ その科学者は、新しい星を発見した。
+- 初めて飛行機を発見したのは、アメリカ人だ。 = Une machine s'invente : 発明する
+- 毎朝、新聞を発見してから出かける。 = Un journal se lit : 読む
+- 会議で、自分の意見を発見した。 = Un avis se présente : 発表する
+= 発見（はっけん） : découvrir. Ce savant a découvert une nouvelle étoile.
+
+# n3-u-yabureru | usage | 3 | 破れる|やぶれる
+? 【破れる】
++ ズボンがくぎに引っかかって、破れてしまった。
+- いすが古くて、足が一本破れてしまった。 = Un pied de chaise casse : 折れる
+- 落としたせいで、皿が破れてしまった。 = Une assiette se brise : 割れる
+- エレベーターが破れたので、階段を使った。 = Une machine tombe en panne : 故障する
+= 破れる（やぶれる） : se déchirer. Mon pantalon s'est accroché à un clou et s'est déchiré.
+
+# n3-u-hikaku | usage | 3 | 比較|ひかく
+? 【比較】
++ 二つの商品の値段を比較してから、安いほうを買った。
+- 赤と青を比較したら、紫になった。 = Des couleurs se mélangent : 混ぜる
+- 二つの駅を比較する新しい道ができた。 = Une route relie : 結ぶ
+- 明日の三時に、友達と比較する約束をした。 = On se retrouve : 会う
+= 比較（ひかく） : comparer. J'ai comparé les prix des deux articles, puis pris le moins cher.
+
+# n3-o-1 | ordre | 3 | gram:okage-sei
+? 先生が{ていねいに/教えて/くださった/おかげで}、試験に合格できました。 | 3
+= おかげで : grâce à. J'ai réussi l'examen grâce au professeur, qui m'a expliqué avec soin.
+
+# n3-o-2 | ordre | 3 | gram:uchi-ni
+? 日本に{いる/うちに/一度/富士山に}登ってみたい。 | 2
+= うちに : pendant que. J'aimerais gravir le mont Fuji une fois pendant que je suis au Japon.
+
+# n3-o-3 | ordre | 3 | gram:totan
+? 家を{出た/とたんに/雨が/降り出して}、服がぬれてしまった。 | 4
+= たとたんに : à peine. À peine sorti de chez moi, il s'est mis à pleuvoir et j'ai été trempé.
+
+# n3-o-4 | ordre | 3 | gram:dake-de-naku
+? 彼は{英語/だけでなく/中国語まで/話せる}そうだ。 | 3
+= だけでなく : pas seulement. Il paraît qu'il parle non seulement anglais, mais même chinois.
+
+# n3-o-5 | ordre | 3 | gram:wake-ni-wa-ikanai
+? 明日は大切な会議が{ある/から/休む/わけには}いかない。 | 4
+= わけにはいかない : ne pas pouvoir se permettre. Demain il y a une réunion importante, je ne peux pas m'absenter.
+
+# n3-o-6 | ordre | 3 | gram:ni-totte
+? これは{私/にとって/忘れられない/旅行の}写真です。 | 3
+= にとって : pour, du point de vue de. C'est la photo d'un voyage que je n'oublierai pas.
+
+# n3-o-7 | ordre | 3 | gram:ba-hodo
+? この本は、{読めば/読む/ほど/おもしろく}なる。 | 2
+= ば〜ほど : plus… plus. Plus on lit ce livre, plus il devient intéressant.
+
+# n3-o-8 | ordre | 3 | gram:you-to-suru
+? お風呂に{入ろう/と/した/とき}、電話が鳴った。 | 2
+= ようとする : être sur le point de. Au moment où j'allais prendre mon bain, le téléphone a sonné.
+
+# n3-o-9 | ordre | 3 | gram:beki-da
+? 約束したことは、{どんなに/忙しくても/守る/べき}だと思います。 | 3
+= べきだ : on doit. Je pense qu'il faut tenir ses promesses, même très occupé.
+
+# n3-o-10 | ordre | 3 | gram:ni-yotte
+? 食事の{習慣/は/国/によって}違います。 | 3
+= によって : selon. Les habitudes de repas changent selon les pays.
+
+# n3-o-11 | ordre | 3 | gram:tabi-ni
+? この写真を{見る/たびに/子供の/ころの}ことを思い出す。 | 2
+= たびに : chaque fois que. Chaque fois que je vois cette photo, je repense à mon enfance.
+
+# n3-o-12 | ordre | 3 | gram:hodo-wa-nai
+? 父が作る{カレー/ほど/おいしい/ものは}ないと思う。 | 3
+= ほど〜はない : rien n'est aussi. Je trouve que rien n'est aussi bon que le curry de mon père.
+
+# n3-o-13 | ordre | 3 | gram:sasete-kudasai
+? 熱があるので、今日は{早く/帰らせて/いただけ/ません}か。 | 2
+= させていただけませんか : pourriez-vous me laisser. J'ai de la fièvre, pourrais-je rentrer plus tôt aujourd'hui ?
+
+# n3-o-14 | ordre | 3 | gram:kiru
+? こんなに{たくさんの/本は/一週間では/読みきれない}よ。 | 3
+= きれない : trop pour tout faire. Je ne peux pas lire autant de livres en une semaine.
+
+# n3-o-15 | ordre | 3 | gram:wo-tsuujite
+? スポーツ{を/通じて/いろいろな国の/人と}友達になった。 | 4
+= を通じて : par l'intermédiaire de. Je me suis fait des amis de divers pays grâce au sport.
+
+# n3-o-16 | ordre | 3 | gram:zu-ni
+? 弟は{朝ご飯/も/食べ/ずに}学校へ行った。 | 3
+= ずに : sans. Mon petit frère est parti à l'école sans même prendre son petit déjeuner.

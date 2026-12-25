@@ -11,7 +11,7 @@ beforeAll(async () => { rejouer = await creerCalcul() })
 const carte = (cle: string, etat: Etat, due: number | null = null): Carte =>
   ({ cle, etat, due, intervalle: 5, rates: 0, difficile: false, ecouteDepuis: null, controles: 0, controlesReussis: 0 })
 const ctx = (c: Partial<Contexte> & { liste?: Carte[] }): Contexte =>
-  ({ maintenant: new Date(T0), mots: mots(100), grammaire: [], questions: [], journal: [], son: true, audio: true, ...c, cartes: new Map((c.liste ?? []).map((x) => [x.cle, x])) })
+  ({ maintenant: new Date(T0), mots: mots(100), grammaire: [], questions: [], journal: [], son: true, audio: true, niveauVise: 4, ...c, cartes: new Map((c.liste ?? []).map((x) => [x.cle, x])) })
 const rep = (id: string, juste: boolean, t: number, plus: Partial<Entree> = {}) => entree(cleQuestion(id), juste ? 'juste' : 'faux', t, { typeBloc: 'questions', ...plus })
 const lot = (n: number, type: TypeQuestion, de = 0) => Array.from({ length: n }, (_, i) => question(`${type}-${i}`, { type, lien: cleLire(mots(100)[de + i].id) }))
 const connues = (n: number) => mots(100).slice(0, n).map((m) => carte(cleLire(m.id), 'en_revision', T0 + 5 * JOUR))

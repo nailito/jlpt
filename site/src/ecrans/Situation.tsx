@@ -17,7 +17,7 @@ export function Situation() {
       <section data-role="grammaire">
         <h2>Grammaire</h2>
         <ul>
-          {([5, 4] as const).map((n) => {
+          {([5, 4, 3] as const).map((n) => {
             const l = grammaire.filter((g) => g.niveau === n)
             return <li key={n}>N{n} : {l.filter((g) => estAcquise(cartes.get(cleGrammaire(g.id)))).length} / {l.length} points acquis</li>
           })}

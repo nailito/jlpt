@@ -1,0 +1,838 @@
+Écoute N3. Même format que ecoute-n4.txt, avec ecoute_generale en plus : la question et les quatre choix ne sont lus qu'après le texte.
+
+# t3-shiryou | ecoute_tache | 3
+N: 会社で、女の人と男の人が話しています。
+? 男の人は、この後まず何をしますか。
+F: 明日の会議の資料、もうできた？
+M: はい、できました。これから二十部コピーしようと思っています。
+F: あ、待って。三ページのグラフ、去年の数字のままになってるよ。
+M: あっ、本当だ。すぐ直します。
+F: 直したら、部長に一度見てもらってね。コピーはその後で。
+M: 分かりました。会議室の予約は、もうしてあります。
++ グラフを直す
+- 資料をコピーする = 直して、部長に見せた後です : la copie vient en dernier
+- 部長に資料を見せる = Il doit d'abord corriger le graphique
+- 会議室を予約する = C'est déjà fait : もうしてあります
+= すぐ直します : il corrige d'abord le graphique, puis le chef relit, et enfin il copie.
+
+# t3-hikkoshi | ecoute_tache | 3
+N: 夫と妻が、引っ越しの準備について話しています。
+? 妻は、今日、何をしますか。
+M: 明日はもう引っ越しだね。電気とガスの連絡は、昨日しておいたよ。
+F: ありがとう。私は食器を箱に入れるね。
+M: 食器は割れると大変だから、僕がやるよ。それより、図書館の本、返した？
+F: あ、忘れてた。期限も今日までだ。すぐ行ってくる。
+M: じゃあ、ついでに箱ももう少しもらってきてくれる？
+F: 箱は、まだたくさんあるから大丈夫。
++ 本を返しに行く
+- 食器を箱に入れる = C'est son mari qui s'en charge : 僕がやるよ
+- ガス会社に連絡する = Il l'a fait hier
+- 箱をもらいに行く = Il en reste assez
+= 図書館の本… すぐ行ってくる : elle va rendre les livres à la bibliothèque.
+
+# t3-haisha | ecoute_tache | 3
+N: 男の人が、歯医者に電話をしています。
+? 男の人は、いつ歯医者へ行きますか。
+F: はい、山田歯科です。
+M: 今日の三時に予約している大木ですが、急な仕事が入ってしまって、別の日にしていただきたいんですが。
+F: そうですか。明日の水曜日は休みなので、木曜日はいかがですか。午前なら空いています。
+M: 午前中はちょっと。夕方はありませんか。
+F: 夕方ですと、金曜日の五時か、土曜日の四時ですね。
+M: 土曜日は出かけるので、その前の日でお願いします。
+F: かしこまりました。
++ 金曜日の五時
+- 木曜日の午前 = Le matin ne lui convient pas : 午前中はちょっと
+- 土曜日の四時 = Il sort le samedi
+- 水曜日の三時 = Le cabinet est fermé le mercredi
+= 土曜日… その前の日 : la veille du samedi, donc vendredi à cinq heures.
+
+# t3-present | ecoute_tache | 3
+N: 男の学生と女の学生が、先生への贈り物について話しています。
+? 二人は、何をあげることにしましたか。
+M: 先生、来月で退職だね。みんなで何かあげようよ。
+F: 花はどう？
+M: 花は、大学からも渡すって聞いたよ。同じだとつまらないし。
+F: じゃあ、お酒は？先生、好きでしょう。
+M: 最近、体のためにやめたんだって。
+F: そうなんだ。それなら、旅行かばんは？これからは旅行がしたいって、おっしゃってたよ。
+M: いいけど、ちょっと高いなあ。
+F: みんなで集めれば、一人千円ぐらいで済むよ。
+M: それなら大丈夫だね。そうしよう。
++ 旅行かばん
+- 花 = L'université en offre déjà
+- お酒 = Le professeur a arrêté de boire
+- 千円ずつ集めたお金 = L'argent sert à acheter le sac
+= みんなで集めれば一人千円 : à plusieurs, le sac de voyage n'est plus trop cher.
+
+# t3-ryouri | ecoute_tache | 3
+N: 料理教室で、先生が話しています。
+? 生徒は、最初に何をしますか。
+F: 今日は、野菜のスープを作ります。まず、野菜を小さく切って、いためるんですが、その前に、なべにお湯をわかしておいてください。お湯がわくまでに時間がかかりますからね。肉は、もう私が切っておきました。塩を入れるのは最後です。スープが少なくなると、味が濃くなってしまいますからね。では、始めましょう。
++ お湯をわかす
+- 野菜を切る = Il faut d'abord mettre l'eau à chauffer : その前に
+- 肉を切る = La professeure l'a déjà coupée
+- 塩を入れる = Cela vient à la fin
+= その前に、なべにお湯をわかしておいてください : on commence par faire chauffer l'eau.
+
+# t3-kippu | ecoute_tache | 3
+N: 駅で、女の人が駅員に聞いています。
+? 女の人は、どうやって空港へ行きますか。
+F: すみません、空港へ行きたいんですが、次の特急は何時ですか。
+M: 申し訳ありません。事故のため、特急は止まっています。
+F: えっ、困ったな。飛行機は二時なんです。
+M: 普通電車は動いていますが、二時間近くかかります。バスなら一時間ですが、今、道が込んでいるようです。
+F: タクシーも同じですよね。
+M: ええ。隣の駅まで地下鉄で行けば、そこから別の会社の急行が出ています。五十分ほどで着きますよ。
+F: じゃあ、そうします。
++ 地下鉄と急行で行く
+- 普通電車で行く = Cela prend près de deux heures
+- バスで行く = Les routes sont encombrées
+- 特急で行く = Il est arrêté à cause d'un accident
+= 隣の駅まで地下鉄… 別の会社の急行 : métro puis express, cinquante minutes environ.
+
+# t3-kaiin | ecoute_tache | 3
+N: 図書館の受付で、男の人が話しています。
+? 男の人は、この後すぐ何をしますか。
+M: 本を借りたいんですが、カードを作るには何が必要ですか。
+F: こちらの紙に、お名前とご住所を書いていただきます。それから、住所の分かるものを見せていただけますか。
+M: 学生証でいいですか。
+F: 学生証にはご住所がないので、運転免許証などをお願いします。
+M: あ、それなら車の中にあります。取ってきます。
+F: では、紙はその後で結構ですよ。
++ 車に運転免許証を取りに行く
+- 紙に名前を書く = L'employée dit que cela peut attendre : その後で結構です
+- 学生証を見せる = L'adresse n'y figure pas
+- 借りたい本を探す = Il lui faut d'abord une carte
+= 車の中にあります。取ってきます : il va chercher son permis de conduire dans la voiture.
+
+# t3-happyou | ecoute_tache | 3
+N: 大学で、先生と女の学生が話しています。
+? 女の学生は、発表をどう直しますか。
+M: 発表の練習、よかったですよ。声も大きくて、聞きやすかったです。
+F: ありがとうございます。写真が少なかったでしょうか。
+M: いや、写真は十分です。ただ、時間が少し長いですね。十分のところが、十五分もかかっていました。
+F: 話すのを速くしたほうがいいですか。
+M: それでは聞きにくくなります。最初の歴史の説明を、短くしたらどうですか。
+F: 分かりました。そうしてみます。
++ 歴史の説明を短くする
+- 写真を増やす = Il y en a assez : 写真は十分です
+- もっと速く話す = Ce serait dur à suivre
+- 声を大きくする = Sa voix porte déjà bien
+= 最初の歴史の説明を短くしたら : elle raccourcit la partie d'histoire.
+
+# t3-kaimono | ecoute_tache | 3
+N: 電話で、母親と息子が話しています。
+? 息子は、何を買って帰りますか。
+F: もしもし、帰りに買い物をしてきてくれない？
+M: いいよ。何？
+F: 牛乳と卵。あと、パンもお願い。
+M: パンは、昨日お父さんが買ってきてたよ。
+F: ああ、そうだったね。じゃあ、パンはいい。あ、卵も、まだ三つ残ってるから、明日でいいや。
+M: じゃあ、一つだけだね。
+F: うん。それと、駅前の店でお花を買ってきて。明日、おばあちゃんの誕生日だから。
+M: 分かった。
++ 牛乳と花
+- 牛乳と卵 = Il reste trois œufs, cela attendra demain
+- パンと花 = Le père a acheté du pain hier
+- 牛乳とパン = Le père a acheté du pain hier
+= Il ne reste que le lait sur la liste, et elle ajoute des fleurs.
+
+# t3-kopii | ecoute_tache | 3
+N: 会社で、男の人と女の人が話しています。
+? 女の人は、何をしますか。
+F: 課長、コピー機が動かないんですが。
+M: また？紙が詰まってるんじゃない？
+F: いえ、開けてみたんですが、紙はありませんでした。電源も入っています。
+M: じゃあ、修理の会社に電話するしかないな。番号は、横に書いてあるから。
+F: それが、さっき電話したら、来られるのは夕方だそうです。
+M: それじゃ間に合わないね。悪いけど、隣のビルの店でコピーしてきてくれる？会議は一時からだから。
+F: 分かりました。
++ 外の店でコピーをする
+- 修理の会社に電話する = Elle a déjà appelé
+- 詰まった紙を取る = Il n'y a pas de papier coincé
+- 会議の時間を変える = La réunion reste à une heure
+= 隣のビルの店でコピーしてきて : elle va faire les copies dans l'immeuble voisin.
+
+# t3-natsuyasumi | ecoute_tache | 3
+N: 高校で、先生が生徒に話しています。
+? 生徒は、明日、何を持ってこなければなりませんか。
+M: 明日の山登りについて、もう一度言います。お弁当は学校で用意しますから、いりません。水は、一人一本ずつ配りますが、足りない人が多いので、自分でも必ず持ってきてください。かさは危ないので、雨のときは学校のレインコートを貸します。カメラは、持ってきてもいいですが、自分で気をつけてください。
++ 水
+- お弁当 = L'école le fournit
+- かさ = C'est dangereux, l'école prête des imperméables
+- カメラ = C'est permis, pas obligatoire
+= 自分でも必ず持ってきてください : chacun doit apporter de l'eau en plus.
+
+# t3-shigoto | ecoute_tache | 3
+N: レストランで、店長とアルバイトの女の人が話しています。
+? 女の人は、今週の土曜日、何時から働きますか。
+M: 今週の土曜日なんだけど、いつもより早く来てもらえないかな。
+F: いつもは十二時からですけど、何時に来ればいいですか。
+M: 十時から来てくれると助かるんだけど。
+F: すみません、十時までは授業があるんです。学校からここまで三十分かかりますし。
+M: そうか。じゃあ、着いたらすぐでいいよ。
+F: 分かりました。急いで来ます。
++ 十時半
+- 十時 = Son cours finit à dix heures
+- 十二時 = C'est son horaire habituel
+- 九時半 = Elle est encore en cours
+= 十時まで授業 + 三十分 : elle arrivera à dix heures et demie.
+
+# t3-byouki | ecoute_tache | 3
+N: 薬屋で、店の人と男の人が話しています。
+? 男の人は、薬をどう飲みますか。
+F: こちらが、せきの薬です。一日三回、食事の後に飲んでください。
+M: 昼は仕事中で、忘れてしまいそうなんですが。
+F: でしたら、朝と夜の二回飲むタイプもありますよ。効き目は同じです。
+M: じゃあ、そちらにします。それも食後ですか。
+F: いいえ、こちらは食事の前にお願いします。眠くなることがあるので、飲んだら運転はしないでください。
++ 一日二回、食事の前に飲む
+- 一日三回、食事の後に飲む = C'est le premier médicament, qu'il ne prend pas
+- 一日二回、食事の後に飲む = Le second se prend avant le repas
+- 一日三回、食事の前に飲む = Le second se prend deux fois par jour
+= 朝と夜の二回… 食事の前に : il choisit l'autre médicament, matin et soir avant le repas.
+
+# t3-jitensha | ecoute_tache | 3
+N: 自転車屋で、女の人と店の人が話しています。
+? 女の人は、どうすることにしましたか。
+F: この自転車、ブレーキの音がひどいんです。直りますか。
+M: うーん、部品が古くなっていますね。換えるなら、五千円です。
+F: 五千円ですか。新しいのはいくらぐらいでしょう。
+M: 安いので一万五千円からですね。でも、この自転車、ほかは全然悪くないですよ。中古もありますが、今は子供用しかなくて。
+F: そうですか。気に入っているし、まだ乗れるなら、お願いします。
++ 今の自転車の部品を換える
+- 新しい自転車を買う = Cela coûte trois fois plus, et le reste du vélo est bon
+- 中古の自転車を買う = Il n'y a que des vélos d'enfant
+- 直さないで、このまま乗る = Elle demande la réparation : お願いします
+= 気に入っているし、お願いします : elle fait changer la pièce pour cinq mille yens.
+
+# t3-matsuri | ecoute_tache | 3
+N: 町の人たちが、祭りの準備について話しています。
+? 男の人は、これから何をしますか。
+F: 机といすは、もう全部並びましたね。
+M: はい。次は、ポスターをはりましょうか。
+F: それは、中学生が今やってくれています。それより、飲み物がまだ届かないんです。もう一時間も過ぎているのに。
+M: 店に聞いてみましょうか。
+F: お願いします。私は、その間に、舞台のマイクを確認してきます。
++ 飲み物の店に連絡する
+- ポスターをはる = Des collégiens le font déjà
+- マイクを確認する = C'est la femme qui y va
+- いすを並べる = C'est terminé
+= 店に聞いてみましょうか — お願いします : il appelle le magasin de boissons.
+
+# p3-osoi | ecoute_points | 3
+N: 会社で、男の人と女の人が話しています。
+? 女の人は、どうして昨日、残業しましたか。
+M: 昨日も遅かったの？最近、忙しいね。
+F: 仕事の量は、そんなに多くないんだけどね。
+M: 課長に急な仕事を頼まれたとか？
+F: ううん。実は、後輩が計算を間違えて、一緒にやり直してたの。
+M: 大変だったね。僕は、パソコンが壊れたのかと思ったよ。
+F: それは先週の話。
++ 後輩の仕事を手伝ったから
+- 自分の仕事の量が多かったから = Elle dit que ce n'est pas tant que ça
+- 課長に急に仕事を頼まれたから = Elle répond non : ううん
+- パソコンが壊れたから = C'était la semaine dernière
+= 後輩が計算を間違えて、一緒にやり直してた : elle a refait les calculs avec un collègue plus jeune.
+
+# p3-apaato | ecoute_points | 3
+N: 女の人と男の人が、新しいアパートについて話しています。
+? 男の人は、今のアパートのどこがいちばん気に入っていますか。
+F: 新しいアパートはどう？駅から近いんでしょう。
+M: いや、前より遠くなったよ。歩いて十五分。
+F: えっ、じゃあ、家賃が安いの？
+M: 前と同じぐらいかな。部屋は少し広くなったけど、それより、窓から大きな公園が見えるんだ。朝起きて、緑を見るのが楽しみでね。
+F: へえ、それで決めたんだ。
++ 窓からの眺め
+- 駅からの近さ = Il est plus loin qu'avant
+- 家賃の安さ = Le loyer n'a presque pas changé
+- 部屋の広さ = C'est un plus, mais il préfère la vue : それより
+= 窓から大きな公園が見える : la vue sur le parc l'a décidé.
+
+# p3-ryokou | ecoute_points | 3
+N: 男の人と女の人が、旅行の話をしています。
+? 女の人は、旅行で何が残念だったと言っていますか。
+M: 北海道、どうだった？雪がすごかったでしょう。
+F: うん、でも、寒いのは覚悟してたから平気だった。景色も最高だったよ。
+M: 食べ物もおいしかった？
+F: それは、もう。ただ、行きたかったガラスの美術館が、ちょうど工事で閉まってて。それがいちばんの目的だったのに。
+M: それは残念だったね。ホテルは？
+F: 古かったけど、温泉がよかったから満足。
++ 美術館に入れなかったこと
+- 天気がとても寒かったこと = Elle s'y attendait : 平気だった
+- 食べ物がおいしくなかったこと = Elle s'est régalée
+- ホテルが古かったこと = Le bain l'a satisfaite
+= ガラスの美術館が工事で閉まってて : le musée qu'elle voulait voir était fermé.
+
+# p3-pianisuto | ecoute_points | 3
+N: ラジオで、アナウンサーがピアニストに話を聞いています。
+? ピアニストは、どうしてピアノを始めましたか。
+F: 山口さんは、お母様はピアノの先生だったそうですね。
+M: ええ。でも、母は一度も、習いなさいとは言いませんでした。
+F: では、ご自分から？
+M: 五歳のとき、隣に住んでいた女の子が弾いているのを見て、うらやましくなったんです。あの子より上手になりたいと思って。
+F: かわいいですね。小学校の先生にほめられたという話も聞きましたが。
+M: それは、続けることができた理由ですね。
++ 隣の子が弾くのを見たから
+- 母に習うように言われたから = Sa mère ne le lui a jamais demandé
+- 小学校の先生にほめられたから = Cela explique pourquoi il a continué
+- 母のような先生になりたかったから = Il voulait jouer mieux que la petite voisine
+= 隣に住んでいた女の子が弾いているのを見て : l'envie est venue en la voyant jouer.
+
+# p3-yasumeru | ecoute_points | 3
+N: 学校で、女の学生と男の学生が話しています。
+? 男の学生は、どうしてテニス部をやめるのですか。
+F: テニス部、やめるって本当？
+M: うん。来月でやめる。
+F: けがのせい？
+M: いや、足はもう治ったよ。練習はきついけど、嫌いじゃないし。
+F: じゃあ、どうして？もしかして、勉強？
+M: それもちょっとはあるけど、いちばんは、ほかにやりたいことができたんだ。友達と映画を作ることになってさ。
+F: へえ、楽しそう。
++ 映画を作りたいから
+- 足のけがが治らないから = Il est guéri
+- 練習がきつくて嫌いだから = L'entraînement ne lui déplaît pas
+- 勉強の時間が足りないから = Cela compte un peu, mais ce n'est pas la raison principale
+= いちばんは、ほかにやりたいことができた : il va tourner un film avec des amis.
+
+# p3-mise | ecoute_points | 3
+N: テレビで、女の人が、あるパン屋の主人に話を聞いています。
+? この店のパンは、どうして人気がありますか。
+F: 毎朝、店の前に長い列ができていますね。種類が多いからでしょうか。
+M: いえ、うちは五種類しか作っていません。
+F: では、値段が安いからですか。
+M: 値段は、ほかの店より少し高いくらいです。
+F: それなのに、これだけ人気があるんですね。
+M: 近くの農家から届く小麦だけで作っているので、香りが違うと言ってくださる方が多いんです。
+F: 確かに、いい香りがしますね。
++ 材料がよくて、香りがいいから
+- いろいろな種類のパンがあるから = Il n'en fait que cinq
+- ほかの店より値段が安いから = Il est même un peu plus cher
+- 朝早くから夜まで開いているから = Il ne parle pas des horaires
+= 近くの農家から届く小麦… 香りが違う : le blé local donne un parfum particulier.
+
+# p3-eiga | ecoute_points | 3
+N: 映画を見た後で、女の人と男の人が話しています。
+? 男の人は、映画の何がよくなかったと言っていますか。
+F: 面白かったね。音楽もきれいだったし。
+M: うん、音楽はよかった。俳優も、あんなに上手だとは思わなかったよ。
+F: じゃあ、満足？
+M: うーん、最後がね。急に全部うまくいっちゃって、ちょっと信じられなかったな。
+F: そう？私は、幸せな終わり方で好きだったけど。長さはどうだった？
+M: 三時間あったけど、それは全然気にならなかったよ。
++ 話の終わり方
+- 音楽 = Il l'a trouvée bonne
+- 俳優の演技 = Les acteurs l'ont surpris en bien
+- 映画の長さ = Les trois heures ne l'ont pas gêné
+= 最後がね。急に全部うまくいっちゃって : la fin trop heureuse ne l'a pas convaincu.
+
+# p3-kaisha | ecoute_points | 3
+N: 大学で、男の学生と女の学生が、就職について話しています。
+? 女の学生は、会社を選ぶとき、何をいちばん大切にしたいと言っていますか。
+M: もう、行きたい会社は決まった？
+F: まだ迷ってる。A社は給料がいいんだけど、転勤が多いみたいで。
+M: 有名な会社だし、いいじゃない。
+F: 有名かどうかは、あまり気にしてないの。それより、先輩たちが楽しそうに働いているかどうかを見てる。毎日一緒に働く人のことだから。
+M: なるほどね。休みの多さとかは？
+F: 多ければうれしいけど、二番目かな。
++ 職場の人の様子
+- 給料の高さ = Elle hésite malgré le bon salaire
+- 会社が有名なこと = Elle n'y prête guère attention
+- 休みの多さ = Cela vient en second
+= 先輩たちが楽しそうに働いているかどうか : l'ambiance entre collègues passe avant tout.
+
+# p3-neko | ecoute_points | 3
+N: 女の人と男の人が、猫について話しています。
+? 男の人は、どうして猫を飼うことにしましたか。
+F: 猫を飼い始めたんだって？子供に頼まれたの？
+M: いや、子供は犬がほしいって言ってたんだ。
+F: じゃあ、奥さんが？
+M: 妻は、初めは反対だったよ。家具に傷がつくって。
+F: それなのに、どうして？
+M: 雨の日に、駐車場で鳴いてたんだ。まだ小さくて、ほうっておけなくてさ。今では、妻がいちばんかわいがってるよ。
++ 外にいた猫がかわいそうだったから
+- 子供に猫がほしいと言われたから = Les enfants voulaient un chien
+- 妻が猫好きだったから = Elle était contre, au début
+- 友達に猫をもらってほしいと頼まれたから = Personne ne le lui a demandé
+= 雨の日に鳴いてた… ほうっておけなくて : il n'a pas pu laisser le chaton sous la pluie.
+
+# p3-okureru | ecoute_points | 3
+N: 駅の前で、男の人と女の人が話しています。
+? 女の人は、どうして遅れましたか。
+F: ごめんね、待った？
+M: 二十分くらい。電車が遅れてたの？
+F: ううん、電車は時間どおりだったんだけど、降りてから、反対側の出口に出ちゃって。
+M: ああ、ここの駅、広いからね。電話してくれればよかったのに。
+F: それが、携帯の充電が切れてて。約束の十分前には、駅に着いてたのよ。
++ 出口を間違えたから
+- 電車が遅れたから = Le train était à l'heure
+- 家を出るのが遅かったから = Elle est même arrivée dix minutes en avance à la gare
+- 電話で長く話していたから = La batterie de son téléphone était vide
+= 反対側の出口に出ちゃって : elle est sortie du mauvais côté.
+
+# p3-undou | ecoute_points | 3
+N: 病院で、医者が女の人に話しています。
+? 医者は、女の人に何がいちばん大切だと言っていますか。
+M: 検査の結果ですが、前よりよくなっていますね。薬は、もう半分に減らしましょう。
+F: よかったです。食事も、塩を減らして気をつけていました。
+M: 食事は、今のままで十分です。ただ、睡眠が五時間というのは、少なすぎます。運動もいいですが、まずは、よく寝ることです。
+F: 仕事が忙しくて、つい。
+M: 一時間でも早く、布団に入ってくださいね。
++ 十分に寝ること
+- 塩を減らすこと = Son alimentation est déjà bonne
+- 毎日運動すること = C'est bien, mais le sommeil passe avant
+- 薬をきちんと飲むこと = Le médecin réduit justement les médicaments
+= まずは、よく寝ることです : cinq heures de sommeil ne suffisent pas.
+
+# p3-kasa | ecoute_points | 3
+N: 会社で、女の人と男の人が話しています。
+? 男の人は、どうして歩いて会社に来ていますか。
+F: 山下さん、毎日歩いて来てるんですか。健康のため？
+M: よくそう言われるんですが、違うんです。
+F: 電車が込むのが嫌だとか？
+M: いえ、うちから会社までは、電車もあまり込まないんですよ。
+F: じゃあ、お金の節約？
+M: 会社が電車代を出してくれますから、それも関係ないんです。歩いていると、新しい仕事のアイデアが浮かぶんですよ。机の前では全然なのに。
++ いい考えが浮かぶから
+- 体にいいから = On le croit souvent, mais ce n'est pas cela
+- 電車が込んでいるから = Il y a peu de monde sur sa ligne
+- 電車代がかからないから = L'entreprise paie le train
+= 新しい仕事のアイデアが浮かぶ : ses idées viennent en marchant.
+
+# p3-sensei | ecoute_points | 3
+N: 女の人が、高校のときの先生について話しています。
+? 女の人は、先生のどんなところに感謝していますか。
+F: 高校三年のときの先生は、授業がとても分かりやすいと評判でした。でも、私が今でも感謝しているのは、別のことなんです。私は試験に落ちて、もう大学はあきらめようと思っていました。親も友達も「頑張れ」と言いましたが、先生だけは何も言わずに、私の話を最後まで聞いてくれました。それで気持ちが落ち着いて、もう一年やってみようと思えたんです。
++ 話をよく聞いてくれたところ
+- 授業が分かりやすかったところ = C'était sa réputation, mais elle le remercie pour autre chose
+- 「頑張れ」と言ってくれたところ = Ce sont ses parents et ses amis qui le disaient
+- 大学の試験に合格させてくれたところ = Elle avait justement échoué
+= 私の話を最後まで聞いてくれました : il l'a écoutée sans rien dire.
+
+# p3-basho | ecoute_points | 3
+N: 男の人と女の人が、忘年会の店について話しています。
+? 二人は、どうしてこの店に決めましたか。
+M: 忘年会の店、どこにしようか。駅前の店は安いけど、もう予約がいっぱいだった。
+F: この魚の店は？料理の写真がおいしそう。
+M: でも、田中さんは魚が食べられないんだよ。
+F: じゃあ、ここは？ちょっと遠いし、値段も普通だけど、部屋を一つ全部使えるって。
+M: あ、それはいいね。去年は、周りのお客さんに気をつかって、あまり話せなかったから。
+F: じゃあ、ここにしましょう。
++ ほかの客を気にしないで話せるから
+- 値段がとても安いから = Le prix est ordinaire
+- 駅から近くて便利だから = C'est un peu loin
+- 魚の料理がおいしいから = Un collègue ne mange pas de poisson
+= 部屋を一つ全部使える : une salle rien que pour eux.
+
+# p3-ressun | ecoute_points | 3
+N: 女の人と男の人が、英会話の教室について話しています。
+? 男の人は、どうして今の教室を選びましたか。
+F: 英会話、続いてるみたいだね。先生がいいの？
+M: 先生は毎回変わるから、いい人も、そうでもない人もいるよ。
+F: じゃあ、会社から近いとか？
+M: いや、電車で三十分かかる。でも、行けなくなっても、その日の朝までに連絡すれば、別の日に換えてくれるんだ。前の教室は、それができなくて、お金がもったいなかったから。
+F: ああ、急な仕事が多いもんね。安いの？
+M: 前のところより、ちょっと高いくらいだよ。
++ 都合が悪くなったら、日を変えられるから
+- いつも同じ、いい先生に習えるから = Le professeur change à chaque fois
+- 会社から近くて、通いやすいから = Il y a trente minutes de train
+- 前の教室より、お金がかからないから = C'est même un peu plus cher
+= 別の日に換えてくれる : on peut déplacer le cours jusqu'au matin même.
+
+# g3-asa | ecoute_generale | 3
+N: ラジオで、男の人が話しています。
+? 男の人は、何について話していますか。
+M: 皆さんは、朝起きて、まず何をしますか。私は、窓を開けて、五分だけ外を眺めます。以前は、起きてすぐに仕事のメールを見ていました。でも、そうすると、一日中、何かに追いかけられているような気分になるんです。外を見るようになってからは、落ち着いて一日を始められるようになりました。たった五分ですが、私には欠かせない時間です。
++ 朝の過ごし方を変えて、よかったこと
+- 仕事のメールを早く書く方法 = Il a justement arrêté de lire ses messages au réveil
+- 窓から見える景色の美しさ = Il ne décrit pas ce qu'il voit
+- 朝早く起きることの難しさ = Il ne dit pas que se lever est dur
+= Il raconte comment cinq minutes à la fenêtre ont changé ses journées.
+
+# g3-denwa | ecoute_generale | 3
+N: 留守番電話のメッセージを聞いています。
+? 女の人は、何のために電話をしましたか。
+F: もしもし、中川です。昨日は、遅くまで引っ越しを手伝ってくれて、本当にありがとう。おかげで、もうすっかり片付きました。それでね、台所に黒い手袋があったんだけど、これ、森さんのじゃない？来週の土曜日、みんなを呼んで食事をするつもりなので、そのときに渡そうと思うんだけど、もし、その前に必要だったら、連絡してください。じゃあ、また。
++ 忘れ物があると知らせるため
+- 引っ越しの手伝いを頼むため = Le déménagement a eu lieu hier
+- 手袋を買ってくれたお礼を言うため = Elle a trouvé les gants dans sa cuisine
+- 食事会の日を変えるため = Elle annonce le repas, elle n'en change pas la date
+= 台所に黒い手袋があった… 連絡してください : elle a trouvé des gants, sans doute à Mori.
+
+# g3-kaigi | ecoute_generale | 3
+N: 会社で、社長が社員に話しています。
+? 社長が言いたいことは、何ですか。
+M: 今年の売り上げは、去年より少し下がりました。しかし、私はあまり心配していません。というのは、お客様からの相談の電話が、去年の二倍に増えているからです。これは、うちの商品に興味を持つ人が増えている、ということでしょう。すぐに買ってもらえなくても、一つ一つの相談にていねいに答えていけば、必ず結果につながります。どうか、目の前の数字だけを見て、あせらないでください。
++ 客の相談に、ていねいに答えてほしい。
+- 売り上げを、すぐに二倍にしてほしい。 = Ce sont les appels qui ont doublé
+- 相談の電話を、もっと減らしてほしい。 = Il se réjouit de ces appels
+- 新しい商品を、早く考えてほしい。 = Il ne parle pas de nouveau produit
+= 一つ一つの相談にていねいに答えていけば、必ず結果につながります : c'est sa consigne.
+
+# g3-machi | ecoute_generale | 3
+N: テレビで、女の人が町を紹介しています。
+? 女の人は、この町の何について話していますか。
+F: 今日は、海の近くの小さな町に来ています。この町では、十年前から、使われなくなった古い家を、若い人に安く貸しています。初めは二軒だけでしたが、今では三十軒以上になりました。家は、喫茶店やパン屋、小さな美術館などに変わり、週末には、県外からもたくさんの人が訪れるようになったそうです。住む人がいなくなって困っていた家が、町を元気にしているんですね。
++ 古い家の新しい使い方
+- 若い人が町を出ていく理由 = Des jeunes viennent au contraire s'y installer
+- 海の近くの家の建て方 = On ne construit rien, on réutilise
+- 人気がある喫茶店の選び方 = Le café n'est qu'un exemple
+= 使われなくなった古い家を貸しています : des maisons vides deviennent des boutiques.
+
+# g3-tomodachi | ecoute_generale | 3
+N: 女の人と男の人が話しています。
+? 男の人は、女の人の家に何をしに来ましたか。
+F: あら、高橋さん。どうしたの、こんな時間に。
+M: 遅くにごめん。実は、明日から一週間、出張になっちゃって。
+F: 急だね。どこまで？
+M: 大阪。それで、うちの犬のことなんだけど。いつも預けている店が、今週は休みなんだ。
+F: ああ、散歩が大好きな、あの子ね。いいよ、うちは庭もあるし、子供たちも喜ぶから。
+M: 本当？助かるよ。えさは、これに入ってるから。
++ 犬の世話を頼みに来た。
+- 犬を散歩に誘いに来た。 = La promenade n'est qu'un détail sur le chien
+- 出張のお土産を渡しに来た。 = Il part demain seulement
+- 子供たちと遊びに来た。 = Les enfants seront contents d'avoir le chien
+= 一週間、出張… うちの犬のこと : il demande de garder son chien.
+
+# g3-benkyou | ecoute_generale | 3
+N: 日本語学校で、先生が話しています。
+? 先生は、どんなことを話していますか。
+F: 漢字を覚えるとき、何度も書いて練習する人が多いと思います。もちろん、それも悪くありません。でも、手が疲れるばかりで、なかなか覚えられないという声もよく聞きます。そんな人は、漢字を使って短い文を作ってみてください。自分のことを書くと、もっといいですね。「私は毎朝、牛乳を飲む」のように。言葉は、使ったときにいちばんよく覚えられるものですから。
++ 漢字の覚え方のアドバイス
+- 漢字をきれいに書くこつ = Elle ne parle pas de la beauté de l'écriture
+- 漢字の試験のお知らせ = Il n'est question d'aucun examen
+- 漢字が難しい理由の説明 = Elle donne une méthode, pas une explication
+= 漢字を使って短い文を作ってみてください : elle conseille de former des phrases.
+
+# g3-kaimono | ecoute_generale | 3
+N: 男の人が、買い物について話しています。
+? 男の人は、買い物についてどう思っていますか。
+M: 最近は、家から出なくても、何でもインターネットで買えますよね。私も、重い水やお米は、よく頼みます。でも、服だけは、必ず店へ行くことにしているんです。前に、写真を見て買ったシャツが、着てみたら全然似合わなくて。色も、思っていたのと違いました。便利なのはいいことですが、物によって、買い方を変えたほうがいいと思います。
++ 買う物に合わせて、方法を選ぶべきだ。
+- インターネットの買い物は、やめるべきだ。 = Il commande lui-même l'eau et le riz
+- 何でもインターネットで買うのがいい。 = Il achète ses vêtements en boutique
+- 服は、写真をよく見て買えばいい。 = La photo l'a justement trompé
+= 物によって、買い方を変えたほうがいい : la façon d'acheter dépend de l'objet.
+
+# g3-tenki | ecoute_generale | 3
+N: スキー場で、放送を聞いています。
+? 何を知らせる放送ですか。
+F: 本日はご来場いただき、ありがとうございます。お客様にお知らせいたします。ただいま、山の上のほうで風が強くなっております。そのため、第三リフトの運転を、しばらく止めさせていただきます。第一、第二リフトは、いつもどおり動いております。風が弱まりましたら、もう一度放送でお知らせいたします。ご迷惑をおかけしますが、どうぞよろしくお願いいたします。
++ リフトの一つが止まること
+- スキー場が、もうすぐ閉まること = Deux remontées continuent de marcher
+- 風が弱くなったこと = Le vent se lève au contraire
+- 新しいリフトができたこと = Il s'agit d'un arrêt à cause du vent
+= 第三リフトの運転を、しばらく止めさせていただきます : une seule remontée s'arrête.
+
+# g3-soudan | ecoute_generale | 3
+N: 男の学生と女の学生が話しています。
+? 女の学生は、男の学生にどんなアドバイスをしましたか。
+M: アルバイトの店長に、夏休みは毎日来てほしいって言われたんだ。
+F: 毎日？国に帰るんじゃなかったの。
+M: そうなんだよ。でも、人が足りないのを知ってるから、断りにくくて。
+F: 気持ちは分かるけど、黙っていたら、店長も後で困るんじゃない？早く言えば、別の人を探せるでしょう。
+M: ああ、確かに。
+F: 帰る日と、戻ってくる日を、はっきり伝えたら？
+M: そうだね。明日、話してみるよ。
++ 早く正直に話したほうがいい。
+- 国に帰るのを、やめたほうがいい。 = Elle lui dit au contraire d'annoncer ses dates
+- アルバイトを、すぐにやめたほうがいい。 = Il dirait aussi quand il revient
+- 別の人を、自分で探したほうがいい。 = C'est le patron qui chercherait
+= 早く言えば、別の人を探せる : prévenir tôt arrange tout le monde.
+
+# g3-hon | ecoute_generale | 3
+N: 女の人が、ある本について話しています。
+? 女の人は、この本について何と言っていますか。
+F: この本は、ある家族の五十年を書いた小説です。正直に言うと、最初の百ページは、ちょっと退屈でした。登場する人が多くて、名前もなかなか覚えられません。私も、一度は読むのをやめようと思いました。でも、真ん中を過ぎたころから、ばらばらだった話が、一つにつながっていくんです。そこからは、夢中になって、朝まで読んでしまいました。どうか、途中であきらめないでください。
++ 初めは退屈だが、後で面白くなる。
+- 初めは面白いが、最後は退屈だ。 = C'est l'inverse
+- 登場する人が少なくて、読みやすい。 = Il y a beaucoup de personnages
+- 短いので、一晩で全部読める。 = Elle a lu toute la nuit parce qu'elle était prise par l'histoire
+= 真ん中を過ぎたころから… 夢中になって : il faut tenir bon jusqu'au milieu.
+
+# g3-kouen | ecoute_generale | 3
+N: 会議で、市の職員が話しています。
+? 市の職員は、何について説明していますか。
+M: 中央公園の木についてですが、五十年前に植えられたもので、かなり弱っています。先月の台風では、枝が落ちて、車に当たる事故もありました。大切な木ですので、できれば残したいのですが、調べたところ、半分ほどは中が空になっていて、倒れる危険があります。そこで、来年の春までに、危険な木だけを切り、その場所に、新しい木を植えたいと考えています。
++ 公園の木を植えかえる計画
+- 台風で壊れた公園を直した結果 = Le typhon n'a fait tomber que des branches
+- 公園に駐車場を作る計画 = La voiture n'est citée que pour l'accident
+- 五十年前の公園の様子 = C'est seulement l'âge des arbres
+= 危険な木だけを切り、新しい木を植えたい : couper les arbres dangereux et en replanter.
+
+# g3-shigoto | ecoute_generale | 3
+N: 女の人が、仕事について話しています。
+? 女の人は、今の仕事についてどう思っていますか。
+F: 私は、電車の運転士をしています。子供のころからの夢だったので、なれたときは本当にうれしかったです。ただ、朝は四時に起きる日もありますし、時間に遅れてはいけないので、いつも緊張しています。友達と休みが合わないのも、少し寂しいですね。それでも、駅で小さい子が手を振ってくれると、疲れがどこかへ行ってしまいます。明日も頑張ろうって思うんです。
++ 大変だが、やりがいがある。
+- 夢だったが、もうやめたい。 = Elle a envie de continuer : 明日も頑張ろう
+- 緊張することがなくて、楽だ。 = Elle est toujours tendue
+- 休みが多くて、うれしい。 = Ses congés ne tombent pas avec ceux de ses amis
+= 疲れがどこかへ行ってしまいます : c'est dur, mais les enfants lui rendent courage.
+
+# g3-ie | ecoute_generale | 3
+N: 夫と妻が話しています。
+? 二人は、何について話していますか。
+F: ねえ、この部屋、やっぱりちょっと暗くない？
+M: 窓が小さいからね。カーテンを白にしたら、少しは変わるんじゃない？
+F: それ、いいね。あと、あの大きい本棚が、光をじゃましてるんだと思う。
+M: じゃあ、反対側の壁に動かそうか。
+F: うん。電気を明るいのに換えるのは、それでもだめだったときでいいよね。
+M: そうだね。よし、やってみよう。
++ 部屋を明るくする方法
+- 新しい家具を買う店 = Ils déplacent ce qu'ils ont déjà
+- 電気代を安くする方法 = Ils ne parlent pas de facture
+- 大きい窓のある家への引っ越し = Ils restent et arrangent la pièce
+= この部屋、暗くない？ : rideaux blancs, étagère déplacée, tout sert à gagner en lumière.
+
+# g3-shokudou | ecoute_generale | 3
+N: 大学で、学生が発表をしています。
+? 学生は、何を調べて発表していますか。
+M: 私は、この大学の学生三百人に、昼ご飯について聞きました。まず、食堂を使う人が六割で、いちばん多かったです。お弁当を持ってくる人は二割でした。面白いのは、一年生と四年生の違いです。一年生は友達と食べる人が多いのですが、四年生になると、一人で食べる人が半分を超えます。就職の準備などで、時間が合わなくなるからだそうです。
++ 学生が、昼ご飯をどこで、だれと食べるか
+- 食堂の料理について、学生がどう思うか = Il ne parle pas du goût
+- 四年生が、どんな会社に就職するか = L'emploi explique seulement le manque de temps
+- お弁当に、どんな料理を入れるか = Il compte ceux qui en apportent, sans plus
+= Il a interrogé trois cents étudiants sur le lieu et la compagnie de leur déjeuner.
+
+# g3-koe | ecoute_generale | 3
+N: 講演会で、医者が話しています。
+? 医者がいちばん言いたいことは、何ですか。
+F: 年を取ると、耳が聞こえにくくなる人が増えます。聞こえないと、つい「うん、うん」と適当に返事をしてしまう。すると、だんだん人と話すのが面倒になって、家から出なくなってしまうんです。実は、体の調子を悪くする人の中には、これが原因の人が少なくありません。聞こえにくいと感じたら、年のせいだとあきらめないで、早めに病院へ来てください。今は、いい道具もたくさんあります。
++ 聞こえにくくなったら、早く相談してほしい。
+- お年寄りは、なるべく家にいたほうがいい。 = C'est le danger qu'elle décrit
+- 耳が悪くなるのは、年のせいなので、しかたがない。 = Elle dit de ne pas se résigner
+- 話を聞くときは、「うん、うん」と返事をしたほうがいい。 = Répondre au hasard cache le problème
+= あきらめないで、早めに病院へ来てください : consulter dès qu'on entend moins bien.
+
+# x3-nimotsu | ecoute_expression | 3
+situation: Tu dois quitter ta place un instant et tu veux que ton voisin surveille ton sac.
+N: 少し席を離れます。隣の人に荷物を見ていてほしいです。何と言いますか。
++ すみません、ちょっと荷物を見ていてもらえますか。
+- すみません、ちょっと荷物を見ていてもいいですか。 = « Puis-je regarder le bagage ? » : c'est toi qui le surveillerais
+- すみません、ちょっと荷物を見せてもらえますか。 = « Pouvez-vous me montrer votre bagage ? »
+= 〜ていてもらえますか : pouvez-vous rester à faire. Pouvez-vous surveiller mon sac ?
+
+# x3-osoku | ecoute_expression | 3
+situation: Au travail, tu pars avant tes collègues.
+N: 会社で、同僚より先に帰ります。何と言いますか。
++ お先に失礼します。
+- お待たせしました。 = « Désolé de vous avoir fait attendre »
+- お帰りなさい。 = On le dit à quelqu'un qui rentre
+= お先に失礼します : formule d'usage quand on part avant les autres.
+
+# x3-kopii | ecoute_expression | 3
+situation: Tu proposes à ta cheffe de faire les copies à sa place.
+N: 部長が忙しそうです。コピーを手伝いたいです。何と言いますか。
++ よろしければ、私がコピーしましょうか。
+- よろしければ、コピーしていただけますか。 = Ce serait lui demander de le faire
+- よろしければ、コピーしたらどうですか。 = « Et si vous faisiez les copies ? »
+= 〜ましょうか : proposer son aide. Voulez-vous que je fasse les copies ?
+
+# x3-urusai | ecoute_expression | 3
+situation: Ton voisin écoute de la musique très fort la nuit. Tu vas lui parler poliment.
+N: 夜、隣の部屋の音楽がうるさいです。ていねいにお願いします。何と言いますか。
++ すみませんが、もう少し音を小さくしていただけませんか。
+- すみませんが、もう少し音を小さくさせていただけませんか。 = « Puis-je baisser le son ? » : ce serait toi qui agis
+- すみませんが、もう少し音が小さいはずなんですが。 = « Le son devrait être plus bas » : ce n'est pas une demande
+= 〜ていただけませんか : demande polie. Pourriez-vous baisser un peu le son ?
+
+# x3-shichaku | ecoute_expression | 3
+situation: Dans une boutique, tu veux essayer une veste.
+N: 店で、上着を着てみたいです。何と言いますか。
++ これ、着てみてもいいですか。
+- これ、着てみたらいいですか。 = « Dois-je l'essayer ? » : ce n'est pas demander la permission
+- これ、着てみましたか。 = « L'avez-vous essayée ? »
+= 〜てみてもいいですか : puis-je essayer de. Je peux l'essayer ?
+
+# x3-mimai | ecoute_expression | 3
+situation: Tu rends visite à une amie à l'hôpital, et tu repars.
+N: 入院している友達に会いに来ました。帰るとき、何と言いますか。
++ じゃあ、お大事に。
+- じゃあ、お元気で。 = Se dit quand on ne se reverra pas avant longtemps
+- じゃあ、ご遠慮なく。 = « Ne te gêne pas », pour inviter à se servir
+= お大事に : prends soin de toi, à quelqu'un de malade.
+
+# x3-machigai | ecoute_expression | 3
+situation: Au restaurant, on t'apporte un plat que tu n'as pas commandé.
+N: レストランで、頼んでいない料理が来ました。店の人に何と言いますか。
++ あの、これ、頼んでいないんですが。
+- あの、これ、頼まないでください。 = « Ne commandez pas cela »
+- あの、これ、頼んでもいいですか。 = « Puis-je commander cela ? »
+= 〜んですが : signale un problème en douceur. Je n'ai pas commandé cela.
+
+# x3-kaeru | ecoute_expression | 3
+situation: Tu as de la fièvre et tu veux rentrer plus tôt. Tu parles à ton chef.
+N: 熱があるので、早く帰りたいです。課長に何と言いますか。
++ すみません、今日は早めに帰らせていただけませんか。
+- すみません、今日は早めに帰っていただけませんか。 = Ce serait demander au chef de partir
+- すみません、今日は早めに帰られませんか。 = « Ne rentrez-vous pas tôt ? », au chef
+= 〜させていただけませんか : demander la permission. Pourrais-je rentrer plus tôt ?
+
+# x3-michi | ecoute_expression | 3
+situation: Une vieille dame porte un gros sac dans l'escalier de la gare.
+N: 駅の階段で、おばあさんが重い荷物を持っています。何と言いますか。
++ お荷物、お持ちしましょうか。
+- お荷物、お持ちになりますか。 = « Portez-vous le bagage ? » : お〜になる parle de l'autre
+- お荷物、持ってくださいませんか。 = Ce serait lui demander de porter le tien
+= お持ちしましょうか : voulez-vous que je porte votre bagage ?
+
+# x3-hon | ecoute_expression | 3
+situation: Tu rends un livre à ton professeur.
+N: 先生に借りた本を返します。何と言いますか。
++ 長い間お借りして、ありがとうございました。
+- 長い間お貸しして、ありがとうございました。 = お貸しする : c'est toi qui aurais prêté
+- 長い間お返しして、ありがとうございました。 = お返しする : « rendre », pas « garder longtemps »
+= お借りする : emprunter, forme modeste. Merci de me l'avoir laissé si longtemps.
+
+# x3-denwa | ecoute_expression | 3
+situation: Au bureau, un client appelle Tanaka, qui est absente.
+N: 会社で、田中さんに電話がかかってきました。田中さんはいません。何と言いますか。
++ 田中は、ただいま出かけております。
+- 田中は、ただいまお出かけになっております。 = Devant un client, pas de respect pour une collègue
+- 田中は、ただいま行ってまいります。 = « Elle part et revient » : ne décrit pas une absence
+= 出かけております : elle est sortie, forme modeste pour quelqu'un de son entreprise.
+
+# x3-shashin | ecoute_expression | 3
+situation: Au musée, tu veux savoir si les photos sont permises.
+N: 美術館で、写真を撮ってもいいかどうか知りたいです。何と言いますか。
++ ここで写真を撮ってもかまいませんか。
+- ここで写真を撮ってくれませんか。 = Ce serait demander qu'on te prenne en photo
+- ここで写真を撮らなくてもいいですか。 = « Puis-je ne pas prendre de photo ? »
+= 〜てもかまいませんか : est-ce que cela dérange si. Peut-on prendre des photos ici ?
+
+# x3-sasou | ecoute_expression | 3
+situation: Tu as deux billets de concert et tu invites un ami.
+N: コンサートの切符が二枚あります。友達を誘います。何と言いますか。
++ よかったら、一緒に行かない？
+- よかったら、一緒に行ってきて。 = « Vas-y donc avec quelqu'un » : tu ne serais pas du voyage
+- よかったら、一緒に行ったはずだよ。 = « On a dû y aller ensemble »
+= 〜ない？ : invitation entre amis. Ça te dit d'y aller avec moi ?
+
+# x3-mado | ecoute_expression | 3
+situation: Il fait chaud dans la salle. Tu veux ouvrir la fenêtre et tu demandes aux autres.
+N: 部屋が暑いので、窓を開けたいです。周りの人に何と言いますか。
++ 窓を開けてもよろしいですか。
+- 窓が開いてもよろしいですか。 = 開く : la fenêtre s'ouvrirait toute seule
+- 窓を開けなければいけませんか。 = « Suis-je obligé d'ouvrir ? »
+= 〜てもよろしいですか : puis-je, en plus poli. Puis-je ouvrir la fenêtre ?
+
+# x3-omiyage | ecoute_expression | 3
+situation: Tu offres un petit cadeau de voyage à ta voisine.
+N: 旅行のお土産を、近所の人に渡します。何と言いますか。
++ つまらないものですが、どうぞ。
+- つまらないものを、どうも。 = « Merci pour cette bêtise » : très impoli
+- つまらないものなら、いただきます。 = « Si c'est sans valeur, je le prends »
+= つまらないものですが : formule modeste pour offrir. C'est peu de chose, tenez.
+
+# r3-repouto | ecoute_reponse | 3
+F: レポート、もう出した？
++ それが、まだ書き終わってないんだ。
+- うん、もうすぐ出るところだよ。 = « Je vais bientôt sortir » : 出る, et non 出す
+- じゃあ、出してもいいよ。 = « Alors, tu peux le rendre » : ne répond pas à la question
+= それが : annonce une réponse décevante. En fait, je n'ai pas fini de l'écrire.
+
+# r3-tetsudau | ecoute_reponse | 3
+M: 忙しそうだね。何か手伝おうか。
++ ありがとう。じゃあ、これを運んでくれる？
+- うん、手伝ってあげるよ。 = C'est lui qui propose son aide
+- いや、そんなに忙しそうじゃないよ。 = Parlerait d'une troisième personne
+= 〜てくれる？ : demander un service. Merci, tu peux porter ça ?
+
+# r3-kinou | ecoute_reponse | 3
+F: 昨日の試験、どうだった？
++ 思ったより難しくて、だめだったよ。
+- 明日だから、もう寝ないと。 = L'examen a eu lieu hier
+- 一緒に受けたらどう？ = « Et si on le passait ensemble ? »
+= 思ったより : plus que je ne pensais. C'était plus dur que prévu, c'est raté.
+
+# r3-okureru | ecoute_reponse | 3
+M: すみません、バスが来なくて、遅くなりました。
++ 大丈夫ですよ。今始まったところですから。
+- じゃあ、もう少し遅く来てください。 = Il est déjà en retard
+- いいえ、バスでは行きませんでした。 = Il ne demande pas comment l'autre est venu
+= 〜たところ : on vient de commencer. Ce n'est rien, on commence à peine.
+
+# r3-taberu | ecoute_reponse | 3
+F: このケーキ、田中さんが作ったんだって。
++ へえ、お店のみたいだね。
+- うん、田中さんが作るといいね。 = Le gâteau est déjà fait
+- じゃあ、田中さんに作ってあげよう。 = « Faisons-en un pour Tanaka »
+= 〜みたい : on dirait. Ah oui ? On dirait un gâteau de pâtissier.
+
+# r3-kachou | ecoute_reponse | 3
+M: 課長は、何時ごろお戻りになりますか。
++ 三時には戻ると申しておりました。
+- 三時に戻っていただきました。 = « Il a eu la bonté de revenir à trois heures »
+- はい、三時にお戻りします。 = お〜する est modeste, pour soi : ne va pas pour le retour du chef
+= 申しておりました : il a dit, forme modeste. Il a dit qu'il serait là à trois heures.
+
+# r3-ame | ecoute_reponse | 3
+F: 雨、降りそうだね。洗濯物、入れておいたほうがいいかな。
++ そうだね、ぬれないうちに入れよう。
+- そうだね、もうすっかりぬれちゃったね。 = La pluie n'est pas encore tombée
+- いや、まだ洗っていないうちだよ。 = Le linge est déjà lavé et dehors
+= 〜ないうちに : avant que. Oui, rentrons-le avant qu'il soit mouillé.
+
+# r3-eiga | ecoute_reponse | 3
+M: あの映画、見るんじゃなかったよ。
++ そんなにつまらなかったの？
+- じゃあ、今度一緒に見に行こう。 = Il regrette de l'avoir vu
+- どうして見なかったの？ = Il l'a vu : じゃなかった exprime ici un regret
+= 〜んじゃなかった : je n'aurais pas dû. C'était si ennuyeux que ça ?
+
+# r3-nomikai | ecoute_reponse | 3
+F: 今日の飲み会、来られないんだって？
++ うん、急に仕事が入っちゃって。
+- うん、ぜひ行かせてもらうよ。 = Il ne peut justement pas venir
+- えっ、だれが来なかったの？ = La soirée n'a pas encore eu lieu
+= 〜ちゃって : てしまって à l'oral. Oui, un travail de dernière minute.
+
+# r3-kasa | ecoute_reponse | 3
+M: よかったら、このかさ、使ってください。
++ いいんですか。助かります。
+- どうぞ、遠慮しないでください。 = C'est à celui qui offre de le dire
+- いいえ、使わないでください。 = C'est lui qui prête son parapluie
+= 助かります : cela m'aide bien. Vraiment ? Vous me sauvez.
+
+# r3-shiranai | ecoute_reponse | 3
+F: 駅前の本屋、来月閉まるらしいよ。
++ えっ、そうなの？残念だなあ。
+- えっ、もう閉めたの？早いね。 = Elle ferme le mois prochain
+- うん、来月から開くらしいね。 = C'est l'inverse
+= 〜らしい : il paraît que. Ah bon ? Quel dommage.
+
+# r3-hayaku | ecoute_reponse | 3
+M: 早くしないと、電車に間に合わないよ。
++ 分かってる。あと五分だけ待って。
+- うん、間に合ってよかったね。 = Ils ne sont pas encore partis
+- じゃあ、もっとゆっくりしよう。 = Il faut au contraire se presser
+= あと五分だけ : encore cinq minutes. Je sais, attends-moi juste cinq minutes.
+
+# r3-goenryo | ecoute_reponse | 3
+F: 申し訳ありませんが、ここでのお食事は、ご遠慮ください。
++ あ、すみません。知りませんでした。
+- はい、じゃあ、遠慮なくいただきます。 = ご遠慮ください est une interdiction polie
+- いいえ、おなかはすいていません。 = Elle ne propose pas de manger
+= ご遠慮ください : merci de ne pas. Ah, pardon, je ne savais pas.
+
+# r3-yasete | ecoute_reponse | 3
+M: 最近、ちょっとやせたんじゃない？
++ そう？毎日歩いているからかな。
+- うん、やせなくてもいいよ。 = Cela ne répond pas à la remarque
+- いや、やせたらいいのに。 = « Si seulement tu maigrissais »
+= 〜んじゃない？ : ne serait-ce pas que. Ah bon ? Peut-être parce que je marche tous les jours.
+
+# r3-setsumei | ecoute_reponse | 3
+F: 何度説明しても、分かってもらえないんです。
++ 言い方を変えてみたらどうですか。
+- 分かってあげて、よかったですね。 = L'autre n'a justement pas compris
+- 一度も説明しなかったんですか。 = Elle a expliqué plusieurs fois
+= 〜てみたらどうですか : et si vous essayiez de. Et si vous le disiez autrement ?
+
+# r3-ocha | ecoute_reponse | 3
+M: どうぞ、冷めないうちに召し上がってください。
++ では、遠慮なくいただきます。
+- はい、どうぞ召し上がります。 = 召し上がる est respectueux, pas pour soi
+- いいえ、まだ冷めていません。 = Il invite à manger, il ne pose pas de question
+= 遠慮なくいただきます : avec plaisir, je me sers.

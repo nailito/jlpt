@@ -2,7 +2,7 @@
 
 Outil personnel d'entraînement au JLPT, pour viser le niveau le plus haut possible.
 
-**État au 25 décembre 2026 :** étapes 1 à 3 codées et testées en local, design en cours par Astra. Rien n'est publié, aucun compte n'est relié.
+**État au 26 décembre 2026 :** étapes 1 à 4 faites, site en ligne : https://nailito.github.io/jlpt/. Reste l'étape 5, l'examen blanc.
 
 ## Lancer le site
 
@@ -32,7 +32,6 @@ python3 -I contenu/verifier.py
 
 Les dossiers `conception/`, `plans/` et `recherche/` ne sont pas dans le dépôt public : leurs liens ne marchent que sur le Mac.
 
-
 | Fichier | Contenu |
 | --- | --- |
 | [conception/2026-12-25-conception-site.md](conception/2026-12-25-conception-site.md) | Écrans, règles, données et étapes du site |
@@ -41,10 +40,11 @@ Les dossiers `conception/`, `plans/` et `recherche/` ne sont pas dans le dépôt
 | [plans/2026-12-25-etape-1.md](plans/2026-12-25-etape-1.md) | Plan de l'étape 1 |
 | [plans/2026-12-25-etape-2.md](plans/2026-12-25-etape-2.md) | Plan de l'étape 2 |
 | [plans/2026-12-25-etape-3.md](plans/2026-12-25-etape-3.md) | Plan de l'étape 3 |
+| [plans/2026-12-26-etape-4.md](plans/2026-12-26-etape-4.md) | Plan de l'étape 4 |
 | `site/` | Code du site et tests |
 | `contenu/` | Scripts qui préparent le contenu, traductions, fiches de grammaire, questions, textes, dialogues et test |
 | `supabase/schema.sql` | Tables et règles d'accès |
-| `.github/workflows/` | Mise en ligne et signal quotidien, inactifs sans dépôt |
+| `.github/workflows/` | Mise en ligne et signal quotidien |
 | [recherche/01-examen.md](recherche/01-examen.md) | Épreuves, durées, notation, dates en France |
 | [recherche/02-projets-existants.md](recherche/02-projets-existants.md) | Projets GitHub étudiés, ce qu'on réutilise ou non |
 | [recherche/03-donnees-et-licences.md](recherche/03-donnees-et-licences.md) | Sources de données, couverture mesurée, licences |
