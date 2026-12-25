@@ -3,6 +3,7 @@ import { apresReponse, choisirBloc, composerBloc, dureeMax, type Element } from 
 import { estEcoute, estGrammaire, motDe } from '../logique/cartes'
 import { CAUSES, composerSerie, effets, estQuestion, idQuestion } from '../logique/questions'
 import type { Mot, Resultat, TypeBloc } from '../logique/types'
+import { AideExercice } from './AideExercice'
 import { NOMS_BLOCS } from './Aujourdhui'
 import { CarteGrammaire } from './CarteGrammaire'
 import { CarteQuestion } from './CarteQuestion'
@@ -133,22 +134,26 @@ function UnBloc({ encore }: { encore: () => void }) {
   }
 
   const e = plan.file[position]
+  const question = estQuestion(e.cle) ? questionsParId.get(idQuestion(e.cle)) : undefined
   const signaler = () => progression.ajouter({ bloc: plan.id, typeBloc: plan.type, element: e.cle, resultat: 'signale', duree: 0 })
   return (
-    <article data-role="carte" data-genre={e.genre} data-type={plan.type}>
-      <header>
-        <h1>{NOMS_BLOCS[plan.type]}</h1>
-        <label>{position + 1} / {plan.file.length} <progress max={plan.file.length} value={position} /></label>{' '}
-        <button type="button" data-role="arreter" onClick={arreter}>Arrêter</button>
-      </header>
-      {estQuestion(e.cle)
-        ? <CarteQuestion key={position} question={questionsParId.get(idQuestion(e.cle))!} test={plan.type === 'test'} valider={valider}
-            continuer={() => void repondre(null)} passer={() => void repondre(null)} signaler={signaler} />
-        : estGrammaire(e.cle)
-          ? <CarteGrammaire key={position} element={e} point={grammaireParId.get(e.cle.slice(5))!} repondre={repondre} signaler={signaler} />
-          : <Carte key={position} element={e} mot={motsParId.get(motDe(e.cle))!} voix={voix} repondre={repondre} signaler={signaler} />}
-      {erreur && <p role="alert">{erreur}</p>}
-    </article>
+    <>
+      <AideExercice element={e} type={plan.type} question={question} />
+      <article data-role="carte" data-genre={e.genre} data-type={plan.type}>
+        <header>
+          <h1>{NOMS_BLOCS[plan.type]}</h1>
+          <label>{position + 1} / {plan.file.length} <progress max={plan.file.length} value={position} /></label>{' '}
+          <button type="button" data-role="arreter" onClick={arreter}>Arrêter</button>
+        </header>
+        {question
+          ? <CarteQuestion key={position} question={question} test={plan.type === 'test'} valider={valider}
+              continuer={() => void repondre(null)} passer={() => void repondre(null)} signaler={signaler} />
+          : estGrammaire(e.cle)
+            ? <CarteGrammaire key={position} element={e} point={grammaireParId.get(e.cle.slice(5))!} repondre={repondre} signaler={signaler} />
+            : <Carte key={position} element={e} mot={motsParId.get(motDe(e.cle))!} voix={voix} repondre={repondre} signaler={signaler} />}
+        {erreur && <p role="alert">{erreur}</p>}
+      </article>
+    </>
   )
 }
 

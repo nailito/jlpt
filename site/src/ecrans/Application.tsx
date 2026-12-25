@@ -113,17 +113,8 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
       </picture>
       {page !== 'bloc' && (
         <header className="entete" data-role="parties">
-          <a className="logo" href="#/aujourdhui" aria-label="JLPT, aujourd’hui">
-            <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M22 3v26H5C14 21 19 13 22 3Z" fill="currentColor" />
-              <path d="M26 10q3 10 13 18H26Z" strokeWidth="1.7" />
-              <path d="M4 32h36l-6 5H10Z" fill="currentColor" />
-              <path d="M2 40q5-2 10 0t10 0 10 0 10 0" strokeWidth="1.6" />
-            </svg>
-            JLPT
-          </a>
           <nav data-role="entrainement" aria-label="Navigation principale">
-            {lien('aujourdhui', 'Aujourd’hui')}
+            {lien('aujourdhui', 'Accueil')}
             {lien('progres', 'Progrès')}
             {lien('examen', 'Examen blanc')}
             <BoutonTheme nuit={nuit} changer={changerTheme} />

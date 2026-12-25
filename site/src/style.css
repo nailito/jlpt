@@ -13,6 +13,8 @@
   --trait: #a9c5d98c;
   --vide: #d4e5f1;
   --actif: #dceffc;
+  --juste: #166944;
+  --fond-juste: #e2f5e9;
   --danger: #933732;
   --alerte: #fff0eb;
   --serif: Georgia, "Times New Roman", serif;
@@ -39,6 +41,8 @@
   --trait: rgb(172 203 220 / 26%);
   --vide: #35526a;
   --actif: #533626;
+  --juste: #86e5ae;
+  --fond-juste: #103c36;
   --danger: #ffac9f;
   --alerte: #532e2b;
 }
@@ -96,7 +100,7 @@ button:disabled { opacity: .6; cursor: default }
   .paysage img { top: 32%; transform: translateY(-32%); min-height: 100%; mask-image: none }
 }
 
-.entete, .entete nav, .ligne, .semaine, [data-role="carte"] > header {
+.entete nav, .ligne, .semaine, [data-role="carte"] > header {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -108,9 +112,7 @@ button:disabled { opacity: .6; cursor: default }
   margin-inline: auto;
   border-bottom: 1px solid var(--trait);
 }
-.entete .logo { font: 700 1.5625rem/1 var(--serif); letter-spacing: .025em; color: var(--encre) }
-.logo svg { width: 38px; height: 40px; color: var(--accent) }
-.entete nav { gap: clamp(1rem, 3vw, 2.625rem); font-size: .875rem }
+.entete nav { justify-content: flex-end; gap: clamp(1rem, 3vw, 2.625rem); font-size: .875rem }
 .entete nav a { min-height: 64px; color: var(--encre); font-weight: 400 }
 .entete nav a:last-child { min-width: 44px; margin-right: -10px }
 .entete .theme { width: 44px; border-radius: 50%; margin-inline: -8px -16px }
@@ -124,19 +126,10 @@ main[data-page="aujourdhui"] {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: clamp(8rem, 29svh, 15rem);
+  justify-content: flex-end;
   text-align: center;
 }
-.jour {
-  padding-top: clamp(.75rem, 2.1vw, 2.25rem);
-  color: var(--secondaire);
-  text-shadow: 0 1px 5px var(--papier);
-}
-.jour h1 { font-size: clamp(2.8125rem, 5.5vw, 5.125rem); line-height: 1.04; letter-spacing: -.043em; color: var(--encre); margin: 5px 0 6px }
-.jour p { text-wrap: balance; text-shadow: 0 0 4px var(--papier), 0 0 8px var(--papier) }
-[data-role="echeance"] { font-size: .6875rem; letter-spacing: .15em; text-transform: uppercase; font-weight: 600; color: var(--accent) }
-.panneau, main:not([data-page="aujourdhui"]), dialog {
+.panneau, main:not([data-page="aujourdhui"], :has(> .aide-exercice)), dialog, .aide-exercice, [data-role="carte"] {
   background: var(--surface);
   box-shadow: var(--ombre), inset 0 0 0 1px var(--trait);
   border-radius: 18px;
@@ -231,7 +224,51 @@ main ul li + li { margin-top: .5rem }
 
 /* Fiches et commandes de révision */
 #racine:has([data-page="bloc"]) { padding-top: max(var(--haut), 1.375rem) }
-main[data-page="bloc"] { width: min(64%, 535px); margin-right: 0; text-align: center }
+main[data-page="bloc"] { width: min(100%, 535px); text-align: center }
+main[data-page="bloc"]:has(> .aide-exercice) {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 535px);
+  align-items: start;
+  justify-content: space-between;
+  gap: clamp(24px, 5vw, 80px);
+  width: min(100%, 1080px);
+  padding: 0;
+}
+[data-role="carte"] { min-width: 0; padding: clamp(20px, 3vw, 42px) }
+.aide-exercice { padding: .875rem 1.625rem; text-align: left; color: var(--secondaire) }
+.aide-exercice summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 44px;
+  list-style: none;
+  font: 1.45rem/1.2 var(--serif);
+  color: var(--encre);
+}
+.aide-exercice summary::-webkit-details-marker { display: none }
+.aide-exercice summary::after {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border: solid var(--accent);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.aide-exercice[open] summary::after { transform: rotate(225deg) }
+.aide-exercice p { margin: .625rem 0 .875rem; line-height: 1.55 }
+.aide-exercice strong { color: var(--accent); font-weight: 600 }
+@media (min-width: 801px) {
+  .aide-exercice { position: sticky; top: max(var(--haut), 1.375rem) }
+}
+@media (max-width: 800px) {
+  main[data-page="bloc"]:has(> .aide-exercice) { width: min(100%, 535px); grid-template-columns: minmax(0, 1fr); gap: 12px }
+  .aide-exercice { padding: 0 1rem; font-size: .875rem }
+  .aide-exercice summary { font-size: 1.1875rem }
+  .aide-exercice p { margin: 0 0 .5rem; line-height: 1.4 }
+  .aide-exercice p:last-child { margin-bottom: .875rem }
+}
 [data-page="bloc"] > :is(h1,p) { margin: .875rem 0 }
 [data-role="carte"] > header { position: relative; padding-bottom: 1rem; gap: .625rem }
 [data-role="carte"] h1 { font-size: 1.4375rem; letter-spacing: -.02em }
@@ -268,6 +305,9 @@ figcaption a { font-size: .8125rem }
 [data-role="kanji"] dt { font-size: 1.375rem; color: var(--encre) }
 [data-role="reponses"] { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: .75rem }
 [data-role="reponses"] button { flex: 1 1 4.5rem; max-width: 310px; padding-inline: .5rem }
+@media (max-width: 1000px) {
+  [data-genre="tri"] [data-role="reveler"] { flex-basis: 100%; max-width: none }
+}
 [data-role="signaler"] { font-size: .8125rem; color: var(--secondaire) }
 [data-role="action-principale"], [data-role="reveler"], [data-note],
 [data-page="bloc"] > a, [data-page="reglages"] button, #racine > button {
@@ -291,11 +331,8 @@ figcaption a { font-size: .8125rem }
   .panneau { gap: 20px; padding: 17px 23px }
   [data-role="objectif"] { padding-left: 20px }
   .entete nav a { min-height: 58px }
-  .jour { padding-top: 14px; font-size: .875rem }
 }
 @media (min-width: 651px) and (max-height: 780px) {
-  .jour h1 { font-size: clamp(2.875rem, 7svh, 3.5rem) }
-  .jour { padding-top: 14px }
   .entete nav a { min-height: 56px }
 }
 @media (max-width: 650px) {
@@ -303,15 +340,8 @@ figcaption a { font-size: .8125rem }
   /* Laisser plus de ciel au-dessus de la baie quand le texte est agrandi. */
   .paysage img { top: auto; right: 0; bottom: 0; width: 105%; height: clamp(100%, 118% + 160px - 10rem, 118%); transform: none; mask-image: none }
   :where(:root:not([data-theme="nuit"])) #racine:has(main:not([data-page="aujourdhui"])) .paysage img { bottom: 6%; mask-image: linear-gradient(black 88%, transparent) }
-  .entete { gap: 6px }
-  .entete .logo { font-size: 1.375rem; gap: 6px }
-  .logo svg { width: 32px }
-  .entete nav { gap: 12px; font-size: .8125rem }
+  .entete nav { justify-content: space-between; gap: 12px; font-size: .8125rem }
   .entete .theme { margin-inline: -4px -12px }
-  main[data-page="aujourdhui"] { gap: clamp(8rem, 25svh, 14rem) }
-  .jour { padding-top: clamp(10px, 10vw + 64px - 4rem, 62px) }
-  .jour h1 { font-size: clamp(2rem, 12.5vw + .5rem - 8px, 3.8125rem); margin: 9px 0 }
-  [data-role="echeance"] { font-size: .625rem }
   .panneau { width: min(100%, 385px); display: block; padding: 14px 20px }
   [data-role="suivant"] [data-role="action-principale"] { min-height: 50px }
   .son { margin: 0 }
@@ -321,39 +351,28 @@ figcaption a { font-size: .8125rem }
   main:not([data-page="aujourdhui"]) { padding: 20px 16px }
   #racine:has(main:not([data-page="aujourdhui"])) { gap: 1.125rem }
   main[data-page="bloc"] { width: 100%; margin: auto auto 0; padding: 14px 16px 18px }
+  [data-role="carte"] { padding: 14px 16px 18px }
   [data-role="carte"] > header { gap: 5px; padding-bottom: 9px }
   [data-role="carte"] h1 { font-size: 1.3125rem }
-  [data-role="question"]:not(:empty), [data-role="fiche"] { min-height: 218px; padding-block: .625rem }
+  [data-role="question"]:not(:empty), [data-role="fiche"] { min-height: clamp(110px, 22svh, 218px); padding-block: .625rem }
   [data-role="mot"] { font-size: 3.0625rem; line-height: 1.2 }
   [data-role="sens"] { font-size: 1.3125rem; margin-top: 3px }
   [data-role="phrase"], [data-role="kanji"] { margin-top: 10px; padding-top: 10px }
   [data-role="reponses"] { gap: 7px; margin-top: 6px }
   [data-role="reponses"] button { min-height: 48px; font-size: .875rem }
 }
-@media (max-width: 530px) {
-  .entete nav a[href="#/aujourdhui"] { display: none }
-}
 @media (max-width: 490px) {
   [data-role="niveaux"] { font-size: .8125rem }
   h1 { font-size: 2.1875rem }
 }
 @media (max-width: 390px) {
-  .entete .logo { font-size: 1.25rem; gap: 4px }
   .entete nav { gap: 8px }
   .entete .theme { margin-inline: -4px -8px }
-}
-@media (max-width: 365px) {
-  .entete .logo { font-size: 0; gap: 0; min-width: 44px }
 }
 @media (max-width: 350px) {
   .panneau { padding: 14px }
   .ligne { gap: 5px }
   [data-role="objectif"] h2 { font-size: 1.1875rem }
-}
-@media (max-height: 720px) and (max-width: 650px) {
-  .jour { padding-top: 14px }
-  .jour h1 { font-size: min(2.5rem, 13vw) }
-  main[data-page="aujourdhui"] { gap: 26svh }
 }
 
 /* Questions du test, leçons de grammaire et carnet d'erreurs */
@@ -398,13 +417,21 @@ mark { background: var(--actif); color: var(--accent); text-decoration: underlin
   width: 1.875rem;
   aspect-ratio: 1;
 }
-[data-role="choix"] label:has(:checked), [data-role="choix"] [data-etat="juste"] { background: var(--actif); border-color: var(--accent) }
+[data-role="choix"] label:has(:checked) { background: var(--actif); border-color: var(--accent) }
 [data-role="choix"] :checked + span { background: var(--encre); color: var(--papier) }
 [data-role="choix"] label[data-etat="faux"]:has(:checked) { background: var(--alerte); color: var(--danger); border-color: currentColor }
 [data-role="choix"]:disabled label { cursor: default }
-[data-role="choix"] [data-etat="juste"] [data-role="numero"] { outline: 2px solid #cf3a2e; outline-offset: 2px }
+[data-role="choix"] label[data-etat="juste"] { border-color: var(--juste); background: var(--fond-juste) }
+[data-role="choix"] [data-etat="juste"] [data-role="numero"] {
+  outline: 2px solid var(--juste);
+  outline-offset: 2px;
+  background: var(--juste);
+  color: var(--papier);
+  border-color: var(--juste);
+}
 [data-role="correction"] { text-align: left; margin-top: .875rem; padding: .875rem; background: var(--clair); border-radius: 9px }
-[data-role="correction"] h2 { font-size: 1.3125rem; color: var(--accent) }
+[data-resultat="juste"] { background: var(--fond-juste) }
+[data-role="correction"] h2 { font-size: 1.3125rem; color: var(--juste) }
 [data-resultat="faux"] h2 { color: var(--danger) }
 [data-role="correction"] p, [data-role="formation"], [data-role="explication"] { margin-top: .375rem }
 [data-role="formation"] { color: var(--accent); font-weight: 600 }
@@ -426,7 +453,7 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
   [data-role="resultat-test"] table { font-size: .8125rem }
 }
 
-/* Miyajima. La lune se place sous le titre, le torii au-dessus du panneau. */
+/* Miyajima. Garder le torii au-dessus du panneau. */
 [data-theme="nuit"] .paysage { background: linear-gradient(#08233a, #0f2c42 60%, #0b2132) }
 [data-theme="nuit"] .paysage img {
   left: 0;
@@ -438,8 +465,6 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
   max-height: none;
   mask-image: linear-gradient(transparent, black 6%, black 98%, transparent);
 }
-[data-theme="nuit"] .jour { color: #e1e9ec }
-[data-theme="nuit"] main[data-page="aujourdhui"] { gap: 12svh }
 [data-theme="nuit"] [data-role="suivant"] a span { border-color: #67370e55 }
 [data-theme="nuit"] .son input:not(:checked) { background: #19364c; border-color: #7892a6 }
 [data-theme="nuit"] .son input:not(:checked)::before { background: #d6e2eb }
@@ -447,8 +472,6 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
 
 @media (min-width: 651px) {
   :root[data-theme="nuit"] { --marge: clamp(22px, 4svh, 46px) }
-  [data-theme="nuit"] .jour { padding-top: clamp(9px, 7svh - 40px, 32px) }
-  [data-theme="nuit"] .jour h1 { font-size: clamp(2.5rem, min(7.7svh, 5.6vw), 5.125rem) }
 }
 @media (min-width: 950px) and (min-aspect-ratio: 4/3) {
   [data-theme="nuit"] #racine:has([data-page="bloc"]) .paysage img {
@@ -471,24 +494,16 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
 }
 @media (max-width: 650px) {
   [data-theme="nuit"] #racine:has([data-page="bloc"]) .paysage img { top: max(0px, 40svh - 84vw) }
-  [data-theme="nuit"] .jour { padding-top: clamp(15px, 4svh, 46px) }
-  [data-theme="nuit"] .jour h1 { font-size: clamp(2.375rem, 12.5vw, 3.5rem) }
   [data-theme="nuit"] .entete nav a { min-height: 56px }
   [data-theme="nuit"] .panneau { background: #0b2439f5 }
 }
 @media (max-height: 750px) and (max-width: 650px) {
   :root[data-theme="nuit"] { --marge: 14px }
-  [data-theme="nuit"] .jour { padding-top: 12px }
-  [data-theme="nuit"] .jour h1 { font-size: 2.4375rem; margin: 6px 0 }
   [data-theme="nuit"] .paysage img { top: calc(47svh - 44vw) }
   [data-theme="nuit"] .panneau { padding-block: 10px }
 }
-@media (max-height: 610px) and (max-width: 650px) {
-  [data-theme="nuit"] main[data-page="aujourdhui"] { gap: 9rem }
-}
 @media (max-height: 740px) and (min-width: 651px) {
   [data-theme="nuit"] .panneau { padding-block: 13px }
-  [data-theme="nuit"] .jour h1 { font-size: max(2rem, 6.8svh) }
   [data-theme="nuit"] .entete nav a { min-height: 50px }
 }
 @media (max-height: 540px) and (orientation: landscape) {

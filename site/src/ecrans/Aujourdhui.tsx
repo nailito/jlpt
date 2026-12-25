@@ -1,7 +1,6 @@
 import { useRef } from 'react'
-import { cartesDues, choisirBloc, motsAApprendre, prochaineDate, QUESTIONS_PAR_TEST } from '../logique/blocs'
-import { blocsParJour, decaler, feuilleDuMois, jourDe, joursActifs, joursAvant } from '../logique/jours'
-import { questionsTest } from '../logique/questions'
+import { choisirBloc, prochaineDate } from '../logique/blocs'
+import { blocsParJour, decaler, feuilleDuMois, jourDe, joursActifs } from '../logique/jours'
 import type { TypeBloc } from '../logique/types'
 import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
@@ -28,8 +27,7 @@ export function Aujourdhui() {
   const contexte = useContexteBloc()
   const { maintenant } = contexte
   const suivant = choisirBloc(contexte)
-  const prochaine = prochaineDate(contexte)
-  const jours = joursAvant(reglages.dateExamen, maintenant)
+  const prochaine = suivant ? null : prochaineDate(contexte)
   const aujourdhui = jourDe(maintenant)
   const date = dateDuJour(aujourdhui)
   const parJour = blocsParJour(journal)
@@ -39,27 +37,16 @@ export function Aujourdhui() {
 
   return (
     <>
-      <header className="jour">
-        <p data-role="echeance">
-          {date.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })} · {reglages.niveauVise} · {jours >= 0 ? `J−${jours}` : 'examen passé'}
-        </p>
-        <h1>Aujourd’hui</h1>
-        {suivant === 'test' ? (
-          <p>{pluriel(Math.min(QUESTIONS_PAR_TEST, questionsTest(contexte).length), 'question', 'questions')} pour situer ton niveau.</p>
-        ) : suivant ? (
-          <p>{pluriel(cartesDues(contexte).length, 'carte à réviser', 'cartes à réviser')}, {pluriel(motsAApprendre(contexte).length, 'mot à apprendre', 'mots à apprendre')}.</p>
-        ) : (
-          <p>Rien à réviser pour l’instant.{prochaine !== null && ` Prochaine carte le ${new Date(prochaine).toLocaleString('fr-FR', { weekday: 'long', hour: '2-digit', minute: '2-digit' })}.`}</p>
-        )}
-      </header>
-
+      <h1 className="masque">Accueil</h1>
       <div className="panneau">
         <section data-role="suivant">
-          {suivant && (
+          {suivant ? (
             <a data-role="action-principale" href="#/bloc">
               {suivant === 'revisions' ? 'Réviser' : NOMS_BLOCS[suivant]}
               <span>3 min</span><Fleche />
             </a>
+          ) : (
+            <p>Rien à réviser pour l’instant.{prochaine !== null && ` Prochaine carte le ${new Date(prochaine).toLocaleString('fr-FR', { weekday: 'long', hour: '2-digit', minute: '2-digit' })}.`}</p>
           )}
           <label className="son"><input type="checkbox" role="switch" checked={sansSon} onChange={(e) => changerSansSon(e.target.checked)} /> Sans le son</label>
           {!voix && !sansSon && suivant !== 'test' && <p className="info">Voix japonaise indisponible. Les cartes à l’oreille attendent.</p>}
