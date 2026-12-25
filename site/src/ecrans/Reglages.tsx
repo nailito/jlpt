@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { client } from '../donnees/supabase'
+import { adresseDe, pseudoDe } from '../logique/compte'
 import { jourDe } from '../logique/jours'
 import type { Reglages as TReglages } from '../logique/types'
 import { pluriel, useApplication, useProgression } from './contexte'
@@ -55,8 +56,8 @@ function Compte() {
     e.preventDefault()
     const f = new FormData(e.currentTarget)
     setMessage('Connexion…')
-    const { error } = await client!.auth.signInWithPassword({ email: String(f.get('email')), password: String(f.get('mot-de-passe')) })
-    setMessage(error ? 'Connexion refusée. Vérifie l’adresse, le mot de passe et le réseau.' : '')
+    const { error } = await client!.auth.signInWithPassword({ email: adresseDe(String(f.get('identifiant'))), password: String(f.get('mot-de-passe')) })
+    setMessage(error ? 'Connexion refusée. Vérifie le pseudo, le mot de passe et le réseau.' : '')
     if (!error) await synchroniserMaintenant()
   }
   // « local » : se déconnecter ici ne déconnecte pas les autres appareils.
@@ -68,14 +69,14 @@ function Compte() {
       {!client && <p>Le compte n’est pas encore configuré. La progression reste sur cet appareil.</p>}
       {client && email && (
         <>
-          <p>Connecté : {email}</p>
+          <p>Connecté : {pseudoDe(email)}</p>
           <button type="button" onClick={() => void synchroniserMaintenant()} disabled={synchro.etat === 'en_cours'}>Synchroniser</button>{' '}
           <button type="button" onClick={() => void deconnecter()}>Se déconnecter</button>
         </>
       )}
       {client && !email && (
         <form onSubmit={connecter}>
-          <p><label>E-mail <input name="email" type="email" autoComplete="username" required /></label></p>
+          <p><label>Pseudo <input name="identifiant" type="text" autoComplete="username" autoCapitalize="none" autoCorrect="off" spellCheck={false} required /></label></p>
           <p><label>Mot de passe <input name="mot-de-passe" type="password" autoComplete="current-password" required /></label></p>
           <button type="submit">Se connecter</button>
         </form>
