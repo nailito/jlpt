@@ -107,9 +107,12 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
 
   return (
     <ContexteApplication.Provider value={valeur}>
-      <picture className="paysage" aria-hidden="true">
-        {!nuit && <source media="(max-width: 650px)" srcSet={`${import.meta.env.BASE_URL}fuji-baie-mobile.png`} />}
-        <img src={`${import.meta.env.BASE_URL}${nuit ? 'miyajima-lanternes-torii.png' : 'fuji-baie.png'}`} alt="" />
+      <picture className="paysage fuji" aria-hidden="true">
+        <source media="(max-width: 650px)" srcSet={`${import.meta.env.BASE_URL}fuji-baie-mobile.png`} />
+        <img src={`${import.meta.env.BASE_URL}fuji-baie.png`} fetchPriority={nuit ? 'low' : 'high'} alt="" />
+      </picture>
+      <picture className="paysage miyajima" aria-hidden="true">
+        <img src={`${import.meta.env.BASE_URL}miyajima-lanternes-torii.png`} fetchPriority={nuit ? 'high' : 'low'} alt="" />
       </picture>
       {page !== 'bloc' && (
         <header className="entete" data-role="parties">

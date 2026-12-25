@@ -18,7 +18,7 @@
   --danger: #933732;
   --alerte: #fff0eb;
   --serif: Georgia, "Times New Roman", serif;
-  --marge: clamp(1.375rem, 3.8vw, 3.625rem);
+  --marge: clamp(22px, 4svh, 46px);
   --haut: env(safe-area-inset-top, 0px);
   --bas: env(safe-area-inset-bottom, 0px);
   font: 100%/1.5 "Avenir Next", "Helvetica Neue", Arial, sans-serif;
@@ -87,17 +87,16 @@ button:disabled { opacity: .6; cursor: default }
 
 /* Le cadre reste celui de l'écran, même si les réglages défilent. */
 .paysage { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none }
-.paysage img {
-  position: absolute;
-  width: 100%;
-  height: auto;
+.paysage img { position: absolute; width: 100%; height: auto }
+.fuji { background: #fff }
+.fuji img {
   max-height: 127%;
   top: 40%;
   transform: translateY(-40%);
   mask-image: linear-gradient(transparent, black 9%, black 92%, transparent);
 }
 @media (min-aspect-ratio: 4/3) {
-  .paysage img { top: 32%; transform: translateY(-32%); min-height: 100%; mask-image: none }
+  .fuji img { top: 32%; transform: translateY(-32%); min-height: 100%; mask-image: none }
 }
 
 .entete nav, .ligne, .semaine, [data-role="carte"] > header {
@@ -338,8 +337,9 @@ figcaption a { font-size: .8125rem }
 @media (max-width: 650px) {
   :root { --marge: 24px }
   /* Laisser plus de ciel au-dessus de la baie quand le texte est agrandi. */
-  .paysage img { top: auto; right: 0; bottom: 0; width: 105%; height: clamp(100%, 118% + 160px - 10rem, 118%); transform: none; mask-image: none }
-  :where(:root:not([data-theme="nuit"])) #racine:has(main:not([data-page="aujourdhui"])) .paysage img { bottom: 6%; mask-image: linear-gradient(black 88%, transparent) }
+  .fuji img { top: auto; right: 0; bottom: 0; width: 105%; height: clamp(100%, 118% + 160px - 10rem, 118%); transform: none; mask-image: none }
+  #racine:has(main:not([data-page="aujourdhui"])) .fuji img { bottom: 6%; mask-image: linear-gradient(black 88%, transparent) }
+  .entete nav a { min-height: 56px }
   .entete nav { justify-content: space-between; gap: 12px; font-size: .8125rem }
   .entete .theme { margin-inline: -4px -12px }
   .panneau { width: min(100%, 385px); display: block; padding: 14px 20px }
@@ -373,6 +373,15 @@ figcaption a { font-size: .8125rem }
   .panneau { padding: 14px }
   .ligne { gap: 5px }
   [data-role="objectif"] h2 { font-size: 1.1875rem }
+}
+
+@media (max-height: 750px) and (max-width: 650px) {
+  :root { --marge: 14px }
+  .panneau { padding-block: 10px }
+}
+@media (max-height: 740px) and (min-width: 651px) {
+  .panneau { padding-block: 13px }
+  .entete nav a { min-height: 50px }
 }
 
 /* Questions du test, leçons de grammaire et carnet d'erreurs */
@@ -454,15 +463,13 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
 }
 
 /* Miyajima. Garder le torii au-dessus du panneau. */
-[data-theme="nuit"] .paysage { background: linear-gradient(#08233a, #0f2c42 60%, #0b2132) }
-[data-theme="nuit"] .paysage img {
+.miyajima { opacity: 0; background: linear-gradient(#08233a, #0f2c42 60%, #0b2132) }
+[data-theme="nuit"] .miyajima { opacity: 1 }
+.miyajima img {
   left: 0;
   top: 33svh;
   transform: translateY(-30.47%);
   width: clamp(100%, 150svh, 126%);
-  height: auto;
-  min-height: 0;
-  max-height: none;
   mask-image: linear-gradient(transparent, black 6%, black 98%, transparent);
 }
 [data-theme="nuit"] [data-role="suivant"] a span { border-color: #67370e55 }
@@ -470,11 +477,8 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
 [data-theme="nuit"] .son input:not(:checked)::before { background: #d6e2eb }
 [data-theme="nuit"] [data-role="objectif"] button { color: #f9c99c }
 
-@media (min-width: 651px) {
-  :root[data-theme="nuit"] { --marge: clamp(22px, 4svh, 46px) }
-}
 @media (min-width: 950px) and (min-aspect-ratio: 4/3) {
-  [data-theme="nuit"] #racine:has([data-page="bloc"]) .paysage img {
+  #racine:has([data-page="bloc"]) .miyajima img {
     width: 90%;
     top: 4%;
     transform: none;
@@ -483,29 +487,34 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
   }
 }
 @media (max-width: 650px), (max-aspect-ratio: 4/3) {
-  [data-theme="nuit"] .paysage img {
+  .miyajima img {
     width: 126%;
     top: calc(50svh - 44vw);
-    bottom: auto;
-    right: auto;
     transform: none;
     mask-image: linear-gradient(transparent, black 15%, black 87%, transparent);
   }
 }
 @media (max-width: 650px) {
-  [data-theme="nuit"] #racine:has([data-page="bloc"]) .paysage img { top: max(0px, 40svh - 84vw) }
-  [data-theme="nuit"] .entete nav a { min-height: 56px }
+  #racine:has([data-page="bloc"]) .miyajima img { top: max(0px, 40svh - 84vw) }
   [data-theme="nuit"] .panneau { background: #0b2439f5 }
 }
 @media (max-height: 750px) and (max-width: 650px) {
-  :root[data-theme="nuit"] { --marge: 14px }
-  [data-theme="nuit"] .paysage img { top: calc(47svh - 44vw) }
-  [data-theme="nuit"] .panneau { padding-block: 10px }
-}
-@media (max-height: 740px) and (min-width: 651px) {
-  [data-theme="nuit"] .panneau { padding-block: 13px }
-  [data-theme="nuit"] .entete nav a { min-height: 50px }
+  .miyajima img { top: calc(47svh - 44vw) }
 }
 @media (max-height: 540px) and (orientation: landscape) {
-  [data-theme="nuit"] .paysage img { width: 100%; top: 8svh; transform: translateY(-30.47%) }
+  .miyajima img { width: 100%; top: 8svh; transform: translateY(-30.47%) }
+}
+
+/* Les deux paysages restent cadrés indépendamment pendant le fondu. */
+@media (prefers-reduced-motion: no-preference) {
+  .miyajima { transition: opacity 440ms ease-in-out }
+  :root, .entete, .entete nav > *, .panneau, .son input::before,
+  .panneau :is(a, button, label, input, p, h2, strong, [data-role="objectif"], .jauge span, .semaine li),
+  main:not([data-page="aujourdhui"], [data-page="bloc"]),
+  main:not([data-page="aujourdhui"], [data-page="bloc"]) :is(a, button, input, select, summary, td, th, section) {
+    transition-property: color, background-color, border-color, box-shadow;
+    transition-duration: 240ms;
+    transition-timing-function: ease-in-out;
+  }
+  .panneau a span, .semaine li span { transition: border-color 240ms ease-in-out, background-color 240ms ease-in-out }
 }
