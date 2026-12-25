@@ -1,0 +1,532 @@
+@ ので : « parce que »
+@ のに : « bien que »
+@ から : « parce que », « à partir de »
+@ まで : « jusqu'à »
+@ までに : « avant », pour une limite
+@ ほど : « autant que », « au point de »
+@ ずつ : « chacun », suit une quantité
+@ しか : « rien que », toujours avec une négation
+@ だけ : « seulement »
+@ ながら : « tout en faisant », après la forme en ます sans ます
+@ けど : « mais »
+@ より : « plus que », en comparaison
+@ を : marque l'objet de l'action
+@ が : marque le sujet
+@ に : marque le but, le moment, ou la personne visée
+@ で : marque le lieu de l'action ou le moyen
+@ へ : marque la direction
+@ と : « avec », « et », ou une citation
+@ は : marque le thème
+@ も : « aussi »
+@ の : relie deux noms
+@ か : « ou », ou une question
+
+# te-mo-ii | 〜てもいい、〜てはいけない | 4 | avoir le droit, interdit
+= V-て + もいい ／ V-て + はいけない
+Permission et interdiction. いいですか à la fin demande la permission.
+! 座っては : demande いけない ensuite, c'est une interdiction ; 座るも : il faut la forme en て ; 座ったも : il faut la forme en て ; いいです : après ては, on attend une interdiction ; あります : ne suit pas ては ; できます : ne suit pas ては ; 食べるは : il faut la forme en て ; 食べたは : il faut la forme en て ; 食べては : demande いけない ensuite ; 入っても : demande いい ensuite, c'est une permission ; 入るは : il faut la forme en て ; 入りは : il faut la forme en て ; 食べるも : il faut la forme en て ; 食べたも : il faut la forme en て
+- すみません、ここに（座っても）いいですか。 / 座っては / 座るも / 座ったも / Excusez-moi, puis-je m'asseoir ici ?
+- ここは駐車場ではありません。車を止めては（いけません）。 / いいです / あります / できます / Ce n'est pas un parking. Il est interdit de se garer.
+- おなかがすいたら、先に（食べても）いいですよ。 / 食べるも / 食べたも / 食べては / Si tu as faim, tu peux manger avant nous.
+- 危ないですから、この部屋に（入っては）いけません。 / 入っても / 入るは / 入りは / C'est dangereux, il est interdit d'entrer dans cette pièce.
+
+# nakereba-naranai | 〜なければならない、〜なくてもいい | 4 | devoir, ne pas être obligé
+= V-ない → なければならない / なくてはいけない ／ なくてもいい
+なくてもいい dit qu'on n'est pas obligé, et non que c'est interdit.
+! 飲んでは : avec ならない, ce serait une interdiction ; 飲まないで : « sans boire », ne va pas avec なりません ; 飲んだら : « si on boit », ne va pas avec なりません ; 来なければ : demande なりません ensuite ; 来なくては : demande いけません ensuite ; 来ないで : demande ください ensuite ; いいです : après なくては, on attend いけません ; ください : ne suit pas なくては ; できます : ne suit pas なくては ; 脱ぐなければ : なければ suit la forme en ない ; 脱ぎなければ : なければ suit la forme en ない ; 脱がなくても : demande いい ensuite
+- この薬は毎日（飲まなければ）なりません。 / 飲んだら / 飲まないで / 飲んでから / Il faut prendre ce médicament tous les jours.
+! 飲んでから : « après avoir bu », ne va pas avec なりません
+- 明日は休みですから、会社に（来なくても）いいですよ。 / 来なければ / 来なくては / 来ないで / Demain est un jour de congé, vous n'êtes pas obligé de venir au bureau.
+- 明日は試験だから、今晩は勉強しなくては（いけません）。 / いいです / ください / できます / J'ai un examen demain, je dois étudier ce soir.
+- 日本の家では、くつを（脱がなければ）なりません。 / 脱ぐなければ / 脱ぎなければ / 脱がなくても / Dans une maison japonaise, il faut enlever ses chaussures.
+
+# hou-ga-ii | 〜たほうがいい、〜ないほうがいい | 4 | il vaut mieux
+= V-た + ほうがいい ／ V-ない + ほうがいい
+Conseil assez direct. L'affirmatif prend la forme en た, même pour l'avenir.
+! 行って : ほうがいい suit la forme en た ; 行き : ほうがいい suit la forme en た ; 行こう : ほうがいい suit la forme en た ; 飲まなくて : ほうがいい suit la forme en ない ; 飲んで : ほうがいい suit la forme en た ou ない ; 飲みない : la négation de 飲む est 飲まない ; ことが : ことがいい ne donne pas un conseil ; ようが : ne donne pas un conseil ; ところが : « au moment où » ; 休みて : ほうがいい suit la forme en た ; 休んで : ほうがいい suit la forme en た ; 休もう : ほうがいい suit la forme en た
+- 熱があるなら、病院へ（行った）ほうがいいですよ。 / 行って / 行き / 行こう / Si vous avez de la fièvre, vous feriez mieux d'aller à l'hôpital.
+- 寝る前に、コーヒーは（飲まない）ほうがいいです。 / 飲まなくて / 飲んで / 飲みない / Il vaut mieux ne pas boire de café avant de dormir.
+- 雨が降りそうですから、かさを持っていった（ほうが）いいですよ。 / ことが / ようが / ところが / Il va pleuvoir, vous feriez mieux de prendre un parapluie.
+- 疲れているようですね。少し（休んだ）ほうがいいですよ。 / 休みて / 休んで / 休もう / Vous semblez fatigué. Vous feriez mieux de vous reposer un peu.
+
+# ta-koto-ga-aru | 〜たことがある | 4 | avoir déjà fait
+= V-た + ことがある
+Expérience vécue. Avec la forme du dictionnaire, ることがある veut dire « il arrive que ».
+! 食べて : こと suit la forme en た pour une expérience ; 食べ : こと suit la forme en た pour une expérience ; 食べよう : こと suit la forme en た pour une expérience ; ものが : désigne une chose, pas une expérience ; ところが : « au moment où » ; ときが : « des moments où » ; 登って : こと suit la forme en た ; 登り : こと suit la forme en た ; 登ろう : こと suit la forme en た ; します : ことがします ne se dit pas ; なります : ことがなります ne se dit pas ; できます : une expérience passée prend あります
+- 納豆を（食べた）ことがありますか。 / 食べて / 食べ / 食べよう / Avez-vous déjà mangé du nattō ?
+- 私は一度も飛行機に乗った（ことが）ありません。 / ものが / ところが / ことを / Je n'ai jamais pris l'avion.
+! ことを : ある prend が
+- 前に一度、富士山に（登った）ことがあります。 / 登って / 登り / 登ろう / Je suis déjà monté une fois au mont Fuji.
+- その本なら、子どものとき読んだことが（あります）。 / します / なります / できます / Ce livre, je l'ai déjà lu quand j'étais enfant.
+
+# tsumori | 〜つもり | 4 | avoir l'intention de
+= V-る / V-ない + つもり
+Intention déjà décidée. On ne pose pas cette question à un supérieur.
+! 行って : つもり suit la forme du dictionnaire ; 行き : つもり suit la forme du dictionnaire ; 行きます : つもり suit la forme simple, pas la forme polie ; ところ : 買うところ veut dire « sur le point d'acheter » ; はず : « devrait », une supposition et non sa propre intention ; よう : « comme », il semble ; 吸わなくて : つもり suit la forme en ない ; 吸って : つもり suit une forme simple ; 吸いない : la négation de 吸う est 吸わない ; 働いて : つもり suit la forme du dictionnaire ; 働き : つもり suit la forme du dictionnaire ; 働こう : つもり suit la forme du dictionnaire
+- 夏休みに北海道へ（行く）つもりです。 / 行って / 行き / 行きます / J'ai l'intention d'aller à Hokkaidō cet été.
+- 体に悪いから、もうたばこは（吸わない）つもりです。 / 吸わなくて / 吸って / 吸いない / C'est mauvais pour la santé, j'ai l'intention de ne plus fumer.
+- 大学を出たら、国で（働く）つもりです。 / 働いて / 働き / 働こう / Après l'université, je compte travailler dans mon pays.
+- 私は、車は買わない（つもり）です。電車が便利ですから。 / まま / ながら / あいだ / Je n'ai pas l'intention d'acheter de voiture. Le train est pratique.
+! まま : « en restant dans cet état » ; ながら : « tout en faisant » ; あいだ : « pendant »
+
+# you-to-omou | 〜（よ）うと思う | 4 | penser faire
+= Forme volitive + と思う / と思っている
+Volitive : 行く → 行こう、食べる → 食べよう、する → しよう、来る → 来よう.
+! 買いて : la forme en て ne se place pas devant と思う ; 買って : la forme en て ne se place pas devant と思う ; 買うよう : la forme volitive de 買う est 買おう ; 始めろう : la forme volitive de 始める est 始めよう ; 始めおう : la forme volitive de 始める est 始めよう ; 始めて : la forme en て ne se place pas devant と思う ; 行こよう : la forme volitive de 行く est 行こう ; 行きよう : la forme volitive de 行く est 行こう ; 行って : la forme en て ne se place pas devant と思う ; 勉強するよう : la forme volitive de する est しよう ; 勉強しろう : la forme volitive de する est しよう ; 勉強して : la forme en て ne se place pas devant と思う
+- 新しいパソコンを（買おう）と思っています。 / 買いて / 買って / 買うよう / Je pense acheter un nouvel ordinateur.
+- 来月からピアノを（始めよう）と思います。 / 始めろう / 始めおう / 始めて / Je pense commencer le piano le mois prochain.
+- 週末は海へ（行こう）と思っています。 / 行こよう / 行きよう / 行って / Je pense aller à la mer ce week-end.
+- 今日は図書館で（勉強しよう）と思います。 / 勉強するよう / 勉強しろう / 勉強して / Je pense étudier à la bibliothèque aujourd'hui.
+
+# koto-ni-suru | 〜ことにする、〜ことになる | 4 | décider de, il est décidé que
+= V-る / V-ない + ことにする ／ ことになる
+にする : je décide. になる : c'est décidé par d'autres ou par les circonstances.
+! ことが : する et なる prennent ici に ; ことを : する et なる prennent ici に ; ことで : する et なる prennent ici に ; ように : « faire en sorte de », ne va pas pour une décision prise en une fois ; なりました : décision prise par d'autres, or ici la personne choisit ; ありました : ことに ne se combine pas avec ある ; できました : ことに ne se combine pas avec できる ; いました : ことに ne se combine pas avec いる ; 転勤して : こと suit une forme simple ; 転勤し : こと suit une forme simple ; 飲んで : こと suit une forme simple ; 飲まなくて : こと suit une forme simple ; 飲み : こと suit une forme simple
+- 健康のために、毎日歩く（ことに）しました。 / ことが / ことを / ことで / J'ai décidé de marcher chaque jour pour ma santé.
+- 会社が決めて、来月から大阪で働くことに（なりました）。 / ありました / できました / いました / L'entreprise l'a décidé : je vais travailler à Osaka à partir du mois prochain.
+- お酒はもう（飲まない）ことにしました。 / 飲んで / 飲まなくて / 飲み / J'ai décidé de ne plus boire d'alcool.
+- いろいろ考えて、この仕事はやめることに（しました）。 / ありました / できました / いました / Après réflexion, j'ai décidé de quitter ce travail.
+
+# you-ni-naru | 〜ようになる、〜ようにする | 4 | en venir à, faire en sorte de
+= V-る / V-ない / potentiel + ようになる ／ ようにする
+になる : un changement s'est fait. にする : je m'efforce de le faire régulièrement.
+! 話せて : ように suit une forme simple ; 話し : ように suit une forme simple ; 話した : le changement s'exprime avec la forme du dictionnaire ; そうに : « avoir l'air de » ; ために : « pour », ne se combine pas avec なる ; までに : « avant », pour une limite ; 食べて : ように suit une forme simple ; 食べ : ように suit une forme simple ; 食べた : pour une habitude, il faut la forme du dictionnaire ; 忘れなくて : ように suit la forme en ない ; 忘れて : ように suit une forme simple ; 忘れません : ように suit ici la forme simple
+- 毎日練習して、日本語が（話せる）ようになりました。 / 話せて / 話し / 話した / À force de m'entraîner chaque jour, j'arrive maintenant à parler japonais.
+- 赤ちゃんが歩ける（ように）なりました。 / そうに / ために / までに / Le bébé sait marcher maintenant.
+- 毎日、野菜を（食べる）ようにしています。 / 食べて / 食べ / 食べた / Je fais en sorte de manger des légumes tous les jours.
+- 大事な約束ですから、（忘れない）ようにしてください。 / 忘れなくて / 忘れて / 忘れません / C'est un rendez-vous important, veillez à ne pas l'oublier.
+
+# tame-ni | 〜ために | 4 | pour, à cause de
+= V-る / Nom の + ために
+Le but, avec une action volontaire. Avec un nom ou un passé, il peut aussi donner la cause.
+! ように : suit plutôt un verbe sans volonté, ou une négation ; 買って : ために suit la forme du dictionnaire ; 買い : ために suit la forme du dictionnaire ; 買おう : ために suit la forme du dictionnaire ; 家族 : il manque の devant ために ; 家族に : un nom prend の devant ために ; 家族な : un nom prend の devant ために ; 事故 : il manque の devant ために ; 事故に : un nom prend の devant ために ; 事故だ : un nom prend の devant ために ; のに : « bien que », les deux idées s'opposeraient ; までに : « avant », pour une limite ; あいだに : « pendant que », il faudrait un état qui dure
+- 家を（買う）ために、お金をためています。 / 買って / 買い / 買おう / J'économise pour acheter une maison.
+- 父は（家族の）ために、毎日働いています。 / 家族 / 家族に / 家族な / Mon père travaille chaque jour pour sa famille.
+- 医者になる（ために）、大学で勉強しています。 / ながら / しか / ほど / J'étudie à l'université pour devenir médecin.
+- （事故の）ために、電車が止まっています。 / 事故 / 事故に / 事故だ / Les trains sont arrêtés à cause d'un accident.
+
+# you-ni-but | 〜ように | 4 | pour que, afin de
+= V-potentiel / V-ない / verbe sans volonté + ように
+Le résultat voulu ne dépend pas directement de la volonté : pouvoir, être visible, ne pas oublier.
+! のに : « bien que » ; ために : suit une action volontaire, pas 見える ni une capacité ; 忘れなくて : ように suit la forme en ない ; 忘れないで : « sans oublier », ne se place pas devant ように ; 忘れなければ : « si on n'oublie pas » ; 合格した : le résultat voulu prend la forme du dictionnaire ou potentielle ; 合格して : ように suit une forme simple ; 合格し : ように suit une forme simple ; 聞こえて : ように suit une forme simple ; 聞こえた : le résultat voulu prend la forme du dictionnaire ; 聞こえ : ように suit une forme simple ; までに : « avant », pour une limite
+- 名前を（忘れない）ように、ノートに書きました。 / 忘れなくて / 忘れないで / 忘れなければ / J'ai noté le nom dans mon cahier pour ne pas l'oublier.
+- 後ろの人にもよく（聞こえる）ように、大きい声で話してください。 / 聞こえて / 聞こえた / 聞こえ / Parlez fort pour que les gens du fond entendent bien.
+- 試験に（合格できる）ように、毎日勉強しています。 / 合格した / 合格して / 合格し / J'étudie chaque jour pour pouvoir réussir l'examen.
+- かぜをひかない（ように）、暖かくして寝ます。 / ながら / までに / しか / Je dors bien au chaud pour ne pas attraper froid.
+
+# you-ni-iu | 〜ように言う | 4 | dire de faire
+= V-る / V-ない + ように + 言う / 頼む / 伝える
+Rapporte un ordre ou une demande.
+! 寝て : ように suit une forme simple ; 寝よう : ように suit la forme du dictionnaire ; 寝た : un ordre rapporté prend la forme du dictionnaire ; ために : donne un but, ne rapporte pas une demande ; そうに : « avoir l'air de » ; ことを : 言う prend ici ように pour rapporter un ordre ; 走らなくて : ように suit la forme en ない ; 走らないで : ように suit la forme en ない ; 走りない : la négation de 走る est 走らない ; 来て : ように suit une forme simple ; 来よう : ように suit la forme du dictionnaire ; 来た : une demande rapportée prend la forme du dictionnaire
+- 母は子どもに早く（寝る）ように言いました。 / 寝て / 寝よう / 寝た / La mère a dit à son enfant de se coucher tôt.
+- 先生に、もっと本を読む（ように）言われました。 / ために / そうに / までに / Le professeur m'a dit de lire davantage.
+- 先生は学生に、廊下を（走らない）ように言いました。 / 走らなくて / 走らないで / 走りない / Le professeur a dit aux élèves de ne pas courir dans le couloir.
+- 田中さんに、九時に（来る）ように伝えてください。 / 来て / 来よう / 来た / Dites à Tanaka de venir à neuf heures.
+
+# node | 〜ので | 4 | parce que
+= Phrase simple + ので、な-adj / Nom + な + ので
+Plus doux que から. Un nom ou un adjectif en な prend な.
+! のに : « bien que », la suite devrait surprendre ; 休み : un nom prend な devant ので ; 休みの : un nom prend な devant ので ; 休みだ : だ devient な devant ので ; まで : « jusqu'à » ; ながら : « tout en faisant » ; 静かだ : だ devient な devant ので ; 静か : il manque な devant ので ; 静かの : cet adjectif prend な ; ように : « pour que » ; までに : « avant », pour une limite
+- バスが来なかった（ので）、タクシーで来ました。 / のに / まで / ながら / Le bus n'est pas venu, alors j'ai pris un taxi.
+- 今日は（休みな）ので、家でゆっくりします。 / 休み / 休みの / 休みだ / C'est mon jour de congé, alors je me repose à la maison.
+- この町は（静かな）ので、住みやすいです。 / 静かだ / 静か / 静かの / Cette ville est calme, donc agréable à vivre.
+- 用事がある（ので）、お先に失礼します。 / のに / までに / ように / J'ai quelque chose à faire, je vous laisse.
+
+# noni | 〜のに | 4 | bien que
+= Phrase simple + のに、な-adj / Nom + な + のに
+La suite surprend ou déçoit. Plus fort que けど.
+! ので : « parce que », la suite serait logique ; から : « parce que », la suite serait logique ; なら : « si c'est le cas » ; ために : « pour » ou « à cause de », la suite serait logique ; 日曜日 : un nom prend な devant のに ; 日曜日の : un nom prend な devant のに ; 日曜日だ : だ devient な devant のに ; 下手 : il manque な devant のに ; 下手だ : だ devient な devant のに ; 下手の : cet adjectif prend な ; し : ajoute une raison, ne marque pas la surprise
+- たくさん勉強した（のに）、試験に落ちました。 / ので / から / ために / J'ai échoué à l'examen alors que j'avais beaucoup étudié.
+- 今日は（日曜日な）のに、会社へ行かなければなりません。 / 日曜日 / 日曜日の / 日曜日だ / Je dois aller au travail alors que c'est dimanche.
+- 薬を飲んだ（のに）、まだ頭が痛いです。 / ので / から / ために / J'ai encore mal à la tête alors que j'ai pris un médicament.
+- 兄は歌が（下手な）のに、よくカラオケに行きます。 / 下手 / 下手だ / 下手の / Mon grand frère va souvent au karaoké alors qu'il chante mal.
+
+# shi | 〜し | 4 | et en plus, d'autant que
+= Phrase simple + し、+ phrase simple + し
+Cumule des raisons ou des qualités. Un nom ou un adjectif en な prend だ.
+! 安くて : il faut la forme simple devant し ; 安く : il faut la forme simple devant し ; 安いだ : un adjectif en い ne prend pas だ ; のに : « bien que », la suite s'opposerait ; まで : « jusqu'à » ; ながら : « tout en faisant » ; 親切 : un adjectif en な prend だ devant し ; 親切な : un adjectif en な prend だ devant し ; 親切の : un adjectif en な prend だ devant し ; たら : « si », ne se place pas ici ; ほど : « autant que »
+- この店は（安い）し、おいしいし、よく来ます。 / 安くて / 安く / 安いだ / C'est bon marché et bon ici, j'y viens souvent.
+- 雨も降っている（し）、今日は出かけません。 / のに / ながら / ほど / En plus il pleut, je ne sors pas aujourd'hui.
+- 山田さんは（親切だ）し、おもしろいし、みんなに好かれています。 / 親切 / 親切な / 親切の / Yamada est gentil et drôle, tout le monde l'aime bien.
+- もう遅い（し）、そろそろ帰りましょう。 / のに / まで / ほど / Il est déjà tard, rentrons.
+
+# te-mo | 〜ても、〜でも | 4 | même si
+= V-て も、い-adj くても、な-adj / Nom でも
+La suite se produit quand même. Souvent avec いくら ou どんなに.
+! 降ったら : « s'il pleut », la suite devrait en dépendre ; 降れば : « s'il pleut », la suite devrait en dépendre ; 降ると : « quand il pleut », la suite devrait en dépendre ; 考えたら : いくら demande ても ; 考えると : いくら demande ても ; 考えれば : いくら demande ても ; 高いでも : un adjectif en い donne くても ; 高くでも : un adjectif en い donne くても ; 高いても : le い doit devenir く ; 日曜日ても : un nom prend でも ; 日曜日にも : « le dimanche aussi », contredit par la suite ; 日曜日なら : « si c'est dimanche », la suite devrait en dépendre ; 日曜日くても : un nom prend でも ; 日曜日も : « aussi » ; 日曜日だも : la forme est でも
+- 明日、雨が（降っても）、試合をします。中止にはなりません。 / 降ったら / 降れば / 降ると / Demain, nous jouerons le match même s'il pleut. Il ne sera pas annulé.
+- いくら（考えても）、答えが分かりません。 / 考えたら / 考えると / 考えれば / J'ai beau réfléchir, je ne trouve pas la réponse.
+- どんなに（高くても）、このカメラがほしいです。 / 高いでも / 高くでも / 高いても / Je veux cet appareil photo, même s'il est très cher.
+- この店は（日曜日でも）開いています。 / 日曜日ても / 日曜日くても / 日曜日だも / Ce magasin est ouvert même le dimanche.
+
+# tara | 〜たら | 4 | si, quand, une fois que
+= V-た + ら、い-adj かったら、な-adj / Nom だったら
+La condition la plus large. La suite peut être une demande, un conseil ou un projet.
+! 着くと : と ne se combine pas avec une demande ; 着いて : relie deux actions, sans la condition voulue ici ; 着くたら : たら suit la forme en た ; 着きたら : la forme en た de 着く est 着いた ; 着いても : « même si on arrive » ; 安いたら : un adjectif en い donne かったら ; 安くたら : un adjectif en い donne かったら ; 安いだったら : un adjectif en い donne かったら ; 終わりたら : la forme en た de 終わる est 終わった ; 終わるたら : たら suit la forme en た ; 終わっても : « même si c'est fini » ; ひまたら : un adjectif en な donne だったら ; ひまなたら : un adjectif en な donne だったら ; ひまかったら : ce n'est pas un adjectif en い
+- 駅に（着いたら）、電話してください。 / 着くたら / 着きたら / 着いても / Appelez-moi quand vous arriverez à la gare.
+- もっと（安かったら）、買います。 / 安いたら / 安くたら / 安いだったら / Si c'était moins cher, je l'achèterais.
+- 仕事が（終わったら）、いっしょに帰りましょう。 / 終わりたら / 終わるたら / 終わっても / Rentrons ensemble quand le travail sera fini.
+- 明日（ひまだったら）、遊びに来ませんか。 / ひまたら / ひまなたら / ひまかったら / Si tu es libre demain, tu veux venir ?
+
+# to-condition | 〜と | 4 | quand, chaque fois que
+= V-る / V-ない + と
+Conséquence automatique ou habituelle. Pas de demande ni de souhait dans la suite.
+! 押す : il manque と pour relier les deux idées ; 押したと : と suit la forme du dictionnaire ; 押してと : と suit la forme du dictionnaire ; 押すのに : « bien que » ou « pour appuyer » ; なったと : と suit la forme du dictionnaire ; なってと : と suit la forme du dictionnaire ; なりと : と suit la forme du dictionnaire ; まで : « jusqu'à » ; のに : « bien que », la suite s'opposerait ; ように : « pour que » ; 食べなくて : と suit la forme simple ; 食べなくと : と suit la forme en ない ; 食べないで : « sans manger », la suite devrait être volontaire ; 食べないに : la condition se marque avec と
+- このボタンを（押すと）、ドアが開きます。 / 押したと / 押してと / 押すのに / Quand on appuie sur ce bouton, la porte s'ouvre.
+- 春に（なると）、桜が咲きます。 / なったと / なってと / なりと / Quand vient le printemps, les cerisiers fleurissent.
+- この道をまっすぐ行く（と）、右に銀行があります。 / のに / まで / ように / En allant tout droit par cette rue, vous trouverez la banque à droite.
+- 朝ご飯を（食べないと）、元気が出ません。 / 食べなくと / 食べないに / 食べないのに / Sans petit déjeuner, je n'ai pas d'énergie.
+! 食べないのに : « bien que je ne mange pas », la suite s'opposerait
+
+# ba | 〜ば | 4 | si, à condition que
+= う-verbe : え + ば、る-verbe : れば、い-adj : ければ
+Pose la condition nécessaire. 来る → 来れば、する → すれば、いい → よければ.
+! 急いば : la forme en ば de 急ぐ est 急げば ; 急ぐば : la forme en ば de 急ぐ est 急げば ; 急いでば : la forme en ば de 急ぐ est 急げば ; 安いれば : un adjectif en い donne ければ ; 安くれば : un adjectif en い donne ければ ; 安いば : un adjectif en い donne ければ ; いければ : いい devient よければ ; いいければ : いい devient よければ ; よいければ : いい devient よければ ; 読めれば : la forme en ば de 読む est 読めば ; 読むれば : la forme en ば de 読む est 読めば ; 読みば : la forme en ば de 読む est 読めば ; 読まば : la forme en ば de 読む est 読めば
+- 今から（急げば）、電車に間に合います。 / 急いば / 急ぐば / 急いでば / Si on se dépêche maintenant, on aura le train.
+- もう少し（安ければ）、買います。 / 安いれば / 安くれば / 安いば / Si c'était un peu moins cher, je l'achèterais.
+- 天気が（よければ）、山へ行きましょう。 / いければ / いいければ / よいければ / S'il fait beau, allons à la montagne.
+- この本を（読めば）、日本の歴史が分かります。 / 読むれば / 読みば / 読まば / En lisant ce livre, on comprend l'histoire du Japon.
+
+# nara | 〜なら | 4 | si c'est, s'il s'agit de
+= Nom / phrase simple + なら
+Reprend ce qui vient d'être dit pour donner un avis ou un conseil.
+! ので : « parce que » ; のに : « bien que » ; まで : « jusqu'à » ; ながら : « tout en faisant » ; ほど : « autant que » ; しか : demande une négation ; ずつ : « chacun »
+- 日本料理（なら）、あの店がいちばんおいしいですよ。 / ので / しか / ながら / Pour la cuisine japonaise, c'est ce restaurant le meilleur.
+- 「パソコンを買いたいんです。」「パソコンを買う（なら）、駅前の店がいいですよ。」 / しか / まで / ながら / « Je voudrais acheter un ordinateur. » « Dans ce cas, le magasin devant la gare est bien. »
+- 「田中さんはいますか。」「田中さん（なら）、さっき帰りましたよ。」 / ので / ほど / しか / « Tanaka est là ? » « Tanaka ? Il vient de partir. »
+- 京都へ行く（なら）、春がいちばんいいですよ。 / しか / まで / ずつ / Si vous allez à Kyoto, le printemps est la meilleure saison.
+
+# tara-ii | 〜たらいい、〜といい | 4 | conseil, souhait
+= V-た + らいい（ですか） ／ V-る + といい
+Demande ou donne un conseil. といいですね exprime un souhait.
+! すれば : « si on fait », il manque l'interrogatif qui convient ; するたら : たら suit la forme en た ; してら : la forme est したら ; しだら : la forme est したら ; 聞きたら : la forme en た de 聞く est 聞いた ; 聞くたら : たら suit la forme en た ; 聞ったら : la forme en た de 聞く est 聞いた ; と : relie la condition à いい ; のに : « si seulement », suit une forme en ば ou たら ; が : « mais » ou marque le sujet ; を : marque l'objet ; に : la condition se marque avec と ; 行くたら : たら suit la forme en た ; 行きたら : la forme en た de 行く est 行った ; 行いたら : la forme en た de 行く est 行った
+- 財布をなくしました。どう（したら）いいですか。 / するたら / してら / しだら / J'ai perdu mon portefeuille. Que dois-je faire ?
+- 分からないときは、先生に（聞いたら）いいですよ。 / 聞きたら / 聞くたら / 聞ったら / Quand tu ne comprends pas, demande au professeur.
+- 明日、晴れる（と）いいですね。 / を / に / で / Espérons qu'il fera beau demain.
+- 駅までどうやって（行ったら）いいですか。 / 行くたら / 行きたら / 行いたら / Comment puis-je aller à la gare ?
+
+# nagara | 〜ながら | 4 | tout en faisant
+= V-ます (sans ます) + ながら
+Deux actions en même temps par la même personne. L'action principale vient à la fin.
+! 聞くながら : ながら suit la forme en ます sans ます ; 聞いてながら : ながら suit la forme en ます sans ます ; 聞いたながら : ながら suit la forme en ます sans ます ; 歩くながら : ながら suit la forme en ます sans ます ; 歩いてながら : ながら suit la forme en ます sans ます ; 歩いながら : ながら suit la forme en ます sans ます ; あいだに : suit une forme simple, pas 見 ; まえに : suit la forme du dictionnaire, pas 見 ; とき : suit une forme simple, pas 見 ; 働くながら : ながら suit la forme en ます sans ます ; 働いてながら : ながら suit la forme en ます sans ます ; 働いながら : ながら suit la forme en ます sans ます
+- 音楽を（聞きながら）、勉強します。 / 聞くながら / 聞いてながら / 聞いたながら / J'étudie en écoutant de la musique.
+- （歩きながら）電話をするのは危ないです。 / 歩くながら / 歩いてながら / 歩いながら / Il est dangereux de téléphoner en marchant.
+- テレビを見（ながら）、ご飯を食べます。 / あいだに / まえに / とき / Je mange en regardant la télévision.
+- 兄は（働きながら）、大学に通っています。 / 働くながら / 働いてながら / 働いながら / Mon grand frère va à l'université tout en travaillant.
+
+# mama | 〜まま | 4 | en laissant dans cet état
+= V-た / Nom の / い-adj + まま
+Un état reste inchangé, souvent à tort.
+! つけて : まま suit la forme en た ; つける : まま suit la forme en た pour un état laissé tel quel ; つけ : まま suit la forme en た ; くつ : il manque の devant まま ; くつを : un nom prend の devant まま ; くつで : un nom prend の devant まま ; ながら : suit la forme en ます sans ます ; あいだ : « pendant », pour une durée ; まで : « jusqu'à » ; 開けて : まま suit la forme en た ; 開け : まま suit la forme en た ; 開けよう : まま suit la forme en た
+- 電気を（つけた）まま、寝てしまいました。 / つけて / つけよう / つけ / Je me suis endormi en laissant la lumière allumée.
+! つけよう : まま suit la forme en た
+- （くつの）まま、部屋に入らないでください。 / くつ / くつを / くつで / N'entrez pas dans la pièce avec vos chaussures.
+- めがねをかけた（まま）、お風呂に入ってしまいました。 / ながら / まで / ばかり / Je suis entré dans le bain en gardant mes lunettes.
+! ばかり : « vient de », ne relie pas deux actions
+- 窓を（開けた）まま、出かけてはいけません。 / 開けて / 開け / 開けよう / Il ne faut pas sortir en laissant la fenêtre ouverte.
+
+# te-oku | 〜ておく | 4 | faire à l'avance
+= V-て + おく
+On fait quelque chose en prévision de la suite, ou on laisse tel quel.
+! 買う : おく suit la forme en て ; 買った : おく suit la forme en て ; 買い : おく suit la forme en て ; います : « est en train de », ne va pas avec un préparatif à faire ; みます : « essayer de » ; しまいます : « finir de » ou regret ; 調べる : おく suit la forme en て ; 調べ : おく suit la forme en て ; 調べた : おく suit la forme en て ; 予約し : おく suit la forme en て ; 予約する : おく suit la forme en て ; 予約した : おく suit la forme en て ; 冷やし : おく suit la forme en て ; 冷やす : おく suit la forme en て ; 冷やした : おく suit la forme en て
+- パーティーの前に、飲み物を（買って）おきます。 / 買う / 買った / 買い / J'achète les boissons avant la fête.
+- 会議の前に、資料を（調べて）おいてください。 / 調べる / 調べ / 調べた / Renseignez-vous sur les documents avant la réunion.
+- 旅行に行く前に、ホテルを（予約して）おきました。 / 予約し / 予約する / 予約した / J'ai réservé l'hôtel avant de partir en voyage.
+- 友だちが来るから、ビールを（冷やして）おきましょう。 / 冷やし / 冷やす / 冷やした / Des amis viennent, mettons la bière au frais.
+
+# te-shimau | 〜てしまう | 4 | faire par erreur, finir complètement
+= V-て + しまう
+Regret pour une erreur, ou action achevée jusqu'au bout. À l'oral : ちゃう.
+! 忘れ : しまう suit la forme en て ; 忘れる : しまう suit la forme en て ; 忘れた : しまう suit la forme en て ; おきました : « faire à l'avance », on ne prépare pas une erreur ; みました : « essayer », ne va pas pour une erreur ; ありました : « il y avait », ne suit pas une action subie ; 読む : しまう suit la forme en て ; 読み : しまう suit la forme en て ; 読んだ : しまう suit la forme en て ; 遅れ : しまう suit la forme en て ; 遅れる : しまう suit la forme en て ; 遅れた : しまう suit la forme en て
+- 電車の中にかさを（忘れて）しまいました。 / 忘れ / 忘れる / 忘れた / J'ai oublié mon parapluie dans le train.
+- 大切なコップを落として、割って（しまいました）。 / おきました / みました / ありました / J'ai fait tomber un verre auquel je tenais et je l'ai cassé.
+- その本は、一日で全部（読んで）しまいました。 / 読む / 読み / 読んだ / J'ai fini ce livre en une journée.
+- 寝坊して、授業に（遅れて）しまいました。 / 遅れ / 遅れる / 遅れた / Je me suis levé trop tard et je suis arrivé en retard en cours.
+
+# te-miru | 〜てみる | 4 | essayer de faire
+= V-て + みる
+On fait pour voir le résultat. みる s'écrit en hiragana.
+! 着る : みる suit la forme en て ; 着た : みる suit la forme en て ; 着り : みる suit la forme en て ; 食べ : みる suit la forme en て ; 食べる : みる suit la forme en て ; 食べた : みる suit la forme en て ; しまって : regret ou action finie, ne va pas avec une demande de goûter ; あって : ne suit pas la forme en て ici ; いって : « en s'éloignant » ; 聞き : みる suit la forme en て ; 聞く : みる suit la forme en て ; 聞いた : みる suit la forme en て ; 作り : みる suit la forme en て ; 作る : みる suit la forme en て ; 作った : みる suit la forme en て
+- このシャツを（着て）みてもいいですか。 / 着る / 着た / 着り / Puis-je essayer cette chemise ?
+- おいしいですよ。一度（食べて）みてください。 / 食べ / 食べる / 食べた / C'est bon, goûtez donc une fois.
+- 分からないから、先生に（聞いて）みます。 / 聞き / 聞く / 聞いた / Je ne sais pas, je vais demander au professeur.
+- 初めて日本料理を（作って）みました。 / 作り / 作る / 作った / J'ai essayé de cuisiner japonais pour la première fois.
+
+# te-aru | 〜てある | 4 | a été fait, et reste ainsi
+= Nom + が + V-て (transitif) + ある
+État qui résulte d'une action voulue. Avec un verbe intransitif, on emploie ている : 開いている.
+! 書く : ある suit la forme en て ; 書き : ある suit la forme en て ; 書いた : ある suit la forme en て ; 貼り : ある suit la forme en て ; 貼る : ある suit la forme en て ; 貼った : ある suit la forme en て ; 開いて : 開く est intransitif et prend います ; 開き : ある suit la forme en て ; 開ける : ある suit la forme en て ; 並んで : 並ぶ est intransitif et prend います ; 並べる : ある suit la forme en て ; 並び : ある suit la forme en て
+- 黒板に漢字が（書いて）あります。 / 書く / 書き / 書いた / Des kanji sont écrits au tableau.
+- 壁にカレンダーが（貼って）あります。 / 貼り / 貼る / 貼った / Un calendrier est accroché au mur.
+- 暑いので、窓が（開けて）あります。 / 開いて / 開き / 開ける / Il fait chaud, la fenêtre a été laissée ouverte.
+- テーブルの上に、お皿が（並べて）あります。 / 並んで / 並べる / 並び / Les assiettes ont été disposées sur la table.
+
+# te-iku-kuru | 〜ていく、〜てくる | 4 | en s'éloignant, en venant
+= V-て + いく / くる
+Déplacement ou évolution : くる vers ici ou jusqu'à maintenant, いく vers là-bas ou à partir de maintenant.
+! いきました : s'éloigne d'ici ou du présent ; いきます : s'éloigne d'ici ou part vers l'avenir ; きます : vient vers ici ou jusqu'au présent ; 買い : くる suit la forme en て ; 買う : くる suit la forme en て ; 買った : くる suit la forme en て ; おきました : « faire à l'avance », seulement pour une action voulue ; ありました : ne suit pas un verbe intransitif ; みました : « essayer », seulement pour une action voulue ; 持ち : いく suit la forme en て ; 持つ : いく suit la forme en て ; 持った : いく suit la forme en て ; おく : « faire à l'avance », seulement pour une action voulue ; ある : ne suit pas un verbe intransitif ; みる : « essayer », seulement pour une action voulue
+- ちょっとパンを（買って）きます。ここで待っていてください。 / 買い / 買う / 買った / Je vais acheter du pain et je reviens. Attendez ici.
+- 空が暗くなって、雨が降って（きました）。 / おきました / ありました / みました / Le ciel s'est assombri et il s'est mis à pleuvoir.
+- 雨が降りそうだから、かさを（持って）いきます。 / 持ち / 持つ / 持った / Il va pleuvoir, j'emporte un parapluie.
+- これからも、日本に住む外国人は増えて（いく）でしょう。 / おく / ある / みる / Le nombre d'étrangers vivant au Japon va sans doute continuer à augmenter.
+
+# tokoro | 〜ところ | 4 | sur le point de, en train de, venir de
+= V-る / V-ている / V-た + ところ
+Situe l'action : juste avant, pendant, ou juste après.
+! 出かけて : ところ suit une forme simple ; 出かけ : ところ suit une forme simple ; 出かけよう : ところ suit une forme simple ; 作って : il manque いる devant ところ ; 作り : ところ suit une forme simple ; 作ろう : ところ suit une forme simple ; まま : « en restant dans cet état » ; つもり : « intention », suit la forme du dictionnaire ; ながら : « tout en faisant » ; 終わって : ところ suit une forme simple ; 終わり : ところ suit une forme simple ; 終わろう : ところ suit une forme simple
+- 今から（出かける）ところです。帰ったら電話します。 / 出かけて / 出かけ / 出かけよう / Je suis sur le point de sortir. Je t'appelle en rentrant.
+- 母は今、台所で晩ご飯を（作っている）ところです。 / 作って / 作り / 作ろう / Ma mère est en train de préparer le dîner dans la cuisine.
+- 会議は、ちょうど今（終わった）ところです。 / 終わって / 終わり / 終わろう / La réunion vient juste de se terminer.
+- 「もう食べましたか。」「いいえ、今から食べる（ところ）です。」 / まま / ながら / まで / « Tu as déjà mangé ? » « Non, j'allais le faire. »
+
+# ta-bakari | 〜たばかり、〜ばかり | 4 | venir de, ne faire que
+= V-た + ばかり ／ Nom / V-て + ばかり
+Après la forme en た : c'est tout récent. Après un nom ou la forme en て : on ne fait que cela.
+! 買って : pour « venir de », ばかり suit la forme en た ; 買う : pour « venir de », ばかり suit la forme en た ; 買い : pour « venir de », ばかり suit la forme en た ; まま : « en restant dans cet état » ; ながら : « tout en faisant » ; まで : « jusqu'à » ; しか : demande une négation ; ごろ : « vers », pour une heure ; 寝る : pour « ne faire que », ばかり suit la forme en て ; 寝た : 寝たばかり veut dire « vient de se coucher », sans います ; 寝 : pour « ne faire que », ばかり suit la forme en て
+- このくつは昨日（買った）ばかりです。 / 買って / 買う / 買い / Je viens d'acheter ces chaussures, hier.
+- 先月日本に来た（ばかり）で、まだ日本語がよく分かりません。 / ながら / まで / しか / Je suis arrivé au Japon le mois dernier seulement, je ne comprends pas encore bien le japonais.
+- 弟は毎日ゲーム（ばかり）しています。勉強しません。 / しか / ながら / ごろ / Mon petit frère ne fait que jouer toute la journée. Il n'étudie pas.
+- 休みの日は（寝て）ばかりいます。 / 寝る / 寝た / 寝 / Les jours de repos, je ne fais que dormir.
+
+# sou-da-apparence | 〜そうだ (apparence) | 4 | avoir l'air
+= V-ます (sans ます) / い-adj sans い / な-adj + そうだ
+Ce que l'on déduit en regardant. いい devient よさそう, ない devient なさそう.
+! おいしい : pour l'apparence, on enlève le い ; おいしいだ : pour l'apparence, on enlève le い ; おいしく : pour l'apparence, on enlève le い ; 降る : 降るそうです veut dire « il paraît que » ; 降って : そう suit ici la forme en ます sans ます ; 降った : 降ったそうです veut dire « il paraît qu'il a plu » ; 落ちて : そう suit ici la forme en ます sans ます ; 落ちよう : そう suit ici la forme en ます sans ます ; 落ちろ : そう suit ici la forme en ます sans ます ; いい : いい devient よさ devant そう ; いさ : いい devient よさ devant そう ; よ : いい devient よさ devant そう ; 泣いて : そう suit ici la forme en ます sans ます ; 泣こう : そう suit ici la forme en ます sans ます ; 泣け : そう suit ici la forme en ます sans ます
+- わあ、（おいし）そうなケーキですね。 / おいしい / おいしいだ / おいしく / Oh, ce gâteau a l'air délicieux.
+- 危ない！荷物が（落ち）そうですよ。 / 落ちて / 落ちよう / 落ちろ / Attention ! Le bagage va tomber.
+- この辞書は（よさ）そうですね。買いましょう。 / いい / いさ / よ / Ce dictionnaire a l'air bien. Achetons-le.
+- 女の子は今にも（泣き）そうな顔をしていました。 / 泣いて / 泣こう / 泣け / La fillette avait l'air d'être sur le point de pleurer.
+
+# sou-da-ouidire | 〜そうだ (on dit que) | 4 | il paraît que
+= Phrase simple + そうだ
+Rapporte une information. La source se donne avec によると.
+! 降るだ : un verbe ne prend pas だ ; 降って : そうだ suit ici une forme simple ; 降ろう : そうだ suit ici une forme simple ; 元気に : devant そうだ rapporté, il faut だ ; 元気な : devant そうだ rapporté, il faut だ ; 元気の : devant そうだ rapporté, il faut だ ; に : il manque よると pour donner la source ; について : « au sujet de » ; のために : « pour » ou « à cause de » ; と : « avec » ; 結婚し : そうだ suit ici une forme simple ; 結婚して : そうだ suit ici une forme simple ; 結婚しよう : そうだ suit ici une forme simple
+- 天気予報によると、明日は雨が（降る）そうです。 / 降って / 降るだ / 降ろう / D'après la météo, il va pleuvoir demain.
+- 母の手紙によると、祖母は（元気だ）そうです。 / 元気に / 元気な / 元気の / D'après la lettre de ma mère, ma grand-mère va bien.
+- ニュース（によると）、昨日大きい地震があったそうです。 / について / のために / までに / D'après les informations, il y a eu un gros séisme hier.
+- 山田さんは来年（結婚する）そうです。友だちから聞きました。 / 結婚し / 結婚して / 結婚しよう / Il paraît que Yamada se marie l'an prochain. Je le tiens d'un ami.
+
+# you-da | 〜ようだ、〜みたいだ | 4 | on dirait que, comme
+= Phrase simple / Nom の + ようだ ／ Nom / phrase + みたいだ
+Déduction à partir d'indices, ou comparaison. みたい est plus parlé et suit le nom directement.
+! 留守 : un nom prend の devant ようだ ; 留守だ : un nom prend の devant ようだ ; 留守に : un nom prend の devant ようだ ; 夢の : みたい suit directement le nom ; 夢な : みたい suit directement le nom ; 夢だ : みたい suit directement le nom ; ような : seulement devant un nom ; ようの : la forme n'existe pas ; ようだ : termine une phrase ; いて : ようだ suit une forme simple ; いよう : ようだ suit une forme simple ; いれば : ようだ suit une forme simple ; いった : ne va pas ici, le bruit est constaté maintenant
+- 部屋の電気が消えています。山田さんは（留守の）ようです。 / 留守 / 留守だ / 留守に / La lumière est éteinte. On dirait que Yamada est absent.
+- 試験に合格しました。（夢）みたいです。 / 夢の / 夢な / 夢だ / J'ai réussi l'examen. On dirait un rêve.
+- リーさんは日本人の（ように）上手に日本語を話します。 / ような / ようだ / ようの / Lee parle aussi bien japonais qu'un Japonais.
+- となりの部屋に、だれか（いる）ようです。声が聞こえます。 / いて / いよう / いれば / On dirait qu'il y a quelqu'un dans la pièce d'à côté. J'entends des voix.
+
+# hazu | 〜はずだ | 4 | cela devrait être
+= Phrase simple / な-adj な / Nom の + はずだ
+Attente fondée sur une raison solide. はずがない : « c'est impossible ».
+! つもり : intention d'une personne, pas une déduction ; まま : « en restant dans cet état » ; ところ : « sur le point de » ; ながら : « tout en faisant » ; 着いて : はず suit une forme simple ; 着き : はず suit une forme simple ; 着こう : はず suit une forme simple ; 休み : un nom prend の devant はず ; 休みだ : un nom prend の devant はず ; 休みに : un nom prend の devant はず ; ないで : はず suit ici la forme simple ; なくて : はず suit ici la forme simple ; なければ : はず suit ici la forme simple
+- 昨日荷物を送りましたから、明日（着く）はずです。 / 着いて / 着き / 着こう / J'ai envoyé le colis hier, il devrait arriver demain.
+- 今日は月曜日ですから、美術館は（休みの）はずです。 / 休み / 休みだ / 休みに / On est lundi, le musée devrait être fermé.
+- 荷物は十時に出ましたから、もうすぐ着く（はず）です。 / つもり / まま / ながら / Le colis est parti à dix heures, il devrait bientôt arriver.
+- 田中さんは旅行中だから、今日の会議には（来ない）はずです。 / 来なくて / 来ないで / 来なければ / Tanaka est en voyage, il ne devrait pas venir à la réunion d'aujourd'hui.
+! 来なくて : はず suit une forme simple ; 来ないで : はず suit une forme simple ; 来なければ : はず suit une forme simple
+
+# kamoshirenai | 〜かもしれない、〜だろう | 4 | peut-être, sans doute
+= Phrase simple / な-adj / Nom + かもしれない / だろう / でしょう
+かもしれない : possible, pas sûr. だろう et でしょう : probable. Pas de だ après un nom.
+! 雨だ : pas de だ devant かもしれない ; 雨の : le nom suit directement かもしれない ; 雨な : le nom suit directement かもしれない ; 来て : かもしれない suit une forme simple ; 来よう : かもしれない suit une forme simple ; 来ます : かもしれない suit une forme simple, pas la forme polie ; なりません : ne suit pas かも ; いけません : ne suit pas かも ; ありません : ne suit pas かも ; 寒く : でしょう suit la forme simple ; 寒くて : でしょう suit la forme simple ; 寒いだ : un adjectif en い ne prend pas だ
+- 空が暗いですね。午後は（雨）かもしれません。 / 雨だ / 雨の / 雨な / Le ciel est sombre. Il pleuvra peut-être cet après-midi.
+- 田中さんは忙しいから、パーティーに（来ない）かもしれません。 / 来なくて / 来ないで / 来なければ / Tanaka est occupé, il ne viendra peut-être pas à la fête.
+! 来なくて : かもしれない suit une forme simple ; 来ないで : かもしれない suit une forme simple ; 来なければ : かもしれない suit une forme simple
+- 道がこんでいるから、少し遅れるかも（しれません）。 / なりません / いけません / ありません / Il y a des embouteillages, je serai peut-être un peu en retard.
+- 北海道は、今とても（寒い）でしょう。 / 寒く / 寒くて / 寒いだ / Il doit faire très froid à Hokkaidō en ce moment.
+
+# ka-dou-ka | 〜か、〜かどうか | 4 | si oui ou non, question indirecte
+= Phrase simple + かどうか ／ Interrogatif + phrase simple + か
+Sans mot interrogatif : かどうか. Avec un mot interrogatif : か seul.
+! か : sans mot interrogatif, on attend かどうか ; かどうか : après un mot interrogatif, か suffit ; のに : « bien que » ; まで : « jusqu'à » ; ように : « pour que » ; と : cite une phrase, ne pose pas de question ; 本当だ : pas de だ devant かどうか ; 本当の : pas de の devant かどうか ; 本当に : « vraiment », il faut le nom seul ; 始まって : la question indirecte prend une forme simple ; 始まり : la question indirecte prend une forme simple ; 始まろう : la question indirecte prend une forme simple
+- 明日、田中さんが来る（かどうか）、分かりません。 / ほど / ながら / ように / Je ne sais pas si Tanaka viendra demain.
+- 会議が何時に（始まる）か、教えてください。 / 始まって / 始まり / 始まろう / Dites-moi à quelle heure commence la réunion.
+- その話が（本当）かどうか、調べてみます。 / 本当だ / 本当の / 本当に / Je vais vérifier si cette histoire est vraie.
+- かぎをどこに置いた（か）、忘れてしまいました。 / かどうか / のに / ように / J'ai oublié où j'ai mis la clé.
+
+# to-iu | 〜という、〜と思う | 4 | appelé, penser que
+= Nom + という + Nom ／ Phrase simple + と思う / と言う
+という donne un nom. と思う suit une phrase à la forme simple, avec だ après un nom.
+! をいう : le nom que l'on donne prend と ; のいう : le nom que l'on donne prend と ; にいう : le nom que l'on donne prend と ; 便利 : il manque だ devant と思います ; 便利な : devant と思います, il faut だ ; 便利の : devant と思います, il faut だ ; を : le contenu de la pensée prend と ; に : le contenu de la pensée prend と ; が : le contenu de la pensée prend と ; 来て : と思う suit une forme simple ; 来 : と思う suit une forme simple ; 来れば : と思う suit une phrase complète
+- 「さくら」（という）レストランを知っていますか。 / をいう / のいう / にいう / Connaissez-vous un restaurant appelé « Sakura » ?
+- この辞書はとても（便利だ）と思います。 / 便利 / 便利な / 便利の / Je trouve ce dictionnaire très pratique.
+- 明日は雨が降らない（と）思います。 / を / に / が / Je pense qu'il ne pleuvra pas demain.
+- 山田さんはもうすぐ（来る）と思います。 / 来て / 来 / 来れば / Je pense que Yamada va bientôt arriver.
+
+# potentiel | 〜られる、〜える (potentiel) | 4 | pouvoir
+= う-verbe : え + る、る-verbe : られる、する → できる、来る → 来られる
+Capacité ou possibilité. L'objet prend souvent が.
+! 読まれます : c'est le passif ; 読みれます : la forme potentielle de 読む est 読める ; 読むれます : la forme potentielle de 読む est 読める ; 起きえません : la forme potentielle de 起きる est 起きられる ; 起けません : la forme potentielle de 起きる est 起きられる ; 起きりません : la forme potentielle de 起きる est 起きられる ; 行かれる : c'est surtout le passif ou la politesse, le potentiel est 行ける ; 行きれる : la forme potentielle de 行く est 行ける ; 行くれる : la forme potentielle de 行く est 行ける ; 行けられる : la forme potentielle de 行く est 行ける, sans られ ; 泳ぎれます : la forme potentielle de 泳ぐ est 泳げる ; 泳ぐれます : la forme potentielle de 泳ぐ est 泳げる ; 泳げられます : la forme potentielle de 泳ぐ est 泳げる, sans られ ; 読められます : la forme potentielle de 読む est 読める, sans られ
+- リサさんは漢字がたくさん（読めます）。 / 読みれます / 読むれます / 読められます / Lisa sait lire beaucoup de kanji.
+- 夜遅く寝たので、朝早く（起きられません）でした。 / 起きえません / 起けません / 起きりません / Je me suis couché tard, je n'ai pas pu me lever tôt.
+- 明日のパーティーに（行ける）かどうか、まだ分かりません。 / 行きれる / 行くれる / 行けられる / Je ne sais pas encore si je pourrai aller à la fête demain.
+- 兄は一キロも（泳げます）。 / 泳ぎれます / 泳ぐれます / 泳げられます / Mon grand frère peut nager un kilomètre entier.
+
+# passif | 〜られる (passif) | 4 | être fait par
+= う-verbe : あ + れる、る-verbe : られる、する → される、来る → 来られる
+Celui qui agit prend に. Le japonais l'emploie aussi pour un événement subi.
+! しかりました : c'est la mère qui gronderait ; しかれました : forme potentielle, « a pu gronder » ; しからせました : causatif, « a fait gronder » ; を : celui qui agit prend に ; が : celui qui agit prend に ; で : celui qui agit prend に ; 建ちられました : la forme passive de 建てる est 建てられる ; 建てれました : la forme passive de 建てる est 建てられる ; 建てました : actif, il faudrait dire qui a construit ; 建てさせました : causatif, « a fait construire » ; 踏みました : c'est moi qui aurais marché sur le pied ; 踏めました : forme potentielle, « a pu marcher dessus » ; 踏ませました : causatif, « a fait marcher dessus »
+- 宿題を忘れて、先生に（しかられました）。 / しかりました / しかれました / しからせました / J'ai oublié mes devoirs et je me suis fait gronder par le professeur.
+- 私は弟（に）ケーキを食べられてしまいました。 / を / が / で / Mon petit frère a mangé mon gâteau.
+- このお寺は、五百年前に（建てられました）。 / 建てました / 建てさせました / 建てれました / Ce temple a été construit il y a cinq cents ans.
+- 電車の中で、知らない人に足を（踏まれました）。 / 踏みました / 踏めました / 踏みられました / Dans le train, un inconnu m'a marché sur le pied.
+! 踏みられました : la forme passive de 踏む est 踏まれる ; 踏みました : c'est moi qui aurais marché, et 人に ne conviendrait pas
+
+# causatif | 〜させる | 4 | faire faire, laisser faire
+= う-verbe : あ + せる、る-verbe : させる、する → させる、来る → 来させる
+Obliger ou autoriser. させてください demande la permission de faire soi-même.
+! 食べられます : passif ou potentiel, « être mangé » ou « pouvoir manger » ; 食べらせます : la forme causative de 食べる est 食べさせる ; 食べせます : la forme causative de 食べる est 食べさせる ; 行きさせました : la forme causative de 行く est 行かせる ; 行くさせました : la forme causative de 行く est 行かせる ; 行けました : potentiel, « a pu aller » ; 帰られて : passif, on demande ici une permission ; 帰りさせて : la forme causative de 帰る est 帰らせる ; 帰えて : la forme n'existe pas ; 習われて : passif ; 習いさせて : la forme causative de 習う est 習わせる ; 習えて : potentiel, « pouvoir apprendre »
+- 体にいいですから、母は子どもに野菜を（食べさせます）。 / 食べられます / 食べらせます / 食べせます / La mère fait manger des légumes à son enfant, car c'est bon pour la santé.
+- 父は弟を一人で買い物に（行かせました）。 / 行きさせました / 行くさせました / 行けました / Mon père a envoyé mon petit frère faire les courses seul.
+- 気分が悪いので、早く（帰らせて）ください。 / 帰られて / 帰りさせて / 帰えて / Je ne me sens pas bien, laissez-moi rentrer plus tôt s'il vous plaît.
+- 私は娘にピアノを（習わせて）います。 / 習われて / 習いさせて / 習えて / Je fais apprendre le piano à ma fille.
+
+# causatif-passif | 〜させられる | 4 | être obligé de faire
+= う-verbe : あ + される / せられる、る-verbe : させられる
+On est forcé par quelqu'un, à contrecœur. Celui qui oblige prend に.
+! 待たせました : c'est moi qui aurais fait attendre l'ami ; 待てました : potentiel, « a pu attendre » ; 待ちられました : la forme n'existe pas ; 食べさせました : c'est moi qui aurais fait manger la mère ; 食べせられました : la forme causative passive de 食べる est 食べさせられる ; 食べられさせました : l'ordre est させ puis られ ; を : celui qui oblige prend に ; が : celui qui oblige prend に, le sujet est la personne obligée ; で : celui qui oblige prend に ; 歌わせました : c'est moi qui aurais fait chanter le chef ; 歌えました : potentiel, « a pu chanter » ; 歌いられました : la forme n'existe pas
+- 友だちに一時間も（待たされました）。とても疲れました。 / 待たせました / 待てました / 待ちられました / Mon ami m'a fait attendre une heure entière. J'étais épuisé.
+- 子どものとき、母に、きらいな野菜を（食べさせられました）。 / 食べさせました / 食べせられました / 食べられさせました / Enfant, ma mère m'obligeait à manger des légumes que je détestais.
+- 私は先輩（に）重い荷物を持たされました。 / を / が / で / Mon aîné m'a fait porter un lourd bagage.
+- カラオケで部長に歌を（歌わされました）。はずかしかったです。 / 歌わせました / 歌えました / 歌いられました / Au karaoké, le chef m'a fait chanter. J'avais honte.
+
+# te-ageru-kureru | 〜てあげる、〜てくれる、〜てもらう | 4 | rendre service
+= V-て + あげる / くれる / もらう
+くれる : quelqu'un fait pour moi. もらう : j'obtiens que quelqu'un fasse, avec に. あげる : je fais pour un autre.
+! もらいました : la personne qui aide serait marquée par に, pas par が ; あげました : ne s'emploie pas quand le service est rendu à moi ; くれました : la personne qui aide serait le sujet, avec が ; おきました : « faire à l'avance » ; ありました : ne va pas avec un service rendu ; が : avec もらう, celui qui aide prend に ; を : avec もらう, celui qui aide prend に ; で : avec もらう, celui qui aide prend に ; 直し : もらう suit la forme en て ; 直す : もらう suit la forme en て ; 直した : もらう suit la forme en て
+- 道が分からないとき、親切な人が私に教えて（くれました）。 / もらいました / あげました / ありました / Quand j'étais perdu, une personne gentille m'a renseigné.
+- 私は山田さん（に）仕事を手伝ってもらいました。 / が / を / で / Je me suis fait aider par Yamada dans mon travail.
+- 先生に作文を（直して）もらいました。 / 直し / 直す / 直した / Le professeur a corrigé ma rédaction.
+- 私は弟に本を読んで（あげました）。弟はすぐ寝ました。 / くれました / ありました / なりました / J'ai lu un livre à mon petit frère. Il s'est vite endormi.
+! なりました : « devenir », ne suit pas la forme en て
+
+# te-itadakemasen-ka | 〜ていただけませんか | 4 | demande très polie
+= V-て + いただけませんか / くださいませんか / もらえませんか
+De la plus polie à la plus simple. Plus délicat que てください.
+! 教え : il faut la forme en て ; 教える : il faut la forme en て ; 教えた : il faut la forme en て ; いただきませんか : la demande se fait au potentiel, いただけませんか ; いただきましょうか : la demande se fait au potentiel, いただけませんか ; あげませんか : propose de rendre service à un autre ; くださりませんか : la forme correcte est くださいませんか ; くださいますか : poli aussi, mais ne suit pas ici ; さしあげませんか : le service irait à l'autre personne ; 貸し : il faut la forme en て ; 貸す : il faut la forme en て ; 貸した : il faut la forme en て ; おりませんか : ne demande pas un service ; ございませんか : « y a-t-il », ne demande pas un service ; まいりませんか : « ne viendrai-je pas », ne demande pas un service
+- すみませんが、駅へ行く道を（教えて）いただけませんか。 / 教え / 教える / 教えた / Excusez-moi, pourriez-vous m'indiquer le chemin de la gare ?
+- 先生、この作文を見て（いただけませんか）。 / いただきましょうか / さしあげませんか / ございませんか / Professeur, pourriez-vous regarder ma rédaction ?
+- その辞書を、ちょっと（貸して）くださいませんか。 / 貸し / 貸す / 貸した / Pourriez-vous me prêter ce dictionnaire un instant ?
+- すみません、窓を（閉めて）もらえませんか。 / 閉め / 閉める / 閉めた / Excusez-moi, pourriez-vous fermer la fenêtre ?
+! 閉め : il faut la forme en て ; 閉める : il faut la forme en て ; 閉めた : il faut la forme en て
+
+# yasui-nikui | 〜やすい、〜にくい、〜方 | 4 | facile à, difficile à, façon de
+= V-ます (sans ます) + やすい / にくい / 方
+Le résultat se conjugue comme un adjectif en い, ou comme un nom pour 方（かた）.
+! 書く : il faut la forme en ます sans ます ; 書いて : il faut la forme en ます sans ます ; 書いた : il faut la forme en ます sans ます ; 分かる : il faut la forme en ます sans ます ; 分かって : il faut la forme en ます sans ます ; 分かった : il faut la forme en ます sans ます ; 使う : il faut la forme en ます sans ます ; 使って : il faut la forme en ます sans ます ; 使った : il faut la forme en ます sans ます ; やすい : le mot est gros, donc difficile à manger ; すぎる : « trop », le sens et la forme ne vont pas ici ; たい : exprime un désir
+- このペンはとても（書き）やすいです。 / 書く / 書いて / 書いた / Ce stylo écrit très bien.
+- この説明は難しくて、（分かり）にくいです。 / 分かる / 分かって / 分かった / Cette explication est compliquée, difficile à comprendre.
+- この漢字の（読み方）を教えてください。 / 読む方 / 読んで方 / 読んだ方 / Apprenez-moi à lire ce kanji.
+! 読む方 : la façon de faire suit la forme en ます sans ます ; 読んで方 : la façon de faire suit la forme en ます sans ます ; 読んだ方 : « la personne qui a lu »
+- この機械は簡単で、だれでも（使い）やすいです。 / 使う / 使って / 使った / Cette machine est simple, facile à utiliser pour tout le monde.
+
+# sugiru | 〜すぎる | 4 | trop
+= V-ます (sans ます) / い-adj sans い / な-adj + すぎる
+すぎる se conjugue comme un verbe en る.
+! 食べて : すぎる suit la forme en ます sans ます ; 食べる : すぎる suit la forme en ます sans ます ; 食べた : すぎる suit la forme en ます sans ます ; 高い : l'adjectif perd son い devant すぎる ; 高く : l'adjectif perd son い devant すぎる ; 高くて : l'adjectif perd son い devant すぎる ; 静かな : l'adjectif en な se place directement devant すぎる ; 静かに : l'adjectif en な se place directement devant すぎる ; 静かだ : l'adjectif en な se place directement devant すぎる ; 飲む : すぎる suit la forme en ます sans ます ; 飲んで : すぎる suit la forme en ます sans ます ; 飲んだ : すぎる suit la forme en ます sans ます
+- （食べ）すぎて、おなかが痛いです。 / 食べて / 食べる / 食べた / J'ai trop mangé, j'ai mal au ventre.
+- このかばんは（高）すぎます。買えません。 / 高い / 高く / 高くて / Ce sac est trop cher. Je ne peux pas l'acheter.
+- ここは夜（静か）すぎて、少しこわいです。 / 静かな / 静かに / 静かだ / C'est trop calme la nuit ici, ça fait un peu peur.
+- 昨日はお酒を（飲み）すぎました。 / 飲む / 飲んで / 飲んだ / J'ai trop bu hier.
+
+# hajimeru-owaru | 〜始める、〜終わる、〜続ける、〜出す | 4 | commencer à, finir de, continuer à
+= V-ます (sans ます) + 始める / 終わる / 続ける / 出す
+出す marque un début soudain : 泣き出す.
+! 習って : il faut la forme en ます sans ます ; 習う : il faut la forme en ます sans ます ; 習った : il faut la forme en ます sans ます ; 読んで : il faut la forme en ます sans ます ; 読む : il faut la forme en ます sans ます ; 読んだ : il faut la forme en ます sans ます ; 歩いて : il faut la forme en ます sans ます ; 歩く : il faut la forme en ます sans ます ; 歩いた : il faut la forme en ます sans ます ; 泣いて : il faut la forme en ます sans ます ; 泣く : il faut la forme en ます sans ます ; 泣いた : il faut la forme en ます sans ます
+- 三か月前に、日本語を（習い）始めました。 / 習って / 習う / 習った / J'ai commencé à apprendre le japonais il y a trois mois.
+- その本を（読み）終わったら、貸してください。 / 読んで / 読む / 読んだ / Prête-moi ce livre quand tu l'auras fini.
+- 三時間も（歩き）続けて、足が痛くなりました。 / 歩いて / 歩く / 歩いた / J'ai marché trois heures d'affilée et j'ai eu mal aux pieds.
+- 赤ちゃんが急に（泣き）出しました。 / 泣いて / 泣く / 泣いた / Le bébé s'est soudain mis à pleurer.
+
+# aida-ni | 〜間、〜間に | 4 | pendant
+= V-ている / Nom の + 間 / 間に
+間 : pendant toute la durée. 間に : à un moment de cette durée.
+! 寝て : il manque いる devant 間に ; 寝た : 間に suit un état qui dure ; 寝よう : 間に suit un état qui dure ; 夏休み : il manque の devant 間 ; 夏休みに : un nom prend の devant 間 ; 夏休みな : un nom prend の devant 間 ; までに : « avant », pour une limite ; ながら : ne suit pas いる ici ; まで : « jusqu'à » ; ところ : « au moment de », ne relie pas ainsi ; 間は : pendant toute la durée, or un vol se fait à un moment ; ために : « pour » ou « à cause de »
+- 赤ちゃんが（寝ている）間に、掃除をしました。 / 寝て / 寝た / 寝よう / J'ai fait le ménage pendant que le bébé dormait.
+- （夏休みの）間、ずっと国に帰っていました。 / 夏休み / 夏休みに / 夏休みな / Je suis rentré au pays pendant toutes les vacances d'été.
+- 出かけている（間に）、どろぼうに入られました。 / ながら / まで / ほど / J'ai été cambriolé pendant que j'étais sorti.
+- 日本にいる（間に）、富士山に登りたいです。 / ながら / まで / ほど / Je veux monter au mont Fuji pendant que je suis au Japon.
+
+# made-ni | 〜まで、〜までに | 4 | jusqu'à, avant
+= Nom / V-る + まで ／ までに
+まで : l'action dure jusque-là. までに : elle se fait une fois, avant la limite.
+! まで : l'action durerait jusque-là, or elle se fait une seule fois ; までに : action faite une fois avant la limite, or ici elle dure ; ごろに : « vers », ne donne pas une limite ; あいだ : « pendant » ; ながら : « tout en faisant » ; しか : demande une négation ; ずつ : « chacun » ; ほど : « autant que »
+- レポートは金曜日（までに）出してください。 / まで / ながら / ほど / Rendez le rapport pour vendredi.
+- 昨日は夜十時（まで）、ずっと会社で働いていました。 / までに / しか / ずつ / Hier, j'ai travaillé au bureau jusqu'à dix heures du soir.
+- 子どもが帰ってくる（までに）、ケーキを作っておきます。 / ながら / しか / ほど / Je vais préparer le gâteau avant le retour des enfants.
+- 雨がやむ（まで）、ここで待ちましょう。 / までに / ながら / ずつ / Attendons ici jusqu'à ce que la pluie s'arrête.
+
+# shika-nai | 〜しか〜ない | 4 | ne… que
+= Nom / quantité + しか + négation
+Insiste sur le peu. Le verbe est négatif, mais le sens est affirmatif.
+! だけ : va avec un verbe affirmatif ici ; ばかり : « ne faire que », avec un verbe affirmatif ; でも : « même », ou « par exemple » ; ずつ : « chacun » ; まで : « jusqu'à » ; あります : しか demande une négation ; ありました : しか demande une négation ; あるでしょう : しか demande une négation ; 分かります : しか demande une négation ; 分かりました : しか demande une négation ; 分かるでしょう : しか demande une négation
+- 財布の中に百円（しか）ありません。何も買えません。 / ずつ / でも / まで / Je n'ai que cent yens dans mon portefeuille. Je ne peux rien acheter.
+- 時間がないので、五分しか（ありません）。 / あります / ありました / あるでしょう / Le temps manque, il n'y a que cinq minutes.
+- 昨日は三時間（しか）寝ませんでした。今日は眠いです。 / でも / ずつ / より / Je n'ai dormi que trois heures hier. J'ai sommeil aujourd'hui.
+- 私は日本語しか（分かりません）。 / 分かります / 分かりました / 分かるでしょう / Je ne comprends que le japonais.
+
+# hodo-nai | 〜ほど〜ない | 4 | pas autant que
+= A は B ほど + négation
+B l'emporte sur A. C'est l'inverse de より.
+! より : « plus que », ne va pas avec cette négation ; だけ : « seulement » ; ぐらいの : il faut un nom ensuite ; までに : « avant », pour une limite ; 寒いです : ほど demande ici une négation ; 寒かったです : ほど demande ici une négation ; 寒くて : la phrase n'est pas finie ; ながら : « tout en faisant » ; しか : « rien que », change le sens et ne compare pas ; 難しいです : ほど demande ici une négation ; 難しかったです : ほど demande ici une négation ; 難しくて : la phrase n'est pas finie
+- 今年の冬は、去年（ほど）寒くないです。 / だけ / までに / ながら / Cet hiver est moins froid que celui de l'an dernier.
+- 東京は北海道ほど（寒くないです）。 / 寒いです / 寒かったです / 寒くて / Il fait moins froid à Tokyo qu'à Hokkaidō.
+- 私は兄（ほど）背が高くありません。 / までに / ながら / だけ / Je ne suis pas aussi grand que mon frère.
+- 試験は、思ったほど（難しくなかったです）。 / 難しいです / 難しかったです / 難しくて / L'examen était moins difficile que je ne le pensais.
+
+# te-hoshii | 〜てほしい、〜がる | 4 | vouloir que quelqu'un fasse
+= Personne + に + V-て + ほしい ／ adj de sentiment sans い + がる
+Désir envers une autre personne. がる décrit ce qu'un autre montre : ほしがる, 食べたがる.
+! 来る : ほしい suit la forme en て ; 来た : ほしい suit la forme en て ; 来 : ほしい suit la forme en て ; を : la personne dont on attend l'action prend に ; が : la personne dont on attend l'action prend に ; で : la personne dont on attend l'action prend に ; ほしいがって : on enlève le い devant がる ; ほしくて : décrit son propre désir, et ne va pas avec を et います ; ほしい : décrit son propre désir ; ほしいで : la forme n'existe pas ; やめる : ほしい suit la forme en て ; やめた : ほしい suit la forme en て ; やめ : ほしい suit la forme en て
+- 誕生日のパーティーに、みんなに（来て）ほしいです。 / 来る / 来た / 来 / Je voudrais que tout le monde vienne à ma fête d'anniversaire.
+- 私は母（に）元気でいてほしいです。 / を / で / へ / Je souhaite que ma mère reste en bonne santé.
+! へ : la personne dont on attend l'action prend に
+- 弟は新しい自転車を（ほしがって）います。 / ほしいがって / ほしくて / ほしいで / Mon petit frère a envie d'un nouveau vélo.
+- 体に悪いから、父にたばこを（やめて）ほしいです。 / やめる / やめた / やめ / C'est mauvais pour la santé, je voudrais que mon père arrête de fumer.
+
+# nasai | 〜なさい、impératif, 〜な | 4 | ordre, interdiction
+= V-ます (sans ます) + なさい ／ え ou ろ ／ V-る + な
+なさい : parent ou professeur. L'impératif et な sont très directs, ou se lisent sur un panneau.
+! 寝て : なさい suit la forme en ます sans ます ; 寝る : なさい suit la forme en ます sans ます ; 寝ない : なさい suit la forme en ます sans ます ; 入りな : l'interdiction suit la forme du dictionnaire ; 入って : demande de faire, contraire du sens voulu ; 入れ : ordre d'entrer, contraire du sens voulu ; 頑張り : l'ordre de 頑張る est 頑張れ ; 頑張ら : forme incomplète, elle appelle ない ; 頑張る : simple forme du dictionnaire, sans ordre ; 答える : なさい suit la forme en ます sans ます ; 答えて : なさい suit la forme en ます sans ます ; 答えた : なさい suit la forme en ます sans ます
+- もう十時ですよ。早く（寝）なさい。 / 寝て / 寝る / 寝ない / Il est déjà dix heures. Allez, au lit.
+- 「立入禁止」は、ここに（入るな）という意味です。 / 入りな / 入って / 入れ / « 立入禁止 » veut dire qu'il est interdit d'entrer ici.
+- もう少しだ。（頑張れ）！ / 頑張り / 頑張ら / 頑張った / Encore un peu. Tiens bon !
+! 頑張った : passé, ne pousse pas à continuer
+- 次の質問に（答え）なさい。 / 答える / 答えて / 答えた / Répondez à la question suivante.
+
+# keigo-respect | お〜になる、いらっしゃる | 4 | respect envers l'autre
+= お + V-ます (sans ます) + になる ／ verbes spéciaux
+Élève l'autre personne : いらっしゃる, 召し上がる, おっしゃる, ご覧になる. Jamais pour soi.
+! します : お〜する est humble, pour ses propres actions ; いたします : humble, « faire » ; まいります : humble, pour ses propres déplacements ; いただきます : humble, pour soi ; 召し上がります : respect, pour l'autre ; 申しました : humble, pour ses propres paroles ; いただきました : humble, pour soi ; まいりました : humble, « aller » ou « venir » ; お帰りにしました : la forme est お〜になる ; お帰りしました : お〜する est humble ; お帰って : la forme est お帰りになる ; お帰りました : la forme est お帰りになる
+- 先生は、もう（お帰りになりました）。 / お帰りにしました / お帰りしました / お帰りました / Le professeur est déjà rentré.
+- 「先生は今どちらですか。」「先生は研究室に（いらっしゃいます）。」 / いたします / まいります / いただきます / « Où est le professeur ? » « Il est dans son bureau. »
+- 先生は「明日は休みだ」と（おっしゃいました）。 / 申しました / いただきました / まいりました / Le professeur a dit que demain était un jour de congé.
+- お客様は何を（召し上がりますか）。 / いただきますか / 申しますか / まいりますか / Que désirez-vous manger ?
+! いただきますか : humble, pour soi ; 申しますか : humble, « dire » ; まいりますか : humble, « aller » ou « venir »
+
+# keigo-humble | お〜する、いたす | 4 | modestie pour soi
+= お + V-ます (sans ます) + する / いたす ／ verbes spéciaux
+Abaisse ses propres actions faites pour l'autre : まいる, 申す, うかがう, 拝見する, いただく.
+! お持ちになります : respect, pour l'action de l'autre ; お持って : la forme est お持ちする ; お持ちなさいます : respect, pour l'action de l'autre ; おっしゃいます : respect, pour les paroles de l'autre ; いらっしゃいます : respect, pour l'autre ; 召し上がります : respect, pour l'autre ; ご覧になりました : respect, pour l'action de l'autre ; いらっしゃいました : respect, pour l'autre ; 召し上がりました : respect, pour l'autre ; なさいます : respect, pour l'action de l'autre ; くださいます : l'autre me donnerait ; お持ちくださいます : c'est l'autre qui porterait
+- 重そうですね。私がその荷物を（お持ちします）。 / お持ちになります / お持ちなさいます / お持ちくださいます / Ça a l'air lourd. Je porte votre bagage.
+- はじめまして。私は田中と（申します）。 / おっしゃいます / いらっしゃいます / 召し上がります / Enchanté. Je m'appelle Tanaka.
+- 先生のお手紙を（拝見しました）。ありがとうございました。 / ご覧になりました / いらっしゃいました / 召し上がりました / J'ai lu votre lettre, professeur. Merci beaucoup.
+- 明日、私がご連絡（いたします）。 / なさいます / くださいます / いらっしゃいます / Je vous contacterai demain.
+
+# n-desu | 〜んです、〜のです | 4 | explication
+= Phrase simple + んです、な-adj / Nom + なんです
+Donne ou demande une explication sur la situation. Très courant à l'oral.
+! 痛く : んです suit une forme simple ; 痛いな : un adjectif en い suit directement んです ; 痛いだ : un adjectif en い ne prend pas だ ; 病気だ : devant んです, だ devient な ; 病気の : devant んです, un nom prend な ; 病気 : il manque な devant んです ; した : il faut dire どうしたんですか en entier ; 遅れて : んです suit une forme simple ; 遅れ : んです suit une forme simple ; 遅れました : んです suit une forme simple, pas la forme polie ; 行きます : んです suit une forme simple, pas la forme polie ; 行って : んです suit une forme simple ; 行き : んです suit une forme simple
+- 「どうしたんですか。」「頭が（痛い）んです。」 / 痛く / 痛いな / 痛いだ / « Que se passe-t-il ? » « J'ai mal à la tête. »
+- 山田さんは今日来ません。（病気な）んです。 / 病気だ / 病気の / 病気 / Yamada ne vient pas aujourd'hui. C'est qu'il est malade.
+- すみません。バスが来なくて、（遅れた）んです。 / 遅れて / 遅れ / 遅れました / Désolé. Si je suis en retard, c'est que le bus n'est pas venu.
+- 大きい荷物ですね。どこへ（行く）んですか。 / 行きます / 行って / 行き / C'est un gros bagage. Où allez-vous ?
+
+# connecteurs | それで、それに、そのうえ、すると | 4 | relier deux phrases
+= Phrase。+ connecteur、+ phrase
+それで : c'est pourquoi. それに : en plus. すると : et alors, aussitôt. ところが : mais, contre toute attente.
+! ところが : « mais », la suite surprendrait ; それに : « en plus », ajoute une idée de même sens ; それで : « c'est pourquoi », donne une conséquence ; けれども : « mais », oppose les deux phrases ; または : « ou bien » ; たとえば : « par exemple » ; なぜなら : « car », annoncerait une cause ; しかし : « mais », oppose les deux phrases
+- 昨日はとても寒かったです。（それで）、かぜをひいてしまいました。 / しかし / または / たとえば / Il faisait très froid hier. C'est pourquoi j'ai pris froid.
+- このアパートは駅から近いです。（それに）、家賃も安いです。 / しかし / なぜなら / または / Cet appartement est près de la gare. En plus, le loyer est bas.
+- ボタンを押しました。（すると）、ドアが開きました。 / たとえば / または / なぜなら / J'ai appuyé sur le bouton. Alors la porte s'est ouverte.
+- 天気予報は晴れでした。（ところが）、午後から雨が降りました。 / それで / たとえば / または / La météo annonçait du beau temps. Pourtant, il a plu dès l'après-midi.

@@ -1,0 +1,69 @@
+import type { Entree, Reglages } from '../logique/types'
+import type { Progression } from './progression'
+
+/** Ce que la synchronisation attend du serveur. */
+export interface Distant {
+  /** Identifiant du compte connecté, ou null. */
+  utilisateur(): Promise<string | null>
+  /** Ajoute des réponses. Une réponse déjà présente est ignorée. */
+  envoyer(utilisateur: string, entrees: Entree[]): Promise<void>
+  /** Réponses dont le numéro est supérieur à `apres`, dans l'ordre. Liste vide quand il n'y en a plus. */
+  recevoir(apres: number): Promise<{ entrees: Entree[]; curseur: number }>
+  lireReglages(): Promise<Reglages | null>
+  ecrireReglages(utilisateur: string, r: Reglages): Promise<void>
+}
+
+export type ResultatSynchro =
+  | { etat: 'ok'; recues: number; envoyees: number }
+  | { etat: 'deconnecte' }
+  | { etat: 'autre_compte' }
+  | { etat: 'erreur'; message: string }
+
+const PAQUET = 500
+/** On relit un peu en arrière : deux appareils peuvent écrire au même moment. */
+const MARGE = 200
+/** À augmenter quand le journal accepte de nouveaux types : l'appareil relit alors ce que son ancienne version avait ignoré. */
+export const VERSION_JOURNAL = 3
+
+export async function synchroniser(p: Progression, distant: Distant): Promise<ResultatSynchro> {
+  try {
+    const moi = await distant.utilisateur()
+    if (!moi) return { etat: 'deconnecte' }
+    const proprietaire = await p.base.lireMeta<string>('proprietaire')
+    if (proprietaire && proprietaire !== moi) return { etat: 'autre_compte' }
+    if (!proprietaire) await p.base.ecrireMeta('proprietaire', moi)
+
+    let envoyees = 0
+    for (;;) {
+      const lot = await p.base.journal.where('envoye').equals(0).limit(PAQUET).toArray()
+      if (!lot.length) break
+      await distant.envoyer(moi, lot.map(({ envoye: _, ...e }) => e))
+      await p.base.journal.where('id').anyOf(lot.map((e) => e.id)).modify({ envoye: 1 })
+      envoyees += lot.length
+    }
+
+    let recues = 0
+    if ((await p.base.lireMeta<number>('versionJournal')) !== VERSION_JOURNAL) await p.base.ecrireMeta('curseur', 0)
+    let curseur = (await p.base.lireMeta<number>('curseur')) ?? 0
+    let apres = Math.max(0, curseur - MARGE)
+    for (;;) {
+      const r = await distant.recevoir(apres)
+      if (r.curseur <= apres) break
+      recues += await p.fusionner(r.entrees, 1)
+      apres = r.curseur
+      if (apres > curseur) await p.base.ecrireMeta('curseur', (curseur = apres))
+    }
+    await p.base.ecrireMeta('versionJournal', VERSION_JOURNAL)
+
+    const la = await distant.lireReglages()
+    const ici = p.etat.reglages
+    if (la && la.modifieLe > ici.modifieLe) await p.poserReglages(la)
+    else if (Date.parse(ici.modifieLe) > 0 && (!la || ici.modifieLe > la.modifieLe)) await distant.ecrireReglages(moi, ici)
+
+    await p.recompter()
+    return { etat: 'ok', recues, envoyees }
+  } catch (e) {
+    await p.recompter().catch(() => {})
+    return { etat: 'erreur', message: String((e as { message?: unknown } | null)?.message ?? 'Erreur inconnue') }
+  }
+}

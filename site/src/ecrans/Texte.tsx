@@ -1,0 +1,46 @@
+const JAPONAIS = /([\u3000-\u30ff\u3400-\u9fff\uff00-\uffef]+)/
+
+/** Texte français avec du japonais dedans : chaque passage japonais reçoit sa langue, pour les bons caractères sur iPhone. */
+export function Texte({ children }: { children: string }) {
+  return <>{children.split(JAPONAIS).map((t, i) => (i % 2 ? <span key={i} lang="ja">{t}</span> : t))}</>
+}
+
+/** Texte japonais d'une question : 【…】 devient le mot visé, （　） le trou, ｛全部|ぜんぶ｝ un mot avec sa lecture au-dessus. */
+export function Japonais({ children }: { children: string }) {
+  return (
+    <>
+      {children.split(/(【.+?】|（　）|＿＿|★|〔\d〕|｛.+?｝)/).map((t, i) => {
+        if (t.startsWith('【')) return <mark key={i} data-role="cible"><Japonais>{t.slice(1, -1)}</Japonais></mark>
+        if (t.startsWith('｛')) {
+          const [mot, lecture] = t.slice(1, -1).split('|')
+          return <ruby key={i}>{mot}<rp>（</rp><rt>{lecture}</rt><rp>）</rp></ruby>
+        }
+        if (t.startsWith('〔')) return <span key={i} data-role="autre-trou">{t}</span>
+        if (t === '（　）' || t === '＿＿') return <span key={i} data-role="trou" role="img" aria-label="trou">{t}</span>
+        if (t === '★') return <span key={i} data-role="etoile" role="img" aria-label="place à trouver">{t}</span>
+        return t
+      })}
+    </>
+  )
+}
+
+export function Phrase({ children }: { children: string }) {
+  return <p data-role="phrase" lang="ja"><Japonais>{children}</Japonais></p>
+}
+
+/** Texte ou document à lire. Les lignes avec ｜ qui se suivent forment un tableau. */
+export function TexteALire({ children }: { children: string }) {
+  const parties: { tableau: boolean; lignes: string[] }[] = []
+  for (const l of children.split('\n')) {
+    const tableau = l.includes('｜')
+    if (parties.at(-1)?.tableau === tableau) parties.at(-1)!.lignes.push(l)
+    else parties.push({ tableau, lignes: [l] })
+  }
+  return (
+    <div data-role="texte" lang="ja">
+      {parties.map((p, i) => p.tableau
+        ? <table key={i}><tbody>{p.lignes.map((l, j) => <tr key={j}>{l.split('｜').map((c, k) => <td key={k}><Japonais>{c}</Japonais></td>)}</tr>)}</tbody></table>
+        : <p key={i}><Japonais>{p.lignes.join('\n')}</Japonais></p>)}
+    </div>
+  )
+}

@@ -1,0 +1,160 @@
+import 'fake-indexeddb/auto'
+import { beforeAll, beforeEach, describe, expect, it } from 'vitest'
+import { Base } from '../src/donnees/base'
+import { Progression } from '../src/donnees/progression'
+import { synchroniser, type Distant } from '../src/donnees/synchro'
+import { cleEcoute, cleLire, creerCalcul, type Rejouer } from '../src/logique/cartes'
+import type { Entree, Reglages } from '../src/logique/types'
+import { entree, JOUR, T0, uuid } from './outils'
+
+let rejouer: Rejouer
+let n = 0
+beforeAll(async () => { rejouer = await creerCalcul() })
+const ouvrir = (nom = `t${++n}`) => Progression.ouvrir(new Base(nom), rejouer)
+const M = 'mot:犬|いぬ'
+const rep = (p: Progression, resultat: Entree['resultat'], element = M) => p.ajouter({ bloc: uuid(), typeBloc: 'revisions', element, resultat, duree: 1234.5 })
+
+class Serveur {
+  lignes: { numero: number; user: string; e: Entree }[] = []
+  reglages = new Map<string, Reglages>()
+  coupures = 0
+  page = 3
+  pour(user: string | null): Distant {
+    return {
+      utilisateur: async () => user,
+      envoyer: async (u, entrees) => {
+        for (const e of entrees) if (!this.lignes.some((l) => l.user === u && l.e.id === e.id)) this.lignes.push({ numero: this.lignes.length + 1, user: u, e })
+        // Le serveur a tout reçu, mais la réponse se perd.
+        if (this.coupures-- > 0) throw new Error('Réseau coupé')
+      },
+      recevoir: async (apres) => {
+        const l = this.lignes.filter((x) => x.user === user && x.numero > apres).slice(0, this.page)
+        return { entrees: l.map((x) => x.e), curseur: l.length ? l[l.length - 1].numero : apres }
+      },
+      lireReglages: async () => this.reglages.get(user!) ?? null,
+      ecrireReglages: async (u, r) => { this.reglages.set(u, r) },
+    }
+  }
+}
+
+describe('sur l’appareil', () => {
+  it('garde chaque réponse, même si le bloc est abandonné', async () => {
+    const p = await ouvrir('garde')
+    await rep(p, 'su'); await rep(p, 'rate')
+    const q = await ouvrir('garde')
+    expect(q.etat.journal).toHaveLength(2)
+    expect(q.etat.cartes).toEqual(p.etat.cartes)
+    expect(q.etat.aEnvoyer).toBe(2)
+    expect(q.appareil).toBe(p.appareil)
+  })
+  it('exporte puis importe à l’identique, sans doublon', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su'); await rep(p, 'difficile', 'mot:猫|ねこ'); await p.changerReglages({ objectif: 3 })
+    const q = await ouvrir()
+    expect(await q.importer(p.exporter())).toBe(2)
+    expect(await q.importer(p.exporter())).toBe(0)
+    expect(q.etat.cartes).toEqual(p.etat.cartes)
+    expect(q.etat.reglages.objectif).toBe(3)
+  })
+  it('enregistre une faute et la carte qu’elle marque ensemble, ou rien', async () => {
+    const p = await ouvrir()
+    const bloc = { bloc: uuid(), typeBloc: 'questions' as const, duree: 10 }
+    await p.ajouter({ ...bloc, element: 'q:a', resultat: 'faux' }, { ...bloc, element: M, resultat: 'rate' })
+    expect([...p.etat.cartes.keys()]).toEqual([M])
+    expect([p.etat.journal.length, p.etat.aEnvoyer]).toEqual([2, 2])
+    await expect(p.ajouter({ ...bloc, element: 'q:a', resultat: 'faux' }, { ...bloc, element: M, resultat: 'juste' })).rejects.toThrow('invalide')
+    expect(await p.base.journal.count()).toBe(2)
+  })
+  it('refuse un fichier abîmé sans rien changer', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su')
+    const avant = p.etat
+    const bon = JSON.parse(p.exporter())
+    const mauvais = ['{', 'null', '[]', '{}', JSON.stringify({ ...bon, version: 9 }),
+      JSON.stringify({ ...bon, journal: [entree(M, 'su', T0), { ...entree(M, 'su', T0), date: 'hier' }] }),
+      JSON.stringify({ ...bon, journal: [entree(M, 'su', T0), { ...entree(M, 'su', T0), resultat: 'x' }] }),
+      JSON.stringify({ ...bon, reglages: { objectif: -1 } })]
+    for (const m of mauvais) await expect(p.importer(m)).rejects.toThrow('Rien n’a été modifié')
+    expect(p.etat).toBe(avant)
+    expect(await p.base.journal.count()).toBe(1)
+  })
+  it('crée la carte à l’oreille quand le mot tient 7 jours', async () => {
+    const p = await ouvrir()
+    await p.fusionner([entree(M, 'su', T0), entree(M, 'su', T0 + 5 * JOUR)], 0)
+    expect(p.etat.cartes.get(cleLire('犬|いぬ'))!.intervalle).toBeGreaterThanOrEqual(7)
+    expect(p.etat.cartes.get(cleEcoute('犬|いぬ'))!.etat).toBe('a_ecouter')
+  })
+})
+
+describe('synchronisation', () => {
+  let s: Serveur
+  beforeEach(() => { s = new Serveur() })
+
+  it('réunit deux appareils qui ont travaillé hors ligne', async () => {
+    const mac = await ouvrir(), tel = await ouvrir()
+    await rep(mac, 'su'); await rep(tel, 'rate'); await rep(mac, 'su'); await rep(tel, 'su', 'mot:猫|ねこ')
+    for (const p of [mac, tel, mac]) expect((await synchroniser(p, s.pour('moi'))).etat).toBe('ok')
+    expect(mac.etat.journal).toHaveLength(4)
+    expect(mac.etat.cartes).toEqual(tel.etat.cartes)
+    expect([mac.etat.aEnvoyer, tel.etat.aEnvoyer]).toEqual([0, 0])
+  })
+  it('reprend après une coupure sans compter deux fois', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su'); await rep(p, 'su')
+    s.coupures = 1
+    expect(await synchroniser(p, s.pour('moi'))).toEqual({ etat: 'erreur', message: 'Réseau coupé' })
+    expect(p.etat.aEnvoyer).toBe(2)
+    expect((await synchroniser(p, s.pour('moi'))).etat).toBe('ok')
+    expect([s.lignes.length, p.etat.journal.length, p.etat.aEnvoyer]).toEqual([2, 2, 0])
+  })
+  it('reçoit tout quand il y a plusieurs pages', async () => {
+    const a = await ouvrir(), b = await ouvrir()
+    for (let i = 0; i < 10; i++) await rep(a, 'su', `mot:${i}|a`)
+    await synchroniser(a, s.pour('moi'))
+    expect(await synchroniser(b, s.pour('moi'))).toEqual({ etat: 'ok', recues: 10, envoyees: 0 })
+    expect(await synchroniser(b, s.pour('moi'))).toEqual({ etat: 'ok', recues: 0, envoyees: 0 })
+  })
+  it('refuse de mélanger deux comptes', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su')
+    await synchroniser(p, s.pour('moi'))
+    await rep(p, 'su')
+    expect(await synchroniser(p, s.pour('autre'))).toEqual({ etat: 'autre_compte' })
+    expect(s.lignes.filter((l) => l.user === 'autre')).toEqual([])
+    expect(p.etat.journal).toHaveLength(2)
+    await p.effacer()
+    expect((await synchroniser(p, s.pour('autre'))).etat).toBe('ok')
+    expect(p.etat.journal).toEqual([])
+  })
+  it('ne fait rien sans connexion au compte', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su')
+    expect(await synchroniser(p, s.pour(null))).toEqual({ etat: 'deconnecte' })
+    expect(p.etat.aEnvoyer).toBe(1)
+  })
+  it('garde le réglage le plus récent', async () => {
+    const a = await ouvrir(), b = await ouvrir()
+    await a.changerReglages({ objectif: 4 })
+    await synchroniser(a, s.pour('moi')); await synchroniser(b, s.pour('moi'))
+    expect(b.etat.reglages.objectif).toBe(4)
+    await new Promise((r) => setTimeout(r, 5))
+    await b.changerReglages({ objectif: 1 })
+    await synchroniser(b, s.pour('moi')); await synchroniser(a, s.pour('moi'))
+    expect(a.etat.reglages.objectif).toBe(1)
+  })
+  it('relit tout après une mise à jour du site, pour retrouver ce que l’ancienne version ignorait', async () => {
+    const a = await ouvrir(), b = await ouvrir()
+    s.page = 1000
+    for (let i = 0; i < 300; i++) await rep(a, 'su', `mot:${i}|a`)
+    await synchroniser(a, s.pour('moi'))
+    // L'ancienne version avançait son curseur sans garder les réponses inconnues.
+    await b.base.ecrireMeta('curseur', 300)
+    expect(await synchroniser(b, s.pour('moi'))).toEqual({ etat: 'ok', recues: 300, envoyees: 0 })
+    expect(await b.base.lireMeta('curseur')).toBe(300)
+  })
+  it('un appareil neuf n’écrase pas les réglages du compte', async () => {
+    const a = await ouvrir()
+    await synchroniser(a, s.pour('moi'))
+    expect(s.reglages.size).toBe(0)
+  })
+})

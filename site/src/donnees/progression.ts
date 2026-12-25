@@ -1,0 +1,153 @@
+import { baseDe, carteEcouteInitiale, cleEcoute, estGrammaire, motDe, type Carte, type Rejouer } from '../logique/cartes'
+import { lireEntree, lireReglages } from '../logique/entree'
+import { estQuestion } from '../logique/questions'
+import { REGLAGES_DEPART, type Entree, type Reglages } from '../logique/types'
+import type { Base } from './base'
+
+const FORMAT = 'jlpt-progression'
+
+export interface Etat {
+  journal: Entree[]
+  cartes: Map<string, Carte>
+  reglages: Reglages
+  aEnvoyer: number
+}
+
+/** Tient la progression en mémoire, l'enregistre sur l'appareil et prévient les écrans. */
+export class Progression {
+  private parElement = new Map<string, Entree[]>()
+  private ids = new Set<string>()
+  private abonnes = new Set<() => void>()
+  etat: Etat = { journal: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0 }
+
+  private constructor(readonly base: Base, private rejouer: Rejouer, readonly appareil: string) {}
+
+  static async ouvrir(base: Base, rejouer: Rejouer): Promise<Progression> {
+    let appareil = await base.lireMeta<string>('appareil')
+    if (!appareil) {
+      appareil = crypto.randomUUID()
+      await base.ecrireMeta('appareil', appareil)
+    }
+    const p = new Progression(base, rejouer, appareil)
+    await p.recharger()
+    return p
+  }
+
+  abonner = (f: () => void) => {
+    this.abonnes.add(f)
+    return () => { this.abonnes.delete(f) }
+  }
+  lire = () => this.etat
+
+  private publier(plus: Partial<Etat>) {
+    this.etat = { ...this.etat, ...plus }
+    this.abonnes.forEach((f) => f())
+  }
+
+  /** Relit l'appareil : utile quand un autre onglet a ajouté des réponses. */
+  async recharger(): Promise<void> {
+    const reglages = lireReglages(await this.base.lireMeta('reglages')) ?? REGLAGES_DEPART
+    const lignes = await this.base.journal.toArray()
+    this.integrer(lignes.map(({ envoye: _, ...e }) => e))
+    this.publier({ reglages })
+    await this.recompter()
+  }
+
+  /** Ajoute des entrées en mémoire et recalcule seulement les cartes concernées. */
+  private integrer(entrees: Entree[]) {
+    const neuves = entrees.filter((e) => !this.ids.has(e.id) && this.ids.add(e.id))
+    if (!neuves.length) return
+    const touches = new Set<string>()
+    for (const e of neuves) {
+      // Une question n'a pas de carte : ses résultats se lisent dans le journal.
+      if (!e.element || estQuestion(e.element)) continue
+      const l = this.parElement.get(e.element)
+      if (l) l.push(e)
+      else this.parElement.set(e.element, [e])
+      touches.add(baseDe(e.element))
+    }
+    const cartes = new Map(this.etat.cartes)
+    for (const base of touches) {
+      const lire = this.rejouer(base, this.parElement.get(base) ?? [])
+      if (lire) cartes.set(lire.cle, lire)
+      if (estGrammaire(base)) continue
+      const mot = motDe(base)
+      const ecoute = this.rejouer(cleEcoute(mot), this.parElement.get(cleEcoute(mot)) ?? [])
+        ?? (lire?.ecouteDepuis != null ? carteEcouteInitiale(mot, lire.ecouteDepuis) : null)
+      if (ecoute) cartes.set(ecoute.cle, ecoute)
+    }
+    this.publier({ journal: [...this.etat.journal, ...neuves], cartes })
+  }
+
+  /** Enregistre une réponse et ses effets. Ils sont sur l'appareil quand la promesse se termine. */
+  async ajouter(...reponses: Omit<Entree, 'id' | 'appareil' | 'date'>[]): Promise<void> {
+    const date = new Date().toISOString()
+    const entrees = reponses.map((e) => lireEntree({ ...e, id: crypto.randomUUID(), appareil: this.appareil, date, duree: Math.round(e.duree) }))
+    if (entrees.some((e) => e === null)) throw new Error('Réponse invalide')
+    // Tout ou rien : une faute et la carte qu'elle marque ne peuvent pas être séparées.
+    await this.base.transaction('rw', this.base.journal, () => this.base.journal.bulkAdd((entrees as Entree[]).map((e) => ({ ...e, envoye: 0 as const }))))
+    this.integrer(entrees as Entree[])
+    this.publier({ aEnvoyer: this.etat.aEnvoyer + entrees.length })
+  }
+
+  /** Réunit des entrées venues d'ailleurs, sans jamais remplacer celles qui existent. */
+  async fusionner(entrees: Entree[], envoye: 0 | 1): Promise<number> {
+    const neuves = await this.base.transaction('rw', this.base.journal, async () => {
+      const uniques = [...new Map(entrees.map((e) => [e.id, e])).values()]
+      const la = await this.base.journal.bulkGet(uniques.map((e) => e.id))
+      const n = uniques.filter((_, i) => !la[i])
+      await this.base.journal.bulkAdd(n.map((e) => ({ ...e, envoye })))
+      if (envoye === 1) await this.base.journal.where('id').anyOf(uniques.filter((_, i) => la[i]?.envoye === 0).map((e) => e.id)).modify({ envoye: 1 })
+      return n
+    })
+    this.integrer(neuves)
+    await this.recompter()
+    return neuves.length
+  }
+
+  async recompter(): Promise<void> {
+    this.publier({ aEnvoyer: await this.base.journal.where('envoye').equals(0).count() })
+  }
+
+  async changerReglages(r: Partial<Omit<Reglages, 'modifieLe'>>): Promise<void> {
+    await this.poserReglages({ ...this.etat.reglages, ...r, modifieLe: new Date().toISOString() })
+  }
+
+  async poserReglages(r: Reglages): Promise<void> {
+    const propre = lireReglages(r)
+    if (!propre) throw new Error('Réglage invalide')
+    await this.base.ecrireMeta('reglages', propre)
+    this.publier({ reglages: propre })
+  }
+
+  exporter(): string {
+    return JSON.stringify({ format: FORMAT, version: 1, exporteLe: new Date().toISOString(), reglages: this.etat.reglages, journal: this.etat.journal })
+  }
+
+  /** Vérifie tout le fichier avant de toucher à quoi que ce soit. */
+  async importer(texte: string): Promise<number> {
+    let d: unknown
+    try { d = JSON.parse(texte) } catch { throw new Error('Ce fichier n’est pas lisible. Rien n’a été modifié.') }
+    const f = d as { format?: unknown; version?: unknown; journal?: unknown; reglages?: unknown } | null
+    if (f?.format !== FORMAT || f.version !== 1 || !Array.isArray(f.journal)) throw new Error('Ce fichier ne vient pas de ce site. Rien n’a été modifié.')
+    const journal = f.journal.map(lireEntree)
+    const reglages = lireReglages(f.reglages)
+    if (!reglages || journal.some((e) => e === null)) throw new Error('Ce fichier est abîmé. Rien n’a été modifié.')
+    const n = await this.fusionner(journal as Entree[], 0)
+    if (reglages.modifieLe > this.etat.reglages.modifieLe) await this.poserReglages(reglages)
+    return n
+  }
+
+  /** Efface la progression de cet appareil. Ce qui est dans le compte n'est pas touché. */
+  async effacer(): Promise<void> {
+    await this.base.transaction('rw', this.base.journal, this.base.meta, async () => {
+      await this.base.journal.clear()
+      await this.base.meta.where('cle').anyOf('reglages', 'proprietaire', 'curseur', 'versionJournal').delete()
+    })
+    this.parElement.clear()
+    this.ids.clear()
+    this.etat = { journal: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0 }
+    await this.recharger()
+  }
+}
+

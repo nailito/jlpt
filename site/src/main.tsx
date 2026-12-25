@@ -1,0 +1,30 @@
+import { StrictMode } from 'react'
+import './style.css'
+import { createRoot } from 'react-dom/client'
+import { Base } from './donnees/base'
+import { Progression } from './donnees/progression'
+import { Application } from './ecrans/Application'
+import { creerCalcul } from './logique/cartes'
+import type { FicheKanji, Mot, PointGrammaire, Question } from './logique/types'
+
+const racine = createRoot(document.getElementById('racine')!)
+
+async function charger<T>(nom: string): Promise<T> {
+  const r = await fetch(`${import.meta.env.BASE_URL}contenu/${nom}.json`)
+  if (!r.ok) throw new Error(`${nom} : ${r.status}`)
+  return r.json()
+}
+
+try {
+  racine.render(<p role="status">Chargement…</p>)
+  const [mots, kanji, grammaire, questions, rejouer] = await Promise.all([
+    charger<Mot[]>('mots'), charger<Record<string, FicheKanji>>('kanji'), charger<PointGrammaire[]>('grammaire'), charger<Question[]>('questions'), creerCalcul(),
+  ])
+  const progression = await Progression.ouvrir(new Base(), rejouer)
+  // Demande au navigateur de ne pas effacer les données quand la place manque.
+  void navigator.storage?.persist?.()
+  racine.render(<StrictMode><Application progression={progression} mots={mots} kanji={kanji} grammaire={grammaire} questions={questions} /></StrictMode>)
+} catch (e) {
+  console.error(e)
+  racine.render(<><p role="alert">Le site n’a pas pu s’ouvrir. Ta progression n’a pas été modifiée.</p><button type="button" onClick={() => location.reload()}>Réessayer</button></>)
+}

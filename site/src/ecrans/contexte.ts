@@ -1,0 +1,81 @@
+import { createContext, useContext, useEffect, useState, useSyncExternalStore } from 'react'
+import type { Contexte } from '../logique/blocs'
+import type { FicheKanji, Mot, PointGrammaire, Question } from '../logique/types'
+import type { Progression } from '../donnees/progression'
+import type { ResultatSynchro } from '../donnees/synchro'
+
+export type EtatSynchro = ResultatSynchro | { etat: 'non_configure' } | { etat: 'en_cours' }
+
+export interface Application {
+  progression: Progression
+  mots: Mot[]
+  motsParId: Map<string, Mot>
+  kanji: Record<string, FicheKanji>
+  grammaire: PointGrammaire[]
+  grammaireParId: Map<string, PointGrammaire>
+  questions: Question[]
+  questionsParId: Map<string, Question>
+  synchro: EtatSynchro
+  synchroniserMaintenant: () => Promise<void>
+  /** Voix japonaise de l'appareil, ou null. */
+  voix: SpeechSynthesisVoice | null
+  sansSon: boolean
+  changerSansSon: (v: boolean) => void
+}
+
+export const ContexteApplication = createContext<Application | null>(null)
+
+export function useApplication(): Application {
+  const a = useContext(ContexteApplication)
+  if (!a) throw new Error('Contexte absent')
+  return a
+}
+
+export const useProgression = () => {
+  const { progression } = useApplication()
+  return useSyncExternalStore(progression.abonner, progression.lire)
+}
+
+/** Heure actuelle, rafraîchie chaque minute et au retour sur la page. */
+export function useMaintenant(): Date {
+  const [t, setT] = useState(() => new Date())
+  useEffect(() => {
+    const f = () => setT(new Date())
+    const id = setInterval(f, 60_000)
+    document.addEventListener('visibilitychange', f)
+    return () => { clearInterval(id); document.removeEventListener('visibilitychange', f) }
+  }, [])
+  return t
+}
+
+/** Voix japonaise de l'appareil, ou null. La liste arrive parfois après le chargement. */
+export function useChargerVoix(): SpeechSynthesisVoice | null {
+  const [voix, setVoix] = useState<SpeechSynthesisVoice | null>(null)
+  useEffect(() => {
+    if (!('speechSynthesis' in window)) return
+    const f = () => {
+      const l = speechSynthesis.getVoices().filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith('ja'))
+      setVoix(l.find((v) => v.localService) ?? l[0] ?? null)
+    }
+    f()
+    speechSynthesis.addEventListener?.('voiceschanged', f)
+    return () => speechSynthesis.removeEventListener?.('voiceschanged', f)
+  }, [])
+  return voix
+}
+
+export function parler(texte: string, voix: SpeechSynthesisVoice) {
+  speechSynthesis.cancel()
+  const u = new SpeechSynthesisUtterance(texte)
+  u.voice = voix
+  u.lang = 'ja-JP'
+  speechSynthesis.speak(u)
+}
+
+export function useContexteBloc(): Contexte {
+  const { mots, grammaire, questions, sansSon, voix } = useApplication()
+  const { cartes, journal } = useProgression()
+  return { maintenant: useMaintenant(), mots, grammaire, questions, cartes, journal, son: voix !== null && !sansSon, audio: !sansSon }
+}
+
+export const pluriel = (n: number, un: string, plusieurs: string) => `${n} ${n < 2 ? un : plusieurs}`

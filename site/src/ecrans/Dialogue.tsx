@@ -1,0 +1,58 @@
+import { useEffect, useRef, useState } from 'react'
+
+/** Lecteur d'un dialogue. Le fichier est lu en entier d'abord : il marche ainsi hors ligne, iPhone compris. */
+export function Dialogue({ nom, uneFois, passer }: { nom: string; uneFois: boolean; passer: () => void }) {
+  const [etat, setEtat] = useState<'charge' | 'pret' | 'joue' | 'fini' | 'erreur'>('charge')
+  const [essai, setEssai] = useState(0)
+  const son = useRef<HTMLAudioElement | null>(null)
+
+  useEffect(() => {
+    let url = ''
+    let actif = true
+    setEtat('charge')
+    fetch(`${import.meta.env.BASE_URL}contenu/audio/${nom}.mp3`)
+      .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.blob() })
+      .then((b) => {
+        if (!actif) return
+        url = URL.createObjectURL(b)
+        const a = new Audio(url)
+        a.onended = () => setEtat('fini')
+        a.onerror = () => setEtat('erreur')
+        son.current = a
+        setEtat('pret')
+      })
+      .catch(() => { if (actif) setEtat('erreur') })
+    return () => {
+      actif = false
+      if (son.current) { son.current.onerror = null; son.current.pause() }
+      son.current = null
+      if (url) URL.revokeObjectURL(url)
+    }
+  }, [nom, essai])
+
+  const jouer = () => {
+    if (!son.current) return
+    son.current.currentTime = 0
+    setEtat('joue')
+    son.current.play().catch(() => setEtat('erreur'))
+  }
+
+  if (etat === 'erreur') {
+    return (
+      <div data-role="dialogue" data-etat="erreur">
+        <p role="alert">Le dialogue ne se lance pas.</p>
+        <button type="button" onClick={() => setEssai((n) => n + 1)}>Réessayer</button>{' '}
+        <button type="button" onClick={passer}>Passer, à faire plus tard</button>
+      </div>
+    )
+  }
+  const bloque = etat === 'charge' || etat === 'joue' || (etat === 'fini' && uneFois)
+  return (
+    <div data-role="dialogue" data-etat={etat}>
+      <button type="button" data-role="ecouter" disabled={bloque} onClick={jouer}>
+        {{ charge: 'Chargement…', pret: 'Écouter', joue: 'Écoute en cours', fini: uneFois ? 'Écouté' : 'Réécouter' }[etat]}
+      </button>
+      {uneFois && etat === 'pret' && <p>Une seule écoute, comme à l’examen.</p>}
+    </div>
+  )
+}

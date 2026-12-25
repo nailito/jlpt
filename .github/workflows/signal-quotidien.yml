@@ -1,0 +1,45 @@
+# Garde Supabase actif, en général : l'offre gratuite met en pause un projet trop peu utilisé.
+# Si cette action échoue, GitHub envoie un e-mail : c'est aussi une alerte.
+name: Signal quotidien
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  signal:
+    # Rien à garder actif tant que Supabase n'est pas relié.
+    if: vars.SUPABASE_URL != ''
+    runs-on: ubuntu-latest
+    steps:
+      - name: Écrire la date dans Supabase
+        env:
+          URL: ${{ vars.SUPABASE_URL }}
+          CLE: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          for i in 1 2 3; do
+            curl --fail-with-body -sS --retry 3 --max-time 30 -X POST "$URL/rest/v1/rpc/signaler" \
+              -H "apikey: $CLE" -H 'Content-Type: application/json' -d '{}'
+            echo
+            sleep 5
+          done
+
+      # GitHub coupe les tâches planifiées d'un dépôt public après 60 jours sans activité.
+      - name: Choisir si la date est aussi enregistrée dans le dépôt
+        id: jour
+        if: always()
+        run: if [ "$(date -u +%u)" = 1 ]; then echo "lundi=oui" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v7
+        if: always() && steps.jour.outputs.lundi == 'oui'
+      - name: Enregistrer la date
+        if: always() && steps.jour.outputs.lundi == 'oui'
+        run: |
+          date -u +%F > .github/dernier-signal.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .github/dernier-signal.txt
+          git diff --cached --quiet || { git commit -m 'Signal hebdomadaire' && git push; }

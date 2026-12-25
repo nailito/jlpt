@@ -1,0 +1,217 @@
+import type { Contexte, Element } from './blocs'
+import { comparer, empreinte } from './cartes'
+import { jourDe } from './jours'
+import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types'
+
+export const cleQuestion = (id: string) => `q:${id}`
+export const estQuestion = (cle: string) => cle.startsWith('q:')
+export const idQuestion = (cle: string) => cle.slice(2)
+
+export type Cause = 'mot' | 'kanji' | 'grammaire' | 'comprehension' | 'ecoute'
+export const CAUSES: Cause[] = ['mot', 'kanji', 'grammaire', 'comprehension', 'ecoute']
+const CAUSE: Record<TypeQuestion, Cause> = {
+  contexte: 'mot', paraphrase: 'mot', usage: 'mot', lecture_kanji: 'kanji', orthographe: 'kanji',
+  forme: 'grammaire', ordre: 'grammaire', texte_trous: 'grammaire',
+  lecture: 'comprehension', lecture_courte: 'comprehension', lecture_moyenne: 'comprehension', lecture_info: 'comprehension',
+  ecoute: 'ecoute', ecoute_tache: 'ecoute', ecoute_points: 'ecoute', ecoute_expression: 'ecoute', ecoute_reponse: 'ecoute',
+}
+export const causeDe = (q: Question) => CAUSE[q.type]
+const aEcouter = (q: Question) => causeDe(q) === 'ecoute'
+
+export type Competence = 'vocabulaire' | 'grammaire' | 'lecture' | 'ecoute'
+export const COMPETENCES: Competence[] = ['vocabulaire', 'grammaire', 'lecture', 'ecoute']
+const COMPETENCE: Record<Cause, Competence> = { mot: 'vocabulaire', kanji: 'vocabulaire', grammaire: 'grammaire', comprehension: 'lecture', ecoute: 'ecoute' }
+
+/** Un bloc a surtout un type, complété par le suivant. */
+const DU_PREMIER_TYPE = 5
+const PAR_BLOC = 8
+const MINIMUM = 5
+const DERNIERES = 20
+/** Questions d'une série d'erreurs. Un texte ou un dialogue prend plus de temps. */
+export const SERIE: Record<Cause, number> = { mot: 8, kanji: 8, grammaire: 8, comprehension: 3, ecoute: 5 }
+/** Types à lire ou à écouter : leur bloc, et le nombre de textes ou de dialogues pour tenir en trois minutes. */
+const TEXTES: Partial<Record<TypeQuestion, { bloc: 'lecture' | 'ecoute'; nombre: number }>> = {
+  lecture_courte: { bloc: 'lecture', nombre: 2 }, lecture_moyenne: { bloc: 'lecture', nombre: 1 },
+  lecture_info: { bloc: 'lecture', nombre: 1 }, texte_trous: { bloc: 'lecture', nombre: 1 },
+  ecoute_tache: { bloc: 'ecoute', nombre: 2 }, ecoute_points: { bloc: 'ecoute', nombre: 2 },
+  ecoute_expression: { bloc: 'ecoute', nombre: 5 }, ecoute_reponse: { bloc: 'ecoute', nombre: 5 },
+}
+/** Réponses regardées pour dire si une partie est prête, et parts de réussite demandées. */
+export const REPONSES_PRET = 40
+const SEUIL_FRAGILE = 0.5
+const SEUIL_PRET = 0.7
+/** Avant ce délai, on se souvient de la réponse : la question ne mesure plus rien. */
+const OUBLI = 30 * 86_400_000
+/** Part de bonnes réponses à partir de laquelle un niveau est solide. */
+const SEUIL_SOLIDE = 2 / 3
+/** Jours différents de réussite avant qu'une faute quitte le carnet. */
+const REUSSITES = 2
+
+interface Historique { reponses: Map<string, Entree[]>; douteuses: Set<string> }
+const cache = new WeakMap<Entree[], Historique>()
+
+/** Réponses par question, de la plus ancienne à la plus récente, et questions signalées. */
+export function historique(journal: Entree[]): Historique {
+  const connu = cache.get(journal)
+  if (connu) return connu
+  const h: Historique = { reponses: new Map(), douteuses: new Set() }
+  for (const e of journal.filter((x) => estQuestion(x.element)).sort(comparer)) {
+    const id = idQuestion(e.element)
+    if (e.resultat === 'signale') h.douteuses.add(id)
+    else if (h.reponses.has(id)) h.reponses.get(id)!.push(e)
+    else h.reponses.set(id, [e])
+  }
+  cache.set(journal, h)
+  return h
+}
+
+/** Questions du test sans réponse, dans l'ordre. L'écoute attend en mode « Sans le son ». */
+export function questionsTest({ questions, journal, audio }: Contexte): Question[] {
+  const { reponses, douteuses } = historique(journal)
+  return questions.filter((q) => q.test && !douteuses.has(q.id) && (audio || !aEcouter(q)) && !reponses.get(q.id)?.some((e) => e.typeBloc === 'test'))
+}
+
+export interface LigneTest { niveau: 5 | 4 | 3; competence: Competence; justes: number; faites: number; total: number }
+
+/** Résultat du test par niveau et par compétence. Seule la première réponse compte. */
+export function resultatTest(questions: Question[], journal: Entree[]): LigneTest[] {
+  const { reponses, douteuses } = historique(journal)
+  return ([5, 4, 3] as const).flatMap((niveau) => COMPETENCES.map((competence) => {
+    const l = questions.filter((q) => q.test && q.niveau === niveau && COMPETENCE[causeDe(q)] === competence && !douteuses.has(q.id))
+    const premieres = l.map((q) => reponses.get(q.id)?.find((e) => e.typeBloc === 'test')).filter((e) => e !== undefined)
+    return { niveau, competence, justes: premieres.filter((e) => e.resultat === 'juste').length, faites: premieres.length, total: l.length }
+  }))
+}
+
+/** Plus haut niveau solide, en partant du N5 sans en sauter. Null tant que la compétence n'est pas finie. */
+export function niveauSolide(lignes: LigneTest[], competence: Competence): 5 | 4 | 3 | 'aucun' | null {
+  const l = lignes.filter((x) => x.competence === competence && x.total > 0)
+  if (!l.length || l.some((x) => x.faites < x.total)) return null
+  let res: 5 | 4 | 3 | 'aucun' = 'aucun'
+  for (const x of l) {
+    if (x.justes / x.total < SEUIL_SOLIDE) break
+    res = x.niveau
+  }
+  return res
+}
+
+/** Types à travailler : jamais vus d'abord, puis du plus faible au plus fort sur les dernières réponses. */
+function classerTypes(possibles: Question[], questions: Question[], { reponses, douteuses }: Historique): TypeQuestion[] {
+  const parType = new Map<TypeQuestion, Entree[]>()
+  for (const q of questions) {
+    const r = reponses.get(q.id)
+    if (r && !douteuses.has(q.id)) parType.set(q.type, [...(parType.get(q.type) ?? []), ...r])
+  }
+  const taux = (t: TypeQuestion) => {
+    const r = parType.get(t)?.sort(comparer).slice(-DERNIERES)
+    return r ? r.filter((e) => e.resultat === 'juste').length / r.length : -1
+  }
+  return [...new Set(possibles.map((q) => q.type))].map((t) => ({ t, taux: taux(t) })).sort((a, b) => a.taux - b.taux).map((x) => x.t)
+}
+
+/** Questions du bloc suivant : un type jamais vu, sinon le plus faible. Vide s'il n'y en a pas assez. */
+export function choisirQuestions({ questions, journal, cartes, maintenant }: Contexte): Question[] {
+  const { reponses, douteuses } = historique(journal)
+  const aujourdhui = jourDe(maintenant)
+  const derniere = (q: Question) => reponses.get(q.id)?.at(-1)?.date ?? ''
+  const possibles = questions.filter((q) => {
+    if (q.test || !q.lien || douteuses.has(q.id) || TEXTES[q.type]) return false
+    const etat = cartes.get(q.lien)?.etat
+    // Seulement ce qui a déjà été travaillé, et pas juste après la leçon.
+    if (!etat || etat === 'a_apprendre' || etat === 'apprise') return false
+    const d = derniere(q)
+    return !d || jourDe(new Date(d)) !== aujourdhui
+  })
+
+  const types = classerTypes(possibles, questions, historique(journal))
+  const choisies: Question[] = []
+  const liens = new Set<string>()
+  types.forEach((t, rang) => {
+    const file = possibles.filter((q) => q.type === t).sort((a, b) => (derniere(a) < derniere(b) ? -1 : derniere(a) > derniere(b) ? 1 : empreinte(a.id) - empreinte(b.id)))
+    for (const q of file) {
+      if (choisies.length >= (rang === 0 && types.length > 1 ? DU_PREMIER_TYPE : PAR_BLOC)) break
+      // Une question peut donner la réponse d'une autre sur le même mot.
+      if (liens.has(q.lien!)) continue
+      liens.add(q.lien!)
+      choisies.push(q)
+    }
+  })
+  return choisies.length >= MINIMUM ? choisies : []
+}
+
+/** Textes ou dialogues du bloc suivant, d'un seul type et avec toutes leurs questions restantes. */
+export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question[] {
+  const { questions, journal, maintenant, audio } = c
+  if (bloc === 'ecoute' && !audio) return []
+  // Le test de niveau d'abord, au moins pour cette partie.
+  if (questionsTest(c).some((q) => COMPETENCE[causeDe(q)] === bloc)) return []
+  const h = historique(journal)
+  const aujourdhui = jourDe(maintenant)
+  const derniere = (q: Question) => h.reponses.get(q.id)?.at(-1)?.date ?? ''
+  const possibles = questions.filter((q) => !q.test && TEXTES[q.type]?.bloc === bloc && !h.douteuses.has(q.id) && (!derniere(q) || jourDe(new Date(derniere(q))) !== aujourdhui))
+
+  const parId = new Map(questions.map((q) => [q.id, q]))
+  const precedente = journal.filter((e) => e.typeBloc === bloc && estQuestion(e.element)).sort(comparer).at(-1)
+  const typePrecedent = precedente && parId.get(idQuestion(precedente.element))?.type
+  const types = classerTypes(possibles, questions, h)
+  const type = types.find((t) => t !== typePrecedent) ?? types[0]
+  if (!type) return []
+
+  const groupes = new Map<string, Question[]>()
+  for (const q of possibles) if (q.type === type) groupes.set(q.groupe ?? q.id, [...(groupes.get(q.groupe ?? q.id) ?? []), q])
+  const plusAncienne = (l: Question[]) => l.map(derniere).sort()[0]
+  return [...groupes].map(([nom, l]) => ({ nom, l, date: plusAncienne(l) }))
+    .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : empreinte(a.nom) - empreinte(b.nom)))
+    .slice(0, TEXTES[type]!.nombre).flatMap((g) => g.l)
+}
+
+export type EtatPartie = 'trop_tot' | 'fragile' | 'pret'
+const ETATS: EtatPartie[] = ['trop_tot', 'fragile', 'pret']
+export interface Partie { competence: Competence; etat: EtatPartie; reponses: number; justes: number }
+
+/** Estimation par partie de l'examen, sur les dernières réponses au niveau visé. L'état global est celui de la partie la plus faible. */
+export function suisJePret(questions: Question[], journal: Entree[], niveau: 5 | 4 | 3): { parties: Partie[]; global: EtatPartie } {
+  const { reponses, douteuses } = historique(journal)
+  const parties = COMPETENCES.map((competence): Partie => {
+    const r = questions
+      .filter((q) => q.niveau === niveau && COMPETENCE[causeDe(q)] === competence && !douteuses.has(q.id))
+      .flatMap((q) => (reponses.get(q.id) ?? []).filter((e, i, l) => i === 0 || Date.parse(e.date) - Date.parse(l[i - 1].date) >= OUBLI))
+      .sort(comparer).slice(-REPONSES_PRET)
+    const justes = r.filter((e) => e.resultat === 'juste').length
+    const taux = justes / REPONSES_PRET
+    return { competence, reponses: r.length, justes, etat: r.length < REPONSES_PRET || taux < SEUIL_FRAGILE ? 'trop_tot' : taux < SEUIL_PRET ? 'fragile' : 'pret' }
+  })
+  return { parties, global: ETATS[Math.min(...parties.map((p) => ETATS.indexOf(p.etat)))] }
+}
+
+/** Lignes du journal pour une réponse. */
+export function effets(type: TypeBloc, q: Question, juste: boolean): { element: string; resultat: Resultat }[] {
+  if (type === 'grammaire') return [{ element: q.lien!, resultat: juste ? 'su' : 'rate' }]
+  const reponse = { element: cleQuestion(q.id), resultat: juste ? 'juste' : 'faux' } as const
+  // Une réussite peut être due au hasard : elle ne touche pas la carte.
+  return juste || !q.lien ? [reponse] : [reponse, { element: q.lien, resultat: 'rate' }]
+}
+
+export interface Erreur { question: Question; cause: Cause; reussites: number; refaiteAujourdhui: boolean }
+
+/** Carnet d'erreurs, la faute la plus ancienne d'abord. */
+export function erreurs(questions: Question[], journal: Entree[], maintenant: Date): Erreur[] {
+  const { reponses, douteuses } = historique(journal)
+  const res: (Erreur & { depuis: string })[] = []
+  for (const question of questions) {
+    const r = douteuses.has(question.id) ? undefined : reponses.get(question.id)
+    const faute = r?.findLastIndex((e) => e.resultat === 'faux') ?? -1
+    if (!r || faute < 0) continue
+    const jours = new Set(r.slice(faute + 1).map((e) => jourDe(new Date(e.date))))
+    if (jours.size < REUSSITES) res.push({ question, cause: causeDe(question), reussites: jours.size, refaiteAujourdhui: jours.has(jourDe(maintenant)), depuis: r[faute].date })
+  }
+  return res.sort((a, b) => (a.depuis < b.depuis ? -1 : 1)).map(({ depuis: _, ...e }) => e)
+}
+
+/** Série sur une seule cause. Refaire deux fois une faute le même jour ne la ferait pas sortir du carnet. */
+export function composerSerie(cause: Cause, { questions, journal, maintenant, audio }: Contexte): Element[] {
+  return erreurs(questions, journal, maintenant)
+    .filter((e) => e.cause === cause && !e.refaiteAujourdhui && (audio || !aEcouter(e.question)))
+    .slice(0, SERIE[cause])
+    .map((e) => ({ genre: 'qcm', cle: cleQuestion(e.question.id) }))
+}

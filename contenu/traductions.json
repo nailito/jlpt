@@ -1,0 +1,2288 @@
+{
+ "ああ|ああ": [
+  "ah !",
+  "comme ça"
+ ],
+ "会う|あう": [
+  "rencontrer",
+  "voir (quelqu'un)"
+ ],
+ "青|あお": [
+  "bleu"
+ ],
+ "青い|あおい": [
+  "bleu"
+ ],
+ "赤|あか": [
+  "rouge"
+ ],
+ "上げる|あげる": [
+  "lever",
+  "monter",
+  "donner"
+ ],
+ "足|あし": [
+  "pied",
+  "jambe"
+ ],
+ "あそこ|あそこ": [
+  "là-bas"
+ ],
+ "遊ぶ|あそぶ": [
+  "jouer",
+  "s'amuser"
+ ],
+ "あちら|あちら": [
+  "là-bas",
+  "par là-bas (poli)"
+ ],
+ "あっち|あっち": [
+  "là-bas",
+  "par là-bas"
+ ],
+ "厚い|あつい": [
+  "épais"
+ ],
+ "甘い|あまい": [
+  "sucré",
+  "doux",
+  "indulgent"
+ ],
+ "余り|あまり": [
+  "pas très (avec négation)",
+  "reste"
+ ],
+ "在る|ある": [
+  "être",
+  "se trouver (choses)"
+ ],
+ "有る|ある": [
+  "avoir",
+  "y avoir (choses)"
+ ],
+ "いいえ|いいえ": [
+  "non"
+ ],
+ "行く|いく": [
+  "aller"
+ ],
+ "いくら|いくら": [
+  "combien (prix)"
+ ],
+ "忙しい|いそがしい": [
+  "occupé"
+ ],
+ "一日|いちにち": [
+  "une journée"
+ ],
+ "一番|いちばん": [
+  "le plus",
+  "le premier",
+  "numéro un"
+ ],
+ "いつも|いつも": [
+  "toujours",
+  "d'habitude"
+ ],
+ "嫌|いや": [
+  "désagréable",
+  "détestable"
+ ],
+ "入口|いりぐち": [
+  "entrée"
+ ],
+ "居る|いる": [
+  "être",
+  "se trouver (êtres vivants)"
+ ],
+ "入れる|いれる": [
+  "mettre dans",
+  "faire entrer"
+ ],
+ "色|いろ": [
+  "couleur"
+ ],
+ "上|うえ": [
+  "dessus",
+  "au-dessus",
+  "haut"
+ ],
+ "薄い|うすい": [
+  "fin",
+  "pâle",
+  "léger (goût)"
+ ],
+ "上着|うわぎ": [
+  "veste",
+  "manteau"
+ ],
+ "絵|え": [
+  "dessin",
+  "image",
+  "tableau"
+ ],
+ "英語|えいご": [
+  "anglais (langue)"
+ ],
+ "大きい|おおきい": [
+  "grand",
+  "gros"
+ ],
+ "大勢|おおぜい": [
+  "beaucoup de gens"
+ ],
+ "置く|おく": [
+  "poser",
+  "mettre"
+ ],
+ "奥さん|おくさん": [
+  "épouse (de quelqu'un d'autre)",
+  "madame"
+ ],
+ "伯父さん|おじさん": [
+  "oncle",
+  "monsieur"
+ ],
+ "おじいさん|おじいさん": [
+  "grand-père",
+  "vieux monsieur"
+ ],
+ "お手洗い|おてあらい": [
+  "toilettes"
+ ],
+ "遅い|おそい": [
+  "lent",
+  "tard"
+ ],
+ "同じ|おなじ": [
+  "même",
+  "identique"
+ ],
+ "お兄さん|おにいさん": [
+  "grand frère"
+ ],
+ "お姉さん|おねえさん": [
+  "grande sœur"
+ ],
+ "伯母さん|おばさん": [
+  "tante",
+  "dame"
+ ],
+ "おばあさん|おばあさん": [
+  "grand-mère",
+  "vieille dame"
+ ],
+ "おまわりさん|おまわりさん": [
+  "policier",
+  "agent de police"
+ ],
+ "降りる|おりる": [
+  "descendre (d'un véhicule)"
+ ],
+ "終る|おわる": [
+  "finir",
+  "se terminer"
+ ],
+ "階段|かいだん": [
+  "escalier"
+ ],
+ "掛ける|かける": [
+  "accrocher",
+  "mettre (des lunettes)"
+ ],
+ "貸す|かす": [
+  "prêter"
+ ],
+ "方|かた": [
+  "personne (poli)",
+  "façon de faire"
+ ],
+ "カップ|カップ": [
+  "tasse"
+ ],
+ "家庭|かてい": [
+  "foyer",
+  "famille"
+ ],
+ "かばん|かばん": [
+  "sac",
+  "cartable"
+ ],
+ "かぶる|かぶる": [
+  "mettre, porter (sur la tête)"
+ ],
+ "火曜日|かようび": [
+  "mardi"
+ ],
+ "月曜日|げつようび": [
+  "lundi"
+ ],
+ "辛い|からい": [
+  "épicé",
+  "piquant"
+ ],
+ "軽い|かるい": [
+  "léger"
+ ],
+ "木|き": [
+  "arbre",
+  "bois"
+ ],
+ "切る|きる": [
+  "couper",
+  "raccrocher (téléphone)"
+ ],
+ "着る|きる": [
+  "porter",
+  "mettre (un vêtement)"
+ ],
+ "兄弟|きょうだい": [
+  "frères et sœurs"
+ ],
+ "嫌い|きらい": [
+  "qu'on n'aime pas",
+  "détesté"
+ ],
+ "下さい|ください": [
+  "s'il vous plaît",
+  "donnez-moi"
+ ],
+ "口|くち": [
+  "bouche"
+ ],
+ "曇り|くもり": [
+  "temps nuageux"
+ ],
+ "曇る|くもる": [
+  "se couvrir",
+  "devenir nuageux"
+ ],
+ "来る|くる": [
+  "venir"
+ ],
+ "結構|けっこう": [
+  "assez",
+  "bien",
+  "non merci (refus poli)"
+ ],
+ "元気|げんき": [
+  "en forme",
+  "énergique",
+  "santé"
+ ],
+ "交番|こうばん": [
+  "poste de police (de quartier)"
+ ],
+ "コート|コート": [
+  "manteau",
+  "court (de tennis)"
+ ],
+ "午前|ごぜん": [
+  "matin (avant midi)"
+ ],
+ "こちら|こちら": [
+  "par ici",
+  "ici",
+  "cette personne (poli)"
+ ],
+ "こっち|こっち": [
+  "par ici",
+  "ici"
+ ],
+ "コピーする|コピーする": [
+  "photocopier",
+  "copier"
+ ],
+ "こんな|こんな": [
+  "ce genre de",
+  "comme ceci"
+ ],
+ "さあ|さあ": [
+  "allez !",
+  "eh bien"
+ ],
+ "先|さき": [
+  "avant",
+  "devant",
+  "pointe"
+ ],
+ "作文|さくぶん": [
+  "rédaction"
+ ],
+ "差す|さす": [
+  "ouvrir (un parapluie)"
+ ],
+ "時間|じかん": [
+  "temps",
+  "heures (durée)"
+ ],
+ "質問|しつもん": [
+  "question"
+ ],
+ "下|した": [
+  "dessous",
+  "sous",
+  "bas"
+ ],
+ "閉まる|しまる": [
+  "se fermer",
+  "être fermé"
+ ],
+ "締める|しめる": [
+  "attacher",
+  "serrer"
+ ],
+ "写真|しゃしん": [
+  "photo"
+ ],
+ "十|じゅう": [
+  "dix"
+ ],
+ "十|とお": [
+  "dix (choses)"
+ ],
+ "丈夫|じょうぶ": [
+  "solide",
+  "robuste"
+ ],
+ "上手|じょうず": [
+  "doué",
+  "habile"
+ ],
+ "好き|すき": [
+  "qu'on aime",
+  "aimer bien"
+ ],
+ "少ない|すくない": [
+  "peu nombreux",
+  "peu"
+ ],
+ "少し|すこし": [
+  "un peu"
+ ],
+ "背|せい": [
+  "taille (d'une personne)"
+ ],
+ "狭い|せまい": [
+  "étroit",
+  "petit (espace)"
+ ],
+ "先生|せんせい": [
+  "professeur",
+  "docteur"
+ ],
+ "洗濯|せんたく": [
+  "lessive"
+ ],
+ "全部|ぜんぶ": [
+  "tout",
+  "en totalité"
+ ],
+ "そうして|そうして": [
+  "et puis",
+  "ainsi"
+ ],
+ "そちら|そちら": [
+  "par là",
+  "là, près de vous (poli)"
+ ],
+ "そっち|そっち": [
+  "par là",
+  "là, près de toi"
+ ],
+ "それ|それ": [
+  "cela",
+  "ça"
+ ],
+ "大丈夫|だいじょうぶ": [
+  "ça va",
+  "pas de problème"
+ ],
+ "大好き|だいすき": [
+  "qu'on adore",
+  "adorer"
+ ],
+ "大切|たいせつ": [
+  "important",
+  "précieux"
+ ],
+ "大変|たいへん": [
+  "pénible",
+  "difficile",
+  "très"
+ ],
+ "高い|たかい": [
+  "haut",
+  "cher",
+  "grand"
+ ],
+ "出す|だす": [
+  "sortir",
+  "envoyer",
+  "remettre"
+ ],
+ "立つ|たつ": [
+  "se lever",
+  "être debout"
+ ],
+ "建物|たてもの": [
+  "bâtiment",
+  "immeuble"
+ ],
+ "頼む|たのむ": [
+  "demander (un service)",
+  "commander"
+ ],
+ "卵|たまご": [
+  "œuf"
+ ],
+ "近く|ちかく": [
+  "près",
+  "à proximité"
+ ],
+ "茶碗|ちゃわん": [
+  "bol (à riz)"
+ ],
+ "丁度|ちょうど": [
+  "juste",
+  "exactement"
+ ],
+ "一日|ついたち": [
+  "le premier du mois"
+ ],
+ "使う|つかう": [
+  "utiliser",
+  "employer"
+ ],
+ "疲れる|つかれる": [
+  "se fatiguer",
+  "être fatigué"
+ ],
+ "次|つぎ": [
+  "suivant",
+  "prochain"
+ ],
+ "作る|つくる": [
+  "faire",
+  "fabriquer",
+  "préparer"
+ ],
+ "勤める|つとめる": [
+  "travailler (dans une entreprise)"
+ ],
+ "つまらない|つまらない": [
+  "ennuyeux",
+  "sans intérêt"
+ ],
+ "冷たい|つめたい": [
+  "froid (au toucher)"
+ ],
+ "出かける|でかける": [
+  "sortir",
+  "partir"
+ ],
+ "できる|できる": [
+  "pouvoir",
+  "savoir faire",
+  "être terminé"
+ ],
+ "出口|でぐち": [
+  "sortie"
+ ],
+ "でも|でも": [
+  "mais",
+  "pourtant"
+ ],
+ "出る|でる": [
+  "sortir",
+  "partir",
+  "apparaître"
+ ],
+ "天気|てんき": [
+  "temps (météo)",
+  "beau temps"
+ ],
+ "どうして|どうして": [
+  "pourquoi",
+  "comment"
+ ],
+ "どうぞ|どうぞ": [
+  "je vous en prie",
+  "allez-y"
+ ],
+ "どうも|どうも": [
+  "merci",
+  "vraiment"
+ ],
+ "どちら|どちら": [
+  "lequel (des deux)",
+  "où (poli)"
+ ],
+ "どっち|どっち": [
+  "lequel (des deux)"
+ ],
+ "どの|どの": [
+  "quel (parmi plusieurs)"
+ ],
+ "止まる|とまる": [
+  "s'arrêter"
+ ],
+ "どれ|どれ": [
+  "lequel (parmi trois ou plus)"
+ ],
+ "鳴く|なく": [
+  "crier (animal)",
+  "chanter (oiseau)"
+ ],
+ "無くす|なくす": [
+  "perdre (un objet)"
+ ],
+ "なぜ|なぜ": [
+  "pourquoi"
+ ],
+ "並べる|ならべる": [
+  "aligner",
+  "disposer"
+ ],
+ "脱ぐ|ぬぐ": [
+  "enlever (un vêtement)"
+ ],
+ "登る|のぼる": [
+  "grimper",
+  "gravir"
+ ],
+ "乗る|のる": [
+  "monter (dans un véhicule)",
+  "prendre (le train)"
+ ],
+ "パーティー|パーティー": [
+  "fête",
+  "soirée"
+ ],
+ "入る|はいる": [
+  "entrer"
+ ],
+ "働く|はたらく": [
+  "travailler"
+ ],
+ "花|はな": [
+  "fleur"
+ ],
+ "話|はなし": [
+  "conversation",
+  "histoire"
+ ],
+ "早い|はやい": [
+  "tôt",
+  "rapide"
+ ],
+ "速い|はやい": [
+  "rapide",
+  "vite"
+ ],
+ "貼る|はる": [
+  "coller",
+  "afficher"
+ ],
+ "晴れる|はれる": [
+  "s'éclaircir",
+  "faire beau"
+ ],
+ "晩|ばん": [
+  "soir"
+ ],
+ "パン|パン": [
+  "pain"
+ ],
+ "引く|ひく": [
+  "tirer",
+  "soustraire"
+ ],
+ "弾く|ひく": [
+  "jouer (d'un instrument à cordes, du piano)"
+ ],
+ "低い|ひくい": [
+  "bas",
+  "petit (taille)"
+ ],
+ "人|ひと": [
+  "personne",
+  "être humain"
+ ],
+ "一人|ひとり": [
+  "une personne",
+  "seul"
+ ],
+ "病気|びょうき": [
+  "maladie",
+  "malade"
+ ],
+ "平仮名|ひらがな": [
+  "hiragana"
+ ],
+ "広い|ひろい": [
+  "large",
+  "spacieux",
+  "vaste"
+ ],
+ "フォーク|フォーク": [
+  "fourchette"
+ ],
+ "吹く|ふく": [
+  "souffler"
+ ],
+ "服|ふく": [
+  "vêtements"
+ ],
+ "二人|ふたり": [
+  "deux personnes"
+ ],
+ "二日|ふつか": [
+  "deux jours",
+  "le deux du mois"
+ ],
+ "降る|ふる": [
+  "tomber (pluie, neige)"
+ ],
+ "古い|ふるい": [
+  "vieux",
+  "ancien (objet)"
+ ],
+ "文章|ぶんしょう": [
+  "texte",
+  "phrase"
+ ],
+ "下手|へた": [
+  "pas doué",
+  "maladroit"
+ ],
+ "ペット|ペット": [
+  "animal de compagnie"
+ ],
+ "辺|へん": [
+  "environs",
+  "alentours"
+ ],
+ "ペン|ペン": [
+  "stylo"
+ ],
+ "勉強|べんきょう": [
+  "étude",
+  "études"
+ ],
+ "便利|べんり": [
+  "pratique",
+  "commode"
+ ],
+ "外|ほか": [
+  "autre",
+  "ailleurs"
+ ],
+ "欲しい|ほしい": [
+  "vouloir (avoir)",
+  "désirer"
+ ],
+ "ポスト|ポスト": [
+  "boîte aux lettres"
+ ],
+ "本|ほん": [
+  "livre"
+ ],
+ "本棚|ほんだな": [
+  "bibliothèque (meuble)"
+ ],
+ "本当|ほんとう": [
+  "vrai",
+  "vérité"
+ ],
+ "前|まえ": [
+  "avant",
+  "devant"
+ ],
+ "曲る|まがる": [
+  "tourner",
+  "se courber"
+ ],
+ "まずい|まずい": [
+  "mauvais (goût)"
+ ],
+ "まだ|まだ": [
+  "encore",
+  "pas encore"
+ ],
+ "町|まち": [
+  "ville",
+  "quartier"
+ ],
+ "待つ|まつ": [
+  "attendre"
+ ],
+ "まっすぐ|まっすぐ": [
+  "tout droit",
+  "droit"
+ ],
+ "マッチ|マッチ": [
+  "allumette"
+ ],
+ "万|まん": [
+  "dix mille"
+ ],
+ "万年筆|まんねんひつ": [
+  "stylo plume"
+ ],
+ "磨く|みがく": [
+  "brosser (les dents)",
+  "polir"
+ ],
+ "緑|みどり": [
+  "vert"
+ ],
+ "皆さん|みなさん": [
+  "tout le monde",
+  "vous tous"
+ ],
+ "向こう|むこう": [
+  "là-bas",
+  "de l'autre côté"
+ ],
+ "目|め": [
+  "œil",
+  "yeux"
+ ],
+ "メートル|メートル": [
+  "mètre"
+ ],
+ "もう|もう": [
+  "déjà",
+  "encore",
+  "ne plus (avec négation)"
+ ],
+ "持つ|もつ": [
+  "tenir",
+  "porter",
+  "posséder"
+ ],
+ "門|もん": [
+  "portail",
+  "porte"
+ ],
+ "安い|やすい": [
+  "bon marché",
+  "pas cher"
+ ],
+ "休む|やすむ": [
+  "se reposer",
+  "être absent"
+ ],
+ "山|やま": [
+  "montagne"
+ ],
+ "やる|やる": [
+  "faire",
+  "donner"
+ ],
+ "夕方|ゆうがた": [
+  "fin d'après-midi",
+  "soir"
+ ],
+ "夕飯|ゆうはん": [
+  "dîner",
+  "repas du soir"
+ ],
+ "郵便局|ゆうびんきょく": [
+  "bureau de poste"
+ ],
+ "昨夜|ゆうべ": [
+  "hier soir"
+ ],
+ "有名|ゆうめい": [
+  "célèbre",
+  "connu"
+ ],
+ "横|よこ": [
+  "côté",
+  "à côté",
+  "largeur"
+ ],
+ "弱い|よわい": [
+  "faible"
+ ],
+ "りっぱ|りっぱ": [
+  "splendide",
+  "remarquable"
+ ],
+ "留学生|りゅうがくせい": [
+  "étudiant étranger"
+ ],
+ "料理|りょうり": [
+  "cuisine",
+  "plat"
+ ],
+ "練習|れんしゅう": [
+  "entraînement",
+  "exercice"
+ ],
+ "分かる|わかる": [
+  "comprendre",
+  "savoir"
+ ],
+ "忘れる|わすれる": [
+  "oublier"
+ ],
+ "私|わたし": [
+  "je",
+  "moi"
+ ],
+ "渡す|わたす": [
+  "remettre",
+  "donner"
+ ],
+ "渡る|わたる": [
+  "traverser"
+ ],
+ "悪い|わるい": [
+  "mauvais",
+  "mal"
+ ],
+ "踏む|ふむ": [
+  "marcher sur",
+  "piétiner"
+ ],
+ "すっと|すっと": [
+  "d'un trait",
+  "rapidement"
+ ],
+ "鳴る|なる": [
+  "sonner",
+  "retentir"
+ ],
+ "生きる|いきる": [
+  "vivre"
+ ],
+ "沸く|わく": [
+  "bouillir"
+ ],
+ "やはり|やはり": [
+  "comme prévu",
+  "finalement"
+ ],
+ "テキスト|テキスト": [
+  "manuel",
+  "texte"
+ ],
+ "折る|おる": [
+  "plier",
+  "casser"
+ ],
+ "うかがう|うかがう": [
+  "demander, rendre visite (humble)"
+ ],
+ "伺う|うかがう": [
+  "rendre visite, demander (humble)"
+ ],
+ "聞こえる|きこえる": [
+  "s'entendre",
+  "être audible"
+ ],
+ "僕|ぼく": [
+  "je",
+  "moi (masculin)"
+ ],
+ "必ず|かならず": [
+  "à coup sûr",
+  "sans faute"
+ ],
+ "止む|やむ": [
+  "cesser",
+  "s'arrêter"
+ ],
+ "表|おもて": [
+  "face",
+  "devant",
+  "extérieur"
+ ],
+ "予習|よしゅう": [
+  "préparation d'un cours"
+ ],
+ "別|べつ": [
+  "autre",
+  "différent"
+ ],
+ "お宅|おたく": [
+  "chez vous",
+  "votre maison (poli)"
+ ],
+ "気|き": [
+  "esprit",
+  "humeur",
+  "envie"
+ ],
+ "だめ|だめ": [
+  "interdit",
+  "inutile",
+  "mauvais"
+ ],
+ "売り場|うりば": [
+  "rayon (de magasin)"
+ ],
+ "焼く|やく": [
+  "griller",
+  "cuire",
+  "brûler"
+ ],
+ "屋上|おくじょう": [
+  "toit-terrasse",
+  "toit"
+ ],
+ "失礼|しつれい": [
+  "impoli",
+  "excusez-moi"
+ ],
+ "点|てん": [
+  "point",
+  "note"
+ ],
+ "一生懸命|いっしょうけんめい": [
+  "de toutes ses forces"
+ ],
+ "今度|こんど": [
+  "cette fois",
+  "la prochaine fois"
+ ],
+ "機会|きかい": [
+  "occasion"
+ ],
+ "複雑|ふくざつ": [
+  "compliqué",
+  "complexe"
+ ],
+ "彼|かれ": [
+  "il",
+  "lui",
+  "petit ami"
+ ],
+ "いらっしゃる|いらっしゃる": [
+  "être, aller, venir (honorifique)"
+ ],
+ "布団|ふとん": [
+  "futon",
+  "literie"
+ ],
+ "注意|ちゅうい": [
+  "attention",
+  "avertissement"
+ ],
+ "通る|とおる": [
+  "passer (par)"
+ ],
+ "過ぎる|すぎる": [
+  "dépasser",
+  "passer"
+ ],
+ "地震|じしん": [
+  "tremblement de terre",
+  "séisme"
+ ],
+ "すると|すると": [
+  "alors",
+  "là-dessus"
+ ],
+ "止める|やめる": [
+  "arrêter",
+  "cesser"
+ ],
+ "止める|とめる": [
+  "arrêter (quelque chose)",
+  "garer"
+ ],
+ "厳しい|きびしい": [
+  "sévère",
+  "strict",
+  "rude"
+ ],
+ "人口|じんこう": [
+  "population"
+ ],
+ "落る|おちる": [
+  "tomber",
+  "échouer (à un examen)"
+ ],
+ "できるだけ|できるだけ": [
+  "autant que possible"
+ ],
+ "中学校|ちゅうがっこう": [
+  "collège"
+ ],
+ "盛ん|さかん": [
+  "prospère",
+  "actif",
+  "populaire"
+ ],
+ "アルバイト|アルバイト": [
+  "petit boulot"
+ ],
+ "起こす|おこす": [
+  "réveiller",
+  "relever"
+ ],
+ "致す|いたす": [
+  "faire (humble)"
+ ],
+ "噛む|かむ": [
+  "mordre",
+  "mâcher"
+ ],
+ "浅い|あさい": [
+  "peu profond"
+ ],
+ "嘘|うそ": [
+  "mensonge"
+ ],
+ "祈る|いのる": [
+  "prier",
+  "souhaiter"
+ ],
+ "親|おや": [
+  "parent",
+  "parents"
+ ],
+ "パート|パート": [
+  "temps partiel",
+  "partie"
+ ],
+ "申し上げる|もうしあげる": [
+  "dire (très humble)"
+ ],
+ "迎える|むかえる": [
+  "accueillir",
+  "aller chercher (quelqu'un)"
+ ],
+ "触る|さわる": [
+  "toucher"
+ ],
+ "社長|しゃちょう": [
+  "président (d'entreprise)",
+  "directeur"
+ ],
+ "捕まえる|つかまえる": [
+  "attraper",
+  "arrêter"
+ ],
+ "寄る|よる": [
+  "passer (chez, à)",
+  "s'approcher"
+ ],
+ "決まる|きまる": [
+  "être décidé"
+ ],
+ "だから|だから": [
+  "donc",
+  "c'est pourquoi"
+ ],
+ "残念|ざんねん": [
+  "dommage",
+  "regrettable"
+ ],
+ "丁寧|ていねい": [
+  "poli",
+  "soigné"
+ ],
+ "怖い|こわい": [
+  "effrayant",
+  "avoir peur"
+ ],
+ "包む|つつむ": [
+  "envelopper",
+  "emballer"
+ ],
+ "なるべく|なるべく": [
+  "autant que possible"
+ ],
+ "無理|むり": [
+  "impossible",
+  "déraisonnable"
+ ],
+ "ビル|ビル": [
+  "immeuble"
+ ],
+ "けんかする|けんかする": [
+  "se disputer",
+  "se battre"
+ ],
+ "頑張る|がんばる": [
+  "faire de son mieux",
+  "tenir bon"
+ ],
+ "力|ちから": [
+  "force",
+  "puissance"
+ ],
+ "受ける|うける": [
+  "recevoir",
+  "passer (un examen)"
+ ],
+ "気分|きぶん": [
+  "humeur",
+  "état (physique)"
+ ],
+ "行う|おこなう": [
+  "effectuer",
+  "réaliser"
+ ],
+ "無くなる|なくなる": [
+  "disparaître",
+  "s'épuiser"
+ ],
+ "世界|せかい": [
+  "monde"
+ ],
+ "線|せん": [
+  "ligne"
+ ],
+ "調べる|しらべる": [
+  "chercher (une information)",
+  "examiner"
+ ],
+ "寝坊|ねぼう": [
+  "grasse matinée",
+  "réveil tardif"
+ ],
+ "飛行場|ひこうじょう": [
+  "aéroport"
+ ],
+ "決して|けっして": [
+  "jamais",
+  "en aucun cas"
+ ],
+ "客|きゃく": [
+  "client",
+  "invité"
+ ],
+ "昔|むかし": [
+  "autrefois",
+  "jadis"
+ ],
+ "捨てる|すてる": [
+  "jeter"
+ ],
+ "なさる|なさる": [
+  "faire (honorifique)"
+ ],
+ "事|こと": [
+  "chose",
+  "fait"
+ ],
+ "どんどん|どんどん": [
+  "de plus en plus",
+  "sans s'arrêter"
+ ],
+ "適当|てきとう": [
+  "approprié",
+  "adéquat"
+ ],
+ "美術館|びじゅつかん": [
+  "musée d'art"
+ ],
+ "お礼|おれい": [
+  "remerciement"
+ ],
+ "知らせる|しらせる": [
+  "informer",
+  "faire savoir"
+ ],
+ "治る|なおる": [
+  "guérir"
+ ],
+ "直る|なおる": [
+  "être réparé"
+ ],
+ "熱|ねつ": [
+  "fièvre",
+  "chaleur"
+ ],
+ "水道|すいどう": [
+  "eau courante"
+ ],
+ "匂い|におい": [
+  "odeur"
+ ],
+ "変|へん": [
+  "étrange",
+  "bizarre"
+ ],
+ "立てる|たてる": [
+  "dresser",
+  "mettre debout"
+ ],
+ "いただく|いただく": [
+  "recevoir, manger, boire (humble)"
+ ],
+ "もちろん|もちろん": [
+  "bien sûr"
+ ],
+ "漬ける|つける": [
+  "faire mariner",
+  "tremper"
+ ],
+ "受付|うけつけ": [
+  "accueil",
+  "réception"
+ ],
+ "内|うち": [
+  "intérieur",
+  "parmi"
+ ],
+ "または|または": [
+  "ou",
+  "ou bien"
+ ],
+ "けがする|けがする": [
+  "se blesser"
+ ],
+ "以下|いか": [
+  "moins de",
+  "en dessous de"
+ ],
+ "以内|いない": [
+  "dans la limite de",
+  "en moins de"
+ ],
+ "以上|いじょう": [
+  "plus de",
+  "au-dessus",
+  "c'est tout"
+ ],
+ "届ける|とどける": [
+  "livrer",
+  "remettre"
+ ],
+ "挨拶|あいさつ": [
+  "salutation"
+ ],
+ "確か|たしか": [
+  "certain",
+  "si je me souviens bien"
+ ],
+ "予定|よてい": [
+  "programme",
+  "projet",
+  "prévision"
+ ],
+ "オーバー|オーバー": [
+  "pardessus",
+  "dépassement"
+ ],
+ "踊る|おどる": [
+  "danser"
+ ],
+ "塗る|ぬる": [
+  "peindre",
+  "enduire"
+ ],
+ "ご主人|ごしゅじん": [
+  "mari (d'une autre personne)"
+ ],
+ "用|よう": [
+  "affaire",
+  "chose à faire"
+ ],
+ "用事|ようじ": [
+  "chose à faire"
+ ],
+ "お嬢さん|おじょうさん": [
+  "fille (de quelqu'un, poli)",
+  "mademoiselle"
+ ],
+ "形|かたち": [
+  "forme"
+ ],
+ "運転|うんてん": [
+  "conduite (d'un véhicule)"
+ ],
+ "すっかり|すっかり": [
+  "complètement",
+  "entièrement"
+ ],
+ "寂しい|さびしい": [
+  "seul",
+  "triste (de solitude)"
+ ],
+ "育てる|そだてる": [
+  "élever",
+  "faire pousser"
+ ],
+ "味噌|みそ": [
+  "miso"
+ ],
+ "お祝い|おいわい": [
+  "fête",
+  "félicitations"
+ ],
+ "案内|あんない": [
+  "visite guidée",
+  "information"
+ ],
+ "通う|かよう": [
+  "fréquenter",
+  "faire la navette"
+ ],
+ "ジャム|ジャム": [
+  "confiture"
+ ],
+ "はず|はず": [
+  "devrait",
+  "être censé"
+ ],
+ "楽む|たのしむ": [
+  "prendre plaisir à",
+  "s'amuser"
+ ],
+ "反対|はんたい": [
+  "contraire",
+  "opposition"
+ ],
+ "申す|もうす": [
+  "dire, s'appeler (humble)"
+ ],
+ "真面目|まじめ": [
+  "sérieux",
+  "appliqué"
+ ],
+ "ごらんになる|ごらんになる": [
+  "regarder, voir (honorifique)"
+ ],
+ "泊まる|とまる": [
+  "loger",
+  "passer la nuit"
+ ],
+ "よろしい|よろしい": [
+  "bien",
+  "d'accord (poli)"
+ ],
+ "おつり|おつり": [
+  "monnaie (rendue)"
+ ],
+ "チェックする|チェックする": [
+  "vérifier",
+  "contrôler"
+ ],
+ "交通|こうつう": [
+  "circulation",
+  "transports"
+ ],
+ "校長|こうちょう": [
+  "directeur d'école",
+  "proviseur"
+ ],
+ "ごちそう|ごちそう": [
+  "festin",
+  "bon repas"
+ ],
+ "冷房|れいぼう": [
+  "climatisation"
+ ],
+ "都合|つごう": [
+  "convenance",
+  "circonstances"
+ ],
+ "遠慮|えんりょ": [
+  "retenue",
+  "réserve"
+ ],
+ "亡くなる|なくなる": [
+  "mourir",
+  "décéder"
+ ],
+ "差し上げる|さしあげる": [
+  "donner, offrir (humble)"
+ ],
+ "予約|よやく": [
+  "réservation"
+ ],
+ "凄い|すごい": [
+  "formidable",
+  "incroyable"
+ ],
+ "入学|にゅうがく": [
+  "entrée à l'école, à l'université"
+ ],
+ "片付ける|かたづける": [
+  "ranger",
+  "mettre en ordre"
+ ],
+ "写す|うつす": [
+  "copier",
+  "photographier"
+ ],
+ "部長|ぶちょう": [
+  "chef de département"
+ ],
+ "足す|たす": [
+  "ajouter",
+  "additionner"
+ ],
+ "彼ら|かれら": [
+  "ils",
+  "eux"
+ ],
+ "一杯|いっぱい": [
+  "plein",
+  "beaucoup",
+  "un verre"
+ ],
+ "男性|だんせい": [
+  "homme"
+ ],
+ "女性|じょせい": [
+  "femme"
+ ],
+ "暮れる|くれる": [
+  "tomber (la nuit)",
+  "s'achever"
+ ],
+ "釣る|つる": [
+  "pêcher (à la ligne)"
+ ],
+ "あんな|あんな": [
+  "ce genre de",
+  "comme ça"
+ ],
+ "邪魔|じゃま": [
+  "gêne",
+  "obstacle",
+  "dérangement"
+ ],
+ "不便|ふべん": [
+  "peu pratique",
+  "incommode"
+ ],
+ "ひどい|ひどい": [
+  "affreux",
+  "cruel"
+ ],
+ "中々|なかなか": [
+  "assez",
+  "plutôt",
+  "pas facilement (avec négation)"
+ ],
+ "随分|ずいぶん": [
+  "vraiment",
+  "très"
+ ],
+ "びっくりする|びっくりする": [
+  "être surpris"
+ ],
+ "うまい|うまい": [
+  "délicieux",
+  "doué"
+ ],
+ "変える|かえる": [
+  "changer",
+  "modifier"
+ ],
+ "しばらく|しばらく": [
+  "un moment",
+  "un certain temps"
+ ],
+ "空く|あく": [
+  "se libérer",
+  "être vacant"
+ ],
+ "空く|すく": [
+  "se vider",
+  "être peu rempli"
+ ],
+ "開く|あく": [
+  "s'ouvrir",
+  "être ouvert"
+ ],
+ "通り|とおり": [
+  "rue",
+  "avenue"
+ ],
+ "是非|ぜひ": [
+  "absolument",
+  "sans faute"
+ ],
+ "為|ため": [
+  "pour",
+  "à cause de"
+ ],
+ "おいでになる|おいでになる": [
+  "être, venir, aller (honorifique)"
+ ],
+ "済む|すむ": [
+  "se terminer",
+  "être fini"
+ ],
+ "見える|みえる": [
+  "être visible",
+  "se voir"
+ ],
+ "十分|じゅうぶん": [
+  "suffisant",
+  "assez"
+ ],
+ "きっと|きっと": [
+  "sûrement",
+  "certainement"
+ ],
+ "大体|だいたい": [
+  "en gros",
+  "à peu près"
+ ],
+ "正しい|ただしい": [
+  "juste",
+  "correct"
+ ],
+ "都|と": [
+  "métropole (de Tokyo)"
+ ],
+ "伝える|つたえる": [
+  "transmettre",
+  "communiquer"
+ ],
+ "特急|とっきゅう": [
+  "train express (rapide)"
+ ],
+ "急行|きゅうこう": [
+  "train express"
+ ],
+ "具合|ぐあい": [
+  "état",
+  "condition (santé)"
+ ],
+ "堅い|かたい": [
+  "dur",
+  "solide"
+ ],
+ "駐車場|ちゅうしゃじょう": [
+  "parking"
+ ],
+ "天気予報|てんきよほう": [
+  "prévisions météo"
+ ],
+ "間|あいだ": [
+  "entre",
+  "intervalle",
+  "pendant"
+ ],
+ "卒業|そつぎょう": [
+  "fin d'études",
+  "obtention du diplôme"
+ ],
+ "それで|それで": [
+  "alors",
+  "c'est pourquoi"
+ ],
+ "そろそろ|そろそろ": [
+  "bientôt",
+  "il est temps de"
+ ],
+ "騒ぐ|さわぐ": [
+  "faire du bruit",
+  "s'agiter"
+ ],
+ "尋ねる|たずねる": [
+  "demander",
+  "se renseigner"
+ ],
+ "訪ねる|たずねる": [
+  "rendre visite à"
+ ],
+ "放送|ほうそう": [
+  "diffusion",
+  "émission"
+ ],
+ "政治|せいじ": [
+  "politique"
+ ],
+ "負ける|まける": [
+  "perdre",
+  "être vaincu"
+ ],
+ "見つける|みつける": [
+  "trouver",
+  "découvrir"
+ ],
+ "田舎|いなか": [
+  "campagne",
+  "région natale"
+ ],
+ "忘れ物|わすれもの": [
+  "objet oublié"
+ ],
+ "下りる|おりる": [
+  "descendre"
+ ],
+ "腕|うで": [
+  "bras"
+ ],
+ "訳|わけ": [
+  "raison",
+  "sens"
+ ],
+ "承知|しょうち": [
+  "accord",
+  "fait d'être au courant"
+ ],
+ "割合|わりあい": [
+  "proportion",
+  "pourcentage"
+ ],
+ "寺|てら": [
+  "temple bouddhique"
+ ],
+ "普通|ふつう": [
+  "ordinaire",
+  "normal"
+ ],
+ "なるほど|なるほど": [
+  "je vois",
+  "en effet"
+ ],
+ "くださる|くださる": [
+  "donner (honorifique)"
+ ],
+ "お子さん|おこさん": [
+  "enfant (d'une autre personne)"
+ ],
+ "会場|かいじょう": [
+  "lieu, salle (d'un événement)"
+ ],
+ "運ぶ|はこぶ": [
+  "transporter",
+  "porter"
+ ],
+ "お見舞い|おみまい": [
+  "visite à un malade"
+ ],
+ "席|せき": [
+  "place",
+  "siège"
+ ],
+ "ご存じ|ごぞんじ": [
+  "savoir, connaître (honorifique)"
+ ],
+ "下る|さがる": [
+  "baisser",
+  "descendre"
+ ],
+ "字|じ": [
+  "caractère",
+  "lettre",
+  "écriture"
+ ],
+ "褒める|ほめる": [
+  "féliciter",
+  "faire l'éloge de"
+ ],
+ "あ|あ": [
+  "ah !"
+ ],
+ "最も|もっとも": [
+  "le plus"
+ ],
+ "合う|あう": [
+  "convenir",
+  "correspondre"
+ ],
+ "最後|さいご": [
+  "dernier",
+  "fin"
+ ],
+ "退院|たいいん": [
+  "sortie de l'hôpital"
+ ],
+ "久しぶり|ひさしぶり": [
+  "ça faisait longtemps"
+ ],
+ "遅れる|おくれる": [
+  "être en retard"
+ ],
+ "様|よう": [
+  "manière",
+  "semblable à"
+ ],
+ "様|さま": [
+  "M., Mme (très poli)"
+ ],
+ "最初|さいしょ": [
+  "premier",
+  "début"
+ ],
+ "直す|なおす": [
+  "corriger",
+  "réparer"
+ ],
+ "続く|つづく": [
+  "continuer",
+  "durer"
+ ],
+ "先輩|せんぱい": [
+  "aîné (école, travail)"
+ ],
+ "世話|せわ": [
+  "soin",
+  "aide"
+ ],
+ "数学|すうがく": [
+  "mathématiques"
+ ],
+ "払う|はらう": [
+  "payer"
+ ],
+ "習慣|しゅうかん": [
+  "habitude",
+  "coutume"
+ ],
+ "焼ける|やける": [
+  "être grillé",
+  "brûler"
+ ],
+ "君|きみ": [
+  "tu",
+  "toi (familier)"
+ ],
+ "君|くん": [
+  "suffixe pour un garçon, un collègue plus jeune"
+ ],
+ "冷える|ひえる": [
+  "se refroidir"
+ ],
+ "点く|つく": [
+  "s'allumer"
+ ],
+ "この間|このあいだ": [
+  "l'autre jour",
+  "récemment"
+ ],
+ "格好|かっこう": [
+  "apparence",
+  "allure"
+ ],
+ "かまう|かまう": [
+  "se soucier de",
+  "s'occuper de"
+ ],
+ "拝見|はいけん": [
+  "regarder, voir (humble)"
+ ],
+ "割れる|われる": [
+  "se briser",
+  "se fendre"
+ ],
+ "新聞社|しんぶんしゃ": [
+  "journal (entreprise)"
+ ],
+ "いじめる|いじめる": [
+  "harceler",
+  "maltraiter"
+ ],
+ "回る|まわる": [
+  "tourner",
+  "faire le tour"
+ ],
+ "おっしゃる|おっしゃる": [
+  "dire (honorifique)"
+ ],
+ "倒れる|たおれる": [
+  "tomber",
+  "s'effondrer"
+ ],
+ "スーパー|スーパー": [
+  "supermarché"
+ ],
+ "考える|かんがえる": [
+  "réfléchir",
+  "penser"
+ ],
+ "向かう|むかう": [
+  "se diriger vers",
+  "faire face à"
+ ],
+ "自由|じゆう": [
+  "liberté",
+  "libre"
+ ],
+ "程|ほど": [
+  "degré",
+  "limite",
+  "environ"
+ ],
+ "代わり|かわり": [
+  "remplacement",
+  "à la place"
+ ],
+ "失敗|しっぱい": [
+  "échec",
+  "erreur"
+ ],
+ "工業|こうぎょう": [
+  "industrie (manufacturière)"
+ ],
+ "移る|うつる": [
+  "déménager",
+  "se déplacer",
+  "se transmettre (maladie)"
+ ],
+ "研究室|けんきゅうしつ": [
+  "bureau de recherche",
+  "laboratoire"
+ ],
+ "工場|こうじょう": [
+  "usine"
+ ],
+ "紹介|しょうかい": [
+  "présentation"
+ ],
+ "けれど|けれど": [
+  "mais",
+  "pourtant"
+ ],
+ "動く|うごく": [
+  "bouger",
+  "fonctionner"
+ ],
+ "植える|うえる": [
+  "planter"
+ ],
+ "優しい|やさしい": [
+  "gentil",
+  "doux"
+ ],
+ "汚れる|よごれる": [
+  "se salir"
+ ],
+ "簡単|かんたん": [
+  "simple",
+  "facile"
+ ],
+ "参る|まいる": [
+  "aller, venir (humble)"
+ ],
+ "全然|ぜんぜん": [
+  "pas du tout (avec négation)"
+ ],
+ "間に合う|まにあう": [
+  "arriver à temps"
+ ],
+ "もうすぐ|もうすぐ": [
+  "bientôt"
+ ],
+ "戻る|もどる": [
+  "revenir",
+  "retourner"
+ ],
+ "込む|こむ": [
+  "être bondé"
+ ],
+ "下げる|さげる": [
+  "baisser",
+  "abaisser"
+ ],
+ "花見|はなみ": [
+  "contemplation des cerisiers en fleurs"
+ ],
+ "別れる|わかれる": [
+  "se séparer",
+  "se quitter"
+ ],
+ "見物|けんぶつ": [
+  "visite touristique"
+ ],
+ "上がる|あがる": [
+  "monter",
+  "s'élever"
+ ],
+ "お陰|おかげ": [
+  "grâce à",
+  "aide"
+ ],
+ "会議|かいぎ": [
+  "réunion",
+  "conférence"
+ ],
+ "関係|かんけい": [
+  "relation",
+  "rapport"
+ ],
+ "急|きゅう": [
+  "soudain",
+  "urgent",
+  "raide"
+ ],
+ "タイプ|タイプ": [
+  "type",
+  "genre"
+ ],
+ "嬉しい|うれしい": [
+  "heureux",
+  "content"
+ ],
+ "ソフト|ソフト": [
+  "logiciel",
+  "mou"
+ ],
+ "神社|じんじゃ": [
+  "sanctuaire shinto"
+ ],
+ "趣味|しゅみ": [
+  "loisir",
+  "passe-temps"
+ ],
+ "社会|しゃかい": [
+  "société"
+ ],
+ "しまう|しまう": [
+  "finir par",
+  "ranger"
+ ],
+ "あなた|あなた": [
+  "vous",
+  "toi"
+ ],
+ "あの|あの": [
+  "ce …-là (loin)",
+  "euh…"
+ ],
+ "あれ|あれ": [
+  "cela, là-bas"
+ ],
+ "うち|うち": [
+  "maison",
+  "chez moi"
+ ],
+ "円|えん": [
+  "yen"
+ ],
+ "お|お": [
+  "préfixe de politesse"
+ ],
+ "回|かい": [
+  "… fois"
+ ],
+ "階|かい": [
+  "étage"
+ ],
+ "かかる|かかる": [
+  "prendre (du temps)",
+  "coûter"
+ ],
+ "か月|かげつ": [
+  "… mois (durée)"
+ ],
+ "かける|かける": [
+  "téléphoner",
+  "s'asseoir",
+  "accrocher"
+ ],
+ "がる|がる": [
+  "montrer des signes de"
+ ],
+ "側|がわ": [
+  "côté"
+ ],
+ "くらい|くらい": [
+  "environ"
+ ],
+ "個|こ": [
+  "compteur de petits objets"
+ ],
+ "語|ご": [
+  "langue",
+  "mot"
+ ],
+ "ここ|ここ": [
+  "ici"
+ ],
+ "この|この": [
+  "ce …-ci"
+ ],
+ "ころ|ころ": [
+  "vers",
+  "environ (moment)"
+ ],
+ "歳|さい": [
+  "… ans (âge)"
+ ],
+ "冊|さつ": [
+  "compteur de livres"
+ ],
+ "さん|さん": [
+  "M., Mme"
+ ],
+ "時|じ": [
+  "… heures (heure)"
+ ],
+ "じゃ|じゃ": [
+  "bon",
+  "alors"
+ ],
+ "週間|しゅうかん": [
+  "… semaines (durée)"
+ ],
+ "人|じん": [
+  "personne de (nationalité)"
+ ],
+ "人|にん": [
+  "compteur de personnes"
+ ],
+ "すぎ|すぎ": [
+  "passé (heure)",
+  "trop"
+ ],
+ "ずつ|ずつ": [
+  "chacun",
+  "à la fois"
+ ],
+ "する|する": [
+  "faire"
+ ],
+ "そう|そう": [
+  "ainsi",
+  "oui, c'est ça"
+ ],
+ "そこ|そこ": [
+  "là"
+ ],
+ "その|その": [
+  "ce …-là"
+ ],
+ "そば|そば": [
+  "à côté",
+  "nouilles de sarrasin"
+ ],
+ "台|だい": [
+  "compteur de véhicules et machines"
+ ],
+ "だけ|だけ": [
+  "seulement"
+ ],
+ "たち|たち": [
+  "suffixe de pluriel (personnes)"
+ ],
+ "たて|たて": [
+  "longueur",
+  "hauteur"
+ ],
+ "中|ちゅう": [
+  "pendant",
+  "en cours de"
+ ],
+ "中|じゅう": [
+  "pendant tout",
+  "partout dans"
+ ],
+ "つける|つける": [
+  "allumer",
+  "mettre"
+ ],
+ "度|ど": [
+  "fois",
+  "degré"
+ ],
+ "どう|どう": [
+  "comment"
+ ],
+ "時|とき": [
+  "moment",
+  "quand"
+ ],
+ "ない|ない": [
+  "il n'y a pas",
+  "ne pas avoir"
+ ],
+ "など|など": [
+  "et cetera"
+ ],
+ "なる|なる": [
+  "devenir"
+ ],
+ "日|にち": [
+  "jour du mois",
+  "… jours"
+ ],
+ "年|ねん": [
+  "année",
+  "… ans"
+ ],
+ "はい|はい": [
+  "oui"
+ ],
+ "杯|はい": [
+  "compteur de verres, tasses, bols"
+ ],
+ "はく|はく": [
+  "mettre (pantalon, chaussures)"
+ ],
+ "番|ばん": [
+  "numéro",
+  "tour"
+ ],
+ "匹|ひき": [
+  "compteur de petits animaux"
+ ],
+ "分|ふん": [
+  "minute"
+ ],
+ "枚|まい": [
+  "compteur d'objets plats"
+ ],
+ "また|また": [
+  "encore",
+  "de plus"
+ ],
+ "屋|や": [
+  "magasin",
+  "marchand"
+ ],
+ "よく|よく": [
+  "souvent",
+  "bien"
+ ],
+ "区|く": [
+  "arrondissement"
+ ],
+ "月|つき": [
+  "lune",
+  "mois"
+ ],
+ "月|がつ": [
+  "mois (de l'année)"
+ ],
+ "会|かい": [
+  "réunion",
+  "association"
+ ],
+ "もし|もし": [
+  "si",
+  "au cas où"
+ ],
+ "ございます|ございます": [
+  "être, y avoir (très poli)"
+ ],
+ "うん|うん": [
+  "oui (familier)"
+ ],
+ "ごみ|ごみ": [
+  "déchets",
+  "ordures"
+ ],
+ "製|せい": [
+  "fabriqué en"
+ ],
+ "軒|けん": [
+  "compteur de maisons"
+ ],
+ "学部|がくぶ": [
+  "faculté (université)"
+ ],
+ "式|しき": [
+  "cérémonie",
+  "style"
+ ],
+ "家|か": [
+  "spécialiste de"
+ ],
+ "さっき|さっき": [
+  "tout à l'heure (passé)"
+ ],
+ "ぶどう|ぶどう": [
+  "raisin"
+ ],
+ "くれる|くれる": [
+  "donner (à moi, aux miens)"
+ ],
+ "員|いん": [
+  "membre"
+ ],
+ "ばかり|ばかり": [
+  "venir de",
+  "seulement"
+ ],
+ "だす|だす": [
+  "se mettre à"
+ ],
+ "おる|おる": [
+  "être (humble)"
+ ],
+ "ちゃん|ちゃん": [
+  "suffixe affectueux"
+ ],
+ "続ける|つづける": [
+  "continuer"
+ ],
+ "やすい|やすい": [
+  "facile à"
+ ],
+ "こう|こう": [
+  "comme ceci"
+ ],
+ "まま|まま": [
+  "tel quel"
+ ],
+ "あげる|あげる": [
+  "donner"
+ ],
+ "おわる|おわる": [
+  "finir de"
+ ],
+ "代|だい": [
+  "époque",
+  "génération",
+  "frais"
+ ],
+ "おき|おき": [
+  "tous les … (intervalle)"
+ ],
+ "御|ご": [
+  "préfixe de politesse"
+ ],
+ "にくい|にくい": [
+  "difficile à"
+ ],
+ "すり|すり": [
+  "pickpocket"
+ ],
+ "いい|いい": [
+  "bon",
+  "bien"
+ ],
+ "いかが|いかが": [
+  "comment (poli)"
+ ],
+ "何|なん": [
+  "quoi"
+ ],
+ "ゆっくりと|ゆっくりと": [
+  "lentement",
+  "tranquillement"
+ ],
+ "私|わたくし": [
+  "je",
+  "moi (formel)"
+ ],
+ "建て|だて": [
+  "à … étages"
+ ],
+ "お金持ち|おかねもち": [
+  "riche",
+  "personne riche"
+ ],
+ "よると|よると": [
+  "selon",
+  "d'après"
+ ],
+ "ついて|ついて": [
+  "au sujet de"
+ ],
+ "真中|まんなか": [
+  "milieu",
+  "centre"
+ ],
+ "町|ちょう": [
+  "quartier",
+  "bourg"
+ ]
+}

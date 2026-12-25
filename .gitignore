@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+dist/
+.env
+.env.*
+!.env.example
+prive/
+contenu/sources/
+.DS_Store
+.claude/
+# Documents de travail : ils restent sur le Mac, le dépôt est public.
+conception/
+plans/
+recherche/

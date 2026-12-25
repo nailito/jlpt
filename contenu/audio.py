@@ -1,0 +1,70 @@
+"""Fabrique les dialogues avec VOICEVOX Nemo (crédit « VOICEVOX Nemo » obligatoire).
+
+Usage : lancer le moteur, puis python3 -I contenu/audio.py
+Ne refait que les dialogues nouveaux ou modifiés, d'après contenu/audio.json.
+Moteur : https://github.com/VOICEVOX/voicevox_nemo_engine/releases (0.26.0, port 50121)
+Demande ffmpeg. Affiche la lecture de chaque réplique, à relire : le moteur peut mal lire un kanji.
+"""
+import hashlib, io, json, subprocess, tempfile, urllib.parse, urllib.request, wave
+from pathlib import Path
+
+CONTENU = Path(__file__).resolve().parent.parent / "site" / "public" / "contenu"
+MOTEUR = "http://127.0.0.1:50121"
+VOIX = {"N": 10004, "F": 10005, "M": 10001}  # 女声3, 女声1, 男声1
+VITESSE = {5: 0.85, 4: 0.95, 3: 1.05}
+PAUSE = {"N": 1.0, "F": 0.45, "M": 0.45}
+PAUSE_NUMERO = 0.3
+EMPREINTES = Path(__file__).resolve().parent / "audio.json"
+# Ce que le moteur lit mal, écrit comme il faut le prononcer. Le texte affiché ne change pas.
+LECTURES = {
+    "何ですか": "なんですか", "何と言": "なんと言", "日本へ": "にほんへ", "日本の": "にほんの", "生の魚": "なまの魚", "この間、": "このあいだ、",
+    "十分ぐらい置": "じゅっぷんぐらい置", "自転車で十分": "自転車でじゅっぷん", "学生の方": "学生のカタ", "乗る方": "乗るかた", "今ベッド": "いまベッド",
+    "場所が空く": "場所があく", "中山では": "なかやまでは", "たら言って": "たらいって",
+}
+
+
+def empreinte(q):
+    """Change dès que le texte, le débit ou une voix change."""
+    lu = "\n".join(prononcer(l) for l in q["script"].splitlines())
+    return hashlib.sha256(json.dumps([lu, VITESSE[q["niveau"]], VOIX, PAUSE, PAUSE_NUMERO], ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def prononcer(texte):
+    for a, b in LECTURES.items():
+        texte = texte.replace(a, b)
+    return texte
+
+
+def appeler(chemin, corps=None, **p):
+    r = urllib.request.Request(f"{MOTEUR}{chemin}?{urllib.parse.urlencode(p)}", data=corps if corps is not None else b"", headers={"Content-Type": "application/json"})
+    return urllib.request.urlopen(r).read()
+
+
+def main():
+    (CONTENU / "audio").mkdir(exist_ok=True)
+    faits = json.loads(EMPREINTES.read_text()) if EMPREINTES.exists() else {}
+    for q in json.loads((CONTENU / "questions.json").read_text(encoding="utf-8")):
+        if not q.get("audio") or faits.get(q["audio"]) == empreinte(q):
+            continue
+        print("==", q["audio"])
+        sortie = io.BytesIO()
+        with wave.open(sortie, "wb") as w:
+            for i, ligne in enumerate(q["script"].splitlines()):
+                qui, texte = ligne.split(": ", 1)
+                req = json.loads(appeler("/audio_query", text=prononcer(texte), speaker=VOIX[qui]))
+                req["speedScale"] = VITESSE[q["niveau"]]
+                print(qui, req["kana"])
+                with wave.open(io.BytesIO(appeler("/synthesis", json.dumps(req).encode(), speaker=VOIX[qui]))) as v:
+                    if i == 0:
+                        w.setparams(v.getparams())
+                    w.writeframes(v.readframes(v.getnframes()))
+                    w.writeframes(b"\0" * (int(v.getframerate() * (PAUSE_NUMERO if texte.isdigit() else PAUSE[qui])) * v.getsampwidth() * v.getnchannels()))
+        with tempfile.NamedTemporaryFile(suffix=".wav") as f:
+            f.write(sortie.getvalue()); f.flush()
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f.name, "-ac", "1", "-b:a", "48k", str(CONTENU / "audio" / f"{q['audio']}.mp3")], check=True)
+        faits[q["audio"]] = empreinte(q)
+        EMPREINTES.write_text(json.dumps(faits, indent=1, sort_keys=True) + "\n")
+
+
+if __name__ == "__main__":
+    main()

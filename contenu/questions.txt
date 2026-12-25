@@ -1,0 +1,531 @@
+# yoyaku | contexte | 4 | 予約|よやく
+? あのレストランは人が多いから、（　）しておいたほうがいいですよ。
++ 予約
+- 遠慮
+- 経験
+- 故障
+= Il y a du monde dans ce restaurant, il vaut mieux réserver.
+
+# kosho | contexte | 4 | 故障|こしょう
+? エアコンが（　）して、部屋がとても暑いです。
++ 故障
+- 失敗
+- 心配
+- 失礼
+= La climatisation est en panne, il fait très chaud dans la pièce.
+
+# keiken | contexte | 4 | 経験|けいけん
+? 外国で働いた（　）がありますか。
++ 経験
+- 習慣
+- 約束
+- 原因
+= Avez-vous déjà travaillé à l'étranger ?
+
+# shukan | contexte | 4 | 習慣|しゅうかん
+? 毎朝、公園を散歩するのが父の（　）です。
++ 習慣
+- 経験
+- 都合
+- 原因
+= Mon père a l'habitude de se promener au parc chaque matin.
+
+# tsugo | contexte | 4 | 都合|つごう
+? 明日は（　）が悪いので、あさって会いませんか。
++ 都合
+- 用事
+- 予定
+- 約束
+= Demain ne m'arrange pas, on se voit après-demain ?
+
+# kyomi | contexte | 4 | 興味|きょうみ
+? 私は日本の歴史に（　）があります。
++ 興味
+- 趣味
+- 経験
+- 都合
+= Je m'intéresse à l'histoire du Japon.
+
+# enryo | contexte | 4 | 遠慮|えんりょ
+? たくさんありますから、（　）しないで食べてください。
++ 遠慮
+- 出席
+- 失敗
+- 利用
+= Il y en a beaucoup, mangez sans vous gêner.
+
+# rusu | contexte | 4 | 留守|るす
+? 家に電話をかけましたが、山田さんは（　）でした。
++ 留守
+- 会話
+- 景色
+- 返事
+= J'ai appelé chez Yamada, mais il n'y avait personne.
+
+# genin | contexte | 4 | 原因|げんいん
+? 警察は、火事の（　）を調べています。
++ 原因
+- 約束
+- 習慣
+- 会話
+= La police cherche la cause de l'incendie.
+
+# shikkari | contexte | 4 | しっかり|しっかり
+? 危ないですから、手すりに（　）つかまってください。
++ しっかり
+- はっきり
+- すっかり
+- そろそろ
+= C'est dangereux, tenez-vous bien à la rampe.
+
+# sukkari | contexte | 4 | すっかり|すっかり
+? 忙しくて、友だちとの約束を（　）忘れていました。
++ すっかり
+- はっきり
+- しっかり
+- なるべく
+= J'étais occupé et j'avais complètement oublié mon rendez-vous avec un ami.
+
+# sorosoro | contexte | 4 | そろそろ|そろそろ
+? もう九時ですね。（　）失礼します。
++ そろそろ
+- ほとんど
+- ちっとも
+- はっきり
+= Il est déjà neuf heures. Je vais bientôt y aller.
+
+# nakanaka | contexte | 4 | 中々|なかなか
+? 三十分も待っていますが、バスが（　）来ません。
++ なかなか
+- なるべく
+- そろそろ
+- たまに
+= J'attends depuis trente minutes, mais le bus tarde à venir.
+
+# mezurashii | contexte | 4 | 珍しい|めずらしい
+? これは、日本ではほとんど見られない（　）花です。
++ 珍しい
+- 厳しい
+- 正しい
+- 恥ずかしい
+= C'est une fleur rare, qu'on ne voit presque pas au Japon.
+
+# fukuzatsu | contexte | 4 | 複雑|ふくざつ
+? この機械は使い方が（　）で、よく分かりません。
++ 複雑
+- 簡単
+- 熱心
+- 親切
+= Le mode d'emploi de cette machine est compliqué, je ne comprends pas bien.
+
+# nesshin | contexte | 4 | 熱心|ねっしん
+? リンさんは（　）に勉強しているので、日本語がどんどん上手になります。
++ 熱心
+- 残念
+- 複雑
+- 邪魔
+= Lin étudie avec ardeur, son japonais progresse vite.
+
+# reji | contexte | 4 | レジ|レジ
+? お金は、あちらの（　）で払ってください。
++ レジ
+- ベル
+- ガラス
+- スーツ
+= Veuillez payer à la caisse, là-bas.
+
+# arubaito | contexte | 4 | アルバイト|アルバイト
+? 兄は大学に通いながら、週に三日、レストランで（　）をしています。
++ アルバイト
+- ガソリン
+- スーツ
+- アクセサリー
+= Mon grand frère va à l'université et travaille trois jours par semaine dans un restaurant.
+
+# hirou | contexte | 4 | 拾う|ひろう
+? 道で財布を（　）ので、交番に届けました。
++ 拾った
+- 捨てた = 捨てる, « jeter »
+- 投げた = 投げる, « lancer »
+- 選んだ = 選ぶ, « choisir »
+= J'ai ramassé un portefeuille dans la rue, alors je l'ai porté au poste de police.
+
+# maniau | contexte | 4 | 間に合う|まにあう
+? 駅まで走ったので、電車に（　）。
++ 間に合いました
+- 遅れました = 遅れる, « être en retard » : courir n'en serait pas la raison
+- 見つかりました = 見つかる, « être trouvé »
+- 過ぎました = 過ぎる, « dépasser », ne va pas avec に ici
+= J'ai couru jusqu'à la gare, j'ai donc eu mon train.
+
+# katazukeru | contexte | 4 | 片付ける|かたづける
+? 友だちが来る前に、部屋を（　）。
++ 片付けました
+- 捨てました = 捨てる, « jeter »
+- 集めました = 集める, « rassembler », pour plusieurs choses
+- 続けました = 続ける, « continuer »
+= J'ai rangé ma chambre avant l'arrivée d'un ami.
+
+# p-rusu | paraphrase | 4 | 留守|るす
+? 【両親は今、留守です。】
++ 両親は今、家にいません。
+- 両親は今、寝ています。 = « Mes parents dorment en ce moment. »
+- 両親は今、家で休んでいます。 = « Mes parents se reposent à la maison. »
+- 両親は今、料理をしています。 = « Mes parents font la cuisine. »
+= 留守 : absent de chez soi. Mes parents ne sont pas à la maison en ce moment.
+
+# p-ayamaru | paraphrase | 4 | 謝る|あやまる
+? 【弟は母に謝りました。】
++ 弟は母に「ごめんなさい」と言いました。
+- 弟は母に「ありがとう」と言いました。 = Il aurait remercié : お礼を言う
+- 弟は母に「行ってきます」と言いました。 = Il aurait annoncé son départ
+- 弟は母に「おやすみなさい」と言いました。 = Il aurait souhaité bonne nuit
+= 謝る : s'excuser. Mon petit frère s'est excusé auprès de notre mère.
+
+# p-suku | paraphrase | 4 | 空く|すく
+? 【電車は空いていました。】
++ 電車には、人が少ししかいませんでした。
+- 電車には、人がおおぜいいました。 = « Il y avait beaucoup de monde » : 込んでいました
+- 電車は、とても速かったです。 = « Le train était très rapide. »
+- 電車は、少し遅れました。 = « Le train a eu un peu de retard. »
+= 空く（すく） : se vider, être peu rempli. Il y avait peu de monde dans le train.
+
+# p-kiken | paraphrase | 4 | 危険|きけん
+? 【この川で泳ぐのは危険です。】
++ この川で泳ぐのは危ないです。
+- この川で泳ぐのは楽しいです。 = « Nager dans cette rivière est agréable. »
+- この川で泳ぐのは簡単です。 = « Nager dans cette rivière est facile. »
+- この川で泳ぐのは初めてです。 = « C'est la première fois que je nage dans cette rivière. »
+= 危険 et 危ない : dangereux. Il est dangereux de nager dans cette rivière.
+
+# p-utsukushii | paraphrase | 4 | 美しい|うつくしい
+? 【この町は景色が美しいです。】
++ この町は景色がきれいです。
+- この町は景色が有名です。 = « Le paysage de cette ville est connu. »
+- この町は景色が珍しいです。 = « Le paysage de cette ville est rare. »
+- この町は景色が変わりました。 = « Le paysage de cette ville a changé. »
+= 美しい et きれい : beau. Le paysage de cette ville est beau.
+
+# p-jubun | paraphrase | 4 | 十分|じゅうぶん
+? 【お金は十分あります。】
++ お金は足ります。
+- お金は足りません。 = « Il manque de l'argent », le contraire
+- お金は少ししかありません。 = « Il n'y a que peu d'argent. »
+- お金はもうありません。 = « Il n'y a plus d'argent. »
+= 十分（じゅうぶん） : suffisamment. Il y a assez d'argent.
+
+# p-hieru | paraphrase | 4 | 冷える|ひえる
+? 【このビールはよく冷えています。】
++ このビールはとても冷たいです。
+- このビールはとても古いです。 = « Cette bière est très vieille. »
+- このビールはとてもおいしいです。 = « Cette bière est très bonne. »
+- このビールはまだ温かいです。 = « Cette bière est encore chaude », le contraire
+= 冷える : refroidir. Cette bière est bien fraîche.
+
+# p-nebo | paraphrase | 4 | 寝坊|ねぼう
+? 【今朝、寝坊しました。】
++ 今朝、起きるのが遅くなりました。
+- 今朝、いつもより早く起きました。 = « Je me suis levé plus tôt que d'habitude », le contraire
+- 昨日の夜、寝ませんでした。 = « Je n'ai pas dormi hier soir. »
+- 今朝、気分が悪くなりました。 = « Je me suis senti mal ce matin. »
+= 寝坊する : se réveiller trop tard. Je me suis levé en retard ce matin.
+
+# p-orei | paraphrase | 4 | お礼|おれい
+? 【田中さんにお礼を言いました。】
++ 田中さんに「ありがとうございました」と言いました。
+- 田中さんに「すみませんでした」と言いました。 = Ce serait s'excuser : 謝る
+- 田中さんに「おめでとうございます」と言いました。 = Ce serait féliciter
+- 田中さんに「お元気ですか」と言いました。 = Ce serait demander des nouvelles
+= お礼 : remerciement. J'ai remercié Tanaka.
+
+# p-sotsugyo | paraphrase | 4 | 卒業|そつぎょう
+? 【兄は今年の三月に大学を卒業しました。】
++ 兄は今年の三月まで大学生でした。
+- 兄は今年の三月に大学に入りました。 = « Il est entré à l'université en mars » : 入学
+- 兄は今年の三月から大学で働いています。 = « Il travaille à l'université depuis mars. »
+- 兄は今年の三月に大学を見に行きました。 = « Il est allé voir l'université en mars. »
+= 卒業する : finir ses études. Mon grand frère a été étudiant jusqu'en mars.
+
+# p-kosho | paraphrase | 4 | 故障|こしょう
+? 【うちのテレビは故障しています。】
++ うちのテレビは壊れています。
+- うちのテレビは古くなっています。 = « Notre télévision est devenue vieille. »
+- うちのテレビは消えています。 = « Notre télévision est éteinte. »
+- うちのテレビは汚れています。 = « Notre télévision est sale. »
+= 故障する et 壊れる : être en panne. Notre télévision est en panne.
+
+# p-tazuneru | paraphrase | 4 | 訪ねる|たずねる
+? 【昨日、先生のお宅を訪ねました。】
++ 昨日、先生の家へ行きました。
+- 昨日、先生に家で電話をかけました。 = « J'ai téléphoné au professeur depuis chez moi. »
+- 昨日、先生が家へ来ました。 = « Le professeur est venu chez moi. »
+- 昨日、先生の家を探しました。 = « J'ai cherché la maison du professeur. »
+= 訪ねる : rendre visite. お宅 : la maison d'une autre personne, dit poliment.
+
+# p-taitei | paraphrase | 4 | 大抵|たいてい
+? 【日曜日は、たいてい家にいます。】
++ 日曜日は、ほとんど家にいます。
+- 日曜日は、たまに家にいます。 = « Je suis parfois à la maison », trop rare
+- 日曜日は、一人で家にいます。 = « Je suis seul à la maison. »
+- 日曜日は、午後だけ家にいます。 = « Je suis à la maison l'après-midi seulement. »
+= たいてい : la plupart du temps. Le dimanche, je suis presque toujours à la maison.
+
+# p-shotai | paraphrase | 4 | 招待|しょうたい
+? 【友だちに誕生日のパーティーに招待されました。】
++ 友だちに「誕生日のパーティーに来てください」と言われました。
+- 友だちに「誕生日のパーティーを手伝ってください」と言われました。 = L'ami aurait demandé de l'aide
+- 友だちに「誕生日のパーティーをやめましょう」と言われました。 = L'ami aurait proposé d'annuler
+- 友だちに「誕生日のパーティーは楽しかったです」と言われました。 = L'ami aurait parlé d'une fête passée
+= 招待する : inviter. Un ami m'a invité à sa fête d'anniversaire.
+
+# p-komu | paraphrase | 4 | 込む|こむ
+? 【今朝のバスは込んでいました。】
++ 今朝のバスには、人がたくさん乗っていました。
+- 今朝のバスには、だれも乗っていませんでした。 = « Il n'y avait personne », le contraire
+- 今朝のバスは、なかなか来ませんでした。 = « Le bus a tardé à venir. »
+- 今朝のバスは、とてもきれいでした。 = « Le bus était très propre. »
+= 込む : être bondé. Il y avait beaucoup de monde dans le bus ce matin.
+
+# o-yori | ordre | 5 | gram:yori-hou
+? 駅へ行くなら、バス{より/電車/の/ほう}が速いです。 | 3
+= Pour aller à la gare, le train est plus rapide que le bus.
+
+# o-mae | ordre | 5 | gram:mae-ato
+? 日本へ{来る/前に/少し/日本語を}勉強しました。 | 2
+= J'ai étudié un peu le japonais avant de venir au Japon.
+
+# o-noga | ordre | 5 | gram:no-ga
+? 私は{一人で/旅行する/の/が}好きです。 | 2
+= J'aime voyager seul.
+
+# o-dekiru | ordre | 5 | gram:koto-ga-dekiru
+? 美術館の中では{写真/を/撮る/ことが}できません。 | 3
+= On ne peut pas prendre de photos dans le musée.
+
+# o-te-iru | ordre | 5 | gram:te-iru
+? 姉は{東京の/銀行/で/働いて}います。 | 3
+= Ma grande sœur travaille dans une banque à Tokyo.
+
+# o-koto-ga-aru | ordre | 4 | gram:ta-koto-ga-aru
+? 私は一度も{日本の/映画を/見た/ことが}ありません。 | 3
+= Je n'ai jamais vu de film japonais.
+
+# o-tsumori | ordre | 4 | gram:tsumori
+? 今年の夏は{国へ/帰らない/つもり/です}から、旅行に行きませんか。 | 3
+= Je ne compte pas rentrer au pays cet été, alors si on partait en voyage ?
+
+# o-nakereba | ordre | 4 | gram:nakereba-naranai
+? 明日は{朝/六時に/起き/なければ}なりません。 | 3
+= Demain, je dois me lever à six heures du matin.
+
+# o-koto-ni | ordre | 4 | gram:koto-ni-suru
+? 健康のために、{エレベーターに/乗らない/こと/に}しました。 | 2
+= Pour ma santé, j'ai décidé de ne plus prendre l'ascenseur.
+
+# o-you-ni | ordre | 4 | gram:you-ni-naru
+? 妹はやっと{自転車に/乗れる/よう/に}なりました。 | 3
+= Ma petite sœur sait enfin faire du vélo.
+
+# o-node | ordre | 4 | gram:node
+? 今日は{仕事が/休み/な/ので}、家でゆっくりします。 | 3
+= Je ne travaille pas aujourd'hui, alors je me repose à la maison.
+
+# o-noni | ordre | 4 | gram:noni
+? 毎日漢字を{勉強した/のに/テストでは/一つも}読めませんでした。 | 2
+= J'avais étudié les kanji chaque jour, et pourtant je n'ai pas pu en lire un seul au contrôle.
+
+# o-temo | ordre | 4 | gram:te-mo
+? いくら{薬を/飲んで/も/熱が}下がりません。 | 3
+= J'ai beau prendre des médicaments, la fièvre ne baisse pas.
+
+# o-tara | ordre | 4 | gram:tara
+? 駅に{着い/たら/私に/電話}してください。 | 2
+= Appelez-moi quand vous arriverez à la gare.
+
+# o-nagara | ordre | 4 | gram:nagara
+? 兄はいつも{音楽を/聞き/ながら/車を}運転します。 | 3
+= Mon grand frère conduit toujours en écoutant de la musique.
+
+# o-shimau | ordre | 4 | gram:te-shimau
+? 電車の中に、{母に/もらった/かさを/忘れて}しまいました。 | 2
+= J'ai oublié dans le train le parapluie que ma mère m'avait donné.
+
+# o-oku | ordre | 4 | gram:te-oku
+? 旅行に行く前に、{ホテル/を/予約/して}おきます。 | 3
+= Je réserve l'hôtel avant de partir en voyage.
+
+# o-sou | ordre | 4 | gram:sou-da-ouidire
+? ニュースに{よる/と/大きい/地震が}あったそうです。 | 2
+= D'après les informations, il y a eu un gros séisme.
+
+# o-hazu | ordre | 4 | gram:hazu
+? かぎは、{机の/上に/ある/はず}です。 | 3
+= La clé devrait être sur le bureau.
+
+# o-kadouka | ordre | 4 | gram:ka-dou-ka
+? 田中さんが{パーティーに/来る/かどうか/聞いて}みます。 | 3
+= Je vais demander si Tanaka vient à la fête.
+
+# o-toiu | ordre | 4 | gram:to-iu
+? 昨日、「さくら」{と/いう/名前の/店で}食べました。 | 2
+= Hier, j'ai mangé dans un restaurant appelé « Sakura ».
+
+# o-passif | ordre | 4 | gram:passif
+? この歌は、{世界中の/人/に/歌われ}ています。 | 3
+= Cette chanson est chantée par des gens du monde entier.
+
+# o-morau | ordre | 4 | gram:te-ageru-kureru
+? 私は友だちに{引っ越し/を/手伝って/もらい}ました。 | 3
+= Un ami m'a aidé à déménager.
+
+# o-sugiru | ordre | 4 | gram:sugiru
+? 昨日は{お酒/を/飲み/すぎ}ました。 | 3
+= Hier, j'ai trop bu.
+
+# o-aida | ordre | 4 | gram:aida-ni
+? 子どもが{寝て/いる/間/に}、部屋を掃除しました。 | 3
+= J'ai nettoyé la pièce pendant que l'enfant dormait.
+
+# o-madeni | ordre | 4 | gram:made-ni
+? レポートは{来週の/月曜日/まで/に}出してください。 | 3
+= Rendez le rapport pour lundi prochain.
+
+# o-shika | ordre | 4 | gram:shika-nai
+? 弟はまだ{ひらがな/しか/読む/ことが}できません。 | 2
+= Mon petit frère ne sait encore lire que les hiragana.
+
+# o-hodo | ordre | 4 | gram:hodo-nai
+? 今年の夏は{去年/ほど/暑く/ない}です。 | 2
+= Cet été est moins chaud que celui de l'an dernier.
+
+# o-hoshii | ordre | 4 | gram:te-hoshii
+? 私は父に{たばこ/を/やめて/ほしい}です。 | 3
+= Je voudrais que mon père arrête de fumer.
+
+# u-kawaku | usage | 4 | 乾く|かわく
+? 【かわく】
++ 天気がよかったので、せんたくした服がすぐにかわきました。
+- 長い時間歩いて、足がかわきました。 = Il faut つかれました, « j'ai les jambes fatiguées »
+- れいぞうこに入れたら、ビールがよくかわきました。 = Il faut ひえました, « a bien refroidi »
+- みんなが電車をおりて、中がかわきました。 = Il faut すきました, « s'est vidé »
+= 乾く（かわく） : sécher. Il faisait beau, le linge a vite séché.
+
+# u-hieru | usage | 4 | 冷える|ひえる
+? 【ひえる】
++ れいぞうこに入れておいたお茶が、よくひえています。
+- くすりを飲んだら、高いねつがひえました。 = Il faut 下がりました, « la fièvre est tombée »
+- 新しい先生は、学生にひえています。 = Il faut つめたいです, « froid » en parlant d'une personne
+- この時計は古いので、毎日五分ひえます。 = Il faut おくれます, « prend du retard »
+= 冷える（ひえる） : refroidir. Le thé mis au frigo est bien frais.
+
+# u-tariru | usage | 4 | 足りる|たりる
+? 【たりる】
++ お金がたりなくて、そのかばんは買えませんでした。
+- 駅まで走ったら、電車の時間にたりました。 = Il faut 間に合いました, « j'ai eu mon train »
+- 今日の仕事は、五時に全部たりました。 = Il faut 終わりました, « a été fini »
+- この青い服は、あなたによくたりますね。 = Il faut にあいます, « te va bien »
+= 足りる（たりる） : suffire. Je n'avais pas assez d'argent pour acheter ce sac.
+
+# u-sawagu | usage | 4 | 騒ぐ|さわぐ
+? 【さわぐ】
++ 子どもたちが夜おそくまでさわいでいて、ねむれませんでした。
+- となりのへやで、電話がさわいでいます。 = Il faut 鳴って, « sonne »
+- 朝から、強い雨がさわいでいます。 = Il faut ふって, « tombe »
+- 先生は、新しい漢字の読み方をさわぎました。 = Il faut 教えました, « a expliqué »
+= 騒ぐ（さわぐ） : faire du bruit, s'agiter. Les enfants ont fait du bruit jusque tard.
+
+# u-hirou | usage | 4 | 拾う|ひろう
+? 【ひろう】
++ 駅の前でさいふをひろったので、駅の人にとどけました。
+- つかれたので、近くのいすにひろいました。 = Il faut すわりました, « je me suis assis »
+- いらない紙は、このはこの中にひろってください。 = Il faut すてて, « jetez »
+- 会社に電話をひろって、休むと言いました。 = Il faut かけて, « téléphoner »
+= 拾う（ひろう） : ramasser. J'ai trouvé un portefeuille devant la gare et je l'ai remis à un employé.
+
+# u-niru | usage | 4 | 似る|にる
+? 【にる】
++ 私は、顔が母によくにていると言われます。
+- この青いシャツは、あなたによくにていますね。 = Il faut にあって, « te va bien »
+- 駅まで走ったので、バスににました。 = Il faut 間に合いました, « je l'ai eu à temps »
+- 古い時計を、新しいのとにてもらいました。 = Il faut とりかえて, « échanger »
+= 似る（にる） : ressembler. On me dit que je ressemble beaucoup à ma mère.
+
+# u-tsuzukeru | usage | 4 | 続ける|つづける
+? 【つづける】
++ 母は、十年前からピアノの練習をつづけています。
+- 昨日からずっと、雨がつづけています。 = Il faut つづいて : 続く pour ce qui dure tout seul
+- 家から会社まで、電車で一時間つづけます。 = Il faut かかります, « prend une heure »
+- 花に水をやらなかったので、つづけてしまいました。 = Il faut かれて, « elles ont fané »
+= 続ける（つづける） : continuer quelque chose. Ma mère pratique le piano depuis dix ans.
+
+# u-hikkosu | usage | 4 | 引っ越す|ひっこす
+? 【ひっこす】
++ 来月、会社に近い町にひっこすつもりです。
+- つくえをまどの近くにひっこしてください。 = Il faut うごかして, « déplacer » un objet
+- 次の駅で、地下鉄にひっこしてください。 = Il faut のりかえて, « changer de train »
+- 明日は休みなので、一人で映画にひっこします。 = Il faut 行きます, « je vais »
+= 引っ越す（ひっこす） : déménager. Je compte déménager près de mon travail le mois prochain.
+
+# u-sewa | usage | 4 | 世話|せわ
+? 【せわ】
++ 旅行の間、となりの人が犬のせわをしてくれました。
+- 大学に入るために、毎日、数学のせわをしています。 = Il faut 勉強, « étude »
+- 時計がこわれたので、店でせわをしてもらいました。 = Il faut しゅうり, « réparation »
+- 明日の旅行のせわは、もう全部かばんに入れました。 = Il faut にもつ, « bagages »
+= 世話（せわ） : s'occuper de quelqu'un, d'un animal. Le voisin s'est occupé de mon chien.
+
+# u-tochuu | usage | 4 | 途中|とちゅう
+? 【とちゅう】
++ 学校へ行くとちゅうで、先生に会いました。
+- くだもののとちゅうで、りんごがいちばん好きです。 = Il faut 中, « parmi »
+- つくえのとちゅうに、花がおいてあります。 = Il faut まん中, « au milieu »
+- 新しい家は、駅ととちゅうにあります。 = Il faut 駅と学校の間 ou 駅の近く : 途中 suit un trajet ou une action
+= 途中（とちゅう） : en chemin, en cours. J'ai croisé mon professeur en allant à l'école.
+
+# u-teinei | usage | 4 | 丁寧|ていねい
+? 【ていねい】
++ 店の人は、使い方をていねいに教えてくれました。
+- 今日は天気がていねいだから、出かけましょう。 = Il faut いい, « il fait beau »
+- かぜが早くていねいになるといいですね。 = Il faut よくなる, « guérir »
+- この道は車がていねいで、いつもあぶないです。 = Il faut 多くて, « il y en a beaucoup »
+= 丁寧（ていねい） : soigneux, poli. Le vendeur m'a expliqué l'utilisation avec soin.
+
+# u-kibishii | usage | 4 | 厳しい|きびしい
+? 【きびしい】
++ 兄の会社は、時間にとてもきびしいです。
+- このカレーはきびしくて、子どもは食べられません。 = Il faut からくて, « épicé »
+- このにもつはきびしくて、一人では持てません。 = Il faut 重くて, « lourd »
+- 昨日から頭がきびしいので、くすりを飲みました。 = Il faut いたい, « avoir mal »
+= 厳しい（きびしい） : strict, sévère. L'entreprise de mon frère est très stricte sur les horaires.
+
+# u-machigaeru | usage | 4 | 間違える|まちがえる
+? 【まちがえる】
++ 電話ばんごうをまちがえて、知らない人にかけてしまいました。
+- 兄と私は、好きな食べ物がまちがえます。 = Il faut ちがいます, « sont différents »
+- 電車が雪で三十分まちがえました。 = Il faut おくれました, « a eu du retard »
+- かぎをどこかにまちがえて、家に入れません。 = Il faut なくして ou わすれて, « perdre, oublier »
+= 間違える（まちがえる） : se tromper. Je me suis trompé de numéro et j'ai appelé un inconnu.
+
+# u-taoreru | usage | 4 | 倒れる|たおれる
+? 【たおれる】
++ 強い風で、にわの木がたおれました。
+- 夕方から、雨がたおれてきました。 = Il faut ふって, « tomber » pour la pluie
+- 子どものねつがたおれたので、安心しました。 = Il faut 下がった, « baisser »
+- さいふがポケットからたおれて、なくなりました。 = Il faut おちて, « tomber » de quelque part
+= 倒れる（たおれる） : tomber, se renverser, pour ce qui était debout. Un arbre du jardin est tombé.
+
+# u-fukai | usage | 4 | 深い|ふかい
+? 【ふかい】
++ この川はふかいので、中に入らないでください。
+- このビルはふかくて、五十かいまであります。 = Il faut 高くて, « haut »
+- 学校から家までふかいので、バスで通っています。 = Il faut 遠い, « loin »
+- このシャツは少しふかいので、もっと小さいのをください。 = Il faut 大きい, « grand »
+= 深い（ふかい） : profond. Cette rivière est profonde, n'y entrez pas.
+
+# u-sakan | usage | 4 | 盛ん|さかん
+? 【さかん】
++ この町は、昔からサッカーがとてもさかんです。
+- 弟はとてもさかんで、病気をしたことがありません。 = Il faut 元気, « en bonne santé »
+- スープがさかんなうちに、飲んでください。 = Il faut あつい, « chaud »
+- このへやは、まどが大きくてさかんです。 = Il faut 明るい, « lumineux »
+= 盛ん（さかん） : très pratiqué, florissant. Le football est très pratiqué dans cette ville.

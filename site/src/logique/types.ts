@@ -1,0 +1,87 @@
+export interface Phrase { id: number; jp: string; fr: string }
+
+export interface Mot {
+  id: string
+  ecriture: string
+  lecture: string
+  niveau: 5 | 4
+  sens: string[]
+  kanji: string[]
+  affixe?: true
+  traductionAjoutee?: true
+  phrase?: Phrase
+}
+
+export interface FicheKanji { sens: string[]; on: string[]; kun: string[]; niveau: 5 | 4; traits: number }
+
+/**
+ * Types d'exercice, avec le nom donné dans le vrai test :
+ * vocabulaire 漢字読み, 表記, 文脈規定, 言い換え, 用法 ; grammaire 文の文法, 文の組み立て, 文章の文法 ;
+ * lecture 短文, 中文, 情報検索 ; écoute 課題理解, ポイント理解, 発話表現, 即時応答.
+ * « lecture » et « ecoute » tout court ne servent qu'au test de niveau.
+ */
+export type TypeQuestion =
+  | 'lecture_kanji' | 'orthographe' | 'contexte' | 'paraphrase' | 'usage'
+  | 'forme' | 'ordre' | 'texte_trous'
+  | 'lecture' | 'lecture_courte' | 'lecture_moyenne' | 'lecture_info'
+  | 'ecoute' | 'ecoute_tache' | 'ecoute_points' | 'ecoute_expression' | 'ecoute_reponse'
+
+export interface Question {
+  id: string
+  type: TypeQuestion
+  niveau: 5 | 4 | 3
+  /** Carte marquée « Raté » en cas de faute. */
+  lien?: string
+  /** Texte à lire avant la question. 〔1〕 marque les trous des autres questions, ｜ sépare les cases d'un tableau. */
+  texte?: string
+  /** Questions posées sur le même texte. */
+  groupe?: string
+  /** Situation en français, à la place du dessin du vrai test. */
+  situation?: string
+  /** 【…】 entoure le mot visé, （　） marque un trou, ＿ et ★ les places à remplir. */
+  phrase: string
+  /** Le premier choix est le bon : l'écran les mélange. */
+  choix: string[]
+  /** Pourquoi chaque mauvais choix est faux, dans l'ordre, à partir du deuxième. */
+  raisons: string[]
+  explication: string
+  /** Nom du fichier dans contenu/audio/, sans extension. */
+  audio?: string
+  /** Choix entendus et non écrits : leur rang dans « choix », dans l'ordre du son. */
+  ordre?: number[]
+  /** Texte du dialogue, montré après la réponse. */
+  script?: string
+  /** Réservée au test de niveau. */
+  test?: true
+}
+
+export interface PointGrammaire { id: string; titre: string; niveau: 5 | 4; sens: string; formation: string; explication: string }
+
+export type TypeBloc = 'revisions' | 'nouveaux' | 'tri' | 'grammaire' | 'questions' | 'lecture' | 'ecoute' | 'test'
+export type Note = 'rate' | 'difficile' | 'su'
+export type Resultat = Note | 'connu' | 'a_apprendre' | 'juste' | 'faux' | 'signale' | 'termine'
+
+/** Une ligne du journal. Le journal est la seule source de vérité : on ajoute, on ne modifie jamais. */
+export interface Entree {
+  id: string
+  appareil: string
+  /** Date ISO en UTC. */
+  date: string
+  bloc: string
+  typeBloc: TypeBloc
+  /** Clé de carte (voir cartes.ts) ou de question (voir questions.ts), vide pour « termine ». */
+  element: string
+  resultat: Resultat
+  /** Millisecondes. */
+  duree: number
+}
+
+export interface Reglages {
+  niveauVise: 'N4' | 'N3'
+  objectif: number
+  dateExamen: string
+  /** Date ISO de la dernière modification : la plus récente l'emporte. */
+  modifieLe: string
+}
+
+export const REGLAGES_DEPART: Reglages = { niveauVise: 'N4', objectif: 2, dateExamen: '2027-07-04', modifieLe: '1970-01-01T00:00:00.000Z' }

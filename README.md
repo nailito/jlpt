@@ -1,0 +1,53 @@
+# JLPT
+
+Outil personnel d'entraînement au JLPT, pour viser le niveau le plus haut possible.
+
+**État au 25 décembre 2026 :** étapes 1 à 3 codées et testées en local, design en cours par Astra. Rien n'est publié, aucun compte n'est relié.
+
+## Lancer le site
+
+```bash
+cd site && npm install && npm run dev
+```
+
+## Vérifier
+
+```bash
+cd site && npm test && npm run build
+```
+
+## Refaire le contenu
+
+```bash
+sh contenu/telecharger.sh
+python3 -I contenu/preparer.py
+python3 -I contenu/questions.py
+python3 -I contenu/audio.py
+python3 -I contenu/verifier.py
+```
+
+`audio.py` demande ffmpeg et le moteur VOICEVOX Nemo lancé. Il ne refait que les dialogues modifiés, et `verifier.py` refuse un audio qui ne correspond plus à son texte.
+
+## Fichiers
+
+Les dossiers `conception/`, `plans/` et `recherche/` ne sont pas dans le dépôt public : leurs liens ne marchent que sur le Mac.
+
+
+| Fichier | Contenu |
+| --- | --- |
+| [conception/2026-12-25-conception-site.md](conception/2026-12-25-conception-site.md) | Écrans, règles, données et étapes du site |
+| [conception/consignes-astra.md](conception/consignes-astra.md) | Consignes pour faire le design |
+| [conception/mise-en-ligne.md](conception/mise-en-ligne.md) | Supabase, GitHub et iPhone, pas à pas |
+| [plans/2026-12-25-etape-1.md](plans/2026-12-25-etape-1.md) | Plan de l'étape 1 |
+| [plans/2026-12-25-etape-2.md](plans/2026-12-25-etape-2.md) | Plan de l'étape 2 |
+| [plans/2026-12-25-etape-3.md](plans/2026-12-25-etape-3.md) | Plan de l'étape 3 |
+| `site/` | Code du site et tests |
+| `contenu/` | Scripts qui préparent le contenu, traductions, fiches de grammaire, questions, textes, dialogues et test |
+| `supabase/schema.sql` | Tables et règles d'accès |
+| `.github/workflows/` | Mise en ligne et signal quotidien, inactifs sans dépôt |
+| [recherche/01-examen.md](recherche/01-examen.md) | Épreuves, durées, notation, dates en France |
+| [recherche/02-projets-existants.md](recherche/02-projets-existants.md) | Projets GitHub étudiés, ce qu'on réutilise ou non |
+| [recherche/03-donnees-et-licences.md](recherche/03-donnees-et-licences.md) | Sources de données, couverture mesurée, licences |
+| [recherche/04-raisonnement.md](recherche/04-raisonnement.md) | Idées, approches comparées, décisions et questions ouvertes |
+| [recherche/05-code-anki-hanabira.md](recherche/05-code-anki-hanabira.md) | Lecture du code des deux projets, ce qu'on garde |
+| [recherche/mesure_donnees.py](recherche/mesure_donnees.py) | Script qui a produit les chiffres de couverture |
