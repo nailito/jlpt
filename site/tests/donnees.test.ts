@@ -158,3 +158,72 @@ describe('synchronisation', () => {
     expect(s.reglages.size).toBe(0)
   })
 })
+
+describe('remise à zéro', () => {
+  const attendre = () => new Promise((r) => setTimeout(r, 5))
+  const zero = async (p: Progression) => { await attendre(); await p.remettreAZero(); await attendre() }
+  let s: Serveur
+  beforeEach(() => { s = new Serveur() })
+
+  it('retire les réponses, garde les réglages et laisse recommencer', async () => {
+    const p = await ouvrir('zero')
+    await p.changerReglages({ objectif: 5 })
+    await rep(p, 'su'); await rep(p, 'signale', 'q:a')
+    await zero(p)
+    expect([p.etat.journal, p.etat.cartes.size, p.etat.aEnvoyer, p.etat.reglages.objectif]).toEqual([[], 0, 0, 5])
+    await rep(p, 'su')
+    for (const x of [p, await ouvrir('zero')]) expect([x.etat.journal.length, x.etat.cartes.size]).toEqual([1, 1])
+  })
+  it('vaut pour tous les appareils du compte, même neufs, sans que rien ne revienne', async () => {
+    const a = await ouvrir(), b = await ouvrir(), neuf = await ouvrir()
+    await rep(a, 'su'); await rep(b, 'rate')
+    await synchroniser(a, s.pour('moi')); await synchroniser(b, s.pour('moi'))
+    await zero(a)
+    await rep(a, 'su', 'mot:猫|ねこ')
+    for (const p of [a, b, neuf, a]) expect((await synchroniser(p, s.pour('moi'))).etat).toBe('ok')
+    for (const p of [a, b, neuf]) expect(p.etat.journal.map((e) => e.element)).toEqual(['mot:猫|ねこ'])
+  })
+  it('écarte les vieilles réponses d’un appareil resté hors ligne, et survit à ses réglages plus récents', async () => {
+    const a = await ouvrir(), b = await ouvrir()
+    await synchroniser(a, s.pour('moi')); await rep(b, 'su')
+    await zero(a)
+    await synchroniser(a, s.pour('moi'))
+    await b.changerReglages({ objectif: 7 }); await rep(b, 'su', 'mot:猫|ねこ')
+    for (const p of [b, a, b]) await synchroniser(p, s.pour('moi'))
+    for (const p of [a, b]) {
+      expect(p.etat.journal.map((e) => e.element)).toEqual(['mot:猫|ねこ'])
+      expect(p.etat.reglages.objectif).toBe(7)
+    }
+    expect(s.reglages.get('moi')!.repartirDe).toBe(a.etat.reglages.repartirDe)
+  })
+  it('compte les nouvelles réponses même si une horloge était en avance', async () => {
+    const p = await ouvrir()
+    await p.fusionner([entree(M, 'su', Date.now() + 3 * JOUR)], 1)
+    await p.remettreAZero()
+    expect(p.etat.journal).toEqual([])
+    await rep(p, 'su')
+    await p.recharger()
+    expect([p.etat.journal.length, await p.base.journal.count()]).toEqual([1, 1])
+  })
+  it('remet la date dans le compte si une ancienne version du site l’a retirée', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su'); await synchroniser(p, s.pour('moi'))
+    await zero(p); await synchroniser(p, s.pour('moi'))
+    const { repartirDe, ...sans } = s.reglages.get('moi')!
+    s.reglages.set('moi', { ...sans, objectif: 9, modifieLe: new Date(Date.now() + 1000).toISOString() })
+    await synchroniser(p, s.pour('moi'))
+    expect(s.reglages.get('moi')).toMatchObject({ objectif: 9, repartirDe })
+    expect(p.etat.journal).toEqual([])
+  })
+  it('se voit dans un autre onglet, et un ancien fichier importé ne la défait pas', async () => {
+    const p = await ouvrir('onglets'), autre = await ouvrir('onglets')
+    await rep(p, 'su'); await autre.recharger()
+    const fichier = p.exporter()
+    await zero(p)
+    await autre.recharger()
+    expect(autre.etat.journal).toEqual([])
+    await autre.changerReglages({ objectif: 3 })
+    expect(await p.importer(fichier)).toBe(0)
+    expect([p.etat.journal, await p.base.journal.count()]).toEqual([[], 0])
+  })
+})

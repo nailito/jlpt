@@ -44,6 +44,17 @@ export function lireReglages(v: unknown): Reglages | null {
     (r.niveauVise === 'N4' || r.niveauVise === 'N3') &&
     Number.isInteger(r.objectif) && (r.objectif as number) >= 1 && (r.objectif as number) <= 20 &&
     typeof r.dateExamen === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(r.dateExamen) && !Number.isNaN(Date.parse(r.dateExamen)) &&
-    dateValide(r.modifieLe)
-  return ok ? { niveauVise: r.niveauVise as Reglages['niveauVise'], objectif: r.objectif as number, dateExamen: r.dateExamen as string, modifieLe: r.modifieLe as string } : null
+    dateValide(r.modifieLe) && (r.repartirDe === undefined || dateValide(r.repartirDe))
+  if (!ok) return null
+  return {
+    niveauVise: r.niveauVise as Reglages['niveauVise'], objectif: r.objectif as number, dateExamen: r.dateExamen as string, modifieLe: r.modifieLe as string,
+    ...(r.repartirDe !== undefined && { repartirDe: new Date(r.repartirDe as string).toISOString() }),
+  }
+}
+
+/** Les réglages les plus récents l'emportent, mais une remise à zéro n'est jamais perdue. */
+export function reunirReglages(a: Reglages, b: Reglages): Reglages {
+  const recent = b.modifieLe > a.modifieLe ? b : a
+  const repartirDe = [a.repartirDe, b.repartirDe].filter((d) => d !== undefined).sort().pop()
+  return repartirDe === recent.repartirDe ? recent : { ...recent, repartirDe }
 }

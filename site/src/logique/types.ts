@@ -83,6 +83,8 @@ export interface Reglages {
   dateExamen: string
   /** Date ISO de la dernière modification : la plus récente l'emporte. */
   modifieLe: string
+  /** Date ISO de la dernière remise à zéro : les réponses données jusque-là ne comptent plus. */
+  repartirDe?: string
 }
 
 export const REGLAGES_DEPART: Reglages = { niveauVise: 'N4', objectif: 2, dateExamen: '2027-07-04', modifieLe: '1970-01-01T00:00:00.000Z' }

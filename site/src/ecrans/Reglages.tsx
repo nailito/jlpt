@@ -14,6 +14,7 @@ export function Reglages() {
       <h1>Réglages</h1>
       <FormulaireReglages key={reglages.modifieLe} reglages={reglages} enregistrer={(r) => progression.changerReglages(r)} />
       <Compte />
+      <Recommencer />
       <Sauvegarde />
       <Credits />
     </>
@@ -85,6 +86,36 @@ function Compte() {
       {synchro.etat === 'autre_compte' && <p role="alert">Cet appareil contient la progression d’un autre compte. Rien n’a été envoyé. Exporte-la si besoin, puis efface cet appareil.</p>}
       {synchro.etat === 'erreur' && <p>Détail : {synchro.message}</p>}
       <EtatCompte />
+    </section>
+  )
+}
+
+function Recommencer() {
+  const { progression, synchro, synchroniserMaintenant } = useApplication()
+  const { journal } = useProgression()
+  const [message, setMessage] = useState('')
+  const [confirmer, setConfirmer] = useState(false)
+  const recommencer = async () => {
+    try {
+      await progression.remettreAZero()
+      setMessage('C’est fait, tu repars de zéro.')
+      void synchroniserMaintenant()
+    } catch { setMessage('La remise à zéro n’a pas marché. Réessaie.') }
+    setConfirmer(false)
+  }
+  return (
+    <section data-role="recommencer">
+      <h2>Recommencer à zéro</h2>
+      <p>Pour oublier toutes tes réponses et refaire le test de départ. Tes réglages sont gardés.</p>
+      {!confirmer && <button type="button" data-role="effacer" disabled={!journal.length} onClick={() => { setMessage(''); setConfirmer(true) }}>Remettre mes réponses à zéro</button>}
+      {confirmer && (
+        <div role="alertdialog" aria-label="Recommencer à zéro">
+          <p>{pluriel(journal.length, 'réponse ne comptera plus', 'réponses ne compteront plus')}. {synchro.etat === 'deconnecte' || synchro.etat === 'non_configure' ? 'Tu n’es pas connecté : tes autres appareils suivront quand tu te connecteras ici.' : 'Tes autres appareils suivront à leur prochaine synchronisation.'} Tu ne pourras pas revenir en arrière, même avec un fichier exporté.</p>
+          <button type="button" onClick={() => void recommencer()}>Tout remettre à zéro</button>{' '}
+          <button type="button" onClick={() => setConfirmer(false)}>Annuler</button>
+        </div>
+      )}
+      {message && <p role="status">{message}</p>}
     </section>
   )
 }

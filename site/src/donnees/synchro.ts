@@ -1,3 +1,4 @@
+import { reunirReglages } from '../logique/entree'
 import type { Entree, Reglages } from '../logique/types'
 import type { Progression } from './progression'
 
@@ -33,6 +34,13 @@ export async function synchroniser(p: Progression, distant: Distant): Promise<Re
     if (proprietaire && proprietaire !== moi) return { etat: 'autre_compte' }
     if (!proprietaire) await p.base.ecrireMeta('proprietaire', moi)
 
+    // Avant les réponses : une remise à zéro faite ailleurs dit lesquelles comptent encore.
+    const la = await distant.lireReglages()
+    if (la) {
+      const reunis = reunirReglages(p.etat.reglages, la)
+      if (reunis !== p.etat.reglages) await p.poserReglages(reunis)
+    }
+
     let envoyees = 0
     for (;;) {
       const lot = await p.base.journal.where('envoye').equals(0).limit(PAQUET).toArray()
@@ -55,10 +63,8 @@ export async function synchroniser(p: Progression, distant: Distant): Promise<Re
     }
     await p.base.ecrireMeta('versionJournal', VERSION_JOURNAL)
 
-    const la = await distant.lireReglages()
     const ici = p.etat.reglages
-    if (la && la.modifieLe > ici.modifieLe) await p.poserReglages(la)
-    else if (Date.parse(ici.modifieLe) > 0 && (!la || ici.modifieLe > la.modifieLe)) await distant.ecrireReglages(moi, ici)
+    if (Date.parse(ici.modifieLe) > 0 && (!la || ici.modifieLe > la.modifieLe || ici.repartirDe !== la.repartirDe)) await distant.ecrireReglages(moi, ici)
 
     await p.recompter()
     return { etat: 'ok', recues, envoyees }

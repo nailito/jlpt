@@ -1,10 +1,12 @@
 import { baseDe, carteEcouteInitiale, cleEcoute, estGrammaire, motDe, type Carte, type Rejouer } from '../logique/cartes'
-import { lireEntree, lireReglages } from '../logique/entree'
+import { lireEntree, lireReglages, reunirReglages } from '../logique/entree'
 import { estQuestion } from '../logique/questions'
 import { REGLAGES_DEPART, type Entree, type Reglages } from '../logique/types'
 import type { Base } from './base'
 
 const FORMAT = 'jlpt-progression'
+
+const compte = (e: Entree, r: Reglages) => !r.repartirDe || e.date > r.repartirDe
 
 export interface Etat {
   journal: Entree[]
@@ -47,8 +49,16 @@ export class Progression {
   /** Relit l'appareil : utile quand un autre onglet a ajouté des réponses. */
   async recharger(): Promise<void> {
     const reglages = lireReglages(await this.base.lireMeta('reglages')) ?? REGLAGES_DEPART
-    const lignes = await this.base.journal.toArray()
-    this.integrer(lignes.map(({ envoye: _, ...e }) => e))
+    if (reglages.repartirDe) await this.base.journal.filter((e) => !compte(e, reglages)).delete()
+    const lignes: Entree[] = (await this.base.journal.toArray()).map(({ envoye: _, ...e }) => e)
+    if (reglages.repartirDe !== this.etat.reglages.repartirDe) {
+      // Remise à zéro : la mémoire repart des seules réponses qui comptent encore.
+      lignes.push(...this.etat.journal.filter((e) => compte(e, reglages)))
+      this.parElement.clear()
+      this.ids.clear()
+      this.etat = { ...this.etat, journal: [], cartes: new Map(), reglages }
+    }
+    this.integrer(lignes)
     this.publier({ reglages })
     await this.recompter()
   }
@@ -81,7 +91,8 @@ export class Progression {
 
   /** Enregistre une réponse et ses effets. Ils sont sur l'appareil quand la promesse se termine. */
   async ajouter(...reponses: Omit<Entree, 'id' | 'appareil' | 'date'>[]): Promise<void> {
-    const date = new Date().toISOString()
+    // Une horloge en retard sur celle de la remise à zéro ne doit pas faire ignorer une nouvelle réponse.
+    const date = new Date(Math.max(Date.now(), Date.parse(this.etat.reglages.repartirDe ?? '1970-01-01') + 1)).toISOString()
     const entrees = reponses.map((e) => lireEntree({ ...e, id: crypto.randomUUID(), appareil: this.appareil, date, duree: Math.round(e.duree) }))
     if (entrees.some((e) => e === null)) throw new Error('Réponse invalide')
     // Tout ou rien : une faute et la carte qu'elle marque ne peuvent pas être séparées.
@@ -93,7 +104,7 @@ export class Progression {
   /** Réunit des entrées venues d'ailleurs, sans jamais remplacer celles qui existent. */
   async fusionner(entrees: Entree[], envoye: 0 | 1): Promise<number> {
     const neuves = await this.base.transaction('rw', this.base.journal, async () => {
-      const uniques = [...new Map(entrees.map((e) => [e.id, e])).values()]
+      const uniques = [...new Map(entrees.filter((e) => compte(e, this.etat.reglages)).map((e) => [e.id, e])).values()]
       const la = await this.base.journal.bulkGet(uniques.map((e) => e.id))
       const n = uniques.filter((_, i) => !la[i])
       await this.base.journal.bulkAdd(n.map((e) => ({ ...e, envoye })))
@@ -109,15 +120,33 @@ export class Progression {
     this.publier({ aEnvoyer: await this.base.journal.where('envoye').equals(0).count() })
   }
 
-  async changerReglages(r: Partial<Omit<Reglages, 'modifieLe'>>): Promise<void> {
+  async changerReglages(r: Partial<Omit<Reglages, 'modifieLe' | 'repartirDe'>>): Promise<void> {
     await this.poserReglages({ ...this.etat.reglages, ...r, modifieLe: new Date().toISOString() })
   }
 
   async poserReglages(r: Reglages): Promise<void> {
     const propre = lireReglages(r)
     if (!propre) throw new Error('Réglage invalide')
-    await this.base.ecrireMeta('reglages', propre)
-    this.publier({ reglages: propre })
+    // Un autre onglet a pu remettre à zéro entre-temps.
+    const final = await this.base.transaction('rw', this.base.meta, async () => {
+      const la = lireReglages(await this.base.lireMeta('reglages'))
+      const f = la ? { ...propre, repartirDe: reunirReglages(la, propre).repartirDe } : propre
+      await this.base.ecrireMeta('reglages', f)
+      return f
+    })
+    if (final.repartirDe !== this.etat.reglages.repartirDe) await this.recharger()
+    else this.publier({ reglages: final })
+  }
+
+  /**
+   * Oublie toutes les réponses données jusqu'ici et garde les réglages. La date voyage avec les réglages :
+   * chaque appareil du compte retire les anciennes réponses à sa prochaine synchronisation.
+   */
+  async remettreAZero(): Promise<void> {
+    const maintenant = new Date().toISOString()
+    // Une réponse peut porter une date un peu en avance, si l'horloge d'un autre appareil l'était.
+    const repartirDe = this.etat.journal.reduce((d, e) => (e.date > d ? e.date : d), maintenant)
+    await this.poserReglages({ ...this.etat.reglages, modifieLe: maintenant, repartirDe })
   }
 
   exporter(): string {
