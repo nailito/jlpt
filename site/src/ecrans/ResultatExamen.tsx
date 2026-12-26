@@ -95,7 +95,7 @@ function Corrige({ question: q, juste, vide, choisi, signaler }: Copie['reponses
             {q.script && (
               <details data-role="script">
                 <summary>Lire le dialogue</summary>
-                <dl>{q.script.split('\n').map((l, i) => <div key={i}><dt>{{ N: 'Voix', F: 'Femme', M: 'Homme' }[l[0]]}</dt><dd lang="ja">{l.slice(3)}</dd></div>)}</dl>
+                <dl>{q.script.split('\n').map((l, i) => <div key={i}><dt>{{ N: 'Voix', F: 'Femme', M: 'Homme' }[l[0]]}</dt><dd lang="ja"><Japonais>{l.slice(3)}</Japonais></dd></div>)}</dl>
               </details>
             )}
             <button type="button" data-role="signaler" onClick={() => void signaler()}>Question douteuse ?</button>

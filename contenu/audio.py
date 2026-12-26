@@ -40,9 +40,13 @@ LECTURES = {
 }
 
 
+def sans_lectures(texte):
+    return re.sub("｛(.+?)[|].+?｝", r"\1", texte)
+
+
 def empreinte(q):
     """Change dès que le texte, le débit ou une voix change."""
-    lu = "\n".join(prononcer(l) for l in q["script"].splitlines())
+    lu = "\n".join(prononcer(l) for l in sans_lectures(q["script"]).splitlines())
     return hashlib.sha256(json.dumps([lu, VITESSE[q["niveau"]], VOIX, PAUSE, PAUSE_NUMERO], ensure_ascii=False).encode()).hexdigest()[:16]
 
 
@@ -53,11 +57,11 @@ def prononcer(texte):
 
 
 def dialogues():
-    """Questions d'écoute, puis dialogues des leçons de grammaire, sans leurs lectures ｛漢字|かんじ｝."""
+    """Questions d'écoute, puis dialogues des leçons de grammaire."""
     questions = json.loads((CONTENU / "questions.json").read_text(encoding="utf-8"))
     lecons = json.loads((CONTENU / "lecons-grammaire.json").read_text(encoding="utf-8"))["lecons"]
     return [q for q in questions if q.get("audio")] + [
-        dict(audio=l["audio"], niveau=l["niveau"], script="\n".join(f"{x['qui']}: {re.sub('｛(.+?)[|].+?｝', r'\1', x['jp'])}" for x in l["dialogue"])) for l in lecons]
+        dict(audio=l["audio"], niveau=l["niveau"], script="\n".join(f"{x['qui']}: {x['jp']}" for x in l["dialogue"])) for l in lecons]
 
 
 def appeler(chemin, corps=None, **p):
@@ -74,7 +78,7 @@ def main():
         print("==", q["audio"])
         sortie = io.BytesIO()
         with wave.open(sortie, "wb") as w:
-            for i, ligne in enumerate(q["script"].splitlines()):
+            for i, ligne in enumerate(sans_lectures(q["script"]).splitlines()):
                 qui, texte = ligne.split(": ", 1)
                 req = json.loads(appeler("/audio_query", text=prononcer(texte), speaker=VOIX[qui]))
                 req["speedScale"] = VITESSE[q["niveau"]]

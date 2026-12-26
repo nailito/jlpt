@@ -105,7 +105,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
           {q.script && (
             <details data-role="script">
               <summary>Lire le dialogue</summary>
-              <dl>{q.script.split('\n').map((l, i) => <div key={i}><dt>{{ N: 'Voix', F: 'Femme', M: 'Homme' }[l[0]]}</dt><dd lang="ja">{l.slice(3)}</dd></div>)}</dl>
+              <dl>{q.script.split('\n').map((l, i) => <div key={i}><dt>{{ N: 'Voix', F: 'Femme', M: 'Homme' }[l[0]]}</dt><dd lang="ja"><Japonais>{l.slice(3)}</Japonais></dd></div>)}</dl>
             </details>
           )}
         </section>

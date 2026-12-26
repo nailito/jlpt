@@ -39,7 +39,19 @@ def sans_lectures(texte):
 
 def champs_aides(q):
     """Les textes d'un exercice qui reçoivent une aide : (champ, rang, texte). Le mot testé dans un exercice de kanji n'en a pas."""
-    if q.get("test") or q["type"].startswith("ecoute"):
+    if q["type"].startswith("ecoute"):
+        # À l'écoute, seulement ce qui s'affiche après la réponse : le dialogue écrit et la correction.
+        for i, l in enumerate(q["script"].split("\n")):
+            yield "script", i, l
+        if q["type"] != "ecoute":
+            yield "phrase", None, q["phrase"]
+        for i, c in enumerate(q["choix"] if "ordre" in q else []):
+            yield "choix", i, c
+        yield "explication", None, q["explication"]
+        for i, r in enumerate(q["raisons"]):
+            yield "raisons", i, r
+        return
+    if q.get("test"):
         return
     for champ in ("texte", "phrase"):
         if champ in q:
@@ -58,30 +70,35 @@ def cle_aide(q, texte):
 
 
 def aides(q):
-    """(clé, texte) à préparer par lectures.py. Dans un exercice de kanji du N3, le mot marqué est mis à part."""
-    for champ, _, texte in champs_aides(q):
-        for t in morceaux_aides(q, texte):
-            if KANJI.search(t):
+    """(clé, texte) à préparer par lectures.py."""
+    for _, _, texte in champs_aides(q):
+        for t, a_lire in morceaux_aides(q, texte):
+            if a_lire:
                 yield cle_aide(q, t), t
 
 
 def morceaux_aides(q, texte):
+    """Le texte découpé en (morceau, à aider). Le mot marqué d'un exercice de kanji du N3 et le français d'une correction ne changent pas."""
     if q["type"] in ("lecture_kanji", "orthographe") and q["niveau"] == 3:
-        return [t for t in re.split("(【.+?】)", texte) if not t.startswith("【")]
-    return [texte]
+        return [(t, not t.startswith("【") and bool(KANJI.search(t))) for t in re.split("(【.+?】)", texte)]
+    if q["type"].startswith("ecoute"):
+        # « F: », le français et un mot déjà suivi de sa lecture entre parenthèses restent tels quels.
+        return [(t, bool(KANJI.search(t)) and not re.search("（[ぁ-ゖー、]+）", t)) for t in re.split(r"((?:｛[^｝]+｝|[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef])+)", texte)]
+    return [(texte, bool(KANJI.search(texte)))]
 
 
 def aider(q, table):
     for champ, rang, texte in list(champs_aides(q)):
-        for t in morceaux_aides(q, texte):
-            if not KANJI.search(t):
-                continue
-            aide = table.get(cle_aide(q, t))
+        morceaux = []
+        for t, a_lire in morceaux_aides(q, texte):
+            aide = table.get(cle_aide(q, t)) if a_lire else t
             if aide is None:
                 raise Erreur(f"{q['id']} : lectures à préparer avec contenu/lectures.py")
-            texte = texte.replace(t, aide, 1)
-        if champ == "choix": q["choix"][rang] = texte
-        elif champ == "explication": q["explication"] = "\n".join([texte, *q["explication"].split("\n")[1:]])
+            morceaux.append(aide)
+        texte = "".join(morceaux)
+        if champ in ("choix", "raisons"): q[champ][rang] = texte
+        elif champ == "script": q["script"] = "\n".join(texte if i == rang else l for i, l in enumerate(q["script"].split("\n")))
+        elif champ == "explication" and not q["type"].startswith("ecoute"): q["explication"] = "\n".join([texte, *q["explication"].split("\n")[1:]])
         else: q[champ] = texte
 
 

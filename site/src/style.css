@@ -531,7 +531,7 @@ mark { background: var(--actif); color: var(--accent); text-decoration: underlin
 [data-genre="grammaire"] [data-role="mot"] { font-size: clamp(2rem, 5vw, 3rem) }
 summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
 [data-role="script"] dt, [data-role="reussites"] { font-size: .8125rem; color: var(--secondaire) }
-[data-role="script"] dd { margin-bottom: .5rem }
+[data-role="script"] dd { margin-bottom: .5rem; line-height: 1.7 }
 [data-role="erreurs"] summary p[data-role="phrase"] { display: inline; border: none; padding: 0; margin: 0 }
 [data-role="relancer"] { display: inline-flex; align-items: center; min-height: 44px }
 [data-role="resultat-test"] table { table-layout: fixed; font-size: .875rem; hyphens: auto }

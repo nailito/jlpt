@@ -20,7 +20,7 @@ KANJI = re.compile("[㐀-鿿々ヶ]")
 SUITES = re.compile("[㐀-鿿々ヶ]+|[^㐀-鿿々ヶ]+")
 CHIFFRES = re.compile("[0-9０-９.,．，]+")
 NOMBRES = "(?:いち|いっ|に|さん|よん|よ|ご|ろく|ろっ|なな|しち|はち|はっ|きゅう|く|じゅう|じゅっ|ひゃく|せん)+"
-# Lecture d'un mot, d'un mot précédé d'un autre (« 前·mot »), ou d'un nombre avec son compteur (« =十分 »).
+# Lecture d'un mot, d'un mot précédé d'un autre (« 前·mot »), entre deux mots (« 前·mot·後 »), ou d'un nombre avec son compteur (« =十分 »).
 CORRECTIONS = json.loads((ICI / "lectures-corrections.json").read_text(encoding="utf-8"))
 IRREGULIERS = {"上手", "下手", "大人", "今朝"}
 COMPTEURS = "十人|時半|時間|時|年間|年|か月|月|人|枚|階|分|十分|冊|本|回|度|日|週間|歳|匹|台|杯|番|円|つ"
@@ -38,7 +38,7 @@ def hira(t):
 def lecture(mots, i):
     s, avant = mots[i].surface(), mots[i - 1].surface() if i else ""
     apres = mots[i + 1].surface() if i + 1 < len(mots) else ""
-    for cle in (f"{avant}·{s}", f"{s}·{apres}·", s):
+    for cle in (f"{avant}·{s}·{apres}", f"{avant}·{s}", f"{s}·{apres}·", s):
         if cle in CORRECTIONS:
             return CORRECTIONS[cle]
     if s == "何":
@@ -78,7 +78,7 @@ def au_dessus(texte, niveau):
     res = re.sub(rf"｛([一二三四五六七八九十百千]+)\|([^｝]+)｝｛({COMPTEURS})\|([^｝]+)｝", reunir, res)
     # Le nombre reste nu à partir du N4 : seul 分 a sa lecture, qui dépend du nombre.
     res = re.sub(r"(?<=[二三四五])｛十分\|じゅっぷん｝", "十｛分|ぷん｝", res)
-    return re.sub(r"(?<=[十何013468])｛分\|ふん｝", "｛分|ぷん｝", res)
+    return re.sub(r"(?<=[一三四六八十何013468])｛分\|ふん｝|(?<=[一三四六八十])｛分\|ぶん｝(?!の[一二三])", "｛分|ぷん｝", res)
 
 
 def en_kana(texte, niveau):

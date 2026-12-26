@@ -85,6 +85,10 @@ for q in questions:
         nus = "".join(sorted(set(KANJI.findall(re.sub(r"｛.+?｝", "", ecrit(q)))) - SANS_AIDE[q["niveau"]](q["type"])))
         if nus: erreurs.append(f"{i} : kanji sans lecture {nus}")
         if q["niveau"] > 3 and q["type"] in VOCABULAIRE and "｛" in ecrit(q): erreurs.append(f"{i} : à écrire en kana, sans lecture au-dessus")
+    # Le dialogue écrit, affiché après la réponse, porte les mêmes lectures qu'un texte à lire du même niveau.
+    if q["type"] in ECOUTE:
+        nus = "".join(sorted(set(KANJI.findall(re.sub(r"｛.+?｝", "", q["script"]))) - SANS_AIDE[q["niveau"]]("texte")))
+        if nus: erreurs.append(f"{i} : dialogue écrit, kanji sans lecture {nus}")
     if q["type"] in LECTURE | {"texte_trous"} and not q.get("texte"): erreurs.append(f"{i} : texte à lire absent")
     if q["type"] in ORAUX | {"ecoute_generale"} and sorted(q["ordre"]) != list(range(nb)): erreurs.append(f"{i} : ordre des choix invalide")
     if (q["type"] == "ecoute_expression") != bool(q.get("situation")): erreurs.append(f"{i} : situation absente ou de trop")
