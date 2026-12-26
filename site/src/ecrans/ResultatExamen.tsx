@@ -1,10 +1,14 @@
-import { useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { lireLivret } from '../donnees/livrets'
+import { client } from '../donnees/supabase'
 import { noter, resultatsExamens, type Copie, type ExamenEnCours, type NotePartie } from '../logique/examen'
 import { NOMS_EPREUVES } from '../logique/epreuves'
+import { bonneReponse, LIVRETS, pageDe, titreLivret, type NomLivret, type Paquet, type QuestionLivret } from '../logique/livrets'
 import { cleQuestion } from '../logique/questions'
 import type { Question, TypeQuestion } from '../logique/types'
 import { useApplication, useProgression } from './contexte'
 import { Dialogue } from './Dialogue'
+import { nomQuestion, Page } from './EpreuveLivret'
 import { Info } from './Info'
 import { Japonais, Phrase, Texte, TexteALire } from './Texte'
 
@@ -21,6 +25,7 @@ export function ResultatExamen({ id, examen }: { id: string; examen: ExamenEnCou
   const { questions, progression } = useApplication()
   const { journal } = useProgression()
   const [signalee, setSignalee] = useState(false)
+  const { paquet, erreur, charger } = usePaquet()
   const resultat = useMemo(() => resultatsExamens(questions, journal).find((x) => x.id === id), [questions, journal, id])
   if (!resultat) return <><h1>Examen blanc</h1><p>Ce résultat n’est pas sur cet appareil.</p><a href="#/examen">Retour</a></>
   const note = noter(resultat)
@@ -34,7 +39,7 @@ export function ResultatExamen({ id, examen }: { id: string; examen: ExamenEnCou
   }
   return (
     <div className="examen">
-      <h1>Examen blanc N{resultat.niveau}</h1>
+      <h1>{resultat.livret ? titreLivret(resultat.livret) : `Examen blanc N${resultat.niveau}`}</h1>
       {note && (
         <section data-role="note" data-recu={note.recu}>
           <p className="total"><strong>{note.total}</strong> / 180</p>
@@ -55,7 +60,9 @@ export function ResultatExamen({ id, examen }: { id: string; examen: ExamenEnCou
         const types = [...new Set(c.reponses.map((r) => r.question.type))]
         const fautes = c.reponses.filter((r) => !r.juste)
         const reussies = c.reponses.filter((r) => r.juste)
-        const item = (r: Copie['reponses'][number]) => <Corrige key={r.question.id} {...r} choisi={choix[r.question.id]} signaler={() => signaler(r.question)} />
+        const item = (r: Copie['reponses'][number]) => resultat.livret ? (
+          <CorrigeLivret key={r.question.id} question={r.question as QuestionLivret} juste={r.juste} vide={r.vide} choisi={choix[r.question.id]} paquet={paquet} erreur={erreur} charger={() => charger(resultat.livret!)} />
+        ) : <Corrige key={r.question.id} {...r} choisi={choix[r.question.id]} signaler={() => signaler(r.question)} />
         return (
           <section key={c.epreuve} data-role="copie">
             <h2>{NOMS_EPREUVES[c.epreuve]}</h2>
@@ -104,4 +111,84 @@ function Corrige({ question: q, juste, vide, choisi, signaler }: Copie['reponses
       </details>
     </li>
   )
+}
+
+/** Le livret ne se charge qu'à l'ouverture d'une première correction. */
+function usePaquet() {
+  const { progression } = useApplication()
+  const [paquet, setPaquet] = useState<Paquet | null>(null)
+  const [erreur, setErreur] = useState('')
+  const lance = useRef(false)
+  const charger = useCallback((nom: NomLivret) => {
+    if (lance.current) return
+    lance.current = true
+    setErreur('')
+    lireLivret(progression.base, client, nom).then(setPaquet, (e: Error) => { lance.current = false; setErreur(e.message) })
+  }, [progression])
+  return { paquet, erreur, charger }
+}
+
+function CorrigeLivret({ question: q, juste, vide, choisi, paquet, erreur, charger }: { question: QuestionLivret; juste: boolean; vide: boolean; choisi?: number; paquet: Paquet | null; erreur: string; charger: () => void }) {
+  const [ouvert, setOuvert] = useState(false)
+  return (
+    <li>
+      <details onToggle={(e) => { setOuvert(e.currentTarget.open); if (e.currentTarget.open) charger() }}>
+        <summary>{nomQuestion(q)}</summary>
+        {ouvert && !paquet && (erreur ? <><p role="alert">{erreur}</p><button type="button" onClick={charger}>Réessayer</button></> : <p role="status">Chargement du livret…</p>)}
+        {ouvert && paquet && (
+          <>
+            <p>Bonne réponse : {bonneReponse(paquet, q.id)}</p>
+            {!juste && vide && <p>Tu n’as pas répondu.</p>}
+            {!juste && !!choisi && <p>Ta réponse : {choisi}</p>}
+            <PagesCorrigees question={q} paquet={paquet} />
+          </>
+        )}
+      </details>
+    </li>
+  )
+}
+
+function PagesCorrigees({ question: q, paquet }: { question: QuestionLivret; paquet: Paquet }) {
+  const epreuve = q.type.startsWith('ecoute') ? 'ecoute' : LIVRETS[paquet.nom].vocabulaire.includes(q) ? 'vocabulaire' : 'grammaire'
+  const rang = LIVRETS[paquet.nom][epreuve].indexOf(q)
+  const { pages } = paquet.epreuves[epreuve]
+  const [position, setPosition] = useState(() => pageDe(pages, rang + 1))
+  return (
+    <>
+      {epreuve === 'ecoute' && <Passage paquet={paquet} rang={rang} />}
+      <Page paquet={paquet} pages={pages} position={position} />
+      <div className="autres">
+        <button type="button" className="secondaire" disabled={position === 0} onClick={() => setPosition(position - 1)}>Page précédente</button>
+        <button type="button" className="secondaire" disabled={position === pages.length - 1} onClick={() => setPosition(position + 1)}>Page suivante</button>
+      </div>
+      {epreuve === 'ecoute' && (
+        <details data-role="script">
+          <summary>Lire le dialogue</summary>
+          <dl>{paquet.epreuves.ecoute.dialogues[rang].map(([voix, phrase], i) => <div key={i}><dt>{{ N: 'Voix', F: 'Femme', M: 'Homme' }[voix[0]]}{voix[1] && ` ${voix[1]}`}</dt><dd lang="ja">{phrase}</dd></div>)}</dl>
+        </details>
+      )}
+    </>
+  )
+}
+
+/** Réécouter une seule question du livret. */
+function Passage({ paquet, rang }: { paquet: Paquet; rang: number }) {
+  const { son, temps: { [rang]: [debut, fin] } } = paquet.epreuves.ecoute
+  const [joue, setJoue] = useState(false)
+  const lecteur = useRef<HTMLAudioElement | null>(null)
+  useEffect(() => {
+    const url = URL.createObjectURL(paquet.fichiers[son])
+    const a = new Audio(url)
+    a.onpause = () => setJoue(false)
+    a.ontimeupdate = () => { if (!a.muted && a.currentTime >= fin) a.pause() }
+    lecteur.current = a
+    return () => { a.onpause = null; a.ontimeupdate = null; a.pause(); URL.revokeObjectURL(url) }
+  }, [paquet, son, fin])
+  const ecouter = () => {
+    const a = lecteur.current!
+    if (joue) { a.pause(); return }
+    a.muted = true
+    a.play().then(() => { a.currentTime = debut; a.muted = false; setJoue(true) }, () => setJoue(false))
+  }
+  return <button type="button" className="secondaire" onClick={ecouter}>{joue ? 'Arrêter' : 'Écouter le dialogue'}</button>
 }

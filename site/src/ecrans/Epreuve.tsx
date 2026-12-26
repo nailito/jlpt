@@ -6,17 +6,17 @@ import { CONSIGNES } from './CarteQuestion'
 import { pluriel, useApplication } from './contexte'
 import { Japonais, Phrase, TexteALire } from './Texte'
 
-interface Proprietes {
+export interface Proprietes {
   examen: ExamenEnCours
   epreuve: Epreuve
   modifier: (plus: Partial<ExamenEnCours>) => void
   rendre: () => Promise<void>
 }
 
-const CINQ_MINUTES = 300_000
+export const CINQ_MINUTES = 300_000
 
 /** Heure actuelle, et la copie rendue toute seule à l'heure limite. */
-function useChrono(examen: ExamenEnCours, rendre: () => Promise<void>): number {
+export function useChrono(examen: ExamenEnCours, rendre: () => Promise<void>): number {
   const [maintenant, setMaintenant] = useState(Date.now)
   useEffect(() => {
     const f = () => setMaintenant(Date.now())
@@ -30,7 +30,7 @@ function useChrono(examen: ExamenEnCours, rendre: () => Promise<void>): number {
 }
 
 /** L'écran ne s'éteint pas pendant une longue lecture ou un dialogue. */
-function useEcranAllume() {
+export function useEcranAllume() {
   useEffect(() => {
     let verrou: WakeLockSentinel | null = null
     let actif = true
@@ -44,7 +44,7 @@ function useEcranAllume() {
   }, [])
 }
 
-function Entete({ epreuve, children }: { epreuve: Epreuve; children: ReactNode }) {
+export function Entete({ epreuve, children }: { epreuve: Epreuve; children: ReactNode }) {
   return <header><h1>{NOMS_EPREUVES[epreuve]}</h1>{children}<a href="#/aujourdhui">Quitter</a></header>
 }
 
@@ -62,14 +62,24 @@ function Choix({ question: q, examen, modifier }: { question: Question } & Pick<
   )
 }
 
+export function Confirmer({ vides, continuer, rendre }: { vides: number; continuer: () => void; rendre: () => Promise<void> }) {
+  const boite = useRef<HTMLDivElement>(null)
+  useEffect(() => boite.current?.scrollIntoView({ block: 'nearest' }), [])
+  return (
+    <div ref={boite} role="group" aria-labelledby="confirmer" className="confirmer">
+      <p id="confirmer">{pluriel(vides, 'question', 'questions')} sans réponse. Une fois rendue, la copie ne change plus.</p>
+      <button type="button" className="secondaire" onClick={continuer}>Continuer</button>
+      <button type="button" data-role="action-principale" onClick={() => void rendre()}>Rendre la copie</button>
+    </div>
+  )
+}
+
 /** Vocabulaire, ou grammaire et lecture. On répond dans l'ordre qu'on veut, sans correction. */
 export function EpreuveEcrite({ examen, epreuve, modifier, rendre }: Proprietes) {
   const { questionsParId } = useApplication()
   const maintenant = useChrono(examen, rendre)
   useEcranAllume()
   const [confirmer, setConfirmer] = useState(false)
-  const question = useRef<HTMLDivElement>(null)
-  useEffect(() => { if (confirmer) question.current?.scrollIntoView({ block: 'nearest' }) }, [confirmer])
   const liste = useMemo(() => pages(examen.tirage[epreuve], questionsParId), [examen.tirage, epreuve, questionsParId])
   const position = Math.min(examen.position, liste.length - 1)
   const page = liste[position]
@@ -97,11 +107,7 @@ export function EpreuveEcrite({ examen, epreuve, modifier, rendre }: Proprietes)
         </section>
       ))}
       {confirmer ? (
-        <div ref={question} role="group" aria-labelledby="confirmer" className="confirmer">
-          <p id="confirmer">{pluriel(vides, 'question', 'questions')} sans réponse. Une fois rendue, la copie ne change plus.</p>
-          <button type="button" className="secondaire" onClick={() => setConfirmer(false)}>Continuer</button>
-          <button type="button" data-role="action-principale" onClick={() => void rendre()}>Rendre la copie</button>
-        </div>
+        <Confirmer vides={vides} continuer={() => setConfirmer(false)} rendre={rendre} />
       ) : (
         <nav aria-label="Pages de l’épreuve">
           <button type="button" className="secondaire" disabled={position === 0} onClick={() => aller(position - 1)}>Précédent</button>

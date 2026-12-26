@@ -215,9 +215,10 @@ export class Progression {
   async effacer(siEnvoye = false): Promise<void> {
     // Un nouveau nom d'appareil donne un autre tirage du test de niveau.
     const appareil = crypto.randomUUID()
-    const fait = await this.base.transaction('rw', this.base.journal, this.base.meta, async () => {
+    const fait = await this.base.transaction('rw', this.base.journal, this.base.meta, this.base.livrets, async () => {
       if (siEnvoye && await this.base.journal.where('envoye').equals(0).count()) return false
       await this.base.journal.clear()
+      await this.base.livrets.clear()
       await this.base.ecrireMeta('appareil', appareil)
       await this.base.meta.where('cle').anyOf('reglages', 'examen', 'proprietaire', 'autreCompte', 'curseur', 'versionJournal').delete()
       return true

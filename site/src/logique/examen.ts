@@ -1,5 +1,6 @@
 import { comparer, empreinte, melangeFixe, type Carte } from './cartes'
 import { EPREUVES, type Epreuve } from './epreuves'
+import { estLivret, LIVRETS, MINUTES, QUESTIONS_LIVRETS, type NomLivret } from './livrets'
 import type { Niveau } from './niveaux'
 import { cleQuestion, competenceDe, estExamen, estQuestion, historique, idQuestion } from './questions'
 import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types'
@@ -78,15 +79,19 @@ export function tirerExamen(questions: Question[], journal: Entree[], niveau: Ni
 export interface ExamenEnCours {
   id: string
   niveau: Niveau
+  /** Livret officiel, à la place d'un tirage. */
+  livret?: NomLivret
   tirage: Tirage
   /** Un bloc du journal par épreuve. */
   blocs: Record<Epreuve, string>
   rendues: Epreuve[]
   /** Heure limite de l'épreuve ouverte, en millisecondes. Elle court même si la page est fermée. Null entre deux épreuves. */
   fin: number | null
-  /** Page ouverte. À l'écoute : nombre de questions dont le son est déjà parti. */
+  /** Livret : heure du début du son, en millisecondes. Il ne s'arrête pas quand on quitte la page. */
+  son?: number
+  /** Page ouverte. À l'écoute, hors livret : nombre de questions dont le son est déjà parti. */
   position: number
-  /** Rang du choix dans « choix », par question. */
+  /** Rang du choix dans « choix », par question. Livret : numéro choisi, à partir de 1. */
   reponses: Record<string, number>
   /** Remise à zéro du compte au départ : une nouvelle annule l'examen. */
   graine?: string
@@ -94,14 +99,19 @@ export interface ExamenEnCours {
 
 const uuid = () => crypto.randomUUID()
 
-export function creerExamen(questions: Question[], journal: Entree[], niveau: Niveau, graine?: string): ExamenEnCours {
+export function creerExamen(questions: Question[], journal: Entree[], niveau: Niveau, graine?: string, livret?: NomLivret): ExamenEnCours {
   const id = uuid()
-  return { id, niveau, tirage: tirerExamen(questions, journal, niveau, id), blocs: { vocabulaire: uuid(), grammaire: uuid(), ecoute: uuid() }, rendues: [], fin: null, position: 0, reponses: {}, graine }
+  const tirage = livret ? Object.fromEntries(EPREUVES.map((e) => [e, LIVRETS[livret][e].map((q) => q.id)])) as Tirage : tirerExamen(questions, journal, niveau, id)
+  return { id, niveau, ...(livret && { livret }), tirage, blocs: { vocabulaire: uuid(), grammaire: uuid(), ecoute: uuid() }, rendues: [], fin: null, position: 0, reponses: {}, graine }
 }
 
+/** Durée officielle d'une épreuve, en minutes. */
+export const minutesDe = (x: { niveau: Niveau; livret?: NomLivret }, e: Epreuve) => (x.livret ? MINUTES[x.niveau][e] : PLAN[x.niveau][e].minutes)
 export const epreuveSuivante = (x: ExamenEnCours) => EPREUVES.find((e) => !x.rendues.includes(e)) ?? null
 export const ouvrirEpreuve = (x: ExamenEnCours, maintenant: number): ExamenEnCours =>
-  ({ ...x, position: 0, fin: maintenant + PLAN[x.niveau][epreuveSuivante(x)!].minutes * 60_000 })
+  ({ ...x, position: 0, fin: maintenant + minutesDe(x, epreuveSuivante(x)!) * 60_000 })
+/** Le son d'un livret dure plus ou moins que l'épreuve : une minute de plus pour finir la feuille. */
+export const lancerLeSon = (secondes: number, maintenant: number) => ({ son: maintenant, fin: maintenant + secondes * 1000 + 60_000 })
 export const estFinie = (x: ExamenEnCours, maintenant: number) => x.fin !== null && maintenant >= x.fin
 
 /** Temps restant, arrondi à la seconde supérieure : 0:00 veut dire fini. */
@@ -129,22 +139,22 @@ export const texteCommun = (l: Question[]) => (l[0].type === 'texte_trous' ? l[0
 export const ordreChoix = (q: Question, examen: string) =>
   q.ordre ?? q.choix.map((_, i) => i).sort((a, b) => empreinte(`${examen}${q.id}${a}`) - empreinte(`${examen}${q.id}${b}`))
 
-export const cleExamen = (x: { niveau: number; id: string }, e: Epreuve) => `examen:${x.niveau}:${x.id}:${e}`
+export const cleExamen = (x: { niveau: number; id: string; livret?: NomLivret }, e: Epreuve) => `examen:${x.niveau}:${x.id}:${e}${x.livret ? `:${x.livret}` : ''}`
 
 type Ligne = Pick<Entree, 'bloc' | 'typeBloc' | 'element' | 'duree'> & { resultat: Resultat }
 
-/** Lignes du journal quand une copie est rendue. Sans réponse : une faute de durée nulle. */
-export function rendreCopie(x: ExamenEnCours, e: Epreuve, parId: Map<string, Question>, cartes: Map<string, Carte>, maintenant: number): Ligne[] {
+/** Lignes du journal quand une copie est rendue. Sans réponse : une faute de durée nulle. `bonne` : la réponse juste, dans « reponses ». */
+export function rendreCopie(x: ExamenEnCours, e: Epreuve, parId: Map<string, Question>, cartes: Map<string, Carte>, maintenant: number, bonne: (id: string) => number = () => 0): Ligne[] {
   const commun = { bloc: x.blocs[e], typeBloc: BLOC[e] }
-  const questions = x.tirage[e].flatMap((id) => parId.get(id) ?? [])
-  const total = PLAN[x.niveau][e].minutes * 60_000
+  const questions = x.tirage[e].flatMap((id) => parId.get(id) ?? QUESTIONS_LIVRETS.get(id) ?? [])
+  const total = minutesDe(x, e) * 60_000
   const passe = Math.min(total, Math.max(0, total - ((x.fin ?? maintenant) - maintenant)))
   const duree = Math.max(1, Math.round(passe / Math.max(1, questions.length)))
   const lignes: Ligne[] = []
   const ratees = new Set<string>()
   for (const q of questions) {
     const choix = x.reponses[q.id]
-    lignes.push({ ...commun, element: cleQuestion(q.id), resultat: choix === 0 ? 'juste' : 'faux', duree: choix === undefined ? 0 : duree })
+    lignes.push({ ...commun, element: cleQuestion(q.id), resultat: choix === bonne(q.id) ? 'juste' : 'faux', duree: choix === undefined ? 0 : duree })
     // Une question laissée vide, souvent faute de temps, ne dit rien du mot.
     if (choix && q.lien) ratees.add(q.lien)
   }
@@ -157,18 +167,18 @@ export function rendreCopie(x: ExamenEnCours, e: Epreuve, parId: Map<string, Que
 }
 
 export interface Copie { epreuve: Epreuve; reponses: { question: Question; juste: boolean; vide: boolean }[] }
-export interface ResultatExamen { id: string; niveau: Niveau; date: string; copies: Copie[] }
+export interface ResultatExamen { id: string; niveau: Niveau; livret?: NomLivret; date: string; copies: Copie[] }
 
 /** Examens rendus, le plus récent d'abord. Tout vient du journal : ils se retrouvent sur les autres appareils. */
 export function resultatsExamens(questions: Question[], journal: Entree[]): ResultatExamen[] {
-  const parId = new Map(questions.map((q) => [q.id, q]))
+  const parId = new Map([...questions.map((q) => [q.id, q] as const), ...QUESTIONS_LIVRETS])
   const { douteuses } = historique(journal)
   const examens = new Map<string, ResultatExamen>()
   const blocs = new Map<string, Copie>()
   for (const e of journal.filter((x) => estExamen(x.element) && x.resultat === 'termine').sort(comparer)) {
-    const [, niveau, id, epreuve] = e.element.split(':')
+    const [, niveau, id, epreuve, livret] = e.element.split(':')
     if (!['5', '4', '3'].includes(niveau) || !EPREUVES.includes(epreuve as Epreuve)) continue
-    const x = examens.get(id) ?? { id, niveau: Number(niveau) as Niveau, date: e.date, copies: [] }
+    const x = examens.get(id) ?? { id, niveau: Number(niveau) as Niveau, ...(estLivret(livret) && { livret }), date: e.date, copies: [] }
     examens.set(id, x)
     if (x.copies.some((c) => c.epreuve === epreuve)) continue
     const copie: Copie = { epreuve: epreuve as Epreuve, reponses: [] }
@@ -183,7 +193,7 @@ export function resultatsExamens(questions: Question[], journal: Entree[]): Resu
     if (!question || douteuses.has(question.id) || copie.reponses.some((r) => r.question === question)) continue
     copie.reponses.push({ question, juste: e.resultat === 'juste', vide: e.resultat === 'faux' && e.duree === 0 })
   }
-  const place = new Map(questions.map((q, i) => [q, i]))
+  const place = new Map([...parId.values()].map((q, i) => [q, i]))
   for (const x of examens.values()) {
     x.copies.sort((a, b) => EPREUVES.indexOf(a.epreuve) - EPREUVES.indexOf(b.epreuve))
     for (const c of x.copies) {

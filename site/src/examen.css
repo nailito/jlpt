@@ -6,7 +6,7 @@
 
 .examen { display: grid; gap: 1rem; justify-items: start }
 main[data-page="examen"] :is(.examen, .epreuve) :is(h1, h2, p, section) { margin: 0 }
-.examen > :is(ol, section, .confirmer), .examen > [data-role="action-principale"] { width: 100% }
+.examen > :is(ol, ul, section, .confirmer), .examen > [data-role="action-principale"] { width: 100% }
 .epreuves, .passes, .feuille { list-style: none; margin: 0; padding: 0 }
 .epreuves li, .passes a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 52px; border-top: 1px solid var(--trait); font-variant-numeric: tabular-nums }
 .epreuves li:last-child { border-bottom: 1px solid var(--trait) }
@@ -78,3 +78,27 @@ main[data-page="examen"] .examen [data-role="copie"] li > details > :not(summary
 [data-role="suivant"] > [data-role="examen"] { display: flex; align-items: center; justify-content: space-between; min-height: 44px; margin-top: 4px; padding: 0 12px; border-top: 1px solid var(--filet); font-size: .875rem; font-weight: 550; text-decoration: none }
 @media (max-width: 850px) { [data-role="suivant"] > [data-role="examen"] { padding-inline: 8px } }
 @media (max-width: 650px) { [data-role="suivant"] > [data-role="examen"] { padding-inline: 2px } }
+
+/* Livret officiel : la page imprimée, puis la feuille de réponses dessous ou à côté. */
+.passes li > span:first-child { flex: 1 }
+.passes li:has(> span) { display: flex; align-items: center; gap: 1rem; min-height: 52px; border-top: 1px solid var(--trait) }
+.cote-page { min-width: 0; scroll-margin-top: calc(var(--haut) + 4rem) }
+.page-livret { display: grid; gap: .25rem }
+.page-livret > div { overflow: auto; border-radius: var(--rayon); background: #fff; box-shadow: inset 0 0 0 1px var(--trait); overscroll-behavior-x: contain }
+.page-livret img { display: block; width: 100%; height: auto }
+.page-livret > [data-grand] { max-height: 80svh }
+.page-livret [data-grand] img { width: 200%; max-width: none }
+.page-livret figcaption { display: flex; align-items: center; justify-content: space-between; font-variant-numeric: tabular-nums }
+.cote-feuille { display: grid; align-content: start; gap: 1rem; min-width: 0 }
+.livret [data-role="choix"] { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+.livret legend { padding: 0 0 .375rem; font-size: .875rem; font-weight: 600 }
+.livret nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem }
+.livret nav > button { padding-inline: .5rem }
+.livret .cote-feuille > details { border-top: 1px solid var(--trait) }
+.son { display: grid; gap: .75rem; text-align: center }
+@media (min-width: 900px) {
+  #racine main[data-page="examen"]:has(.livret) { width: min(100%, 1080px) }
+  .livret { grid-template-columns: minmax(0, 1fr) 17rem; column-gap: 2rem }
+  .livret > header { grid-column: 1 / -1 }
+  .livret .cote-feuille { position: sticky; top: calc(var(--haut) + 4.5rem); max-height: calc(100svh - 6rem); overflow-y: auto; align-self: start; padding: 4px }
+}

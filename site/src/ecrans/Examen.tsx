@@ -1,16 +1,22 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { creerExamen, epreuveSuivante, noter, ouvrirEpreuve, PLAN, rendreCopie, resultatsExamens, type ExamenEnCours } from '../logique/examen'
+import { lireLivret } from '../donnees/livrets'
+import { client } from '../donnees/supabase'
+import { creerExamen, epreuveSuivante, minutesDe, noter, ouvrirEpreuve, rendreCopie, resultatsExamens, type ExamenEnCours } from '../logique/examen'
 import { EPREUVES, NOMS_EPREUVES, type Epreuve } from '../logique/epreuves'
+import { bonneReponse, estLivret, niveauLivret, titreLivret, type NomLivret, type Paquet } from '../logique/livrets'
 import type { Niveau } from '../logique/niveaux'
 import { niveauDe, useApplication, useProgression } from './contexte'
 import { Ecoute, EpreuveEcrite } from './Epreuve'
+import { EpreuveLivret } from './EpreuveLivret'
+import { Livrets, useLivrets } from './Livrets'
 import { ResultatExamen } from './ResultatExamen'
 import { useAdresse } from './useLecons'
 
 /** L'écoute avance toute seule : elle finit avant l'heure limite. */
-const duree = (niveau: Niveau, e: Epreuve) => (e === 'ecoute' ? 'environ 20 min' : `${PLAN[niveau][e].minutes} min`)
+const duree = (niveau: Niveau, e: Epreuve, livret?: NomLivret) =>
+  (e !== 'ecoute' ? `${minutesDe({ niveau, livret }, e)} min` : `environ ${livret ? minutesDe({ niveau, livret }, e) : 20} min`)
 
-/** #/examen : passer un examen. #/examen/<id> : son résultat. */
+/** #/examen : passer un examen. #/examen/2018-n3 : un livret officiel. #/examen/livrets : les ajouter. #/examen/<id> : un résultat. */
 export function Examen() {
   const [, id = ''] = useAdresse()
   const { progression, questions, questionsParId, synchroniserMaintenant } = useApplication()
@@ -19,6 +25,9 @@ export function Examen() {
   const [niveau, setNiveau] = useState<Niveau>(() => niveauDe(reglages))
   const [abandon, setAbandon] = useState(false)
   const [erreur, setErreur] = useState('')
+  const [paquet, setPaquet] = useState<Paquet | null>(null)
+  const [chargement, setChargement] = useState(false)
+  const { livrets, relire } = useLivrets()
   const actuel = useRef<ExamenEnCours | null>(null)
   const occupe = useRef(false)
 
@@ -32,14 +41,30 @@ export function Examen() {
   }, [progression, montrer])
   const modifier = useCallback((plus: Partial<ExamenEnCours>) => { if (actuel.current) changer({ ...actuel.current, ...plus }) }, [changer])
 
+  const charger = useCallback(async (nom: NomLivret) => {
+    setChargement(true)
+    setErreur('')
+    try {
+      const p = await lireLivret(progression.base, client, nom)
+      setPaquet(p)
+      return p
+    } catch (e) {
+      setErreur((e as Error).message)
+      return null
+    } finally { setChargement(false) }
+  }, [progression])
+  // Page rouverte pendant une épreuve : le livret est déjà sur l'appareil.
+  const manque = examen?.livret && examen.fin !== null && paquet?.nom !== examen.livret ? examen.livret : null
+  useEffect(() => { if (manque) void charger(manque) }, [manque, charger])
+
   const rendre = async () => {
     const x = actuel.current
     const e = x && epreuveSuivante(x)
-    if (!x || !e || occupe.current) return
+    if (!x || !e || occupe.current || (x.livret && paquet?.nom !== x.livret)) return
     occupe.current = true
     try {
-      const suite = { ...x, rendues: [...x.rendues, e], fin: null, position: 0 }
-      const fait = await progression.rendreCopie(rendreCopie(x, e, questionsParId, cartes, Date.now()), suite)
+      const suite = { ...x, rendues: [...x.rendues, e], fin: null, son: undefined, position: 0 }
+      const fait = await progression.rendreCopie(rendreCopie(x, e, questionsParId, cartes, Date.now(), x.livret ? (q) => bonneReponse(paquet!, q) : undefined), suite)
       montrer(fait ? suite : await progression.lireExamen())
       setErreur('')
       window.scrollTo(0, 0)
@@ -53,36 +78,44 @@ export function Examen() {
   }
 
   if (examen === undefined) return <p role="status">Chargement…</p>
-  if (id) return <ResultatExamen id={id} examen={examen} />
+  if (id === 'livrets') return <Livrets livrets={livrets} relire={relire} />
+  if (id && !estLivret(id)) return <ResultatExamen id={id} examen={examen} />
 
   const enCours = examen && examen.rendues.length < EPREUVES.length ? examen : null
   const suivante = enCours ? epreuveSuivante(enCours)! : 'vocabulaire'
   const alerte = erreur && <p role="alert">{erreur}</p>
   if (enCours && (enCours.fin !== null)) {
     const p = { examen: enCours, epreuve: suivante, modifier, rendre }
+    if (manque) return <>{chargement || !erreur ? <p role="status">Chargement du livret…</p> : <><p role="alert">{erreur}</p><button type="button" data-role="action-principale" onClick={() => void charger(manque)}>Réessayer</button></>}</>
+    if (enCours.livret) return <><EpreuveLivret key={suivante} {...p} paquet={paquet!} />{alerte}</>
     return <>{suivante === 'ecoute' ? <Ecoute {...p} /> : <EpreuveEcrite key={suivante} {...p} />}{alerte}</>
   }
 
-  const commencer = () => {
+  const livret = enCours ? enCours.livret : estLivret(id) ? id : undefined
+  const commencer = async () => {
+    // Le temps ne part qu'une fois le livret chargé.
+    if (livret && paquet?.nom !== livret && !await charger(livret)) return
     window.scrollTo(0, 0)
-    changer(ouvrirEpreuve(enCours ?? creerExamen(questions, journal, niveau, reglages.repartirDe), Date.now()))
+    changer(ouvrirEpreuve(enCours ?? creerExamen(questions, journal, n, reglages.repartirDe, livret), Date.now()))
   }
-  const n = enCours?.niveau ?? niveau
+  const n = enCours?.niveau ?? (livret ? niveauLivret(livret) : niveau)
   const passes = resultatsExamens(questions, journal).filter((x) => x.id !== enCours?.id)
+  const dernier = (l: NomLivret) => passes.find((x) => x.livret === l)
   return (
     <div className="examen">
-      <h1>Examen blanc N{n}</h1>
+      <h1>{livret ? titreLivret(livret) : `Examen blanc N${n}`}</h1>
       <ol className="epreuves">
         {EPREUVES.map((e) => (
           <li key={e} data-etat={enCours?.rendues.includes(e) ? 'rendue' : e === suivante ? 'suivante' : undefined}>
             <span>{NOMS_EPREUVES[e]}</span>
-            <span>{enCours?.rendues.includes(e) ? 'Rendue ✓' : duree(n, e)}</span>
+            <span>{enCours?.rendues.includes(e) ? 'Rendue ✓' : duree(n, e, livret)}</span>
           </li>
         ))}
       </ol>
       <p>{enCours ? 'Fais une pause si tu veux. ' : ''}Une épreuve commencée ne se met pas en pause, même si tu quittes la page.{suivante === 'ecoute' && ' Chaque dialogue passe une seule fois.'}</p>
-      <button type="button" data-role="action-principale" onClick={commencer}>{enCours ? `Commencer : ${NOMS_EPREUVES[suivante]}` : 'Commencer'}</button>
-      {!enCours && (
+      {livret && !enCours && <p>{dernier(livret) ? 'Tu as déjà passé ce livret : tu risques de reconnaître les questions.' : 'Il n’y a que deux livrets par niveau. Garde-le pour une vraie répétition.'}</p>}
+      <button type="button" data-role="action-principale" disabled={chargement} onClick={() => void commencer()}>{chargement ? 'Chargement du livret…' : enCours ? `Commencer : ${NOMS_EPREUVES[suivante]}` : 'Commencer'}</button>
+      {!enCours && !livret && (
         <div className="autres">
           {([5, 4, 3] as const).filter((x) => x !== n).map((x) => <button key={x} type="button" className="secondaire" onClick={() => setNiveau(x)}>Voir le N{x}</button>)}
         </div>
@@ -96,14 +129,25 @@ export function Examen() {
         </div>
       )}
       {alerte}
-      {passes.length > 0 && (
+      {!enCours && !livret && livrets?.some((l) => niveauLivret(l.nom) === n) && (
+        <section>
+          <h2>Livrets officiels</h2>
+          <ul className="passes">
+            {livrets.filter((l) => niveauLivret(l.nom) === n).map((l) => {
+              const x = dernier(l.nom)
+              return <li key={l.nom}><a href={`#/examen/${l.nom}`}><span>Livret de {l.nom.slice(0, 4)}</span><span>{x ? `${noter(x)?.total ?? '–'} / 180` : 'Jamais passé'}</span></a></li>
+            })}
+          </ul>
+        </section>
+      )}
+      {!livret && passes.length > 0 && (
         <section>
           <h2>Résultats</h2>
           <ul className="passes">
             {passes.map((x) => (
               <li key={x.id}>
                 <a href={`#/examen/${x.id}`}>
-                  <span>N{x.niveau}, {new Date(x.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
+                  <span>{x.livret ? `Livret N${x.niveau} de ${x.livret.slice(0, 4)}` : `N${x.niveau}`}, {new Date(x.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
                   <span>{noter(x)?.total ?? '–'} / 180</span>
                 </a>
               </li>
@@ -111,7 +155,7 @@ export function Examen() {
           </ul>
         </section>
       )}
-      <a href="#/aujourdhui">Retour</a>
+      <a href={livret && !enCours ? '#/examen' : '#/aujourdhui'}>Retour</a>
     </div>
   )
 }

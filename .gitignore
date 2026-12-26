@@ -12,3 +12,5 @@ contenu/sources/
 conception/
 plans/
 recherche/
+# Livrets officiels préparés : usage personnel, jamais publiés.
+*.livret
