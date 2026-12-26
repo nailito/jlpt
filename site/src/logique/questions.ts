@@ -1,7 +1,7 @@
 import type { Contexte, Element } from './blocs'
 import { cleGrammaire, cleLire, comparer, empreinte } from './cartes'
 import { jourDe } from './jours'
-import { declareAcquis } from './niveaux'
+import { declareAcquis, niveauxTest } from './niveaux'
 import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types'
 
 export const cleQuestion = (id: string) => `q:${id}`
@@ -71,24 +71,33 @@ export function historique(journal: Entree[]): Historique {
 }
 
 /** Questions du test sans réponse, dans l'ordre. L'écoute attend en mode « Sans le son ». */
-export function questionsTest({ questions, journal, audio }: Contexte): Question[] {
+export function questionsTest({ questions, journal, audio, niveauVise }: Contexte): Question[] {
   const { reponses, douteuses } = historique(journal)
-  return questions.filter((q) => q.test && !douteuses.has(q.id) && (audio || !aEcouter(q)) && !reponses.get(q.id)?.some((e) => e.typeBloc === 'test'))
+  const niveaux = niveauxTest(niveauVise)
+  return questions.filter((q) => q.test && niveaux.includes(q.niveau) && !douteuses.has(q.id) && (audio || !aEcouter(q)) && !reponses.get(q.id)?.some((e) => e.typeBloc === 'test'))
 }
 
 export interface LigneTest { niveau: 5 | 4 | 3; competence: Competence; justes: number; faites: number; total: number }
 
-/** Résultat du test par niveau et par compétence. Seule la première réponse compte. */
-export function resultatTest(questions: Question[], journal: Entree[]): LigneTest[] {
+/** Résultat du test par niveau et par compétence. Seule la première réponse compte. Un niveau hors du test reste affiché s'il avait été fini. */
+export function resultatTest(questions: Question[], journal: Entree[], vise: 4 | 3): LigneTest[] {
   const { reponses, douteuses } = historique(journal)
-  return ([5, 4, 3] as const).flatMap((niveau) => COMPETENCES.map((competence) => {
+  const lignes = ([5, 4, 3] as const).map((niveau) => COMPETENCES.map((competence): LigneTest => {
     const l = questions.filter((q) => q.test && q.niveau === niveau && competenceDe(q) === competence && !douteuses.has(q.id))
     const premieres = l.map((q) => reponses.get(q.id)?.find((e) => e.typeBloc === 'test')).filter((e) => e !== undefined)
     return { niveau, competence, justes: premieres.filter((e) => e.resultat === 'juste').length, faites: premieres.length, total: l.length }
   }))
+  return lignes.filter((l) => niveauxTest(vise).includes(l[0].niveau) || l.every((x) => x.faites === x.total)).flat()
 }
 
-/** Plus haut niveau solide, en partant du N5 sans en sauter. Null tant que la compétence n'est pas finie. */
+/** Niveau déclaré acquis que le test contredit, en vocabulaire ou en grammaire : ce sont les deux choses que le tri écarte. */
+export function niveauARevoir(lignes: LigneTest[], acquis: 5 | 4 | undefined): 5 | 4 | null {
+  const fragile = lignes.some((l) => l.niveau === acquis && (l.competence === 'vocabulaire' || l.competence === 'grammaire')
+    && l.total > 0 && l.faites === l.total && l.justes / l.total < SEUIL_SOLIDE)
+  return fragile ? acquis! : null
+}
+
+/** Plus haut niveau solide, en partant du plus bas sans en sauter. Null tant que la compétence n'est pas finie. */
 export function niveauSolide(lignes: LigneTest[], competence: Competence): 5 | 4 | 3 | 'aucun' | null {
   const l = lignes.filter((x) => x.competence === competence && x.total > 0)
   if (!l.length || l.some((x) => x.faites < x.total)) return null

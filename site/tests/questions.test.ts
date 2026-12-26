@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest'
 import { apresReponse, cartesDues, choisirBloc, composerBloc, type Contexte } from '../src/logique/blocs'
 import { cleGrammaire, cleLire, creerCalcul, type Carte, type Etat, type Rejouer } from '../src/logique/cartes'
-import { choisirQuestions, cleQuestion, composerSerie, effets, erreurs, niveauSolide, questionsTest, resultatTest } from '../src/logique/questions'
+import { choisirQuestions, cleQuestion, composerSerie, effets, erreurs, niveauARevoir, niveauSolide, questionsTest, resultatTest } from '../src/logique/questions'
 import type { Entree, Question, TypeQuestion } from '../src/logique/types'
 import { entree, JOUR, mots, point, question, T0 } from './outils'
 
@@ -22,12 +22,12 @@ describe('test de niveau', () => {
 
   it('reprend où il en était', () => {
     const journal = test.slice(0, 5).map((q, i) => rep(q.id, true, T0 + i, { typeBloc: 'test' }))
-    expect(questionsTest(ctx({ questions: test, journal })).map((q) => q.id)).toEqual(test.slice(5).map((q) => q.id))
+    expect(questionsTest(ctx({ questions: test, journal })).map((q) => q.id)).toEqual(test.slice(5).filter((q) => q.niveau !== 3).map((q) => q.id))
     expect(composerBloc('test', ctx({ questions: test, journal }))).toHaveLength(12)
   })
   it('sans le son, l’écoute attend et le reste se fait', () => {
     const reste = questionsTest(ctx({ questions: test, audio: false }))
-    expect(reste).toHaveLength(27)
+    expect(reste).toHaveLength(18)
     const journal = reste.map((q, i) => rep(q.id, true, T0 + i, { typeBloc: 'test' }))
     expect(choisirBloc(ctx({ questions: test, journal, audio: false, mots: [] }))).toBeNull()
     expect(choisirBloc(ctx({ questions: test, journal, mots: [] }))).toBe('test')
@@ -39,14 +39,39 @@ describe('test de niveau', () => {
   it('garde la première réponse et ne compte pas une question signalée', () => {
     const journal = [rep('t5-forme-0', false, T0, { typeBloc: 'test' }), rep('t5-forme-0', true, T0 + JOUR), rep('t5-forme-1', true, T0 + 1, { typeBloc: 'test' }),
       rep('t5-forme-2', false, T0 + 2, { typeBloc: 'test' }), entree(cleQuestion('t5-forme-2'), 'signale', T0 + 3, { typeBloc: 'test' })]
-    expect(resultatTest(test, journal).find((r) => r.niveau === 5 && r.competence === 'grammaire')).toEqual({ niveau: 5, competence: 'grammaire', justes: 1, faites: 2, total: 2 })
+    expect(resultatTest(test, journal, 4).find((r) => r.niveau === 5 && r.competence === 'grammaire')).toEqual({ niveau: 5, competence: 'grammaire', justes: 1, faites: 2, total: 2 })
   })
   it('donne le plus haut niveau solide, sans sauter de niveau ni conclure trop tôt', () => {
-    const tout = (faux: string[]) => resultatTest(test, test.map((q, i) => rep(q.id, !faux.includes(q.id), T0 + i, { typeBloc: 'test' })))
+    const tout = (faux: string[]) => resultatTest(test, test.map((q, i) => rep(q.id, !faux.includes(q.id), T0 + i, { typeBloc: 'test' })), 4)
     expect(niveauSolide(tout([]), 'grammaire')).toBe(3)
     expect(niveauSolide(tout(['t4-forme-0', 't4-forme-1']), 'grammaire')).toBe(5)
     expect(niveauSolide(tout(['t5-forme-0', 't5-forme-1']), 'grammaire')).toBe('aucun')
-    expect(niveauSolide(resultatTest(test, []), 'grammaire')).toBeNull()
+    expect(niveauSolide(resultatTest(test, [], 4), 'grammaire')).toBeNull()
+  })
+
+  const repondre = (qs: Question[], faux: string[] = []) => qs.map((q, i) => rep(q.id, !faux.includes(q.id), T0 + i, { typeBloc: 'test' }))
+  const niveaux = (l: { niveau: number }[]) => [...new Set(l.map((x) => x.niveau))]
+  it('porte sur le N4 et le N3 quand on vise le N3', () => {
+    expect(niveaux(questionsTest(ctx({ questions: test, niveauVise: 3 })))).toEqual([4, 3])
+    const l = resultatTest(test, repondre(test.filter((q) => q.niveau < 5), ['t4-forme-0', 't4-forme-1']), 3)
+    expect(niveaux(l)).toEqual([4, 3])
+    expect(niveauSolide(l, 'grammaire')).toBe('aucun')
+  })
+  it('garde les réponses quand l’objectif change en cours de test', () => {
+    const n5 = test.filter((q) => q.niveau === 5), n4 = test.filter((q) => q.niveau === 4)
+    expect(niveaux(resultatTest(test, repondre(n5.slice(0, 5)), 3))).toEqual([4, 3])
+    expect(niveaux(resultatTest(test, repondre(n5), 3))).toEqual([5, 4, 3])
+    expect(questionsTest(ctx({ questions: test, niveauVise: 3, journal: repondre(n4) }))).toHaveLength(12)
+  })
+  it('propose de revoir un niveau déclaré acquis trop vite', () => {
+    const revoir = (faux: string[], acquis: 5 | 4 | undefined, vise: 4 | 3 = 4, qs = test) => niveauARevoir(resultatTest(test, repondre(qs, faux), vise), acquis)
+    expect(revoir(['t5-contexte-0', 't5-contexte-1'], 5)).toBe(5)
+    expect(revoir(['t4-forme-0', 't4-forme-1'], 4, 3)).toBe(4)
+    expect(revoir(['t5-contexte-0'], 5)).toBeNull()
+    expect(revoir(['t5-ecoute-0', 't5-ecoute-1', 't5-lecture-0', 't5-lecture-1'], 5)).toBeNull()
+    expect(revoir(['t5-contexte-0', 't5-contexte-1'], undefined)).toBeNull()
+    expect(revoir(['t5-contexte-0', 't5-contexte-1'], 5, 4, test.slice(0, 2))).toBeNull()
+    expect(revoir([], 5, 3, test.filter((q) => q.niveau < 5))).toBeNull()
   })
 })
 
