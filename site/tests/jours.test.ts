@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest'
-import { debutDuLendemain, feuilleDuMois, jourDe, joursActifs, joursAvant, prochainesSessions } from '../src/logique/jours'
+import { debutDuLendemain, feuilleDuMois, jourDe, joursActifs } from '../src/logique/jours'
 import { entree, uuid } from './outils'
 
 const fin = (d: Date, bloc = uuid()) => entree('', 'termine', d.getTime(), { bloc })
@@ -21,13 +21,4 @@ it('remplit la feuille du mois', () => {
   ])
   expect(joursActifs(j, new Date(2027, 0, 8, 12))).toBe(2)
   expect(joursActifs(j, new Date(2027, 0, 9, 12))).toBe(1)
-})
-it('compte les jours avant l’examen', () => {
-  expect(joursAvant('2027-07-04', new Date(2026, 11, 25, 12))).toBe(191)
-})
-
-it('propose les deux prochaines sessions, premiers dimanches de juillet et de décembre', () => {
-  expect(prochainesSessions(new Date(2026, 11, 26, 12))).toEqual(['2027-07-04', '2027-12-05'])
-  expect(prochainesSessions(new Date(2027, 6, 4, 8))).toEqual(['2027-07-04', '2027-12-05'])
-  expect(prochainesSessions(new Date(2027, 6, 5, 12))).toEqual(['2027-12-05', '2028-07-02'])
 })

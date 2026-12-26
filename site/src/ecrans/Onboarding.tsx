@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
-import { prochainesSessions } from '../logique/jours'
 import { questionsTest } from '../logique/questions'
 import type { Reglages } from '../logique/types'
 import { useApplication, useContexteBloc } from './contexte'
@@ -7,10 +6,6 @@ import { useApplication, useContexteBloc } from './contexte'
 type Vise = Reglages['niveauVise']
 type Depart = 'fragile' | 'N5' | 'N4'
 const DEPARTS: Record<Depart, string> = { fragile: 'Mes bases N5 sont encore fragiles', N5: 'J’ai le niveau N5', N4: 'J’ai le niveau N4' }
-const nomSession = (jour: string) => {
-  const t = new Date(`${jour}T12:00:00`).toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' })
-  return t[0].toUpperCase() + t.slice(1)
-}
 
 function Options<T extends string>({ titre, nom, options, choix, choisir }: { titre: string; nom: string; options: [T, string][]; choix: T | null; choisir: (v: T) => void }) {
   return (
@@ -29,10 +24,8 @@ export function Onboarding({ terminer }: { terminer: (adresse: string) => void }
   const contexte = useContexteBloc()
   const [etape, setEtape] = useState<1 | 2 | 3>(1)
   const [vise, setVise] = useState<Vise | null>(null)
-  const [session, setSession] = useState<string | null>(null)
   const [depart, setDepart] = useState<Depart | null>(null)
   const [erreur, setErreur] = useState('')
-  const [sessions] = useState(() => prochainesSessions(new Date()))
   const titre = useRef<HTMLHeadingElement>(null)
   const premier = useRef(true)
 
@@ -47,9 +40,9 @@ export function Onboarding({ terminer }: { terminer: (adresse: string) => void }
   }
   const enregistrer = async (e: FormEvent) => {
     e.preventDefault()
-    if (!vise || !session || !depart) return
+    if (!vise || !depart) return
     try {
-      await progression.changerReglages({ niveauVise: vise, dateExamen: session, acquis: depart === 'fragile' ? undefined : depart })
+      await progression.changerReglages({ niveauVise: vise, acquis: depart === 'fragile' ? undefined : depart })
       setErreur('')
       setEtape(3)
       void synchroniserMaintenant()
@@ -67,10 +60,9 @@ export function Onboarding({ terminer }: { terminer: (adresse: string) => void }
     return (
       <>
         {entete('Quel examen ?')}
-        <form onSubmit={(e) => { e.preventDefault(); if (vise && session) setEtape(2) }}>
+        <form onSubmit={(e) => { e.preventDefault(); if (vise) setEtape(2) }}>
           <Options titre="Niveau visé" nom="vise" options={[['N4', 'N4'], ['N3', 'N3']]} choix={vise} choisir={viser} />
-          <Options titre="Session" nom="session" options={sessions.map((s): [string, string] => [s, nomSession(s)])} choix={session} choisir={setSession} />
-          <button type="submit" data-role="action-principale" disabled={!vise || !session}>Continuer</button>
+          <button type="submit" data-role="action-principale" disabled={!vise}>Continuer</button>
         </form>
       </>
     )
