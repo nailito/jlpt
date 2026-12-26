@@ -142,6 +142,16 @@ describe('synchronisation', () => {
     await synchroniser(b, s.pour('moi')); await synchroniser(a, s.pour('moi'))
     expect(a.etat.reglages.objectif).toBe(1)
   })
+  it('partage le niveau acquis entre appareils, et son retrait aussi', async () => {
+    const a = await ouvrir(), b = await ouvrir()
+    await a.changerReglages({ niveauVise: 'N3', acquis: 'N4' })
+    await synchroniser(a, s.pour('moi')); await synchroniser(b, s.pour('moi'))
+    expect(b.etat.reglages.acquis).toBe('N4')
+    await new Promise((r) => setTimeout(r, 5))
+    await b.changerReglages({ acquis: undefined })
+    await synchroniser(b, s.pour('moi')); await synchroniser(a, s.pour('moi'))
+    expect(a.etat.reglages).not.toHaveProperty('acquis')
+  })
   it('relit tout après une mise à jour du site, pour retrouver ce que l’ancienne version ignorait', async () => {
     const a = await ouvrir(), b = await ouvrir()
     s.page = 1000

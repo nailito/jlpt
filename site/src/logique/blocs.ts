@@ -38,6 +38,8 @@ export interface Contexte {
   audio: boolean
   /** Niveau visé dans les réglages : il choisit les textes et les dialogues. */
   niveauVise: 4 | 3
+  /** Niveau déclaré acquis dans les réglages, et ceux d'avant. */
+  acquis?: 5 | 4
   /** Présent quand le contexte est réduit à une épreuve (voir epreuves.ts). */
   epreuve?: Epreuve
 }

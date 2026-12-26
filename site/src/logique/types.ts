@@ -79,6 +79,8 @@ export interface Entree {
 
 export interface Reglages {
   niveauVise: 'N4' | 'N3'
+  /** Niveau déclaré acquis : ses mots et ses règles ne passent plus par le tri. */
+  acquis?: 'N5' | 'N4'
   objectif: number
   dateExamen: string
   /** Date ISO de la dernière modification : la plus récente l'emporte. */

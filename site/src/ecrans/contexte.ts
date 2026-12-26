@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import type { Contexte } from '../logique/blocs'
+import { niveauAcquis } from '../logique/niveaux'
 import type { FicheKanji, Mot, PointGrammaire, Question, Reglages } from '../logique/types'
 import type { Progression } from '../donnees/progression'
 import type { ResultatSynchro } from '../donnees/synchro'
@@ -78,9 +79,10 @@ export function useContexteBloc(): Contexte {
   const { cartes, journal, reglages } = useProgression()
   const maintenant = useMaintenant()
   const niveauVise = niveauDe(reglages)
+  const acquis = niveauAcquis(reglages)
   return useMemo(
-    () => ({ maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null, audio: true, niveauVise }),
-    [maintenant, mots, grammaire, questions, cartes, journal, voix, niveauVise],
+    () => ({ maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null, audio: true, niveauVise, acquis }),
+    [maintenant, mots, grammaire, questions, cartes, journal, voix, niveauVise, acquis],
   )
 }
 
