@@ -6,16 +6,15 @@ import { CAUSES, composerSerie, effets, estQuestion, idQuestion } from '../logiq
 import type { Mot, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
 import { NOMS_BLOCS } from './Aujourdhui'
-import { CarteGrammaire } from './CarteGrammaire'
+import { VoirGrammaire } from './CarteGrammaire'
 import { CarteQuestion } from './CarteQuestion'
-import { TriGrammaire, TriMot } from './CarteTri'
-import { parler, pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
+import { Signaler, TestGrammaire, TestMot } from './CarteTri'
+import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
 import { ResultatTest } from './ResultatTest'
 import { Confettis, Nombre } from './Transitions'
 
-const NOTES = [['rate', 'Raté'], ['difficile', 'Difficile'], ['su', 'Su']] as const
 
 /** Enchaîne les blocs. La clé remet tout à zéro à chaque nouveau bloc. */
 export function Bloc() {
@@ -26,7 +25,8 @@ export function Bloc() {
 function UnBloc({ encore }: { encore: () => void }) {
   const complet = useContexteBloc()
   const [plan, setPlan] = useState<{ id: string; type: TypeBloc; file: Element[] } | null>(null)
-  const { progression, motsParId, grammaireParId, questionsParId, synchroniserMaintenant, voix } = useApplication()
+  const { progression, motsParId, grammaireParId, questionsParId, synchroniserMaintenant } = useApplication()
+  const { cartes } = useProgression()
   const [position, setPosition] = useState(0)
   const [bilan, setBilan] = useState({ reponses: 0, reussies: 0 })
   const [erreur, setErreur] = useState('')
@@ -77,52 +77,29 @@ function UnBloc({ encore }: { encore: () => void }) {
 
   const duree = () => Math.min(Date.now() - debut.current, dureeMax(plan.type))
 
-  const repondre = async (resultat: Resultat | null) => {
-    // Un double appui ne doit pas compter deux fois.
+  const continuer = async () => {
+    // Un double appui ne doit pas sauter une carte.
     if (occupe.current) return
     occupe.current = true
-    const e = plan.file[position]
     try {
-      if (resultat) {
-        await progression.ajouter({ bloc: plan.id, typeBloc: plan.type, element: e.cle, resultat, duree: duree() })
-        setBilan((b) => ({ reponses: b.reponses + 1, reussies: b.reussies + (resultat === 'rate' ? 0 : 1) }))
-      }
-      await avancer(apresReponse(plan.file, position, resultat === 'rate'))
+      await avancer(plan.file)
       setErreur('')
     } catch {
-      setErreur('La réponse n’a pas été enregistrée. Réessaie.')
+      setErreur('La fin du bloc n’a pas été enregistrée. Réessaie.')
     } finally {
       occupe.current = false
     }
   }
 
-  /** Enregistre dès la validation : quitter pendant la correction ne perd rien. */
-  const valider = async (juste: boolean) => {
+  /** Enregistre dès la réponse : quitter pendant la correction ne perd rien. */
+  const enregistrer = async (juste: boolean, reponses: { element: string; resultat: Resultat }[]) => {
     if (occupe.current) return false
     occupe.current = true
-    const question = questionsParId.get(idQuestion(plan.file[position].cle))!
     try {
-      await progression.ajouter(...effets(plan.type, question, juste).map((x) => ({ ...x, bloc: plan.id, typeBloc: plan.type, duree: duree() })))
+      await progression.ajouter(...reponses.map((x) => ({ ...x, bloc: plan.id, typeBloc: plan.type, duree: duree() })))
       setBilan((b) => ({ reponses: b.reponses + 1, reussies: b.reussies + (juste ? 1 : 0) }))
-      // En leçon, une phrase ratée revient à la fin.
-      if (plan.type === 'grammaire') setPlan({ ...plan, file: apresReponse(plan.file, position, !juste) })
-      setErreur('')
-      return true
-    } catch {
-      setErreur('La réponse n’a pas été enregistrée. Réessaie.')
-      return false
-    } finally {
-      occupe.current = false
-    }
-  }
-
-  /** Tri : range la carte dès la réponse, avant la correction. */
-  const ranger = async (connu: boolean) => {
-    if (occupe.current) return false
-    occupe.current = true
-    try {
-      await progression.ajouter({ bloc: plan.id, typeBloc: plan.type, element: plan.file[position].cle, resultat: connu ? 'connu' : 'a_apprendre', duree: duree() })
-      setBilan((b) => ({ reponses: b.reponses + 1, reussies: b.reussies + (connu ? 1 : 0) }))
+      // Une carte ou une phrase de leçon ratée revient à la fin.
+      if (plan.type === 'grammaire' || plan.file[position].genre === 'question') setPlan({ ...plan, file: apresReponse(plan.file, position, !juste) })
       setErreur('')
       return true
     } catch {
@@ -158,7 +135,10 @@ function UnBloc({ encore }: { encore: () => void }) {
   const e = plan.file[position]
   const question = estQuestion(e.cle) ? questionsParId.get(idQuestion(e.cle)) : undefined
   const signaler = () => progression.ajouter({ bloc: plan.id, typeBloc: plan.type, element: e.cle, resultat: 'signale', duree: 0 })
-  const tri = { ranger, continuer: () => void repondre(null), signaler }
+  const valider = (juste: boolean) => enregistrer(juste, effets(plan.type, question!, juste))
+  /** Une question sur une carte : c'est la réponse qui la note, jamais la personne. */
+  const noter = (juste: boolean) => enregistrer(juste, [{ element: e.cle, resultat: e.genre === 'tri' ? (juste ? 'connu' : 'a_apprendre') : juste ? 'su' : 'rate' }])
+  const test = { noter, continuer: () => void continuer(), signaler }
   return (
     <>
       <AideExercice key={position} element={e} type={plan.type} question={question} />
@@ -170,53 +150,26 @@ function UnBloc({ encore }: { encore: () => void }) {
         </header>
         {question
           ? <CarteQuestion key={position} question={question} test={plan.type === 'test'} valider={valider}
-              continuer={() => void repondre(null)} passer={() => void repondre(null)} signaler={signaler} />
-          : e.genre === 'tri'
+              continuer={() => void continuer()} passer={() => void continuer()} signaler={signaler} />
+          : e.genre === 'voir'
             ? estGrammaire(e.cle)
-              ? <TriGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...tri} />
-              : <TriMot key={position} mot={motsParId.get(motDe(e.cle))!} {...tri} />
-          : estGrammaire(e.cle)
-            ? <CarteGrammaire key={position} element={e} point={grammaireParId.get(e.cle.slice(5))!} repondre={repondre} signaler={signaler} />
-            : <Carte key={position} element={e} mot={motsParId.get(motDe(e.cle))!} voix={voix} repondre={repondre} signaler={signaler} />}
+              ? <VoirGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
+              : <VoirMot key={position} mot={motsParId.get(motDe(e.cle))!} {...test} />
+            : estGrammaire(e.cle)
+              ? <TestGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
+              : <TestMot key={position} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} {...test} />}
         {erreur && <p role="alert">{erreur}</p>}
       </article>
     </>
   )
 }
 
-interface ProprietesCarte {
-  element: Element
-  mot: Mot
-  voix: SpeechSynthesisVoice | null
-  repondre: (r: Resultat | null) => void
-  signaler: () => Promise<void>
-}
-
-function Carte({ element, mot, voix, repondre, signaler }: ProprietesCarte) {
-  const { cartes } = useProgression()
-  const [revele, setRevele] = useState(element.genre === 'voir')
-  const [signalee, setSignalee] = useState(false)
-  const ecoute = estEcoute(element.cle)
-  const difficile = cartes.get(element.cle)?.difficile ?? false
-
-  useEffect(() => { if (ecoute && voix) parler(mot.lecture, voix) }, [])
-
+function VoirMot({ mot, continuer, signaler }: { mot: Mot; continuer: () => void; signaler: () => Promise<void> }) {
   return (
     <>
-      <div data-role="question">
-        {!revele && ecoute && <button type="button" data-role="ecouter" disabled={!voix} onClick={() => voix && parler(mot.lecture, voix)}>Écouter</button>}
-        {!revele && !ecoute && <p data-role="mot" lang="ja">{mot.affixe && '～'}{mot.ecriture}</p>}
-        {!revele && !ecoute && difficile && mot.phrase && <p data-role="indice" lang="ja">{mot.phrase.jp}</p>}
-      </div>
-      {revele && <FicheMot mot={mot} />}
-      <div data-role="reponses">
-        {element.genre === 'voir' && <button type="button" data-role="action-principale" onClick={() => repondre(null)}>Suivant</button>}
-        {!revele && <button type="button" data-role="reveler" onClick={() => setRevele(true)}>Voir la réponse</button>}{' '}
-        {element.genre === 'question' && revele && NOTES.map(([r, texte]) => <button key={r} type="button" data-note={r} onClick={() => repondre(r)}>{texte}</button>)}
-      </div>
-      {revele && (signalee
-        ? <p role="status">Signalé ✓</p>
-        : <button type="button" data-role="signaler" onClick={() => void signaler().then(() => setSignalee(true))}>Signaler une erreur</button>)}
+      <FicheMot mot={mot} />
+      <div data-role="reponses"><button type="button" data-role="action-principale" onClick={continuer}>Suivant</button></div>
+      <Signaler signaler={signaler} />
     </>
   )
 }

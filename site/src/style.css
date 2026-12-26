@@ -322,17 +322,6 @@ main[data-page="bloc"]:has(> .aide-exercice) {
   :root:has(main[data-page="bloc"] > .aide-exercice) { scrollbar-gutter: stable }
   main[data-page="bloc"]:has(> .aide-exercice) { margin-block: clamp(0px, 50svh - 22rem, 8svh) auto }
   .aide-exercice { position: sticky; top: max(var(--haut), 1.375rem) }
-
-  /* Les deux faces partagent la même case. La dernière ligne réserve la place du signalement. */
-  [data-role="carte"][data-genre="question"] {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto minmax(24rem, auto) auto minmax(44px, auto);
-  }
-  [data-role="carte"][data-genre="question"] > :is([data-role="question"], [data-role="fiche"]) {
-    grid-area: 2 / 1;
-  }
-  [data-role="carte"] > [data-role="signaler"] { justify-self: center }
 }
 @media (max-width: 800px) {
   main[data-page="bloc"]:has(> .aide-exercice) { width: min(100%, 535px); grid-template-columns: minmax(0, 1fr); gap: 12px }
@@ -378,7 +367,7 @@ figcaption a { font-size: .8125rem }
 [data-role="reponses"] { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: .75rem }
 [data-role="reponses"] button { flex: 1 1 4.5rem; max-width: 310px; padding-inline: .5rem }
 [data-role="signaler"] { font-size: .8125rem; color: var(--secondaire) }
-[data-role="action-principale"], [data-role="reveler"], [data-note],
+[data-role="action-principale"],
 [data-page="bloc"] > a, [data-page="reglages"] button, #racine > button {
   color: var(--texte-bouton);
   background: var(--bouton);
@@ -387,9 +376,9 @@ figcaption a { font-size: .8125rem }
   padding: .5rem 1.375rem;
   border-radius: 9px;
 }
-[data-note="difficile"], [data-page="bloc"] > a,
+[data-page="bloc"] > a,
 [data-page="reglages"] button:not([type="submit"]) { background: var(--clair); color: var(--accent) }
-[data-note="rate"], [data-page="reglages"] button:is([data-role="effacer"], [role="alertdialog"] button:first-of-type) {
+[data-page="reglages"] button:is([data-role="effacer"], [role="alertdialog"] button:first-of-type) {
   color: var(--danger);
   background: var(--alerte);
 }
@@ -457,10 +446,10 @@ figcaption a { font-size: .8125rem }
 
 /* Questions du test, leçons de grammaire et carnet d'erreurs */
 /* La correction allonge la page vers le bas sans recentrer le QCM. */
-:root:has(:is([data-genre="qcm"], [data-genre="tri"])) { scrollbar-gutter: stable }
-main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"])) { margin-block: 0 auto }
+:root:has(:is([data-genre="qcm"], [data-genre="tri"], [data-genre="question"])) { scrollbar-gutter: stable }
+main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"], [data-genre="question"])) { margin-block: 0 auto }
 @media (min-width: 801px) {
-  main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"])) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
+  main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"], [data-genre="question"])) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
 }
 [data-genre="qcm"] [data-role="reponses"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) }
 [data-verdict] { align-self: center; font-weight: 600; color: var(--juste) }

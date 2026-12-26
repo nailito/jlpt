@@ -31,7 +31,7 @@ export interface Question {
   id: string
   type: TypeQuestion
   niveau: 5 | 4 | 3
-  /** Carte marquée « Raté » en cas de faute. */
+  /** Carte à revoir en cas de faute. */
   lien?: string
   /** Texte à lire avant la question. 〔1〕 marque les trous des autres questions, ｜ sépare les cases d'un tableau. */
   texte?: string
@@ -59,6 +59,7 @@ export interface Question {
 export interface PointGrammaire { id: string; titre: string; niveau: 5 | 4 | 3; sens: string; formation: string; explication: string }
 
 export type TypeBloc = 'revisions' | 'nouveaux' | 'tri' | 'grammaire' | 'questions' | 'lecture' | 'ecoute' | 'test'
+/** « difficile » n'est plus donné : il reste dans d'anciennes réponses. */
 export type Note = 'rate' | 'difficile' | 'su'
 export type Resultat = Note | 'connu' | 'a_apprendre' | 'juste' | 'faux' | 'signale' | 'termine'
 

@@ -1,8 +1,10 @@
 import { Fragment, useState } from 'react'
 import { melanger } from '../logique/blocs'
 import { composerCartes, composerQuiz, sensCourt, type CarteFlash, type KanjiLecon, type Lecon, type QuestionLecon } from '../logique/lecons'
+import { choixKanji, choixTri } from '../logique/tri'
 import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
+import { CarteTest, enChoix } from './CarteTri'
 import { parler, useApplication } from './contexte'
 import type { ContenuLecons } from './useLecons'
 
@@ -143,47 +145,58 @@ interface ProprietesCartes extends Etape {
   noter?: (mot: Mot, su: boolean, duree: number) => Promise<void>
 }
 
-export function Flashcards({ lecon, suite, noter, position }: ProprietesCartes) {
+export function Flashcards({ lecon, contenu, suite, noter, position }: ProprietesCartes) {
   const { motsParId } = useApplication()
   const { actuel, rang, total, premiere, suivre } = useFile<CarteFlash>(() => composerCartes(lecon, motsParId))
-  const [retournee, setRetournee] = useState(false)
-  const [debut, setDebut] = useState(() => Date.now())
-  const [erreur, setErreur] = useState(false)
-  const [occupe, setOccupe] = useState(false)
-
-  const repondre = async (su: boolean) => {
-    if (occupe) return
-    setOccupe(true)
-    try {
-      if (noter && premiere && actuel.genre === 'mot') await noter(actuel.mot, su, Date.now() - debut)
-      setErreur(false)
-      setRetournee(false)
-      setDebut(Date.now())
-      suivre(!su, suite)
-    } catch { setErreur(true) }
-    setOccupe(false)
-  }
-  const devant = actuel.genre === 'kanji' ? actuel.kanji.kanji : actuel.mot.ecriture
   return (
     <>
       <Avancement position={position} rang={rang} total={total} nom="Carte" />
-      <button type="button" key={rang} className="flashcard" data-genre={actuel.genre} data-retournee={retournee} onClick={() => setRetournee(true)} aria-label={retournee ? undefined : `${devant}. Retourner la carte`}>
-        <span className="face devant" aria-hidden={retournee}>
-          <span className="grand" lang="ja">{devant}</span>
-        </span>
-        <span className="face dos" aria-hidden={!retournee}>
-          {retournee && (actuel.genre === 'kanji'
-            ? <><span className="moyen" lang="ja">{devant}</span><span className="sens">{actuel.kanji.sens}</span><span lang="ja">{[...actuel.kanji.on, ...actuel.kanji.kun].join('、')}</span></>
-            : <><span className="moyen" lang="ja">{devant}</span><span className="lecture" lang="ja">{actuel.mot.lecture}</span><span className="sens">{sensCourt(actuel.mot)}</span>
-                {actuel.mot.phrase && <span className="exemple"><span lang="ja">{actuel.mot.phrase.jp}</span><br />{actuel.mot.phrase.fr}</span>}</>)}
-        </span>
-      </button>
-      <div className="commandes">
-        {retournee
-          ? <><button type="button" data-note="rate" disabled={occupe} onClick={() => void repondre(false)}>À revoir</button><button type="button" data-note="su" disabled={occupe} onClick={() => void repondre(true)}>Je savais</button></>
-          : <button type="button" data-role="reveler" onClick={() => setRetournee(true)}>Retourner la carte</button>}
-      </div>
-      <div className="place-son">{retournee && actuel.genre === 'mot' && <Ecouter mot={actuel.mot} />}</div>
+      <Flashcard key={rang} carte={actuel} lecons={contenu.lecons} noter={premiere ? noter : undefined} suivre={(rate) => suivre(rate, suite)} />
+    </>
+  )
+}
+
+interface ProprietesFlashcard { carte: CarteFlash; lecons: Lecon[]; noter: ProprietesCartes['noter']; suivre: (rate: boolean) => void }
+
+/** Une question, puis la carte se retourne sur la réponse. */
+function Flashcard({ carte, lecons, noter, suivre }: ProprietesFlashcard) {
+  const { mots } = useApplication()
+  const mot = carte.genre === 'mot' ? carte.mot : null
+  const [choix] = useState(() => enChoix(carte.genre === 'mot' ? choixTri(carte.mot, mots) : choixKanji(carte.kanji, lecons)))
+  const [debut] = useState(() => Date.now())
+  const [rate, setRate] = useState(false)
+  const [erreur, setErreur] = useState(false)
+  const repondre = async (juste: boolean) => {
+    try {
+      if (mot && noter) await noter(mot, juste, Date.now() - debut)
+      setErreur(false)
+      setRate(!juste)
+      return true
+    } catch {
+      setErreur(true)
+      return false
+    }
+  }
+  const devant = carte.genre === 'kanji' ? carte.kanji.kanji : carte.mot.ecriture
+  const lecture = carte.genre === 'kanji' ? [...carte.kanji.on, ...carte.kanji.kun].join('、') : carte.mot.lecture
+  return (
+    <>
+      <CarteTest choix={choix} noter={repondre} continuer={() => suivre(rate)} correction={mot && (
+        <>
+          <Ecouter mot={mot} />
+          {mot.phrase && <p className="exemple"><span lang="ja">{mot.phrase.jp}</span><br />{mot.phrase.fr}</p>}
+        </>
+      )}>
+        {(retournee) => (
+          <div className="flashcard" data-genre={carte.genre} data-retournee={retournee}>
+            <div className="face devant" aria-hidden={retournee}><span className="grand" lang="ja">{devant}</span></div>
+            <div className="face dos" aria-hidden={!retournee}>
+              {retournee && <><span className="moyen" lang="ja">{devant}</span><span className="lecture" lang="ja">{lecture}</span>
+                <span className="sens">{carte.genre === 'kanji' ? carte.kanji.sens : sensCourt(carte.mot)}</span></>}
+            </div>
+          </div>
+        )}
+      </CarteTest>
       {erreur && <p role="alert">La réponse n’a pas été enregistrée. Réessaie.</p>}
     </>
   )

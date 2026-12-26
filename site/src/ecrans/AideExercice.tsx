@@ -68,7 +68,7 @@ export function AideExercice({ element, type, question }: Proprietes) {
   }
   if (element.genre === 'tri') {
     return (
-      <Guide cle={`tri-${matiere}`} titre="Trier les cartes">
+      <Guide cle={`tri-${matiere}`} titre="Ce que tu sais déjà">
         <p>{grammaire ? 'Les règles' : 'Les mots'} que tu rates reviennent en leçon.</p>
       </Guide>
     )
@@ -81,16 +81,10 @@ export function AideExercice({ element, type, question }: Proprietes) {
     )
   }
   const ecoute = estEcoute(element.cle)
-  const consigne = ecoute ? 'Écoute le mot et retrouve son sens.'
-    : grammaire ? 'Essaie de compléter la phrase ou de retrouver le sens de la règle.'
-    : 'Essaie de lire et de traduire le mot de mémoire.'
-  const cle = `note-${ecoute ? 'ecoute' : matiere}`
   return (
-    <Guide cle={cle} titre="Comment te noter ?">
-      <p>{consigne}</p>
-      <p><strong>Raté</strong> : oubli ou erreur.</p>
-      <p><strong>Difficile</strong> : trouvé en hésitant.</p>
-      <p><strong>Su</strong> : trouvé facilement.</p>
+    <Guide cle={`test-${ecoute ? 'ecoute' : matiere}`} titre="Comment répondre ?">
+      <p>{ecoute ? 'Écoute le mot et choisis son sens.' : grammaire ? 'Regarde ce qui précède et ce qui suit le trou.' : 'La lecture et le sens doivent être justes tous les deux.'}</p>
+      <NeSaitPas />
     </Guide>
   )
 }

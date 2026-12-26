@@ -66,7 +66,7 @@ describe('taille et retours', () => {
   const j = (n: number, duree: number) => Array.from({ length: n }, (_, i) => entree('mot:a|a', 'su', T0 + i, { duree }))
   it('s’ajuste à la vitesse réelle, dans des limites', () => {
     expect(tailleBloc('revisions', [])).toBe(10)
-    expect(tailleBloc('revisions', j(20, 12_000))).toBe(15)
+    expect(tailleBloc('revisions', j(20, 9_000))).toBe(15)
     expect(tailleBloc('revisions', j(20, 0))).toBe(25)
     expect(tailleBloc('revisions', j(20, 3_000_000))).toBe(5)
   })

@@ -13,8 +13,8 @@ const PHRASES_PAR_LECON = 4
 /** Au-delà, trier davantage n'aide plus : il y a assez de mots d'avance. */
 const RESERVE_A_APPRENDRE = 40
 const RESERVE_GRAMMAIRE = 5
-/** Temps ajouté par question de tri : la durée enregistrée s'arrête à la réponse, avant la correction. */
-const CORRECTION_TRI = 3_000
+/** Temps ajouté par question : la durée enregistrée s'arrête à la réponse, avant la correction. */
+const CORRECTION = 3_000
 /** Règles proposées dans un bloc de tri : elles sont plus longues à lire que des mots. */
 const GRAMMAIRE_PAR_TRI = 10
 export const QUESTIONS_PAR_TEST = 12
@@ -121,7 +121,7 @@ export function tailleBloc(type: 'revisions' | 'tri', journal: Entree[]): number
     .slice(0, 50)
     .map((e) => Math.min(e.duree, DUREE_MAX))
   if (durees.length < 20) return depart
-  const moyenne = Math.max(1, durees.reduce((a, b) => a + b, 0) / durees.length) + (type === 'tri' ? CORRECTION_TRI : 0)
+  const moyenne = Math.max(1, durees.reduce((a, b) => a + b, 0) / durees.length) + CORRECTION
   return Math.min(max, Math.max(min, Math.round(DUREE_BLOC / moyenne)))
 }
 
