@@ -143,3 +143,26 @@ describe('textes du N3', () => {
     expect([lecture(4), lecture(3)]).toEqual([40, 0])
   })
 })
+
+describe('textes du N5', () => {
+  const n5 = Array.from({ length: 12 }, (_, i) => question(`courte5-${i}`, { type: 'lecture_courte', niveau: 5 }))
+  const n4 = Array.from({ length: 12 }, (_, i) => question(`courte4-${i}`, { type: 'lecture_courte' }))
+  const questions = [...n5, ...n4]
+  const niveaux = (journal: Entree[], q = questions, vise: 4 | 3 = 4) => [...new Set(choisirTextes('lecture', ctx({ questions: q, journal, niveauVise: vise })).map((x) => x.niveau))]
+  const serie = (l: Question[], nb: number, justes: number) => l.slice(0, nb).map((q, i) => rep(q.id, i < justes, T0 - 2 * JOUR + i))
+
+  it('passent avant ceux du N4, puis leur laissent la place avec 7 bonnes réponses sur les 10 dernières', () => {
+    expect(niveaux([])).toEqual([5])
+    expect(niveaux(serie(n5, 9, 9))).toEqual([5])
+    expect(niveaux(serie(n5, 10, 6))).toEqual([5])
+    expect(niveaux(serie(n5, 10, 7))).toEqual([4])
+  })
+  it('ne reviennent pas quand les textes N4 sont déjà réussis', () => expect(niveaux(serie(n4, 10, 7))).toEqual([4]))
+  it('sont passés quand le test de niveau a montré que la partie est solide', () => {
+    const test = [0, 1].map((i) => question(`test:${i}`, { type: 'lecture', niveau: 5, test: true }))
+    const journal = (justes: number) => test.map((q, i) => rep(q.id, i < justes, T0 - JOUR + i, 'test'))
+    expect(niveaux(journal(2), [...questions, ...test])).toEqual([4])
+    expect(niveaux(journal(1), [...questions, ...test])).toEqual([5])
+  })
+  it('n’apparaissent pas en visant le N3', () => expect(niveaux([], questions, 3)).toEqual([]))
+})

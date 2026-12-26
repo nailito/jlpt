@@ -1,0 +1,660 @@
+Écoute N5. L'introduction (N:) et la question (?) sont lues avant le dialogue, puis la question est répétée.
+ecoute_expression : « situation: » en français remplace le dessin. ecoute_reponse : une réplique, puis trois réponses.
+Pour ces deux types, les trois choix sont lus et numérotés, dans un ordre calculé.
+
+# n5-t-kaimono | ecoute_tache | 5
+N: 女の人と男の人が、電話で話しています。
+? 男の人は、何を買って帰りますか。
+F: もしもし、今、どこですか。
+M: 駅の前のスーパーです。何か買って帰りましょうか。
+F: じゃあ、牛乳をお願いします。
+M: 牛乳ですね。卵は？
+F: 卵はまだあります。あ、パンがありませんから、パンもお願いします。
+M: 分かりました。
++ ｛牛乳|ぎゅうにゅう｝とパン
+- ｛牛乳|ぎゅうにゅう｝と｛卵|たまご｝ = Il reste des œufs : 卵はまだあります
+- ｛卵|たまご｝とパン = Il reste des œufs, et le lait manque
+- ｛牛乳|ぎゅうにゅう｝だけ = Elle ajoute le pain à la fin
+= 牛乳をお願いします, puis パンもお願いします : du lait et du pain.
+
+# n5-t-karee | ecoute_tache | 5
+N: 学校で、先生が話しています。
+? 学生は、明日、何を持って来ますか。
+F: 明日は、みんなでカレーを作ります。肉と野菜は、先生が朝、買います。お皿は、学校にたくさんあります。みなさんは、家でご飯を作って、持って来てください。飲み物も、先生が買いますから、いりませんよ。
++ ご｛飯|はん｝
+- お｛皿|さら｝ = Il y en a beaucoup à l'école
+- ｛肉|にく｝と｛野菜|やさい｝ = Le professeur les achète
+- ｛飲|の｝み｛物|もの｝ = Le professeur les achète aussi
+= 家でご飯を作って、持って来てください : ils apportent le riz.
+
+# n5-t-takushii | ecoute_tache | 5
+N: 男の人が、タクシーに乗りました。
+? タクシーは、どこへ行きますか。
+M: すみません、さくら病院までお願いします。
+F: はい、分かりました。
+M: あ、友だちに花を買いたいです。病院の近くに、花屋はありますか。
+F: 病院の前にありますが、今日は休みですよ。駅の花屋は、開いています。
+M: じゃあ、先に駅へ行ってください。そのあとは、病院まで歩きます。
+F: はい、駅ですね。
++ ｛駅|えき｝
+- ｛病院|びょういん｝ = Il ira à pied, après la gare
+- ｛病院|びょういん｝の前の｛花屋|はなや｝ = Ce fleuriste est fermé aujourd'hui
+- ｛友|とも｝だちの｛家|いえ｝ = Son ami est à l'hôpital
+= 先に駅へ行ってください : le fleuriste de la gare est ouvert.
+
+# n5-t-bangou | ecoute_tache | 5
+N: 女の人と男の人が話しています。
+? 女の人は、何番に電話をかけますか。
+F: すみません、田中先生の電話番号を教えてください。
+M: はい。３、４、５の、８、２、６、１です。
+F: ３、４、５の、８、２、１、６ですね。
+M: いいえ。８、２、６、１です。
+F: 分かりました。ありがとうございます。
++ ３４５－８２６１
+- ３４５－８２１６ = C'est ce qu'elle avait mal noté
+- ３５４－８２６１ = Le début est 3, 4, 5
+- ３４５－６２８１ = La fin est 8, 2, 6, 1
+= L'homme corrige : ８、２、６、１.
+
+# n5-t-shukudai | ecoute_tache | 5
+N: 学校で、先生と学生が話しています。
+? 今日の宿題は、どのページですか。
+F: 今日の宿題は、二十ページと二十一ページです。
+M: 先生、二十一ページは、今、教室でしましたよ。
+F: あ、そうですね。じゃあ、二十ページと二十二ページをしてください。
+M: 二十三ページもですか。
+F: いいえ、それは、明日、いっしょにします。
++ 二十ページと二十二ページ
+- 二十ページと二十一ページ = La page 21 a été faite en classe
+- 二十一ページと二十二ページ = La page 21 a été faite en classe
+- 二十二ページと二十三ページ = La page 23 sera faite demain, ensemble
+= 二十ページと二十二ページをしてください.
+
+# n5-t-heya | ecoute_tache | 5
+N: 会社で、女の人と男の人が話しています。
+? 男の人は、はじめに何をしますか。
+F: 山下さん、今、忙しいですか。
+M: いいえ、大丈夫です。
+F: 二時から、二階の部屋を使います。いすを並べてください。
+M: はい。机もですか。
+F: 机は、もう並べました。あ、部屋が少し暑いですから、先に窓を開けてください。いすは、そのあとでいいです。
+M: はい、分かりました。
++ ｛窓|まど｝を｛開|あ｝ける
+- いすを｛並|なら｝べる = Après la fenêtre : そのあとでいいです
+- ｛机|つくえ｝を｛並|なら｝べる = C'est déjà fait
+- エアコンをつける = On ouvre la fenêtre, personne ne parle de climatiseur
+= 先に窓を開けてください : d'abord la fenêtre.
+
+# n5-t-kaban | ecoute_tache | 5
+N: 店で、女の人と店の人が話しています。
+? 女の人は、どのかばんを買いますか。
+F: すみません、かばんを見せてください。
+M: この大きいかばんは、いかがですか。黒いのと、赤いのがあります。
+F: もう少し小さいのがいいです。
+M: では、こちらは、いかがですか。白いのと、赤いのがあります。
+F: 白いのは、きれいですが、すぐに汚くなりますね。赤いのをください。
+M: ありがとうございます。
++ 小さくて、｛赤|あか｝いかばん
+- 小さくて、白いかばん = Il se salit vite, dit-elle
+- 大きくて、｛赤|あか｝いかばん = Elle en veut un plus petit
+- 大きくて、｛黒|くろ｝いかばん = Elle en veut un plus petit
+= Elle veut un petit sac, et choisit le rouge : 赤いのをください.
+
+# n5-t-basu | ecoute_tache | 5
+N: 駅で、男の人と女の人が話しています。
+? 男の人は、何番のバスに乗りますか。
+M: すみません、三番のバスは、大学へ行きますか。
+F: いいえ、三番は病院へ行きます。大学へ行くのは、五番と八番です。
+M: どちらが早く着きますか。
+F: 八番ですが、八番のバスは、今、出ましたよ。次は一時間あとです。五番は、すぐに来ます。
+M: じゃあ、それに乗ります。
++ 五｛番|ばん｝
+- 三｛番|ばん｝ = Il va à l'hôpital
+- 八｛番|ばん｝ = Il vient de partir, le prochain est dans une heure
+- 一｛番|ばん｝ = « Un », c'est l'heure d'attente : 一時間
+= 五番は、すぐに来ます — それに乗ります.
+
+# n5-t-haisha | ecoute_tache | 5
+N: 病院で、男の人と女の人が話しています。
+? 女の人は、明日、何時に病院へ来ますか。
+M: 明日も来てください。三時は、いかがですか。
+F: すみません、明日は四時まで仕事があります。
+M: じゃあ、五時は、どうですか。
+F: 会社が遠いですから、五時は、ちょっと……。五時半は、どうですか。
+M: 五時半は、ほかの人が来ます。六時は大丈夫ですよ。
+F: じゃあ、六時に来ます。
++ 六時
+- 五時半 = Quelqu'un d'autre vient à cette heure-là
+- 五時 = Son travail est loin, elle n'arrive pas à temps
+- 四時 = C'est la fin de son travail
+= じゃあ、六時に来ます.
+
+# n5-t-hon | ecoute_tache | 5
+N: 図書館で、男の学生と女の人が話しています。
+? 男の学生は、どの本を借りますか。
+M: すみません、日本の料理の本はありますか。
+F: はい。この本は、写真がたくさんありますが、英語の本です。
+M: 英語は、分かりません。日本語の本がいいです。
+F: じゃあ、この二つですね。こちらは、漢字がたくさんあります。こちらは、ひらがなだけです。
+M: 漢字は、まだ難しいですから……。こちらを借ります。
+F: はい、どうぞ。
++ ひらがなだけの本
+- ｛漢字|かんじ｝がたくさんある本 = Les kanji sont encore difficiles pour lui
+- ｛写真|しゃしん｝がたくさんある本 = Ce livre est en anglais
+- ｛英語|えいご｝の本 = Il ne comprend pas l'anglais
+= 漢字は、まだ難しいですから : il prend celui tout en hiragana.
+
+# n5-t-hoteru | ecoute_tache | 5
+N: ホテルで、女の人と男の人が話しています。
+? 男の人は、これからすぐ、どこへ行きますか。
+F: お部屋は、八階です。晩ご飯は、二階のレストランで、六時からです。
+M: 今、五時半ですね。じゃあ、先に部屋へ行きます。
+F: すみません、お部屋は、今、そうじをしています。六時に終わります。
+M: そうですか。じゃあ、一階の喫茶店で、コーヒーを飲んで待っています。
+F: すみません。お願いします。
++ ｛一階|いっかい｝の｛喫茶店|きっさてん｝
+- ｛二階|にかい｝のレストラン = Il n'ouvre qu'à six heures
+- ｛八階|はちかい｝の｛部屋|へや｝ = On y fait le ménage jusqu'à six heures
+- ホテルの外の｛喫茶店|きっさてん｝ = Le café est au rez-de-chaussée de l'hôtel
+= 一階の喫茶店で、コーヒーを飲んで待っています. Au Japon, 一階 est le rez-de-chaussée.
+
+# n5-t-kouen | ecoute_tache | 5
+N: 男の人と女の人が話しています。
+? 女の人は、日曜日、何を持って行きますか。
+M: 日曜日は、公園で昼ご飯を食べましょう。
+F: いいですね。私は、サンドイッチを作りましょうか。
+M: 食べ物は、山田さんが作ります。飲み物は、私が買います。
+F: じゃあ、果物は、どうですか。
+M: いいですね。お願いします。
+F: コップもいりますね。
+M: コップは、私の家にたくさんありますから、大丈夫です。
++ ｛果物|くだもの｝
+- サンドイッチ = Yamada prépare la nourriture
+- ｛飲|の｝み｛物|もの｝ = L'homme les achète
+- コップ = L'homme en a beaucoup chez lui
+= 果物は、どうですか — お願いします.
+
+# n5-t-teeburu | ecoute_tache | 5
+N: レストランで、店の人と男の人が話しています。
+? 男の人は、どこに座りますか。
+F: いらっしゃいませ。外のテーブルは、いかがですか。
+M: 今日は寒いですから、中がいいです。窓の近くは、ありますか。
+F: すみません、窓の近くは、もうありません。ドアの近くか、二階です。
+M: ドアの近くも、寒いですね。じゃあ、二階へ行きます。
+F: はい、どうぞ。
++ ｛二階|にかい｝
+- ｛外|そと｝ = Il fait froid aujourd'hui
+- ｛窓|まど｝の｛近|ちか｝く = Il n'y a plus de place
+- ドアの｛近|ちか｝く = Il y fait froid aussi
+= じゃあ、二階へ行きます.
+
+# n5-t-uwagi | ecoute_tache | 5
+N: 朝、お母さんと男の子が話しています。
+? 男の子は、今日、何を着て学校へ行きますか。
+F: 今日は寒いですから、セーターを着てください。
+M: セーターは嫌いです。コートを着て行きます。
+F: コートは、昨日、洗いました。まだ着ることができません。
+M: じゃあ、この青い上着は？
+F: いいですよ。帽子もかぶりますか。
+M: いいえ、帽子は、いりません。行ってきます。
++ ｛青|あお｝い｛上着|うわぎ｝
+- セーター = Il ne l'aime pas
+- コート = Lavé hier, il n'est pas sec
+- ｛青|あお｝い｛上着|うわぎ｝とぼうし = Il ne veut pas de bonnet : 帽子は、いりません
+= この青い上着は？ — いいですよ.
+
+# n5-t-yuubinkyoku | ecoute_tache | 5
+N: 郵便局で、男の人と女の人が話しています。
+? 男の人は、全部でいくら払いますか。
+M: この手紙を、アメリカへ出したいです。
+F: はい、百五十円です。
+M: それから、はがきを五枚ください。一枚、いくらですか。
+F: 八十円です。五枚で、四百円ですね。
+M: あ、すみません。はがきは三枚でいいです。
+F: はい。じゃあ、手紙が一つと、はがきが三枚ですね。
++ 三百九十円
+- 二百四十円 = C'est seulement le prix des trois cartes
+- 四百円 = C'est le prix de cinq cartes, sans la lettre
+- 五百五十円 = C'est la lettre avec cinq cartes, mais il n'en prend que trois
+= 150 + 80 × 3 = 390 yens.
+
+# n5-p-yasumi | ecoute_points | 5
+N: 会社で、男の人と女の人が話しています。
+? 女の人は、昨日、どうして会社を休みましたか。
+M: 昨日は、休みでしたね。病気でしたか。
+F: いいえ、私は元気です。子どもが風邪をひきましたから、いっしょに病院へ行きました。
+M: そうですか。お子さんは、もう大丈夫ですか。
+F: ええ、今日は元気に学校へ行きました。
++ 子どもが｛病気|びょうき｝でしたから
+- ｛自分|じぶん｝が｛病気|びょうき｝でしたから = Elle allait bien : 私は元気です
+- 子どもの学校へ行きましたから = L'enfant est retourné à l'école aujourd'hui
+- ｛友|とも｝だちと｛病院|びょういん｝へ行きましたから = Elle y est allée avec son enfant
+= 子どもが風邪をひきましたから.
+
+# n5-p-natsu | ecoute_points | 5
+N: 女の人と男の人が話しています。
+? 男の人は、夏休みに、どこへ行きましたか。
+F: 夏休みは、どこかへ行きましたか。
+M: 海へ行きたかったですが、天気が悪くて、行きませんでした。
+F: じゃあ、ずっと家にいましたか。
+M: いいえ、おじいさんの家へ行って、川で泳ぎました。
+F: いいですね。私は京都へ行きましたよ。
++ おじいさんの｛家|いえ｝
+- ｛海|うみ｝ = Il voulait y aller, mais il faisait mauvais
+- ｛京都|きょうと｝ = C'est la femme qui y est allée
+- どこへも行きませんでした = Il n'est pas resté chez lui
+= おじいさんの家へ行って、川で泳ぎました.
+
+# n5-p-ryouri | ecoute_points | 5
+N: 男の人と女の人が話しています。
+? 女の人は、日本の食べ物の中で、何がいちばん好きですか。
+M: アンナさんは、日本の食べ物が好きですか。
+F: ええ。国では、よくおすしを食べました。
+M: じゃあ、おすしがいちばん好きですか。
+F: いいえ、日本へ来て、天ぷらがいちばん好きになりました。でも、高いですから、毎日食べるのは、うどんです。
+M: 私は、ラーメンがいちばん好きです。
++ てんぷら
+- おすし = Elle en mangeait beaucoup dans son pays
+- うどん = Elle en mange tous les jours parce que c'est moins cher
+- ラーメン = C'est le plat préféré de l'homme
+= 日本へ来て、天ぷらがいちばん好きになりました.
+
+# n5-p-ane | ecoute_points | 5
+N: 女の人と男の人が話しています。
+? 男の人のお姉さんは、今、どこに住んでいますか。
+F: 田中さんのご家族は、東京ですか。
+M: 父と母は、北海道です。東京にいるのは、兄です。
+F: お姉さんもいますね。お姉さんは、京都ですか。
+M: 去年までは京都でした。今は、アメリカで働いています。
+F: へえ、いいですね。
++ アメリカ
+- ｛京都|きょうと｝ = C'était jusqu'à l'an dernier
+- ｛東京|とうきょう｝ = C'est le grand frère qui y habite
+- ｛北海道|ほっかいどう｝ = Ce sont ses parents qui y habitent
+= 今は、アメリカで働いています.
+
+# n5-p-tesuto | ecoute_points | 5
+N: 女の学生と男の学生が話しています。
+? 男の学生のテストは、どうでしたか。
+F: テストは、どうでしたか。
+M: 漢字は、簡単でした。たくさん勉強しましたから。
+F: そうですか。私は、漢字が難しかったです。
+M: でも、聞くテストは、全然分かりませんでした。
+F: 私は、聞くほうは大丈夫でしたよ。
++ ｛漢字|かんじ｝はよかったですが、聞くテストは｛悪|わる｝かったです
+- 聞くテストはよかったですが、｛漢字|かんじ｝は｛悪|わる｝かったです = C'est le cas de la fille
+- ｛漢字|かんじ｝も、聞くテストも、よかったです = Il n'a rien compris à l'écoute
+- ｛漢字|かんじ｝も、聞くテストも、｛悪|わる｝かったです = Les kanji étaient faciles pour lui
+= 漢字は、簡単でした。でも、聞くテストは、全然分かりませんでした.
+
+# n5-p-itsu | ecoute_points | 5
+N: 男の人と女の人が話しています。
+? 女の人は、いつ、日本へ来ましたか。
+M: リンさんは、日本語が上手ですね。何年勉強しましたか。
+F: 三年です。
+M: 日本に三年いますか。
+F: いいえ。はじめの一年は、国で勉強しました。日本は、二年です。
+M: そうですか。
++ 二年前
+- 一年前 = Un an, c'est le temps d'étude dans son pays
+- 三年前 = C'est le début de ses études, dans son pays
+- 四年前 = Elle n'étudie que depuis trois ans
+= Trois ans d'étude, dont un dans son pays : elle est au Japon depuis deux ans.
+
+# n5-p-keeki | ecoute_points | 5
+N: 男の人と女の人が、ケーキを食べながら話しています。
+? このケーキを作ったのは、だれですか。
+M: このケーキ、おいしいですね。山下さんが作りましたか。
+F: いいえ、私は料理が下手ですから。
+M: じゃあ、お母さんですか。
+F: 母は、今、旅行をしています。作ったのは、父ですよ。
+M: へえ、すごいですね。私の兄も、ときどき作ります。
++ 女の人のお父さん
+- 女の人のお母さん = Elle est en voyage
+- 女の人 = Elle dit qu'elle cuisine mal
+- 男の人のお｛兄|にい｝さん = Il fait parfois des gâteaux, mais pas celui-ci
+= 作ったのは、父ですよ.
+
+# n5-p-kuruma | ecoute_points | 5
+N: 会社で、女の人と男の人が話しています。
+? 男の人は、今日、どうやって会社へ来ましたか。
+F: おはようございます。今日は、早いですね。自転車ですか。
+M: いいえ。いつもは自転車ですが、今朝は、雨でしたから。
+F: じゃあ、電車ですか。
+M: いいえ、父の車で来ました。
+F: いいですね。私はバスで、四十分かかりました。
++ 車で来ました
+- ｛自転車|じてんしゃ｝で来ました = C'est d'habitude, mais il pleuvait
+- 電車で来ました = Il répond non
+- バスで来ました = C'est la femme qui a pris le bus
+= 父の車で来ました.
+
+# n5-p-shizuka | ecoute_points | 5
+N: 喫茶店で、男の人と女の人が話しています。
+? 女の人は、どうしてこの喫茶店へよく来ますか。
+M: この喫茶店へは、よく来ますか。
+F: ええ、毎週来ます。
+M: コーヒーがおいしいですからね。
+F: いいえ、私はコーヒーを飲みません。ここは静かで、ゆっくり本を読むことができますから。
+M: ああ、そうですか。でも、少し高いですね。
+F: ええ、そうですね。
++ ｛静|しず｝かですから
+- コーヒーがおいしいですから = Elle ne boit pas de café
+- ｛安|やす｝いですから = Ils trouvent que c'est un peu cher
+- ｛本屋|ほんや｝に｛近|ちか｝いですから = Elle y lit, mais il n'est pas question de librairie
+= ここは静かで、ゆっくり本を読むことができますから.
+
+# n5-p-youbi | ecoute_points | 5
+N: 学校で、男の学生と女の学生が話しています。
+? 漢字のテストは、何曜日ですか。
+M: 漢字のテストは、水曜日ですね。
+F: 水曜日は、学校が休みですよ。
+M: あ、そうですね。じゃあ、木曜日ですか。
+F: 木曜日は、聞くテストです。漢字のテストは、その次の日です。
+M: じゃあ、まだ時間がありますね。今日は月曜日ですから。
++ 金｛曜日|ようび｝
+- 木｛曜日|ようび｝ = C'est le test d'écoute
+- 水｛曜日|ようび｝ = L'école est fermée
+- 月｛曜日|ようび｝ = C'est aujourd'hui
+= Le lendemain du jeudi : 金曜日.
+
+# n5-p-inu | ecoute_points | 5
+N: 公園で、女の人と男の人が話しています。
+? 男の人の犬は、どんな犬ですか。
+F: 白くて、小さくて、かわいい犬ですね。
+M: ありがとうございます。でも、この犬は、友だちの犬です。
+F: そうですか。
+M: 私の犬も白いですが、とても大きいです。
+F: 大きい犬もいいですね。私の犬は、黒くて小さいですよ。
++ 白くて、大きい｛犬|いぬ｝
+- 白くて、小さい｛犬|いぬ｝ = C'est le chien de son ami
+- ｛黒|くろ｝くて、小さい｛犬|いぬ｝ = C'est le chien de la femme
+- ｛黒|くろ｝くて、大きい｛犬|いぬ｝ = Personne n'a ce chien
+= 私の犬も白いですが、とても大きいです.
+
+# n5-p-shigoto | ecoute_points | 5
+N: 男の人と女の人が話しています。
+? 女の人の新しい仕事は、何が大変ですか。
+M: 新しい仕事は、どうですか。
+F: 会社の人は親切で、仕事もおもしろいです。
+M: よかったですね。会社は、遠いですか。
+F: いいえ、歩いて十五分です。でも、仕事が朝六時に始まりますから、毎日四時半に起きます。
+M: それは大変ですね。
++ ｛朝|あさ｝が｛早|はや｝いです
+- ｛会社|かいしゃ｝が｛遠|とお｝いです = Elle y va à pied en quinze minutes
+- ｛仕事|しごと｝がつまらないです = Elle la trouve intéressante
+- ｛会社|かいしゃ｝の人が｛親切|しんせつ｝ではないです = Ils sont gentils
+= 毎日四時半に起きます — それは大変ですね.
+
+# n5-p-purezento | ecoute_points | 5
+N: 女の人と男の人が話しています。
+? 男の人は、誕生日に、何がほしいですか。
+F: もうすぐ、誕生日ですね。時計は、どうですか。
+M: 時計は、父にもらいました。
+F: じゃあ、セーターは？
+M: セーターは、たくさんあります。私は料理が好きですから……。
+F: じゃあ、料理の本ですね。
+M: 本より、大きいお皿がほしいです。
+F: 分かりました。
++ 大きいお｛皿|さら｝
+- ｛時計|とけい｝ = Son père lui en a donné une
+- セーター = Il en a beaucoup
+- ｛料理|りょうり｝の本 = Il préfère une assiette : 本より
+= 本より、大きいお皿がほしいです.
+
+# n5-p-tenki | ecoute_points | 5
+N: テレビで、女の人が話しています。
+? 明日の午後の天気は、どうですか。
+F: 天気のニュースです。今日は、一日中、雨でした。明日は、朝はまだ雨ですが、午後はいい天気で、暖かいでしょう。あさっては、天気はいいですが、風が強くて、寒いでしょう。
++ いい天気で、｛暖|あたた｝かいです
+- いい天気ですが、｛寒|さむ｝いです = C'est après-demain
+- 雨です = C'est demain matin, et aujourd'hui
+- ｛風|かぜ｝が｛強|つよ｝いです = C'est après-demain
+= 午後はいい天気で、暖かいでしょう.
+
+# n5-p-denwa | ecoute_points | 5
+N: 男の人が、女の人に電話をしています。
+? 男の人は、どうして電話をかけましたか。
+M: もしもし、山本です。
+F: あ、山本さん。今日のパーティーに来ますか。
+M: はい、七時に行きます。でも、店の名前を忘れました。
+F: 「さくら」ですよ。駅の北口です。
+M: 「さくら」ですね。分かりました。何か買って行きましょうか。
+F: いいえ、大丈夫です。
++ ｛店|みせ｝の名前を聞きたかったですから
+- パーティーへ行くことができませんから = Il vient à sept heures
+- パーティーの時間を聞きたかったですから = Il connaît l'heure : 七時に行きます
+- 何か｛買|か｝いたかったですから = Il le propose à la fin, ce n'est pas la raison de l'appel
+= 店の名前を忘れました : il appelle pour le redemander.
+
+# n5-x-mizu | ecoute_expression | 5
+situation: Au restaurant, tu voudrais de l’eau. Tu parles au serveur.
+N: レストランで、水が飲みたいです。店の人に、何と言いますか。
++ すみません、お水をください。
+- すみません、お水はいかがですか。 = « Voulez-vous de l'eau ? » : c'est la phrase du serveur
+- すみません、お水を飲んでください。 = « Buvez de l'eau » : c'est toi qui as soif
+= 〜をください : je voudrais…, s'il vous plaît.
+
+# n5-x-osoku | ecoute_expression | 5
+situation: Tu arrives en retard en cours. Tu parles au professeur.
+N: 学校に、遅く着きました。先生に、何と言いますか。
++ 遅くなって、すみません。
+- もっと早く来てください。 = « Venez plus tôt » : c'est toi qui es en retard
+- では、また明日。 = « À demain » se dit en partant
+= 遅くなって、すみません : excusez-moi pour le retard.
+
+# n5-x-shitsurei | ecoute_expression | 5
+situation: Tu entres dans le bureau de ton professeur.
+N: 先生の部屋に入ります。何と言いますか。
++ 失礼します。
+- いらっしゃいませ。 = Se dit aux clients d'un magasin
+- ただいま。 = Se dit en rentrant chez soi
+= 失礼します : se dit en entrant dans le bureau de quelqu'un.
+
+# n5-x-shashin | ecoute_expression | 5
+situation: Tu veux une photo avec ton ami. Tu demandes à une passante.
+N: 友だちと二人の写真がほしいです。近くの人に、何と言いますか。
++ すみません、写真を撮ってください。
+- すみません、写真を撮りましょうか。 = « Je vous prends en photo ? » : c'est toi qui proposes
+- すみません、写真を見せてください。 = « Montrez-moi la photo » : elle n'est pas encore prise
+= 〜てください : pourriez-vous nous prendre en photo ?
+
+# n5-x-nomimono | ecoute_expression | 5
+situation: Une amie arrive chez toi. Tu lui proposes à boire.
+N: 友だちが家に来ました。飲み物を出したいです。何と言いますか。
++ 何か飲みませんか。
+- 何を飲みましたか。 = « Qu'as-tu bu ? » : c'est au passé
+- 何も飲みません。 = « Je ne bois rien » : tu ne lui proposes rien
+= 〜ませんか : proposer. « Tu veux boire quelque chose ? »
+
+# n5-x-kasa | ecoute_expression | 5
+situation: Il pleut. Tu as deux parapluies, ton amie n’en a pas.
+N: 雨です。友だちは、傘がありません。あなたは、二本あります。何と言いますか。
++ 傘を貸しましょうか。
+- 傘を貸してください。 = « Prête-moi un parapluie » : c'est toi qui en as
+- 傘を借りましたか。 = « Tu as emprunté un parapluie ? » : tu veux lui en prêter un
+= 〜ましょうか : proposer son aide. 貸す, prêter ; 借りる, emprunter.
+
+# n5-x-odaiji | ecoute_expression | 5
+situation: Une collègue malade rentre plus tôt chez elle.
+N: 会社の人が、病気で、早く帰ります。何と言いますか。
++ お大事に。
+- おめでとうございます。 = « Félicitations » ne va pas avec une maladie
+- いただきます。 = Se dit avant de manger
+= お大事に : bon rétablissement.
+
+# n5-x-namae | ecoute_expression | 5
+situation: Tu rencontres quelqu’un et tu veux connaître son nom.
+N: 初めて会った人の名前を聞きたいです。何と言いますか。
++ すみません、お名前は？
+- はい、私の名前です。 = « Oui, c'est mon nom » : tu demandes le sien
+- すみません、あの人はだれですか。 = Demande qui est une autre personne
+= お名前は？ : quel est votre nom ? Le お est poli, pour le nom de l'autre.
+
+# n5-x-yukkuri | ecoute_expression | 5
+situation: Ton professeur parle trop vite, tu ne comprends pas.
+N: 先生の日本語が速くて、分かりません。何と言いますか。
++ すみません、もう少しゆっくり話してください。
+- すみません、もう少し速く話してください。 = « Parlez plus vite » : c'est l'inverse
+- すみません、ゆっくり歩いてください。 = « Marchez lentement » : 話す, parler
+= ゆっくり : lentement. もう少し : un peu plus.
+
+# n5-x-ikura | ecoute_expression | 5
+situation: Dans un magasin, tu ne vois pas le prix d’un sac.
+N: 店で、このかばんのお金を聞きたいです。何と言いますか。
++ このかばんは、いくらですか。
+- このかばんは、いくつですか。 = いくつ demande combien il y en a
+- このかばんは、だれのですか。 = « À qui est ce sac ? »
+= いくら : combien, pour un prix.
+
+# n5-x-gochisou | ecoute_expression | 5
+situation: Chez un ami, tu as fini de manger.
+N: 友だちの家で、ご飯を全部食べました。何と言いますか。
++ ごちそうさまでした。
+- いただきます。 = Se dit avant de manger
+- ごめんください。 = Se dit à la porte, pour appeler quelqu'un
+= ごちそうさまでした : se dit à la fin du repas pour remercier.
+
+# n5-x-mado | ecoute_expression | 5
+situation: Il fait chaud. Ton ami est à côté de la fenêtre fermée.
+N: 教室が暑いです。窓の近くに、友だちがいます。何と言いますか。
++ すみません、窓を開けてください。
+- すみません、窓を閉めてください。 = « Ferme la fenêtre » : elle est déjà fermée
+- すみません、窓が開きました。 = « La fenêtre s'est ouverte » : tu ne demandes rien
+= 開ける, ouvrir ; 閉める, fermer.
+
+# n5-x-eki | ecoute_expression | 5
+situation: Tu cherches la gare. Tu demandes à un passant.
+N: 駅へ行きたいですが、道が分かりません。何と言いますか。
++ すみません、駅はどこですか。
+- すみません、駅へ行きませんか。 = Tu lui proposes d'aller à la gare avec toi
+- すみません、駅はいつですか。 = いつ demande quand, pas où
+= どこ : où.
+
+# n5-x-tanjoubi | ecoute_expression | 5
+situation: C’est l’anniversaire de ton amie, tu lui offres un cadeau.
+N: 友だちの誕生日です。プレゼントをあげます。何と言いますか。
++ おめでとうございます。これ、どうぞ。
+- ありがとうございます。とてもうれしいです。 = C'est la réponse de ton amie
+- おめでとうございます。これをください。 = « Donne-moi ça » : c'est toi qui offres
+= どうぞ : tiens, c'est pour toi.
+
+# n5-x-ittekimasu | ecoute_expression | 5
+situation: Le matin, tu pars. Ta famille reste à la maison.
+N: 朝、家を出ます。家族に、何と言いますか。
++ 行ってきます。
+- 行ってらっしゃい。 = Se dit par ceux qui restent
+- お帰りなさい。 = Se dit à quelqu'un qui rentre
+= 行ってきます : j'y vais, à tout à l'heure.
+
+# n5-r-nanji | ecoute_reponse | 5
+F: 昨日は、何時に寝ましたか。
++ 十一時ごろです。
+- 八時間です。 = Huit heures de sommeil : elle demande l'heure
+- 今日は寝ません。 = « Je ne dors pas aujourd'hui » : elle parle d'hier
+= 何時に : à quelle heure ? Vers onze heures.
+
+# n5-r-dareno | ecoute_reponse | 5
+M: これは、だれの傘ですか。
++ あ、私のです。
+- はい、傘です。 = Il demande à qui il est, pas ce que c'est
+- 傘は、あそこです。 = Il ne demande pas où il est
+= だれの : à qui ? 私の : le mien.
+
+# n5-r-kaeru | ecoute_reponse | 5
+F: いっしょに帰りませんか。
++ ええ、帰りましょう。
+- いいえ、帰りませんでした。 = « Non, je ne suis pas rentré » : elle propose, elle ne parle pas du passé
+- 今、帰りました。 = « Je viens de rentrer » : elle propose de partir
+= 〜ませんか propose, 〜ましょう accepte.
+
+# n5-r-dochira | ecoute_reponse | 5
+M: コーヒーと紅茶と、どちらがいいですか。
++ 紅茶をお願いします。
+- はい、いいです。 = Il faut choisir l'un des deux
+- コーヒーはどちらですか。 = « Où est le café ? » : il te demande de choisir
+= AとBと、どちらがいいですか : lequel des deux préfères-tu ?
+
+# n5-r-temoii | ecoute_reponse | 5
+F: すみません、ここに座ってもいいですか。
++ はい、どうぞ。
+- はい、座りました。 = « Oui, je me suis assis » : elle demande la permission
+- いいえ、いすです。 = « Non, c'est une chaise » ne répond pas
+= 〜てもいいですか demande la permission. どうぞ : je vous en prie.
+
+# n5-r-okuni | ecoute_reponse | 5
+M: お国は、どちらですか。
++ フランスです。
+- あちらです。 = « Par là-bas » : il demande de quel pays tu viens
+- 去年、来ました。 = Il ne demande pas quand
+= お国はどちらですか : de quel pays venez-vous ?
+
+# n5-r-shigoto | ecoute_reponse | 5
+F: 新しい仕事は、どうですか。
++ 忙しいですが、おもしろいです。
+- バスで行きます。 = Elle ne demande pas comment tu y vas
+- 来月からです。 = Elle ne demande pas quand
+= どうですか : comment est-ce ? On donne son avis.
+
+# n5-r-mou | ecoute_reponse | 5
+M: 宿題は、もうしましたか。
++ いいえ、まだです。
+- はい、あとでします。 = « Oui » et « plus tard » ne vont pas ensemble
+- いいえ、もうしました。 = « Non, je l'ai déjà fait » se contredit
+= もう〜ましたか — いいえ、まだです : déjà ? Non, pas encore.
+
+# n5-r-osaki | ecoute_reponse | 5
+F: お先に失礼します。
++ お疲れさまでした。
+- お帰りなさい。 = Se dit à quelqu'un qui rentre chez lui
+- いらっしゃいませ。 = Se dit aux clients d'un magasin
+= Au travail, celle qui part la première dit お先に失礼します ; on lui répond お疲れさまでした.
+
+# n5-r-donokurai | ecoute_reponse | 5
+M: ここから駅まで、どのくらいかかりますか。
++ 歩いて十五分ぐらいです。
+- 十時に着きます。 = C'est une heure d'arrivée, pas une durée
+- 駅は、とても大きいです。 = Il ne demande pas la taille de la gare
+= どのくらいかかりますか : combien de temps faut-il ?
+
+# n5-r-kyoudai | ecoute_reponse | 5
+F: 兄弟がいますか。
++ はい、弟が一人います。
+- はい、兄弟です。 = « Oui, nous sommes frères » : elle demande si tu en as
+- いいえ、一人で行きます。 = « Non, j'y vais seul » : 行きます, aller ; います, avoir
+= 兄弟がいますか : as-tu des frères et sœurs ?
+
+# n5-r-tanjoubi | ecoute_reponse | 5
+M: 誕生日は、いつですか。
++ 五月五日です。
+- 二十一歳です。 = C'est ton âge
+- はい、誕生日です。 = Il demande quand
+= いつ : quand ? Le 5 mai.
+
+# n5-r-nimotsu | ecoute_reponse | 5
+F: その荷物、持ちましょうか。
++ ありがとうございます。お願いします。
+- いいえ、どういたしまして。 = Répond à un merci
+- はい、持ちませんでした。 = « Oui, je ne l'ai pas porté » : elle propose son aide
+= 〜ましょうか : elle propose de porter ton bagage.
+
+# n5-r-nichiyoubi | ecoute_reponse | 5
+M: 日曜日は、何をしましたか。
++ 家で、映画を見ました。
+- 友だちに会いたいです。 = C'est un souhait, il parle du passé
+- はい、しました。 = On ne répond pas « oui » à 何を
+= 何をしましたか : qu'as-tu fait ?
+
+# n5-r-jouzu | ecoute_reponse | 5
+F: 日本語が上手ですね。
++ いいえ、まだまだです。
+- いいえ、下手ですね。 = Avec ですね, tu parlerais d'elle ou d'un autre
+- はい、日本人です。 = Elle parle de ton japonais, pas de ta nationalité
+= まだまだです : réponse modeste à un compliment, « j'ai encore à apprendre ».
+
+# n5-r-donohito | ecoute_reponse | 5
+M: 田中さんは、どの人ですか。
++ あの、帽子をかぶっている人です。
+- とても親切な人です。 = Il veut savoir qui c'est, pas son caractère
+- 田中さんは、今日、来ません。 = Il ne demande pas s'il vient
+= どの人 : laquelle de ces personnes ?

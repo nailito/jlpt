@@ -36,12 +36,13 @@ def ecrit(q):
 ORAUX = {"ecoute_expression", "ecoute_reponse"}
 ECOUTE = {"ecoute", "ecoute_tache", "ecoute_points", "ecoute_generale"} | ORAUX
 # Longueur des textes, en caractères, autour de celle annoncée pour chaque niveau.
-LONGUEURS = {4: {"lecture_courte": (90, 230), "lecture_moyenne": (350, 520), "lecture_info": (180, 450), "texte_trous": (180, 420)},
+LONGUEURS = {5: {"lecture_courte": (70, 150), "lecture_moyenne": (200, 340), "lecture_info": (110, 330), "texte_trous": (130, 260)},
+             4: {"lecture_courte": (90, 230), "lecture_moyenne": (350, 520), "lecture_info": (180, 450), "texte_trous": (180, 420)},
              3: {"lecture_courte": (130, 250), "lecture_moyenne": (330, 450), "lecture_longue": (500, 720), "lecture_info": (330, 650), "texte_trous": (250, 450)}}
 LECTURE = {"lecture", "lecture_courte", "lecture_moyenne", "lecture_longue", "lecture_info"}
 # Exercices qui ne sont pas fabriqués à partir des mots : 15 questions au moins de chaque.
 MINIMUM = {"contexte", "paraphrase", "usage", "ordre", "texte_trous", "lecture_courte", "lecture_moyenne", "lecture_info", "ecoute_tache", "ecoute_points"} | ORAUX
-MINIMUM = {4: MINIMUM, 3: MINIMUM | {"lecture_longue", "ecoute_generale"}}
+MINIMUM = {5: MINIMUM - {"contexte", "paraphrase", "usage", "ordre"}, 4: MINIMUM, 3: MINIMUM | {"lecture_longue", "ecoute_generale"}}
 sons = json.loads((ICI / "audio.json").read_text()) if (ICI / "audio.json").exists() else {}
 for m in mots:
     i = m["id"]

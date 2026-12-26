@@ -78,7 +78,7 @@ def au_dessus(texte, niveau):
     res = re.sub(rf"｛([一二三四五六七八九十百千]+)\|([^｝]+)｝｛({COMPTEURS})\|([^｝]+)｝", reunir, res)
     # Le nombre reste nu à partir du N4 : seul 分 a sa lecture, qui dépend du nombre.
     res = re.sub(r"(?<=[二三四五])｛十分\|じゅっぷん｝", "十｛分|ぷん｝", res)
-    return re.sub(r"(?<=[十何])｛分\|ふん｝", "｛分|ぷん｝", res)
+    return re.sub(r"(?<=[十何013468])｛分\|ふん｝", "｛分|ぷん｝", res)
 
 
 def en_kana(texte, niveau):

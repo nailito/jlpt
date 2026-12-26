@@ -1,0 +1,599 @@
+Lecture N5. Un texte par bloc « # id | type », puis ses questions.
+Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question, avec la fiche liée.
+｜ sépare les cases d'un tableau. Les lectures sont ajoutées au-dessus de tous les kanji par lectures.py.
+
+# n5-nichiyoubi | texte_trous
+私は大学の学生です。月曜日から金曜日〔1〕、毎日学校へ行きます。土曜日は、レストランでアルバイトをします。休みは、日曜日だけです。
+日曜日の朝は、ゆっくり起きます。朝ご飯を〔2〕、部屋をそうじします。午後は、友だちと公園でテニスをしたり、買い物に〔3〕します。
+先週の日曜日は雨でしたから、どこへも〔4〕。家で、国の母に長い手紙を書きました。
+? 1 | gram:kara-made
++ まで
+- から = « à partir de » : il est déjà dit avec 月曜日から
+- に = « le vendredi » : il faut dire où la période finit
+- も = « le vendredi aussi » : il faut dire où la période finit
+= 〜から〜まで : de… à… Du lundi au vendredi.
+? 2 | gram:te-kara
++ 食べてから
+- 食べるから = « parce que je mange » : ce n'est pas la raison du ménage
+- 食べるあとで = Avant あとで, le verbe est au passé : 食べたあとで
+- 食べたまえに = Avant まえに, le verbe est à la forme du dictionnaire : 食べるまえに
+= 〜てから : après avoir fait. Il déjeune, puis il fait le ménage.
+? 3 | gram:tari
++ 行ったり
+- 行って = Après 〜たり, le deuxième verbe prend aussi たり
+- 行くたり = たり se met sur la forme en た : 行ったり
+- 行きたり = たり se met sur la forme en た : 行ったり
+= 〜たり〜たりします : faire des choses comme jouer au tennis ou aller faire des courses.
+? 4 | gram:nanika-nanimo
++ 行きませんでした
+- 行きました = Avec どこへも, la phrase est négative
+- 行きません = C'était la semaine dernière : il faut le passé
+- 行きたいです = Avec どこへも, la phrase est négative
+= どこへも + négatif : nulle part. Il pleuvait, il n'est allé nulle part.
+
+# n5-tanjoubi | texte_trous
+昨日は、私の誕生日でした。夜、友だちが五人、私の部屋へ来ました。アンナさんは、大きいケーキを持って来ました。リンさんは、私〔1〕、国のお茶をくれました。
+私は、料理があまり〔2〕。ですから、晩ご飯は、みんなで作りました。リンさんが野菜を〔3〕とき、アンナさんはテーブルにお皿を並べました。
+ケーキは、とても大きかったです。みんなで食べましたが、〔4〕たくさんあります。今日も、朝ご飯に食べました。
+? 1 | gram:ageru-morau
++ に
+- から = « de ma part » : c'est moi qui reçois le thé
+- を = を marque la chose donnée : le thé
+- で = で marque un lieu ou un moyen
+= 私に〜をくれました : Lin m'a offert du thé de son pays.
+? 2 | gram:amari-zenzen
++ 上手ではありません
+- 上手です = あまり va avec un négatif
+- 上手でした = あまり va avec un négatif
+- 上手なです = Avant です, 上手 perd son な
+= あまり + négatif : pas très. Il ne cuisine pas très bien, alors tout le monde a aidé.
+? 3 | gram:toki
++ 切っている
+- 切ります = Avant とき, il faut la forme simple, pas la forme en ます
+- 切って = La forme en て ne va pas juste avant とき
+- 切りている = La forme en て de 切る est 切って
+= 〜ているとき : pendant que. Pendant que Lin coupait les légumes, Anna mettait les assiettes.
+? 4 | gram:mou-mada
++ まだ
+- もう = « déjà » : ici, il en reste
+- あまり = « pas beaucoup » : va avec un négatif
+- 全然 = « pas du tout » : va avec un négatif
+= まだ : encore. Ils en ont mangé, mais il en reste encore beaucoup.
+
+# n5-machi | texte_trous
+ヤンさんとベンさんは、「私の町」の話を書きました。
+（ヤンさん）
+私の町は、海の近く〔1〕あります。魚がとてもおいしいですから、日曜日は、遠い町からも人が大勢来ます。魚の店は、朝六時から〔2〕。みなさんも、いつか、私の町の魚を〔3〕ください。
+（ベンさん）
+私は、大きい町に住んでいます。デパートや映画館があって、とても便利です。でも、車が多くて、うるさいです。ヤンさんの町は、静かですね。私は、大きい町より、静かな町〔4〕好きです。
+? 1 | gram:ni
++ に
+- で = で marque le lieu d'une action : avec あります, il faut に
+- を = を marque ce qui reçoit l'action
+- へ = へ marque une direction : la ville ne bouge pas
+= 〜にあります : se trouver à. Sa ville est près de la mer.
+? 2 | gram:te-iru
++ 開いています
+- 開きています = La forme en て de 開く est 開いて
+- 開くです = です ne se met pas après un verbe
+- 開いてです = Il manque います : 開いています
+= 〜ています : l'état dure. Les magasins sont ouverts dès six heures.
+? 3 | gram:te-kudasai
++ 食べて
+- 食べ = Avant ください, il faut la forme en て
+- 食べる = Avant ください, il faut la forme en て
+- 食べた = Avant ください, il faut la forme en て
+= 〜てください : demander ou inviter à faire. « Venez goûter le poisson de ma ville ».
+? 4 | gram:yori-hou
++ のほうが
+- ほうが = Il manque の entre le nom et ほう
+- より = より est déjà après 大きい町
+- がいちばん = いちばん compare au moins trois choses, sans より
+= AよりBのほうが好き : préférer B à A. Il préfère les villes calmes.
+
+# n5-tegami | texte_trous
+中山さんへ
+お元気ですか。私は、先週、国へ帰りました。今、こちらは冬です。日本の冬より寒いです〔1〕、家の中は、とても暖かいです。
+日本では、いろいろありがとうございました。中山さんと京都へ行った〔2〕の写真を、毎日、見ています。
+母は、まだ日本へ〔3〕。ですから、来年の春、母といっしょに日本へ行きたいです。母は、日本の食べ物〔4〕好きです。中山さんの料理も、母に話しました。では、また書きます。
+マリア
+? 1 | gram:kedo
++ が
+- から = « parce que » : le froid n'explique pas la chaleur de la maison
+- か = Ce n'est pas une question
+- より = より compare deux noms, il ne relie pas deux phrases
+= 〜が、〜 : mais. Il fait plus froid qu'au Japon, mais la maison est bien chauffée.
+? 2 | gram:toki
++ とき
+- まえ = Avant まえ, le verbe est à la forme du dictionnaire : 行くまえ
+- から = « parce que » : ne va pas devant の写真
+- ながら = « tout en » : ne va pas après la forme en た
+= 〜たとき : quand. Les photos de quand elles sont allées à Kyoto.
+? 3 | gram:mou-mada
++ 行っていません
+- 行きました = Avec まだ, « pas encore », il faut le négatif
+- 行っています = « elle y est » : elle voudrait y aller l'an prochain
+- 行きます = Avec まだ, « pas encore », il faut le négatif
+= まだ〜ていません : pas encore. Sa mère n'est pas encore allée au Japon.
+? 4 | gram:ga-suki
++ が
+- を = Avec 好き, ce qu'on aime est marqué par が
+- に = Avec 好き, ce qu'on aime est marqué par が
+- で = で marque un lieu ou un moyen
+= 〜が好きです : aimer. Elle aime la nourriture japonaise.
+
+# n5-memo-karee | lecture_courte
+アンさんへ
+今日は、仕事で帰りが遅くなります。冷蔵庫の中にカレーがありますから、先に食べてください。サラダはまだですから、作ってください。お皿は、あとで私が洗います。七時ごろ、妹から電話がありますから、「明日電話します」と言ってください。
+中川
+? アンさんは、晩ご飯を食べる前に、何をしますか。
++ サラダを作ります。
+- カレーを作ります。 = Il est déjà prêt, au frigo
+- お皿を洗います。 = Nakagawa le fera plus tard : あとで私が洗います
+- 中川さんの妹に電話をします。 = C'est la sœur qui va appeler
+= サラダはまだですから、作ってください : la salade n'est pas faite, An doit la préparer.
+
+# n5-kouen-mae | lecture_courte
+私の家は、駅から遠いです。駅まで、バスで十五分かかります。朝は車が多いですから、もっとかかります。でも、家の前に大きい公園があって、毎日、木や花を見ることができます。駅の近くの家は便利ですが、私は今の家が大好きです。
+? 「私」は、どうして今の家が好きですか。
++ 家の前に公園がありますから。
+- 駅に近いですから。 = La maison est loin de la gare
+- 朝、車が多いですから。 = C'est un inconvénient : le bus met plus de temps
+- 家が大きいですから。 = C'est le parc qui est grand
+= 家の前に大きい公園があって… : il voit des arbres et des fleurs tous les jours.
+
+# n5-jisho | lecture_courte
+ヤンさんへ
+昨日、教室に辞書を忘れましたね。今、その辞書は、先生の机の上にあります。先生は、三時に帰ります。その前に、先生の部屋へ行ってください。私は、今日は午後の授業がありませんから、もう帰ります。
+キム
+? ヤンさんは、何をしますか。
++ 三時の前に、先生の部屋へ行きます。
+- 三時の前に、キムさんの家へ行きます。 = Le dictionnaire est chez le professeur, pas chez Kim
+- 三時に、教室で先生を待ちます。 = À trois heures, le professeur s'en va
+- 先生に、辞書を貸します。 = C'est le dictionnaire de Yan, il va le reprendre
+= その前に、先生の部屋へ行ってください : avant trois heures, dans le bureau du professeur.
+
+# n5-neko | lecture_courte
+私の家には、猫が二匹います。白い猫は「ゆき」、黒い猫は「くろ」です。ゆきは元気で、いつも外で遊んでいます。くろは、外が好きではありません。一日中、私のベッドの上で寝ています。でも、私が魚を食べるときは、二匹ともすぐに来ます。
+? 「くろ」は、どんな猫ですか。
++ いつも家の中にいる、黒い猫
+- いつも外で遊ぶ、黒い猫 = C'est Yuki qui joue dehors
+- いつも家の中にいる、白い猫 = La blanche, c'est Yuki
+- 魚が好きではない、黒い猫 = Les deux chats accourent quand il y a du poisson
+= くろは、外が好きではありません : Kuro, le chat noir, reste sur le lit toute la journée.
+
+# n5-kyuukou | lecture_courte
+学生のみなさんへ
+明日は、山田先生が病気で休みです。午前の日本語の授業はありません。午後の漢字の授業はあります。漢字の授業は、いつもは二階の教室ですが、明日は図書館でします。漢字の宿題を忘れないでください。
+? 学生は、明日、どうしますか。
++ 午後、図書館で漢字を勉強します。
+- 午前、図書館で日本語を勉強します。 = Pas de cours le matin : le professeur est malade
+- 午後、二階の教室で漢字を勉強します。 = C'est la salle habituelle, demain ce sera la bibliothèque
+- 学校を休みます。 = Le cours de kanji a bien lieu
+= 午後の漢字の授業はあります。明日は図書館でします。
+
+# n5-obentou | lecture_courte
+私の母は、毎朝五時に起きて、お弁当を作ります。前は、父と兄と私のお弁当を、三つ作りました。今年の四月、兄は東京の会社に入って、家を出ました。ですから、今は二つです。でも、母は「三つ作るほうが楽しかったです」と言います。
+? お母さんは、今、だれのお弁当を作りますか。
++ お父さんと「私」
+- お父さんとお兄さん = Le frère est parti à Tokyo
+- お兄さんと「私」 = Le frère est parti à Tokyo
+- お父さんとお兄さんと「私」 = C'était avant, quand elle en faisait trois
+= 兄は家を出ました。今は二つです : il reste ceux du père et de « moi ».
+
+# n5-kamera | lecture_courte
+昨日、デパートへカメラを買いに行きました。小さいカメラは三万円、大きいカメラは五万円でした。小さいほうがほしかったですが、財布の中には二万円だけでした。来週、アルバイトのお金をもらってから、もう一度行きます。
+? 「私」は、昨日、どうしてカメラを買いませんでしたか。
++ お金が少なかったですから。
+- 好きなカメラがありませんでしたから。 = Il voulait le petit
+- カメラが大きかったですから。 = Il y en avait aussi un petit
+- デパートが休みでしたから。 = Il est entré et a vu les prix
+= Le petit coûte 30 000 yens et il n'en avait que 20 000.
+
+# n5-konsaato | lecture_courte
+ワンさんへ
+日曜日のコンサートですが、場所が駅から遠いですから、父の車で行きましょう。コンサートは三時からです。私と父は、先に中川さんの家へ行って、それから駅へ行きます。ワンさんは、二時に駅の前で待っていてください。飲み物は、私が持って行きます。
+アリ
+? ワンさんは、日曜日、どうしますか。
++ 二時に駅へ行って、車を待ちます。
+- 三時に駅へ行って、車を待ちます。 = Trois heures, c'est le début du concert
+- 二時に中川さんの家へ行きます。 = C'est Ali et son père qui y passent
+- 飲み物を買って、駅へ行きます。 = Ali apporte les boissons
+= 二時に駅の前で待っていてください : à deux heures devant la gare.
+
+# n5-akai-kasa | lecture_courte
+日本の六月は、雨の日が多いです。私は、雨が嫌いでしたから、雨の日はいつも家にいました。でも、去年、友だちに赤い傘をもらいました。とてもきれいな傘です。その傘をさして歩くのが好きで、今は、雨の日によく散歩をします。
+? 「私」は、どうして雨の日に散歩をしますか。
++ きれいな傘をもらいましたから。
+- 家にいるのが嫌いですから。 = Avant, il restait à la maison sans problème
+- 友だちと会いたいですから。 = L'ami a offert le parapluie, il ne se promène pas avec lui
+- 六月は雨が少ないですから。 = Il pleut beaucoup en juin
+= その傘をさして歩くのが好きで… : il aime marcher avec son nouveau parapluie.
+
+# n5-piano | lecture_courte
+私は、子どものとき、ピアノを習っていました。でも、毎日の練習が嫌いでしたから、一年だけでした。今、私の子どもがピアノを習っています。いつもその練習を聞いていて、私も、また弾きたくなりました。先月から、子どもといっしょに習っています。
+? 「私」は、今、何をしていますか。
++ 子どもといっしょに、ピアノを習っています。
+- 子どもに、ピアノを教えています。 = Les deux prennent des cours
+- 子どもの練習を、聞くだけです。 = C'était avant le mois dernier
+- 練習が嫌いで、ピアノを弾きません。 = C'était dans son enfance
+= 先月から、子どもといっしょに習っています : il a repris le mois dernier.
+
+# n5-rusu | lecture_courte
+けんたへ
+お母さんは、買い物に行きます。五時ごろ帰ります。テーブルの上のケーキは、お父さんの誕生日のケーキですから、食べないでくださいね。冷蔵庫の中のりんごは、食べてもいいです。友だちと遊ぶ前に、宿題をしてください。
+母
+? けんたさんは、遊びに行く前に、何をしますか。
++ 宿題をします。
+- 買い物に行きます。 = C'est sa mère qui y va
+- ケーキを食べます。 = C'est défendu : c'est le gâteau de son père
+- りんごを買います。 = Il y en a déjà au frigo
+= 友だちと遊ぶ前に、宿題をしてください.
+
+# n5-hagaki | lecture_courte
+アンナさん、お元気ですか。私は今、北海道にいます。昨日は山に登りました。八月ですが、山の上は、とても寒かったです。今日は、海の近くの町で、おいしい魚を食べました。明日は、動物園へ行って、夜、飛行機で東京へ帰ります。
+ベン
+? ベンさんは、昨日、何をしましたか。
++ 山に登りました。
+- 魚を食べました。 = C'est aujourd'hui
+- 動物園へ行きました。 = C'est prévu pour demain
+- 飛行機に乗りました。 = Il prend l'avion demain soir
+= 昨日は山に登りました.
+
+# n5-kanji-nikki | lecture_courte
+日本語の勉強で、いちばん難しいのは漢字です。私は、毎日、漢字を五つ覚えます。でも、次の日に三つ忘れます。昨日、先生にそう言いました。先生は、「覚えた漢字を使って、短い日記を書いてください」と言いました。今日から、寝る前に書きます。
+? 「私」は、今日から、新しく何をしますか。
++ 漢字を使って、日記を書きます。
+- 毎日、漢字を五つ覚えます。 = Il le fait déjà
+- 寝る前に、先生と話します。 = Avant de dormir, il écrit
+- 漢字の本を読みます。 = Le professeur n'a pas parlé de livre
+= 今日から、寝る前に書きます : il écrira un petit journal avec les kanji appris.
+
+# n5-kissaten | lecture_courte
+駅の前に、古い喫茶店があります。小さい店で、テーブルは三つだけです。コーヒーは、おいしいですが、少し高いです。でも、私は毎週行きます。店の人と、いろいろな話をすることができるからです。私は一人で住んでいますから、その時間がとても楽しいです。
+? 「私」は、どうして毎週この喫茶店へ行きますか。
++ 店の人と話すのが楽しいですから。
+- コーヒーが安いですから。 = Il est un peu cher
+- 店が大きいですから。 = Le café est petit : trois tables
+- 一人でいるのが好きですから。 = Au contraire, il aime y parler
+= 店の人と、いろいろな話をすることができるからです.
+
+# n5-isha | lecture_courte
+私の兄は医者です。家の近くの病院で働いています。夜も働く日が多くて、いつも忙しいです。先週の日曜日は、休みでした。私は兄に「どこかへ行きましたか」と聞きました。兄は「いいえ、一日中寝ていました」と言いました。
+? お兄さんは、先週の日曜日、何をしましたか。
++ 家で寝ていました。
+- 病院で働きました。 = Il était en congé ce jour-là
+- 「私」と出かけました。 = Il n'est allé nulle part
+- 病院へ行って、薬をもらいました。 = Il est médecin, il n'est pas malade
+= 「いいえ、一日中寝ていました」 : il a dormi toute la journée.
+
+# n5-m-kaban | lecture_moyenne
+先週の金曜日、私は電車の中にかばんを忘れました。かばんの中には、辞書とノートと、母にもらった時計がありました。私はすぐに駅の人のところへ行きました。
+私は、日本語がまだ上手ではありませんから、駅の人と話すのは、少し怖かったです。でも、駅の人は、ゆっくり話しました。かばんの色を聞いて、いろいろな駅に電話をかけました。三十分あとで、「ありましたよ。海山駅です。」と言いました。
+私は、海山駅へ行って、かばんをもらいました。時計も、辞書も、ありました。帰りに、「ありがとうございました」と言いたかったですが、その駅の人は、もういませんでした。次の日、私は短い手紙を書いて、駅へ持って行きました。
+? 「私」は、どうして少し怖かったですか。
++ 日本語が上手ではありませんから。
+- 駅の人が、速く話しましたから。 = Il a parlé lentement : ゆっくり話しました
+- 大切な時計を忘れましたから。 = Ce n'est pas la raison donnée : il a peur de parler
+- 駅に、人が大勢いましたから。 = Le texte ne le dit pas
+= 日本語がまだ上手ではありませんから、駅の人と話すのは、少し怖かったです.
+? 「私」は、次の日、どうして駅へ行きましたか。
++ 駅の人に、「ありがとう」を言いたかったですから。
+- かばんを、もらいたかったですから。 = Il l'a récupéré la veille
+- 時計が、ありませんでしたから。 = La montre était bien dans le sac
+- 母に、手紙を出したかったですから。 = La lettre est pour l'employé de la gare
+= Il voulait dire merci à l'employé, déjà parti la veille : il lui a donc écrit.
+
+# n5-m-suupu | lecture_moyenne
+昨日、初めて一人で晩ご飯を作りました。母が風邪をひいて、寝ていたからです。父はいつも遅く帰りますから、弟と二人で食べる晩ご飯です。
+私は、カレーを作りました。肉と野菜を切るのに、一時間かかりました。弟は「まだですか。」と五回聞きました。カレーは少し辛くて、弟は水を三杯飲みましたが、全部食べました。
+母は病気ですから、カレーはよくないと思いました。それで、母には、温かい卵のスープを作りました。母は、「とてもおいしいです。明日は、私が作りますね。」と言いました。私は、「明日も寝ていてください。」と言いました。
+? どうして「私」が晩ご飯を作りましたか。
++ お母さんが病気でしたから。
+- お父さんが遅く帰りますから。 = C'est tous les jours pareil, ce n'est pas la raison
+- 弟が、カレーが好きですから。 = Le texte ne le dit pas
+- お母さんの誕生日でしたから。 = Elle avait un rhume, ce n'était pas une fête
+= 母が風邪をひいて、寝ていたからです.
+? お母さんの晩ご飯は、何でしたか。
++ 卵のスープ
+- 辛いカレー = C'est le repas des deux enfants
+- 肉と野菜のスープ = La viande et les légumes sont dans le curry
+- 何も食べませんでした = Elle a trouvé la soupe très bonne
+= 母には、温かい卵のスープを作りました.
+
+# n5-m-ojiisan | lecture_moyenne
+私は毎朝、犬と川の近くを散歩します。そこで、いつも同じおじいさんに会います。黒い帽子をかぶって、木の下に座っています。「おはようございます」と言いますが、話をしたことはありませんでした。
+先週、おじいさんは三日間いませんでした。私は、「病気だ」と思いました。でも、四日目の朝、おじいさんは、また木の下にいました。私は「お元気でしたか。」と聞きました。おじいさんは、「大阪の、子どもの家へ行っていました。赤ちゃんが生まれました。」と言って、写真を見せました。
+それから、初めてゆっくり話しました。おじいさんの名前は木村さんで、前は学校の先生でした。朝の散歩が、もっと楽しくなりました。
+? おじいさんは、どうして三日間いませんでしたか。
++ 大阪へ行っていましたから。
+- 病気でしたから。 = C'est ce que « moi » pensait, à tort
+- 学校で教えていましたから。 = Il était professeur, avant
+- 犬と散歩していましたから。 = C'est « moi » qui promène un chien
+= 「大阪の、子どもの家へ行っていました」 : il est allé voir le bébé.
+? 「私」は、おじいさんについて、初めて何を知りましたか。
++ 名前と、前の仕事
+- 帽子の色と、好きな場所 = Il le voyait chaque matin
+- 病気の名前 = Le vieil homme n'est pas malade
+- 犬の名前 = Le chien est à « moi », et son nom n'est pas dit
+= 名前は木村さんで、前は学校の先生でした.
+
+# n5-m-apaato | lecture_moyenne
+先月から、新しいアパートに住んでいます。前のアパートは、駅の近くで便利でしたが、部屋が狭くて、電車の音がうるさかったです。
+今のアパートは、駅から歩いて二十分かかります。でも、部屋が広くて、とても静かです。お金も、前より一万円安いです。
+でも、一つ困りました。近くにスーパーがありません。重いものを持って、長い道を歩くのは大変です。
+ある日、となりの部屋の女の人が、「自転車を使ってください。」と言いました。その人は、車を買いましたから、もう自転車に乗りません。今、私はその自転車で買い物に行っています。明日、その人に国のお菓子をあげます。
+? 今のアパートは、どうですか。
++ 前のアパートより安いです。
+- 前のアパートより狭いです。 = Il est plus grand : 部屋が広くて
+- 前のアパートより駅に近いです。 = Il est à vingt minutes à pied
+- 前のアパートよりうるさいです。 = Il est très calme
+= お金も、前より一万円安いです.
+? 「私」は、今、どうやって買い物に行きますか。
++ となりの人の自転車で行きます。
+- となりの人の車で行きます。 = Elle a une voiture, mais elle lui a laissé son vélo
+- 重いものを持って、歩いて行きます。 = C'était avant d'avoir le vélo
+- 駅から電車に乗って行きます。 = Le train n'est pas cité pour les courses
+= 今、私はその自転車で買い物に行っています.
+
+# n5-m-hiru | lecture_moyenne
+私の会社の近くには、レストランがたくさんあります。去年、私は毎日、レストランで昼ご飯を食べました。おいしかったですが、一か月に二万円ぐらいかかりました。
+それで、今年から、お弁当を作っています。朝、三十分早く起きます。はじめは大変でしたが、今は、料理が楽しくなりました。お金も、一か月に八千円ぐらいです。
+でも、金曜日は、お弁当を作りません。会社の人たちと、いろいろな店へ行きます。みんなと食べながら話すのは、楽しいですから。先週の金曜日は、新しいインド料理の店へ行きました。とても辛くて、みんな、水をたくさん飲みました。
+? 「私」は、どうして今年からお弁当を作っていますか。
++ レストランは、お金がたくさんかかりますから。
+- 近くに、レストランがありませんから。 = Il y en a beaucoup
+- 朝、早く起きるのが好きですから。 = Au début, c'était dur
+- レストランは、おいしくなかったですから。 = C'était bon : おいしかったですが
+= 一か月に二万円ぐらいかかりました。それで… : les restaurants coûtaient trop cher.
+? 「私」は、金曜日の昼、どうしますか。
++ 会社の人たちと、店で食べます。
+- 会社の人たちと、お弁当を食べます。 = Le vendredi, il n'en prépare pas
+- 一人で、新しい店へ行きます。 = Il y va avec ses collègues
+- 会社の人たちに、お弁当を作ります。 = Il n'en prépare que pour lui, et pas le vendredi
+= 金曜日は… 会社の人たちと、いろいろな店へ行きます.
+
+# n5-m-obaasan | lecture_moyenne
+子どものとき、夏休みは、いつもおばあさんの家へ行きました。おばあさんの家は、海の前にあります。昼は海で泳いで、夜は庭でご飯を食べました。おばあさんは、魚の料理がとても上手でした。
+大人になってから、私は仕事が忙しくて、五年間、行きませんでした。今年の夏、三日休みがありましたから、おばあさんに会いに行きました。
+海も、家も、前と同じでした。でも、おばあさんは、少し小さくなりました。私は「今日は、私が作ります。」と言って、台所へ行きました。おばあさんは、いすに座って、魚の料理を教えました。おいしかったですが、おばあさんの魚のほうが、もっとおいしいです。
+? 「私」は、どうして五年間、おばあさんの家へ行きませんでしたか。
++ 仕事が忙しかったですから。
+- 海が嫌いになりましたから。 = Le texte ne le dit pas
+- おばあさんが、病気でしたから。 = Elle a vieilli, mais elle n'est pas malade
+- 休みが三日だけでしたから。 = Ce sont les trois jours de cet été, où il y est allé
+= 仕事が忙しくて、五年間、行きませんでした.
+? 今年の夏、魚の料理を作ったのは、だれですか。
++ 「私」
+- おばあさん = Elle a expliqué comment faire, assise sur une chaise
+- 「私」のお母さん = Le texte ne parle pas d'elle
+- 「私」とおばあさんの二人 = Elle a seulement expliqué
+= 「今日は、私が作ります。」 : c'est « moi » qui a cuisiné.
+
+# n5-m-chotto | lecture_moyenne
+日本へ来て、六か月になりました。日本語は少しできますが、分からないことが、まだたくさんあります。
+先週、クラスの山本さんに、「土曜日、いっしょに映画を見ませんか。」と言いました。山本さんは、「土曜日は、ちょっと……。」と言いました。私は、「ちょっと」は「少し」だと思いました。それで、「じゃあ、短い映画を見ましょう。」と言いました。山本さんは笑いました。
+あとで、先生に聞きました。先生は、「『ちょっと……』は、『行くことができません』と同じですよ。」と言いました。
+次の日、山本さんが、「日曜日は大丈夫です。長い映画を見ましょう。」と言いました。今度は、二人で笑いました。
+? 山本さんの「土曜日は、ちょっと……。」は、どんな意味でしたか。
++ 土曜日は、行くことができません。
+- 土曜日は、少し時間があります。 = C'est ce que « moi » avait compris
+- 土曜日は、短い映画が見たいです。 = C'est la réponse de « moi », qui s'est trompé
+- 土曜日も日曜日も、行きたくないです。 = Yamamoto propose le dimanche
+= 『ちょっと……』は、『行くことができません』と同じ : une façon polie de refuser.
+? 二人は、いつ、どんな映画を見ますか。
++ 日曜日に、長い映画を見ます。
+- 日曜日に、短い映画を見ます。 = Yamamoto a proposé un film long
+- 土曜日に、長い映画を見ます。 = Yamamoto n'est pas libre le samedi
+- 土曜日に、短い映画を見ます。 = C'était la première idée, refusée
+= 「日曜日は大丈夫です。長い映画を見ましょう。」
+
+# n5-m-uta | lecture_moyenne
+私はフランスから来ました。土曜日の午前、家の近くの小学校で、子どもたちにフランスの歌を教えています。お金はもらいませんが、とても楽しいです。
+はじめの日は、大変でした。子どもが三十人いて、とてもうるさかったです。私の日本語も、よく分かりませんでした。私は困って、ギターを弾きました。みんな、すぐに静かになりました。それから、短い歌をいっしょに歌いました。
+今、子どもたちは、フランスの歌を五つ覚えました。私も、子どもたちに日本語をたくさん習いました。先週、女の子が一人、「いつか、フランスへ行きたいです。」と言いました。私はうれしくて、その子に、私の町の写真をあげました。
+? はじめの日、子どもたちは、どうして静かになりましたか。
++ 「私」がギターを弾きましたから。
+- 「私」が日本語で話しましたから。 = Les enfants comprenaient mal son japonais
+- みんなで、短い歌を歌いましたから。 = C'est après le silence : それから
+- 「私」が、写真を見せましたから。 = La photo, c'était la semaine dernière
+= ギターを弾きました。みんな、すぐに静かになりました.
+? 「私」について、正しいものはどれですか。
++ 子どもたちに、日本語を習いました。
+- お金をもらって、歌を教えています。 = Il ne reçoit pas d'argent
+- 毎日、小学校へ行っています。 = Il y va le samedi matin
+- 女の子と、フランスへ行きました。 = Elle voudrait y aller un jour
+= 私も、子どもたちに日本語をたくさん習いました.
+
+# n5-i-toshokan | lecture_info
+みどり図書館
+●時間
+火曜日〜金曜日｜9:00〜20:00
+土曜日・日曜日｜9:00〜17:00
+●月曜日は休みです。
+●借りることができるもの
+本｜五さつ｜二週間
+ざっし｜二さつ｜一週間
+DVD｜三まい｜一週間
+●新しいざっしは、借りることができません。図書館の中で読んでください。
+●食べ物は、だめです。飲み物は、一階のロビーで飲んでください。
+? リンさんの仕事は、毎日、午後六時に終わります。仕事のあとで図書館へ行くことができるのは、何曜日ですか。
++ 水曜日
+- 月曜日 = La bibliothèque est fermée
+- 土曜日 = Elle ferme à 17h
+- 日曜日 = Elle ferme à 17h
+= Du mardi au vendredi, elle est ouverte jusqu'à 20h.
+? 図書館で、できることはどれですか。
++ 一階で、飲み物を飲むこと
+- 新しいざっしを、借りること = Il faut les lire sur place
+- 本を十さつ、借りること = Cinq livres au plus
+- お弁当を食べること = La nourriture est interdite
+= 飲み物は、一階のロビーで飲んでください.
+
+# n5-i-menyuu | lecture_info
+レストラン「やま」　昼のメニュー
+●十一時から二時まで
+A　カレー｜700円
+B　ラーメン｜800円
+C　魚の料理とご飯｜1,000円
+D　肉の料理とパン｜1,200円
+飲み物（コーヒー・紅茶・ジュース）｜200円
+ケーキ｜300円
+●CとDは、飲み物のお金はいりません。
+●水曜日は、カレーが500円です。
+●土曜日と日曜日は、昼のメニューはありません。
+? ヤンさんは、今日、魚の料理とご飯、コーヒー、ケーキを頼みます。全部でいくらですか。
++ 1,300円
+- 1,000円 = Il manque le gâteau
+- 1,200円 = C'est le menu avec la viande
+- 1,500円 = Avec le menu C, le café est compris
+= 1,000 + 300 : la boisson est comprise dans le menu C.
+? 今日は水曜日です。アンナさんは、1,000円だけ持っています。どれを頼むことができますか。
++ カレーと、紅茶と、ケーキ
+- カレーと、ラーメン = 500 + 800 = 1 300 yens
+- ラーメンと、ケーキ = 800 + 300 = 1 100 yens
+- 肉の料理と、パン = Le menu D coûte 1 200 yens
+= Le mercredi : 500 + 200 + 300 = 1 000 yens.
+
+# n5-i-basu | lecture_info
+動物園へ行くバス
+駅前｜病院前｜動物園
+9:00｜9:10｜9:25
+10:00｜10:10｜10:25
+11:30｜11:40｜11:55
+13:00｜13:10｜13:25
+●土曜日と日曜日は、駅前を9:30に出るバスもあります。動物園に9:55に着きます。
+●お金　大人 300円、子ども 150円
+●三さいの子どもと、三さいより小さい子どもは、お金がいりません。
+●大きい荷物を持って乗らないでください。
+? 今日は土曜日です。キムさんは、駅前でバスに乗って、十時の前に動物園に着きたいです。いちばん遅いバスは、何時に駅前を出ますか。
++ 9:30
+- 9:00 = Il arrive à temps, mais il y en a un plus tard
+- 9:10 = C'est l'heure de passage devant l'hôpital
+- 10:00 = Il arrive à 10h25
+= Le week-end, le bus de 9:30 arrive à 9:55.
+? 大人二人と、五さいの子ども一人と、二さいの子ども一人が、駅前から動物園まで行きます。全部でいくらですか。
++ 750円
+- 600円 = L'enfant de cinq ans paie aussi
+- 900円 = L'enfant de deux ans ne paie pas
+- 1,200円 = Les enfants ne paient pas le prix adulte
+= 300 + 300 + 150 = 750円. L'enfant de deux ans ne paie pas.
+
+# n5-i-kurasu | lecture_info
+日本語のクラス
+クラス｜曜日｜時間
+A　初めて習う人｜月曜日・水曜日｜10:00〜11:30
+B　ひらがなが分かる人｜火曜日・木曜日｜13:00〜14:30
+C　漢字を習いたい人｜土曜日｜14:00〜16:00
+D　たくさん話したい人｜金曜日｜18:00〜19:30
+●お金は、一か月3,000円です。Dは、2,000円です。
+●A、B、Cは、本を使います。本は、1,500円です。
+●クラスは、九月三日から始まります。
+●習いたい人は、八月に電話をしてください。
+? ベンさんは、月曜日から金曜日まで、五時まで仕事です。ベンさんが行くことができるクラスは、どれですか。
++ CとD
+- Cだけ = Le vendredi à 18h, il a fini de travailler
+- Dだけ = Le samedi, il ne travaille pas
+- AとB = Il travaille à ces heures-là
+= C est le samedi, D le vendredi à 18h.
+? Dのクラスに行く人は、はじめの月、全部でいくら払いますか。
++ 2,000円
+- 3,000円 = C'est le prix des autres cours
+- 3,500円 = Le cours D n'utilise pas de livre
+- 4,500円 = C'est le prix d'un autre cours avec le livre
+= Dは、2,000円です : et ce cours n'a pas besoin du livre.
+
+# n5-i-heya | lecture_info
+アパートを借りませんか
+部屋｜駅から｜部屋の大きさ｜一か月
+A｜歩いて5分｜小さい部屋が一つ｜60,000円
+B｜歩いて20分｜大きい部屋が二つ｜70,000円
+C｜バスで15分｜大きい部屋が二つ｜55,000円
+D｜歩いて8分｜大きい部屋が一つ｜75,000円
+●犬や猫がいる人は、Bの部屋を借りてください。
+●Cの部屋は、前にスーパーがあります。
+●Dの部屋は、新しいです。
+●部屋を見たい人は、電話をしてください。
+? リーさんは、駅まで歩いて十分より近くて、70,000円より安い部屋を借りたいです。どの部屋がいいですか。
++ Aの部屋
+- Bの部屋 = À vingt minutes à pied, et pas moins de 70 000 yens
+- Cの部屋 = Il faut prendre le bus
+- Dの部屋 = Près de la gare, mais 75 000 yens
+= A : cinq minutes à pied et 60 000 yens.
+? 一か月のお金がいちばん安い部屋は、どんな部屋ですか。
++ 前にスーパーがある部屋
+- 駅にいちばん近い部屋 = C'est A, à 60 000 yens
+- 新しい部屋 = C'est D, la plus chère
+- 犬や猫と住むことができる部屋 = C'est B, à 70 000 yens
+= La moins chère est C, 55 000 yens : 前にスーパーがあります.
+
+# n5-i-suupaa | lecture_info
+スーパーみなみ　今週の安いもの
+月曜日｜牛乳・卵
+火曜日｜魚
+水曜日｜肉
+木曜日｜野菜・果物
+金曜日｜パン・お菓子
+●店は、朝九時から夜九時までです。日曜日は、夜七時までです。
+●月曜日から土曜日まで、夜七時から、お弁当が百円安いです。
+●土曜日と日曜日は、三千円買った人に、ジュースを一本あげます。
+? 昨日は火曜日でした。今日は、何が安いですか。
++ 肉
+- 魚 = C'était hier
+- 野菜と果物 = Ce sera demain
+- 牛乳と卵 = C'était lundi
+= Hier mardi, donc aujourd'hui mercredi : 肉.
+? 今日は日曜日です。マリアさんは、夜八時にスーパーへ行きます。どうなりますか。
++ 店は、もう閉まっています。
+- お弁当が、百円安いです。 = Pas le dimanche
+- ジュースを一本もらいます。 = Il faut venir avant la fermeture et acheter pour 3 000 yens
+- お弁当が、全部あります。 = Le magasin est fermé
+= 日曜日は、夜七時までです : à huit heures, c'est fermé.
+
+# n5-i-ryokou | lecture_info
+さくら大学　秋の旅行
+十月十二日（土曜日）、バスで北山へ行きます。
+8:00｜大学の前でバスに乗る
+10:00｜山を歩く
+12:30｜レストランで昼ご飯を食べる
+14:00｜町で買い物をする
+17:00｜大学に着く
+●お金は、2,500円です。（バスと昼ご飯）
+●飲み物と、傘を持って来てください。山は寒いですから、上着もいります。
+●行きたい人は、九月三十日の前に、二階の教室へ来て、お金を払ってください。
+? 旅行の日に、持って行かなくていいものは、何ですか。
++ お弁当
+- 飲み物 = Il faut en apporter
+- 傘 = Il faut en apporter un
+- 上着 = Il fait froid en montagne : 上着もいります
+= On déjeune au restaurant, et le repas est déjà payé.
+? 旅行に行きたい人は、九月に、何をしますか。
++ 教室へ行って、お金を払います。
+- 大学の前で、バスに乗ります。 = C'est le 12 octobre
+- 大学に電話をします。 = Il faut venir, pas téléphoner
+- 町で、上着を買います。 = On fait des achats en ville pendant le voyage
+= 九月三十日の前に、二階の教室へ来て、お金を払ってください.
+
+# n5-i-paatii | lecture_info
+さくら町　夏のパーティー
+八月四日（日曜日）
+時間｜場所｜すること
+11:00〜12:00｜公園｜子どものゲーム
+12:00〜14:00｜公園｜いろいろな国の料理
+14:00〜15:00｜小学校｜ギターと歌
+15:00〜17:00｜小学校｜みんなでダンス
+●料理は、一つ300円です。飲み物は、100円です。
+●雨の日は、ゲームはありません。料理は、小学校で食べます。
+●車で来ないでください。
+? 今日はいい天気です。マリアさんは、一時に来て、三時に帰ります。何をすることができますか。
++ 料理を食べて、歌を聞くこと
+- ゲームをして、料理を食べること = Les jeux finissent à midi
+- 歌を聞いて、ダンスをすること = La danse commence à 15h, elle part
+- ゲームをして、ダンスをすること = Ni l'un ni l'autre n'est à ces heures-là
+= De 13h à 15h : la cuisine jusqu'à 14h, puis la guitare et le chant.
+? 雨の日は、どうなりますか。
++ 小学校で、料理を食べます。
+- 小学校で、ゲームをします。 = Pas de jeux s'il pleut
+- 公園で、料理を食べます。 = Le repas passe à l'école
+- パーティーは、ありません。 = Seuls les jeux sont annulés
+= 雨の日は… 料理は、小学校で食べます.

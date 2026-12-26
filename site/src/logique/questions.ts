@@ -45,6 +45,8 @@ const TEXTES: Partial<Record<TypeQuestion, { bloc: 'lecture' | 'ecoute'; nombre:
 export const REPONSES_PRET = 40
 const SEUIL_FRAGILE = 0.5
 const SEUIL_PRET = 0.7
+/** Dernières réponses regardées pour passer des textes N5 aux textes N4. */
+const REPONSES_N5 = 10
 /** Avant ce délai, on se souvient de la réponse : la question ne mesure plus rien. */
 const OUBLI = 30 * 86_400_000
 /** Part de bonnes réponses à partir de laquelle un niveau est solide. */
@@ -192,6 +194,19 @@ export function choisirQuestions({ questions, journal, cartes, maintenant, mots,
   return [...choisies.slice(0, PAR_BLOC - controles.length), ...controles]
 }
 
+/** Les textes ou dialogues N5 sont réussis par le test de niveau, ou par les dix dernières réponses au N5 ou au N4 (7 justes). */
+function textesN5Reussis(bloc: 'lecture' | 'ecoute', questions: Question[], journal: Entree[]): boolean {
+  const test = resultatTest(questions, journal, 4).find((l) => l.niveau === 5 && l.competence === bloc)
+  if (test && test.total > 0 && test.faites === test.total && test.justes / test.total >= SEUIL_SOLIDE) return true
+  const { reponses, douteuses } = historique(journal)
+  return [5, 4].some((niveau) => {
+    const r = questions
+      .filter((q) => !q.test && q.niveau === niveau && TEXTES[q.type]?.bloc === bloc && !douteuses.has(q.id))
+      .flatMap((q) => reponses.get(q.id) ?? []).sort(comparer).slice(-REPONSES_N5)
+    return r.length === REPONSES_N5 && r.filter((e) => e.resultat === 'juste').length / REPONSES_N5 >= SEUIL_PRET
+  })
+}
+
 /** Textes ou dialogues du bloc suivant, d'un seul type et avec toutes leurs questions restantes. */
 export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question[] {
   const { questions, journal, maintenant, audio, niveauVise, graine } = c
@@ -199,13 +214,15 @@ export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question
   if (bloc === 'ecoute' && !audio) return []
   // Le test de niveau d'abord, au moins pour cette partie.
   if (questionsTest(c).some((q) => competenceDe(q) === bloc)) return []
-  // Au niveau visé. En visant le N4, les textes N3 s'ouvrent quand la partie est prête.
+  // Au niveau visé. En visant le N4, on commence par le N5 tant qu'il n'est pas réussi, et les textes N3 s'ouvrent quand la partie est prête.
   const n3 = niveauVise === 3 || suisJePret(questions, journal, 4).parties.some((p) => p.competence === bloc && p.etat === 'pret')
   const auNiveau = (q: Question) => q.niveau === niveauVise || (n3 && q.niveau === 3)
   const h = historique(journal)
   const aujourdhui = jourDe(maintenant)
   const derniere = (q: Question) => h.reponses.get(q.id)?.at(-1)?.date ?? ''
-  const possibles = questions.filter((q) => !q.test && TEXTES[q.type]?.bloc === bloc && auNiveau(q) && !h.douteuses.has(q.id) && (!derniere(q) || jourDe(new Date(derniere(q))) !== aujourdhui))
+  const posables = questions.filter((q) => !q.test && TEXTES[q.type]?.bloc === bloc && !h.douteuses.has(q.id) && (!derniere(q) || jourDe(new Date(derniere(q))) !== aujourdhui))
+  const n5 = niveauVise === 4 && !textesN5Reussis(bloc, questions, journal) ? posables.filter((q) => q.niveau === 5) : []
+  const possibles = n5.length ? n5 : posables.filter(auNiveau)
 
   const parId = new Map(questions.map((q) => [q.id, q]))
   const precedente = journal.filter((e) => e.typeBloc === bloc && estQuestion(e.element)).sort(comparer).at(-1)

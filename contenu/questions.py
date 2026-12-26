@@ -467,7 +467,7 @@ def assembler():
     questions += lire_questions(ICI / "questions.txt", mots)
     questions += questions_kanji([m for m in mots if m["niveau"] > 3], {k: f for k, f in fiches.items() if f["niveau"] > 3}, RESSEMBLANCES, (5, 4))
     questions += questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES, (3,))
-    for n in (4, 3):
+    for n in (5, 4, 3):
         questions += lire_lecture(ICI / f"lecture-n{n}.txt", n) + lire_questions(ICI / f"ecoute-n{n}.txt", mots)
     questions += lire_questions(ICI / "test.txt", mots, test=True)
     for n in (5, 4, 3):
