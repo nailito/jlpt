@@ -1,6 +1,6 @@
 # JLPT
 
-Outil personnel d'entraînement au JLPT, pour viser le niveau le plus haut possible.
+Entraînement au JLPT pour un petit groupe d'amis, du N5 au N3. Créer un compte demande le code du groupe.
 
 **État au 26 décembre 2026 :** étapes 1 à 4 faites, site en ligne : https://nailito.github.io/jlpt/. Reste l'étape 5, l'examen blanc.
 
@@ -35,12 +35,14 @@ Les dossiers `conception/`, `plans/` et `recherche/` ne sont pas dans le dépôt
 | Fichier | Contenu |
 | --- | --- |
 | [conception/2026-12-25-conception-site.md](conception/2026-12-25-conception-site.md) | Écrans, règles, données et étapes du site |
+| [conception/2026-12-26-onboarding.md](conception/2026-12-26-onboarding.md) | Comptes, code du groupe et premiers écrans |
 | [conception/consignes-astra.md](conception/consignes-astra.md) | Consignes pour faire le design |
 | [conception/mise-en-ligne.md](conception/mise-en-ligne.md) | Supabase, GitHub et iPhone, pas à pas |
 | [plans/2026-12-25-etape-1.md](plans/2026-12-25-etape-1.md) | Plan de l'étape 1 |
 | [plans/2026-12-25-etape-2.md](plans/2026-12-25-etape-2.md) | Plan de l'étape 2 |
 | [plans/2026-12-25-etape-3.md](plans/2026-12-25-etape-3.md) | Plan de l'étape 3 |
 | [plans/2026-12-26-etape-4.md](plans/2026-12-26-etape-4.md) | Plan de l'étape 4 |
+| [plans/2026-12-26-onboarding.md](plans/2026-12-26-onboarding.md) | Plan des comptes et de l'onboarding |
 | `site/` | Code du site et tests |
 | `contenu/` | Scripts qui préparent le contenu, traductions, fiches de grammaire, questions, textes, dialogues et test |
 | `supabase/schema.sql` | Tables et règles d'accès |
