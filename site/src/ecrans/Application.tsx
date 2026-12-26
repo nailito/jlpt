@@ -10,7 +10,6 @@ import { Blocage } from './Blocage'
 import { Connexion } from './Connexion'
 import { ContexteApplication, useChargerVoix, type EtatSynchro } from './contexte'
 import { Erreurs } from './Erreurs'
-import { Examen } from './Examen'
 import { Lecon } from './Lecon'
 import { Lecons } from './Lecons'
 import { Onboarding } from './Onboarding'
@@ -18,7 +17,7 @@ import { Progres } from './Progres'
 import { Reglages } from './Reglages'
 
 const distant = client && creerDistant(client)
-const PAGES = ['aujourdhui', 'progres', 'reglages', 'bloc', 'examen', 'erreurs', 'lecons', 'lecon'] as const
+const PAGES = ['aujourdhui', 'progres', 'reglages', 'bloc', 'erreurs', 'lecons', 'lecon'] as const
 type Page = (typeof PAGES)[number]
 const pageActuelle = (): Page => PAGES.find((p) => location.hash.split('/')[1] === p) ?? 'aujourdhui'
 
@@ -136,7 +135,6 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
             {lien('aujourdhui', 'Accueil')}
             <a href="#/lecons" aria-current={page === 'lecons' || page === 'lecon' ? 'page' : undefined}>Leçons</a>
             {lien('progres', 'Progrès')}
-            {lien('examen', 'Examen')}
             <BoutonTheme nuit={nuit} changer={changerTheme} />
             <a href="#/reglages" aria-label="Réglages" aria-current={page === 'reglages' ? 'page' : undefined}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" aria-hidden="true">
@@ -160,7 +158,6 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
         {page === 'bloc' && <Bloc />}
         {page === 'progres' && <Progres />}
         {page === 'reglages' && <Reglages />}
-        {page === 'examen' && <Examen />}
         {page === 'erreurs' && <Erreurs />}
         {page === 'lecons' && <Lecons />}
         {page === 'lecon' && <Lecon />}

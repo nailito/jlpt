@@ -1,5 +1,5 @@
 import type { Contexte, Element } from './blocs'
-import { cleGrammaire, cleLire, comparer, empreinte } from './cartes'
+import { cleGrammaire, cleLire, comparer, melangeFixe } from './cartes'
 import { jourDe } from './jours'
 import { declareAcquis, niveauxTest } from './niveaux'
 import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types'
@@ -124,11 +124,12 @@ function classerTypes(possibles: Question[], questions: Question[], { reponses, 
 }
 
 /** Questions du bloc suivant : un type jamais vu, sinon le plus faible. Vide s'il n'y en a pas assez. */
-export function choisirQuestions({ questions, journal, cartes, maintenant, mots, grammaire, acquis }: Contexte): Question[] {
+export function choisirQuestions({ questions, journal, cartes, maintenant, mots, grammaire, acquis, graine }: Contexte): Question[] {
+  const melange = melangeFixe(graine)
   const { reponses, douteuses } = historique(journal)
   const aujourdhui = jourDe(maintenant)
   const derniere = (q: Question) => reponses.get(q.id)?.at(-1)?.date ?? ''
-  const parAnciennete = (a: Question, b: Question) => (derniere(a) < derniere(b) ? -1 : derniere(a) > derniere(b) ? 1 : empreinte(a.id) - empreinte(b.id))
+  const parAnciennete = (a: Question, b: Question) => (derniere(a) < derniere(b) ? -1 : derniere(a) > derniere(b) ? 1 : melange(a.id, b.id))
   const posables = questions.filter((q) => {
     if (q.test || !q.lien || douteuses.has(q.id) || TEXTES[q.type]) return false
     const d = derniere(q)
@@ -171,7 +172,8 @@ export function choisirQuestions({ questions, journal, cartes, maintenant, mots,
 
 /** Textes ou dialogues du bloc suivant, d'un seul type et avec toutes leurs questions restantes. */
 export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question[] {
-  const { questions, journal, maintenant, audio, niveauVise } = c
+  const { questions, journal, maintenant, audio, niveauVise, graine } = c
+  const melange = melangeFixe(graine)
   if (bloc === 'ecoute' && !audio) return []
   // Le test de niveau d'abord, au moins pour cette partie.
   if (questionsTest(c).some((q) => competenceDe(q) === bloc)) return []
@@ -194,7 +196,7 @@ export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question
   for (const q of possibles) if (q.type === type) groupes.set(q.groupe ?? q.id, [...(groupes.get(q.groupe ?? q.id) ?? []), q])
   const plusAncienne = (l: Question[]) => l.map(derniere).sort()[0]
   return [...groupes].map(([nom, l]) => ({ nom, l, date: plusAncienne(l) }))
-    .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : empreinte(a.nom) - empreinte(b.nom)))
+    .sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : melange(a.nom, b.nom)))
     .slice(0, TEXTES[type]!.nombre).flatMap((g) => g.l)
 }
 

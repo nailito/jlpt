@@ -81,8 +81,8 @@ export function useContexteBloc(): Contexte {
   const niveauVise = niveauDe(reglages)
   const acquis = niveauAcquis(reglages)
   return useMemo(
-    () => ({ maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null, audio: true, niveauVise, acquis }),
-    [maintenant, mots, grammaire, questions, cartes, journal, voix, niveauVise, acquis],
+    () => ({ maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null, audio: true, niveauVise, acquis, graine: reglages.repartirDe }),
+    [maintenant, mots, grammaire, questions, cartes, journal, voix, niveauVise, acquis, reglages.repartirDe],
   )
 }
 

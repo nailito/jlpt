@@ -60,6 +60,18 @@ describe('contenu du bloc', () => {
     const tous = [...mots(5, 4), ...mots(5, 5)]
     expect(composerBloc('tri', ctx({ mots: tous })).slice(0, 5).every((e) => e.cle.startsWith('mot:m5'))).toBe(true)
   })
+  it('change l’ordre des mots à chaque remise à zéro, pareil sur tous les appareils et toujours N5 d’abord', () => {
+    const tous = [...mots(60, 4), ...mots(60, 5)]
+    const cles = (graine?: string, liste: Carte[] = []) => composerBloc('tri', ctx({ mots: tous, graine, liste })).map((e) => e.cle)
+    const [a, b] = ['2027-01-11T12:00:00.000Z', '2027-01-11T12:00:01.000Z']
+    expect(cles(a)).toEqual(cles(a))
+    expect(new Set([cles(), cles(a), cles(b)].map((l) => l.join())).size).toBe(3)
+    expect(new Set([...cles(a), ...cles(b)]).size).toBeGreaterThan(cles(a).length)
+    expect([...cles(a), ...cles(b)].every((c) => c.startsWith('mot:m5'))).toBe(true)
+    const lecon = (graine: string) => composerBloc('nouveaux', ctx({ graine, liste: neufs(40) })).slice(0, 4).map((e) => e.cle)
+    expect(lecon(a)).toEqual(lecon(a))
+    expect(lecon(a)).not.toEqual(lecon(b))
+  })
   it('écarte l’oral sans le son, et ne demande jamais un mot sous deux formes', () => {
     const [a, b] = mots(2)
     const liste = [carte(cleLire(a.id), 'en_revision', T0 - 5), carte(cleEcoute(a.id), 'a_ecouter', T0 - 9), carte(cleEcoute(b.id), 'a_ecouter', T0 - 1)]
@@ -78,7 +90,7 @@ describe('taille et retours', () => {
   const j = (n: number, duree: number) => Array.from({ length: n }, (_, i) => entree('mot:a|a', 'su', T0 + i, { duree }))
   it('s’ajuste à la vitesse réelle, dans des limites', () => {
     expect(tailleBloc('revisions', [])).toBe(10)
-    expect(tailleBloc('revisions', j(20, 12_000))).toBe(15)
+    expect(tailleBloc('revisions', j(20, 9_000))).toBe(15)
     expect(tailleBloc('revisions', j(20, 0))).toBe(25)
     expect(tailleBloc('revisions', j(20, 3_000_000))).toBe(5)
   })

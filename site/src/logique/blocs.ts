@@ -1,4 +1,4 @@
-import { baseDe, cleGrammaire, cleLire, empreinte, estEcoute, type Carte } from './cartes'
+import { baseDe, cleGrammaire, cleLire, estEcoute, melangeFixe, type Carte } from './cartes'
 import { jourDe } from './jours'
 import { declareAcquis } from './niveaux'
 import { choisirQuestions, choisirTextes, cleQuestion, historique, questionsTest } from './questions'
@@ -14,8 +14,8 @@ const PHRASES_PAR_LECON = 4
 /** Au-delà, trier davantage n'aide plus : il y a assez de mots d'avance. */
 const RESERVE_A_APPRENDRE = 40
 const RESERVE_GRAMMAIRE = 5
-/** Temps ajouté par question de tri : la durée enregistrée s'arrête à la réponse, avant la correction. */
-const CORRECTION_TRI = 3_000
+/** Temps ajouté par question : la durée enregistrée s'arrête à la réponse, avant la correction. */
+const CORRECTION = 3_000
 /** Règles proposées dans un bloc de tri : elles sont plus longues à lire que des mots. */
 const GRAMMAIRE_PAR_TRI = 10
 export const QUESTIONS_PAR_TEST = 12
@@ -43,6 +43,8 @@ export interface Contexte {
   niveauVise: 4 | 3
   /** Niveau déclaré acquis dans les réglages, et ceux d'avant. */
   acquis?: 5 | 4
+  /** Date de la dernière remise à zéro : elle change l'ordre des mots, des questions, des textes et des dialogues. */
+  graine?: string
   /** Présent quand le contexte est réduit à une épreuve (voir epreuves.ts). */
   epreuve?: Epreuve
 }
@@ -67,10 +69,13 @@ export function cartesDues({ cartes, maintenant, son, mots, grammaire }: Context
 }
 
 /** N5, N4 puis N3, et ensuite dans un ordre mélangé mais identique partout : la liste d'origine regroupe les mots qui se ressemblent. */
-const ordre = (a: Mot, b: Mot) => b.niveau - a.niveau || empreinte(a.id) - empreinte(b.id)
+const ordre = (graine?: string) => {
+  const melange = melangeFixe(graine)
+  return (a: Mot, b: Mot) => b.niveau - a.niveau || melange(a.id, b.id)
+}
 
-export const motsAApprendre = ({ mots, cartes }: Contexte) => mots.filter((m) => cartes.get(cleLire(m.id))?.etat === 'a_apprendre').sort(ordre)
-export const motsATrier = ({ mots, cartes, acquis }: Contexte) => mots.filter((m) => !declareAcquis(m.niveau, acquis) && !cartes.has(cleLire(m.id))).sort(ordre)
+export const motsAApprendre = ({ mots, cartes, graine }: Contexte) => mots.filter((m) => cartes.get(cleLire(m.id))?.etat === 'a_apprendre').sort(ordre(graine))
+export const motsATrier = ({ mots, cartes, acquis, graine }: Contexte) => mots.filter((m) => !declareAcquis(m.niveau, acquis) && !cartes.has(cleLire(m.id))).sort(ordre(graine))
 
 /** Phrases à trou d'un point de grammaire, sans celles signalées. */
 export const phrasesDe = (cle: string, questions: Question[], journal: Entree[]) =>
@@ -124,7 +129,7 @@ export function tailleBloc(type: 'revisions' | 'tri', journal: Entree[]): number
     .slice(0, 50)
     .map((e) => Math.min(e.duree, DUREE_MAX))
   if (durees.length < 20) return depart
-  const moyenne = Math.max(1, durees.reduce((a, b) => a + b, 0) / durees.length) + (type === 'tri' ? CORRECTION_TRI : 0)
+  const moyenne = Math.max(1, durees.reduce((a, b) => a + b, 0) / durees.length) + CORRECTION
   return Math.min(max, Math.max(min, Math.round(DUREE_BLOC / moyenne)))
 }
 

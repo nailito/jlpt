@@ -79,10 +79,10 @@ export const sensCourt = (m: Mot) => m.sens.slice(0, 2).join(', ')
 /** Mots trop courants pour rapprocher deux sens. */
 const VIDES = new Set(['être', 'avoir', 'faire', 'dans', 'avec', 'pour', 'quelqu', 'quelque', 'chose', 'cette', 'tout', 'tous', 'plus', 'même'])
 
-const NUS = new WeakMap<Mot, string[]>()
+const NUS = new WeakMap<Pick<Mot, 'sens'>, string[]>()
 
 /** Ce que deux choix ne doivent pas avoir en commun : « grande sœur » et « sœur aînée », « quatre » et « quatre (4) ». */
-export function sensNus(m: Mot): string[] {
+export function sensNus(m: Pick<Mot, 'sens'>): string[] {
   const connus = NUS.get(m)
   if (connus) return connus
   const nus = m.sens.flatMap((s) => s.replace(/\s*\([^)]*\)/g, '').toLowerCase().split(', ')).map((s) => s.trim())

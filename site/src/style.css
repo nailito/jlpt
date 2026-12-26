@@ -212,6 +212,8 @@ main:not([data-page="aujourdhui"], :has(> .aide-exercice)), dialog, .aide-exerci
   box-shadow: inset 0 1px 2px #ffffff6b, 0 3px 9px color-mix(in srgb, var(--bouton) 24%, transparent);
 }
 [data-epreuve][data-role="action-principale"] > svg { color: var(--accent); stroke-width: 2.5 }
+[data-epreuve]:not(:has(> span:nth-of-type(2))) strong { grid-row: 1 / span 2 }
+[data-role="test-commun"] { padding: .25rem .75rem; font-size: 1.3125rem }
 @media (hover: hover) {
   [data-role="suivant"] a[data-epreuve]:hover { background-color: var(--pastille) }
 }
@@ -275,6 +277,7 @@ main ul li + li { margin-top: .5rem }
 }
 [data-page="reglages"] section { margin-top: 1.5rem; border-top: 1px solid var(--trait) }
 [data-role="credits"] { font-size: .875rem }
+[data-role="credits"] summary { margin-top: .75rem; font: 1.56rem/1.2 var(--serif); color: var(--encre) }
 [role="alert"], [data-etat="erreur"], [data-etat="autre_compte"] { color: var(--danger) }
 
 /* Fiches et commandes de révision */
@@ -319,17 +322,6 @@ main[data-page="bloc"]:has(> .aide-exercice) {
   :root:has(main[data-page="bloc"] > .aide-exercice) { scrollbar-gutter: stable }
   main[data-page="bloc"]:has(> .aide-exercice) { margin-block: clamp(0px, 50svh - 22rem, 8svh) auto }
   .aide-exercice { position: sticky; top: max(var(--haut), 1.375rem) }
-
-  /* Les deux faces partagent la même case. La dernière ligne réserve la place du signalement. */
-  [data-role="carte"][data-genre="question"] {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto minmax(24rem, auto) auto minmax(44px, auto);
-  }
-  [data-role="carte"][data-genre="question"] > :is([data-role="question"], [data-role="fiche"]) {
-    grid-area: 2 / 1;
-  }
-  [data-role="carte"] > [data-role="signaler"] { justify-self: center }
 }
 @media (max-width: 800px) {
   main[data-page="bloc"]:has(> .aide-exercice) { width: min(100%, 535px); grid-template-columns: minmax(0, 1fr); gap: 12px }
@@ -375,7 +367,7 @@ figcaption a { font-size: .8125rem }
 [data-role="reponses"] { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: .75rem }
 [data-role="reponses"] button { flex: 1 1 4.5rem; max-width: 310px; padding-inline: .5rem }
 [data-role="signaler"] { font-size: .8125rem; color: var(--secondaire) }
-[data-role="action-principale"], [data-role="reveler"], [data-note],
+[data-role="action-principale"],
 [data-page="bloc"] > a, [data-page="reglages"] button, #racine > button {
   color: var(--texte-bouton);
   background: var(--bouton);
@@ -384,9 +376,9 @@ figcaption a { font-size: .8125rem }
   padding: .5rem 1.375rem;
   border-radius: 9px;
 }
-[data-note="difficile"], [data-page="bloc"] > a,
+[data-page="bloc"] > a,
 [data-page="reglages"] button:not([type="submit"]) { background: var(--clair); color: var(--accent) }
-[data-note="rate"], [data-page="reglages"] button:is([data-role="effacer"], [role="alertdialog"] button:first-of-type) {
+[data-page="reglages"] button:is([data-role="effacer"], [role="alertdialog"] button:first-of-type) {
   color: var(--danger);
   background: var(--alerte);
 }
@@ -413,6 +405,7 @@ figcaption a { font-size: .8125rem }
   .panneau { width: min(100%, 385px); display: block; padding: 12px 18px 18px; border-radius: 27px }
   [data-role="suivant"] [data-epreuve] { min-height: 52px; padding: 6px 8px; margin-inline: -6px }
   .icone-epreuve { width: 37px }
+  [data-role="test-commun"] { padding-inline: 0 }
   [data-role="objectif"] { margin-top: 10px; padding: 14px 0 0; border-top: 1px solid var(--filet); border-left: none }
   .semaine li > span:first-child { min-width: clamp(26px, 8vw, 32px) }
   main:not([data-page="aujourdhui"]) { padding: 20px 16px }
@@ -453,10 +446,10 @@ figcaption a { font-size: .8125rem }
 
 /* Questions du test, leçons de grammaire et carnet d'erreurs */
 /* La correction allonge la page vers le bas sans recentrer le QCM. */
-:root:has(:is([data-genre="qcm"], [data-genre="tri"])) { scrollbar-gutter: stable }
-main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"])) { margin-block: 0 auto }
+:root:has(:is([data-genre="qcm"], [data-genre="tri"], [data-genre="question"])) { scrollbar-gutter: stable }
+main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"], [data-genre="question"])) { margin-block: 0 auto }
 @media (min-width: 801px) {
-  main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"])) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
+  main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"], [data-genre="question"])) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
 }
 [data-genre="qcm"] [data-role="reponses"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) }
 [data-verdict] { align-self: center; font-weight: 600; color: var(--juste) }
@@ -588,7 +581,7 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
 @media (prefers-reduced-motion: no-preference) {
   .miyajima { transition: opacity 440ms ease-in-out }
   :root, .entete, .entete nav > *, .panneau, .icone-epreuve,
-  .panneau :is([data-epreuve], [data-epreuve] > span, [data-epreuve] > svg, [data-role="synchro"], [data-role="objectif"]),
+  .panneau :is([data-epreuve], [data-epreuve] > span, [data-epreuve] > svg, [data-role="synchro"], [data-role="test-commun"], [data-role="objectif"]),
   [data-role="objectif"] :is(button, h2, strong, .jauge span, .semaine li, .semaine li span),
   main:not([data-page="aujourdhui"], [data-page="bloc"]),
   main:not([data-page="aujourdhui"], [data-page="bloc"]) :is(a, button, input, select, summary, td, th, section) {

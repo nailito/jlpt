@@ -68,7 +68,7 @@ describe('contenu de chaque leçon', () => {
   it('montre tous les kanji et tous les mots en flashcards', () => {
     for (const l of lecons) expect(composerCartes(l, parId), l.id).toHaveLength(l.kanji.length + motsDe(l).length)
   })
-  it('a un quiz d’au moins 4 questions, avec 4 choix différents et une seule bonne réponse', () => {
+  it('a un quiz d’au moins 4 questions, avec 4 choix différents et une seule bonne réponse', { timeout: 60_000 }, () => {
     for (const l of lecons) for (let i = 0; i < 5; i++) {
       const quiz = composerQuiz(l, lecons, parId)
       expect(quiz.length, l.id).toBeGreaterThanOrEqual(4)

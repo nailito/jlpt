@@ -56,7 +56,7 @@ export function Dialogue({ nom, test, corrige, passer }: { nom: string; test: bo
           <span>{libelle.slice(0, 2)}</span>{libelle.slice(2, -2)}<span>{libelle.slice(-2)}</span>
         </span>
       </button>
-      {test && <p aria-hidden={corrige || etat !== 'pret'}>Une seule écoute, comme à l’examen.</p>}
+      {test && <p aria-hidden={corrige || etat !== 'pret'}>1 écoute</p>}
     </div>
   )
 }

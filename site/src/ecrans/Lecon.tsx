@@ -10,7 +10,10 @@ const NOMS: Record<Etape, string> = { decouvrir: 'Découvrir', ecrire: 'Écrire'
 /** Temps compté au plus pour une carte : au-delà, l'écran a été laissé ouvert. */
 const DUREE_MAX = 60_000
 
-/** #/lecon/n5-1 : présentation. #/lecon/n5-1/suivre : la leçon entière. #/lecon/n5-1/quiz : une étape seule. */
+/** Fautes permises au test d'une leçon pour la compter « Déjà su ». */
+const FAUTES_PERMISES = 1
+
+/** #/lecon/n5-1 : présentation. /suivre : la leçon entière. /test : pour sauter une leçon déjà sue. /quiz : une étape seule. */
 export function Lecon() {
   const { contenu, erreur, reessayer } = useLecons()
   const [, id, action] = useAdresse()
@@ -19,6 +22,7 @@ export function Lecon() {
   const lecon = contenu.lecons.find((l) => l.id === id)
   if (!lecon) return <><h1>Leçon introuvable</h1><a href="#/lecons">Toutes les leçons</a></>
   if (action === 'suivre') return <Suivre key={lecon.id} lecon={lecon} contenu={contenu} />
+  if (action === 'test') return <Tester key={lecon.id} lecon={lecon} contenu={contenu} />
   const seule = ETAPES.find((e) => e === action)
   if (seule) return <Libre key={`${lecon.id}-${seule}`} lecon={lecon} contenu={contenu} etape={seule} />
   return <Presentation key={lecon.id} lecon={lecon} />
@@ -26,15 +30,14 @@ export function Lecon() {
 
 function Presentation({ lecon }: { lecon: TLecon }) {
   const { progression, synchroniserMaintenant } = useApplication()
-  const { journal, cartes } = useProgression()
+  const { journal } = useProgression()
   const etat = etatsLecons(journal).get(lecon.id)
   const reprise = lireReprise()
   const commencee = reprise?.id === lecon.id && !etat
   const [erreur, setErreur] = useState(false)
-  const enregistrer = async (sue: boolean) => {
-    const bloc = crypto.randomUUID()
+  const reactiver = async () => {
     try {
-      await progression.ajouter(...(sue ? marquerSues([lecon], cartes, bloc) : [{ bloc, typeBloc: 'nouveaux' as const, element: cleLecon(lecon.id), resultat: 'a_apprendre' as const, duree: 0 }]))
+      await progression.ajouter({ bloc: crypto.randomUUID(), typeBloc: 'nouveaux', element: cleLecon(lecon.id), resultat: 'a_apprendre', duree: 0 })
       setErreur(false)
       void synchroniserMaintenant()
     } catch { setErreur(true) }
@@ -56,24 +59,22 @@ function Presentation({ lecon }: { lecon: TLecon }) {
         ))}
       </ul>
       <h2>S’entraîner librement</h2>
-      <p>Une étape seule, autant de fois que tu veux. Rien n’est enregistré.</p>
+      <p>Sans enregistrement</p>
       <div className="commandes">
         {(['ecrire', 'cartes', 'quiz'] as const).map((e) => <a key={e} className="secondaire" href={`#/lecon/${lecon.id}/${e}`}>{NOMS[e]}</a>)}
       </div>
-      {!etat && <button type="button" className="lien" onClick={() => void enregistrer(true)}>Je connais déjà cette leçon</button>}
-      {etat === 'sue' && <button type="button" className="lien" onClick={() => void enregistrer(false)}>Finalement, je veux la faire</button>}
+      {!etat && <a className="lien" href={`#/lecon/${lecon.id}/test`}>Passer le test de la leçon</a>}
+      {etat === 'sue' && <button type="button" className="lien" onClick={() => void reactiver()}>Réactiver la leçon</button>}
       {erreur && <p role="alert">Le changement n’a pas été enregistré. Réessaie.</p>}
     </div>
   )
 }
 
-function Entete({ lecon, etape, rang }: { lecon: TLecon; etape: Etape; rang?: number }) {
+function Entete({ lecon, etape }: { lecon: TLecon; etape: Etape }) {
   return (
     <header className="entete-lecon">
       <h1>{NOMS[etape]}</h1>
-      {rang !== undefined && <span>Étape {rang + 1} sur {ETAPES.length}</span>}
       <a href={`#/lecon/${lecon.id}`}>Arrêter</a>
-      {rang !== undefined && <progress max={ETAPES.length} value={rang} aria-label="Avancement de la leçon" />}
     </header>
   )
 }
@@ -101,6 +102,43 @@ function Libre({ lecon, contenu, etape }: { lecon: TLecon; contenu: ContenuLecon
       {etape === 'ecrire' && <Ecrire {...p} />}
       {etape === 'cartes' && <Flashcards {...p} />}
       {etape === 'quiz' && <Quiz {...p} suite={(j, t) => setFini(`${pluriel(j, 'bonne réponse', 'bonnes réponses')} du premier coup sur ${t}.`)} />}
+    </div>
+  )
+}
+
+/** Le mini-quiz sans la leçon : réussi, elle est « Déjà su ». */
+function Tester({ lecon, contenu }: { lecon: TLecon; contenu: ContenuLecons }) {
+  const { progression, synchroniserMaintenant } = useApplication()
+  const { cartes } = useProgression()
+  const [bilan, setBilan] = useState<{ justes: number; total: number } | null>(null)
+  const [erreur, setErreur] = useState(false)
+  const finir = async (justes: number, total: number) => {
+    setBilan({ justes, total })
+    if (total - justes > FAUTES_PERMISES) return
+    try {
+      await progression.ajouter(...marquerSues([lecon], cartes, crypto.randomUUID()))
+      setErreur(false)
+      void synchroniserMaintenant()
+    } catch { setErreur(true) }
+  }
+  if (!bilan) {
+    return (
+      <div className="lecon" data-lecon="en-cours">
+        <Entete lecon={lecon} etape="quiz" />
+        <Quiz lecon={lecon} contenu={contenu} suite={(j, t) => void finir(j, t)} />
+      </div>
+    )
+  }
+  const reussi = bilan.total - bilan.justes <= FAUTES_PERMISES
+  return (
+    <div className="lecon" data-lecon="en-cours">
+      <h1>{reussi ? 'Déjà su' : 'À apprendre'}</h1>
+      <p>{pluriel(bilan.justes, 'bonne réponse', 'bonnes réponses')} du premier coup sur {bilan.total}.</p>
+      {erreur && <p role="alert">Le résultat n’a pas été enregistré. <button type="button" className="lien" onClick={() => void finir(bilan.justes, bilan.total)}>Réessayer</button></p>}
+      <div className="commandes">
+        <a className={reussi ? undefined : 'secondaire'} data-role={reussi ? 'action-principale' : undefined} href="#/lecons">Toutes les leçons</a>
+        {!reussi && <a data-role="action-principale" href={`#/lecon/${lecon.id}/suivre`}>Faire la leçon</a>}
+      </div>
     </div>
   )
 }
@@ -137,7 +175,6 @@ function Suivre({ lecon, contenu }: { lecon: TLecon; contenu: ContenuLecons }) {
         <h1>Leçon terminée</h1>
         <p className="kanji-appris" lang="ja">{lecon.kanji.map((k) => k.kanji).join(' ')}</p>
         <p>{pluriel(bilan.justes, 'bonne réponse', 'bonnes réponses')} du premier coup sur {bilan.total}.</p>
-        <p>Les mots de cette leçon reviendront demain dans tes révisions de vocabulaire.</p>
         {erreur && <p role="alert">La fin de la leçon n’a pas été enregistrée. <button type="button" className="lien" onClick={() => void finir(bilan.justes, bilan.total)}>Réessayer</button></p>}
         <div className="commandes">
           {prochaine && <a className="secondaire" href={`#/lecon/${prochaine.id}`}>Leçon suivante</a>}
@@ -149,10 +186,10 @@ function Suivre({ lecon, contenu }: { lecon: TLecon; contenu: ContenuLecons }) {
   const etape = ETAPES[rang]
   const noter = (mot: { id: string }, su: boolean, duree: number) =>
     progression.ajouter({ bloc, typeBloc: 'nouveaux', element: cleLire(mot.id), resultat: su ? 'su' : 'rate', duree: Math.min(duree, DUREE_MAX) })
-  const p = { lecon, contenu, suite }
+  const p = { lecon, contenu, suite, position: { rang, total: ETAPES.length, nom: NOMS[etape] } }
   return (
     <div className="lecon" data-lecon="en-cours" key={etape}>
-      <Entete lecon={lecon} etape={etape} rang={rang} />
+      <Entete lecon={lecon} etape={etape} />
       {etape === 'decouvrir' && <Decouvrir {...p} />}
       {etape === 'ecrire' && <Ecrire {...p} />}
       {etape === 'cartes' && <Flashcards {...p} noter={noter} />}
