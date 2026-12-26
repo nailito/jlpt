@@ -45,6 +45,8 @@ export interface Contexte {
   acquis?: 5 | 4
   /** Date de la dernière remise à zéro : elle change l'ordre des mots, des questions, des textes et des dialogues. */
   graine?: string
+  /** Décide des questions du test de niveau (voir graineTest). */
+  graineTest?: string
   /** Présent quand le contexte est réduit à une épreuve (voir epreuves.ts). */
   epreuve?: Epreuve
 }

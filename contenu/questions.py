@@ -1,7 +1,7 @@
 """Prépare la grammaire et les questions pour le site, après preparer.py.
 
 Usage : python3 -I contenu/questions.py [--rapport]
-Entrées : grammaire-n5.txt à n3, questions.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, mots.json, kanji.json, sources/
+Entrées : grammaire-n5.txt à n3, questions.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, mots.json, kanji.json, sources/
 Sorties : site/public/contenu/grammaire.json, questions.json
 """
 import collections, json, re, sys, zlib
@@ -28,6 +28,10 @@ def paire(texte, separateur):
     if not s:
         raise Erreur(f"« {separateur.strip()} » attendu : {texte}")
     return a.strip(), b.strip()
+
+
+def sans_lectures(texte):
+    return re.sub(r"｛(.+?)\|.+?｝", r"\1", texte)
 
 
 # --- Grammaire ---
@@ -121,6 +125,10 @@ def lire_questions(chemin, mots, test=False):
             raisons = [f"« {f} » vient en {('première', 'deuxième', 'troisième', 'quatrième')[morceaux.index(f)]} place" for f in faux]
             q["explication"] = f"{m[1]}{''.join(morceaux)}{m[3]}\n{q['explication']}"
         q["choix"], q["raisons"] = [bon, *faux], raisons
+        if type_ == "ecoute" and not script[-1].startswith("N:"):
+            # Test de niveau : la question est dite avant et après, sans les lectures écrites pour l'écran.
+            dite = sans_lectures(q["phrase"])
+            script = [f"{script[0]}{dite}", *script[1:], f"N: {dite}"]
         if type_ in TYPES_DIALOGUE:
             # La question est dite avant et après, comme dans le vrai test ; seulement après pour ecoute_generale.
             avant = "" if type_ == "ecoute_generale" else q["phrase"]
@@ -411,6 +419,8 @@ def main():
         for n in (4, 3):
             questions += lire_lecture(ICI / f"lecture-n{n}.txt", n) + lire_questions(ICI / f"ecoute-n{n}.txt", mots)
         questions += lire_questions(ICI / "test.txt", mots, test=True)
+        for n in (5, 4, 3):
+            questions += lire_questions(ICI / f"test-n{n}.txt", mots, test=True)
     except Erreur as e:
         sys.exit(str(e))
     # Au N3, un mot dont tous les kanji sont dans le site n'a pas besoin de lecture.

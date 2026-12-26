@@ -1,0 +1,970 @@
+# n5-v5 | lecture_kanji | 5 | 古い|ふるい
+? この【古い】時計は、父のです。
++ ふるい
+- ふろい = Cette lecture n'existe pas : 古 se lit ふる
+- くろい = 黒い, « noir »
+- ひろい = 広い, « large, spacieux »
+= 古い（ふるい） : vieux, pour une chose. Cette vieille montre est à mon père.
+
+# n5-v6 | lecture_kanji | 5 | 先週|せんしゅう
+? 【先週】、友だちの家へ行きました。
++ せんしゅう
+- せんしゅ = Il manque la voyelle longue : 週 se lit しゅう
+- せんじゅう = 週 se lit しゅう, sans じ
+- こんしゅう = 今週, « cette semaine »
+= 先週（せんしゅう） : la semaine dernière. Je suis allé chez un ami la semaine dernière.
+
+# n5-v7 | lecture_kanji | 5 | 外国|がいこく
+? 妹は【外国】に住んでいます。
++ がいこく
+- がいごく = 国 se lit ici こく, sans ご
+- かいこく = 外 se lit がい, avec が
+- そとくに = 外 se lit bien そと seul, et 国 くに seul, mais pas dans ce mot
+= 外国（がいこく） : pays étranger. Ma petite sœur habite à l'étranger.
+
+# n5-v8 | lecture_kanji | 5 | 八日|ようか
+? 来月の【八日】に、国へ帰ります。
++ ようか
+- よっか = 四日, le 4 du mois
+- はちにち = Les jours du mois de 1 à 10 ont une lecture spéciale
+- ここのか = 九日, le 9 du mois
+= 八日（ようか） : le 8 du mois. Je rentre dans mon pays le 8 du mois prochain.
+
+# n5-v9 | lecture_kanji | 5 | 電話|でんわ
+? あとで【電話】をかけてください。
++ でんわ
+- てんわ = 電 se lit でん, avec で
+- でんは = 話 se lit わ dans ce mot
+- でんしゃ = 電車, « train »
+= 電話（でんわ） : téléphone. Appelez-moi plus tard.
+
+# n5-v10 | lecture_kanji | 5 | 立つ|たつ
+? ドアの前に【立たないで】ください。
++ たたないで
+- またないで = 待たないで, « n'attendez pas »
+- もたないで = 持たないで, « ne tenez pas »
+- うたないで = 打つ（うつ）, « frapper »
+= 立つ（たつ） : être debout. Ne restez pas debout devant la porte.
+
+# n5-v11 | lecture_kanji | 5 | 名前|なまえ
+? ここに【名前】を書いてください。
++ なまえ
+- なまい = 前 se lit まえ
+- めいまえ = 名 se lit aussi めい, mais pas dans ce mot
+- なぜん = 前 se lit aussi ぜん, mais pas dans ce mot
+= 名前（なまえ） : nom. Écrivez votre nom ici.
+
+# n5-v12 | lecture_kanji | 5 | 少ない|すくない
+? 今日は、人が【少ない】ですね。
++ すくない
+- すこない = 少 se lit すこ dans 少し, mais すく dans 少ない
+- すこしない = 少し veut dire « un peu »
+- しょうない = 少 se lit aussi しょう, mais pas dans ce mot
+= 少ない（すくない） : peu nombreux. Il n'y a pas grand monde aujourd'hui.
+
+# n5-v13 | lecture_kanji | 5 | 毎月|まいつき
+? 【毎月】、本を三冊読みます。
++ まいつき
+- まいがつ = 月 se lit がつ pour le nom des mois : 一月（いちがつ）
+- まいづき = 月 se lit つき, sans づ
+- まいにち = 毎日, « tous les jours »
+= 毎月（まいつき） : tous les mois. Je lis trois livres par mois.
+
+# n5-v14 | orthographe | 5 | 飲む|のむ
+? 朝、コーヒーを【のみます】。
++ 飲みます
+- 飯みます = 飯 veut dire « riz cuit, repas » : ご飯
+- 館みます = 館 désigne un grand bâtiment : 図書館
+- 食みます = 食 veut dire « manger » : 食べる
+= 飲む（のむ） : boire. Je bois un café le matin.
+
+# n5-v15 | orthographe | 5 | 学校|がっこう
+? 【がっこう】は、駅の近くです。
++ 学校
+- 学枚 = 枚 sert à compter les objets plats
+- 字校 = 字 veut dire « caractère écrit » : 漢字
+- 学交 = 交 veut dire « croiser, échanger »
+= 学校（がっこう） : école. L'école est près de la gare.
+
+# n5-v16 | orthographe | 5 | 休む|やすむ
+? 昨日は、会社を【やすみました】。
++ 休みました
+- 体みました = 体（からだ） veut dire « corps »
+- 住みました = 住む（すむ）, « habiter »
+- 作みました = 作 veut dire « fabriquer » : 作る
+= 休む（やすむ） : se reposer, être absent. Un homme 亻 près d'un arbre 木. Hier, je ne suis pas allé au travail.
+
+# n5-v17 | orthographe | 5 | 右|みぎ
+? 次の角を【みぎ】に曲がってください。
++ 右
+- 左 = 左（ひだり）, « gauche »
+- 石 = 石（いし）, « pierre »
+- 古 = 古い（ふるい）, « vieux »
+= 右（みぎ） : droite. Tournez à droite au prochain coin de rue.
+
+# n5-v18 | orthographe | 5 | 天気|てんき
+? 今日は、【てんき】がいいですね。
++ 天気
+- 天汽 = 汽 veut dire « vapeur »
+- 大気 = 大気（たいき）, « atmosphère »
+- 夫気 = 夫（おっと） veut dire « mari »
+= 天気（てんき） : temps qu'il fait. Il fait beau aujourd'hui.
+
+# n5-v19 | orthographe | 5 | 高い|たかい
+? この時計は、とても【たかい】です。
++ 高い
+- 安い = 安い（やすい）, « bon marché », le contraire
+- 長い = 長い（ながい）, « long »
+- 早い = 早い（はやい）, « tôt »
+= 高い（たかい） : cher, ou haut. Cette montre est très chère.
+
+# n5-v20 | orthographe | 5 | 買う|かう
+? スーパーで魚を【かいました】。
++ 買いました
+- 見いました = 見る（みる）, « voir »
+- 貝いました = 貝（かい） veut dire « coquillage »
+- 員いました = 員 veut dire « membre » : 店員
+= 買う（かう） : acheter. J'ai acheté du poisson au supermarché.
+
+# n5-v21 | orthographe | 5 | 母|はは
+? 【はは】は、料理が上手です。
++ 母
+- 毎 = 毎 veut dire « chaque » : 毎日
+- 父 = 父（ちち）, « mon père »
+- 海 = 海（うみ） veut dire « mer »
+= 母（はは） : ma mère. Ma mère cuisine bien.
+
+# n5-v22 | orthographe | 5 | テーブル|テーブル
+? 花は、【てーぶる】の上にあります。
++ テーブル
+- テーブレ = Le dernier caractère est レ (re), pas ル (ru)
+- ラーブル = Le premier caractère est ラ (ra), pas テ (te)
+- テーズル = Le troisième caractère est ズ (zu), pas ブ (bu)
+= テーブル : table. Les fleurs sont sur la table.
+
+# n5-v23 | contexte | 5 | かぶる|かぶる
+? 外は暑いですから、（　）をかぶってください。
++ 帽子
+- 靴
+- 眼鏡
+- 上着
+= かぶる se dit d'une chose que l'on met sur la tête. Il fait chaud dehors, mettez un chapeau.
+
+# n5-v24 | contexte | 5 | 杯|はい
+? のどがかわきましたから、水を二（　）飲みました。
++ はい
+- まい = 枚 compte les objets plats, comme le papier
+- さつ = 冊 compte les livres
+- ひき = 匹 compte les petits animaux
+= 杯（はい） compte les verres et les tasses. J'avais soif, j'ai bu deux verres d'eau.
+
+# n5-v25 | contexte | 5 | 忙しい|いそがしい
+? 今週は仕事がたくさんあって、とても（　）です。
++ 忙しい
+- 暇
+- 易しい
+- 静か
+= 忙しい（いそがしい） : occupé. J'ai beaucoup de travail cette semaine, je suis très occupé.
+
+# n5-v26 | contexte | 5 | 弾く|ひく
+? 姉は、ピアノを（　）のが上手です。
++ 弾く
+- する = On ne dit pas ピアノをする : する va avec les sports
+- 歌う
+- 作る
+= Pour un instrument à cordes ou à clavier, on dit 弾く（ひく）. Ma grande sœur joue bien du piano.
+
+# n5-v27 | contexte | 5 | 閉める|しめる
+? 寒いですね。窓を（　）ください。
++ 閉めて
+- 開けて = 開ける, « ouvrir », le contraire de ce que l'on veut
+- 消して = 消す, « éteindre »
+- 着て = 着る, « porter un vêtement »
+= 閉める（しめる） : fermer. Il fait froid. Fermez la fenêtre, s'il vous plaît.
+
+# n5-v28 | contexte | 5 | 図書館|としょかん
+? 本を借りたいですから、（　）へ行きます。
++ 図書館
+- 郵便局
+- 病院
+- 銀行
+= 図書館（としょかん） : bibliothèque. Je veux emprunter un livre, je vais à la bibliothèque.
+
+# n5-v29 | contexte | 5 | ゆっくりと|ゆっくりと
+? すみません、分かりません。もう少し（　）話してください。
++ ゆっくり
+- はやく = « vite » : ce serait encore plus difficile
+- ちょうど = « exactement, juste »
+- だんだん = « peu à peu »
+= ゆっくり : lentement. Je ne comprends pas, parlez un peu plus lentement.
+
+# n5-v30 | contexte | 5 | 疲れる|つかれる
+? たくさん歩きましたから、（　）。少し休みましょう。
++ 疲れました
+- 晴れました = 晴れる, « se dégager », pour le ciel
+- 始まりました = 始まる, « commencer »
+- 忘れました = 忘れる, « oublier »
+= 疲れる（つかれる） : se fatiguer. J'ai beaucoup marché, je suis fatigué. Reposons-nous un peu.
+
+# n5-v31 | contexte | 5 | 切手|きって
+? 手紙を出しますから、（　）を一枚ください。
++ 切手
+- 切符 = 切符（きっぷ）, « ticket de transport »
+- 雑誌
+- 財布
+= 切手（きって） : timbre. J'envoie une lettre, donnez-moi un timbre.
+
+# n5-v32 | paraphrase | 5 | 誕生日|たんじょうび
+? 【父の誕生日は、六月十五日です。】
++ 父は、六月十五日に生まれました。
+- 父は、六月十五日に結婚しました。 = « Mon père s'est marié le 15 juin. »
+- 父は、六月十五日に国へ帰りました。 = « Mon père est rentré au pays le 15 juin. »
+- 父は、六月十五日に仕事を休みました。 = « Mon père n'a pas travaillé le 15 juin. »
+= 誕生日（たんじょうび） : jour de la naissance. L'anniversaire de mon père est le 15 juin.
+
+# n5-v33 | paraphrase | 5 | まずい|まずい
+? 【このりんごは、まずいです。】
++ このりんごは、おいしくないです。
+- このりんごは、高くないです。 = « n'est pas chère »
+- このりんごは、大きくないです。 = « n'est pas grosse »
+- このりんごは、新しくないです。 = « n'est pas fraîche »
+= まずい : mauvais au goût, le contraire de おいしい. Cette pomme n'est pas bonne.
+
+# n5-v34 | paraphrase | 5 | 一昨日|おととい
+? 【おととい、映画を見ました。】
++ 二日前に、映画を見ました。
+- 二年前に、映画を見ました。 = « Il y a deux ans » se dit おととし
+- 昨日、映画を見ました。 = « hier », un jour plus tard
+- 先週、映画を見ました。 = « la semaine dernière »
+= おととい : avant-hier. J'ai vu un film il y a deux jours.
+
+# n5-v35 | paraphrase | 5 | 両親|りょうしん
+? 【両親は大阪に住んでいます。】
++ 父と母は大阪に住んでいます。
+- 兄と弟は大阪に住んでいます。 = Ce sont les frères : 兄弟
+- 祖父と祖母は大阪に住んでいます。 = Ce sont les grands-parents
+- おじとおばは大阪に住んでいます。 = Ce sont l'oncle et la tante
+= 両親（りょうしん） : les deux parents. Mes parents habitent à Osaka.
+
+# n5-v36 | paraphrase | 5 | 暇|ひま
+? 【明日は、ひまです。】
++ 明日は、忙しくないです。
+- 明日は、寒くないです。 = « Il ne fera pas froid. »
+- 明日は、楽しくないです。 = « Ce ne sera pas amusant. »
+- 明日は、休みではありません。 = « Je ne suis pas en congé. »
+= 暇（ひま） : qui a du temps libre. Demain, je ne suis pas occupé.
+
+# n5-v37 | paraphrase | 5 | 教える|おしえる
+? 【山田さんは、リーさんに日本語を教えました。】
++ リーさんは、山田さんに日本語を習いました。
+- 山田さんは、リーさんに日本語を習いました。 = Les rôles sont inversés : c'est Yamada le professeur
+- リーさんは、山田さんに日本語で話しました。 = « Lee a parlé en japonais à Yamada. »
+- 山田さんは、リーさんと日本語を習いました。 = « Yamada a appris le japonais avec Lee. »
+= 教える, enseigner, et 習う, apprendre de quelqu'un, décrivent la même scène des deux côtés. Yamada a enseigné le japonais à Lee.
+
+# n5-v38 | paraphrase | 5 | 留学生|りゅうがくせい
+? 【アンさんは、留学生です。】
++ アンさんは、外国から勉強に来ました。
+- アンさんは、外国から遊びに来ました。 = Elle serait touriste
+- アンさんは、外国で働いています。 = « Elle travaille à l'étranger. »
+- アンさんは、大学の先生です。 = « Elle est professeur à l'université. »
+= 留学生（りゅうがくせい） : étudiant venu de l'étranger. Anne est venue de l'étranger pour étudier.
+
+# n5-v39 | paraphrase | 5 | 洗濯|せんたく
+? 【昨日、洗濯をしました。】
++ 昨日、服を洗いました。
+- 昨日、部屋をきれいにしました。 = C'est 掃除, le ménage
+- 昨日、服を買いました。 = « J'ai acheté des vêtements. »
+- 昨日、体を洗いました。 = « Je me suis lavé. »
+= 洗濯（せんたく） : lessive. J'ai lavé des vêtements hier.
+
+# n5-v40 | paraphrase | 5 | 台所|だいどころ
+? 【ここは台所です。】
++ ここで料理をします。
+- ここで寝ます。 = On dort dans une chambre
+- ここで服を買います。 = On achète des vêtements dans un magasin
+- ここで手紙を出します。 = On envoie une lettre à la poste
+= 台所（だいどころ） : cuisine, la pièce. C'est ici que l'on cuisine.
+
+# n5-g4 | forme | 5 | gram:o
+? 毎朝、この橋（　）渡って、学校へ行きます。
++ を
+- が = marque le sujet
+- や = relie deux noms d'une liste
+- か = marque une question ou un choix
+= を marque le lieu que l'on traverse. Je passe ce pont tous les matins pour aller à l'école.
+
+# n5-g5 | forme | 5 | gram:ni
+? 私は毎朝六時（　）起きます。
++ に
+- を = marque l'objet du verbe
+- で = marque le lieu ou le moyen de l'action
+- へ = marque une direction
+= に suit une heure précise. Je me lève à six heures tous les matins.
+
+# n5-g6 | forme | 5 | gram:de
+? 駅まで自転車（　）行きます。
++ で
+- に = marquerait le point d'arrivée
+- を = marque l'objet du verbe
+- が = marque le sujet
+= で marque le moyen. Je vais à la gare à vélo.
+
+# n5-g7 | forme | 5 | gram:kara-made
+? 銀行は、九時から三時（　）です。
++ まで
+- ごろ = « vers » : après から, il faut la fin de la durée
+- へ = marque une direction, pas une heure
+- を = marque l'objet du verbe
+= 〜から〜まで : de… à… La banque est ouverte de neuf heures à trois heures.
+
+# n5-g8 | forme | 5 | gram:ga-suki
+? 弟は、サッカー（　）とても上手です。
++ が
+- を = 上手 n'est pas un verbe, il ne prend pas を
+- に = ne marque pas ce que l'on fait bien
+- へ = marque une direction
+= 上手 et 好き demandent が. Mon petit frère est très bon au football.
+
+# n5-g9 | forme | 5 | gram:aru-iru
+? あそこに白い犬が（　）。
++ います
+- あります = pour les choses et les plantes, pas pour les animaux
+- です = « が » et le lieu avec に demandent un verbe d'existence
+- します = « faire » n'indique pas une présence
+= います pour les personnes et les animaux. Il y a un chien blanc là-bas.
+
+# n5-g10 | forme | 5 | gram:i-adj
+? 昨日は、あまり（　）。
++ 寒くなかったです
+- 寒いでした = Le passé d'un い-adjectif ne se fait pas avec でした
+- 寒かったです = あまり demande une négation
+- 寒くないです = 昨日 demande le passé
+= 寒い → 寒くなかったです. Il ne faisait pas très froid hier.
+
+# n5-g11 | forme | 5 | gram:na-adj
+? ここは、とても（　）町ですね。
++ 静かな
+- 静か = Devant un nom, il faut な
+- 静かに = に sert devant un verbe
+- 静かの = On met な, pas の
+= Un な-adjectif garde な devant un nom. C'est une ville très calme.
+
+# n5-g12 | forme | 5 | gram:te-lien
+? この部屋は、（　）明るいです。
++ 広くて
+- 広いで = Un い-adjectif donne 〜くて
+- 広く = 〜く sert devant un verbe
+- 広いと = と ne relie pas deux adjectifs
+= 広い → 広くて, pour relier deux qualités. Cette pièce est grande et lumineuse.
+
+# n5-g13 | forme | 5 | gram:naru
+? 四月になって、（　）なりました。
++ 暖かく
+- 暖かい = Devant なる, い devient く
+- 暖かいに = に suit un な-adjectif ou un nom
+- 暖かくて = 〜て relie deux idées, pas l'adjectif et なる
+= 暖かい → 暖かくなる. Avec avril, le temps s'est réchauffé.
+
+# n5-g14 | forme | 5 | gram:tai
+? 今度の休みは、海へ（　）です。
++ 行きたい
+- 行くたい = たい suit la base en 〜ます
+- 行ってたい = たい ne suit pas la forme en て
+- 行きたく = Devant です, il faut 〜たい
+= 行きます → 行きたいです. J'aimerais aller à la mer aux prochaines vacances.
+
+# n5-g15 | forme | 5 | gram:ni-iku
+? 友だちと、桜を（　）行きました。
++ 見に
+- 見て = « voir, puis aller » : le but demande に
+- 見るに = に suit la base en 〜ます
+- 見を = を suit un nom
+= Base en 〜ます + に + 行く : aller faire. Je suis allé voir les cerisiers avec un ami.
+
+# n5-g16 | forme | 5 | gram:te-kudasai
+? 図書館の中では、大きい声で（　）ください。
++ 話さないで
+- 話しないで = 話す donne 話さない
+- 話さなくて = Pour une demande, c'est 〜ないで
+- 話すないで = La négation se fait sur 話さ
+= 〜ないでください : ne faites pas. Ne parlez pas fort dans la bibliothèque.
+
+# n5-g17 | forme | 5 | gram:te-iru
+? 私の兄は、東京に（　）。
++ 住んでいます
+- 住みています = 住む donne 住んで
+- 住んであります = Une personne demande います
+- 住むています = Il faut la forme en て
+= 住んでいます : habiter, état qui dure. Mon grand frère habite à Tokyo.
+
+# n5-g18 | forme | 5 | gram:toki
+? 子どもの（　）、よく川で遊びました。
++ とき
+- まえ = « avant l'enfant » n'a pas de sens
+- から = « parce que » demanderait だから, et n'irait pas ici
+- あとで = « après l'enfant » n'a pas de sens
+= Nom + の + とき : à l'époque où. Quand j'étais enfant, je jouais souvent dans la rivière.
+
+# n5-g19 | forme | 5 | gram:amari-zenzen
+? この本は難しくて、（　）分かりません。
++ ぜんぜん
+- とても = va avec une affirmation
+- たくさん = « beaucoup » ne va pas avec 分かりません
+- いつも = « toujours » n'exprime pas le degré
+= ぜんぜん + négation : pas du tout. Ce livre est difficile, je n'y comprends rien.
+
+# n5-g20 | forme | 5 | gram:ageru-morau
+? 私は誕生日に、友だち（　）花をもらいました。
++ に
+- が = L'ami deviendrait celui qui reçoit, mais c'est 私
+- を = marque la chose reçue : 花を
+- で = marque le moyen ou le lieu
+= 人に物をもらう : recevoir de quelqu'un. J'ai reçu des fleurs d'un ami pour mon anniversaire.
+
+# n5-g21 | forme | 5 | gram:nanika-nanimo
+? 今朝は時間がなくて、（　）食べませんでした。
++ 何も
+- 何か = « quelque chose », va avec une affirmation
+- 何が = « quoi », pour une question sur le sujet
+- 何を = « quoi », pour une question
+= 何も + négation : rien. Je n'ai pas eu le temps ce matin, je n'ai rien mangé.
+
+# n5-g22 | ordre | 5 | gram:interrogatifs
+? あの{赤い/かさ/は/だれの}ですか。 | 2
+= À qui est ce parapluie rouge, là-bas ?
+
+# n5-g23 | ordre | 5 | gram:te-kara
+? 私はいつも{朝ご飯/を/食べて/から}学校へ行きます。 | 3
+= Je vais toujours à l'école après avoir pris mon petit déjeuner.
+
+# n5-g24 | ordre | 5 | gram:o
+? 田中さんは{日本語/を/教える/先生}です。 | 3
+= M. Tanaka est un professeur qui enseigne le japonais.
+
+# n5-g25 | ordre | 5 | gram:no-ga
+? 母は{料理/を/する/のが}好きです。 | 3
+= Ma mère aime faire la cuisine.
+
+# n5-g26 | ordre | 5 | gram:ichiban
+? {日本の/食べ物の/中で/何が}いちばん好きですか。 | 3
+= Quel est le plat japonais que vous préférez ?
+
+# n5-g27 | ordre | 5 | gram:kara-cause
+? 昨日は{疲れて/いました/から/早く}寝ました。 | 2
+= J'étais fatigué hier, alors je me suis couché tôt.
+
+# n5-g28 | ordre | 5 | gram:te-kudasai
+? ここで{写真/を/撮らない/で}ください。 | 3
+= Ne prenez pas de photos ici, s'il vous plaît.
+
+# n5-g29 | ordre | 5 | gram:yori-hou
+? このりんごは{あの/りんご/より/甘い}です。 | 3
+= Cette pomme est plus sucrée que celle-là.
+
+# n5-g30 | ordre | 5 | gram:mae-ato
+? いつも、寝る{前に/歯/を/みがき}ます。 | 2
+= Je me brosse toujours les dents avant de dormir.
+
+# n5-l3 | lecture | 5
+texte: ｛私|わたし｝の｛部屋|へや｝には、｛机|つくえ｝とベッドがあります。｛机|つくえ｝の上には、｛時計|とけい｝と｛花|はな｝があります。本は、｛机|つくえ｝の上ではなくて、ベッドの｛横|よこ｝の｛本棚|ほんだな｝にあります。テレビは、ありません。見たいときは、父と母の｛部屋|へや｝で見ます。
+? 本はどこにありますか。
++ ｛本棚|ほんだな｝
+- ｛机|つくえ｝の上 = Il y a une horloge et des fleurs sur le bureau, pas les livres
+- ベッドの上 = L'étagère est à côté du lit : ベッドの横
+- 父と母の｛部屋|へや｝ = C'est là qu'est la télévision
+= ベッドの横の本棚にあります : les livres sont dans l'étagère à côté du lit.
+
+# n5-l4 | lecture | 5
+texte: アンさんへ　｛昨日|きのう｝は、本を｛貸|か｝してくれてありがとうございました。とてもおもしろかったです。今日、学校で｛返|かえ｝したかったですが、アンさんは休みでしたね。｛明日|あした｝、また｛持|も｝って行きます。｛早|はや｝く｛元気|げんき｝になってください。　｛森|もり｝
+? ｛森|もり｝さんは｛明日|あした｝、何をしますか。
++ アンさんに本を｛返|かえ｝します。
+- アンさんに本を｛借|か｝ります。 = Mori l'a déjà emprunté hier
+- アンさんと本を｛買|か｝います。 = Il n'est pas question d'achat
+- アンさんの｛家|いえ｝で休みます。 = C'est Anne qui était absente
+= 明日、また持って行きます : Mori rapportera demain le livre qu'il voulait rendre aujourd'hui.
+
+# n5-l5 | lecture | 5
+texte: ｛私|わたし｝は、｛日曜日|にちようび｝の｛朝|あさ｝、いつもプールへ行きます。でも、｛今週|こんしゅう｝はプールが休みでしたから、｛公園|こうえん｝を｛走|はし｝りました。｛朝|あさ｝の｛公園|こうえん｝は、とても｛静|しず｝かで｛気持|きも｝ちがよかったです。｛来週|らいしゅう｝は、プールで｛泳|およ｝いだあとで、また｛公園|こうえん｝へ行きたいです。
+? ｛今週|こんしゅう｝の｛日曜日|にちようび｝、「｛私|わたし｝」は何をしましたか。
++ ｛公園|こうえん｝を｛走|はし｝りました。
+- プールで｛泳|およ｝ぎました。 = La piscine était fermée : プールが休みでした
+- ｛家|いえ｝で休みました。 = C'est la piscine qui était fermée, l'auteur est sorti
+- プールと｛公園|こうえん｝へ行きました。 = C'est ce qu'il veut faire la semaine prochaine
+= プールが休みでしたから、公園を走りました : il a couru au parc à la place.
+
+# n5-l6 | lecture | 5
+texte: レストラン「さくら」　｛昼|ひる｝は十一時から二時まで、｛夜|よる｝は五時から九時までです。｛昼|ひる｝は、カレーが｛安|やす｝いです。｛土曜日|どようび｝と｛日曜日|にちようび｝は、｛夜|よる｝だけ｛開|あ｝いています。｛水曜日|すいようび｝は休みです。
+? ｛日曜日|にちようび｝の｛昼|ひる｝、このレストランはどうですか。
++ ｛閉|し｝まっています。
+- カレーが｛安|やす｝いです。 = C'est vrai le midi, mais pas le week-end
+- 二時まで｛開|あ｝いています。 = Le week-end, il n'ouvre que le soir
+- 人が｛多|おお｝いです。 = Le texte ne le dit pas
+= 土曜日と日曜日は、夜だけ開いています : le week-end, le restaurant n'ouvre que le soir.
+
+# n5-l7 | lecture | 5
+texte: ｛私|わたし｝の｛家族|かぞく｝は五人です。父と母と、｛姉|あね｝が一人と、｛弟|おとうと｝が一人います。｛姉|あね｝は｛去年|きょねん｝｛結婚|けっこん｝して、今は｛大阪|おおさか｝に｛住|す｝んでいます。ですから、今、｛家|いえ｝にいるのは四人です。｛姉|あね｝は、お｛正月|しょうがつ｝に｛家|いえ｝へ｛帰|かえ｝ります。
+? 今、｛大阪|おおさか｝にいるのは、だれですか。
++ ｛姉|あね｝
+- ｛弟|おとうと｝ = Il habite à la maison
+- 父と母 = Ils habitent à la maison
+- 「｛私|わたし｝」 = L'auteur fait partie des quatre personnes de la maison
+= 姉は去年結婚して、今は大阪に住んでいます : la grande sœur vit à Osaka depuis son mariage.
+
+# n5-l8 | lecture | 5
+texte: ｛先週|せんしゅう｝、｛新|あたら｝しい｛靴|くつ｝を｛買|か｝いました。｛色|いろ｝がきれいで、｛安|やす｝かったです。でも、｛少|すこ｝し小さくて、長い時間｛歩|ある｝くと｛足|あし｝が｛痛|いた｝くなります。｛昨日|きのう｝、｛店|みせ｝へ行きましたが、大きい｛靴|くつ｝はもうありませんでした。それで、この｛靴|くつ｝は｛妹|いもうと｝にあげます。
+? どうして｛靴|くつ｝を｛妹|いもうと｝にあげますか。
++ ｛自分|じぶん｝には小さいですから。
+- 高かったですから。 = Elles étaient bon marché : 安かったです
+- ｛色|いろ｝が｛好|す｝きではありませんから。 = La couleur est jolie : 色がきれいで
+- ｛妹|いもうと｝の｛誕生日|たんじょうび｝ですから。 = Le texte ne parle pas d'anniversaire
+= 少し小さくて… 足が痛くなります : les chaussures sont trop petites, et il n'y a plus la taille au-dessus.
+
+# n5-l9 | lecture | 5
+texte: 学生のみなさんへ　｛来週|らいしゅう｝の｛月曜日|げつようび｝、｛教室|きょうしつ｝の｛掃除|そうじ｝をします。｛朝|あさ｝九時に、二｛階|かい｝の｛教室|きょうしつ｝に来てください。｛掃除|そうじ｝のあとで、みんなで｛昼|ひる｝ご｛飯|はん｝を食べます。｛飲|の｝み｛物|もの｝はありますが、｛食|た｝べ｛物|もの｝は｛自分|じぶん｝で｛持|も｝って来てください。
+? 学生は、何を｛持|も｝って行きますか。
++ ｛食|た｝べ｛物|もの｝
+- ｛飲|の｝み｛物|もの｝ = L'école les fournit : 飲み物はあります
+- ｛食|た｝べ｛物|もの｝と｛飲|の｝み｛物|もの｝ = Seule la nourriture est à apporter
+- 何も｛持|も｝って行きません = On demande d'apporter à manger
+= 食べ物は自分で持って来てください : chacun apporte son repas.
+
+# n5-l10 | lecture | 5
+texte: 今日は｛朝|あさ｝から｛頭|あたま｝が｛痛|いた｝かったです。それで、｛会社|かいしゃ｝に電話をして、｛病院|びょういん｝へ行きました。｛病院|びょういん｝には人がたくさんいて、一時間｛待|ま｝ちました。｛薬|くすり｝をもらって、｛家|いえ｝に｛帰|かえ｝ってから、すぐ｛寝|ね｝ました。｛夜|よる｝には、｛元気|げんき｝になりました。
+? 「｛私|わたし｝」は、｛病院|びょういん｝のあとで何をしましたか。
++ ｛家|いえ｝で｛寝|ね｝ました。
+- ｛会社|かいしゃ｝へ行きました。 = L'auteur a téléphoné au travail pour ne pas y aller
+- ｛会社|かいしゃ｝に電話をしました。 = C'était avant l'hôpital
+- 一時間｛待|ま｝ちました。 = C'était à l'hôpital, avant de recevoir le médicament
+= 家に帰ってから、すぐ寝ました : rentré à la maison, il s'est couché aussitôt.
+
+# n5-l11 | lecture | 5
+texte: ｛私|わたし｝は毎日、電車で大学へ行きます。｛家|いえ｝から｛駅|えき｝まで｛歩|ある｝いて｛十分|じゅっぷん｝、電車に｛乗|の｝って三｛十分|じゅっぷん｝です。｛駅|えき｝から大学までは、バスもありますが、｛近|ちか｝いですから、五｛分|ふん｝｛歩|ある｝きます。電車の中では、いつも｛音楽|おんがく｝を聞いています。
+? 「｛私|わたし｝」は、｛駅|えき｝から大学までどうやって行きますか。
++ ｛歩|ある｝いて行きます。
+- バスで行きます。 = Le bus existe, mais l'auteur ne le prend pas
+- 電車で行きます。 = Le train va jusqu'à la gare
+- ｛自転車|じてんしゃ｝で行きます。 = Le texte ne parle pas de vélo
+= 近いですから、五分歩きます : l'université est proche, il marche cinq minutes.
+
+# n5-l12 | lecture | 5
+texte: 山川さんは、｛私|わたし｝の｛会社|かいしゃ｝の人です。｛背|せ｝が高くて、いつも｛黒|くろ｝い｛眼鏡|めがね｝をかけています。｛髪|かみ｝は｛短|みじか｝いです。前は長かったですが、先月｛切|き｝りました。山川さんはとてもおもしろい人で、みんな山川さんが｛好|す｝きです。
+? 今の山川さんは、どんな人ですか。
++ ｛背|せ｝が高くて、｛髪|かみ｝が｛短|みじか｝い人
+- ｛背|せ｝が高くて、｛髪|かみ｝が長い人 = Ses cheveux étaient longs avant : 先月切りました
+- ｛背|せ｝が｛低|ひく｝くて、｛眼鏡|めがね｝をかけている人 = Yamakawa est grand : 背が高くて
+- ｛髪|かみ｝が｛短|みじか｝くて、｛眼鏡|めがね｝をかけていない人 = Yamakawa porte toujours des lunettes noires
+= Yamakawa est grand, porte des lunettes et a les cheveux courts depuis le mois dernier.
+
+# n5-l13 | lecture | 5
+texte: ｛田中|たなか｝さん　今日の｛晩|ばん｝ご｛飯|はん｝のことですが、｛仕事|しごと｝がまだ｛終|お｝わりません。すみませんが、先に｛店|みせ｝へ行って、食べていてください。｛私|わたし｝は八時ごろ行きます。｛店|みせ｝の｛場所|ばしょ｝が｛分|わ｝からないときは、電話をしてください。　｛中村|なかむら｝
+? ｛田中|たなか｝さんは、このあとどうしますか。
++ 先に｛店|みせ｝で食べます。
+- ｛中村|なかむら｝さんの｛会社|かいしゃ｝で｛待|ま｝ちます。 = Nakamura lui demande d'aller au restaurant
+- 八時に｛店|みせ｝へ行きます。 = C'est l'heure d'arrivée de Nakamura
+- 今日は｛店|みせ｝へ行きません。 = Le dîner a toujours lieu
+= 先に店へ行って、食べていてください : Tanaka doit y aller et commencer sans attendre.
+
+# n5-l14 | lecture | 5
+texte: 日本へ来て、一年になりました。はじめは、日本の｛食|た｝べ｛物|もの｝があまり｛好|す｝きではありませんでした。でも、今は、｛魚|さかな｝も｛野菜|やさい｝も｛大好|だいす｝きです。まだ食べることができないのは、生の｛卵|たまご｝だけです。
+? 今、「｛私|わたし｝」が食べないものは、何ですか。
++ 生の｛卵|たまご｝
+- ｛魚|さかな｝ = Il adore maintenant le poisson
+- ｛野菜|やさい｝ = Il adore maintenant les légumes
+- 日本の｛食|た｝べ｛物|もの｝は｛全部|ぜんぶ｝食べません = C'était un peu vrai au début seulement
+= まだ食べることができないのは、生の卵だけです : seul l'œuf cru lui pose encore problème.
+
+# n5-l15 | lecture | 5
+texte: 今日、｛駅|えき｝の前で｛財布|さいふ｝を｛拾|ひろ｝いました。中には、お金と、｛銀行|ぎんこう｝のカードと、小さい｛写真|しゃしん｝がありました。すぐに｛交番|こうばん｝へ｛持|も｝って行きました。おまわりさんは、「ありがとうございます。｛写真|しゃしん｝の子どもの名前がカードと｛同|おな｝じですから、すぐに｛分|わ｝かるでしょう。」と｛言|い｝いました。
+? 「｛私|わたし｝」は、｛財布|さいふ｝をどうしましたか。
++ ｛交番|こうばん｝へ｛持|も｝って行きました。
+- ｛銀行|ぎんこう｝へ｛持|も｝って行きました。 = Il y avait une carte de banque, mais il est allé au poste de police
+- ｛駅|えき｝の人に｛渡|わた｝しました。 = Le portefeuille était devant la gare, rien de plus
+- ｛自分|じぶん｝の｛家|いえ｝へ｛持|も｝って｛帰|かえ｝りました。 = Il est allé tout de suite au poste de police
+= すぐに交番へ持って行きました : il l'a remis au poste de police.
+
+# n5-l16 | lecture | 5
+texte: ｛私|わたし｝の｛町|まち｝には、大きい川があります。｛夏|なつ｝は、子どもたちが川で｛泳|およ｝いだり、｛魚|さかな｝をとったりします。｛冬|ふゆ｝は、とても｛寒|さむ｝くて、だれも川へ行きません。｛私|わたし｝は｛春|はる｝がいちばん｛好|す｝きです。川の｛近|ちか｝くに、たくさん｛花|はな｝が｛咲|さ｝くからです。
+? 「｛私|わたし｝」は、どうして｛春|はる｝が｛好|す｝きですか。
++ ｛花|はな｝がたくさん｛咲|さ｝きますから。
+- 川で｛泳|およ｝ぐことができますから。 = C'est en été : 夏は…泳いだり
+- ｛魚|さかな｝をとることができますから。 = C'est aussi en été
+- 川にだれもいませんから。 = C'est en hiver
+= 川の近くに、たくさん花が咲くからです : pour les fleurs au bord de la rivière.
+
+# n5-l17 | lecture | 5
+texte: ｛昨日|きのう｝、友だちと｛買|か｝い｛物|もの｝に行きました。｛私|わたし｝はセーターがほしかったですが、いいセーターがありませんでした。友だちは、白いシャツを二｛枚|まい｝｛買|か｝いました。｛私|わたし｝は、何も｛買|か｝いませんでしたが、｛店|みせ｝のとなりの｛喫茶店|きっさてん｝で、おいしいケーキを食べました。
+? 「｛私|わたし｝」は、｛昨日|きのう｝、｛店|みせ｝で何を｛買|か｝いましたか。
++ 何も｛買|か｝いませんでした。
+- セーター = Il en voulait un, mais n'en a pas trouvé
+- 白いシャツ = C'est l'ami qui les a achetées
+- ケーキ = Il l'a mangé au café d'à côté, pas acheté au magasin
+= 私は、何も買いませんでした : il n'a rien acheté.
+
+# n5-l18 | lecture | 5
+texte: ｛来週|らいしゅう｝の｛旅行|りょこう｝のお｛知|し｝らせ　｛土曜日|どようび｝の｛朝|あさ｝八時に、学校の前に｛集|あつ｝まってください。バスで山へ行きます。山は｛寒|さむ｝いですから、｛上着|うわぎ｝を｛持|も｝って来てください。雨の日は、山へ行かないで、｛美術館|びじゅつかん｝へ行きます。時間と｛場所|ばしょ｝は｛同|おな｝じです。
+? 雨の日は、どうしますか。
++ 八時に学校の前に｛集|あつ｝まって、｛美術館|びじゅつかん｝へ行く。
+- 八時に｛美術館|びじゅつかん｝の前に｛集|あつ｝まる。 = Le lieu de rendez-vous ne change pas : 場所は同じ
+- ｛旅行|りょこう｝に行かないで、学校で｛勉強|べんきょう｝する。 = Le voyage a lieu, vers un autre endroit
+- ｛上着|うわぎ｝を｛持|も｝って、山へ行く。 = En cas de pluie, on ne va pas à la montagne
+= 雨の日は… 美術館へ行きます。時間と場所は同じです : même heure, même lieu, mais on va au musée.
+
+# n5-l19 | lecture | 5
+texte: ｛私|わたし｝は｛料理|りょうり｝が｛好|す｝きで、毎日、｛晩|ばん｝ご｛飯|はん｝を｛作|つく｝ります。｛月曜日|げつようび｝から｛金曜日|きんようび｝までは、時間がありませんから、｛簡単|かんたん｝な｛料理|りょうり｝だけです。｛土曜日|どようび｝は、時間がありますから、｛難|むずか｝しい｛料理|りょうり｝を｛作|つく｝ります。｛日曜日|にちようび｝は、｛作|つく｝りません。｛家族|かぞく｝とレストランへ行きます。
+? 「｛私|わたし｝」は、いつ｛難|むずか｝しい｛料理|りょうり｝を｛作|つく｝りますか。
++ ｛土曜日|どようび｝
+- ｛日曜日|にちようび｝ = Ce jour-là, la famille va au restaurant
+- ｛金曜日|きんようび｝ = En semaine, l'auteur fait des plats simples
+- 毎日 = Seul le samedi laisse assez de temps
+= 土曜日は、時間がありますから、難しい料理を作ります : le samedi.
+
+# n5-l20 | lecture | 5
+texte: ｛弟|おとうと｝は今年、小学校に入りました。学校は｛家|いえ｝から｛近|ちか｝いですが、はじめは一人で行くことができませんでした。それで、｛私|わたし｝がいっしょに行きました。今は、となりの｛家|いえ｝の友だちと二人で行っています。｛私|わたし｝は、｛朝|あさ｝、｛少|すこ｝し長く｛寝|ね｝ることができます。
+? ｛弟|おとうと｝は今、だれと学校へ行っていますか。
++ 友だち
+- 「｛私|わたし｝」 = C'était au début : はじめは
+- 一人 = Ils y vont à deux : 二人で
+- お母さん = Le texte ne parle pas de la mère
+= 今は、となりの家の友だちと二人で行っています : avec le voisin, son ami.
+
+# n5-e4 | ecoute | 5
+N: 女の人と男の人が話しています。
+F: すみません。郵便局はどこですか。
+M: 郵便局ですか。この道をまっすぐ行って、二つ目の角を左に曲がってください。
+F: 二つ目の角を左ですね。
+M: はい。銀行のとなりです。
+? ｛郵便局|ゆうびんきょく｝はどこにありますか。
++ 二つ｛目|め｝の｛角|かど｝を左に｛曲|ま｝がって、｛銀行|ぎんこう｝のとなり
+- 二つ｛目|め｝の｛角|かど｝を右に｛曲|ま｝がって、｛銀行|ぎんこう｝のとなり = Il faut tourner à gauche
+- 一つ｛目|め｝の｛角|かど｝を左に｛曲|ま｝がって、｛銀行|ぎんこう｝の前 = C'est au deuxième coin de rue
+- この｛道|みち｝をまっすぐ行って、｛銀行|ぎんこう｝の前 = Il faut tourner, et la poste est à côté de la banque
+= 二つ目の角を左… 銀行のとなりです : au deuxième coin à gauche, à côté de la banque.
+
+# n5-e5 | ecoute | 5
+N: 学校で、先生が話しています。
+F: 皆さん、明日はテストです。テストは十時からですが、九時四十五分に教室に入ってください。鉛筆と消しゴムを持って来てください。辞書は使いませんから、いりません。
+? 学生は、｛明日|あした｝、何を｛持|も｝って行きますか。
++ ｛鉛筆|えんぴつ｝と｛消|け｝しゴム
+- ｛鉛筆|えんぴつ｝と｛辞書|じしょ｝ = Le dictionnaire ne sert pas : いりません
+- ｛消|け｝しゴムと｛辞書|じしょ｝ = Le dictionnaire ne sert pas, et il faut un crayon
+- ｛鉛筆|えんぴつ｝だけ = Il faut aussi une gomme
+= 鉛筆と消しゴムを持って来てください : un crayon et une gomme, sans dictionnaire.
+
+# n5-e6 | ecoute | 5
+N: 男の人と女の人が話しています。
+M: 山田さんは、兄弟がいますか。
+F: はい、兄が一人と妹が二人います。
+M: いいですね。私は姉が一人だけです。
+? 女の人は、何人｛兄弟|きょうだい｝ですか。
++ 四人
+- 三人 = Il faut compter la femme elle-même avec son frère et ses deux sœurs
+- 二人 = C'est le cas de l'homme, avec sa sœur
+- 一人 = Elle a un frère et deux sœurs
+= Un grand frère, deux petites sœurs et elle : 四人兄弟, une fratrie de quatre.
+
+# n5-e7 | ecoute | 5
+N: 喫茶店で、男の人と女の人が話しています。
+M: 何を飲みますか。コーヒーですか。
+F: コーヒーは今朝飲みましたから、紅茶にします。
+M: じゃあ、私も同じのをお願いします。あ、ケーキも一つください。
+F: 私はケーキはいいです。
+? 男の人は、何を｛頼|たの｝みますか。
++ ｛紅茶|こうちゃ｝とケーキ
+- コーヒーとケーキ = Il prend la même boisson que la femme : 同じの
+- ｛紅茶|こうちゃ｝だけ = Il ajoute un gâteau
+- コーヒーだけ = Personne ne prend de café
+= 私も同じのを : du thé, comme elle, et un gâteau pour lui.
+
+# n5-e8 | ecoute | 5
+N: 女の人が、男の人に電話をしています。
+F: もしもし、田中さん、今どこですか。
+M: すみません、まだ電車の中です。あと十分で駅に着きます。
+F: 分かりました。私は駅の前の本屋にいます。
+M: じゃあ、本屋へ行きますね。
+? 女の人は、今、どこにいますか。
++ ｛本屋|ほんや｝
+- 電車の中 = C'est l'homme qui est dans le train
+- ｛駅|えき｝の中 = Elle est devant la gare, dans une librairie
+- ｛自分|じぶん｝の｛家|いえ｝ = Elle attend déjà près de la gare
+= 私は駅の前の本屋にいます : elle est à la librairie devant la gare.
+
+# n5-e9 | ecoute | 5
+N: 男の人と女の人が話しています。
+M: 旅行はどうでしたか。
+F: 楽しかったです。食べ物もおいしかったですよ。
+M: 天気は？
+F: それが、三日間ずっと雨で、海へ行くことができませんでした。
+M: それは残念でしたね。
+? 女の人の｛旅行|りょこう｝は、どうでしたか。
++ ｛楽|たの｝しかったですが、天気が｛悪|わる｝かったです。
+- 天気がよくて、｛楽|たの｝しかったです。 = Il a plu pendant trois jours
+- ｛食|た｝べ｛物|もの｝がおいしくなかったです。 = Elle dit le contraire : おいしかった
+- ｛海|うみ｝がとてもきれいでした。 = Elle n'a pas pu y aller
+= 楽しかったです… 三日間ずっと雨 : un voyage agréable, mais sous la pluie.
+
+# n5-e10 | ecoute | 5
+N: 店で、男の人が話しています。
+M: すみません、そのシャツはいくらですか。
+F: この白いのは三千円、青いのは二千円です。
+M: うーん、白いほうがいいですね。じゃあ、それを二枚ください。
+F: はい、ありがとうございます。
+? 男の人は、いくら｛払|はら｝いますか。
++ 六千円
+- 三千円 = C'est le prix d'une seule chemise blanche
+- 四千円 = C'est le prix de deux chemises bleues
+- 五千円 = Ce serait une blanche et une bleue
+= Deux chemises blanches à 3 000 yens : 6 000 yens.
+
+# n5-e11 | ecoute | 5
+N: 女の人と男の人が話しています。
+F: 今日は暑いですね。窓を開けましょうか。
+M: 外がうるさいですから、窓はちょっと。エアコンをつけてください。
+F: はい、分かりました。
+? 女の人は、このあと何をしますか。
++ エアコンをつけます。
+- ｛窓|まど｝を｛開|あ｝けます。 = L'homme ne veut pas, à cause du bruit : 窓はちょっと
+- ｛窓|まど｝を｛閉|し｝めます。 = La fenêtre est déjà fermée
+- 外へ出ます。 = Dehors, il y a du bruit, et personne ne propose de sortir
+= エアコンをつけてください — はい : elle va allumer la climatisation.
+
+# n5-e12 | ecoute | 5
+N: 男の人と女の人が話しています。
+M: リーさんの誕生日はいつですか。
+F: 七月四日です。
+M: へえ、私は七月八日です。近いですね。
+F: そうですね。じゃあ、七日の日曜日に、いっしょにパーティーをしませんか。
+M: いいですね。
+? パーティーはいつですか。
++ 七月七日
+- 七月四日 = C'est l'anniversaire de la femme
+- 七月八日 = C'est l'anniversaire de l'homme
+- 四月七日 = On est en juillet, pas en avril
+= 七日（なのか）の日曜日に : la fête est le dimanche 7, entre les deux anniversaires.
+
+# n5-e13 | ecoute | 5
+N: 女の人が話しています。
+F: 私は毎朝、七時に家を出て、八時の電車に乗っていました。でも、先月、会社の近くに引っ越しましたから、今は歩いて会社へ行きます。朝、ゆっくりコーヒーを飲むことができて、うれしいです。
+? 女の人は、今、どうやって｛会社|かいしゃ｝へ行きますか。
++ ｛歩|ある｝いて行きます。
+- 電車で行きます。 = C'était avant le déménagement
+- バスで行きます。 = Elle ne parle pas de bus
+- 車で行きます。 = Elle ne parle pas de voiture
+= 今は歩いて会社へ行きます : elle y va à pied depuis qu'elle habite à côté.
+
+# n5-e14 | ecoute | 5
+N: 男の人と女の人が、写真を見ながら話しています。
+M: この人が田中さんですか。
+F: いいえ、帽子をかぶっている人は、私の兄です。田中さんは、その右の、眼鏡をかけている人です。
+M: ああ、この背の高い人ですね。
+? ｛田中|たなか｝さんは、どの人ですか。
++ ｛眼鏡|めがね｝をかけている、｛背|せ｝の高い人
+- ｛帽子|ぼうし｝をかぶっている、｛背|せ｝の高い人 = L'homme au chapeau est le frère de la femme
+- ｛眼鏡|めがね｝をかけている、｛背|せ｝の｛低|ひく｝い人 = M. Tanaka est grand
+- ｛帽子|ぼうし｝をかぶって、｛眼鏡|めがね｝をかけている人 = Le chapeau, c'est le frère
+= その右の、眼鏡をかけている人 : à droite du frère, avec des lunettes, et grand.
+
+# n5-e15 | ecoute | 5
+N: 女の人と男の人が話しています。
+F: 今晩、いっしょにご飯を食べませんか。
+M: すみません、今晩はアルバイトがあります。明日はどうですか。
+F: 明日は、私が友だちと会います。あさっては？
+M: あさってなら、大丈夫です。
+? 二人は、いつご｛飯|はん｝を食べますか。
++ あさって
+- ｛今晩|こんばん｝ = L'homme travaille ce soir
+- ｛明日|あした｝ = La femme voit un ami demain
+- ｛来週|らいしゅう｝ = Personne ne propose la semaine prochaine
+= あさってなら、大丈夫です : ils dînent après-demain.
+
+# n5-e16 | ecoute | 5
+N: 病院で、医者が話しています。
+M: この白い薬は、朝と晩、ご飯のあとに飲んでください。赤い薬は、寝る前に一つ飲んでください。昼は、何も飲まなくていいです。
+? ｛赤|あか｝い｛薬|くすり｝は、いつ｛飲|の｝みますか。
++ ｛寝|ね｝る前
+- ｛朝|あさ｝と｛晩|ばん｝のご｛飯|はん｝のあと = C'est le médicament blanc
+- ｛昼|ひる｝ご｛飯|はん｝のあと = Rien à prendre le midi
+- ｛朝|あさ｝｛起|お｝きたとき = Le médecin n'en parle pas
+= 赤い薬は、寝る前に一つ : le rouge, un comprimé avant de dormir.
+
+# n5-e17 | ecoute | 5
+N: 男の人と女の人が話しています。
+M: その本、おもしろいですか。
+F: ええ、とても。でも、漢字が多くて、読むのに時間がかかります。
+M: じゃあ、難しいんですね。
+F: いいえ、話は簡単ですよ。
+? 女の人は、この本はどうだと｛言|い｝っていますか。
++ おもしろいですが、｛漢字|かんじ｝が｛多|おお｝いです。
+- おもしろいですが、話が｛難|むずか｝しいです。 = L'histoire est simple : 話は簡単ですよ
+- ｛漢字|かんじ｝が｛少|すく｝なくて、読みやすいです。 = Il y a beaucoup de kanji
+- ｛簡単|かんたん｝ですが、おもしろくないです。 = Elle la trouve très intéressante
+= とても（おもしろい）… 漢字が多くて : intéressant, mais avec beaucoup de kanji.
+
+# n5-e18 | ecoute | 5
+N: 学校で、女の学生と男の学生が話しています。
+F: 週末は何をしましたか。
+M: 土曜日は、部屋の掃除と洗濯をしました。日曜日は、友だちとテニスをしたあと、映画を見ました。
+F: 忙しかったですね。私はずっと家にいました。
+? 男の学生は、｛日曜日|にちようび｝に何をしましたか。
++ テニスをして、｛映画|えいが｝を見ました。
+- ｛掃除|そうじ｝と｛洗濯|せんたく｝をしました。 = C'était samedi
+- ｛掃除|そうじ｝をして、｛映画|えいが｝を見ました。 = Le ménage, c'était samedi
+- ずっと｛家|いえ｝にいました。 = C'est la fille qui est restée chez elle
+= 日曜日は、友だちとテニスをしたあと、映画を見ました : tennis, puis cinéma.
+
+# n5-e19 | ecoute | 5
+N: 駅で、女の人と駅の人が話しています。
+F: すみません、京都へ行く電車は何番ですか。
+M: 京都は、三番線です。次の電車は十時十分ですね。
+F: 今、十時ですから、あと十分ですね。
+M: はい。でも、それは少し遅い電車です。十時二十分のほうが、早く着きますよ。
+F: じゃあ、そちらに乗ります。
+? 女の人は、何時の電車に｛乗|の｝りますか。
++ 十時二十｛分|ふん｝
+- 十時十｛分|ぷん｝ = Ce train est plus lent, elle change d'avis
+- 十時 = C'est l'heure qu'il est
+- 三時十｛分|ぷん｝ = Trois, c'est le numéro du quai
+= 十時二十分のほうが、早く着きますよ — じゃあ、そちらに : elle prend celui de 10 h 20.
+
+# n5-e20 | ecoute | 5
+N: 男の人と女の人が話しています。
+M: 寒いですね。その上着、暖かそうですね。
+F: ええ、母にもらいました。
+M: お母さんが作ったんですか。
+F: いいえ、デパートで買ってくれました。
+? 女の人は、｛上着|うわぎ｝をどうしましたか。
++ お母さんにもらいました。
+- ｛自分|じぶん｝で｛買|か｝いました。 = C'est sa mère qui l'a acheté
+- お母さんが｛作|つく｝りました。 = Il vient d'un grand magasin
+- お母さんに｛借|か｝りました。 = Sa mère le lui a offert
+= 母にもらいました… デパートで買ってくれました : sa mère le lui a acheté.
+
+# n5-e21 | ecoute | 5
+N: 家で、お母さんと男の子が話しています。
+F: 出かける前に、宿題をしなさい。
+M: もうしたよ。部屋の掃除もした。
+F: あら、早いわね。じゃあ、この手紙を出してきて。
+M: うん、分かった。行ってきます。
+? 男の子は、このあと何をしますか。
++ ｛手紙|てがみ｝を出します。
+- ｛宿題|しゅくだい｝をします。 = Il l'a déjà fait : もうした
+- ｛部屋|へや｝の｛掃除|そうじ｝をします。 = Il l'a déjà fait aussi
+- ｛手紙|てがみ｝を書きます。 = La lettre est prête, il faut l'envoyer
+= この手紙を出してきて — うん : il va poster la lettre.
+
+# n5-e22 | ecoute | 5
+N: 女の人と男の人が話しています。
+F: 田中さんは、どんなスポーツをしますか。
+M: 前はよくテニスをしましたが、今は時間がなくて、しません。
+F: そうですか。じゃあ、今は何もしていませんか。
+M: いいえ、毎朝、犬と走っています。
+? 男の人は、今、何をしていますか。
++ ｛毎朝|まいあさ｝、｛走|はし｝っています。
+- ｛毎朝|まいあさ｝、テニスをしています。 = Il jouait au tennis avant
+- スポーツは何もしていません。 = Il répond いいえ
+- ときどき｛泳|およ｝いでいます。 = Personne ne parle de natation
+= 毎朝、犬と走っています : il court tous les matins avec son chien.
+
+# n5-e23 | ecoute | 5
+N: 男の人と女の人が話しています。
+M: すみません、ここに座ってもいいですか。
+F: あ、そこは友だちが座ります。今、飲み物を買いに行っています。
+M: そうですか。じゃあ、あちらの席はどうですか。
+F: あちらは、だれもいませんよ。
+? 男の人は、どうしますか。
++ ほかの｛席|せき｝に｛座|すわ｝ります。
+- 女の人のとなりに｛座|すわ｝ります。 = Cette place est prise par l'amie
+- ｛飲|の｝み｛物|もの｝を｛買|か｝いに行きます。 = C'est l'amie qui y est allée
+- ｛立|た｝って｛待|ま｝ちます。 = Il y a une place libre plus loin
+= あちらは、だれもいませんよ : l'autre place est libre, il s'y assoit.
+
+# n5-e24 | ecoute | 5
+N: 女の人が、町について話しています。
+F: 私の町は、とても静かで、きれいなところです。店は少ないですが、大きい公園と新しい図書館があります。駅が遠いですから、みんな車を使います。
+? 女の人の｛町|まち｝は、どんなところですか。
++ ｛静|しず｝かで、｛店|みせ｝が｛少|すく｝ないところ
+- にぎやかで、｛店|みせ｝が｛多|おお｝いところ = Elle dit 静か et 店は少ない
+- ｛駅|えき｝が｛近|ちか｝くて、｛便利|べんり｝なところ = La gare est loin
+- きれいですが、｛公園|こうえん｝がないところ = Il y a un grand parc
+= とても静かで… 店は少ない : une ville calme avec peu de magasins.
+
+# n5-e25 | ecoute | 5
+N: 男の人と女の人が話しています。
+M: 明日、何時に来ますか。
+F: 会議は一時からですね。じゃあ、十二時半に来ます。
+M: 会議の前に、いっしょに昼ご飯を食べませんか。
+F: いいですね。じゃあ、十二時に来ます。
+? 女の人は、｛明日|あした｝、何時に来ますか。
++ 十二時
+- 十二時半 = C'était sa première idée
+- 一時 = C'est l'heure de la réunion
+- 十一時半 = Personne ne propose cette heure
+= じゃあ、十二時に来ます : elle vient plus tôt pour déjeuner.
+
+# n5-e26 | ecoute | 5
+N: 女の人と男の人が話しています。
+F: 私のかばんを知りませんか。さっき、机の上に置きましたが。
+M: 机の上？ありませんね。あ、いすの下にありますよ。
+F: それは、山田さんのです。私のは、もっと小さいです。
+M: じゃあ、ドアの横のは？
+F: あ、それです。ありがとうございます。
+? 女の人のかばんは、どこにありましたか。
++ ドアの｛横|よこ｝
+- ｛机|つくえ｝の上 = Elle pensait l'avoir mis là
+- いすの下 = Celui-là est à Yamada
+- ｛机|つくえ｝の下 = Personne ne parle de cet endroit
+= ドアの横のは？ — あ、それです : son sac est à côté de la porte.
+
+# n5-e27 | ecoute | 5
+N: 男の人と女の人が話しています。
+M: お茶をもう一杯、いかがですか。
+F: いいえ、もうけっこうです。そろそろ帰ります。
+M: え、もう帰りますか。まだ八時ですよ。
+F: 明日の朝、早いですから。
+? 女の人は、どうして｛帰|かえ｝りますか。
++ ｛明日|あした｝、｛早|はや｝く｛起|お｝きますから。
+- お｛茶|ちゃ｝が｛好|す｝きではありませんから。 = Elle a déjà bu du thé, elle n'en veut simplement plus
+- もう｛夜|よる｝｛遅|おそ｝いですから。 = Il n'est que huit heures
+- ｛今晩|こんばん｝、｛仕事|しごと｝がありますから。 = Elle parle de demain matin
+= 明日の朝、早いですから : elle commence tôt demain.
+
+# n5-e28 | ecoute | 5
+N: 電車の中で、女の人と男の人が話しています。
+F: 日本語が上手ですね。どのぐらい勉強しましたか。
+M: 国で半年、日本へ来てから一年勉強しました。
+F: 学校で習いましたか。
+M: 国では学校で習いました。日本では、友だちと話して覚えました。
+? 男の人は、日本でどうやって日本語を｛勉強|べんきょう｝しましたか。
++ 友だちと話しました。
+- 学校で｛習|なら｝いました。 = C'était dans son pays
+- 本を読みました。 = Il ne parle pas de livres
+- テレビを見ました。 = Il ne parle pas de télévision
+= 日本では、友だちと話して覚えました : en parlant avec des amis.
+
+# n5-e29 | ecoute | 5
+N: 花屋で、男の人と店の人が話しています。
+M: 花をください。母の誕生日なんです。
+F: この赤い花はどうですか。
+M: 赤は、あまり好きではないんです。黄色いのはありますか。
+F: 黄色は、今日はもうありません。白いのなら、ありますが。
+M: じゃあ、それを十本ください。
+? 男の人は、どんな｛花|はな｝を｛買|か｝いますか。
++ 白い｛花|はな｝
+- ｛赤|あか｝い｛花|はな｝ = Sa mère n'aime pas beaucoup le rouge
+- ｛黄色|きいろ｝い｛花|はな｝ = Il n'y en a plus aujourd'hui
+- 白い｛花|はな｝と｛黄色|きいろ｝い｛花|はな｝ = Il ne prend que des blanches
+= 白いのなら、ありますが — じゃあ、それを : dix fleurs blanches.
+
+# n5-e30 | ecoute | 5
+N: 学校で、男の学生と女の学生が話しています。
+M: 辞書を貸してくれませんか。家に忘れました。
+F: すみません、今、私も使っています。山田さんに聞いてください。
+M: 山田さんは、今日休みです。
+F: じゃあ、先生に借りてください。二冊持っていますよ。
+M: そうですね。そうします。
+? 男の学生は、だれに｛辞書|じしょ｝を｛借|か｝りますか。
++ 先生
+- 女の学生 = Elle se sert du sien
+- ｛山田|やまだ｝さん = Yamada est absent aujourd'hui
+- だれにも｛借|か｝りません = Il va demander au professeur
+= 先生に借りてください — そうします : il va l'emprunter au professeur.

@@ -63,6 +63,7 @@ for q in questions:
     if q["type"] in ECOUTE:
         if not (D / "audio" / f"{q['audio']}.mp3").is_file(): erreurs.append(f"{i} : audio absent")
         elif sons.get(q["audio"]) != empreinte(q): erreurs.append(f"{i} : audio à refaire, le texte a changé")
+    if q["type"] in {"lecture", "ecoute"} and set(re.findall(r"[㐀-鿿]", re.sub(r"｛.+?｝", "", q.get("texte", "") + q["phrase"] + "".join(q["choix"])))) - {k for k, f in kanji.items() if f["niveau"] >= q["niveau"]}: erreurs.append(f"{i} : kanji sans lecture")
     if q["type"] in LECTURE | {"texte_trous"} and not q.get("texte"): erreurs.append(f"{i} : texte à lire absent")
     if q["type"] in ORAUX | {"ecoute_generale"} and sorted(q["ordre"]) != list(range(nb)): erreurs.append(f"{i} : ordre des choix invalide")
     if (q["type"] == "ecoute_expression") != bool(q.get("situation")): erreurs.append(f"{i} : situation absente ou de trop")
@@ -79,11 +80,16 @@ for q in questions:
 for n, types in MINIMUM.items():
     volumes = collections.Counter(q["type"] for q in questions if not q.get("test") and q["niveau"] == n)
     erreurs += [f"{t} : {volumes[t]} questions N{n} au lieu de 15" for t in sorted(types) if volumes[t] < 15]
-# Répartition prévue pour le test : par niveau, 4 vocabulaire et kanji, 3 grammaire, 2 lecture, 3 écoute.
-PARTIE = {"lecture_kanji": "v", "orthographe": "v", "contexte": "v", "paraphrase": "v", "forme": "g", "ordre": "g", "lecture": "l", "ecoute": "e"}
+# Réserve du test de niveau : de quoi tirer dix tests différents. Un test est décrit par TEST dans site/src/logique/questions.ts.
+TEST = {"lecture_kanji": 1, "orthographe": 1, "contexte": 1, "paraphrase": 1, "forme": 2, "ordre": 1, "lecture": 2, "ecoute": 3}
 for n in (5, 4, 3):
-    c = collections.Counter(PARTIE[q["type"]] for q in questions if q.get("test") and q["niveau"] == n)
-    if c != {"v": 4, "g": 3, "l": 2, "e": 3}: erreurs.append(f"test N{n} : répartition {dict(c)}")
+    c = collections.Counter(q["type"] for q in questions if q.get("test") and q["niveau"] == n)
+    if c != {t: 10 * nb for t, nb in TEST.items()}: erreurs.append(f"test N{n} : répartition {dict(c)}")
+for champ in ("phrase", "texte"):
+    vues = collections.Counter((q.get("texte", ""), q["phrase"]) if champ == "phrase" else q["texte"] for q in questions if q.get("test") and (champ == "phrase" or q.get("texte")) and q["type"] != "ecoute")
+    erreurs += [f"test : {champ} en double, {x}" for x, nb in vues.items() if nb > 1]
+entrainement = {q["phrase"] for q in questions if not q.get("test")}
+erreurs += [f"{q['id']} : phrase déjà vue à l'entraînement" for q in questions if q.get("test") and q["type"] not in ("lecture", "ecoute") and q["phrase"] in entrainement]
 # Leçons : chaque kanji une seule fois, avec son tracé et des mots qui existent.
 appris = [f["kanji"] for l in lecons for f in l["kanji"]]
 erreurs += [f"leçon {i} : en double" for i, n in collections.Counter(l["id"] for l in lecons).items() if n > 1]

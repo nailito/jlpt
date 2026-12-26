@@ -51,21 +51,21 @@
 = On n'a pas le temps aujourd'hui, allons-y en taxi.
 
 # n5-l1 | lecture | 5
-texte: 私は先週の土曜日、友だちと海へ行きました。朝は天気がよかったですが、昼から雨が降りました。それで、海の近くのレストランで昼ご飯を食べて、早く帰りました。日曜日はどこへも行きませんでした。家で宿題をしました。
-? 土曜日の午後、天気はどうでしたか。
+texte: ｛私|わたし｝は｛先週|せんしゅう｝の｛土曜日|どようび｝、友だちと｛海|うみ｝へ行きました。｛朝|あさ｝は天気がよかったですが、｛昼|ひる｝から雨が｛降|ふ｝りました。それで、｛海|うみ｝の｛近|ちか｝くのレストランで｛昼|ひる｝ご｛飯|はん｝を食べて、｛早|はや｝く｛帰|かえ｝りました。｛日曜日|にちようび｝はどこへも行きませんでした。｛家|いえ｝で｛宿題|しゅくだい｝をしました。
+? ｛土曜日|どようび｝の午後、天気はどうでしたか。
 + 雨でした。
 - よかったです。 = C'était le temps du matin : 朝は天気がよかった
-- 雪でした。 = Le texte ne parle pas de neige
+- ｛雪|ゆき｝でした。 = Le texte ne parle pas de neige
 - くもりでした。 = Le texte ne parle pas de nuages
 = 昼から雨が降りました : la pluie est tombée à partir de midi.
 
 # n5-l2 | lecture | 5
-texte: 山田さんへ　明日のパーティーは六時からです。私は飲み物を買って行きます。山田さんは果物をお願いします。ケーキは田中さんが作ります。五時半に駅で会いましょう。　リー
-? 山田さんは何を持って行きますか。
-+ 果物
-- 飲み物 = C'est Lee qui les achète
+texte: ｛山田|やまだ｝さんへ　｛明日|あした｝のパーティーは六時からです。｛私|わたし｝は｛飲|の｝み｛物|もの｝を｛買|か｝って行きます。｛山田|やまだ｝さんは｛果物|くだもの｝をお｛願|ねが｝いします。ケーキは｛田中|たなか｝さんが｛作|つく｝ります。五時半に｛駅|えき｝で｛会|あ｝いましょう。　リー
+? ｛山田|やまだ｝さんは何を｛持|も｝って行きますか。
++ ｛果物|くだもの｝
+- ｛飲|の｝み｛物|もの｝ = C'est Lee qui les achète
 - ケーキ = C'est Tanaka qui le prépare
-- 何も持って行きません = Lee demande des fruits à Yamada
+- 何も｛持|も｝って行きません = Lee demande des fruits à Yamada
 = 山田さんは果物をお願いします : Lee demande à Yamada d'apporter des fruits.
 
 # n5-e1 | ecoute | 5
@@ -76,11 +76,11 @@ F: じゃあ、三時に駅で会いましょうか。
 M: 駅から映画館まで、十分かかりますよ。二時半に会いませんか。
 F: はい、そうしましょう。
 N: 二人は、何時に会いますか。
-? 二人は、何時に会いますか。
+? 二人は、何時に｛会|あ｝いますか。
 + 二時半
 - 三時 = C'est l'heure du film, et la première proposition, refusée ensuite
 - 二時 = Personne ne propose deux heures
-- 三時十分 = Dix minutes, c'est le trajet entre la gare et le cinéma
+- 三時十｛分|ぷん｝ = Dix minutes, c'est le trajet entre la gare et le cinéma
 = L'homme propose 二時半, car il faut dix minutes de la gare au cinéma. La femme accepte.
 
 # n5-e2 | ecoute | 5
@@ -90,10 +90,10 @@ M: はい。バナナもおいしいですよ。
 F: バナナはうちにありますから、けっこうです。あ、牛乳を一本ください。
 M: はい、ありがとうございます。
 N: 女の人は、何を買いますか。
-? 女の人は、何を買いますか。
-+ りんごと牛乳
+? 女の人は、何を｛買|か｝いますか。
++ りんごと｛牛乳|ぎゅうにゅう｝
 - りんごとバナナ = Elle refuse les bananes, elle en a chez elle
-- バナナと牛乳 = Elle refuse les bananes, elle en a chez elle
+- バナナと｛牛乳|ぎゅうにゅう｝ = Elle refuse les bananes, elle en a chez elle
 - りんごだけ = Elle ajoute une bouteille de lait à la fin
 = けっこうです est ici un refus poli : pas de bananes. Elle prend trois pommes et une bouteille de lait.
 
@@ -103,11 +103,11 @@ F: 昨日は日曜日でしたね。どこかへ行きましたか。
 M: 海へ行きたかったですが、雨でしたから、うちで本を読みました。
 F: そうですか。私は友だちと買い物に行きました。
 N: 男の人は、昨日、何をしましたか。
-? 男の人は、昨日、何をしましたか。
+? 男の人は、｛昨日|きのう｝、何をしましたか。
 + うちで本を読みました。
-- 海へ行きました。 = Il voulait y aller, mais il pleuvait
-- 買い物に行きました。 = C'est la femme qui a fait des achats
-- 友だちに会いました。 = C'est la femme qui a vu un ami
+- ｛海|うみ｝へ行きました。 = Il voulait y aller, mais il pleuvait
+- ｛買|か｝い｛物|もの｝に行きました。 = C'est la femme qui a fait des achats
+- 友だちに｛会|あ｝いました。 = C'est la femme qui a vu un ami
 = 行きたかったですが : il voulait aller à la mer, mais il a lu chez lui à cause de la pluie.
 
 # n4-v1 | lecture_kanji | 4 | 運転|うんてん
@@ -163,18 +163,18 @@ N: 男の人は、昨日、何をしましたか。
 = Je note le rendez-vous dans mon agenda pour ne pas l'oublier.
 
 # n4-l1 | lecture | 4
-texte: 図書館を利用する方へ　本は一人十冊まで、二週間借りることができます。雑誌と辞書は借りられませんから、図書館の中で読んでください。返す日に遅れると、その後一週間、新しい本が借りられません。図書館が閉まっているときは、入口の前の箱に本を入れてください。
+texte: 図書館を｛利用|りよう｝する方へ　本は一人十｛冊|さつ｝まで、二週間借りることができます。｛雑誌|ざっし｝と｛辞書|じしょ｝は借りられませんから、図書館の中で読んでください。｛返|かえ｝す日に｛遅|おく｝れると、その後一週間、新しい本が借りられません。図書館が｛閉|し｝まっているときは、入口の前の｛箱|はこ｝に本を入れてください。
 ? この図書館について、正しいものはどれですか。
-+ 閉まっているときでも、本を返すことができる。
-- 雑誌は二週間借りることができる。 = Les revues ne s'empruntent pas : 雑誌と辞書は借りられません
-- 一度に借りられる本は二冊までだ。 = La limite est de dix livres : 十冊まで
-- 本を返すのが遅れると、お金を払わなければならない。 = On ne peut plus emprunter pendant une semaine, il n'est pas question d'argent
++ ｛閉|し｝まっているときでも、本を｛返|かえ｝すことができる。
+- ｛雑誌|ざっし｝は二週間借りることができる。 = Les revues ne s'empruntent pas : 雑誌と辞書は借りられません
+- 一度に借りられる本は二｛冊|さつ｝までだ。 = La limite est de dix livres : 十冊まで
+- 本を｛返|かえ｝すのが｛遅|おく｝れると、お金を｛払|はら｝わなければならない。 = On ne peut plus emprunter pendant une semaine, il n'est pas question d'argent
 = 閉まっているときは、箱に本を入れてください : on rend les livres dans la boîte quand c'est fermé.
 
 # n4-l2 | lecture | 4
-texte: 私は去年の春、日本へ来ました。初めは、近所の人に会っても、何を話したらいいか分からなくて、いつも急いで家に入っていました。ある日、となりのおばあさんが「今日は暑いですね」と話しかけてくれました。私は「そうですね、暑いですね」と答えただけでしたが、おばあさんはうれしそうに笑いました。難しいことを話さなくてもいいのだと分かって、それからは、私から天気の話をするようにしています。
-? 「私」は、どうして自分から天気の話をするようになりましたか。
-+ 簡単な会話でもいいと分かったから
+texte: 私は去年の春、日本へ来ました。｛初|はじ｝めは、｛近所|きんじょ｝の人に会っても、何を話したらいいか｛分|わ｝からなくて、いつも急いで家に入っていました。ある日、となりのおばあさんが「今日は｛暑|あつ｝いですね」と話しかけてくれました。私は「そうですね、｛暑|あつ｝いですね」と答えただけでしたが、おばあさんはうれしそうに｛笑|わら｝いました。｛難|むずか｝しいことを話さなくてもいいのだと｛分|わ｝かって、それからは、私から天気の話をするようにしています。
+? 「私」は、どうして｛自分|じぶん｝から天気の話をするようになりましたか。
++ ｛簡単|かんたん｝な会話でもいいと｛分|わ｝かったから
 - おばあさんに天気について聞かれたから = Elle a seulement dit qu'il faisait chaud, sans rien demander
 - 天気のことをよく知っているから = Le texte ne le dit pas
 - 日本語が上手になったから = Ce n'est pas la raison donnée
@@ -190,10 +190,10 @@ M: じゃあ、その前に部長に電話して、時間を伝えてくれま�
 F: 分かりました。すぐします。
 N: 女の人は、このあとまず、何をしますか。
 ? 女の人は、このあとまず、何をしますか。
-+ 部長に電話をする
-- いすを並べる = Elle le fera après l'appel : その前に電話
-- 資料をコピーする = C'est déjà fait depuis hier
-- 会議に出る = La réunion est à deux heures, plus tard
++ ｛部長|ぶちょう｝に電話をする
+- いすを｛並|なら｝べる = Elle le fera après l'appel : その前に電話
+- ｛資料|しりょう｝をコピーする = C'est déjà fait depuis hier
+- ｛会議|かいぎ｝に出る = La réunion est à deux heures, plus tard
 = その前に部長に電話して : avant d'installer les chaises, elle doit appeler le chef de service.
 
 # n4-e2 | ecoute | 4
@@ -205,21 +205,21 @@ M: ううん、仕事は休みなんだけど、国から両親が来るから�
 F: そうか。残念だけど、しかたがないね。
 N: 男の人は、どうしてパーティーに行きませんか。
 ? 男の人は、どうしてパーティーに行きませんか。
-+ 両親を迎えに行くから
++ ｛両親|りょうしん｝を｛迎|むか｝えに行くから
 - 仕事があるから = Il ne travaille pas : 仕事は休み
 - 国へ帰るから = Ce sont ses parents qui viennent de son pays
-- パーティーが好きではないから = Il dit qu'il voulait y aller : 行きたいんだけど
+- パーティーが｛好|す｝きではないから = Il dit qu'il voulait y aller : 行きたいんだけど
 = 両親が来るから、空港まで迎えに行く : il va chercher ses parents à l'aéroport.
 
 # n4-e3 | ecoute | 4
 N: 駅で、放送を聞いています。大阪へ行く人は、どうしますか。
 F: お客様にお知らせします。三番線の、大阪行きの電車は、事故のため、止まっております。大阪へいらっしゃるお客様は、駅前から出るバスをご利用ください。切符は、そのままお使いになれます。地下鉄は動いておりますが、大阪へは行きません。
 N: 大阪へ行く人は、どうしますか。
-? 大阪へ行く人は、どうしますか。
-+ 駅前からバスに乗る
-- 三番線で電車を待つ = Ce train est arrêté à cause d'un accident
-- 地下鉄に乗る = Le métro roule, mais ne va pas à Osaka
-- 新しい切符を買う = Le billet reste valable : そのままお使いになれます
+? ｛大阪|おおさか｝へ行く人は、どうしますか。
++ 駅前からバスに｛乗|の｝る
+- 三｛番|ばん｝｛線|せん｝で電車を待つ = Ce train est arrêté à cause d'un accident
+- ｛地下鉄|ちかてつ｝に｛乗|の｝る = Le métro roule, mais ne va pas à Osaka
+- 新しい｛切符|きっぷ｝を買う = Le billet reste valable : そのままお使いになれます
 = 駅前から出るバスをご利用ください : on demande de prendre le bus devant la gare.
 
 # n3-v1 | lecture_kanji | 3
@@ -275,21 +275,21 @@ N: 大阪へ行く人は、どうしますか。
 = 〜ば〜ほど : plus… plus… Plus on utilise une langue étrangère, plus on progresse.
 
 # n3-l1 | lecture | 3
-texte: 最近、買い物に行くときに自分のかごや袋を持っていく人が増えている。環境のためだと言う人が多いが、私がかごを使い始めた理由は少し違う。袋をもらうと、つい必要のない物まで買ってしまうからだ。小さいかごに入る分だけ、と決めておけば、買いすぎることがない。結果として、食べ物を捨てることも減った。環境のために始めたわけではないが、結局は環境にもいいことをしているのかもしれない。
-? 筆者がかごを使い始めたのは、なぜか。
+texte: 最近、買い物に行くときに｛自分|じぶん｝のかごや｛袋|ふくろ｝を持っていく人が増えている。｛環境|かんきょう｝のためだと言う人が多いが、私がかごを使い始めた理由は少し違う。｛袋|ふくろ｝をもらうと、つい必要のない物まで買ってしまうからだ。小さいかごに入る｛分|ぶん｝だけ、と決めておけば、買いすぎることがない。｛結果|けっか｝として、食べ物を｛捨|す｝てることも｛減|へ｝った。｛環境|かんきょう｝のために始めたわけではないが、｛結局|けっきょく｝は｛環境|かんきょう｝にもいいことをしているのかもしれない。
+? ｛筆者|ひっしゃ｝がかごを使い始めたのは、なぜか。
 + 物を買いすぎないようにするため
-- 環境を守るため = C'est la raison des autres, pas la sienne : 理由は少し違う
-- 袋を買うお金がもったいないため = Le texte ne parle pas du prix des sacs
-- 食べ物を捨てたくなかったため = C'est un résultat, pas la raison du départ : 結果として
+- ｛環境|かんきょう｝を守るため = C'est la raison des autres, pas la sienne : 理由は少し違う
+- ｛袋|ふくろ｝を買うお金がもったいないため = Le texte ne parle pas du prix des sacs
+- 食べ物を｛捨|す｝てたくなかったため = C'est un résultat, pas la raison du départ : 結果として
 = つい必要のない物まで買ってしまうからだ : l'auteur achetait trop, et un petit panier l'en empêche.
 
 # n3-l2 | lecture | 3
-texte: 失敗したとき、すぐに「次は頑張ろう」と言う人がいる。前向きでいいことのように見えるが、私はこの言葉を聞くと少し心配になる。なぜ失敗したのかを考えないまま次に進めば、同じことをくり返すかもしれないからだ。大切なのは、落ち込むことでも、無理に元気を出すことでもない。何がよくなかったのかを、一度落ち着いて考えてみることだ。頑張るのは、それからでも遅くない。
-? 筆者がいちばん言いたいことは何か。
+texte: 失敗したとき、すぐに「次は｛頑張|がんば｝ろう」と言う人がいる。前向きでいいことのように見えるが、私はこの言葉を聞くと少し心配になる。なぜ失敗したのかを考えないまま次に進めば、同じことをくり返すかもしれないからだ。大切なのは、落ち込むことでも、｛無理|むり｝に元気を出すことでもない。何がよくなかったのかを、一度落ち着いて考えてみることだ。｛頑張|がんば｝るのは、それからでも遅くない。
+? ｛筆者|ひっしゃ｝がいちばん言いたいことは何か。
 + 失敗したら、まず原因を考えることが大切だ。
 - 失敗しても、すぐに元気を出すべきだ。 = L'auteur dit le contraire : 無理に元気を出すことでもない
 - 同じ失敗をくり返しても、心配しなくていい。 = C'est justement ce qui l'inquiète
-- 失敗したときは、頑張らないほうがいい。 = Il dit de faire des efforts après avoir réfléchi : それからでも遅くない
+- 失敗したときは、｛頑張|がんば｝らないほうがいい。 = Il dit de faire des efforts après avoir réfléchi : それからでも遅くない
 = 何がよくなかったのかを、一度落ち着いて考えてみること : comprendre d'abord ce qui n'allait pas.
 
 # n3-e1 | ecoute | 3
@@ -305,7 +305,7 @@ N: 女の人が走り続けているのは、どうしてですか。
 + よく眠れるから
 - やせたいから = C'était la raison au début : 最初はそうだった
 - 大会に出たいから = Elle écarte cette idée : まさか
-- 体重が減ったから = Son poids n'a presque pas changé
+- 体重が｛減|へ｝ったから = Son poids n'a presque pas changé
 = 夜ぐっすり眠れるから、やめられなくなった : elle dort bien les jours où elle court.
 
 # n3-e2 | ecoute | 3
@@ -314,9 +314,9 @@ M: 皆さん、分からない言葉があると、すぐに辞書を引いて�
 N: 先生がいちばん言いたいことは、なんですか。
 ? 先生がいちばん言いたいことは、何ですか。
 + まず最後まで読んで、意味を考えたほうがいい
-- 分からない言葉は、すぐに調べたほうがいい = C'est l'habitude qu'il critique
+- ｛分|わ｝からない言葉は、すぐに調べたほうがいい = C'est l'habitude qu'il critique
 - 辞書は使わないほうがいい = Il dit que le dictionnaire est important, mais après
-- 短い文章をたくさん読んだほうがいい = Il parle de textes longs
+- ｛短|みじか｝い｛文章|ぶんしょう｝をたくさん読んだほうがいい = Il parle de textes longs
 = まず、最後まで読んでみてください : lire jusqu'au bout d'abord, puis vérifier dans le dictionnaire.
 
 # n3-e3 | ecoute | 3
@@ -328,8 +328,8 @@ M: では、注文いたしましょうか。来週には届くと思います�
 F: じゃあ、それでお願いします。
 N: 女の人は、どうすることにしましたか。
 ? 女の人は、どうすることにしましたか。
-+ 同じ色の大きいサイズが届くのを待つ
-- 違う色のセーターに替える = Elle tient à cette couleur : この色が気に入っている
++ 同じ色の大きいサイズが｛届|とど｝くのを待つ
+- 違う色のセーターに｛替|か｝える = Elle tient à cette couleur : この色が気に入っている
 - お金を返してもらう = Personne ne parle de remboursement
 - 今のセーターをそのまま着る = Le pull n'est pas à sa taille
 = 注文いたしましょうか — それでお願いします : elle fait commander la bonne taille, livrée la semaine suivante.

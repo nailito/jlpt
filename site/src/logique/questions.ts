@@ -70,11 +70,32 @@ export function historique(journal: Entree[]): Historique {
   return h
 }
 
+/** Forme d'un test, à chaque niveau : 4 questions de vocabulaire et kanji, 3 de grammaire, 2 de lecture et 3 d'écoute. */
+const TEST: [TypeQuestion, number][] = [['lecture_kanji', 1], ['orthographe', 1], ['contexte', 1], ['paraphrase', 1], ['forme', 2], ['ordre', 1], ['lecture', 2], ['ecoute', 3]]
+
+/** L'appareil qui a commencé le test décide du tirage : les autres le suivent après synchronisation. */
+export function graineTest(journal: Entree[], appareil: string, repartirDe = ''): string {
+  const premiere = journal.filter((e) => e.typeBloc === 'test').sort(comparer)[0]
+  return `${repartirDe}${premiere?.appareil ?? appareil}`
+}
+
+/** Tire un test dans la réserve. Les questions déjà posées gardent leur place, les autres dépendent de la graine. */
+function tirerTest(questions: Question[], journal: Entree[], graine?: string): Question[] {
+  const rangs = new Map<string, number>()
+  for (const e of journal.filter((x) => x.typeBloc === 'test' && estQuestion(x.element)).sort(comparer)) {
+    if (!rangs.has(idQuestion(e.element))) rangs.set(idQuestion(e.element), rangs.size)
+  }
+  const rang = (q: Question) => rangs.get(q.id) ?? rangs.size
+  const melange = melangeFixe(graine)
+  const reserve = questions.filter((q) => q.test).sort((a, b) => rang(a) - rang(b) || melange(a.id, b.id))
+  return [5, 4, 3].flatMap((niveau) => TEST.flatMap(([type, nombre]) => reserve.filter((q) => q.niveau === niveau && q.type === type).slice(0, nombre)))
+}
+
 /** Questions du test sans réponse, dans l'ordre. L'écoute attend en mode « Sans le son ». */
-export function questionsTest({ questions, journal, audio, niveauVise }: Contexte): Question[] {
+export function questionsTest({ questions, journal, audio, niveauVise, graineTest }: Contexte): Question[] {
   const { reponses, douteuses } = historique(journal)
   const niveaux = niveauxTest(niveauVise)
-  return questions.filter((q) => q.test && niveaux.includes(q.niveau) && !douteuses.has(q.id) && (audio || !aEcouter(q)) && !reponses.get(q.id)?.some((e) => e.typeBloc === 'test'))
+  return tirerTest(questions, journal, graineTest).filter((q) => niveaux.includes(q.niveau) && !douteuses.has(q.id) && (audio || !aEcouter(q)) && !reponses.get(q.id)?.some((e) => e.typeBloc === 'test'))
 }
 
 export interface LigneTest { niveau: 5 | 4 | 3; competence: Competence; justes: number; faites: number; total: number }
@@ -82,8 +103,9 @@ export interface LigneTest { niveau: 5 | 4 | 3; competence: Competence; justes: 
 /** Résultat du test par niveau et par compétence. Seule la première réponse compte. Un niveau hors du test reste affiché s'il avait été fini. */
 export function resultatTest(questions: Question[], journal: Entree[], vise: 4 | 3): LigneTest[] {
   const { reponses, douteuses } = historique(journal)
+  const test = tirerTest(questions, journal)
   const lignes = ([5, 4, 3] as const).map((niveau) => COMPETENCES.map((competence): LigneTest => {
-    const l = questions.filter((q) => q.test && q.niveau === niveau && competenceDe(q) === competence && !douteuses.has(q.id))
+    const l = test.filter((q) => q.niveau === niveau && competenceDe(q) === competence && !douteuses.has(q.id))
     const premieres = l.map((q) => reponses.get(q.id)?.find((e) => e.typeBloc === 'test')).filter((e) => e !== undefined)
     return { niveau, competence, justes: premieres.filter((e) => e.resultat === 'juste').length, faites: premieres.length, total: l.length }
   }))
