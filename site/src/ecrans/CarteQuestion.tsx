@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { melanger } from '../logique/blocs'
 import type { Question, TypeQuestion } from '../logique/types'
+import { useProgression } from './contexte'
 import { Dialogue } from './Dialogue'
+import { Retracer } from './Retracer'
 import { Japonais, Phrase, Texte, TexteALire } from './Texte'
 
 const CONSIGNES: Record<TypeQuestion, string> = {
@@ -42,8 +44,11 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
   const [signalee, setSignalee] = useState(false)
+  const [retrace, setRetrace] = useState(false)
+  const { reglages } = useProgression()
   const bon = q.choix[0]
   const juste = choisi === bon
+  const aRetracer = corrige && !juste && !test && q.type === 'orthographe' && !!reglages.retracer
   // Révéler les passages entendus sous les commandes pour ne pas déplacer les choix.
   const phraseEntendue = q.type.startsWith('ecoute_')
   const choixEntendus = !!q.ordre
@@ -72,7 +77,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
         ))}
       </fieldset>
       <div data-role="reponses">
-        <button type="button" data-role="action-principale" disabled={!corrige && choisi === null}
+        <button type="button" data-role="action-principale" disabled={corrige ? aRetracer && !retrace : choisi === null}
           onClick={corrige ? continuer : () => void repondre(choisi)}>
           {corrige ? 'Continuer' : 'Valider'}
         </button>
@@ -87,6 +92,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
           <button type="button" data-role="ne-sait-pas" onClick={() => void repondre(null)}>Je ne sais pas</button>
         )}
       </div>
+      {aRetracer && <Retracer bon={bon} choisi={choisi} fini={() => setRetrace(true)} />}
       {corrige && (
         <section data-role="correction" data-resultat={juste ? 'juste' : 'faux'} aria-label="Correction">
           {phraseEntendue && <p lang="ja"><Japonais>{q.phrase}</Japonais></p>}

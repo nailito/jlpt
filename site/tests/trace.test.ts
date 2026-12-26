@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { COTE, juger, pointsDe, regulariser, type Point } from '../src/logique/trace'
+import { COTE, juger, kanjiARetracer, pointsDe, regulariser, type Point } from '../src/logique/trace'
 
 const traits: Record<string, string[]> = JSON.parse(readFileSync('public/contenu/traits.json', 'utf8'))
 const KANJI = Object.entries(traits).map(([k, l]) => [k, l.map(pointsDe)] as const)
@@ -55,5 +55,21 @@ describe('jugement du tracé', () => {
     expect(part('memoire', () => Array.from({ length: 40 }, () => [h() * COTE, h() * COTE] as const), 'juste')).toBe(0)
     expect(part('memoire', (l, i) => [l[i][0], l[i][0]], 'juste')).toBe(0)
     expect(part('modele', () => [[0, 109], [109, 0]], 'juste')).toBeLessThan(0.02)
+  })
+})
+
+describe('kanji à retracer après une erreur', () => {
+  it('prend seulement le kanji confondu', () => {
+    expect(kanjiARetracer('明後日', '朝後日', traits)).toEqual(['明'])
+    expect(kanjiARetracer('赤い', '青い', traits)).toEqual(['赤'])
+  })
+  it('les prend tous sans réponse, ou si seul l’ordre changeait', () => {
+    expect(kanjiARetracer('明後日', null, traits)).toEqual(['明', '後', '日'])
+    expect(kanjiARetracer('会社', '社会', traits)).toEqual(['会', '社'])
+  })
+  it('ne demande ni kana, ni deux fois le même, ni un kanji sans tracé', () => {
+    expect(kanjiARetracer('人人', null, traits)).toEqual(['人'])
+    expect(kanjiARetracer('きれい', null, traits)).toEqual([])
+    expect(kanjiARetracer('鬱', null, traits)).toEqual([])
   })
 })

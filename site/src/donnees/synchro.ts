@@ -23,8 +23,8 @@ export type ResultatSynchro =
 const PAQUET = 500
 /** On relit un peu en arrière : deux appareils peuvent écrire au même moment. */
 const MARGE = 200
-/** À augmenter quand le journal accepte de nouveaux types : l'appareil relit alors ce que son ancienne version avait ignoré. */
-export const VERSION_JOURNAL = 4
+/** À augmenter quand le journal ou les réglages acceptent du nouveau : l'appareil relit alors ce que son ancienne version avait ignoré. */
+export const VERSION_JOURNAL = 5
 
 export async function synchroniser(p: Progression, distant: Distant): Promise<ResultatSynchro> {
   try {
@@ -41,9 +41,12 @@ export async function synchroniser(p: Progression, distant: Distant): Promise<Re
     if (!proprietaire) await p.base.ecrireMeta('proprietaire', moi)
 
     // Avant les réponses : une remise à zéro faite ailleurs dit lesquelles comptent encore.
+    const aRelire = (await p.base.lireMeta<number>('versionJournal')) !== VERSION_JOURNAL
     const la = await distant.lireReglages()
     if (la) {
-      const reunis = reunirReglages(p.etat.reglages, la)
+      const ici = p.etat.reglages
+      // À date égale, ce sont les mêmes réglages : ceux du serveur sont complets, l'ancienne version a pu en retirer.
+      const reunis = aRelire && la.modifieLe === ici.modifieLe ? reunirReglages(la, ici) : reunirReglages(ici, la)
       if (reunis !== p.etat.reglages) await p.poserReglages(reunis)
     }
 
@@ -57,7 +60,7 @@ export async function synchroniser(p: Progression, distant: Distant): Promise<Re
     }
 
     let recues = 0
-    if ((await p.base.lireMeta<number>('versionJournal')) !== VERSION_JOURNAL) await p.base.ecrireMeta('curseur', 0)
+    if (aRelire) await p.base.ecrireMeta('curseur', 0)
     let curseur = (await p.base.lireMeta<number>('curseur')) ?? 0
     let apres = Math.max(0, curseur - MARGE)
     for (;;) {

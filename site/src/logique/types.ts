@@ -84,6 +84,8 @@ export interface Reglages {
   acquis?: 'N5' | 'N4'
   objectif: number
   dateExamen: string
+  /** Redessiner les kanji confondus après une erreur d'écriture. Absent : non. */
+  retracer?: true
   /** Date ISO de la dernière modification : la plus récente l'emporte. */
   modifieLe: string
   /** Date ISO de la dernière remise à zéro : les réponses données jusque-là ne comptent plus. */

@@ -93,3 +93,13 @@ export function juger(dessin: Point[], attendus: Point[][], rang: number, mode: 
   if (plusTard.some((x) => x.e < ici.e * (ici.ok ? 0.35 : 1))) return 'ordre'
   return ici.ok ? 'juste' : 'forme'
 }
+
+/**
+ * Kanji à redessiner après une erreur : ceux de la bonne écriture qui manquent dans la réponse donnée.
+ * Tous, si rien n'a été choisi ou si seul l'ordre changeait. `connus` : les kanji dont on a le tracé.
+ */
+export function kanjiARetracer(bon: string, choisi: string | null, connus: Record<string, unknown>): string[] {
+  const tous = [...new Set(bon)].filter((c) => Object.hasOwn(connus, c))
+  const confondus = tous.filter((c) => !choisi?.includes(c))
+  return confondus.length ? confondus : tous
+}

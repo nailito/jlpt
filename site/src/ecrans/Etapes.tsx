@@ -5,7 +5,8 @@ import { choixKanji, questionsMot } from '../logique/tri'
 import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
 import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
-import { parler, useApplication } from './contexte'
+import { parler, useApplication, useProgression } from './contexte'
+import { Retracer } from './Retracer'
 import type { ContenuLecons } from './useLecons'
 
 /** Une carte ou une question ratée revient, deux fois au plus. */
@@ -218,10 +219,13 @@ export function Quiz({ lecon, contenu, suite, position }: Omit<Etape, 'suite'> &
   const [nombre] = useState(total)
   const [justes, setJustes] = useState(0)
   const [choisi, setChoisi] = useState<string | null>(null)
+  const [retrace, setRetrace] = useState(false)
+  const { reglages } = useProgression()
   const [ordre, setOrdre] = useState<{ q: QuestionLecon; rang: number; choix: string[] }>(() => ({ q, rang, choix: melanger(q.choix) }))
   // Nouvel ordre à chaque question, même quand la même revient.
   if (ordre.q !== q || ordre.rang !== rang) setOrdre({ q, rang, choix: melanger(q.choix) })
   const bon = q.choix[0]
+  const aRetracer = choisi !== null && choisi !== bon && q.type === 'ecriture' && !!reglages.retracer
   const repondre = (c: string) => {
     if (choisi !== null) return
     setChoisi(c)
@@ -230,6 +234,7 @@ export function Quiz({ lecon, contenu, suite, position }: Omit<Etape, 'suite'> &
   const continuer = () => {
     const rate = choisi !== bon
     setChoisi(null)
+    setRetrace(false)
     suivre(rate, () => suite(justes, nombre))
   }
   return (
@@ -249,8 +254,9 @@ export function Quiz({ lecon, contenu, suite, position }: Omit<Etape, 'suite'> &
         {choisi !== null && <span data-resultat={choisi === bon ? 'juste' : 'faux'}><strong>{choisi === bon ? 'Juste' : 'Faux'}</strong> <span lang="ja">{q.mot.ecriture}（{q.mot.lecture}）</span> {sensCourt(q.mot)}</span>}
       </p>
       <div className="commandes quiz-suite">
-        {choisi !== null && <button type="button" data-role="action-principale" autoFocus onClick={continuer}>Continuer</button>}
+        {choisi !== null && <button type="button" data-role="action-principale" autoFocus disabled={aRetracer && !retrace} onClick={continuer}>Continuer</button>}
       </div>
+      {aRetracer && <Retracer key={rang} bon={bon} choisi={choisi} fini={() => setRetrace(true)} />}
     </>
   )
 }

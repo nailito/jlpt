@@ -26,10 +26,12 @@ function creerChargement<T>(lire: () => Promise<T>) {
   }
 }
 
+type Traits = ContenuLecons['traits']
 export const useLecons = creerChargement<ContenuLecons>(async () => {
-  const [lecons, traits] = await Promise.all([charger<Lecon[]>('lecons'), charger<Record<string, string[]>>('traits')])
+  const [lecons, traits] = await Promise.all([charger<Lecon[]>('lecons'), charger<Traits>('traits')])
   return { lecons, traits }
 })
+export const useTraits = creerChargement<Traits>(() => charger('traits'))
 export const useGrammaire = creerChargement<ContenuGrammaire>(() => charger('lecons-grammaire'))
 
 /** Étape où une leçon a été laissée, sur cet appareil. Une place par sorte de leçon. */

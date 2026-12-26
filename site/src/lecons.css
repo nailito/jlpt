@@ -104,6 +104,11 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .atelier .encre { stroke: var(--accent) }
 @keyframes tracer-trait { to { stroke-dashoffset: 0 } }
 
+/* Retracer après une erreur, en leçon et à l'entraînement */
+.retracer { display: grid; justify-items: center; gap: .5rem; width: 100%; margin-top: 1rem; scroll-margin-block: 5.5rem 1rem; text-align: center }
+.retracer p { margin: 0 }
+.retracer strong { font-size: 1.5rem; line-height: 1.2 }
+
 /* Flashcards */
 .flashcard { position: relative; display: block; width: 100%; max-width: 24rem; height: 11rem; perspective: 900px; color: var(--encre); font-weight: 400 }
 .flashcard .face {
@@ -198,9 +203,9 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .lecon rt { font-size: .625rem }
 
 /* La correction allonge la page vers le bas sans recentrer la question. */
-main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [data-etape="cartes"], [data-etape="exercices"])) { margin-block: 0 auto }
+main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [data-etape="cartes"], [data-etape="exercices"], [data-etape="quiz"])) { margin-block: 0 auto }
 @media (min-width: 801px) {
-  main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [data-etape="cartes"], [data-etape="exercices"])) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
+  main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [data-etape="cartes"], [data-etape="exercices"], [data-etape="quiz"])) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
 }
 
 /* Exercices */

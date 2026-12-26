@@ -169,6 +169,18 @@ describe('synchronisation', () => {
     await synchroniser(b, s.pour('moi')); await synchroniser(a, s.pour('moi'))
     expect(a.etat.reglages).not.toHaveProperty('acquis')
   })
+  it('retrouve un réglage que l’ancienne version avait ignoré', async () => {
+    const a = await ouvrir(), b = await ouvrir()
+    await a.changerReglages({ retracer: true })
+    await synchroniser(a, s.pour('moi')); await synchroniser(b, s.pour('moi'))
+    expect(b.etat.reglages.retracer).toBe(true)
+    const { retracer: _, ...ancien } = b.etat.reglages
+    await b.base.ecrireMeta('versionJournal', 4)
+    await b.poserReglages(ancien)
+    await synchroniser(b, s.pour('moi'))
+    expect(b.etat.reglages).toEqual(a.etat.reglages)
+    expect(s.reglages.get('moi')!.retracer).toBe(true)
+  })
   it('relit tout après une mise à jour du site, pour retrouver ce que l’ancienne version ignorait', async () => {
     const a = await ouvrir(), b = await ouvrir()
     s.page = 1000

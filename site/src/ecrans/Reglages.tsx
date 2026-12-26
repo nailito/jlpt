@@ -40,7 +40,7 @@ function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; en
     setConfirmation(0)
     const f = new FormData(e.currentTarget)
     try {
-      await enregistrer({ niveauVise: vise, acquis: (acquis || undefined) as TReglages['acquis'], objectif: Number(f.get('objectif')), dateExamen: String(f.get('date')) })
+      await enregistrer({ niveauVise: vise, acquis: (acquis || undefined) as TReglages['acquis'], objectif: Number(f.get('objectif')), dateExamen: String(f.get('date')), retracer: f.has('retracer') || undefined })
       setConfirmation(Date.now())
       void synchroniserMaintenant()
     } catch { setMessage('Réglages non enregistrés : une valeur n’est pas valable.') }
@@ -51,6 +51,7 @@ function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; en
       <p><label>Niveau déjà acquis <select name="acquis" value={acquis} onChange={(e) => setAcquis(e.target.value)}><option value="">Aucun</option><option>N5</option>{vise === 'N3' && <option>N4</option>}</select></label></p>
       <p><label>Blocs par jour <input name="objectif" type="number" inputMode="numeric" min={1} max={20} required defaultValue={reglages.objectif} /></label></p>
       <p><label>Date de l’examen <input name="date" type="date" required defaultValue={reglages.dateExamen} /></label></p>
+      <p><label>Retracer les kanji ratés <input name="retracer" type="checkbox" defaultChecked={!!reglages.retracer} /></label></p>
       <button type="submit">Enregistrer</button>
       {confirmation > 0 && <span key={confirmation} className="confirmation" role="status" onAnimationEnd={() => setConfirmation(0)}>Enregistré</span>}
       {message && <p role="alert">{message}</p>}
