@@ -458,6 +458,7 @@ main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"], [data-gen
 [data-role="question"][data-question]:not(:empty) { min-height: 0; padding-block: 1.125rem }
 [data-role="consigne"], [data-role="traduction"] { font-size: .9375rem; color: var(--secondaire) }
 [data-role="texte"] { text-align: left; white-space: pre-line; font-size: 1.125rem; line-height: 1.8; margin-top: .75rem }
+.mots-separes { word-break: keep-all; overflow-wrap: anywhere }
 [data-role="question"] p[data-role="phrase"] {
   margin: .625rem 0 0;
   padding: 0;

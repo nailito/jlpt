@@ -1,7 +1,7 @@
 """Prépare la grammaire et les questions pour le site, après preparer.py.
 
 Usage : python3 -I contenu/questions.py [--rapport]
-Entrées : grammaire-n5.txt à n3, questions.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, mots.json, kanji.json, sources/
+Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, mots.json, kanji.json, sources/
 Sorties : site/public/contenu/grammaire.json, questions.json
 """
 import collections, json, re, sys, zlib
@@ -14,8 +14,9 @@ from preparer import KANJI, SORTIE, lire_tgz, motif  # noqa: E402
 TYPES_LECTURE = {"texte_trous", "lecture_courte", "lecture_moyenne", "lecture_longue", "lecture_info"}
 # Dialogue avec quatre choix (entendus pour ecoute_generale), ou trois choix entendus.
 TYPES_DIALOGUE, TYPES_ORAUX = {"ecoute_tache", "ecoute_points", "ecoute_generale"}, {"ecoute_expression", "ecoute_reponse"}
-# Exercices où un kanji hors de la liste du site reçoit sa lecture, comme au vrai N4.
-AVEC_LECTURES = TYPES_LECTURE | TYPES_DIALOGUE | {"usage"}
+TYPES_VOCABULAIRE = {"lecture_kanji", "orthographe", "contexte", "paraphrase", "usage"}
+# Kanji du N5 au vrai examen, jamais aidés à partir du N4 : ceux de la liste du site et quelques autres.
+COURANTS = {k for k, f in json.loads((SORTIE / "kanji.json").read_text(encoding="utf-8")).items() if f["niveau"] == 5} | set("会社言古新立週少飲買店花私多")
 TYPES_TEXTE = {"contexte", "paraphrase", "usage", "ordre", "lecture_kanji", "orthographe", "forme", "lecture", "ecoute"} | TYPES_DIALOGUE | TYPES_ORAUX
 
 
@@ -32,6 +33,56 @@ def paire(texte, separateur):
 
 def sans_lectures(texte):
     return re.sub(r"｛(.+?)\|.+?｝", r"\1", texte)
+
+
+# --- Aide à la lecture, comme dans les sujets d'exemple officiels ---
+
+def champs_aides(q):
+    """Les textes d'un exercice qui reçoivent une aide : (champ, rang, texte). Le mot testé dans un exercice de kanji n'en a pas."""
+    if q.get("test") or q["type"].startswith("ecoute"):
+        return
+    for champ in ("texte", "phrase"):
+        if champ in q:
+            yield champ, None, q[champ]
+    if q["type"] not in ("lecture_kanji", "orthographe"):
+        for i, c in enumerate(q["choix"]):
+            yield "choix", i, c
+    if q["type"] in ("forme", "ordre", "texte_trous"):
+        # La correction commence par la phrase entière.
+        yield "explication", None, q["explication"].split("\n")[0]
+
+
+def cle_aide(q, texte):
+    """« k5: » pour écrire en kana avec des espaces, « r5: » pour mettre les lectures au-dessus."""
+    return f"{'k' if q['type'] in TYPES_VOCABULAIRE and q['niveau'] > 3 else 'r'}{q['niveau']}:{sans_lectures(texte)}"
+
+
+def aides(q):
+    """(clé, texte) à préparer par lectures.py. Dans un exercice de kanji du N3, le mot marqué est mis à part."""
+    for champ, _, texte in champs_aides(q):
+        for t in morceaux_aides(q, texte):
+            if KANJI.search(t):
+                yield cle_aide(q, t), t
+
+
+def morceaux_aides(q, texte):
+    if q["type"] in ("lecture_kanji", "orthographe") and q["niveau"] == 3:
+        return [t for t in re.split("(【.+?】)", texte) if not t.startswith("【")]
+    return [texte]
+
+
+def aider(q, table):
+    for champ, rang, texte in list(champs_aides(q)):
+        for t in morceaux_aides(q, texte):
+            if not KANJI.search(t):
+                continue
+            aide = table.get(cle_aide(q, t))
+            if aide is None:
+                raise Erreur(f"{q['id']} : lectures à préparer avec contenu/lectures.py")
+            texte = texte.replace(t, aide, 1)
+        if champ == "choix": q["choix"][rang] = texte
+        elif champ == "explication": q["explication"] = "\n".join([texte, *q["explication"].split("\n")[1:]])
+        else: q[champ] = texte
 
 
 # --- Grammaire ---
@@ -404,32 +455,39 @@ def questions_kanji(mots, fiches, ressemblances, niveaux):
     return res
 
 
-def main():
+def assembler():
+    """Points de grammaire et questions, sans l'aide à la lecture de l'entraînement."""
     mots, fiches = (json.loads((SORTIE / f"{n}.json").read_text(encoding="utf-8")) for n in ("mots", "kanji"))
-    try:
-        points, questions = [], []
-        for n in (5, 4, 3):
-            p, q = lire_grammaire(ICI / f"grammaire-n{n}.txt")
-            points += p
-            questions += q
-        # Le N5 et le N4 sont fabriqués sans regarder le N3 : leurs questions ne changent pas.
-        questions += lire_questions(ICI / "questions.txt", mots)
-        questions += questions_kanji([m for m in mots if m["niveau"] > 3], {k: f for k, f in fiches.items() if f["niveau"] > 3}, RESSEMBLANCES, (5, 4))
-        questions += questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES, (3,))
-        for n in (4, 3):
-            questions += lire_lecture(ICI / f"lecture-n{n}.txt", n) + lire_questions(ICI / f"ecoute-n{n}.txt", mots)
-        questions += lire_questions(ICI / "test.txt", mots, test=True)
-        for n in (5, 4, 3):
-            questions += lire_questions(ICI / f"test-n{n}.txt", mots, test=True)
-    except Erreur as e:
-        sys.exit(str(e))
-    # Au N3, un mot dont tous les kanji sont dans le site n'a pas besoin de lecture.
+    points, questions = [], []
+    for n in (5, 4, 3):
+        p, q = lire_grammaire(ICI / f"grammaire-n{n}.txt")
+        points += p
+        questions += q
+    # Le N5 et le N4 sont fabriqués sans regarder le N3 : leurs questions ne changent pas.
+    questions += lire_questions(ICI / "questions.txt", mots)
+    questions += questions_kanji([m for m in mots if m["niveau"] > 3], {k: f for k, f in fiches.items() if f["niveau"] > 3}, RESSEMBLANCES, (5, 4))
+    questions += questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES, (3,))
+    for n in (4, 3):
+        questions += lire_lecture(ICI / f"lecture-n{n}.txt", n) + lire_questions(ICI / f"ecoute-n{n}.txt", mots)
+    questions += lire_questions(ICI / "test.txt", mots, test=True)
+    for n in (5, 4, 3):
+        questions += lire_questions(ICI / f"test-n{n}.txt", mots, test=True)
+    # Écoute : seuls les choix écrits ont une aide. Au N3, un mot dont tous les kanji sont dans le site n'en a pas besoin.
     regles_n3 = list(regles_lectures([l for l in LECTURES_N3 + LECTURES if any(k not in fiches for k in KANJI.findall(l))]))
     for q in questions:
-        if q["type"] in AVEC_LECTURES:
-            regles = regles_n3 if q["niveau"] == 3 else REGLES
-            q["choix"] = [annoter(c, regles) for c in q["choix"]]
-            q.update({k: annoter(q[k], regles) for k in ("texte", "phrase") if k in q and q["type"] not in TYPES_DIALOGUE})
+        if q["type"] in TYPES_DIALOGUE:
+            q["choix"] = [annoter(c, regles_n3 if q["niveau"] == 3 else REGLES) for c in q["choix"]]
+    return points, questions
+
+
+def main():
+    try:
+        points, questions = assembler()
+        table = json.loads((ICI / "lectures.json").read_text(encoding="utf-8"))
+        for q in questions:
+            aider(q, table)
+    except Erreur as e:
+        sys.exit(str(e))
     for nom, x in (("grammaire", points), ("questions", questions)):
         (SORTIE / f"{nom}.json").write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("'", "’"), encoding="utf-8")
     if "--rapport" in sys.argv:

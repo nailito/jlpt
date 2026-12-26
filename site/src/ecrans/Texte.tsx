@@ -9,6 +9,12 @@ export function Texte({ children }: { children: string }) {
 
 /** Texte japonais d'une question : 【…】 devient le mot visé, （　） le trou, ｛全部|ぜんぶ｝ un mot avec sa lecture au-dessus. */
 export function Japonais({ children }: { children: string }) {
+  // Phrase en kana, avec des espaces entre les mots : un mot n'est jamais coupé en fin de ligne.
+  if (/[^（]\u3000/.test(children) && children.split(/[\u3000、。「」（）【】？]/).every((m) => m.length < 15)) return <span className="mots-separes"><Morceaux>{children}</Morceaux></span>
+  return <Morceaux>{children}</Morceaux>
+}
+
+function Morceaux({ children }: { children: string }) {
   return (
     <>
       {children.split(/(【.+?】|（　）|＿＿|★|〔\d〕|｛.+?｝)/).map((t, i) => {

@@ -1,0 +1,131 @@
+"""Prépare l'aide à la lecture des exercices d'entraînement, comme dans les sujets d'exemple officiels du JLPT.
+
+Usage : uv run --with sudachipy --with sudachidict_core python contenu/lectures.py
+Entrée : les exercices, tels que questions.py les fabrique. Sortie : lectures.json, que questions.py relit.
+À relancer quand questions.py dit qu'il manque des lectures. Relire ensuite les lignes nouvelles de lectures.json :
+l'outil se trompe parfois, et les corrections se mettent dans lectures-corrections.json.
+"""
+import json, re, sys
+from pathlib import Path
+
+ICI = Path(__file__).resolve().parent
+sys.path.insert(0, str(ICI))
+from questions import COURANTS, SORTIE, aides, assembler, sans_lectures  # noqa: E402
+from sudachipy import dictionary, tokenizer  # noqa: E402
+
+FICHES = json.loads((SORTIE / "kanji.json").read_text(encoding="utf-8"))
+# Kanji laissés sans aide à chaque niveau.
+NUS = {5: set(), 4: COURANTS | {"ヶ"}, 3: {k for k, f in FICHES.items() if f["niveau"] >= 4} | {"ヶ"}}
+KANJI = re.compile("[㐀-鿿々ヶ]")
+SUITES = re.compile("[㐀-鿿々ヶ]+|[^㐀-鿿々ヶ]+")
+CHIFFRES = re.compile("[0-9０-９.,．，]+")
+NOMBRES = "(?:いち|いっ|に|さん|よん|よ|ご|ろく|ろっ|なな|しち|はち|はっ|きゅう|く|じゅう|じゅっ|ひゃく|せん)+"
+# Lecture d'un mot, d'un mot précédé d'un autre (« 前·mot »), ou d'un nombre avec son compteur (« =十分 »).
+CORRECTIONS = json.loads((ICI / "lectures-corrections.json").read_text(encoding="utf-8"))
+IRREGULIERS = {"上手", "下手", "大人", "今朝"}
+COMPTEURS = "十人|時半|時間|時|年間|年|か月|月|人|枚|階|分|十分|冊|本|回|度|日|週間|歳|匹|台|杯|番|円|つ"
+# Mots mal coupés par l'outil dans les phrases écrites en kana.
+ESPACES = [("電話　ばんごう", "電話ばんごう"), ("ま　どの", "まどの"), ("このは　この", "この　はこの"), ("よくにて", "よく　にて"), ("のとにて", "のと　にて"), ("】　いのも", "】いのも"),
+           ("おあい　しま", "おあいしま"), ("三　じゅっぷん", "三十ぷん"), ("三十ふん", "三十ぷん")]
+decoupe = dictionary.Dictionary(dict="core").create()
+MODE = tokenizer.Tokenizer.SplitMode.C
+
+
+def hira(t):
+    return "".join(chr(ord(c) - 96) if "ァ" <= c <= "ヶ" else c for c in t)
+
+
+def lecture(mots, i):
+    s, avant = mots[i].surface(), mots[i - 1].surface() if i else ""
+    apres = mots[i + 1].surface() if i + 1 < len(mots) else ""
+    for cle in (f"{avant}·{s}", f"{s}·{apres}·", s):
+        if cle in CORRECTIONS:
+            return CORRECTIONS[cle]
+    if s == "何":
+        return "なん" if apres in ("です", "で", "の", "だ", "と", "でし", "でしょう", "人", "回", "度", "時", "時間", "年", "日", "か月", "冊", "枚", "番") else "なに"
+    return hira(mots[i].reading_form())
+
+
+def partager(mots, i):
+    """Le mot en morceaux, avec la lecture de chaque suite de kanji : [("１", None), ("万", "まん")]."""
+    s, lue = mots[i].surface(), lecture(mots, i)
+    parts = SUITES.findall(s)
+    if "/" in lue:  # « もの/かず » : une lecture par suite de kanji
+        lues = iter(lue.split("/"))
+        return [(p, next(lues) if KANJI.match(p) else None) for p in parts]
+    motif = "".join("(.+?)" if KANJI.match(p) else NOMBRES if CHIFFRES.fullmatch(p) else re.escape(hira(p)) for p in parts)
+    trouve = re.fullmatch(motif, lue)
+    if not trouve or KANJI.search("".join(trouve.groups())):
+        sys.exit(f"Lecture impossible : {s} {lue} dans {''.join(m.surface() for m in mots)}")
+    lues = iter(trouve.groups())
+    return [(p, next(lues) if KANJI.match(p) else None) for p in parts]
+
+
+def au_dessus(texte, niveau):
+    """食べます devient ｛食|た｝べます."""
+    res, mots = "", list(decoupe.tokenize(texte, MODE))
+    for i, m in enumerate(mots):
+        s = m.surface()
+        if all(k in NUS[niveau] for k in KANJI.findall(s)) and not (niveau > 3 and s in IRREGULIERS):
+            res += s
+            continue
+        res += "".join(f"｛{p}|{l}｝" if l else p for p, l in partager(mots, i))
+
+    def reunir(m):
+        """Un nombre et son compteur forment un seul mot."""
+        mot = m[1] + m[3]
+        return f"｛{mot}|{CORRECTIONS.get(f"={mot}", m[2] + m[4])}｝"
+    res = re.sub(rf"｛([一二三四五六七八九十百千]+)\|([^｝]+)｝｛({COMPTEURS})\|([^｝]+)｝", reunir, res)
+    # Le nombre reste nu à partir du N4 : seul 分 a sa lecture, qui dépend du nombre.
+    res = re.sub(r"(?<=[二三四五])｛十分\|じゅっぷん｝", "十｛分|ぷん｝", res)
+    return re.sub(r"(?<=[十何])｛分\|ふん｝", "｛分|ぷん｝", res)
+
+
+def en_kana(texte, niveau):
+    """新しい本を買う devient あたらしい　ほんを　かう. Le mot entre 【】 ne change pas."""
+    res, dans, mots = "", False, list(decoupe.tokenize(texte.replace("（　）", "◯"), MODE))
+    for i, m in enumerate(mots):
+        s, nature = m.surface(), m.part_of_speech()
+        if s == "】":
+            res, dans = res + s, False
+            continue
+        espace = s in "【◯" or nature[0] not in {"助詞", "助動詞", "接尾辞", "補助記号", "空白"}
+        if espace and i:
+            p = mots[i - 1]
+            avant = p.part_of_speech()
+            espace = not (avant[0] == "接頭辞" or p.surface() in "「『"
+                          or m.dictionary_form() == "する" and (avant[0] == "名詞" or p.surface() in "】◯")
+                          or m.dictionary_form() in ("ない", "無い") and avant[0] == "形容詞"
+                          or s == "なさい" or s == "そう" and avant[0] == "動詞" and avant[5].startswith("連用形")
+                          or avant[1] == "数詞" and (nature[1] == "数詞" or nature[2] == "助数詞可能"))
+        if espace and res and not dans:
+            res += "　"
+        if s == "【":
+            res, dans = res + s, True
+        elif s == "◯":
+            res += "（　）"
+        else:
+            res += s if dans or all(k in NUS[niveau] for k in KANJI.findall(s)) else "".join(l or p for p, l in partager(mots, i))
+    res = re.sub("([、。？！])　", r"\1", res)
+    for a, b in ESPACES:
+        res = res.replace(a, b)
+    return res
+
+
+def main():
+    table = {}
+    for q in assembler()[1]:
+        for cle, texte in aides(q):
+            texte, niveau = sans_lectures(texte), q["niveau"]
+            f = en_kana if cle[0] == "k" else au_dessus
+            if f is en_kana and q["type"] in ("paraphrase", "usage"):  # 【】 entoure toute la phrase, pas un mot de kanji à deviner
+                m = re.fullmatch("(【?)(.+?)(】?)", texte)
+                table[cle] = m[1] + f(m[2], niveau) + m[3]
+            else:
+                table[cle] = "\n".join("｜".join(f(c, niveau) for c in l.split("｜")) for l in texte.split("\n"))
+    (ICI / "lectures.json").write_text(json.dumps(table, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    print(len(table), "textes")
+
+
+if __name__ == "__main__":
+    main()

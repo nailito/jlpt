@@ -17,20 +17,20 @@ def sans_lectures(t):
     return re.sub(r"｛(.+?)\|.+?｝", r"\1", t)
 
 
-# Test de niveau, d'après les sujets d'exemple officiels de 2018 (jlpt.jp/samples/sample2018) : kanji qui restent nus.
+# Aide à la lecture, d'après les sujets d'exemple officiels de 2018 (jlpt.jp/samples/sample2018) : kanji qui restent nus.
 # N5 : aucun. N4 : les plus courants. N3 : ceux du N5 et du N4. Les autres portent leur lecture, ou sont écrits en kana
 # dans les questions de vocabulaire du N5 et du N4. À l'écoute, seuls les kanji d'un niveau plus difficile ont une lecture.
 KANJI = re.compile(r"[㐀-鿿]")
 du_niveau = lambda n: {k for k, f in kanji.items() if f["niveau"] >= n}
 COURANTS = du_niveau(5) | set("会社言古新立週少飲買店花私多")
 SANS_AIDE = {5: lambda t: du_niveau(5) if t == "ecoute" else set(), 4: lambda t: du_niveau(4) if t == "ecoute" else COURANTS, 3: lambda t: du_niveau(3) if t == "ecoute" else du_niveau(4)}
-VOCABULAIRE = {"lecture_kanji", "orthographe", "contexte", "paraphrase"}
+VOCABULAIRE = {"lecture_kanji", "orthographe", "contexte", "paraphrase", "usage"}
 
 
-def ecrit_du_test(q):
+def ecrit(q):
     """Ce qui est lu à l'écran, sans le mot testé ni les kanji à choisir."""
-    if q["type"] == "lecture_kanji": return re.sub("【.+?】", "", q["phrase"])
-    return "".join([q.get("texte", ""), q["phrase"], *([] if q["type"] == "orthographe" else q["choix"])])
+    if q["type"] in ("lecture_kanji", "orthographe"): return re.sub("【.+?】", "", q["phrase"])
+    return "".join([q.get("texte", ""), q["phrase"], *q["choix"]])
 
 
 ORAUX = {"ecoute_expression", "ecoute_reponse"}
@@ -79,10 +79,10 @@ for q in questions:
     if q["type"] in ECOUTE:
         if not (D / "audio" / f"{q['audio']}.mp3").is_file(): erreurs.append(f"{i} : audio absent")
         elif sons.get(q["audio"]) != empreinte(q): erreurs.append(f"{i} : audio à refaire, le texte a changé")
-    if q.get("test"):
-        nus = "".join(sorted(set(KANJI.findall(re.sub(r"｛.+?｝", "", ecrit_du_test(q)))) - SANS_AIDE[q["niveau"]](q["type"])))
+    if q.get("test") or q["type"] not in ECOUTE:
+        nus = "".join(sorted(set(KANJI.findall(re.sub(r"｛.+?｝", "", ecrit(q)))) - SANS_AIDE[q["niveau"]](q["type"])))
         if nus: erreurs.append(f"{i} : kanji sans lecture {nus}")
-        if q["niveau"] > 3 and q["type"] in VOCABULAIRE and "｛" in ecrit_du_test(q): erreurs.append(f"{i} : à écrire en kana, sans lecture au-dessus")
+        if q["niveau"] > 3 and q["type"] in VOCABULAIRE and "｛" in ecrit(q): erreurs.append(f"{i} : à écrire en kana, sans lecture au-dessus")
     if q["type"] in LECTURE | {"texte_trous"} and not q.get("texte"): erreurs.append(f"{i} : texte à lire absent")
     if q["type"] in ORAUX | {"ecoute_generale"} and sorted(q["ordre"]) != list(range(nb)): erreurs.append(f"{i} : ordre des choix invalide")
     if (q["type"] == "ecoute_expression") != bool(q.get("situation")): erreurs.append(f"{i} : situation absente ou de trop")
@@ -91,10 +91,9 @@ for q in questions:
         bas, haut = LONGUEURS[q["niveau"]][q["type"]]
         n = len(re.sub(r"[\s｜●　]", "", sans_lectures(q["texte"])))
         if not bas <= n <= haut: erreurs.append(f"{i} : {n} caractères, {bas} à {haut} attendus")
-    # Un kanji d'un niveau plus difficile est écrit en kana ou porte sa lecture : ｛全部|ぜんぶ｝.
-    if not q.get("test") and q["type"] in MINIMUM[3] - ORAUX - {"contexte", "paraphrase", "ordre"}:
-        lu = "".join([q.get("texte", ""), *q["choix"], "" if q["type"] in ECOUTE | {"usage"} else q["phrase"]])
-        hors = sorted(set(re.findall(r"[㐀-鿿]", re.sub(r"｛.+?｝", "", lu))) - {k for k, f in kanji.items() if f["niveau"] >= q["niveau"]})
+    # Écoute : dans les choix écrits, un kanji d'un niveau plus difficile est en kana ou porte sa lecture.
+    if q["type"] in ECOUTE - ORAUX - {"ecoute"}:
+        hors = sorted(set(re.findall(r"[㐀-鿿]", re.sub(r"｛.+?｝", "", "".join(q["choix"])))) - {k for k, f in kanji.items() if f["niveau"] >= q["niveau"]})
         if hors: erreurs.append(f"{i} : kanji hors niveau {''.join(hors)}")
 for n, types in MINIMUM.items():
     volumes = collections.Counter(q["type"] for q in questions if not q.get("test") and q["niveau"] == n)

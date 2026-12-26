@@ -4,13 +4,12 @@ import { cleGrammaire } from '../logique/cartes'
 import type { PointGrammaire } from '../logique/types'
 import { Signaler } from './CarteTri'
 import { useApplication, useProgression } from './contexte'
-import { Texte } from './Texte'
-
+import { Japonais, Texte } from './Texte'
 
 /** L'explication d'une phrase à trou contient la phrase entière, puis sa traduction. */
 const Exemple = ({ explication }: { explication: string }) => {
   const [jp, fr] = explication.split('\n')
-  return <figure data-role="phrase"><blockquote lang="ja">{jp}</blockquote><figcaption>{fr}</figcaption></figure>
+  return <figure data-role="phrase"><blockquote lang="ja"><Japonais>{jp}</Japonais></blockquote><figcaption>{fr}</figcaption></figure>
 }
 
 export function FicheGrammaire({ point, exemples }: { point: PointGrammaire; exemples: string[] }) {

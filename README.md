@@ -21,13 +21,16 @@ cd site && npm test && npm run build
 ```bash
 sh contenu/telecharger.sh
 python3 -I contenu/preparer.py
+uv run --with sudachipy --with sudachidict_core python contenu/lectures.py
 python3 -I contenu/questions.py
 python3 -I contenu/lecons.py
 python3 -I contenu/audio.py
 python3 -I contenu/verifier.py
 ```
 
-Le test de niveau tire 24 questions, 12 pour chacun des deux niveaux testés, parmi les 360 de `contenu/test.txt` et `contenu/test-n5.txt` à `test-n3.txt`. Garder dix questions de réserve pour chaque place du test. Les kanji y sont aidés comme dans les [sujets d'exemple officiels](https://www.jlpt.jp/samples/sample2018/pdf/N5G.pdf) : au N5, vocabulaire en kana avec des espaces entre les mots, sauf le mot testé, et lecture au-dessus de tous les kanji en grammaire et dans les textes ; au N4, seuls les kanji les plus courants restent sans aide ; au N3, ceux du N5 et du N4. `verifier.py` le contrôle.
+Le test de niveau tire 24 questions, 12 pour chacun des deux niveaux testés, parmi les 360 de `contenu/test.txt` et `contenu/test-n5.txt` à `test-n3.txt`. Garder dix questions de réserve pour chaque place du test.
+
+Dans le test et à l'entraînement, sauf à l'écoute, les kanji sont aidés comme dans les [sujets d'exemple officiels](https://www.jlpt.jp/samples/sample2018/pdf/N5G.pdf) : au N5, vocabulaire en kana avec des espaces entre les mots, sauf le mot testé, et lecture au-dessus de tous les kanji en grammaire et dans les textes ; au N4, seuls les kanji les plus courants restent sans aide ; au N3, ceux du N5 et du N4. `verifier.py` le contrôle. Dans le test, l'aide est écrite dans les fichiers. À l'entraînement, `lectures.py` la prépare dans `lectures.json` et `questions.py` l'ajoute : relire les lignes nouvelles, et mettre les corrections dans `lectures-corrections.json`.
 
 `audio.py` demande ffmpeg et le moteur VOICEVOX Nemo lancé. Il ne refait que les dialogues modifiés, et `verifier.py` refuse un audio qui ne correspond plus à son texte.
 
