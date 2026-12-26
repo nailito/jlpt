@@ -11,6 +11,7 @@ import { Connexion } from './Connexion'
 import { ContexteApplication, useChargerVoix, type EtatSynchro } from './contexte'
 import { Erreurs } from './Erreurs'
 import { Examen } from './Examen'
+import { Onboarding } from './Onboarding'
 import { Progres } from './Progres'
 import { Reglages } from './Reglages'
 
@@ -108,8 +109,12 @@ export function Application({ progression, lie, mots, kanji, grammaire, question
     }),
     [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, voix],
   )
-  // La tâche suivante remplace l'accueil par l'onboarding.
-  const ouvert = acces === 'site' || acces === 'onboarding'
+  const ouvert = acces === 'site'
+  const terminer = (adresse: string) => {
+    location.hash = adresse
+    setPage(pageActuelle())
+    setAcces('site')
+  }
   const lien = (p: Page, texte: string) => <a href={`#/${p}`} aria-current={page === p ? 'page' : undefined}>{texte}</a>
 
   return (
@@ -141,6 +146,7 @@ export function Application({ progression, lie, mots, kanji, grammaire, question
         <main data-page={acces} className="acces">
           {acces === 'attente' && <p role="status">Chargement…</p>}
           {acces === 'connexion' && <Connexion />}
+          {acces === 'onboarding' && <Onboarding terminer={terminer} />}
           {(acces === 'autre_compte' || acces === 'panne') && <Blocage raison={acces} />}
         </main>
       )}

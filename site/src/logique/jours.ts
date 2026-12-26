@@ -27,6 +27,17 @@ export function joursAvant(examen: string, maintenant: Date): number {
   return Math.round((Date.parse(`${examen}T00:00:00Z`) - Date.parse(`${jourDe(maintenant)}T00:00:00Z`)) / 86_400_000)
 }
 
+/** Les deux prochaines sessions du JLPT. L'habitude est le premier dimanche de juillet et de décembre. */
+export function prochainesSessions(maintenant: Date): [string, string] {
+  const premierDimanche = (annee: number, mois: number) => {
+    const premier = new Date(Date.UTC(annee, mois, 1))
+    return decaler(premier.toISOString().slice(0, 10), (7 - premier.getUTCDay()) % 7)
+  }
+  const annee = maintenant.getFullYear()
+  const [a, b] = [annee, annee + 1].flatMap((n) => [premierDimanche(n, 6), premierDimanche(n, 11)]).filter((d) => d >= jourDe(maintenant))
+  return [a, b]
+}
+
 /** Nombre de blocs terminés par jour d'étude. */
 export function blocsParJour(journal: Entree[]): Map<string, number> {
   const res = new Map<string, number>()

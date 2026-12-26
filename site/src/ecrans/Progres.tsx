@@ -1,11 +1,12 @@
 import { cleLire, estAcquise, motDe } from '../logique/cartes'
+import { declareAcquis, niveauAcquis } from '../logique/niveaux'
 import { pluriel, useApplication, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 import { Situation } from './Situation'
 
 export function Progres() {
   const { mots, motsParId, kanji } = useApplication()
-  const { cartes, journal } = useProgression()
+  const { cartes, journal, reglages } = useProgression()
   const acquis = mots.filter((m) => estAcquise(cartes.get(cleLire(m.id))))
   const kanjiVus = new Set(acquis.flatMap((m) => m.kanji))
   let controles = 0, reussis = 0
@@ -27,7 +28,7 @@ export function Progres() {
             const k = Object.keys(kanji).filter((x) => kanji[x].niveau === n)
             return (
               <tr key={n}>
-                <th scope="row">N{n}</th>
+                <th scope="row">N{n}{declareAcquis(n, niveauAcquis(reglages)) && <small> déclaré acquis</small>}</th>
                 <td>{acquis.filter((x) => x.niveau === n).length} / {m.length}</td>
                 <td>{m.filter((x) => cartes.has(cleLire(x.id))).length} / {m.length}</td>
                 <td>{k.filter((x) => kanjiVus.has(x)).length} / {k.length}</td>
