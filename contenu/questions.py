@@ -178,7 +178,7 @@ def lire_questions(chemin, mots, test=False, examen=False):
                 f, _, r = reste.partition(" = ")
                 if not r and f in par_forme:
                     m = par_forme[f]
-                    r = f"{f} : « {', '.join(m['sens'][:2])} »"
+                    r = f"« {', '.join(m['sens'][:2])} »"
                 if not r and type_ != "ordre":
                     raise Erreur(f"{ident} : pas de raison pour « {f} »")
                 faux.append(f)
