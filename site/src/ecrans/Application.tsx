@@ -26,6 +26,8 @@ interface Proprietes {
   progression: Progression
   /** Cet appareil appartient déjà à un compte. */
   lie: boolean
+  /** Un autre compte s'y est connecté depuis. */
+  bloque: boolean
   mots: Mot[]
   kanji: Record<string, FicheKanji>
   grammaire: PointGrammaire[]
@@ -55,11 +57,11 @@ function BoutonTheme({ nuit, changer }: { nuit: boolean; changer: () => void }) 
   )
 }
 
-export function Application({ progression, lie, mots, kanji, grammaire, questions }: Proprietes) {
+export function Application({ progression, lie, bloque, mots, kanji, grammaire, questions }: Proprietes) {
   const [page, setPage] = useState(pageActuelle)
   const [nuit, setNuit] = useState(() => document.documentElement.dataset.theme === 'nuit')
   const [synchro, setSynchro] = useState<EtatSynchro>({ etat: distant ? 'en_cours' : 'non_configure' })
-  const [acces, setAcces] = useState(() => accesInitial(!!distant, lie, estNeuf(progression.etat)))
+  const [acces, setAcces] = useState(() => accesInitial(!!distant, lie, estNeuf(progression.etat), bloque))
   const voix = useChargerVoix()
   const file = useRef<Promise<void>>(Promise.resolve())
 

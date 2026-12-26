@@ -29,7 +29,7 @@ function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; en
   const [vise, setVise] = useState(reglages.niveauVise)
   const [acquis, setAcquis] = useState<string>(reglages.acquis ?? '')
   // Un autre appareil a pu changer les réglages.
-  useEffect(() => { setVise(reglages.niveauVise); setAcquis(reglages.acquis ?? '') }, [reglages])
+  useEffect(() => { setVise(reglages.niveauVise); setAcquis(reglages.acquis ?? '') }, [reglages.modifieLe])
   const changerVise = (n: TReglages['niveauVise']) => {
     setVise(n)
     if (n === 'N4' && acquis === 'N4') setAcquis('N5')
@@ -138,7 +138,7 @@ function Sauvegarde() {
       <p>{pluriel(journal.length, 'réponse', 'réponses')} sur cet appareil.</p>
       <p><button type="button" onClick={() => exporter(progression)}>Exporter dans un fichier</button></p>
       <p><label>Importer un fichier <input type="file" accept="application/json,.json" onChange={(e) => { void importer(e.target.files?.[0]); e.target.value = '' }} /></label></p>
-      <EffacerAppareil titre="Effacer cet appareil" apres={() => setMessage('Appareil effacé.')} />
+      <EffacerAppareil titre="Effacer cet appareil" apres={() => { setMessage('Appareil effacé.'); void synchroniserMaintenant() }} />
       {message && <p role="status">{message}</p>}
     </section>
   )

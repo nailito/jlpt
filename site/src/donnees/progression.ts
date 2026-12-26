@@ -172,7 +172,7 @@ export class Progression {
   async effacer(): Promise<void> {
     await this.base.transaction('rw', this.base.journal, this.base.meta, async () => {
       await this.base.journal.clear()
-      await this.base.meta.where('cle').anyOf('reglages', 'proprietaire', 'curseur', 'versionJournal').delete()
+      await this.base.meta.where('cle').anyOf('reglages', 'proprietaire', 'autreCompte', 'curseur', 'versionJournal').delete()
     })
     this.parElement.clear()
     this.ids.clear()

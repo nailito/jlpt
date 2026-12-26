@@ -29,9 +29,15 @@ export const VERSION_JOURNAL = 4
 export async function synchroniser(p: Progression, distant: Distant): Promise<ResultatSynchro> {
   try {
     const moi = await distant.utilisateur()
-    if (!moi) return { etat: 'deconnecte' }
+    if (!moi) {
+      await p.base.ecrireMeta('autreCompte', false)
+      return { etat: 'deconnecte' }
+    }
     const proprietaire = await p.base.lireMeta<string>('proprietaire')
-    if (proprietaire && proprietaire !== moi) return { etat: 'autre_compte' }
+    const autre = !!proprietaire && proprietaire !== moi
+    // Gardé sur l'appareil : hors ligne, rien d'autre ne dirait qui est connecté.
+    await p.base.ecrireMeta('autreCompte', autre)
+    if (autre) return { etat: 'autre_compte' }
     if (!proprietaire) await p.base.ecrireMeta('proprietaire', moi)
 
     // Avant les réponses : une remise à zéro faite ailleurs dit lesquelles comptent encore.

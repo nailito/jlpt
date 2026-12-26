@@ -29,4 +29,11 @@ it('une synchronisation en arrière-plan ne change pas l’écran affiché', () 
   // Les réglages viennent d'être enregistrés à l'écran 2, l'écran 3 est encore à lire.
   for (const e of ['ok', 'erreur'] as const) expect(choisirAcces('onboarding', e, false)).toBe('onboarding')
 })
-it('ne mélange pas deux comptes', () => expect(choisirAcces('connexion', 'autre_compte', false)).toBe('autre_compte'))
+it('ne mélange pas deux comptes, même si le réseau se coupe ou si la page se recharge', () => {
+  expect(choisirAcces('connexion', 'autre_compte', false)).toBe('autre_compte')
+  expect(choisirAcces('autre_compte', 'erreur', false)).toBe('autre_compte')
+  expect(accesInitial(true, true, false, true)).toBe('autre_compte')
+  // Une fois l'appareil effacé, le nouveau compte peut continuer.
+  expect(choisirAcces('autre_compte', 'erreur', true)).toBe('panne')
+  expect(choisirAcces('autre_compte', 'ok', true)).toBe('onboarding')
+})

@@ -36,9 +36,10 @@ try {
   const base = new Base()
   const progression = await Progression.ouvrir(base, rejouer)
   const lie = (await base.lireMeta<string>('proprietaire')) !== undefined
+  const bloque = (await base.lireMeta<boolean>('autreCompte')) === true
   // Demande au navigateur de ne pas effacer les données quand la place manque.
   void navigator.storage?.persist?.()
-  racine.render(<StrictMode><Chargement pret /><Application progression={progression} lie={lie} mots={mots} kanji={kanji} grammaire={grammaire} questions={questions} /></StrictMode>)
+  racine.render(<StrictMode><Chargement pret /><Application progression={progression} lie={lie} bloque={bloque} mots={mots} kanji={kanji} grammaire={grammaire} questions={questions} /></StrictMode>)
 } catch (e) {
   console.error(e)
   racine.render(<><p role="alert">Le site n’a pas pu s’ouvrir. Ta progression n’a pas été modifiée.</p><button type="button" onClick={() => location.reload()}>Réessayer</button></>)
