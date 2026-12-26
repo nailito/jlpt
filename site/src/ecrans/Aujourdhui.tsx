@@ -2,11 +2,10 @@ import { useMemo, useRef } from 'react'
 import { cartesDues, choisirBloc, prochaineDate, type Contexte } from '../logique/blocs'
 import { adresseEpreuve, conseiller, contexteEpreuve, EPREUVES, NOMS_EPREUVES, type Epreuve as TypeEpreuve } from '../logique/epreuves'
 import { blocsParJour, decaler, feuilleDuMois, jourDe, joursActifs } from '../logique/jours'
-import { ADRESSE_TEST, questionsTest } from '../logique/questions'
 import type { TypeBloc } from '../logique/types'
 import { pluriel, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
-import { Nombre, ouvrirMois, reflet } from './Transitions'
+import { Fleche, Nombre, ouvrirMois, reflet } from './Transitions'
 
 export const NOMS_BLOCS: Record<TypeBloc, string> = {
   revisions: 'Révisions', nouveaux: 'Nouveaux mots', tri: 'Ce que tu sais déjà',
@@ -16,21 +15,10 @@ export const NOMS_BLOCS: Record<TypeBloc, string> = {
 const CASES = 5
 const dateDuJour = (jour: string) => new Date(`${jour}T12:00:00`)
 
-function Fleche() {
-  return (
-    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M3 12h17" />
-      <path d="M15 7l5 5" />
-      <path d="M15 17l5-5" />
-    </svg>
-  )
-}
-
-function IconeEpreuve({ epreuve }: { epreuve: TypeEpreuve | 'test' }) {
+function IconeEpreuve({ epreuve }: { epreuve: TypeEpreuve }) {
   return (
     <span className="icone-epreuve" aria-hidden="true">
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-        {epreuve === 'test' && <><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="4.5" /></>}
         {epreuve === 'vocabulaire' && <path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14" />}
         {epreuve === 'grammaire' && <><rect x="4" y="2.5" width="16" height="19" rx="3" /><path d="M8 8h8m-8 4h8m-8 4h4" /></>}
         {epreuve === 'ecoute' && <path d="M3 16v-4a9 9 0 0 1 18 0v4M3 14a2 2 0 0 1 2-2h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm18 0a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2Z" />}
@@ -42,7 +30,7 @@ function IconeEpreuve({ epreuve }: { epreuve: TypeEpreuve | 'test' }) {
 interface Partie { contexte: Contexte; suivant: TypeBloc | null }
 
 /** Une épreuve de l'examen et ce qui y attend. */
-function Epreuve({ contexte, suivant, conseillee, testCommun }: Partie & { conseillee: boolean; testCommun: boolean }) {
+function Epreuve({ contexte, suivant, conseillee }: Partie & { conseillee: boolean }) {
   const epreuve = contexte.epreuve!
   if (!suivant) {
     const prochaine = prochaineDate(contexte)
@@ -56,7 +44,7 @@ function Epreuve({ contexte, suivant, conseillee, testCommun }: Partie & { conse
     )
   }
   const dues = cartesDues(contexte).length
-  const bloc = suivant === 'revisions' || testCommun ? '' : NOMS_BLOCS[suivant]
+  const bloc = suivant === 'revisions' || suivant === 'test' ? '' : NOMS_BLOCS[suivant]
   const detail = [bloc, dues > 0 && `${dues} à réviser`].filter(Boolean).join(', ')
   return (
     <a data-role={conseillee ? 'action-principale' : 'epreuve'} data-epreuve={epreuve} href={adresseEpreuve(epreuve)}
@@ -77,8 +65,6 @@ export function Aujourdhui() {
     const l = EPREUVES.map((e) => contexteEpreuve(e, contexte))
     return [l.map((c) => ({ contexte: c, suivant: choisirBloc(c) })), conseiller(contexte, l)] as const
   }, [contexte])
-  const resteTest = useMemo(() => questionsTest(contexte).length, [contexte])
-  const testCommun = epreuves.every((e) => e.suivant === 'test')
   const aujourdhui = jourDe(maintenant)
   const date = dateDuJour(aujourdhui)
   const parJour = blocsParJour(journal)
@@ -92,16 +78,7 @@ export function Aujourdhui() {
       <div className="panneau">
         <section data-role="suivant">
           <h2 className="masque">Les trois parties du JLPT</h2>
-          {resteTest > 0 && (
-            <a data-role="action-principale" data-epreuve="test" href={ADRESSE_TEST} onPointerMove={reflet} onPointerDown={reflet}>
-              <IconeEpreuve epreuve="test" />
-              <strong>Test de niveau</strong>
-              <span>{pluriel(resteTest, 'question', 'questions')} pour estimer ton niveau</span>
-              <Fleche />
-            </a>
-          )}
-          {epreuves.map((e) => <Epreuve key={e.contexte.epreuve} {...e} conseillee={!resteTest && e.contexte.epreuve === conseil?.epreuve} testCommun={testCommun} />)}
-          <a data-role="examen" href="#/examen">Examen blanc <Fleche /></a>
+          {epreuves.map((e) => <Epreuve key={e.contexte.epreuve} {...e} conseillee={e.contexte.epreuve === conseil?.epreuve} />)}
         </section>
 
         <section data-role="objectif">

@@ -155,7 +155,7 @@ export function Examen() {
           </ul>
         </section>
       )}
-      <a href={livret && !enCours ? '#/examen' : '#/aujourdhui'}>Retour</a>
+      <a href={livret && !enCours ? '#/examen' : '#/lecons'}>Retour</a>
     </div>
   )
 }

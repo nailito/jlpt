@@ -6,6 +6,19 @@
 [data-page="progres"] .explication-info { margin: .25rem 0 .75rem }
 [data-page="progres"] .verdict-pret { margin-top: .25rem; font-size: 1rem; color: var(--secondaire) }
 
+.lien-test {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 .625rem;
+  margin-top: 1rem; padding: .75rem 1rem; min-height: 48px; border-radius: var(--rayon);
+  background: var(--clair); text-decoration: none; font-size: .9375rem;
+}
+.lien-test span { font-size: .8125rem; color: var(--secondaire) }
+.lien-test svg { grid-area: 1 / 2 / span 2 }
+@media (min-width: 520px) {
+  .lien-test { grid-template-columns: 1fr auto auto }
+  .lien-test svg { grid-area: 1 / 3 }
+}
+@media (hover: hover) { .lien-test:hover { background: var(--pastille) } }
+
 /* Cercles */
 .parties { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; margin-top: 1rem }
 .parties button { display: grid; justify-items: center; align-content: start; gap: 2px; padding: 10px 4px 12px; border-radius: 18px; color: var(--encre); font-weight: 400; text-align: center }

@@ -74,11 +74,6 @@ main [data-role="copie"] li + li { margin: 0 }
 main[data-page="examen"] .examen [data-role="copie"] li > details > :not(summary) { margin-bottom: .75rem }
 [data-role="copie"] summary p[data-role="phrase"] { display: inline; margin: 0; padding: 0; border: 0; color: var(--encre); font-size: 1.0625rem; line-height: 1.8 }
 
-/* Accueil */
-[data-role="suivant"] > [data-role="examen"] { display: flex; align-items: center; justify-content: space-between; min-height: 44px; margin-top: 4px; padding: 0 12px; border-top: 1px solid var(--filet); font-size: .875rem; font-weight: 550; text-decoration: none }
-@media (max-width: 850px) { [data-role="suivant"] > [data-role="examen"] { padding-inline: 8px } }
-@media (max-width: 650px) { [data-role="suivant"] > [data-role="examen"] { padding-inline: 2px } }
-
 /* Livret officiel : la page imprimée, puis la feuille de réponses dessous ou à côté. */
 .passes li > span:first-child { flex: 1 }
 .passes li:has(> span) { display: flex; align-items: center; gap: 1rem; min-height: 52px; border-top: 1px solid var(--trait) }

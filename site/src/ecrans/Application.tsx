@@ -24,7 +24,7 @@ const PAGES = ['aujourdhui', 'progres', 'reglages', 'bloc', 'erreurs', 'lecons',
 type Page = (typeof PAGES)[number]
 const ONGLETS: Page[] = ['aujourdhui', 'lecons', 'progres', 'reglages']
 /** Les pages ouvertes depuis une rubrique gardent son onglet allumé. */
-const RUBRIQUES: Partial<Record<Page, Page>> = { lecon: 'lecons', erreurs: 'progres', examen: 'aujourdhui' }
+const RUBRIQUES: Partial<Record<Page, Page>> = { lecon: 'lecons', erreurs: 'progres', examen: 'lecons' }
 const pageActuelle = (): Page => PAGES.find((p) => location.hash.split('/')[1] === p) ?? 'aujourdhui'
 
 interface Proprietes {

@@ -5,6 +5,7 @@ import type { Niveau } from '../logique/niveaux'
 import { useAcquis, useApplication, useProgression } from './contexte'
 import { Kana } from './Kana'
 import { Japonais } from './Texte'
+import { Fleche } from './Transitions'
 import { ADRESSE_KANA, ADRESSES, lireReprise, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
 import './lecons-liste.css'
 
@@ -15,7 +16,10 @@ export function Lecons() {
   const onglet = (nom: typeof actuelle, adresse: string, texte: string) => <a href={adresse} aria-current={actuelle === nom ? 'page' : undefined}>{texte}</a>
   const haut = (
     <div className="haut-lecons">
-      <h1>Leçons</h1>
+      <div className="ligne">
+        <h1>Leçons</h1>
+        <a href="#/examen" className="lien-examen">Examen blanc <Fleche /></a>
+      </div>
       <nav className="sortes" aria-label="Sorte de leçon">
         {onglet('kanji', ADRESSES.kanji, 'Kanji et mots')}
         {onglet('grammaire', ADRESSES.grammaire, 'Grammaire')}

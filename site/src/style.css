@@ -551,7 +551,7 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
   .paysage-nuit { transition: opacity 440ms ease-in-out }
   .entete nav::before { transition: translate 340ms cubic-bezier(.3, .9, .3, 1), width 340ms cubic-bezier(.3, .9, .3, 1), background-color 240ms ease-in-out }
   :root, .entete nav, .entete nav > *, .panneau, .icone-epreuve,
-  .panneau :is([data-epreuve], [data-epreuve] > span, [data-epreuve] > svg, [data-role="examen"], [data-role="synchro"], [data-role="objectif"]),
+  .panneau :is([data-epreuve], [data-epreuve] > span, [data-epreuve] > svg, [data-role="synchro"], [data-role="objectif"]),
   [data-role="objectif"] :is(button, h2, strong, .jauge span, .semaine li, .semaine li span),
   main:not([data-page="aujourdhui"], [data-page="bloc"]),
   main:not([data-page="aujourdhui"], [data-page="bloc"]) :is(a, button, input, select, summary, td, th, section) {

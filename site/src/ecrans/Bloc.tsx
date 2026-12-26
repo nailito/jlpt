@@ -41,6 +41,7 @@ function UnBloc({ encore }: { encore: () => void }) {
   const [cause] = useState(() => CAUSES.find((c) => location.hash === `#/bloc/${c}`))
   // #/bloc/test : tout le test de niveau à la suite.
   const [toutLeTest] = useState(() => location.hash === ADRESSE_TEST)
+  const retour = cause ? '#/erreurs' : toutLeTest ? '#/progres' : '#/aujourdhui'
   // #/bloc/partie/ecoute : une épreuve. Sans précision, celle qui est conseillée.
   const [epreuve] = useState(() => (cause || toutLeTest ? null : epreuveDuHash(location.hash) ?? conseiller(complet)?.epreuve ?? 'vocabulaire'))
   const contexte = useMemo(() => (epreuve ? contexteEpreuve(epreuve, complet) : complet), [epreuve, complet])
@@ -60,7 +61,7 @@ function UnBloc({ encore }: { encore: () => void }) {
       <>
         <h1>{epreuve ? NOMS_EPREUVES[epreuve] : toutLeTest ? NOMS_BLOCS.test : 'Bloc'}</h1>
         <p>{cause ? 'Rien à refaire sur cette cause pour l’instant.' : toutLeTest ? 'Le test est déjà fini. Son résultat est dans Progrès.' : 'Rien à faire dans cette partie pour l’instant.'}</p>
-        <a href={cause ? '#/erreurs' : '#/aujourdhui'}>Retour</a>
+        <a href={retour}>Retour</a>
       </>
     )
   }
@@ -115,7 +116,7 @@ function UnBloc({ encore }: { encore: () => void }) {
 
   const arreter = () => {
     void synchroniserMaintenant()
-    location.hash = cause ? '#/erreurs' : '#/aujourdhui'
+    location.hash = retour
   }
 
   if (fini && plan.type === 'test' && !questionsTest(complet).length) {
@@ -141,7 +142,7 @@ function UnBloc({ encore }: { encore: () => void }) {
         </p>
         {plan.type === 'test' && <ResultatTest />}
         <button type="button" data-role="action-principale" className="encore" onClick={encore}><Confettis />Encore un</button>{' '}
-        <a href={cause ? '#/erreurs' : '#/aujourdhui'}>Stop</a>
+        <a href={retour}>Stop</a>
         <EtatCompte />
       </>
     )

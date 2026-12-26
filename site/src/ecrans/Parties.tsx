@@ -1,8 +1,9 @@
 import { useMemo, useState } from 'react'
-import { COMPETENCES, competenceDe, erreurs, REPONSES_PRET, resultatTest, SEUIL_PRET, suisJePret, type Competence, type EtatPartie, type Partie } from '../logique/questions'
-import { niveauDe, pluriel, useApplication, useMaintenant, useProgression } from './contexte'
+import { ADRESSE_TEST, COMPETENCES, competenceDe, erreurs, questionsTest, REPONSES_PRET, resultatTest, SEUIL_PRET, suisJePret, type Competence, type EtatPartie, type Partie } from '../logique/questions'
+import { niveauDe, pluriel, useApplication, useContexteBloc, useMaintenant, useProgression } from './contexte'
 import { Info } from './Info'
 import { NOMS_PARTIES } from './ResultatTest'
+import { Fleche } from './Transitions'
 
 const NOMS_COURTS: Record<Competence, string> = { ...NOMS_PARTIES, vocabulaire: 'Vocabulaire' }
 const SUJETS: Record<Competence, string> = { vocabulaire: 'Le vocabulaire', grammaire: 'La grammaire', lecture: 'La lecture', ecoute: 'L’écoute' }
@@ -35,6 +36,20 @@ function Anneau({ partie: p }: { partie: Partie }) {
   )
 }
 
+function LienTest() {
+  const contexte = useContexteBloc()
+  const reste = useMemo(() => questionsTest(contexte).length, [contexte])
+  if (!reste) return null
+  const commence = contexte.journal.some((e) => e.typeBloc === 'test' && e.resultat !== 'signale')
+  return (
+    <a className="lien-test" href={ADRESSE_TEST}>
+      <strong>{commence ? 'Reprendre le test' : 'Test de niveau'}</strong>
+      <span>{commence ? pluriel(reste, 'question restante', 'questions restantes') : pluriel(reste, 'question', 'questions')}</span>
+      <Fleche />
+    </a>
+  )
+}
+
 /** Suis-je prêt ? Un cercle par partie de l'examen, au niveau visé. Le détail s'ouvre au toucher. */
 export function Parties() {
   const { questions } = useApplication()
@@ -51,6 +66,7 @@ export function Parties() {
         Estimation sur les {REPONSES_PRET} dernières réponses {reglages.niveauVise} de chaque partie. Le repère sur le cercle marque les 70 % à atteindre. La partie la plus faible décide, car elle peut faire échouer à elle seule. Une question déjà vue dans les 30 jours ne compte pas.
       </Info>
       <p className="verdict-pret">{verdict(parties, global)}</p>
+      <LienTest />
       <div className="parties">
         {COMPETENCES.map((c) => {
           const p = parties.find((x) => x.competence === c)!

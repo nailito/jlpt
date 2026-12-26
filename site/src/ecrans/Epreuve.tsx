@@ -45,7 +45,7 @@ export function useEcranAllume() {
 }
 
 export function Entete({ epreuve, children }: { epreuve: Epreuve; children: ReactNode }) {
-  return <header><h1>{NOMS_EPREUVES[epreuve]}</h1>{children}<a href="#/aujourdhui">Quitter</a></header>
+  return <header><h1>{NOMS_EPREUVES[epreuve]}</h1>{children}<a href="#/lecons">Quitter</a></header>
 }
 
 function Choix({ question: q, examen, modifier }: { question: Question } & Pick<Proprietes, 'examen' | 'modifier'>) {
