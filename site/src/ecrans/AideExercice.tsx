@@ -1,7 +1,7 @@
 import { useEffect, useId, useState, type ReactNode } from 'react'
 import type { Element } from '../logique/blocs'
 import { estEcoute, estGrammaire } from '../logique/cartes'
-import type { Question, TypeBloc, TypeQuestion } from '../logique/types'
+import type { Question, TypeQuestion } from '../logique/types'
 import { BoutonInfo } from './Info'
 
 const CONSEILS: Record<TypeQuestion, string> = {
@@ -54,16 +54,15 @@ function usePremiereFois(cle: string) {
   return premiere
 }
 
-interface Proprietes { element: Element; type: TypeBloc; question?: Question }
+interface Proprietes { element: Element; question?: Question }
 
-export function AideExercice({ element, type, question }: Proprietes) {
+export function AideExercice({ element, question }: Proprietes) {
   const matiere = estGrammaire(element.cle) ? 'grammaire' : 'vocabulaire'
   const grammaire = matiere === 'grammaire'
   if (question) {
     return (
-      <Guide cle={question.type} titre={type === 'test' ? 'Situer ton niveau' : 'Comment répondre ?'}>
+      <Guide cle={question.type} titre="Comment répondre ?">
         <p>{CONSEILS[question.type]}</p>
-        <NeSaitPas />
       </Guide>
     )
   }
@@ -85,15 +84,8 @@ export function AideExercice({ element, type, question }: Proprietes) {
   return (
     <Guide cle={`test-${ecoute ? 'ecoute' : matiere}`} titre="Comment répondre ?">
       <p>{ecoute ? 'Écoute le mot et choisis son sens.' : grammaire ? 'Regarde ce qui précède et ce qui suit le trou.' : 'D’abord la lecture, puis le sens. Il faut les deux.'}</p>
-      <NeSaitPas />
     </Guide>
   )
-}
-
-/** Rappelé au tout premier QCM seulement, tous types confondus. */
-function NeSaitPas() {
-  const premiere = usePremiereFois('ne-sait-pas')
-  return premiere ? <p><strong>Je ne sais pas</strong> compte comme une erreur.</p> : null
 }
 
 /** Dans l'en-tête de la carte. Ouverte à la première utilisation, réduite à une icône ensuite. */

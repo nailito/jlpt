@@ -19,7 +19,7 @@ const REGLE_MOT_DE_PASSE = `Le mot de passe doit avoir au moins ${LONGUEUR_MOT_D
 const MESSAGES: Record<string, string> = {
   AuthRetryableFetchError: 'Pas de réseau. Réessaie une fois connecté.',
   user_already_exists: 'Ce pseudo est déjà pris.',
-  code_invalide: 'Ce code du groupe n’est pas le bon.',
+  code_invalide: 'Ce code d’invitation n’est pas le bon.',
   pseudo_invalide: REGLE_PSEUDO,
   weak_password: REGLE_MOT_DE_PASSE,
   over_request_rate_limit: 'Trop d’essais. Réessaie dans quelques minutes.',

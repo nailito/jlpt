@@ -45,7 +45,7 @@ it('crée un compte avec le pseudo et le code du groupe', async () => {
   expect(vues[0].corps).toMatchObject({ email: 'lea@jlpt.invalid', password: 'motdepasse', data: { invitation: 'Fuji' } })
 })
 it('traduit le refus du serveur', async () => {
-  expect(await creerCompte(serveur({ code: 403, error_code: 'x', msg: 'code_invalide' }, 403).c, 'lea', 'motdepasse', 'non')).toBe('Ce code du groupe n’est pas le bon.')
+  expect(await creerCompte(serveur({ code: 403, error_code: 'x', msg: 'code_invalide' }, 403).c, 'lea', 'motdepasse', 'non')).toBe('Ce code d’invitation n’est pas le bon.')
   expect(await connecter(serveur({ code: 400, error_code: 'invalid_credentials', msg: 'x' }, 400).c, 'lea', 'motdepasse')).toBe('Pseudo ou mot de passe incorrect.')
 })
 it('ne prend pas pour réussi un compte qui attend une confirmation par e-mail', async () => {

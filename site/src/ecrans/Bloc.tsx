@@ -158,7 +158,7 @@ function UnBloc({ encore }: { encore: () => void }) {
     <article data-role="carte" data-genre={e.genre} data-type={plan.type}>
       <header>
         <h1>{NOMS_BLOCS[plan.type]}</h1>
-        <AideExercice key={position} element={e} type={plan.type} question={question} />
+        {plan.type !== 'test' && <AideExercice key={position} element={e} question={question} />}
         <label><Nombre valeur={position + 1} /> / {plan.file.length} <progress max={plan.file.length} value={position} /></label>{' '}
         <button type="button" data-role="arreter" onClick={arreter}>Arrêter</button>
       </header>

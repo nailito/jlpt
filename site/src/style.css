@@ -343,7 +343,6 @@ main[data-page="bloc"]:has(> [data-role="carte"]) { padding: 0 }
 [data-role="arreter"] { margin-left: .375rem }
 .aide-exercice { order: 1; flex-basis: 100%; padding-bottom: .375rem; text-align: left; font-size: .875rem; color: var(--secondaire) }
 .aide-exercice p { line-height: 1.5 }
-.aide-exercice strong { color: var(--accent); font-weight: 600 }
 @media (min-width: 801px) {
   /* La carte reste ancrée au paysage, quelle que soit la longueur de la réponse. */
   :root:has(main[data-page="bloc"] > [data-role="carte"]) { scrollbar-gutter: stable }

@@ -19,7 +19,7 @@ test('pseudos acceptés et refusés', () => {
 test('chaque refus a son message', () => {
   const m = (e: Partial<{ name: string; code: string; message: string }>) => messageAuth({ message: '', ...e })
   expect(m({ code: 'user_already_exists' })).toBe('Ce pseudo est déjà pris.')
-  expect(m({ message: 'code_invalide' })).toBe('Ce code du groupe n’est pas le bon.')
+  expect(m({ message: 'code_invalide' })).toBe('Ce code d’invitation n’est pas le bon.')
   expect(m({ message: 'pseudo_invalide' })).toBe('Pseudo : 3 à 20 caractères, lettres sans accent, chiffres, - ou _.')
   expect(m({ code: 'weak_password' })).toBe('Le mot de passe doit avoir au moins 8 caractères.')
   expect(m({ code: 'over_request_rate_limit' })).toBe('Trop d’essais. Réessaie dans quelques minutes.')

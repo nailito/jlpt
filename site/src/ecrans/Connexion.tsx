@@ -5,7 +5,7 @@ import { useApplication } from './contexte'
 
 const saisieLibre = { autoCapitalize: 'none', autoCorrect: 'off', spellCheck: false } as const
 
-/** Porte d'entrée : se connecter, ou créer son compte avec le code du groupe. */
+/** Porte d'entrée : se connecter, ou créer son compte avec le code d’invitation. */
 export function Connexion() {
   const { synchroniserMaintenant } = useApplication()
   const [creation, setCreation] = useState(false)
@@ -63,7 +63,7 @@ export function Connexion() {
         </div>
         {creation && (
           <div className="champ">
-            <label htmlFor={`${id}-code`}>Code du groupe</label>
+            <label htmlFor={`${id}-code`}>Code d’invitation</label>
             <input id={`${id}-code`} name="code" type="text" autoComplete="off" {...saisieLibre} required />
           </div>
         )}
