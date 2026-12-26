@@ -6,13 +6,26 @@ import { EffacerAppareil, exporter } from './Appareil'
 import { pluriel, useApplication, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 
-export function Reglages() {
+interface Affichage {
+  animationSouhaitee: boolean
+  mouvementReduit: boolean
+  changerAnimations: (actives: boolean) => void
+}
+
+export function Reglages({ animationSouhaitee, mouvementReduit, changerAnimations }: Affichage) {
   const { progression } = useApplication()
   const { reglages } = useProgression()
   return (
     <>
       <h1>Réglages</h1>
       <FormulaireReglages reglages={reglages} enregistrer={(r) => progression.changerReglages(r)} />
+      <section>
+        <h2>Affichage</h2>
+        <label>Animations sur cet appareil
+          <input type="checkbox" name="animations" checked={animationSouhaitee} onChange={(e) => changerAnimations(e.target.checked)} />
+        </label>
+        {mouvementReduit && <p>Les animations restent en pause tant que la réduction des mouvements est activée sur cet appareil.</p>}
+      </section>
       <Compte />
       <Recommencer />
       <Sauvegarde />
@@ -25,6 +38,11 @@ function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; en
   const { synchroniserMaintenant } = useApplication()
   const [message, setMessage] = useState('')
   const [confirmation, setConfirmation] = useState(0)
+  useEffect(() => {
+    if (!confirmation) return
+    const fin = setTimeout(() => setConfirmation(0), 2000)
+    return () => clearTimeout(fin)
+  }, [confirmation])
   const envoyer = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     setMessage('')
@@ -42,7 +60,7 @@ function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; en
       <p><label>Blocs par jour <input name="objectif" type="number" inputMode="numeric" min={1} max={20} required defaultValue={reglages.objectif} /></label></p>
       <p><label>Retracer les kanji ratés <input name="retracer" type="checkbox" defaultChecked={!!reglages.retracer} /></label></p>
       <button type="submit">Enregistrer</button>
-      {confirmation > 0 && <span key={confirmation} className="confirmation" role="status" onAnimationEnd={() => setConfirmation(0)}>Enregistré</span>}
+      {confirmation > 0 && <span key={confirmation} className="confirmation" role="status">Enregistré</span>}
       {message && <p role="alert">{message}</p>}
     </form>
   )

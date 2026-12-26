@@ -1,3 +1,13 @@
+/* Aucun mouvement avant le chargement de la préférence, y compris sur les pseudo-éléments. */
+:root:not([data-animations]),
+:root:not([data-animations]) *,
+:root:not([data-animations]) *::before,
+:root:not([data-animations]) *::after {
+  animation: none !important;
+  transition: none !important;
+}
+:root:not([data-animations]) .confettis { display: none }
+
 /* Le chargement ne capture ni les clics ni le défilement. */
 .squelette {
   position: fixed;
@@ -62,7 +72,7 @@
     isolation: isolate;
     transition: transform 165ms ease-out, background-color 180ms, color 240ms;
   }
-  a[data-epreuve]::before {
+  :where(:root[data-animations]) a[data-epreuve]::before {
     content: "";
     position: absolute;
     inset: 0;
@@ -79,13 +89,13 @@
     transition: transform 190ms cubic-bezier(.2,.8,.25,1), color 240ms;
   }
   @media (hover: hover) and (pointer: fine) {
-    a[data-epreuve]:hover { transform: perspective(580px) var(--inclinaison, rotateX(0deg)) }
+    :root[data-animations] a[data-epreuve]:hover { transform: perspective(580px) var(--inclinaison, rotateX(0deg)) }
     a[data-epreuve]:hover::before { opacity: 1 }
-    .panneau :is(a, button):hover { --avance: 3px; --ouverture: 14deg }
+    :root[data-animations] .panneau :is(a, button):hover { --avance: 3px; --ouverture: 14deg }
   }
-  a[data-epreuve]:active { transform: scale(.985) }
+  :root[data-animations] a[data-epreuve]:active { transform: scale(.985) }
   a[data-epreuve]:is(:focus-visible, :active)::before { opacity: 1; transition-duration: 0s }
-  .panneau :is(a, button):is(:active, :focus-visible) { --avance: 3px; --ouverture: 14deg }
+  :root[data-animations] .panneau :is(a, button):is(:active, :focus-visible) { --avance: 3px; --ouverture: 14deg }
   .panneau :is(a, button) > svg:last-child { transform: translateX(var(--avance, 0px)) }
   .panneau :is(a, button) > svg:last-child path:nth-child(2) { transform: rotate(var(--ouverture, 0deg)) }
   .panneau :is(a, button) > svg:last-child path:nth-child(3) { transform: rotate(calc(-1 * var(--ouverture, 0deg))) }
@@ -120,7 +130,7 @@
   [data-role="dialogue"]:not([data-etat="charge"]) .libelle-audio span { display: inline-block; animation: bords 220ms ease-out }
   @keyframes bords { from { filter: blur(3px); opacity: .35 } }
   @supports (background-clip: text) {
-    [data-etat="charge"] .libelle-audio {
+    :root[data-animations] [data-etat="charge"] .libelle-audio {
       background: linear-gradient(105deg, var(--accent) 32%, color-mix(in srgb, var(--accent) 35%, var(--papier)) 50%, var(--accent) 68%) 100% 0 / 300% 100%;
       background-clip: text;
       color: transparent;
@@ -137,13 +147,6 @@
 }
 [data-role="correction"], [data-verdict] { animation: fondu 170ms ease-out }
 @keyframes fondu { from { opacity: .5 } }
-@media (prefers-reduced-motion: reduce) {
-  .confettis { display: none }
-  .paysage-nuit { transition: opacity 150ms }
-  .panneau, .libelle-audio, .validation, [data-etat="faux"], [data-role="fiche"], .nombre {
-    animation: fondu 150ms ease-out;
-  }
-}
 
 @media (prefers-reduced-motion: no-preference) {
   .encore { position: relative }

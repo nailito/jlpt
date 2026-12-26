@@ -13,7 +13,7 @@ export function Nombre({ valeur, decalage = 0 }: { valeur: number; decalage?: nu
 
 /** Le point lumineux suit la souris. Sur écran tactile, il reste au point de contact. */
 export function reflet(e: PointerEvent<HTMLAnchorElement>) {
-  if ((e.pointerType === 'touch' && e.type === 'pointermove') || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return
+  if (!document.documentElement.hasAttribute('data-animations') || (e.pointerType === 'touch' && e.type === 'pointermove')) return
   const lien = e.currentTarget
   const cadre = lien.getBoundingClientRect()
   const x = (e.clientX - cadre.left) / cadre.width
@@ -27,17 +27,16 @@ export function ouvrirMois(bouton: HTMLButtonElement, feuille: HTMLDialogElement
   if (!feuille) return
   const depart = bouton.getBoundingClientRect()
   feuille.showModal()
-  if (!feuille.animate) return
+  if (!document.documentElement.hasAttribute('data-animations') || !feuille.animate) return
   const fin = feuille.getBoundingClientRect()
   const x = depart.left - fin.left + (depart.width - fin.width) / 2
   const y = depart.top - fin.top + (depart.height - fin.height) / 2
-  const reduit = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
-  const depuis = reduit ? {} : {
+  const depuis = {
     transform: `translate(${x}px, ${y}px) scale(${depart.width / fin.width}, ${depart.height / fin.height})`,
     borderRadius: '48px',
   }
   feuille.animate([{ ...depuis, opacity: 0.35 }, { transform: 'none', opacity: 1 }], {
-    duration: reduit ? 150 : 280, easing: 'cubic-bezier(.18,.8,.24,1)',
+    duration: 280, easing: 'cubic-bezier(.18,.8,.24,1)',
   })
 }
 

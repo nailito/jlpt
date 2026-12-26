@@ -1,5 +1,6 @@
 import { useMemo, useRef, useState, type PointerEvent } from 'react'
 import { COTE, juger, pointsDe, type Point, type Verdict } from '../logique/trace'
+import { useApplication } from './contexte'
 
 const MESSAGES: Record<Exclude<Verdict, 'juste'>, string> = {
   sens: 'Dans l’autre sens.',
@@ -13,15 +14,19 @@ function Grille() {
   return <path className="grille" d={`M${COTE / 2} 0V${COTE}M0 ${COTE / 2}H${COTE}`} />
 }
 
-/** Le kanji qui se dessine, trait par trait. Un appui le rejoue. */
+/** Sans animation, chaque appui montre le trait suivant sur le modèle. */
 export function Trace({ kanji, traits }: { kanji: string; traits: string[] }) {
+  const { animations } = useApplication()
   const [tour, setTour] = useState(0)
+  const rang = animations ? 0 : tour % (traits.length + 1)
+  const action = animations ? `Revoir le tracé de ${kanji}, ${traits.length} traits`
+    : rang === traits.length ? `Voir ${kanji} en entier` : `Voir le trait ${rang + 1} sur ${traits.length} de ${kanji}`
   return (
-    <button type="button" className="trace" onClick={() => setTour(tour + 1)} aria-label={`Revoir le tracé de ${kanji}, ${traits.length} traits`}>
+    <button type="button" className="trace" onClick={() => setTour(tour + 1)} aria-label={action} title={action}>
       <svg key={tour} viewBox={`0 0 ${COTE} ${COTE}`} aria-hidden="true">
         <Grille />
         {traits.map((d, i) => <path key={i} className="modele" d={d} />)}
-        {traits.map((d, i) => <path key={i} className="anime" d={d} pathLength={1} style={{ animationDelay: `${0.3 + i * 0.55}s` }} />)}
+        {traits.slice(0, rang || traits.length).map((d, i) => <path key={i} className={i + 1 === rang ? 'courant' : 'anime'} d={d} pathLength={1} style={{ animationDelay: `${0.3 + i * 0.55}s` }} />)}
       </svg>
     </button>
   )

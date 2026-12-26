@@ -9,6 +9,7 @@ import type { ResultatSynchro } from '../donnees/synchro'
 export type EtatSynchro = ResultatSynchro | { etat: 'non_configure' } | { etat: 'en_cours' }
 
 export interface Application {
+  animations: boolean
   progression: Progression
   mots: Mot[]
   motsParId: Map<string, Mot>
@@ -26,6 +27,14 @@ export interface Application {
 }
 
 export const ContexteApplication = createContext<Application | null>(null)
+
+export function useMedia(requete: string) {
+  const media = useMemo(() => matchMedia(requete), [requete])
+  return useSyncExternalStore((f) => {
+    media.addEventListener('change', f)
+    return () => media.removeEventListener('change', f)
+  }, () => media.matches)
+}
 
 export function useApplication(): Application {
   const a = useContext(ContexteApplication)

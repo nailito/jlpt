@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import type { Progression } from '../donnees/progression'
 import { client, creerDistant } from '../donnees/supabase'
 import { quitter, synchroniser } from '../donnees/synchro'
@@ -8,13 +8,13 @@ import { Aujourdhui } from './Aujourdhui'
 import { Bloc } from './Bloc'
 import { Blocage } from './Blocage'
 import { Connexion } from './Connexion'
-import { ContexteApplication, useChargerVoix, type EtatSynchro } from './contexte'
+import { ContexteApplication, useChargerVoix, useMedia, type EtatSynchro } from './contexte'
 import { Erreurs } from './Erreurs'
 import { Examen } from './Examen'
 import { Lecon } from './Lecon'
 import { Lecons } from './Lecons'
 import { Onboarding } from './Onboarding'
-import { DUREE_PASSAGE, mouvementReduit, Paysage } from './Paysage'
+import { DUREE_PASSAGE, Paysage } from './Paysage'
 import { Progres } from './Progres'
 import { Reglages } from './Reglages'
 import { oublierReprises } from './useLecons'
@@ -72,6 +72,11 @@ function BoutonTheme({ nuit, changer }: { nuit: boolean; changer: () => void }) 
 export function Application({ progression, lie, bloque, mots, kanji, grammaire, questions }: Proprietes) {
   const [page, setPage] = useState(pageActuelle)
   const [nuit, setNuit] = useState(() => document.documentElement.dataset.theme === 'nuit')
+  const [animationSouhaitee, setAnimationSouhaitee] = useState(() => {
+    try { return localStorage.getItem('jlpt-animations') === '1' } catch { return false }
+  })
+  const mouvementReduit = useMedia('(prefers-reduced-motion: reduce)')
+  const animations = animationSouhaitee && !mouvementReduit
   /** Le passage du jour à la nuit se joue en entier, sur l'accueil seulement. */
   const [passage, setPassage] = useState(false)
   const minuteurs = useRef<ReturnType<typeof setTimeout>[]>([])
@@ -80,8 +85,22 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
   const voix = useChargerVoix()
   const file = useRef<Promise<void>>(Promise.resolve())
 
+  function changerAnimations(actives: boolean) {
+    setAnimationSouhaitee(actives)
+    memoriser('jlpt-animations', actives ? '1' : '0')
+  }
+
+  useLayoutEffect(() => {
+    document.documentElement.toggleAttribute('data-animations', animations)
+    if (!animations && passage) {
+      minuteurs.current.forEach(clearTimeout)
+      poserTheme(nuit)
+      setPassage(false)
+    }
+  }, [animations, passage, nuit])
+
   function changerTheme() {
-    const voulu = !nuit, complet = page === 'aujourdhui' && !mouvementReduit()
+    const voulu = !nuit, complet = page === 'aujourdhui' && animations
     minuteurs.current.forEach(clearTimeout)
     setNuit(voulu)
     setPassage(complet)
@@ -145,9 +164,9 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
     () => ({
       progression, mots, motsParId: new Map(mots.map((m) => [m.id, m])), kanji,
       grammaire, grammaireParId: new Map(grammaire.map((g) => [g.id, g])), questions, questionsParId: new Map(questions.map((q) => [q.id, q])),
-      synchro, synchroniserMaintenant, seDeconnecter, voix,
+      synchro, synchroniserMaintenant, seDeconnecter, voix, animations,
     }),
-    [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, seDeconnecter, voix],
+    [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, seDeconnecter, voix, animations],
   )
   const ouvert = acces === 'site'
   const terminer = (adresse: string) => {
@@ -162,7 +181,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
 
   return (
     <ContexteApplication.Provider value={valeur}>
-      <Paysage nuit={nuit} anime={ouvert && page === 'aujourdhui'} passage={passage} />
+      <Paysage nuit={nuit} fixe={!animations} anime={ouvert && page === 'aujourdhui'} passage={passage} />
       {ouvert && page !== 'bloc' && (
         <header className="entete" data-role="parties">
           <nav data-role="entrainement" aria-label="Navigation principale" data-actif={rubrique} style={{ '--actif': ONGLETS.indexOf(rubrique) } as CSSProperties}>
@@ -191,7 +210,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
         {page === 'aujourdhui' && <Aujourdhui />}
         {page === 'bloc' && <Bloc />}
         {page === 'progres' && <Progres />}
-        {page === 'reglages' && <Reglages />}
+        {page === 'reglages' && <Reglages animationSouhaitee={animationSouhaitee} mouvementReduit={mouvementReduit} changerAnimations={changerAnimations} />}
         {page === 'erreurs' && <Erreurs />}
         {page === 'lecons' && <Lecons />}
         {page === 'lecon' && <Lecon />}

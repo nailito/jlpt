@@ -1,4 +1,5 @@
-import { memo, useEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type RefObject } from 'react'
+import { memo, useEffect, useRef, useState, type CSSProperties, type RefObject } from 'react'
+import { useMedia } from './contexte'
 import { Oiseau, Ressac, Sillage, type Couche } from './Baie'
 import couches from './paysage.json'
 import './paysage.css'
@@ -20,8 +21,6 @@ type Nuit = Scene & { feu: Couche }
 const SCENES = couches as unknown as Record<'jour' | 'jour-m', Scene> & Record<'nuit' | 'nuit-m', Nuit>
 const BASE = import.meta.env.BASE_URL
 const PETIT = '(max-width: 650px)'
-const FIXE = '(prefers-reduced-motion: reduce)'
-export const mouvementReduit = () => matchMedia(FIXE).matches
 /** Un peu plus que la plus longue transition de paysage.css, en millisecondes. */
 export const DUREE_PASSAGE = 1050
 /** Vingt images par seconde suffisent à des mouvements aussi lents, et demandent deux fois moins de calcul que soixante. */
@@ -29,14 +28,6 @@ const PAS = 50
 /** Sans un geste pendant trois minutes, le paysage se fige : personne ne le regarde. */
 const REPOS = 180_000
 const GESTES = ['pointermove', 'pointerdown', 'keydown', 'scroll', 'visibilitychange'] as const
-
-function useMedia(requete: string) {
-  return useSyncExternalStore((f) => {
-    const m = matchMedia(requete)
-    m.addEventListener('change', f)
-    return () => m.removeEventListener('change', f)
-  }, () => matchMedia(requete).matches)
-}
 
 function Image({ couche: [nom, x, y, l, h], classe, style }: { couche: Couche; classe?: string; style?: CSSProperties }) {
   return <img className={classe} alt="" src={`${BASE}paysage/${nom}.webp`} fetchPriority="low" style={{ left: `${x}%`, top: `${y}%`, width: `${l}%`, height: `${h}%`, ...style }} />
@@ -110,8 +101,8 @@ function Vie({ scene: s, mouillage, anime, temps, fixe }: {
 }
 
 /** Le paysage ne bouge que sur l'accueil. Ailleurs, il se fige là où il en est. */
-export const Paysage = memo(function Paysage({ nuit, anime, passage }: { nuit: boolean; anime: boolean; passage: boolean }) {
-  const petit = useMedia(PETIT), fixe = useMedia(FIXE)
+export const Paysage = memo(function Paysage({ nuit, anime, passage, fixe }: { nuit: boolean; anime: boolean; passage: boolean; fixe: boolean }) {
+  const petit = useMedia(PETIT)
   const temps = useRef(0)
   const mouillage = SCENES[petit ? 'nuit-m' : 'nuit']
   return (['jour', 'nuit'] as const).map((nom) => {
