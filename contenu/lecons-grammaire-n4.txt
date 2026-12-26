@@ -1,4 +1,4 @@
-# Les règles du dortoir | Tu arrives dans ton nouveau logement.
+# g4-1 | Les règles du dortoir | Tu arrives dans ton nouveau logement.
 M: すみません、｛部屋|へや｝で｛料理|りょうり｝をしてもいいですか。 = Excusez-moi, je peux cuisiner dans ma chambre ?
 F: いいえ、｛部屋|へや｝で｛火|ひ｝を｛使|つか｝ってはいけません。｛台所|だいどころ｝を｛使|つか｝ってください。 = Non, il est interdit d'utiliser du feu dans les chambres. Utilisez la cuisine.
 M: ｛夜|よる｝は｛早|はや｝く｛帰|かえ｝らなければなりませんか。 = Il faut rentrer tôt le soir ?
@@ -25,7 +25,7 @@ faux: ｛明日|あした｝は｛休|やす｝みですから、｛来|き｝�
 dire: Tu dois te lever tôt demain. | ｛明日|あした｝は｛早|はや｝く｛起|お｝きなければなりません。 | ｛明日|あした｝は｛早|はや｝く｛起|お｝きなくてもいいです。 = « Je ne suis pas obligé. » | ｛明日|あした｝は｛早|はや｝く｛起|お｝きないければなりません。 = ない devient なければ.
 ordre: くつを / ｛脱|ぬ｝がなくても / いい / ですよ = Vous n'êtes pas obligé d'enlever vos chaussures.
 
-# Trop fatigué | Une collègue s'inquiète pour toi.
+# g4-2 | Trop fatigué | Une collègue s'inquiète pour toi.
 F: どうしたんですか。 = Qu'est-ce qui t'arrive ?
 M: ｛昨日|きのう｝、お｛酒|さけ｝を｛飲|の｝みすぎたんです。｛頭|あたま｝が｛痛|いた｝くて…。 = C'est que j'ai trop bu hier. J'ai mal à la tête…
 F: ｛今日|きょう｝は｛早|はや｝く｛帰|かえ｝ったほうがいいですよ。 = Tu ferais mieux de rentrer tôt aujourd'hui.
@@ -60,7 +60,7 @@ dire: Ton ami porte une grosse valise. Tu veux comprendre. | ｛旅行|りょこ
 ordre: ｛昨日|きのう｝から / ｛熱|ねつ｝が / ある / んです = C'est que j'ai de la fièvre depuis hier.
 ou: ｛熱|ねつ｝が / ｛昨日|きのう｝から / ある / んです
 
-# Les projets de l'été | Deux amis parlent des vacances.
+# g4-3 | Les projets de l'été | Deux amis parlent des vacances.
 F: ｛夏休|なつやす｝みの｛予定|よてい｝はある？ = Tu as des projets pour l'été ?
 M: うん、｛北海道|ほっかいどう｝へ｛行|い｝くつもりだよ。もう｛切符|きっぷ｝も｛買|か｝った。 = Oui, je compte aller à Hokkaidō. J'ai déjà acheté le billet.
 F: いいね。｛北海道|ほっかいどう｝に｛行|い｝ったことがあるの？ = Super. Tu y es déjà allé ?
@@ -97,7 +97,7 @@ faux: ｛昨日|きのう｝、その｛映画|えいが｝を｛見|み｝た�
 dire: Tu demandes si quelqu'un a déjà pris l'avion. | ｛飛行機|ひこうき｝に｛乗|の｝ったことがありますか。 | ｛飛行機|ひこうき｝に｛乗|の｝ることがありますか。 = « Est-ce qu'il vous arrive de prendre l'avion ? » | ｛飛行機|ひこうき｝に｛乗|の｝ってことがありますか。 = Il faut la forme en た : 乗った.
 ordre: まだ / ｛一度|いちど｝も / ｛会|あ｝った / ことがありません = Je ne l'ai encore jamais rencontré.
 
-# Un déménagement | Un collègue t'annonce une nouvelle.
+# g4-4 | Un déménagement | Un collègue t'annonce une nouvelle.
 M: ｛来月|らいげつ｝、｛大阪|おおさか｝へ｛引|ひ｝っ｛越|こ｝すことになりました。 = Je déménage à Ōsaka le mois prochain.
 F: えっ、どうしてですか。 = Hein, pourquoi ?
 M: ｛会社|かいしゃ｝の｛新|あたら｝しい｛店|みせ｝が｛大阪|おおさか｝にできました。それで、｛私|わたし｝が｛行|い｝くことになったんです。 = L'entreprise a ouvert un nouveau magasin à Ōsaka. C'est pour ça qu'on m'y envoie.
@@ -127,7 +127,7 @@ dire: Le bus n'est pas venu. Résultat, tu as marché. | バスが｛来|き｝�
 ordre: この｛店|みせ｝は / ｛安|やす｝いです。それに、 / とても / おいしいです = Ce restaurant n'est pas cher. En plus, c'est très bon.
 ou: この｛店|みせ｝は / とても / ｛安|やす｝いです。それに、 / おいしいです
 
-# Se mettre au sport | Une amie admire tes progrès.
+# g4-5 | Se mettre au sport | Une amie admire tes progrès.
 F: ｛毎朝|まいあさ｝｛走|はし｝っているんですか。 = Tu cours tous les matins ?
 M: ええ。｛去年|きょねん｝は｛一|いち｝キロも｛走|はし｝れませんでした。でも、｛今|いま｝は｛十|じゅっ｝キロ｛走|はし｝れるようになりました。 = Oui. L'an dernier, je ne pouvais même pas courir un kilomètre. Maintenant, j'arrive à en courir dix.
 F: すごいですね。 = Impressionnant !
@@ -154,7 +154,7 @@ faux: ｛日本語|にほんご｝が｛話|はな｝せることになりまし
 dire: Ta fille ne savait pas nager. Maintenant, si. | ｛娘|むすめ｝は｛泳|およ｝げるようになりました。 | ｛娘|むすめ｝は｛泳|およ｝ぐことにしました。 = « Ma fille a décidé de nager. » | ｛娘|むすめ｝は｛泳|およ｝ぐようにしています。 = « Ma fille s'efforce de nager régulièrement. »
 ordre: ｛甘|あま｝い｛物|もの｝を / ｛食|た｝べない / ように / しています = Je fais en sorte de ne pas manger de sucreries.
 
-# Une excuse | Tu arrives en retard à une réunion.
+# g4-6 | Une excuse | Tu arrives en retard à une réunion.
 M: すみません、｛会議|かいぎ｝に｛遅|おく｝れてしまいました。 = Excusez-moi, je suis en retard à la réunion.
 F: どうしたんですか。 = Que s'est-il passé ?
 M: ｛電車|でんしゃ｝が｛止|と｝まったので、タクシーで｛来|き｝ました。 = Le train s'est arrêté, alors je suis venu en taxi.
@@ -180,7 +180,7 @@ faux: ｛宿題|しゅくだい｝をしまいました。 > ｛宿題|しゅく
 dire: Tu as cassé le verre d'un ami. Tu t'en veux. | コップを｛割|わ｝ってしまいました。 | コップを｛割|わ｝っておきました。 = ておく : exprès, pour préparer la suite. | コップを｛割|わ｝ってみました。 = てみる : pour voir ce que ça fait.
 ordre: ｛長|なが｝い / ｛本|ほん｝を / ｛読|よ｝んで / しまいました = J'ai fini de lire un long livre.
 
-# Préparer une fête | Vous vous répartissez les tâches.
+# g4-7 | Préparer une fête | Vous vous répartissez les tâches.
 F: パーティーの｛準備|じゅんび｝はどう？ = Où en est la fête ?
 M: ｛飲|の｝み｛物|もの｝はもう｛買|か｝ってあるよ。｛冷蔵庫|れいぞうこ｝に｛入|い｝れてある。 = Les boissons sont déjà achetées. Elles sont au frigo.
 F: ありがとう。｛部屋|へや｝は？ = Merci. Et la pièce ?
@@ -215,7 +215,7 @@ faux: ｛金曜日|きんようび｝まで｛本|ほん｝を｛返|かえ｝�
 dire: Il faut donner la réponse avant lundi. | ｛月曜日|げつようび｝までに｛答|こた｝えてください。 | ｛月曜日|げつようび｝まで｛答|こた｝えてください。 = « Continuez à répondre jusqu'à lundi. » | ｛月曜日|げつようび｝から｛答|こた｝えてください。 = « à partir de lundi ».
 ordre: ｛母|はは｝が / ｛帰|かえ｝る / までに / ｛掃除|そうじ｝します = Je fais le ménage avant que ma mère rentre.
 
-# Demander son chemin | Tu cherches un restaurant.
+# g4-8 | Demander son chemin | Tu cherches un restaurant.
 M: すみません、「さくら」というレストランを｛知|し｝っていますか。 = Excusez-moi, vous connaissez un restaurant appelé « Sakura » ?
 F: ええ。この｛道|みち｝をまっすぐ｛行|い｝くと、｛橋|はし｝があります。 = Oui. Si vous allez tout droit, il y a un pont.
 M: ｛橋|はし｝ですね。 = Un pont, d'accord.
@@ -242,7 +242,7 @@ faux: ｛明日|あした｝は｛雨|あめ｝と｛思|おも｝います。 >
 dire: Quelqu'un du nom de Suzuki a téléphoné. | ｛鈴木|すずき｝という｛人|ひと｝から｛電話|でんわ｝がありました。 | ｛鈴木|すずき｝と｛思|おも｝う｛人|ひと｝から｛電話|でんわ｝がありました。 = と思う donne un avis, pas un nom. | ｛鈴木|すずき｝だ｛人|ひと｝から｛電話|でんわ｝がありました。 = Pour donner le nom de quelqu'un : という.
 ordre: これは / ｛何|なん｝ / という / ｛花|はな｝ですか = Comment s'appelle cette fleur ?
 
-# Choisir un ordinateur | Un ami te conseille.
+# g4-9 | Choisir un ordinateur | Un ami te conseille.
 F: ｛新|あたら｝しいパソコンがほしいんです。 = Je voudrais un nouvel ordinateur.
 M: パソコンなら、｛駅前|えきまえ｝の｛店|みせ｝がいいですよ。｛安|やす｝いし、｛店|みせ｝の｛人|ひと｝も｛親切|しんせつ｝だし。 = Pour un ordinateur, le magasin devant la gare est bien. Il n'est pas cher, et les vendeurs sont gentils.
 F: ｛軽|かる｝くて、｛使|つか｝いやすいのがいいです。 = J'en voudrais un léger et facile à utiliser.
@@ -278,7 +278,7 @@ dire: Il pleut, et en plus tu es fatigué : tu ne sors pas. | ｛雨|あめ｝�
 ordre: あの｛人|ひと｝は / ｛親切|しんせつ｝だし / おもしろいし / ｛大好|だいす｝きです = Il est gentil, il est drôle, je l'adore.
 ou: あの｛人|ひと｝は / おもしろいし / ｛親切|しんせつ｝だし / ｛大好|だいす｝きです
 
-# Et s'il pleut ? | Vous prévoyez d'aller voir un feu d'artifice.
+# g4-10 | Et s'il pleut ? | Vous prévoyez d'aller voir un feu d'artifice.
 F: ｛明日|あした｝、｛雨|あめ｝が｛降|ふ｝ったらどうする？ = On fait quoi s'il pleut demain ?
 M: ｛雨|あめ｝が｛降|ふ｝っても｛行|い｝くよ。 = J'y vais même s'il pleut.
 F: ええ？ ｛寒|さむ｝くても？ = Hein ? Même s'il fait froid ?
@@ -307,7 +307,7 @@ faux: ｛高|たか｝いでも、｛買|か｝います。 > ｛高|たか｝�
 dire: Tu as beau réfléchir, tu ne comprends pas. | いくら｛考|かんが｝えても、｛分|わ｝かりません。 | いくら｛考|かんが｝えたら、｛分|わ｝かりません。 = いくら va avec ても. | いくら｛考|かんが｝えるので、｛分|わ｝かりません。 = ので donne une cause : « parce que je réfléchis ».
 ordre: ｛友|とも｝だちが / ｛来|こ｝ / なくても / ｛行|い｝きます = J'y vais même si mes amis ne viennent pas.
 
-# Apprendre une langue | Tu demandes des conseils à un professeur.
+# g4-11 | Apprendre une langue | Tu demandes des conseils à un professeur.
 F: ｛日本語|にほんご｝が｛上手|じょうず｝になりたいんですが、どうしたらいいですか。 = Je voudrais progresser en japonais. Que dois-je faire ?
 M: ｛毎日|まいにち｝｛聞|き｝けば、｛上手|じょうず｝になりますよ。 = Si vous en écoutez tous les jours, vous progresserez.
 F: でも、｛時間|じかん｝がないんです。 = Mais je n'ai pas le temps.
@@ -343,7 +343,7 @@ faux: ｛母|はは｝が｛料理|りょうり｝しながら、｛私|わた�
 dire: Tu dînes en regardant la télé. | テレビを｛見|み｝ながら、｛晩|ばん｝ご｛飯|はん｝を｛食|た｝べます。 | テレビを｛見|み｝るながら、｛晩|ばん｝ご｛飯|はん｝を｛食|た｝べます。 = ながら suit la forme en ます sans ます. | テレビを｛見|み｝てから、｛晩|ばん｝ご｛飯|はん｝を｛食|た｝べます。 = « après avoir regardé la télé ».
 ordre: ｛歌|うた｝を / ｛歌|うた｝い / ながら / ｛歩|ある｝きます = Je marche en chantant.
 
-# Pourquoi tu économises ? | Une amie voit que tu travailles beaucoup.
+# g4-12 | Pourquoi tu économises ? | Une amie voit que tu travailles beaucoup.
 F: ｛最近|さいきん｝、よく｛働|はたら｝いていますね。 = Vous travaillez beaucoup, ces temps-ci.
 M: ええ。｛留学|りゅうがく｝するために、お｛金|かね｝をためているんです。 = Oui. J'économise pour partir étudier à l'étranger.
 F: どこへ｛行|い｝くんですか。 = Où allez-vous ?
@@ -371,7 +371,7 @@ faux: よく｛見|み｝えるために、｛大|おお｝きく｛書|か｝�
 dire: Tu te lèves tôt pour ne pas être en retard. | ｛遅|おく｝れないように、｛早|はや｝く｛起|お｝きます。 | ｛遅|おく｝れるように、｛早|はや｝く｛起|お｝きます。 = « pour être en retard » ! | ｛遅|おく｝れないのに、｛早|はや｝く｛起|お｝きます。 = のに veut dire « bien que ».
 ordre: みんなが / ｛読|よ｝める / ように / ｛大|おお｝きく｛書|か｝きます = J'écris gros pour que tout le monde puisse lire.
 
-# Un message | La personne que tu cherches est absente.
+# g4-13 | Un message | La personne que tu cherches est absente.
 M: ｛山田|やまだ｝さんはいますか。 = Monsieur Yamada est là ?
 F: ｛今|いま｝、｛出|で｝かけています。いつ｛戻|もど｝るか｛分|わ｝かりません。 = Il est sorti. Je ne sais pas quand il revient.
 M: そうですか。じゃ、｛明日|あした｝の｛会議|かいぎ｝に｛来|こ｝られるかどうか、｛聞|き｝いてください。 = Ah. Alors, demandez-lui s'il peut venir à la réunion de demain.
@@ -398,7 +398,7 @@ faux: いつ｛来|く｝るかどうか、｛分|わ｝かりません。 > い
 dire: Tu ne sais pas si le magasin est ouvert ou non. | ｛店|みせ｝が｛開|あ｝いているかどうか、｛分|わ｝かりません。 | ｛店|みせ｝がいつ｛開|あ｝いているか、｛分|わ｝かりません。 = Tu ne sais pas quand il est ouvert. | ｛店|みせ｝が｛開|あ｝いていますかどうか、｛分|わ｝かりません。 = Devant かどうか, la forme simple.
 ordre: どこに / ｛置|お｝いた / か / ｛忘|わす｝れました = J'ai oublié où je l'ai posé.
 
-# Le temps change | Vous regardez le ciel.
+# g4-14 | Le temps change | Vous regardez le ciel.
 F: ｛空|そら｝が｛暗|くら｝くなってきましたね。 = Le ciel s'est assombri.
 M: ｛本当|ほんとう｝ですね。｛雨|あめ｝が｛降|ふ｝りそうです。 = C'est vrai. On dirait qu'il va pleuvoir.
 F: ｛天気予報|てんきよほう｝によると、｛夕方|ゆうがた｝から｛大雨|おおあめ｝だそうです。 = D'après la météo, il y aura de fortes pluies dès ce soir.
@@ -436,7 +436,7 @@ faux: すぐ｛戻|もど｝りますから、パンを｛買|か｝っていき
 dire: Tu sors chercher un parapluie, puis tu reviens. | かさを｛取|と｝ってきます。 | かさを｛取|と｝っておきます。 = ておく : pour préparer la suite. | かさを｛取|と｝ってみます。 = てみる : pour essayer.
 ordre: ｛日本|にほん｝に / ｛住|す｝む / ｛人|ひと｝が / ｛増|ふ｝えてきました = Les gens qui vivent au Japon sont de plus en plus nombreux.
 
-# Où est Tanaka ? | Il devrait être arrivé.
+# g4-15 | Où est Tanaka ? | Il devrait être arrivé.
 F: ｛田中|たなか｝さん、｛遅|おそ｝いですね。 = Tanaka est en retard.
 M: ｛十時|じゅうじ｝に｛来|く｝るはずですが…。｛道|みち｝が｛混|こ｝んでいるかもしれません。 = Il devait arriver à dix heures… Il y a peut-être des embouteillages.
 F: ｛部屋|へや｝の｛電気|でんき｝が｛消|き｝えていますから、｛部屋|へや｝にはいないようです。 = La lumière de sa chambre est éteinte, il n'a pas l'air d'y être.
@@ -473,7 +473,7 @@ faux: ｛夢|ゆめ｝ようです。 > ｛夢|ゆめ｝のようです。 = Ent
 dire: Le matin, la route est mouillée. Tu en déduis qu'il a plu. | ｛雨|あめ｝が｛降|ふ｝ったようです。 | ｛雨|あめ｝が｛降|ふ｝りそうです。 = « Il va pleuvoir » : ce n'est pas encore arrivé. | ｛雨|あめ｝が｛降|ふ｝るつもりです。 = つもり demande une volonté.
 ordre: ｛今日|きょう｝は / ｛夏|なつ｝ / みたいに / ｛暑|あつ｝いです = Il fait chaud comme en été, aujourd'hui.
 
-# Au dernier moment | Ton amie t'attend à la gare.
+# g4-16 | Au dernier moment | Ton amie t'attend à la gare.
 F: もしもし、｛今|いま｝どこ？ = Allô, tu es où ?
 M: ｛今|いま｝、｛家|いえ｝を｛出|で｝たところ。 = Je viens de sortir de chez moi.
 F: ええ？ ｛私|わたし｝はもう｛駅|えき｝で｛待|ま｝っているところだよ。 = Quoi ? Moi, je t'attends déjà à la gare.
@@ -502,7 +502,7 @@ faux: この｛車|くるま｝は｛買|か｝うばかりです。 > この｛
 dire: Ton fils ne mange que des gâteaux. | ｛息子|むすこ｝はお｛菓子|かし｝ばかり｛食|た｝べています。 | ｛息子|むすこ｝はお｛菓子|かし｝を｛食|た｝べたばかりです。 = « Mon fils vient de manger des gâteaux. » | ｛息子|むすこ｝はばかりお｛菓子|かし｝を｛食|た｝べています。 = ばかり vient après le nom.
 ordre: ｛先週|せんしゅう｝ / ｛買|か｝った / ばかりの / かばんです = C'est un sac que je viens d'acheter la semaine dernière.
 
-# Un nouveau plat | Un ami te fait goûter sa cuisine.
+# g4-17 | Un nouveau plat | Un ami te fait goûter sa cuisine.
 M: ｛新|あたら｝しい｛料理|りょうり｝を｛作|つく｝ってみました。｛食|た｝べてみてください。 = J'ai essayé une nouvelle recette. Goûte.
 F: ありがとう。いつから｛料理|りょうり｝を｛習|なら｝い｛始|はじ｝めたんですか。 = Merci. Depuis quand apprends-tu à cuisiner ?
 M: ｛先月|せんげつ｝からです。｛料理|りょうり｝の｛本|ほん｝を｛読|よ｝み｛終|お｝わったので、｛作|つく｝ってみたんです。 = Depuis le mois dernier. J'ai fini de lire un livre de cuisine, alors j'ai essayé.
@@ -531,7 +531,7 @@ faux: ｛本|ほん｝を｛読|よ｝んで｛始|はじ｝めました。 > �
 dire: Le bébé s'est mis à pleurer d'un coup. | ｛赤|あか｝ちゃんが｛急|きゅう｝に｛泣|な｝き｛出|だ｝しました。 | ｛赤|あか｝ちゃんが｛急|きゅう｝に｛泣|な｝き｛終|お｝わりました。 = « a fini de pleurer ». | ｛赤|あか｝ちゃんが｛急|きゅう｝に｛泣|な｝いて｛出|だ｝しました。 = Pas la forme en て : 泣き.
 ordre: ｛作文|さくぶん｝を / ｛書|か｝き / ｛終|お｝わったら / ｛出|だ｝してください = Rendez votre rédaction quand vous aurez fini de l'écrire.
 
-# Un restaurant décevant | Une amie te demande comment c'était.
+# g4-18 | Un restaurant décevant | Une amie te demande comment c'était.
 F: ｛新|あたら｝しいレストランはどうだった？ = C'était comment, le nouveau restaurant ?
 M: ｛高|たか｝いのに、おいしくなかった。 = C'était cher, et pourtant pas bon.
 F: ｛駅前|えきまえ｝の｛店|みせ｝ほどおいしくないの？ = Pas aussi bon que celui devant la gare ?
@@ -564,7 +564,7 @@ faux: ｛百円|ひゃくえん｝しかあります。 > ｛百円|ひゃくえ
 dire: Il n'y a que deux élèves. Tu trouves ça peu. | ｛学生|がくせい｝は｛二人|ふたり｝しかいません。 | ｛学生|がくせい｝は｛二人|ふたり｝しかいます。 = Après しか, une négation. | ｛学生|がくせい｝は｛二人|ふたり｝もいます。 = も après un nombre : c'est beaucoup.
 ordre: ｛朝|あさ｝は / コーヒー / しか / ｛飲|の｝みません = Le matin, je ne bois que du café.
 
-# Un coup de main | Tu prépares ton déménagement.
+# g4-19 | Un coup de main | Tu prépares ton déménagement.
 F: ｛来週|らいしゅう｝、｛引|ひ｝っ｛越|こ｝すんです。｛姉|あね｝が｛手伝|てつだ｝ってくれます。 = Je déménage la semaine prochaine. Ma grande sœur m'aide.
 M: ｛車|くるま｝はありますか。 = Vous avez une voiture ?
 F: ｛友|とも｝だちに｛貸|か｝してもらいました。でも、｛私|わたし｝は｛運転|うんてん｝ができないんです。 = Un ami m'en a prêté une. Mais je ne sais pas conduire.
@@ -593,7 +593,7 @@ faux: ｛教|おし｝えていただきませんか。 > ｛教|おし｝えて
 dire: Tu demandes à ton professeur de regarder ta lettre. | ｛手紙|てがみ｝を｛見|み｝ていただけませんか。 | ｛手紙|てがみ｝を｛見|み｝てもいいですか。 = C'est toi qui demandes à la regarder. | ｛手紙|てがみ｝を｛見|み｝せていただけませんか。 = « Pourriez-vous me montrer la lettre ? »
 ordre: もう｛少|すこ｝し / ゆっくり / ｛話|はな｝して / いただけませんか = Pourriez-vous parler un peu plus lentement ?
 
-# Une mauvaise journée | Tu racontes tes malheurs.
+# g4-20 | Une mauvaise journée | Tu racontes tes malheurs.
 M: ｛今日|きょう｝はひどい｛一日|いちにち｝だった。 = Quelle horrible journée.
 F: どうしたの？ = Qu'est-ce qui s'est passé ?
 M: ｛電車|でんしゃ｝で｛足|あし｝を｛踏|ふ｝まれて、｛会社|かいしゃ｝では｛部長|ぶちょう｝にしかられた。 = On m'a marché sur le pied dans le train, et le chef m'a grondé au bureau.
@@ -622,7 +622,7 @@ faux: ｛電気|でんき｝をつけながら｛寝|ね｝ました。 > ｛電
 dire: Il est entré sans enlever ses chaussures. | くつをはいたまま、｛入|はい｝りました。 | くつをはきながら、｛入|はい｝りました。 = Il serait en train de les enfiler. | くつをはいてまま、｛入|はい｝りました。 = Il faut la forme en た : はいた.
 ordre: ｛窓|まど｝を / ｛開|あ｝けた / まま / ｛出|で｝かけました = Je suis sorti en laissant la fenêtre ouverte.
 
-# Des parents sévères | Vous comparez vos enfances.
+# g4-21 | Des parents sévères | Vous comparez vos enfances.
 F: ｛子|こ｝どものとき、お｛母|かあ｝さんは｛厳|きび｝しかったですか。 = Enfant, ta mère était sévère ?
 M: ええ。｛毎朝|まいあさ｝「｛早|はや｝く｛起|お｝きなさい」と｛言|い｝われました。 = Oui. Tous les matins, elle me disait « lève-toi vite ».
 F: ｛私|わたし｝は｛毎日|まいにち｝、ピアノを｛練習|れんしゅう｝させられました。 = Moi, on m'obligeait à travailler le piano tous les jours.
@@ -663,7 +663,7 @@ faux: ｛先生|せんせい｝、｛座|すわ｝りなさい。 > ｛先生|�
 dire: Un panneau interdit de fumer. | たばこを｛吸|す｝うな。 | たばこを｛吸|す｝え。 = C'est un ordre : « Fume ! » | たばこを｛吸|す｝いなさい。 = Un ordre aussi : « Fume. »
 ordre: もう / ｛十時|じゅうじ｝だ / から / ｛寝|ね｝なさい = Il est déjà dix heures, alors va te coucher.
 
-# Pendant ton absence | Ta voisine te demande un service.
+# g4-22 | Pendant ton absence | Ta voisine te demande un service.
 F: ｛一週間|いっしゅうかん｝、｛旅行|りょこう｝に｛行|い｝くの。｛留守|るす｝の｛間|あいだ｝、｛花|はな｝に｛水|みず｝をやってほしいんだけど。 = Je pars une semaine. Je voudrais que tu arroses mes fleurs pendant mon absence.
 M: いいよ。ほかには？ = D'accord. Autre chose ?
 F: ｛私|わたし｝がいない｛間|あいだ｝に、｛荷物|にもつ｝が｛届|とど｝くと｛思|おも｝う。 = Je pense qu'un colis va arriver pendant que je ne suis pas là.
@@ -692,7 +692,7 @@ dire: Tu voudrais que ton ami t'écoute. | ｛友|とも｝だちに｛話|は�
 ordre: ｛部屋|へや｝で / たばこを / ｛吸|す｝わないで / ほしいです = Je voudrais que tu ne fumes pas dans la chambre.
 ou: たばこを / ｛部屋|へや｝で / ｛吸|す｝わないで / ほしいです
 
-# À l'accueil d'une entreprise | Tu as rendez-vous avec quelqu'un.
+# g4-23 | À l'accueil d'une entreprise | Tu as rendez-vous avec quelqu'un.
 F: いらっしゃいませ。お｛名前|なまえ｝をうかがってもよろしいですか。 = Bienvenue. Puis-je vous demander votre nom ?
 M: ｛山田|やまだ｝と｛申|もう｝します。｛田中|たなか｝｛部長|ぶちょう｝はいらっしゃいますか。 = Je m'appelle Yamada. Monsieur Tanaka est-il là ?
 F: はい、すぐにまいります。こちらでお｛待|ま｝ちください。 = Oui, il arrive tout de suite. Attendez ici, je vous prie.

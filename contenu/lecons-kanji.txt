@@ -3,8 +3,8 @@
 # Après « > », les mots choisis à la main. Sinon lecons.py les choisit.
 
 == 5
-Compter de 1 à 5 : 一 un | 二 deux | 三 trois | 四 quatre | 五 cinq
-Compter de 6 à 10 : 六 six | 七 sept | 八 huit | 九 neuf | 十 dix
+Compter de 1 à 5 : 一 un | 二 deux | 三 trois | 四 quatre > 四|よん 四|し 四つ | 五 cinq
+Compter de 6 à 10 : 六 six | 七 sept > 七|なな 七|しち 七つ | 八 huit | 九 neuf | 十 dix
 Les grands nombres : 百 cent | 千 mille | 万 dix mille | 円 yen ; cercle
 Les jours de la semaine (1) : 日 jour ; soleil > 日|ひ 毎日 | 月 mois ; lune > 月曜日 今月 | 火 feu > 火 火曜日 | 水 eau > 水 水曜日
 Les jours de la semaine (2) : 木 arbre > 木 木曜日 | 金 or ; argent > お金 金曜日 | 土 terre > 土 土曜日

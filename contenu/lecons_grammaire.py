@@ -4,13 +4,14 @@ Usage : python3 -I contenu/lecons_grammaire.py
 Entrées : lecons-grammaire-n5.txt et n4, grammaire.json et mots.json déjà préparés
 Sortie : site/public/contenu/lecons-grammaire.json
 
-Une leçon : « # titre | situation », le dialogue « F: 文 = traduction », une question « ? demande | bon | faux | faux »,
+Une leçon : « # numéro | titre | situation », le dialogue « F: 文 = traduction », une question « ? demande | bon | faux | faux »,
 « mots: », puis ses règles « * identifiant | répliques du dialogue qui la montrent » avec :
 + schéma | exemple | traduction
 quand: quand l'employer
 faux: phrase fausse > phrase juste = pourquoi
 dire: situation | bon | faux = raison | faux = raison
 ordre: morceau / morceau = traduction, et « ou: » pour un autre ordre juste
+Le numéro (g5-1) retient les leçons faites et nomme l'audio : ne jamais le changer. L'ordre des leçons est celui du fichier.
 Les lectures s'écrivent ｛漢字|かんじ｝.
 """
 import json, re, sys
@@ -36,8 +37,9 @@ def lire(chemin, niveau, par_forme):
     lecons, regles = [], {}
     for bloc in re.split(r"\n(?=# )", "\n" + chemin.read_text(encoding="utf-8"))[1:]:
         lignes = [l.strip() for l in bloc.strip().splitlines() if l.strip()]
-        titre, situation = couper(lignes[0][2:], " | ", 2)
-        ident = f"g{niveau}-{len(lecons) + 1}"
+        ident, titre, situation = couper(lignes[0][2:], " | ", 3)
+        if not re.fullmatch(rf"g{niveau}-\d+", ident) or any(l["id"] == ident for l in lecons):
+            raise Erreur(f"numéro absent, faux ou en double : {lignes[0]}")
         l = dict(id=ident, niveau=niveau, titre=titre, situation=situation, dialogue=[], audio=f"lecon-{ident}", regles=[], mots=[])
         r = None
         for x in lignes[1:]:

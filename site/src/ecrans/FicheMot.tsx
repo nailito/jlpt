@@ -13,7 +13,10 @@ export function FicheMot({ mot }: { mot: Mot }) {
       {mot.phrase && (
         <figure data-role="phrase">
           <blockquote lang="ja">{mot.phrase.jp}</blockquote>
-          <figcaption>{mot.phrase.fr} <a href={`https://tatoeba.org/fr/sentences/show/${mot.phrase.id}`} target="_blank" rel="noreferrer">Tatoeba</a></figcaption>
+          <figcaption>
+            {mot.phrase.fr}
+            {mot.phrase.id && <> <a href={`https://tatoeba.org/fr/sentences/show/${mot.phrase.id}`} target="_blank" rel="noreferrer">Tatoeba</a></>}
+          </figcaption>
         </figure>
       )}
       {mot.kanji.length > 0 && (

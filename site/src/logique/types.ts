@@ -1,4 +1,5 @@
-export interface Phrase { id: number; jp: string; fr: string }
+/** « id » : numéro de la phrase sur Tatoeba. Absent quand la phrase a été écrite pour ce site. */
+export interface Phrase { id?: number; jp: string; fr: string }
 
 export interface Mot {
   id: string

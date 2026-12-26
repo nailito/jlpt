@@ -159,7 +159,7 @@ function Credits() {
           <li>Listes de mots : {l('https://github.com/jamsinclair/open-anki-jlpt-decks', 'open-anki-jlpt-decks')}, MIT. Ces listes ne sont pas officielles.</li>
           <li>Niveaux des kanji : {l('https://github.com/davidluzgouveia/kanji-data', 'kanji-data')}, MIT.</li>
           <li>Tracé des kanji : {l('https://kanjivg.tagaini.net/', 'KanjiVG, Ulrich Apel')}, {l('https://creativecommons.org/licenses/by-sa/3.0/deed.fr', 'CC BY-SA 3.0')}. Seuls les traits des kanji du site sont repris.</li>
-          <li>Phrases : {l('https://tatoeba.org/', 'Tatoeba')}, {l('https://creativecommons.org/licenses/by/2.0/fr/', 'CC BY 2.0 FR')}. Le lien de chaque phrase mène à son auteur.</li>
+          <li>Phrases : {l('https://tatoeba.org/', 'Tatoeba')}, {l('https://creativecommons.org/licenses/by/2.0/fr/', 'CC BY 2.0 FR')}. Le lien sous la phrase mène à son auteur. Les phrases sans lien ont été écrites pour ce site.</li>
           <li>Voix des dialogues : {l('https://voicevox.hiroshiba.jp/nemo/', 'VOICEVOX Nemo')}.</li>
           <li>Fiches de grammaire et questions : écrites pour ce site avec une IA, sans relecture par une personne japonaise.</li>
         </ul>

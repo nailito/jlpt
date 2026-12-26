@@ -1,7 +1,7 @@
 """Prépare les mots et kanji N5 à N3 pour le site.
 
 Usage : python3 -I contenu/preparer.py [--rapport N]
-Entrées : contenu/sources/ et contenu/traductions.json
+Entrées : contenu/sources/, contenu/traductions.json et contenu/phrases.txt
 Sorties : site/public/contenu/mots.json, kanji.json
 """
 import bz2, collections, csv, json, re, sys, tarfile
@@ -49,7 +49,11 @@ CORRECTIONS = {
     "終る|おわる": ("終わる", "おわる"),
     "真中|まんなか": ("真ん中", "まんなか"),
     "答|こたえ": ("答え", "こたえ"),
+    "下る|さがる": ("下がる", "さがる"),
 }
+# Mots de base que la liste d'origine oublie ou range au N3 : ils sont dans les premières leçons de tous les manuels.
+BASES_N5 = {"四|よん", "ありがとう|ありがとう", "すみません|すみません", "ごめんなさい|ごめんなさい", "こんにちは|こんにちは", "男の人|おとこのひと"}
+MOTS_AJOUTES = [("七", "なな"), ("おはよう", "おはよう"), ("こんばんは", "こんばんは"), ("さようなら", "さようなら"), ("おやすみなさい", "おやすみなさい"), ("女の人", "おんなのひと")]
 # Mots de la liste N3 laissés de côté : doublons d'un autre mot, ou bien trop rares pour ce niveau.
 MOTS_ECARTES = set("""為る|する 為る|なる 否|いや 異|い 意|い 加味|かみ 慣行|かんこう 季刊|きかん 苦|く 計器|けいき 形態|けいたい 決行|けっこう 衆|しゅう 住|じゅう
 膳|ぜん 先行|せんこう 隊|たい 敗|はい 碑|ひ 優|ゆう 音|おん 清む|すむ 粗|あら 直|じき 反る|かえる 酌む|くむ 注す|さす 射す|さす 可|か 計|けい 偶|たま 具える|そなえる 円|まる 濠|ほり
@@ -80,7 +84,7 @@ def variantes(texte):
 
 
 def lire_mots():
-    vus = {}
+    vus = {f"{e}|{l}": dict(id=f"{e}|{l}", ecriture=e, lecture=l, niveau=5, anglais="", affixe=False) for e, l in MOTS_AJOUTES}
     for niveau in NIVEAUX:
         with open(SRC / f"n{niveau}.csv", encoding="utf-8") as f:
             for r in csv.DictReader(f):
@@ -94,7 +98,7 @@ def lire_mots():
                     l = l[:-2]
                 cle = f"{e}|{l}"
                 if cle not in vus and not (niveau == 3 and cle in MOTS_ECARTES):
-                    vus[cle] = dict(id=cle, ecriture=e, lecture=l, niveau=niveau, anglais=r["meaning"],
+                    vus[cle] = dict(id=cle, ecriture=e, lecture=l, niveau=5 if cle in BASES_N5 else niveau, anglais=r["meaning"],
                                     affixe=bool(re.search(r"[～~〜]", r["expression"])))
     return list(vus.values())
 
@@ -181,6 +185,35 @@ def motif(mot):
     return re.compile(rf"(?<![{k}]){re.escape(e)}(?![{k}])")
 
 
+# Sans niveau dans la liste des kanji, mais appris dans les leçons (voir lecons.py).
+KANJI_OUBLIES = {5: {"分"}, 4: {"分"}, 3: {"分", "無", "身", "的", "可"}}
+
+
+def lire_phrases_ecrites(mots, connus):
+    """phrases.txt : une phrase par mot, écrite à la main. Refuse un mot inconnu, absent de sa phrase, ou un kanji trop difficile."""
+    par_id, res, erreurs = {m["id"]: m for m in mots}, {}, []
+    for ligne in (ICI / "phrases.txt").read_text(encoding="utf-8").splitlines():
+        if not ligne.strip() or ligne.startswith(("#", "==")):
+            continue
+        nom, jp, fr = [x.strip() for x in ligne.split(" = ")]
+        ident = nom if "|" in nom else f"{nom}|{nom}"
+        m = par_id.get(ident)
+        if not m or ident in res:
+            erreurs.append(f"{ident} : mot inconnu ou en double")
+            continue
+        e = m["ecriture"]
+        # Un mot qui se conjugue change de fin : 会う, 会います.
+        if e not in jp and not (motif(m) and KANJI.search(e) and motif(m).search(jp)) and not (e[-1] in SUITES and e[:-1] in jp):
+            erreurs.append(f"{ident} : absent de sa phrase")
+        trop = set(KANJI.findall(jp)) - connus[4 if m["niveau"] > 3 else 3] - KANJI_OUBLIES[m["niveau"]] - set(KANJI.findall(e))
+        if trop:
+            erreurs.append(f"{ident} : kanji trop difficile {''.join(sorted(trop))}")
+        res[ident] = dict(jp=jp, fr=fr)
+    if erreurs:
+        sys.exit("phrases.txt\n" + "\n".join(erreurs))
+    return res
+
+
 def trouver_phrase(mot, phrases, connus, ambigus):
     m = None if mot["affixe"] or (mot["niveau"] == 3 and mot["ecriture"] in SANS_PHRASE_N3) or mot["ecriture"] in ambigus else motif(mot)
     if not m:
@@ -202,6 +235,7 @@ def main():
     # Pour chaque niveau, seulement ce qui est appris jusque-là : le N3 ne change rien aux phrases N5-N4.
     connus = {n: {k for k, v in kanji.items() if v["niveau"] >= n} for n in NIVEAUX}
     ambigus = {n: {e for e, x in collections.Counter(m["ecriture"] for m in mots if m["niveau"] >= n).items() if x > 1} for n in NIVEAUX}
+    ecrites = lire_phrases_ecrites(mots, connus)
     sorties, manquants, doutes, revue = [], [], [], []
     for m in mots:
         sens, n = trouver_sens(m, index)
@@ -221,7 +255,7 @@ def main():
             d["affixe"] = True
         if a:
             d["traductionAjoutee"] = True
-        p = trouver_phrase(m, phrases, connus[4 if m["niveau"] > 3 else 3], ambigus[4 if m["niveau"] > 3 else 3])
+        p = ecrites.get(m["id"]) or trouver_phrase(m, phrases, connus[4 if m["niveau"] > 3 else 3], ambigus[4 if m["niveau"] > 3 else 3])
         if p:
             d["phrase"] = p
         sorties.append(d)

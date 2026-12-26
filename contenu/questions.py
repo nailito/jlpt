@@ -315,7 +315,7 @@ def candidats(groupes):
     return res
 
 # Phrases correctes mais peu claires pour une question, relevées à la relecture.
-SANS_QUESTION = {"上手|じょうず", "自殺|じさつ"}
+SANS_QUESTION = {"自殺|じさつ"}
 
 VOISE = dict(zip("かきくけこさしすせそたちつてとはひふへほ", "がぎぐげござじずぜぞだぢづでどばびぶべぼ"))
 LONGUE = {**{c: "う" for c in "こごそぞとどのほぼもよろゅょくぐすずつぬふぶむゆる"}, "せ": "い", "て": "い", "め": "い", "れ": "い", "け": "い", "え": "い"}

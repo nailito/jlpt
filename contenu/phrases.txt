@@ -1,0 +1,498 @@
+# Phrases d'exemple écrites pour ce site. Elles passent avant celles de Tatoeba, choisies automatiquement :
+# certaines montraient un autre mot, étaient mal traduites, grossières ou trop difficiles pour le niveau.
+# Une ligne par mot : écriture|lecture = phrase = traduction. Un mot en kana s'écrit une seule fois.
+# N5 et N4 : seulement des kanji du N5 et du N4, et ceux du mot lui-même. N3 : tous ceux du site.
+
+== 5
+会う|あう = 駅で友だちに会います。 = Je retrouve un ami à la gare.
+開ける|あける = ドアを開けてください。 = Ouvrez la porte, s'il vous plaît.
+上げる|あげる = 手を上げてください。 = Levez la main, s'il vous plaît.
+明後日|あさって = 明後日、東京へ行きます。 = Après-demain, je vais à Tokyo.
+あそこ = あそこに犬がいます。 = Il y a un chien là-bas.
+遊ぶ|あそぶ = 子どもたちは外で遊んでいます。 = Les enfants jouent dehors.
+危ない|あぶない = この道は車が多くて、危ないです。 = Il y a beaucoup de voitures dans cette rue, c'est dangereux.
+洗う|あらう = ごはんの前に手を洗います。 = Je me lave les mains avant le repas.
+有る|ある = 駅の前に銀行が有ります。 = Il y a une banque devant la gare.
+歩く|あるく = 駅まで歩いて行きます。 = Je vais à la gare à pied.
+いいえ = 「学生ですか。」「いいえ、医者です。」 = « Vous êtes étudiant ? » « Non, je suis médecin. »
+言う|いう = 先生は「はい」と言いました。 = Le professeur a dit « oui ».
+いつも = いつも朝ごはんを食べますか。 = Prenez-vous toujours un petit déjeuner ?
+要る|いる = 旅行にはお金が要ります。 = Il faut de l'argent pour voyager.
+入れる|いれる = コーヒーにミルクを入れますか。 = Vous mettez du lait dans votre café ?
+後ろ|うしろ = 車の後ろに犬がいます。 = Il y a un chien derrière la voiture.
+売る|うる = あの店では花を売っています。 = Dans ce magasin, on vend des fleurs.
+映画館|えいがかん = 駅の近くに映画館があります。 = Il y a un cinéma près de la gare.
+英語|えいご = 英語が少し分かります。 = Je comprends un peu l'anglais.
+エレベーター = エレベーターはあちらです。 = L'ascenseur est par là.
+鉛筆|えんぴつ = ここは鉛筆で書いてください。 = Ici, écrivez au crayon, s'il vous plaît.
+大きい|おおきい = 大きい犬がいます。 = Il y a un gros chien.
+大きな|おおきな = 大きなケーキを作りました。 = J'ai fait un gros gâteau.
+大勢|おおぜい = 駅に人が大勢います。 = Il y a beaucoup de monde à la gare.
+お母さん|おかあさん = お母さんはお元気ですか。 = Comment va votre mère ?
+お金|おかね = 今、お金がありません。 = Je n'ai pas d'argent en ce moment.
+起きる|おきる = 毎朝、六時に起きます。 = Je me lève tous les matins à six heures.
+置く|おく = かばんはここに置いてください。 = Posez votre sac ici, s'il vous plaît.
+奥さん|おくさん = 田中さんの奥さんは先生です。 = La femme de M. Tanaka est professeur.
+お皿|おさら = 大きいお皿はありますか。 = Avez-vous une grande assiette ?
+教える|おしえる = 父は大学で英語を教えています。 = Mon père enseigne l'anglais à l'université.
+押す|おす = このボタンを押してください。 = Appuyez sur ce bouton, s'il vous plaît.
+遅い|おそい = 今日は帰りが遅いです。 = Aujourd'hui, je rentre tard.
+大人|おとな = 大人は千円、子どもは五百円です。 = C'est mille yens pour les adultes et cinq cents pour les enfants.
+お腹|おなか = もうお腹がいっぱいです。 = Je n'ai plus faim, j'ai le ventre plein.
+同じ|おなじ = 私たちは同じクラスです。 = Nous sommes dans la même classe.
+おばあさん = 私のおばあさんはとても元気です。 = Ma grand-mère est en pleine forme.
+お風呂|おふろ = 夜、お風呂に入ります。 = Le soir, je prends un bain.
+お弁当|おべんとう = 母がお弁当を作りました。 = Ma mère a préparé un bento.
+重い|おもい = このかばんは重いです。 = Ce sac est lourd.
+面白い|おもしろい = この本はとても面白いです。 = Ce livre est très intéressant.
+降りる|おりる = つぎの駅で降ります。 = Je descends à la prochaine gare.
+終わる|おわる = 仕事は五時に終わります。 = Le travail finit à cinq heures.
+音楽|おんがく = 夜、音楽を聞きます。 = Le soir, j'écoute de la musique.
+女の子|おんなのこ = あの女の子は私の妹です。 = Cette petite fille est ma petite sœur.
+会社|かいしゃ = 会社まで電車で行きます。 = Je vais au bureau en train.
+階段|かいだん = 階段はあちらです。 = L'escalier est par là.
+買い物|かいもの = 駅の前のスーパーで買い物をします。 = Je fais mes courses au supermarché devant la gare.
+買う|かう = 花を買いました。 = J'ai acheté des fleurs.
+返す|かえす = 明日、本を図書館に返します。 = Demain, je rends le livre à la bibliothèque.
+帰る|かえる = 毎日、六時に家へ帰ります。 = Je rentre chez moi à six heures tous les jours.
+かかる = ここから駅まで二十分かかります。 = Il faut vingt minutes d'ici à la gare.
+書く|かく = 漢字を書くのはむずかしいです。 = C'est difficile d'écrire des kanji.
+掛ける|かける = 父はめがねを掛けています。 = Mon père porte des lunettes.
+貸す|かす = 友だちに本を貸しました。 = J'ai prêté un livre à un ami.
+火曜日|かようび = 火曜日に友だちが来ます。 = Un ami vient mardi.
+辛い|からい = このカレーはとても辛いです。 = Ce curry est très épicé.
+借りる|かりる = 図書館で本を借ります。 = J'emprunte des livres à la bibliothèque.
+可愛い|かわいい = 可愛い犬ですね。 = Quel chien mignon !
+黄色い|きいろい = 黄色い花がすきです。 = J'aime les fleurs jaunes.
+消える|きえる = 電気が消えました。 = La lumière s'est éteinte.
+聞く|きく = よく聞いてください。 = Écoutez bien, s'il vous plaît.
+切符|きっぷ = 切符はどこで買いますか。 = Où achète-t-on les billets ?
+昨日|きのう = 昨日は楽しかったです。 = Hier, je me suis bien amusé.
+教室|きょうしつ = 先生は教室にいます。 = Le professeur est dans la salle de classe.
+兄弟|きょうだい = 兄弟がいますか。 = Avez-vous des frères et sœurs ?
+去年|きょねん = 去年、日本へ行きました。 = L'année dernière, je suis allé au Japon.
+嫌い|きらい = 私は魚が嫌いです。 = Je n'aime pas le poisson.
+切る|きる = ナイフでパンを切ります。 = Je coupe le pain avec un couteau.
+着る|きる = 今日は赤いセーターを着ます。 = Aujourd'hui, je mets un pull rouge.
+綺麗|きれい = この花は綺麗です。 = Cette fleur est belle.
+下さい|ください = お茶を下さい。 = Du thé, s'il vous plaît.
+靴下|くつした = 白い靴下を買いました。 = J'ai acheté des chaussettes blanches.
+曇る|くもる = 午後から曇ります。 = Le ciel se couvrira à partir de cet après-midi.
+暗い|くらい = 外はもう暗いです。 = Il fait déjà nuit dehors.
+クラス = このクラスには学生が十人います。 = Il y a dix étudiants dans cette classe.
+来る|くる = 明日、友だちが家に来ます。 = Demain, un ami vient chez moi.
+黒い|くろい = 黒いかばんを買いました。 = J'ai acheté un sac noir.
+警官|けいかん = 駅の前に警官がいます。 = Il y a un policier devant la gare.
+消す|けす = 電気を消してください。 = Éteignez la lumière, s'il vous plaît.
+結構|けっこう = 「コーヒーはいかがですか。」「いいえ、結構です。」 = « Voulez-vous du café ? » « Non merci. »
+玄関|げんかん = 玄関にくつがあります。 = Il y a des chaussures dans l'entrée.
+元気|げんき = 父も母も元気です。 = Mon père et ma mère vont bien.
+公園|こうえん = 子どもと公園へ行きます。 = Je vais au parc avec mon enfant.
+コート = さむいですから、コートを着ます。 = Il fait froid, alors je mets un manteau.
+コーヒー = 毎朝、コーヒーを飲みます。 = Je bois du café tous les matins.
+午後|ごご = 午後は友だちに会います。 = Cet après-midi, je vois un ami.
+答える|こたえる = 先生の質問に答えます。 = Je réponds à la question du professeur.
+こちら = こちらは田中さんです。 = Voici M. Tanaka.
+こっち = 出口はこっちです。 = La sortie est par ici.
+今年|ことし = 今年、大学に入りました。 = Je suis entré à l'université cette année.
+言葉|ことば = この言葉の意味が分かりません。 = Je ne comprends pas le sens de ce mot.
+子供|こども = 子供が二人います。 = J'ai deux enfants.
+困る|こまる = お金がなくて、困っています。 = Je n'ai pas d'argent et je suis bien embêté.
+今月|こんげつ = 今月は仕事が多いです。 = J'ai beaucoup de travail ce mois-ci.
+今週|こんしゅう = 今週は学校が休みです。 = Il n'y a pas école cette semaine.
+こんな = こんな本がすきです。 = J'aime ce genre de livres.
+財布|さいふ = 財布にお金がありません。 = Il n'y a pas d'argent dans mon portefeuille.
+咲く|さく = 春に花が咲きます。 = Les fleurs s'ouvrent au printemps.
+差す|さす = 雨ですから、かさを差します。 = Il pleut, alors j'ouvre mon parapluie.
+砂糖|さとう = コーヒーに砂糖を入れます。 = Je mets du sucre dans mon café.
+寒い|さむい = 東京の冬は寒いです。 = L'hiver est froid à Tokyo.
+散歩|さんぽ = 毎朝、犬と散歩をします。 = Tous les matins, je promène mon chien.
+しかし = 日本語はむずかしいです。しかし、おもしろいです。 = Le japonais est difficile. Mais c'est intéressant.
+時間|じかん = 今日は時間がありません。 = Aujourd'hui, je n'ai pas le temps.
+仕事|しごと = 仕事は九時からです。 = Le travail commence à neuf heures.
+辞書|じしょ = 漢字の辞書を買いました。 = J'ai acheté un dictionnaire de kanji.
+静か|しずか = この町は静かです。 = Cette ville est calme.
+質問|しつもん = 質問がありますか。 = Avez-vous des questions ?
+自転車|じてんしゃ = 自転車で学校へ行きます。 = Je vais à l'école à vélo.
+死ぬ|しぬ = 犬が病気で死にました。 = Le chien est mort de maladie.
+自分|じぶん = 自分で料理を作ります。 = Je fais la cuisine moi-même.
+閉まる|しまる = 銀行は三時に閉まります。 = Les banques ferment à trois heures.
+閉める|しめる = ドアを閉めてください。 = Fermez la porte, s'il vous plaît.
+締める|しめる = 父はネクタイを締めています。 = Mon père porte une cravate.
+写真|しゃしん = 家族の写真を見せてください。 = Montrez-moi une photo de votre famille.
+授業|じゅぎょう = 授業は九時に始まります。 = Le cours commence à neuf heures.
+宿題|しゅくだい = 今日は宿題があります。 = J'ai des devoirs aujourd'hui.
+上手|じょうず = 妹は歌が上手です。 = Ma petite sœur chante bien.
+丈夫|じょうぶ = このかばんは丈夫です。 = Ce sac est solide.
+食堂|しょくどう = 学校の食堂で昼ごはんを食べます。 = Je déjeune à la cantine de l'école.
+知る|しる = 田中さんを知っていますか。 = Connaissez-vous M. Tanaka ?
+吸う|すう = ここでたばこを吸わないでください。 = Ne fumez pas ici, s'il vous plaît.
+少ない|すくない = この町は人が少ないです。 = Il y a peu de monde dans cette ville.
+すぐに = すぐに行きます。 = J'arrive tout de suite.
+住む|すむ = 東京に住んでいます。 = J'habite à Tokyo.
+座る|すわる = ここに座ってください。 = Asseyez-vous ici, s'il vous plaît.
+セーター = 兄は赤いセーターを着ています。 = Mon grand frère porte un pull rouge.
+狭い|せまい = 私の家は狭いです。 = Ma maison est petite.
+先週|せんしゅう = 先週、映画を見ました。 = J'ai vu un film la semaine dernière.
+掃除|そうじ = 日曜日にへやを掃除します。 = Le dimanche, je fais le ménage dans ma chambre.
+そちら = 明日、そちらへ行きます。 = Demain, je viens chez vous.
+それでは = それでは、始めましょう。 = Bien, commençons.
+大丈夫|だいじょうぶ = もう大丈夫です。 = Ça va maintenant.
+大好き|だいすき = 日本の音楽が大好きです。 = J'adore la musique japonaise.
+大切|たいせつ = 家族は大切です。 = La famille, c'est important.
+大変|たいへん = 母の仕事は大変です。 = Le travail de ma mère est dur.
+高い|たかい = この時計は高いです。 = Cette montre est chère.
+沢山|たくさん = 本が沢山あります。 = Il y a beaucoup de livres.
+タクシー = 駅からタクシーで行きます。 = J'y vais en taxi depuis la gare.
+出す|だす = かばんから本を出しました。 = J'ai sorti un livre de mon sac.
+立つ|たつ = 先生はドアの前に立っています。 = Le professeur est debout devant la porte.
+建物|たてもの = あの建物は大学です。 = Ce bâtiment là-bas est l'université.
+楽しい|たのしい = 日本語の勉強は楽しいです。 = C'est amusant d'étudier le japonais.
+頼む|たのむ = コーヒーを頼みました。 = J'ai commandé un café.
+食べ物|たべもの = すきな食べ物は何ですか。 = Quel aliment préférez-vous ?
+誰か|だれか = 外に誰かいます。 = Il y a quelqu'un dehors.
+小さな|ちいさな = 小さな花を買いました。 = J'ai acheté une petite fleur.
+近い|ちかい = 私の家は駅から近いです。 = Ma maison est près de la gare.
+違う|ちがう = 「田中さんですか。」「いいえ、違います。」 = « Vous êtes M. Tanaka ? » « Non, vous vous trompez. »
+近く|ちかく = 駅の近くに本屋があります。 = Il y a une librairie près de la gare.
+地下鉄|ちかてつ = 地下鉄で会社へ行きます。 = Je vais au bureau en métro.
+茶色|ちゃいろ = 茶色のくつを買いました。 = J'ai acheté des chaussures marron.
+ちょっと = ちょっと待ってください。 = Attendez un instant, s'il vous plaît.
+使う|つかう = パソコンを使うことができますか。 = Savez-vous utiliser un ordinateur ?
+着く|つく = 駅に着くのは九時です。 = J'arrive à la gare à neuf heures.
+作る|つくる = 母がケーキを作りました。 = Ma mère a fait un gâteau.
+つける = 電気をつけてください。 = Allumez la lumière, s'il vous plaît.
+つまらない = この映画はつまらないです。 = Ce film est ennuyeux.
+冷たい|つめたい = この川の水は冷たいです。 = L'eau de cette rivière est froide.
+強い|つよい = 今日は風が強いです。 = Il y a beaucoup de vent aujourd'hui.
+出かける|でかける = 日曜日は友だちと出かけます。 = Le dimanche, je sors avec un ami.
+できる = 日本語ができますか。 = Parlez-vous japonais ?
+デパート = デパートでくつを買いました。 = J'ai acheté des chaussures dans un grand magasin.
+出る|でる = 七時に家を出ます。 = Je sors de chez moi à sept heures.
+テレビ = 夜、テレビを見ます。 = Le soir, je regarde la télévision.
+天気|てんき = 今日はいい天気ですね。 = Il fait beau aujourd'hui.
+電気|でんき = この車は電気で動きます。 = Cette voiture roule à l'électricité.
+電話|でんわ = きのう、母に電話をしました。 = Hier, j'ai téléphoné à ma mère.
+どうして = どうして来ませんでしたか。 = Pourquoi n'êtes-vous pas venu ?
+動物|どうぶつ = 私は動物がすきです。 = J'aime les animaux.
+時々|ときどき = 時々、日本の映画を見ます。 = De temps en temps, je regarde un film japonais.
+図書館|としょかん = 図書館で勉強します。 = J'étudie à la bibliothèque.
+どちら = トイレはどちらですか。 = Où sont les toilettes ?
+どっち = どっちがすきですか。 = Lequel préférez-vous ?
+とても = この店はとても安いです。 = Ce magasin est très bon marché.
+飛ぶ|とぶ = 鳥が空を飛んでいます。 = Un oiseau vole dans le ciel.
+止まる|とまる = 車が家の前に止まりました。 = Une voiture s'est arrêtée devant la maison.
+友達|ともだち = 友達と昼ごはんを食べました。 = J'ai déjeuné avec un ami.
+土曜日|どようび = 土曜日は学校が休みです。 = Il n'y a pas école le samedi.
+鶏肉|とりにく = スーパーで鶏肉を買いました。 = J'ai acheté du poulet au supermarché.
+取る|とる = その本を取ってください。 = Passez-moi ce livre, s'il vous plaît.
+撮る|とる = ここで写真を撮りましょう。 = Prenons une photo ici.
+鳴く|なく = 朝、鳥が鳴きます。 = Le matin, les oiseaux chantent.
+夏休み|なつやすみ = 夏休みは海へ行きます。 = Pendant les vacances d'été, je vais à la mer.
+名前|なまえ = お名前は何ですか。 = Comment vous appelez-vous ?
+習う|ならう = ピアノを習っています。 = J'apprends le piano.
+並ぶ|ならぶ = 店の前に人が並んでいます。 = Des gens font la queue devant le magasin.
+並べる|ならべる = テーブルに本を並べました。 = J'ai aligné des livres sur la table.
+荷物|にもつ = この荷物は重いです。 = Ce bagage est lourd.
+ニュース = 夜、テレビでニュースを見ます。 = Le soir, je regarde les informations à la télévision.
+脱ぐ|ぬぐ = ここでくつを脱いでください。 = Enlevez vos chaussures ici, s'il vous plaît.
+温い|ぬるい = このお茶は温いです。 = Ce thé est tiède.
+寝る|ねる = 毎日、十一時に寝ます。 = Je me couche tous les jours à onze heures.
+ノート = ノートに漢字を書きます。 = J'écris des kanji dans mon cahier.
+登る|のぼる = 父と山に登りました。 = J'ai gravi une montagne avec mon père.
+飲み物|のみもの = 飲み物は何がいいですか。 = Que voulez-vous boire ?
+飲む|のむ = 毎日、水をたくさん飲みます。 = Je bois beaucoup d'eau tous les jours.
+乗る|のる = ここでバスに乗ります。 = Je prends le bus ici.
+入る|はいる = 友だちと店に入りました。 = Je suis entré dans le magasin avec un ami.
+葉書|はがき = 友だちに葉書を書きます。 = J'écris une carte postale à un ami.
+始まる|はじまる = 映画が始まるまで、コーヒーを飲みます。 = Je bois un café en attendant le début du film.
+初め|はじめ = 初めはむずかしかったです。 = Au début, c'était difficile.
+走る|はしる = 毎朝、走ります。 = Je cours tous les matins.
+働く|はたらく = 父は銀行で働いています。 = Mon père travaille dans une banque.
+話す|はなす = 日本語で話しましょう。 = Parlons en japonais.
+早い|はやい = まだ早いです。 = Il est encore tôt.
+速い|はやい = この電車は速いです。 = Ce train est rapide.
+晴れ|はれ = 明日は晴れです。 = Demain, il fera beau.
+半分|はんぶん = ケーキを半分ください。 = Donnez-moi la moitié du gâteau, s'il vous plaît.
+引く|ひく = このドアは引いてください。 = Cette porte, il faut la tirer.
+飛行機|ひこうき = 飛行機で日本へ行きます。 = Je vais au Japon en avion.
+一つ|ひとつ = りんごを一つください。 = Une pomme, s'il vous plaît.
+一人|ひとり = 一人で日本へ行きました。 = Je suis allé seul au Japon.
+病院|びょういん = 明日、病院へ行きます。 = Demain, je vais à l'hôpital.
+広い|ひろい = この家は広いです。 = Cette maison est spacieuse.
+封筒|ふうとう = 手紙を封筒に入れます。 = Je mets la lettre dans l'enveloppe.
+吹く|ふく = 風が吹いています。 = Le vent souffle.
+二つ|ふたつ = コーヒーを二つください。 = Deux cafés, s'il vous plaît.
+二人|ふたり = 二人で映画を見ました。 = Nous avons vu un film à deux.
+二日|ふつか = 東京に二日います。 = Je reste deux jours à Tokyo.
+文章|ぶんしょう = この文章はむずかしいです。 = Ce texte est difficile.
+下手|へた = 私は歌が下手です。 = Je chante mal.
+ページ = 十ページを見てください。 = Regardez la page dix, s'il vous plaît.
+ベッド = ベッドの上にシャツがあります。 = Il y a une chemise sur le lit.
+部屋|へや = 私の部屋はせまいです。 = Ma chambre est petite.
+勉強|べんきょう = 毎日、日本語を勉強します。 = J'étudie le japonais tous les jours.
+便利|べんり = 東京の電車は便利です。 = Les trains sont pratiques à Tokyo.
+帽子|ぼうし = 黒い帽子を買いました。 = J'ai acheté un chapeau noir.
+ポケット = ポケットに何がありますか。 = Qu'y a-t-il dans votre poche ?
+欲しい|ほしい = 新しい車が欲しいです。 = J'aimerais une nouvelle voiture.
+ポスト = ポストはどこですか。 = Où est la boîte aux lettres ?
+毎週|まいしゅう = 毎週、テニスをします。 = Je joue au tennis toutes les semaines.
+曲がる|まがる = 銀行の前を右に曲がってください。 = Tournez à droite devant la banque.
+待つ|まつ = バスを待つのはきらいです。 = Je n'aime pas attendre le bus.
+まっすぐ = この道をまっすぐ行ってください。 = Allez tout droit dans cette rue.
+磨く|みがく = くつを磨きました。 = J'ai ciré mes chaussures.
+短い|みじかい = 冬は日が短いです。 = En hiver, les jours sont courts.
+見せる|みせる = その写真を見せてください。 = Montrez-moi cette photo, s'il vous plaît.
+皆さん|みなさん = 皆さん、おはようございます。 = Bonjour à tous.
+見る|みる = 家で映画を見ます。 = Je regarde un film à la maison.
+みんな = みんなで写真をとりました。 = Nous avons pris une photo tous ensemble.
+向こう|むこう = 駅は川の向こうです。 = La gare est de l'autre côté de la rivière.
+難しい|むずかしい = 漢字は難しいです。 = Les kanji sont difficiles.
+もしもし = もしもし、田中です。 = Allô, c'est Tanaka.
+持つ|もつ = かさを持っていますか。 = Avez-vous un parapluie ?
+もっと = もっとゆっくり話してください。 = Parlez plus lentement, s'il vous plaît.
+問題|もんだい = この問題は分かりません。 = Je ne sais pas répondre à cette question.
+野菜|やさい = 毎日、野菜を食べます。 = Je mange des légumes tous les jours.
+易しい|やさしい = この問題は易しいです。 = Cette question est facile.
+休み|やすみ = 明日は休みです。 = Demain, je ne travaille pas.
+休む|やすむ = きのう、学校を休みました。 = Hier, je ne suis pas allé à l'école.
+郵便局|ゆうびんきょく = 郵便局で切手を買います。 = J'achète des timbres à la poste.
+有名|ゆうめい = この店は有名です。 = Ce magasin est connu.
+呼ぶ|よぶ = タクシーを呼んでください。 = Appelez un taxi, s'il vous plaît.
+読む|よむ = 毎朝、新聞を読みます。 = Je lis le journal tous les matins.
+弱い|よわい = この子は体が弱いです。 = Cet enfant a une santé fragile.
+両親|りょうしん = 両親は東京に住んでいます。 = Mes parents habitent à Tokyo.
+旅行|りょこう = 夏に家族と旅行をします。 = Cet été, je voyage en famille.
+冷蔵庫|れいぞうこ = 冷蔵庫にケーキがあります。 = Il y a un gâteau dans le réfrigérateur.
+若い|わかい = あの先生は若いです。 = Ce professeur est jeune.
+分かる|わかる = 日本語が分かりますか。 = Comprenez-vous le japonais ?
+忘れる|わすれる = かさを忘れました。 = J'ai oublié mon parapluie.
+渡す|わたす = 先生に手紙を渡しました。 = J'ai remis une lettre au professeur.
+渡る|わたる = この道を渡ってください。 = Traversez cette rue.
+悪い|わるい = 今日は天気が悪いです。 = Il fait mauvais aujourd'hui.
+おはよう = おはようございます。 = Bonjour. (le matin)
+こんにちは = 田中さん、こんにちは。 = Bonjour, monsieur Tanaka.
+こんばんは = みなさん、こんばんは。 = Bonsoir à tous.
+さようなら = 先生、さようなら。 = Au revoir, monsieur. (à son professeur)
+おやすみなさい = もう十一時ですね。おやすみなさい。 = Il est déjà onze heures. Bonne nuit.
+ありがとう = どうもありがとうございます。 = Merci beaucoup.
+すみません = すみません、駅はどこですか。 = Excusez-moi, où est la gare ?
+ごめんなさい = ごめんなさい。時間を間ちがえました。 = Pardon. Je me suis trompé d'heure.
+男の人|おとこのひと = 駅の前に男の人がいます。 = Il y a un homme devant la gare.
+女の人|おんなのひと = あの女の人は先生です。 = Cette femme est professeur.
+
+== 4
+沸く|わく = おふろが沸きました。 = Le bain est prêt, l'eau est chaude.
+しっかり = 毎日、しっかり勉強してください。 = Étudiez sérieusement tous les jours.
+やはり = やはり日本語はむずかしいです。 = C'est bien ce que je pensais : le japonais est difficile.
+必ず|かならず = 明日、必ず電話してください。 = Téléphonez-moi demain sans faute.
+床屋|とこや = 床屋へ行きました。 = Je suis allé chez le coiffeur.
+止む|やむ = 雨が止みました。 = La pluie s'est arrêtée.
+心配|しんぱい = 心配しないでください。 = Ne vous inquiétez pas.
+拾う|ひろう = 道でお金を拾いました。 = J'ai ramassé de l'argent dans la rue.
+今度|こんど = 今度、いっしょに食事をしましょう。 = Mangeons ensemble un de ces jours.
+機会|きかい = 日本語を話す機会が多いです。 = J'ai souvent l'occasion de parler japonais.
+複雑|ふくざつ = この話は少し複雑です。 = Cette histoire est un peu compliquée.
+泥棒|どろぼう = きのう、泥棒に入られました。 = Hier, un cambrioleur est entré chez moi.
+焼く|やく = 魚を焼いて食べます。 = Je fais griller du poisson et je le mange.
+通る|とおる = この道は車がたくさん通ります。 = Beaucoup de voitures passent dans cette rue.
+厳しい|きびしい = あの先生は厳しいです。 = Ce professeur est sévère.
+揺れる|ゆれる = 風で木が揺れています。 = Les arbres bougent dans le vent.
+西洋|せいよう = 西洋の音楽がすきです。 = J'aime la musique occidentale.
+思う|おもう = 明日は雨だと思います。 = Je pense qu'il va pleuvoir demain.
+時代|じだい = これは古い時代の建物です。 = C'est un bâtiment d'une époque ancienne.
+迎える|むかえる = 駅で友だちを迎えました。 = J'ai accueilli un ami à la gare.
+建て|だて = 二かい建ての家に住んでいます。 = J'habite une maison à un étage.
+季節|きせつ = 春はいい季節です。 = Le printemps est une belle saison.
+寄る|よる = 帰りに本屋に寄りました。 = En rentrant, je suis passé à la librairie.
+だから = 今日は日曜日です。だから、学校は休みです。 = C'est dimanche. Donc il n'y a pas école.
+残念|ざんねん = 残念ですが、明日は行けません。 = C'est dommage, mais je ne peux pas venir demain.
+包む|つつむ = プレゼントをきれいな紙で包みました。 = J'ai emballé le cadeau dans du joli papier.
+無理|むり = 一日でぜんぶ読むのは無理です。 = C'est impossible de tout lire en un jour.
+利用|りよう = 毎日、バスを利用しています。 = J'utilise le bus tous les jours.
+飾る|かざる = テーブルに花を飾りました。 = J'ai décoré la table avec des fleurs.
+受ける|うける = 来月、日本語の試験を受けます。 = Le mois prochain, je passe un examen de japonais.
+そんな = そんな話は知りません。 = Je ne connais pas cette histoire.
+行う|おこなう = 来週、テストを行います。 = La semaine prochaine, il y aura un contrôle.
+無くなる|なくなる = かばんからカメラが無くなりました。 = Mon appareil photo a disparu de mon sac.
+痩せる|やせる = 病気で少し痩せました。 = J'ai un peu maigri à cause d'une maladie.
+光る|ひかる = 海が光っています。 = La mer brille.
+一度|いちど = もう一度おねがいします。 = Encore une fois, s'il vous plaît.
+親切|しんせつ = 駅の人はとても親切でした。 = L'employé de la gare était très gentil.
+もらう = 友だちに本をもらいました。 = Un ami m'a offert un livre.
+事故|じこ = 駅の前で車の事故がありました。 = Il y a eu un accident de voiture devant la gare.
+くれる = 姉が私に花をくれました。 = Ma grande sœur m'a offert des fleurs.
+驚く|おどろく = 大きい音に驚きました。 = J'ai été surpris par un grand bruit.
+答え|こたえ = この答えは正しいです。 = Cette réponse est juste.
+確か|たしか = それは確かな話ですか。 = Est-ce que c'est sûr ?
+育てる|そだてる = 母は花を育てています。 = Ma mère fait pousser des fleurs.
+連れる|つれる = 犬を連れて外に出ました。 = Je suis sorti avec le chien.
+技術|ぎじゅつ = この会社は新しい技術を持っています。 = Cette entreprise possède une nouvelle technologie.
+進む|すすむ = 仕事は進んでいますか。 = Votre travail avance ?
+真面目|まじめ = 弟は真面目な学生です。 = Mon petit frère est un étudiant sérieux.
+よろしい = これでよろしいですか。 = Est-ce que cela vous convient ?
+今夜|こんや = 今夜は友だちと食事をします。 = Ce soir, je dîne avec un ami.
+ごちそう = 今日は母の作ったごちそうを食べます。 = Aujourd'hui, nous mangeons un festin préparé par ma mère.
+踊り|おどり = 日本の踊りを見ました。 = J'ai vu une danse japonaise.
+科学|かがく = 科学の本を読んでいます。 = Je lis un livre de science.
+はっきり = もっとはっきり言ってください。 = Dites-le plus clairement, s'il vous plaît.
+気持ち|きもち = 気持ちのいい朝です。 = C'est une matinée agréable.
+凄い|すごい = 凄い雨ですね。 = Quelle pluie !
+彼ら|かれら = 彼らは中国から来ました。 = Ils viennent de Chine.
+男性|だんせい = あの男性は日本語の先生です。 = Cet homme est professeur de japonais.
+生産|せいさん = この町では車を生産しています。 = On produit des voitures dans cette ville.
+釣る|つる = 川で魚を釣りました。 = J'ai pêché un poisson dans la rivière.
+打つ|うつ = 強くボールを打ちました。 = J'ai frappé la balle avec force.
+うまい = 姉は料理がうまいです。 = Ma grande sœur cuisine bien.
+通り|とおり = この通りには店がたくさんあります。 = Il y a beaucoup de magasins dans cette rue.
+是非|ぜひ = 是非、家へ来てください。 = Venez absolument chez moi.
+以外|いがい = テニス以外のスポーツはしません。 = À part le tennis, je ne fais pas de sport.
+済む|すむ = やっと仕事が済みました。 = Le travail est enfin terminé.
+遊び|あそび = これは日本の古い遊びです。 = C'est un ancien jeu japonais.
+遠く|とおく = 遠くに山が見えます。 = On voit des montagnes au loin.
+伝える|つたえる = 先生に伝えてください。 = Dites-le au professeur, s'il vous plaît.
+帰り|かえり = 帰りはバスにのりました。 = Au retour, j'ai pris le bus.
+そろそろ = そろそろ帰ります。 = Je ne vais pas tarder à rentrer.
+特急|とっきゅう = 特急は九時に出ます。 = L'express part à neuf heures.
+講義|こうぎ = 午後の講義は三時からです。 = Le cours de l'après-midi commence à trois heures.
+おいでになる = 先生は三時においでになります。 = Le professeur arrive à trois heures.
+大事|だいじ = 大事な話があります。 = J'ai quelque chose d'important à vous dire.
+笑う|わらう = 赤ちゃんが笑いました。 = Le bébé a ri.
+運ぶ|はこぶ = このいすを運んでください。 = Transportez cette chaise, s'il vous plaît.
+下がる|さがる = ガソリンのねだんが下がりました。 = Le prix de l'essence a baissé.
+上がる|あがる = ガソリンのねだんが上がりました。 = Le prix de l'essence a augmenté.
+最も|もっとも = 日本で最も高い山です。 = C'est la plus haute montagne du Japon.
+合う|あう = このくつは足に合いません。 = Ces chaussures ne me vont pas.
+久しぶり|ひさしぶり = 久しぶりに友だちに会いました。 = J'ai revu un ami pour la première fois depuis longtemps.
+遅れる|おくれる = バスが遅れています。 = Le bus a du retard.
+召し上がる|めしあがる = どうぞ召し上がってください。 = Servez-vous, je vous en prie.
+直る|なおる = パソコンが直りました。 = L'ordinateur est réparé.
+直す|なおす = 時計を直してもらいました。 = J'ai fait réparer ma montre.
+続く|つづく = 雨の日が続いています。 = Les jours de pluie se suivent.
+先輩|せんぱい = 会社の先輩と昼ごはんを食べました。 = J'ai déjeuné avec un collègue plus ancien que moi.
+世話|せわ = 毎日、犬の世話をします。 = Je m'occupe du chien tous les jours.
+将来|しょうらい = 将来、医者になりたいです。 = Plus tard, je veux être médecin.
+焼ける|やける = パンが焼けました。 = Le pain est cuit.
+競争|きょうそう = 弟と駅まで競争しました。 = J'ai fait la course jusqu'à la gare avec mon petit frère.
+点く|つく = 電気が点きました。 = La lumière s'est allumée.
+格好|かっこう = 今日の兄は格好がいいです。 = Mon grand frère a de l'allure aujourd'hui.
+落とす|おとす = 駅でお金を落としました。 = J'ai fait tomber de l'argent à la gare.
+出発|しゅっぱつ = 電車は八時に出発します。 = Le train part à huit heures.
+いじめる = 犬をいじめないでください。 = Ne maltraitez pas le chien.
+回る|まわる = 車で町を回りました。 = J'ai fait le tour de la ville en voiture.
+紹介|しょうかい = 友だちを紹介します。 = Je vous présente un ami.
+失敗|しっぱい = 試験に失敗しました。 = J'ai raté l'examen.
+コンピュータ = 新しいコンピュータを買いました。 = J'ai acheté un nouvel ordinateur.
+急ぐ|いそぐ = 急いでください。 = Dépêchez-vous, s'il vous plaît.
+参る|まいる = 明日、三時に参ります。 = Je viendrai demain à trois heures. (humble)
+全然|ぜんぜん = 全然むずかしくないです。 = Ce n'est pas difficile du tout.
+役に立つ|やくにたつ = この本は役に立ちます。 = Ce livre est utile.
+込む|こむ = 朝の電車は込んでいます。 = Le matin, le train est bondé.
+下げる|さげる = テレビの音を下げてください。 = Baissez le son de la télévision, s'il vous plaît.
+別れる|わかれる = 駅で友だちと別れるのはさびしいです。 = C'est triste de quitter un ami à la gare.
+安全|あんぜん = この町は安全です。 = Cette ville est sûre.
+眠る|ねむる = 赤ちゃんが眠っています。 = Le bébé dort.
+集まる|あつまる = 駅の前に集まってください。 = Rassemblez-vous devant la gare.
+関係|かんけい = 仕事と関係がありません。 = Cela n'a rien à voir avec le travail.
+趣味|しゅみ = 私の趣味は料理です。 = Mon passe-temps, c'est la cuisine.
+約束|やくそく = 友だちと約束があります。 = J'ai rendez-vous avec un ami.
+折る|おる = 紙を半分に折ります。 = On plie le papier en deux.
+触る|さわる = これに触らないでください。 = Ne touchez pas à ceci, s'il vous plaît.
+途中|とちゅう = 学校へ行く途中で友だちに会いました。 = J'ai rencontré un ami sur le chemin de l'école.
+
+== 3
+争う|あらそう = 二つのチームが優勝を争っています。 = Deux équipes se disputent la victoire.
+合わせる|あわせる = 手を合わせて「いただきます」と言います。 = On joint les mains et on dit « itadakimasu ».
+疑う|うたがう = 警察はその男を疑っています。 = La police soupçonne cet homme.
+国語|こくご = 国語のじゅぎょうで本を読みました。 = Nous avons lu un livre en cours de japonais.
+越す|こす = この山を越すと、海が見えます。 = Une fois cette montagne franchie, on voit la mer.
+越える|こえる = この山を越えると、となりの町です。 = De l'autre côté de cette montagne, c'est la ville voisine.
+支える|ささえる = 家族が私を支えてくれました。 = Ma famille m'a soutenu.
+当たり|あたり = くじを引いたら、当たりが出ました。 = J'ai tiré un billet de loterie, et il était gagnant.
+流行る|はやる = 今、かぜが流行っています。 = En ce moment, il y a une épidémie de rhume.
+澄む|すむ = この川の水は澄んでいます。 = L'eau de cette rivière est limpide.
+沈む|しずむ = 船が海に沈みました。 = Le bateau a coulé dans la mer.
+勧める|すすめる = 医者に運動を勧められました。 = Le médecin m'a conseillé de faire de l'exercice.
+切れる|きれる = このナイフはよく切れます。 = Ce couteau coupe bien.
+きつい = このズボンは少しきついです。 = Ce pantalon est un peu serré.
+ダイヤ = 雪で電車のダイヤが変わりました。 = Les horaires des trains ont changé à cause de la neige.
+非常|ひじょう = 非常の場合は、このドアから出てください。 = En cas d'urgence, sortez par cette porte.
+さっぱり = おふろに入って、さっぱりしました。 = J'ai pris un bain et je me sens tout frais.
+材料|ざいりょう = ケーキの材料を買いに行きます。 = Je vais acheter les ingrédients du gâteau.
+抱える|かかえる = 彼は大きな箱を抱えています。 = Il porte une grande boîte dans ses bras.
+埋める|うめる = 犬が庭にほねを埋めました。 = Le chien a enterré un os dans le jardin.
+破る|やぶる = 彼女は手紙を破りました。 = Elle a déchiré la lettre.
+届く|とどく = にもつが届きました。 = Le colis est arrivé.
+招く|まねく = 友人を夕食に招くつもりです。 = J'ai l'intention d'inviter un ami à dîner.
+思わず|おもわず = 思わず、笑ってしまいました。 = J'ai ri sans le vouloir.
+恐ろしい|おそろしい = 恐ろしい夢を見ました。 = J'ai fait un rêve effrayant.
+間違い|まちがい = この文には間違いがあります。 = Il y a une erreur dans cette phrase.
+通じる|つうじる = この道は駅に通じています。 = Cette route mène à la gare.
+調子|ちょうし = 今日は体の調子がいいです。 = Je suis en forme aujourd'hui.
+抵抗|ていこう = 住民はその計画に抵抗しました。 = Les habitants ont résisté à ce projet.
+引っ張る|ひっぱる = 子供が母親の手を引っ張っています。 = L'enfant tire sa mère par la main.
+内容|ないよう = この本の内容は難しいです。 = Le contenu de ce livre est difficile.
+表現|ひょうげん = この表現は会話でよく使います。 = On utilise souvent cette expression dans la conversation.
+通行|つうこう = この道は車の通行ができません。 = Les voitures ne peuvent pas circuler dans cette rue.
+ラケット = テニスのラケットを買いました。 = J'ai acheté une raquette de tennis.
+無事|ぶじ = 家族はみんな無事でした。 = Toute la famille était saine et sauve.
+手段|しゅだん = 最後の手段を使いました。 = J'ai eu recours au dernier moyen qui restait.
+不正|ふせい = 会社は不正を認めました。 = L'entreprise a reconnu la fraude.
+世の中|よのなか = 世の中にはいろいろな人がいます。 = Il y a toutes sortes de gens dans le monde.
+救う|すくう = 医者が子供の命を救いました。 = Un médecin a sauvé la vie de l'enfant.
+組織|そしき = 彼は大きな組織で働いています。 = Il travaille dans une grande organisation.
+粗末|そまつ = 昔は粗末な家に住んでいました。 = Autrefois, j'habitais une maison modeste.
+生理|せいり = 生理の時、おなかが痛くなります。 = J'ai mal au ventre pendant mes règles.
+体育|たいいく = 体育のじゅぎょうでサッカーをしました。 = Nous avons joué au football en cours de sport.
+真似|まね = 子供は親の真似をします。 = Les enfants imitent leurs parents.
+相当|そうとう = この仕事は相当つらいです。 = Ce travail est vraiment pénible.
+中身|なかみ = 箱の中身は何ですか。 = Qu'y a-t-il dans la boîte ?
+訴える|うったえる = 彼は頭の痛みを訴えています。 = Il se plaint de maux de tête.
+どうしても = どうしても日本へ行きたいです。 = Je veux absolument aller au Japon.
+意地|いじ = 意地をはらないでください。 = Ne soyez pas têtu.
+器用|きよう = 姉は手が器用です。 = Ma grande sœur est adroite de ses mains.
+入場|にゅうじょう = 入場は午後五時までです。 = On peut entrer jusqu'à cinq heures de l'après-midi.
+冷やす|ひやす = ビールを冷やしておきます。 = Je mets la bière au frais.
+当てる|あてる = ボールを木に当てました。 = J'ai touché l'arbre avec la balle.
+一層|いっそう = 風が吹いて、一層さむくなりました。 = Avec le vent, il fait encore plus froid.
+次第|しだい = 分かり次第、電話します。 = Je vous appelle dès que je le sais.
+要点|ようてん = 話の要点をノートに書きました。 = J'ai noté les points essentiels dans mon cahier.
+挙げる|あげる = 質問がある人は手を挙げてください。 = Levez la main si vous avez une question.
+与える|あたえる = 毎朝、犬に水を与えるのは弟です。 = C'est mon petit frère qui donne de l'eau au chien tous les matins.
+当たり前|あたりまえ = 約束を守るのは当たり前です。 = Il est normal de tenir ses promesses.
+表す|あらわす = 言葉で気持ちを表します。 = On exprime ses sentiments avec des mots.
+飾り|かざり = クリスマスの飾りを作りました。 = J'ai fabriqué des décorations de Noël.
+重なる|かさなる = 旅行と試験が重なるので、行けません。 = Le voyage et l'examen tombent en même temps, donc je ne peux pas y aller.
+重ねる|かさねる = 本を重ねて置きました。 = J'ai empilé des livres.
+苦しい|くるしい = 走ったので、息が苦しいです。 = J'ai couru et j'ai du mal à respirer.
+苦労|くろう = 母は若い時、苦労しました。 = Ma mère a eu une jeunesse difficile.
+狂う|くるう = この時計は狂っています。 = Cette montre est déréglée.
+蹴る|ける = ボールを蹴りました。 = J'ai tapé dans le ballon.
+最低|さいてい = 最低でも三人は必要です。 = Il faut au minimum trois personnes.
+検査|けんさ = 病院で目の検査を受けました。 = J'ai passé un examen des yeux à l'hôpital.
+撃つ|うつ = 警官がピストルを撃ちました。 = Le policier a tiré au pistolet.
+うっかり = うっかりかさを忘れました。 = J'ai oublié mon parapluie par étourderie.
+酔う|よう = 父は酔うと、よく歌います。 = Quand mon père est ivre, il chante souvent.
+勇気|ゆうき = 勇気を出して、話しかけました。 = J'ai pris mon courage à deux mains et je lui ai parlé.
+余裕|よゆう = 時間に余裕があります。 = Nous avons encore de la marge.
+我々|われわれ = 我々は最後まで戦います。 = Nous nous battrons jusqu'au bout.
+無駄|むだ = 水を無駄に使わないでください。 = Ne gaspillez pas l'eau.
+見事|みごと = 見事な花ですね。 = Quelles fleurs magnifiques !
+様子|ようす = 子供の様子を見に行きます。 = Je vais voir comment va mon enfant.
+夜明け|よあけ = 夜明けに家を出ました。 = Je suis parti de chez moi à l'aube.
+備える|そなえる = じしんに備えて、水を買いました。 = J'ai acheté de l'eau en prévision d'un tremblement de terre.
+大した|たいした = 大したことではありません。 = Ce n'est pas grand-chose.
+面倒|めんどう = 毎日料理をするのは面倒です。 = C'est pénible de cuisiner tous les jours.
+降伏|こうふく = その国は降伏しました。 = Ce pays a capitulé.
+助ける|たすける = 友人が助けてくれました。 = Un ami m'a aidé.
+黙る|だまる = 彼は黙って話を聞いていました。 = Il écoutait en silence.
+笑顔|えがお = 彼女の笑顔が好きです。 = J'aime son sourire.
+演技|えんぎ = あの女優は演技が上手です。 = Cette actrice joue bien.
+帰宅|きたく = 父は七時に帰宅します。 = Mon père rentre à la maison à sept heures.
+追う|おう = 警官が男を追うのを見ました。 = J'ai vu un policier poursuivre un homme.
+セット = コーヒーカップのセットを買いました。 = J'ai acheté un service de tasses à café.
+冷静|れいせい = 冷静に考えてください。 = Réfléchissez calmement.
+礼儀|れいぎ = 子供に礼儀を教えます。 = J'apprends la politesse aux enfants.
+下る|くだる = この川を下ると、海に出ます。 = En descendant cette rivière, on arrive à la mer.
+贈る|おくる = 友人に本を贈りました。 = J'ai offert un livre à un ami.
+守る|まもる = 約束を守ってください。 = Tenez votre promesse, s'il vous plaît.

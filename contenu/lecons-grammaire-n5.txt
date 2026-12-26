@@ -1,4 +1,102 @@
-# Ma journée | Une collègue te demande comment se passe ta journée.
+# g5-15 | Se présenter | Anna rencontre Yamada à une fête.
+F: はじめまして。｛私|わたし｝はアンナです。 = Enchantée. Je m'appelle Anna.
+M: はじめまして。｛山田|やまだ｝です。アンナさんは｛学生|がくせい｝ですか。 = Enchanté, Yamada. Vous êtes étudiante ?
+F: はい、｛大学|だいがく｝の｛学生|がくせい｝です。｛山田|やまだ｝さんは｛先生|せんせい｝ですか。 = Oui, je suis à l'université. Vous êtes professeur ?
+M: いいえ、｛先生|せんせい｝じゃありません。｛車|くるま｝の｛会社|かいしゃ｝の｛社員|しゃいん｝です。 = Non, je ne suis pas professeur. Je suis employé dans une entreprise automobile.
+F: そうですか。｛日本|にほん｝の｛車|くるま｝はいいですね。 = Ah bon. Les voitures japonaises sont bien, n'est-ce pas ?
+M: ええ。でも、｛私|わたし｝の｛車|くるま｝はフランスの｛車|くるま｝ですよ。 = Oui. Mais ma voiture à moi est française !
+? Que fait Yamada ? | Il travaille dans une entreprise. | Il est professeur. | Il est étudiant.
+mots: 学生 大学 先生 会社 車
+
+* wa-desu | 1 4
++ Nom + は + nom + です | ｛父|ちち｝は｛医者|いしゃ｝です。 | Mon père est médecin.
++ Négation : じゃありません | ｛学生|がくせい｝じゃありません。 | Je ne suis pas étudiant.
++ Passé : でした | ｛昨日|きのう｝は｛休|やす｝みでした。 | Hier, c'était un jour de congé.
++ Négation au passé : じゃありませんでした | ｛休|やす｝みじゃありませんでした。 | Ce n'était pas un jour de congé.
+quand: Pour dire qui est quelqu'un, ou ce qu'est une chose. Si on sait déjà de qui on parle, on ne le répète pas.
+faux: ｛私|わたし｝は｛学生|がくせい｝ます。 > ｛私|わたし｝は｛学生|がくせい｝です。 = ます suit un verbe. Après un nom, c'est です.
+dire: Tu dis que tu n'es pas professeur. | ｛私|わたし｝は｛先生|せんせい｝じゃありません。 | ｛私|わたし｝は｛先生|せんせい｝ません。 = ません suit un verbe, pas un nom. | ｛私|わたし｝は｛先生|せんせい｝でした。 = « J'étais professeur. »
+ordre: ｛母|はは｝ / は / ｛日本語|にほんご｝の / ｛先生|せんせい｝です = Ma mère est professeur de japonais.
+
+* no | 3 5 6
++ Personne + の + nom | ｛私|わたし｝の｛本|ほん｝ | mon livre
++ Lieu, groupe + の + nom | ｛大学|だいがく｝の｛先生|せんせい｝ | un professeur d'université
++ Personne + の, tout court | ｛私|わたし｝のです。 | C'est le mien.
+quand: Le détail vient d'abord, la chose dont on parle vient à la fin. C'est l'ordre inverse du français.
+faux: ｛本|ほん｝の｛私|わたし｝です。 > ｛私|わたし｝の｛本|ほん｝です。 = Celui à qui est le livre vient d'abord.
+dire: Tu montres la voiture de ton père. | ｛父|ちち｝の｛車|くるま｝です。 | ｛車|くるま｝の｛父|ちち｝です。 = À l'envers : « le père de la voiture ». | ｛父|ちち｝は｛車|くるま｝です。 = « Mon père est une voiture. »
+ordre: ｛日本|にほん｝ / の / ｛音楽|おんがく｝が / ｛好|す｝きです = J'aime la musique japonaise.
+
+* ka-ne-yo | 2 5 6
++ Phrase + か : une question | ｛学生|がくせい｝ですか。 | Vous êtes étudiant ?
++ Phrase + ね : on cherche l'accord | いい｛天気|てんき｝ですね。 | Il fait beau, hein ?
++ Phrase + よ : l'autre ne le sait pas | あのレストランはおいしいですよ。 | Ce restaurant est bon, tu sais.
+quand: Ils se placent tout à la fin. Avec か, l'ordre des mots ne change pas, et on écrit 。 et pas « ? ».
+faux: これは｛何|なん｝ですよ。 > これは｛何|なん｝ですか。 = Avec 何, c'est une question : elle finit par か.
+dire: Quelqu'un perd son billet sans le voir. Tu l'avertis. | ｛切符|きっぷ｝が｛落|お｝ちましたよ。 | ｛切符|きっぷ｝が｛落|お｝ちましたか。 = Tu lui demandes si un billet est tombé. | ｛切符|きっぷ｝が｛落|お｝ちましたね。 = ね suppose que l'autre l'a vu aussi.
+ordre: この / ｛映画|えいが｝は / おもしろいです / ね = Ce film est intéressant, hein ?
+
+# g5-16 | Un parapluie oublié | À l'école, tu cherches à qui est un parapluie.
+M: すみません。これはアンナさんのかさですか。 = Excusez-moi. Ce parapluie est à vous, Anna ?
+F: いいえ、それは｛私|わたし｝のじゃありません。 = Non, ce n'est pas le mien.
+M: じゃ、どれがアンナさんのかさですか。 = Alors, lequel est votre parapluie ?
+F: あの｛赤|あか｝いかさが｛私|わたし｝のです。 = C'est le rouge, là-bas.
+M: このかさはだれのですか。 = Et celui-ci, il est à qui ?
+F: それは｛田中|たなか｝さんのです。｛田中|たなか｝さんはもう｛帰|かえ｝りましたよ。 = C'est celui de Tanaka. Mais il est déjà rentré.
+? À qui est le parapluie rouge ? | À Anna | À Tanaka | On ne sait pas
+mots: 傘 赤い 誰 これ それ
+
+* kore-kono | 1 2 4 5
++ これ、それ、あれ : tout seuls | これは｛辞書|じしょ｝です。 | C'est un dictionnaire.
++ この、その、あの + nom | この｛辞書|じしょ｝は｛高|たか｝いです。 | Ce dictionnaire est cher.
++ ここ、そこ、あそこ : un lieu | トイレはあそこです。 | Les toilettes sont là-bas.
+quand: こ : près de toi, qui parles. そ : près de celui qui t'écoute. あ : loin de vous deux. ど : une question.
+faux: これ｛本|ほん｝は｛私|わたし｝のです。 > この｛本|ほん｝は｛私|わたし｝のです。 = Devant un nom, c'est この. これ s'emploie tout seul.
+dire: Tu montres une montagne, loin de vous deux. | あの｛山|やま｝はきれいですね。 | あれ｛山|やま｝はきれいですね。 = Devant un nom, c'est あの. | この｛山|やま｝はきれいですね。 = この : tout près de toi.
+ordre: その / ｛白|しろ｝い / かばんは / いくらですか = Combien coûte ce sac blanc ?
+
+* wa-ga | 3 4 6
++ Thème + は + ce qu'on en dit | ｛兄|あに｝は｛医者|いしゃ｝です。 | Mon grand frère est médecin.
++ だれ、どれ + が + question | だれが｛来|き｝ますか。 | Qui vient ?
++ Réponse à « qui ? » + が | ｛田中|たなか｝さんが｛来|き｝ます。 | C'est Tanaka qui vient.
+quand: は : on sait de qui on parle, le nouveau vient après. が : le nouveau, c'est le mot juste avant.
+faux: だれは｛来|き｝ましたか。 > だれが｛来|き｝ましたか。 = だれ est ce que l'on cherche : jamais は.
+dire: On te demande qui a pris la photo. C'est ta sœur. | ｛姉|あね｝が｛撮|と｝りました。 | ｛姉|あね｝は｛撮|と｝りました。 = は parle de ta sœur, mais ne répond pas à « qui ? ». | ｛姉|あね｝を｛撮|と｝りました。 = « J'ai pris ma sœur en photo. »
+ordre: どれ / が / ｛先生|せんせい｝の / ｛本|ほん｝ですか = Lequel est le livre du professeur ?
+
+# g5-17 | Le week-end | Lundi matin, un collègue te demande ce que tu as fait.
+M: ｛日曜日|にちようび｝、｛何|なに｝をしましたか。 = Qu'est-ce que vous avez fait dimanche ?
+F: ｛友|とも｝だちと｛海|うみ｝へ｛行|い｝きました。 = Je suis allée à la mer avec une amie.
+M: いいですね。｛泳|およ｝ぎましたか。 = C'est bien. Vous avez nagé ?
+F: いいえ、｛泳|およ｝ぎませんでした。｛魚|さかな｝を｛食|た｝べました。 = Non, je n'ai pas nagé. J'ai mangé du poisson.
+M: ｛私|わたし｝は｛毎週|まいしゅう｝、｛家|いえ｝でテレビを｛見|み｝ます。どこへも｛行|い｝きません。 = Moi, toutes les semaines, je regarde la télé chez moi. Je ne vais nulle part.
+F: そうですか。｛来週|らいしゅう｝は｛私|わたし｝も｛家|いえ｝にいます。 = Ah bon. La semaine prochaine, moi aussi, je reste chez moi.
+? Qu'a-t-elle fait à la mer ? | Elle a mangé du poisson. | Elle a nagé. | Elle a regardé la télé.
+mots: 友達 海 魚 毎週 来週
+
+* masu | 2 4 5
++ Présent, habitude, futur : ます | ｛毎日|まいにち｝、コーヒーを｛飲|の｝みます。 | Je bois du café tous les jours.
++ Négation : ません | ｛肉|にく｝を｛食|た｝べません。 | Je ne mange pas de viande.
++ Passé : ました | ｛昨日|きのう｝、｛映画|えいが｝を｛見|み｝ました。 | Hier, j'ai vu un film.
++ Négation au passé : ませんでした | ｛昨日|きのう｝は｛働|はたら｝きませんでした。 | Hier, je n'ai pas travaillé.
+quand: C'est la forme polie. Le verbe est le même pour « je », « tu » ou « nous », et pour le présent et le futur.
+faux: ｛昨日|きのう｝、｛学校|がっこう｝へ｛行|い｝きます。 > ｛昨日|きのう｝、｛学校|がっこう｝へ｛行|い｝きました。 = Hier, c'est passé : ました.
+dire: Tu n'as rien acheté hier. | ｛昨日|きのう｝は｛買|か｝いませんでした。 | ｛昨日|きのう｝は｛買|か｝いません。 = ません est au présent. | ｛昨日|きのう｝は｛買|か｝いました。 = « Hier, j'en ai acheté. »
+ordre: ｛母|はは｝は / ｛毎朝|まいあさ｝ / パンを / ｛食|た｝べます = Ma mère mange du pain tous les matins.
+ou: ｛毎朝|まいあさ｝ / ｛母|はは｝は / パンを / ｛食|た｝べます
+ou: ｛母|はは｝は / パンを / ｛毎朝|まいあさ｝ / ｛食|た｝べます
+
+* to-e | 2
++ Personne + と : avec | ｛妹|いもうと｝と｛話|はな｝しました。 | J'ai parlé avec ma petite sœur.
++ Nom + と + nom : et | パンと｛卵|たまご｝ | du pain et des œufs
++ Lieu + へ + 行く、来る、帰る | ｛家|いえ｝へ｛帰|かえ｝ります。 | Je rentre à la maison.
+quand: と relie deux noms, jamais deux phrases. Avec 行く、来る et 帰る, on peut dire へ ou に.
+faux: ｛妹|いもうと｝を｛公園|こうえん｝へ｛行|い｝きました。 > ｛妹|いもうと｝と｛公園|こうえん｝へ｛行|い｝きました。 = « Avec » quelqu'un, c'est と.
+dire: Tu es allé à Kyoto avec ta mère. | ｛母|はは｝と｛京都|きょうと｝へ｛行|い｝きました。 | ｛母|はは｝へ｛京都|きょうと｝と｛行|い｝きました。 = À l'envers : と suit la personne, へ suit le lieu. | ｛母|はは｝も｛京都|きょうと｝へ｛行|い｝きました。 = « Ma mère aussi est allée à Kyoto. »
+ordre: ｛友|とも｝だちと / ｛公園|こうえん｝ / へ / ｛行|い｝きます = Je vais au parc avec un ami.
+ou: ｛公園|こうえん｝ / へ / ｛友|とも｝だちと / ｛行|い｝きます
+
+# g5-1 | Ma journée | Une collègue te demande comment se passe ta journée.
 F: ｛毎朝|まいあさ｝、｛何時|なんじ｝に｛起|お｝きますか。 = Vous vous levez à quelle heure, le matin ?
 M: ｛六時|ろくじ｝に｛起|お｝きます。それから、パンを｛食|た｝べます。 = À six heures. Ensuite, je mange du pain.
 F: ｛会社|かいしゃ｝へはバスで｛行|い｝きますか。 = Vous allez au bureau en bus ?
@@ -34,7 +132,7 @@ faux: ｛部屋|へや｝に｛勉強|べんきょう｝します。 > ｛部屋
 dire: Tu vas à l'école à vélo. | ｛自転車|じてんしゃ｝で｛学校|がっこう｝へ｛行|い｝きます。 | ｛自転車|じてんしゃ｝に｛学校|がっこう｝へ｛行|い｝きます。 = Le moyen de transport prend で. | ｛自転車|じてんしゃ｝を｛学校|がっこう｝へ｛行|い｝きます。 = Tu ne « vas » pas le vélo : c'est un moyen, で.
 ordre: この / ペン / で / ｛書|か｝いてください = Écrivez avec ce stylo, s'il vous plaît.
 
-# Faire connaissance | Marie rencontre Tanaka pour la première fois.
+# g5-2 | Faire connaissance | Marie rencontre Tanaka pour la première fois.
 F: はじめまして。マリーです。フランスから｛来|き｝ました。 = Enchantée, je m'appelle Marie. Je viens de France.
 M: はじめまして。｛田中|たなか｝です。｛私|わたし｝はフランスが｛好|す｝きです。 = Enchanté, Tanaka. J'aime la France.
 F: ありがとうございます。フランス｛語|ご｝が｛分|わ｝かりますか。 = Merci. Vous comprenez le français ?
@@ -60,7 +158,7 @@ faux: ｛音楽|おんがく｝を｛好|す｝きです。 > ｛音楽|おん�
 dire: Tu demandes à quelqu'un s'il comprend l'anglais. | ｛英語|えいご｝が｛分|わ｝かりますか。 | ｛英語|えいご｝に｛分|わ｝かりますか。 = 分かる prend が. | ｛英語|えいご｝が｛好|す｝きですか。 = Tu demandes s'il aime l'anglais.
 ordre: どんな / ｛音楽|おんがく｝ / が / ｛好|す｝きですか = Quel genre de musique aimez-vous ?
 
-# Dans le quartier | Tu cherches un supermarché.
+# g5-3 | Dans le quartier | Tu cherches un supermarché.
 M: すみません。この｛近|ちか｝くにスーパーがありますか。 = Excusez-moi, il y a un supermarché près d'ici ?
 F: はい、｛駅|えき｝の｛前|まえ｝にありますよ。 = Oui, devant la gare.
 M: ｛魚|さかな｝もありますか。 = Il y a aussi du poisson ?
@@ -96,7 +194,7 @@ dire: Tu travailles de neuf heures à cinq heures. | ｛九時|くじ｝から�
 ordre: ここから / ｛駅|えき｝まで / ｛十分|じゅっぷん｝ / かかります = Il faut dix minutes d'ici à la gare.
 ou: ｛駅|えき｝まで / ここから / ｛十分|じゅっぷん｝ / かかります
 
-# Après le voyage | Une amie te demande comment était ton voyage.
+# g5-4 | Après le voyage | Une amie te demande comment était ton voyage.
 F: ｛旅行|りょこう｝はどうでしたか。 = C'était comment, ce voyage ?
 M: とても｛楽|たの｝しかったです。 = C'était très amusant.
 F: ｛天気|てんき｝はよかったですか。 = Il a fait beau ?
@@ -125,7 +223,7 @@ faux: この｛部屋|へや｝はきれくないです。 > この｛部屋|へ
 dire: Tu parles d'une ville animée. | にぎやかな｛町|まち｝です。 | にぎやか｛町|まち｝です。 = Devant un nom, il faut な. | にぎやかの｛町|まち｝です。 = の relie deux noms. Un adjectif prend な.
 ordre: とても / ｛有名|ゆうめい｝ / な / ｛人|ひと｝です = C'est quelqu'un de très connu.
 
-# Choisir un cadeau | Tu cherches un cadeau avec un ami.
+# g5-5 | Choisir un cadeau | Tu cherches un cadeau avec un ami.
 F: ｛母|はは｝の｛誕生日|たんじょうび｝のプレゼントを｛買|か｝います。 = J'achète un cadeau pour l'anniversaire de ma mère.
 M: お｛母|かあ｝さんはどんな｛色|いろ｝が｛好|す｝きですか。 = Quelle couleur aime votre mère ?
 F: ｛赤|あか｝が｛好|す｝きです。このかさとあのかばんと、どちらがいいですか。 = Le rouge. Ce parapluie ou ce sac là-bas, lequel est le mieux ?
@@ -162,7 +260,38 @@ faux: どれバスに｛乗|の｝りますか。 > どのバスに｛乗|の｝
 dire: Tu demandes comment aller à la gare. | ｛駅|えき｝までどうやって｛行|い｝きますか。 | ｛駅|えき｝までどんな｛行|い｝きますか。 = どんな est suivi d'un nom, pas d'un verbe. | ｛駅|えき｝までどの｛行|い｝きますか。 = どの est suivi d'un nom, pas d'un verbe.
 ordre: ｛田中|たなか｝さんは / どんな / ｛人|ひと｝ / ですか = Comment est Tanaka ?
 
-# Visiter un appartement | Une agence te montre un logement.
+# g5-18 | Chercher un verbe | Une amie t'aide à trouver un verbe dans le dictionnaire.
+M: すみません。「｛飲|の｝みます」は｛辞書|じしょ｝にありませんね。 = Dis, 飲みます n'est pas dans le dictionnaire, hein ?
+F: ええ。｛辞書|じしょ｝では「｛飲|の｝む」です。 = Non. Dans le dictionnaire, c'est 飲む.
+M: じゃ、「｛食|た｝べます」は「｛食|た｝べむ」ですか。 = Alors 食べます, c'est 食べむ ?
+F: いいえ、「｛食|た｝べる」です。ここを｛見|み｝てください。 = Non, c'est 食べる. Regarde ici.
+M: ｛難|むずか｝しいですね。もう｛一度|いちど｝｛言|い｝ってください。 = C'est difficile. Redis-le, s'il te plaît.
+F: 「｛飲|の｝む」と「｛食|た｝べる」です。ノートに｛書|か｝いてください。 = 飲む et 食べる. Écris-les dans ton cahier.
+? Que lui demande-t-elle à la fin ? | D'écrire dans son cahier | D'acheter un dictionnaire | De boire et de manger
+mots: 辞書 食べる 書く 言う 難しい
+
+* forme-dico | 2 4
++ Groupe 1 : le son « i » devient « u » | ｛書|か｝きます → ｛書|か｝く | écrire
++ Groupe 2 : ます devient る | ｛食|た｝べます → ｛食|た｝べる | manger
++ À part, deux verbes | します → する、｛来|き｝ます → ｛来|く｝る | faire, venir
+quand: Dans le dictionnaire, entre amis, et dans beaucoup de règles à venir. Le son « e » devant ます : groupe 2. Le son « i » : souvent groupe 1, mais 見ます、起きます et います sont du groupe 2.
+faux: ｛飲|の｝みる > ｛飲|の｝む = 飲みます est du groupe 1 : « mi » devient « mu ».
+dire: Tu cherches 帰ります (rentrer) dans le dictionnaire. | ｛帰|かえ｝る | ｛帰|かえ｝りる = Groupe 1 : « ri » devient « ru ». | ｛帰|かえ｝ります = La forme en ます n'est pas dans le dictionnaire.
+ordre: ｛本|ほん｝を / ｛読|よ｝む / ｛時間|じかん｝が / ありません = Je n'ai pas le temps de lire.
+
+* forme-te | 4 5 6
++ Groupe 2 : ます devient て | ｛見|み｝ます → ｛見|み｝て | regarder
++ い、ち、り → って | ｛待|ま｝ちます → ｛待|ま｝って | attendre
++ み、び、に → んで | ｛読|よ｝みます → ｛読|よ｝んで | lire
++ き → いて、ぎ → いで | ｛書|か｝きます → ｛書|か｝いて | écrire
++ し → して | ｛話|はな｝します → ｛話|はな｝して | parler
+quand: Pour demander avec ください, puis pour enchaîner deux actions. À retenir à part : 行って、来て、して.
+faux: まっすぐ｛行|い｝いてください。 > まっすぐ｛行|い｝ってください。 = 行きます est l'exception : 行って, pas 行いて.
+dire: Tu demandes à quelqu'un d'attendre. | ｛待|ま｝ってください。 | ｛待|ま｝ちてください。 = ち devient って. | ｛待|ま｝ちますください。 = ください suit la forme en て.
+ordre: ここで / くつを / ｛脱|ぬ｝いで / ください = Enlevez vos chaussures ici, s'il vous plaît.
+ou: くつを / ここで / ｛脱|ぬ｝いで / ください
+
+# g5-6 | Visiter un appartement | Une agence te montre un logement.
 F: この｛部屋|へや｝は｛広|ひろ｝くて、｛明|あか｝るいですね。 = Cette pièce est grande et claire.
 M: ええ。｛静|しず｝かで、｛駅|えき｝にも｛近|ちか｝いですよ。 = Oui. C'est calme et près de la gare.
 F: とてもきれいですね。 = C'est très propre.
@@ -198,7 +327,7 @@ faux: ｛寒|さむ｝いになりました。 > ｛寒|さむ｝くなりまし
 dire: Ta sœur est devenue médecin. | ｛姉|あね｝は｛医者|いしゃ｝になりました。 | ｛姉|あね｝は｛医者|いしゃ｝でなりました。 = Devant なる, un nom prend に. | ｛姉|あね｝は｛医者|いしゃ｝くなりました。 = く est pour les adjectifs en い.
 ordre: ｛春|はる｝に / なって / ｛暖|あたた｝かく / なりました = Le printemps est arrivé et il fait plus chaud.
 
-# Sortir ce week-end | Un ami t'invite samedi.
+# g5-7 | Sortir ce week-end | Un ami t'invite samedi.
 M: ｛土曜日|どようび｝、いっしょに｛映画|えいが｝を｛見|み｝に｛行|い｝きませんか。 = Samedi, on va voir un film ensemble ?
 F: いいですね。｛新|あたら｝しい｛日本|にほん｝の｛映画|えいが｝が｛見|み｝たいです。 = Bonne idée. J'aimerais voir un nouveau film japonais.
 M: じゃ、｛二時|にじ｝に｛駅|えき｝で｛会|あ｝いましょう。 = Alors, retrouvons-nous à la gare à deux heures.
@@ -235,7 +364,38 @@ dire: Quelqu'un porte un sac lourd. Tu proposes ton aide. | ｛荷物|にもつ�
 ordre: ｛少|すこ｝し / ここで / ｛休|やす｝み / ましょう = Reposons-nous un peu ici.
 ou: ここで / ｛少|すこ｝し / ｛休|やす｝み / ましょう
 
-# Chez le médecin | Tu as mal au ventre.
+# g5-19 | Entre amis | Deux amis se parlent simplement, sans です ni ます.
+M: ｛昨日|きのう｝、パーティーに｛行|い｝った？ = T'es allée à la fête, hier ?
+F: ううん、｛行|い｝かなかった。 = Non, j'y suis pas allée.
+M: え、どうして？ = Ah, pourquoi ?
+F: ｛仕事|しごと｝があった。｛十時|じゅうじ｝に｛帰|かえ｝った。 = J'avais du travail. Je suis rentrée à dix heures.
+M: ｛大変|たいへん｝だね。コーヒー、｛飲|の｝む？ = Dur… Tu veux un café ?
+F: ううん、コーヒーは｛飲|の｝まない。お｛茶|ちゃ｝、ある？ = Non, je bois pas de café. T'as du thé ?
+? Pourquoi n'est-elle pas allée à la fête ? | Elle avait du travail. | Elle était malade. | Elle n'aime pas les fêtes.
+mots: パーティー 仕事 大変 コーヒー お茶
+
+* forme-nai | 2 6
++ Groupe 1 : le son « i » devient « a » | ｛書|か｝きます → ｛書|か｝かない | ne pas écrire
++ い devient わ | ｛買|か｝います → ｛買|か｝わない | ne pas acheter
++ Groupe 2 : ます devient ない | ｛食|た｝べます → ｛食|た｝べない | ne pas manger
++ À part, deux verbes | します → しない、｛来|き｝ます → ｛来|こ｝ない | ne pas faire, ne pas venir
++ Passé : ない devient なかった | ｛行|い｝かなかった。 | Je n'y suis pas allé.
+quand: Entre amis, à la place de ません. Pour ある, la négation est ない tout court.
+faux: ｛買|か｝あない > ｛買|か｝わない = Devant ない, い devient わ, pas あ.
+dire: Un ami t'offre du gâteau. Tu n'en manges pas. | ケーキは｛食|た｝べない。 | ケーキは｛食|た｝べらない。 = Groupe 2 : ます devient ない, sans rien ajouter. | ケーキは｛食|た｝べなかった。 = « Je n'en ai pas mangé », au passé.
+ordre: ｛今日|きょう｝は / どこへ / も / ｛行|い｝かない = Aujourd'hui, je ne vais nulle part.
+
+* forme-ta | 1 4
++ て devient た | ｛食|た｝べて → ｛食|た｝べた | j'ai mangé
++ で devient だ | ｛飲|の｝んで → ｛飲|の｝んだ | j'ai bu
++ Question entre amis | もう｛見|み｝た？ | Tu l'as déjà vu ?
+quand: Entre amis, à la place de ました. Elle sert aussi dans des règles comme たあとで et たり.
+faux: ｛飲|の｝んた > ｛飲|の｝んだ = 飲んで finit par で : il devient だ.
+dire: Tu dis à un ami que tu as lu ce livre. | この｛本|ほん｝、｛読|よ｝んだ。 | この｛本|ほん｝、｛読|よ｝みた。 = み devient んだ. | この｛本|ほん｝、｛読|よ｝む。 = « Je lis ce livre », pas au passé.
+ordre: ｛友|とも｝だち / と / ｛映画|えいが｝を / ｛見|み｝た = J'ai vu un film avec un ami.
+ou: ｛映画|えいが｝を / ｛友|とも｝だち / と / ｛見|み｝た
+
+# g5-8 | Chez le médecin | Tu as mal au ventre.
 F: どうしましたか。 = Qu'est-ce qui vous arrive ?
 M: ｛昨日|きのう｝、ご｛飯|はん｝を｛食|た｝べたあとで、おなかが｛痛|いた｝くなりました。 = Hier, après avoir mangé, j'ai eu mal au ventre.
 F: そうですか。じゃ、この｛薬|くすり｝を｛飲|の｝んでください。 = Je vois. Prenez ce médicament.
@@ -270,7 +430,7 @@ faux: ｛寝|ね｝た｛前|まえ｝に、｛本|ほん｝を｛読|よ｝み�
 dire: Après les cours, tu vas à la bibliothèque. | ｛授業|じゅぎょう｝のあとで、｛図書館|としょかん｝へ｛行|い｝きます。 | ｛授業|じゅぎょう｝あとで、｛図書館|としょかん｝へ｛行|い｝きます。 = Après un nom, il faut の. | ｛授業|じゅぎょう｝の｛前|まえ｝に、｛図書館|としょかん｝へ｛行|い｝きます。 = « Avant les cours ».
 ordre: ｛日本|にほん｝へ / ｛来|く｝る / ｛前|まえ｝に / ｛勉強|べんきょう｝しました = J'ai étudié avant de venir au Japon.
 
-# Au téléphone | Un ami t'appelle le soir.
+# g5-9 | Au téléphone | Un ami t'appelle le soir.
 M: もしもし、｛今|いま｝、｛何|なに｝をしていますか。 = Allô, tu fais quoi, là ?
 F: ｛部屋|へや｝で｛宿題|しゅくだい｝をしています。 = Je fais mes devoirs dans ma chambre.
 M: もう｛晩|ばん｝ご｛飯|はん｝を｛食|た｝べましたか。 = Tu as déjà dîné ?
@@ -299,7 +459,7 @@ dire: On te demande si ton travail est fini. Pas encore. | いいえ、まだ｛
 ordre: ｛薬|くすり｝ / は / もう / ｛飲|の｝みました = J'ai déjà pris mon médicament.
 ou: もう / ｛薬|くすり｝ / は / ｛飲|の｝みました
 
-# En retard | Ton amie t'attend devant le cinéma.
+# g5-10 | En retard | Ton amie t'attend devant le cinéma.
 F: ｛遅|おそ｝いですね。｛三|さん｝｛十分|じゅっぷん｝ぐらい｛待|ま｝ちましたよ。 = Tu es en retard. J'ai attendu environ trente minutes.
 M: すみません。｛道|みち｝が｛混|こ｝んでいましたから、バスが｛遅|おく｝れました。 = Désolé. Il y avait des embouteillages, alors le bus a eu du retard.
 F: ｛電話|でんわ｝をしましたが、｛出|で｝ませんでしたね。 = Je t'ai appelé, mais tu n'as pas répondu.
@@ -335,7 +495,7 @@ faux: ｛三時間|さんじかん｝ごろ｛待|ま｝ちました。 > ｛三
 dire: Tu te lèves vers six heures. | ｛六時|ろくじ｝ごろ｛起|お｝きます。 | ｛六時間|ろくじかん｝ぐらい｛起|お｝きます。 = 六時間 est une durée de six heures. | ｛六時|ろくじ｝まで｛起|お｝きます。 = まで veut dire « jusqu'à ».
 ordre: ｛駅|えき｝まで / ｛十分|じゅっぷん｝ / ぐらい / かかります = Il faut environ dix minutes jusqu'à la gare.
 
-# Les vacances d'enfant | Un ami t'interroge sur tes souvenirs.
+# g5-11 | Les vacances d'enfant | Un ami t'interroge sur tes souvenirs.
 M: ｛子|こ｝どものとき、｛夏休|なつやす｝みはどこへ｛行|い｝きましたか。 = Enfant, tu allais où pendant les vacances d'été ?
 F: ｛海|うみ｝の｛近|ちか｝くの｛祖母|そぼ｝の｛家|いえ｝へ｛行|い｝きました。 = Chez ma grand-mère, près de la mer.
 M: そこで｛何|なに｝をしましたか。 = Tu y faisais quoi ?
@@ -363,7 +523,7 @@ dire: Le dimanche, tu fais le ménage, tu lis, entre autres. | ｛日曜日|に�
 ordre: ｛歌|うた｝ったり / ｛踊|おど｝ったり / して / ｛楽|たの｝しかったです = On a chanté, on a dansé, c'était amusant.
 ou: ｛踊|おど｝ったり / ｛歌|うた｝ったり / して / ｛楽|たの｝しかったです
 
-# Un anniversaire | Une amie te demande ce que tu as reçu.
+# g5-12 | Un anniversaire | Une amie te demande ce que tu as reçu.
 F: ｛誕生日|たんじょうび｝に｛何|なに｝かもらいましたか。 = Tu as reçu quelque chose pour ton anniversaire ?
 M: はい、｛父|ちち｝に｛時計|とけい｝をもらいました。｛妹|いもうと｝はケーキをくれました。 = Oui, mon père m'a offert une montre. Ma petite sœur m'a donné un gâteau.
 F: お｛兄|にい｝さんも｛何|なに｝かくれましたか。 = Ton grand frère t'a donné quelque chose aussi ?
@@ -390,7 +550,7 @@ faux: だれも｛来|き｝ました。 > だれも｛来|き｝ませんでし
 dire: Il n'y a personne dans la classe. | ｛教室|きょうしつ｝にだれもいません。 | ｛教室|きょうしつ｝にだれもいます。 = だれも demande une négation. | ｛教室|きょうしつ｝にだれかいます。 = « Il y a quelqu'un. »
 ordre: ｛箱|はこ｝の / ｛中|なか｝には / ｛何|なに｝も / ありません = Il n'y a rien dans la boîte.
 
-# Les loisirs | Vous parlez de ce que vous aimez faire.
+# g5-13 | Les loisirs | Vous parlez de ce que vous aimez faire.
 M: ｛休|やす｝みの｛日|ひ｝は｛何|なに｝をするのが｛好|す｝きですか。 = Qu'est-ce que vous aimez faire, les jours de repos ?
 F: ｛山|やま｝に｛登|のぼ｝るのが｛好|す｝きです。｛写真|しゃしん｝を｛撮|と｝るのも｛好|す｝きです。 = J'aime faire de la montagne. J'aime aussi prendre des photos.
 M: いいですね。スキーもできますか。 = C'est bien. Vous savez skier aussi ?
@@ -416,7 +576,7 @@ faux: ｛日本語|にほんご｝を｛話|はな｝すができます。 > ｛
 dire: Ici, on peut emprunter des livres. | ここで｛本|ほん｝を｛借|か｝りることができます。 | ここで｛本|ほん｝を｛借|か｝りてことができます。 = Devant こと, la forme du dictionnaire. | ここで｛本|ほん｝を｛借|か｝りたいです。 = « Je voudrais emprunter un livre ici. »
 ordre: ｛私|わたし｝は / ｛車|くるま｝を / ｛運転|うんてん｝する / ことができます = Je sais conduire une voiture.
 
-# Au restaurant | Vous choisissez ce que vous allez manger.
+# g5-14 | Au restaurant | Vous choisissez ce que vous allez manger.
 F: ｛何|なに｝にしますか。 = Qu'est-ce que tu prends ?
 M: ｛魚|さかな｝にします。｛肉|にく｝はあまり｛食|た｝べません。 = Du poisson. Je ne mange pas beaucoup de viande.
 F: お｛酒|さけ｝は？ = Et de l'alcool ?

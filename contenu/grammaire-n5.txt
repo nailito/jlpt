@@ -16,6 +16,67 @@
 @ ごろ : « vers », pour une heure ou un moment
 @ しか : « rien que », toujours avec une négation
 
+# wa-desu | 〜は〜です | 5 | c'est, être
+= Thème + は + nom + です。Négation : じゃありません。Passé : でした
+は se prononce « wa » et annonce de quoi on parle. です termine la phrase poliment.
+! です : « est », au présent ; ます : suit un verbe, pas un nom ; あります : « il y a », pour une chose ; います : « il y a », pour un être vivant ; くないです : négation d'un adjectif en い ; ません : négation d'un verbe ; いません : « il n'y a pas », pour un être vivant ; ました : passé d'un verbe
+- 私（は）学生です。 / を / で / へ / Je suis étudiant.
+- 父は医者（です）。 / ます / あります / います / Mon père est médecin.
+- ここは駅（じゃありません）。 / くないです / ません / いません / Ici, ce n'est pas la gare.
+- 昨日は日曜日（でした）。 / です / ました / ます / Hier, c'était dimanche.
+
+# no | 〜の | 5 | de, relier deux noms
+= Nom + の + nom
+Le nom principal vient en dernier : 私の本 veut dire « mon livre ». の dit à qui, de quoi ou d'où.
+- 田中さん（の）かばんは黒いです。 / を / へ / が / Le sac de Tanaka est noir.
+- 母は日本語（の）先生です。 / を / に / が / Ma mère est professeur de japonais.
+- 学校（の）となりに公園があります。 / を / で / へ / Il y a un parc à côté de l'école.
+- 「だれのかさですか。」「私（の）です。」 / は / が / を / « À qui est ce parapluie ? » « C'est le mien. »
+
+# ka-ne-yo | 〜か、〜ね、〜よ | 5 | question, accord, information
+= Phrase + か、ね、よ
+か pose une question. ね cherche l'accord de l'autre : « n'est-ce pas ? ». よ lui apprend quelque chose.
+! か : pose une question ; ね : cherche l'accord de l'autre ; よ : apprend quelque chose à l'autre
+- 「お名前は何です（か）。」「マリーです。」 / よ / ね / は / « Comment vous appelez-vous ? » « Marie. »
+- 私もこの歌が好きです。いい歌です（ね）。 / か / を / に / Moi aussi, j'aime cette chanson. Elle est bien, hein ?
+- 「あ、さいふが落ちました（よ）。」「ありがとうございます。」 / か / を / に / « Ah, votre portefeuille est tombé ! » « Merci. »
+- 「駅はどこです（か）。」「あそこです。」 / よ / ね / は / « Où est la gare ? » « Là-bas. »
+
+# kore-kono | これ、この | 5 | ceci, ce…
+= これ、それ、あれ、どれ seuls。この、その、あの、どの + nom
+こ : près de celui qui parle. そ : près de celui qui écoute. あ : loin des deux. ど : une question.
+! これ : s'emploie seul, sans nom après ; それ : s'emploie seul, sans nom après ; この : demande un nom juste après ; その : demande un nom juste après ; あの : demande un nom juste après ; どの : « quel ? », avec un nom juste après ; どれ : « lequel ? », une question ; ここ : « ici », un lieu
+- （この）本は私のです。 / これ / ここ / どれ / Ce livre est à moi.
+- （これ）は日本のお茶です。 / この / その / どの / Ceci est du thé japonais.
+- 「（あれ）は何ですか。」「図書館です。」 / あの / この / どの / « Qu'est-ce que c'est, là-bas ? » « C'est la bibliothèque. »
+- すみません、（その）かさを取ってください。 / それ / これ / どれ / Excusez-moi, passez-moi ce parapluie, près de vous.
+
+# wa-ga | は、が | 5 | de quoi on parle, ou qui précisément
+= Thème + は。Mot de question + が
+は annonce de quoi on parle, et le nouveau vient après. が montre que le nouveau, c'est le mot juste avant. Après だれ、何、どれ, c'est が.
+! は : annonce ce dont on parle déjà, jamais ce que l'on cherche ; が : désigne la réponse à « qui ? » ou « lequel ? »
+- だれ（が）来ましたか。 / は / を / へ / Qui est venu ?
+- 「どれ（が）田中さんのかばんですか。」「これです。」 / は / を / に / « Lequel est le sac de Tanaka ? » « Celui-ci. »
+- 「かぎはどこですか。」「かぎ（は）テーブルの上です。」 / が / を / に / « Où sont les clés ? » « Les clés sont sur la table. »
+- 「だれがケーキを作りましたか。」「母（が）作りました。」 / は / を / に / « Qui a fait le gâteau ? » « C'est ma mère. »
+
+# masu | 〜ます、〜ません、〜ました | 5 | le verbe poli
+= Verbe + ます、ません、ました、ませんでした
+ます : présent ou futur. ません : négation. ました : passé. ませんでした : négation au passé.
+! ます : présent ou futur, sans négation ; ません : négation au présent ; ました : passé, sans négation ; ませんでした : négation au passé ; です : suit un nom ou un adjectif, pas un verbe ; でした : suit un nom, pas un verbe ; じゃないです : négation d'un nom ; くないです : négation d'un adjectif en い ; じゃありませんでした : négation d'un nom, au passé
+- 明日、友だちに会い（ます）。 / ました / ませんでした / です / Demain, je vois un ami.
+- 昨日、日本の映画を見（ました）。 / ます / ません / でした / Hier, j'ai vu un film japonais.
+- 私は肉を食べ（ません）。魚は食べます。 / ます / じゃないです / くないです / Je ne mange pas de viande. Je mange du poisson.
+- 昨日は学校へ行き（ませんでした）。家にいました。 / ました / ます / じゃありませんでした / Hier, je ne suis pas allé à l'école. J'étais chez moi.
+
+# to-e | 〜と、〜へ | 5 | avec, et, vers
+= Personne + と、nom + と + nom、lieu + へ
+と dit avec qui, ou relie deux noms : « et ». へ se prononce « e » et montre où l'on va.
+- 日曜日、家族（と）海へ行きました。 / を / へ / や / Dimanche, je suis allé à la mer avec ma famille.
+- パン（と）卵を買いました。 / を / へ / で / J'ai acheté du pain et des œufs.
+- 来年、国（へ）帰ります。 / を / で / と / L'année prochaine, je rentre dans mon pays.
+- 昨日、先生（と）話しました。 / を / へ / で / Hier, j'ai parlé avec le professeur.
+
 # o | 〜を | 5 | objet de l'action
 = Nom + を + verbe
 Marque ce sur quoi porte l'action. Aussi pour un lieu que l'on traverse ou que l'on quitte.
@@ -99,6 +160,24 @@ Il prend な devant un nom. Pour le reste, il se conjugue comme un nom avec で�
 - 今日は（ひまじゃない）です。 / ひまくない / ひまない / ひまなじゃない / Je ne suis pas libre aujourd'hui.
 - あの人は（有名な）先生です。 / 有名 / 有名の / 有名い / C'est un professeur connu.
 
+# forme-dico | 飲む、食べる、する | 5 | la forme du dictionnaire
+= 飲みます → 飲む、食べます → 食べる、します → する
+Groupe 1 : le son « i » devient « u ». Groupe 2 : ます devient る. À part : する et 来る.
+! 飲みる : groupe 1, « mi » devient « mu » ; 飲ぶ : « mi » devient « mu », pas « bu » ; 飲う : « mi » devient « mu », pas « u » ; 食ぶ : groupe 2, on garde 食べ ; 食べう : groupe 2, on ajoute る ; 食べむ : groupe 2, on ajoute る ; 書きる : groupe 1, « ki » devient « ku » ; 書う : « ki » devient « ku », pas « u » ; 書る : « ki » devient « ku », pas « ru » ; しる : する est à part ; すます : ce n'est pas une forme de します ; しむ : する est à part
+- 辞書では、「飲みます」は「（飲む）」です。 / 飲みる / 飲ぶ / 飲う / Dans le dictionnaire, 飲みます est à 飲む.
+- 辞書では、「食べます」は「（食べる）」です。 / 食ぶ / 食べう / 食べむ / Dans le dictionnaire, 食べます est à 食べる.
+- 辞書では、「書きます」は「（書く）」です。 / 書きる / 書う / 書る / Dans le dictionnaire, 書きます est à 書く.
+- 辞書では、「します」は「（する）」です。 / しる / すます / しむ / Dans le dictionnaire, します est à する.
+
+# forme-te | 飲んで、食べて、して | 5 | la forme en て
+= 飲みます → 飲んで、食べます → 食べて、します → して
+Groupe 2 : ます devient て. Groupe 1 : い、ち、り → って ; み、び、に → んで ; き → いて ; ぎ → いで ; し → して. À part : 行って、来て、して.
+! 読みて : み devient んで ; 読って : って vient de い、ち ou り, pas de み ; 読いて : いて vient de き, pas de み ; 話って : し devient して ; 話んで : し devient して ; 話いて : し devient して ; 急いて : ぎ devient いで, avec で ; 急って : ぎ devient いで ; 急ぎて : ぎ devient いで ; 買いて : い devient って ; 買んで : んで vient de み、び ou に, pas de い ; 買て : il manque le petit っ
+- この本を（読んで）ください。 / 読みて / 読って / 読いて / Lisez ce livre, s'il vous plaît.
+- ゆっくり（話して）ください。 / 話って / 話んで / 話いて / Parlez lentement, s'il vous plaît.
+- 時間がありません。（急いで）ください。 / 急いて / 急って / 急ぎて / Nous n'avons pas le temps. Dépêchez-vous, s'il vous plaît.
+- 切符はあそこで（買って）ください。 / 買いて / 買んで / 買て / Achetez votre billet là-bas, s'il vous plaît.
+
 # te-lien | 〜て、〜くて、〜で | 5 | et, relier deux idées
 = V-て、い-adj くて、な-adj / Nom で
 Relie deux actions dans l'ordre, ou deux qualités.
@@ -172,6 +251,24 @@ Donne le but d'un déplacement. S'emploie aussi avec un nom d'activité : 買い
 - 時間がありません。さあ、早く（行きましょう）。 / 行きました / 行きますから / 行きませんでした / On n'a pas le temps. Allez, partons vite.
 - 重そうですね。その荷物を（持ちましょうか）。 / 持ちましたか / 持ちませんでしたか / 持っていましたか / Ça a l'air lourd. Je porte ce bagage ?
 - 疲れましたね。今から少し（休みましょう）。 / 休みました / 休みませんでした / 休んでいました / On est fatigués. Reposons-nous un peu maintenant.
+
+# forme-nai | 飲まない、食べない、しない | 5 | la forme en ない, ne pas faire
+= 飲みます → 飲まない、食べます → 食べない、します → しない
+Groupe 1 : le son « i » devient « a », et い devient わ. Groupe 2 : ます devient ない. À part : しない et 来ない. Entre amis, elle remplace ません.
+! 飲みない : groupe 1, « mi » devient « ma » ; 飲むない : on ne part pas de 飲む ; 飲ない : il manque le son « ma » ; 見らない : groupe 2, ない suit directement 見 ; 見るない : on ne part pas de 見る ; 見りない : groupe 2, ない suit directement 見 ; 買あない : devant ない, い devient わ ; 買いない : devant ない, い devient わ ; 買うない : on ne part pas de 買う ; すない : する est à part ; するない : on ne part pas de する ; さない : する est à part
+- 私はお酒を（飲まない）。 / 飲みない / 飲むない / 飲ない / Je ne bois pas d'alcool.
+- 今日はテレビを（見ない）。 / 見らない / 見るない / 見りない / Aujourd'hui, je ne regarde pas la télé.
+- 高いから、この本は（買わない）。 / 買あない / 買いない / 買うない / Ce livre est cher, donc je ne l'achète pas.
+- 日曜日は仕事を（しない）。 / すない / するない / さない / Le dimanche, je ne travaille pas.
+
+# forme-ta | 飲んだ、食べた、した | 5 | la forme en た, avoir fait
+= 飲んで → 飲んだ、食べて → 食べた、して → した
+Prends la forme en て et change て en た, で en だ. Entre amis, elle remplace ました.
+! 遊びた : び devient んだ ; 遊った : って et った viennent de い、ち ou り ; 遊んた : 遊んで a un で, il devient だ ; 起きった : groupe 2, た suit directement 起き ; 起いた : groupe 2, on garde 起き ; 起きんだ : groupe 2, た suit directement 起き ; 買いた : い devient った ; 買んだ : んだ vient de み、び ou に ; 買た : il manque le petit っ ; 行いた : 行く est l'exception, comme dans 行って ; 行きた : き ne reste pas devant た ; 行んだ : んだ vient de み、び ou に
+- 昨日、友だちと（遊んだ）。 / 遊びた / 遊った / 遊んた / Hier, je me suis amusé avec un ami.
+- 今日は六時に（起きた）。 / 起きった / 起いた / 起きんだ / Aujourd'hui, je me suis levé à six heures.
+- 新しいくつを（買った）。 / 買いた / 買んだ / 買た / J'ai acheté de nouvelles chaussures.
+- 去年、日本へ（行った）。 / 行いた / 行きた / 行んだ / L'année dernière, je suis allé au Japon.
 
 # te-kudasai | 〜てください、〜ないでください | 5 | demander, demander de ne pas
 = V-て + ください、V-ない + でください

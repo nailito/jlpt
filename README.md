@@ -2,7 +2,7 @@
 
 Entraînement au JLPT pour un petit groupe d'amis, du N5 au N3. Créer un compte demande le code du groupe.
 
-**État au 26 décembre 2026 :** étapes 1 à 4 faites, site en ligne : https://nailito.github.io/jlpt/. Leçons de kanji et de vocabulaire faites. Restent les leçons de grammaire et l'examen blanc.
+**État au 26 décembre 2026 :** étapes 1 à 4 faites, site en ligne : https://nailito.github.io/jlpt/. Leçons de kanji et de vocabulaire, leçons de grammaire du N5 et du N4 faites. Restent celles du N3 et l'examen blanc.
 
 ## Lancer le site
 
@@ -29,6 +29,8 @@ python3 -I contenu/audio.py
 python3 -I contenu/verifier.py
 ```
 
+Les phrases d'exemple des mots viennent de `contenu/phrases.txt`, écrites pour ce site, puis de Tatoeba pour les autres mots. Quand une phrase de Tatoeba est fausse ou mal choisie, en écrire une dans `phrases.txt`. Les mots de base oubliés par la liste d'origine sont au début de `preparer.py`.
+
 Le test de niveau tire 24 questions, 12 pour chacun des deux niveaux testés, parmi les 360 de `contenu/test.txt` et `contenu/test-n5.txt` à `test-n3.txt`. Garder dix questions de réserve pour chaque place du test.
 
 Dans le test et à l'entraînement, sauf à l'écoute, les kanji sont aidés comme dans les [sujets d'exemple officiels](https://www.jlpt.jp/samples/sample2018/pdf/N5G.pdf) : au N5, vocabulaire en kana avec des espaces entre les mots, sauf le mot testé, et lecture au-dessus de tous les kanji en grammaire et dans les textes ; au N4, seuls les kanji les plus courants restent sans aide ; au N3, ceux du N5 et du N4. `verifier.py` le contrôle. Dans le test, l'aide est écrite dans les fichiers. À l'entraînement, `lectures.py` la prépare dans `lectures.json` et `questions.py` l'ajoute : relire les lignes nouvelles, et mettre les corrections dans `lectures-corrections.json`.
@@ -37,7 +39,7 @@ Dans le test et à l'entraînement, sauf à l'écoute, les kanji sont aidés com
 
 Les leçons viennent de `contenu/lecons-kanji.txt`. Leur numéro (`n5-1`) suit leur place dans le fichier et sert à retenir celles qui sont faites : ajouter une leçon seulement à la fin de son niveau, ne pas changer l'ordre.
 
-Même règle pour les leçons de grammaire (`g5-1`), dans `contenu/lecons-grammaire-n5.txt` et `n4.txt`. Chaque règle du niveau y a sa leçon, une seule. Le format est décrit au début de `contenu/lecons_grammaire.py`. Après un changement de dialogue, relancer `contenu/audio.py`.
+Les leçons de grammaire sont dans `contenu/lecons-grammaire-n5.txt` et `n4.txt`. Leur numéro (`g5-1`) est écrit au début de chaque leçon : ne jamais le changer, mais on peut insérer une leçon où on veut, avec le numéro libre suivant. Chaque règle du niveau y a sa leçon, une seule. Le format est décrit au début de `contenu/lecons_grammaire.py`. Après un changement de dialogue, relancer `contenu/audio.py`.
 
 ## Fichiers
 

@@ -53,7 +53,7 @@ for m in mots:
     if m["niveau"] not in (3, 4, 5): erreurs.append(f"{i} : niveau inconnu")
     if any(k not in kanji for k in m["kanji"]): erreurs.append(f"{i} : kanji sans fiche")
     p = m.get("phrase")
-    if p and not (p["jp"] and p["fr"] and p["id"]): erreurs.append(f"{i} : phrase incomplète")
+    if p and not (p["jp"] and p["fr"]): erreurs.append(f"{i} : phrase incomplète")
 for k, v in kanji.items():
     if not v["sens"] or not (v["on"] or v["kun"]): erreurs.append(f"{k} : fiche incomplète")
 if len(mots) < 3400 or len(kanji) != 612: erreurs.append(f"volume inattendu : {len(mots)} mots, {len(kanji)} kanji")
