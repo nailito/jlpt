@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import type { Progression } from '../donnees/progression'
 import { client, creerDistant } from '../donnees/supabase'
 import { quitter, synchroniser } from '../donnees/synchro'
@@ -20,6 +20,9 @@ import { oublierReprises } from './useLecons'
 const distant = client && creerDistant(client)
 const PAGES = ['aujourdhui', 'progres', 'reglages', 'bloc', 'erreurs', 'lecons', 'lecon'] as const
 type Page = (typeof PAGES)[number]
+const ONGLETS: Page[] = ['aujourdhui', 'lecons', 'progres', 'reglages']
+/** Les pages ouvertes depuis une rubrique gardent son onglet allumé. */
+const RUBRIQUES: Partial<Record<Page, Page>> = { lecon: 'lecons', erreurs: 'progres' }
 const pageActuelle = (): Page => PAGES.find((p) => location.hash.split('/')[1] === p) ?? 'aujourdhui'
 
 interface Proprietes {
@@ -138,7 +141,10 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
     setPage(pageActuelle())
     setAcces('site')
   }
-  const lien = (p: Page, texte: string) => <a href={`#/${p}`} aria-current={page === p ? 'page' : undefined}>{texte}</a>
+  const rubrique = RUBRIQUES[page] ?? page
+  const lien = (p: Page, contenu: ReactNode, nom?: string) => (
+    <a href={`#/${p}`} aria-label={nom} aria-current={page === p ? 'page' : rubrique === p ? 'true' : undefined}>{contenu}</a>
+  )
 
   return (
     <ContexteApplication.Provider value={valeur}>
@@ -152,17 +158,17 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
       </picture>
       {ouvert && page !== 'bloc' && (
         <header className="entete" data-role="parties">
-          <nav data-role="entrainement" aria-label="Navigation principale">
+          <nav data-role="entrainement" aria-label="Navigation principale" data-actif={rubrique} style={{ '--actif': ONGLETS.indexOf(rubrique) } as CSSProperties}>
             {lien('aujourdhui', 'Accueil')}
-            <a href="#/lecons" aria-current={page === 'lecons' || page === 'lecon' ? 'page' : undefined}>Leçons</a>
+            {lien('lecons', 'Leçons')}
             {lien('progres', 'Progrès')}
-            <BoutonTheme nuit={nuit} changer={changerTheme} />
-            <a href="#/reglages" aria-label="Réglages" aria-current={page === 'reglages' ? 'page' : undefined}>
+            {lien('reglages', (
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" aria-hidden="true">
                 <path d="M10 2h4l.7 2.5 2 .9 2.4-1.1 2.6 3.5-1.8 2.1v3.7l1.8 2.1-2.6 3.6-2.5-1.1-1.9.9L14 22h-4l-.7-2.9-2-.9-2.4 1.1-2.6-3.6 1.8-2.1V9.9L2.3 7.8l2.6-3.5 2.4 1.1 2-.9Z" />
-              <circle cx="12" cy="12" r="3.3" />
+                <circle cx="12" cy="12" r="3.3" />
               </svg>
-            </a>
+            ), 'Réglages')}
+            <BoutonTheme nuit={nuit} changer={changerTheme} />
           </nav>
         </header>
       )}
