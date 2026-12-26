@@ -50,8 +50,6 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .niveau li [lang="ja"] { font-size: 1.25rem; white-space: nowrap }
 .niveau .etat { font-size: .8125rem; font-weight: 600; color: var(--juste) }
 .niveau [data-etat="sue"] .etat { color: var(--secondaire) }
-.niveau [role="alertdialog"] { display: grid; gap: .75rem; padding: 1rem; border-radius: 12px; background: var(--clair) }
-.niveau [role="alertdialog"] .secondaire { background: var(--papier) }
 @media (hover: hover) { .niveau li a:hover span:nth-child(2) { text-decoration: underline; text-underline-offset: .2em } }
 
 /* Présentation */
