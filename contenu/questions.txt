@@ -3449,3 +3449,371 @@
 - みんな、この歌が嫌いです。 = « Tout le monde la déteste. »
 - だれも、この歌を知りません。 = « Personne ne la connaît. » : le contraire
 = 有名（ゆうめい） : célèbre. Tout le monde connaît cette chanson.
+
+# o5-wa-desu-1 | ordre | 5 | gram:wa-desu
+? 兄{は/大学/の/三年生}です。 | 3
+= Mon grand frère est en troisième année d'université.
+
+# o5-wa-desu-2 | ordre | 5 | gram:wa-desu
+? 山田さんのお父さん{は/高校/の/先生}です。 | 2
+= Le père de Yamada est professeur de lycée.
+
+# o5-no-1 | ordre | 5 | gram:no
+? 机{の/上に/私の/辞書が}あります。 | 3
+= Mon dictionnaire est sur le bureau.
+
+# o5-no-2 | ordre | 5 | gram:no
+? 学校{の/隣に/きれいな/公園が}あります。 | 2
+= Il y a un joli parc à côté de l'école.
+
+# o5-ka-ne-yo-1 | ordre | 5 | gram:ka-ne-yo
+? あの{赤い/花/は/きれい}ですね。 | 3
+= Cette fleur rouge, là-bas, est belle, n'est-ce pas ?
+
+# o5-ka-ne-yo-2 | ordre | 5 | gram:ka-ne-yo
+? それは{私/の/かばん/です}よ。 | 2
+= C'est mon sac, ça !
+
+# o5-kore-kono-1 | ordre | 5 | gram:kore-kono
+? {その/黒い/靴/は}いくらですか。 | 3
+= Combien coûtent ces chaussures noires ?
+
+# o5-kore-kono-2 | ordre | 5 | gram:kore-kono
+? これ{は/どこ/の/国の}お金ですか。 | 4
+= De quel pays est cet argent ?
+
+# o5-wa-ga-1 | ordre | 5 | gram:wa-ga
+? どの人{が/田中さん/の/お兄さん}ですか。 | 2
+= Laquelle de ces personnes est le grand frère de Tanaka ?
+
+# o5-wa-ga-2 | ordre | 5 | gram:wa-ga
+? 教室に{は/だれ/が/いました}か。 | 3
+= Qui y avait-il dans la salle de classe ?
+
+# o5-masu-1 | ordre | 5 | gram:masu
+? 昨日の夜{は/何/を/食べ}ましたか。 | 2
+= Qu'avez-vous mangé hier soir ?
+
+# o5-masu-2 | ordre | 5 | gram:masu
+? 日曜日{は/どこ/へ/行き}ましたか。 | 1
+= Où êtes-vous allé dimanche ?
+
+# o5-to-e-1 | ordre | 5 | gram:to-e
+? 昨日、友達{と/デパート/へ/行き}ました。 | 2
+= Hier, je suis allé au grand magasin avec un ami.
+
+# o5-to-e-2 | ordre | 5 | gram:to-e
+? 来週、{姉/と/京都/へ}行きます。 | 1
+= La semaine prochaine, je vais à Kyoto avec ma grande sœur.
+
+# o5-o-1 | ordre | 5 | gram:o
+? 昨日買った{雑誌/を/弟/に}あげました。 | 4
+= J'ai donné à mon petit frère le magazine acheté hier.
+
+# o5-o-2 | ordre | 5 | gram:o
+? この{道/を/まっすぐ/行って}ください。 | 2
+= Allez tout droit dans cette rue.
+
+# o5-ni-1 | ordre | 5 | gram:ni
+? 駅の前{に/ある/喫茶店/で}会いましょう。 | 2
+= Retrouvons-nous au café qui est devant la gare.
+
+# o5-ni-2 | ordre | 5 | gram:ni
+? 私は{去年/の/十月/に}日本へ来ました。 | 4
+= Je suis venu au Japon en octobre de l'année dernière.
+
+# o5-de-1 | ordre | 5 | gram:de
+? 夏は学校{の/プール/で/泳ぎ}ます。 | 1
+= L'été, je nage à la piscine de l'école.
+
+# o5-de-2 | ordre | 5 | gram:de
+? ここから駅{まで/自転車/で/行き}ます。 | 3
+= D'ici, je vais jusqu'à la gare à vélo.
+
+# o5-ya-nado-1 | ordre | 5 | gram:ya-nado
+? スーパーで、肉{や/魚/など/を}買いました。 | 3
+= Au supermarché, j'ai acheté de la viande, du poisson et d'autres choses.
+
+# o5-ya-nado-2 | ordre | 5 | gram:ya-nado
+? かばんの中には、財布{や/鍵/など/が}あります。 | 3
+= Dans mon sac, il y a mon portefeuille, mes clés et d'autres choses.
+
+# o5-kara-made-1 | ordre | 5 | gram:kara-made
+? この店は、朝九時から{夜/八時/まで/開いて}います。 | 1
+= Ce magasin est ouvert de neuf heures du matin à huit heures du soir.
+
+# o5-kara-made-2 | ordre | 5 | gram:kara-made
+? すみません、ここから{駅/まで/何分/かかり}ますか。 | 3
+= Pardon, combien de minutes faut-il d'ici à la gare ?
+
+# o5-mo-1 | ordre | 5 | gram:mo
+? 私{も/その/映画/を}見ました。 | 1
+= Moi aussi, j'ai vu ce film.
+
+# o5-mo-2 | ordre | 5 | gram:mo
+? 妹{も/ピアノ/が/上手}です。 | 3
+= Ma petite sœur aussi joue bien du piano.
+
+# o5-ga-suki-1 | ordre | 5 | gram:ga-suki
+? 弟は{野菜/が/好き/では}ありません。 | 1
+= Mon petit frère n'aime pas les légumes.
+
+# o5-ga-suki-2 | ordre | 5 | gram:ga-suki
+? あなたは{どんな/スポーツ/が/好き}ですか。 | 2
+= Quel genre de sport aimez-vous ?
+
+# o5-aru-iru-1 | ordre | 5 | gram:aru-iru
+? 公園{に/白い/犬/が}います。 | 2
+= Il y a un chien blanc dans le parc.
+
+# o5-aru-iru-2 | ordre | 5 | gram:aru-iru
+? 駅の近く{に/有名な/レストラン/が}あります。 | 1
+= Il y a un restaurant connu près de la gare.
+
+# o5-i-adj-1 | ordre | 5 | gram:i-adj
+? 昨日の{テスト/は/難しく/なかった}です。 | 3
+= Le test d'hier n'était pas difficile.
+
+# o5-i-adj-2 | ordre | 5 | gram:i-adj
+? 先週{は/あまり/寒く/ありません}でした。 | 2
+= Il ne faisait pas très froid la semaine dernière.
+
+# o5-na-adj-1 | ordre | 5 | gram:na-adj
+? ここは{とても/静か/な/町}です。 | 1
+= Ici, c'est une ville très calme.
+
+# o5-na-adj-2 | ordre | 5 | gram:na-adj
+? 十年前、この店{は/あまり/有名/では}ありませんでした。 | 1
+= Il y a dix ans, ce magasin n'était pas très connu.
+
+# o5-forme-dico-1 | ordre | 5 | gram:forme-dico
+? 私は、本を{読む/時間/が/ほしい}です。 | 1
+= Je voudrais avoir du temps pour lire.
+
+# o5-forme-dico-2 | ordre | 5 | gram:forme-dico
+? これは、漢字{を/書く/とき/に}使うペンです。 | 3
+= C'est le stylo que j'utilise quand j'écris des kanji.
+
+# o5-forme-te-1 | ordre | 5 | gram:forme-te
+? すみません、もう少し{大きい/声/で/話して}ください。 | 3
+= Pardon, parlez un peu plus fort, s'il vous plaît.
+
+# o5-forme-te-2 | ordre | 5 | gram:forme-te
+? 母は今、台所{で/料理/を/作って}います。 | 3
+= Ma mère est en train de cuisiner dans la cuisine.
+
+# o5-te-lien-1 | ordre | 5 | gram:te-lien
+? デパートへ{行って/新しい/靴/を}買いました。 | 4
+= Je suis allé au grand magasin et j'ai acheté de nouvelles chaussures.
+
+# o5-te-lien-2 | ordre | 5 | gram:te-lien
+? あの店は、{安くて/おいしい/から/人が}多いです。 | 4
+= Ce restaurant est bon et pas cher, alors il y a du monde.
+
+# o5-ku-ni-verbe-1 | ordre | 5 | gram:ku-ni-verbe
+? 名前は、{もっと/きれい/に/書いて}ください。 | 1
+= Écrivez votre nom plus proprement.
+
+# o5-ku-ni-verbe-2 | ordre | 5 | gram:ku-ni-verbe
+? 今日は、{いつも/より/早く/起き}ました。 | 4
+= Aujourd'hui, je me suis levé plus tôt que d'habitude.
+
+# o5-naru-1 | ordre | 5 | gram:naru
+? 日本語が{とても/上手/に/なり}ましたね。 | 4
+= Vous avez fait beaucoup de progrès en japonais !
+
+# o5-naru-2 | ordre | 5 | gram:naru
+? 妹は、{来月/八歳/に/なり}ます。 | 4
+= Ma petite sœur aura huit ans le mois prochain.
+
+# o5-yori-hou-1 | ordre | 5 | gram:yori-hou
+? 私はコーヒー{より/紅茶/の/ほう}が好きです。 | 1
+= Je préfère le thé noir au café.
+
+# o5-yori-hou-2 | ordre | 5 | gram:yori-hou
+? この本は{その/本/より/厚い}です。 | 4
+= Ce livre-ci est plus épais que celui-là.
+
+# o5-ichiban-1 | ordre | 5 | gram:ichiban
+? 一年{の/中/で/夏が}いちばん好きです。 | 3
+= De toute l'année, c'est l'été que je préfère.
+
+# o5-ichiban-2 | ordre | 5 | gram:ichiban
+? この中で、{だれ/が/いちばん/若い}ですか。 | 1
+= Qui est le plus jeune parmi vous ?
+
+# o5-tai-1 | ordre | 5 | gram:tai
+? 夏休みに、{国/へ/帰り/たい}です。 | 2
+= Je voudrais rentrer dans mon pays pendant les vacances d'été.
+
+# o5-tai-2 | ordre | 5 | gram:tai
+? 今日は、何{も/食べ/たく/ない}です。 | 3
+= Aujourd'hui, je n'ai envie de rien manger.
+
+# o5-ni-iku-1 | ordre | 5 | gram:ni-iku
+? 昨日は、友達の{家/へ/遊び/に}行きました。 | 4
+= Hier, je suis allé m'amuser chez un ami.
+
+# o5-ni-iku-2 | ordre | 5 | gram:ni-iku
+? 図書館へ{借りた/本/を/返しに}行きます。 | 3
+= Je vais à la bibliothèque rendre le livre que j'ai emprunté.
+
+# o5-masenka-mashou-1 | ordre | 5 | gram:masenka-mashou
+? 日曜日に、{山/へ/行き/ません}か。 | 3
+= Et si on allait à la montagne dimanche ?
+
+# o5-masenka-mashou-2 | ordre | 5 | gram:masenka-mashou
+? 重い荷物ですね。{私/が/持ち/ましょう}か。 | 3
+= C'est lourd, ce que vous portez. Voulez-vous que je le prenne ?
+
+# o5-forme-nai-1 | ordre | 5 | gram:forme-nai
+? これは、{肉/を/食べない/人}の料理です。 | 3
+= C'est un plat pour les gens qui ne mangent pas de viande.
+
+# o5-forme-nai-2 | ordre | 5 | gram:forme-nai
+? 言葉の意味{が/分からない/とき/は}、辞書を使います。 | 2
+= Quand je ne comprends pas le sens d'un mot, j'utilise un dictionnaire.
+
+# o5-forme-ta-1 | ordre | 5 | gram:forme-ta
+? これは、{母/が/作った/お菓子}です。 | 4
+= C'est un gâteau que ma mère a fait.
+
+# o5-forme-ta-2 | ordre | 5 | gram:forme-ta
+? 昨日{見た/映画/は/とても}おもしろかったです。 | 1
+= Le film que j'ai vu hier était très intéressant.
+
+# o5-te-kudasai-1 | ordre | 5 | gram:te-kudasai
+? 危ないですから、{この/川で/泳がない/で}ください。 | 1
+= C'est dangereux, ne nagez pas dans cette rivière.
+
+# o5-te-kudasai-2 | ordre | 5 | gram:te-kudasai
+? すみません、駅へ{行く/道/を/教えて}ください。 | 1
+= Pardon, indiquez-moi le chemin de la gare.
+
+# o5-te-iru-1 | ordre | 5 | gram:te-iru
+? あそこで{電話/を/かけて/いる}人は、山田さんです。 | 1
+= La personne qui téléphone là-bas, c'est Yamada.
+
+# o5-te-iru-2 | ordre | 5 | gram:te-iru
+? 父は、{黒い/帽子/を/かぶって}います。 | 3
+= Mon père porte un chapeau noir.
+
+# o5-te-kara-1 | ordre | 5 | gram:te-kara
+? 手{を/洗って/から/ご飯}を食べます。 | 4
+= Je mange après m'être lavé les mains.
+
+# o5-te-kara-2 | ordre | 5 | gram:te-kara
+? 仕事{が/終わって/から/買い物}に行きました。 | 2
+= Je suis allé faire des courses après le travail.
+
+# o5-mae-ato-1 | ordre | 5 | gram:mae-ato
+? 食事{の/前/に/手}を洗います。 | 2
+= Je me lave les mains avant le repas.
+
+# o5-mae-ato-2 | ordre | 5 | gram:mae-ato
+? 映画を{見た/あと/で/コーヒー}を飲みました。 | 2
+= Nous avons bu un café après avoir vu le film.
+
+# o5-toki-1 | ordre | 5 | gram:toki
+? 私{が/子ども/の/とき}、ここは小さい村でした。 | 2
+= Quand j'étais enfant, c'était un petit village ici.
+
+# o5-toki-2 | ordre | 5 | gram:toki
+? 道が{分からない/とき/は/おまわりさん}に聞きます。 | 4
+= Quand je ne connais pas le chemin, je demande à un policier.
+
+# o5-tari-1 | ordre | 5 | gram:tari
+? 休みの日は、本を{読んだり/音楽/を/聞いたり}します。 | 4
+= Les jours de congé, je lis, j'écoute de la musique…
+
+# o5-tari-2 | ordre | 5 | gram:tari
+? 昨日は、部屋の掃除{を/したり/買い物/に}行ったりしました。 | 1
+= Hier, j'ai fait le ménage, je suis allé faire des courses…
+
+# o5-kara-cause-1 | ordre | 5 | gram:kara-cause
+? 頭{が/痛い/から/今日}は学校を休みます。 | 4
+= J'ai mal à la tête, alors je ne vais pas à l'école aujourd'hui.
+
+# o5-kara-cause-2 | ordre | 5 | gram:kara-cause
+? もう{遅い/です/から/帰り}ましょう。 | 2
+= Il est déjà tard, rentrons.
+
+# o5-kedo-1 | ordre | 5 | gram:kedo
+? 昨日は雨{でした/が/今日/は}いい天気です。 | 2
+= Hier il pleuvait, mais aujourd'hui il fait beau.
+
+# o5-kedo-2 | ordre | 5 | gram:kedo
+? この家は{古い/けど/駅/から}近いです。 | 2
+= Cette maison est vieille, mais elle est près de la gare.
+
+# o5-mou-mada-1 | ordre | 5 | gram:mou-mada
+? 宿題が{まだ/終わって/いません/から}、遊びに行きません。 | 2
+= Je n'ai pas encore fini mes devoirs, alors je ne sors pas m'amuser.
+
+# o5-mou-mada-2 | ordre | 5 | gram:mou-mada
+? 早く来てください。映画は{もう/始まって/います/よ}。 | 2
+= Venez vite. Le film a déjà commencé !
+
+# o5-amari-zenzen-1 | ordre | 5 | gram:amari-zenzen
+? この{カレー/は/あまり/辛く}ないです。 | 1
+= Ce curry n'est pas très épicé.
+
+# o5-amari-zenzen-2 | ordre | 5 | gram:amari-zenzen
+? 昨日のテスト{は/ぜんぜん/分かり/ません}でした。 | 4
+= Je n'ai rien compris au test d'hier.
+
+# o5-dake-1 | ordre | 5 | gram:dake
+? このクラスでは、{私/だけ/が/日本人}です。 | 1
+= Dans cette classe, je suis la seule personne japonaise.
+
+# o5-dake-2 | ordre | 5 | gram:dake
+? 今朝は、牛乳{だけ/飲んで/学校/へ}行きました。 | 4
+= Ce matin, j'ai seulement bu du lait et je suis allé à l'école.
+
+# o5-goro-gurai-1 | ordre | 5 | gram:goro-gurai
+? 私は、毎晩{十一時/ごろ/に/寝}ます。 | 3
+= Je me couche tous les soirs vers onze heures.
+
+# o5-goro-gurai-2 | ordre | 5 | gram:goro-gurai
+? 父は、一年{に/三回/ぐらい/旅行}をします。 | 1
+= Mon père part en voyage environ trois fois par an.
+
+# o5-ageru-morau-1 | ordre | 5 | gram:ageru-morau
+? これは、{友達/に/もらった/時計}です。 | 3
+= C'est une montre qu'un ami m'a offerte.
+
+# o5-ageru-morau-2 | ordre | 5 | gram:ageru-morau
+? 母の誕生日に、{きれいな/花/を/あげ}ました。 | 4
+= J'ai offert de belles fleurs à ma mère pour son anniversaire.
+
+# o5-koto-ga-dekiru-1 | ordre | 5 | gram:koto-ga-dekiru
+? この川{で/泳ぐ/ことが/でき}ません。 | 4
+= On ne peut pas nager dans cette rivière.
+
+# o5-koto-ga-dekiru-2 | ordre | 5 | gram:koto-ga-dekiru
+? 田中さんは、{ギター/を/弾く/ことが}できます。 | 4
+= Tanaka sait jouer de la guitare.
+
+# o5-no-ga-1 | ordre | 5 | gram:no-ga
+? 姉は、{歌/を/歌う/のが}とても上手です。 | 4
+= Ma grande sœur chante très bien.
+
+# o5-no-ga-2 | ordre | 5 | gram:no-ga
+? 漢字{を/覚える/の/は}大変です。 | 4
+= C'est dur de retenir les kanji.
+
+# o5-nanika-nanimo-1 | ordre | 5 | gram:nanika-nanimo
+? お腹がすきましたね。{何/か/食べ/ましょう}。 | 1
+= On a faim, hein ? Mangeons quelque chose.
+
+# o5-nanika-nanimo-2 | ordre | 5 | gram:nanika-nanimo
+? 先週の日曜日は、{どこ/へも/行き/ません}でした。 | 2
+= Dimanche dernier, je ne suis allé nulle part.
+
+# o5-interrogatifs-1 | ordre | 5 | gram:interrogatifs
+? りんごとみかんと、{どちら/の/ほう/が}好きですか。 | 1
+= Que préférez-vous, les pommes ou les mandarines ?
+
+# o5-interrogatifs-2 | ordre | 5 | gram:interrogatifs
+? ここから駅へは、{どう/やって/行き/ます}か。 | 4
+= Comment va-t-on à la gare d'ici ?

@@ -42,7 +42,7 @@ def lecture(mots, i):
         if cle in CORRECTIONS:
             return CORRECTIONS[cle]
     if s == "何":
-        return "なん" if apres in ("です", "で", "の", "だ", "と", "でし", "でしょう", "人", "回", "度", "時", "時間", "年", "日", "か月", "冊", "枚", "番") else "なに"
+        return "なん" if apres in ("です", "で", "の", "だ", "と", "でし", "でしょう", "人", "回", "度", "分", "時", "時間", "年", "日", "か月", "冊", "枚", "番") else "なに"
     return hira(mots[i].reading_form())
 
 

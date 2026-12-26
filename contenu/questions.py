@@ -192,7 +192,7 @@ def lire_questions(chemin, mots, test=False, examen=False):
                 raise Erreur(f"{ident} : 4 morceaux attendus")
             q["phrase"] = m[1] + " ".join("★" if i == place else "＿＿" for i in range(4)) + m[3]
             bon, faux = morceaux[place], [x for i, x in enumerate(morceaux) if i != place]
-            raisons = [f"« {sans_lectures(f)} » vient en {('première', 'deuxième', 'troisième', 'quatrième')[morceaux.index(f)]} place" for f in faux]
+            raisons = [f"En {('première', 'deuxième', 'troisième', 'quatrième')[morceaux.index(f)]} place" for f in faux]
             q["explication"] = f"{m[1]}{''.join(morceaux)}{m[3]}\n{q['explication']}"
         q["choix"], q["raisons"] = [bon, *faux], raisons
         if type_ == "ecoute" and not script[-1].startswith("N:"):

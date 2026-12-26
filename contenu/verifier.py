@@ -43,7 +43,7 @@ LONGUEURS = {5: {"lecture_courte": (70, 150), "lecture_moyenne": (200, 340), "le
 LECTURE = {"lecture", "lecture_courte", "lecture_moyenne", "lecture_longue", "lecture_info"}
 # Exercices qui ne sont pas fabriqués à partir des mots : 15 questions au moins de chaque.
 MINIMUM = {"contexte", "paraphrase", "usage", "ordre", "texte_trous", "lecture_courte", "lecture_moyenne", "lecture_info", "ecoute_tache", "ecoute_points"} | ORAUX
-MINIMUM = {5: MINIMUM - {"usage", "ordre"}, 4: MINIMUM, 3: MINIMUM | {"lecture_longue", "ecoute_generale"}}
+MINIMUM = {5: MINIMUM - {"usage"}, 4: MINIMUM, 3: MINIMUM | {"lecture_longue", "ecoute_generale"}}
 sons = json.loads((ICI / "audio.json").read_text()) if (ICI / "audio.json").exists() else {}
 for m in mots:
     i = m["id"]
