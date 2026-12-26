@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import { client, connecter, creerCompte } from '../donnees/supabase'
-import { refusCreation } from '../logique/compte'
+import { LONGUEUR_MOT_DE_PASSE, refusCreation } from '../logique/compte'
 import { useApplication } from './contexte'
 
 const saisieLibre = { autoCapitalize: 'none', autoCorrect: 'off', spellCheck: false } as const
@@ -11,6 +11,7 @@ export function Connexion() {
   const [creation, setCreation] = useState(false)
   const [visible, setVisible] = useState(false)
   const [envoi, setEnvoi] = useState(false)
+  const [longueur, setLongueur] = useState(0)
   const [erreur, setErreur] = useState('')
   const titre = useRef<HTMLHeadingElement>(null)
   const premier = useRef(true)
@@ -21,7 +22,7 @@ export function Connexion() {
     else titre.current?.focus()
   }, [creation])
 
-  const changer = () => { setCreation(!creation); setErreur(''); setVisible(false) }
+  const changer = () => { setCreation(!creation); setErreur(''); setVisible(false); setLongueur(0) }
 
   const envoyer = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
@@ -57,8 +58,8 @@ export function Connexion() {
             {visible ? 'Masquer' : 'Afficher'}<span className="masque"> le mot de passe</span>
           </button>
           <input key={String(creation)} id={`${id}-mdp`} name="mot-de-passe" type={visible ? 'text' : 'password'} {...saisieLibre}
-            autoComplete={creation ? 'new-password' : 'current-password'} aria-describedby={creation ? `${id}-aide` : undefined} required />
-          {creation && <p id={`${id}-aide`}>8 caractères au moins. Retiens-le bien : il ne peut pas être récupéré par e-mail. En cas d’oubli, demande à la personne qui gère le site.</p>}
+            autoComplete={creation ? 'new-password' : 'current-password'} onChange={(e) => setLongueur(e.target.value.length)} required />
+          {creation && longueur > 0 && longueur < LONGUEUR_MOT_DE_PASSE && <p role="status">{LONGUEUR_MOT_DE_PASSE} caractères au moins</p>}
         </div>
         {creation && (
           <div className="champ">
@@ -68,7 +69,6 @@ export function Connexion() {
         )}
         {erreur && <p role="alert">{erreur}</p>}
         <button type="submit" data-role="action-principale" disabled={envoi}>{envoi ? 'Un instant…' : creation ? 'Créer mon compte' : 'Se connecter'}</button>
-        {creation && <p>La personne qui gère le site peut voir les réponses enregistrées.</p>}
       </form>
       <button type="button" disabled={envoi} onClick={changer}>{creation ? 'J’ai déjà un compte' : 'Créer mon compte'}</button>
     </>
