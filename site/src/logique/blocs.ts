@@ -14,6 +14,8 @@ const PHRASES_PAR_LECON = 4
 /** Au-delà, trier davantage n'aide plus : il y a assez de mots d'avance. */
 const RESERVE_A_APPRENDRE = 40
 const RESERVE_GRAMMAIRE = 5
+/** Temps ajouté par question de tri : la durée enregistrée s'arrête à la réponse, avant la correction. */
+const CORRECTION_TRI = 3_000
 /** Règles proposées dans un bloc de tri : elles sont plus longues à lire que des mots. */
 const GRAMMAIRE_PAR_TRI = 10
 export const QUESTIONS_PAR_TEST = 12
@@ -24,7 +26,7 @@ const DUREE_MAX = 60_000
 /** Un texte ou un dialogue demande plus de temps. */
 export const dureeMax = (type: TypeBloc) => (['test', 'questions', 'lecture', 'ecoute'].includes(type) ? 5 * DUREE_MAX : DUREE_MAX)
 
-const TAILLES = { revisions: { depart: 10, min: 5, max: 25 }, tri: { depart: 30, min: 15, max: 60 } }
+const TAILLES = { revisions: { depart: 10, min: 5, max: 25 }, tri: { depart: 20, min: 10, max: 30 } }
 
 export interface Contexte {
   maintenant: Date
@@ -74,9 +76,14 @@ export const motsATrier = ({ mots, cartes, acquis }: Contexte) => mots.filter((m
 export const phrasesDe = (cle: string, questions: Question[], journal: Entree[]) =>
   questions.filter((q) => q.type === 'forme' && q.lien === cle && !q.test && !historique(journal).douteuses.has(q.id))
 /** Dans l'ordre du fichier : une fiche peut s'appuyer sur les précédentes. */
-export const grammaireAApprendre = ({ grammaire, cartes, questions, journal }: Contexte) =>
-  grammaire.filter((g) => cartes.get(cleGrammaire(g.id))?.etat === 'a_apprendre' && phrasesDe(cleGrammaire(g.id), questions, journal).length > 0)
-export const grammaireATrier = ({ grammaire, cartes, acquis }: Contexte) => grammaire.filter((g) => !declareAcquis(g.niveau, acquis) && !cartes.has(cleGrammaire(g.id)))
+const avecPhrases = ({ grammaire, questions, journal }: Contexte, garder: (g: PointGrammaire) => boolean) => {
+  const { douteuses } = historique(journal)
+  const liens = new Set(questions.filter((q) => q.type === 'forme' && !q.test && !douteuses.has(q.id)).map((q) => q.lien))
+  return grammaire.filter((g) => garder(g) && liens.has(cleGrammaire(g.id)))
+}
+export const grammaireAApprendre = (c: Contexte) => avecPhrases(c, (g) => c.cartes.get(cleGrammaire(g.id))?.etat === 'a_apprendre')
+/** Une règle se trie avec une phrase à trou : sans phrase, elle n'est pas proposée. */
+export const grammaireATrier = (c: Contexte) => avecPhrases(c, (g) => !declareAcquis(g.niveau, c.acquis) && !c.cartes.has(cleGrammaire(g.id)))
 
 /** Le bloc suivant, ou null s'il n'y a rien à faire maintenant. */
 export function choisirBloc(c: Contexte): TypeBloc | null {
@@ -117,7 +124,7 @@ export function tailleBloc(type: 'revisions' | 'tri', journal: Entree[]): number
     .slice(0, 50)
     .map((e) => Math.min(e.duree, DUREE_MAX))
   if (durees.length < 20) return depart
-  const moyenne = Math.max(1, durees.reduce((a, b) => a + b, 0) / durees.length)
+  const moyenne = Math.max(1, durees.reduce((a, b) => a + b, 0) / durees.length) + (type === 'tri' ? CORRECTION_TRI : 0)
   return Math.min(max, Math.max(min, Math.round(DUREE_BLOC / moyenne)))
 }
 

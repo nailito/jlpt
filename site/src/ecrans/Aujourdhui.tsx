@@ -8,7 +8,7 @@ import { EtatCompte } from './EtatCompte'
 import { Nombre, ouvrirMois, reflet } from './Transitions'
 
 export const NOMS_BLOCS: Record<TypeBloc, string> = {
-  revisions: 'Révisions', nouveaux: 'Nouveaux mots', tri: 'Trier les cartes',
+  revisions: 'Révisions', nouveaux: 'Nouveaux mots', tri: 'Ce que tu sais déjà',
   test: 'Test de niveau', questions: 'Questions', grammaire: 'Leçon de grammaire',
   lecture: 'Textes à lire', ecoute: 'Exercices d’écoute',
 }

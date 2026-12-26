@@ -21,7 +21,7 @@ export function Progres() {
       <Situation />
       <h2>Vocabulaire</h2>
       <table data-role="niveaux">
-        <thead><tr><th scope="col">Niveau</th><th scope="col">Mots acquis</th><th scope="col">Mots triés</th><th scope="col">Kanji vus</th></tr></thead>
+        <thead><tr><th scope="col">Niveau</th><th scope="col">Mots acquis</th><th scope="col">Mots rencontrés</th><th scope="col">Kanji vus</th></tr></thead>
         <tbody>
           {([5, 4, 3] as const).map((n) => {
             const m = mots.filter((x) => x.niveau === n)

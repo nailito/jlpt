@@ -80,7 +80,7 @@ export function Onboarding({ terminer }: { terminer: (adresse: string) => void }
     return (
       <>
         {entete('Où en es-tu ?')}
-        <p>Le site ne te fera pas trier les mots d’un niveau que tu as déjà.</p>
+        <p>Le site ne t’interrogera pas mot par mot sur un niveau que tu as déjà.</p>
         <form onSubmit={(e) => void enregistrer(e)}>
           <Options titre="Mon point de départ" nom="depart" options={possibles.map((d): [Depart, string] => [d, DEPARTS[d]])} choix={depart} choisir={setDepart} />
           {erreur && <p role="alert">{erreur}</p>}

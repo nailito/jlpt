@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { apresReponse, cartesDues, choisirBloc, composerBloc, tailleBloc, type Contexte, type Element } from '../src/logique/blocs'
 import { cleEcoute, cleLire, type Carte, type Etat } from '../src/logique/cartes'
-import { entree, JOUR, mots, point, T0 } from './outils'
+import { entree, JOUR, mots, point, question, T0 } from './outils'
 
 const carte = (cle: string, etat: Etat, due: number | null, intervalle = 5): Carte =>
   ({ cle, etat, due, intervalle, rates: 0, difficile: false, ecouteDepuis: null, controles: 0, controlesReussis: 0 })
@@ -45,7 +45,8 @@ describe('contenu du bloc', () => {
     }
   })
   it('ne trie plus les mots et les règles des niveaux déclarés acquis', () => {
-    const c = { mots: [...mots(3, 5), ...mots(3, 4), ...mots(3, 3)], grammaire: [point('g5', 5), point('g4', 4), point('g3', 3)] }
+    const c = { mots: [...mots(3, 5), ...mots(3, 4), ...mots(3, 3)], grammaire: [point('g5', 5), point('g4', 4), point('g3', 3)],
+      questions: ['g5', 'g4', 'g3'].map((g) => question(`f-${g}`, { type: 'forme', lien: `gram:${g}` })) }
     const cles = (acquis?: 5 | 4) => composerBloc('tri', ctx({ ...c, acquis })).map((e) => e.cle)
     expect(cles()).toHaveLength(12)
     expect(cles(5).filter((k) => /m5-|g5/.test(k))).toEqual([])

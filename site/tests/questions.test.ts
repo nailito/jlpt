@@ -161,7 +161,7 @@ describe('grammaire', () => {
   const grammaire = [point('p1'), point('p2'), point('p3', 4)]
   const questions = grammaire.flatMap((p) => Array.from({ length: 4 }, (_, i) => question(`forme:${p.id}:${i}`, { type: 'forme', lien: cleGrammaire(p.id) })))
   it('se trie avec les mots, puis s’apprend en un bloc : une fiche et quatre phrases', () => {
-    expect(composerBloc('tri', ctx({ grammaire })).slice(0, 4).map((e) => e.cle.slice(0, 7))).toEqual(['gram:p1', 'gram:p2', 'gram:p3', 'mot:m5-'])
+    expect(composerBloc('tri', ctx({ grammaire, questions })).slice(0, 4).map((e) => e.cle.slice(0, 7))).toEqual(['gram:p1', 'gram:p2', 'gram:p3', 'mot:m5-'])
     const c = ctx({ mots: [], grammaire, questions, liste: [carte('gram:p1', 'connu', T0 + JOUR), carte('gram:p2', 'a_apprendre'), carte('gram:p3', 'connu', T0 + JOUR)] })
     expect(choisirBloc(c)).toBe('grammaire')
     const bloc = composerBloc('grammaire', c)

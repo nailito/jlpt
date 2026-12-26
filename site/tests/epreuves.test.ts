@@ -9,6 +9,7 @@ import { entree, JOUR, mots, question, T0 } from './outils'
 const carte = (cle: string, etat: Etat = 'en_revision', due: number | null = T0 - 1000): Carte =>
   ({ cle, etat, due, intervalle: 5, rates: 0, difficile: false, ecouteDepuis: null, controles: 0, controlesReussis: 0 })
 const grammaire: PointGrammaire[] = Array.from({ length: 12 }, (_, i) => ({ id: `p${i}`, titre: 'x', niveau: 5, sens: 'x', formation: 'x', explication: 'x' }))
+const phrases = grammaire.map((p) => question(`f${p.id}`, { type: 'forme', lien: cleGrammaire(p.id) }))
 const M = mots(100)
 const ctx = ({ liste = [], ...c }: Partial<Contexte> & { liste?: Carte[] }): Contexte =>
   ({ maintenant: new Date(T0), mots: M, grammaire, questions: [], journal: [], son: true, audio: true, niveauVise: 4, ...c, cartes: new Map(liste.map((x) => [x.cle, x])) })
@@ -36,7 +37,7 @@ describe('trois épreuves', () => {
     expect(causes).toEqual([['mot'], ['grammaire', 'comprehension'], ['ecoute']])
   })
   it('ne trie que des mots en vocabulaire, que des règles en grammaire, et rien en écoute', () => {
-    const [v, g, e] = EPREUVES.map((x) => contexteEpreuve(x, ctx({})))
+    const [v, g, e] = EPREUVES.map((x) => contexteEpreuve(x, ctx({ questions: phrases })))
     expect([v, g, e].map(choisirBloc)).toEqual(['tri', 'tri', null])
     expect(composerBloc('tri', v).every((x) => x.cle.startsWith('mot:'))).toBe(true)
     expect(composerBloc('tri', g).map((x) => x.cle)).toEqual(grammaire.slice(0, 10).map((p) => cleGrammaire(p.id)))
