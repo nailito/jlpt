@@ -124,7 +124,7 @@ def nemo(kana, voix):
     return fondu(x[max(0, p[0][0] - int(.01 * R)):p[-1][1] + int(.03 * R)], .03)
 
 
-def encoder(x):
+def en_mp3(x, debit="64k"):
     """Même force pour tous, un court silence avant : le début n'est pas mangé par un casque sans fil."""
     fort = x[np.abs(x) > np.abs(x).max() / 10]
     x = x * min(.16 / np.sqrt(np.mean(fort**2)), .9 / np.abs(x).max())
@@ -132,15 +132,14 @@ def encoder(x):
     w = io.BytesIO()
     with wave.open(w, "wb") as f:
         f.setparams((1, 2, R, 0, "NONE", "")); f.writeframes((x * 32767).astype("<i2").tobytes())
-    mp3 = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", "-", "-b:a", "64k", "-map_metadata", "-1", "-id3v2_version", "0", "-f", "mp3", "-"], input=w.getvalue(), check=True, capture_output=True).stdout
-    return base64.b64encode(mp3).decode()
+    return subprocess.run(["ffmpeg", "-loglevel", "error", "-i", "-", "-b:a", debit, "-map_metadata", "-1", "-id3v2_version", "0", "-f", "mp3", "-"], input=w.getvalue(), check=True, capture_output=True).stdout
 
 
 def main():
     sons = {s: tae_kim(s, p) for p, l in TK.items() for s in l.split()}
     sons |= {s: lingua_libre(*x) for s, x in LL.items()} | {s: amitaro(*x) for s, x in AMITARO.items()} | {s: nemo(*x) for s, x in NEMO.items()}
     assert len(sons) == 101, len(sons)
-    SORTIE.write_text(json.dumps({s: encoder(x) for s, x in sorted(sons.items())}, separators=(",", ":")) + "\n")
+    SORTIE.write_text(json.dumps({s: base64.b64encode(en_mp3(x)).decode() for s, x in sorted(sons.items())}, separators=(",", ":")) + "\n")
     print(len(sons), "sons,", SORTIE.stat().st_size // 1000, "ko,", "de", round(min(map(len, sons.values())) / R, 2), "à", round(max(map(len, sons.values())) / R, 2), "s")
 
 

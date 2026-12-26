@@ -4,7 +4,7 @@ from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
-from audio import dialogues, empreinte  # noqa: E402
+from audio import dialogues, empreinte, nom  # noqa: E402
 from questions import ecart  # noqa: E402
 
 D = Path(__file__).resolve().parent.parent / "site" / "public" / "contenu"
@@ -158,6 +158,10 @@ if len(kana) != 142 or not all(re.fullmatch("[ぁ-ゖァ-ヺ]", k) and 1 <= len(
 # Un son enregistré par lecture. Les 104 kana en ont 101 : を se lit comme お, ぢ comme じ et づ comme ず.
 sons_kana = json.loads((D / "sons-kana.json").read_text(encoding="utf-8"))
 if len(sons_kana) != 101 or min(map(len, sons_kana.values())) < 2000: erreurs.append(f"kana : {len(sons_kana)} sons, 101 attendus")
+# Chaque mot a sa voix, et chaque voix son mot.
+voix = {nom(m["id"]) for m in mots}
+fichiers = {f.stem for f in (D / "voix").glob("*.mp3") if f.stat().st_size > 1500}
+if len(voix) != len(mots) or voix != fichiers: erreurs.append(f"voix des mots : {len(voix - fichiers)} absentes, {len(fichiers - voix)} en trop. Lancer sons_mots.py")
 # Leçons de grammaire : chaque règle une seule fois, avec toute son explication et ses exercices.
 g = json.loads((D / "lecons-grammaire.json").read_text(encoding="utf-8"))
 niveaux = {x["id"]: x["niveau"] for x in grammaire}

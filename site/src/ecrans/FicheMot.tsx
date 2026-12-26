@@ -1,15 +1,17 @@
 import type { Mot } from '../logique/types'
-import { parler, useApplication } from './contexte'
+import { useApplication } from './contexte'
+import { useVoixMot } from './voixMot'
 
 /** Tout ce qu'on sait d'un mot : affiché en leçon et après une réponse. */
 export function FicheMot({ mot }: { mot: Mot }) {
-  const { kanji, voix } = useApplication()
+  const { kanji } = useApplication()
+  const dire = useVoixMot(mot)
   return (
     <div data-role="fiche">
       <p data-role="mot" lang="ja">{mot.affixe && '～'}{mot.ecriture}</p>
       <p data-role="lecture" lang="ja">{mot.lecture}</p>
       <p data-role="sens">{mot.sens.join(', ')}</p>
-      {voix && <button type="button" data-role="ecouter" onClick={() => parler(mot.lecture, voix)}>Écouter</button>}
+      <button type="button" data-role="ecouter" onClick={dire}>Écouter</button>
       {mot.phrase && (
         <figure data-role="phrase">
           <blockquote lang="ja">{mot.phrase.jp}</blockquote>

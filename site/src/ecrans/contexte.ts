@@ -59,7 +59,7 @@ export function useMaintenant(): Date {
   return t
 }
 
-/** Voix japonaise de l'appareil, ou null. La liste arrive parfois après le chargement. */
+/** Voix japonaise de l'appareil, ou null : elle remplace un mot dont le son ne se charge pas. La liste arrive parfois après le chargement. */
 export function useChargerVoix(): SpeechSynthesisVoice | null {
   const [voix, setVoix] = useState<SpeechSynthesisVoice | null>(null)
   useEffect(() => {
@@ -96,17 +96,17 @@ export function useAcquis(): 5 | 4 | undefined {
 }
 
 export function useContexteBloc(): Contexte {
-  const { progression, mots, grammaire, questions, voix } = useApplication()
+  const { progression, mots, grammaire, questions } = useApplication()
   const { cartes, journal, reglages } = useProgression()
   const maintenant = useMaintenant()
   const niveauVise = niveauDe(reglages)
   const acquis = useAcquis()
   return useMemo(
     () => ({
-      maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null, audio: true, niveauVise, acquis,
+      maintenant, mots, grammaire, questions, cartes, journal, son: true, audio: true, niveauVise, acquis,
       graine: reglages.repartirDe, graineTest: graineTest(journal, progression.appareil, reglages.repartirDe),
     }),
-    [progression, maintenant, mots, grammaire, questions, cartes, journal, voix, niveauVise, acquis, reglages.repartirDe],
+    [progression, maintenant, mots, grammaire, questions, cartes, journal, niveauVise, acquis, reglages.repartirDe],
   )
 }
 

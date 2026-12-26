@@ -34,9 +34,9 @@ export interface Contexte {
   questions: Question[]
   cartes: Map<string, Carte>
   journal: Entree[]
-  /** Faux en mode « Sans le son » ou sans voix japonaise. */
+  /** Faux en mode « Sans le son ». */
   son: boolean
-  /** Faux en mode « Sans le son ». Les dialogues n'ont pas besoin de la voix de l'appareil. */
+  /** Faux en mode « Sans le son ». */
   audio: boolean
   /** Niveau visé dans les réglages : il choisit les textes et les dialogues. */
   niveauVise: Niveau

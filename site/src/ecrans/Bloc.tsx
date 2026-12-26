@@ -14,6 +14,7 @@ import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
 import { Depart, ResultatTest } from './ResultatTest'
 import { Confettis, Nombre } from './Transitions'
+import { precharger } from './voixMot'
 
 
 /** Enchaîne les blocs. La clé remet tout à zéro à chaque nouveau bloc. */
@@ -55,6 +56,8 @@ function UnBloc({ encore }: { encore: () => void }) {
   }
   // Le contenu est figé au départ : la voix ou une synchronisation qui arrive ensuite ne change pas un bloc commencé.
   useEffect(() => { if (!plan) commencer() }, [suivant])
+  // Un bloc commencé avec du réseau se finit sans : tous ses mots sont chargés au départ.
+  useEffect(() => { if (plan) precharger(plan.file.flatMap((e) => motsParId.get(motDe(e.cle)) ?? [])) }, [plan?.id])
 
   if (!plan) {
     return (

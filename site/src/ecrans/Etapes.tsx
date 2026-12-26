@@ -5,18 +5,18 @@ import { choixKanji, questionsMot } from '../logique/tri'
 import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
 import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
-import { parler, useApplication, useProgression } from './contexte'
+import { useApplication, useProgression } from './contexte'
 import { Retracer } from './Retracer'
 import type { ContenuLecons } from './useLecons'
+import { useVoixMot } from './voixMot'
 
 /** Une carte ou une question ratée revient, deux fois au plus. */
 const RETOURS_MAX = 2
 
 function Ecouter({ mot }: { mot: Mot }) {
-  const { voix } = useApplication()
-  if (!voix) return null
+  const dire = useVoixMot(mot)
   return (
-    <button type="button" className="ecouter-mot" onClick={() => parler(mot.lecture, voix)} aria-label={`Écouter ${mot.lecture}`}>
+    <button type="button" className="ecouter-mot" onClick={dire} aria-label={`Écouter ${mot.lecture}`}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d="M4 10v4h4l5 4V6l-5 4Zm12.5-1a4 4 0 0 1 0 6m2.5-8.5a8 8 0 0 1 0 11" />
       </svg>

@@ -12,7 +12,14 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,json,mp3,png,webp,svg,woff2}'],
         // Les dialogues des examens blancs se chargent au moment de passer l'écoute.
-        globIgnores: ['**/node_modules/**/*', '**/audio/e[34]-*.mp3'],
+        // La voix des mots aussi se charge au besoin, puis reste : 3 700 fichiers d'un coup, c'est trop pour une première visite.
+        globIgnores: ['**/node_modules/**/*', '**/audio/e[34]-*.mp3', '**/contenu/voix/*'],
+        runtimeCaching: [{
+          urlPattern: ({ url }) => url.pathname.includes('/contenu/voix/'),
+          handler: 'CacheFirst',
+          // Une prise corrigée arrive au bout de 60 jours. rangeRequests : Safari demande l'audio par morceaux.
+          options: { cacheName: 'voix-mots', cacheableResponse: { statuses: [200] }, expiration: { maxAgeSeconds: 60 * 24 * 3600 }, rangeRequests: true },
+        }],
         // questions.json dépasse la limite par défaut de 2 Mo : sans cela, le site ne se fabrique plus.
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
       },

@@ -4,9 +4,10 @@ import { cleGrammaire } from '../logique/cartes'
 import { questionsMot, type QuestionsMot } from '../logique/tri'
 import type { Mot, PointGrammaire, Question } from '../logique/types'
 import { FicheGrammaire } from './CarteGrammaire'
-import { parler, useApplication, useProgression } from './contexte'
+import { useApplication, useProgression } from './contexte'
 import { FicheMot } from './FicheMot'
 import { Japonais, Phrase, Texte } from './Texte'
+import { useVoixMot } from './voixMot'
 
 /** Le site ne demande jamais « Tu le savais ? » : il pose une question, et la réponse note la carte. */
 interface Commandes {
@@ -32,16 +33,17 @@ export const etapesKanji = (sens: string[]): Etape[] => [{ consigne: 'Que veut d
 
 /** Une carte sur un mot, écrit ou entendu. */
 export function TestMot({ mot, oreille, indice, signaler, ...commandes }: Commandes & Signalable & { mot: Mot; oreille?: boolean; indice?: boolean }) {
-  const { mots, voix } = useApplication()
+  const { mots } = useApplication()
+  const dire = useVoixMot(mot)
   const [etapes] = useState(() => etapesMot(questionsMot(mot, mots, { oreille })))
-  useEffect(() => { if (oreille && voix) parler(mot.lecture, voix) }, [])
+  useEffect(() => { if (oreille) dire() }, [])
   return (
     <CarteTest {...commandes} etapes={etapes} correction={<><FicheMot mot={mot} /><Signaler signaler={signaler} /></>}>
       {({ rang }) => (
         <div data-role="question" data-question="test">
           <p data-role="consigne" aria-live="polite">{etapes[rang].consigne}</p>
           {oreille
-            ? <button type="button" data-role="ecouter" disabled={!voix} onClick={() => voix && parler(mot.lecture, voix)}>Écouter</button>
+            ? <button type="button" data-role="ecouter" onClick={dire}>Écouter</button>
             : <p data-role="mot" lang="ja">{mot.affixe && '～'}{mot.ecriture}</p>}
           {/* La ligne est réservée dès la première question : les choix ne bougent pas. */}
           {etapes.length > 1 && <p data-role="lecture" lang="ja">{rang > 0 ? mot.lecture : '\u00a0'}</p>}

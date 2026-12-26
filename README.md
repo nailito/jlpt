@@ -26,6 +26,7 @@ python3 -I contenu/questions.py
 python3 -I contenu/lecons.py
 python3 -I contenu/lecons_grammaire.py
 python3 -I contenu/audio.py
+uv run --with numpy python contenu/sons_mots.py
 python3 -I contenu/verifier.py
 ```
 
@@ -44,6 +45,8 @@ Les examens blancs suivent `PLAN`, dans `site/src/logique/examen.ts` : mêmes é
 Les livrets d'exemple officiels (2012 et 2018) ne sont ni dans le dépôt, ni dans le site public. `uv run --with pdfplumber --with pillow python contenu/livrets.py` les télécharge et les prépare dans `prive/`. Chacun les ajoute à son compte sur la page `#/examen/livrets`, après avoir lancé une fois `supabase/livrets.sql`. Seul ce compte peut les lire.
 
 `audio.py` demande ffmpeg et le moteur VOICEVOX Nemo lancé. Il ne refait que les dialogues modifiés, et `verifier.py` refuse un audio qui ne correspond plus à son texte.
+
+`sons_mots.py` donne une voix à chaque mot, dans `site/public/contenu/voix/` : un vrai enregistrement de Tofugu ou de Kanji alive quand il existe, sinon VOICEVOX Nemo. À lancer après avoir ajouté un mot, sinon `verifier.py` refuse le contenu. Il ne refait que les mots nouveaux. Les enregistrements à télécharger avant sont décrits au début du fichier. Pour écarter une prise qui sonne mal, l'ajouter à `ECARTES`.
 
 Le paysage de l'accueil bouge grâce à de petites couches posées sur l'image. Après un changement d'une image `fuji-baie`, corriger les places dans `contenu/paysage.py`, puis lancer `uv run --with numpy --with pillow python contenu/paysage.py`.
 

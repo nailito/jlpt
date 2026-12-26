@@ -56,6 +56,14 @@ def prononcer(texte):
     return texte
 
 
+def nom(ident):
+    """Nom du fichier d'un mot : FNV-1a sur 32 bits, comme nomVoix dans site/src/logique/voix.ts."""
+    h = 0x811C9DC5
+    for o in ident.encode():
+        h = (h ^ o) * 0x01000193 & 0xFFFFFFFF
+    return f"{h:08x}"
+
+
 def dialogues():
     """Questions d'écoute, puis dialogues des leçons de grammaire."""
     questions = json.loads((CONTENU / "questions.json").read_text(encoding="utf-8"))
