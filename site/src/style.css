@@ -86,17 +86,20 @@ button:disabled { opacity: .6; cursor: default }
 #racine > :is(p,button) { margin: auto; text-align: center }
 
 /* Le cadre reste celui de l'écran, même si les réglages défilent. */
-.paysage { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none }
-.paysage img { position: absolute; width: 100%; height: auto }
-.fuji { background: #fff }
-.fuji img {
+.paysage { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; background: #fff }
+.paysage-nuit { opacity: 0; background: linear-gradient(#031543, #102d65 55%, #193c79) }
+[data-theme="nuit"] .paysage-nuit { opacity: 1 }
+.paysage img {
+  position: absolute;
+  width: 100%;
+  height: auto;
   max-height: 127%;
   top: 40%;
   transform: translateY(-40%);
   mask-image: linear-gradient(transparent, black 9%, black 92%, transparent);
 }
 @media (min-aspect-ratio: 4/3) {
-  .fuji img { top: 32%; transform: translateY(-32%); min-height: 100%; mask-image: none }
+  .paysage img { top: 32%; transform: translateY(-32%); min-height: 100%; mask-image: none }
 }
 
 .entete nav, .ligne, .semaine, [data-role="carte"] > header {
@@ -399,8 +402,8 @@ figcaption a { font-size: .8125rem }
 @media (max-width: 650px) {
   :root { --marge: 24px }
   /* Laisser plus de ciel au-dessus de la baie quand le texte est agrandi. */
-  .fuji img { top: auto; right: 0; bottom: 0; width: 105%; height: clamp(100%, 118% + 160px - 10rem, 118%); transform: none; mask-image: none }
-  #racine:has(main:not([data-page="aujourdhui"])) .fuji img { bottom: 6%; mask-image: linear-gradient(black 88%, transparent) }
+  .paysage img { top: auto; right: 0; bottom: 0; width: 105%; height: clamp(100%, 118% + 160px - 10rem, 118%); transform: none; mask-image: none }
+  #racine:has(main:not([data-page="aujourdhui"])) .paysage img { bottom: 6%; mask-image: linear-gradient(black 88%, transparent) }
   .entete nav a { min-height: 56px }
   .entete nav { justify-content: space-between; gap: 12px; font-size: .8125rem }
   .entete .theme { margin-inline: -4px -12px }
@@ -422,6 +425,9 @@ figcaption a { font-size: .8125rem }
   [data-role="phrase"], [data-role="kanji"] { margin-top: 10px; padding-top: 10px }
   [data-role="reponses"] { gap: 7px; margin-top: 6px }
   [data-role="reponses"] button { min-height: 48px; font-size: .875rem }
+}
+@media (max-width: 650px) and (orientation: portrait) {
+  #racine:has(main[data-page="aujourdhui"]) .paysage img { bottom: 9%; mask-image: linear-gradient(black 88%, transparent) }
 }
 @media (max-width: 490px) {
   [data-role="niveaux"] { font-size: .8125rem }
@@ -536,53 +542,10 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
   [data-role="resultat-test"] table { font-size: .8125rem }
 }
 
-/* Miyajima. Garder le torii au-dessus du panneau. */
-.miyajima { opacity: 0; background: linear-gradient(#08233a, #0f2c42 60%, #0b2132) }
-[data-theme="nuit"] .miyajima { opacity: 1 }
-.miyajima img {
-  left: 0;
-  top: 33svh;
-  transform: translateY(-30.47%);
-  width: clamp(100%, 150svh, 126%);
-  mask-image: linear-gradient(transparent, black 6%, black 98%, transparent);
-}
 [data-theme="nuit"] [data-role="objectif"] button { color: #f9c99c }
 
-@media (min-width: 950px) and (min-aspect-ratio: 4/3) {
-  #racine:has([data-page="bloc"]) .miyajima img {
-    width: 90%;
-    top: 4%;
-    transform: none;
-    mask-image: linear-gradient(transparent, black 9%, black 89%, transparent), linear-gradient(to right, black 78%, transparent);
-    mask-composite: intersect;
-  }
-}
-@media (max-width: 650px), (max-aspect-ratio: 4/3) {
-  .miyajima img {
-    width: 126%;
-    top: calc(50svh - 44vw);
-    transform: none;
-    mask-image: linear-gradient(transparent, black 15%, black 87%, transparent);
-  }
-}
-@media (max-width: 650px) {
-  #racine:has([data-page="bloc"]) .miyajima img { top: max(0px, 40svh - 84vw) }
-}
-@media (max-height: 750px) and (max-width: 650px) {
-  .miyajima img { top: calc(47svh - 44vw) }
-}
-/* Sur téléphone, le panneau des trois parties est haut : le paysage remonte pour garder le Fuji et le torii visibles. */
-@media (max-width: 650px) and (orientation: portrait) {
-  #racine:has(main[data-page="aujourdhui"]) .miyajima img { top: max(0px, 100svh - 24rem - 54vw) }
-  #racine:has(main[data-page="aujourdhui"]) .fuji img { bottom: 9%; mask-image: linear-gradient(black 88%, transparent) }
-}
-@media (max-height: 540px) and (orientation: landscape) {
-  .miyajima img { width: 100%; top: 8svh; transform: translateY(-30.47%) }
-}
-
-/* Les deux paysages restent cadrés indépendamment pendant le fondu. */
 @media (prefers-reduced-motion: no-preference) {
-  .miyajima { transition: opacity 440ms ease-in-out }
+  .paysage-nuit { transition: opacity 440ms ease-in-out }
   :root, .entete, .entete nav > *, .panneau, .icone-epreuve,
   .panneau :is([data-epreuve], [data-epreuve] > span, [data-epreuve] > svg, [data-role="synchro"], [data-role="test-commun"], [data-role="objectif"]),
   [data-role="objectif"] :is(button, h2, strong, .jauge span, .semaine li, .semaine li span),

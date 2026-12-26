@@ -142,12 +142,13 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
 
   return (
     <ContexteApplication.Provider value={valeur}>
-      <picture className="paysage fuji" aria-hidden="true">
+      <picture className="paysage" aria-hidden="true">
         <source media="(max-width: 650px)" srcSet={`${import.meta.env.BASE_URL}fuji-baie-mobile.png`} />
         <img src={`${import.meta.env.BASE_URL}fuji-baie.png`} fetchPriority={nuit ? 'low' : 'high'} alt="" />
       </picture>
-      <picture className="paysage miyajima" aria-hidden="true">
-        <img src={`${import.meta.env.BASE_URL}miyajima-lanternes-torii.png`} fetchPriority={nuit ? 'high' : 'low'} alt="" />
+      <picture className="paysage paysage-nuit" aria-hidden="true">
+        <source media="(max-width: 650px)" srcSet={`${import.meta.env.BASE_URL}fuji-baie-nuit-mobile.webp`} />
+        <img src={`${import.meta.env.BASE_URL}fuji-baie-nuit.webp`} fetchPriority={nuit ? 'high' : 'low'} alt="" />
       </picture>
       {ouvert && page !== 'bloc' && (
         <header className="entete" data-role="parties">

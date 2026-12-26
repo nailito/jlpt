@@ -144,7 +144,7 @@
 @keyframes fondu { from { opacity: .5 } }
 @media (prefers-reduced-motion: reduce) {
   .confettis { display: none }
-  .miyajima { transition: opacity 150ms }
+  .paysage-nuit { transition: opacity 150ms }
   .panneau, .libelle-audio, .validation, [data-etat="faux"], [data-role="fiche"], .nombre {
     animation: fondu 150ms ease-out;
   }
