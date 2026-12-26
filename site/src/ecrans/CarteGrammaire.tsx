@@ -14,9 +14,9 @@ const Exemple = ({ explication }: { explication: string }) => {
   return <figure data-role="phrase"><blockquote lang="ja">{jp}</blockquote><figcaption>{fr}</figcaption></figure>
 }
 
-export function FicheGrammaire({ point, exemples }: { point: PointGrammaire; exemples: string[] }) {
+export function FicheGrammaire({ point, exemples, masquee }: { point: PointGrammaire; exemples: string[]; masquee?: boolean }) {
   return (
-    <div data-role="fiche" data-genre="grammaire">
+    <div data-role="fiche" data-genre="grammaire" inert={masquee}>
       <p data-role="mot" lang="ja">{point.titre}</p>
       <p data-role="sens">{point.sens}</p>
       <p data-role="formation"><Texte>{point.formation}</Texte></p>
@@ -47,10 +47,14 @@ export function CarteGrammaire({ element, point, repondre, signaler }: Propriete
             : <p data-role="mot" lang="ja">{point.titre}</p>}
         </div>
       )}
-      {revele && <FicheGrammaire point={point} exemples={exemples} />}
+      {(revele || element.genre === 'tri') && <FicheGrammaire key={String(revele)} point={point} exemples={exemples} masquee={!revele} />}
       <div data-role="reponses">
         {element.genre === 'voir' && <button type="button" data-role="action-principale" onClick={() => repondre(null)}>Suivant</button>}
-        {!revele && <button type="button" data-role="reveler" onClick={() => setRevele(true)}>Voir la réponse</button>}{' '}
+        {(!revele || element.genre === 'tri') && (
+          <button type="button" data-role="reveler" aria-expanded={revele} onClick={() => setRevele(!revele)}>
+            {revele ? 'Masquer' : 'Voir la réponse'}
+          </button>
+        )}{' '}
         {element.genre === 'question' && revele && NOTES.map(([r, texte]) => <button key={r} type="button" data-note={r} onClick={() => repondre(r)}>{texte}</button>)}
         {element.genre === 'tri' && TRI.map(([r, texte]) => <button key={r} type="button" data-note={r} onClick={() => repondre(r)}>{texte}</button>)}
       </div>

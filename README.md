@@ -2,7 +2,7 @@
 
 Entraînement au JLPT pour un petit groupe d'amis, du N5 au N3. Créer un compte demande le code du groupe.
 
-**État au 26 décembre 2026 :** étapes 1 à 4 faites, site en ligne : https://nailito.github.io/jlpt/. Reste l'étape 5, l'examen blanc.
+**État au 26 décembre 2026 :** étapes 1 à 4 faites, site en ligne : https://nailito.github.io/jlpt/. Leçons de kanji et de vocabulaire faites. Restent les leçons de grammaire et l'examen blanc.
 
 ## Lancer le site
 
@@ -22,11 +22,14 @@ cd site && npm test && npm run build
 sh contenu/telecharger.sh
 python3 -I contenu/preparer.py
 python3 -I contenu/questions.py
+python3 -I contenu/lecons.py
 python3 -I contenu/audio.py
 python3 -I contenu/verifier.py
 ```
 
 `audio.py` demande ffmpeg et le moteur VOICEVOX Nemo lancé. Il ne refait que les dialogues modifiés, et `verifier.py` refuse un audio qui ne correspond plus à son texte.
+
+Les leçons viennent de `contenu/lecons-kanji.txt`. Leur numéro (`n5-1`) suit leur place dans le fichier et sert à retenir celles qui sont faites : ajouter une leçon seulement à la fin de son niveau, ne pas changer l'ordre.
 
 ## Fichiers
 

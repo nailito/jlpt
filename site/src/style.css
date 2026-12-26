@@ -315,10 +315,27 @@ main[data-page="bloc"]:has(> .aide-exercice) {
 .aide-exercice p { margin: .625rem 0 .875rem; line-height: 1.55 }
 .aide-exercice strong { color: var(--accent); font-weight: 600 }
 @media (min-width: 801px) {
+  /* Les deux panneaux restent ancrés au paysage, quelle que soit la longueur de la réponse. */
+  :root:has(main[data-page="bloc"] > .aide-exercice) { scrollbar-gutter: stable }
+  main[data-page="bloc"]:has(> .aide-exercice) { margin-block: clamp(0px, 50svh - 22rem, 8svh) auto }
   .aide-exercice { position: sticky; top: max(var(--haut), 1.375rem) }
+
+  /* Les deux faces partagent la même case. La dernière ligne réserve la place du signalement. */
+  [data-role="carte"]:is([data-genre="tri"], [data-genre="question"]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(24rem, auto) auto minmax(44px, auto);
+  }
+  [data-role="carte"]:is([data-genre="tri"], [data-genre="question"]) > :is([data-role="question"], [data-role="fiche"]) {
+    grid-area: 2 / 1;
+  }
+  [data-role="carte"] > [data-role="fiche"][inert] { visibility: hidden }
+  [data-genre="tri"] [data-role="reveler"][aria-expanded="true"] { color: var(--accent); background: transparent }
+  [data-role="carte"] > [data-role="signaler"] { justify-self: center }
 }
 @media (max-width: 800px) {
   main[data-page="bloc"]:has(> .aide-exercice) { width: min(100%, 535px); grid-template-columns: minmax(0, 1fr); gap: 12px }
+  [data-role="fiche"][inert], [data-role="reveler"][aria-expanded="true"] { display: none }
   .aide-exercice { padding: 0 1rem; font-size: .875rem }
   .aide-exercice summary { font-size: 1.1875rem }
   .aide-exercice p { margin: 0 0 .5rem; line-height: 1.4 }

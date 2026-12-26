@@ -1,0 +1,208 @@
+import { useState } from 'react'
+import { melanger } from '../logique/blocs'
+import { composerCartes, composerQuiz, sensCourt, type CarteFlash, type KanjiLecon, type Lecon, type QuestionLecon } from '../logique/lecons'
+import type { Mot } from '../logique/types'
+import { Atelier, Trace } from './Atelier'
+import { parler, useApplication } from './contexte'
+import type { ContenuLecons } from './useLecons'
+
+/** Une carte ou une question ratée revient, deux fois au plus. */
+const RETOURS_MAX = 2
+
+function Ecouter({ mot }: { mot: Mot }) {
+  const { voix } = useApplication()
+  if (!voix) return null
+  return (
+    <button type="button" className="ecouter-mot" onClick={() => parler(mot.lecture, voix)} aria-label={`Écouter ${mot.lecture}`}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M4 10v4h4l5 4V6l-5 4Zm12.5-1a4 4 0 0 1 0 6m2.5-8.5a8 8 0 0 1 0 11" />
+      </svg>
+    </button>
+  )
+}
+
+export function Lectures({ fiche }: { fiche: KanjiLecon }) {
+  return (
+    <dl className="lectures">
+      {fiche.on.length > 0 && <div><dt>Lecture chinoise</dt><dd lang="ja">{fiche.on.join('、')}</dd></div>}
+      {fiche.kun.length > 0 && <div><dt>Lecture japonaise</dt><dd lang="ja">{fiche.kun.join('、')}</dd></div>}
+    </dl>
+  )
+}
+
+export function MotsLecon({ ids }: { ids: string[] }) {
+  const { motsParId } = useApplication()
+  const mots = ids.map((id) => motsParId.get(id)).filter((m) => m !== undefined)
+  if (!mots.length) return null
+  return (
+    <ul className="mots">
+      {mots.map((m) => (
+        <li key={m.id}>
+          <span className="mot-ja" lang="ja"><ruby>{m.ecriture}<rp>（</rp><rt>{m.lecture}</rt><rp>）</rp></ruby></span>
+          <span>{sensCourt(m)}</span>
+          <Ecouter mot={m} />
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+interface Etape { lecon: Lecon; contenu: ContenuLecons; suite: () => void }
+
+export function Decouvrir({ lecon, contenu, suite }: Etape) {
+  const [rang, setRang] = useState(0)
+  const fiche = lecon.kanji[rang]
+  return (
+    <>
+      <p className="compteur">Kanji {rang + 1} sur {lecon.kanji.length}</p>
+      <Trace key={fiche.kanji} kanji={fiche.kanji} traits={contenu.traits[fiche.kanji]} />
+      <p className="sens">{fiche.sens}</p>
+      <Lectures fiche={fiche} />
+      <MotsLecon ids={fiche.mots} />
+      <div className="commandes">
+        {rang > 0 && <button type="button" className="secondaire" onClick={() => setRang(rang - 1)}>Précédent</button>}
+        <button type="button" data-role="action-principale" onClick={() => (rang + 1 < lecon.kanji.length ? setRang(rang + 1) : suite())}>Suivant</button>
+      </div>
+    </>
+  )
+}
+
+export function Ecrire({ lecon, contenu, suite }: Etape) {
+  const [rang, setRang] = useState(0)
+  const [mode, setMode] = useState<'modele' | 'memoire'>('modele')
+  const [essai, setEssai] = useState(0)
+  const [fini, setFini] = useState(false)
+  const fiche = lecon.kanji[rang]
+  const recommencer = () => { setEssai(essai + 1); setFini(false) }
+  const avancer = () => {
+    setFini(false)
+    if (mode === 'modele') setMode('memoire')
+    else if (rang + 1 < lecon.kanji.length) { setRang(rang + 1); setMode('modele') }
+    else suite()
+  }
+  return (
+    <>
+      <p className="compteur">Kanji {rang + 1} sur {lecon.kanji.length}</p>
+      <p className="sens">{fiche.sens}</p>
+      <p className="consigne">{mode === 'modele' ? 'Repasse sur le modèle, en partant du point.' : 'Et maintenant, de mémoire.'}</p>
+      <Atelier key={`${fiche.kanji}-${mode}-${essai}`} kanji={fiche.kanji} traits={contenu.traits[fiche.kanji]} mode={mode} fini={() => setFini(true)} />
+      <div className="commandes">
+        <button type="button" className="secondaire" onClick={recommencer}>Recommencer</button>
+        <button type="button" data-role={fini ? 'action-principale' : undefined} className={fini ? undefined : 'secondaire'} onClick={avancer}>{fini ? 'Continuer' : 'Passer'}</button>
+      </div>
+      <button type="button" className="lien" onClick={suite}>Passer toute l’écriture</button>
+    </>
+  )
+}
+
+/** File où ce qui est raté revient à la fin. */
+function useFile<T>(composer: () => T[]) {
+  const [file, setFile] = useState(composer)
+  const [rang, setRang] = useState(0)
+  const suivre = (rate: boolean, fin: () => void) => {
+    const actuel = file[rang]
+    const vues = file.slice(0, rang + 1).filter((x) => x === actuel).length
+    const suite = rate && vues <= RETOURS_MAX ? [...file, actuel] : file
+    setFile(suite)
+    if (rang + 1 < suite.length) setRang(rang + 1)
+    else fin()
+  }
+  return { actuel: file[rang], rang, total: file.length, premiere: file.indexOf(file[rang]) === rang, suivre }
+}
+
+interface ProprietesCartes extends Etape {
+  /** Enregistre la première réponse sur un mot. Absent quand on s'entraîne librement. */
+  noter?: (mot: Mot, su: boolean, duree: number) => Promise<void>
+}
+
+export function Flashcards({ lecon, suite, noter }: ProprietesCartes) {
+  const { motsParId } = useApplication()
+  const { actuel, rang, total, premiere, suivre } = useFile<CarteFlash>(() => composerCartes(lecon, motsParId))
+  const [retournee, setRetournee] = useState(false)
+  const [debut, setDebut] = useState(() => Date.now())
+  const [erreur, setErreur] = useState(false)
+  const [occupe, setOccupe] = useState(false)
+
+  const repondre = async (su: boolean) => {
+    if (occupe) return
+    setOccupe(true)
+    try {
+      if (noter && premiere && actuel.genre === 'mot') await noter(actuel.mot, su, Date.now() - debut)
+      setErreur(false)
+      setRetournee(false)
+      setDebut(Date.now())
+      suivre(!su, suite)
+    } catch { setErreur(true) }
+    setOccupe(false)
+  }
+  const devant = actuel.genre === 'kanji' ? actuel.kanji.kanji : actuel.mot.ecriture
+  return (
+    <>
+      <p className="compteur">Carte {rang + 1} sur {total}</p>
+      <button type="button" key={rang} className="flashcard" data-genre={actuel.genre} data-retournee={retournee} onClick={() => setRetournee(true)} aria-label={retournee ? undefined : `${devant}. Retourner la carte`}>
+        <span className="face devant" aria-hidden={retournee}>
+          <span className="grand" lang="ja">{devant}</span>
+          <span className="indication">{actuel.genre === 'kanji' ? 'Que veut dire ce kanji ?' : 'Comment ça se lit, et qu’est-ce que ça veut dire ?'}</span>
+        </span>
+        <span className="face dos" aria-hidden={!retournee}>
+          {retournee && (actuel.genre === 'kanji'
+            ? <><span className="moyen" lang="ja">{devant}</span><span className="sens">{actuel.kanji.sens}</span><span lang="ja">{[...actuel.kanji.on, ...actuel.kanji.kun].join('、')}</span></>
+            : <><span className="moyen" lang="ja">{devant}</span><span className="lecture" lang="ja">{actuel.mot.lecture}</span><span className="sens">{sensCourt(actuel.mot)}</span>
+                {actuel.mot.phrase && <span className="exemple"><span lang="ja">{actuel.mot.phrase.jp}</span><br />{actuel.mot.phrase.fr}</span>}</>)}
+        </span>
+      </button>
+      <div className="commandes">
+        {retournee
+          ? <><button type="button" data-note="rate" disabled={occupe} onClick={() => void repondre(false)}>À revoir</button><button type="button" data-note="su" disabled={occupe} onClick={() => void repondre(true)}>Je savais</button></>
+          : <button type="button" data-role="reveler" onClick={() => setRetournee(true)}>Retourner la carte</button>}
+      </div>
+      <div className="place-son">{retournee && actuel.genre === 'mot' && <Ecouter mot={actuel.mot} />}</div>
+      {erreur && <p role="alert">La réponse n’a pas été enregistrée. Réessaie.</p>}
+    </>
+  )
+}
+
+const CONSIGNES: Record<QuestionLecon['type'], string> = { lecture: 'Comment se lit ce mot ?', sens: 'Que veut dire ce mot ?', ecriture: 'Comment s’écrit ce mot ?' }
+
+export function Quiz({ lecon, contenu, suite }: Omit<Etape, 'suite'> & { suite: (justes: number, total: number) => void }) {
+  const { motsParId } = useApplication()
+  const { actuel: q, rang, total, premiere, suivre } = useFile<QuestionLecon>(() => composerQuiz(lecon, contenu.lecons, motsParId))
+  const [nombre] = useState(total)
+  const [justes, setJustes] = useState(0)
+  const [choisi, setChoisi] = useState<string | null>(null)
+  const [ordre, setOrdre] = useState<{ q: QuestionLecon; rang: number; choix: string[] }>(() => ({ q, rang, choix: melanger(q.choix) }))
+  // Nouvel ordre à chaque question, même quand la même revient.
+  if (ordre.q !== q || ordre.rang !== rang) setOrdre({ q, rang, choix: melanger(q.choix) })
+  const bon = q.choix[0]
+  const repondre = (c: string) => {
+    if (choisi !== null) return
+    setChoisi(c)
+    if (c === bon && premiere) setJustes(justes + 1)
+  }
+  const continuer = () => {
+    const rate = choisi !== bon
+    setChoisi(null)
+    suivre(rate, () => suite(justes, nombre))
+  }
+  return (
+    <>
+      <p className="compteur">Question {rang + 1} sur {total}</p>
+      <p className="consigne">{CONSIGNES[q.type]}</p>
+      {q.type === 'ecriture'
+        ? <p className="enonce"><span lang="ja">{q.mot.lecture}</span><span className="precision">{sensCourt(q.mot)}</span></p>
+        : <p className="enonce" lang="ja">{q.mot.ecriture}</p>}
+      <div className="choix-lecon">
+        {ordre.choix.map((c) => (
+          <button key={c} type="button" lang={q.type === 'sens' ? undefined : 'ja'} aria-disabled={choisi !== null} onClick={() => repondre(c)}
+            data-etat={choisi === null ? undefined : c === bon ? 'juste' : c === choisi ? 'faux' : 'autre'}>{c}</button>
+        ))}
+      </div>
+      <p className="verdict" role="status">
+        {choisi !== null && <span data-resultat={choisi === bon ? 'juste' : 'faux'}><strong>{choisi === bon ? 'Juste' : 'Faux'}</strong> <span lang="ja">{q.mot.ecriture}（{q.mot.lecture}）</span> {sensCourt(q.mot)}</span>}
+      </p>
+      <div className="commandes quiz-suite">
+        {choisi !== null && <button type="button" data-role="action-principale" autoFocus onClick={continuer}>Continuer</button>}
+      </div>
+    </>
+  )
+}

@@ -2,10 +2,10 @@ import type { Mot } from '../logique/types'
 import { parler, useApplication } from './contexte'
 
 /** Tout ce qu'on sait d'un mot : affiché en leçon et après une réponse. */
-export function FicheMot({ mot }: { mot: Mot }) {
+export function FicheMot({ mot, masquee }: { mot: Mot; masquee?: boolean }) {
   const { kanji, voix } = useApplication()
   return (
-    <div data-role="fiche">
+    <div data-role="fiche" inert={masquee}>
       <p data-role="mot" lang="ja">{mot.affixe && '～'}{mot.ecriture}</p>
       <p data-role="lecture" lang="ja">{mot.lecture}</p>
       <p data-role="sens">{mot.sens.join(', ')}</p>

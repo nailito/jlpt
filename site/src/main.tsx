@@ -1,6 +1,7 @@
 import { StrictMode } from 'react'
 import './style.css'
 import './transitions.css'
+import './lecons.css'
 import './acces.css'
 import { createRoot } from 'react-dom/client'
 import { Base } from './donnees/base'

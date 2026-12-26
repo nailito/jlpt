@@ -7,7 +7,7 @@ sys.path.insert(0, str(ICI))
 from audio import empreinte  # noqa: E402
 
 D = Path(__file__).resolve().parent.parent / "site" / "public" / "contenu"
-mots, kanji, grammaire, questions = (json.loads((D / f"{n}.json").read_text(encoding="utf-8")) for n in ("mots", "kanji", "grammaire", "questions"))
+mots, kanji, grammaire, questions, lecons, traits = (json.loads((D / f"{n}.json").read_text(encoding="utf-8")) for n in ("mots", "kanji", "grammaire", "questions", "lecons", "traits"))
 KANA = re.compile(r"[ぁ-ゖァ-ヺー]+")
 erreurs = []
 vus = set()
@@ -84,5 +84,17 @@ PARTIE = {"lecture_kanji": "v", "orthographe": "v", "contexte": "v", "paraphrase
 for n in (5, 4, 3):
     c = collections.Counter(PARTIE[q["type"]] for q in questions if q.get("test") and q["niveau"] == n)
     if c != {"v": 4, "g": 3, "l": 2, "e": 3}: erreurs.append(f"test N{n} : répartition {dict(c)}")
-print("\n".join(erreurs) or f"Contenu valide : {len(mots)} mots, {len(kanji)} kanji, {len(grammaire)} points de grammaire, {len(questions)} questions")
+# Leçons : chaque kanji une seule fois, avec son tracé et des mots qui existent.
+appris = [f["kanji"] for l in lecons for f in l["kanji"]]
+erreurs += [f"leçon {i} : en double" for i, n in collections.Counter(l["id"] for l in lecons).items() if n > 1]
+erreurs += [f"leçons : {k} en double" for k, n in collections.Counter(appris).items() if n > 1]
+erreurs += [f"leçons : {k} absent" for k in kanji if k not in set(appris)]
+for l in lecons:
+    if l["niveau"] not in (3, 4, 5) or not l["titre"] or not l["kanji"]: erreurs.append(f"leçon {l['id']} : incomplète")
+    for f in l["kanji"]:
+        k = f["kanji"]
+        if not f["sens"] or not (f["on"] or f["kun"]): erreurs.append(f"leçon {l['id']} : {k} incomplet")
+        if any(m not in vus or k not in m for m in f["mots"]): erreurs.append(f"leçon {l['id']} : mot inconnu pour {k}")
+        if not traits.get(k) or len(traits[k]) != kanji.get(k, {}).get("traits", len(traits.get(k, []))): erreurs.append(f"leçon {l['id']} : tracé de {k} absent ou faux")
+print("\n".join(erreurs) or f"Contenu valide : {len(mots)} mots, {len(kanji)} kanji, {len(grammaire)} points de grammaire, {len(questions)} questions, {len(lecons)} leçons")
 sys.exit(bool(erreurs))
