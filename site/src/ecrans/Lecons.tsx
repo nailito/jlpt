@@ -1,8 +1,10 @@
-import type { ReactNode } from 'react'
+import { Fragment, useState, type CSSProperties, type ReactNode } from 'react'
 import { etatsLecons, prochaineLecon, type Lecon } from '../logique/lecons'
 import type { LeconGrammaire } from '../logique/lecons-grammaire'
-import { pluriel, useAcquis, useApplication, useProgression } from './contexte'
+import type { Niveau } from '../logique/niveaux'
+import { useAcquis, useApplication, useProgression } from './contexte'
 import { ADRESSES, lireReprise, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
+import './lecons-liste.css'
 
 /** #/lecons : kanji et vocabulaire. #/lecons/grammaire : grammaire. */
 export function Lecons() {
@@ -10,11 +12,13 @@ export function Lecons() {
   const grammaire = sorte === 'grammaire'
   return (
     <div className="lecons">
-      <h1>Leçons</h1>
-      <nav className="sortes" aria-label="Sorte de leçon">
-        <a href={ADRESSES.kanji} aria-current={grammaire ? undefined : 'page'}>Kanji et vocabulaire</a>
-        <a href={ADRESSES.grammaire} aria-current={grammaire ? 'page' : undefined}>Grammaire</a>
-      </nav>
+      <div className="haut-lecons">
+        <h1>Leçons</h1>
+        <nav className="sortes" aria-label="Sorte de leçon">
+          <a href={ADRESSES.kanji} aria-current={grammaire ? undefined : 'page'}>Kanji et vocabulaire</a>
+          <a href={ADRESSES.grammaire} aria-current={grammaire ? 'page' : undefined}>Grammaire</a>
+        </nav>
+      </div>
       {grammaire ? <DeGrammaire /> : <DeKanji />}
     </div>
   )
@@ -22,67 +26,91 @@ export function Lecons() {
 
 function DeKanji() {
   const { contenu, ...charge } = useLecons()
+  const kanji = (l: Lecon) => l.kanji.map((k) => k.kanji)
   return (
     <Liste<Lecon> {...charge} sorte="kanji" lecons={contenu?.lecons}
-      grand={(l) => <span className="grand" lang="ja">{l.kanji.map((k) => k.kanji).join(' ')}</span>}
-      ligne={(l) => <><span lang="ja">{l.kanji.map((k) => k.kanji).join('')}</span><span>{l.titre}</span></>} />
+      grand={(l) => <span className="kanji" lang="ja" style={{ '--nombre': l.kanji.length } as CSSProperties}>{kanji(l).join('')}</span>}
+      petit={(l) => <span className="kanji" lang="ja">{kanji(l).join('')}</span>} />
   )
 }
 
 function DeGrammaire() {
   const { grammaireParId } = useApplication()
   const { contenu, ...charge } = useGrammaire()
-  const titres = (l: LeconGrammaire) => l.regles.map((id) => grammaireParId.get(id)!.titre).join('　')
+  const regles = (l: LeconGrammaire) => <span className="regles" lang="ja">{l.regles.map((id) => <Regle key={id} titre={grammaireParId.get(id)!.titre} />)}</span>
+  return <Liste<LeconGrammaire> {...charge} sorte="grammaire" lecons={contenu?.lecons} grand={regles} petit={regles} />
+}
+
+/** Une règle par ligne, coupée seulement après une virgule. */
+function Regle({ titre }: { titre: string }) {
+  return <span>{titre.split(/(?<=、)/).map((m, i) => <Fragment key={i}>{i > 0 && <wbr />}<span>{m}</span></Fragment>)}</span>
+}
+
+function Coche({ texte }: { texte: string }) {
   return (
-    <Liste<LeconGrammaire> {...charge} sorte="grammaire" lecons={contenu?.lecons}
-      grand={(l) => <span className="titres" lang="ja">{titres(l)}</span>}
-      ligne={(l) => <span className="intitule"><span>{l.titre}</span><span className="titres" lang="ja">{titres(l)}</span></span>} />
+    <>
+      <svg className="coche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" /></svg>
+      <span className="masque">{texte}</span>
+    </>
   )
 }
 
-interface Commune { id: string; niveau: 5 | 4 | 3; titre: string }
-interface Proprietes<T> { sorte: Sorte; lecons?: T[]; erreur: boolean; reessayer: () => void; grand: (l: T) => ReactNode; ligne: (l: T) => ReactNode }
+interface Commune { id: string; niveau: Niveau; titre: string }
+interface Proprietes<T> { sorte: Sorte; lecons?: T[]; erreur: boolean; reessayer: () => void; grand: (l: T) => ReactNode; petit: (l: T) => ReactNode }
 
-function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, ligne }: Proprietes<T>) {
+function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, petit }: Proprietes<T>) {
   const { journal } = useProgression()
   const acquis = useAcquis()
+  const [choisi, setChoisi] = useState<Niveau | null>(null)
   if (erreur) return <><p role="alert">Les leçons n’ont pas pu se charger.</p><button type="button" className="secondaire" onClick={reessayer}>Réessayer</button></>
   if (!lecons) return <p role="status">Chargement…</p>
   const etats = etatsLecons(journal)
   const reprise = lireReprise(sorte)
   const commencee = reprise && !etats.has(reprise.id) ? lecons.find((l) => l.id === reprise.id) : undefined
   const prochaine = commencee ?? prochaineLecon(lecons, journal, acquis)
-  const niveaux = ([5, 4, 3] as const).filter((n) => lecons.some((l) => l.niveau === n))
+  const duNiveau = (n: Niveau) => lecons.filter((l) => l.niveau === n)
+  const niveau = choisi ?? prochaine?.niveau ?? 5
   return (
     <>
       {prochaine ? (
-        <a className="prochaine" href={`#/lecon/${prochaine.id}`}>
-          <span>{commencee ? 'À reprendre' : 'Prochaine leçon'} · N{prochaine.niveau}</span>
-          <strong>{prochaine.titre}</strong>
+        <a className="prochaine" href={`#/lecon/${prochaine.id}`} data-sorte={sorte}>
           {grand(prochaine)}
+          <span className="pied">
+            <span>
+              <strong>{prochaine.titre}</strong>
+              <span>N{prochaine.niveau}, leçon {duNiveau(prochaine.niveau).indexOf(prochaine) + 1} sur {duNiveau(prochaine.niveau).length}</span>
+            </span>
+            <span className="aller">{commencee ? 'Reprendre' : 'Commencer'}</span>
+          </span>
         </a>
       ) : <p>Toutes les leçons sont faites. Bravo !</p>}
-      {niveaux.map((n) => {
-        const duNiveau = lecons.filter((l) => l.niveau === n)
-        return (
-          <details key={n} className="niveau" open={n === (prochaine?.niveau ?? 5)} data-niveau={n} data-sorte={sorte}>
-            <summary><h2>N{n}</h2><span>{duNiveau.filter((l) => etats.has(l.id)).length} / {pluriel(duNiveau.length, 'leçon', 'leçons')}</span></summary>
-            <ol>
-              {duNiveau.map((l) => {
-                const etat = etats.get(l.id)
-                return (
-                  <li key={l.id} data-etat={etat}>
-                    <a href={`#/lecon/${l.id}`}>
-                      {ligne(l)}
-                      {etat && <span className="etat">{etat === 'faite' ? 'Faite' : 'Déjà su'}</span>}
-                    </a>
-                  </li>
-                )
-              })}
-            </ol>
-          </details>
-        )
-      })}
+      <div className="niveaux" role="group" aria-label="Niveau">
+        {([5, 4, 3] as const).map((n) => {
+          const total = duNiveau(n).length, faites = duNiveau(n).filter((l) => etats.has(l.id)).length
+          return (
+            <button key={n} type="button" aria-pressed={n === niveau} data-niveau={n} onClick={() => setChoisi(n)}>
+              <span className="ligne-niveau">
+                <b>N{n}</b>
+                {faites === total ? <Coche texte="Terminé" /> : <span>{faites}&nbsp;/&nbsp;{total}<span className="masque"> leçons</span></span>}
+              </span>
+              <span className="fil" aria-hidden="true"><i style={{ width: `${(100 * faites) / total}%` }} /></span>
+            </button>
+          )
+        })}
+      </div>
+      <ol className="liste-lecons" data-sorte={sorte} aria-label={`Leçons N${niveau}`}>
+        {duNiveau(niveau).map((l) => {
+          const etat = etats.get(l.id)
+          return (
+            <li key={l.id} data-etat={etat}>
+              <a href={`#/lecon/${l.id}`} data-prochaine={l === prochaine || undefined}>
+                {petit(l)}
+                <span className="titre-lecon">{etat && <Coche texte={etat === 'faite' ? 'Faite' : 'Déjà su'} />}<span>{l.titre}</span></span>
+              </a>
+            </li>
+          )
+        })}
+      </ol>
     </>
   )
 }

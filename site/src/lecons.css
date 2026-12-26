@@ -1,12 +1,12 @@
 /* Leçons de kanji. Les couleurs et les polices viennent de style.css. */
 .lecons, .lecon { display: flex; flex-direction: column; gap: 1rem }
 main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
-.lecon ul, .lecons ol { list-style: none; margin: 0; padding: 0 }
+.lecon ul { list-style: none; margin: 0; padding: 0 }
 .lecon ul li + li { margin-top: 0 }
 #racine:has([data-lecon="en-cours"]) .entete { display: none }
 #racine:has([data-lecon="en-cours"]) { padding-top: max(var(--haut), 1.375rem) }
 .lecon[data-lecon="en-cours"] { align-items: center; text-align: center }
-.lecon .grand, .lecons .grand { font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif }
+.lecon .grand { font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif }
 .lecon .compteur { font-size: .875rem; color: var(--secondaire); font-variant-numeric: tabular-nums }
 .lecon .sens { font-size: 1.25rem; font-weight: 600 }
 .lecon .consigne { color: var(--secondaire) }
@@ -27,30 +27,6 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
   line-height: 1.3;
 }
 .lien { align-self: center; display: inline-flex; align-items: center; min-height: 44px; padding: 0 .5rem; font-size: .875rem; text-decoration: underline; text-underline-offset: .2em }
-
-/* Liste */
-.prochaine {
-  display: grid;
-  gap: .25rem;
-  padding: 1rem 1.25rem;
-  border-radius: 18px;
-  background: var(--bouton);
-  color: var(--texte-bouton);
-  text-decoration: none;
-}
-.prochaine strong { font: 400 1.5rem/1.2 var(--serif) }
-.prochaine .grand { font-size: 1.75rem; line-height: 1.3; letter-spacing: .1em }
-.niveau { border-top: 1px solid var(--trait) }
-.niveau summary { display: flex; align-items: center; justify-content: space-between; min-height: 56px; cursor: pointer; list-style: none }
-.niveau summary::-webkit-details-marker { display: none }
-.niveau summary span { color: var(--secondaire); font-variant-numeric: tabular-nums }
-.niveau summary span::after { content: " ▾" }
-.niveau[open] summary span::after { content: " ▴" }
-.niveau li a { display: grid; grid-template-columns: 7rem minmax(0, 1fr) auto; align-items: center; gap: .75rem; min-height: 48px; border-top: 1px solid var(--trait); color: var(--encre); text-decoration: none }
-.niveau li [lang="ja"] { font-size: 1.25rem; white-space: nowrap }
-.niveau .etat { font-size: .8125rem; font-weight: 600; color: var(--juste) }
-.niveau [data-etat="sue"] .etat { color: var(--secondaire) }
-@media (hover: hover) { .niveau li a:hover span:nth-child(2) { text-decoration: underline; text-underline-offset: .2em } }
 
 /* Présentation */
 .retour { font-size: .875rem; align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center }
@@ -157,15 +133,6 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 :is([data-genre="tri"], [data-genre="question"]) [data-role="question"] [data-role="mot"] { margin-block: .25rem 0 }
 :is([data-genre="tri"], [data-genre="question"]) > .verdict { margin: .5rem 0 0 }
 :is([data-genre="tri"], [data-genre="question"]) > [data-role="signaler"] { display: block; margin-inline: auto }
-
-/* Les deux sortes de leçons */
-.sortes { display: grid; grid-template-columns: 1.4fr 1fr; gap: .25rem; padding: .25rem; border-radius: 16px; background: var(--clair) }
-.sortes a { display: grid; place-items: center; min-height: 44px; padding: .25rem .5rem; border-radius: 12px; font-size: .875rem; line-height: 1.2; text-align: center; text-decoration: none }
-.sortes [aria-current] { background: var(--papier); font-weight: 600; box-shadow: inset 0 0 0 1px var(--trait) }
-.prochaine .titres { font-size: 1.125rem; line-height: 1.5 }
-.niveau[data-sorte="grammaire"] li a { grid-template-columns: minmax(0, 1fr) auto; padding-block: .5rem }
-.intitule { display: grid }
-.niveau li .intitule .titres { font-size: .9375rem; white-space: normal; color: var(--secondaire) }
 
 /* Règle de grammaire */
 .regle { display: grid; gap: .5rem; width: 100%; text-align: left }
