@@ -1,5 +1,6 @@
 import { baseDe, carteEcouteInitiale, cleEcoute, estGrammaire, motDe, type Carte, type Rejouer } from '../logique/cartes'
 import { lireEntree, lireReglages, reunirReglages } from '../logique/entree'
+import { estLecon } from '../logique/lecons'
 import { estQuestion } from '../logique/questions'
 import { REGLAGES_DEPART, type Entree, type Reglages } from '../logique/types'
 import type { Base } from './base'
@@ -69,8 +70,8 @@ export class Progression {
     if (!neuves.length) return
     const touches = new Set<string>()
     for (const e of neuves) {
-      // Une question n'a pas de carte : ses résultats se lisent dans le journal.
-      if (!e.element || estQuestion(e.element)) continue
+      // Une question ou une leçon n'a pas de carte : ses résultats se lisent dans le journal.
+      if (!e.element || estQuestion(e.element) || estLecon(e.element)) continue
       const l = this.parElement.get(e.element)
       if (l) l.push(e)
       else this.parElement.set(e.element, [e])

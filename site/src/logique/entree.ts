@@ -11,6 +11,8 @@ function dateValide(v: unknown): v is string {
 /** Une question reçoit « juste » ou « faux », une carte reçoit une note. */
 function elementValide(element: string, resultat: string): boolean {
   if (resultat === 'termine') return true
+  // Une leçon est finie, déclarée déjà sue, ou remise à faire.
+  if (/^lecon:.+/.test(element)) return resultat === 'connu' || resultat === 'a_apprendre'
   if (/^q:.+/.test(element)) return ['juste', 'faux', 'signale'].includes(resultat)
   return /^(mot|gram):.+/.test(element) && resultat !== 'juste' && resultat !== 'faux'
 }
