@@ -18,7 +18,7 @@ main.acces.acces { width: min(100%, 440px) }
   font-size: 1rem;
   background: var(--papier);
   border: 1px solid var(--trait);
-  border-radius: 9px;
+  border-radius: var(--rayon);
 }
 .acces > button, .acces [role="alertdialog"] button { width: 100%; min-height: 50px; margin-top: .75rem }
 .acces > [data-role="effacer"], .acces [role="alertdialog"] button:first-of-type { color: var(--danger) }
@@ -33,7 +33,7 @@ main.acces.acces { width: min(100%, 440px) }
   min-height: 54px;
   padding: .5rem .875rem;
   border: 1px solid var(--trait);
-  border-radius: 9px;
+  border-radius: var(--rayon);
   background: var(--papier);
   font-size: 1rem;
   cursor: pointer;

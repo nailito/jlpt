@@ -17,7 +17,8 @@
   --fond-juste: #e2f5e9;
   --danger: #933732;
   --alerte: #fff0eb;
-  --rayon: 9px;
+  --rayon: 14px;
+  --lumiere: rgb(255 255 255 / 75%);
   --serif: Georgia, "Times New Roman", serif;
   --marge: clamp(22px, 4svh, 46px);
   --haut: env(safe-area-inset-top, 0px);
@@ -45,6 +46,7 @@
   --juste: #86e5ae;
   --fond-juste: #103c36;
   --danger: #ffac9f;
+  --lumiere: rgb(255 255 255 / 16%);
   --alerte: #532e2b;
 }
 
@@ -148,7 +150,6 @@ button:disabled { opacity: .6; cursor: default }
 .entete nav > :focus-visible { outline-offset: -3px }
 .entete nav > :active { opacity: .65 }
 @media (hover: hover) { .entete nav > :hover { color: var(--accent); text-decoration: none } }
-button:hover:not(:disabled, .theme) { text-decoration: underline; text-underline-offset: .25em }
 
 /* Accueil */
 main[data-page="aujourdhui"] {
@@ -213,7 +214,6 @@ main:not([data-page="aujourdhui"], [data-page="bloc"], [data-page="lecon"]), dia
   --verre: rgb(246 251 255 / 58%);
   --trait: rgb(28 69 102 / 22%);
   --clair: rgb(24 112 190 / 11%);
-  --rayon: 14px;
   border-radius: 28px;
   box-shadow: inset 0 1px 1px #ffffffed, inset 0 0 0 1px #ffffffb8, 0 24px 70px #0f39551f;
   -webkit-backdrop-filter: blur(14px) saturate(125%);
@@ -325,7 +325,7 @@ main ul li + li { margin-top: .5rem }
   background: var(--papier);
   padding: .5rem .75rem;
   border: 1px solid var(--trait);
-  border-radius: 6px;
+  border-radius: var(--rayon);
   min-height: 44px;
   font-size: 1rem;
 }
