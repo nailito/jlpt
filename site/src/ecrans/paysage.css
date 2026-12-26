@@ -1,0 +1,45 @@
+/* Paysage vivant. Seuls transform et opacity bougent, sur de petites couches : l'image, elle, n'est jamais redessinée. */
+.paysage .vie { overflow: hidden; mask-image: none !important }
+.vie[data-prete="false"] { visibility: hidden }
+.vie * { position: absolute }
+:is(.voilier, .vol, .plane) { inset: 0 }
+/* Paysage.tsx avance les animations lui-même, à un rythme économe. */
+.vie * { animation-play-state: paused !important }
+
+/* Mer : chaque groupe d'éclats s'éteint à son rythme. */
+.eclat { opacity: 0; animation: scintiller 5.4s ease-in-out infinite alternate }
+.eclat:nth-child(3n + 2) { animation-duration: 3.7s }
+.eclat:nth-child(3n) { animation-duration: 7.1s }
+@keyframes scintiller { 0%, 12% { opacity: 0 } 100% { opacity: .85 } }
+
+/* Voilier : il tangue autour de sa ligne de flottaison. */
+.voilier { transform-origin: var(--px) var(--py); animation: tanguer 6.5s ease-in-out infinite alternate }
+@keyframes tanguer {
+  0% { transform: rotate(-2.1deg) translateY(.05%) }
+  45% { transform: rotate(.7deg) translateY(-.05%) }
+  100% { transform: rotate(1.9deg) translateY(.06%) }
+}
+
+/* Lanterne et son reflet : une seule flamme, donc le même rythme. */
+.lueur { width: 4.4%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(closest-side, rgb(255 186 104 / 50%), rgb(255 150 60 / 14%) 42%, transparent); animation: flamme 5.2s linear infinite }
+@media (max-width: 650px) { .lueur { width: 6.6% } }
+.feu { opacity: .2; animation: flamme-eau 5.2s linear infinite }
+@keyframes flamme { 0%, 100% { opacity: .75 } 9% { opacity: .9 } 17% { opacity: .62 } 26% { opacity: .85 } 41% { opacity: 1 } 52% { opacity: .7 } 58% { opacity: .82 } 73% { opacity: .55 } 86% { opacity: .92 } }
+@keyframes flamme-eau { 0%, 100% { opacity: .2 } 9% { opacity: .08 } 17% { opacity: .4 } 26% { opacity: .14 } 41% { opacity: 0 } 52% { opacity: .3 } 58% { opacity: .18 } 73% { opacity: .48 } 86% { opacity: .06 } }
+
+/* Oiseaux : ils planent sur place, puis s'en vont vers la droite et reviennent par la gauche. */
+.vol { transform-origin: 60% 36%; animation: voyage 80s linear infinite }
+@keyframes voyage {
+  0%, 55% { transform: none; animation-timing-function: cubic-bezier(.5, 0, .8, .7) }
+  76% { transform: translate(52%, -17%) scale(.82); animation-timing-function: step-end }
+  77% { transform: translate(-72%, -13%) scale(.86); animation-timing-function: cubic-bezier(.2, .4, .4, 1) }
+  100% { transform: none }
+}
+.plane { animation: planer 9s ease-in-out infinite alternate }
+.plane:nth-child(2) { animation-duration: 11s; animation-delay: -4s }
+.plane:nth-child(3) { animation-duration: 7.5s; animation-delay: -2s }
+@keyframes planer { from { transform: translate(-.35%, .25%) } to { transform: translate(.4%, -.35%) } }
+.plane img { transform-origin: 50% 78%; animation: battre 5.5s ease-in-out infinite }
+.plane:nth-child(2) img { animation-duration: 4.3s; animation-delay: -2.2s }
+.plane:nth-child(3) img { animation-duration: 6.4s; animation-delay: -3.9s }
+@keyframes battre { 0%, 58%, 72%, 86%, 100% { transform: none } 65%, 79%, 93% { transform: scaleY(.42) } }

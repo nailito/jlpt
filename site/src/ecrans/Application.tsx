@@ -14,6 +14,7 @@ import { Examen } from './Examen'
 import { Lecon } from './Lecon'
 import { Lecons } from './Lecons'
 import { Onboarding } from './Onboarding'
+import { Paysage } from './Paysage'
 import { Progres } from './Progres'
 import { Reglages } from './Reglages'
 import { oublierReprises } from './useLecons'
@@ -149,14 +150,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
 
   return (
     <ContexteApplication.Provider value={valeur}>
-      <picture className="paysage" aria-hidden="true">
-        <source media="(max-width: 650px)" srcSet={`${import.meta.env.BASE_URL}fuji-baie-mobile.png`} />
-        <img src={`${import.meta.env.BASE_URL}fuji-baie.png`} fetchPriority={nuit ? 'low' : 'high'} alt="" />
-      </picture>
-      <picture className="paysage paysage-nuit" aria-hidden="true">
-        <source media="(max-width: 650px)" srcSet={`${import.meta.env.BASE_URL}fuji-baie-nuit-mobile.webp`} />
-        <img src={`${import.meta.env.BASE_URL}fuji-baie-nuit.webp`} fetchPriority={nuit ? 'high' : 'low'} alt="" />
-      </picture>
+      <Paysage nuit={nuit} anime={ouvert && page === 'aujourdhui'} />
       {ouvert && page !== 'bloc' && (
         <header className="entete" data-role="parties">
           <nav data-role="entrainement" aria-label="Navigation principale" data-actif={rubrique} style={{ '--actif': ONGLETS.indexOf(rubrique) } as CSSProperties}>

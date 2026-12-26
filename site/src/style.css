@@ -92,7 +92,7 @@ button:disabled { opacity: .6; cursor: default }
 .paysage { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; background: #fff }
 .paysage-nuit { opacity: 0; background: linear-gradient(#031543, #102d65 55%, #193c79) }
 [data-theme="nuit"] .paysage-nuit { opacity: 1 }
-.paysage img {
+.paysage .scene {
   position: absolute;
   width: 100%;
   height: auto;
@@ -102,7 +102,7 @@ button:disabled { opacity: .6; cursor: default }
   mask-image: linear-gradient(transparent, black 9%, black 92%, transparent);
 }
 @media (min-aspect-ratio: 4/3) {
-  .paysage img { top: 32%; transform: translateY(-32%); min-height: 100%; mask-image: none }
+  .paysage .scene { top: 32%; transform: translateY(-32%); min-height: 100%; mask-image: none }
 }
 
 .ligne, .semaine, [data-role="carte"] > header {
@@ -415,8 +415,8 @@ figcaption a { font-size: .8125rem }
 @media (max-width: 650px) {
   :root { --marge: 24px }
   /* Laisser plus de ciel au-dessus de la baie quand le texte est agrandi. */
-  .paysage img { top: auto; right: 0; bottom: 0; width: 105%; height: clamp(100%, 118% + 160px - 10rem, 118%); transform: none; mask-image: none }
-  #racine:has(main:not([data-page="aujourdhui"])) .paysage img { bottom: 6%; mask-image: linear-gradient(black 88%, transparent) }
+  .paysage .scene { top: auto; right: 0; bottom: 0; width: 105%; height: clamp(100%, 118% + 160px - 10rem, 118%); transform: none; mask-image: none }
+  #racine:has(main:not([data-page="aujourdhui"])) .paysage .scene { bottom: 6%; mask-image: linear-gradient(black 88%, transparent) }
   .panneau { width: min(100%, 385px); display: block; padding: 12px 18px 18px; border-radius: 27px }
   [data-role="suivant"] [data-epreuve] { min-height: 52px; padding: 6px 8px; margin-inline: -6px }
   .icone-epreuve { width: 37px }
@@ -436,7 +436,7 @@ figcaption a { font-size: .8125rem }
   [data-role="reponses"] button { min-height: 48px; font-size: .875rem }
 }
 @media (max-width: 650px) and (orientation: portrait) {
-  #racine:has(main[data-page="aujourdhui"]) .paysage img { bottom: 9%; mask-image: linear-gradient(black 88%, transparent) }
+  #racine:has(main[data-page="aujourdhui"]) .paysage .scene { bottom: 9%; mask-image: linear-gradient(black 88%, transparent) }
 }
 @media (max-width: 490px) {
   h1 { font-size: 2.1875rem }

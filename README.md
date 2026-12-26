@@ -45,6 +45,8 @@ Les livrets d'exemple officiels (2012 et 2018) ne sont ni dans le dépôt, ni da
 
 `audio.py` demande ffmpeg et le moteur VOICEVOX Nemo lancé. Il ne refait que les dialogues modifiés, et `verifier.py` refuse un audio qui ne correspond plus à son texte.
 
+Le paysage de l'accueil bouge grâce à de petites couches posées sur l'image. Après un changement d'une image `fuji-baie`, corriger les places dans `contenu/paysage.py`, puis lancer `uv run --with numpy --with pillow python contenu/paysage.py`.
+
 Les leçons viennent de `contenu/lecons-kanji.txt`. Leur numéro (`n5-1`) suit leur place dans le fichier et sert à retenir celles qui sont faites : ajouter une leçon seulement à la fin de son niveau, ne pas changer l'ordre.
 
 L'onglet Kana des leçons est une révision libre : il ne compte ni dans le test, ni dans les révisions, ni dans la page Progrès. Les kana ratés restent sur l'appareil. `lecons.py` prépare les tracés dans `kana.json`, et les questions se fabriquent dans `site/src/logique/kana.ts`.
