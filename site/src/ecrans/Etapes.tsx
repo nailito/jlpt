@@ -1,6 +1,6 @@
 import { Fragment, useState } from 'react'
 import { melanger } from '../logique/blocs'
-import { composerCartes, composerQuiz, sensCourt, type CarteFlash, type KanjiLecon, type Lecon, type QuestionLecon } from '../logique/lecons'
+import { composerQuiz, sensCourt, type CarteFlash, type KanjiLecon, type Lecon, type QuestionLecon } from '../logique/lecons'
 import { choixKanji, questionsMot } from '../logique/tri'
 import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
@@ -50,7 +50,7 @@ export function MotsLecon({ ids }: { ids: string[] }) {
 }
 
 /** Place de l'étape dans la leçon suivie. Absente quand on s'entraîne librement. */
-interface Position { rang: number; total: number; nom: string }
+export interface Position { rang: number; total: number; nom: string }
 
 interface Etape { lecon: Lecon; contenu: ContenuLecons; suite: () => void; position?: Position }
 
@@ -58,7 +58,7 @@ interface Etape { lecon: Lecon; contenu: ContenuLecons; suite: () => void; posit
  * Une seule barre : un segment par étape, et l'étape en cours découpée en un repère par élément.
  * `fait` compte aussi les fractions d'élément, pour la valeur annoncée.
  */
-function Avancement({ position, rang, total, nom, fait = rang }: { position?: Position; rang: number; total: number; nom: string; fait?: number }) {
+export function Avancement({ position, rang, total, nom, fait = rang }: { position?: Position; rang: number; total: number; nom: string; fait?: number }) {
   const detail = `${nom} ${rang + 1} sur ${total}`
   const texte = position ? `Étape ${position.rang + 1} sur ${position.total}, ${position.nom}. ${detail}` : detail
   const valeur = position ? (position.rang + fait / total) / position.total : fait / total
@@ -126,7 +126,7 @@ export function Ecrire({ lecon, contenu, suite, position }: Etape) {
 }
 
 /** File où ce qui est raté revient à la fin. */
-function useFile<T>(composer: () => T[]) {
+export function useFile<T>(composer: () => T[]) {
   const [file, setFile] = useState(composer)
   const [rang, setRang] = useState(0)
   const suivre = (rate: boolean, fin: () => void) => {
@@ -140,18 +140,22 @@ function useFile<T>(composer: () => T[]) {
   return { actuel: file[rang], rang, total: file.length, premiere: file.indexOf(file[rang]) === rang, suivre }
 }
 
-interface ProprietesCartes extends Etape {
+interface ProprietesCartes {
+  /** Tirées une seule fois, au début de l'étape. */
+  composer: () => CarteFlash[]
+  lecons: Lecon[]
+  suite: () => void
+  position?: Position
   /** Enregistre la première réponse sur un mot. Absent quand on s'entraîne librement. */
   noter?: (mot: Mot, su: boolean, duree: number) => Promise<void>
 }
 
-export function Flashcards({ lecon, contenu, suite, noter, position }: ProprietesCartes) {
-  const { motsParId } = useApplication()
-  const { actuel, rang, total, premiere, suivre } = useFile<CarteFlash>(() => composerCartes(lecon, motsParId))
+export function Flashcards({ composer, lecons, suite, noter, position }: ProprietesCartes) {
+  const { actuel, rang, total, premiere, suivre } = useFile(composer)
   return (
     <>
       <Avancement position={position} rang={rang} total={total} nom="Carte" />
-      <Flashcard key={rang} carte={actuel} lecons={contenu.lecons} noter={premiere ? noter : undefined} suivre={(rate) => suivre(rate, suite)} />
+      <Flashcard key={rang} carte={actuel} lecons={lecons} noter={premiere ? noter : undefined} suivre={(rate) => suivre(rate, suite)} />
     </>
   )
 }

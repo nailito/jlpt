@@ -4,7 +4,7 @@ from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
-from audio import empreinte  # noqa: E402
+from audio import dialogues, empreinte  # noqa: E402
 
 D = Path(__file__).resolve().parent.parent / "site" / "public" / "contenu"
 mots, kanji, grammaire, questions, lecons, traits = (json.loads((D / f"{n}.json").read_text(encoding="utf-8")) for n in ("mots", "kanji", "grammaire", "questions", "lecons", "traits"))
@@ -120,5 +120,28 @@ for l in lecons:
         if not f["sens"] or not (f["on"] or f["kun"]): erreurs.append(f"leçon {l['id']} : {k} incomplet")
         if any(m not in vus or k not in m for m in f["mots"]): erreurs.append(f"leçon {l['id']} : mot inconnu pour {k}")
         if not traits.get(k) or len(traits[k]) != kanji.get(k, {}).get("traits", len(traits.get(k, []))): erreurs.append(f"leçon {l['id']} : tracé de {k} absent ou faux")
-print("\n".join(erreurs) or f"Contenu valide : {len(mots)} mots, {len(kanji)} kanji, {len(grammaire)} points de grammaire, {len(questions)} questions, {len(lecons)} leçons")
+# Leçons de grammaire : chaque règle N5 et N4 une seule fois, avec toute son explication et ses exercices.
+g = json.loads((D / "lecons-grammaire.json").read_text(encoding="utf-8"))
+niveaux = {x["id"]: x["niveau"] for x in grammaire}
+vues = collections.Counter(r for l in g["lecons"] for r in l["regles"])
+erreurs += [f"leçons de grammaire : {r} {vues[r]} fois" for r, n in niveaux.items() if n > 3 and vues[r] != 1]
+erreurs += [f"leçon {q['audio']} : audio absent ou à refaire" for q in dialogues() if q["audio"].startswith("lecon-") and not ((D / "audio" / f"{q['audio']}.mp3").is_file() and sons.get(q["audio"]) == empreinte(q))]
+for l in g["lecons"]:
+    i, textes = f"leçon {l['id']}", [x["jp"] for x in l["dialogue"]]
+    if len(l["dialogue"]) < 6 or len(l["mots"]) < 4 or len(set(l["mots"])) != len(l["mots"]) or not l["titre"] or not l["situation"]: erreurs.append(f"{i} : incomplète")
+    if any(m not in vus for m in l["mots"]): erreurs.append(f"{i} : mot inconnu")
+    if len(set(l["question"]["choix"])) != 3: erreurs.append(f"{i} : question sur le dialogue incomplète")
+    for nom in l["regles"]:
+        x = g["regles"][nom]
+        if niveaux.get(nom) != l["niveau"]: erreurs.append(f"{i} : {nom} n'est pas une règle N{l['niveau']}")
+        if any(not x.get(c) for c in ("repliques", "construire", "quand", "piege", "dire", "ordre")): erreurs.append(f"{i} : {nom} incomplète"); continue
+        if any(not 0 <= n < len(l["dialogue"]) for n in x["repliques"]): erreurs.append(f"{i} : {nom} renvoie à une réplique absente")
+        if len(set(x["dire"]["choix"])) != 3 or len(x["dire"]["raisons"]) != 2 or not all(x["dire"]["raisons"]): erreurs.append(f"{i} : {nom} : trois choix et deux raisons attendus")
+        if x["piege"]["faux"] == x["piege"]["juste"]: erreurs.append(f"{i} : {nom} : piège identique à la phrase juste")
+        m = x["ordre"]["morceaux"]
+        if len(m) < 4 or any(sorted(a) != sorted(m) or a == m for a in x["ordre"]["autres"]): erreurs.append(f"{i} : {nom} : morceaux incohérents")
+        textes += [c["jp"] for c in x["construire"]] + [x["piege"]["faux"], x["piege"]["juste"], *x["dire"]["choix"], *m]
+    nus = [t for t in textes if re.search("[㐀-鿿]", re.sub("｛.+?｝", "", t))]
+    erreurs += [f"{i} : kanji sans lecture : {t}" for t in nus]
+print("\n".join(erreurs) or f"Contenu valide : {len(mots)} mots, {len(kanji)} kanji, {len(grammaire)} points de grammaire, {len(questions)} questions, {len(lecons)} leçons de kanji, {len(g['lecons'])} de grammaire")
 sys.exit(bool(erreurs))

@@ -1,0 +1,106 @@
+"""Prépare les leçons de grammaire, après questions.py.
+
+Usage : python3 -I contenu/lecons_grammaire.py
+Entrées : lecons-grammaire-n5.txt et n4, grammaire.json et mots.json déjà préparés
+Sortie : site/public/contenu/lecons-grammaire.json
+
+Une leçon : « # titre | situation », le dialogue « F: 文 = traduction », une question « ? demande | bon | faux | faux »,
+« mots: », puis ses règles « * identifiant | répliques du dialogue qui la montrent » avec :
++ schéma | exemple | traduction
+quand: quand l'employer
+faux: phrase fausse > phrase juste = pourquoi
+dire: situation | bon | faux = raison | faux = raison
+ordre: morceau / morceau = traduction, et « ou: » pour un autre ordre juste
+Les lectures s'écrivent ｛漢字|かんじ｝.
+"""
+import json, re, sys
+from pathlib import Path
+
+ICI = Path(__file__).resolve().parent
+D = ICI.parent / "site" / "public" / "contenu"
+
+
+class Erreur(Exception):
+    pass
+
+
+def couper(texte, separateur, nombre):
+    # Le « | » d'une lecture ｛漢字|かんじ｝ ne sépare rien.
+    res = [x.strip() for x in re.split(rf"{re.escape(separateur)}(?![^｛]*｝)", texte)]
+    if len(res) != nombre:
+        raise Erreur(f"{nombre} parties séparées par « {separateur.strip()} » attendues : {texte}")
+    return res
+
+
+def lire(chemin, niveau, par_forme):
+    lecons, regles = [], {}
+    for bloc in re.split(r"\n(?=# )", "\n" + chemin.read_text(encoding="utf-8"))[1:]:
+        lignes = [l.strip() for l in bloc.strip().splitlines() if l.strip()]
+        titre, situation = couper(lignes[0][2:], " | ", 2)
+        ident = f"g{niveau}-{len(lecons) + 1}"
+        l = dict(id=ident, niveau=niveau, titre=titre, situation=situation, dialogue=[], audio=f"lecon-{ident}", regles=[], mots=[])
+        r = None
+        for x in lignes[1:]:
+            tete, _, reste = x.partition(" ")
+            if tete in ("F:", "M:"):
+                jp, fr = couper(reste, " = ", 2)
+                l["dialogue"].append(dict(qui=tete[0], jp=jp, fr=fr))
+            elif tete == "?":
+                demande, *choix = couper(reste, " | ", 4)
+                l["question"] = dict(demande=demande, choix=choix)
+            elif tete == "mots:":
+                for m in reste.split():
+                    trouves = par_forme.get(m, [])
+                    if len(trouves) != 1:
+                        raise Erreur(f"{ident} : mot absent ou double : {m} {trouves}")
+                    l["mots"].append(trouves[0])
+            elif tete == "*":
+                nom, repliques = couper(reste, " | ", 2)
+                r = regles[nom] = dict(repliques=[int(n) - 1 for n in repliques.split()], construire=[])
+                l["regles"].append(nom)
+            elif tete == "+":
+                schema, jp, fr = couper(reste, " | ", 3)
+                r["construire"].append(dict(schema=schema, jp=jp, fr=fr))
+            elif tete == "quand:":
+                r["quand"] = reste
+            elif tete == "faux:":
+                faux, suite = couper(reste, " > ", 2)
+                juste, pourquoi = couper(suite, " = ", 2)
+                r["piege"] = dict(faux=faux, juste=juste, pourquoi=pourquoi)
+            elif tete == "dire:":
+                demande, bon, *faux = couper(reste, " | ", 4)
+                faux = [couper(f, " = ", 2) for f in faux]
+                r["dire"] = dict(situation=demande, choix=[bon, *(f for f, _ in faux)], raisons=[p for _, p in faux])
+            elif tete == "ordre:":
+                jp, fr = couper(reste, " = ", 2)
+                r["ordre"] = dict(morceaux=jp.split(" / "), autres=[], fr=fr)
+            elif tete == "ou:":
+                r["ordre"]["autres"].append(reste.split(" / "))
+            else:
+                raise Erreur(f"{ident} : ligne inconnue : {x}")
+        lecons.append(l)
+    return lecons, regles
+
+
+def main():
+    par_forme = {}
+    for m in json.loads((D / "mots.json").read_text(encoding="utf-8")):
+        for f in {m["ecriture"], m["id"]}:
+            par_forme.setdefault(f, []).append(m["id"])
+    lecons, regles = [], {}
+    try:
+        for n in (5, 4):
+            l, r = lire(ICI / f"lecons-grammaire-n{n}.txt", n, par_forme)
+            lecons += l
+            regles |= r
+    except Erreur as e:
+        sys.exit(str(e))
+    texte = json.dumps(dict(lecons=lecons, regles=regles), ensure_ascii=False, separators=(",", ":")).replace("'", "’")
+    # Un « ? » ne passe jamais seul à la ligne.
+    texte = re.sub(r" (?=[?!:;»])|(?<=«) ", "\u00a0", texte)
+    (D / "lecons-grammaire.json").write_text(texte, encoding="utf-8")
+    print(len(lecons), "leçons de grammaire,", len(regles), "règles")
+
+
+if __name__ == "__main__":
+    main()

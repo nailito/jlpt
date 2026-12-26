@@ -153,6 +153,76 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 :is([data-genre="tri"], [data-genre="question"]) > .verdict { margin: .5rem 0 0 }
 :is([data-genre="tri"], [data-genre="question"]) > [data-role="signaler"] { display: block; margin-inline: auto }
 
+/* Les deux sortes de leçons */
+.sortes { display: grid; grid-template-columns: 1.4fr 1fr; gap: .25rem; padding: .25rem; border-radius: 11px; background: var(--clair) }
+.sortes a { display: grid; place-items: center; min-height: 44px; padding: .25rem .5rem; border-radius: 8px; font-size: .875rem; line-height: 1.2; text-align: center; text-decoration: none }
+.sortes [aria-current] { background: var(--papier); font-weight: 600; box-shadow: inset 0 0 0 1px var(--trait) }
+.prochaine .titres { font-size: 1.125rem; line-height: 1.5 }
+.niveau[data-sorte="grammaire"] li a { grid-template-columns: minmax(0, 1fr) auto; padding-block: .5rem }
+.intitule { display: grid }
+.niveau li .intitule .titres { font-size: .9375rem; white-space: normal; color: var(--secondaire) }
+
+/* Règle de grammaire */
+.regle { display: grid; gap: .5rem; width: 100%; text-align: left }
+.regle p, .regle ul, .regle dl, .regle dd { margin: 0 }
+.regle ul { list-style: none; padding: 0 }
+.regle h3 { margin: .75rem 0 0; font: 600 .8125rem/1.4 "Avenir Next", "Helvetica Neue", Arial, sans-serif; color: var(--secondaire) }
+.regle > .sens { font-size: 1.0625rem }
+.regle li + li { margin-top: 0 }
+[data-role="carte"] > .regle { margin-top: .875rem }
+.titre-regle { font-size: 1.75rem; line-height: 1.35 }
+:is(.construire p, .piege span, .repliques dd)[lang="ja"] { font-size: 1.1875rem; line-height: 1.9 }
+.traduction { font-size: .875rem; color: var(--secondaire) }
+.construire { display: grid; gap: .5rem }
+.construire li { padding: .625rem .875rem; border-radius: 9px; background: var(--clair) }
+.construire .schema { color: var(--accent); font-weight: 600 }
+.piege { display: grid; gap: .375rem }
+.piege li { position: relative; padding: .25rem .875rem .25rem 2.25rem; border-radius: 9px }
+.piege li::before { position: absolute; left: .875rem; top: .625rem; font-weight: 700 }
+.piege [data-etat="faux"] { background: var(--alerte) }
+.piege [data-etat="faux"]::before { content: "✗" / ""; color: var(--danger) }
+.piege [data-etat="juste"] { background: var(--fond-juste) }
+.piege [data-etat="juste"]::before { content: "✓" / ""; color: var(--juste) }
+.toute-la-regle { width: 100% }
+.toute-la-regle summary { min-height: 44px }
+.fiches-regles > li { padding: .75rem 0; border-top: 1px solid var(--trait) }
+.fiches-regles .titre-regle { font-size: 1.375rem }
+.regles-apprises { font-size: 1.5rem; line-height: 1.5 }
+
+/* Dialogue */
+.repliques { display: grid; gap: .625rem; width: 100%; text-align: left }
+.repliques > div { max-width: 92%; padding: .375rem .875rem .625rem; border-radius: 4px 14px 14px; background: var(--clair) }
+.repliques > [data-qui="M"] { justify-self: end; border-radius: 14px 4px 14px 14px; background: var(--actif) }
+.repliques dt { font-size: .75rem; color: var(--secondaire) }
+.repliques dd { margin: 0 }
+.lecon rt { font-size: .625rem }
+
+/* La correction allonge la page vers le bas sans recentrer la question. */
+main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [data-etape="cartes"], [data-etape="exercices"])) { margin-block: 0 auto }
+@media (min-width: 801px) {
+  main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [data-etape="cartes"], [data-etape="exercices"])) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
+}
+
+/* Exercices */
+.demande-lecon { font-size: 1.1875rem; line-height: 1.4; font-weight: 600; text-wrap: balance }
+.lecon > p[data-role="phrase"] { margin: 0; padding: 0; border: 0; font-size: 1.375rem; line-height: 1.8 }
+.lecon > figure[data-role="phrase"] { margin: 0 }
+.lecon > [data-role="raison"] { width: 100%; text-align: left }
+.lecon .choix-lecon rt { line-height: 1.2 }
+.rangee { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: .5rem; width: 100% }
+.phrase-posee { display: grid; width: 100%; min-height: 8.25rem; padding: .625rem; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--trait) }
+.phrase-posee > .rangee { grid-area: 1 / 1 }
+.reserve { visibility: hidden }
+.phrase-posee[data-etat="juste"] { background: var(--fond-juste); box-shadow: inset 0 0 0 2px var(--juste) }
+.phrase-posee[data-etat="faux"] { background: var(--alerte); box-shadow: inset 0 0 0 2px var(--danger) }
+.morceau { display: inline-flex; align-items: center; min-height: 52px; padding: .375rem .875rem; border-radius: 9px; background: var(--papier); box-shadow: inset 0 0 0 1px var(--trait); color: var(--encre); font-size: 1.25rem; font-weight: 400; line-height: 1.6 }
+/* Le morceau posé garde sa place en bas : les autres ne bougent pas sous le doigt. */
+.morceaux button:disabled { opacity: .25 }
+.bonne-phrase { font-size: 1.375rem; line-height: 1.8 }
+
+@media (max-width: 350px) {
+  .phrase-posee { min-height: 12rem }
+}
 @media (max-width: 390px) {
   .fiches > li { grid-template-columns: 3.75rem minmax(0, 1fr); gap: .75rem }
   .fiches .grand { font-size: 3rem }

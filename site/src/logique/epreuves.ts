@@ -10,7 +10,7 @@ export const NOMS_EPREUVES: Record<Epreuve, string> = { vocabulaire: 'Vocabulair
 const EPREUVE: Record<Competence, Epreuve> = { vocabulaire: 'vocabulaire', grammaire: 'grammaire', lecture: 'grammaire', ecoute: 'ecoute' }
 const SEMAINE = 7 * 86_400_000
 
-const epreuveCarte = (cle: string): Epreuve => (estGrammaire(cle) ? 'grammaire' : estEcoute(cle) ? 'ecoute' : 'vocabulaire')
+const epreuveCarte = (cle: string): Epreuve => (estGrammaire(cle) || cle.startsWith('lecon:g') ? 'grammaire' : estEcoute(cle) ? 'ecoute' : 'vocabulaire')
 const epreuveQuestion = (q: Question) => EPREUVE[competenceDe(q)]
 
 /** « partie » évite la confusion avec les séries d'erreurs, comme #/bloc/grammaire. */

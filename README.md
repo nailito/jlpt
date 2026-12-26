@@ -24,6 +24,7 @@ python3 -I contenu/preparer.py
 uv run --with sudachipy --with sudachidict_core python contenu/lectures.py
 python3 -I contenu/questions.py
 python3 -I contenu/lecons.py
+python3 -I contenu/lecons_grammaire.py
 python3 -I contenu/audio.py
 python3 -I contenu/verifier.py
 ```
@@ -35,6 +36,8 @@ Dans le test et à l'entraînement, sauf à l'écoute, les kanji sont aidés com
 `audio.py` demande ffmpeg et le moteur VOICEVOX Nemo lancé. Il ne refait que les dialogues modifiés, et `verifier.py` refuse un audio qui ne correspond plus à son texte.
 
 Les leçons viennent de `contenu/lecons-kanji.txt`. Leur numéro (`n5-1`) suit leur place dans le fichier et sert à retenir celles qui sont faites : ajouter une leçon seulement à la fin de son niveau, ne pas changer l'ordre.
+
+Même règle pour les leçons de grammaire (`g5-1`), dans `contenu/lecons-grammaire-n5.txt` et `n4.txt`. Chaque règle du niveau y a sa leçon, une seule. Le format est décrit au début de `contenu/lecons_grammaire.py`. Après un changement de dialogue, relancer `contenu/audio.py`.
 
 ## Fichiers
 

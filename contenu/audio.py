@@ -5,7 +5,7 @@ Ne refait que les dialogues nouveaux ou modifiés, d'après contenu/audio.json.
 Moteur : https://github.com/VOICEVOX/voicevox_nemo_engine/releases (0.26.0, port 50121)
 Demande ffmpeg. Affiche la lecture de chaque réplique, à relire : le moteur peut mal lire un kanji.
 """
-import hashlib, io, json, subprocess, tempfile, urllib.parse, urllib.request, wave
+import hashlib, io, json, re, subprocess, tempfile, urllib.parse, urllib.request, wave
 from pathlib import Path
 
 CONTENU = Path(__file__).resolve().parent.parent / "site" / "public" / "contenu"
@@ -28,6 +28,8 @@ LECTURES = {
     "同じ国の人": "同じくにの人", "遅くなる方は": "遅くなるかたは", "さっき家で": "さっきうちで", "十分ほど前": "じゅっぷんほど前", "バスで十分の": "バスでじゅっぷんの", "この辺は": "このへんは",
     "という方、": "というかた、", "買ってくる方が": "買ってくるかたが", "とてもいい人で": "とてもいいひとで", "五分で済む": "ごふんで済む", "布団に入る方が": "布団に入るかたが",
     "十分ぐらいで行く": "じゅっぷんぐらいで行く", "駐車場代": "ちゅうしゃじょうだい", "日本人は冷": "にほんじんは冷",
+    # Leçons de grammaire.
+    "このスープは辛い": "このスープはからい", "ええ、十分ぐらいだ": "ええ、じゅっぷんぐらいだ", "本当ですね。雨が降りそう": "本当ですね。雨がふりそう", "乗るところ。十分": "乗るところ。じゅっぷん",
 }
 
 
@@ -43,6 +45,14 @@ def prononcer(texte):
     return texte
 
 
+def dialogues():
+    """Questions d'écoute, puis dialogues des leçons de grammaire, sans leurs lectures ｛漢字|かんじ｝."""
+    questions = json.loads((CONTENU / "questions.json").read_text(encoding="utf-8"))
+    lecons = json.loads((CONTENU / "lecons-grammaire.json").read_text(encoding="utf-8"))["lecons"]
+    return [q for q in questions if q.get("audio")] + [
+        dict(audio=l["audio"], niveau=l["niveau"], script="\n".join(f"{x['qui']}: {re.sub('｛(.+?)[|].+?｝', r'\1', x['jp'])}" for x in l["dialogue"])) for l in lecons]
+
+
 def appeler(chemin, corps=None, **p):
     r = urllib.request.Request(f"{MOTEUR}{chemin}?{urllib.parse.urlencode(p)}", data=corps if corps is not None else b"", headers={"Content-Type": "application/json"})
     return urllib.request.urlopen(r).read()
@@ -51,8 +61,8 @@ def appeler(chemin, corps=None, **p):
 def main():
     (CONTENU / "audio").mkdir(exist_ok=True)
     faits = json.loads(EMPREINTES.read_text()) if EMPREINTES.exists() else {}
-    for q in json.loads((CONTENU / "questions.json").read_text(encoding="utf-8")):
-        if not q.get("audio") or faits.get(q["audio"]) == empreinte(q):
+    for q in dialogues():
+        if faits.get(q["audio"]) == empreinte(q):
             continue
         print("==", q["audio"])
         sortie = io.BytesIO()

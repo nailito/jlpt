@@ -19,7 +19,7 @@ interface Signalable { signaler: () => Promise<void> }
 interface Choix { cle: string; vue: ReactNode; raison?: ReactNode }
 
 /** Une question d'une carte. Le premier choix est le bon. */
-interface Etape { consigne: string; choix: Choix[] }
+export interface Etape { consigne: string; choix: Choix[] }
 
 const enChoix = (textes: string[], lang?: 'ja'): Choix[] => textes.map((t) => ({ cle: t, vue: <span lang={lang}>{t}</span> }))
 
@@ -52,6 +52,16 @@ export function TestMot({ mot, oreille, indice, signaler, ...commandes }: Comman
   )
 }
 
+/** Compléter une phrase : chaque mauvais choix a sa raison. */
+export const etapeTrou = (q: Question): Etape => ({
+  consigne: 'Quelle forme complète la phrase ?',
+  choix: q.choix.map((c, i) => ({
+    cle: c,
+    vue: <span lang="ja"><Japonais>{c}</Japonais></span>,
+    raison: i > 0 ? <><span lang="ja"><Japonais>{c}</Japonais></span> : <Texte>{q.raisons[i - 1]}</Texte></> : undefined,
+  })),
+})
+
 /** Une phrase à trou sur une règle. */
 export function TestGrammaire({ point, signaler, ...commandes }: Commandes & Signalable & { point: PointGrammaire }) {
   const { questions } = useApplication()
@@ -62,14 +72,7 @@ export function TestGrammaire({ point, signaler, ...commandes }: Commandes & Sig
     return melanger(sures.length ? sures : phrasesDe(cle, questions, []))[0]
   })
   return (
-    <CarteTest {...commandes} etapes={[{
-      consigne: 'Quelle forme complète la phrase ?',
-      choix: q.choix.map((c, i) => ({
-        cle: c,
-        vue: <span lang="ja"><Japonais>{c}</Japonais></span>,
-        raison: i > 0 ? <><span lang="ja"><Japonais>{c}</Japonais></span> : <Texte>{q.raisons[i - 1]}</Texte></> : undefined,
-      })),
-    }]} correction={<><FicheGrammaire point={point} exemples={[q.explication]} /><Signaler signaler={signaler} /></>}>
+    <CarteTest {...commandes} etapes={[etapeTrou(q)]} correction={<><FicheGrammaire point={point} exemples={[q.explication]} /><Signaler signaler={signaler} /></>}>
       {() => (
         <div data-role="question" data-question="test">
           <p data-role="consigne">Quelle forme complète la phrase ?</p>

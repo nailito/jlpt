@@ -1,10 +1,8 @@
 import { useEffect, useState } from 'react'
 import type { Lecon } from '../logique/lecons'
+import type { ContenuGrammaire } from '../logique/lecons-grammaire'
 
 export interface ContenuLecons { lecons: Lecon[]; traits: Record<string, string[]> }
-
-/** Chargé à la première visite, puis gardé en mémoire : le reste du site n'en a pas besoin. */
-let contenu: Promise<ContenuLecons> | null = null
 
 async function charger<T>(nom: string): Promise<T> {
   const r = await fetch(`${import.meta.env.BASE_URL}contenu/${nom}.json`)
@@ -12,30 +10,44 @@ async function charger<T>(nom: string): Promise<T> {
   return r.json()
 }
 
-export function useLecons(): { contenu: ContenuLecons | null; erreur: boolean; reessayer: () => void } {
-  const [etat, setEtat] = useState<{ contenu: ContenuLecons | null; erreur: boolean }>({ contenu: null, erreur: false })
-  const [essai, setEssai] = useState(0)
-  useEffect(() => {
-    let actif = true
-    contenu ??= Promise.all([charger<Lecon[]>('lecons'), charger<Record<string, string[]>>('traits')]).then(([lecons, traits]) => ({ lecons, traits }))
-    contenu.then((c) => actif && setEtat({ contenu: c, erreur: false }), () => { contenu = null; if (actif) setEtat({ contenu: null, erreur: true }) })
-    return () => { actif = false }
-  }, [essai])
-  return { ...etat, reessayer: () => setEssai((n) => n + 1) }
+/** Chargé au premier besoin, puis gardé en mémoire : le reste du site n'en a pas besoin. */
+function creerChargement<T>(lire: () => Promise<T>) {
+  let memoire: Promise<T> | null = null
+  return function useContenu(): { contenu: T | null; erreur: boolean; reessayer: () => void } {
+    const [etat, setEtat] = useState<{ contenu: T | null; erreur: boolean }>({ contenu: null, erreur: false })
+    const [essai, setEssai] = useState(0)
+    useEffect(() => {
+      let actif = true
+      memoire ??= lire()
+      memoire.then((contenu) => actif && setEtat({ contenu, erreur: false }), () => { memoire = null; if (actif) setEtat({ contenu: null, erreur: true }) })
+      return () => { actif = false }
+    }, [essai])
+    return { ...etat, reessayer: () => setEssai((n) => n + 1) }
+  }
 }
 
-/** Étape où une leçon a été laissée, sur cet appareil. */
-const CLE = 'jlpt-lecon'
-export function lireReprise(): { id: string; etape: number } | null {
+export const useLecons = creerChargement<ContenuLecons>(async () => {
+  const [lecons, traits] = await Promise.all([charger<Lecon[]>('lecons'), charger<Record<string, string[]>>('traits')])
+  return { lecons, traits }
+})
+export const useGrammaire = creerChargement<ContenuGrammaire>(() => charger('lecons-grammaire'))
+
+/** Étape où une leçon a été laissée, sur cet appareil. Une place par sorte de leçon. */
+const CLES = { kanji: 'jlpt-lecon', grammaire: 'jlpt-lecon-grammaire' }
+export type Sorte = keyof typeof CLES
+/** Les deux listes de leçons. */
+export const ADRESSES: Record<Sorte, string> = { kanji: '#/lecons', grammaire: '#/lecons/grammaire' }
+
+export function lireReprise(sorte: Sorte): { id: string; etape: number } | null {
   try {
-    const r = JSON.parse(localStorage.getItem(CLE) ?? 'null')
+    const r = JSON.parse(localStorage.getItem(CLES[sorte]) ?? 'null')
     return typeof r?.id === 'string' && Number.isInteger(r.etape) ? r : null
   } catch { return null }
 }
-export function ecrireReprise(r: { id: string; etape: number } | null) {
+export function ecrireReprise(sorte: Sorte, r: { id: string; etape: number } | null) {
   try {
-    if (r) localStorage.setItem(CLE, JSON.stringify(r))
-    else localStorage.removeItem(CLE)
+    if (r) localStorage.setItem(CLES[sorte], JSON.stringify(r))
+    else localStorage.removeItem(CLES[sorte])
   } catch { /* La leçon recommencera au début. */ }
 }
 

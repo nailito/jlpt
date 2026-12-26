@@ -6,9 +6,6 @@ import type { Entree, Mot } from './types'
 export interface KanjiLecon { kanji: string; sens: string; on: string[]; kun: string[]; mots: string[] }
 export interface Lecon { id: string; niveau: 5 | 4 | 3; titre: string; kanji: KanjiLecon[] }
 
-export const ETAPES = ['decouvrir', 'ecrire', 'cartes', 'quiz'] as const
-export type Etape = (typeof ETAPES)[number]
-
 export const cleLecon = (id: string) => `lecon:${id}`
 export const estLecon = (cle: string) => cle.startsWith('lecon:')
 
@@ -31,18 +28,20 @@ export function etatsLecons(journal: Entree[]): Map<string, EtatLecon> {
 }
 
 /** La première leçon pas encore faite après la dernière faite, sinon la première qui reste. Les niveaux déclarés acquis passent en dernier. Null quand tout est fait. */
-export function prochaineLecon(lecons: Lecon[], journal: Entree[], acquis?: 5 | 4): Lecon | null {
+export function prochaineLecon<T extends { id: string; niveau: 5 | 4 | 3 }>(lecons: T[], journal: Entree[], acquis?: 5 | 4): T | null {
   const etats = etatsLecons(journal)
   const rangs = new Map(lecons.map((l, i) => [l.id, i]))
   let derniere = -1, date = ''
   for (const e of journal) {
     if (!estLecon(e.element) || !etats.has(e.element.slice(6))) continue
-    const rang = rangs.get(e.element.slice(6)) ?? -1
+    const rang = rangs.get(e.element.slice(6))
+    // Une leçon de l'autre sorte (kanji ou grammaire) ne compte pas ici.
+    if (rang === undefined) continue
     // Tout un niveau peut être déclaré su au même moment : on part alors de sa dernière leçon.
     if (e.date > date || (e.date === date && rang > derniere)) { date = e.date; derniere = rang }
   }
-  const reste = (l: Lecon) => !etats.has(l.id)
-  const utile = (l: Lecon) => reste(l) && !declareAcquis(l.niveau, acquis)
+  const reste = (l: T) => !etats.has(l.id)
+  const utile = (l: T) => reste(l) && !declareAcquis(l.niveau, acquis)
   return lecons.slice(derniere + 1).find(utile) ?? lecons.find(utile) ?? lecons.find(reste) ?? null
 }
 
