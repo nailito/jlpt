@@ -1,10 +1,10 @@
 import { Fragment, useState } from 'react'
 import { melanger } from '../logique/blocs'
 import { composerCartes, composerQuiz, sensCourt, type CarteFlash, type KanjiLecon, type Lecon, type QuestionLecon } from '../logique/lecons'
-import { choixKanji, choixTri } from '../logique/tri'
+import { choixKanji, questionsMot } from '../logique/tri'
 import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
-import { CarteTest, enChoix } from './CarteTri'
+import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
 import { parler, useApplication } from './contexte'
 import type { ContenuLecons } from './useLecons'
 
@@ -158,11 +158,11 @@ export function Flashcards({ lecon, contenu, suite, noter, position }: Propriete
 
 interface ProprietesFlashcard { carte: CarteFlash; lecons: Lecon[]; noter: ProprietesCartes['noter']; suivre: (rate: boolean) => void }
 
-/** Une question, puis la carte se retourne sur la réponse. */
+/** Des questions, puis la carte se retourne sur la réponse. */
 function Flashcard({ carte, lecons, noter, suivre }: ProprietesFlashcard) {
   const { mots } = useApplication()
   const mot = carte.genre === 'mot' ? carte.mot : null
-  const [choix] = useState(() => enChoix(carte.genre === 'mot' ? choixTri(carte.mot, mots) : choixKanji(carte.kanji, lecons)))
+  const [etapes] = useState(() => (carte.genre === 'mot' ? etapesMot(questionsMot(carte.mot, mots)) : etapesKanji(choixKanji(carte.kanji, lecons))))
   const [debut] = useState(() => Date.now())
   const [rate, setRate] = useState(false)
   const [erreur, setErreur] = useState(false)
@@ -181,15 +181,19 @@ function Flashcard({ carte, lecons, noter, suivre }: ProprietesFlashcard) {
   const lecture = carte.genre === 'kanji' ? [...carte.kanji.on, ...carte.kanji.kun].join('、') : carte.mot.lecture
   return (
     <>
-      <CarteTest choix={choix} noter={repondre} continuer={() => suivre(rate)} correction={mot && (
+      <CarteTest etapes={etapes} noter={repondre} continuer={() => suivre(rate)} correction={mot && (
         <>
           <Ecouter mot={mot} />
           {mot.phrase && <p className="exemple"><span lang="ja">{mot.phrase.jp}</span><br />{mot.phrase.fr}</p>}
         </>
       )}>
-        {(retournee) => (
+        {({ rang, corrige: retournee }) => (
           <div className="flashcard" data-genre={carte.genre} data-retournee={retournee}>
-            <div className="face devant" aria-hidden={retournee}><span className="grand" lang="ja">{devant}</span></div>
+            <div className="face devant" aria-hidden={retournee}>
+              <span className="grand" lang="ja">{devant}</span>
+              {rang > 0 && <span className="lecture" lang="ja">{lecture}</span>}
+              <span className="demande" aria-live="polite">{etapes[rang].consigne}</span>
+            </div>
             <div className="face dos" aria-hidden={!retournee}>
               {retournee && <><span className="moyen" lang="ja">{devant}</span><span className="lecture" lang="ja">{lecture}</span>
                 <span className="sens">{carte.genre === 'kanji' ? carte.kanji.sens : sensCourt(carte.mot)}</span></>}

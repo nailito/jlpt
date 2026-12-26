@@ -2,18 +2,25 @@ import { melanger } from './blocs'
 import { finKana, sensCourt, sensNus, type KanjiLecon, type Lecon } from './lecons'
 import type { Mot } from './types'
 
-/** lecture absente : le mot est écrit en kana, sa lecture est déjà sous les yeux. */
-export interface ChoixTri { lecture?: string; sens: string }
+/** Dans chaque liste, quatre choix, le bon en premier : l'écran les mélange. */
+export interface QuestionsMot {
+  /** Absent quand la lecture est déjà donnée : mot en kana, ou mot entendu. */
+  lectures?: string[]
+  sens: string[]
+}
 
 const KANJI = /[㐀-鿿々]/g
 /** On tire au hasard parmi les mots les plus proches, pour ne pas revoir toujours le même piège. */
-const PROCHES = 5
+const PROCHES = 6
 
 const nbKanji = (m: Mot) => m.ecriture.match(KANJI)?.length ?? 0
-const INFINITIF = /^(s'|se |ne pas |être |avoir )|^[a-zà-ÿœ]+(er|ir|re)( |$)/
+const INFINITIF = /^(s'|se |ne pas |être |avoir )|^[a-zà-ÿœ]+(er|ir|re)( |,|$)/
+const NOMBRE = /^[一二三四五六七八九十百千万]+(つ|日)?$/
 
-/** Un verbe parmi trois noms se repérerait sans connaître le mot. */
+/** Un verbe parmi trois noms, ou un nombre parmi trois verbes, se repérerait sans connaître le mot. */
 function genre(m: Mot): string {
+  const nombre = m.ecriture.match(NOMBRE)
+  if (nombre) return nombre[1] === '日' ? 'date' : 'nombre'
   if (/[うくぐすつぬぶむる]$/.test(m.ecriture) && INFINITIF.test(m.sens[0])) return 'verbe'
   return nbKanji(m) > 0 && /い$/.test(m.ecriture) ? 'adjectif' : 'autre'
 }
@@ -38,8 +45,8 @@ function reserve(mots: Mot[]): Morceau[] {
   return r
 }
 
-/** Une lecture fausse mais crédible : un seul morceau de kanji change, les kana visibles restent en place. */
-function fausseLecture(mot: Mot, mots: Mot[], hasard?: () => number): string | undefined {
+/** Des lectures fausses mais crédibles : un seul morceau de kanji change, les kana visibles restent en place. */
+function faussesLectures(mot: Mot, mots: Mot[], nb: number, hasard?: () => number): string[] {
   const vraies = new Set(mots.filter((m) => m.ecriture === mot.ecriture).map((m) => m.lecture))
   const { parts, lus } = morceaux(mot)
   const vise = melanger(lus, hasard)[0]
@@ -57,7 +64,7 @@ function fausseLecture(mot: Mot, mots: Mot[], hasard?: () => number): string | u
     return parts.map((p) => (!/^[㐀-鿿々]/.test(p) ? p : lus[i++] === vise ? lecture : lus[i - 1].lecture)).join('')
   }
   const lectures = tous.filter((x) => !justes.has(x.lecture)).map((x) => ({ x, e: ecart(x) })).sort((a, b) => a.e - b.e).map(({ x }) => composer(x.lecture))
-  return melanger([...new Set(lectures)].filter((l) => !vraies.has(l)).slice(0, PROCHES), hasard)[0]
+  return melanger([...new Set(lectures)].filter((l) => !vraies.has(l)).slice(0, PROCHES), hasard).slice(0, nb)
 }
 
 /** Garde dans l'ordre les premiers sens sans rien de commun avec le bon ni entre eux. */
@@ -79,26 +86,22 @@ function fauxSens(mot: Mot, mots: Mot[], nb: number, hasard?: () => number): str
   const pris = new Set(mots.filter((m) => m.ecriture === mot.ecriture || m.lecture === mot.lecture).flatMap(sensNus))
   const g = genre(mot)
   const candidats = melanger(mots.filter((m) => m.niveau === mot.niveau), hasard)
-  return distincts([...candidats.filter((m) => genre(m) === g), ...candidats], pris, nb).map(sensCourt)
+  // Peu de nombres et de dates : on les prend à tous les niveaux.
+  const proches = g === 'nombre' || g === 'date' ? melanger(mots, hasard) : candidats
+  return distincts([...proches.filter((m) => genre(m) === g), ...candidats], pris, nb).map(sensCourt)
 }
 
-/**
- * Quatre choix, le bon en premier : l'écran les mélange.
- * Deux lectures croisées avec deux sens : connaître seulement l'un des deux ne suffit pas à répondre.
- * À l'oreille, la lecture est donnée : il reste le sens.
- */
-export function choixTri(mot: Mot, mots: Mot[], { oreille = false, hasard }: { oreille?: boolean; hasard?: () => number } = {}): ChoixTri[] {
-  const sens = sensCourt(mot)
-  const autre = !oreille && nbKanji(mot) > 0 ? fausseLecture(mot, mots, hasard) : undefined
-  if (!autre) return [sens, ...fauxSens(mot, mots, 3, hasard)].map((s) => ({ sens: s }))
-  return [sens, ...fauxSens(mot, mots, 1, hasard)].flatMap((s) => [mot.lecture, autre].map((lecture) => ({ lecture, sens: s })))
+/** La lecture, puis le sens : deux questions simples, il faut les deux pour connaître le mot. */
+export function questionsMot(mot: Mot, mots: Mot[], { oreille = false, hasard }: { oreille?: boolean; hasard?: () => number } = {}): QuestionsMot {
+  const sens = [sensCourt(mot), ...fauxSens(mot, mots, 3, hasard)]
+  return oreille || nbKanji(mot) === 0 ? { sens } : { lectures: [mot.lecture, ...faussesLectures(mot, mots, 3, hasard)], sens }
 }
 
 /** Le sens d'un kanji parmi quatre. Les mauvais choix viennent des leçons les plus proches du même niveau. */
-export function choixKanji(fiche: KanjiLecon, lecons: Lecon[], hasard?: () => number): ChoixTri[] {
+export function choixKanji(fiche: KanjiLecon, lecons: Lecon[], hasard?: () => number): string[] {
   const rang = lecons.findIndex((l) => l.kanji.some((k) => k.kanji === fiche.kanji))
   const voisins = lecons.map((l, i) => ({ l, d: Math.abs(i - rang) })).filter(({ l }) => l.niveau === lecons[rang].niveau)
     .sort((a, b) => a.d - b.d).flatMap(({ l }) => l.kanji).filter((k) => k.kanji !== fiche.kanji)
   const proches = distincts(voisins.map((k) => ({ sens: [k.sens] })), new Set(sensNus({ sens: [fiche.sens] })), 6)
-  return [fiche.sens, ...melanger(proches, hasard).slice(0, 3).map((k) => k.sens[0])].map((sens) => ({ sens }))
+  return [fiche.sens, ...melanger(proches, hasard).slice(0, 3).map((k) => k.sens[0])]
 }
