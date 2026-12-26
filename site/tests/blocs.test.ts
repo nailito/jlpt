@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { apresReponse, cartesDues, choisirBloc, composerBloc, tailleBloc, type Contexte, type Element } from '../src/logique/blocs'
 import { cleEcoute, cleLire, type Carte, type Etat } from '../src/logique/cartes'
-import { entree, JOUR, mots, T0 } from './outils'
+import { entree, JOUR, mots, point, T0 } from './outils'
 
 const carte = (cle: string, etat: Etat, due: number | null, intervalle = 5): Carte =>
   ({ cle, etat, due, intervalle, rates: 0, difficile: false, ecouteDepuis: null, controles: 0, controlesReussis: 0 })
@@ -43,6 +43,17 @@ describe('contenu du bloc', () => {
       for (const c of new Set(q)) expect(q.filter((x) => x === c)).toHaveLength(2)
       for (let k = 1; k < q.length; k++) expect(q[k]).not.toBe(q[k - 1])
     }
+  })
+  it('ne trie plus les mots et les règles des niveaux déclarés acquis', () => {
+    const c = { mots: [...mots(3, 5), ...mots(3, 4), ...mots(3, 3)], grammaire: [point('g5', 5), point('g4', 4), point('g3', 3)] }
+    const cles = (acquis?: 5 | 4) => composerBloc('tri', ctx({ ...c, acquis })).map((e) => e.cle)
+    expect(cles()).toHaveLength(12)
+    expect(cles(5).filter((k) => /m5-|g5/.test(k))).toEqual([])
+    expect(cles(5)).toHaveLength(8)
+    expect(cles(4).sort()).toEqual(['gram:g3', ...mots(3, 3).map((m) => cleLire(m.id))].sort())
+  })
+  it('garde les cartes déjà créées d’un niveau déclaré ensuite acquis', () => {
+    expect(composerBloc('nouveaux', ctx({ liste: neufs(4), acquis: 5 }))).toHaveLength(12)
   })
   it('commence par les mots N5', () => {
     const tous = [...mots(5, 4), ...mots(5, 5)]

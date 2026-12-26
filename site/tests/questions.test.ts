@@ -89,6 +89,30 @@ describe('bloc de questions', () => {
   })
 })
 
+describe('contrôle des niveaux déclarés acquis', () => {
+  const n4 = mots(12, 4), n5 = mots(6, 5)
+  const questions = [...n4.map((m, i) => question(`q4-${i}`, { lien: cleLire(m.id) })), ...n5.map((m, i) => question(`q5-${i}`, { lien: cleLire(m.id) }))]
+  const travaillees = (n: number) => n4.slice(0, n).map((m) => carte(cleLire(m.id), 'en_revision', T0 + 5 * JOUR))
+  const choisies = (plus: Partial<Contexte> & { liste?: Carte[] } = {}) =>
+    choisirQuestions(ctx({ mots: [...n4, ...n5], questions, acquis: 5, liste: travaillees(12), ...plus })).map((q) => q.id)
+  const controle = (ids: string[]) => ids.filter((id) => id.startsWith('q5'))
+
+  it('ajoute deux questions au plus, dans un bloc de huit', () => {
+    expect(choisies()).toHaveLength(8)
+    expect(controle(choisies())).toHaveLength(2)
+    expect(controle(choisies({ acquis: undefined }))).toEqual([])
+  })
+  it('ne suffit pas à faire un bloc', () => expect(choisies({ liste: travaillees(4) })).toEqual([]))
+  it('passe d’abord par les questions jamais posées, et laisse les signalées', () => {
+    const journal = [0, 1, 2].map((i) => rep(`q5-${i}`, true, T0 - 2 * JOUR)).concat(entree('q:q5-3', 'signale', T0 - 2 * JOUR, { typeBloc: 'questions' }))
+    expect(controle(choisies({ journal })).sort()).toEqual(['q5-4', 'q5-5'])
+  })
+  it('laisse les mots qui ont déjà une carte', () => {
+    const liste = [...travaillees(12), ...n5.map((m) => carte(cleLire(m.id), 'a_apprendre'))]
+    expect(controle(choisies({ liste }))).toEqual([])
+  })
+})
+
 describe('carnet d’erreurs', () => {
   const questions = [question('a'), question('k', { type: 'orthographe' })]
   const ids = (journal: Entree[], q = questions) => erreurs(q, journal, new Date(T0 + 9 * JOUR)).map((e) => e.question.id)

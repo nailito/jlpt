@@ -1,6 +1,7 @@
 import type { Contexte, Element } from './blocs'
-import { comparer, empreinte } from './cartes'
+import { cleGrammaire, cleLire, comparer, empreinte } from './cartes'
 import { jourDe } from './jours'
+import { declareAcquis } from './niveaux'
 import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types'
 
 export const cleQuestion = (id: string) => `q:${id}`
@@ -27,6 +28,8 @@ export const competenceDe = (q: Question) => COMPETENCE[causeDe(q)]
 const DU_PREMIER_TYPE = 5
 const PAR_BLOC = 8
 const MINIMUM = 5
+/** Questions d'un bloc sur des mots ou des règles déclarés acquis, donc jamais triés. */
+const CONTROLES = 2
 const DERNIERES = 20
 /** Questions d'une série d'erreurs. Un texte ou un dialogue prend plus de temps. */
 export const SERIE: Record<Cause, number> = { mot: 8, kanji: 8, grammaire: 8, comprehension: 3, ecoute: 5 }
@@ -112,24 +115,27 @@ function classerTypes(possibles: Question[], questions: Question[], { reponses, 
 }
 
 /** Questions du bloc suivant : un type jamais vu, sinon le plus faible. Vide s'il n'y en a pas assez. */
-export function choisirQuestions({ questions, journal, cartes, maintenant }: Contexte): Question[] {
+export function choisirQuestions({ questions, journal, cartes, maintenant, mots, grammaire, acquis }: Contexte): Question[] {
   const { reponses, douteuses } = historique(journal)
   const aujourdhui = jourDe(maintenant)
   const derniere = (q: Question) => reponses.get(q.id)?.at(-1)?.date ?? ''
-  const possibles = questions.filter((q) => {
+  const parAnciennete = (a: Question, b: Question) => (derniere(a) < derniere(b) ? -1 : derniere(a) > derniere(b) ? 1 : empreinte(a.id) - empreinte(b.id))
+  const posables = questions.filter((q) => {
     if (q.test || !q.lien || douteuses.has(q.id) || TEXTES[q.type]) return false
-    const etat = cartes.get(q.lien)?.etat
-    // Seulement ce qui a déjà été travaillé, et pas juste après la leçon.
-    if (!etat || etat === 'a_apprendre' || etat === 'apprise') return false
     const d = derniere(q)
     return !d || jourDe(new Date(d)) !== aujourdhui
+  })
+  const possibles = posables.filter((q) => {
+    const etat = cartes.get(q.lien!)?.etat
+    // Seulement ce qui a déjà été travaillé, et pas juste après la leçon.
+    return etat && etat !== 'a_apprendre' && etat !== 'apprise'
   })
 
   const types = classerTypes(possibles, questions, historique(journal))
   const choisies: Question[] = []
   const liens = new Set<string>()
   types.forEach((t, rang) => {
-    const file = possibles.filter((q) => q.type === t).sort((a, b) => (derniere(a) < derniere(b) ? -1 : derniere(a) > derniere(b) ? 1 : empreinte(a.id) - empreinte(b.id)))
+    const file = possibles.filter((q) => q.type === t).sort(parAnciennete)
     for (const q of file) {
       if (choisies.length >= (rang === 0 && types.length > 1 ? DU_PREMIER_TYPE : PAR_BLOC)) break
       // Une question peut donner la réponse d'une autre sur le même mot.
@@ -138,7 +144,20 @@ export function choisirQuestions({ questions, journal, cartes, maintenant }: Con
       choisies.push(q)
     }
   })
-  return choisies.length >= MINIMUM ? choisies : []
+  if (choisies.length < MINIMUM) return []
+
+  // Le niveau est celui du mot ou de la règle : une question peut être d'un autre niveau.
+  const declares = new Set([
+    ...mots.filter((m) => declareAcquis(m.niveau, acquis)).map((m) => cleLire(m.id)),
+    ...grammaire.filter((g) => declareAcquis(g.niveau, acquis)).map((g) => cleGrammaire(g.id)),
+  ])
+  const controles: Question[] = []
+  for (const q of posables.filter((x) => declares.has(x.lien!) && !cartes.has(x.lien!)).sort(parAnciennete)) {
+    if (controles.length >= CONTROLES) break
+    if (controles.some((x) => x.lien === q.lien)) continue
+    controles.push(q)
+  }
+  return [...choisies.slice(0, PAR_BLOC - controles.length), ...controles]
 }
 
 /** Textes ou dialogues du bloc suivant, d'un seul type et avec toutes leurs questions restantes. */

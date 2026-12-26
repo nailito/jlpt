@@ -1,5 +1,6 @@
 import { baseDe, cleGrammaire, cleLire, empreinte, estEcoute, type Carte } from './cartes'
 import { jourDe } from './jours'
+import { declareAcquis } from './niveaux'
 import { choisirQuestions, choisirTextes, cleQuestion, historique, questionsTest } from './questions'
 import type { Epreuve } from './epreuves'
 import type { Entree, Mot, PointGrammaire, Question, TypeBloc } from './types'
@@ -67,7 +68,7 @@ export function cartesDues({ cartes, maintenant, son, mots, grammaire }: Context
 const ordre = (a: Mot, b: Mot) => b.niveau - a.niveau || empreinte(a.id) - empreinte(b.id)
 
 export const motsAApprendre = ({ mots, cartes }: Contexte) => mots.filter((m) => cartes.get(cleLire(m.id))?.etat === 'a_apprendre').sort(ordre)
-export const motsATrier = ({ mots, cartes }: Contexte) => mots.filter((m) => !cartes.has(cleLire(m.id))).sort(ordre)
+export const motsATrier = ({ mots, cartes, acquis }: Contexte) => mots.filter((m) => !declareAcquis(m.niveau, acquis) && !cartes.has(cleLire(m.id))).sort(ordre)
 
 /** Phrases à trou d'un point de grammaire, sans celles signalées. */
 export const phrasesDe = (cle: string, questions: Question[], journal: Entree[]) =>
@@ -75,7 +76,7 @@ export const phrasesDe = (cle: string, questions: Question[], journal: Entree[])
 /** Dans l'ordre du fichier : une fiche peut s'appuyer sur les précédentes. */
 export const grammaireAApprendre = ({ grammaire, cartes, questions, journal }: Contexte) =>
   grammaire.filter((g) => cartes.get(cleGrammaire(g.id))?.etat === 'a_apprendre' && phrasesDe(cleGrammaire(g.id), questions, journal).length > 0)
-export const grammaireATrier = ({ grammaire, cartes }: Contexte) => grammaire.filter((g) => !cartes.has(cleGrammaire(g.id)))
+export const grammaireATrier = ({ grammaire, cartes, acquis }: Contexte) => grammaire.filter((g) => !declareAcquis(g.niveau, acquis) && !cartes.has(cleGrammaire(g.id)))
 
 /** Le bloc suivant, ou null s'il n'y a rien à faire maintenant. */
 export function choisirBloc(c: Contexte): TypeBloc | null {
