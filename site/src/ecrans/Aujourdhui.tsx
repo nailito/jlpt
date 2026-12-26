@@ -37,10 +37,11 @@ function IconeEpreuve({ epreuve }: { epreuve: TypeEpreuve }) {
   )
 }
 
+interface Partie { contexte: Contexte; suivant: TypeBloc | null }
+
 /** Une épreuve de l'examen et ce qui y attend. */
-function Epreuve({ contexte, conseillee }: { contexte: Contexte; conseillee: boolean }) {
+function Epreuve({ contexte, suivant, conseillee, testCommun }: Partie & { conseillee: boolean; testCommun: boolean }) {
   const epreuve = contexte.epreuve!
-  const suivant = choisirBloc(contexte)
   if (!suivant) {
     const prochaine = prochaineDate(contexte)
     return (
@@ -53,12 +54,14 @@ function Epreuve({ contexte, conseillee }: { contexte: Contexte; conseillee: boo
     )
   }
   const dues = cartesDues(contexte).length
+  const bloc = suivant === 'revisions' || testCommun ? '' : NOMS_BLOCS[suivant]
+  const detail = [bloc, dues > 0 && `${dues} à réviser`].filter(Boolean).join(', ')
   return (
     <a data-role={conseillee ? 'action-principale' : 'epreuve'} data-epreuve={epreuve} href={adresseEpreuve(epreuve)}
       onPointerMove={reflet} onPointerDown={reflet}>
       <IconeEpreuve epreuve={epreuve} />
       <strong>{NOMS_EPREUVES[epreuve]}{conseillee && <span className="masque"> (épreuve conseillée)</span>}</strong>
-      <span>{suivant === 'revisions' ? '' : NOMS_BLOCS[suivant]}{suivant !== 'revisions' && dues > 0 && ', '}{dues > 0 && `${dues} à réviser`}</span>
+      {detail && <span>{detail}</span>}
       <Fleche />
     </a>
   )
@@ -70,8 +73,9 @@ export function Aujourdhui() {
   const { maintenant } = contexte
   const [epreuves, conseil] = useMemo(() => {
     const l = EPREUVES.map((e) => contexteEpreuve(e, contexte))
-    return [l, conseiller(contexte, l)] as const
+    return [l.map((c) => ({ contexte: c, suivant: choisirBloc(c) })), conseiller(contexte, l)] as const
   }, [contexte])
+  const testCommun = epreuves.every((e) => e.suivant === 'test')
   const aujourdhui = jourDe(maintenant)
   const date = dateDuJour(aujourdhui)
   const parJour = blocsParJour(journal)
@@ -84,8 +88,8 @@ export function Aujourdhui() {
       <h1 className="masque">Accueil</h1>
       <div className="panneau">
         <section data-role="suivant">
-          <h2 className="masque">Les trois parties du JLPT</h2>
-          {epreuves.map((c) => <Epreuve key={c.epreuve} contexte={c} conseillee={c.epreuve === conseil?.epreuve} />)}
+          {testCommun ? <h2 data-role="test-commun">Test de niveau</h2> : <h2 className="masque">Les trois parties du JLPT</h2>}
+          {epreuves.map((e) => <Epreuve key={e.contexte.epreuve} {...e} conseillee={e.contexte.epreuve === conseil?.epreuve} testCommun={testCommun} />)}
         </section>
 
         <section data-role="objectif">

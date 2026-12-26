@@ -16,7 +16,6 @@ export function Lecons() {
   return (
     <div className="lecons">
       <h1>Leçons</h1>
-      <p>Kanji et vocabulaire, du N5 au N3. Une leçon : 4 kanji environ, à découvrir, à écrire, puis à retenir.</p>
       {prochaine ? (
         <a className="prochaine" href={`#/lecon/${prochaine.id}`}>
           <span>{commencee ? 'À reprendre' : 'Prochaine leçon'} · N{prochaine.niveau}</span>

@@ -33,7 +33,7 @@ export function ResultatTest() {
           })}
         </tbody>
       </table>
-      <p>{faites < total ? `Encore ${pluriel(total - faites, 'question', 'questions')}.` : 'Estimation : peu de questions par case, elle donne une idée et non une note.'}</p>
+      {faites < total && <p>Encore {pluriel(total - faites, 'question', 'questions')}.</p>}
     </section>
   )
 }

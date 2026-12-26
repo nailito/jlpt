@@ -55,24 +55,22 @@ function Presentation({ lecon }: { lecon: TLecon }) {
         ))}
       </ul>
       <h2>S’entraîner librement</h2>
-      <p>Une étape seule, autant de fois que tu veux. Rien n’est enregistré.</p>
+      <p>Sans enregistrement</p>
       <div className="commandes">
         {(['ecrire', 'cartes', 'quiz'] as const).map((e) => <a key={e} className="secondaire" href={`#/lecon/${lecon.id}/${e}`}>{NOMS[e]}</a>)}
       </div>
       {!etat && <button type="button" className="lien" onClick={() => void enregistrer(true)}>Je connais déjà cette leçon</button>}
-      {etat === 'sue' && <button type="button" className="lien" onClick={() => void enregistrer(false)}>Finalement, je veux la faire</button>}
+      {etat === 'sue' && <button type="button" className="lien" onClick={() => void enregistrer(false)}>Réactiver la leçon</button>}
       {erreur && <p role="alert">Le changement n’a pas été enregistré. Réessaie.</p>}
     </div>
   )
 }
 
-function Entete({ lecon, etape, rang }: { lecon: TLecon; etape: Etape; rang?: number }) {
+function Entete({ lecon, etape }: { lecon: TLecon; etape: Etape }) {
   return (
     <header className="entete-lecon">
       <h1>{NOMS[etape]}</h1>
-      {rang !== undefined && <span>Étape {rang + 1} sur {ETAPES.length}</span>}
       <a href={`#/lecon/${lecon.id}`}>Arrêter</a>
-      {rang !== undefined && <progress max={ETAPES.length} value={rang} aria-label="Avancement de la leçon" />}
     </header>
   )
 }
@@ -136,7 +134,6 @@ function Suivre({ lecon, contenu }: { lecon: TLecon; contenu: ContenuLecons }) {
         <h1>Leçon terminée</h1>
         <p className="kanji-appris" lang="ja">{lecon.kanji.map((k) => k.kanji).join(' ')}</p>
         <p>{pluriel(bilan.justes, 'bonne réponse', 'bonnes réponses')} du premier coup sur {bilan.total}.</p>
-        <p>Les mots de cette leçon reviendront demain dans tes révisions de vocabulaire.</p>
         {erreur && <p role="alert">La fin de la leçon n’a pas été enregistrée. <button type="button" className="lien" onClick={() => void finir(bilan.justes, bilan.total)}>Réessayer</button></p>}
         <div className="commandes">
           {prochaine && <a className="secondaire" href={`#/lecon/${prochaine.id}`}>Leçon suivante</a>}
@@ -148,10 +145,10 @@ function Suivre({ lecon, contenu }: { lecon: TLecon; contenu: ContenuLecons }) {
   const etape = ETAPES[rang]
   const noter = (mot: { id: string }, su: boolean, duree: number) =>
     progression.ajouter({ bloc, typeBloc: 'nouveaux', element: cleLire(mot.id), resultat: su ? 'su' : 'rate', duree: Math.min(duree, DUREE_MAX) })
-  const p = { lecon, contenu, suite }
+  const p = { lecon, contenu, suite, position: { rang, total: ETAPES.length, nom: NOMS[etape] } }
   return (
     <div className="lecon" data-lecon="en-cours" key={etape}>
-      <Entete lecon={lecon} etape={etape} rang={rang} />
+      <Entete lecon={lecon} etape={etape} />
       {etape === 'decouvrir' && <Decouvrir {...p} />}
       {etape === 'ecrire' && <Ecrire {...p} />}
       {etape === 'cartes' && <Flashcards {...p} noter={noter} />}

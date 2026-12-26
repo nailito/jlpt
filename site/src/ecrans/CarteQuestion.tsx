@@ -105,7 +105,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
         </section>
       )}
       {corrige && (signalee
-        ? <p role="status">Signalée. Cette question ne sera plus posée.</p>
+        ? <p role="status">Signalée ✓ Elle ne sera plus posée.</p>
         : <button type="button" data-role="signaler" onClick={() => void signaler().then(() => setSignalee(true))}>Question douteuse ?</button>)}
     </>
   )

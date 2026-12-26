@@ -53,7 +53,7 @@ export function CarteGrammaire({ element, point, repondre, signaler }: Propriete
         {element.genre === 'question' && revele && NOTES.map(([r, texte]) => <button key={r} type="button" data-note={r} onClick={() => repondre(r)}>{texte}</button>)}
       </div>
       {revele && (signalee
-        ? <p role="status">Signalé. Le point apparaît dans Erreurs.</p>
+        ? <p role="status">Signalé ✓</p>
         : <button type="button" data-role="signaler" onClick={() => void signaler().then(() => setSignalee(true))}>Signaler une erreur</button>)}
     </>
   )

@@ -161,7 +161,7 @@ function UnBloc({ encore }: { encore: () => void }) {
   const tri = { ranger, continuer: () => void repondre(null), signaler }
   return (
     <>
-      <AideExercice element={e} type={plan.type} question={question} />
+      <AideExercice key={position} element={e} type={plan.type} question={question} />
       <article data-role="carte" data-genre={e.genre} data-type={plan.type}>
         <header>
           <h1>{NOMS_BLOCS[plan.type]}</h1>
@@ -215,7 +215,7 @@ function Carte({ element, mot, voix, repondre, signaler }: ProprietesCarte) {
         {element.genre === 'question' && revele && NOTES.map(([r, texte]) => <button key={r} type="button" data-note={r} onClick={() => repondre(r)}>{texte}</button>)}
       </div>
       {revele && (signalee
-        ? <p role="status">Signalé. Le mot apparaît dans Progrès.</p>
+        ? <p role="status">Signalé ✓</p>
         : <button type="button" data-role="signaler" onClick={() => void signaler().then(() => setSignalee(true))}>Signaler une erreur</button>)}
     </>
   )

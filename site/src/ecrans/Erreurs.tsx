@@ -1,6 +1,7 @@
 import { cleGrammaire } from '../logique/cartes'
 import { CAUSES, erreurs, historique, SERIE, type Cause } from '../logique/questions'
 import { pluriel, useApplication, useMaintenant, useProgression } from './contexte'
+import { Info } from './Info'
 import { Japonais, Phrase, Texte, TexteALire } from './Texte'
 
 export const NOMS_CAUSES: Record<Cause, string> = { mot: 'Mots', kanji: 'Kanji', grammaire: 'Grammaire', comprehension: 'Compréhension', ecoute: 'Écoute' }
@@ -17,8 +18,16 @@ export function Erreurs() {
 
   return (
     <>
-      <h1>Erreurs</h1>
-      <p>{liste.length ? 'Une faute quitte la liste après deux réussites, à des jours différents.' : 'Aucune faute à revoir.'}</p>
+      {liste.length ? (
+        <Info principal titre="Erreurs" libelle="Explication : quand une faute quitte la liste">
+          Une faute quitte la liste après deux réussites, à des jours différents.
+        </Info>
+      ) : (
+        <>
+          <h1>Erreurs</h1>
+          <p>Aucune faute à revoir.</p>
+        </>
+      )}
       {CAUSES.map((cause) => {
         const l = liste.filter((e) => e.cause === cause)
         if (!l.length) return null
@@ -27,7 +36,7 @@ export function Erreurs() {
           <section key={cause} data-role="erreurs" data-cause={cause}>
             <h2>{NOMS_CAUSES[cause]} ({l.length})</h2>
             {restantes > 0 ? <a data-role="relancer" href={`#/bloc/${cause}`}>Refaire {pluriel(Math.min(restantes, SERIE[cause]), 'question', 'questions')}</a>
-              : <p>Déjà refaites aujourd’hui. La suite un autre jour.</p>}
+              : <p>Terminé aujourd’hui ✓</p>}
             <ul>
               {l.map(({ question: q, reussites }) => (
                 <li key={q.id}>
@@ -46,7 +55,7 @@ export function Erreurs() {
       })}
       {questionsSignalees.length + pointsSignales.length > 0 && (
         <section data-role="signales">
-          <h2>Signalés, à vérifier</h2>
+          <h2>Signalements</h2>
           <ul>
             {pointsSignales.map((g) => <li key={g.id}><span lang="ja">{g.titre}</span> {g.sens}</li>)}
             {questionsSignalees.map((q) => <li key={q.id}><Phrase>{q.phrase}</Phrase></li>)}

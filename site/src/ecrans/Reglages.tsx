@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { client } from '../donnees/supabase'
 import { adresseDe, pseudoDe } from '../logique/compte'
 import { jourDe } from '../logique/jours'
@@ -89,8 +89,8 @@ function Compte() {
       )}
       {message && <p role="status">{message}</p>}
       {synchro.etat === 'autre_compte' && <p role="alert">Cet appareil contient la progression d’un autre compte. Rien n’a été envoyé. Exporte-la si besoin, puis efface cet appareil.</p>}
-      {synchro.etat === 'erreur' && <p>Détail : {synchro.message}</p>}
       <EtatCompte detail />
+      {synchro.etat === 'erreur' && <p>Détail : {synchro.message}</p>}
     </section>
   )
 }
@@ -103,7 +103,7 @@ function Recommencer() {
   const recommencer = async () => {
     try {
       await progression.remettreAZero()
-      setMessage('C’est fait, tu repars de zéro.')
+      setMessage('Progression réinitialisée ✓')
       void synchroniserMaintenant()
     } catch { setMessage('La remise à zéro n’a pas marché. Réessaie.') }
     setConfirmer(false)
@@ -111,11 +111,10 @@ function Recommencer() {
   return (
     <section data-role="recommencer">
       <h2>Recommencer à zéro</h2>
-      <p>Pour oublier toutes tes réponses et refaire le test de départ. Tes réglages sont gardés.</p>
       {!confirmer && <button type="button" data-role="effacer" disabled={!journal.length} onClick={() => { setMessage(''); setConfirmer(true) }}>Remettre mes réponses à zéro</button>}
       {confirmer && (
         <div role="alertdialog" aria-label="Recommencer à zéro">
-          <p>{pluriel(journal.length, 'réponse ne comptera plus', 'réponses ne compteront plus')}. {synchro.etat === 'deconnecte' || synchro.etat === 'non_configure' ? 'Tu n’es pas connecté : tes autres appareils suivront quand tu te connecteras ici.' : 'Tes autres appareils suivront à leur prochaine synchronisation.'} Tu ne pourras pas revenir en arrière, même avec un fichier exporté.</p>
+          <p>{pluriel(journal.length, 'réponse ne comptera plus', 'réponses ne compteront plus')}. Tu referas le test de départ. Tes réglages sont gardés. {synchro.etat === 'deconnecte' || synchro.etat === 'non_configure' ? 'Tu n’es pas connecté : tes autres appareils suivront quand tu te connecteras ici.' : 'Tes autres appareils suivront à leur prochaine synchronisation.'} Tu ne pourras pas revenir en arrière, même avec un fichier exporté.</p>
           <button type="button" onClick={() => void recommencer()}>Tout remettre à zéro</button>{' '}
           <button type="button" onClick={() => setConfirmer(false)}>Annuler</button>
         </div>
@@ -130,6 +129,7 @@ function Sauvegarde() {
   const { journal, aEnvoyer } = useProgression()
   const [message, setMessage] = useState('')
   const [confirmer, setConfirmer] = useState(false)
+  const choix = useRef<HTMLInputElement>(null)
 
   const exporter = () => {
     const url = URL.createObjectURL(new Blob([progression.exporter()], { type: 'application/json' }))
@@ -150,8 +150,11 @@ function Sauvegarde() {
     <section data-role="sauvegarde">
       <h2>Sauvegarde</h2>
       <p>{pluriel(journal.length, 'réponse', 'réponses')} sur cet appareil.</p>
-      <p><button type="button" onClick={exporter}>Exporter dans un fichier</button></p>
-      <p><label>Importer un fichier <input type="file" accept="application/json,.json" onChange={(e) => { void importer(e.target.files?.[0]); e.target.value = '' }} /></label></p>
+      <p>
+        <button type="button" onClick={exporter}>Exporter</button>{' '}
+        <button type="button" onClick={() => choix.current?.click()}>Importer</button>
+        <input ref={choix} type="file" hidden accept="application/json,.json" onChange={(e) => { void importer(e.target.files?.[0]); e.target.value = '' }} />
+      </p>
       {!confirmer && <button type="button" data-role="effacer" onClick={() => setConfirmer(true)}>Effacer cet appareil</button>}
       {confirmer && (
         <div role="alertdialog" aria-label="Effacer cet appareil">
@@ -169,16 +172,18 @@ function Credits() {
   const l = (url: string, t: string) => <a href={url} target="_blank" rel="noreferrer">{t}</a>
   return (
     <section data-role="credits">
-      <h2>Crédits</h2>
-      <ul>
-        <li>Sens des mots et des kanji : {l('https://www.edrdg.org/', 'JMdict et KANJIDIC2, EDRDG')}, {l('https://creativecommons.org/licenses/by-sa/4.0/deed.fr', 'CC BY-SA 4.0')}, via {l('https://github.com/scriptin/jmdict-simplified', 'jmdict-simplified')}. Sens raccourcis, et une partie réécrite pour ce site.</li>
-        <li>Listes de mots : {l('https://github.com/jamsinclair/open-anki-jlpt-decks', 'open-anki-jlpt-decks')}, MIT. Ces listes ne sont pas officielles.</li>
-        <li>Niveaux des kanji : {l('https://github.com/davidluzgouveia/kanji-data', 'kanji-data')}, MIT.</li>
-        <li>Tracé des kanji : {l('https://kanjivg.tagaini.net/', 'KanjiVG, Ulrich Apel')}, {l('https://creativecommons.org/licenses/by-sa/3.0/deed.fr', 'CC BY-SA 3.0')}. Seuls les traits des kanji du site sont repris.</li>
-        <li>Phrases : {l('https://tatoeba.org/', 'Tatoeba')}, {l('https://creativecommons.org/licenses/by/2.0/fr/', 'CC BY 2.0 FR')}. Le lien de chaque phrase mène à son auteur.</li>
-        <li>Voix des dialogues : {l('https://voicevox.hiroshiba.jp/nemo/', 'VOICEVOX Nemo')}.</li>
-        <li>Fiches de grammaire et questions : écrites pour ce site avec une IA, sans relecture par une personne japonaise.</li>
-      </ul>
+      <details>
+        <summary>Crédits</summary>
+        <ul>
+          <li>Sens des mots et des kanji : {l('https://www.edrdg.org/', 'JMdict et KANJIDIC2, EDRDG')}, {l('https://creativecommons.org/licenses/by-sa/4.0/deed.fr', 'CC BY-SA 4.0')}, via {l('https://github.com/scriptin/jmdict-simplified', 'jmdict-simplified')}. Sens raccourcis, et une partie réécrite pour ce site.</li>
+          <li>Listes de mots : {l('https://github.com/jamsinclair/open-anki-jlpt-decks', 'open-anki-jlpt-decks')}, MIT. Ces listes ne sont pas officielles.</li>
+          <li>Niveaux des kanji : {l('https://github.com/davidluzgouveia/kanji-data', 'kanji-data')}, MIT.</li>
+          <li>Tracé des kanji : {l('https://kanjivg.tagaini.net/', 'KanjiVG, Ulrich Apel')}, {l('https://creativecommons.org/licenses/by-sa/3.0/deed.fr', 'CC BY-SA 3.0')}. Seuls les traits des kanji du site sont repris.</li>
+          <li>Phrases : {l('https://tatoeba.org/', 'Tatoeba')}, {l('https://creativecommons.org/licenses/by/2.0/fr/', 'CC BY 2.0 FR')}. Le lien de chaque phrase mène à son auteur.</li>
+          <li>Voix des dialogues : {l('https://voicevox.hiroshiba.jp/nemo/', 'VOICEVOX Nemo')}.</li>
+          <li>Fiches de grammaire et questions : écrites pour ce site avec une IA, sans relecture par une personne japonaise.</li>
+        </ul>
+      </details>
     </section>
   )
 }

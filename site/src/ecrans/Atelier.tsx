@@ -4,7 +4,7 @@ import { COTE, juger, pointsDe, type Point, type Verdict } from '../logique/trac
 const MESSAGES: Record<Exclude<Verdict, 'juste'>, string> = {
   sens: 'Dans l’autre sens.',
   ordre: 'Ce trait vient plus tard.',
-  forme: 'Pas tout à fait. Regarde la forme et la place du trait.',
+  forme: 'Vérifie le tracé',
 }
 /** Ratés sur un même trait avant de le montrer. */
 const ESSAIS_AVANT_AIDE = 2

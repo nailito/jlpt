@@ -1,6 +1,7 @@
 import { cleLire, estAcquise, motDe } from '../logique/cartes'
-import { pluriel, useApplication, useProgression } from './contexte'
+import { useApplication, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
+import { Info } from './Info'
 import { Situation } from './Situation'
 
 export function Progres() {
@@ -18,7 +19,9 @@ export function Progres() {
     <>
       <h1>Progrès</h1>
       <Situation />
-      <h2>Vocabulaire</h2>
+      <Info titre="Vocabulaire" libelle="Explication : mots acquis et kanji vus">
+        Un mot est acquis quand il a été vérifié ou que sa prochaine révision est prévue dans 21 jours ou plus. Les kanji vus sont ceux des mots acquis.
+      </Info>
       <table data-role="niveaux">
         <thead><tr><th scope="col">Niveau</th><th scope="col">Mots acquis</th><th scope="col">Mots rencontrés</th><th scope="col">Kanji vus</th></tr></thead>
         <tbody>
@@ -36,13 +39,8 @@ export function Progres() {
           })}
         </tbody>
       </table>
-      <p>Un mot est acquis quand il a été vérifié ou que sa prochaine révision est prévue dans 21 jours ou plus. Les kanji vus sont ceux des mots acquis.</p>
-      <p data-role="memoire">
-        {controles < 20
-          ? `Mémoire réelle : encore ${pluriel(20 - controles, 'révision espacée', 'révisions espacées')} avant d’afficher un taux.`
-          : `Mémoire réelle : ${Math.round((100 * reussis) / controles)} % de réussite sur ${controles} révisions espacées. Visé : 90 %.`}
-      </p>
-      {([['Mots difficiles, ratés 6 fois ou plus', difficiles, 'difficiles'], ['Mots signalés, à vérifier', signales, 'signales']] as const).map(([titre, l, role]) => l.length > 0 && (
+      {controles >= 20 && <p data-role="memoire">Mémoire réelle : {Math.round((100 * reussis) / controles)} % de réussite sur {controles} révisions espacées. Visé : 90 %.</p>}
+      {([['Mots difficiles', difficiles, 'difficiles'], ['Mots signalés', signales, 'signales']] as const).map(([titre, l, role]) => l.length > 0 && (
         <section key={role} data-role={role}>
           <h2>{titre}</h2>
           <ul>{l.map((m) => <li key={m.id}><span lang="ja">{m.ecriture}（{m.lecture}）</span> {m.sens.join(', ')}</li>)}</ul>
