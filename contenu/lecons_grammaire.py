@@ -1,7 +1,7 @@
 """Prépare les leçons de grammaire, après questions.py.
 
 Usage : python3 -I contenu/lecons_grammaire.py
-Entrées : lecons-grammaire-n5.txt et n4, grammaire.json et mots.json déjà préparés
+Entrées : lecons-grammaire-n5.txt, n4 et n3, grammaire.json et mots.json déjà préparés
 Sortie : site/public/contenu/lecons-grammaire.json
 
 Une leçon : « # numéro | titre | situation », le dialogue « F: 文 = traduction », une question « ? demande | bon | faux | faux »,
@@ -91,7 +91,7 @@ def main():
             par_forme.setdefault(f, []).append(m["id"])
     lecons, regles = [], {}
     try:
-        for n in (5, 4):
+        for n in (5, 4, 3):
             l, r = lire(ICI / f"lecons-grammaire-n{n}.txt", n, par_forme)
             lecons += l
             regles |= r

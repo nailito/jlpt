@@ -15,8 +15,8 @@ let rejouer: Rejouer
 beforeAll(async () => { rejouer = await creerCalcul() })
 
 describe('leçons de grammaire', () => {
-  it('chaque règle du N5 et du N4 a une leçon et une seule', () => {
-    expect(lecons.flatMap((l) => l.regles).sort()).toEqual(points.filter((p) => p.niveau > 3).map((p) => p.id).sort())
+  it('chaque règle a une leçon et une seule', () => {
+    expect(lecons.flatMap((l) => l.regles).sort()).toEqual(points.map((p) => p.id).sort())
   })
   it('chaque sorte avance de son côté, même quand l’autre a servi en dernier', () => {
     const journal = [finie('n5-2', T0), finie('g5-3', T0 + 1), finie('n5-3', T0 + 2)]

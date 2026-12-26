@@ -2,7 +2,7 @@
 
 Entraînement au JLPT pour un petit groupe d'amis, du N5 au N3. Créer un compte demande le code du groupe.
 
-**État au 26 décembre 2026 :** étapes 1 à 4 faites, site en ligne : https://nailito.github.io/jlpt/. Leçons de kanji et de vocabulaire, leçons de grammaire du N5 et du N4 faites. Restent celles du N3 et l'examen blanc.
+**État au 26 décembre 2026 :** étapes 1 à 4 faites, site en ligne : https://nailito.github.io/jlpt/. Leçons de kanji et de vocabulaire faites. Leçons de grammaire faites. Reste l'examen blanc.
 
 ## Lancer le site
 
@@ -39,7 +39,7 @@ Dans le test et à l'entraînement, sauf à l'écoute, les kanji sont aidés com
 
 Les leçons viennent de `contenu/lecons-kanji.txt`. Leur numéro (`n5-1`) suit leur place dans le fichier et sert à retenir celles qui sont faites : ajouter une leçon seulement à la fin de son niveau, ne pas changer l'ordre.
 
-Les leçons de grammaire sont dans `contenu/lecons-grammaire-n5.txt` et `n4.txt`. Leur numéro (`g5-1`) est écrit au début de chaque leçon : ne jamais le changer, mais on peut insérer une leçon où on veut, avec le numéro libre suivant. Chaque règle du niveau y a sa leçon, une seule. Le format est décrit au début de `contenu/lecons_grammaire.py`. Après un changement de dialogue, relancer `contenu/audio.py`.
+Les leçons de grammaire sont dans `contenu/lecons-grammaire-n5.txt`, `n4.txt` et `n3.txt`. Leur numéro (`g5-1`) est écrit au début de chaque leçon : ne jamais le changer, mais on peut insérer une leçon où on veut, avec le numéro libre suivant. Chaque règle du niveau y a sa leçon, une seule. Le format est décrit au début de `contenu/lecons_grammaire.py`. Après un changement de dialogue, relancer `contenu/audio.py`.
 
 ## Fichiers
 

@@ -120,11 +120,11 @@ for l in lecons:
         if not f["sens"] or not (f["on"] or f["kun"]): erreurs.append(f"leçon {l['id']} : {k} incomplet")
         if any(m not in vus or k not in m for m in f["mots"]): erreurs.append(f"leçon {l['id']} : mot inconnu pour {k}")
         if not traits.get(k) or len(traits[k]) != kanji.get(k, {}).get("traits", len(traits.get(k, []))): erreurs.append(f"leçon {l['id']} : tracé de {k} absent ou faux")
-# Leçons de grammaire : chaque règle N5 et N4 une seule fois, avec toute son explication et ses exercices.
+# Leçons de grammaire : chaque règle une seule fois, avec toute son explication et ses exercices.
 g = json.loads((D / "lecons-grammaire.json").read_text(encoding="utf-8"))
 niveaux = {x["id"]: x["niveau"] for x in grammaire}
 vues = collections.Counter(r for l in g["lecons"] for r in l["regles"])
-erreurs += [f"leçons de grammaire : {r} {vues[r]} fois" for r, n in niveaux.items() if n > 3 and vues[r] != 1]
+erreurs += [f"leçons de grammaire : {r} {vues[r]} fois" for r in niveaux if vues[r] != 1]
 erreurs += [f"leçon {q['audio']} : audio absent ou à refaire" for q in dialogues() if q["audio"].startswith("lecon-") and not ((D / "audio" / f"{q['audio']}.mp3").is_file() and sons.get(q["audio"]) == empreinte(q))]
 for l in g["lecons"]:
     i, textes = f"leçon {l['id']}", [x["jp"] for x in l["dialogue"]]
