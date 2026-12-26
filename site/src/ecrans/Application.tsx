@@ -10,6 +10,7 @@ import { Blocage } from './Blocage'
 import { Connexion } from './Connexion'
 import { ContexteApplication, useChargerVoix, type EtatSynchro } from './contexte'
 import { Erreurs } from './Erreurs'
+import { Examen } from './Examen'
 import { Lecon } from './Lecon'
 import { Lecons } from './Lecons'
 import { Onboarding } from './Onboarding'
@@ -18,11 +19,11 @@ import { Reglages } from './Reglages'
 import { oublierReprises } from './useLecons'
 
 const distant = client && creerDistant(client)
-const PAGES = ['aujourdhui', 'progres', 'reglages', 'bloc', 'erreurs', 'lecons', 'lecon'] as const
+const PAGES = ['aujourdhui', 'progres', 'reglages', 'bloc', 'erreurs', 'lecons', 'lecon', 'examen'] as const
 type Page = (typeof PAGES)[number]
 const ONGLETS: Page[] = ['aujourdhui', 'lecons', 'progres', 'reglages']
 /** Les pages ouvertes depuis une rubrique gardent son onglet allumé. */
-const RUBRIQUES: Partial<Record<Page, Page>> = { lecon: 'lecons', erreurs: 'progres' }
+const RUBRIQUES: Partial<Record<Page, Page>> = { lecon: 'lecons', erreurs: 'progres', examen: 'aujourdhui' }
 const pageActuelle = (): Page => PAGES.find((p) => location.hash.split('/')[1] === p) ?? 'aujourdhui'
 
 interface Proprietes {
@@ -188,6 +189,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
         {page === 'erreurs' && <Erreurs />}
         {page === 'lecons' && <Lecons />}
         {page === 'lecon' && <Lecon />}
+        {page === 'examen' && <Examen />}
       </main>}
     </ContexteApplication.Provider>
   )

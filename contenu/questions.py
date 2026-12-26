@@ -1,7 +1,7 @@
 """Prépare la grammaire et les questions pour le site, après preparer.py.
 
 Usage : python3 -I contenu/questions.py [--rapport]
-Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, mots.json, kanji.json, sources/
+Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, examen-n5.txt à n3, examen-lecture-n4.txt et n3, mots.json, kanji.json, sources/
 Sorties : site/public/contenu/grammaire.json, questions.json
 """
 import collections, itertools, json, re, sys, zlib
@@ -130,7 +130,7 @@ def lire_grammaire(chemin):
 
 # --- Questions et test écrits à la main ---
 
-def lire_questions(chemin, mots, test=False):
+def lire_questions(chemin, mots, test=False, examen=False):
     par_forme = {}
     for m in mots:
         for f in (m["lecture"], m["ecriture"]):
@@ -146,6 +146,8 @@ def lire_questions(chemin, mots, test=False):
             q["lien"] = lien[0] if lien[0].startswith("gram:") else f"mot:{lien[0]}"
         if test:
             q["test"] = True
+        if examen:
+            q["examen"] = True
         bon, faux, raisons, script = None, [], [], []
         for l in lignes[1:]:
             tete, _, reste = l.partition(" ")
@@ -246,7 +248,7 @@ def melange(ident, nombre=3):
     return ordres[zlib.crc32(ident.encode()) % 6]
 
 
-def lire_lecture(chemin, niveau):
+def lire_lecture(chemin, niveau, examen=False):
     """Un texte, puis ses questions. Dans un texte à trous, la question « ? 2 | gram:… » porte sur 〔2〕."""
     res = []
     for bloc in re.split(r"\n(?=# )", "\n" + chemin.read_text(encoding="utf-8"))[1:]:
@@ -268,6 +270,8 @@ def lire_lecture(chemin, niveau):
                     q["raisons"].append(r[0].upper() + r[1:])
                 elif signe == "=": q["explication"] = reste
                 elif l.strip(): raise Erreur(f"{ident} : ligne inconnue : {l}")
+            if examen:
+                q["examen"] = True
             questions.append(q)
         if type_ == "texte_trous":
             bons = {}
@@ -596,6 +600,9 @@ def assembler():
     questions += lire_questions(ICI / "test.txt", mots, test=True)
     for n in (5, 4, 3):
         questions += lire_questions(ICI / f"test-n{n}.txt", mots, test=True)
+    questions += lire_questions(ICI / "examen-n5.txt", mots, examen=True)
+    for n in (4, 3):
+        questions += lire_questions(ICI / f"examen-n{n}.txt", mots, examen=True) + lire_lecture(ICI / f"examen-lecture-n{n}.txt", n, examen=True)
     # Écoute : seuls les choix écrits ont une aide. Au N3, un mot dont tous les kanji sont dans le site n'en a pas besoin.
     regles_n3 = list(regles_lectures([l for l in LECTURES_N3 + LECTURES if any(k not in fiches for k in KANJI.findall(l))]))
     for q in questions:

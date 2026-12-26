@@ -101,6 +101,7 @@ export function Aujourdhui() {
             </a>
           )}
           {epreuves.map((e) => <Epreuve key={e.contexte.epreuve} {...e} conseillee={!resteTest && e.contexte.epreuve === conseil?.epreuve} testCommun={testCommun} />)}
+          <a data-role="examen" href="#/examen">Examen blanc <Fleche /></a>
         </section>
 
         <section data-role="objectif">

@@ -6,7 +6,7 @@ import { Dialogue } from './Dialogue'
 import { Retracer } from './Retracer'
 import { Japonais, Phrase, Texte, TexteALire } from './Texte'
 
-const CONSIGNES: Record<TypeQuestion, string> = {
+export const CONSIGNES: Record<TypeQuestion, string> = {
   lecture_kanji: 'Comment se lit le mot marqué ?',
   orthographe: 'Comment s’écrit le mot marqué ?',
   contexte: 'Quel mot complète la phrase ?',

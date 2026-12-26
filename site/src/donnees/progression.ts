@@ -1,13 +1,16 @@
 import { baseDe, carteEcouteInitiale, cleEcoute, estGrammaire, motDe, type Carte, type Rejouer } from '../logique/cartes'
 import { lireEntree, lireReglages, reunirReglages } from '../logique/entree'
+import type { ExamenEnCours } from '../logique/examen'
 import { estLecon } from '../logique/lecons'
-import { estQuestion } from '../logique/questions'
+import { estExamen, estQuestion } from '../logique/questions'
 import { REGLAGES_DEPART, type Entree, type Reglages } from '../logique/types'
 import type { Base } from './base'
 
 const FORMAT = 'jlpt-progression'
 
 const compte = (e: Entree, r: Reglages) => !r.repartirDe || e.date > r.repartirDe
+
+type Reponse = Omit<Entree, 'id' | 'appareil' | 'date'>
 
 export interface Etat {
   journal: Entree[]
@@ -79,8 +82,8 @@ export class Progression {
     if (!neuves.length) return
     const touches = new Set<string>()
     for (const e of neuves) {
-      // Une question ou une leçon n'a pas de carte : ses résultats se lisent dans le journal.
-      if (!e.element || estQuestion(e.element) || estLecon(e.element)) continue
+      // Une question, une leçon ou un examen n'a pas de carte : ses résultats se lisent dans le journal.
+      if (!e.element || estQuestion(e.element) || estLecon(e.element) || estExamen(e.element)) continue
       const l = this.parElement.get(e.element)
       if (l) l.push(e)
       else this.parElement.set(e.element, [e])
@@ -100,15 +103,46 @@ export class Progression {
   }
 
   /** Enregistre une réponse et ses effets. Ils sont sur l'appareil quand la promesse se termine. */
-  async ajouter(...reponses: Omit<Entree, 'id' | 'appareil' | 'date'>[]): Promise<void> {
+  async ajouter(...reponses: Reponse[]): Promise<void> {
+    await this.inscrire(reponses, async () => true)
+  }
+
+  /** Examen blanc commencé sur cet appareil, ou null. Une remise à zéro du compte l'annule. */
+  async lireExamen(): Promise<ExamenEnCours | null> {
+    const x = await this.base.lireMeta<ExamenEnCours>('examen')
+    return x && x.graine === this.etat.reglages.repartirDe ? x : null
+  }
+
+  async ecrireExamen(x: ExamenEnCours | null): Promise<void> {
+    if (x) await this.base.ecrireMeta('examen', x)
+    else await this.base.meta.delete('examen')
+  }
+
+  /** Enregistre une copie et la suite de l'examen ensemble. Faux si un autre onglet l'a déjà rendue. */
+  async rendreCopie(copie: Reponse[], suite: ExamenEnCours): Promise<boolean> {
+    return this.inscrire(copie, async () => {
+      const la = await this.base.lireMeta<ExamenEnCours>('examen')
+      if (la?.id !== suite.id || la.rendues.length >= suite.rendues.length) return false
+      await this.base.ecrireMeta('examen', suite)
+      return true
+    })
+  }
+
+  private async inscrire(reponses: Reponse[], permis: () => Promise<boolean>): Promise<boolean> {
     // Une horloge en retard sur celle de la remise à zéro ne doit pas faire ignorer une nouvelle réponse.
     const date = new Date(Math.max(Date.now(), Date.parse(this.etat.reglages.repartirDe ?? '1970-01-01') + 1)).toISOString()
     const entrees = reponses.map((e) => lireEntree({ ...e, id: crypto.randomUUID(), appareil: this.appareil, date, duree: Math.round(e.duree) }))
     if (entrees.some((e) => e === null)) throw new Error('Réponse invalide')
     // Tout ou rien : une faute et la carte qu'elle marque ne peuvent pas être séparées.
-    await this.base.transaction('rw', this.base.journal, () => this.base.journal.bulkAdd((entrees as Entree[]).map((e) => ({ ...e, envoye: 0 as const }))))
+    const fait = await this.base.transaction('rw', this.base.journal, this.base.meta, async () => {
+      if (!await permis()) return false
+      await this.base.journal.bulkAdd((entrees as Entree[]).map((e) => ({ ...e, envoye: 0 as const })))
+      return true
+    })
+    if (!fait) return false
     this.integrer(entrees as Entree[])
     this.publier({ aEnvoyer: this.etat.aEnvoyer + entrees.length })
+    return true
   }
 
   /** Réunit des entrées venues d'ailleurs, sans jamais remplacer celles qui existent. */
@@ -185,7 +219,7 @@ export class Progression {
       if (siEnvoye && await this.base.journal.where('envoye').equals(0).count()) return false
       await this.base.journal.clear()
       await this.base.ecrireMeta('appareil', appareil)
-      await this.base.meta.where('cle').anyOf('reglages', 'proprietaire', 'autreCompte', 'curseur', 'versionJournal').delete()
+      await this.base.meta.where('cle').anyOf('reglages', 'examen', 'proprietaire', 'autreCompte', 'curseur', 'versionJournal').delete()
       return true
     })
     if (fait) this.oublier(appareil)

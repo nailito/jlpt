@@ -1,0 +1,461 @@
+Examen blanc N4 : questions jamais posées à l'entraînement. Même format que questions.txt et ecoute-n4.txt.
+
+# e4-nedan | contexte | 4 | 値段|ねだん
+? このかばんは、（　）が高くて買えません。
++ ねだん
+- おつり
+- おみやげ
+- レジ
+= Ce sac est trop cher, je ne peux pas l'acheter.
+
+# e4-dondon | contexte | 4 | どんどん|どんどん
+? 雪がふって、道が（　）白くなっていきます。
++ どんどん
+- とうとう
+- しっかり
+- はっきり
+= Il neige, et la route devient de plus en plus blanche.
+
+# e4-soudan | contexte | 4 | 相談|そうだん
+? 進む大学が決められないので、先生に（　）しました。
++ 相談
+- 紹介
+- 招待
+- 放送
+= Comme je n'arrivais pas à choisir mon université, j'ai demandé conseil à mon professeur.
+
+# e4-yureru | contexte | 4 | 揺れる|ゆれる
+? 昨日の夜、地震で家が（　）。
++ ゆれました
+- おれました = 折れる : se casser net, pour une branche ou un crayon
+- ぬれました = 濡れる : se mouiller
+- ふえました = 増える : augmenter
+= La nuit dernière, la maison a tremblé à cause d'un séisme.
+
+# e4-hikidashi | contexte | 4 | 引き出し|ひきだし
+? はさみは、つくえの（　）に入っています。
++ 引き出し
+- 屋上
+- カーテン
+- 受付
+= Les ciseaux sont dans le tiroir du bureau.
+
+# e4-nemui | contexte | 4 | 眠い|ねむい
+? 昨日、三時間しか寝ていないので、とても（　）です。
++ ねむい
+- こわい
+- うれしい
+- にがい
+= Je n'ai dormi que trois heures cette nuit, j'ai très sommeil.
+
+# e4-shiraberu | contexte | 4 | 調べる|しらべる
+? 分からないことばは、辞書で（　）ください。
++ しらべて
+- くらべて = 比べる : comparer
+- えらんで = 選ぶ : choisir
+- つたえて = 伝える : transmettre
+= Cherchez dans le dictionnaire les mots que vous ne connaissez pas.
+
+# e4-setsumei | contexte | 4 | 説明|せつめい
+? 店の人が、このカメラの使い方を（　）してくれました。
++ 説明
+- 出席
+- 返事
+- 生産
+= Le vendeur m'a expliqué comment utiliser cet appareil photo.
+
+# e4-p-saisho | paraphrase | 4 | 最初|さいしょ
+? 【さいしょに名前を書いてください。】
++ はじめに名前を書いてください。
+- おわりに名前を書いてください。 = « à la fin », le contraire
+- 大きく名前を書いてください。 = « en grand »
+- もう一度名前を書いてください。 = « encore une fois »
+= 最初（さいしょ）に : d'abord. Écrivez d'abord votre nom.
+
+# e4-p-bikkuri | paraphrase | 4 | びっくりする|びっくりする
+? 【そのニュースを聞いて、びっくりしました。】
++ そのニュースを聞いて、おどろきました。
+- そのニュースを聞いて、安心しました。 = « j'ai été soulagé »
+- そのニュースを聞いて、わらいました。 = « j'ai ri »
+- そのニュースを聞いて、なきました。 = « j'ai pleuré »
+= びっくりする et 驚く（おどろく） : être surpris. La nouvelle m'a surpris.
+
+# e4-p-kayou | paraphrase | 4 | 通う|かよう
+? 【妹はピアノの教室にかよっています。】
++ 妹はピアノの教室にいつも行っています。
+- 妹はピアノの教室で教えています。 = « Elle y enseigne. »
+- 妹はピアノの教室をさがしています。 = « Elle en cherche un. »
+- 妹はピアノの教室をやめました。 = « Elle a arrêté. »
+= 通う（かよう） : aller régulièrement quelque part. Ma petite sœur suit des cours de piano.
+
+# e4-p-hotondo | paraphrase | 4 | ほとんど|ほとんど
+? 【しごとは、ほとんどおわりました。】
++ しごとは、あと少しでおわります。
+- しごとは、まだ少しもしていません。 = « Je n'ai encore rien fait. »
+- しごとは、もう全部おわりました。 = 全部 : « tout », sans rien qui reste
+- しごとは、おそくまでかかりました。 = « Cela m'a pris jusque tard. »
+= ほとんど : presque entièrement. Le travail est presque fini.
+
+# e4-u-wakasu | usage | 4 | 沸かす|わかす
+? 【わかす】
++ おちゃを飲みたいので、おゆをわかしてください。
+- さむいので、へやをわかしましょう。 = Il faut あたためましょう, « chauffer la pièce »
+- フライパンで、にくをわかしました。 = Il faut やきました, « j'ai fait griller »
+- 天気がいいので、せんたくものをわかします。 = Il faut かわかします, « faire sécher »
+= 沸かす（わかす） : faire bouillir. Je voudrais du thé, fais chauffer de l'eau.
+
+# e4-u-enryo | usage | 4 | 遠慮|えんりょ
+? 【えんりょ】
++ たくさんありますから、えんりょしないで食べてください。
+- あぶないですから、えんりょしてうんてんしてください。 = Il faut 注意して, « prudemment »
+- 明日のテストをえんりょしているので、ねむれません。 = Il faut 心配して, « s'inquiéter »
+- 会社に行けない日は、電話でえんりょしてください。 = Il faut れんらくして, « prévenir »
+= 遠慮（えんりょ）する : se gêner, se retenir. Il y en a beaucoup, servez-vous sans gêne.
+
+# e4-u-yogoreru | usage | 4 | 汚れる|よごれる
+? 【よごれる】
++ 雨の中を歩いたので、くつがよごれてしまいました。
+- 長い間つかったので、時計がよごれてうごきません。 = Il faut こわれて, « en panne »
+- 台風で、大きな木がよごれました。 = Il faut たおれました, « est tombé »
+- 高いねつが出て、体がよごれています。 = Il faut つかれて, « fatigué »
+= 汚れる（よごれる） : se salir. J'ai marché sous la pluie et mes chaussures sont sales.
+
+# e4-u-okosu | usage | 4 | 起こす|おこす
+? 【おこす】
++ 明日の朝、六時におこしてください。
+- 本をよむので、電気をおこしてください。 = Il faut つけて, « allumez »
+- つぎの駅で、にもつをおこします。 = Il faut おろします, « descendre »
+- まどをおこして、へやをすずしくしましょう。 = Il faut あけて, « ouvrir »
+= 起こす（おこす） : réveiller quelqu'un. Réveillez-moi demain matin à six heures.
+
+# e4-o-mama | ordre | 4 | gram:mama
+? 昨日の夜は、{電気を/つけた/まま/寝て}しまいました。 | 3
+= Hier soir, je me suis endormi en laissant la lumière allumée.
+
+# e4-o-youniiu | ordre | 4 | gram:you-ni-iu
+? 先生は、学生に{毎日/漢字を/五つ/覚える}ように言いました。 | 2
+= Le professeur a dit aux élèves d'apprendre cinq kanji chaque jour.
+
+# e4-o-tameni | ordre | 4 | gram:tame-ni
+? 弟は、{新しい/車を/買う/ために}お金をためています。 | 3
+= Mon petit frère économise pour acheter une nouvelle voiture.
+
+# e4-o-saseru | ordre | 4 | gram:causatif
+? 母は{弟に/部屋の/そうじを/させて}から、出かけました。 | 3
+= Ma mère est sortie après avoir fait ranger sa chambre à mon petit frère.
+
+# e4-t-ensoku | ecoute_tache | 4
+N: 学校で、先生が学生に話しています。
+? 学生は、明日、何を持って来ますか。
+F: 明日は、みんなで山に登ります。山の上は寒いですから、上着を忘れないでください。飲み物は、学校で用意しますから、いりません。お弁当も、山の上の店で食べますから、持って来なくていいです。それから、天気予報では雨は降らないと言っていますから、傘もいりませんよ。
++ うわぎ
+- 飲み物 = L'école s'en occupe
+- おべんとう = Le repas se prend là-haut, au restaurant
+- かさ = La météo n'annonce pas de pluie
+= 上着を忘れないで : il fera froid au sommet.
+
+# e4-t-kaimono | ecoute_tache | 4
+N: 妻と夫が、電話で話しています。
+? 夫は、何を買って帰りますか。
+F: もしもし、今どこ？
+M: 駅に着いたところ。何か買って帰ろうか。
+F: ありがとう。じゃあ、牛乳をお願い。
+M: 分かった。パンは？朝、もうないって言ってたよね。
+F: パンは、さっき買ってきた。あ、卵も少ないんだった。
+M: じゃあ、卵もだね。
+F: うん。果物は、母がたくさん送ってくれたから、いいよ。
++ 牛乳とたまご
+- 牛乳とパン = Elle a déjà acheté le pain
+- パンとたまご = Elle a déjà acheté le pain
+- たまごとくだもの = Sa mère a envoyé des fruits
+= 牛乳をお願い… 卵もだね : du lait et des œufs.
+
+# e4-t-yakusoku | ecoute_tache | 4
+N: 男の人と女の人が話しています。
+? 二人は、いつ会いますか。
+M: 今週、一緒に晩ご飯を食べませんか。
+F: いいですね。私は、火曜日と木曜日なら大丈夫です。
+M: 火曜日は、仕事が遅くなりそうです。木曜日は、七時からでもいいですか。
+F: あ、すみません。木曜日は、八時からピアノのレッスンでした。
+M: じゃあ、来週にしましょうか。来週の火曜日は、早く帰れますよ。
+F: 来週の火曜日ですね。はい、大丈夫です。
++ 来週の火曜日
+- 今週の火曜日 = Il finira tard ce jour-là
+- 今週の木曜日 = Elle a sa leçon de piano
+- 来週の木曜日 = Ils choisissent le mardi
+= 来週の火曜日ですね。はい、大丈夫です : mardi prochain.
+
+# e4-t-kaigi | ecoute_tache | 4
+N: 会社で、女の人と男の人が話しています。
+? 男の人は、最初に何をしますか。
+F: 中山さん、会議室のエアコンをつけておいてくれる？二時から会議だから。
+M: はい。いすも並べておきましょうか。
+F: いすは、もう並べたから大丈夫。それから、お客さんのお茶もお願いね。
+M: 分かりました。
+F: あ、でも、その前に、この紙を十枚コピーしてほしいの。部長が待っているから。
+M: はい、すぐやります。
++ コピーをする
+- エアコンをつける = その前に : la copie passe avant
+- いすをならべる = Elle l'a déjà fait
+- お茶を用意する = Ce sera plus tard
+= その前に… コピーしてほしい : le chef attend les copies.
+
+# e4-t-michi | ecoute_tache | 4
+N: 女の人が、道を聞いています。
+? 女の人は、どうやって図書館へ行きますか。
+F: すみません、図書館へ行きたいんですが、歩いて行けますか。
+M: 歩くと、四十分ぐらいかかりますよ。あそこから、五番のバスに乗ったら、十分で着きます。
+F: バスは、すぐ来ますか。
+M: ええと、さっき出たばかりですから、次は三十分後ですね。急ぐなら、タクシーのほうがいいかもしれません。
+F: 急いでいないので、待ちます。
+M: そうですか。自転車を借りる人もいますけど、坂が多いですからね。
++ バスで行く
+- 歩いて行く = Il faudrait quarante minutes
+- タクシーで行く = Elle n'est pas pressée
+- 自転車で行く = Il y a beaucoup de côtes
+= 急いでいないので、待ちます : elle attend le bus.
+
+# e4-t-kusuri | ecoute_tache | 4
+N: 病院で、医者が男の人に話しています。
+? 男の人は、この薬をいつ飲みますか。
+F: 薬を出しておきますね。白い薬は、朝と夜、ご飯を食べた後に飲んでください。
+M: お昼は、飲まなくてもいいですか。
+F: はい、朝と夜だけです。それから、こちらの赤い薬は、熱が高いときだけ飲んでください。
+M: 今は、熱はありません。
+F: じゃあ、白い薬だけで大丈夫ですよ。寝る前に飲む人もいますが、ご飯の後、すぐに飲んでくださいね。
++ 朝ご飯とばんご飯の後
+- 朝ご飯とばんご飯の前 = ご飯を食べた後に
+- 朝、昼、ばんのご飯の後 = Pas à midi
+- 夜、ねる前 = Elle dit de le prendre juste après le repas
+= 朝と夜、ご飯を食べた後 : le matin et le soir, après manger.
+
+# e4-t-heya | ecoute_tache | 4
+N: 旅館で、旅館の人がお客さんに話しています。
+? お客さんは、今から何をしますか。
+F: いらっしゃいませ。お部屋は二階でございます。お食事は、六時から一階の食堂でどうぞ。
+M: まだ四時ですね。先におふろに入ることはできますか。
+F: 申し訳ございません。おふろは五時からでございます。
+M: じゃあ、荷物を置いたら、海のほうを散歩してこようかな。
+F: 今日は風が強いですから、寒いですよ。お庭の花が今とてもきれいですから、そちらはいかがですか。
+M: いいですね。じゃあ、そうします。
++ にわの花を見る
+- 食事をする = Le repas commence à six heures
+- おふろに入る = Le bain ouvre à cinq heures
+- 海へさんぽに行く = Il y a trop de vent, il choisit le jardin
+= お庭の花が今とてもきれい… そうします : il va voir le jardin.
+
+# e4-t-denwa | ecoute_tache | 4
+N: 男の人が、電話で店の人と話しています。
+? 男の人は、これからどうしますか。
+F: はい、レストラン「みなと」です。
+M: 昨日の夜、そちらで食事をした者ですが、黒い手袋を忘れませんでしたか。
+F: はい、ございますよ。窓の近くの席でしたね。
+M: よかった。今から取りに行ってもいいですか。
+F: 申し訳ございません。今日は、もうすぐ閉めるんです。明日の十一時から開いています。お送りすることもできますが。
+M: いえ、近くですから、明日行きます。
++ 明日、店へ行く
+- 今から、店へ行く = Le restaurant va fermer
+- 手ぶくろを送ってもらう = Il refuse : いえ、近くですから
+- 新しい手ぶくろを買う = Ses gants ont été retrouvés
+= 明日行きます : il passera demain les récupérer.
+
+# e4-p-nihongo | ecoute_points | 4
+N: 男の人と、外国人の女の人が話しています。
+? 女の人は、どうして日本語の勉強を始めましたか。
+M: 日本語がお上手ですね。日本の会社で働きたいんですか。
+F: いいえ。国では、学校の先生をしています。
+M: じゃあ、日本の漫画が好きなんですか。
+F: 漫画は、あまり読みません。実は、姉が日本人と結婚したんです。それで、お兄さんの家族と話したいと思って。
+M: そうですか。それはいいですね。
+F: ええ。来年は、友達と日本を旅行したいです。
++ あねがけっこんした人の家族と話したいから
+- 日本の会社ではたらきたいから = Elle répond non : いいえ
+- 日本のまんがが好きだから = Elle en lit peu
+- 日本を旅行したいから = C'est un projet, pas la raison du début
+= 姉が日本人と結婚した… 家族と話したい : pour parler avec sa belle-famille.
+
+# e4-p-yasumi | ecoute_points | 4
+N: 会社で、女の人と男の人が話しています。
+? 男の人は、昨日、どうして会社を休みましたか。
+F: 昨日、お休みでしたね。風邪ですか。
+M: いえ、僕は元気だったんですが、子供が熱を出して。妻が仕事を休めなかったので、僕が家にいたんです。
+F: そうだったんですか。もう大丈夫ですか。
+M: ええ、今日は学校へ行きました。
+F: よかった。引っ越しかと思っていました。
+M: 引っ越しは、来月です。
++ 子どものぐあいが悪かったから
+- かぜをひいたから = Lui allait bien : 僕は元気だった
+- つまの仕事をてつだったから = Sa femme travaillait, lui gardait l'enfant
+- ひっこしをしたから = Le déménagement est le mois prochain
+= 子供が熱を出して… 僕が家にいた : il gardait son enfant malade.
+
+# e4-p-resutoran | ecoute_points | 4
+N: 女の人と男の人が、レストランについて話しています。
+? 男の人は、この店の何が一番好きですか。
+F: この店、よく来るんですか。
+M: ええ、月に二回ぐらい。
+F: 料理がおいしいですからね。
+M: 料理もいいですけど、僕は、ここの音楽が好きなんです。古いレコードをかけてくれるんですよ。
+F: そういえば、きれいな曲ですね。安いから来るのかと思いました。
+M: ははは。安くはないですよ。駅からも遠いですしね。
++ 音楽がいいこと
+- 料理がおいしいこと = C'est bien aussi, mais il préfère la musique
+- ねだんが安いこと = 安くはないですよ
+- 駅から近いこと = Il est loin de la gare
+= 僕は、ここの音楽が好き : les vieux disques.
+
+# e4-p-pasokon | ecoute_points | 4
+N: 店で、女の人と店の人が話しています。
+? 女の人は、どうしてこのパソコンを買いませんか。
+M: こちらのパソコンはいかがですか。新しくて、とても速いですよ。
+F: 色もきれいですね。値段は、ちょっと高いけど、大丈夫です。
+M: では、こちらになさいますか。
+F: うーん、毎日学校へ持って行くんです。これは、少し重いですね。
+M: 軽いものは、画面が小さくなりますが。
+F: 画面は、小さくてもいいです。そちらを見せてください。
++ 重いから
+- 高いから = Le prix lui va : 大丈夫です
+- 色が好きではないから = Elle la trouve jolie
+- がめんが小さいから = Celui-ci a un grand écran, et un petit lui irait
+= 毎日学校へ持って行く… 少し重い : trop lourd à transporter.
+
+# e4-p-shukudai | ecoute_points | 4
+N: 学校で、先生と男の学生が話しています。
+? 男の学生は、どうして宿題を出しませんでしたか。
+F: 山田さん、昨日の宿題がまだ出ていませんよ。
+M: すみません。家でやったんですが。
+F: 忘れてきたんですか。
+M: いいえ、ここにあります。でも、朝、弟が牛乳をこぼして、字が読めなくなってしまったんです。
+F: まあ、本当ですね。難しかったですか。
+M: いいえ、簡単でした。今日、もう一度書いて、明日持って来ます。
++ 牛乳でよごれて、字が読めないから
+- 家にわすれてきたから = Il l'a sur lui : ここにあります
+- むずかしくて、できなかったから = 簡単でした
+- 弟のしゅくだいをてつだっていたから = Son frère a renversé le lait, c'est tout
+= 弟が牛乳をこぼして、字が読めなくなって : le lait a rendu la copie illisible.
+
+# e4-p-haru | ecoute_points | 4
+N: 男の人と女の人が、季節について話しています。
+? 女の人は、どの季節が一番好きですか。
+M: 暖かくなりましたね。僕は、春が一番好きです。花もきれいだし。
+F: 私は、春は鼻が痛くて、大変なんです。
+M: ああ、そうですか。じゃあ、夏ですか。海が好きだと言っていましたね。
+F: 海は好きですけど、暑いのはちょっと。私は、山の木の葉が赤くなるころがいいですね。
+M: 秋ですね。雪の季節はどうですか。
+F: 雪は、見るだけなら好きです。でも、一番じゃないですね。
++ 秋
+- 春 = Son nez la fait souffrir au printemps
+- 夏 = Elle n'aime pas la chaleur
+- 冬 = Elle aime voir la neige, sans plus
+= 山の木の葉が赤くなるころ : quand les feuilles rougissent, donc l'automne.
+
+# e4-p-jitensha | ecoute_points | 4
+N: 男の人と女の人が話しています。
+? 女の人の自転車は、今、どこにありますか。
+M: あれ、今日は歩いて来たんですか。自転車は？
+F: 昨日、帰るとき雨が降っていたので、駅に置いて、バスで帰ったんです。
+M: じゃあ、まだ駅にあるんですね。
+F: それが、今朝、弟が使いたいと言って、駅から大学へ乗って行ったんです。
+M: そうですか。盗まれたのかと思いましたよ。
+F: 夕方には、家に持って帰ってくれるはずです。
++ 弟の大学
+- 駅 = Elle y était jusqu'à ce matin
+- 家 = Elle y sera seulement ce soir
+- バスてい = Elle est rentrée en bus, sans le vélo
+= 弟が… 駅から大学へ乗って行った : le vélo est à l'université de son frère.
+
+# e4-x-basu | ecoute_expression | 4
+situation: Dans le bus bondé, tu veux descendre.
+N: 込んでいるバスで、降りたいです。何と言いますか。
++ すみません、降ります。
+- すみません、降りてください。 = Tu demanderais aux autres de descendre
+- すみません、降りましたか。 = « Êtes-vous descendu ? »
+= 降ります : phrase courante pour qu'on te laisse passer.
+
+# e4-x-kasa | ecoute_expression | 4
+situation: Il pleut. Tu proposes ton parapluie à une amie.
+N: 雨が降っています。友達は傘を持っていません。何と言いますか。
++ この傘、使って。
+- この傘、借りてもいい？ = Ce serait lui demander son parapluie
+- この傘、返してね。 = « Rends-moi ce parapluie »
+= 使って : utilise-le. Une façon simple de prêter quelque chose.
+
+# e4-x-omedetou | ecoute_expression | 4
+situation: Ton collègue vient d'avoir un bébé.
+N: 会社の人に、赤ちゃんが生まれました。何と言いますか。
++ おめでとうございます。
+- お大事に。 = Se dit à un malade
+- お世話になりました。 = Se dit pour remercier en partant
+= おめでとうございます : félicitations.
+
+# e4-x-denki | ecoute_expression | 4
+situation: Tu sors le dernier et tu demandes si tu dois éteindre.
+N: 部屋を出ます。電気がついています。中の人に何と言いますか。
++ 電気、消しましょうか。
+- 電気、消えましたか。 = « La lumière s'est éteinte ? »
+- 電気、つけてくれませんか。 = « Pouvez-vous allumer ? », le contraire
+= 〜ましょうか : proposer de faire. J'éteins la lumière ?
+
+# e4-x-menyuu | ecoute_expression | 4
+situation: Au restaurant, tu voudrais voir la carte.
+N: レストランで、メニューが見たいです。店の人に何と言いますか。
++ メニューを見せてください。
+- メニューを見てください。 = « Regardez la carte » : c'est toi qui veux la voir
+- メニューを見せましょうか。 = « Voulez-vous que je vous montre la carte ? »
+= 見せてください : montrez-moi. 見る, « regarder », et 見せる, « montrer ».
+
+# e4-r-itsu | ecoute_reponse | 4
+F: 日本には、いつまでいらっしゃるんですか。
++ 来月の五日までです。
+- 先月来たばかりです。 = Elle demande jusqu'à quand, pas depuis quand
+- 飛行機で帰ります。 = Elle ne demande pas comment
+= いつまで : jusqu'à quand. Jusqu'au 5 du mois prochain.
+
+# e4-r-totte | ecoute_reponse | 4
+M: ごめん、そこのしお、取ってくれる？
++ はい、どうぞ。
+- いいえ、取りませんでした。 = Il demande un service, pas ce que tu as fait
+- うん、もう食べたよ。 = Il veut le sel, pas savoir si tu as mangé
+= 〜てくれる？ : demander un service. On donne le sel en disant どうぞ.
+
+# e4-r-nareru | ecoute_reponse | 4
+F: 新しい仕事には、もう慣れましたか。
++ はい、だいぶ慣れました。
+- いいえ、仕事は九時からです。 = Elle ne demande pas l'heure
+- はい、もう辞めました。 = « J'ai déjà démissionné » ne va pas avec はい
+= 慣れる : s'habituer. Oui, je commence à bien m'y faire.
+
+# e4-r-issho | ecoute_reponse | 4
+M: 一緒に写真を撮りませんか。
++ いいですね。撮りましょう。
+- はい、撮りませんでした。 = 〜ませんか invite, il ne parle pas du passé
+- 写真は、机の上にありますよ。 = Il ne cherche pas une photo
+= 〜ませんか : inviter. Bonne idée, faisons une photo.
+
+# e4-r-osoi | ecoute_reponse | 4
+F: 森さん、まだ来ないね。
++ 電話してみようか。
+- うん、もう来たね。 = Le contraire de ce qu'elle dit
+- じゃあ、来なくてもいいよ。 = Se dirait à Mori, pas à elle
+= まだ来ない : pas encore arrivé. On essaie de l'appeler ?
+
+# e4-r-shitsurei | ecoute_reponse | 4
+M: どうぞ、こちらにおかけください。
++ ありがとうございます。失礼します。
+- はい、電話をかけます。 = Un autre かける : ici, « s'asseoir »
+- いいえ、かけていません。 = Il invite à s'asseoir, il ne pose pas de question
+= おかけください : asseyez-vous, je vous prie.
+
+# e4-r-dare | ecoute_reponse | 4
+F: このケーキ、だれが作ったんですか。
++ 母が作ってくれました。
+- 卵と牛乳で作りました。 = Répond à « avec quoi »
+- 昨日の夜、作りました。 = Répond à « quand »
+= だれが : qui. C'est ma mère qui l'a fait.
+
+# e4-r-kinshi | ecoute_reponse | 4
+M: あ、ここで写真を撮ってはいけませんよ。
++ すみません、知りませんでした。
+- はい、撮ってください。 = Il interdit de photographier
+- じゃあ、ここで撮りましょう。 = C'est justement interdit ici
+= 〜てはいけません : interdiction. On s'excuse.

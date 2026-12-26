@@ -80,11 +80,11 @@ export const motsATrier = ({ mots, cartes, acquis, graine }: Contexte) => mots.f
 
 /** Phrases à trou d'un point de grammaire, sans celles signalées. */
 export const phrasesDe = (cle: string, questions: Question[], journal: Entree[]) =>
-  questions.filter((q) => q.type === 'forme' && q.lien === cle && !q.test && !historique(journal).douteuses.has(q.id))
+  questions.filter((q) => q.type === 'forme' && q.lien === cle && !q.test && !q.examen && !historique(journal).douteuses.has(q.id))
 /** Dans l'ordre du fichier : une fiche peut s'appuyer sur les précédentes. */
 const avecPhrases = ({ grammaire, questions, journal }: Contexte, garder: (g: PointGrammaire) => boolean) => {
   const { douteuses } = historique(journal)
-  const liens = new Set(questions.filter((q) => q.type === 'forme' && !q.test && !douteuses.has(q.id)).map((q) => q.lien))
+  const liens = new Set(questions.filter((q) => q.type === 'forme' && !q.test && !q.examen && !douteuses.has(q.id)).map((q) => q.lien))
   return grammaire.filter((g) => garder(g) && liens.has(cleGrammaire(g.id)))
 }
 export const grammaireAApprendre = (c: Contexte) => avecPhrases(c, (g) => c.cartes.get(cleGrammaire(g.id))?.etat === 'a_apprendre')

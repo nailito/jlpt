@@ -2,7 +2,7 @@
 
 Entraînement au JLPT pour un petit groupe d'amis, du N5 au N3. Créer un compte demande le code du groupe.
 
-**État au 26 décembre 2026 :** étapes 1 à 4 faites, site en ligne : https://nailito.github.io/jlpt/. Leçons de kanji et de vocabulaire faites. Leçons de grammaire faites. Reste l'examen blanc.
+**État au 26 décembre 2026 :** étapes 1 à 4 faites, site en ligne : https://nailito.github.io/jlpt/. Leçons de kanji et de vocabulaire faites. Leçons de grammaire faites. Examen blanc N4 et N3 fait.
 
 ## Lancer le site
 
@@ -38,6 +38,8 @@ Dans le test et à l'entraînement, sauf à l'écoute, les kanji sont aidés com
 Dans les questions de kanji (lecture et écriture), les mauvais choix sont construits pour qu'on ne puisse pas trouver sans savoir : la bonne réponse ne doit être ni la plus proche des autres choix, ni la plus éloignée, plus souvent que par hasard. `questions.py` les fabrique pour l'entraînement, `test*.txt` contient ceux du test, écrits à la main. `verifier.py` refuse le contenu si l'une de ces deux astuces réussit plus de 35 fois sur 100, ou si on trouve aussi souvent en écartant les kanji que le site n'enseigne pas, et `tri.test.ts` contrôle la même chose pour le tri et les révisions.
 
 Les textes et dialogues d'entraînement sont dans `contenu/lecture-n5.txt`, `n4` et `n3`, et dans `contenu/ecoute-n5.txt`, `n4` et `n3`. Le format est décrit au début de chaque fichier. En visant le N4, le site propose ceux du N5 d'abord, partie par partie : ceux du N4 arrivent quand le test de niveau est réussi au N5 pour cette partie, ou après 7 bonnes réponses sur les 10 dernières.
+
+Les examens blancs suivent `PLAN`, dans `site/src/logique/examen.ts` : mêmes épreuves, mêmes durées et mêmes nombres de questions que le vrai, à peu près. Les questions de `contenu/examen-n5.txt`, `examen-n3.txt`, `examen-lecture-n3.txt`, `examen-n4.txt` et `examen-lecture-n4.txt` leur sont réservées : de quoi passer deux examens N5, deux N3 et un N4 sans rien revoir. Le reste vient des questions d'entraînement, celles jamais vues d'abord. Pour ajouter un examen, compléter ces fichiers et changer `EXAMEN` dans `verifier.py`. L'écoute dure environ 20 minutes, moins que la vraie. Au N5, les textes et les dialogues viennent tous de l'entraînement.
 
 `audio.py` demande ffmpeg et le moteur VOICEVOX Nemo lancé. Il ne refait que les dialogues modifiés, et `verifier.py` refuse un audio qui ne correspond plus à son texte.
 

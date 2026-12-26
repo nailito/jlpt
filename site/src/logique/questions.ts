@@ -6,6 +6,8 @@ import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types
 
 export const cleQuestion = (id: string) => `q:${id}`
 export const estQuestion = (cle: string) => cle.startsWith('q:')
+/** Fin d'une épreuve d'examen blanc (voir examen.ts). */
+export const estExamen = (cle: string) => cle.startsWith('examen:')
 export const idQuestion = (cle: string) => cle.slice(2)
 
 export type Cause = 'mot' | 'kanji' | 'grammaire' | 'comprehension' | 'ecoute'
@@ -169,7 +171,8 @@ function reussiteControles(niveau: Niveau, { questions, journal, mots, grammaire
   const debut = new Map<string, string>()
   for (const e of journal) if (cles.has(e.element) && !(debut.get(e.element)! <= e.date)) debut.set(e.element, e.date)
   const l = journal.filter((e) => {
-    const lien = e.typeBloc === 'questions' && e.resultat !== 'signale' ? liens.get(e.element) : undefined
+    // Une question laissée vide dans un examen (durée nulle) ne dit rien.
+    const lien = e.typeBloc === 'questions' && e.resultat !== 'signale' && e.duree > 0 ? liens.get(e.element) : undefined
     // Une faute marque la carte à la même date : elle reste un contrôle.
     return lien !== undefined && !(debut.get(lien)! < e.date)
   }).sort(comparer).slice(-CONTROLES_REGARDES)
@@ -210,7 +213,7 @@ export function choisirQuestions({ questions, journal, cartes, maintenant, mots,
   const derniere = (q: Question) => reponses.get(q.id)?.at(-1)?.date ?? ''
   const parAnciennete = (a: Question, b: Question) => (derniere(a) < derniere(b) ? -1 : derniere(a) > derniere(b) ? 1 : melange(a.id, b.id))
   const posables = questions.filter((q) => {
-    if (q.test || !q.lien || douteuses.has(q.id) || TEXTES[q.type]) return false
+    if (q.test || q.examen || !q.lien || douteuses.has(q.id) || TEXTES[q.type]) return false
     const d = derniere(q)
     return !d || jourDe(new Date(d)) !== aujourdhui
   })
@@ -275,7 +278,7 @@ export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question
   const h = historique(journal)
   const aujourdhui = jourDe(maintenant)
   const derniere = (q: Question) => h.reponses.get(q.id)?.at(-1)?.date ?? ''
-  const posables = questions.filter((q) => !q.test && TEXTES[q.type]?.bloc === bloc && !h.douteuses.has(q.id) && (!derniere(q) || jourDe(new Date(derniere(q))) !== aujourdhui))
+  const posables = questions.filter((q) => !q.test && !q.examen && TEXTES[q.type]?.bloc === bloc && !h.douteuses.has(q.id) && (!derniere(q) || jourDe(new Date(derniere(q))) !== aujourdhui))
   const n5 = niveauVise === 4 && !textesN5Reussis(bloc, questions, journal) ? posables.filter((q) => q.niveau === 5) : []
   const possibles = n5.length ? n5 : posables.filter(auNiveau)
 

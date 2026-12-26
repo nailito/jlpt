@@ -55,6 +55,8 @@ export interface Question {
   script?: string
   /** Réservée au test de niveau. */
   test?: true
+  /** Réservée aux examens blancs : jamais posée à l'entraînement avant. */
+  examen?: true
 }
 
 export interface PointGrammaire { id: string; titre: string; niveau: 5 | 4 | 3; sens: string; formation: string; explication: string }

@@ -64,7 +64,7 @@ ids = [g["id"] for g in grammaire] + [q["id"] for q in questions]
 erreurs += [f"{i} : en double" for i, n in collections.Counter(ids).items() if n > 1]
 for g in grammaire:
     if any(not str(g[c]).strip() for c in ("titre", "sens", "formation", "explication")) or g["niveau"] not in (3, 4, 5): erreurs.append(f"{g['id']} : fiche incomplète")
-    n = sum(q.get("lien") == f"gram:{g['id']}" and q["type"] == "forme" and not q.get("test") for q in questions)
+    n = sum(q.get("lien") == f"gram:{g['id']}" and q["type"] == "forme" and not q.get("test") and not q.get("examen") for q in questions)
     if n < 4: erreurs.append(f"{g['id']} : {n} phrases au lieu de 4")
 for q in questions:
     i = q["id"]
@@ -98,7 +98,7 @@ for q in questions:
         hors = sorted(set(re.findall(r"[㐀-鿿]", re.sub(r"｛.+?｝", "", "".join(q["choix"])))) - {k for k, f in kanji.items() if f["niveau"] >= q["niveau"]})
         if hors: erreurs.append(f"{i} : kanji hors niveau {''.join(hors)}")
 for n, types in MINIMUM.items():
-    volumes = collections.Counter(q["type"] for q in questions if not q.get("test") and q["niveau"] == n)
+    volumes = collections.Counter(q["type"] for q in questions if not q.get("test") and not q.get("examen") and q["niveau"] == n)
     erreurs += [f"{t} : {volumes[t]} questions N{n} au lieu de 15" for t in sorted(types) if volumes[t] < 15]
 # Choix des questions de kanji : prendre la réponse la plus proche des trois autres, ou la plus éloignée, ne doit pas donner la bonne.
 for type_ in ("lecture_kanji", "orthographe"):
@@ -126,6 +126,16 @@ for champ in ("phrase", "texte"):
     erreurs += [f"test : {champ} en double, {x}" for x, nb in vues.items() if nb > 1]
 entrainement = {sans_lectures(q["phrase"]) for q in questions if not q.get("test")}
 erreurs += [f"{q['id']} : phrase déjà vue à l'entraînement" for q in questions if q.get("test") and q["type"] not in ("lecture", "ecoute") and sans_lectures(q["phrase"]) in entrainement]
+# Réserve des examens blancs : de quoi en passer deux au N5 et au N3, et un au N4, sans revoir une question. Au N5, le reste vient de l'entraînement. Un examen est décrit par PLAN dans site/src/logique/examen.ts.
+EXAMEN = {5: (2, {"contexte": 6, "paraphrase": 3, "ordre": 2}),
+          4: (1, {"contexte": 8, "paraphrase": 4, "usage": 4, "ordre": 4, "texte_trous": 1, "lecture_courte": 3, "lecture_moyenne": 1, "lecture_info": 1, "ecoute_tache": 8, "ecoute_points": 7, "ecoute_expression": 5, "ecoute_reponse": 8}),
+          3: (2, {"contexte": 11, "paraphrase": 5, "usage": 5, "ordre": 5, "texte_trous": 1, "lecture_courte": 4, "lecture_moyenne": 2, "lecture_longue": 1, "lecture_info": 1, "ecoute_tache": 6, "ecoute_points": 6, "ecoute_generale": 3, "ecoute_expression": 4, "ecoute_reponse": 9})}
+for n, (nb, plan) in EXAMEN.items():
+    # Un texte à lire compte pour un, avec toutes ses questions.
+    c = collections.Counter(t for t, _ in {(q["type"], q.get("groupe") or q["id"]) for q in questions if q.get("examen") and q["niveau"] == n})
+    if c != {t: nb * x for t, x in plan.items()}: erreurs.append(f"examen N{n} : répartition {dict(c)}")
+hors_examen = {(sans_lectures(q.get("texte", "")), sans_lectures(q["phrase"]), q.get("script", "")) for q in questions if not q.get("examen")}
+erreurs += [f"{q['id']} : question d'examen déjà vue à l'entraînement" for q in questions if q.get("examen") and (sans_lectures(q.get("texte", "")), sans_lectures(q["phrase"]), q.get("script", "")) in hors_examen]
 # Leçons : chaque kanji une seule fois, avec son tracé et des mots qui existent.
 appris = [f["kanji"] for l in lecons for f in l["kanji"]]
 erreurs += [f"leçon {i} : en double" for i, n in collections.Counter(l["id"] for l in lecons).items() if n > 1]

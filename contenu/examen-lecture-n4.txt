@@ -1,0 +1,123 @@
+Lecture de l'examen blanc N4 : textes jamais proposés à l'entraînement. Même format que lecture-n4.txt.
+
+# e4-tomodachi | texte_trous
+私は、日本に来て一年になります。来たばかりのころは、日本語が下手で、店で買い物をする〔1〕こわかったです。
+ある日、駅で道が分からなくなって、こまっていました。すると、知らないおばあさんが「どこへ行きますか」と声をかけて〔2〕。おばあさんは、私の話をゆっくり聞いて、バスのところまでいっしょに歩いてくれました。私はとてもうれしくて、もっと日本語で話せる〔3〕と思いました。
+それから、毎日、近くの店の人と少しずつ話しています。今は、店の人が私の名前をおぼえています。いつか、あのおばあさんに会え〔4〕、日本語で「ありがとうございました」と言いたいです。
+? 1 | gram:te-mo
++ のも
+- のに = « pour, bien que » : ne va pas avec こわい
+- ので = « parce que » : les achats seraient la cause de la peur d'autre chose
+- ために = « dans le but de » : on n'a pas peur dans un but
+= のも : même le fait de. Même faire des courses lui faisait peur.
+? 2 | gram:te-ageru-kureru
++ くれました
+- あげました = « j'ai fait pour elle » : c'est elle qui aide
+- もらいました = Avec おばあさんが, il faut くれる
+- おきました = 声をかけておく : « prévenir à l'avance »
+= 〜てくれる : quelqu'un fait quelque chose pour moi. La vieille dame m'a abordé.
+? 3 | gram:you-ni-naru
++ ようになりたい
+- ことにしたい = « je voudrais décider de » : on ne décide pas de savoir parler
+- つもりだった = « j'avais l'intention » : le projet serait abandonné
+- はずがない = « impossible que » : elle a au contraire repris courage
+= 〜ようになりたい : vouloir arriver à. Je voulais mieux parler japonais.
+? 4 | gram:tara
++ たら
+- ても = « même si je peux la voir » : la suite serait inattendue
+- ながら = « tout en », pour deux actions en même temps
+- そうで = « on dirait que » : rien n'indique qu'elle va la revoir
+= 〜たら : si, quand. Si je la revois un jour, je la remercierai en japonais.
+
+# e4-m-memo | lecture_courte
+トムさんへ
+今日は、仕事で帰りがおそくなります。ばんごはんのカレーを作っておきましたから、あたためて食べてください。サラダは、れいぞうこに入っています。
+それから、夕方五時ごろに、私の母からにもつがとどきます。中にくだものが入っているので、とどいたら、すぐにれいぞうこに入れてください。よろしくおねがいします。
+川口
+? トムさんは、にもつがとどいたら、何をしますか。
++ くだものを、れいぞうこに入れる。
+- カレーを作って、あたためる。 = Le curry est déjà prêt, et n'a rien à voir avec le colis
+- 川口さんのお母さんに電話する。 = Le mot ne le demande pas
+- サラダを、れいぞうこから出す。 = C'est pour le dîner
+= とどいたら、すぐにれいぞうこに入れて : les fruits doivent aller au frais tout de suite.
+
+# e4-m-inu | lecture_courte
+となりの家の犬は、とても大きくて、声も大きいです。私は、小さいときから犬がこわかったので、その家の前を通るときは、いつも走っていました。
+ある朝、その犬が道で一人でいるのを見ました。門が開いていて、外に出てしまったようです。犬は、車の音におどろいて、小さくなっていました。私は、少しこわかったですが、ゆっくり名前をよびました。犬は、うれしそうに私のほうへ来ました。今は、毎朝、その犬にあいさつをしています。
+? 「私」は、どうして犬の名前をよびましたか。
++ 犬がこまっているように見えたから
+- 犬に、走ってもらいたかったから = C'est le narrateur qui courait, avant
+- 犬が、大きな声でないていたから = Ce matin-là, il se faisait tout petit
+- 毎朝、あいさつをしているから = Cette habitude est venue après
+= 車の音におどろいて、小さくなっていました : le chien avait peur, il a voulu l'aider.
+
+# e4-m-puuru | lecture_courte
+プールをつかうみなさんへ
+七月一日から、プールの時間がかわります。今までは、午前九時から午後六時まででしたが、夏の間は、午後八時まで開いています。
+水曜日は休みです。土曜日と日曜日の午前中は、子どもの教室があるので、教室の人しか入れません。
+プールに入る前に、かならずシャワーをあびてください。食べ物は、中で食べないでください。
+さくらプール
+? 教室の人ではない大人が、プールに入れるのは、いつですか。
++ 金曜日の午後七時
+- 土曜日の午前十時 = Le week-end, le matin est réservé au cours des enfants
+- 水曜日の午後三時 = La piscine est fermée le mercredi
+- 日曜日の午前九時 = Réservé au cours des enfants
+= 夏の間は、午後八時まで : le vendredi à 19 h, elle est encore ouverte.
+
+# e4-c-tegami | lecture_moyenne
+私の祖母は、九十さいです。一人で、小さな町に住んでいます。私は、東京の会社ではたらいているので、一年に一回ぐらいしか会えません。
+去年の春から、私は祖母に、毎週はがきを書いています。前は電話をしていましたが、祖母は耳が悪くなって、電話の声がよく聞こえなくなったからです。はがきには、食べた物や、見た花のことなど、短いことだけを書きます。
+初めは、返事は来ませんでした。祖母は、手がいたくて、字が書けないのです。私は、読んでいるかどうか分からなくて、少しさびしい気持ちになりました。
+夏休みに祖母の家へ行って、おどろきました。へやのかべに、私のはがきが全部はってあったのです。祖母は、「毎朝、これを読んでから、ごはんを食べるの。友だちが来たら、見せているのよ」と言って、わらいました。
+東京へ帰る日、祖母は小さな紙をくれました。そこには、大きくて、少しまがった字で、「ありがとう」と書いてありました。私は、その紙を、今もさいふに入れています。
+? 「私」は、どうして電話をやめて、はがきを書くようになりましたか。
++ 祖母が、電話の声を聞くのがむずかしくなったから
+- 電話より、はがきのほうが安いから = Le prix n'est pas mentionné
+- 仕事がいそがしくて、電話をする時間がないから = Elle parle de visites rares, pas du temps d'appeler
+- 祖母が、はがきを書くのが好きだから = Sa grand-mère ne peut plus écrire
+= 耳が悪くなって、電話の声がよく聞こえなくなった : elle entend mal.
+? 「私」がさびしい気持ちになったのは、どうしてですか。
++ はがきを読んでもらえているか、分からなかったから
+- 一年に一回しか、祖母に会えなかったから = C'est vrai, mais ce n'est pas ce qui l'attriste ici
+- 祖母の手が、とてもいたそうだったから = C'est la raison du silence, pas de sa tristesse
+- 祖母の字が、よく読めなかったから = Sa grand-mère n'avait encore rien écrit
+= 読んでいるかどうか分からなくて : sans réponse, elle doutait.
+? 「私」は、祖母の家で何を見て、おどろきましたか。
++ 自分のはがきが、かべにたくさんあるのを見て
+- 祖母が、友だちとごはんを食べているのを見て = Elle montre les cartes à ses amis, c'est tout
+- 祖母が、毎朝はがきを書いているのを見て = Elle les lit, elle ne les écrit pas
+- 祖母が、小さな紙をさいふに入れているのを見て = C'est la narratrice qui garde le papier
+= へやのかべに、私のはがきが全部はってあった : toutes ses cartes étaient au mur.
+? さいふに入れている紙は、「私」にとって、どんな物ですか。
++ 祖母ががんばって書いてくれた、大切な物
+- 祖母の家の住所が書いてある、べんりな物 = Il est écrit ありがとう
+- 祖母に返さなければならない物 = Sa grand-mère le lui a donné
+- 東京で買い物をするときに、ひつような物 = Il n'a pas d'utilité pratique
+= 手がいたくて字が書けない祖母… 「ありがとう」 : un mot écrit malgré la douleur.
+
+# e4-i-tenrankai | lecture_info
+みどり市　日本のおまつり教室
+外国から来た人のための教室です。
+教室｜日｜時間｜お金
+A おどり｜6月3日（土）｜10:00〜12:00｜500円
+B 日本の料理｜6月4日（日）｜11:00〜14:00｜1,000円
+C 日本の歌｜6月7日（水）｜18:30〜20:00｜ただ
+D 着物｜6月10日（土）｜13:00〜15:00｜1,500円
+●Bは、エプロンとタオルを持って来てください。
+●Aは、うごきやすい服で来てください。
+●Dは、市に住んでいる人は1,000円です。
+●子どもは、AとCだけ入れます。
+●行きたい人は、五月二十日までに、電話かメールで名前と電話番号を教えてください。
+●お金は、教室の日に払ってください。
+? アリさんは、子どもといっしょに行きたいです。土曜日と日曜日は、仕事があります。どの教室に行けますか。
++ C
+- A = C'est un samedi, Ali travaille
+- B = C'est un dimanche, et les enfants n'y vont pas
+- D = C'est un samedi, et les enfants n'y vont pas
+= 6月7日（水）、子どもはAとCだけ : le chant du mercredi soir.
+? 教室に行きたい人は、五月二十日までに、何をしなければなりませんか。
++ 名前と電話番号を知らせる。
+- 市の人に、お金を払う。 = On paie le jour même
+- エプロンとタオルを買う。 = Seulement pour B, et le jour du cours
+- 教室の場所を見に行く。 = L'annonce ne le demande pas
+= 電話かメールで名前と電話番号を : il suffit de s'inscrire.
