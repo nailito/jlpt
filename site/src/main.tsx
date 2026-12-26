@@ -1,5 +1,6 @@
 import { StrictMode } from 'react'
 import './style.css'
+import './transitions.css'
 import { createRoot } from 'react-dom/client'
 import { Base } from './donnees/base'
 import { Progression } from './donnees/progression'
@@ -15,15 +16,25 @@ async function charger<T>(nom: string): Promise<T> {
   return r.json()
 }
 
+function Chargement({ pret = false }: { pret?: boolean }) {
+  return (
+    <div className="squelette" role="status" aria-hidden={pret}>
+      <span className="masque">Chargement…</span>
+      <div aria-hidden="true"><i /><i /><i /></div>
+      <div aria-hidden="true"><i /><i /></div>
+    </div>
+  )
+}
+
 try {
-  racine.render(<p role="status">Chargement…</p>)
+  racine.render(<StrictMode><Chargement /></StrictMode>)
   const [mots, kanji, grammaire, questions, rejouer] = await Promise.all([
     charger<Mot[]>('mots'), charger<Record<string, FicheKanji>>('kanji'), charger<PointGrammaire[]>('grammaire'), charger<Question[]>('questions'), creerCalcul(),
   ])
   const progression = await Progression.ouvrir(new Base(), rejouer)
   // Demande au navigateur de ne pas effacer les données quand la place manque.
   void navigator.storage?.persist?.()
-  racine.render(<StrictMode><Application progression={progression} mots={mots} kanji={kanji} grammaire={grammaire} questions={questions} /></StrictMode>)
+  racine.render(<StrictMode><Chargement pret /><Application progression={progression} mots={mots} kanji={kanji} grammaire={grammaire} questions={questions} /></StrictMode>)
 } catch (e) {
   console.error(e)
   racine.render(<><p role="alert">Le site n’a pas pu s’ouvrir. Ta progression n’a pas été modifiée.</p><button type="button" onClick={() => location.reload()}>Réessayer</button></>)

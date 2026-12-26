@@ -12,7 +12,7 @@ export function Reglages() {
   return (
     <>
       <h1>Réglages</h1>
-      <FormulaireReglages key={reglages.modifieLe} reglages={reglages} enregistrer={(r) => progression.changerReglages(r)} />
+      <FormulaireReglages reglages={reglages} enregistrer={(r) => progression.changerReglages(r)} />
       <Compte />
       <Recommencer />
       <Sauvegarde />
@@ -24,20 +24,25 @@ export function Reglages() {
 function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; enregistrer: (r: Partial<TReglages>) => Promise<void> }) {
   const { synchroniserMaintenant } = useApplication()
   const [message, setMessage] = useState('')
+  const [confirmation, setConfirmation] = useState(0)
   const envoyer = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
+    setMessage('')
+    setConfirmation(0)
     const f = new FormData(e.currentTarget)
     try {
       await enregistrer({ niveauVise: f.get('niveau') as TReglages['niveauVise'], objectif: Number(f.get('objectif')), dateExamen: String(f.get('date')) })
+      setConfirmation(Date.now())
       void synchroniserMaintenant()
     } catch { setMessage('Réglages non enregistrés : une valeur n’est pas valable.') }
   }
   return (
-    <form data-role="reglages" onSubmit={envoyer}>
+    <form key={reglages.modifieLe} data-role="reglages" onSubmit={envoyer}>
       <p><label>Niveau visé <select name="niveau" defaultValue={reglages.niveauVise}><option>N4</option><option>N3</option></select></label></p>
       <p><label>Blocs par jour <input name="objectif" type="number" inputMode="numeric" min={1} max={20} required defaultValue={reglages.objectif} /></label></p>
       <p><label>Date de l’examen <input name="date" type="date" required defaultValue={reglages.dateExamen} /></label></p>
       <button type="submit">Enregistrer</button>
+      {confirmation > 0 && <span key={confirmation} className="confirmation" role="status" onAnimationEnd={() => setConfirmation(0)}>Enregistré</span>}
       {message && <p role="alert">{message}</p>}
     </form>
   )

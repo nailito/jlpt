@@ -5,6 +5,7 @@ import { blocsParJour, decaler, feuilleDuMois, jourDe, joursActifs } from '../lo
 import type { TypeBloc } from '../logique/types'
 import { pluriel, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
+import { Nombre, ouvrirMois, reflet } from './Transitions'
 
 export const NOMS_BLOCS: Record<TypeBloc, string> = {
   revisions: 'Révisions', nouveaux: 'Nouveaux mots', tri: 'Trier les cartes',
@@ -17,7 +18,9 @@ const dateDuJour = (jour: string) => new Date(`${jour}T12:00:00`)
 function Fleche() {
   return (
     <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M3 12h17m-7-7 7 7-7 7" />
+      <path d="M3 12h17" />
+      <path d="M15 7l5 5" />
+      <path d="M15 17l5-5" />
     </svg>
   )
 }
@@ -51,7 +54,8 @@ function Epreuve({ contexte, conseillee }: { contexte: Contexte; conseillee: boo
   }
   const dues = cartesDues(contexte).length
   return (
-    <a data-role={conseillee ? 'action-principale' : 'epreuve'} data-epreuve={epreuve} href={adresseEpreuve(epreuve)}>
+    <a data-role={conseillee ? 'action-principale' : 'epreuve'} data-epreuve={epreuve} href={adresseEpreuve(epreuve)}
+      onPointerMove={reflet} onPointerDown={reflet}>
       <IconeEpreuve epreuve={epreuve} />
       <strong>{NOMS_EPREUVES[epreuve]}{conseillee && <span className="masque"> (épreuve conseillée)</span>}</strong>
       <span>{suivant === 'revisions' ? '' : NOMS_BLOCS[suivant]}{suivant !== 'revisions' && dues > 0 && ', '}{dues > 0 && `${dues} à réviser`}</span>
@@ -87,14 +91,14 @@ export function Aujourdhui() {
         <section data-role="objectif">
           <div className="ligne">
             <h2>Objectif du jour</h2>
-            <strong>{faits} / {reglages.objectif} {reglages.objectif > 1 ? 'blocs' : 'bloc'}</strong>
+            <strong><Nombre valeur={faits} /> / <Nombre valeur={reglages.objectif} decalage={String(faits).length} /> {reglages.objectif > 1 ? 'blocs' : 'bloc'}</strong>
           </div>
           <div className="jauge" aria-hidden="true">
             {Array.from({ length: reglages.objectif }, (_, i) => <span key={i} data-case={i < faits ? 'pleine' : 'vide'} />)}
           </div>
           <div className="ligne">
             <span>{joursActifs(journal, maintenant)} / 5 jours actifs</span>
-            <button type="button" aria-haspopup="dialog" onClick={() => feuille.current?.showModal()}>
+            <button type="button" aria-haspopup="dialog" onClick={(e) => ouvrirMois(e.currentTarget, feuille.current)}>
               <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
                 <rect x="3" y="5" width="18" height="16" rx="2" /><path d="M7 3v4m10-4v4M3 10h18" />
               </svg>

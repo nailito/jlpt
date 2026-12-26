@@ -12,6 +12,7 @@ import { parler, pluriel, useApplication, useContexteBloc, useProgression } from
 import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
 import { ResultatTest } from './ResultatTest'
+import { Confettis, Nombre } from './Transitions'
 
 const NOTES = [['rate', 'Raté'], ['difficile', 'Difficile'], ['su', 'Su']] as const
 const TRI = [['a_apprendre', 'À apprendre'], ['connu', 'Connu']] as const
@@ -130,7 +131,7 @@ function UnBloc({ encore }: { encore: () => void }) {
             : `${pluriel(bilan.reussies, 'réponse réussie', 'réponses réussies')} sur ${bilan.reponses}.`}
         </p>
         {plan.type === 'test' && <ResultatTest />}
-        <button type="button" data-role="action-principale" onClick={encore}>Encore un</button>{' '}
+        <button type="button" data-role="action-principale" className="encore" onClick={encore}><Confettis />Encore un</button>{' '}
         <a href={cause ? '#/erreurs' : '#/aujourdhui'}>Stop</a>
         <EtatCompte />
       </>
@@ -146,7 +147,7 @@ function UnBloc({ encore }: { encore: () => void }) {
       <article data-role="carte" data-genre={e.genre} data-type={plan.type}>
         <header>
           <h1>{NOMS_BLOCS[plan.type]}</h1>
-          <label>{position + 1} / {plan.file.length} <progress max={plan.file.length} value={position} /></label>{' '}
+          <label><Nombre valeur={position + 1} /> / {plan.file.length} <progress max={plan.file.length} value={position} /></label>{' '}
           <button type="button" data-role="arreter" onClick={arreter}>Arrêter</button>
         </header>
         {question

@@ -46,11 +46,14 @@ export function Dialogue({ nom, uneFois, passer }: { nom: string; uneFois: boole
       </div>
     )
   }
+  const libelle = { charge: 'Chargement…', pret: 'Écouter', joue: 'Écoute en cours', fini: uneFois ? 'Écouté' : 'Réécouter' }[etat]
   const bloque = etat === 'charge' || etat === 'joue' || (etat === 'fini' && uneFois)
   return (
     <div data-role="dialogue" data-etat={etat}>
-      <button type="button" data-role="ecouter" disabled={bloque} onClick={jouer}>
-        {{ charge: 'Chargement…', pret: 'Écouter', joue: 'Écoute en cours', fini: uneFois ? 'Écouté' : 'Réécouter' }[etat]}
+      <button type="button" data-role="ecouter" aria-label={libelle} disabled={bloque} onClick={jouer}>
+        <span key={etat} className="libelle-audio">
+          <span>{libelle.slice(0, 2)}</span>{libelle.slice(2, -2)}<span>{libelle.slice(-2)}</span>
+        </span>
       </button>
       {uneFois && etat === 'pret' && <p>Une seule écoute, comme à l’examen.</p>}
     </div>

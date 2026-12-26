@@ -1,0 +1,177 @@
+/* Le chargement ne capture ni les clics ni le défilement. */
+.squelette {
+  position: fixed;
+  inset: auto 0 max(var(--bas), var(--marge));
+  margin: auto;
+  width: min(90%, 790px);
+  display: grid;
+  grid-template-columns: 1fr 1.12fr;
+  align-items: center;
+  gap: 30px;
+  padding: 28px;
+  border-radius: 30px;
+  background: var(--clair);
+  pointer-events: none;
+  z-index: 1;
+  transition: opacity 190ms, visibility 190ms;
+}
+.squelette[aria-hidden="true"] { opacity: 0; visibility: hidden }
+.squelette div { display: grid; gap: 18px }
+.squelette i { height: 38px; border-radius: 24px; background: var(--vide) }
+.squelette i:nth-child(2) { width: 82% }
+.squelette i:nth-child(3) { width: 62% }
+@media (max-width: 650px) {
+  .squelette { grid-template-columns: 1fr; max-width: 385px }
+}
+
+.theme g { transform-origin: center; transition: opacity 150ms }
+:root:not([data-theme="nuit"]) .soleil, [data-theme="nuit"] .lune { opacity: 0 }
+.nombre > [aria-hidden] > span { display: inline-block; font-variant-numeric: tabular-nums }
+.validation {
+  display: inline-block;
+  vertical-align: -.16em;
+  margin-right: .38em;
+  background: var(--juste);
+  color: var(--papier);
+  border-radius: 50%;
+}
+.confirmation {
+  display: inline-block;
+  margin-left: .75rem;
+  padding: .3rem .6rem;
+  color: var(--juste);
+  background: var(--fond-juste);
+  border-radius: 14px;
+  font-size: .875rem;
+  animation: confirmation 2s both;
+}
+@keyframes confirmation {
+  0%, 100% { opacity: 0 }
+  13%, 92% { opacity: 1 }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .squelette { transition: opacity 210ms, filter 210ms, visibility 210ms }
+  .squelette[aria-hidden="true"] { filter: blur(7px) }
+  .panneau { animation: nettete 230ms ease-out }
+  @keyframes nettete { from { opacity: .35; filter: blur(5px) } }
+
+  /* Garder le relief local à la ligne survolée. */
+  [data-role="suivant"] a[data-epreuve] {
+    position: relative;
+    isolation: isolate;
+    transition: transform 165ms ease-out, background-color 180ms, color 240ms;
+  }
+  a[data-epreuve]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(ellipse 42% 130% at var(--x, 50%) var(--y, 50%), var(--eclat), transparent);
+    opacity: 0;
+    transition: opacity 160ms;
+  }
+  .panneau :is(a, button) > svg:last-child,
+  .panneau :is(a, button) > svg:last-child path {
+    transform-origin: 20px 12px;
+    transition: transform 190ms cubic-bezier(.2,.8,.25,1), color 240ms;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    a[data-epreuve]:hover { transform: perspective(580px) var(--inclinaison, rotateX(0deg)) }
+    a[data-epreuve]:hover::before { opacity: 1 }
+    .panneau :is(a, button):hover { --avance: 3px; --ouverture: 14deg }
+  }
+  a[data-epreuve]:active { transform: scale(.985) }
+  a[data-epreuve]:is(:focus-visible, :active)::before { opacity: 1; transition-duration: 0s }
+  .panneau :is(a, button):is(:active, :focus-visible) { --avance: 3px; --ouverture: 14deg }
+  .panneau :is(a, button) > svg:last-child { transform: translateX(var(--avance, 0px)) }
+  .panneau :is(a, button) > svg:last-child path:nth-child(2) { transform: rotate(var(--ouverture, 0deg)) }
+  .panneau :is(a, button) > svg:last-child path:nth-child(3) { transform: rotate(calc(-1 * var(--ouverture, 0deg))) }
+
+  .theme g { transition: opacity 180ms, transform 270ms cubic-bezier(.22,.85,.32,1.3), filter 220ms }
+  :root:not([data-theme="nuit"]) .soleil, [data-theme="nuit"] .lune { transform: scale(.45); filter: blur(3px) }
+  .nombre > [aria-hidden] > span { animation: chiffre 240ms ease-out backwards }
+  @keyframes chiffre {
+    from { opacity: .5; transform: translateY(.22em) scale(.8) }
+    58% { transform: translateY(-.04em) scale(1.09) }
+  }
+  .validation { animation: declic 310ms ease-out }
+  .validation path { stroke-dasharray: 1; animation: tracer 190ms ease-out }
+  @keyframes tracer { from { stroke-dashoffset: 1 } }
+  @keyframes declic {
+    0% { transform: scale(.65) }
+    38% { transform: scale(1.2) }
+    58% { transform: scale(.91) }
+    79% { transform: scale(1.04) }
+  }
+  [data-role="choix"] [data-etat="faux"] { animation: erreur 280ms ease-out }
+  @keyframes erreur {
+    15% { transform: translateX(-5px) }
+    32% { transform: translateX(4px) }
+    49% { transform: translateX(-3px) }
+    66% { transform: translateX(2px) }
+    83% { transform: translateX(-1px) }
+  }
+  [data-role="fiche"] > :is([data-role="lecture"], [data-role="sens"], [data-role="formation"]) {
+    animation: ligne 200ms ease-out backwards;
+  }
+  [data-role="fiche"] > [data-role="lecture"] + [data-role="sens"],
+  [data-role="fiche"] > [data-role="formation"] { animation-delay: 65ms }
+  @keyframes ligne { from { opacity: .35; transform: translateY(4px) } }
+
+  .libelle-audio { animation: fondu 170ms ease-out }
+  [data-role="dialogue"]:not([data-etat="charge"]) .libelle-audio span { display: inline-block; animation: bords 220ms ease-out }
+  @keyframes bords { from { filter: blur(3px); opacity: .35 } }
+  @supports (background-clip: text) {
+    [data-etat="charge"] .libelle-audio {
+      background: linear-gradient(105deg, var(--accent) 32%, color-mix(in srgb, var(--accent) 35%, var(--papier)) 50%, var(--accent) 68%) 100% 0 / 300% 100%;
+      background-clip: text;
+      color: transparent;
+      animation: reflet-texte 1.45s ease-in-out 3;
+    }
+  }
+  @keyframes reflet-texte { to { background-position: 0 0 } }
+  .confirmation { animation-name: enregistrer }
+  @keyframes enregistrer {
+    0% { opacity: 0; transform: translateY(6px) scale(.96) }
+    13%, 92% { opacity: 1; transform: none }
+    100% { opacity: 0; transform: translateY(-3px) }
+  }
+}
+@keyframes fondu { from { opacity: .5 } }
+@media (prefers-reduced-motion: reduce) {
+  .confettis { display: none }
+  .miyajima { transition: opacity 150ms }
+  .panneau, .libelle-audio, .validation, [data-etat="faux"], [data-role="fiche"], .nombre {
+    animation: fondu 150ms ease-out;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .encore { position: relative }
+  .confettis { position: absolute; inset: 0; pointer-events: none }
+  [data-role="resultat-test"] + .encore { margin-top: 12px }
+  .confettis i {
+    --haut-jet: -22px;
+    position: absolute;
+    top: -3px;
+    width: 5px;
+    height: 7px;
+    border-radius: 2px;
+    background: #3279bc;
+    animation: jet 590ms both;
+  }
+  .confettis i:nth-child(3n) { --haut-jet: -32px; background: #f3a156 }
+  .confettis i:nth-child(3n + 1) { --haut-jet: -15px; background: #5da991 }
+  @keyframes jet {
+    0% { transform: translate(var(--depart), 3px) rotate(0deg); opacity: 0; animation-timing-function: ease-out }
+    9% { opacity: 1; animation-timing-function: ease-out }
+    40% { transform: translateY(var(--haut-jet)) rotate(200deg); animation-timing-function: ease-in }
+    75% { transform: translateY(0) rotate(350deg); animation-timing-function: ease-out }
+    83% { transform: translateY(-4px) rotate(366deg); opacity: 1; animation-timing-function: ease-in }
+    91%, 100% { transform: translateY(0) rotate(375deg) }
+    100% { opacity: 0 }
+  }
+}

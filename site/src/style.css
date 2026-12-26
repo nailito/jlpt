@@ -137,12 +137,13 @@ main:not([data-page="aujourdhui"], :has(> .aide-exercice)), dialog, .aide-exerci
 }
 /* Une seule surface translucide. Les deux colonnes partagent le même reflet. */
 .panneau {
-  --verre: rgb(238 248 255 / 38%);
-  --reflet: rgb(255 255 255 / 42%);
+  --verre: rgb(246 251 255 / 21%);
+  --reflet: rgb(255 255 255 / 30%);
   --filet: rgb(28 69 102 / 18%);
   --pastille: rgb(255 255 255 / 46%);
-  --secondaire: #284b65;
-  --vide: rgb(23 62 99 / 15%);
+  --secondaire: #173d5a;
+  --vide: rgb(23 62 99 / 19%);
+  --eclat: rgb(255 255 255 / 70%);
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
   width: min(100%, 790px);
@@ -155,16 +156,17 @@ main:not([data-page="aujourdhui"], :has(> .aide-exercice)), dialog, .aide-exerci
   background-image: linear-gradient(125deg, var(--reflet), transparent 44%, transparent 76%, var(--reflet));
   box-shadow: inset 0 1px 1px #ffffffed, inset 0 0 0 1px #ffffff9e,
     inset 0 -1px 3px #ffffff61, 0 2px 6px #0f395510, 0 14px 40px #0f395522;
-  -webkit-backdrop-filter: blur(14px) saturate(145%);
-  backdrop-filter: blur(14px) saturate(145%);
+  -webkit-backdrop-filter: blur(5px) saturate(115%);
+  backdrop-filter: blur(5px) saturate(115%);
 }
 [data-theme="nuit"] .panneau {
-  --verre: rgb(11 34 52 / 30%);
+  --verre: rgb(6 23 37 / 19%);
   --reflet: rgb(210 235 255 / 12%);
   --filet: rgb(222 240 255 / 21%);
   --pastille: rgb(223 240 255 / 11%);
-  --secondaire: #e0ebf4;
+  --secondaire: #eef6ff;
   --vide: rgb(222 240 255 / 18%);
+  --eclat: rgb(207 233 255 / 18%);
   box-shadow: inset 0 1px 1px #ffffff80, inset 0 0 0 1px #daecff42,
     inset 0 -1px 3px #b4e0ff22, 0 2px 6px #00131d1f, 0 14px 40px #00131d38;
 }

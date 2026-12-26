@@ -29,14 +29,13 @@ function BoutonTheme({ nuit, changer }: { nuit: boolean; changer: () => void }) 
   return (
     <button className="theme" type="button" onClick={changer} aria-label={action} title={action}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        {nuit ? (
-          <>
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
-          </>
-        ) : (
+        <g className="soleil">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+        </g>
+        <g className="lune">
           <path d="M21 13A9.1 9.1 0 1 1 11 3a7.4 7.4 0 0 0 10 10Z" />
-        )}
+        </g>
       </svg>
     </button>
   )
@@ -116,7 +115,7 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
             <a href="#/reglages" aria-label="Réglages" aria-current={page === 'reglages' ? 'page' : undefined}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" aria-hidden="true">
                 <path d="M10 2h4l.7 2.5 2 .9 2.4-1.1 2.6 3.5-1.8 2.1v3.7l1.8 2.1-2.6 3.6-2.5-1.1-1.9.9L14 22h-4l-.7-2.9-2-.9-2.4 1.1-2.6-3.6 1.8-2.1V9.9L2.3 7.8l2.6-3.5 2.4 1.1 2-.9Z" />
-                <circle cx="12" cy="12" r="3.3" />
+              <circle cx="12" cy="12" r="3.3" />
               </svg>
             </a>
           </nav>

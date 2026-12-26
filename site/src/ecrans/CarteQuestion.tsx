@@ -73,7 +73,12 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
       </fieldset>
       {corrige && (
         <section data-role="correction" data-resultat={juste ? 'juste' : 'faux'} role="status">
-          <h2>{juste ? 'Juste' : 'Faux'}</h2>
+          <h2>
+            {juste && <svg className="validation" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
+              <path d="M5 12l5 5 9-10" pathLength="1" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>}
+            {juste ? 'Juste' : 'Faux'}
+          </h2>
           {!juste && <p data-role="bonne-reponse">Bonne réponse : <span lang="ja"><Japonais>{bon}</Japonais></span></p>}
           {!juste && choisi && <p data-role="raison"><span lang="ja"><Japonais>{choisi}</Japonais></span> : <Texte>{q.raisons[q.choix.indexOf(choisi) - 1]}</Texte></p>}
           <div data-role="explication">{q.explication.split('\n').map((l) => <p key={l}><Texte>{l}</Texte></p>)}</div>
