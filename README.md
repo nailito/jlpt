@@ -29,7 +29,7 @@ python3 -I contenu/audio.py
 python3 -I contenu/verifier.py
 ```
 
-Les phrases d'exemple des mots viennent de `contenu/phrases.txt`, écrites pour ce site, puis de Tatoeba pour les autres mots. Quand une phrase de Tatoeba est fausse ou mal choisie, en écrire une dans `phrases.txt`. Les mots de base oubliés par la liste d'origine sont au début de `preparer.py`.
+Les phrases d'exemple des mots viennent de `contenu/phrases.txt`, écrites pour ce site, puis de Tatoeba pour les autres mots. Quand une phrase de Tatoeba est fausse ou mal choisie, en écrire une dans `phrases.txt`. Les mots de base et les mots courants du N3 oubliés par la liste d'origine sont au début de `preparer.py` : pour en ajouter un, écrire aussi son sens dans `traductions.json` et sa phrase dans `phrases.txt`.
 
 Le test de niveau tire 24 questions, 12 pour chacun des deux niveaux testés (12 en tout quand on vise le N5), parmi les 360 de `contenu/test.txt` et `contenu/test-n5.txt` à `test-n3.txt`. Garder dix questions de réserve pour chaque place du test.
 

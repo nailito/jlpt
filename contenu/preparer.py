@@ -54,6 +54,11 @@ CORRECTIONS = {
 # Mots de base que la liste d'origine oublie ou range au N3 : ils sont dans les premières leçons de tous les manuels.
 BASES_N5 = {"四|よん", "ありがとう|ありがとう", "すみません|すみません", "ごめんなさい|ごめんなさい", "こんにちは|こんにちは", "男の人|おとこのひと"}
 MOTS_AJOUTES = [("七", "なな"), ("おはよう", "おはよう"), ("こんばんは", "こんばんは"), ("さようなら", "さようなら"), ("おやすみなさい", "おやすみなさい"), ("女の人", "おんなのひと")]
+# Mots courants du N3 que la liste d'origine oublie. Leur sens est dans traductions.json et leur phrase dans phrases.txt.
+MOTS_AJOUTES_N3 = """募集|ぼしゅう 原料|げんりょう 燃料|ねんりょう 行列|ぎょうれつ 締め切り|しめきり 割引|わりびき 録音|ろくおん 怪しい|あやしい 懐かしい|なつかしい いよいよ|いよいよ
+    せっかく|せっかく 慰める|なぐさめる くたびれる|くたびれる 売り切れ|うりきれ 内緒|ないしょ 先ほど|さきほど ようやく|ようやく 余る|あまる 怒鳴る|どなる 翌日|よくじつ
+    訂正|ていせい いきなり|いきなり さっそく|さっそく 満員|まんいん 発生|はっせい 縮む|ちぢむ 散らかる|ちらかる 緩い|ゆるい 組み立てる|くみたてる 落ち着く|おちつく
+    取り消す|とりけす 言い訳|いいわけ 焦げる|こげる 引き受ける|ひきうける 交流|こうりゅう 往復|おうふく 行き先|いきさき 消極的|しょうきょくてき 貧乏|びんぼう""".split()
 # Mots de la liste N3 laissés de côté : doublons d'un autre mot, ou bien trop rares pour ce niveau.
 MOTS_ECARTES = set("""為る|する 為る|なる 否|いや 異|い 意|い 加味|かみ 慣行|かんこう 季刊|きかん 苦|く 計器|けいき 形態|けいたい 決行|けっこう 衆|しゅう 住|じゅう
 膳|ぜん 先行|せんこう 隊|たい 敗|はい 碑|ひ 優|ゆう 音|おん 清む|すむ 粗|あら 直|じき 反る|かえる 酌む|くむ 注す|さす 射す|さす 可|か 計|けい 偶|たま 具える|そなえる 円|まる 濠|ほり
@@ -100,6 +105,11 @@ def lire_mots():
                 if cle not in vus and not (niveau == 3 and cle in MOTS_ECARTES):
                     vus[cle] = dict(id=cle, ecriture=e, lecture=l, niveau=5 if cle in BASES_N5 else niveau, anglais=r["meaning"],
                                     affixe=bool(re.search(r"[～~〜]", r["expression"])))
+    for cle in MOTS_AJOUTES_N3:
+        if cle in vus:
+            sys.exit(f"MOTS_AJOUTES_N3 : {cle} est déjà dans la liste")
+        e, l = cle.split("|")
+        vus[cle] = dict(id=cle, ecriture=e, lecture=l, niveau=3, anglais="", affixe=False)
     return list(vus.values())
 
 
