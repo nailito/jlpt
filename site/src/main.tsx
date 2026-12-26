@@ -1,6 +1,7 @@
 import { StrictMode } from 'react'
 import './style.css'
 import './transitions.css'
+import './acces.css'
 import { createRoot } from 'react-dom/client'
 import { Base } from './donnees/base'
 import { Progression } from './donnees/progression'
@@ -31,10 +32,12 @@ try {
   const [mots, kanji, grammaire, questions, rejouer] = await Promise.all([
     charger<Mot[]>('mots'), charger<Record<string, FicheKanji>>('kanji'), charger<PointGrammaire[]>('grammaire'), charger<Question[]>('questions'), creerCalcul(),
   ])
-  const progression = await Progression.ouvrir(new Base(), rejouer)
+  const base = new Base()
+  const progression = await Progression.ouvrir(base, rejouer)
+  const lie = (await base.lireMeta<string>('proprietaire')) !== undefined
   // Demande au navigateur de ne pas effacer les données quand la place manque.
   void navigator.storage?.persist?.()
-  racine.render(<StrictMode><Chargement pret /><Application progression={progression} mots={mots} kanji={kanji} grammaire={grammaire} questions={questions} /></StrictMode>)
+  racine.render(<StrictMode><Chargement pret /><Application progression={progression} lie={lie} mots={mots} kanji={kanji} grammaire={grammaire} questions={questions} /></StrictMode>)
 } catch (e) {
   console.error(e)
   racine.render(<><p role="alert">Le site n’a pas pu s’ouvrir. Ta progression n’a pas été modifiée.</p><button type="button" onClick={() => location.reload()}>Réessayer</button></>)

@@ -1,4 +1,5 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
+import { adresseDe, messageAuth } from '../logique/compte'
 import { lireEntree, lireReglages } from '../logique/entree'
 import type { Entree } from '../logique/types'
 import type { Distant } from './synchro'
@@ -8,6 +9,18 @@ const cle = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string | undefined
 
 /** Absent tant que Supabase n'est pas configuré : le site marche alors sur l'appareil seulement. */
 export const client: SupabaseClient | null = url && cle ? createClient(url, cle) : null
+
+/** Renvoie le message à montrer, ou null si la personne est connectée. */
+export async function connecter(c: SupabaseClient, pseudo: string, motDePasse: string): Promise<string | null> {
+  const { error } = await c.auth.signInWithPassword({ email: adresseDe(pseudo), password: motDePasse })
+  return error && messageAuth(error)
+}
+
+export async function creerCompte(c: SupabaseClient, pseudo: string, motDePasse: string, invitation: string): Promise<string | null> {
+  const { data, error } = await c.auth.signUp({ email: adresseDe(pseudo), password: motDePasse, options: { data: { invitation } } })
+  // Sans session, Supabase attend une confirmation par e-mail que personne ne peut recevoir.
+  return error || !data.session ? messageAuth(error ?? { message: '' }) : null
+}
 
 export function creerDistant(c: SupabaseClient): Distant {
   return {

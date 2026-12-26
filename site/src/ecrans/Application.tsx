@@ -2,9 +2,12 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { Progression } from '../donnees/progression'
 import { client, creerDistant } from '../donnees/supabase'
 import { synchroniser } from '../donnees/synchro'
+import { accesInitial, choisirAcces, estNeuf } from '../logique/acces'
 import type { FicheKanji, Mot, PointGrammaire, Question } from '../logique/types'
 import { Aujourdhui } from './Aujourdhui'
 import { Bloc } from './Bloc'
+import { Blocage } from './Blocage'
+import { Connexion } from './Connexion'
 import { ContexteApplication, useChargerVoix, type EtatSynchro } from './contexte'
 import { Erreurs } from './Erreurs'
 import { Examen } from './Examen'
@@ -16,7 +19,15 @@ const PAGES = ['aujourdhui', 'progres', 'reglages', 'bloc', 'examen', 'erreurs']
 type Page = (typeof PAGES)[number]
 const pageActuelle = (): Page => PAGES.find((p) => location.hash.split('/')[1] === p) ?? 'aujourdhui'
 
-interface Proprietes { progression: Progression; mots: Mot[]; kanji: Record<string, FicheKanji>; grammaire: PointGrammaire[]; questions: Question[] }
+interface Proprietes {
+  progression: Progression
+  /** Cet appareil appartient déjà à un compte. */
+  lie: boolean
+  mots: Mot[]
+  kanji: Record<string, FicheKanji>
+  grammaire: PointGrammaire[]
+  questions: Question[]
+}
 
 function memoriser(cle: string, valeur: string) {
   try {
@@ -41,10 +52,11 @@ function BoutonTheme({ nuit, changer }: { nuit: boolean; changer: () => void }) 
   )
 }
 
-export function Application({ progression, mots, kanji, grammaire, questions }: Proprietes) {
+export function Application({ progression, lie, mots, kanji, grammaire, questions }: Proprietes) {
   const [page, setPage] = useState(pageActuelle)
   const [nuit, setNuit] = useState(() => document.documentElement.dataset.theme === 'nuit')
   const [synchro, setSynchro] = useState<EtatSynchro>({ etat: distant ? 'en_cours' : 'non_configure' })
+  const [acces, setAcces] = useState(() => accesInitial(!!distant, lie, estNeuf(progression.etat)))
   const voix = useChargerVoix()
   const file = useRef<Promise<void>>(Promise.resolve())
 
@@ -61,7 +73,9 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
     if (!distant) return Promise.resolve()
     file.current = file.current.then(async () => {
       setSynchro({ etat: 'en_cours' })
-      setSynchro(await synchroniser(progression, distant))
+      const resultat = await synchroniser(progression, distant)
+      setSynchro(resultat)
+      setAcces((precedent) => choisirAcces(precedent, resultat.etat, estNeuf(progression.etat)))
     })
     return file.current
   }, [progression])
@@ -94,6 +108,8 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
     }),
     [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, voix],
   )
+  // La tâche suivante remplace l'accueil par l'onboarding.
+  const ouvert = acces === 'site' || acces === 'onboarding'
   const lien = (p: Page, texte: string) => <a href={`#/${p}`} aria-current={page === p ? 'page' : undefined}>{texte}</a>
 
   return (
@@ -105,7 +121,7 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
       <picture className="paysage miyajima" aria-hidden="true">
         <img src={`${import.meta.env.BASE_URL}miyajima-lanternes-torii.png`} fetchPriority={nuit ? 'high' : 'low'} alt="" />
       </picture>
-      {page !== 'bloc' && (
+      {ouvert && page !== 'bloc' && (
         <header className="entete" data-role="parties">
           <nav data-role="entrainement" aria-label="Navigation principale">
             {lien('aujourdhui', 'Accueil')}
@@ -121,14 +137,21 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
           </nav>
         </header>
       )}
-      <main data-page={page}>
+      {!ouvert && (
+        <main data-page={acces} className="acces">
+          {acces === 'attente' && <p role="status">Chargement…</p>}
+          {acces === 'connexion' && <Connexion />}
+          {(acces === 'autre_compte' || acces === 'panne') && <Blocage raison={acces} />}
+        </main>
+      )}
+      {ouvert && <main data-page={page}>
         {page === 'aujourdhui' && <Aujourdhui />}
         {page === 'bloc' && <Bloc />}
         {page === 'progres' && <Progres />}
         {page === 'reglages' && <Reglages />}
         {page === 'examen' && <Examen />}
         {page === 'erreurs' && <Erreurs />}
-      </main>
+      </main>}
     </ContexteApplication.Provider>
   )
 }

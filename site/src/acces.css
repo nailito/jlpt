@@ -1,0 +1,24 @@
+/* Connexion, création de compte et onboarding */
+main.acces.acces { width: min(100%, 440px) }
+.acces h1 { font-size: 2.125rem }
+.acces h1:focus { outline: none }
+.acces form { display: grid; gap: 1rem }
+.acces p { color: var(--secondaire); font-size: .875rem }
+.acces [role="alert"] { color: var(--danger); font-size: .9375rem }
+.acces[data-page="attente"] { text-align: center }
+.champ { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: .75rem }
+.champ label { min-height: 44px; display: flex; align-items: center; font-weight: 600 }
+.champ button { font-size: .875rem }
+.champ > :is(input, p) { grid-column: 1 / -1 }
+.champ input {
+  width: 100%;
+  min-height: 48px;
+  padding: .5rem .75rem;
+  /* En dessous de 16 px, l'iPhone agrandit la page à la saisie. */
+  font-size: 1rem;
+  background: var(--papier);
+  border: 1px solid var(--trait);
+  border-radius: 9px;
+}
+.acces > button, .acces [role="alertdialog"] button { width: 100%; min-height: 50px; margin-top: .75rem }
+.acces > [data-role="effacer"], .acces [role="alertdialog"] button:first-of-type { color: var(--danger) }

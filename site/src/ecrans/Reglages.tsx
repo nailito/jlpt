@@ -1,8 +1,9 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { client } from '../donnees/supabase'
-import { adresseDe, pseudoDe } from '../logique/compte'
-import { jourDe } from '../logique/jours'
+import { pseudoDe } from '../logique/compte'
 import type { Reglages as TReglages } from '../logique/types'
+import { EffacerAppareil, exporter } from './Appareil'
+import { deconnecter } from './Blocage'
 import { pluriel, useApplication, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 
@@ -51,23 +52,17 @@ function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; en
 function Compte() {
   const { synchro, synchroniserMaintenant } = useApplication()
   const [email, setEmail] = useState<string | null>(null)
-  const [message, setMessage] = useState('')
   useEffect(() => {
     if (!client) return
     const { data } = client.auth.onAuthStateChange((_, session) => setEmail(session?.user.email ?? null))
     return () => data.subscription.unsubscribe()
   }, [])
 
-  const connecter = async (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault()
-    const f = new FormData(e.currentTarget)
-    setMessage('Connexion…')
-    const { error } = await client!.auth.signInWithPassword({ email: adresseDe(String(f.get('identifiant'))), password: String(f.get('mot-de-passe')) })
-    setMessage(error ? 'Connexion refusée. Vérifie le pseudo, le mot de passe et le réseau.' : '')
-    if (!error) await synchroniserMaintenant()
+  const quitter = async () => {
+    await deconnecter()
+    location.hash = '#/aujourdhui'
+    await synchroniserMaintenant()
   }
-  // « local » : se déconnecter ici ne déconnecte pas les autres appareils.
-  const deconnecter = async () => { await client!.auth.signOut({ scope: 'local' }); await synchroniserMaintenant() }
 
   return (
     <section data-role="compte">
@@ -77,18 +72,9 @@ function Compte() {
         <>
           <p>Connecté : {pseudoDe(email)}</p>
           <button type="button" onClick={() => void synchroniserMaintenant()} disabled={synchro.etat === 'en_cours'}>Synchroniser</button>{' '}
-          <button type="button" onClick={() => void deconnecter()}>Se déconnecter</button>
+          <button type="button" onClick={() => void quitter()}>Se déconnecter</button>
         </>
       )}
-      {client && !email && (
-        <form onSubmit={connecter}>
-          <p><label>Pseudo <input name="identifiant" type="text" autoComplete="username" autoCapitalize="none" autoCorrect="off" spellCheck={false} required /></label></p>
-          <p><label>Mot de passe <input name="mot-de-passe" type="password" autoComplete="current-password" required /></label></p>
-          <button type="submit">Se connecter</button>
-        </form>
-      )}
-      {message && <p role="status">{message}</p>}
-      {synchro.etat === 'autre_compte' && <p role="alert">Cet appareil contient la progression d’un autre compte. Rien n’a été envoyé. Exporte-la si besoin, puis efface cet appareil.</p>}
       {synchro.etat === 'erreur' && <p>Détail : {synchro.message}</p>}
       <EtatCompte detail />
     </section>
@@ -127,18 +113,9 @@ function Recommencer() {
 
 function Sauvegarde() {
   const { progression, synchroniserMaintenant } = useApplication()
-  const { journal, aEnvoyer } = useProgression()
+  const { journal } = useProgression()
   const [message, setMessage] = useState('')
-  const [confirmer, setConfirmer] = useState(false)
 
-  const exporter = () => {
-    const url = URL.createObjectURL(new Blob([progression.exporter()], { type: 'application/json' }))
-    const a = document.createElement('a')
-    a.href = url
-    a.download = `jlpt-${jourDe(new Date())}.json`
-    a.click()
-    setTimeout(() => URL.revokeObjectURL(url), 10_000)
-  }
   const importer = async (fichier: File | undefined) => {
     if (!fichier) return
     try {
@@ -150,16 +127,9 @@ function Sauvegarde() {
     <section data-role="sauvegarde">
       <h2>Sauvegarde</h2>
       <p>{pluriel(journal.length, 'réponse', 'réponses')} sur cet appareil.</p>
-      <p><button type="button" onClick={exporter}>Exporter dans un fichier</button></p>
+      <p><button type="button" onClick={() => exporter(progression)}>Exporter dans un fichier</button></p>
       <p><label>Importer un fichier <input type="file" accept="application/json,.json" onChange={(e) => { void importer(e.target.files?.[0]); e.target.value = '' }} /></label></p>
-      {!confirmer && <button type="button" data-role="effacer" onClick={() => setConfirmer(true)}>Effacer cet appareil</button>}
-      {confirmer && (
-        <div role="alertdialog" aria-label="Effacer cet appareil">
-          <p>La progression de cet appareil sera effacée. {aEnvoyer > 0 ? `${pluriel(aEnvoyer, 'réponse n’est', 'réponses ne sont')} pas dans le compte et ${aEnvoyer < 2 ? 'sera perdue' : 'seront perdues'}.` : 'Tout est déjà dans le compte.'}</p>
-          <button type="button" onClick={() => void progression.effacer().then(() => { setConfirmer(false); setMessage('Appareil effacé.') })}>Effacer définitivement</button>{' '}
-          <button type="button" onClick={() => setConfirmer(false)}>Annuler</button>
-        </div>
-      )}
+      <EffacerAppareil titre="Effacer cet appareil" apres={() => setMessage('Appareil effacé.')} />
       {message && <p role="status">{message}</p>}
     </section>
   )

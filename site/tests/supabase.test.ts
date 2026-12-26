@@ -1,6 +1,6 @@
 import { createClient } from '@supabase/supabase-js'
-import { expect, it } from 'vitest'
-import { creerDistant } from '../src/donnees/supabase'
+import { expect, it, vi } from 'vitest'
+import { connecter, creerCompte, creerDistant } from '../src/donnees/supabase'
 import { entree, T0 } from './outils'
 
 const MOI = '11111111-1111-4111-8111-111111111111'
@@ -14,7 +14,7 @@ function serveur(reponse: unknown, statut = 200) {
       return new Response(JSON.stringify(reponse), { status: statut, headers: { 'Content-Type': 'application/json' } })
     } },
   })
-  return { distant: creerDistant(c), vues }
+  return { c, distant: creerDistant(c), vues }
 }
 
 it('envoie les réponses avec les noms de colonnes de la base, en ignorant les doublons', async () => {
@@ -37,3 +37,30 @@ it('signale une erreur du serveur', async () => {
   await expect(serveur({ message: 'refusé', code: '42501' }, 403).distant.envoyer(MOI, [entree('mot:a|a', 'su', T0)])).rejects.toMatchObject({ message: 'refusé' })
 })
 it('sans session, aucun compte', async () => { expect(await serveur(null).distant.utilisateur()).toBeNull() })
+
+it('crée un compte avec le pseudo et le code du groupe', async () => {
+  const { c, vues } = serveur({ access_token: 'a', refresh_token: 'r', token_type: 'bearer', expires_in: 3600, user: { id: MOI } })
+  expect(await creerCompte(c, ' Lea ', 'motdepasse', 'Fuji')).toBeNull()
+  expect(vues[0].url.pathname).toBe('/auth/v1/signup')
+  expect(vues[0].corps).toMatchObject({ email: 'lea@jlpt.invalid', password: 'motdepasse', data: { invitation: 'Fuji' } })
+})
+it('traduit le refus du serveur', async () => {
+  expect(await creerCompte(serveur({ code: 403, error_code: 'x', msg: 'code_invalide' }, 403).c, 'lea', 'motdepasse', 'non')).toBe('Ce code du groupe n’est pas le bon.')
+  expect(await connecter(serveur({ code: 400, error_code: 'invalid_credentials', msg: 'x' }, 400).c, 'lea', 'motdepasse')).toBe('Pseudo ou mot de passe incorrect.')
+})
+it('ne prend pas pour réussi un compte qui attend une confirmation par e-mail', async () => {
+  expect(await creerCompte(serveur({ id: MOI, email: 'lea@jlpt.invalid' }).c, 'lea', 'motdepasse', 'Fuji')).toBe('Ça n’a pas marché. Réessaie.')
+})
+it('hors ligne, une session expirée n’est pas une déconnexion', async () => {
+  vi.useFakeTimers()
+  try {
+    const session = JSON.stringify({ access_token: 'a', refresh_token: 'r', token_type: 'bearer', expires_in: 3600, expires_at: Math.floor(Date.now() / 1000) - 7200, user: { id: MOI } })
+    const c = createClient('https://exemple.test', 'sb_publishable_test', {
+      auth: { persistSession: true, autoRefreshToken: false, storageKey: 'essai', storage: { getItem: (k) => (k === 'essai' ? session : null), setItem: () => {}, removeItem: () => {} } },
+      global: { fetch: async () => { throw new TypeError('Failed to fetch') } },
+    })
+    const essai = expect(creerDistant(c).utilisateur()).rejects.toMatchObject({ name: 'AuthRetryableFetchError' })
+    await vi.advanceTimersByTimeAsync(120_000)
+    await essai
+  } finally { vi.useRealTimers() }
+})
