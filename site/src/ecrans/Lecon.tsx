@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { ETAPES, cleLecon, etatsLecons, marquerSues, prochaineLecon, type Etape, type Lecon as TLecon } from '../logique/lecons'
 import { cleLire } from '../logique/cartes'
+import { niveauAcquis } from '../logique/niveaux'
 import { pluriel, useApplication, useProgression } from './contexte'
 import { Decouvrir, Ecrire, Flashcards, Lectures, MotsLecon, Quiz } from './Etapes'
 import { ecrireReprise, lireReprise, useAdresse, useLecons, type ContenuLecons } from './useLecons'
@@ -106,7 +107,7 @@ function Libre({ lecon, contenu, etape }: { lecon: TLecon; contenu: ContenuLecon
 
 function Suivre({ lecon, contenu }: { lecon: TLecon; contenu: ContenuLecons }) {
   const { progression, synchroniserMaintenant } = useApplication()
-  const { journal } = useProgression()
+  const { journal, reglages } = useProgression()
   const [bloc] = useState(() => crypto.randomUUID())
   const [rang, setRang] = useState(() => {
     const r = lireReprise()
@@ -130,7 +131,7 @@ function Suivre({ lecon, contenu }: { lecon: TLecon; contenu: ContenuLecons }) {
     void synchroniserMaintenant()
   }
   if (bilan) {
-    const prochaine = prochaineLecon(contenu.lecons, journal)
+    const prochaine = prochaineLecon(contenu.lecons, journal, niveauAcquis(reglages))
     return (
       <div className="lecon" data-lecon="en-cours">
         <h1>Leçon terminée</h1>

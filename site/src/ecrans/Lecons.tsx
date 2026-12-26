@@ -1,18 +1,19 @@
 import { useState } from 'react'
 import { etatsLecons, marquerSues, prochaineLecon, type Lecon } from '../logique/lecons'
+import { niveauAcquis } from '../logique/niveaux'
 import { pluriel, useApplication, useProgression } from './contexte'
 import { lireReprise, useLecons } from './useLecons'
 
 export function Lecons() {
   const { contenu, erreur, reessayer } = useLecons()
-  const { journal } = useProgression()
+  const { journal, reglages } = useProgression()
   if (erreur) return <><h1>Leçons</h1><p role="alert">Les leçons n’ont pas pu se charger.</p><button type="button" className="secondaire" onClick={reessayer}>Réessayer</button></>
   if (!contenu) return <p role="status">Chargement…</p>
   const { lecons } = contenu
   const etats = etatsLecons(journal)
   const reprise = lireReprise()
   const commencee = reprise && !etats.has(reprise.id) ? lecons.find((l) => l.id === reprise.id) : undefined
-  const prochaine = commencee ?? prochaineLecon(lecons, journal)
+  const prochaine = commencee ?? prochaineLecon(lecons, journal, niveauAcquis(reglages))
   return (
     <div className="lecons">
       <h1>Leçons</h1>
