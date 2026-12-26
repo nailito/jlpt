@@ -21,6 +21,7 @@ SUITES = re.compile("[㐀-鿿々ヶ]+|[^㐀-鿿々ヶ]+")
 CHIFFRES = re.compile("[0-9０-９.,．，]+")
 NOMBRES = "(?:いち|いっ|に|さん|よん|よ|ご|ろく|ろっ|なな|しち|はち|はっ|きゅう|く|じゅう|じゅっ|ひゃく|せん)+"
 # Lecture d'un mot, d'un mot précédé d'un autre (« 前·mot »), entre deux mots (« 前·mot·後 »), ou d'un nombre avec son compteur (« =十分 »).
+# Un mot cité seul dans une correction : « seul:昨夜 », ou « r3:辛い » pour un seul niveau, avec le texte à afficher. Deux lectures possibles : sans aide.
 CORRECTIONS = json.loads((ICI / "lectures-corrections.json").read_text(encoding="utf-8"))
 IRREGULIERS = {"上手", "下手", "大人", "今朝"}
 COMPTEURS = "十人|時半|時間|時|年間|年|か月|月|人|枚|階|分|十分|冊|本|回|度|日|週間|歳|匹|台|杯|番|円|つ"
@@ -76,6 +77,7 @@ def au_dessus(texte, niveau):
         mot = m[1] + m[3]
         return f"｛{mot}|{CORRECTIONS.get(f"={mot}", m[2] + m[4])}｝"
     res = re.sub(rf"｛([一二三四五六七八九十百千]+)\|([^｝]+)｝｛({COMPTEURS})\|([^｝]+)｝", reunir, res)
+    res = res.replace("｛一|いち｝か｛月", "｛一|いっ｝か｛月").replace("｛六|ろく｝か｛月", "｛六|ろっ｝か｛月")
     # Le nombre reste nu à partir du N4 : seul 分 a sa lecture, qui dépend du nombre.
     res = re.sub(r"(?<=[二三四五])｛十分\|じゅっぷん｝", "十｛分|ぷん｝", res)
     return re.sub(r"(?<=[一三四六八十何013468])｛分\|ふん｝|(?<=[一三四六八十])｛分\|ぶん｝(?!の[一二三])", "｛分|ぷん｝", res)
@@ -119,8 +121,11 @@ def main():
     for q in assembler()[1]:
         for cle, texte in aides(q):
             texte, niveau = sans_lectures(texte), q["niveau"]
+            tout = CORRECTIONS.get(cle, CORRECTIONS.get(f"seul:{texte}") if cle[0] == "r" else None)
             f = en_kana if cle[0] == "k" else au_dessus
-            if f is en_kana and q["type"] in ("paraphrase", "usage"):  # 【】 entoure toute la phrase, pas un mot de kanji à deviner
+            if tout:
+                table[cle] = tout
+            elif f is en_kana and q["type"] in ("paraphrase", "usage"):  # 【】 entoure toute la phrase, pas un mot de kanji à deviner
                 m = re.fullmatch("(【?)(.+?)(】?)", texte)
                 table[cle] = m[1] + f(m[2], niveau) + m[3]
             else:

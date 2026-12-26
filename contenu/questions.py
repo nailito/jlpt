@@ -51,54 +51,61 @@ def champs_aides(q):
         for i, r in enumerate(q["raisons"]):
             yield "raisons", i, r
         return
-    if q.get("test"):
-        return
-    for champ in ("texte", "phrase"):
-        if champ in q:
-            yield champ, None, q[champ]
-    if q["type"] not in ("lecture_kanji", "orthographe"):
-        for i, c in enumerate(q["choix"]):
-            yield "choix", i, c
-    if q["type"] in ("forme", "ordre", "texte_trous"):
-        # La correction commence par la phrase entière.
-        yield "explication", None, q["explication"].split("\n")[0]
+    # Le test de niveau n'a pas d'aide avant la réponse, seulement dans la correction.
+    if not q.get("test"):
+        for champ in ("texte", "phrase"):
+            if champ in q:
+                yield champ, None, q[champ]
+        if q["type"] not in ("lecture_kanji", "orthographe"):
+            for i, c in enumerate(q["choix"]):
+                yield "choix", i, c
+    for i, l in enumerate(q["explication"].split("\n")):
+        yield "explication", i, l
+    for i, r in enumerate(q["raisons"]):
+        yield "raisons", i, r
 
 
-def cle_aide(q, texte):
-    """« k5: » pour écrire en kana avec des espaces, « r5: » pour mettre les lectures au-dessus."""
-    return f"{'k' if q['type'] in TYPES_VOCABULAIRE and q['niveau'] > 3 else 'r'}{q['niveau']}:{sans_lectures(texte)}"
+def cle_aide(q, champ, texte):
+    """« k5: » pour écrire en kana avec des espaces, « r5: » pour mettre les lectures au-dessus. Une correction garde ses kanji."""
+    en_kana = q["type"] in TYPES_VOCABULAIRE and q["niveau"] > 3 and champ not in ("explication", "raisons")
+    return f"{'k' if en_kana else 'r'}{q['niveau']}:{sans_lectures(texte)}"
 
 
 def aides(q):
     """(clé, texte) à préparer par lectures.py."""
-    for _, _, texte in champs_aides(q):
-        for t, a_lire in morceaux_aides(q, texte):
+    for champ, rang, texte in champs_aides(q):
+        for t, a_lire in morceaux_aides(q, champ, rang, texte):
             if a_lire:
-                yield cle_aide(q, t), t
+                yield cle_aide(q, champ, t), t
 
 
-def morceaux_aides(q, texte):
+def morceaux_aides(q, champ, rang, texte):
     """Le texte découpé en (morceau, à aider). Le mot marqué d'un exercice de kanji du N3 et le français d'une correction ne changent pas."""
-    if q["type"] in ("lecture_kanji", "orthographe") and q["niveau"] == 3:
-        return [(t, not t.startswith("【") and bool(KANJI.search(t))) for t in re.split("(【.+?】)", texte)]
-    if q["type"].startswith("ecoute"):
+    exercice_kanji = q["type"] in ("lecture_kanji", "orthographe")
+    # La correction d'une phrase à trou, d'un ordre ou d'un texte à trous commence par la phrase entière.
+    phrase = champ == "explication" and rang == 0 and q["type"] in ("forme", "ordre", "texte_trous") and not q.get("test")
+    if q["type"].startswith("ecoute") or champ in ("explication", "raisons") and not phrase:
         # « F: », le français et un mot déjà suivi de sa lecture entre parenthèses restent tels quels.
-        return [(t, bool(KANJI.search(t)) and not re.search("（[ぁ-ゖー、]+）", t)) for t in re.split(r"((?:｛[^｝]+｝|[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef])+)", texte)]
+        # Un kanji seul aussi dans un exercice de kanji : la correction parle du signe, pas d'un mot.
+        return [(t, bool(KANJI.search(t)) and not re.search("（[ぁ-ゖー、]+）", t) and not (exercice_kanji and len(t) == 1))
+                for t in re.split(r"((?:｛[^｝]+｝|[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef])+)", texte)]
+    if exercice_kanji and q["niveau"] == 3:
+        return [(t, not t.startswith("【") and bool(KANJI.search(t))) for t in re.split("(【.+?】)", texte)]
     return [(texte, bool(KANJI.search(texte)))]
 
 
 def aider(q, table):
     for champ, rang, texte in list(champs_aides(q)):
         morceaux = []
-        for t, a_lire in morceaux_aides(q, texte):
-            aide = table.get(cle_aide(q, t)) if a_lire else t
+        for t, a_lire in morceaux_aides(q, champ, rang, texte):
+            aide = table.get(cle_aide(q, champ, t)) if a_lire else t
             if aide is None:
                 raise Erreur(f"{q['id']} : lectures à préparer avec contenu/lectures.py")
             morceaux.append(aide)
         texte = "".join(morceaux)
         if champ in ("choix", "raisons"): q[champ][rang] = texte
         elif champ == "script": q["script"] = "\n".join(texte if i == rang else l for i, l in enumerate(q["script"].split("\n")))
-        elif champ == "explication" and not q["type"].startswith("ecoute"): q["explication"] = "\n".join([texte, *q["explication"].split("\n")[1:]])
+        elif champ == "explication" and rang is not None: q["explication"] = "\n".join(texte if i == rang else l for i, l in enumerate(q["explication"].split("\n")))
         else: q[champ] = texte
 
 
