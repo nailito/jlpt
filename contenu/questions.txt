@@ -3817,3 +3817,1043 @@
 # o5-interrogatifs-2 | ordre | 5 | gram:interrogatifs
 ? ここから駅へは、{どう/やって/行き/ます}か。 | 4
 = Comment va-t-on à la gare d'ici ?
+
+# o4-te-mo-ii-1 | ordre | 4 | gram:te-mo-ii
+? ここで{写真/を/撮って/も}いいですか。 | 2
+= Est-ce que je peux prendre des photos ici ?
+
+# o4-te-mo-ii-2 | ordre | 4 | gram:te-mo-ii
+? 熱が下がる{まで/お風呂/に/入って}はいけません。 | 2
+= Il ne faut pas prendre de bain avant que la fièvre baisse.
+
+# o4-nakereba-naranai-1 | ordre | 4 | gram:nakereba-naranai
+? この本は明日{まで/に/図書館/へ}返さなければなりません。 | 1
+= Je dois rendre ce livre à la bibliothèque avant demain.
+
+# o4-nakereba-naranai-2 | ordre | 4 | gram:nakereba-naranai
+? 土曜日は{早く/起き/なくて/も}いいです。 | 3
+= Le samedi, je n'ai pas besoin de me lever tôt.
+
+# o4-hou-ga-ii-1 | ordre | 4 | gram:hou-ga-ii
+? 熱があるなら、今日は{会社/を/休んだ/ほう}がいいですよ。 | 4
+= Si vous avez de la fièvre, vous feriez mieux de ne pas aller au travail aujourd'hui.
+
+# o4-hou-ga-ii-2 | ordre | 4 | gram:hou-ga-ii
+? 体に悪いから、{たばこ/は/吸わない/ほう}がいいです。 | 3
+= C'est mauvais pour la santé, il vaut mieux ne pas fumer.
+
+# o4-ta-koto-ga-aru-1 | ordre | 4 | gram:ta-koto-ga-aru
+? 一度だけ{富士山/に/登った/こと}があります。 | 3
+= Je suis monté une seule fois sur le mont Fuji.
+
+# o4-ta-koto-ga-aru-2 | ordre | 4 | gram:ta-koto-ga-aru
+? こんなに{おいしい/ケーキ/は/食べた}ことがありません。 | 3
+= Je n'ai jamais mangé un gâteau aussi bon.
+
+# o4-tsumori-1 | ordre | 4 | gram:tsumori
+? 大学を{出たら/父の/会社で/働く}つもりです。 | 4
+= Après l'université, j'ai l'intention de travailler dans l'entreprise de mon père.
+
+# o4-tsumori-2 | ordre | 4 | gram:tsumori
+? もう二度と{あの/店/へは/行かない}つもりです。 | 4
+= J'ai l'intention de ne plus jamais aller dans ce magasin.
+
+# o4-you-to-omou-1 | ordre | 4 | gram:you-to-omou
+? 来年は{外国/を/旅行し/よう}と思っています。 | 3
+= L'année prochaine, je pense voyager à l'étranger.
+
+# o4-you-to-omou-2 | ordre | 4 | gram:you-to-omou
+? 雨がやんだら、{買い物/に/出かけ/よう}と思います。 | 2
+= Quand la pluie s'arrêtera, je pense sortir faire des courses.
+
+# o4-koto-ni-suru-1 | ordre | 4 | gram:koto-ni-suru
+? 来月から{大阪/の/支店/で}働くことになりました。 | 2
+= Il a été décidé que je travaillerai à l'agence d'Osaka à partir du mois prochain.
+
+# o4-koto-ni-suru-2 | ordre | 4 | gram:koto-ni-suru
+? お金がないので、{新しい/車は/買わない/こと}にしました。 | 1
+= Je n'ai pas d'argent, donc j'ai décidé de ne pas acheter de nouvelle voiture.
+
+# o4-you-ni-naru-1 | ordre | 4 | gram:you-ni-naru
+? 日本へ来て、{さしみ/が/食べられる/ように}なりました。 | 4
+= Depuis que je suis au Japon, j'arrive à manger du poisson cru.
+
+# o4-you-ni-naru-2 | ordre | 4 | gram:you-ni-naru
+? 忘れないように、{大切な/こと/は/メモする}ようにしています。 | 3
+= Pour ne pas oublier, j'essaie de noter les choses importantes.
+
+# o4-tame-ni-1 | ordre | 4 | gram:tame-ni
+? 医者に{なる/ために/毎日/勉強して}います。 | 4
+= J'étudie tous les jours pour devenir médecin.
+
+# o4-tame-ni-2 | ordre | 4 | gram:tame-ni
+? 大雪の{ために/飛行機/が/遅れて}います。 | 1
+= L'avion est en retard à cause de la neige.
+
+# o4-you-ni-but-1 | ordre | 4 | gram:you-ni-but
+? 風邪を{ひかない/ように/暖かい/服を}着ています。 | 1
+= Je porte des vêtements chauds pour ne pas m'enrhumer.
+
+# o4-you-ni-but-2 | ordre | 4 | gram:you-ni-but
+? 赤ちゃんが{起きない/ように/テレビ/を}消しました。 | 2
+= J'ai éteint la télévision pour que le bébé ne se réveille pas.
+
+# o4-you-ni-iu-1 | ordre | 4 | gram:you-ni-iu
+? 医者は父に{お酒/を/やめる/ように}言いました。 | 1
+= Le médecin a dit à mon père d'arrêter l'alcool.
+
+# o4-you-ni-iu-2 | ordre | 4 | gram:you-ni-iu
+? 田中さんに{五時/に/来る/ように}伝えてください。 | 2
+= Dites à Tanaka de venir à cinq heures.
+
+# o4-node-1 | ordre | 4 | gram:node
+? 昨日は{仕事/で/疲れた/ので}早く寝ました。 | 3
+= Hier, j'étais fatigué par le travail, donc je me suis couché tôt.
+
+# o4-node-2 | ordre | 4 | gram:node
+? この町は{交通/が/便利な/ので}住みやすいです。 | 3
+= Cette ville est agréable à vivre, parce que les transports sont pratiques.
+
+# o4-noni-1 | ordre | 4 | gram:noni
+? 薬を{飲んだ/のに/頭/が}まだ痛いです。 | 3
+= J'ai pris un médicament, et pourtant j'ai encore mal à la tête.
+
+# o4-noni-2 | ordre | 4 | gram:noni
+? 兄は{お金が/ない/のに/高い}時計を買いました。 | 1
+= Mon grand frère a acheté une montre chère, alors qu'il n'a pas d'argent.
+
+# o4-shi-1 | ordre | 4 | gram:shi
+? このアパートは{広い/し/駅/にも}近いです。 | 1
+= Cet appartement est grand, et en plus il est près de la gare.
+
+# o4-shi-2 | ordre | 4 | gram:shi
+? 今日は{雨/だ/し/寒い}ので、家にいます。 | 1
+= Aujourd'hui, il pleut et il fait froid, donc je reste à la maison.
+
+# o4-te-mo-1 | ordre | 4 | gram:te-mo
+? 何回{電話/を/かけて/も}田中さんは出ません。 | 4
+= J'ai beau téléphoner plusieurs fois, Tanaka ne répond pas.
+
+# o4-te-mo-2 | ordre | 4 | gram:te-mo
+? たとえ{雨/でも/サッカー/の}試合はあります。 | 4
+= Même s'il pleut, le match de football aura lieu.
+
+# o4-tara-1 | ordre | 4 | gram:tara
+? 仕事が{終わったら/ビール/でも/飲みに}行きませんか。 | 2
+= Et si on allait boire une bière après le travail ?
+
+# o4-tara-2 | ordre | 4 | gram:tara
+? もし{百万円/あったら/世界/を}旅行したいです。 | 1
+= Si j'avais un million de yens, j'aimerais voyager dans le monde.
+
+# o4-to-condition-1 | ordre | 4 | gram:to-condition
+? この道をまっすぐ{行く/と/大きな/病院}があります。 | 2
+= Si vous allez tout droit dans cette rue, il y a un grand hôpital.
+
+# o4-to-condition-2 | ordre | 4 | gram:to-condition
+? 春に{なる/と/桜/の}花が咲きます。 | 2
+= Quand vient le printemps, les cerisiers fleurissent.
+
+# o4-ba-1 | ordre | 4 | gram:ba
+? 薬を{飲め/ば/熱/は}下がります。 | 2
+= Si vous prenez un médicament, la fièvre baissera.
+
+# o4-ba-2 | ordre | 4 | gram:ba
+? 時間が{あれ/ば/美術館/へも}行きたいです。 | 3
+= Si j'ai le temps, j'aimerais aussi aller au musée.
+
+# o4-nara-1 | ordre | 4 | gram:nara
+? 京都へ{行く/なら/秋/が}いいですよ。 | 3
+= Si vous allez à Kyoto, l'automne est la bonne saison.
+
+# o4-nara-2 | ordre | 4 | gram:nara
+? 日本語の{辞書/なら/この/小さい}のがいいです。 | 1
+= Si c'est un dictionnaire de japonais que vous cherchez, ce petit-là est bien.
+
+# o4-tara-ii-1 | ordre | 4 | gram:tara-ii
+? 漢字は{どう/やって/覚え/たら}いいですか。 | 1
+= Comment faut-il faire pour retenir les kanji ?
+
+# o4-tara-ii-2 | ordre | 4 | gram:tara-ii
+? 早く{病気/が/よく/なる}といいですね。 | 2
+= J'espère que vous guérirez vite.
+
+# o4-nagara-1 | ordre | 4 | gram:nagara
+? 歩き{ながら/スマホ/を/見て}はいけません。 | 2
+= Il ne faut pas regarder son téléphone en marchant.
+
+# o4-nagara-2 | ordre | 4 | gram:nagara
+? 姉は{働き/ながら/大学/に}通っています。 | 2
+= Ma grande sœur va à l'université tout en travaillant.
+
+# o4-mama-1 | ordre | 4 | gram:mama
+? 窓を{開けた/まま/出かけて/しまい}ました。 | 2
+= Je suis sorti en laissant la fenêtre ouverte.
+
+# o4-mama-2 | ordre | 4 | gram:mama
+? 日本では{靴/を/はいた/まま}家に入ってはいけません。 | 4
+= Au Japon, il ne faut pas entrer dans une maison avec ses chaussures.
+
+# o4-te-oku-1 | ordre | 4 | gram:te-oku
+? パーティーの前に{飲み物/を/冷やして/おき}ましょう。 | 1
+= Mettons les boissons au frais avant la fête.
+
+# o4-te-oku-2 | ordre | 4 | gram:te-oku
+? 友達が{来る/から/部屋/を}片付けておきます。 | 2
+= Un ami vient, donc je range la chambre à l'avance.
+
+# o4-te-shimau-1 | ordre | 4 | gram:te-shimau
+? 昨日買った{カメラ/を/弟に/壊されて}しまいました。 | 1
+= Mon petit frère a cassé l'appareil photo que j'avais acheté hier.
+
+# o4-te-shimau-2 | ordre | 4 | gram:te-shimau
+? 電車を{待って/いる/間に/寝て}しまいました。 | 2
+= Je me suis endormi en attendant le train.
+
+# o4-te-miru-1 | ordre | 4 | gram:te-miru
+? 駅前に{できた/店/に/行って}みました。 | 2
+= Je suis allé voir le magasin qui a ouvert devant la gare.
+
+# o4-te-miru-2 | ordre | 4 | gram:te-miru
+? 一度、日本の{着物/を/着て/みて}ください。 | 2
+= Essayez une fois de porter un kimono japonais.
+
+# o4-te-aru-1 | ordre | 4 | gram:te-aru
+? 机の上に{花/が/飾って/あり}ます。 | 1
+= Des fleurs sont posées sur le bureau pour décorer.
+
+# o4-te-aru-2 | ordre | 4 | gram:te-aru
+? 冷蔵庫に{ジュース/が/入れて/あり}ますから、飲んでください。 | 4
+= Il y a du jus de fruits au frigo, servez-vous.
+
+# o4-te-iku-kuru-1 | ordre | 4 | gram:te-iku-kuru
+? 雨が{降って/きた/ので/急いで}帰りました。 | 1
+= Il s'est mis à pleuvoir, donc je suis vite rentré.
+
+# o4-te-iku-kuru-2 | ordre | 4 | gram:te-iku-kuru
+? パーティーに{ワイン/を/持って/いき}ます。 | 1
+= J'apporte du vin à la fête.
+
+# o4-tokoro-1 | ordre | 4 | gram:tokoro
+? 今から{駅/へ/行く/ところ}です。 | 4
+= Je suis sur le point de partir à la gare.
+
+# o4-tokoro-2 | ordre | 4 | gram:tokoro
+? 今、{晩ご飯/を/作って/いる}ところです。 | 3
+= Je suis en train de préparer le dîner.
+
+# o4-ta-bakari-1 | ordre | 4 | gram:ta-bakari
+? 日本に{来た/ばかり/の/とき}は、何も分かりませんでした。 | 3
+= Quand je venais d'arriver au Japon, je ne comprenais rien.
+
+# o4-ta-bakari-2 | ordre | 4 | gram:ta-bakari
+? さっき{昼ご飯を/食べた/ばかり/な}ので、おなかがいっぱいです。 | 4
+= Je viens de déjeuner, donc je n'ai plus faim.
+
+# o4-sou-da-apparence-1 | ordre | 4 | gram:sou-da-apparence
+? この{ケーキ/は/とても/おいし}そうです。 | 1
+= Ce gâteau a l'air très bon.
+
+# o4-sou-da-apparence-2 | ordre | 4 | gram:sou-da-apparence
+? 空が暗くて、{今/に/も/雨}が降りそうです。 | 3
+= Le ciel est sombre, on dirait qu'il va pleuvoir d'un instant à l'autre.
+
+# o4-sou-da-ouidire-1 | ordre | 4 | gram:sou-da-ouidire
+? 天気予報によると、{明日/は/雪/が}降るそうです。 | 4
+= D'après la météo, il va neiger demain.
+
+# o4-sou-da-ouidire-2 | ordre | 4 | gram:sou-da-ouidire
+? 田中さんは{来月/会社/を/やめる}そうです。 | 4
+= Il paraît que Tanaka quitte son entreprise le mois prochain.
+
+# o4-you-da-1 | ordre | 4 | gram:you-da
+? 電気が消えているから、{だれ/も/いない/よう}です。 | 3
+= La lumière est éteinte, on dirait qu'il n'y a personne.
+
+# o4-you-da-2 | ordre | 4 | gram:you-da
+? 彼の日本語は{まるで/日本人/の/よう}です。 | 2
+= Son japonais est comme celui d'un Japonais.
+
+# o4-hazu-1 | ordre | 4 | gram:hazu
+? 荷物は{今日/の/午後/届く}はずです。 | 1
+= Le paquet devrait arriver cet après-midi.
+
+# o4-hazu-2 | ordre | 4 | gram:hazu
+? 毎日練習したのだから、{今度/の/試合/には}勝てるはずです。 | 4
+= Nous nous sommes entraînés tous les jours, nous devrions gagner le prochain match.
+
+# o4-kamoshirenai-1 | ordre | 4 | gram:kamoshirenai
+? 急がないと、{電車/に/遅れる/かも}しれません。 | 1
+= Si on ne se dépêche pas, on va peut-être rater le train.
+
+# o4-kamoshirenai-2 | ordre | 4 | gram:kamoshirenai
+? 道が込んでいるので、{少し/遅く/なる/かも}しれません。 | 1
+= Il y a des embouteillages, je serai peut-être un peu en retard.
+
+# o4-ka-dou-ka-1 | ordre | 4 | gram:ka-dou-ka
+? 彼が{どこに/住んで/いる/か}知っていますか。 | 2
+= Savez-vous où il habite ?
+
+# o4-ka-dou-ka-2 | ordre | 4 | gram:ka-dou-ka
+? 明日{晴れる/かどうか/天気予報/を}見てみましょう。 | 4
+= Regardons la météo pour savoir s'il fera beau demain.
+
+# o4-to-iu-1 | ordre | 4 | gram:to-iu
+? 「すし」{という/食べ物/を/知って}いますか。 | 1
+= Connaissez-vous un plat appelé « sushi » ?
+
+# o4-to-iu-2 | ordre | 4 | gram:to-iu
+? この映画は{とても/おもしろい/と/思い}ます。 | 2
+= Je trouve ce film très intéressant.
+
+# o4-potentiel-1 | ordre | 4 | gram:potentiel
+? 弟は{三つ/の/外国語/が}話せます。 | 3
+= Mon petit frère sait parler trois langues étrangères.
+
+# o4-potentiel-2 | ordre | 4 | gram:potentiel
+? 早く日本の{新聞/が/読める/ように}なりたいです。 | 4
+= J'aimerais vite savoir lire les journaux japonais.
+
+# o4-passif-1 | ordre | 4 | gram:passif
+? 電車の中で{となり/の/人/に}足を踏まれました。 | 1
+= Dans le train, mon voisin m'a marché sur le pied.
+
+# o4-passif-2 | ordre | 4 | gram:passif
+? この寺は{四百年/前/に/建て}られました。 | 2
+= Ce temple a été construit il y a quatre cents ans.
+
+# o4-causatif-1 | ordre | 4 | gram:causatif
+? 両親は私{を/日本/へ/留学}させてくれました。 | 4
+= Mes parents m'ont laissé partir étudier au Japon.
+
+# o4-causatif-2 | ordre | 4 | gram:causatif
+? おもしろい話をして{友達/を/笑わせる/の}が好きです。 | 3
+= J'aime faire rire mes amis en racontant des histoires drôles.
+
+# o4-causatif-passif-1 | ordre | 4 | gram:causatif-passif
+? 私は{嫌いな/野菜/を/食べ}させられました。 | 4
+= On m'a obligé à manger des légumes que je n'aime pas.
+
+# o4-causatif-passif-2 | ordre | 4 | gram:causatif-passif
+? 社長に{行き/たくない/会/に}出席させられました。 | 2
+= Le directeur m'a obligé à assister à une réunion où je ne voulais pas aller.
+
+# o4-te-ageru-kureru-1 | ordre | 4 | gram:te-ageru-kureru
+? 道が分からなかったので、{駅員/さん/に/教えて}もらいました。 | 4
+= Je ne connaissais pas le chemin, alors un employé de la gare me l'a expliqué.
+
+# o4-te-ageru-kureru-2 | ordre | 4 | gram:te-ageru-kureru
+? 母が{誕生日/に/送って/くれた}セーターを着ています。 | 2
+= Je porte le pull que ma mère m'a envoyé pour mon anniversaire.
+
+# o4-te-itadakemasen-ka-1 | ordre | 4 | gram:te-itadakemasen-ka
+? すみませんが、{もう少し/ゆっくり/話して/いただけ}ませんか。 | 1
+= Excusez-moi, pourriez-vous parler un peu plus lentement ?
+
+# o4-te-itadakemasen-ka-2 | ordre | 4 | gram:te-itadakemasen-ka
+? この漢字の{読み方/を/教えて/ください}ませんか。 | 3
+= Pourriez-vous m'apprendre la lecture de ce kanji ?
+
+# o4-yasui-nikui-1 | ordre | 4 | gram:yasui-nikui
+? この{町/は/とても/住み}やすいです。 | 1
+= Cette ville est très agréable à vivre.
+
+# o4-yasui-nikui-2 | ordre | 4 | gram:yasui-nikui
+? 新しい{機械/の/使い方/が}分かりません。 | 3
+= Je ne sais pas comment utiliser la nouvelle machine.
+
+# o4-sugiru-1 | ordre | 4 | gram:sugiru
+? この問題は{私/に/は/難し}すぎます。 | 4
+= Ce problème est trop difficile pour moi.
+
+# o4-sugiru-2 | ordre | 4 | gram:sugiru
+? ゆうべ{テレビ/を/見/すぎて}目が痛いです。 | 4
+= J'ai trop regardé la télévision hier soir et j'ai mal aux yeux.
+
+# o4-hajimeru-owaru-1 | ordre | 4 | gram:hajimeru-owaru
+? 先月から{ピアノ/を/習い/始め}ました。 | 2
+= J'ai commencé à apprendre le piano le mois dernier.
+
+# o4-hajimeru-owaru-2 | ordre | 4 | gram:hajimeru-owaru
+? 宿題を{やり/終わった/人/は}帰ってもいいです。 | 4
+= Ceux qui ont fini leurs devoirs peuvent rentrer.
+
+# o4-aida-ni-1 | ordre | 4 | gram:aida-ni
+? 母が{買い物/に/行って/いる}間に、ケーキを作りました。 | 3
+= J'ai fait un gâteau pendant que ma mère était partie faire les courses.
+
+# o4-aida-ni-2 | ordre | 4 | gram:aida-ni
+? 夏休みの{間/ずっと/祖父/の}家にいました。 | 4
+= Je suis resté chez mon grand-père pendant toutes les vacances d'été.
+
+# o4-made-ni-1 | ordre | 4 | gram:made-ni
+? 雨が{やむ/まで/この/店で}待ちましょう。 | 3
+= Attendons dans ce magasin jusqu'à ce que la pluie s'arrête.
+
+# o4-made-ni-2 | ordre | 4 | gram:made-ni
+? 宿題は{寝る/まで/に/終わらせ}ます。 | 1
+= Je finirai mes devoirs avant de me coucher.
+
+# o4-shika-nai-1 | ordre | 4 | gram:shika-nai
+? 財布の中に{百円/しか/入って/い}ません。 | 3
+= Il n'y a que cent yens dans mon portefeuille.
+
+# o4-shika-nai-2 | ordre | 4 | gram:shika-nai
+? この仕事は{田中さん/に/しか/でき}ません。 | 1
+= Seul Tanaka peut faire ce travail.
+
+# o4-hodo-nai-1 | ordre | 4 | gram:hodo-nai
+? 日本語は{思って/いた/ほど/難しく}ないです。 | 4
+= Le japonais n'est pas aussi difficile que je le pensais.
+
+# o4-hodo-nai-2 | ordre | 4 | gram:hodo-nai
+? 私は{兄/ほど/背/が}高くありません。 | 2
+= Je ne suis pas aussi grand que mon frère.
+
+# o4-te-hoshii-1 | ordre | 4 | gram:te-hoshii
+? 母には{いつ/まで/も/元気で}いてほしいです。 | 3
+= J'aimerais que ma mère reste toujours en bonne santé.
+
+# o4-te-hoshii-2 | ordre | 4 | gram:te-hoshii
+? 弟は{新しい/ゲーム/を/ほし}がっています。 | 4
+= Mon petit frère a envie d'un nouveau jeu.
+
+# o4-nasai-1 | ordre | 4 | gram:nasai
+? もう十時だから、{テレビ/を/消して/寝}なさい。 | 3
+= Il est déjà dix heures, éteins la télévision et va te coucher.
+
+# o4-nasai-2 | ordre | 4 | gram:nasai
+? 危ないから、{この/川/で/泳ぐ}な。 | 1
+= C'est dangereux, ne nage pas dans cette rivière !
+
+# o4-keigo-respect-1 | ordre | 4 | gram:keigo-respect
+? 先生は五時に{お/帰り/に/なる}そうです。 | 4
+= Il paraît que le professeur rentre à cinq heures.
+
+# o4-keigo-respect-2 | ordre | 4 | gram:keigo-respect
+? 田中先生は{どちら/に/住んで/いらっしゃい}ますか。 | 4
+= Où habite le professeur Tanaka ?
+
+# o4-keigo-humble-1 | ordre | 4 | gram:keigo-humble
+? 重そうですね。{その/荷物/を/お持ち}しましょうか。 | 2
+= Ça a l'air lourd. Voulez-vous que je porte ce bagage ?
+
+# o4-keigo-humble-2 | ordre | 4 | gram:keigo-humble
+? 駅に着いたら、{こちら/から/ご連絡/いたし}ます。 | 3
+= Je vous contacterai en arrivant à la gare.
+
+# o4-n-desu-1 | ordre | 4 | gram:n-desu
+? 昨日から{おなか/の/調子/が}悪いんです。 | 1
+= C'est que j'ai mal au ventre depuis hier.
+
+# o4-n-desu-2 | ordre | 4 | gram:n-desu
+? どうして{もっと/早く/言って/くれなかった}んですか。 | 2
+= Pourquoi ne me l'avez-vous pas dit plus tôt ?
+
+# o4-connecteurs-1 | ordre | 4 | gram:connecteurs
+? この店は安いです。それに、{料理/の/味/も}いいです。 | 3
+= Ce restaurant n'est pas cher. En plus, les plats sont bons.
+
+# o4-connecteurs-2 | ordre | 4 | gram:connecteurs
+? ボタンを押しました。すると、{きれいな/音楽/が/聞こえ}てきました。 | 3
+= J'ai appuyé sur le bouton. Alors, on a entendu une belle musique.
+
+# o3-uchi-ni-1 | ordre | 3 | gram:uchi-ni
+? 若い{うちに/いろいろな/国/を}旅行したい。 | 3
+= Je veux voyager dans divers pays tant que je suis jeune.
+
+# o3-uchi-ni-2 | ordre | 3 | gram:uchi-ni
+? スープは{温かい/うち/に/飲んだ}ほうがおいしい。 | 3
+= La soupe est meilleure quand on la boit pendant qu'elle est chaude.
+
+# o3-okage-sei-1 | ordre | 3 | gram:okage-sei
+? 友達が{手伝って/くれた/おかげ/で}仕事が早く終わった。 | 2
+= Grâce à l'aide de mon ami, le travail a été vite fini.
+
+# o3-okage-sei-2 | ordre | 3 | gram:okage-sei
+? 電車が{遅れた/せい/で/会議}に間に合わなかった。 | 2
+= À cause du retard du train, je ne suis pas arrivé à temps à la réunion.
+
+# o3-tame-cause-1 | ordre | 3 | gram:tame-cause
+? 大雨の{ため/試合/は/来週}に延期された。 | 2
+= À cause de la forte pluie, le match a été reporté à la semaine prochaine.
+
+# o3-tame-cause-2 | ordre | 3 | gram:tame-cause
+? 事故が{あった/ために/道路/が}込んでいる。 | 3
+= Il y a des embouteillages à cause d'un accident.
+
+# o3-kawari-ni-1 | ordre | 3 | gram:kawari-ni
+? 風邪の{母/の/かわり/に}夕食を作った。 | 1
+= J'ai préparé le dîner à la place de ma mère, qui est enrhumée.
+
+# o3-kawari-ni-2 | ordre | 3 | gram:kawari-ni
+? 映画館に{行く/かわりに/家/で}映画を見た。 | 4
+= Au lieu d'aller au cinéma, j'ai regardé un film à la maison.
+
+# o3-saichuu-1 | ordre | 3 | gram:saichuu
+? シャワーを{浴びて/いる/最中/に}電話が鳴った。 | 4
+= Le téléphone a sonné pendant que je prenais ma douche.
+
+# o3-saichuu-2 | ordre | 3 | gram:saichuu
+? 会議の{最中/に/隣の人/が}眠ってしまった。 | 3
+= Mon voisin s'est endormi en pleine réunion.
+
+# o3-tabi-ni-1 | ordre | 3 | gram:tabi-ni
+? 彼に{会う/たび/に/元気}をもらう。 | 3
+= Chaque fois que je le vois, il me donne de l'énergie.
+
+# o3-tabi-ni-2 | ordre | 3 | gram:tabi-ni
+? 祖母は{旅行/の/たび/に}お土産を買ってくる。 | 2
+= Ma grand-mère rapporte un souvenir à chaque voyage.
+
+# o3-totan-1 | ordre | 3 | gram:totan
+? 窓を{開けた/とたん/冷たい/風が}入ってきた。 | 2
+= À l'instant où j'ai ouvert la fenêtre, un vent froid est entré.
+
+# o3-totan-2 | ordre | 3 | gram:totan
+? 立ち上がった{とたん/に/目の前/が}暗くなった。 | 3
+= Au moment où je me suis levé, tout est devenu noir devant mes yeux.
+
+# o3-tsuide-ni-1 | ordre | 3 | gram:tsuide-ni
+? 散歩の{ついで/に/牛乳/を}買ってきた。 | 2
+= J'ai profité de ma promenade pour acheter du lait.
+
+# o3-tsuide-ni-2 | ordre | 3 | gram:tsuide-ni
+? 京都へ{行った/ついで/に/大阪}の友人を訪ねた。 | 2
+= J'ai profité de mon voyage à Kyoto pour rendre visite à un ami d'Osaka.
+
+# o3-toori-ni-1 | ordre | 3 | gram:toori-ni
+? 説明書に{書いて/ある/とおり/に}組み立てた。 | 2
+= Je l'ai monté exactement comme c'est écrit dans la notice.
+
+# o3-toori-ni-2 | ordre | 3 | gram:toori-ni
+? 結果は{私/が/思った/とおり}だった。 | 1
+= Le résultat a été exactement comme je le pensais.
+
+# o3-zu-ni-1 | ordre | 3 | gram:zu-ni
+? 辞書を{使わ/ず/に/この}本を読んだ。 | 3
+= J'ai lu ce livre sans utiliser de dictionnaire.
+
+# o3-zu-ni-2 | ordre | 3 | gram:zu-ni
+? 昨日は{電気/を/消さ/ずに}寝てしまった。 | 3
+= Hier, je me suis endormi sans éteindre la lumière.
+
+# o3-dake-de-naku-1 | ordre | 3 | gram:dake-de-naku
+? 彼は{歌/が/上手な/だけ}でなく、作曲もする。 | 2
+= Non seulement il chante bien, mais il compose aussi.
+
+# o3-dake-de-naku-2 | ordre | 3 | gram:dake-de-naku
+? この歌は{若い人/ばかり/で/なく}お年寄りにも人気がある。 | 3
+= Cette chanson plaît non seulement aux jeunes, mais aussi aux personnes âgées.
+
+# o3-sae-1 | ordre | 3 | gram:sae
+? 忙しくて、{昼ご飯/を/食べる/時間}さえない。 | 4
+= Je suis si occupé que je n'ai même pas le temps de déjeuner.
+
+# o3-sae-2 | ordre | 3 | gram:sae
+? そんなことは{小さい/子ども/で/さえ}知っている。 | 3
+= Même un petit enfant sait ça.
+
+# o3-sae-ba-1 | ordre | 3 | gram:sae-ba
+? あなたさえ{よければ/うちに/泊まって/も}いいですよ。 | 4
+= Si cela vous va, vous pouvez dormir chez moi.
+
+# o3-sae-ba-2 | ordre | 3 | gram:sae-ba
+? これは{お湯/を/入れ/さえ}すればすぐに食べられる。 | 4
+= Il suffit d'ajouter de l'eau chaude et on peut le manger tout de suite.
+
+# o3-koso-1 | ordre | 3 | gram:koso
+? 今年{こそ/日本語/の/試験}に合格したい。 | 1
+= Cette année, c'est décidé, je veux réussir l'examen de japonais.
+
+# o3-koso-2 | ordre | 3 | gram:koso
+? 好きだ{から/こそ/厳しい/こと}を言うのだ。 | 1
+= C'est justement parce que je t'aime que je te dis des choses dures.
+
+# o3-hodo-degre-1 | ordre | 3 | gram:hodo-degre
+? 昨日は{立って/いられない/ほど/疲れて}いた。 | 2
+= Hier, j'étais fatigué au point de ne plus tenir debout.
+
+# o3-hodo-degre-2 | ordre | 3 | gram:hodo-degre
+? 涙が{出る/ほど/うれしい/手紙}をもらった。 | 3
+= J'ai reçu une lettre qui m'a rendu heureux à en pleurer.
+
+# o3-hodo-wa-nai-1 | ordre | 3 | gram:hodo-wa-nai
+? 一人で{食べる/食事/ほど/さびしい}ものはない。 | 3
+= Rien n'est plus triste qu'un repas pris tout seul.
+
+# o3-hodo-wa-nai-2 | ordre | 3 | gram:hodo-wa-nai
+? 今年{ほど/雪/が/多い}年はない。 | 2
+= Aucune année n'a été aussi neigeuse que celle-ci.
+
+# o3-ba-hodo-1 | ordre | 3 | gram:ba-hodo
+? 駅に{近けれ/ば/近い/ほど}家賃は高い。 | 3
+= Plus c'est près de la gare, plus le loyer est cher.
+
+# o3-ba-hodo-2 | ordre | 3 | gram:ba-hodo
+? 考えれ{ば/考える/ほど/分から}なくなった。 | 3
+= Plus j'y réfléchissais, moins je comprenais.
+
+# o3-ba-yokatta-1 | ordre | 3 | gram:ba-yokatta
+? 電車が止まるなら、{車/で/来れば/よかった}と思った。 | 3
+= Quand j'ai vu que les trains s'arrêtaient, j'ai regretté de ne pas être venu en voiture.
+
+# o3-ba-yokatta-2 | ordre | 3 | gram:ba-yokatta
+? こんなことになるなら、{彼/に/相談/しなければ}よかった。 | 1
+= Si j'avais su que ça finirait ainsi, je ne lui en aurais pas parlé.
+
+# o3-to-shitara-1 | ordre | 3 | gram:to-shitara
+? もし{宝くじ/が/当たった/と}したら、何を買いますか。 | 3
+= Si vous gagniez au loto, qu'achèteriez-vous ?
+
+# o3-to-shitara-2 | ordre | 3 | gram:to-shitara
+? 彼の話が{本当/だ/と/すれば}大変なことだ。 | 4
+= Si ce qu'il dit est vrai, c'est grave.
+
+# o3-toshite-1 | ordre | 3 | gram:toshite
+? この町は{お茶/の/町/として}知られている。 | 3
+= Cette ville est connue comme la ville du thé.
+
+# o3-toshite-2 | ordre | 3 | gram:toshite
+? 留学生の{代表/として/スピーチ/を}した。 | 1
+= J'ai fait un discours en tant que représentant des étudiants étrangers.
+
+# o3-ni-totte-1 | ordre | 3 | gram:ni-totte
+? 子ども{に/とって/遊び/は}大切な勉強だ。 | 1
+= Pour un enfant, le jeu est une façon importante d'apprendre.
+
+# o3-ni-totte-2 | ordre | 3 | gram:ni-totte
+? 彼女は{私/に/とって/大切な}人だ。 | 4
+= Elle est quelqu'un d'important pour moi.
+
+# o3-ni-taishite-1 | ordre | 3 | gram:ni-taishite
+? お客様{に/対して/そんな/言い方}をしてはいけない。 | 4
+= Il ne faut pas parler ainsi à un client.
+
+# o3-ni-taishite-2 | ordre | 3 | gram:ni-taishite
+? 明るい兄に{対して/弟/は/とても}おとなしい。 | 4
+= Contrairement à son grand frère si joyeux, le petit frère est très calme.
+
+# o3-ni-yotte-1 | ordre | 3 | gram:ni-yotte
+? この小説は{有名な/作家/に/よって}書かれた。 | 1
+= Ce roman a été écrit par un écrivain célèbre.
+
+# o3-ni-yotte-2 | ordre | 3 | gram:ni-yotte
+? ニュース{に/よると/来週/から}電気代が上がるそうだ。 | 4
+= D'après les informations, le prix de l'électricité va augmenter à partir de la semaine prochaine.
+
+# o3-ni-kanshite-1 | ordre | 3 | gram:ni-kanshite
+? 警察が事故の{原因/に/ついて/調べて}いる。 | 4
+= La police enquête sur la cause de l'accident.
+
+# o3-ni-kanshite-2 | ordre | 3 | gram:ni-kanshite
+? この件{に/関して/質問/が}ある方は、どうぞ。 | 2
+= Si vous avez des questions à ce sujet, allez-y.
+
+# o3-ni-kurabete-1 | ordre | 3 | gram:ni-kurabete
+? 去年{に/比べて/野菜/の}値段が上がった。 | 2
+= Le prix des légumes a augmenté par rapport à l'année dernière.
+
+# o3-ni-kurabete-2 | ordre | 3 | gram:ni-kurabete
+? 弟は{兄/に/比べる/と}背が低い。 | 2
+= Le petit frère est petit en comparaison de son grand frère.
+
+# o3-ni-tsurete-1 | ordre | 3 | gram:ni-tsurete
+? 暗く{なる/に/つれて/気温}が下がってきた。 | 1
+= À mesure que la nuit tombait, la température a baissé.
+
+# o3-ni-tsurete-2 | ordre | 3 | gram:ni-tsurete
+? 町が{発展/する/に/したがって}緑が減った。 | 2
+= À mesure que la ville s'est développée, la verdure a diminué.
+
+# o3-ni-shite-wa-1 | ordre | 3 | gram:ni-shite-wa
+? 彼は{外国人/に/して/は}漢字をよく知っている。 | 1
+= Pour un étranger, il connaît bien les kanji.
+
+# o3-ni-shite-wa-2 | ordre | 3 | gram:ni-shite-wa
+? この料理は{値段/が/安い/わり}においしい。 | 4
+= Ce plat est bon pour son petit prix.
+
+# o3-ni-oite-1 | ordre | 3 | gram:ni-oite
+? 式は{市/の/図書館/に}おいて行われます。 | 1
+= La cérémonie aura lieu à la bibliothèque de la ville.
+
+# o3-ni-oite-2 | ordre | 3 | gram:ni-oite
+? 現代{に/おける/最も/大きな}問題は環境だ。 | 3
+= Le plus grand problème de notre époque est l'environnement.
+
+# o3-ni-motozuite-1 | ordre | 3 | gram:ni-motozuite
+? この映画は{本当/の/話/に}基づいている。 | 4
+= Ce film est basé sur une histoire vraie.
+
+# o3-ni-motozuite-2 | ordre | 3 | gram:ni-motozuite
+? みんなの{予想/に/反して/白い}チームが勝った。 | 3
+= Contrairement à ce que tout le monde pensait, l'équipe blanche a gagné.
+
+# o3-nimo-kakawarazu-1 | ordre | 3 | gram:nimo-kakawarazu
+? 雨{にも/かかわらず/大勢の/人が}集まった。 | 3
+= Malgré la pluie, beaucoup de gens sont venus.
+
+# o3-nimo-kakawarazu-2 | ordre | 3 | gram:nimo-kakawarazu
+? 弟は{何も/知らない/くせに/偉そうな}ことを言う。 | 4
+= Mon petit frère prend de grands airs, alors qu'il ne sait rien.
+
+# o3-kara-ni-wa-1 | ordre | 3 | gram:kara-ni-wa
+? やると{決めた/から/には/最後}までがんばる。 | 4
+= Puisque j'ai décidé de le faire, je ferai de mon mieux jusqu'au bout.
+
+# o3-kara-ni-wa-2 | ordre | 3 | gram:kara-ni-wa
+? 学生{である/以上/は/勉強}をするべきだ。 | 3
+= Du moment qu'on est étudiant, on doit étudier.
+
+# o3-shika-nai-v-1 | ordre | 3 | gram:shika-nai-v
+? 終電が{行って/しまった/から/タクシー}で帰るしかない。 | 2
+= Le dernier train est parti, il n'y a plus qu'à rentrer en taxi.
+
+# o3-shika-nai-v-2 | ordre | 3 | gram:shika-nai-v
+? 住所が{分からない/ので/手紙/の}出しようがない。 | 4
+= Je ne connais pas l'adresse, donc je n'ai aucun moyen d'envoyer la lettre.
+
+# o3-koto-da-1 | ordre | 3 | gram:koto-da
+? 日本語が{上手に/なりたければ/毎日/話す}ことだ。 | 1
+= Si tu veux devenir bon en japonais, il faut parler tous les jours.
+
+# o3-koto-da-2 | ordre | 3 | gram:koto-da
+? まだ時間が{ある/から/そんなに/急ぐ}ことはない。 | 3
+= Il reste du temps, ce n'est pas la peine de tant se presser.
+
+# o3-koto-ni-natte-iru-1 | ordre | 3 | gram:koto-ni-natte-iru
+? この部屋では{食べ物/を/食べない/こと}になっている。 | 4
+= La règle est de ne pas manger dans cette pièce.
+
+# o3-koto-ni-natte-iru-2 | ordre | 3 | gram:koto-ni-natte-iru
+? 来週{の/会議/で/発表する}ことになっている。 | 4
+= Il est prévu que je fasse une présentation à la réunion de la semaine prochaine.
+
+# o3-beki-da-1 | ordre | 3 | gram:beki-da
+? 人の{手紙/を/勝手に/読む}べきではない。 | 4
+= On ne doit pas lire les lettres des autres sans permission.
+
+# o3-beki-da-2 | ordre | 3 | gram:beki-da
+? 悪いと{思った/ら/すぐに/謝る}べきだ。 | 2
+= Quand on pense avoir mal agi, on doit s'excuser tout de suite.
+
+# o3-wake-da-1 | ordre | 3 | gram:wake-da
+? 暖房が{ついて/いない/から/寒い}わけだ。 | 1
+= Le chauffage n'est pas allumé, pas étonnant qu'il fasse froid.
+
+# o3-wake-da-2 | ordre | 3 | gram:wake-da
+? 日本に{十年/も/住んで/いれば}日本語が上手なわけだ。 | 4
+= S'il a vécu dix ans au Japon, pas étonnant qu'il parle bien japonais.
+
+# o3-wake-ga-nai-1 | ordre | 3 | gram:wake-ga-nai
+? こんな{難しい/漢字/が/読める}わけがない。 | 1
+= Impossible que je sache lire un kanji aussi difficile.
+
+# o3-wake-ga-nai-2 | ordre | 3 | gram:wake-ga-nai
+? まじめな彼が{約束/を/忘れる/はず}がない。 | 3
+= Il est sérieux, impossible qu'il oublie un rendez-vous.
+
+# o3-wake-dewa-nai-1 | ordre | 3 | gram:wake-dewa-nai
+? 料理が{嫌いな/わけ/では/ない}が、時間がない。 | 3
+= Ce n'est pas que je n'aime pas cuisiner, mais je n'ai pas le temps.
+
+# o3-wake-dewa-nai-2 | ordre | 3 | gram:wake-dewa-nai
+? 高い{もの/が/いい/とは}限らない。 | 1
+= Ce qui est cher n'est pas forcément bon.
+
+# o3-wake-ni-wa-ikanai-1 | ordre | 3 | gram:wake-ni-wa-ikanai
+? 明日は試験{だから/遊んで/いる/わけ}にはいかない。 | 2
+= J'ai un examen demain, je ne peux pas me permettre de m'amuser.
+
+# o3-wake-ni-wa-ikanai-2 | ordre | 3 | gram:wake-ni-wa-ikanai
+? 仕事なので、{行か/ない/わけ/には}いかない。 | 1
+= C'est pour le travail, je ne peux pas ne pas y aller.
+
+# o3-ni-chigainai-1 | ordre | 3 | gram:ni-chigainai
+? 彼は{何か/を/隠して/いる}に違いない。 | 4
+= Il cache sûrement quelque chose.
+
+# o3-ni-chigainai-2 | ordre | 3 | gram:ni-chigainai
+? そんな{うまい/話/は/うそ}に決まっている。 | 2
+= Une si belle proposition, c'est forcément un mensonge.
+
+# o3-to-iu-koto-da-1 | ordre | 3 | gram:to-iu-koto-da
+? 新聞に{よると/来年/から/税金}が上がるということだ。 | 2
+= D'après le journal, les impôts vont augmenter à partir de l'année prochaine.
+
+# o3-to-iu-koto-da-2 | ordre | 3 | gram:to-iu-koto-da
+? 部長は{少し/遅れて/来る/との}ことです。 | 1
+= Le chef de département fait dire qu'il arrivera un peu en retard.
+
+# o3-to-iu-yori-1 | ordre | 3 | gram:to-iu-yori
+? 彼は{先生/と/いう/より}友達のような人だ。 | 4
+= Il est plutôt comme un ami que comme un professeur.
+
+# o3-to-iu-yori-2 | ordre | 3 | gram:to-iu-yori
+? 今日は{涼しい/と/いう/より}寒いくらいだ。 | 4
+= Aujourd'hui, il fait plutôt froid que frais.
+
+# o3-mono-da-1 | ordre | 3 | gram:mono-da
+? 学生の{ころ/は/朝まで/話した}ものだ。 | 2
+= Quand j'étais étudiant, on parlait souvent jusqu'au matin.
+
+# o3-mono-da-2 | ordre | 3 | gram:mono-da
+? 人は{だれでも/間違える/こと/が}あるものだ。 | 4
+= Tout le monde se trompe un jour ou l'autre, c'est humain.
+
+# o3-mono-mon-1 | ordre | 3 | gram:mono-mon
+? 「どうして食べないの。」「だって、{おなか/が/いっぱい/なんだ}もん。」 | 2
+= « Pourquoi tu ne manges pas ? » « Ben, parce que je n'ai plus faim. »
+
+# o3-mono-mon-2 | ordre | 3 | gram:mono-mon
+? 「また買ったの。」「だって、{とても/安かった/んだ/もの}。」 | 2
+= « Tu en as encore acheté ? » « Ben, c'était vraiment pas cher. »
+
+# o3-you-to-suru-1 | ordre | 3 | gram:you-to-suru
+? 電車に{乗ろう/と/した/とき}ドアが閉まった。 | 1
+= Les portes se sont fermées quand j'allais monter dans le train.
+
+# o3-you-to-suru-2 | ordre | 3 | gram:you-to-suru
+? 子どもは{野菜/を/食べよう/と}しない。 | 3
+= L'enfant ne veut pas manger de légumes.
+
+# o3-tokoro-datta-1 | ordre | 3 | gram:tokoro-datta
+? もう少しで{電車/に/乗り遅れる/ところ}だった。 | 1
+= J'ai failli rater le train.
+
+# o3-tokoro-datta-2 | ordre | 3 | gram:tokoro-datta
+? 店に{電話/した/ところ/休み}だと言われた。 | 1
+= Quand j'ai téléphoné au magasin, on m'a dit que c'était fermé.
+
+# o3-te-tamaranai-1 | ordre | 3 | gram:te-tamaranai
+? 一人で{暮らす/の/が/さびしくて}たまらない。 | 2
+= Vivre seul me pèse terriblement.
+
+# o3-te-tamaranai-2 | ordre | 3 | gram:te-tamaranai
+? 試験の{結果/が/気/に}なってしかたがない。 | 1
+= Je n'arrête pas de penser au résultat de l'examen.
+
+# o3-te-hajimete-1 | ordre | 3 | gram:te-hajimete
+? 国を{離れて/はじめて/家族/の}ありがたさが分かった。 | 1
+= Ce n'est qu'en quittant mon pays que j'ai compris combien ma famille est précieuse.
+
+# o3-te-hajimete-2 | ordre | 3 | gram:te-hajimete
+? 日本に{来て/以来/一度/も}国へ帰っていない。 | 2
+= Depuis que je suis venu au Japon, je ne suis pas rentré une seule fois dans mon pays.
+
+# o3-temo-kamawanai-1 | ordre | 3 | gram:temo-kamawanai
+? ここでは{靴/を/はいた/まま}でもかまわない。 | 2
+= Ici, on peut garder ses chaussures.
+
+# o3-temo-kamawanai-2 | ordre | 3 | gram:temo-kamawanai
+? 名前は{ひらがな/で/書いて/も}かまいません。 | 1
+= Vous pouvez écrire votre nom en hiragana.
+
+# o3-tatte-1 | ordre | 3 | gram:tatte
+? 今から{急い/だって/もう/間に合わない}よ。 | 4
+= Même en se dépêchant maintenant, on n'arrivera plus à temps.
+
+# o3-tatte-2 | ordre | 3 | gram:tatte
+? いくら{高く/たって/必要な/もの}は買う。 | 3
+= Même si c'est cher, j'achète ce dont j'ai besoin.
+
+# o3-tara-dou-1 | ordre | 3 | gram:tara-dou
+? 疲れているなら、{少し/休ん/だら/どう}ですか。 | 4
+= Si vous êtes fatigué, pourquoi ne pas vous reposer un peu ?
+
+# o3-tara-dou-2 | ordre | 3 | gram:tara-dou
+? 一度{専門家/に/相談/されたら}いかがですか。 | 4
+= Et si vous consultiez une fois un spécialiste ?
+
+# o3-wo-chuushin-1 | ordre | 3 | gram:wo-chuushin
+? この店は{若い/女性/を/中心}に人気がある。 | 4
+= Ce magasin plaît surtout aux jeunes femmes.
+
+# o3-wo-chuushin-2 | ordre | 3 | gram:wo-chuushin
+? 京都{を/はじめ/多くの/町}で祭りが行われる。 | 4
+= Des fêtes ont lieu dans beaucoup de villes, à commencer par Kyoto.
+
+# o3-wo-tsuujite-1 | ordre | 3 | gram:wo-tsuujite
+? この国は{一年/を/通して/とても}暖かい。 | 1
+= Dans ce pays, il fait très doux toute l'année.
+
+# o3-wo-tsuujite-2 | ordre | 3 | gram:wo-tsuujite
+? 友人{を/通じて/今の/妻}と知り合った。 | 1
+= J'ai rencontré ma femme par l'intermédiaire d'un ami.
+
+# o3-kake-1 | ordre | 3 | gram:kake
+? テーブルの上に{飲み/かけ/の/コーヒー}がある。 | 3
+= Il y a un café à moitié bu sur la table.
+
+# o3-kake-2 | ordre | 3 | gram:kake
+? 彼は{何か/を/言い/かけて}やめた。 | 2
+= Il a commencé à dire quelque chose, puis il s'est arrêté.
+
+# o3-kiru-1 | ordre | 3 | gram:kiru
+? 四十二キロを{最後/まで/走り/きった}。 | 1
+= J'ai couru les quarante-deux kilomètres jusqu'au bout.
+
+# o3-kiru-2 | ordre | 3 | gram:kiru
+? こんなにたくさんの料理は{一人/で/は/食べ}きれない。 | 2
+= Je ne peux pas finir tout seul autant de nourriture.
+
+# o3-gachi-gimi-1 | ordre | 3 | gram:gachi-gimi
+? 冬は{野菜/が/不足し/がち}だ。 | 3
+= En hiver, on a tendance à manquer de légumes.
+
+# o3-gachi-gimi-2 | ordre | 3 | gram:gachi-gimi
+? 最近{少し/太り/ぎみ/な}ので、運動を始めた。 | 2
+= J'ai un peu grossi ces temps-ci, alors je me suis mis au sport.
+
+# o3-ppoi-1 | ordre | 3 | gram:ppoi
+? この牛乳は{水/っぽくて/あまり/おいしく}ない。 | 3
+= Ce lait a un goût d'eau, il n'est pas très bon.
+
+# o3-ppoi-2 | ordre | 3 | gram:ppoi
+? 弟は{泥/だらけ/の/靴}で入ってきた。 | 3
+= Mon petit frère est entré avec des chaussures pleines de boue.
+
+# o3-ppanashi-1 | ordre | 3 | gram:ppanashi
+? 水を{出し/っぱなし/に/しない}でください。 | 1
+= Ne laissez pas couler l'eau.
+
+# o3-ppanashi-2 | ordre | 3 | gram:ppanashi
+? 昨日は{窓/を/開け/っぱなし}で寝てしまった。 | 4
+= Hier, je me suis endormi en laissant la fenêtre ouverte.
+
+# o3-muke-muki-1 | ordre | 3 | gram:muke-muki
+? これは{子ども/向け/に/書かれた}本だ。 | 1
+= C'est un livre écrit pour les enfants.
+
+# o3-muke-muki-2 | ordre | 3 | gram:muke-muki
+? この山は{初めて/登る/人/向き}だ。 | 1
+= Cette montagne convient aux débutants.
+
+# o3-mitai-ni-1 | ordre | 3 | gram:mitai-ni
+? 父は{子ども/みたい/に/喜んだ}。 | 2
+= Mon père s'est réjoui comme un enfant.
+
+# o3-mitai-ni-2 | ordre | 3 | gram:mitai-ni
+? 雪の{ように/白い/花/が}咲いている。 | 1
+= Il y a des fleurs blanches comme la neige.
+
+# o3-nanka-nante-1 | ordre | 3 | gram:nanka-nante
+? あんな{つまらない/映画/なんか/二度と}見ない。 | 1
+= Je ne regarderai plus jamais un film aussi ennuyeux.
+
+# o3-nanka-nante-2 | ordre | 3 | gram:nanka-nante
+? 彼が{うそ/を/つく/なんて}信じられない。 | 2
+= Lui, mentir ? Je n'arrive pas à y croire.
+
+# o3-osore-ippou-1 | ordre | 3 | gram:osore-ippou
+? 大雨で{川/の/水/が}あふれるおそれがある。 | 3
+= Avec cette forte pluie, la rivière risque de déborder.
+
+# o3-osore-ippou-2 | ordre | 3 | gram:osore-ippou
+? 最近、仕事{が/忙しく/なる/一方}だ。 | 3
+= Ces derniers temps, j'ai de plus en plus de travail.
+
+# o3-to-tomo-ni-1 | ordre | 3 | gram:to-tomo-ni
+? 年を{取る/と/ともに/体力}が落ちてきた。 | 2
+= Avec l'âge, mes forces ont baissé.
+
+# o3-to-tomo-ni-2 | ordre | 3 | gram:to-tomo-ni
+? ベルが{鳴る/と/同時に/学生たち}が教室を出た。 | 4
+= Les étudiants sont sortis de la classe au moment même où la sonnerie a retenti.
+
+# o3-kagiri-1 | ordre | 3 | gram:kagiri
+? 私が{知って/いる/限り/彼}はまだ独身だ。 | 1
+= Autant que je sache, il est encore célibataire.
+
+# o3-kagiri-2 | ordre | 3 | gram:kagiri
+? 雨が{降らない/限り/試合/は}行われる。 | 2
+= Tant qu'il ne pleut pas, le match aura lieu.
+
+# o3-kke-1 | ordre | 3 | gram:kke
+? 会議は{何時/から/だった/っけ}。 | 3
+= C'était à quelle heure, déjà, la réunion ?
+
+# o3-kke-2 | ordre | 3 | gram:kke
+? 宿題の{締め切り/は/いつ/だった}っけ。 | 1
+= C'était pour quand, déjà, les devoirs ?
+
+# o3-formes-orales-1 | ordre | 3 | gram:formes-orales
+? 早く{行か/なきゃ/電車/に}遅れちゃうよ。 | 1
+= Il faut vite y aller, sinon on va rater le train.
+
+# o3-formes-orales-2 | ordre | 3 | gram:formes-orales
+? ジュースは{冷蔵庫/に/入れ/とく}ね。 | 4
+= Je mets le jus de fruits au frigo, d'accord ?
+
+# o3-connecteurs-n3-1 | ordre | 3 | gram:connecteurs-n3
+? コーヒーにしますか。それとも、{温かい/お茶/の/ほう}がいいですか。 | 4
+= Vous prenez un café ? Ou bien préférez-vous un thé chaud ?
+
+# o3-connecteurs-n3-2 | ordre | 3 | gram:connecteurs-n3
+? この店は毎日やっています。ただし、{月曜日/だけ/は/休み}です。 | 4
+= Ce magasin est ouvert tous les jours. Toutefois, il est fermé le lundi.
+
+# o3-sasete-kudasai-1 | ordre | 3 | gram:sasete-kudasai
+? もう少し{考え/させて/いただけ/ません}か。 | 1
+= Pourriez-vous me laisser réfléchir encore un peu ?
+
+# o3-sasete-kudasai-2 | ordre | 3 | gram:sasete-kudasai
+? では、{私/から/説明/させて}いただきます。 | 3
+= Bien, permettez-moi de vous expliquer.
+
+# o3-keigo-n3-1 | ordre | 3 | gram:keigo-n3
+? 明日の午後、{そちら/に/伺って/も}よろしいですか。 | 2
+= Puis-je passer vous voir demain après-midi ?
+
+# o3-keigo-n3-2 | ordre | 3 | gram:keigo-n3
+? 先生は{この/絵/を/ご覧に}なりましたか。 | 2
+= Avez-vous vu ce tableau, Professeur ?
+
+# o3-toka-1 | ordre | 3 | gram:toka
+? 子どもが泣く{やら/怒る/やらで/大変}だった。 | 3
+= L'enfant pleurait, se fâchait... c'était pénible.
+
+# o3-toka-2 | ordre | 3 | gram:toka
+? 京都とか{奈良/とか/古い/町}が好きだ。 | 2
+= J'aime les vieilles villes comme Kyoto ou Nara.
+
+# o3-to-ittemo-1 | ordre | 3 | gram:to-ittemo
+? 日本に{住んで/いた/と/いっても}一年だけだ。 | 4
+= J'ai vécu au Japon, mais seulement un an.
+
+# o3-to-ittemo-2 | ordre | 3 | gram:to-ittemo
+? アルバイトと{いっても/社員/と/同じ}仕事をしている。 | 3
+= C'est un petit boulot, mais je fais le même travail que les employés.
+
+# o3-ni-kakete-1 | ordre | 3 | gram:ni-kakete
+? 今夜から明日の{朝/に/かけて/雪}が降るでしょう。 | 1
+= Il va neiger de ce soir à demain matin.
+
+# o3-ni-kakete-2 | ordre | 3 | gram:ni-kakete
+? この薬は{四時間/ごと/に/飲んで}ください。 | 4
+= Prenez ce médicament toutes les quatre heures.
+
+# o3-te-bakari-iru-1 | ordre | 3 | gram:te-bakari-iru
+? 弟は{勉強/しないで/遊んで/ばかり}いる。 | 1
+= Mon petit frère ne fait que s'amuser, sans travailler.
+
+# o3-te-bakari-iru-2 | ordre | 3 | gram:te-bakari-iru
+? 試験に落ちてから、{彼女/は/泣いて/ばかり}いる。 | 2
+= Depuis qu'elle a raté l'examen, elle n'arrête pas de pleurer.
+
+# o3-you-ni-negai-1 | ordre | 3 | gram:you-ni-negai
+? 早く{けが/が/治り/ます}ように。 | 3
+= Pourvu que ta blessure guérisse vite.
+
+# o3-you-ni-negai-2 | ordre | 3 | gram:you-ni-negai
+? 明日の{試験/に/合格/でき}ますように。 | 2
+= Pourvu que je réussisse l'examen de demain.
+
+# o3-dokoro-dewa-nai-1 | ordre | 3 | gram:dokoro-dewa-nai
+? 仕事が{残って/いて/旅行/どころ}ではない。 | 4
+= Il me reste du travail, ce n'est pas le moment de voyager.
+
+# o3-dokoro-dewa-nai-2 | ordre | 3 | gram:dokoro-dewa-nai
+? 漢字{どころか/ひらがな/さえ/読め}ない。 | 1
+= Loin de lire les kanji, je ne sais même pas lire les hiragana.
