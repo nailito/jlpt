@@ -11,7 +11,7 @@ export interface QuestionsMot {
 
 const KANJI = /[㐀-鿿々]/g
 /** On tire au hasard parmi les mots les plus proches, pour ne pas revoir toujours le même piège. */
-const PROCHES = 6
+const PROCHES = 10
 
 const nbKanji = (m: Mot) => m.ecriture.match(KANJI)?.length ?? 0
 const INFINITIF = /^(s'|se |ne pas |être |avoir )|^[a-zà-ÿœ]+(er|ir|re)( |,|$)/
@@ -45,8 +45,36 @@ function reserve(mots: Mot[]): Morceau[] {
   return r
 }
 
+/** Nombre de kana à changer pour passer d'une lecture à l'autre. */
+export function ecart(a: string, b: string): number {
+  let ligne = Array.from({ length: b.length + 1 }, (_, i) => i)
+  for (let i = 1; i <= a.length; i++) {
+    const neuve = [i]
+    for (let j = 1; j <= b.length; j++) neuve.push(Math.min(ligne[j] + 1, neuve[j - 1] + 1, ligne[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)))
+    ligne = neuve
+  }
+  return ligne[b.length]
+}
+
+/** Trois lectures fausses, sans que la bonne soit souvent la plus proche des autres : on la trouverait sans connaître le mot.
+ *  Sa place, de la plus proche à la plus éloignée, est tirée au hasard. */
+function equilibrer(bonne: string, fausses: string[], hasard: () => number = Math.random): string[] {
+  const l = melanger(fausses, hasard)
+  // La première place sort moins souvent : on y retombe déjà quand le mot n'a pas de lectures voisines qui conviennent.
+  const place = hasard() < 0.15 ? 0 : 1 + Math.floor(hasard() * 3)
+  let mieux = l.slice(0, 3)
+  let min = Infinity
+  for (let i = 0; i < l.length; i++) for (let j = i + 1; j < l.length; j++) for (let k = j + 1; k < l.length; k++) {
+    const trois = [l[i], l[j], l[k]]
+    const [d, ...autres] = [bonne, ...trois].map((a) => [bonne, ...trois].reduce((s, b) => s + ecart(a, b), 0))
+    const rang = autres.filter((x) => x < d).length + autres.filter((x) => x === d).length / 2
+    if (Math.abs(rang - place) < min) { min = Math.abs(rang - place); mieux = trois }
+  }
+  return mieux
+}
+
 /** Des lectures fausses mais crédibles : un seul morceau de kanji change, les kana visibles restent en place. */
-function faussesLectures(mot: Mot, mots: Mot[], nb: number, hasard?: () => number): string[] {
+function faussesLectures(mot: Mot, mots: Mot[], hasard?: () => number): string[] {
   const vraies = new Set(mots.filter((m) => m.ecriture === mot.ecriture).map((m) => m.lecture))
   const { parts, lus } = morceaux(mot)
   const vise = melanger(lus, hasard)[0]
@@ -64,7 +92,7 @@ function faussesLectures(mot: Mot, mots: Mot[], nb: number, hasard?: () => numbe
     return parts.map((p) => (!/^[㐀-鿿々]/.test(p) ? p : lus[i++] === vise ? lecture : lus[i - 1].lecture)).join('')
   }
   const lectures = tous.filter((x) => !justes.has(x.lecture)).map((x) => ({ x, e: ecart(x) })).sort((a, b) => a.e - b.e).map(({ x }) => composer(x.lecture))
-  return melanger([...new Set(lectures)].filter((l) => !vraies.has(l)).slice(0, PROCHES), hasard).slice(0, nb)
+  return equilibrer(mot.lecture, [...new Set(lectures)].filter((l) => !vraies.has(l)).slice(0, PROCHES), hasard)
 }
 
 /** Garde dans l'ordre les premiers sens sans rien de commun avec le bon ni entre eux. */
@@ -94,7 +122,7 @@ function fauxSens(mot: Mot, mots: Mot[], nb: number, hasard?: () => number): str
 /** La lecture, puis le sens : deux questions simples, il faut les deux pour connaître le mot. */
 export function questionsMot(mot: Mot, mots: Mot[], { oreille = false, hasard }: { oreille?: boolean; hasard?: () => number } = {}): QuestionsMot {
   const sens = [sensCourt(mot), ...fauxSens(mot, mots, 3, hasard)]
-  return oreille || nbKanji(mot) === 0 ? { sens } : { lectures: [mot.lecture, ...faussesLectures(mot, mots, 3, hasard)], sens }
+  return oreille || nbKanji(mot) === 0 ? { sens } : { lectures: [mot.lecture, ...faussesLectures(mot, mots, hasard)], sens }
 }
 
 /** Le sens d'un kanji parmi quatre. Les mauvais choix viennent des leçons les plus proches du même niveau. */

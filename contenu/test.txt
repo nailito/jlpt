@@ -1,9 +1,9 @@
 # n5-v1 | lecture_kanji | 5 | 新しい|あたらしい
 ? 【新しい】　くつを　かいました。
 + あたらしい
-- あらたしい = Cette lecture n'existe pas : た et ら sont inversés
-- うれしい = 嬉しい, « content »
-- ただしい = 正しい, « correct »
+- いそがしい = 忙しい, « occupé »
+- むずかしい = 難しい, « difficile »
+- すずしい = 涼しい, « frais »
 = 新しい（あたらしい） : nouveau. J'ai acheté de nouvelles chaussures.
 
 # n5-v2 | orthographe | 5 | 聞く|きく
@@ -113,9 +113,9 @@ N: 男の人は、昨日、何をしましたか。
 # n4-v1 | lecture_kanji | 4 | 運転|うんてん
 ? 父は　毎日、車を　【運転】します。
 + うんてん
-- うんでん = 転 se lit てん, sans でん
 - うんどう = 運動, « sport »
-- かいてん = 運 se lit うん
+- じてん = じ est la lecture de 自 : 自転車
+- じどう = 自動, « automatique »
 = 運転（うんてん） : conduire. Mon père conduit la voiture tous les jours.
 
 # n4-v2 | orthographe | 4 | 待つ|まつ
@@ -227,7 +227,7 @@ N: 大阪へ行く人は、どうしますか。
 + そうだん
 - しょうだん = 相 se lit ici そう
 - そうたん = 談 se lit だん
-- あいだん = あい est une autre lecture de 相 : 相手
+- しょうたん = 相 se lit ici そう, et 談 se lit だん
 = 相談（そうだん） : consulter, discuter. Nous avons discuté de ce problème ensemble.
 
 # n3-v2 | orthographe | 3

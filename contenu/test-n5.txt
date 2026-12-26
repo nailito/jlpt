@@ -1,17 +1,17 @@
 # n5-v5 | lecture_kanji | 5 | 古い|ふるい
 ? この　【古い】　とけいは、ちちのです。
 + ふるい
-- ふろい = Cette lecture n'existe pas : 古 se lit ふる
 - くろい = 黒い, « noir »
 - ひろい = 広い, « large, spacieux »
+- わるい = 悪い, « mauvais »
 = 古い（ふるい） : vieux, pour une chose. Cette vieille montre est à mon père.
 
 # n5-v6 | lecture_kanji | 5 | 先週|せんしゅう
 ? 【先週】、ともだちの　いえへ　いきました。
 + せんしゅう
 - せんしゅ = Il manque la voyelle longue : 週 se lit しゅう
-- せんじゅう = 週 se lit しゅう, sans じ
 - こんしゅう = 今週, « cette semaine »
+- こんしゅ = こん est la lecture de 今, et 週 se lit しゅう
 = 先週（せんしゅう） : la semaine dernière. Je suis allé chez un ami la semaine dernière.
 
 # n5-v7 | lecture_kanji | 5 | 外国|がいこく
@@ -19,7 +19,7 @@
 + がいこく
 - がいごく = 国 se lit ici こく, sans ご
 - かいこく = 外 se lit がい, avec が
-- そとくに = 外 se lit bien そと seul, et 国 くに seul, mais pas dans ce mot
+- かいごく = 外 se lit がい, et 国 se lit ici こく
 = 外国（がいこく） : pays étranger. Ma petite sœur habite à l'étranger.
 
 # n5-v8 | lecture_kanji | 5 | 八日|ようか
@@ -34,8 +34,8 @@
 ? あとで　【電話】を　かけて　ください。
 + でんわ
 - てんわ = 電 se lit でん, avec で
-- でんは = 話 se lit わ dans ce mot
 - でんしゃ = 電車, « train »
+- てんしゃ = 電 se lit でん, et しゃ est la lecture de 車
 = 電話（でんわ） : téléphone. Appelez-moi plus tard.
 
 # n5-v10 | lecture_kanji | 5 | 立つ|たつ
@@ -49,24 +49,24 @@
 # n5-v11 | lecture_kanji | 5 | 名前|なまえ
 ? ここに　【名前】を　かいて　ください。
 + なまえ
-- なまい = 前 se lit まえ
 - めいまえ = 名 se lit aussi めい, mais pas dans ce mot
 - なぜん = 前 se lit aussi ぜん, mais pas dans ce mot
+- めいぜん = めい et ぜん sont d'autres lectures de 名 et de 前
 = 名前（なまえ） : nom. Écrivez votre nom ici.
 
 # n5-v12 | lecture_kanji | 5 | 少ない|すくない
 ? きょうは、ひとが　【少ない】ですね。
 + すくない
 - すこない = 少 se lit すこ dans 少し, mais すく dans 少ない
-- すこしない = 少し veut dire « un peu »
 - しょうない = 少 se lit aussi しょう, mais pas dans ce mot
+- あぶない = 危ない, « dangereux »
 = 少ない（すくない） : peu nombreux. Il n'y a pas grand monde aujourd'hui.
 
 # n5-v13 | lecture_kanji | 5 | 毎月|まいつき
 ? 【毎月】、ほんを　３さつ　よみます。
 + まいつき
 - まいがつ = 月 se lit がつ pour le nom des mois : 一月（いちがつ）
-- まいづき = 月 se lit つき, sans づ
+- まいとし = 毎年, « tous les ans »
 - まいにち = 毎日, « tous les jours »
 = 毎月（まいつき） : tous les mois. Je lis trois livres par mois.
 
@@ -81,9 +81,9 @@
 # n5-v15 | orthographe | 5 | 学校|がっこう
 ? 【がっこう】は、えきの　ちかくです。
 + 学校
-- 学枚 = 枚 sert à compter les objets plats
 - 字校 = 字 veut dire « caractère écrit » : 漢字
 - 学交 = 交 veut dire « croiser, échanger »
+- 字交 = 字 veut dire « caractère écrit », et 交 « croiser »
 = 学校（がっこう） : école. L'école est près de la gare.
 
 # n5-v16 | orthographe | 5 | 休む|やすむ
@@ -107,7 +107,7 @@
 + 天気
 - 天汽 = 汽 veut dire « vapeur »
 - 大気 = 大気（たいき）, « atmosphère »
-- 夫気 = 夫（おっと） veut dire « mari »
+- 大汽 = 大 veut dire « grand », et 汽 « vapeur »
 = 天気（てんき） : temps qu'il fait. Il fait beau aujourd'hui.
 
 # n5-v19 | orthographe | 5 | 高い|たかい
@@ -139,7 +139,7 @@
 + テーブル
 - テーブレ = Le dernier caractère est レ (re), pas ル (ru)
 - ラーブル = Le premier caractère est ラ (ra), pas テ (te)
-- テーズル = Le troisième caractère est ズ (zu), pas ブ (bu)
+- ラーブレ = Il commence par ラ (ra) et finit par レ (re)
 = テーブル : table. Les fleurs sont sur la table.
 
 # n5-v23 | contexte | 5 | かぶる|かぶる

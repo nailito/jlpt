@@ -3,23 +3,23 @@
 + とくべつ
 - とくへつ = 別 se lit べつ, avec べ
 - どくべつ = 特 se lit とく, sans voisement
-- とくべい = 別 se lit べつ
+- どくへつ = 特 se lit とく, et 別 se lit べつ
 = 特別（とくべつ） : spécial. C'est un jour spécial, j'ai acheté un gâteau.
 
 # n4-v6 | lecture_kanji | 4 | 研究|けんきゅう
 ? 大学で、うみの　いきものを　【研究】して　います。
 + けんきゅう
-- けんきゅ = Il manque la voyelle longue : 究 se lit きゅう
 - げんきゅう = 研 se lit けん, sans voisement
 - けんしゅう = 研修, « stage de formation »
+- げんしゅう = 研 se lit けん, et 究 se lit きゅう
 = 研究（けんきゅう） : recherche. J'étudie les animaux marins à l'université.
 
 # n4-v7 | lecture_kanji | 4 | 用事|ようじ
 ? すみません、今日は　【用事】が　あって、行けません。
 + ようじ
-- ようし = 事 se lit じ dans ce mot
 - ようこと = 事 se lit こと seul, mais pas dans ce mot
 - しごと = 仕事, « travail »
+- しじ = 用 se lit よう ; し est la lecture de 仕
 = 用事（ようじ） : chose à faire. Désolé, j'ai quelque chose à faire aujourd'hui, je ne peux pas venir.
 
 # n4-v8 | lecture_kanji | 4 | 計画|けいかく
@@ -27,7 +27,7 @@
 + けいかく
 - けいが = 画 se lit が dans 映画, mais かく ici
 - けかく = Il manque la voyelle longue : 計 se lit けい
-- けいがく = 画 se lit かく, sans voisement
+- けが = 計 se lit けい, et 画 se lit かく ici
 = 計画（けいかく） : projet. Faisons un programme pour les vacances d'été.
 
 # n4-v9 | lecture_kanji | 4 | 試合|しあい
@@ -35,15 +35,15 @@
 + しあい
 - しごう = 合 se lit ごう dans 都合, mais あい ici
 - じあい = 試 se lit し, sans voisement
-- しけん = 試験, « examen »
+- じごう = 試 se lit し, et 合 se lit あい ici
 = 試合（しあい） : match. J'ai un match de tennis dimanche.
 
 # n4-v10 | lecture_kanji | 4 | 旅館|りょかん
 ? きょうとでは、古い　【旅館】に　とまりました。
 + りょかん
 - りょうかん = 旅 se lit りょ, sans voyelle longue
-- りょがん = 館 se lit かん, sans voisement
 - りょこう = 旅行, « voyage »
+- りょうこう = 旅 se lit りょ, et 館 se lit かん
 = 旅館（りょかん） : auberge japonaise. À Kyoto, j'ai dormi dans une vieille auberge.
 
 # n4-v11 | lecture_kanji | 4 | 急ぐ|いそぐ
@@ -58,7 +58,7 @@
 ? いもうとは、じてんしゃで　学校に　【通って】　います。
 + かよって
 - とおって = 通る（とおる）, « passer par », prend を et non に
-- かよいて = La forme en て de 通う est かよって
+- ならって = 習って, « apprendre »
 - むかって = 向かって, « se diriger vers »
 = 通う（かよう） : fréquenter, aller régulièrement. Ma petite sœur va à l'école à vélo.
 
@@ -81,9 +81,9 @@
 # n4-v15 | orthographe | 4 | 世界|せかい
 ? 【せかい】には、いろいろな　国が　あります。
 + 世界
-- 世海 = 海 se lit bien かい, mais veut dire « mer »
 - 世回 = 回 se lit bien かい, mais veut dire « fois »
 - 正界 = 正 veut dire « correct »
+- 正回 = 正 veut dire « correct », et 回 « fois »
 = 世界（せかい） : monde. Il y a toutes sortes de pays dans le monde.
 
 # n4-v16 | orthographe | 4 | 動く|うごく
@@ -99,7 +99,7 @@
 + 意見
 - 意件 = 件 veut dire « affaire » : 事件
 - 以見 = 以 sert dans 以上, « plus de »
-- 意現 = 現 veut dire « apparaître » : 現在
+- 以件 = 以 sert dans 以上, et 件 veut dire « affaire »
 = 意見（いけん） : opinion. Donnez-moi votre avis.
 
 # n4-v18 | orthographe | 4 | 注意|ちゅうい
@@ -123,7 +123,7 @@
 + 親切
 - 新切 = 新 veut dire « nouveau »
 - 親節 = 節 veut dire « saison, articulation » : 季節
-- 真切 = 真 veut dire « vrai » : 写真
+- 新節 = 新 veut dire « nouveau », et 節 « saison »
 = 親切（しんせつ） : gentil. L'employé de la gare m'a renseigné très gentiment.
 
 # n4-v21 | orthographe | 4 | 住所|じゅうしょ
@@ -131,7 +131,7 @@
 + 住所
 - 注所 = 注 veut dire « verser, noter » : 注意
 - 住書 = 書 veut dire « écrire »
-- 重所 = 重 veut dire « lourd »
+- 注書 = 注 veut dire « verser, noter », et 書 « écrire »
 = 住所（じゅうしょ） : adresse. Écrivez ici votre nom et votre adresse.
 
 # n4-v22 | orthographe | 4 | 答える|こたえる

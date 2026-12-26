@@ -2,24 +2,24 @@
 ? ｛彼女|かのじょ｝の【努力】は、みんなが知っている。
 + どりょく
 - どりき = 力 se lit りき dans certains mots, mais りょく ici
-- のうりょく = 能力, « capacité »
 - どうりょく = 努 se lit ど, sans voyelle longue
+- どうりき = 努 se lit ど, et 力 se lit ici りょく
 = 努力（どりょく） : effort. Tout le monde connaît les efforts qu'elle a faits.
 
 # n3-v6 | lecture_kanji | 3 | 原因|げんいん
 ? ｛事故|じこ｝の【原因】を｛調|しら｝べている。
 + げんいん
-- げいいん = 原 se lit げん
 - げんにん = 因 se lit いん, sans に
 - がんいん = 原 se lit げん, avec げ
+- がんにん = 原 se lit げん, et 因 se lit いん
 = 原因（げんいん） : cause. On recherche la cause de l'accident.
 
 # n3-v7 | lecture_kanji | 3 | 関係|かんけい
 ? この二つの｛事件|じけん｝には、何か【関係】があるらしい。
 + かんけい
 - かいけい = 会計, « comptabilité »
-- かんげい = 係 se lit けい, sans voisement ; かんげい est 歓迎, « accueil »
-- かんけ = Il manque la voyelle longue : 係 se lit けい
+- かんげい = 歓迎, « accueil » ; 係 se lit けい
+- かいげい = 関 se lit かん, et 係 se lit けい
 = 関係（かんけい） : lien, relation. Il semble y avoir un lien entre ces deux affaires.
 
 # n3-v8 | lecture_kanji | 3 | 割合|わりあい
@@ -27,7 +27,7 @@
 + わりあい
 - わりごう = 合 se lit ごう dans 都合, mais あい ici
 - かつあい = 割 se lit かつ dans d'autres mots, mais わり ici
-- わりわい = 合 se lit あい
+- かつごう = かつ et ごう sont d'autres lectures de 割 et de 合
 = 割合（わりあい） : proportion. La proportion de personnes vivant seules augmente.
 
 # n3-v9 | lecture_kanji | 3 | 夫婦|ふうふ
@@ -35,7 +35,7 @@
 + ふうふ
 - ふふ = Il manque la voyelle longue : 夫 se lit ici ふう
 - ふうぶ = 婦 se lit ふ, sans voisement
-- ふじん = 夫人 ou 婦人, « dame »
+- ふぶ = 夫 se lit ici ふう, et 婦 se lit ふ
 = 夫婦（ふうふ） : couple marié. Le couple d'à côté s'entend très bien.
 
 # n3-v10 | lecture_kanji | 3 | 断る|ことわる
@@ -58,8 +58,8 @@
 ? 会社へ行く【途中】で、田中さんに会った。
 + とちゅう
 - とうちゅう = 途 se lit と, sans voyelle longue
-- とちゅ = Il manque la voyelle longue : 中 se lit ちゅう
 - とじゅう = 中 se lit ちゅう dans ce mot
+- とうじゅう = 途 se lit と, et 中 se lit ici ちゅう
 = 途中（とちゅう） : en chemin. J'ai croisé Tanaka en allant au travail.
 
 # n3-v13 | lecture_kanji | 3 | 貧しい|まずしい
@@ -91,7 +91,7 @@
 + 招待
 - 紹待 = 紹 veut dire « présenter » : 紹介
 - 招持 = 持 veut dire « tenir » : 持つ
-- 召対 = 対 veut dire « face à » : 反対
+- 紹持 = 紹 veut dire « présenter », et 持 « tenir »
 = 招待（しょうたい） : invitation. J'ai été invité au mariage d'un ami.
 
 # n3-v17 | orthographe | 3 | 疑う|うたがう
@@ -107,7 +107,7 @@
 + 性格
 - 姓格 = 姓 veut dire « nom de famille »
 - 性各 = 各 veut dire « chaque »
-- 生格 = 生 veut dire « vie » ; il manque la clé du cœur 忄
+- 姓各 = 姓 veut dire « nom de famille », et 各 « chaque »
 = 性格（せいかく） : caractère. Mon grand frère et moi avons des caractères tout à fait différents.
 
 # n3-v19 | orthographe | 3 | 最初|さいしょ
@@ -115,7 +115,7 @@
 + 最初
 - 最始 = 始 veut dire « commencer », mais se lit し
 - 再初 = 再 veut dire « de nouveau »
-- 最所 = 所 veut dire « endroit »
+- 再始 = 再 veut dire « de nouveau », et 始 se lit し
 = 最初（さいしょ） : au début. À gauche de 初, 衤, la clé du vêtement. Au début, personne ne m'a cru.
 
 # n3-v20 | orthographe | 3 | 払う|はらう
@@ -139,7 +139,7 @@
 + 商品
 - 適品 = 適 veut dire « approprié »
 - 商員 = 員 veut dire « membre » : 店員
-- 消品 = 消 veut dire « effacer, éteindre » : 消す
+- 適員 = 適 veut dire « approprié », et 員 « membre »
 = 商品（しょうひん） : marchandise. De nouveaux produits sont présentés dans le magasin.
 
 # n3-v23 | contexte | 3 | 渋滞|じゅうたい

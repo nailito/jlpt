@@ -5,6 +5,7 @@ from pathlib import Path
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
 from audio import dialogues, empreinte  # noqa: E402
+from questions import ecart  # noqa: E402
 
 D = Path(__file__).resolve().parent.parent / "site" / "public" / "contenu"
 mots, kanji, grammaire, questions, lecons, traits = (json.loads((D / f"{n}.json").read_text(encoding="utf-8")) for n in ("mots", "kanji", "grammaire", "questions", "lecons", "traits"))
@@ -99,6 +100,16 @@ for q in questions:
 for n, types in MINIMUM.items():
     volumes = collections.Counter(q["type"] for q in questions if not q.get("test") and q["niveau"] == n)
     erreurs += [f"{t} : {volumes[t]} questions N{n} au lieu de 15" for t in sorted(types) if volumes[t] < 15]
+# Choix des questions de kanji : prendre la réponse la plus proche des trois autres, ou la plus éloignée, ne doit pas donner la bonne.
+for type_ in ("lecture_kanji", "orthographe"):
+    for n in (5, 4, 3):
+        gains = {"proche": [], "éloignée": []}
+        for q in questions:
+            if q["type"] == type_ and q["niveau"] == n:
+                loin = [sum(ecart(a, b) for b in q["choix"]) for a in q["choix"]]
+                for ruse, but in (("proche", min(loin)), ("éloignée", max(loin))):
+                    gains[ruse].append((loin[0] == but) / loin.count(but))
+        erreurs += [f"{type_} N{n} : {100 * sum(l) / len(l):.0f} % de bonnes réponses en prenant la plus {ruse} des autres" for ruse, l in gains.items() if sum(l) / len(l) > 0.35]
 # Réserve du test de niveau : de quoi tirer dix tests différents. Un test est décrit par TEST dans site/src/logique/questions.ts.
 TEST = {"lecture_kanji": 1, "orthographe": 1, "contexte": 1, "paraphrase": 1, "forme": 2, "ordre": 1, "lecture": 2, "ecoute": 3}
 for n in (5, 4, 3):

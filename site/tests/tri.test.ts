@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { sensCourt, sensNus, type Lecon } from '../src/logique/lecons'
-import { choixKanji, questionsMot } from '../src/logique/tri'
+import { choixKanji, ecart, questionsMot } from '../src/logique/tri'
 import type { Mot } from '../src/logique/types'
 
 const mots: Mot[] = JSON.parse(readFileSync('public/contenu/mots.json', 'utf8'))
@@ -21,6 +21,18 @@ describe('question de tri', () => {
       const nus = sens.flatMap((x) => sensNus({ sens: [x] }))
       expect(new Set(nus).size, ou).toBe(nus.length)
     }
+  })
+  it('ne laisse pas deviner la lecture en prenant la plus proche ou la plus éloignée des autres', { timeout: 60_000 }, () => {
+    let proche = 0, loin = 0
+    for (const mot of kanji) {
+      const l = questionsMot(mot, mots).lectures!
+      const d = l.map((x) => l.reduce((s, y) => s + ecart(x, y), 0)), min = Math.min(...d), max = Math.max(...d)
+      if (d[0] === min) proche += 1 / d.filter((x) => x === min).length
+      if (d[0] === max) loin += 1 / d.filter((x) => x === max).length
+    }
+    // Au hasard, on a juste une fois sur quatre.
+    expect(proche / kanji.length).toBeLessThan(0.35)
+    expect(loin / kanji.length).toBeLessThan(0.35)
   })
   it('ne demande que le sens d’un mot en kana', { timeout: 60_000 }, () => {
     for (const mot of kana) {

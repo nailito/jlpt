@@ -4,7 +4,7 @@ Usage : python3 -I contenu/questions.py [--rapport]
 Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, mots.json, kanji.json, sources/
 Sorties : site/public/contenu/grammaire.json, questions.json
 """
-import collections, json, re, sys, zlib
+import collections, itertools, json, re, sys, zlib
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
@@ -318,6 +318,48 @@ def candidats(groupes):
 SANS_QUESTION = {"自殺|じさつ"}
 
 VOISE = dict(zip("かきくけこさしすせそたちつてとはひふへほ", "がぎぐげござじずぜぞだぢづでどばびぶべぼ"))
+SOURD = {v: k for k, v in VOISE.items()}
+# Une suite de sons impossible en japonais se repère : っ devant une voyelle ou un son voisé, んん.
+IMPOSSIBLE = re.compile("っ(?![かきくけこさしすせそたちつてとぱぴぷぺぽ])|んん|^ん")
+# Mots lus en bloc (今日, 大人) ou qui donnent de mauvais pièges : trois lectures fausses choisies à la main.
+FAUSSES_LECTURES = {l.split()[0]: l.split()[1:] for l in """今日|きょう きのう あした けさ
+明後日|あさって おととい あした きのう
+今朝|けさ きょう ゆうべ こんばん
+今年|ことし きょねん らいねん おととし
+大人|おとな ひとり こども ふたり
+下手|へた じょうず とくい にがて
+時計|とけい じけい とけん じけん
+土産|みやげ みあげ みやけ みあけ
+真似|まね まに しんね しんに
+何でも|なんでも どれでも いつでも だれでも
+何とか|なんとか どれとか いつとか だれとか
+何か|なにか どれか いつか だれか
+真っ赤|まっか まっしろ まっくろ まっさお
+切手|きって きて きっしゅ きしゅ
+迷子|まいご まよご まいし まよし
+物語|ものがたり ぶつがたり ものごたり ぶつごたり
+立場|たちば りつば たちじょう りつじょう
+建物|たてもの けんもの たてぶつ けんぶつ
+入口|いりぐち でぐち いりこう でこう
+年中|ねんじゅう としじゅう ねんじゅ としじゅ
+二日|ふつか いつか よっか ようか
+一つ|ひとつ ふたつ みっつ いつつ
+二つ|ふたつ ひとつ みっつ やっつ
+三つ|みっつ むっつ やっつ よっつ
+お茶|おちゃ おさ おじゃ おちゅ
+お昼|おひる おちゅう おびる おひろ
+お金|おかね おきん おがね おかな
+お子さん|おこさん おしさん おごさん おじさん
+お父さん|おとうさん おかあさん おにいさん おじいさん
+お母さん|おかあさん おとうさん おねえさん おばあさん
+お兄さん|おにいさん おとうさん おねえさん おじいさん
+お姉さん|おねえさん おかあさん おにいさん おばあさん
+赤ちゃん|あかちゃん あおちゃん あがちゃん あおじゃん
+この間|このあいだ このけん このまえ このごろ
+日本|にほん にぼん にちほん にちぼん
+前もって|まえもって ぜんもって まいもって せんもって
+違いない|ちがいない まちがいない いちがいない ちかいない
+大した|たいした おおした だいした たくした""".splitlines()}
 LONGUE = {**{c: "う" for c in "こごそぞとどのほぼもよろゅょくぐすずつぬふぶむゆる"}, "せ": "い", "て": "い", "め": "い", "れ": "い", "け": "い", "え": "い"}
 
 
@@ -338,7 +380,8 @@ def lire_dictionnaires():
             continue
         g = c["readingMeaning"]["groups"]
         lect = list(dict.fromkeys(hira(r["value"]).strip("-") for x in g for r in x["readings"] if r["type"] in ("ja_on", "ja_kun")))
-        kanji[c["literal"]] = dict(lectures=lect, sens=[m["value"] for x in g for m in x["meanings"] if m["lang"] == "fr"])
+        on = [hira(r["value"]).strip("-") for x in g for r in x["readings"] if r["type"] == "ja_on"]
+        kanji[c["literal"]] = dict(lectures=lect, on=on, sens=[m["value"] for x in g for m in x["meanings"] if m["lang"] == "fr"])
     return lectures, ecritures, kanji
 
 
@@ -360,38 +403,107 @@ def decouper(ecriture, lecture, kanji):
     return None
 
 
-def fausses_lectures(mot, parts, kanji):
-    """Lectures plausibles mais fausses, comme dans le vrai test, avec leur raison."""
-    e, l = mot["ecriture"], mot["lecture"]
-    for i, c in enumerate(e):
-        if not KANJI.match(c):
-            continue
-        for autre in kanji[c]["lectures"]:
-            base = autre.split(".")[0]
-            if base and base != parts[i] and VOISE.get(base[0], base[0]) + base[1:] != parts[i] and abs(len(base) - len(parts[i])) <= 1:
-                yield "".join([*parts[:i], base, *parts[i + 1:]]), f"{c} se lit aussi « {base} », mais pas dans ce mot"
-    for i, c in enumerate(l):
-        if c in LONGUE and l[i + 1:i + 2] != LONGUE[c] and l[i + 1:i + 2] not in tuple("ゃゅょ"):
-            yield l[:i + 1] + LONGUE[c] + l[i + 1:], "La voyelle n'est pas longue"
-        if i and c in "うい" and l[i - 1] in LONGUE and LONGUE[l[i - 1]] == c and (i < len(l) - 1 or KANJI.match(e[-1])):
-            yield l[:i] + l[i + 1:], "Il manque la voyelle longue"
-        if i and c in VOISE and l[i - 1] != "っ":
-            yield l[:i] + VOISE[c] + l[i + 1:], f"« {c} » n'est pas voisé ici"
-        if i and c in VOISE.values() and l[i + 1:i + 2] not in tuple("ゃゅょ"):
-            sourd = next(k for k, v in VOISE.items() if v == c)
-            yield l[:i] + sourd + l[i + 1:], f"C'est « {c} », et non « {sourd} »"
-        if c == "っ":
-            yield l[:i] + "つ" + l[i + 1:], "Le っ est petit"
+def variantes_lecture(part, c, debut, kanji, ressemblants, fiches):
+    """Lectures fausses d'un seul kanji du mot, les plus crédibles d'abord : [(lecture, raison)]."""
+    res = {}
+    # ち et つ voisés s'écrivent じ et ず presque partout.
+    voise = lambda x: {"ち": "じ", "つ": "ず"}.get(x[:1], VOISE.get(x[:1], x[:1])) + x[1:]
+    sourd = lambda x: SOURD.get(x[:1], x[:1]) + x[1:]
+    # Seules les deux premières lectures chinoises sont courantes.
+    autres = [(l, l in kanji[c]["on"][:2]) for l in kanji[c]["lectures"] if "." not in l]
+    for l, on in sorted(autres, key=lambda x: not x[1]):
+        # Une lecture japonaise dans un mot composé de lectures chinoises se repère : elle passe après.
+        if sourd(l) != sourd(part) and l[:-1] + "っ" != part and abs(len(l) - len(part)) <= 1:
+            res.setdefault(l, (0 if on else 3, f"{c} se lit aussi « {l} », mais pas dans ce mot"))
+    if len(part) > 1 and part[-1] in "うい" and LONGUE.get(part[-2]) == part[-1]:
+        res.setdefault(part[:-1], (1, f"{c} se lit « {part} » : il manque la voyelle longue"))
+    if len(re.sub("[ゃゅょ]", "", part)) == 1 and part[-1] in LONGUE and part in kanji[c]["on"]:
+        res.setdefault(part + LONGUE[part[-1]], (1, f"{c} se lit « {part} » : la voyelle n'est pas longue"))
+    if part[-1] == "っ":
+        res.setdefault(part[:-1] + "つ", (1, f"{c} se lit « {part} » ici, avec un petit っ"))
+    if part[0] in VOISE and part[0] not in "はひふへほ":
+        res.setdefault(voise(part), (2 if debut else 1, f"{c} se lit « {part} » ici, et non « {voise(part)} »"))
+    if part[0] in SOURD:
+        res.setdefault(sourd(part), (1, f"{c} se lit « {part} » ici, et non « {sourd(part)} »"))
+    # La lecture d'un kanji qui ressemble, puis celle d'un autre kanji à une lettre près.
+    justes = {f for l in kanji[c]["lectures"] for f in (l.split(".")[0], voise(l.split(".")[0]))}
+    for k in dict.fromkeys([*ressemblants, *fiches]):
+        l = (kanji.get(k, {}).get("on") or [""])[0]
+        if k in fiches and l and l not in justes and abs(len(l) - len(part)) <= 1 and (k in ressemblants or ecart(l, part) == 1):
+            res.setdefault(l, (2 if k in ressemblants else 4, f"« {l} » est la lecture de {k} (« {fiches[k]['sens'][0]} »), pas de {c}"))
+    return [(l, r) for l, (_, r) in sorted(res.items(), key=lambda x: x[1][0]) if l != part]
+
+
+def croiser(parts, variantes, permis, cle):
+    """Trois mauvais choix comme dans le vrai test : une erreur, une autre, puis les deux ensemble.
+
+    Le bon choix ressemble alors autant aux autres que les mauvais entre eux. Avec une seule erreur à chaque fois,
+    il suffisait de prendre le plus proche des trois autres pour avoir juste sans connaître le mot."""
+    def mot(*changes):
+        res = list(parts)
+        for i, v in changes:
+            res[i] = v
+        return "".join(res)
+    grilles = []
+    for i, j in itertools.combinations(sorted(variantes), 2):
+        for (a, (v, r)), (b, (w, t)) in itertools.product(enumerate(variantes[i][:6]), enumerate(variantes[j][:6])):
+            trois = {mot((i, v)): r, mot((j, w)): t, mot((i, v), (j, w)): f"{r} ; {t[0].lower() + t[1:]}"}
+            if v != w and len(trois) == 3 and all(permis(x) for x in trois):
+                grilles.append((a + b, len(grilles), trois))
+    if not grilles:
+        return {}
+    # Parmi les meilleures, une grille fixe par mot : le même type de piège ne revient pas toujours.
+    mieux = sorted(grilles, key=lambda x: x[:2])
+    mieux = [g for g in mieux if g[0] <= mieux[0][0] + 1][:3]
+    return mieux[zlib.crc32(cle.encode()) % len(mieux)][2]
+
+
+def ecart(a, b):
+    """Nombre de lettres à changer pour passer d'un choix à l'autre."""
+    ligne = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        neuve = [i]
+        for j, y in enumerate(b, 1):
+            neuve.append(min(ligne[j] + 1, neuve[-1] + 1, ligne[j - 1] + (x != y)))
+        ligne = neuve
+    return ligne[-1]
+
+
+def equilibrer(bon, faux, cle):
+    """Trois mauvais choix parmi des mots proches, sans que le bon soit toujours au milieu des autres.
+
+    Sa place, du plus proche au plus éloigné des trois autres, est tirée une fois pour toutes pour chaque mot."""
+    place = zlib.crc32(cle.encode()) % 4
+    def cout(trois):
+        quatre = [bon, *trois]
+        loin = [sum(ecart(a, b) for b in quatre) for a in quatre]
+        rang = sum(x < loin[0] for x in loin[1:]) + sum(x == loin[0] for x in loin[1:]) / 2
+        return abs(rang - place), sum(list(faux).index(x) for x in trois)
+    return {f: faux[f] for f in min(itertools.combinations(list(faux)[:14], 3), key=cout)}
 
 
 def mots_proches(mot, mots):
-    """Pour un verbe ou un adjectif : des mots de même terminaison, les plus ressemblants d'abord."""
-    fin, l = mot["ecriture"][-1], mot["lecture"]
-    proches = [m for m in mots if m["ecriture"][-1] == fin and KANJI.match(m["ecriture"][0]) and not KANJI.search(m["ecriture"][-1])
-               and abs(len(m["lecture"]) - len(l)) <= 1 and m["lecture"] != l and m["niveau"] >= mot["niveau"]]
-    proches.sort(key=lambda m: (abs(len(m["lecture"]) - len(l)), -sum(a == b for a, b in zip(m["lecture"], l)), m["id"]))
-    for m in proches:
-        yield m["lecture"], f"{m['ecriture']} : « {m['sens'][0]} »"
+    """Des lectures de mots de même forme, les plus ressemblantes d'abord. Les kana écrits dans le mot y sont toujours :
+    sans eux, une réponse serait fausse au premier regard."""
+    e, l = mot["ecriture"], mot["lecture"]
+    forme = lambda x: re.sub(KANJI, "漢", x)
+    visible = re.compile("".join("(.+)" if KANJI.match(c) else re.escape(c) for c in e))
+    fin = re.sub(KANJI, "", e)
+    res = {}
+    for m in mots:
+        x, y = m["ecriture"], m["lecture"]
+        if y == l or m["niveau"] < mot["niveau"] or not KANJI.search(x):
+            continue
+        if visible.fullmatch(y) and (forme(x) == forme(e) or fin):
+            res[y] = min(res.get(y, (9, "")), (0 if forme(x) == forme(e) else 5, f"{x} : « {m['sens'][0]} »"))
+        # 明らか : « きよらか », avec le début d'un autre mot et la fin de celui-ci.
+        s, o = KANJI.sub("", x), x[1:]
+        if forme(e) == "漢" + fin and fin and s == o and o and y.endswith(o):
+            res.setdefault(y[:-len(o)] + fin, (3, f"« {y[:-len(o)]} » est la lecture de {x[0]} dans {x}, pas de {e[0]}"))
+    proche = lambda y: abs(len(y) - len(l)) * 2 - sum(a == b for a, b in zip(y, l))
+    for y in sorted(res, key=lambda y: (proche(y) + res[y][0], zlib.crc32(f"{l}{y}".encode()))):
+        if y != l and abs(len(y) - len(l)) <= 1:
+            yield y, res[y][1]
 
 
 def questions_kanji(mots, fiches, ressemblances, niveaux):
@@ -421,37 +533,47 @@ def questions_kanji(mots, fiches, ressemblances, niveaux):
         base = dict(niveau=m["niveau"], lien=f"mot:{m['id']}", explication=f"{e}（{l}） : {sens}\n{p['fr']}")
 
         parts = decouper(e, l, kanji)
-        variable = not KANJI.match(e[-1])
-        if parts or variable:
-            faux = {}
-            for f, r in mots_proches(m, mots) if variable else fausses_lectures(m, parts, kanji):
-                if f != l and f not in lectures[e] and f not in faux:
-                    v = par_lecture.get(f)
-                    faux[f] = f"{v['ecriture']} : « {v['sens'][0]} »" if v else r
-            if len(faux) >= 3:
-                # Une raison différente à chaque fois si possible.
-                choisis, vues = list(faux)[:3] if variable else [], set()
-                for f, r in [] if variable else sorted(faux.items(), key=lambda x: "se lit aussi" not in x[1]):
-                    cle = r.split("«")[0]
-                    if cle not in vues:
-                        vues.add(cle); choisis.append(f)
-                choisis = (choisis + [f for f in faux if f not in choisis])[:3]
-                res.append(dict(id=f"lecture_kanji:{m['id']}", type="lecture_kanji", phrase=f"{avant}【{e}】{apres}",
-                                choix=[l, *choisis], raisons=[faux[f] for f in choisis], **base))
+        permis = lambda f: f != l and f not in lectures[e] and not IMPOSSIBLE.search(f)
+        # Une autre lecture juste du mot, comme きのう pour 昨日, ne peut pas servir de mauvais choix.
+        faux, variantes = {f: f"{e} ne se lit pas « {f} »" for f in FAUSSES_LECTURES.get(m["id"], [])}, {}
+        if not all(map(permis, faux)):
+            raise Erreur(f"{m['id']} : lecture juste ou impossible parmi {list(faux)}")
+        if not faux and parts and (len(cibles) > 1 or not KANJI.match(e[0])):
+            variantes = {i: variantes_lecture(parts[i], c, i == 0, kanji, proches.get(c, []), fiches) for i, c in enumerate(e) if KANJI.match(c)}
+            faux = croiser(parts, variantes, permis, f"lecture:{m['id']}")
+        if not faux:
+            seules = [("".join([*parts[:i], v, *parts[i + 1:]]), r) for i, l_ in variantes.items() for v, r in l_[:3]]
+            for f, r in [*seules, *mots_proches(m, mots)]:
+                if permis(f):
+                    faux.setdefault(f, r)
+            faux = equilibrer(l, faux, f"lecture:{m['id']}") if len(faux) >= 3 else {}
+        if faux:
+            res.append(dict(id=f"lecture_kanji:{m['id']}", type="lecture_kanji", phrase=f"{avant}【{e}】{apres}",
+                            choix=[l, *faux], raisons=[f"{v['ecriture']} : « {v['sens'][0]} »" if (v := par_lecture.get(f)) else r for f, r in faux.items()], **base))
 
-        faux = {}
+        # Une autre écriture correcte du même son ne peut pas servir de mauvais choix.
+        permis = lambda f: f != e and f not in ecritures[l]
+        variantes = {}
         for i, c in enumerate(e):
-            for autre in proches.get(c, []) if KANJI.match(c) else []:
-                f = e[:i] + autre + e[i + 1:]
-                s = (fiches.get(autre) or kanji.get(autre, {})).get("sens")
-                # Une autre écriture correcte du même son ne peut pas servir de mauvais choix.
-                double = autre in (e[i - 1:i], e[i + 1:i + 2])
-                if s and not double and f not in ecritures[l] and f not in faux:
-                    faux[f] = f"{autre} veut dire « {s[0]} »"
-        if len(faux) >= 3:
-            choisis = list(faux)[:3]
+            if not KANJI.match(c):
+                continue
+            # D'abord les kanji qui ressemblent, puis ceux de même lecture. Un kanji plus difficile se repère, et encore plus
+            # s'il n'est pas enseigné par le site : il passe après.
+            memes = [k for k in fiches if parts and k in kanji and parts[i] in kanji[k]["on"][:1]]
+            rang = lambda a: 3 if a not in fiches else (a not in proches.get(c, [])) + (fiches[a]["niveau"] < fiches[c]["niveau"])
+            autres = sorted((a for a in dict.fromkeys([*proches.get(c, []), *memes]) if a not in e), key=rang)
+            sens_de = lambda k: (fiches.get(k) or kanji.get(k, {})).get("sens")
+            variantes[i] = [(a, f"{a} veut dire « {sens_de(a)[0]} »") for a in autres if sens_de(a)]
+        enseignes = {i: [x for x in l_ if x[0] in fiches] or l_ for i, l_ in variantes.items()}
+        faux = croiser(list(e), enseignes, permis, f"orthographe:{m['id']}")
+        if not faux:
+            for i, l_ in variantes.items():
+                seuls = {f: r for a, r in l_ if permis(f := e[:i] + a + e[i + 1:])}
+                if len(seuls) >= 3 and not faux:
+                    faux = dict(list(seuls.items())[:3])
+        if faux:
             res.append(dict(id=f"orthographe:{m['id']}", type="orthographe", phrase=f"{avant}【{l}】{apres}",
-                            choix=[e, *choisis], raisons=[faux[f] for f in choisis], **base))
+                            choix=[e, *faux], raisons=list(faux.values()), **base))
     return res
 
 
