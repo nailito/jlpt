@@ -106,14 +106,9 @@
     58% { transform: scale(.91) }
     79% { transform: scale(1.04) }
   }
-  [data-role="choix"] [data-etat="faux"] { animation: erreur 280ms ease-out }
-  @keyframes erreur {
-    15% { transform: translateX(-5px) }
-    32% { transform: translateX(4px) }
-    49% { transform: translateX(-3px) }
-    66% { transform: translateX(2px) }
-    83% { transform: translateX(-1px) }
-  }
+  /* Laisser les caractères immobiles pendant la lecture de la correction. */
+  [data-role="choix"] [data-etat="faux"] { animation: erreur 220ms ease-out }
+  @keyframes erreur { from { background-color: var(--actif); border-color: var(--accent) } }
   [data-role="fiche"] > :is([data-role="lecture"], [data-role="sens"], [data-role="formation"]) {
     animation: ligne 200ms ease-out backwards;
   }

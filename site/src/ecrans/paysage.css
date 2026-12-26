@@ -1,10 +1,34 @@
 /* Paysage vivant. Seuls transform et opacity bougent, sur de petites couches : l'image, elle, n'est jamais redessinée. */
 .paysage .vie { overflow: hidden; mask-image: none !important }
 .vie[data-prete="false"] { visibility: hidden }
-.vie * { position: absolute }
-:is(.voilier, .vol, .plane, .halo) { inset: 0 }
+.vie :is(img, div, span, i, svg) { position: absolute }
+:is(.voilier, .vol, .plane, .halo, .ressac) { inset: 0 }
 /* Paysage.tsx avance les animations lui-même, à un rythme économe. */
 .vie * { animation-play-state: paused !important }
+.vie[data-anime="true"] :is(.ressac i, .plane svg, .voilier img) { will-change: transform }
+.vie[data-anime="true"] .eclat { will-change: opacity }
+.collines { mask-image: radial-gradient(ellipse closest-side, #000 45%, transparent 98%) }
+.mer-libre { mask-image: radial-gradient(ellipse closest-side, #000 75%, transparent) }
+.sillage { mask-image: radial-gradient(ellipse 52% 95% at 50% 9%, #000 44%, transparent) }
+
+/* La crête se brise avant que l'eau avance sur le sable. La vague suivante
+   reprend la place de la première pendant le reflux, plus lent. */
+.ressac i {
+  mask-image: radial-gradient(ellipse closest-side, #000 46%, transparent);
+  animation: rouleau 7.6s ease-in-out infinite;
+}
+.ressac i:nth-child(2) { animation-delay: -1.35s }
+.ressac i:last-child { animation-name: rive; animation-delay: -1.35s }
+@keyframes rouleau {
+  0%, 100% { transform: translate(-.5%, -2%); opacity: 0 }
+  25% { opacity: 1 }
+  46% { transform: translate(.9%, 4%); opacity: .94 }
+  78% { transform: translate(1.6%, 6%); opacity: 0 }
+}
+@keyframes rive {
+  0%, 23%, 100% { transform: none }
+  54% { transform: translate(2.4%, 4.8%) }
+}
 
 /* Mer : chaque groupe d'éclats s'éteint à son rythme. */
 .eclat { opacity: 0; animation: scintiller 5.4s ease-in-out infinite alternate }
@@ -35,14 +59,30 @@
   77% { transform: translate(-72%, -13%) scale(.86); animation-timing-function: cubic-bezier(.2, .4, .4, 1) }
   100% { transform: none }
 }
-.plane { animation: planer 9s ease-in-out infinite alternate }
-.plane:nth-child(2) { animation-duration: 11s; animation-delay: -4s }
-.plane:nth-child(3) { animation-duration: 7.5s; animation-delay: -2s }
-@keyframes planer { from { transform: translate(-.35%, .25%) } to { transform: translate(.4%, -.35%) } }
-.plane img { transform-origin: 50% 78%; animation: battre 5.5s ease-in-out infinite }
-.plane:nth-child(2) img { animation-duration: 4.3s; animation-delay: -2.2s }
-.plane:nth-child(3) img { animation-duration: 6.4s; animation-delay: -3.9s }
-@keyframes battre { 0%, 58%, 72%, 86%, 100% { transform: none } 65%, 79%, 93% { transform: scaleY(.42) } }
+.plane { --cadence: 6.8s; --phase: -1s; --cap: -17deg; animation: planer 12s ease-in-out infinite alternate }
+.plane:nth-child(2) { --cadence: 5.7s; --phase: -4.1s; --cap: -6deg; animation-duration: 8s; animation-delay: -4s }
+.plane:nth-child(3) { --cadence: 7.2s; --phase: -3s; --cap: -11deg; animation-duration: 10s; animation-delay: -7s }
+@keyframes planer {
+  0% { transform: translate(-1.3%, .35%) }
+  48% { transform: translate(.2%, -.65%) }
+  100% { transform: translate(1.5%, .12%) }
+}
+.plane svg { fill: #204e88; stroke: #164780; stroke-width: .5; transform: rotate(var(--cap)); opacity: .85 }
+.aile, .plumes { transform-origin: 0 0; animation: battre var(--cadence) ease-in-out var(--phase) infinite }
+.plumes { transform-origin: 11px -8px; animation-name: replier; animation-delay: calc(var(--phase) + 90ms) }
+@keyframes battre {
+  0%, 58%, 86%, 100% { transform: none }
+  62%, 74% { transform: rotate(-15deg) }
+  68%, 80% { transform: rotate(40deg) }
+}
+@keyframes replier {
+  0%, 58%, 86%, 100% { transform: none }
+  62%, 74% { transform: rotate(-12deg) }
+  68%, 80% { transform: rotate(22deg) }
+}
+@media (prefers-reduced-motion: reduce) {
+  .voilier { animation: none }
+}
 
 /* Passage du jour à la nuit. Chaque couche a deux horaires (durée, retard), un pour la nuit qui tombe et un pour le jour qui se lève :
    un second clic repart de là où on en est. Hors de l'accueil, rien de tout cela : l'image change en fondu. */
