@@ -1,5 +1,5 @@
 # n5-v1 | lecture_kanji | 5 | 新しい|あたらしい
-? 【新しい】くつを買いました。
+? 【新しい】　くつを　かいました。
 + あたらしい
 - あらたしい = Cette lecture n'existe pas : た et ら sont inversés
 - うれしい = 嬉しい, « content »
@@ -7,7 +7,7 @@
 = 新しい（あたらしい） : nouveau. J'ai acheté de nouvelles chaussures.
 
 # n5-v2 | orthographe | 5 | 聞く|きく
-? 毎晩、ラジオを【ききます】。
+? まいばん、ラジオを　【ききます】。
 + 聞きます
 - 問きます = 問 veut dire « question » : 問題
 - 間きます = 間 veut dire « intervalle » : 時間
@@ -15,23 +15,23 @@
 = 聞く（きく） : écouter. 耳, l'oreille, est à l'intérieur de la porte. J'écoute la radio tous les soirs.
 
 # n5-v3 | contexte | 5 | 冷たい|つめたい
-? 暑いですね。（　）ジュースを飲みませんか。
-+ 冷たい
-- 寒い
-- 涼しい
-- 低い
+? あついですね。（　）　ジュースを　のみませんか。
++ つめたい
+- さむい = 寒い : « froid (temps,...) »
+- すずしい = 涼しい : « frais, rafraîchissant »
+- ひくい = 低い : « bas, petit (taille) »
 = 冷たい se dit d'une chose froide au toucher, 寒い du temps qu'il fait. Il fait chaud. Un jus de fruits bien frais ?
 
 # n5-v4 | paraphrase | 5 | 下手|へた
-? 【私は料理が下手です。】
-+ 私は料理が上手ではありません。
-- 私は料理がきらいです。 = « Je n'aime pas cuisiner. »
-- 私は料理が大好きです。 = « J'adore cuisiner. »
-- 私は料理をしません。 = « Je ne cuisine pas. »
+? 【わたしは　りょうりが　へたです。】
++ わたしは　りょうりが　じょうずでは　ありません。
+- わたしは　りょうりが　きらいです。 = « Je n'aime pas cuisiner. »
+- わたしは　りょうりが　だいすきです。 = « J'adore cuisiner. »
+- わたしは　りょうりを　しません。 = « Je ne cuisine pas. »
 = 下手（へた） est le contraire de 上手（じょうず）. Je ne cuisine pas bien.
 
 # n5-g1 | forme | 5 | gram:de
-? 弟は毎日、公園（　）サッカーをします。
+? ｛弟|おとうと｝は｛毎日|まいにち｝、｛公園|こうえん｝（　）サッカーをします。
 + で
 - に = marque l'endroit où l'on est, pas le lieu d'une action
 - を = marque l'objet, ou un lieu que l'on traverse
@@ -39,7 +39,7 @@
 = で marque le lieu de l'action. Mon petit frère joue au football au parc tous les jours.
 
 # n5-g2 | forme | 5 | gram:mou-mada
-? 「昼ご飯を食べましたか。」「いいえ、（　）。」
+? 「｛昼|ひる｝ご｛飯|はん｝を｛食|た｝べましたか。」「いいえ、（　）。」
 + まだです
 - もうです = « déjà » irait avec はい
 - あまりです = « pas beaucoup » ne répond pas à la question
@@ -47,25 +47,25 @@
 = まだです : pas encore. « As-tu déjeuné ? » « Non, pas encore. »
 
 # n5-g3 | ordre | 5 | gram:kara-cause
-? 今日は{時間が/ありません/から/タクシーで}行きましょう。 | 3
+? ｛今日|きょう｝は{｛時間|じかん｝が/ありません/から/タクシーで}｛行|い｝きましょう。 | 3
 = On n'a pas le temps aujourd'hui, allons-y en taxi.
 
 # n5-l1 | lecture | 5
-texte: ｛私|わたし｝は｛先週|せんしゅう｝の｛土曜日|どようび｝、友だちと｛海|うみ｝へ行きました。｛朝|あさ｝は天気がよかったですが、｛昼|ひる｝から雨が｛降|ふ｝りました。それで、｛海|うみ｝の｛近|ちか｝くのレストランで｛昼|ひる｝ご｛飯|はん｝を食べて、｛早|はや｝く｛帰|かえ｝りました。｛日曜日|にちようび｝はどこへも行きませんでした。｛家|いえ｝で｛宿題|しゅくだい｝をしました。
-? ｛土曜日|どようび｝の午後、天気はどうでしたか。
-+ 雨でした。
+texte: ｛私|わたし｝は｛先週|せんしゅう｝の｛土曜日|どようび｝、｛友|とも｝だちと｛海|うみ｝へ｛行|い｝きました。｛朝|あさ｝は｛天気|てんき｝がよかったですが、｛昼|ひる｝から｛雨|あめ｝が｛降|ふ｝りました。それで、｛海|うみ｝の｛近|ちか｝くのレストランで｛昼|ひる｝ご｛飯|はん｝を｛食|た｝べて、｛早|はや｝く｛帰|かえ｝りました。｛日曜日|にちようび｝はどこへも｛行|い｝きませんでした。｛家|いえ｝で｛宿題|しゅくだい｝をしました。
+? ｛土曜日|どようび｝の｛午後|ごご｝、｛天気|てんき｝はどうでしたか。
++ ｛雨|あめ｝でした。
 - よかったです。 = C'était le temps du matin : 朝は天気がよかった
 - ｛雪|ゆき｝でした。 = Le texte ne parle pas de neige
 - くもりでした。 = Le texte ne parle pas de nuages
 = 昼から雨が降りました : la pluie est tombée à partir de midi.
 
 # n5-l2 | lecture | 5
-texte: ｛山田|やまだ｝さんへ　｛明日|あした｝のパーティーは六時からです。｛私|わたし｝は｛飲|の｝み｛物|もの｝を｛買|か｝って行きます。｛山田|やまだ｝さんは｛果物|くだもの｝をお｛願|ねが｝いします。ケーキは｛田中|たなか｝さんが｛作|つく｝ります。五時半に｛駅|えき｝で｛会|あ｝いましょう。　リー
-? ｛山田|やまだ｝さんは何を｛持|も｝って行きますか。
+texte: ｛山田|やまだ｝さんへ　｛明日|あした｝のパーティーは｛六時|ろくじ｝からです。｛私|わたし｝は｛飲|の｝み｛物|もの｝を｛買|か｝って｛行|い｝きます。｛山田|やまだ｝さんは｛果物|くだもの｝をお｛願|ねが｝いします。ケーキは｛田中|たなか｝さんが｛作|つく｝ります。｛五時半|ごじはん｝に｛駅|えき｝で｛会|あ｝いましょう。　リー
+? ｛山田|やまだ｝さんは｛何|なに｝を｛持|も｝って｛行|い｝きますか。
 + ｛果物|くだもの｝
 - ｛飲|の｝み｛物|もの｝ = C'est Lee qui les achète
 - ケーキ = C'est Tanaka qui le prépare
-- 何も｛持|も｝って行きません = Lee demande des fruits à Yamada
+- ｛何|なに｝も｛持|も｝って｛行|い｝きません = Lee demande des fruits à Yamada
 = 山田さんは果物をお願いします : Lee demande à Yamada d'apporter des fruits.
 
 # n5-e1 | ecoute | 5
@@ -111,7 +111,7 @@ N: 男の人は、昨日、何をしましたか。
 = 行きたかったですが : il voulait aller à la mer, mais il a lu chez lui à cause de la pluie.
 
 # n4-v1 | lecture_kanji | 4 | 運転|うんてん
-? 父は毎日、車を【運転】します。
+? 父は　毎日、車を　【運転】します。
 + うんてん
 - うんでん = 転 se lit てん, sans でん
 - うんどう = 運動, « sport »
@@ -119,7 +119,7 @@ N: 男の人は、昨日、何をしましたか。
 = 運転（うんてん） : conduire. Mon père conduit la voiture tous les jours.
 
 # n4-v2 | orthographe | 4 | 待つ|まつ
-? ここで少し【まって】ください。
+? ここで　少し　【まって】　ください。
 + 待って
 - 持って = 持つ（もつ）, « tenir, avoir »
 - 特って = 特 se lit とく : 特別
@@ -127,23 +127,23 @@ N: 男の人は、昨日、何をしましたか。
 = 待つ（まつ） : attendre. La clé de gauche est 彳. Attendez un peu ici, s'il vous plaît.
 
 # n4-v3 | contexte | 4 | 準備|じゅんび
-? 明日から旅行に行くので、今晩、（　）をしなければなりません。
-+ 準備
-- 放送
-- 競争
-- 故障
+? あしたから　りょこうに　行くので、こんばん、（　）を　しなければ　なりません。
++ じゅんび
+- ほうそう = 放送 : « diffusion, émission »
+- きょうそう = 競争 : « compétition, concours »
+- こしょう = 故障 : « dérèglement, dérangement »
 = 準備 : préparatifs. Je pars en voyage demain, je dois me préparer ce soir.
 
 # n4-v4 | paraphrase | 4 | 遅れる|おくれる
-? 【道が込んでいて、約束の時間に遅れました。】
-+ 約束の時間より後に着きました。
-- 約束の時間より前に着きました。 = « Je suis arrivé en avance », le contraire
-- 約束の時間を忘れました。 = « J'ai oublié l'heure du rendez-vous. »
-- 約束の時間を変えました。 = « J'ai changé l'heure du rendez-vous. »
+? 【みちが　こんで　いて、やくそくの　時間に　おくれました。】
++ やくそくの　時間より　後に　つきました。
+- やくそくの　時間より　前に　つきました。 = « Je suis arrivé en avance », le contraire
+- やくそくの　時間を　わすれました。 = « J'ai oublié l'heure du rendez-vous. »
+- やくそくの　時間を　かえました。 = « J'ai changé l'heure du rendez-vous. »
 = 遅れる : être en retard. Je suis arrivé après l'heure convenue.
 
 # n4-g1 | forme | 4 | gram:te-oku
-? 友だちが来るので、飲み物を冷蔵庫に（　）。
+? 友だちが来るので、｛飲|の｝み｛物|もの｝を｛冷蔵庫|れいぞうこ｝に（　）。
 + 入れておきました
 - 入っておきました = 入る est intransitif, on ne « rentre » pas des boissons avec ce verbe
 - 入ってありました = 入る est intransitif, et てある demande un verbe transitif
@@ -151,33 +151,33 @@ N: 男の人は、昨日、何をしましたか。
 = ておく : faire à l'avance. Des amis viennent, j'ai mis des boissons au frigo.
 
 # n4-g2 | forme | 4 | gram:passif
-? 昨日、電車の中で、だれかに財布を（　）。
-+ 盗まれました
-- 盗みました = c'est moi qui aurais volé
-- 盗めました = potentiel : « a pu voler »
-- 盗ませました = causatif : « a fait voler »
+? ｛昨日|きのう｝、電車の中で、だれかに｛財布|さいふ｝を（　）。
++ ｛盗|ぬす｝まれました
+- ｛盗|ぬす｝みました = c'est moi qui aurais volé
+- ｛盗|ぬす｝めました = potentiel : « a pu voler »
+- ｛盗|ぬす｝ませました = causatif : « a fait voler »
 = Passif d'un événement subi : on m'a volé mon portefeuille dans le train hier.
 
 # n4-g3 | ordre | 4 | gram:you-ni-but
-? 約束を{忘れ/ない/よう/に}、手帳に書いておきます。 | 3
+? ｛約束|やくそく｝を{｛忘|わす｝れ/ない/よう/に}、｛手帳|てちょう｝に書いておきます。 | 3
 = Je note le rendez-vous dans mon agenda pour ne pas l'oublier.
 
 # n4-l1 | lecture | 4
-texte: 図書館を｛利用|りよう｝する方へ　本は一人十｛冊|さつ｝まで、二週間借りることができます。｛雑誌|ざっし｝と｛辞書|じしょ｝は借りられませんから、図書館の中で読んでください。｛返|かえ｝す日に｛遅|おく｝れると、その後一週間、新しい本が借りられません。図書館が｛閉|し｝まっているときは、入口の前の｛箱|はこ｝に本を入れてください。
-? この図書館について、正しいものはどれですか。
+texte: ｛図書館|としょかん｝を｛利用|りよう｝する｛方|かた｝へ　本は一人十｛冊|さつ｝まで、二週間｛借|か｝りることができます。｛雑誌|ざっし｝と｛辞書|じしょ｝は｛借|か｝りられませんから、｛図書館|としょかん｝の中で読んでください。｛返|かえ｝す日に｛遅|おく｝れると、その後一週間、新しい本が｛借|か｝りられません。｛図書館|としょかん｝が｛閉|し｝まっているときは、｛入口|いりぐち｝の前の｛箱|はこ｝に本を入れてください。
+? この｛図書館|としょかん｝について、｛正|ただ｝しいものはどれですか。
 + ｛閉|し｝まっているときでも、本を｛返|かえ｝すことができる。
-- ｛雑誌|ざっし｝は二週間借りることができる。 = Les revues ne s'empruntent pas : 雑誌と辞書は借りられません
-- 一度に借りられる本は二｛冊|さつ｝までだ。 = La limite est de dix livres : 十冊まで
+- ｛雑誌|ざっし｝は二週間｛借|か｝りることができる。 = Les revues ne s'empruntent pas : 雑誌と辞書は借りられません
+- ｛一度|いちど｝に｛借|か｝りられる本は二｛冊|さつ｝までだ。 = La limite est de dix livres : 十冊まで
 - 本を｛返|かえ｝すのが｛遅|おく｝れると、お金を｛払|はら｝わなければならない。 = On ne peut plus emprunter pendant une semaine, il n'est pas question d'argent
 = 閉まっているときは、箱に本を入れてください : on rend les livres dans la boîte quand c'est fermé.
 
 # n4-l2 | lecture | 4
-texte: 私は去年の春、日本へ来ました。｛初|はじ｝めは、｛近所|きんじょ｝の人に会っても、何を話したらいいか｛分|わ｝からなくて、いつも急いで家に入っていました。ある日、となりのおばあさんが「今日は｛暑|あつ｝いですね」と話しかけてくれました。私は「そうですね、｛暑|あつ｝いですね」と答えただけでしたが、おばあさんはうれしそうに｛笑|わら｝いました。｛難|むずか｝しいことを話さなくてもいいのだと｛分|わ｝かって、それからは、私から天気の話をするようにしています。
+texte: 私は｛去年|きょねん｝の｛春|はる｝、日本へ来ました。｛初|はじ｝めは、｛近所|きんじょ｝の人に会っても、何を話したらいいか｛分|わ｝からなくて、いつも｛急|いそ｝いで｛家|いえ｝に入っていました。ある日、となりのおばあさんが「今日は｛暑|あつ｝いですね」と話しかけてくれました。私は「そうですね、｛暑|あつ｝いですね」と｛答|こた｝えただけでしたが、おばあさんはうれしそうに｛笑|わら｝いました。｛難|むずか｝しいことを話さなくてもいいのだと｛分|わ｝かって、それからは、私から天気の話をするようにしています。
 ? 「私」は、どうして｛自分|じぶん｝から天気の話をするようになりましたか。
 + ｛簡単|かんたん｝な会話でもいいと｛分|わ｝かったから
 - おばあさんに天気について聞かれたから = Elle a seulement dit qu'il faisait chaud, sans rien demander
-- 天気のことをよく知っているから = Le texte ne le dit pas
-- 日本語が上手になったから = Ce n'est pas la raison donnée
+- 天気のことをよく｛知|し｝っているから = Le texte ne le dit pas
+- 日本語が｛上手|じょうず｝になったから = Ce n'est pas la raison donnée
 = 難しいことを話さなくてもいいのだと分かって : il a compris qu'il n'était pas nécessaire de dire des choses compliquées.
 
 # n4-e1 | ecoute | 4
@@ -239,23 +239,23 @@ N: 大阪へ行く人は、どうしますか。
 = 慣れる（なれる） : s'habituer. Je commence enfin à m'habituer à mon nouveau travail.
 
 # n3-v3 | contexte | 3
-? 彼は約束を必ず守るので、みんなに（　）されている。
-+ 信頼
-- 感動 = « être ému »
-- 緊張 = « être tendu »
-- 想像 = « imaginer »
+? ｛彼|かれ｝は｛約束|やくそく｝を｛必|かなら｝ず｛守|まも｝るので、みんなに（　）されている。
++ ｛信頼|しんらい｝
+- ｛感動|かんどう｝ = « être ému »
+- ｛緊張|きんちょう｝ = « être tendu »
+- ｛想像|そうぞう｝ = « imaginer »
 = 信頼（しんらい） : confiance. Il tient toujours ses promesses, tout le monde lui fait confiance.
 
 # n3-v4 | paraphrase | 3
-? 【彼は突然、会社をやめてしまった。】
-+ 彼は急に会社をやめてしまった。
-- 彼はとうとう会社をやめてしまった。 = とうとう : « finalement », après un long moment
-- 彼は勝手に会社をやめてしまった。 = 勝手に : « sans demander l'avis de personne »
-- 彼はすぐに会社をやめてしまった。 = すぐに : « tout de suite », peu après un autre fait
+? 【｛彼|かれ｝は｛突然|とつぜん｝、会社をやめてしまった。】
++ ｛彼|かれ｝は急に会社をやめてしまった。
+- ｛彼|かれ｝はとうとう会社をやめてしまった。 = とうとう : « finalement », après un long moment
+- ｛彼|かれ｝は｛勝手|かって｝に会社をやめてしまった。 = 勝手に : « sans demander l'avis de personne »
+- ｛彼|かれ｝はすぐに会社をやめてしまった。 = すぐに : « tout de suite », peu après un autre fait
 = 突然（とつぜん） et 急に : soudainement. Il a soudain quitté son entreprise.
 
 # n3-g1 | forme | 3
-? 雨が降っている（　）、試合は予定どおり行われた。
+? 雨が｛降|ふ｝っている（　）、｛試合|しあい｝は｛予定|よてい｝どおり行われた。
 + にもかかわらず
 - おかげで = « grâce à », pour une bonne cause
 - うちに = « pendant que », avant que cela change
@@ -263,33 +263,33 @@ N: 大阪へ行く人は、どうしますか。
 = にもかかわらず : malgré. Le match a eu lieu comme prévu malgré la pluie.
 
 # n3-g2 | forme | 3
-? 冷めない（　）、どうぞ召し上がってください。
+? ｛冷|さ｝めない（　）、どうぞ｛召|め｝し｛上|あ｝がってください。
 + うちに
-- 最中に = « en plein milieu de », suit ている ou un nom
+- ｛最中|さいちゅう｝に = « en plein milieu de », suit ている ou un nom
 - とたんに = « à l'instant où », suit la forme en た
 - かわりに = « à la place de »
 = ないうちに : avant que. Mangez pendant que c'est chaud, je vous en prie.
 
 # n3-g3 | ordre | 3
-? 外国語は、{使えば/使う/ほど/上手に}なるものだ。 | 3
+? 外国語は、{使えば/使う/ほど/｛上手|じょうず｝に}なるものだ。 | 3
 = 〜ば〜ほど : plus… plus… Plus on utilise une langue étrangère, plus on progresse.
 
 # n3-l1 | lecture | 3
-texte: 最近、買い物に行くときに｛自分|じぶん｝のかごや｛袋|ふくろ｝を持っていく人が増えている。｛環境|かんきょう｝のためだと言う人が多いが、私がかごを使い始めた理由は少し違う。｛袋|ふくろ｝をもらうと、つい必要のない物まで買ってしまうからだ。小さいかごに入る｛分|ぶん｝だけ、と決めておけば、買いすぎることがない。｛結果|けっか｝として、食べ物を｛捨|す｝てることも｛減|へ｝った。｛環境|かんきょう｝のために始めたわけではないが、｛結局|けっきょく｝は｛環境|かんきょう｝にもいいことをしているのかもしれない。
+texte: ｛最近|さいきん｝、買い物に行くときに｛自分|じぶん｝のかごや｛袋|ふくろ｝を持っていく人が｛増|ふ｝えている。｛環境|かんきょう｝のためだと言う人が多いが、私がかごを使い始めた｛理由|りゆう｝は少し｛違|ちが｝う。｛袋|ふくろ｝をもらうと、つい｛必要|ひつよう｝のない物まで買ってしまうからだ。小さいかごに入る｛分|ぶん｝だけ、と｛決|き｝めておけば、買いすぎることがない。｛結果|けっか｝として、食べ物を｛捨|す｝てることも｛減|へ｝った。｛環境|かんきょう｝のために始めたわけではないが、｛結局|けっきょく｝は｛環境|かんきょう｝にもいいことをしているのかもしれない。
 ? ｛筆者|ひっしゃ｝がかごを使い始めたのは、なぜか。
 + 物を買いすぎないようにするため
-- ｛環境|かんきょう｝を守るため = C'est la raison des autres, pas la sienne : 理由は少し違う
+- ｛環境|かんきょう｝を｛守|まも｝るため = C'est la raison des autres, pas la sienne : 理由は少し違う
 - ｛袋|ふくろ｝を買うお金がもったいないため = Le texte ne parle pas du prix des sacs
 - 食べ物を｛捨|す｝てたくなかったため = C'est un résultat, pas la raison du départ : 結果として
 = つい必要のない物まで買ってしまうからだ : l'auteur achetait trop, et un petit panier l'en empêche.
 
 # n3-l2 | lecture | 3
-texte: 失敗したとき、すぐに「次は｛頑張|がんば｝ろう」と言う人がいる。前向きでいいことのように見えるが、私はこの言葉を聞くと少し心配になる。なぜ失敗したのかを考えないまま次に進めば、同じことをくり返すかもしれないからだ。大切なのは、落ち込むことでも、｛無理|むり｝に元気を出すことでもない。何がよくなかったのかを、一度落ち着いて考えてみることだ。｛頑張|がんば｝るのは、それからでも遅くない。
+texte: ｛失敗|しっぱい｝したとき、すぐに「｛次|つぎ｝は｛頑張|がんば｝ろう」と言う人がいる。｛前向|まえむ｝きでいいことのように見えるが、私はこの｛言葉|ことば｝を聞くと少し｛心配|しんぱい｝になる。なぜ｛失敗|しっぱい｝したのかを考えないまま｛次|つぎ｝に｛進|すす｝めば、同じことをくり｛返|かえ｝すかもしれないからだ。大切なのは、｛落|お｝ち｛込|こ｝むことでも、｛無理|むり｝に元気を出すことでもない。何がよくなかったのかを、一度｛落|お｝ち｛着|つ｝いて考えてみることだ。｛頑張|がんば｝るのは、それからでも｛遅|おそ｝くない。
 ? ｛筆者|ひっしゃ｝がいちばん言いたいことは何か。
-+ 失敗したら、まず原因を考えることが大切だ。
-- 失敗しても、すぐに元気を出すべきだ。 = L'auteur dit le contraire : 無理に元気を出すことでもない
-- 同じ失敗をくり返しても、心配しなくていい。 = C'est justement ce qui l'inquiète
-- 失敗したときは、｛頑張|がんば｝らないほうがいい。 = Il dit de faire des efforts après avoir réfléchi : それからでも遅くない
++ ｛失敗|しっぱい｝したら、まず｛原因|げんいん｝を考えることが大切だ。
+- ｛失敗|しっぱい｝しても、すぐに元気を出すべきだ。 = L'auteur dit le contraire : 無理に元気を出すことでもない
+- 同じ｛失敗|しっぱい｝をくり｛返|かえ｝しても、｛心配|しんぱい｝しなくていい。 = C'est justement ce qui l'inquiète
+- ｛失敗|しっぱい｝したときは、｛頑張|がんば｝らないほうがいい。 = Il dit de faire des efforts après avoir réfléchi : それからでも遅くない
 = 何がよくなかったのかを、一度落ち着いて考えてみること : comprendre d'abord ce qui n'allait pas.
 
 # n3-e1 | ecoute | 3
@@ -333,3 +333,4 @@ N: 女の人は、どうすることにしましたか。
 - お金を返してもらう = Personne ne parle de remboursement
 - 今のセーターをそのまま着る = Le pull n'est pas à sa taille
 = 注文いたしましょうか — それでお願いします : elle fait commander la bonne taille, livrée la semaine suivante.
+

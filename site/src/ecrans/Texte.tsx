@@ -2,6 +2,8 @@ const JAPONAIS = /([\u3000-\u30ff\u3400-\u9fff\uff00-\uffef]+)/
 
 /** Texte français avec du japonais dedans : chaque passage japonais reçoit sa langue, pour les bons caractères sur iPhone. */
 export function Texte({ children }: { children: string }) {
+  // Une phrase japonaise entière, avec ses lectures : la correction d'une question du test.
+  if (children.includes('｛')) return <span lang="ja"><Japonais>{children}</Japonais></span>
   return <>{children.split(JAPONAIS).map((t, i) => (i % 2 ? <span key={i} lang="ja">{t}</span> : t))}</>
 }
 

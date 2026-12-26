@@ -17,6 +17,22 @@ def sans_lectures(t):
     return re.sub(r"｛(.+?)\|.+?｝", r"\1", t)
 
 
+# Test de niveau, d'après les sujets d'exemple officiels de 2018 (jlpt.jp/samples/sample2018) : kanji qui restent nus.
+# N5 : aucun. N4 : les plus courants. N3 : ceux du N5 et du N4. Les autres portent leur lecture, ou sont écrits en kana
+# dans les questions de vocabulaire du N5 et du N4. À l'écoute, seuls les kanji d'un niveau plus difficile ont une lecture.
+KANJI = re.compile(r"[㐀-鿿]")
+du_niveau = lambda n: {k for k, f in kanji.items() if f["niveau"] >= n}
+COURANTS = du_niveau(5) | set("会社言古新立週少飲買店花私多")
+SANS_AIDE = {5: lambda t: du_niveau(5) if t == "ecoute" else set(), 4: lambda t: du_niveau(4) if t == "ecoute" else COURANTS, 3: lambda t: du_niveau(3) if t == "ecoute" else du_niveau(4)}
+VOCABULAIRE = {"lecture_kanji", "orthographe", "contexte", "paraphrase"}
+
+
+def ecrit_du_test(q):
+    """Ce qui est lu à l'écran, sans le mot testé ni les kanji à choisir."""
+    if q["type"] == "lecture_kanji": return re.sub("【.+?】", "", q["phrase"])
+    return "".join([q.get("texte", ""), q["phrase"], *([] if q["type"] == "orthographe" else q["choix"])])
+
+
 ORAUX = {"ecoute_expression", "ecoute_reponse"}
 ECOUTE = {"ecoute", "ecoute_tache", "ecoute_points", "ecoute_generale"} | ORAUX
 # Longueur des textes, en caractères, autour de celle annoncée pour chaque niveau.
@@ -63,7 +79,10 @@ for q in questions:
     if q["type"] in ECOUTE:
         if not (D / "audio" / f"{q['audio']}.mp3").is_file(): erreurs.append(f"{i} : audio absent")
         elif sons.get(q["audio"]) != empreinte(q): erreurs.append(f"{i} : audio à refaire, le texte a changé")
-    if q["type"] in {"lecture", "ecoute"} and set(re.findall(r"[㐀-鿿]", re.sub(r"｛.+?｝", "", q.get("texte", "") + q["phrase"] + "".join(q["choix"])))) - {k for k, f in kanji.items() if f["niveau"] >= q["niveau"]}: erreurs.append(f"{i} : kanji sans lecture")
+    if q.get("test"):
+        nus = "".join(sorted(set(KANJI.findall(re.sub(r"｛.+?｝", "", ecrit_du_test(q)))) - SANS_AIDE[q["niveau"]](q["type"])))
+        if nus: erreurs.append(f"{i} : kanji sans lecture {nus}")
+        if q["niveau"] > 3 and q["type"] in VOCABULAIRE and "｛" in ecrit_du_test(q): erreurs.append(f"{i} : à écrire en kana, sans lecture au-dessus")
     if q["type"] in LECTURE | {"texte_trous"} and not q.get("texte"): erreurs.append(f"{i} : texte à lire absent")
     if q["type"] in ORAUX | {"ecoute_generale"} and sorted(q["ordre"]) != list(range(nb)): erreurs.append(f"{i} : ordre des choix invalide")
     if (q["type"] == "ecoute_expression") != bool(q.get("situation")): erreurs.append(f"{i} : situation absente ou de trop")
@@ -88,8 +107,8 @@ for n in (5, 4, 3):
 for champ in ("phrase", "texte"):
     vues = collections.Counter((q.get("texte", ""), q["phrase"]) if champ == "phrase" else q["texte"] for q in questions if q.get("test") and (champ == "phrase" or q.get("texte")) and q["type"] != "ecoute")
     erreurs += [f"test : {champ} en double, {x}" for x, nb in vues.items() if nb > 1]
-entrainement = {q["phrase"] for q in questions if not q.get("test")}
-erreurs += [f"{q['id']} : phrase déjà vue à l'entraînement" for q in questions if q.get("test") and q["type"] not in ("lecture", "ecoute") and q["phrase"] in entrainement]
+entrainement = {sans_lectures(q["phrase"]) for q in questions if not q.get("test")}
+erreurs += [f"{q['id']} : phrase déjà vue à l'entraînement" for q in questions if q.get("test") and q["type"] not in ("lecture", "ecoute") and sans_lectures(q["phrase"]) in entrainement]
 # Leçons : chaque kanji une seule fois, avec son tracé et des mots qui existent.
 appris = [f["kanji"] for l in lecons for f in l["kanji"]]
 erreurs += [f"leçon {i} : en double" for i, n in collections.Counter(l["id"] for l in lecons).items() if n > 1]

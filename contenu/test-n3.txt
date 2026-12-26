@@ -1,5 +1,5 @@
 # n3-v5 | lecture_kanji | 3 | 努力|どりょく
-? 彼女の【努力】は、みんなが知っている。
+? ｛彼女|かのじょ｝の【努力】は、みんなが知っている。
 + どりょく
 - どりき = 力 se lit りき dans certains mots, mais りょく ici
 - のうりょく = 能力, « capacité »
@@ -7,7 +7,7 @@
 = 努力（どりょく） : effort. Tout le monde connaît les efforts qu'elle a faits.
 
 # n3-v6 | lecture_kanji | 3 | 原因|げんいん
-? 事故の【原因】を調べている。
+? ｛事故|じこ｝の【原因】を｛調|しら｝べている。
 + げんいん
 - げいいん = 原 se lit げん
 - げんにん = 因 se lit いん, sans に
@@ -15,7 +15,7 @@
 = 原因（げんいん） : cause. On recherche la cause de l'accident.
 
 # n3-v7 | lecture_kanji | 3 | 関係|かんけい
-? この二つの事件には、何か【関係】があるらしい。
+? この二つの｛事件|じけん｝には、何か【関係】があるらしい。
 + かんけい
 - かいけい = 会計, « comptabilité »
 - かんげい = 係 se lit けい, sans voisement ; かんげい est 歓迎, « accueil »
@@ -23,7 +23,7 @@
 = 関係（かんけい） : lien, relation. Il semble y avoir un lien entre ces deux affaires.
 
 # n3-v8 | lecture_kanji | 3 | 割合|わりあい
-? 一人で暮らす人の【割合】が増えている。
+? 一人で｛暮|く｝らす人の【割合】が｛増|ふ｝えている。
 + わりあい
 - わりごう = 合 se lit ごう dans 都合, mais あい ici
 - かつあい = 割 se lit かつ dans d'autres mots, mais わり ici
@@ -31,7 +31,7 @@
 = 割合（わりあい） : proportion. La proportion de personnes vivant seules augmente.
 
 # n3-v9 | lecture_kanji | 3 | 夫婦|ふうふ
-? となりの【夫婦】は、とても仲がいい。
+? となりの【夫婦】は、とても｛仲|なか｝がいい。
 + ふうふ
 - ふふ = Il manque la voyelle longue : 夫 se lit ici ふう
 - ふうぶ = 婦 se lit ふ, sans voisement
@@ -39,7 +39,7 @@
 = 夫婦（ふうふ） : couple marié. Le couple d'à côté s'entend très bien.
 
 # n3-v10 | lecture_kanji | 3 | 断る|ことわる
-? 友人の頼みを【断って】しまった。
+? 友人の｛頼|たの｝みを【断って】しまった。
 + ことわって
 - うたがって = 疑って, « douter »
 - さからって = 逆らって, « s'opposer »
@@ -47,7 +47,7 @@
 = 断る（ことわる） : refuser. J'ai refusé le service que me demandait un ami.
 
 # n3-v11 | lecture_kanji | 3 | 逃げる|にげる
-? 鳥が、窓から【逃げて】しまった。
+? 鳥が、｛窓|まど｝から【逃げて】しまった。
 + にげて
 - なげて = 投げて, « lancer »
 - さげて = 下げて, « baisser »
@@ -63,7 +63,7 @@
 = 途中（とちゅう） : en chemin. J'ai croisé Tanaka en allant au travail.
 
 # n3-v13 | lecture_kanji | 3 | 貧しい|まずしい
-? 彼は【貧しい】家に生まれた。
+? ｛彼|かれ｝は【貧しい】家に生まれた。
 + まずしい
 - きびしい = 厳しい, « sévère »
 - さびしい = 寂しい, « seul, triste »
@@ -71,7 +71,7 @@
 = 貧しい（まずしい） : pauvre. Il est né dans une famille pauvre.
 
 # n3-v14 | orthographe | 3 | 比べる|くらべる
-? 二つの商品の値段を【くらべて】みた。
+? 二つの｛商品|しょうひん｝の｛値段|ねだん｝を【くらべて】みた。
 + 比べて
 - 北べて = 北（きた） veut dire « nord »
 - 此べて = 此 est un ancien caractère pour « ceci »
@@ -87,7 +87,7 @@
 = 観光（かんこう） : tourisme. À droite, 見, « voir ». Il y a beaucoup de touristes en été.
 
 # n3-v16 | orthographe | 3 | 招待|しょうたい
-? 友人の結婚式に【しょうたい】された。
+? 友人の｛結婚式|けっこんしき｝に【しょうたい】された。
 + 招待
 - 紹待 = 紹 veut dire « présenter » : 紹介
 - 招持 = 持 veut dire « tenir » : 持つ
@@ -95,7 +95,7 @@
 = 招待（しょうたい） : invitation. J'ai été invité au mariage d'un ami.
 
 # n3-v17 | orthographe | 3 | 疑う|うたがう
-? 警察は、その男を【うたがって】いる。
+? ｛警察|けいさつ｝は、その男を【うたがって】いる。
 + 疑って
 - 凝って = 凝る（こる）, « se passionner pour »
 - 擬って = 擬 veut dire « imiter »
@@ -103,7 +103,7 @@
 = 疑う（うたがう） : soupçonner, douter. La police soupçonne cet homme.
 
 # n3-v18 | orthographe | 3 | 性格|せいかく
-? 兄と私は、【せいかく】が全然ちがう。
+? 兄と私は、【せいかく】が｛全然|ぜんぜん｝ちがう。
 + 性格
 - 姓格 = 姓 veut dire « nom de famille »
 - 性各 = 各 veut dire « chaque »
@@ -111,7 +111,7 @@
 = 性格（せいかく） : caractère. Mon grand frère et moi avons des caractères tout à fait différents.
 
 # n3-v19 | orthographe | 3 | 最初|さいしょ
-? 【さいしょ】は、だれも信じてくれなかった。
+? 【さいしょ】は、だれも｛信|しん｝じてくれなかった。
 + 最初
 - 最始 = 始 veut dire « commencer », mais se lit し
 - 再初 = 再 veut dire « de nouveau »
@@ -127,7 +127,7 @@
 = 払う（はらう） : payer. J'ai payé l'électricité à la supérette.
 
 # n3-v21 | orthographe | 3 | 深い|ふかい
-? この湖は、とても【ふかい】。
+? この｛湖|みずうみ｝は、とても【ふかい】。
 + 深い
 - 探い = 探す（さがす）, « chercher », avec la main 扌
 - 浅い = 浅い（あさい）, « peu profond », le contraire
@@ -135,7 +135,7 @@
 = 深い（ふかい） : profond. À gauche, l'eau 氵. Ce lac est très profond.
 
 # n3-v22 | orthographe | 3 | 商品|しょうひん
-? 新しい【しょうひん】が、店に並んでいる。
+? 新しい【しょうひん】が、店に｛並|なら｝んでいる。
 + 商品
 - 適品 = 適 veut dire « approprié »
 - 商員 = 員 veut dire « membre » : 店員
@@ -143,47 +143,47 @@
 = 商品（しょうひん） : marchandise. De nouveaux produits sont présentés dans le magasin.
 
 # n3-v23 | contexte | 3 | 渋滞|じゅうたい
-? 道路が（　）していて、空港に着くのが遅れた。
-+ 渋滞
-- 故障 = « panne », pour une machine
-- 停止 = « s'arrêter » : une machine ou un véhicule, pas la route
-- 満員 = « complet », pour un train ou une salle
+? ｛道路|どうろ｝が（　）していて、｛空港|くうこう｝に着くのが｛遅|おく｝れた。
++ ｛渋滞|じゅうたい｝
+- ｛故障|こしょう｝ = « panne », pour une machine
+- ｛停止|ていし｝ = « s'arrêter » : une machine ou un véhicule, pas la route
+- ｛満員|まんいん｝ = « complet », pour un train ou une salle
 = 渋滞（じゅうたい） : embouteillage. À cause des bouchons, je suis arrivé en retard à l'aéroport.
 
 # n3-v24 | contexte | 3 | 我慢|がまん
-? 歯が痛くて（　）できなかったので、すぐ歯医者に行った。
-+ 我慢
-- 遠慮 = « se retenir par politesse »
-- 反省 = « regretter ses actes »
-- 苦労 = « peine, difficultés » : on dit 苦労する
+? ｛歯|は｝が｛痛|いた｝くて（　）できなかったので、すぐ｛歯医者|はいしゃ｝に行った。
++ ｛我慢|がまん｝
+- ｛遠慮|えんりょ｝ = « se retenir par politesse »
+- ｛反省|はんせい｝ = « regretter ses actes »
+- ｛苦労|くろう｝ = « peine, difficultés » : on dit 苦労する
 = 我慢（がまん） : supporter. J'avais si mal aux dents que je suis allé tout de suite chez le dentiste.
 
 # n3-v25 | contexte | 3 | 偶然|ぐうぜん
 ? 旅行先で、（　）高校の先生に会って、びっくりした。
-+ 偶然
-- 当然 = « naturellement » : une rencontre attendue ne surprend pas
-- 結局 = « finalement »
-- 相変わらず = « comme toujours »
++ ｛偶然|ぐうぜん｝
+- ｛当然|とうぜん｝ = « naturellement » : une rencontre attendue ne surprend pas
+- ｛結局|けっきょく｝ = « finalement »
+- ｛相変|あいか｝わらず = « comme toujours »
 = 偶然（ぐうぜん） : par hasard. En voyage, je suis tombé par hasard sur mon professeur de lycée.
 
 # n3-v26 | contexte | 3 | 影響|えいきょう
 ? 台風の（　）で、電車が止まっている。
-+ 影響
-- 結論 = « conclusion d'un raisonnement »
-- 印象 = « impression que l'on garde »
-- 目的 = « but »
++ ｛影響|えいきょう｝
+- ｛結論|けつろん｝ = « conclusion d'un raisonnement »
+- ｛印象|いんしょう｝ = « impression que l'on garde »
+- ｛目的|もくてき｝ = « but »
 = 影響（えいきょう） : influence, effet. Les trains sont arrêtés à cause du typhon.
 
 # n3-v27 | contexte | 3
 ? レポートの（　）は明日なのに、まだ一行も書いていない。
-+ 締め切り
++ ｛締|し｝め｛切|き｝り
 - 出来事 = « événement »
 - 行き止まり = « impasse »
 - 仕上がり = « finition, résultat »
 = 締め切り（しめきり） : date limite. Le rapport est à rendre demain, et je n'ai pas écrit une ligne.
 
 # n3-v28 | contexte | 3 | うっかり|うっかり
-? （　）して、かぎを家に忘れてきてしまった。
+? （　）して、かぎを家に｛忘|わす｝れてきてしまった。
 + うっかり
 - すっきり = « se sentir léger, net »
 - がっかり = « être déçu »
@@ -191,47 +191,47 @@
 = うっかりする : être distrait. Par distraction, j'ai oublié mes clés à la maison.
 
 # n3-v29 | contexte | 3 | 解決|かいけつ
-? みんなで話し合って、やっと問題が（　）した。
-+ 解決
-- 完成 = « être achevé », pour une œuvre ou un bâtiment
-- 成長 = « grandir »
-- 回復 = « se rétablir », pour la santé ou le temps
+? みんなで｛話|はな｝し｛合|あ｝って、やっと問題が（　）した。
++ ｛解決|かいけつ｝
+- ｛完成|かんせい｝ = « être achevé », pour une œuvre ou un bâtiment
+- ｛成長|せいちょう｝ = « grandir »
+- ｛回復|かいふく｝ = « se rétablir », pour la santé ou le temps
 = 解決（かいけつ） : résolution. Après en avoir discuté tous ensemble, nous avons enfin réglé le problème.
 
 # n3-v30 | contexte | 3
-? 彼の答えは（　）で、賛成なのか反対なのか、よく分からない。
+? ｛彼|かれ｝の答えは（　）で、｛賛成|さんせい｝なのか｛反対|はんたい｝なのか、よく｛分|わ｝からない。
 + あいまい
-- 正直 = « honnête » : on comprendrait mieux son avis
-- 具体的 = « concret » : le contraire de ce que l'on décrit
-- 立派 = « remarquable »
+- ｛正直|しょうじき｝ = « honnête » : on comprendrait mieux son avis
+- ｛具体的|ぐたいてき｝ = « concret » : le contraire de ce que l'on décrit
+- ｛立派|りっぱ｝ = « remarquable »
 = あいまい : vague, ambigu. Sa réponse est vague, on ne sait pas s'il est pour ou contre.
 
 # n3-v31 | contexte | 3 | 活躍|かつやく
-? 妹は、サッカーの選手として海外で（　）している。
-+ 活躍
-- 流行 = « être à la mode »
-- 発展 = « se développer », pour une ville ou un pays
-- 出張 = « déplacement professionnel », pour un employé
+? 妹は、サッカーの｛選手|せんしゅ｝として海外で（　）している。
++ ｛活躍|かつやく｝
+- ｛流行|りゅうこう｝ = « être à la mode »
+- ｛発展|はってん｝ = « se développer », pour une ville ou un pays
+- ｛出張|しゅっちょう｝ = « déplacement professionnel », pour un employé
 = 活躍（かつやく） : se distinguer, réussir. Ma petite sœur brille à l'étranger comme joueuse de football.
 
 # n3-v32 | paraphrase | 3
 ? 【一日中歩いて、くたくただ。】
-+ 一日中歩いて、とても疲れた。
++ 一日中歩いて、とても｛疲|つか｝れた。
 - 一日中歩いて、とてもおなかがすいた。 = Ce serait ぺこぺこ
 - 一日中歩いて、とてものどがかわいた。 = Ce serait からから
 - 一日中歩いて、とても気持ちがいい。 = « Je me sens très bien. »
 = くたくた : épuisé. J'ai marché toute la journée, je suis mort de fatigue.
 
 # n3-v33 | paraphrase | 3 | 延期|えんき
-? 【会議は延期になった。】
-+ 会議は別の日に行われることになった。
-- 会議は行われないことになった。 = Ce serait 中止, annulation
-- 会議は予定より長くなった。 = Ce serait 延長, prolongation
-- 会議は別の部屋で行われることになった。 = Le lieu ne change pas, c'est la date
+? 【｛会議|かいぎ｝は｛延期|えんき｝になった。】
++ ｛会議|かいぎ｝は別の日に行われることになった。
+- ｛会議|かいぎ｝は行われないことになった。 = Ce serait 中止, annulation
+- ｛会議|かいぎ｝は｛予定|よてい｝より長くなった。 = Ce serait 延長, prolongation
+- ｛会議|かいぎ｝は別の｛部屋|へや｝で行われることになった。 = Le lieu ne change pas, c'est la date
 = 延期（えんき） : report. La réunion a été repoussée à un autre jour.
 
 # n3-v34 | paraphrase | 3 | 案外|あんがい
-? 【試験は、案外やさしかった。】
+? 【試験は、｛案外|あんがい｝やさしかった。】
 + 試験は、思っていたよりやさしかった。
 - 試験は、思っていたとおりやさしかった。 = 案外 marque un écart avec ce que l'on attendait
 - 試験は、去年よりやさしかった。 = La comparaison porte sur l'attente, pas sur l'an dernier
@@ -239,55 +239,55 @@
 = 案外（あんがい） : contre toute attente. L'examen était plus facile que je ne le pensais.
 
 # n3-v35 | paraphrase | 3 | 欠席|けっせき
-? 【明日の授業は欠席します。】
-+ 明日の授業には出ません。
-- 明日の授業には遅れます。 = Ce serait 遅刻, retard
-- 明日の授業は早く帰ります。 = Ce serait 早退, départ anticipé
-- 明日の授業は準備しません。 = « Je ne prépare pas le cours. »
+? 【明日の｛授業|じゅぎょう｝は｛欠席|けっせき｝します。】
++ 明日の｛授業|じゅぎょう｝には出ません。
+- 明日の｛授業|じゅぎょう｝には｛遅|おく｝れます。 = Ce serait 遅刻, retard
+- 明日の｛授業|じゅぎょう｝は早く帰ります。 = Ce serait 早退, départ anticipé
+- 明日の｛授業|じゅぎょう｝は｛準備|じゅんび｝しません。 = « Je ne prépare pas le cours. »
 = 欠席（けっせき） : absence, le contraire de 出席. Je n'assisterai pas au cours de demain.
 
 # n3-v36 | paraphrase | 3 | 慌てる|あわてる
-? 【彼は、慌てて部屋を出ていった。】
-+ 彼は、急いで部屋を出ていった。
-- 彼は、怒って部屋を出ていった。 = « en colère »
-- 彼は、黙って部屋を出ていった。 = « sans rien dire »
-- 彼は、一人で部屋を出ていった。 = « seul »
+? 【｛彼|かれ｝は、｛慌|あわ｝てて｛部屋|へや｝を出ていった。】
++ ｛彼|かれ｝は、急いで｛部屋|へや｝を出ていった。
+- ｛彼|かれ｝は、｛怒|おこ｝って｛部屋|へや｝を出ていった。 = « en colère »
+- ｛彼|かれ｝は、｛黙|だま｝って｛部屋|へや｝を出ていった。 = « sans rien dire »
+- ｛彼|かれ｝は、一人で｛部屋|へや｝を出ていった。 = « seul »
 = 慌てる（あわてる） : se précipiter, s'affoler. Il est sorti de la pièce en toute hâte.
 
 # n3-v37 | paraphrase | 3 | 当たり前|あたりまえ
-? 【彼が怒るのは、当たり前だ。】
-+ 彼が怒るのは、当然だ。
-- 彼が怒るのは、珍しい。 = « C'est rare qu'il se fâche. »
-- 彼が怒るのは、おかしい。 = « C'est bizarre », presque le contraire
-- 彼が怒るのは、毎度のことだ。 = « C'est toujours comme ça. »
+? 【｛彼|かれ｝が｛怒|おこ｝るのは、｛当|あ｝たり｛前|まえ｝だ。】
++ ｛彼|かれ｝が｛怒|おこ｝るのは、｛当然|とうぜん｝だ。
+- ｛彼|かれ｝が｛怒|おこ｝るのは、｛珍|めずら｝しい。 = « C'est rare qu'il se fâche. »
+- ｛彼|かれ｝が｛怒|おこ｝るのは、おかしい。 = « C'est bizarre », presque le contraire
+- ｛彼|かれ｝が｛怒|おこ｝るのは、毎度のことだ。 = « C'est toujours comme ça. »
 = 当たり前（あたりまえ） et 当然（とうぜん） : normal, évident. C'est normal qu'il se fâche.
 
 # n3-v38 | paraphrase | 3 | 退屈|たいくつ
-? 【校長先生の話は、退屈だった。】
+? 【校長先生の話は、｛退屈|たいくつ｝だった。】
 + 校長先生の話は、つまらなかった。
-- 校長先生の話は、分かりにくかった。 = « difficile à comprendre »
-- 校長先生の話は、短かった。 = « court »
-- 校長先生の話は、役に立った。 = « utile »
+- 校長先生の話は、｛分|わ｝かりにくかった。 = « difficile à comprendre »
+- 校長先生の話は、｛短|みじか｝かった。 = « court »
+- 校長先生の話は、｛役|やく｝に立った。 = « utile »
 = 退屈（たいくつ） : ennuyeux. Le discours du directeur était ennuyeux.
 
 # n3-v39 | paraphrase | 3 | 徐々に|じょじょに
-? 【町の人口は、徐々に増えている。】
-+ 町の人口は、少しずつ増えている。
-- 町の人口は、急に増えている。 = « brusquement », le contraire
-- 町の人口は、また増えている。 = « de nouveau »
-- 町の人口は、確かに増えている。 = « certainement »
+? 【町の人口は、｛徐々|じょじょ｝に｛増|ふ｝えている。】
++ 町の人口は、少しずつ｛増|ふ｝えている。
+- 町の人口は、急に｛増|ふ｝えている。 = « brusquement », le contraire
+- 町の人口は、また｛増|ふ｝えている。 = « de nouveau »
+- 町の人口は、｛確|たし｝かに｛増|ふ｝えている。 = « certainement »
 = 徐々に（じょじょに） : peu à peu. La population de la ville augmente petit à petit.
 
 # n3-v40 | paraphrase | 3 | 得意|とくい
-? 【妹は、人前で話すのが苦手だ。】
+? 【妹は、人前で話すのが｛苦手|にがて｝だ。】
 + 妹は、人前でうまく話せない。
-- 妹は、人前で話すのが得意だ。 = 得意 est le contraire de 苦手
+- 妹は、人前で話すのが｛得意|とくい｝だ。 = 得意 est le contraire de 苦手
 - 妹は、人前で話したことがない。 = La phrase ne dit pas que c'est nouveau pour elle
 - 妹は、人前で話してはいけない。 = « Elle n'a pas le droit de parler. »
 = 苦手（にがて） : ne pas être à l'aise avec. Ma petite sœur a du mal à parler en public.
 
 # n3-g4 | forme | 3 | gram:okage-sei
-? 先生が丁寧に教えてくださった（　）、試験に合格できました。
+? 先生が｛丁寧|ていねい｝に教えてくださった（　）、試験に｛合格|ごうかく｝できました。
 + おかげで
 - せいで = Pour une mauvaise conséquence
 - くせに = « alors que », avec un reproche
@@ -298,7 +298,7 @@
 ? この歌を聞く（　）、子どものころを思い出す。
 + たびに
 - とたんに = « à l'instant où », suit la forme en た
-- 最中に = « en plein milieu de », suit ている ou un nom
+- ｛最中|さいちゅう｝に = « en plein milieu de », suit ている ou un nom
 - ついでに = « en profiter pour »
 = たびに : chaque fois que. Chaque fois que j'entends cette chanson, je repense à mon enfance.
 
@@ -311,7 +311,7 @@
 = ついでに : en profitant de. Puisque tu vas faire des courses, tu peux poster cette lettre ?
 
 # n3-g7 | forme | 3 | gram:zu-ni
-? 昨日は疲れていて、歯も（　）寝てしまった。
+? ｛昨日|きのう｝は｛疲|つか｝れていて、｛歯|は｝も（　）｛寝|ね｝てしまった。
 + みがかずに
 - みがきずに = ずに suit la même base que ない : みがか
 - みがくずに = ずに suit la même base que ない : みがか
@@ -319,7 +319,7 @@
 = 〜ずに : sans faire, comme 〜ないで. Hier, j'étais si fatigué que je me suis couché sans me brosser les dents.
 
 # n3-g8 | forme | 3 | gram:sae
-? 忙しくて、昼ご飯を食べる時間（　）ない。
+? ｛忙|いそが｝しくて、昼ご飯を食べる時間（　）ない。
 + さえ
 - こそ = « justement », insiste sur un élément positif
 - ばかり = « rien que » : ne va pas avec ない ici
@@ -327,7 +327,7 @@
 = さえ〜ない : même pas. Je suis si occupé que je n'ai même pas le temps de déjeuner.
 
 # n3-g9 | forme | 3 | gram:to-shitara
-? もし一年間休みが取れる（　）、何がしたいですか。
+? もし一年間休みが｛取|と｝れる（　）、何がしたいですか。
 + としたら
 - としても = « même si » : la question porte sur ce que l'on ferait
 - として = « en tant que », suit un nom
@@ -335,39 +335,39 @@
 = としたら : à supposer que. Si vous pouviez prendre un an de congé, que feriez-vous ?
 
 # n3-g10 | forme | 3 | gram:toshite
-? 彼は、医者（　）アフリカで働いている。
+? ｛彼|かれ｝は、医者（　）アフリカで｛働|はたら｝いている。
 + として
 - にとって = « du point de vue de » ne convient pas à un métier que l'on exerce
-- に対して = « envers »
+- に｛対|たい｝して = « envers »
 - によって = « selon, par »
 = として : en tant que. Il travaille en Afrique comme médecin.
 
 # n3-g11 | forme | 3 | gram:ni-yotte
-? 食べ物の好みは、人（　）違う。
+? 食べ物の｛好|この｝みは、人（　）｛違|ちが｝う。
 + によって
 - について = « au sujet de »
 - にとって = « pour, du point de vue de »
-- に対して = « envers, par opposition à »
+- に｛対|たい｝して = « envers, par opposition à »
 = によって違う : varier selon. Les goûts alimentaires diffèrent selon les gens.
 
 # n3-g12 | forme | 3 | gram:ni-tsurete
-? 日本での生活が長くなる（　）、友だちも増えてきた。
+? 日本での｛生活|せいかつ｝が長くなる（　）、友だちも｛増|ふ｝えてきた。
 + につれて
-- に比べて = « en comparaison de »
-- に対して = « envers, par opposition à »
+- に｛比|くら｝べて = « en comparaison de »
+- に｛対|たい｝して = « envers, par opposition à »
 - において = « dans, à », suit un nom
 = につれて : à mesure que. Plus ma vie au Japon dure, plus j'ai d'amis.
 
 # n3-g13 | forme | 3 | gram:beki-da
 ? 悪いことをしたのなら、すぐに（　）べきだ。
-+ 謝る
-- 謝り = べき suit la forme du dictionnaire
-- 謝って = べき suit la forme du dictionnaire
-- 謝ろう = べき ne suit pas la forme en よう
++ ｛謝|あやま｝る
+- ｛謝|あやま｝り = べき suit la forme du dictionnaire
+- ｛謝|あやま｝って = べき suit la forme du dictionnaire
+- ｛謝|あやま｝ろう = べき ne suit pas la forme en よう
 = 〜べきだ : devoir moral. Si tu as mal agi, tu dois t'excuser tout de suite.
 
 # n3-g14 | forme | 3 | gram:wake-ni-wa-ikanai
-? 明日は大事な会議があるから、休む（　）。
+? 明日は大事な｛会議|かいぎ｝があるから、休む（　）。
 + わけにはいかない
 - わけではない = « ce n'est pas que » : ne marque pas l'obligation
 - ことはない = « ce n'est pas la peine » : le contraire de l'obligation
@@ -375,15 +375,15 @@
 = 〜わけにはいかない : ne pas pouvoir se permettre. J'ai une réunion importante demain, je ne peux pas m'absenter.
 
 # n3-g15 | forme | 3 | gram:ni-chigainai
-? 電気がついているから、彼はもう帰っている（　）。
-+ に違いない
+? 電気がついているから、｛彼|かれ｝はもう帰っている（　）。
++ に｛違|ちが｝いない
 - はずがない = « c'est impossible » : contredit l'indice
 - わけにはいかない = « ne pas pouvoir se permettre de »
 - つもりだ = « avoir l'intention de », pas une déduction
 = に違いない : sans aucun doute. La lumière est allumée, il est sûrement déjà rentré.
 
 # n3-g16 | forme | 3 | gram:tokoro-datta
-? 君が電話をくれなかったら、大切な約束を忘れる（　）よ。
+? ｛君|きみ｝が電話をくれなかったら、大切な｛約束|やくそく｝を｛忘|わす｝れる（　）よ。
 + ところだった
 - ことだった = こと ne marque pas ce qui a failli arriver
 - はずだった = « c'était censé arriver » : on ne prévoit pas d'oublier
@@ -391,7 +391,7 @@
 = 〜ところだった : avoir failli. Si tu ne m'avais pas appelé, j'allais oublier un rendez-vous important.
 
 # n3-g17 | forme | 3 | gram:te-tamaranai
-? 昨日見たドラマの続きが、（　）たまらない。
+? ｛昨日|きのう｝見たドラマの｛続|つづ｝きが、（　）たまらない。
 + 気になって
 - 気になり = たまらない suit la forme en て
 - 気になる = たまらない suit la forme en て
@@ -399,11 +399,11 @@
 = 〜てたまらない : ne plus pouvoir se retenir de. Je meurs d'envie de connaître la suite de la série que j'ai vue hier.
 
 # n3-g18 | forme | 3 | gram:kiru
-? この量は、一人では（　）よ。
+? この｛量|りょう｝は、一人では（　）よ。
 + 食べきれない
 - 食べかけない = かける : commencer sans finir
 - 食べ出せない = 出す : se mettre à
-- 食べ合えない = 合う : faire l'un avec l'autre
+- 食べ｛合|あ｝えない = 合う : faire l'un avec l'autre
 = 〜きれない : ne pas pouvoir finir. Une seule personne ne peut pas tout manger.
 
 # n3-g19 | forme | 3 | gram:gachi-gimi
@@ -415,7 +415,7 @@
 = 〜がち : avoir tendance à. En hiver, on a tendance à manquer d'exercice.
 
 # n3-g20 | forme | 3 | gram:ppanashi
-? 窓を（　）っぱなしにして、出かけてしまった。
+? ｛窓|まど｝を（　）っぱなしにして、出かけてしまった。
 + 開け
 - 開けて = っぱなし suit la base en 〜ます
 - 開ける = っぱなし suit la base en 〜ます
@@ -423,7 +423,7 @@
 = 〜っぱなし : laisser tel quel. Je suis sorti en laissant la fenêtre ouverte.
 
 # n3-g21 | forme | 3 | gram:sasete-kudasai
-? 課長、すみません。私は熱があるので、今日は早く（　）。
+? ｛課長|かちょう｝、すみません。私は｛熱|ねつ｝があるので、今日は早く（　）。
 + 帰らせてください
 - 帰ってください = « rentrez chez vous » : c'est l'autre qui partirait
 - 帰られてください = Mélange de respect et de demande : c'est l'autre qui partirait
@@ -431,11 +431,11 @@
 = 〜させてください : laissez-moi faire. Excusez-moi, chef, j'ai de la fièvre, permettez-moi de rentrer plus tôt.
 
 # n3-g22 | ordre | 3 | gram:ni-totte
-? これは、{専門家/に/とっても/難しい}問題だ。 | 3
+? これは、{｛専門家|せんもんか｝/に/とっても/｛難|むずか｝しい}問題だ。 | 3
 = C'est un problème difficile même pour un spécialiste.
 
 # n3-g23 | ordre | 3 | gram:totan
-? 駅に{着いた/とたん/雨が/降り}出した。 | 2
+? 駅に{着いた/とたん/雨が/｛降|ふ｝り}出した。 | 2
 = À peine arrivé à la gare, il s'est mis à pleuvoir.
 
 # n3-g24 | ordre | 3 | gram:toori-ni
@@ -443,187 +443,187 @@
 = J'ai essayé de cuisiner comme ma mère me l'avait dit, mais je n'obtiens pas le même goût.
 
 # n3-g25 | ordre | 3 | gram:kara-ni-wa
-? 一度{約束した/以上/守る/べき}だ。 | 3
+? 一度{｛約束|やくそく｝した/以上/｛守|まも｝る/べき}だ。 | 3
 = Dès lors que l'on a promis, il faut tenir parole.
 
 # n3-g26 | ordre | 3 | gram:uchi-ni
-? {何度も/読んで/いる/うちに}、意味が分かってきた。 | 3
+? {何度も/読んで/いる/うちに}、意味が｛分|わ｝かってきた。 | 3
 = À force de relire, j'ai fini par comprendre le sens.
 
 # n3-g27 | ordre | 3 | gram:dokoro-dewa-nai
-? 今は{忙しくて/旅行/どころ/では}ない。 | 3
+? 今は{｛忙|いそが｝しくて/旅行/どころ/では}ない。 | 3
 = Je suis trop occupé en ce moment, ce n'est vraiment pas l'heure de voyager.
 
 # n3-g28 | ordre | 3 | gram:wake-ga-nai
-? 正直な彼が{そんな/うそを/つく/わけが}ない。 | 3
+? ｛正直|しょうじき｝な｛彼|かれ｝が{そんな/うそを/つく/わけが}ない。 | 3
 = Il est honnête, il est impossible qu'il raconte un mensonge pareil.
 
 # n3-g29 | ordre | 3 | gram:wake-dewa-nai
-? 日本語が{話せる/から/といって/教師に}なれるわけではない。 | 3
+? 日本語が{話せる/から/といって/｛教師|きょうし｝に}なれるわけではない。 | 3
 = Ce n'est pas parce que l'on parle japonais que l'on peut devenir professeur.
 
 # n3-g30 | ordre | 3 | gram:sae-ba
-? この薬を{飲み/さえ/すれば/すぐに}治りますよ。 | 2
+? この｛薬|くすり｝を{飲み/さえ/すれば/すぐに}｛治|なお｝りますよ。 | 2
 = Il suffit de prendre ce médicament, et vous guérirez vite.
 
 # n3-l3 | lecture | 3
-texte: 子どものころ、祖父はよく「急ぐときほど、ゆっくりやれ」と言っていた。当時の私には、その意味が｛分|わ｝からなかった。急いでいるなら、早くやるべきだと思ったからだ。しかし、社会人になって、急いで作った書類に間違いが見つかり、｛結局|けっきょく｝、最初からやり直すという失敗を何度もした。そのたびに、祖父の言葉を思い出す。
-? 祖父の言葉は、どういう意味か。
-+ 急いでいても、落ち着いてやったほうが｛結局|けっきょく｝は早い。
-- 急いでいるときは、だれかに手伝ってもらったほうがいい。 = Le texte ne parle pas d'aide
-- 急いでやれば、間違いがあってもかまわない。 = Les erreurs obligent à tout refaire
-- 時間があるときは、急いでやる必要はない。 = La phrase parle justement des moments où l'on est pressé
+texte: 子どものころ、｛祖父|そふ｝はよく「急ぐときほど、ゆっくりやれ」と言っていた。｛当時|とうじ｝の私には、その意味が｛分|わ｝からなかった。急いでいるなら、早くやるべきだと思ったからだ。しかし、社会人になって、急いで作った｛書類|しょるい｝に｛間違|まちが｝いが見つかり、｛結局|けっきょく｝、｛最初|さいしょ｝からやり｛直|なお｝すという｛失敗|しっぱい｝を何度もした。そのたびに、｛祖父|そふ｝の｛言葉|ことば｝を思い出す。
+? ｛祖父|そふ｝の｛言葉|ことば｝は、どういう意味か。
++ 急いでいても、｛落|お｝ち｛着|つ｝いてやったほうが｛結局|けっきょく｝は早い。
+- 急いでいるときは、だれかに｛手伝|てつだ｝ってもらったほうがいい。 = Le texte ne parle pas d'aide
+- 急いでやれば、｛間違|まちが｝いがあってもかまわない。 = Les erreurs obligent à tout refaire
+- 時間があるときは、急いでやる｛必要|ひつよう｝はない。 = La phrase parle justement des moments où l'on est pressé
 = 急いで作った書類に間違いが見つかり… 最初からやり直す : se presser fait perdre du temps.
 
 # n3-l4 | lecture | 3
-texte: 社員の皆様　会議室の予約方法が、来月一日から変わります。これまでは受付のノートに名前を書いていただいていましたが、今後は、社内のホームページから申し込んでください。予約は一か月前からできます。使わなくなった場合は、必ず前日までに取り消してください。なお、今月中に使う場合は、これまでどおりノートに書いてください。　｛総務部|そうむぶ｝
-? 今月の二十日に会議室を使いたい人は、どうすればいいか。
-+ 受付のノートに名前を書く。
-- 社内のホームページから申し込む。 = Seulement à partir du mois prochain
+texte: 社員の｛皆|みな｝｛様|さま｝　｛会議室|かいぎしつ｝の｛予約|よやく｝｛方法|ほうほう｝が、来月一日から｛変|か｝わります。これまでは｛受付|うけつけ｝のノートに名前を書いていただいていましたが、今後は、｛社内|しゃない｝のホームページから｛申|もう｝し｛込|こ｝んでください。｛予約|よやく｝は一か月前からできます。使わなくなった｛場合|ばあい｝は、｛必|かなら｝ず前日までに｛取|と｝り｛消|け｝してください。なお、今月中に使う｛場合|ばあい｝は、これまでどおりノートに書いてください。　｛総務部|そうむぶ｝
+? 今月の二十日に｛会議室|かいぎしつ｝を使いたい人は、どうすればいいか。
++ ｛受付|うけつけ｝のノートに名前を書く。
+- ｛社内|しゃない｝のホームページから｛申|もう｝し｛込|こ｝む。 = Seulement à partir du mois prochain
 - 前日までに｛総務部|そうむぶ｝に電話する。 = La veille est la limite pour annuler
-- 来月一日まで予約を待つ。 = La réservation de ce mois se fait encore sur le cahier
+- 来月一日まで｛予約|よやく｝を待つ。 = La réservation de ce mois se fait encore sur le cahier
 = 今月中に使う場合は、これまでどおりノートに : ce mois-ci, rien ne change.
 
 # n3-l5 | lecture | 3
-texte: 友人に「どうしたら外国語が上手になるの」と聞かれることがある。みんな、特別な方法があると期待しているようだ。だが、私がしてきたのは、毎日十五｛分|ふん｝、好きなドラマを見て、気に入った言葉をまねすることだけだ。十五｛分|ふん｝なら、疲れていても続けられる。一日に三時間勉強しても、三日でやめてしまっては意味がない。
+texte: 友人に「どうしたら外国語が｛上手|じょうず｝になるの」と聞かれることがある。みんな、特別な｛方法|ほうほう｝があると｛期待|きたい｝しているようだ。だが、私がしてきたのは、毎日十五｛分|ふん｝、｛好|す｝きなドラマを見て、気に入った｛言葉|ことば｝をまねすることだけだ。十五｛分|ふん｝なら、｛疲|つか｝れていても｛続|つづ｝けられる。一日に三時間勉強しても、三日でやめてしまっては意味がない。
 ? ｛筆者|ひっしゃ｝は、外国語の勉強で何が大切だと言っているか。
-+ ｛短|みじか｝い時間でも、毎日続けること
++ ｛短|みじか｝い時間でも、毎日｛続|つづ｝けること
 - 一日に長い時間勉強すること = Trois heures pendant trois jours ne servent à rien
-- 特別な方法を見つけること = Les gens l'espèrent, mais il n'y en a pas
-- 難しいドラマを見て、言葉を覚えること = Il choisit des séries qu'il aime, pas difficiles
+- 特別な｛方法|ほうほう｝を見つけること = Les gens l'espèrent, mais il n'y en a pas
+- ｛難|むずか｝しいドラマを見て、｛言葉|ことば｝を｛覚|おぼ｝えること = Il choisit des séries qu'il aime, pas difficiles
 = 十五分なら、疲れていても続けられる : la régularité avant la durée.
 
 # n3-l6 | lecture | 3
-texte: 最近、駅前に｛無人|むじん｝の店ができた。店員がいないので、客は｛自分|じぶん｝で商品を選び、｛機械|きかい｝でお金を払う。夜遅くても買えるし、｛並|なら｝ばなくてもいいので、確かに便利だ。だが、先日、使い方が｛分|わ｝からず困っているお年寄りを見かけた。手伝う人がいない店は、だれにとっても便利だとは言えないのではないだろうか。
+texte: ｛最近|さいきん｝、駅前に｛無人|むじん｝の店ができた。店員がいないので、｛客|きゃく｝は｛自分|じぶん｝で｛商品|しょうひん｝を｛選|えら｝び、｛機械|きかい｝でお金を｛払|はら｝う。夜｛遅|おそ｝くても買えるし、｛並|なら｝ばなくてもいいので、｛確|たし｝かに｛便利|べんり｝だ。だが、先日、使い方が｛分|わ｝からず｛困|こま｝っているお｛年寄|としよ｝りを見かけた。｛手伝|てつだ｝う人がいない店は、だれにとっても｛便利|べんり｝だとは言えないのではないだろうか。
 ? ｛筆者|ひっしゃ｝は、｛無人|むじん｝の店についてどう考えているか。
-+ 便利だが、使いにくいと感じる人もいる。
-- 便利なので、もっと増やすべきだ。 = L'auteur ne demande pas d'en ouvrir d'autres
-- お年寄りのために、作られた店だ。 = Au contraire, une personne âgée était perdue
-- ｛並|なら｝ぶ時間が長いので、不便だ。 = Il dit que l'on n'y fait pas la queue
++ ｛便利|べんり｝だが、使いにくいと｛感|かん｝じる人もいる。
+- ｛便利|べんり｝なので、もっと｛増|ふ｝やすべきだ。 = L'auteur ne demande pas d'en ouvrir d'autres
+- お｛年寄|としよ｝りのために、作られた店だ。 = Au contraire, une personne âgée était perdue
+- ｛並|なら｝ぶ時間が長いので、｛不便|ふべん｝だ。 = Il dit que l'on n'y fait pas la queue
 = だれにとっても便利だとは言えない : pratique, mais pas pour tous.
 
 # n3-l7 | lecture | 3
-texte: 山口様　先日は、お忙しい中、工場をご｛案内|あんない｝いただき、ありがとうございました。実際に作っている所を見て、商品についての理解が深まりました。その際にお話のあった新しい商品のカタログですが、来週の会議で使いたいので、今週中にメールで送っていただけないでしょうか。どうぞよろしくお願いいたします。　青木
-? このメールの一番の｛目的|もくてき｝は何か。
+texte: 山口｛様|さま｝　先日は、お｛忙|いそが｝しい中、工場をご｛案内|あんない｝いただき、ありがとうございました。｛実際|じっさい｝に作っている｛所|ところ｝を見て、｛商品|しょうひん｝についての｛理解|りかい｝が｛深|ふか｝まりました。その｛際|さい｝にお話のあった新しい｛商品|しょうひん｝のカタログですが、来週の｛会議|かいぎ｝で使いたいので、今週中にメールで送っていただけないでしょうか。どうぞよろしくお｛願|ねが｝いいたします。　青木
+? このメールの一｛番|ばん｝の｛目的|もくてき｝は何か。
 + カタログを送ってもらうこと
-- 工場の見学を申し込むこと = La visite a déjà eu lieu : 先日は
-- 新しい商品を注文すること = Aoki demande un catalogue, pas le produit
-- 会議に来てもらうこと = La réunion explique seulement l'urgence
+- 工場の見学を｛申|もう｝し｛込|こ｝むこと = La visite a déjà eu lieu : 先日は
+- 新しい｛商品|しょうひん｝を注文すること = Aoki demande un catalogue, pas le produit
+- ｛会議|かいぎ｝に来てもらうこと = La réunion explique seulement l'urgence
 = 今週中にメールで送っていただけないでしょうか : Aoki demande l'envoi du catalogue.
 
 # n3-l8 | lecture | 3
-texte: 私は、人の名前を覚えるのが苦手だ。以前は、忘れてしまうと恥ずかしくて、名前を呼ばずに話をごまかしていた。しかし、ある人に「もう一度教えていただけますか」と正直に聞いてみたら、相手は｛嫌|いや｝な顔もせず、むしろ「私もよく忘れるんです」と笑ってくれた。それ以来、｛分|わ｝からないときは、｛素直|すなお｝に聞くことにしている。
-? ｛筆者|ひっしゃ｝は、人の名前を忘れたとき、今はどうしているか。
-+ 相手に、もう一度名前を聞く。
-- 名前を呼ばないで話を続ける。 = C'était avant : 以前は
+texte: 私は、人の名前を｛覚|おぼ｝えるのが｛苦手|にがて｝だ。以前は、｛忘|わす｝れてしまうと｛恥|は｝ずかしくて、名前を｛呼|よ｝ばずに話をごまかしていた。しかし、ある人に「もう一度教えていただけますか」と｛正直|しょうじき｝に聞いてみたら、｛相手|あいて｝は｛嫌|いや｝な｛顔|かお｝もせず、むしろ「私もよく｛忘|わす｝れるんです」と｛笑|わら｝ってくれた。それ以来、｛分|わ｝からないときは、｛素直|すなお｝に聞くことにしている。
+? ｛筆者|ひっしゃ｝は、人の名前を｛忘|わす｝れたとき、今はどうしているか。
++ ｛相手|あいて｝に、もう一度名前を聞く。
+- 名前を｛呼|よ｝ばないで話を｛続|つづ｝ける。 = C'était avant : 以前は
 - ほかの人に、その人の名前を聞く。 = Il demande à la personne elle-même
-- 忘れたことを笑ってごまかす。 = C'est l'autre qui a ri, gentiment
+- ｛忘|わす｝れたことを｛笑|わら｝ってごまかす。 = C'est l'autre qui a ri, gentiment
 = 分からないときは、素直に聞くことにしている : il redemande simplement.
 
 # n3-l9 | lecture | 3
-texte: ある｛調査|ちょうさ｝によると、朝ご飯を食べない若者の理由で最も多かったのは、「食べる時間がない」ではなく、「食べたいと思わない」だったそうだ。夜遅くに食事をすると、朝になってもおなかがすかない。つまり、朝ご飯の問題は、朝だけの問題ではないのだ。朝ご飯を食べるようにしたければ、まず前の日の夜を見直す必要があるだろう。
-? ｛筆者|ひっしゃ｝は、朝ご飯を食べるために何が必要だと言っているか。
-+ 夜の食事の時間を考え直すこと
+texte: ある｛調査|ちょうさ｝によると、朝ご飯を食べない｛若者|わかもの｝の｛理由|りゆう｝で｛最|もっと｝も多かったのは、「食べる時間がない」ではなく、「食べたいと思わない」だったそうだ。夜｛遅|おそ｝くに食事をすると、朝になってもおなかがすかない。つまり、朝ご飯の問題は、朝だけの問題ではないのだ。朝ご飯を食べるようにしたければ、まず前の日の夜を｛見直|みなお｝す｛必要|ひつよう｝があるだろう。
+? ｛筆者|ひっしゃ｝は、朝ご飯を食べるために何が｛必要|ひつよう｝だと言っているか。
++ 夜の食事の時間を｛考|かんが｝え｛直|なお｝すこと
 - 朝、もっと早く起きること = Le manque de temps n'est pas la première raison
 - 朝ご飯の｛量|りょう｝を少なくすること = Le texte ne parle pas de quantité
-- 食べたくなくても、朝必ず食べること = Il propose d'agir sur la veille au soir
+- 食べたくなくても、朝｛必|かなら｝ず食べること = Il propose d'agir sur la veille au soir
 = まず前の日の夜を見直す必要がある : le problème commence la veille.
 
 # n3-l10 | lecture | 3
-texte: 引っ越しのときに出てきた古い日記を読んで、｛驚|おどろ｝いた。十年前の私は、今ではすっかり忘れてしまった小さなことで、毎日｛真剣|しんけん｝に｛悩|なや｝んでいたのだ。そう考えると、今抱えている｛悩|なや｝みも、十年後には思い出せないかもしれない。日記は、過去の｛自分|じぶん｝を知るためだけでなく、今の｛自分|じぶん｝を少し楽にするためにも役に立つようだ。
-? ｛筆者|ひっしゃ｝は、日記を読んで、どう感じたか。
-+ 今の｛悩|なや｝みも、いつか忘れるものかもしれない。
+texte: ｛引|ひ｝っ｛越|こ｝しのときに出てきた古い｛日記|にっき｝を読んで、｛驚|おどろ｝いた。十年前の私は、今ではすっかり｛忘|わす｝れてしまった小さなことで、毎日｛真剣|しんけん｝に｛悩|なや｝んでいたのだ。そう考えると、今｛抱|かか｝えている｛悩|なや｝みも、十年後には思い出せないかもしれない。｛日記|にっき｝は、｛過去|かこ｝の｛自分|じぶん｝を知るためだけでなく、今の｛自分|じぶん｝を少し楽にするためにも｛役|やく｝に立つようだ。
+? ｛筆者|ひっしゃ｝は、｛日記|にっき｝を読んで、どう｛感|かん｝じたか。
++ 今の｛悩|なや｝みも、いつか｛忘|わす｝れるものかもしれない。
 - 十年前の｛自分|じぶん｝のほうが、｛真剣|しんけん｝に生きていた。 = Il ne se juge pas moins sérieux aujourd'hui
-- 小さなことで｛悩|なや｝んだ昔の｛自分|じぶん｝が恥ずかしい。 = Il ne parle pas de honte
-- 忘れないために、毎日日記を書くべきだ。 = Il n'en fait pas une règle
+- 小さなことで｛悩|なや｝んだ｛昔|むかし｝の｛自分|じぶん｝が｛恥|は｝ずかしい。 = Il ne parle pas de honte
+- ｛忘|わす｝れないために、毎日｛日記|にっき｝を書くべきだ。 = Il n'en fait pas une règle
 = 今抱えている悩みも、十年後には思い出せないかもしれない : cela le soulage.
 
 # n3-l11 | lecture | 3
-texte: 「手伝いましょうか」と声をかけるのは、意外に難しい。断られたら恥ずかしいし、余計なお世話かもしれないと思ってしまう。先日、駅の｛階段|かいだん｝で重そうな｛荷物|にもつ｝を持った人を見て、迷っているうちに、その人は行ってしまった。帰り道、断られて恥ずかしい思いをするほうが、何もしないで｛後悔|こうかい｝するよりずっといい、と思った。
+texte: 「｛手伝|てつだ｝いましょうか」と｛声|こえ｝をかけるのは、意外に｛難|むずか｝しい。｛断|ことわ｝られたら｛恥|は｝ずかしいし、｛余計|よけい｝なお世話かもしれないと思ってしまう。先日、駅の｛階段|かいだん｝で重そうな｛荷物|にもつ｝を持った人を見て、｛迷|まよ｝っているうちに、その人は行ってしまった。帰り道、｛断|ことわ｝られて｛恥|は｝ずかしい思いをするほうが、何もしないで｛後悔|こうかい｝するよりずっといい、と思った。
 ? ｛筆者|ひっしゃ｝は、なぜ｛後悔|こうかい｝したのか。
-+ 困っていそうな人に、声をかけられなかったから
-- 声をかけたが、断られてしまったから = Il n'a pas osé parler
-- 余計なお世話をして、相手を怒らせたから = Il n'a rien fait
-- ｛自分|じぶん｝の｛荷物|にもつ｝が重くて、手伝えなかったから = C'est l'autre personne qui portait un bagage lourd
++ ｛困|こま｝っていそうな人に、｛声|こえ｝をかけられなかったから
+- ｛声|こえ｝をかけたが、｛断|ことわ｝られてしまったから = Il n'a pas osé parler
+- ｛余計|よけい｝なお世話をして、｛相手|あいて｝を｛怒|おこ｝らせたから = Il n'a rien fait
+- ｛自分|じぶん｝の｛荷物|にもつ｝が重くて、｛手伝|てつだ｝えなかったから = C'est l'autre personne qui portait un bagage lourd
 = 迷っているうちに、その人は行ってしまった : il a trop hésité.
 
 # n3-l12 | lecture | 3
-texte: 市民｛農園|のうえん｝の利用者を｛募集|ぼしゅう｝します。利用期間は四月から｛翌年|よくねん｝の三月までの一年間で、料金は年に六千円です。申し込めるのは、市内に住んでいる方だけです。｛農具|のうぐ｝は｛無料|むりょう｝で貸し出しますが、種や｛肥料|ひりょう｝は｛各自|かくじ｝でご用意ください。申し込みが多い場合は｛抽選|ちゅうせん｝を行い、｛結果|けっか｝は二月末までに全員にはがきでお知らせします。
-? この｛農園|のうえん｝について、合っているものはどれか。
-+ 道具を持っていなくても、利用することができる。
-- 市内で働いている人なら、だれでも申し込める。 = Il faut habiter dans la ville : 市内に住んでいる方だけ
-- 申し込みが早い人から｛順番|じゅんばん｝に決まる。 = On tire au sort : 抽選
+texte: ｛市民|しみん｝｛農園|のうえん｝の｛利用者|りようしゃ｝を｛募集|ぼしゅう｝します。｛利用|りよう｝｛期間|きかん｝は四月から｛翌年|よくねん｝の三月までの一年間で、料金は年に六千円です。｛申|もう｝し｛込|こ｝めるのは、｛市内|しない｝に住んでいる方だけです。｛農具|のうぐ｝は｛無料|むりょう｝で貸し出しますが、｛種|たね｝や｛肥料|ひりょう｝は｛各自|かくじ｝でご用意ください。｛申|もう｝し｛込|こ｝みが多い｛場合|ばあい｝は｛抽選|ちゅうせん｝を行い、｛結果|けっか｝は二月｛末|まつ｝までに｛全員|ぜんいん｝にはがきでお知らせします。
+? この｛農園|のうえん｝について、｛合|あ｝っているものはどれか。
++ ｛道具|どうぐ｝を持っていなくても、｛利用|りよう｝することができる。
+- ｛市内|しない｝で｛働|はたら｝いている人なら、だれでも｛申|もう｝し｛込|こ｝める。 = Il faut habiter dans la ville : 市内に住んでいる方だけ
+- ｛申|もう｝し｛込|こ｝みが早い人から｛順番|じゅんばん｝に｛決|き｝まる。 = On tire au sort : 抽選
 - ｛抽選|ちゅうせん｝に外れた人には、｛連絡|れんらく｝が来ない。 = Le résultat est envoyé à tous : 全員に
 = 農具は無料で貸し出します : les outils sont prêtés gratuitement.
 
 # n3-l13 | lecture | 3
-texte: 新しい料理を作るとき、私は必ず一度は本に書いてあるとおりに作る。｛自分|じぶん｝の好みに変えるのは、二回目からだ。友人は「最初から好きなように作ればいいのに」と言う。しかし、もとの味を知らなければ、どこをどう変えたらよくなるのか、判断できない。自由にやるためにこそ、まず｛基本|きほん｝が必要なのだと思う。
+texte: 新しい料理を作るとき、私は｛必|かなら｝ず一度は本に書いてあるとおりに作る。｛自分|じぶん｝の｛好|この｝みに｛変|か｝えるのは、二｛回|かい｝目からだ。友人は「｛最初|さいしょ｝から｛好|す｝きなように作ればいいのに」と言う。しかし、もとの味を知らなければ、どこをどう｛変|か｝えたらよくなるのか、｛判断|はんだん｝できない。｛自由|じゆう｝にやるためにこそ、まず｛基本|きほん｝が｛必要|ひつよう｝なのだと思う。
 ? ｛筆者|ひっしゃ｝が、一度は本のとおりに作るのは、なぜか。
-+ もとの味を知ってから、変えたいから
-- ｛自分|じぶん｝の好みがまだ｛分|わ｝からないから = Il adapte dès la deuxième fois, selon ses goûts
-- 本の味が一番おいしいと思うから = Il la modifie ensuite
++ もとの味を知ってから、｛変|か｝えたいから
+- ｛自分|じぶん｝の｛好|この｝みがまだ｛分|わ｝からないから = Il adapte dès la deuxième fois, selon ses goûts
+- 本の味が｛一番|いちばん｝おいしいと思うから = Il la modifie ensuite
 - 友人に、そうするように言われたから = L'ami conseille le contraire
 = もとの味を知らなければ… 判断できない : connaître la base permet de bien la modifier.
 
 # n3-l14 | lecture | 3
-texte: 電話が苦手だという若い社員が増えているらしい。メールなら、考えてから返事ができるが、電話ではすぐに答えなければならない。確かに、相手の時間を取らないメールは便利だ。しかし、急ぎの用件や、気持ちを伝えたいときには、声のほうがいい場合もある。大切なのは、どちらがいいかではなく、場面によって｛使|つか｝い｛分|わ｝けることだろう。
-? ｛筆者|ひっしゃ｝の考えに最も近いものはどれか。
-+ 電話とメールは、｛目的|もくてき｝に合わせて選べばいい。
-- 若い社員は、もっと電話を使うべきだ。 = L'auteur ne donne pas de leçon aux jeunes
-- 電話は相手の時間を取るので、やめたほうがいい。 = Il défend le téléphone dans certains cas
-- 気持ちを伝えるときも、メールのほうがいい。 = Il dit que la voix peut être meilleure
+texte: 電話が｛苦手|にがて｝だという｛若|わか｝い社員が｛増|ふ｝えているらしい。メールなら、考えてから｛返事|へんじ｝ができるが、電話ではすぐに答えなければならない。｛確|たし｝かに、｛相手|あいて｝の時間を｛取|と｝らないメールは｛便利|べんり｝だ。しかし、急ぎの｛用件|ようけん｝や、気持ちを｛伝|つた｝えたいときには、｛声|こえ｝のほうがいい｛場合|ばあい｝もある。大切なのは、どちらがいいかではなく、｛場面|ばめん｝によって｛使|つか｝い｛分|わ｝けることだろう。
+? ｛筆者|ひっしゃ｝の考えに｛最|もっと｝も近いものはどれか。
++ 電話とメールは、｛目的|もくてき｝に｛合|あ｝わせて｛選|えら｝べばいい。
+- ｛若|わか｝い社員は、もっと電話を使うべきだ。 = L'auteur ne donne pas de leçon aux jeunes
+- 電話は｛相手|あいて｝の時間を｛取|と｝るので、やめたほうがいい。 = Il défend le téléphone dans certains cas
+- 気持ちを｛伝|つた｝えるときも、メールのほうがいい。 = Il dit que la voix peut être meilleure
 = 場面によって使い分けること : choisir selon la situation.
 
 # n3-l15 | lecture | 3
-texte: 祖母は八十歳を過ぎてから、水泳を始めた。家族は心配して止めたが、祖母は「できないことが、できるようになるのがうれしい」と言って聞かなかった。初めは水に顔もつけられなかったのに、今では二十五メートル泳げる。それを見て、もう年だからとギターをあきらめた｛自分|じぶん｝が、恥ずかしくなった。私はまだ四十五歳なのだ。
-? ｛筆者|ひっしゃ｝は、なぜ恥ずかしくなったのか。
-+ 年を理由に、やりたいことをやめてしまったから
-- 祖母のように泳ぐことができないから = Il parle de guitare, pas de natation
-- 祖母が水泳を始めるのを止めたから = La famille s'inquiétait, mais ce n'est pas la cause de sa honte
-- ギターがなかなか上手にならないから = Il a renoncé à cause de son âge
+texte: ｛祖母|そぼ｝は八十｛歳|さい｝を｛過|す｝ぎてから、｛水泳|すいえい｝を始めた。家族は｛心配|しんぱい｝して止めたが、｛祖母|そぼ｝は「できないことが、できるようになるのがうれしい」と言って聞かなかった。｛初|はじ｝めは水に｛顔|かお｝もつけられなかったのに、今では二十五メートル｛泳|およ｝げる。それを見て、もう年だからとギターをあきらめた｛自分|じぶん｝が、｛恥|は｝ずかしくなった。私はまだ四十五｛歳|さい｝なのだ。
+? ｛筆者|ひっしゃ｝は、なぜ｛恥|は｝ずかしくなったのか。
++ 年を｛理由|りゆう｝に、やりたいことをやめてしまったから
+- ｛祖母|そぼ｝のように｛泳|およ｝ぐことができないから = Il parle de guitare, pas de natation
+- ｛祖母|そぼ｝が｛水泳|すいえい｝を始めるのを止めたから = La famille s'inquiétait, mais ce n'est pas la cause de sa honte
+- ギターがなかなか｛上手|じょうず｝にならないから = Il a renoncé à cause de son âge
 = もう年だからとギターをあきらめた自分 : sa grand-mère a commencé à plus de quatre-vingts ans.
 
 # n3-l16 | lecture | 3
-texte: 当店の｛傘|かさ｝は、｛壊|こわ｝れても｛捨|す｝てる必要がありません。｛骨|ほね｝が折れた場合は、一本五百円で直します。｛布|ぬの｝が破れた場合は、お好きな色に｛張|は｝り｛替|か｝えることもできます。｛修理|しゅうり｝には一週間ほどかかりますが、その間は｛無料|むりょう｝で｛傘|かさ｝をお貸しします。お買い上げから一年以内なら、｛骨|ほね｝の｛修理|しゅうり｝は｛無料|むりょう｝です。｛保証書|ほしょうしょ｝をお持ちください。
-? 三か月前に買った｛傘|かさ｝の｛骨|ほね｝が折れた。｛修理|しゅうり｝するとき、どうなるか。
-+ ｛保証書|ほしょうしょ｝を見せれば、｛無料|むりょう｝で直してもらえる。
-- 五百円払えば、すぐに直してもらえる。 = Moins d'un an après l'achat, c'est gratuit, et il faut une semaine
+texte: ｛当店|とうてん｝の｛傘|かさ｝は、｛壊|こわ｝れても｛捨|す｝てる｛必要|ひつよう｝がありません。｛骨|ほね｝が｛折|お｝れた｛場合|ばあい｝は、一本五百円で｛直|なお｝します。｛布|ぬの｝が｛破|やぶ｝れた｛場合|ばあい｝は、お｛好|す｝きな色に｛張|は｝り｛替|か｝えることもできます。｛修理|しゅうり｝には一週間ほどかかりますが、その間は｛無料|むりょう｝で｛傘|かさ｝をお貸しします。お買い上げから一年｛以内|いない｝なら、｛骨|ほね｝の｛修理|しゅうり｝は｛無料|むりょう｝です。｛保証書|ほしょうしょ｝をお持ちください。
+? 三か月前に買った｛傘|かさ｝の｛骨|ほね｝が｛折|お｝れた。｛修理|しゅうり｝するとき、どうなるか。
++ ｛保証書|ほしょうしょ｝を見せれば、｛無料|むりょう｝で｛直|なお｝してもらえる。
+- 五百円｛払|はら｝えば、すぐに｛直|なお｝してもらえる。 = Moins d'un an après l'achat, c'est gratuit, et il faut une semaine
 - 一週間待てば、新しい｛傘|かさ｝と｛替|か｝えてもらえる。 = On répare, on ne remplace pas
 - ｛修理|しゅうり｝の間、五百円で｛傘|かさ｝を借りられる。 = Le prêt est gratuit
 = 一年以内なら、骨の修理は無料 : trois mois après, la réparation ne coûte rien.
 
 # n3-l17 | lecture | 3
-texte: 会社の近くに、昼休みだけ開くパン屋がある。種類は三つしかなく、午後一時には売り切れてしまう。もっとたくさん作ればもうかるのに、と店の主人に言ったことがある。すると主人は、「一人で｛丁寧|ていねい｝に作れるのは、これが限界なんです。味が落ちたら、お客さんは二度と来ませんから」と答えた。長く続く理由が｛分|わ｝かった気がした。
+texte: 会社の近くに、昼休みだけ開くパン屋がある。｛種類|しゅるい｝は三つしかなく、午後一時には売り切れてしまう。もっとたくさん作ればもうかるのに、と店の主人に言ったことがある。すると主人は、「一人で｛丁寧|ていねい｝に作れるのは、これが｛限界|げんかい｝なんです。味が｛落|お｝ちたら、お｛客|きゃく｝さんは二度と来ませんから」と答えた。長く｛続|つづ｝く｛理由|りゆう｝が｛分|わ｝かった気がした。
 ? 店の主人は、なぜパンをたくさん作らないのか。
 + パンの質を下げたくないから
-- もっと作っても、売れ残るから = Le pain est épuisé dès treize heures
-- 昼休みしか、客が来ないから = Ce n'est pas la raison donnée
-- 高い値段で売りたいから = Le texte ne parle pas de prix
+- もっと作っても、｛売|う｝れ｛残|のこ｝るから = Le pain est épuisé dès treize heures
+- 昼休みしか、｛客|きゃく｝が来ないから = Ce n'est pas la raison donnée
+- 高い｛値段|ねだん｝で売りたいから = Le texte ne parle pas de prix
 = 味が落ちたら、お客さんは二度と来ません : il préfère la qualité à la quantité.
 
 # n3-l18 | lecture | 3
-texte: 旅行の計画を立てるとき、友人は一時間ごとに予定を決める。私は反対に、｛泊|と｝まる所しか決めない。以前、二人で旅行したとき、友人の予定どおりに有名な場所をたくさん回れたが、偶然見つけた小さな｛喫茶店|きっさてん｝に入る時間はなかった。そこで次の旅行では、午前は友人の計画で、午後は自由に歩くことにした。これが、一番楽しかった。
-? 二人の次の旅行は、どんな旅行だったか。
-+ 半日は予定どおりに、半日は自由に過ごす旅行
-- 一時間ごとに予定を決めた旅行 = C'était le premier voyage
-- ｛泊|と｝まる所だけを決めた旅行 = C'est la manière de l'auteur quand il est seul
-- 小さな｛喫茶店|きっさてん｝を回る旅行 = Le café était un regret du premier voyage
+texte: 旅行の計画を立てるとき、友人は一時間ごとに｛予定|よてい｝を｛決|き｝める。私は｛反対|はんたい｝に、｛泊|と｝まる｛所|ところ｝しか｛決|き｝めない。以前、二人で旅行したとき、友人の｛予定|よてい｝どおりに有名な｛場所|ばしょ｝をたくさん｛回|まわ｝れたが、｛偶然|ぐうぜん｝見つけた小さな｛喫茶店|きっさてん｝に入る時間はなかった。そこで｛次|つぎ｝の旅行では、午前は友人の計画で、午後は｛自由|じゆう｝に歩くことにした。これが、｛一番|いちばん｝楽しかった。
+? 二人の｛次|つぎ｝の旅行は、どんな旅行だったか。
++ 半日は｛予定|よてい｝どおりに、半日は｛自由|じゆう｝に｛過|す｝ごす旅行
+- 一時間ごとに｛予定|よてい｝を｛決|き｝めた旅行 = C'était le premier voyage
+- ｛泊|と｝まる｛所|ところ｝だけを｛決|き｝めた旅行 = C'est la manière de l'auteur quand il est seul
+- 小さな｛喫茶店|きっさてん｝を｛回|まわ｝る旅行 = Le café était un regret du premier voyage
 = 午前は友人の計画で、午後は自由に : un compromis entre les deux.
 
 # n3-l19 | lecture | 3
-texte: 「忙しい」と口にするのをやめてみた。きっかけは、娘に「お父さんは、いつも忙しいから、話さなくていい」と言われたことだ。忙しいと言うことで、私は知らないうちに、人を遠ざけていたらしい。仕事の｛量|りょう｝は変わらないが、「あと｛十分|じゅっぷん｝待って」と言うようにしたら、娘はまた学校の話をしてくれるようになった。
+texte: 「｛忙|いそが｝しい」と口にするのをやめてみた。きっかけは、｛娘|むすめ｝に「お父さんは、いつも｛忙|いそが｝しいから、話さなくていい」と言われたことだ。｛忙|いそが｝しいと言うことで、私は知らないうちに、人を｛遠|とお｝ざけていたらしい。仕事の｛量|りょう｝は｛変|か｝わらないが、「あと｛十分|じゅっぷん｝待って」と言うようにしたら、｛娘|むすめ｝はまた学校の話をしてくれるようになった。
 ? ｛筆者|ひっしゃ｝は、何に気がついたのか。
-+ 「忙しい」という言葉が、人を話しにくくさせていたこと
++ 「｛忙|いそが｝しい」という｛言葉|ことば｝が、人を話しにくくさせていたこと
 - 仕事が多すぎて、体に悪いこと = Le texte ne parle pas de santé
-- 娘が、学校の話をしたくないと思っていたこと = Elle recommence à en parler
+- ｛娘|むすめ｝が、学校の話をしたくないと思っていたこと = Elle recommence à en parler
 - 仕事の｛量|りょう｝を｛減|へ｝らさなければならないこと = 仕事の量は変わらない
 = 知らないうちに、人を遠ざけていた : ce mot éloignait les autres.
 
 # n3-l20 | lecture | 3
-texte: 町の小さな本屋が、また一つ閉店した。インターネットなら、欲しい本がすぐに見つかり、｛翌日|よくじつ｝には｛届|とど｝く。しかし、私が本屋で楽しみにしているのは、欲しい本を買うことではない。｛棚|たな｝を見ながら歩いているうちに、今まで｛興味|きょうみ｝のなかった本に出会うことだ。｛目的|もくてき｝の本しか買わなくなったら、私の世界は広がらないだろう。
+texte: 町の小さな本屋が、また一つ｛閉店|へいてん｝した。インターネットなら、｛欲|ほ｝しい本がすぐに見つかり、｛翌日|よくじつ｝には｛届|とど｝く。しかし、私が本屋で楽しみにしているのは、｛欲|ほ｝しい本を買うことではない。｛棚|たな｝を見ながら歩いているうちに、今まで｛興味|きょうみ｝のなかった本に出会うことだ。｛目的|もくてき｝の本しか買わなくなったら、私の世界は広がらないだろう。
 ? ｛筆者|ひっしゃ｝にとって、本屋のよさは何か。
 + 思いがけない本に出会えること
-- 欲しい本がすぐに見つかること = C'est l'avantage d'internet
+- ｛欲|ほ｝しい本がすぐに見つかること = C'est l'avantage d'internet
 - 本が｛翌日|よくじつ｝に｛届|とど｝くこと = C'est aussi l'avantage d'internet
 - 店の人が、いい本をすすめてくれること = Le texte ne parle pas des libraires
 = 今まで興味のなかった本に出会うこと : découvrir ce que l'on ne cherchait pas.
@@ -982,3 +982,4 @@ F: へえ、じゃあ、行ってよかったね。
 - ｛霧|きり｝の山を写真に｛撮|と｝れたこと = Il ne parle pas de photos
 - 一人で静かに過ごせたこと = Il a beaucoup discuté avec les autres
 = 山小屋で会った人たちと話が弾んで : il a rencontré d'autres marcheurs.
+

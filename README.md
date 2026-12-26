@@ -27,7 +27,7 @@ python3 -I contenu/audio.py
 python3 -I contenu/verifier.py
 ```
 
-Le test de niveau tire 24 questions, 12 pour chacun des deux niveaux testés, parmi les 360 de `contenu/test.txt` et `contenu/test-n5.txt` à `test-n3.txt`. Garder dix questions de réserve pour chaque place du test.
+Le test de niveau tire 24 questions, 12 pour chacun des deux niveaux testés, parmi les 360 de `contenu/test.txt` et `contenu/test-n5.txt` à `test-n3.txt`. Garder dix questions de réserve pour chaque place du test. Les kanji y sont aidés comme dans les [sujets d'exemple officiels](https://www.jlpt.jp/samples/sample2018/pdf/N5G.pdf) : au N5, vocabulaire en kana avec des espaces entre les mots, sauf le mot testé, et lecture au-dessus de tous les kanji en grammaire et dans les textes ; au N4, seuls les kanji les plus courants restent sans aide ; au N3, ceux du N5 et du N4. `verifier.py` le contrôle.
 
 `audio.py` demande ffmpeg et le moteur VOICEVOX Nemo lancé. Il ne refait que les dialogues modifiés, et `verifier.py` refuse un audio qui ne correspond plus à son texte.
 
