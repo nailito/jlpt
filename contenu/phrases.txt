@@ -1162,7 +1162,7 @@
 スピード = 車のスピードを落としてください。 = Réduisez la vitesse de la voiture.
 リサイクル = 古い新聞をリサイクルします。 = On recycle les vieux journaux.
 温暖化|おんだんか = 温暖化で夏が長くなりました。 = Avec le réchauffement, l'été est devenu plus long.
-津波|つなみ = 津波で町が大きな害を受けました。 = La ville a subi de gros dégâts à cause d'un tsunami.
+津波|つなみ = 津波で町が大きなひがいを受けました。 = La ville a subi de gros dégâts à cause d'un tsunami.
 洪水|こうずい = 大雨で洪水になりました。 = Les fortes pluies ont provoqué une inondation.
 避難|ひなん = 近くの学校に避難しました。 = Nous nous sommes réfugiés dans l'école voisine.
 救急車|きゅうきゅうしゃ = 早く救急車を呼んでください。 = Appelez vite une ambulance.
@@ -1537,7 +1537,7 @@
 缶|かん = 飲み終わった缶は、この箱に入れてください。 = Mettez les canettes vides dans cette boîte.
 勘|かん = 母は勘がいいので、うそをつけない。 = Ma mère a de l'intuition, impossible de lui mentir.
 考え|かんがえ = それはいい考えだ。 = C'est une bonne idée.
-間隔|かんかく = いすを同じ間隔でおいた。 = J'ai aligné les chaises à intervalles réguliers.
+間隔|かんかく = いすを同じ間隔でならべた。 = J'ai aligné les chaises à intervalles réguliers.
 感じ|かんじ = 新しい先生はやさしい感じの人だ。 = Le nouveau professeur donne l'impression d'être gentil.
 感じる|かんじる = じしんを感じて、すぐ外に出た。 = J'ai senti le tremblement de terre et je suis tout de suite sorti.
 感想|かんそう = 映画の感想を聞かせてください。 = Dites-moi ce que vous avez pensé du film.
@@ -1680,7 +1680,7 @@
 宿|やど = 今夜は山の中の宿にとまる。 = Ce soir, nous dormons dans une auberge à la montagne.
 破れる|やぶれる = 紙のふくろが破れて、りんごが落ちた。 = Le sac en papier s'est déchiré et les pommes sont tombées.
 やや = 今日は昨日よりやや寒い。 = Il fait un peu plus froid qu'hier.
-友好|ゆうこう = 二つの町は友好な関係を続けている。 = Les deux villes gardent des relations d'amitié.
+友好|ゆうこう = 二つの国は友好を深めた。 = Les deux pays ont renforcé leurs liens d'amitié.
 有効|ゆうこう = このきっぷは三日間有効だ。 = Ce billet est valable trois jours.
 優秀|ゆうしゅう = 彼女はとても優秀な学生だ。 = C'est une excellente étudiante.
 床|ゆか = 床にごみが落ちている。 = Il y a des déchets par terre.
@@ -1757,7 +1757,7 @@
 規制|きせい = まつりの日は、車の通行が規制される。 = Le jour de la fête, la circulation des voitures est réglementée.
 協議|きょうぎ = 二つの国は三日間協議を続けた。 = Les deux pays ont discuté pendant trois jours.
 協調|きょうちょう = 仕事では、人との協調が大切だ。 = Au travail, il est important de bien s'entendre avec les autres.
-切り|きり = この仕事は、やっても切りがない。 = Ce travail n'a pas de fin.
+切り|きり = この仕事は、いくらやっても切りがない。 = Ce travail n'a pas de fin.
 菌|きん = 手には目に見えない菌がついている。 = Nous avons sur les mains des microbes invisibles.
 群|ぐん = 鳥が群をなして南へ飛んでいく。 = Les oiseaux partent en groupe vers le sud.
 刑|けい = 男は重い刑を受けた。 = L'homme a reçu une lourde peine.
@@ -2083,7 +2083,7 @@
 捜査|そうさ = 警察が事件の捜査を始めた。 = La police a commencé à enquêter sur l'affaire.
 タイトル = その映画のタイトルは何ですか。 = Quel est le titre de ce film ?
 ダウン = 今年は売り上げがダウンした。 = Les ventes ont baissé cette année.
-高まる|たかまる = 人たちの関心が高まっている。 = L'intérêt des gens augmente.
+高まる|たかまる = この問題への国民の関心が高まっている。 = Le pays s'intéresse de plus en plus à ce problème.
 断つ|たつ = 彼は家族との関係を断った。 = Il a rompu les liens avec sa famille.
 例え|たとえ = 先生の例えは分かりやすい。 = Les exemples du professeur sont faciles à comprendre.
 チャイム = チャイムが鳴って、じゅぎょうが終わった。 = La sonnerie a retenti et le cours s'est terminé.
