@@ -44,7 +44,6 @@ export function lireReglages(v: unknown): Reglages | null {
   const r = v as Record<string, unknown>
   const ok =
     (r.niveauVise === 'N4' || r.niveauVise === 'N3') &&
-    (r.acquis === undefined || r.acquis === 'N5' || r.acquis === 'N4') &&
     Number.isInteger(r.objectif) && (r.objectif as number) >= 1 && (r.objectif as number) <= 20 &&
     typeof r.dateExamen === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(r.dateExamen) && !Number.isNaN(Date.parse(r.dateExamen)) &&
     (r.retracer === undefined || typeof r.retracer === 'boolean') &&
@@ -52,8 +51,6 @@ export function lireReglages(v: unknown): Reglages | null {
   if (!ok) return null
   return {
     niveauVise: r.niveauVise as Reglages['niveauVise'], objectif: r.objectif as number, dateExamen: r.dateExamen as string, modifieLe: r.modifieLe as string,
-    // Le niveau visé ne peut pas être déjà acquis.
-    ...(r.acquis !== undefined && { acquis: r.niveauVise === 'N4' ? 'N5' : (r.acquis as Reglages['acquis']) }),
     ...(r.retracer === true && { retracer: true as const }),
     ...(r.repartirDe !== undefined && { repartirDe: new Date(r.repartirDe as string).toISOString() }),
   }

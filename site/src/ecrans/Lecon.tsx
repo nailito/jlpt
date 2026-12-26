@@ -2,9 +2,8 @@ import { useState, type ReactNode } from 'react'
 import { cleGrammaire, cleLire, type Carte } from '../logique/cartes'
 import { cleLecon, composerCartes, etatsLecons, marquerSues, prochaineLecon, type Lecon as TLecon } from '../logique/lecons'
 import { estLeconGrammaire, marquerSueGrammaire, type ContenuGrammaire, type LeconGrammaire } from '../logique/lecons-grammaire'
-import { niveauAcquis } from '../logique/niveaux'
 import type { Entree, Mot, PointGrammaire, TypeBloc } from '../logique/types'
-import { pluriel, useApplication, useProgression } from './contexte'
+import { pluriel, useAcquis, useApplication, useProgression } from './contexte'
 import { Decouvrir, Ecrire, Flashcards, Lectures, MotsLecon, Quiz, type Position } from './Etapes'
 import { EtapeDialogue, EtapeMots, EtapeRegles, Exercices } from './EtapesGrammaire'
 import { TouteLaRegle } from './Regle'
@@ -244,7 +243,8 @@ function Tester({ cours }: { cours: Cours }) {
 
 function Suivre({ cours }: { cours: Cours }) {
   const { progression, synchroniserMaintenant } = useApplication()
-  const { journal, reglages } = useProgression()
+  const { journal } = useProgression()
+  const acquis = useAcquis()
   const [bloc] = useState(() => crypto.randomUUID())
   const [rang, setRang] = useState(() => {
     const r = lireReprise(cours.sorte)
@@ -268,7 +268,7 @@ function Suivre({ cours }: { cours: Cours }) {
     void synchroniserMaintenant()
   }
   if (bilan) {
-    const prochaine = cours.prochaine(journal, niveauAcquis(reglages))
+    const prochaine = cours.prochaine(journal, acquis)
     return (
       <div className="lecon" data-lecon="en-cours">
         <h1>Leçon terminée</h1>

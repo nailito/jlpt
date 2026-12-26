@@ -1,7 +1,7 @@
 import type { Contexte, Element } from './blocs'
 import { cleGrammaire, cleLire, comparer, melangeFixe } from './cartes'
 import { jourDe } from './jours'
-import { declareAcquis, niveauxTest } from './niveaux'
+import { dejaAcquis, type Niveau } from './niveaux'
 import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types'
 
 export const cleQuestion = (id: string) => `q:${id}`
@@ -28,8 +28,11 @@ export const competenceDe = (q: Question) => COMPETENCE[causeDe(q)]
 const DU_PREMIER_TYPE = 5
 const PAR_BLOC = 8
 const MINIMUM = 5
-/** Questions d'un bloc sur des mots ou des règles déclarés acquis, donc jamais triés. */
+/** Questions d'un bloc sur des mots ou des règles d'un niveau acquis, donc jamais triés. */
 const CONTROLES = 2
+/** Réponses de contrôle regardées pour confirmer un niveau acquis, et nombre à partir duquel elles comptent. */
+const CONTROLES_REGARDES = 10
+const CONTROLES_MIN = 6
 const DERNIERES = 20
 /** Questions d'une série d'erreurs. Un texte ou un dialogue prend plus de temps. */
 export const SERIE: Record<Cause, number> = { mot: 8, kanji: 8, grammaire: 8, comprehension: 3, ecoute: 5 }
@@ -72,6 +75,9 @@ export function historique(journal: Entree[]): Historique {
   return h
 }
 
+/** Tout le test de niveau, à la suite. */
+export const ADRESSE_TEST = '#/bloc/test'
+
 /** Forme d'un test, à chaque niveau : 4 questions de vocabulaire et kanji, 3 de grammaire, 2 de lecture et 3 d'écoute. */
 const TEST: [TypeQuestion, number][] = [['lecture_kanji', 1], ['orthographe', 1], ['contexte', 1], ['paraphrase', 1], ['forme', 2], ['ordre', 1], ['lecture', 2], ['ecoute', 3]]
 
@@ -93,32 +99,48 @@ function tirerTest(questions: Question[], journal: Entree[], graine?: string): Q
   return [5, 4, 3].flatMap((niveau) => TEST.flatMap(([type, nombre]) => reserve.filter((q) => q.niveau === niveau && q.type === type).slice(0, nombre)))
 }
 
-/** Questions du test sans réponse, dans l'ordre. L'écoute attend en mode « Sans le son ». */
-export function questionsTest({ questions, journal, audio, niveauVise, graineTest }: Contexte): Question[] {
-  const { reponses, douteuses } = historique(journal)
-  const niveaux = niveauxTest(niveauVise)
-  return tirerTest(questions, journal, graineTest).filter((q) => niveaux.includes(q.niveau) && !douteuses.has(q.id) && (audio || !aEcouter(q)) && !reponses.get(q.id)?.some((e) => e.typeBloc === 'test'))
-}
+export interface LigneTest { niveau: Niveau; competence: Competence; justes: number; faites: number; total: number }
 
-export interface LigneTest { niveau: 5 | 4 | 3; competence: Competence; justes: number; faites: number; total: number }
+const finie = (l: LigneTest) => l.total > 0 && l.faites === l.total
+const solide = (l: LigneTest) => l.justes / l.total >= SEUIL_SOLIDE
 
-/** Résultat du test par niveau et par compétence. Seule la première réponse compte. Un niveau hors du test reste affiché s'il avait été fini. */
-export function resultatTest(questions: Question[], journal: Entree[], vise: 4 | 3): LigneTest[] {
+/** Seule la première réponse compte. */
+function lignesTest(test: Question[], journal: Entree[]): LigneTest[] {
   const { reponses, douteuses } = historique(journal)
-  const test = tirerTest(questions, journal)
-  const lignes = ([5, 4, 3] as const).map((niveau) => COMPETENCES.map((competence): LigneTest => {
+  return ([5, 4, 3] as const).flatMap((niveau) => COMPETENCES.map((competence) => {
     const l = test.filter((q) => q.niveau === niveau && competenceDe(q) === competence && !douteuses.has(q.id))
     const premieres = l.map((q) => reponses.get(q.id)?.find((e) => e.typeBloc === 'test')).filter((e) => e !== undefined)
     return { niveau, competence, justes: premieres.filter((e) => e.resultat === 'juste').length, faites: premieres.length, total: l.length }
   }))
-  return lignes.filter((l) => niveauxTest(vise).includes(l[0].niveau) || l.every((x) => x.faites === x.total)).flat()
 }
 
-/** Niveau déclaré acquis que le test contredit, en vocabulaire ou en grammaire : ce sont les deux choses que le tri écarte. */
-export function niveauARevoir(lignes: LigneTest[], acquis: 5 | 4 | undefined): 5 | 4 | null {
-  const fragile = lignes.some((l) => l.niveau === acquis && (l.competence === 'vocabulaire' || l.competence === 'grammaire')
-    && l.total > 0 && l.faites === l.total && l.justes / l.total < SEUIL_SOLIDE)
-  return fragile ? acquis! : null
+/**
+ * Niveaux posés dans une partie du test. Pour le N4 : N5 et N4. Pour le N3 : le N4 d'abord,
+ * puis le N3 s'il est solide, le N5 sinon. Un N3 déjà commencé se finit.
+ */
+function niveauxPoses(lignes: LigneTest[], competence: Competence, vise: 4 | 3): Niveau[] {
+  if (vise === 4) return [5, 4]
+  const ligne = (niveau: Niveau) => lignes.find((l) => l.niveau === niveau && l.competence === competence)!
+  return finie(ligne(4)) && !solide(ligne(4)) && !ligne(3).faites ? [5, 4] : [4, 3]
+}
+
+/** Questions du test sans réponse, dans l'ordre : elles dépendent des réponses déjà données. L'écoute attend en mode « Sans le son ». */
+export function questionsTest({ questions, journal, audio, niveauVise, graineTest }: Contexte): Question[] {
+  const { reponses, douteuses } = historique(journal)
+  const test = tirerTest(questions, journal, graineTest)
+  const lignes = lignesTest(test, journal)
+  const reste = test.filter((q) => niveauxPoses(lignes, competenceDe(q), niveauVise).includes(q.niveau) && !douteuses.has(q.id)
+    && (audio || !aEcouter(q)) && !reponses.get(q.id)?.some((e) => e.typeBloc === 'test'))
+  // Le premier niveau en entier : c'est lui qui décide de la suite.
+  const premier = niveauVise === 4 ? 5 : 4
+  const suite = reste.filter((q) => q.niveau !== premier)
+  return [...reste.filter((q) => q.niveau === premier), ...COMPETENCES.flatMap((c) => suite.filter((q) => competenceDe(q) === c))]
+}
+
+/** Résultat du test par niveau et par compétence. Une partie hors du test reste affichée si elle avait été finie. */
+export function resultatTest(questions: Question[], journal: Entree[], vise: 4 | 3): LigneTest[] {
+  const lignes = lignesTest(tirerTest(questions, journal), journal)
+  return lignes.filter((l) => finie(l) || niveauxPoses(lignes, l.competence, vise).includes(l.niveau))
 }
 
 /** Plus haut niveau solide, en partant du plus bas sans en sauter. Null tant que la compétence n'est pas finie. */
@@ -131,6 +153,39 @@ export function niveauSolide(lignes: LigneTest[], competence: Competence): 5 | 4
     res = x.niveau
   }
   return res
+}
+
+/** Niveau estimé par le test : le vocabulaire et la grammaire doivent tenir tous les deux. Null tant qu'ils ne sont pas finis. */
+export function estimerNiveau(lignes: LigneTest[]): Niveau | 'aucun' | null {
+  const v = niveauSolide(lignes, 'vocabulaire'), g = niveauSolide(lignes, 'grammaire')
+  if (v === null || g === null) return null
+  return v === 'aucun' || g === 'aucun' ? 'aucun' : Math.max(v, g) as Niveau
+}
+
+/** Part de réussite des dernières questions de contrôle d'un niveau : celles sur un mot ou une règle jamais travaillés. Null s'il y en a trop peu. */
+function reussiteControles(niveau: Niveau, { questions, journal, mots, grammaire }: Pick<Contexte, 'questions' | 'journal' | 'mots' | 'grammaire'>): number | null {
+  const cles = new Set([...mots.filter((m) => m.niveau === niveau).map((m) => cleLire(m.id)), ...grammaire.filter((g) => g.niveau === niveau).map((g) => cleGrammaire(g.id))])
+  const liens = new Map(questions.filter((q) => q.lien && cles.has(q.lien)).map((q) => [cleQuestion(q.id), q.lien!]))
+  const debut = new Map<string, string>()
+  for (const e of journal) if (cles.has(e.element) && !(debut.get(e.element)! <= e.date)) debut.set(e.element, e.date)
+  const l = journal.filter((e) => {
+    const lien = e.typeBloc === 'questions' && e.resultat !== 'signale' ? liens.get(e.element) : undefined
+    // Une faute marque la carte à la même date : elle reste un contrôle.
+    return lien !== undefined && !(debut.get(lien)! < e.date)
+  }).sort(comparer).slice(-CONTROLES_REGARDES)
+  return l.length < CONTROLES_MIN ? null : l.filter((e) => e.resultat === 'juste').length / l.length
+}
+
+/** Niveau dont on saute le tri : estimé par le test, au-dessous du niveau visé, et pas démenti par les questions de contrôle. */
+export function niveauAcquis(c: Pick<Contexte, 'questions' | 'journal' | 'mots' | 'grammaire' | 'niveauVise'>): 5 | 4 | undefined {
+  const estime = estimerNiveau(resultatTest(c.questions, c.journal, c.niveauVise))
+  if (estime === null || estime === 'aucun') return undefined
+  let acquis: 5 | 4 | undefined
+  for (const n of [5, 4] as const) {
+    if (n < estime || n <= c.niveauVise || (reussiteControles(n, c) ?? 1) < SEUIL_SOLIDE) break
+    acquis = n
+  }
+  return acquis
 }
 
 /** Types à travailler : jamais vus d'abord, puis du plus faible au plus fort sur les dernières réponses. */
@@ -181,12 +236,12 @@ export function choisirQuestions({ questions, journal, cartes, maintenant, mots,
   if (choisies.length < MINIMUM) return []
 
   // Le niveau est celui du mot ou de la règle : une question peut être d'un autre niveau.
-  const declares = new Set([
-    ...mots.filter((m) => declareAcquis(m.niveau, acquis)).map((m) => cleLire(m.id)),
-    ...grammaire.filter((g) => declareAcquis(g.niveau, acquis)).map((g) => cleGrammaire(g.id)),
+  const sautes = new Set([
+    ...mots.filter((m) => dejaAcquis(m.niveau, acquis)).map((m) => cleLire(m.id)),
+    ...grammaire.filter((g) => dejaAcquis(g.niveau, acquis)).map((g) => cleGrammaire(g.id)),
   ])
   const controles: Question[] = []
-  for (const q of posables.filter((x) => declares.has(x.lien!) && !cartes.has(x.lien!)).sort(parAnciennete)) {
+  for (const q of posables.filter((x) => sautes.has(x.lien!) && !cartes.has(x.lien!)).sort(parAnciennete)) {
     if (controles.length >= CONTROLES) break
     if (controles.some((x) => x.lien === q.lien)) continue
     controles.push(q)

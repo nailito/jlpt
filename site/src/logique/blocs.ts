@@ -1,6 +1,6 @@
 import { baseDe, cleGrammaire, cleLire, estEcoute, melangeFixe, type Carte } from './cartes'
 import { jourDe } from './jours'
-import { declareAcquis } from './niveaux'
+import { dejaAcquis } from './niveaux'
 import { choisirQuestions, choisirTextes, cleQuestion, historique, questionsTest } from './questions'
 import type { Epreuve } from './epreuves'
 import type { Entree, Mot, PointGrammaire, Question, TypeBloc } from './types'
@@ -18,7 +18,6 @@ const RESERVE_GRAMMAIRE = 5
 const CORRECTION = 3_000
 /** Règles proposées dans un bloc de tri : elles sont plus longues à lire que des mots. */
 const GRAMMAIRE_PAR_TRI = 10
-export const QUESTIONS_PAR_TEST = 12
 /** Une carte ratée revient à la fin du bloc, deux fois au plus. */
 const RETOURS_MAX = 2
 /** Au-delà d'une minute, on considère que l'écran a été laissé ouvert. */
@@ -41,7 +40,7 @@ export interface Contexte {
   audio: boolean
   /** Niveau visé dans les réglages : il choisit les textes et les dialogues. */
   niveauVise: 4 | 3
-  /** Niveau déclaré acquis dans les réglages, et ceux d'avant. */
+  /** Niveau acquis d'après le test, avec ceux d'avant (voir niveauAcquis). */
   acquis?: 5 | 4
   /** Date de la dernière remise à zéro : elle change l'ordre des mots, des questions, des textes et des dialogues. */
   graine?: string
@@ -77,7 +76,7 @@ const ordre = (graine?: string) => {
 }
 
 export const motsAApprendre = ({ mots, cartes, graine }: Contexte) => mots.filter((m) => cartes.get(cleLire(m.id))?.etat === 'a_apprendre').sort(ordre(graine))
-export const motsATrier = ({ mots, cartes, acquis, graine }: Contexte) => mots.filter((m) => !declareAcquis(m.niveau, acquis) && !cartes.has(cleLire(m.id))).sort(ordre(graine))
+export const motsATrier = ({ mots, cartes, acquis, graine }: Contexte) => mots.filter((m) => !dejaAcquis(m.niveau, acquis) && !cartes.has(cleLire(m.id))).sort(ordre(graine))
 
 /** Phrases à trou d'un point de grammaire, sans celles signalées. */
 export const phrasesDe = (cle: string, questions: Question[], journal: Entree[]) =>
@@ -90,7 +89,7 @@ const avecPhrases = ({ grammaire, questions, journal }: Contexte, garder: (g: Po
 }
 export const grammaireAApprendre = (c: Contexte) => avecPhrases(c, (g) => c.cartes.get(cleGrammaire(g.id))?.etat === 'a_apprendre')
 /** Une règle se trie avec une phrase à trou : sans phrase, elle n'est pas proposée. */
-export const grammaireATrier = (c: Contexte) => avecPhrases(c, (g) => !declareAcquis(g.niveau, c.acquis) && !c.cartes.has(cleGrammaire(g.id)))
+export const grammaireATrier = (c: Contexte) => avecPhrases(c, (g) => !dejaAcquis(g.niveau, c.acquis) && !c.cartes.has(cleGrammaire(g.id)))
 
 /** Le bloc suivant, ou null s'il n'y a rien à faire maintenant. */
 export function choisirBloc(c: Contexte): TypeBloc | null {
@@ -99,7 +98,7 @@ export function choisirBloc(c: Contexte): TypeBloc | null {
   let dernier: Entree | null = null
   for (const e of c.journal) if (!dernier || e.date > dernier.date) dernier = e
   const testEnCours = questionsTest(c).length > 0
-  // Le test passe d'abord, un bloc sur deux pour ne pas enchaîner 36 questions.
+  // Le test passe d'abord, un bloc sur deux pour ne pas enchaîner ses parties.
   if (testEnCours && dernier?.typeBloc !== 'test') return 'test'
 
   const reserve = motsAApprendre(c).length
@@ -152,7 +151,7 @@ export function composerBloc(type: TypeBloc, c: Contexte, hasard?: () => number)
     const mots = motsAApprendre(c).length < RESERVE_A_APPRENDRE ? motsATrier(c).map((m) => cleLire(m.id)) : []
     return [...points, ...mots].slice(0, tailleBloc('tri', c.journal)).map((cle) => ({ genre: 'tri', cle }))
   }
-  if (type === 'test') return questionsTest(c).slice(0, QUESTIONS_PAR_TEST).map(enQcm)
+  if (type === 'test') return questionsTest(c).map(enQcm)
   if (type === 'questions') return choisirQuestions(c).map(enQcm)
   if (type === 'lecture' || type === 'ecoute') return choisirTextes(type, c).map(enQcm)
   if (type === 'revisions') return cartesDues(c).slice(0, tailleBloc('revisions', c.journal)).map((x) => ({ genre: 'question', cle: x.cle }))

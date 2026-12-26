@@ -268,7 +268,6 @@ main:not([data-page="aujourdhui"], [data-page="bloc"], [data-page="lecon"]), dia
 }
 [data-epreuve][data-role="action-principale"] > svg { color: var(--accent); stroke-width: 2.5 }
 [data-epreuve]:not(:has(> span:nth-of-type(2))) strong { grid-row: 1 / span 2 }
-[data-role="test-commun"] { padding: .25rem .75rem; font-size: 1.3125rem }
 @media (hover: hover) {
   [data-role="suivant"] a[data-epreuve]:hover { background-color: var(--pastille) }
 }
@@ -426,7 +425,6 @@ figcaption a { font-size: .8125rem }
   .panneau { width: min(100%, 385px); display: block; padding: 12px 18px 18px; border-radius: 27px }
   [data-role="suivant"] [data-epreuve] { min-height: 52px; padding: 6px 8px; margin-inline: -6px }
   .icone-epreuve { width: 37px }
-  [data-role="test-commun"] { padding-inline: 0 }
   [data-role="objectif"] { margin-top: 10px; padding: 14px 0 0; border-top: 1px solid var(--filet); border-left: none }
   .semaine li > span:first-child { min-width: clamp(26px, 8vw, 32px) }
   main:not([data-page="aujourdhui"]) { padding: 20px 16px }
@@ -559,7 +557,7 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
   .paysage-nuit { transition: opacity 440ms ease-in-out }
   .entete nav::before { transition: translate 340ms cubic-bezier(.3, .9, .3, 1), width 340ms cubic-bezier(.3, .9, .3, 1), background-color 240ms ease-in-out }
   :root, .entete nav, .entete nav > *, .panneau, .icone-epreuve,
-  .panneau :is([data-epreuve], [data-epreuve] > span, [data-epreuve] > svg, [data-role="synchro"], [data-role="test-commun"], [data-role="objectif"]),
+  .panneau :is([data-epreuve], [data-epreuve] > span, [data-epreuve] > svg, [data-role="synchro"], [data-role="objectif"]),
   [data-role="objectif"] :is(button, h2, strong, .jauge span, .semaine li, .semaine li span),
   main:not([data-page="aujourdhui"], [data-page="bloc"]),
   main:not([data-page="aujourdhui"], [data-page="bloc"]) :is(a, button, input, select, summary, td, th, section) {

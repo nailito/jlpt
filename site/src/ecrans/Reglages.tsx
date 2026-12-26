@@ -25,29 +25,20 @@ function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; en
   const { synchroniserMaintenant } = useApplication()
   const [message, setMessage] = useState('')
   const [confirmation, setConfirmation] = useState(0)
-  const [vise, setVise] = useState(reglages.niveauVise)
-  const [acquis, setAcquis] = useState<string>(reglages.acquis ?? '')
-  // Un autre appareil a pu changer les réglages.
-  useEffect(() => { setVise(reglages.niveauVise); setAcquis(reglages.acquis ?? '') }, [reglages.modifieLe])
-  const changerVise = (n: TReglages['niveauVise']) => {
-    setVise(n)
-    if (n === 'N4' && acquis === 'N4') setAcquis('N5')
-  }
   const envoyer = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     setMessage('')
     setConfirmation(0)
     const f = new FormData(e.currentTarget)
     try {
-      await enregistrer({ niveauVise: vise, acquis: (acquis || undefined) as TReglages['acquis'], objectif: Number(f.get('objectif')), retracer: f.has('retracer') || undefined })
+      await enregistrer({ niveauVise: f.get('niveau') as TReglages['niveauVise'], objectif: Number(f.get('objectif')), retracer: f.has('retracer') || undefined })
       setConfirmation(Date.now())
       void synchroniserMaintenant()
     } catch { setMessage('Réglages non enregistrés : une valeur n’est pas valable.') }
   }
   return (
     <form key={reglages.modifieLe} data-role="reglages" onSubmit={envoyer}>
-      <p><label>Niveau visé <select name="niveau" value={vise} onChange={(e) => changerVise(e.target.value as TReglages['niveauVise'])}><option>N4</option><option>N3</option></select></label></p>
-      <p><label>Niveau déjà acquis <select name="acquis" value={acquis} onChange={(e) => setAcquis(e.target.value)}><option value="">Aucun</option><option>N5</option>{vise === 'N3' && <option>N4</option>}</select></label></p>
+      <p><label>Niveau visé <select name="niveau" defaultValue={reglages.niveauVise}><option>N4</option><option>N3</option></select></label></p>
       <p><label>Blocs par jour <input name="objectif" type="number" inputMode="numeric" min={1} max={20} required defaultValue={reglages.objectif} /></label></p>
       <p><label>Retracer les kanji ratés <input name="retracer" type="checkbox" defaultChecked={!!reglages.retracer} /></label></p>
       <button type="submit">Enregistrer</button>

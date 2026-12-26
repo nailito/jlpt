@@ -1,7 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import type { Contexte } from '../logique/blocs'
-import { niveauAcquis } from '../logique/niveaux'
-import { graineTest } from '../logique/questions'
+import { graineTest, niveauAcquis } from '../logique/questions'
 import type { FicheKanji, Mot, PointGrammaire, Question, Reglages } from '../logique/types'
 import type { Progression } from '../donnees/progression'
 import type { ResultatSynchro } from '../donnees/synchro'
@@ -77,12 +76,20 @@ export function parler(texte: string, voix: SpeechSynthesisVoice) {
 /** Niveau visé, en nombre. */
 export const niveauDe = (r: Reglages) => (r.niveauVise === 'N3' ? 3 : 4)
 
+/** Niveau acquis d'après le test (voir niveauAcquis). */
+export function useAcquis(): 5 | 4 | undefined {
+  const { questions, mots, grammaire } = useApplication()
+  const { journal, reglages } = useProgression()
+  const niveauVise = niveauDe(reglages)
+  return useMemo(() => niveauAcquis({ questions, journal, mots, grammaire, niveauVise }), [questions, journal, mots, grammaire, niveauVise])
+}
+
 export function useContexteBloc(): Contexte {
   const { progression, mots, grammaire, questions, voix } = useApplication()
   const { cartes, journal, reglages } = useProgression()
   const maintenant = useMaintenant()
   const niveauVise = niveauDe(reglages)
-  const acquis = niveauAcquis(reglages)
+  const acquis = useAcquis()
   return useMemo(
     () => ({
       maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null, audio: true, niveauVise, acquis,

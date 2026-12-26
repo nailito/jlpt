@@ -1,6 +1,6 @@
 import { melanger } from './blocs'
 import { cleLire, type Carte } from './cartes'
-import { declareAcquis } from './niveaux'
+import { dejaAcquis } from './niveaux'
 import type { Entree, Mot } from './types'
 
 export interface KanjiLecon { kanji: string; sens: string; on: string[]; kun: string[]; mots: string[] }
@@ -27,7 +27,7 @@ export function etatsLecons(journal: Entree[]): Map<string, EtatLecon> {
   return res
 }
 
-/** La première leçon pas encore faite après la dernière faite, sinon la première qui reste. Les niveaux déclarés acquis passent en dernier. Null quand tout est fait. */
+/** La première leçon pas encore faite après la dernière faite, sinon la première qui reste. Les niveaux acquis passent en dernier. Null quand tout est fait. */
 export function prochaineLecon<T extends { id: string; niveau: 5 | 4 | 3 }>(lecons: T[], journal: Entree[], acquis?: 5 | 4): T | null {
   const etats = etatsLecons(journal)
   const rangs = new Map(lecons.map((l, i) => [l.id, i]))
@@ -41,7 +41,7 @@ export function prochaineLecon<T extends { id: string; niveau: 5 | 4 | 3 }>(leco
     if (e.date > date || (e.date === date && rang > derniere)) { date = e.date; derniere = rang }
   }
   const reste = (l: T) => !etats.has(l.id)
-  const utile = (l: T) => reste(l) && !declareAcquis(l.niveau, acquis)
+  const utile = (l: T) => reste(l) && !dejaAcquis(l.niveau, acquis)
   return lecons.slice(derniere + 1).find(utile) ?? lecons.find(utile) ?? lecons.find(reste) ?? null
 }
 

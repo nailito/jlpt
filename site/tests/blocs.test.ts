@@ -44,7 +44,7 @@ describe('contenu du bloc', () => {
       for (let k = 1; k < q.length; k++) expect(q[k]).not.toBe(q[k - 1])
     }
   })
-  it('ne trie plus les mots et les règles des niveaux déclarés acquis', () => {
+  it('ne trie plus les mots et les règles des niveaux acquis', () => {
     const c = { mots: [...mots(3, 5), ...mots(3, 4), ...mots(3, 3)], grammaire: [point('g5', 5), point('g4', 4), point('g3', 3)],
       questions: ['g5', 'g4', 'g3'].map((g) => question(`f-${g}`, { type: 'forme', lien: `gram:${g}` })) }
     const cles = (acquis?: 5 | 4) => composerBloc('tri', ctx({ ...c, acquis })).map((e) => e.cle)
@@ -53,7 +53,7 @@ describe('contenu du bloc', () => {
     expect(cles(5)).toHaveLength(8)
     expect(cles(4).sort()).toEqual(['gram:g3', ...mots(3, 3).map((m) => cleLire(m.id))].sort())
   })
-  it('garde les cartes déjà créées d’un niveau déclaré ensuite acquis', () => {
+  it('garde les cartes déjà créées d’un niveau ensuite acquis', () => {
     expect(composerBloc('nouveaux', ctx({ liste: neufs(4), acquis: 5 }))).toHaveLength(12)
   })
   it('commence par les mots N5', () => {

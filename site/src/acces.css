@@ -45,7 +45,5 @@ main.acces.acces { width: min(100%, 440px) }
 .options input:focus-visible { outline: none }
 
 [data-role="niveaux"] small { display: block; font-weight: 400; color: var(--secondaire) }
-[data-role="niveau-fragile"] { margin-top: 1rem; padding: .875rem; background: var(--clair); border-radius: 9px }
-[data-role="niveau-fragile"] p { margin: 0 }
 main.acces.acces form p { margin: .375rem 0 0 }
 main.acces.acces form > p { margin: 0 }

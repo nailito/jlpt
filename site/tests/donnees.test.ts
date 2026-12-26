@@ -159,15 +159,15 @@ describe('synchronisation', () => {
     await synchroniser(b, s.pour('moi')); await synchroniser(a, s.pour('moi'))
     expect(a.etat.reglages.objectif).toBe(1)
   })
-  it('partage le niveau acquis entre appareils, et son retrait aussi', async () => {
+  it('partage un réglage facultatif entre appareils, et son retrait aussi', async () => {
     const a = await ouvrir(), b = await ouvrir()
-    await a.changerReglages({ niveauVise: 'N3', acquis: 'N4' })
+    await a.changerReglages({ niveauVise: 'N3', retracer: true })
     await synchroniser(a, s.pour('moi')); await synchroniser(b, s.pour('moi'))
-    expect(b.etat.reglages.acquis).toBe('N4')
+    expect(b.etat.reglages.retracer).toBe(true)
     await new Promise((r) => setTimeout(r, 5))
-    await b.changerReglages({ acquis: undefined })
+    await b.changerReglages({ retracer: undefined })
     await synchroniser(b, s.pour('moi')); await synchroniser(a, s.pour('moi'))
-    expect(a.etat.reglages).not.toHaveProperty('acquis')
+    expect(a.etat.reglages).not.toHaveProperty('retracer')
   })
   it('retrouve un réglage que l’ancienne version avait ignoré', async () => {
     const a = await ouvrir(), b = await ouvrir()

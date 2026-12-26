@@ -30,7 +30,7 @@ describe('avancement', () => {
     expect(prochaineLecon(lecons, journal)?.id).toBe('n4-1')
     expect(etatsLecons([...journal, marque('n5-2', 'a_apprendre', T0 + 5)]).has('n5-2')).toBe(false)
   })
-  it('propose d’abord un niveau qui n’est pas déclaré acquis dans les réglages', () => {
+  it('propose d’abord un niveau qui n’est pas acquis', () => {
     expect(prochaineLecon(lecons, [], 5)?.id).toBe('n4-1')
     expect(prochaineLecon(lecons, [], 4)?.id).toBe('n3-1')
     expect(prochaineLecon(lecons, lecons.filter((l) => l.niveau < 5).map((l) => marque(l.id, 'termine', T0)), 5)?.id).toBe('n5-1')

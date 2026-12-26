@@ -81,8 +81,6 @@ export interface Entree {
 
 export interface Reglages {
   niveauVise: 'N4' | 'N3'
-  /** Niveau déclaré acquis : ses mots et ses règles ne passent plus par le tri. */
-  acquis?: 'N5' | 'N4'
   objectif: number
   /** Plus demandée ni utilisée. Gardée car une ancienne version du site refuse des réglages sans elle. */
   dateExamen: string

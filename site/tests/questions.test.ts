@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest'
 import { apresReponse, cartesDues, choisirBloc, composerBloc, type Contexte } from '../src/logique/blocs'
 import { cleGrammaire, cleLire, creerCalcul, type Carte, type Etat, type Rejouer } from '../src/logique/cartes'
-import { choisirQuestions, choisirTextes, cleQuestion, composerSerie, effets, erreurs, graineTest, niveauARevoir, niveauSolide, questionsTest, resultatTest } from '../src/logique/questions'
+import { choisirQuestions, choisirTextes, cleQuestion, composerSerie, effets, erreurs, graineTest, estimerNiveau, niveauAcquis, niveauSolide, questionsTest, resultatTest } from '../src/logique/questions'
 import type { Entree, Question, TypeQuestion } from '../src/logique/types'
 import { entree, JOUR, mots, point, question, T0 } from './outils'
 
@@ -70,7 +70,7 @@ describe('test de niveau', () => {
   it('reprend où il en était', () => {
     const journal = test.slice(0, 5).map((q, i) => rep(q.id, true, T0 + i, { typeBloc: 'test' }))
     expect(ids(questionsTest(ctx({ questions: test, journal })))).toEqual(ids(test.slice(5).filter((q) => q.niveau !== 3)))
-    expect(composerBloc('test', ctx({ questions: test, journal }))).toHaveLength(12)
+    expect(composerBloc('test', ctx({ questions: test, journal }))).toHaveLength(19)
   })
   it('sans le son, l’écoute attend et le reste se fait', () => {
     const reste = questionsTest(ctx({ questions: test, audio: false }))
@@ -98,27 +98,74 @@ describe('test de niveau', () => {
 
   const repondre = (qs: Question[], faux: string[] = []) => qs.map((q, i) => rep(q.id, !faux.includes(q.id), T0 + i, { typeBloc: 'test' }))
   const niveaux = (l: { niveau: number }[]) => [...new Set(l.map((x) => x.niveau))]
-  it('porte sur le N4 et le N3 quand on vise le N3', () => {
-    expect(niveaux(questionsTest(ctx({ questions: test, niveauVise: 3 })))).toEqual([4, 3])
-    const l = resultatTest(test, repondre(test.filter((q) => q.niveau < 5), ['t4-forme-0', 't4-forme-1']), 3)
-    expect(niveaux(l)).toEqual([4, 3])
-    expect(niveauSolide(l, 'grammaire')).toBe('aucun')
+  const rates = (niveau: number, ...types: TypeQuestion[]) => test.filter((q) => q.niveau === niveau && types.includes(q.type)).map((q) => q.id)
+  const VOCABULAIRE = ['lecture_kanji', 'orthographe', 'contexte', 'paraphrase'] as const
+  /** Répond question après question, comme sur le site : la suite dépend des réponses. */
+  const passer = (niveauVise: 4 | 3, faux: string[] = []) => {
+    const journal: Entree[] = []
+    for (let i = 0; i < 60; i++) {
+      const q = questionsTest(ctx({ questions: test, niveauVise, journal: [...journal] }))[0]
+      if (!q) break
+      journal.push(rep(q.id, !faux.includes(q.id), T0 + i, { typeBloc: 'test' }))
+    }
+    return { journal, niveaux: journal.map((e) => test.find((q) => cleQuestion(q.id) === e.element)!.niveau) }
+  }
+  it('en visant le N4, pose le N5 puis le N4', () => {
+    expect(passer(4).niveaux).toEqual([...Array(12).fill(5), ...Array(12).fill(4)])
+    expect(passer(4, test.map((q) => q.id)).niveaux).toEqual(passer(4).niveaux)
   })
-  it('garde les réponses quand l’objectif change en cours de test', () => {
-    const n5 = test.filter((q) => q.niveau === 5), n4 = test.filter((q) => q.niveau === 4)
-    expect(niveaux(resultatTest(test, repondre(n5.slice(0, 5)), 3))).toEqual([4, 3])
-    expect(niveaux(resultatTest(test, repondre(n5), 3))).toEqual([5, 4, 3])
-    expect(questionsTest(ctx({ questions: test, niveauVise: 3, journal: repondre(n4) }))).toHaveLength(12)
+  it('en visant le N3, commence par le N4, puis monte au N3 ou descend au N5 selon la partie', () => {
+    expect(passer(3).niveaux).toEqual([...Array(12).fill(4), ...Array(12).fill(3)])
+    expect(passer(3, test.map((q) => q.id)).niveaux).toEqual([...Array(12).fill(4), ...Array(12).fill(5)])
+    const { journal } = passer(3, rates(4, 'forme'))
+    expect(journal).toHaveLength(24)
+    const l = resultatTest(test, journal, 3)
+    expect(l.filter((x) => x.competence === 'grammaire').map((x) => x.niveau)).toEqual([5, 4])
+    expect(l.filter((x) => x.competence === 'vocabulaire').map((x) => x.niveau)).toEqual([4, 3])
+    expect(niveauSolide(l, 'grammaire')).toBe(5)
   })
-  it('propose de revoir un niveau déclaré acquis trop vite', () => {
-    const revoir = (faux: string[], acquis: 5 | 4 | undefined, vise: 4 | 3 = 4, qs = test) => niveauARevoir(resultatTest(test, repondre(qs, faux), vise), acquis)
-    expect(revoir(['t5-contexte-0', 't5-paraphrase-0'], 5)).toBe(5)
-    expect(revoir(['t4-forme-0', 't4-forme-1'], 4, 3)).toBe(4)
-    expect(revoir(['t5-contexte-0'], 5)).toBeNull()
-    expect(revoir(['t5-ecoute-0', 't5-ecoute-1', 't5-lecture-0', 't5-lecture-1'], 5)).toBeNull()
-    expect(revoir(['t5-contexte-0', 't5-paraphrase-0'], undefined)).toBeNull()
-    expect(revoir(['t5-contexte-0', 't5-paraphrase-0'], 5, 4, test.slice(0, 2))).toBeNull()
-    expect(revoir([], 5, 3, test.filter((q) => q.niveau < 5))).toBeNull()
+  it('garde les réponses quand l’objectif change', () => {
+    const { journal } = passer(4)
+    expect(questionsTest(ctx({ questions: test, niveauVise: 3, journal })).map((q) => q.niveau)).toEqual(Array(12).fill(3))
+    expect(niveaux(resultatTest(test, journal, 3))).toEqual([5, 4, 3])
+    // Un N3 déjà commencé se finit, même si le N4 est raté.
+    const n4 = test.filter((q) => q.niveau === 4), n3 = test.filter((q) => q.niveau === 3)
+    expect(niveaux(questionsTest(ctx({ questions: test, niveauVise: 3, journal: repondre([...n4, n3[0]], rates(4, ...VOCABULAIRE)) })).filter((q) => (VOCABULAIRE as readonly string[]).includes(q.type)))).toEqual([3])
+  })
+  it('estime le niveau sur le vocabulaire et la grammaire, le plus faible décide', () => {
+    const estime = (vise: 4 | 3, faux: string[] = []) => estimerNiveau(resultatTest(test, passer(vise, faux).journal, vise))
+    expect(estime(4)).toBe(4)
+    expect(estime(4, rates(4, 'forme'))).toBe(5)
+    expect(estime(4, rates(5, 'forme'))).toBe('aucun')
+    expect(estime(4, rates(5, 'lecture', 'ecoute'))).toBe(4)
+    expect(estime(3)).toBe(3)
+    expect(estime(3, rates(3, ...VOCABULAIRE))).toBe(4)
+    expect(estime(3, rates(4, 'forme'))).toBe(5)
+    expect(estime(3, [...rates(4, 'forme'), ...rates(5, 'forme')])).toBe('aucun')
+    expect(estimerNiveau(resultatTest(test, passer(4).journal.slice(0, 18), 4))).toBeNull()
+  })
+  describe('niveau acquis', () => {
+    const n5 = mots(12, 5)
+    const controles = n5.map((m, i) => question(`c${i}`, { lien: cleLire(m.id) }))
+    const acquis = (niveauVise: 4 | 3, journal: Entree[]) => niveauAcquis({ questions: [...test, ...controles], mots: n5, grammaire: [], journal, niveauVise })
+    const controle = (nb: number, juste: boolean, de = 0) => Array.from({ length: nb }, (_, i) => rep(`c${de + i}`, juste, T0 + JOUR + (de + i) * 1000, { typeBloc: 'questions' }))
+    it('vient du test fini, sans jamais atteindre le niveau visé', () => {
+      expect(acquis(4, [])).toBeUndefined()
+      expect(acquis(4, passer(4).journal)).toBe(5)
+      expect(acquis(3, passer(3).journal)).toBe(4)
+      expect(acquis(3, passer(3, rates(4, 'forme')).journal)).toBe(5)
+      expect(acquis(4, passer(4, rates(5, 'forme')).journal)).toBeUndefined()
+    })
+    it('se perd quand les questions de contrôle sont ratées', () => {
+      const { journal } = passer(4)
+      expect(acquis(4, [...journal, ...controle(5, false)])).toBe(5)
+      expect(acquis(4, [...journal, ...controle(6, false)])).toBeUndefined()
+      expect(acquis(4, [...journal, ...controle(2, false), ...controle(6, true, 2)])).toBe(5)
+    })
+    it('ne regarde pas les mots déjà travaillés', () => {
+      const travail = n5.map((m) => entree(cleLire(m.id), 'su', T0))
+      expect(acquis(4, [...passer(4).journal, ...travail, ...controle(8, false)])).toBe(5)
+    })
   })
 })
 
@@ -161,7 +208,7 @@ describe('bloc de questions', () => {
   })
 })
 
-describe('contrôle des niveaux déclarés acquis', () => {
+describe('contrôle des niveaux acquis', () => {
   const n4 = mots(12, 4), n5 = mots(6, 5)
   const questions = [...n4.map((m, i) => question(`q4-${i}`, { lien: cleLire(m.id) })), ...n5.map((m, i) => question(`q5-${i}`, { lien: cleLire(m.id) }))]
   const travaillees = (n: number) => n4.slice(0, n).map((m) => carte(cleLire(m.id), 'en_revision', T0 + 5 * JOUR))

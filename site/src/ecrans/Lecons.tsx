@@ -1,8 +1,7 @@
 import type { ReactNode } from 'react'
 import { etatsLecons, prochaineLecon, type Lecon } from '../logique/lecons'
 import type { LeconGrammaire } from '../logique/lecons-grammaire'
-import { niveauAcquis } from '../logique/niveaux'
-import { pluriel, useApplication, useProgression } from './contexte'
+import { pluriel, useAcquis, useApplication, useProgression } from './contexte'
 import { ADRESSES, lireReprise, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
 
 /** #/lecons : kanji et vocabulaire. #/lecons/grammaire : grammaire. */
@@ -45,13 +44,14 @@ interface Commune { id: string; niveau: 5 | 4 | 3; titre: string }
 interface Proprietes<T> { sorte: Sorte; lecons?: T[]; erreur: boolean; reessayer: () => void; grand: (l: T) => ReactNode; ligne: (l: T) => ReactNode }
 
 function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, ligne }: Proprietes<T>) {
-  const { journal, reglages } = useProgression()
+  const { journal } = useProgression()
+  const acquis = useAcquis()
   if (erreur) return <><p role="alert">Les leçons n’ont pas pu se charger.</p><button type="button" className="secondaire" onClick={reessayer}>Réessayer</button></>
   if (!lecons) return <p role="status">Chargement…</p>
   const etats = etatsLecons(journal)
   const reprise = lireReprise(sorte)
   const commencee = reprise && !etats.has(reprise.id) ? lecons.find((l) => l.id === reprise.id) : undefined
-  const prochaine = commencee ?? prochaineLecon(lecons, journal, niveauAcquis(reglages))
+  const prochaine = commencee ?? prochaineLecon(lecons, journal, acquis)
   const niveaux = ([5, 4, 3] as const).filter((n) => lecons.some((l) => l.niveau === n))
   return (
     <>

@@ -1,11 +1,9 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
-import { questionsTest } from '../logique/questions'
+import { ADRESSE_TEST, questionsTest } from '../logique/questions'
 import type { Reglages } from '../logique/types'
 import { useApplication, useContexteBloc } from './contexte'
 
 type Vise = Reglages['niveauVise']
-type Depart = 'fragile' | 'N5' | 'N4'
-const DEPARTS: Record<Depart, string> = { fragile: 'Mes bases N5 sont encore fragiles', N5: 'J’ai le niveau N5', N4: 'J’ai le niveau N4' }
 
 function Options<T extends string>({ titre, nom, options, choix, choisir }: { titre: string; nom: string; options: [T, string][]; choix: T | null; choisir: (v: T) => void }) {
   return (
@@ -18,13 +16,12 @@ function Options<T extends string>({ titre, nom, options, choix, choisir }: { ti
   )
 }
 
-/** Trois écrans après la création du compte : l'examen, le point de départ, puis le test qui le vérifie. */
+/** Deux écrans après la création du compte : l'examen visé, puis le test qui estime le niveau. */
 export function Onboarding({ terminer }: { terminer: (adresse: string) => void }) {
   const { progression, synchroniserMaintenant } = useApplication()
   const contexte = useContexteBloc()
-  const [etape, setEtape] = useState<1 | 2 | 3>(1)
+  const [etape, setEtape] = useState<1 | 2>(1)
   const [vise, setVise] = useState<Vise | null>(null)
-  const [depart, setDepart] = useState<Depart | null>(null)
   const [erreur, setErreur] = useState('')
   const titre = useRef<HTMLHeadingElement>(null)
   const premier = useRef(true)
@@ -34,24 +31,20 @@ export function Onboarding({ terminer }: { terminer: (adresse: string) => void }
     else { titre.current?.focus(); window.scrollTo(0, 0) }
   }, [etape])
 
-  const viser = (v: Vise) => {
-    setVise(v)
-    if (v === 'N4' && depart === 'N4') setDepart(null)
-  }
   const enregistrer = async (e: FormEvent) => {
     e.preventDefault()
-    if (!vise || !depart) return
+    if (!vise) return
     try {
-      await progression.changerReglages({ niveauVise: vise, acquis: depart === 'fragile' ? undefined : depart })
+      await progression.changerReglages({ niveauVise: vise })
       setErreur('')
-      setEtape(3)
+      setEtape(2)
       void synchroniserMaintenant()
-    } catch { setErreur('Tes choix n’ont pas été enregistrés. Réessaie.') }
+    } catch { setErreur('Ton choix n’a pas été enregistré. Réessaie.') }
   }
 
   const entete = (texte: string): ReactNode => (
     <>
-      <p className="etape"><span className="masque">Étape </span>{etape}<span aria-hidden="true">/</span><span className="masque"> sur </span>3</p>
+      <p className="etape"><span className="masque">Étape </span>{etape}<span aria-hidden="true">/</span><span className="masque"> sur </span>2</p>
       <h1 ref={titre} tabIndex={-1}>{texte}</h1>
     </>
   )
@@ -60,35 +53,21 @@ export function Onboarding({ terminer }: { terminer: (adresse: string) => void }
     return (
       <>
         {entete('Quel examen ?')}
-        <form onSubmit={(e) => { e.preventDefault(); if (vise) setEtape(2) }}>
-          <Options titre="Niveau visé" nom="vise" options={[['N4', 'N4'], ['N3', 'N3']]} choix={vise} choisir={viser} />
+        <form onSubmit={(e) => void enregistrer(e)}>
+          <Options titre="Niveau visé" nom="vise" options={[['N4', 'N4'], ['N3', 'N3']]} choix={vise} choisir={setVise} />
+          {erreur && <p role="alert">{erreur}</p>}
           <button type="submit" data-role="action-principale" disabled={!vise}>Continuer</button>
         </form>
-      </>
-    )
-  }
-  if (etape === 2) {
-    const possibles = (vise === 'N3' ? ['fragile', 'N5', 'N4'] : ['fragile', 'N5']) as Depart[]
-    return (
-      <>
-        {entete('Où en es-tu ?')}
-        <p>Le site ne t’interrogera pas mot par mot sur un niveau que tu as déjà.</p>
-        <form onSubmit={(e) => void enregistrer(e)}>
-          <Options titre="Mon point de départ" nom="depart" options={possibles.map((d): [Depart, string] => [d, DEPARTS[d]])} choix={depart} choisir={setDepart} />
-          {erreur && <p role="alert">{erreur}</p>}
-          <button type="submit" data-role="action-principale" disabled={!depart}>Continuer</button>
-        </form>
-        <button type="button" onClick={() => setEtape(1)}>Retour</button>
       </>
     )
   }
   return (
     <>
       {entete('Situer ton niveau')}
-      <p>{questionsTest(contexte).length} questions, en trois petits blocs. Elles servent à vérifier ton point de départ. Tu peux t’arrêter quand tu veux.</p>
-      <button type="button" data-role="action-principale" onClick={() => terminer('#/bloc/partie/vocabulaire')}>Commencer</button>
+      <p>{questionsTest(contexte).length} questions pour estimer ton niveau et choisir par où commencer. Tu peux t’arrêter et reprendre plus tard.</p>
+      <button type="button" data-role="action-principale" onClick={() => terminer(ADRESSE_TEST)}>Commencer</button>
       <button type="button" onClick={() => terminer('#/aujourdhui')}>Plus tard</button>
-      <button type="button" onClick={() => setEtape(2)}>Retour</button>
+      <button type="button" onClick={() => setEtape(1)}>Retour</button>
     </>
   )
 }

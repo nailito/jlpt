@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { apresReponse, choisirBloc, composerBloc, dureeMax, type Element } from '../logique/blocs'
 import { estEcoute, estGrammaire, motDe } from '../logique/cartes'
-import { conseiller, contexteEpreuve, epreuveDuHash, NOMS_EPREUVES } from '../logique/epreuves'
-import { CAUSES, composerSerie, effets, estQuestion, idQuestion } from '../logique/questions'
+import { adresseEpreuve, conseiller, contexteEpreuve, epreuveDuHash, NOMS_EPREUVES } from '../logique/epreuves'
+import { ADRESSE_TEST, CAUSES, composerSerie, effets, estQuestion, idQuestion, questionsTest } from '../logique/questions'
 import type { Mot, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
 import { NOMS_BLOCS } from './Aujourdhui'
@@ -12,7 +12,7 @@ import { Signaler, TestGrammaire, TestMot } from './CarteTri'
 import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
-import { ResultatTest } from './ResultatTest'
+import { Depart, ResultatTest } from './ResultatTest'
 import { Confettis, Nombre } from './Transitions'
 
 
@@ -39,10 +39,12 @@ function UnBloc({ encore }: { encore: () => void }) {
 
   // #/bloc/kanji : série du carnet d'erreurs sur une seule cause.
   const [cause] = useState(() => CAUSES.find((c) => location.hash === `#/bloc/${c}`))
+  // #/bloc/test : tout le test de niveau à la suite.
+  const [toutLeTest] = useState(() => location.hash === ADRESSE_TEST)
   // #/bloc/partie/ecoute : une épreuve. Sans précision, celle qui est conseillée.
-  const [epreuve] = useState(() => (cause ? null : epreuveDuHash(location.hash) ?? conseiller(complet)?.epreuve ?? 'vocabulaire'))
+  const [epreuve] = useState(() => (cause || toutLeTest ? null : epreuveDuHash(location.hash) ?? conseiller(complet)?.epreuve ?? 'vocabulaire'))
   const contexte = useMemo(() => (epreuve ? contexteEpreuve(epreuve, complet) : complet), [epreuve, complet])
-  const suivant = cause ? 'questions' : choisirBloc(contexte)
+  const suivant = cause ? 'questions' : toutLeTest ? 'test' : choisirBloc(contexte)
   const commencer = () => {
     if (!suivant) return
     const file = cause ? composerSerie(cause, contexte) : composerBloc(suivant, contexte)
@@ -56,8 +58,8 @@ function UnBloc({ encore }: { encore: () => void }) {
   if (!plan) {
     return (
       <>
-        <h1>{epreuve ? NOMS_EPREUVES[epreuve] : 'Bloc'}</h1>
-        <p>{cause ? 'Rien à refaire sur cette cause pour l’instant.' : 'Rien à faire dans cette partie pour l’instant.'}</p>
+        <h1>{epreuve ? NOMS_EPREUVES[epreuve] : toutLeTest ? NOMS_BLOCS.test : 'Bloc'}</h1>
+        <p>{cause ? 'Rien à refaire sur cette cause pour l’instant.' : toutLeTest ? 'Le test est déjà fini. Son résultat est dans Progrès.' : 'Rien à faire dans cette partie pour l’instant.'}</p>
         <a href={cause ? '#/erreurs' : '#/aujourdhui'}>Retour</a>
       </>
     )
@@ -82,7 +84,8 @@ function UnBloc({ encore }: { encore: () => void }) {
     if (occupe.current) return
     occupe.current = true
     try {
-      await avancer(plan.file)
+      // Les questions suivantes du test dépendent des réponses déjà données.
+      await avancer(plan.type === 'test' ? [...plan.file.slice(0, position + 1), ...composerBloc('test', contexte)] : plan.file)
       setErreur('')
     } catch {
       setErreur('La fin du bloc n’a pas été enregistrée. Réessaie.')
@@ -115,6 +118,18 @@ function UnBloc({ encore }: { encore: () => void }) {
     location.hash = cause ? '#/erreurs' : '#/aujourdhui'
   }
 
+  if (fini && plan.type === 'test' && !questionsTest(complet).length) {
+    const premiere = conseiller(complet)?.epreuve
+    return (
+      <>
+        <Depart />
+        <ResultatTest />
+        {premiere && <button type="button" data-role="action-principale" className="encore" onClick={() => { location.hash = adresseEpreuve(premiere); encore() }}><Confettis />Commencer</button>}{' '}
+        <a href="#/aujourdhui">Accueil</a>
+        <EtatCompte />
+      </>
+    )
+  }
   if (fini) {
     return (
       <>
