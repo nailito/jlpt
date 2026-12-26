@@ -85,7 +85,7 @@ function Compte() {
       {message && <p role="status">{message}</p>}
       {synchro.etat === 'autre_compte' && <p role="alert">Cet appareil contient la progression d’un autre compte. Rien n’a été envoyé. Exporte-la si besoin, puis efface cet appareil.</p>}
       {synchro.etat === 'erreur' && <p>Détail : {synchro.message}</p>}
-      <EtatCompte />
+      <EtatCompte detail />
     </section>
   )
 }

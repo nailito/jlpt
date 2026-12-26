@@ -1,20 +1,15 @@
 import { useMemo, useRef } from 'react'
 import { cartesDues, choisirBloc, prochaineDate, type Contexte } from '../logique/blocs'
-import { adresseEpreuve, conseiller, contexteEpreuve, EPREUVES, NOMS_EPREUVES, type Raison } from '../logique/epreuves'
+import { adresseEpreuve, conseiller, contexteEpreuve, EPREUVES, NOMS_EPREUVES, type Epreuve as TypeEpreuve } from '../logique/epreuves'
 import { blocsParJour, decaler, feuilleDuMois, jourDe, joursActifs } from '../logique/jours'
 import type { TypeBloc } from '../logique/types'
-import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
+import { pluriel, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 
 export const NOMS_BLOCS: Record<TypeBloc, string> = {
   revisions: 'Révisions', nouveaux: 'Nouveaux mots', tri: 'Trier les cartes',
   test: 'Test de niveau', questions: 'Questions', grammaire: 'Leçon de grammaire',
   lecture: 'Textes à lire', ecoute: 'Exercices d’écoute',
-}
-const RAISONS: Record<Raison, string> = {
-  retard: 'beaucoup de révisions t’y attendent',
-  moins_avancee: 'c’est ta partie la moins avancée',
-  peu_travaillee: 'c’est la moins travaillée cette semaine',
 }
 const CASES = 5
 const dateDuJour = (jour: string) => new Date(`${jour}T12:00:00`)
@@ -27,6 +22,18 @@ function Fleche() {
   )
 }
 
+function IconeEpreuve({ epreuve }: { epreuve: TypeEpreuve }) {
+  return (
+    <span className="icone-epreuve" aria-hidden="true">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+        {epreuve === 'vocabulaire' && <path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14" />}
+        {epreuve === 'grammaire' && <><rect x="4" y="2.5" width="16" height="19" rx="3" /><path d="M8 8h8m-8 4h8m-8 4h4" /></>}
+        {epreuve === 'ecoute' && <path d="M3 16v-4a9 9 0 0 1 18 0v4M3 14a2 2 0 0 1 2-2h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm18 0a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2Z" />}
+      </svg>
+    </span>
+  )
+}
+
 /** Une épreuve de l'examen et ce qui y attend. */
 function Epreuve({ contexte, conseillee }: { contexte: Contexte; conseillee: boolean }) {
   const epreuve = contexte.epreuve!
@@ -35,9 +42,9 @@ function Epreuve({ contexte, conseillee }: { contexte: Contexte; conseillee: boo
     const prochaine = prochaineDate(contexte)
     return (
       <p data-role="epreuve" data-epreuve={epreuve}>
+        <IconeEpreuve epreuve={epreuve} />
         <strong>{NOMS_EPREUVES[epreuve]}</strong>
-        <span>{epreuve === 'ecoute' && !contexte.audio ? 'Le son est coupé'
-          : prochaine === null ? 'Rien pour l’instant'
+        <span>{prochaine === null ? 'Rien pour l’instant'
           : `Suite ${new Date(prochaine).toLocaleString('fr-FR', { weekday: 'long', hour: '2-digit', minute: '2-digit' })}`}</span>
       </p>
     )
@@ -45,7 +52,8 @@ function Epreuve({ contexte, conseillee }: { contexte: Contexte; conseillee: boo
   const dues = cartesDues(contexte).length
   return (
     <a data-role={conseillee ? 'action-principale' : 'epreuve'} data-epreuve={epreuve} href={adresseEpreuve(epreuve)}>
-      <strong>{NOMS_EPREUVES[epreuve]}</strong>
+      <IconeEpreuve epreuve={epreuve} />
+      <strong>{NOMS_EPREUVES[epreuve]}{conseillee && <span className="masque"> (épreuve conseillée)</span>}</strong>
       <span>{suivant === 'revisions' ? '' : NOMS_BLOCS[suivant]}{suivant !== 'revisions' && dues > 0 && ', '}{dues > 0 && `${dues} à réviser`}</span>
       <Fleche />
     </a>
@@ -53,7 +61,6 @@ function Epreuve({ contexte, conseillee }: { contexte: Contexte; conseillee: boo
 }
 
 export function Aujourdhui() {
-  const { sansSon, changerSansSon, voix, synchro } = useApplication()
   const { journal, reglages } = useProgression()
   const contexte = useContexteBloc()
   const { maintenant } = contexte
@@ -75,13 +82,6 @@ export function Aujourdhui() {
         <section data-role="suivant">
           <h2 className="masque">Les trois parties du JLPT</h2>
           {epreuves.map((c) => <Epreuve key={c.epreuve} contexte={c} conseillee={c.epreuve === conseil?.epreuve} />)}
-          {conseil && <p className="info">Commence par {NOMS_EPREUVES[conseil.epreuve]}{conseil.raison && ` : ${RAISONS[conseil.raison]}`}.</p>}
-        </section>
-
-        <section data-role="options" aria-label="Son et compte">
-          <label className="son"><input type="checkbox" role="switch" checked={sansSon} onChange={(e) => changerSansSon(e.target.checked)} /> Sans le son</label>
-          {!voix && !sansSon && <p className="info">Voix japonaise indisponible. Les cartes à l’oreille attendent.</p>}
-          {synchro.etat !== 'non_configure' && <EtatCompte />}
         </section>
 
         <section data-role="objectif">
@@ -115,6 +115,7 @@ export function Aujourdhui() {
             })}
           </ol>
         </section>
+        <EtatCompte />
       </div>
 
       <dialog ref={feuille} data-role="feuille" aria-labelledby="titre-mois">

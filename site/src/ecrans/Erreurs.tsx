@@ -7,7 +7,7 @@ export const NOMS_CAUSES: Record<Cause, string> = { mot: 'Mots', kanji: 'Kanji',
 
 /** Carnet d'erreurs, rangé par cause. */
 export function Erreurs() {
-  const { questions, grammaire, sansSon } = useApplication()
+  const { questions, grammaire } = useApplication()
   const { journal } = useProgression()
   const liste = erreurs(questions, journal, useMaintenant())
   const { douteuses } = historique(journal)
@@ -22,13 +22,11 @@ export function Erreurs() {
       {CAUSES.map((cause) => {
         const l = liste.filter((e) => e.cause === cause)
         if (!l.length) return null
-        const muet = cause === 'ecoute' && sansSon
         const restantes = l.filter((e) => !e.refaiteAujourdhui).length
         return (
           <section key={cause} data-role="erreurs" data-cause={cause}>
             <h2>{NOMS_CAUSES[cause]} ({l.length})</h2>
-            {muet ? <p>Désactive « Sans le son » pour refaire ces questions.</p>
-              : restantes > 0 ? <a data-role="relancer" href={`#/bloc/${cause}`}>Refaire {pluriel(Math.min(restantes, SERIE[cause]), 'question', 'questions')}</a>
+            {restantes > 0 ? <a data-role="relancer" href={`#/bloc/${cause}`}>Refaire {pluriel(Math.min(restantes, SERIE[cause]), 'question', 'questions')}</a>
               : <p>Déjà refaites aujourd’hui. La suite un autre jour.</p>}
             <ul>
               {l.map(({ question: q, reussites }) => (

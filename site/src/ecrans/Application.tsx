@@ -46,9 +46,6 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
   const [page, setPage] = useState(pageActuelle)
   const [nuit, setNuit] = useState(() => document.documentElement.dataset.theme === 'nuit')
   const [synchro, setSynchro] = useState<EtatSynchro>({ etat: distant ? 'en_cours' : 'non_configure' })
-  const [sansSon, setSansSon] = useState(() => {
-    try { return localStorage.getItem('sansSon') === 'oui' } catch { return false }
-  })
   const voix = useChargerVoix()
   const file = useRef<Promise<void>>(Promise.resolve())
 
@@ -90,18 +87,13 @@ export function Application({ progression, mots, kanji, grammaire, questions }: 
     }
   }, [progression, synchroniserMaintenant])
 
-  const changerSansSon = useCallback((v: boolean) => {
-    memoriser('sansSon', v ? 'oui' : 'non')
-    setSansSon(v)
-  }, [])
-
   const valeur = useMemo(
     () => ({
       progression, mots, motsParId: new Map(mots.map((m) => [m.id, m])), kanji,
       grammaire, grammaireParId: new Map(grammaire.map((g) => [g.id, g])), questions, questionsParId: new Map(questions.map((q) => [q.id, q])),
-      synchro, synchroniserMaintenant, voix, sansSon, changerSansSon,
+      synchro, synchroniserMaintenant, voix,
     }),
-    [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, voix, sansSon, changerSansSon],
+    [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, voix],
   )
   const lien = (p: Page, texte: string) => <a href={`#/${p}`} aria-current={page === p ? 'page' : undefined}>{texte}</a>
 

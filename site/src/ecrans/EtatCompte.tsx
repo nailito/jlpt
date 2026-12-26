@@ -1,8 +1,9 @@
 import { pluriel, useApplication, useProgression } from './contexte'
 
-export function EtatCompte() {
+export function EtatCompte({ detail = false }: { detail?: boolean }) {
   const { synchro } = useApplication()
   const { aEnvoyer } = useProgression()
+  if (!detail && (synchro.etat === 'non_configure' || synchro.etat === 'en_cours' || (synchro.etat === 'ok' && !aEnvoyer))) return null
   const attente = aEnvoyer > 0 ? `${pluriel(aEnvoyer, 'réponse', 'réponses')} à envoyer` : ''
   const texte = {
     non_configure: 'Progression gardée sur cet appareil.',

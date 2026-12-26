@@ -19,8 +19,6 @@ export interface Application {
   synchroniserMaintenant: () => Promise<void>
   /** Voix japonaise de l'appareil, ou null. */
   voix: SpeechSynthesisVoice | null
-  sansSon: boolean
-  changerSansSon: (v: boolean) => void
 }
 
 export const ContexteApplication = createContext<Application | null>(null)
@@ -76,13 +74,13 @@ export function parler(texte: string, voix: SpeechSynthesisVoice) {
 export const niveauDe = (r: Reglages) => (r.niveauVise === 'N3' ? 3 : 4)
 
 export function useContexteBloc(): Contexte {
-  const { mots, grammaire, questions, sansSon, voix } = useApplication()
+  const { mots, grammaire, questions, voix } = useApplication()
   const { cartes, journal, reglages } = useProgression()
   const maintenant = useMaintenant()
   const niveauVise = niveauDe(reglages)
   return useMemo(
-    () => ({ maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null && !sansSon, audio: !sansSon, niveauVise }),
-    [maintenant, mots, grammaire, questions, cartes, journal, voix, sansSon, niveauVise],
+    () => ({ maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null, audio: true, niveauVise }),
+    [maintenant, mots, grammaire, questions, cartes, journal, voix, niveauVise],
   )
 }
 
