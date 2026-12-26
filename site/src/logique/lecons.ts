@@ -71,7 +71,7 @@ export interface QuestionLecon {
 }
 
 const QUESTIONS_MAX = 8
-const finKana = (e: string) => e.match(/[ぁ-ゖ]*$/)![0]
+export const finKana = (e: string) => e.match(/[ぁ-ゖ]*$/)![0]
 export const sensCourt = (m: Mot) => m.sens.slice(0, 2).join(', ')
 
 /** Mots trop courants pour rapprocher deux sens. */

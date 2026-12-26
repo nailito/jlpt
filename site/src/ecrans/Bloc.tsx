@@ -8,6 +8,7 @@ import { AideExercice } from './AideExercice'
 import { NOMS_BLOCS } from './Aujourdhui'
 import { CarteGrammaire } from './CarteGrammaire'
 import { CarteQuestion } from './CarteQuestion'
+import { TriGrammaire, TriMot } from './CarteTri'
 import { parler, pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
@@ -15,7 +16,6 @@ import { ResultatTest } from './ResultatTest'
 import { Confettis, Nombre } from './Transitions'
 
 const NOTES = [['rate', 'Raté'], ['difficile', 'Difficile'], ['su', 'Su']] as const
-const TRI = [['a_apprendre', 'À apprendre'], ['connu', 'Connu']] as const
 
 /** Enchaîne les blocs. La clé remet tout à zéro à chaque nouveau bloc. */
 export function Bloc() {
@@ -85,7 +85,7 @@ function UnBloc({ encore }: { encore: () => void }) {
     try {
       if (resultat) {
         await progression.ajouter({ bloc: plan.id, typeBloc: plan.type, element: e.cle, resultat, duree: duree() })
-        setBilan((b) => ({ reponses: b.reponses + 1, reussies: b.reussies + (resultat === 'rate' || resultat === 'a_apprendre' ? 0 : 1) }))
+        setBilan((b) => ({ reponses: b.reponses + 1, reussies: b.reussies + (resultat === 'rate' ? 0 : 1) }))
       }
       await avancer(apresReponse(plan.file, position, resultat === 'rate'))
       setErreur('')
@@ -116,6 +116,23 @@ function UnBloc({ encore }: { encore: () => void }) {
     }
   }
 
+  /** Tri : range la carte dès la réponse, avant la correction. */
+  const ranger = async (connu: boolean) => {
+    if (occupe.current) return false
+    occupe.current = true
+    try {
+      await progression.ajouter({ bloc: plan.id, typeBloc: plan.type, element: plan.file[position].cle, resultat: connu ? 'connu' : 'a_apprendre', duree: duree() })
+      setBilan((b) => ({ reponses: b.reponses + 1, reussies: b.reussies + (connu ? 1 : 0) }))
+      setErreur('')
+      return true
+    } catch {
+      setErreur('La réponse n’a pas été enregistrée. Réessaie.')
+      return false
+    } finally {
+      occupe.current = false
+    }
+  }
+
   const arreter = () => {
     void synchroniserMaintenant()
     location.hash = cause ? '#/erreurs' : '#/aujourdhui'
@@ -127,7 +144,7 @@ function UnBloc({ encore }: { encore: () => void }) {
         <h1>Bloc terminé</h1>
         <p data-role="bilan">
           {plan.type === 'tri'
-            ? `${pluriel(bilan.reponses, 'élément trié', 'éléments triés')}, dont ${pluriel(bilan.reponses - bilan.reussies, 'à apprendre', 'à apprendre')}.`
+            ? `Déjà connu : ${bilan.reussies}. À apprendre : ${bilan.reponses - bilan.reussies}.`
             : `${pluriel(bilan.reussies, 'réponse réussie', 'réponses réussies')} sur ${bilan.reponses}.`}
         </p>
         {plan.type === 'test' && <ResultatTest />}
@@ -141,6 +158,7 @@ function UnBloc({ encore }: { encore: () => void }) {
   const e = plan.file[position]
   const question = estQuestion(e.cle) ? questionsParId.get(idQuestion(e.cle)) : undefined
   const signaler = () => progression.ajouter({ bloc: plan.id, typeBloc: plan.type, element: e.cle, resultat: 'signale', duree: 0 })
+  const tri = { ranger, continuer: () => void repondre(null), signaler }
   return (
     <>
       <AideExercice element={e} type={plan.type} question={question} />
@@ -153,6 +171,10 @@ function UnBloc({ encore }: { encore: () => void }) {
         {question
           ? <CarteQuestion key={position} question={question} test={plan.type === 'test'} valider={valider}
               continuer={() => void repondre(null)} passer={() => void repondre(null)} signaler={signaler} />
+          : e.genre === 'tri'
+            ? estGrammaire(e.cle)
+              ? <TriGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...tri} />
+              : <TriMot key={position} mot={motsParId.get(motDe(e.cle))!} {...tri} />
           : estGrammaire(e.cle)
             ? <CarteGrammaire key={position} element={e} point={grammaireParId.get(e.cle.slice(5))!} repondre={repondre} signaler={signaler} />
             : <Carte key={position} element={e} mot={motsParId.get(motDe(e.cle))!} voix={voix} repondre={repondre} signaler={signaler} />}
@@ -186,16 +208,11 @@ function Carte({ element, mot, voix, repondre, signaler }: ProprietesCarte) {
         {!revele && !ecoute && <p data-role="mot" lang="ja">{mot.affixe && '～'}{mot.ecriture}</p>}
         {!revele && !ecoute && difficile && mot.phrase && <p data-role="indice" lang="ja">{mot.phrase.jp}</p>}
       </div>
-      {(revele || element.genre === 'tri') && <FicheMot key={String(revele)} mot={mot} masquee={!revele} />}
+      {revele && <FicheMot mot={mot} />}
       <div data-role="reponses">
         {element.genre === 'voir' && <button type="button" data-role="action-principale" onClick={() => repondre(null)}>Suivant</button>}
-        {(!revele || element.genre === 'tri') && (
-          <button type="button" data-role="reveler" aria-expanded={revele} onClick={() => setRevele(!revele)}>
-            {revele ? 'Masquer' : 'Voir la réponse'}
-          </button>
-        )}{' '}
+        {!revele && <button type="button" data-role="reveler" onClick={() => setRevele(true)}>Voir la réponse</button>}{' '}
         {element.genre === 'question' && revele && NOTES.map(([r, texte]) => <button key={r} type="button" data-note={r} onClick={() => repondre(r)}>{texte}</button>)}
-        {element.genre === 'tri' && TRI.map(([r, texte]) => <button key={r} type="button" data-note={r} onClick={() => repondre(r)}>{texte}</button>)}
       </div>
       {revele && (signalee
         ? <p role="status">Signalé. Le mot apparaît dans Progrès.</p>

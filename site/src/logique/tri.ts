@@ -1,0 +1,89 @@
+import { melanger } from './blocs'
+import { finKana, sensCourt, sensNus } from './lecons'
+import type { Mot } from './types'
+
+/** lecture absente : le mot est écrit en kana, sa lecture est déjà sous les yeux. */
+export interface ChoixTri { lecture?: string; sens: string }
+
+const KANJI = /[㐀-鿿々]/g
+/** On tire au hasard parmi les mots les plus proches, pour ne pas revoir toujours le même piège. */
+const PROCHES = 5
+
+const nbKanji = (m: Mot) => m.ecriture.match(KANJI)?.length ?? 0
+const INFINITIF = /^(s'|se |ne pas |être |avoir )|^[a-zà-ÿœ]+(er|ir|re)( |$)/
+
+/** Un verbe parmi trois noms se repérerait sans connaître le mot. */
+function genre(m: Mot): string {
+  if (/[うくぐすつぬぶむる]$/.test(m.ecriture) && INFINITIF.test(m.sens[0])) return 'verbe'
+  return nbKanji(m) > 0 && /い$/.test(m.ecriture) ? 'adjectif' : 'autre'
+}
+
+/** Une suite de kanji dans un mot, avec sa lecture : 食 se lit た dans 食べる. */
+interface Morceau { kanji: string; lecture: string; mot: Mot }
+
+/** Découpe un mot en morceaux de kanji et de kana. Les kana visibles servent de repères dans la lecture. */
+function morceaux(mot: Mot): { parts: string[]; lus: Morceau[] } {
+  const parts = mot.ecriture.match(/[㐀-鿿々]+|[^㐀-鿿々]+/g) ?? []
+  const estKanji = (p: string) => /^[㐀-鿿々]/.test(p)
+  const lues = mot.lecture.match(new RegExp(`^${parts.map((p) => (estKanji(p) ? '(.+)' : p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).join('')}$`))
+  // Écriture et lecture impossibles à aligner : le mot entier compte pour un morceau.
+  if (!lues) return { parts: [mot.ecriture], lus: [{ kanji: mot.ecriture, lecture: mot.lecture, mot }] }
+  return { parts, lus: parts.filter(estKanji).map((kanji, i) => ({ kanji, lecture: lues[i + 1], mot })) }
+}
+
+const RESERVES = new WeakMap<Mot[], Morceau[]>()
+function reserve(mots: Mot[]): Morceau[] {
+  let r = RESERVES.get(mots)
+  if (!r) RESERVES.set(mots, r = mots.filter((m) => nbKanji(m) > 0).flatMap((m) => morceaux(m).lus))
+  return r
+}
+
+/** Une lecture fausse mais crédible : un seul morceau de kanji change, les kana visibles restent en place. */
+function fausseLecture(mot: Mot, mots: Mot[], hasard?: () => number): string | undefined {
+  const vraies = new Set(mots.filter((m) => m.ecriture === mot.ecriture).map((m) => m.lecture))
+  const { parts, lus } = morceaux(mot)
+  const vise = melanger(lus, hasard)[0]
+  const tous = reserve(mots)
+  const justes = new Set(tous.filter((x) => x.kanji === vise.kanji).map((x) => x.lecture))
+  const seul = finKana(mot.ecriture) === ''
+  const ecart = (x: Morceau) =>
+    6 * Math.abs(x.kanji.length - vise.kanji.length) + 2 * Math.abs(x.lecture.length - vise.lecture.length)
+    + (finKana(x.mot.ecriture) === '' === seul ? 0 : 3) + (x.mot.niveau > mot.niveau ? 1 : 0)
+    - ([...vise.kanji].some((k) => x.kanji.includes(k)) ? 3 : 0)
+    - (x.lecture[0] === vise.lecture[0] ? 1 : 0) - (x.lecture.at(-1) === vise.lecture.at(-1) ? 1 : 0)
+  const composer = (lecture: string) => {
+    if (parts.length === 1) return lecture
+    let i = 0
+    return parts.map((p) => (!/^[㐀-鿿々]/.test(p) ? p : lus[i++] === vise ? lecture : lus[i - 1].lecture)).join('')
+  }
+  const lectures = tous.filter((x) => !justes.has(x.lecture)).map((x) => ({ x, e: ecart(x) })).sort((a, b) => a.e - b.e).map(({ x }) => composer(x.lecture))
+  return melanger([...new Set(lectures)].filter((l) => !vraies.has(l)).slice(0, PROCHES), hasard)[0]
+}
+
+/** Des sens faux, du même niveau et du même genre, sans rien de commun avec le bon ni entre eux. */
+function fauxSens(mot: Mot, mots: Mot[], nb: number, hasard?: () => number): string[] {
+  // Un mot de même lecture peut aussi s'écrire comme celui-ci en kana : son sens serait juste.
+  const pris = new Set(mots.filter((m) => m.ecriture === mot.ecriture || m.lecture === mot.lecture).flatMap(sensNus))
+  const g = genre(mot)
+  const candidats = melanger(mots.filter((m) => m.niveau === mot.niveau), hasard)
+  const res: string[] = []
+  for (const m of [...candidats.filter((x) => genre(x) === g), ...candidats]) {
+    if (res.length === nb) break
+    const nus = sensNus(m)
+    if (nus.some((s) => pris.has(s))) continue
+    nus.forEach((s) => pris.add(s))
+    res.push(sensCourt(m))
+  }
+  return res
+}
+
+/**
+ * Quatre choix, le bon en premier : l'écran les mélange.
+ * Deux lectures croisées avec deux sens : connaître seulement l'un des deux ne suffit pas à répondre.
+ */
+export function choixTri(mot: Mot, mots: Mot[], hasard?: () => number): ChoixTri[] {
+  const sens = sensCourt(mot)
+  const autre = nbKanji(mot) > 0 ? fausseLecture(mot, mots, hasard) : undefined
+  if (!autre) return [sens, ...fauxSens(mot, mots, 3, hasard)].map((s) => ({ sens: s }))
+  return [sens, ...fauxSens(mot, mots, 1, hasard)].flatMap((s) => [mot.lecture, autre].map((lecture) => ({ lecture, sens: s })))
+}

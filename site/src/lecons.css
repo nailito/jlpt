@@ -141,6 +141,12 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .verdict strong { color: var(--danger) }
 .verdict [data-resultat="juste"] strong { color: var(--juste) }
 
+/* Ce que tu sais déjà : lecture et sens sur chaque choix */
+.choix-tri button { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: .125rem .75rem }
+[data-genre="tri"] [data-role="question"] [data-role="mot"] { margin-block: .25rem 0 }
+[data-genre="tri"] > .verdict { margin: .5rem 0 0 }
+[data-genre="tri"] > [data-role="signaler"] { display: block; margin-inline: auto }
+
 @media (max-width: 390px) {
   .fiches > li { grid-template-columns: 3.75rem minmax(0, 1fr); gap: .75rem }
   .fiches .grand { font-size: 3rem }

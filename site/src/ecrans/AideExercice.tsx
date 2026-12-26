@@ -39,10 +39,9 @@ export function AideExercice({ element, type, question }: Proprietes) {
   }
   if (element.genre === 'tri') {
     return (
-      <Guide titre="Comment trier les cartes ?">
-        <p>{grammaire ? 'Essaie d’expliquer cette règle.' : 'Essaie de lire et de traduire ce mot.'} Appuie sur <strong>Voir la réponse</strong> pour vérifier.</p>
-        <p><strong>À apprendre</strong> ajoute la carte à tes prochaines leçons. Choisis cette option si tu hésites.</p>
-        <p><strong>Connu</strong> si tu as trouvé sans aide. Tu reverras la carte plus tard pour confirmer.</p>
+      <Guide titre="Ce que tu sais déjà">
+        <p>{grammaire ? 'Choisis la forme qui complète la phrase.' : 'Choisis la réponse où tout est juste, lecture et sens.'}</p>
+        <p><strong>Juste</strong> : c’est connu. <strong>Faux</strong> : tu l’apprendras en leçon. Inutile de deviner.</p>
       </Guide>
     )
   }

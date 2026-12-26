@@ -90,7 +90,7 @@ def lire_mots():
                 e = ecritures[0]
                 l = lectures[0] if lectures else e
                 e, l = CORRECTIONS.get(f"{e}|{l}", (e, l))
-                if len(l) > 2 and l.endswith("する") and not e.endswith("する"):
+                if len(l) > 2 and l.endswith("する") and not e.endswith("る"):
                     l = l[:-2]
                 cle = f"{e}|{l}"
                 if cle not in vus and not (niveau == 3 and cle in MOTS_ECARTES):
