@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest'
 import { apresReponse, cartesDues, choisirBloc, composerBloc, type Contexte } from '../src/logique/blocs'
 import { cleGrammaire, cleLire, creerCalcul, type Carte, type Etat, type Rejouer } from '../src/logique/cartes'
-import { choisirQuestions, cleQuestion, composerSerie, effets, erreurs, niveauSolide, questionsTest, resultatTest } from '../src/logique/questions'
+import { choisirQuestions, choisirTextes, cleQuestion, composerSerie, effets, erreurs, niveauSolide, questionsTest, resultatTest } from '../src/logique/questions'
 import type { Entree, Question, TypeQuestion } from '../src/logique/types'
 import { entree, JOUR, mots, point, question, T0 } from './outils'
 
@@ -122,5 +122,30 @@ describe('grammaire', () => {
   })
   it('se révise avec les mots', () => {
     expect(cartesDues(ctx({ grammaire, liste: [carte('gram:p1', 'en_revision', T0 - 1), carte('gram:absent', 'en_revision', T0 - 1)] })).map((c) => c.cle)).toEqual(['gram:p1'])
+  })
+})
+
+describe('remise à zéro', () => {
+  const [a, b] = ['2027-01-11T12:00:00.000Z', '2027-01-11T12:00:01.000Z']
+  it('change les questions choisies, pareil sur tous les appareils', () => {
+    const choix = (graine: string) => choisirQuestions(ctx({ graine, questions: lot(60, 'contexte'), liste: connues(60) })).map((q) => q.id)
+    expect(choix(a)).toHaveLength(8)
+    expect(choix(a)).toEqual(choix(a))
+    expect(choix(a)).not.toEqual(choix(b))
+  })
+  it('change les textes et les dialogues choisis', () => {
+    for (const [bloc, type] of [['lecture', 'lecture_courte'], ['ecoute', 'ecoute_reponse']] as const) {
+      const questions = Array.from({ length: 30 }, (_, i) => question(`${type}-${i}`, { type }))
+      const choix = (graine: string) => choisirTextes(bloc, ctx({ graine, questions })).map((q) => q.id)
+      expect(choix(a).length).toBeGreaterThan(0)
+      expect(choix(a)).toEqual(choix(a))
+      expect(choix(a)).not.toEqual(choix(b))
+    }
+  })
+  it('garde les questions déjà vues après les nouvelles', () => {
+    const questions = lot(20, 'contexte')
+    const journal = questions.slice(0, 12).map((q, i) => rep(q.id, true, T0 - 3 * JOUR + i))
+    const choix = choisirQuestions(ctx({ graine: a, questions, journal, liste: connues(20) })).map((q) => q.id)
+    expect(new Set(choix)).toEqual(new Set(questions.slice(12).map((q) => q.id)))
   })
 })

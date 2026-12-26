@@ -1,4 +1,4 @@
-import { baseDe, cleGrammaire, cleLire, empreinte, estEcoute, type Carte } from './cartes'
+import { baseDe, cleGrammaire, cleLire, estEcoute, melangeFixe, type Carte } from './cartes'
 import { jourDe } from './jours'
 import { choisirQuestions, choisirTextes, cleQuestion, historique, questionsTest } from './questions'
 import type { Epreuve } from './epreuves'
@@ -40,6 +40,8 @@ export interface Contexte {
   audio: boolean
   /** Niveau visé dans les réglages : il choisit les textes et les dialogues. */
   niveauVise: 4 | 3
+  /** Date de la dernière remise à zéro : elle change l'ordre des mots, des questions, des textes et des dialogues. */
+  graine?: string
   /** Présent quand le contexte est réduit à une épreuve (voir epreuves.ts). */
   epreuve?: Epreuve
 }
@@ -64,10 +66,13 @@ export function cartesDues({ cartes, maintenant, son, mots, grammaire }: Context
 }
 
 /** N5, N4 puis N3, et ensuite dans un ordre mélangé mais identique partout : la liste d'origine regroupe les mots qui se ressemblent. */
-const ordre = (a: Mot, b: Mot) => b.niveau - a.niveau || empreinte(a.id) - empreinte(b.id)
+const ordre = (graine?: string) => {
+  const melange = melangeFixe(graine)
+  return (a: Mot, b: Mot) => b.niveau - a.niveau || melange(a.id, b.id)
+}
 
-export const motsAApprendre = ({ mots, cartes }: Contexte) => mots.filter((m) => cartes.get(cleLire(m.id))?.etat === 'a_apprendre').sort(ordre)
-export const motsATrier = ({ mots, cartes }: Contexte) => mots.filter((m) => !cartes.has(cleLire(m.id))).sort(ordre)
+export const motsAApprendre = ({ mots, cartes, graine }: Contexte) => mots.filter((m) => cartes.get(cleLire(m.id))?.etat === 'a_apprendre').sort(ordre(graine))
+export const motsATrier = ({ mots, cartes, graine }: Contexte) => mots.filter((m) => !cartes.has(cleLire(m.id))).sort(ordre(graine))
 
 /** Phrases à trou d'un point de grammaire, sans celles signalées. */
 export const phrasesDe = (cle: string, questions: Question[], journal: Entree[]) =>

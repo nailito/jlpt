@@ -79,8 +79,8 @@ export function useContexteBloc(): Contexte {
   const maintenant = useMaintenant()
   const niveauVise = niveauDe(reglages)
   return useMemo(
-    () => ({ maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null, audio: true, niveauVise }),
-    [maintenant, mots, grammaire, questions, cartes, journal, voix, niveauVise],
+    () => ({ maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null, audio: true, niveauVise, graine: reglages.repartirDe }),
+    [maintenant, mots, grammaire, questions, cartes, journal, voix, niveauVise, reglages.repartirDe],
   )
 }
 

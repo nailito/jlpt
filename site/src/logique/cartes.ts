@@ -59,6 +59,9 @@ export function empreinte(texte: string): number {
   return (h ^ (h >>> 13)) >>> 0
 }
 
+/** Ordre mélangé mais identique sur tous les appareils. Une autre graine donne un autre ordre. */
+export const melangeFixe = (graine = '') => (a: string, b: string) => empreinte(graine + a) - empreinte(graine + b)
+
 export const comparer = (a: Entree, b: Entree) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.id < b.id ? -1 : a.id > b.id ? 1 : 0)
 
 export type Rejouer = (cle: string, entrees: Entree[]) => Carte | null
