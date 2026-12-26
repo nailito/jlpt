@@ -25,7 +25,7 @@ CORRECTIONS = json.loads((ICI / "lectures-corrections.json").read_text(encoding=
 IRREGULIERS = {"上手", "下手", "大人", "今朝"}
 COMPTEURS = "十人|時半|時間|時|年間|年|か月|月|人|枚|階|分|十分|冊|本|回|度|日|週間|歳|匹|台|杯|番|円|つ"
 # Mots mal coupés par l'outil dans les phrases écrites en kana.
-ESPACES = [("電話　ばんごう", "電話ばんごう"), ("ま　どの", "まどの"), ("なんよう　ひ", "なんようび"), ("このは　この", "この　はこの"), ("よくにて", "よく　にて"), ("のとにて", "のと　にて"), ("】　いのも", "】いのも"),
+ESPACES = [("電話　ばんごう", "電話ばんごう"), ("ま　どの", "まどの"), ("なんよう　ひ", "なんようび"), ("このは　この", "この　はこの"), ("しゅ　くだい", "しゅくだい"), ("よくにて", "よく　にて"), ("のとにて", "のと　にて"), ("】　いのも", "】いのも"),
            ("おあい　しま", "おあいしま"), ("おねがい　しま", "おねがいしま"), ("ひる　ごはん", "ひるごはん"), ("三　じゅっぷん", "三十ぷん"), ("三十ふん", "三十ぷん")]
 decoupe = dictionary.Dictionary(dict="core").create()
 MODE = tokenizer.Tokenizer.SplitMode.C

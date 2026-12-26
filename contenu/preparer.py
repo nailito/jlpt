@@ -50,6 +50,7 @@ CORRECTIONS = {
     "真中|まんなか": ("真ん中", "まんなか"),
     "答|こたえ": ("答え", "こたえ"),
     "下る|さがる": ("下がる", "さがる"),
+    "楽む|たのしむ": ("楽しむ", "たのしむ"),
 }
 # Mots de base que la liste d'origine oublie ou range au N3 : ils sont dans les premières leçons de tous les manuels.
 BASES_N5 = {"四|よん", "ありがとう|ありがとう", "すみません|すみません", "ごめんなさい|ごめんなさい", "こんにちは|こんにちは", "男の人|おとこのひと"}
