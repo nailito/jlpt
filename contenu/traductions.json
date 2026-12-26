@@ -9082,5 +9082,754 @@
  "貧乏|びんぼう": [
   "pauvre",
   "pauvreté"
+ ],
+ "応募|おうぼ": [
+  "candidature",
+  "postuler, participer (〜する)"
+ ],
+ "履歴書|りれきしょ": [
+  "CV"
+ ],
+ "残業|ざんぎょう": [
+  "heures supplémentaires",
+  "faire des heures supplémentaires (〜する)"
+ ],
+ "出張|しゅっちょう": [
+  "voyage d'affaires",
+  "partir en déplacement (〜する)"
+ ],
+ "手数料|てすうりょう": [
+  "frais, commission"
+ ],
+ "申し込み|もうしこみ": [
+  "inscription",
+  "demande"
+ ],
+ "締め切る|しめきる": [
+  "clore (des inscriptions)"
+ ],
+ "間違う|まちがう": [
+  "se tromper",
+  "être faux"
+ ],
+ "見送る|みおくる": [
+  "accompagner quelqu'un à son départ"
+ ],
+ "追い越す|おいこす": [
+  "dépasser, doubler"
+ ],
+ "乗り換え|のりかえ": [
+  "correspondance (train, bus)"
+ ],
+ "乗り越す|のりこす": [
+  "rater son arrêt, aller trop loin"
+ ],
+ "売り切れる|うりきれる": [
+  "être épuisé, se vendre entièrement"
+ ],
+ "振り込む|ふりこむ": [
+  "virer (de l'argent)"
+ ],
+ "引き出す|ひきだす": [
+  "retirer (de l'argent)",
+  "tirer"
+ ],
+ "払い戻す|はらいもどす": [
+  "rembourser"
+ ],
+ "励ます|はげます": [
+  "encourager, remonter le moral"
+ ],
+ "焦る|あせる": [
+  "se presser nerveusement",
+  "s'affoler"
+ ],
+ "妊娠|にんしん": [
+  "grossesse",
+  "être enceinte (〜する)"
+ ],
+ "出産|しゅっさん": [
+  "accouchement",
+  "accoucher (〜する)"
+ ],
+ "育児|いくじ": [
+  "éducation d'un petit enfant"
+ ],
+ "干す|ほす": [
+  "faire sécher, étendre"
+ ],
+ "縫う|ぬう": [
+  "coudre"
+ ],
+ "編む|あむ": [
+  "tricoter",
+  "tresser"
+ ],
+ "刻む|きざむ": [
+  "hacher, couper fin",
+  "graver"
+ ],
+ "溢れる|あふれる": [
+  "déborder"
+ ],
+ "ほどく|ほどく": [
+  "dénouer, défaire"
+ ],
+ "回す|まわす": [
+  "faire tourner",
+  "faire passer"
+ ],
+ "逃がす|にがす": [
+  "laisser s'échapper",
+  "relâcher"
+ ],
+ "指示|しじ": [
+  "instructions",
+  "donner des instructions (〜する)"
+ ],
+ "見学|けんがく": [
+  "visite (pour apprendre)",
+  "visiter (〜する)"
+ ],
+ "帰国|きこく": [
+  "retour dans son pays",
+  "rentrer au pays (〜する)"
+ ],
+ "踏切|ふみきり": [
+  "passage à niveau"
+ ],
+ "停車|ていしゃ": [
+  "arrêt (d'un train)",
+  "s'arrêter (〜する)"
+ ],
+ "終点|しゅうてん": [
+  "terminus"
+ ],
+ "終電|しゅうでん": [
+  "dernier train"
+ ],
+ "時刻表|じこくひょう": [
+  "horaires (train, bus)"
+ ],
+ "定期券|ていきけん": [
+  "carte d'abonnement (transports)"
+ ],
+ "改札|かいさつ": [
+  "portillons (de la gare)"
+ ],
+ "片道|かたみち": [
+  "aller simple"
+ ],
+ "指定|してい": [
+  "désignation",
+  "fixer, réserver (〜する)"
+ ],
+ "満席|まんせき": [
+  "complet (toutes les places prises)"
+ ],
+ "空席|くうせき": [
+  "place libre"
+ ],
+ "窓側|まどがわ": [
+  "côté fenêtre"
+ ],
+ "通路|つうろ": [
+  "passage, couloir"
+ ],
+ "落とし物|おとしもの": [
+  "objet perdu"
+ ],
+ "早退|そうたい": [
+  "départ avant l'heure",
+  "partir plus tôt (〜する)"
+ ],
+ "体験|たいけん": [
+  "expérience vécue",
+  "vivre, essayer (〜する)"
+ ],
+ "美術|びじゅつ": [
+  "beaux-arts"
+ ],
+ "演劇|えんげき": [
+  "théâtre (art)"
+ ],
+ "引き分け|ひきわけ": [
+  "match nul"
+ ],
+ "腹痛|ふくつう": [
+  "mal de ventre"
+ ],
+ "くしゃみ|くしゃみ": [
+  "éternuement"
+ ],
+ "怪我|けが": [
+  "blessure",
+  "se blesser (〜する)"
+ ],
+ "看病|かんびょう": [
+  "soins à un malade",
+  "veiller un malade (〜する)"
+ ],
+ "薬局|やっきょく": [
+  "pharmacie"
+ ],
+ "血圧|けつあつ": [
+  "tension artérielle"
+ ],
+ "夜更かし|よふかし": [
+  "veille tardive",
+  "veiller tard (〜する)"
+ ],
+ "体操|たいそう": [
+  "gymnastique"
+ ],
+ "だるい|だるい": [
+  "sans force, lourd (corps)"
+ ],
+ "塩辛い|しおからい": [
+  "trop salé"
+ ],
+ "滑らか|なめらか": [
+  "lisse",
+  "fluide"
+ ],
+ "鈍い|にぶい": [
+  "émoussé",
+  "lent à réagir"
+ ],
+ "騒がしい|さわがしい": [
+  "bruyant, agité"
+ ],
+ "偉い|えらい": [
+  "admirable",
+  "important (personne)"
+ ],
+ "しつこい|しつこい": [
+  "insistant, collant",
+  "lourd (goût)"
+ ],
+ "だらしない|だらしない": [
+  "négligé, pas soigneux"
+ ],
+ "くだらない|くだらない": [
+  "sans intérêt, idiot"
+ ],
+ "仕方ない|しかたない": [
+  "on n'y peut rien",
+  "inévitable"
+ ],
+ "割と|わりと": [
+  "assez, plutôt"
+ ],
+ "次第に|しだいに": [
+  "peu à peu"
+ ],
+ "もしかしたら|もしかしたら": [
+  "peut-être que"
+ ],
+ "前日|ぜんじつ": [
+  "la veille"
+ ],
+ "当日|とうじつ": [
+  "le jour même"
+ ],
+ "平日|へいじつ": [
+  "jour de semaine"
+ ],
+ "休日|きゅうじつ": [
+  "jour de repos"
+ ],
+ "祝日|しゅくじつ": [
+  "jour férié"
+ ],
+ "連休|れんきゅう": [
+  "jours de congé consécutifs, pont"
+ ],
+ "年末|ねんまつ": [
+  "fin de l'année"
+ ],
+ "年始|ねんし": [
+  "début de l'année"
+ ],
+ "上旬|じょうじゅん": [
+  "dix premiers jours du mois"
+ ],
+ "中旬|ちゅうじゅん": [
+  "milieu du mois"
+ ],
+ "下旬|げじゅん": [
+  "fin du mois (à partir du 21)"
+ ],
+ "通知|つうち": [
+  "avis, notification",
+  "informer (〜する)"
+ ],
+ "解答|かいとう": [
+  "solution, réponse (d'un exercice)"
+ ],
+ "回答|かいとう": [
+  "réponse (à une question, une enquête)",
+  "répondre (〜する)"
+ ],
+ "キャンセル|キャンセル": [
+  "annulation",
+  "annuler (〜する)"
+ ],
+ "カタログ|カタログ": [
+  "catalogue"
+ ],
+ "レシート|レシート": [
+  "ticket de caisse"
+ ],
+ "ボーナス|ボーナス": [
+  "prime"
+ ],
+ "マナー|マナー": [
+  "bonnes manières"
+ ],
+ "リラックス|リラックス": [
+  "détente",
+  "se détendre (〜する)"
+ ],
+ "ダイエット|ダイエット": [
+  "régime",
+  "faire un régime (〜する)"
+ ],
+ "パンフレット|パンフレット": [
+  "brochure"
+ ],
+ "ポスター|ポスター": [
+  "affiche"
+ ],
+ "サンプル|サンプル": [
+  "échantillon"
+ ],
+ "パターン|パターン": [
+  "modèle, schéma"
+ ],
+ "スピード|スピード": [
+  "vitesse"
+ ],
+ "リサイクル|リサイクル": [
+  "recyclage",
+  "recycler (〜する)"
+ ],
+ "温暖化|おんだんか": [
+  "réchauffement (climatique)"
+ ],
+ "津波|つなみ": [
+  "tsunami, raz-de-marée"
+ ],
+ "洪水|こうずい": [
+  "inondation"
+ ],
+ "避難|ひなん": [
+  "évacuation",
+  "se mettre à l'abri (〜する)"
+ ],
+ "救急車|きゅうきゅうしゃ": [
+  "ambulance"
+ ],
+ "口座|こうざ": [
+  "compte bancaire"
+ ],
+ "通帳|つうちょう": [
+  "livret bancaire"
+ ],
+ "印鑑|いんかん": [
+  "sceau personnel"
+ ],
+ "宛名|あてな": [
+  "nom du destinataire"
+ ],
+ "返信|へんしん": [
+  "réponse (à un message)",
+  "répondre (〜する)"
+ ],
+ "送信|そうしん": [
+  "envoi (d'un message)",
+  "envoyer (〜する)"
+ ],
+ "受信|じゅしん": [
+  "réception (d'un message)",
+  "recevoir (〜する)"
+ ],
+ "検索|けんさく": [
+  "recherche (informatique)",
+  "rechercher (〜する)"
+ ],
+ "削除|さくじょ": [
+  "suppression",
+  "supprimer (〜する)"
+ ],
+ "登録|とうろく": [
+  "enregistrement, inscription",
+  "enregistrer (〜する)"
+ ],
+ "入力|にゅうりょく": [
+  "saisie (de données)",
+  "saisir (〜する)"
+ ],
+ "画面|がめん": [
+  "écran"
+ ],
+ "電源|でんげん": [
+  "alimentation, bouton marche-arrêt"
+ ],
+ "充電|じゅうでん": [
+  "recharge (batterie)",
+  "recharger (〜する)"
+ ],
+ "電池|でんち": [
+  "pile, batterie"
+ ],
+ "蓋|ふた": [
+  "couvercle"
+ ],
+ "枕|まくら": [
+  "oreiller"
+ ],
+ "蛇口|じゃぐち": [
+  "robinet"
+ ],
+ "天井|てんじょう": [
+  "plafond"
+ ],
+ "柱|はしら": [
+  "pilier"
+ ],
+ "斜め|ななめ": [
+  "en diagonale, oblique"
+ ],
+ "方角|ほうがく": [
+  "direction, point cardinal"
+ ],
+ "南極|なんきょく": [
+  "pôle Sud, Antarctique"
+ ],
+ "虹|にじ": [
+  "arc-en-ciel"
+ ],
+ "花粉|かふん": [
+  "pollen"
+ ],
+ "部下|ぶか": [
+  "subordonné"
+ ],
+ "知人|ちじん": [
+  "connaissance (personne)"
+ ],
+ "若者|わかもの": [
+  "les jeunes"
+ ],
+ "長男|ちょうなん": [
+  "fils aîné"
+ ],
+ "長女|ちょうじょ": [
+  "fille aînée"
+ ],
+ "末っ子|すえっこ": [
+  "benjamin, benjamine"
+ ],
+ "姪|めい": [
+  "nièce"
+ ],
+ "名字|みょうじ": [
+  "nom de famille"
+ ],
+ "性別|せいべつ": [
+  "sexe (homme ou femme)"
+ ],
+ "血液型|けつえきがた": [
+  "groupe sanguin"
+ ],
+ "会費|かいひ": [
+  "cotisation"
+ ],
+ "交通費|こうつうひ": [
+  "frais de transport"
+ ],
+ "食費|しょくひ": [
+  "budget nourriture"
+ ],
+ "送料|そうりょう": [
+  "frais de port"
+ ],
+ "学費|がくひ": [
+  "frais de scolarité"
+ ],
+ "入場料|にゅうじょうりょう": [
+  "prix d'entrée"
+ ],
+ "半額|はんがく": [
+  "moitié prix"
+ ],
+ "有料|ゆうりょう": [
+  "payant"
+ ],
+ "定価|ていか": [
+  "prix fixe, prix affiché"
+ ],
+ "売り上げ|うりあげ": [
+  "chiffre d'affaires, ventes"
+ ],
+ "商店街|しょうてんがい": [
+  "rue commerçante"
+ ],
+ "定休日|ていきゅうび": [
+  "jour de fermeture"
+ ],
+ "立ち止まる|たちどまる": [
+  "s'arrêter de marcher"
+ ],
+ "話しかける|はなしかける": [
+  "adresser la parole"
+ ],
+ "見つめる|みつめる": [
+  "regarder fixement"
+ ],
+ "役立つ|やくだつ": [
+  "être utile"
+ ],
+ "目立つ|めだつ": [
+  "se remarquer, attirer l'œil"
+ ],
+ "近づく|ちかづく": [
+  "s'approcher"
+ ],
+ "近づける|ちかづける": [
+  "approcher (quelque chose)"
+ ],
+ "取り出す|とりだす": [
+  "sortir (quelque chose) de"
+ ],
+ "追いかける|おいかける": [
+  "poursuivre, courir après"
+ ],
+ "引っかかる|ひっかかる": [
+  "s'accrocher",
+  "se faire avoir"
+ ],
+ "ちぎる|ちぎる": [
+  "déchirer, rompre en morceaux"
+ ],
+ "溶かす|とかす": [
+  "faire fondre",
+  "dissoudre"
+ ],
+ "終了|しゅうりょう": [
+  "fin",
+  "se terminer (〜する)"
+ ],
+ "延長|えんちょう": [
+  "prolongation",
+  "prolonger (〜する)"
+ ],
+ "上昇|じょうしょう": [
+  "hausse, montée",
+  "monter (〜する)"
+ ],
+ "低下|ていか": [
+  "baisse",
+  "baisser (〜する)"
+ ],
+ "満点|まんてん": [
+  "note maximale"
+ ],
+ "片方|かたほう": [
+  "l'un des deux"
+ ],
+ "数年|すうねん": [
+  "quelques années"
+ ],
+ "日の出|ひので": [
+  "lever du soleil"
+ ],
+ "夕焼け|ゆうやけ": [
+  "ciel rouge du soir"
+ ],
+ "夕日|ゆうひ": [
+  "soleil couchant"
+ ],
+ "うろうろ|うろうろ": [
+  "tourner en rond, rôder"
+ ],
+ "どきどき|どきどき": [
+  "avoir le cœur qui bat"
+ ],
+ "わくわく|わくわく": [
+  "être tout excité (de joie)"
+ ],
+ "にこにこ|にこにこ": [
+  "tout souriant"
+ ],
+ "ぺこぺこ|ぺこぺこ": [
+  "affamé"
+ ],
+ "ぺらぺら|ぺらぺら": [
+  "couramment (langue)"
+ ],
+ "からから|からから": [
+  "tout sec",
+  "assoiffé"
+ ],
+ "ふらふら|ふらふら": [
+  "chancelant, pris de vertige"
+ ],
+ "ばらばら|ばらばら": [
+  "en morceaux",
+  "dispersé"
+ ],
+ "ぴかぴか|ぴかぴか": [
+  "brillant, étincelant"
+ ],
+ "のろのろ|のろのろ": [
+  "très lentement, en traînant"
+ ],
+ "ぶつぶつ|ぶつぶつ": [
+  "marmonner, grommeler"
+ ],
+ "すっきり|すっきり": [
+  "l'esprit léger",
+  "net, dégagé"
+ ],
+ "びっくり|びっくり": [
+  "être surpris (〜する)"
+ ],
+ "ぎりぎり|ぎりぎり": [
+  "tout juste, à la limite"
+ ],
+ "少しずつ|すこしずつ": [
+  "petit à petit"
+ ],
+ "別々|べつべつ": [
+  "séparément"
+ ],
+ "平気|へいき": [
+  "que ça ne dérange pas, calme"
+ ],
+ "不可能|ふかのう": [
+  "impossible"
+ ],
+ "柔らか|やわらか": [
+  "doux, mou"
+ ],
+ "かっこいい|かっこいい": [
+  "qui a de l'allure, classe"
+ ],
+ "ずるい|ずるい": [
+  "pas juste, malhonnête"
+ ],
+ "情けない|なさけない": [
+  "lamentable, dont on a honte"
+ ],
+ "敬語|けいご": [
+  "langage poli"
+ ],
+ "自己紹介|じこしょうかい": [
+  "présentation de soi",
+  "se présenter (〜する)"
+ ],
+ "アドバイス|アドバイス": [
+  "conseil",
+  "conseiller (〜する)"
+ ],
+ "アナウンス|アナウンス": [
+  "annonce (au micro)"
+ ],
+ "イベント|イベント": [
+  "événement"
+ ],
+ "ウイルス|ウイルス": [
+  "virus"
+ ],
+ "オープン|オープン": [
+  "ouverture",
+  "ouvrir (〜する)"
+ ],
+ "カーペット|カーペット": [
+  "tapis, moquette"
+ ],
+ "カバー|カバー": [
+  "housse, couverture",
+  "couvrir (〜する)"
+ ],
+ "カロリー|カロリー": [
+  "calorie"
+ ],
+ "キッチン|キッチン": [
+  "cuisine (pièce)"
+ ],
+ "クリック|クリック": [
+  "clic",
+  "cliquer (〜する)"
+ ],
+ "コース|コース": [
+  "parcours",
+  "cours, formation"
+ ],
+ "コンクール|コンクール": [
+  "concours"
+ ],
+ "サイズ|サイズ": [
+  "taille"
+ ],
+ "シーズン|シーズン": [
+  "saison (de sport, de tourisme)"
+ ],
+ "ストーリー|ストーリー": [
+  "histoire, scénario"
+ ],
+ "ストップ|ストップ": [
+  "arrêt",
+  "s'arrêter (〜する)"
+ ],
+ "セール|セール": [
+  "soldes"
+ ],
+ "タイヤ|タイヤ": [
+  "pneu"
+ ],
+ "チェック|チェック": [
+  "vérification",
+  "vérifier (〜する)"
+ ],
+ "チラシ|チラシ": [
+  "prospectus"
+ ],
+ "テーマ|テーマ": [
+  "thème"
+ ],
+ "バーゲン|バーゲン": [
+  "soldes, promotions"
+ ],
+ "ヒント|ヒント": [
+  "indice"
+ ],
+ "ファイル|ファイル": [
+  "classeur",
+  "fichier"
+ ],
+ "ブーム|ブーム": [
+  "mode, engouement"
+ ],
+ "ベテラン|ベテラン": [
+  "personne expérimentée"
+ ],
+ "メニュー|メニュー": [
+  "menu, carte"
+ ],
+ "ラッシュ|ラッシュ": [
+  "heure de pointe"
+ ],
+ "レンタル|レンタル": [
+  "location",
+  "louer (〜する)"
+ ],
+ "ロボット|ロボット": [
+  "robot"
+ ],
+ "不快|ふかい": [
+  "désagréable"
  ]
 }

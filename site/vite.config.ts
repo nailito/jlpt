@@ -9,7 +9,8 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      workbox: { globPatterns: ['**/*.{js,css,html,json,mp3,png,webp,svg,woff2}'] },
+      // questions.json dépasse la limite par défaut de 2 Mo : sans cela, le site ne se fabrique plus.
+      workbox: { globPatterns: ['**/*.{js,css,html,json,mp3,png,webp,svg,woff2}'], maximumFileSizeToCacheInBytes: 6 * 1024 * 1024 },
       manifest: {
         name: 'JLPT', short_name: 'JLPT', description: 'Entraînement au JLPT', lang: 'fr', display: 'standalone',
         background_color: '#ffffff', theme_color: '#ffffff',
