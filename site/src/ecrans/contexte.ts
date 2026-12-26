@@ -19,6 +19,8 @@ export interface Application {
   questionsParId: Map<string, Question>
   synchro: EtatSynchro
   synchroniserMaintenant: () => Promise<void>
+  /** Envoie tout, ferme la session et efface la copie de cet appareil. Faux si rien n'a pu se faire. */
+  seDeconnecter: () => Promise<boolean>
   /** Voix japonaise de l'appareil, ou null. */
   voix: SpeechSynthesisVoice | null
 }

@@ -1,13 +1,9 @@
-import { client } from '../donnees/supabase'
 import { EffacerAppareil, exporter } from './Appareil'
 import { useApplication } from './contexte'
 
-/** « local » : se déconnecter ici ne déconnecte pas les autres appareils. */
-export const deconnecter = () => client!.auth.signOut({ scope: 'local' })
-
 /** Le compte est connecté, mais sa progression ne peut pas encore s'ouvrir sur cet appareil. */
 export function Blocage({ raison }: { raison: 'autre_compte' | 'panne' }) {
-  const { progression, synchro, synchroniserMaintenant } = useApplication()
+  const { progression, synchro, synchroniserMaintenant, seDeconnecter } = useApplication()
   const occupe = synchro.etat === 'en_cours'
   return (
     <>
@@ -26,7 +22,7 @@ export function Blocage({ raison }: { raison: 'autre_compte' | 'panne' }) {
           <button type="button" data-role="action-principale" disabled={occupe} onClick={() => void synchroniserMaintenant()}>{occupe ? 'Un instant…' : 'Réessayer'}</button>
         </>
       )}
-      <button type="button" onClick={() => void deconnecter().then(synchroniserMaintenant)}>Se déconnecter</button>
+      <button type="button" disabled={occupe} onClick={() => void seDeconnecter()}>Se déconnecter</button>
     </>
   )
 }

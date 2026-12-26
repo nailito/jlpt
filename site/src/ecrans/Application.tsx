@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { Progression } from '../donnees/progression'
 import { client, creerDistant } from '../donnees/supabase'
-import { synchroniser } from '../donnees/synchro'
+import { quitter, synchroniser } from '../donnees/synchro'
 import { accesInitial, choisirAcces, estNeuf } from '../logique/acces'
 import type { FicheKanji, Mot, PointGrammaire, Question } from '../logique/types'
 import { Aujourdhui } from './Aujourdhui'
@@ -15,6 +15,7 @@ import { Lecons } from './Lecons'
 import { Onboarding } from './Onboarding'
 import { Progres } from './Progres'
 import { Reglages } from './Reglages'
+import { oublierReprises } from './useLecons'
 
 const distant = client && creerDistant(client)
 const PAGES = ['aujourdhui', 'progres', 'reglages', 'bloc', 'erreurs', 'lecons', 'lecon'] as const
@@ -84,6 +85,25 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
     return file.current
   }, [progression])
 
+  const seDeconnecter = useCallback(async () => {
+    let parti = false
+    file.current = file.current.then(async () => {
+      if (!client || !distant) return
+      setSynchro({ etat: 'en_cours' })
+      // « local » : se déconnecter ici ne déconnecte pas les autres appareils.
+      const resultat = await quitter(progression, distant, () => client!.auth.signOut({ scope: 'local' }))
+      parti = resultat.etat === 'deconnecte'
+      if (parti) {
+        if (estNeuf(progression.etat)) oublierReprises()
+        location.hash = '#/aujourdhui'
+      }
+      setSynchro(resultat)
+      setAcces((precedent) => choisirAcces(precedent, resultat.etat, estNeuf(progression.etat)))
+    })
+    await file.current
+    return parti
+  }, [progression])
+
   useEffect(() => {
     const surHash = () => {
       setPage(pageActuelle())
@@ -108,9 +128,9 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
     () => ({
       progression, mots, motsParId: new Map(mots.map((m) => [m.id, m])), kanji,
       grammaire, grammaireParId: new Map(grammaire.map((g) => [g.id, g])), questions, questionsParId: new Map(questions.map((q) => [q.id, q])),
-      synchro, synchroniserMaintenant, voix,
+      synchro, synchroniserMaintenant, seDeconnecter, voix,
     }),
-    [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, voix],
+    [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, seDeconnecter, voix],
   )
   const ouvert = acces === 'site'
   const terminer = (adresse: string) => {

@@ -2,7 +2,7 @@ import 'fake-indexeddb/auto'
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest'
 import { Base } from '../src/donnees/base'
 import { Progression } from '../src/donnees/progression'
-import { synchroniser, type Distant } from '../src/donnees/synchro'
+import { quitter, synchroniser, type Distant } from '../src/donnees/synchro'
 import { cleEcoute, cleLire, creerCalcul, type Rejouer } from '../src/logique/cartes'
 import type { Entree, Reglages } from '../src/logique/types'
 import { entree, JOUR, T0, uuid } from './outils'
@@ -264,5 +264,95 @@ describe('remise à zéro', () => {
     await autre.changerReglages({ objectif: 3 })
     expect(await p.importer(fichier)).toBe(0)
     expect([p.etat.journal, await p.base.journal.count()]).toEqual([[], 0])
+  })
+})
+
+describe('se déconnecter', () => {
+  let s: Serveur
+  beforeEach(() => { s = new Serveur() })
+  /** Une session qui se ferme vraiment, comme dans le navigateur. */
+  const session = (user: string) => {
+    let ouverte: string | null = user
+    const distant: Distant = { ...s.pour(user), utilisateur: async () => ouverte }
+    return { distant, fermer: async () => { ouverte = null }, ouverte: () => ouverte !== null }
+  }
+
+  it('envoie tout, efface la copie, puis laisse la place à un autre compte', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su'); await p.changerReglages({ objectif: 4 })
+    const { distant, fermer } = session('moi')
+    expect(await quitter(p, distant, fermer)).toEqual({ etat: 'deconnecte' })
+    expect(s.lignes).toHaveLength(1)
+    expect(await p.base.journal.count()).toBe(0)
+    expect(p.etat.journal).toEqual([])
+
+    expect((await synchroniser(p, s.pour('autre'))).etat).toBe('ok')
+    expect(p.etat.journal).toEqual([])
+    expect(p.etat.reglages.objectif).not.toBe(4)
+    await rep(p, 'rate')
+    const autre = session('autre')
+    await quitter(p, autre.distant, autre.fermer)
+
+    await synchroniser(p, s.pour('moi'))
+    expect(p.etat.journal.map((e) => e.resultat)).toEqual(['su'])
+    expect(p.etat.reglages.objectif).toBe(4)
+  })
+  it('sans réseau, garde tout et laisse le compte ouvert', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su')
+    s.coupures = 1
+    const { distant, fermer, ouverte } = session('moi')
+    expect((await quitter(p, distant, fermer)).etat).toBe('erreur')
+    expect(ouverte()).toBe(true)
+    expect(await p.base.journal.count()).toBe(1)
+  })
+  it('n’efface rien si la session ne se ferme pas', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su')
+    expect((await quitter(p, s.pour('moi'), async () => {})).etat).toBe('erreur')
+    expect(p.etat.journal).toHaveLength(1)
+  })
+  it('garde une réponse arrivée après l’envoi', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su')
+    const { distant, fermer } = session('moi')
+    await quitter(p, distant, async () => { await rep(p, 'rate'); await fermer() })
+    expect(p.etat.journal).toHaveLength(2)
+    expect(p.etat.aEnvoyer).toBe(1)
+  })
+  it('laisse partir un autre compte sans toucher à la progression présente, même hors ligne', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su')
+    await synchroniser(p, s.pour('moi'))
+    const a = session('autre')
+    expect((await quitter(p, a.distant, a.fermer)).etat).toBe('deconnecte')
+    expect(p.etat.journal).toHaveLength(1)
+
+    await synchroniser(p, s.pour('autre'))
+    const b = session('autre')
+    let vus = 0
+    // Session expirée et pas de réseau : le premier appel échoue.
+    const horsLigne: Distant = { ...b.distant, utilisateur: async () => { if (!vus++) throw new Error('Réseau coupé'); return b.distant.utilisateur() } }
+    expect((await quitter(p, horsLigne, b.fermer)).etat).toBe('deconnecte')
+    expect(p.etat.journal).toHaveLength(1)
+    expect(await p.base.lireMeta('autreCompte')).toBeFalsy()
+  })
+  it('après une première connexion ratée, l’appareil vide n’appartient à personne', async () => {
+    const p = await ouvrir()
+    const { distant, fermer } = session('moi')
+    const panne: Distant = { ...distant, lireReglages: async () => { throw new Error('Réseau coupé') } }
+    expect((await quitter(p, panne, fermer)).etat).toBe('deconnecte')
+    expect((await synchroniser(p, s.pour('autre'))).etat).toBe('ok')
+  })
+  it('un autre onglet oublie aussi les réponses effacées', async () => {
+    const p = await ouvrir('onglets'), q = await ouvrir('onglets')
+    await rep(p, 'su'); await q.recharger()
+    expect(q.etat.journal).toHaveLength(1)
+    const { distant, fermer } = session('moi')
+    await quitter(p, distant, fermer)
+    await q.recharger()
+    expect(q.etat.journal).toEqual([])
+    expect(q.etat.cartes.size).toBe(0)
+    expect(q.appareil).toBe(p.appareil)
   })
 })

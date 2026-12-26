@@ -47,8 +47,17 @@ export class Progression {
     this.abonnes.forEach((f) => f())
   }
 
-  /** Relit l'appareil : utile quand un autre onglet a ajouté des réponses. */
+  private oublier(appareil: string) {
+    this.appareil = appareil
+    this.parElement.clear()
+    this.ids.clear()
+    this.etat = { journal: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0 }
+  }
+
+  /** Relit l'appareil : utile quand un autre onglet a ajouté des réponses, ou tout effacé. */
   async recharger(): Promise<void> {
+    const appareil = await this.base.lireMeta<string>('appareil')
+    if (appareil && appareil !== this.appareil) this.oublier(appareil)
     const reglages = lireReglages(await this.base.lireMeta('reglages')) ?? REGLAGES_DEPART
     if (reglages.repartirDe) await this.base.journal.filter((e) => !compte(e, reglages)).delete()
     const lignes: Entree[] = (await this.base.journal.toArray()).map(({ envoye: _, ...e }) => e)
@@ -168,19 +177,18 @@ export class Progression {
     return n
   }
 
-  /** Efface la progression de cet appareil. Ce qui est dans le compte n'est pas touché. */
-  async effacer(): Promise<void> {
+  /** Efface la progression de cet appareil. Ce qui est dans le compte n'est pas touché. `siEnvoye` : ne fait rien s'il reste une réponse à envoyer. */
+  async effacer(siEnvoye = false): Promise<void> {
     // Un nouveau nom d'appareil donne un autre tirage du test de niveau.
     const appareil = crypto.randomUUID()
-    await this.base.transaction('rw', this.base.journal, this.base.meta, async () => {
+    const fait = await this.base.transaction('rw', this.base.journal, this.base.meta, async () => {
+      if (siEnvoye && await this.base.journal.where('envoye').equals(0).count()) return false
       await this.base.journal.clear()
       await this.base.ecrireMeta('appareil', appareil)
       await this.base.meta.where('cle').anyOf('reglages', 'proprietaire', 'autreCompte', 'curseur', 'versionJournal').delete()
+      return true
     })
-    this.appareil = appareil
-    this.parElement.clear()
-    this.ids.clear()
-    this.etat = { journal: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0 }
+    if (fait) this.oublier(appareil)
     await this.recharger()
   }
 }

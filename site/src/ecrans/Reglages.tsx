@@ -3,7 +3,6 @@ import { client } from '../donnees/supabase'
 import { pseudoDe } from '../logique/compte'
 import type { Reglages as TReglages } from '../logique/types'
 import { EffacerAppareil, exporter } from './Appareil'
-import { deconnecter } from './Blocage'
 import { pluriel, useApplication, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 
@@ -60,7 +59,8 @@ function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; en
 }
 
 function Compte() {
-  const { synchro, synchroniserMaintenant } = useApplication()
+  const { synchro, synchroniserMaintenant, seDeconnecter } = useApplication()
+  const [depart, setDepart] = useState<'non' | 'en_cours' | 'refuse'>('non')
   const [email, setEmail] = useState<string | null>(null)
   useEffect(() => {
     if (!client) return
@@ -68,10 +68,9 @@ function Compte() {
     return () => data.subscription.unsubscribe()
   }, [])
 
-  const quitter = async () => {
-    await deconnecter()
-    location.hash = '#/aujourdhui'
-    await synchroniserMaintenant()
+  const partir = async () => {
+    setDepart('en_cours')
+    setDepart(await seDeconnecter() ? 'non' : 'refuse')
   }
 
   return (
@@ -82,7 +81,8 @@ function Compte() {
         <>
           <p>Connecté : {pseudoDe(email)}</p>
           <button type="button" onClick={() => void synchroniserMaintenant()} disabled={synchro.etat === 'en_cours'}>Synchroniser</button>{' '}
-          <button type="button" onClick={() => void quitter()}>Se déconnecter</button>
+          <button type="button" onClick={() => void partir()} disabled={depart === 'en_cours'}>{depart === 'en_cours' ? 'Déconnexion…' : 'Se déconnecter'}</button>
+          {depart === 'refuse' && <p role="alert">Le site n’a pas pu vérifier que tout est dans ton compte. Ton compte reste ouvert et rien n’est effacé. Vérifie le réseau, puis réessaie.</p>}
         </>
       )}
       <EtatCompte detail />

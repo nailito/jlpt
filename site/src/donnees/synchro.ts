@@ -1,3 +1,4 @@
+import { estNeuf } from '../logique/acces'
 import { reunirReglages } from '../logique/entree'
 import type { Entree, Reglages } from '../logique/types'
 import type { Progression } from './progression'
@@ -79,6 +80,27 @@ export async function synchroniser(p: Progression, distant: Distant): Promise<Re
     return { etat: 'ok', recues, envoyees }
   } catch (e) {
     await p.recompter().catch(() => {})
+    return { etat: 'erreur', message: String((e as { message?: unknown } | null)?.message ?? 'Erreur inconnue') }
+  }
+}
+
+/**
+ * Se déconnecter : tout envoyer, fermer la session, puis effacer la copie de cet appareil.
+ * Si l'envoi échoue, rien n'est effacé et la session reste ouverte.
+ */
+export async function quitter(p: Progression, distant: Distant, fermer: () => Promise<unknown>): Promise<ResultatSynchro> {
+  const r = await synchroniser(p, distant)
+  try {
+    // La progression présente est celle de quelqu'un d'autre : on la laisse. Hors ligne, seul l'appareil le sait.
+    const autre = await p.base.lireMeta<boolean>('autreCompte')
+    const vide = estNeuf(p.etat)
+    if (r.etat === 'erreur' && !autre && !vide) return r
+    await fermer()
+    if (await distant.utilisateur()) return { etat: 'erreur', message: 'La session ne s’est pas fermée' }
+    if (autre) await p.base.ecrireMeta('autreCompte', false)
+    else if (r.etat === 'ok' || vide) await p.effacer(true)
+    return { etat: 'deconnecte' }
+  } catch (e) {
     return { etat: 'erreur', message: String((e as { message?: unknown } | null)?.message ?? 'Erreur inconnue') }
   }
 }

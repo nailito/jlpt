@@ -53,6 +53,9 @@ export function ecrireReprise(sorte: Sorte, r: { id: string; etape: number } | n
   } catch { /* La leçon recommencera au début. */ }
 }
 
+/** Pour ne pas proposer à un compte la leçon commencée par un autre. */
+export const oublierReprises = () => (Object.keys(CLES) as Sorte[]).forEach((s) => ecrireReprise(s, null))
+
 /** Adresse complète après le #, tenue à jour. */
 export function useAdresse(): string[] {
   const [hash, setHash] = useState(location.hash)
