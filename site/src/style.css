@@ -17,6 +17,7 @@
   --fond-juste: #e2f5e9;
   --danger: #933732;
   --alerte: #fff0eb;
+  --rayon: 9px;
   --serif: Georgia, "Times New Roman", serif;
   --marge: clamp(22px, 4svh, 46px);
   --haut: env(safe-area-inset-top, 0px);
@@ -158,15 +159,15 @@ main[data-page="aujourdhui"] {
   justify-content: flex-end;
   text-align: center;
 }
-main:not([data-page="aujourdhui"], :has(> .aide-exercice)), dialog, .aide-exercice, [data-role="carte"] {
+main:not([data-page="aujourdhui"], [data-page="bloc"], [data-page="lecon"]), dialog {
   background: var(--surface);
   box-shadow: var(--ombre), inset 0 0 0 1px var(--trait);
   border-radius: 18px;
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
-/* Le même verre pour l'accueil et la barre. Dans le panneau, les deux colonnes partagent un seul reflet. */
-.panneau, .entete nav {
+/* Le même verre pour l'accueil, la barre et les exercices. */
+.panneau, .entete nav, :is([data-role="carte"], main[data-page="lecon"], main[data-page="bloc"]:not(:has(> [data-role="carte"]))) {
   --verre: rgb(246 251 255 / 21%);
   --reflet: rgb(255 255 255 / 30%);
   --filet: rgb(28 69 102 / 18%);
@@ -191,7 +192,7 @@ main:not([data-page="aujourdhui"], :has(> .aide-exercice)), dialog, .aide-exerci
   column-gap: 22px;
   border-radius: 30px;
 }
-[data-theme="nuit"] :is(.panneau, .entete nav) {
+[data-theme="nuit"] :is(.panneau, .entete nav), [data-theme="nuit"] :is([data-role="carte"], main[data-page="lecon"], main[data-page="bloc"]:not(:has(> [data-role="carte"]))) {
   --verre: rgb(6 23 37 / 19%);
   --reflet: rgb(210 235 255 / 12%);
   --filet: rgb(222 240 255 / 21%);
@@ -207,11 +208,28 @@ main:not([data-page="aujourdhui"], :has(> .aide-exercice)), dialog, .aide-exerci
 [data-theme="nuit"] .entete nav { --verre: rgb(6 23 37 / 76%); --pastille: rgb(223 240 255 / 16%) }
 .entete nav[data-actif="aujourdhui"] { --verre: rgb(246 251 255 / 40%) }
 [data-theme="nuit"] .entete nav[data-actif="aujourdhui"] { --verre: rgb(6 23 37 / 30%) }
+/* Exercices : verre plus dense que l'accueil, pour lire de petites lectures sans gêne. */
+:is([data-role="carte"], main[data-page="lecon"], main[data-page="bloc"]:not(:has(> [data-role="carte"]))) {
+  --verre: rgb(246 251 255 / 58%);
+  --trait: rgb(28 69 102 / 22%);
+  --clair: rgb(24 112 190 / 11%);
+  --rayon: 14px;
+  border-radius: 28px;
+  box-shadow: inset 0 1px 1px #ffffffed, inset 0 0 0 1px #ffffffb8, 0 24px 70px #0f39551f;
+  -webkit-backdrop-filter: blur(14px) saturate(125%);
+  backdrop-filter: blur(14px) saturate(125%);
+}
+[data-theme="nuit"] :is([data-role="carte"], main[data-page="lecon"], main[data-page="bloc"]:not(:has(> [data-role="carte"]))) {
+  --verre: rgb(6 23 37 / 58%);
+  --trait: rgb(222 240 255 / 22%);
+  --clair: rgb(223 240 255 / 11%);
+  box-shadow: inset 0 1px 1px #ffffff66, inset 0 0 0 1px #daecff38, 0 24px 70px #00131d4d;
+}
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .panneau, .entete nav { background-color: var(--surface) }
+  .panneau, .entete nav, :is([data-role="carte"], main[data-page="lecon"], main[data-page="bloc"]:not(:has(> [data-role="carte"]))) { background-color: var(--surface) }
 }
 @media (prefers-reduced-transparency: reduce) {
-  .panneau, .entete nav { background-color: var(--papier); -webkit-backdrop-filter: none; backdrop-filter: none }
+  .panneau, .entete nav, :is([data-role="carte"], main[data-page="lecon"], main[data-page="bloc"]:not(:has(> [data-role="carte"]))) { background-color: var(--papier); -webkit-backdrop-filter: none; backdrop-filter: none }
 }
 [data-role="suivant"] { display: grid; gap: 2px }
 [data-role="suivant"] [data-epreuve] {
@@ -322,52 +340,23 @@ main ul li + li { margin-top: .5rem }
 /* Fiches et commandes de révision */
 #racine:has([data-page="bloc"]) { padding-top: max(var(--haut), 1.375rem) }
 main[data-page="bloc"] { width: min(100%, 535px); text-align: center }
-main[data-page="bloc"]:has(> .aide-exercice) {
-  display: grid;
-  grid-template-columns: minmax(0, 360px) minmax(0, 535px);
-  align-items: start;
-  justify-content: space-between;
-  gap: clamp(24px, 5vw, 80px);
-  width: min(100%, 1080px);
-  padding: 0;
-}
+main[data-page="bloc"]:has(> [data-role="carte"]) { padding: 0 }
 [data-role="carte"] { min-width: 0; padding: clamp(20px, 3vw, 42px) }
-.aide-exercice { padding: .875rem 1.625rem; text-align: left; color: var(--secondaire) }
-.aide-exercice summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: .75rem;
-  min-height: 44px;
-  list-style: none;
-  font: 1.45rem/1.2 var(--serif);
-  color: var(--encre);
-}
-.aide-exercice summary::-webkit-details-marker { display: none }
-.aide-exercice summary::after {
-  content: "";
-  flex: none;
-  width: 8px;
-  height: 8px;
-  border: solid var(--accent);
-  border-width: 0 1.5px 1.5px 0;
-  transform: rotate(45deg);
-}
-.aide-exercice[open] summary::after { transform: rotate(225deg) }
-.aide-exercice p { margin: .625rem 0 .875rem; line-height: 1.55 }
+/* L'icône suit le titre. Le conseil passe sous toute la ligne. */
+[data-role="carte"] .bouton-info { margin: -8px auto -8px -.5rem }
+[data-role="carte"] .bouton-info[aria-expanded] { background: none }
+[data-role="arreter"] { margin-left: .375rem }
+.aide-exercice { order: 1; flex-basis: 100%; padding-bottom: .375rem; text-align: left; font-size: .875rem; color: var(--secondaire) }
+.aide-exercice p { line-height: 1.5 }
 .aide-exercice strong { color: var(--accent); font-weight: 600 }
 @media (min-width: 801px) {
-  /* Les deux panneaux restent ancrés au paysage, quelle que soit la longueur de la réponse. */
-  :root:has(main[data-page="bloc"] > .aide-exercice) { scrollbar-gutter: stable }
-  main[data-page="bloc"]:has(> .aide-exercice) { margin-block: clamp(0px, 50svh - 22rem, 8svh) auto }
-  .aide-exercice { position: sticky; top: max(var(--haut), 1.375rem) }
+  /* La carte reste ancrée au paysage, quelle que soit la longueur de la réponse. */
+  :root:has(main[data-page="bloc"] > [data-role="carte"]) { scrollbar-gutter: stable }
+  main[data-page="bloc"]:has(> [data-role="carte"]) { margin-block: clamp(0px, 50svh - 22rem, 8svh) auto }
 }
-@media (max-width: 800px) {
-  main[data-page="bloc"]:has(> .aide-exercice) { width: min(100%, 535px); grid-template-columns: minmax(0, 1fr); gap: 12px }
-  .aide-exercice { padding: 0 1rem; font-size: .875rem }
-  .aide-exercice summary { font-size: 1.1875rem }
-  .aide-exercice p { margin: 0 0 .5rem; line-height: 1.4 }
-  .aide-exercice p:last-child { margin-bottom: .875rem }
+@media (min-width: 1101px) {
+  /* À droite : le Fuji et le large restent visibles à gauche. */
+  main[data-page="bloc"]:has(> [data-role="carte"]) { margin-right: max(0px, 50% - 540px) }
 }
 [data-page="bloc"] > :is(h1,p) { margin: .875rem 0 }
 [data-role="carte"] > header { position: relative; padding-bottom: 1rem; gap: .625rem }
@@ -413,7 +402,7 @@ figcaption a { font-size: .8125rem }
   font-weight: 600;
   min-height: 54px;
   padding: .5rem 1.375rem;
-  border-radius: 9px;
+  border-radius: var(--rayon);
 }
 [data-page="bloc"] > a,
 [data-page="reglages"] button:not([type="submit"]) { background: var(--clair); color: var(--accent) }
@@ -500,7 +489,7 @@ main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"], [data-gen
 mark { background: var(--actif); color: var(--accent); text-decoration: underline; text-underline-offset: .2em }
 [data-role="trou"], [data-role="etoile"] { color: var(--accent); white-space: nowrap }
 [data-role="dialogue"] { font-size: .875rem; margin-block: .5rem }
-[data-role="ecouter"] { padding-inline: 1rem; background: var(--clair); border-radius: 9px; margin-top: .35rem }
+[data-role="ecouter"] { padding-inline: 1rem; background: var(--clair); border-radius: var(--rayon); margin-top: .35rem }
 [data-role="choix"] { display: grid; min-width: 0; margin: 0; padding: 0; gap: .5rem; border: 0 }
 [data-role="choix"][data-entendus] { grid-template-columns: repeat(auto-fit, minmax(3.25rem, 1fr)) }
 [data-role="choix"][data-entendus] label { justify-content: center; padding-inline: .25rem }
@@ -510,7 +499,7 @@ mark { background: var(--actif); color: var(--accent); text-decoration: underlin
   align-items: center;
   gap: .75rem;
   padding: .5rem .75rem;
-  border-radius: 9px;
+  border-radius: var(--rayon);
   min-height: 50px;
   border: 1px solid var(--trait);
   text-align: left;
@@ -541,7 +530,7 @@ mark { background: var(--actif); color: var(--accent); text-decoration: underlin
   color: var(--papier);
   border-color: var(--juste);
 }
-[data-role="correction"] { text-align: left; margin-top: .875rem; padding: .875rem; background: var(--clair); border-radius: 9px }
+[data-role="correction"] { text-align: left; margin-top: .875rem; padding: .875rem; background: var(--clair); border-radius: var(--rayon) }
 [data-resultat="juste"] { background: var(--fond-juste) }
 [data-role="correction"] ol { padding-left: 1.5em }
 [data-role="correction"] > * + *, [data-role="explication"] p + p, [data-role="formation"], [data-role="fiche"] [data-role="explication"] { margin-top: .375rem }

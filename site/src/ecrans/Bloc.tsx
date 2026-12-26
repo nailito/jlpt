@@ -140,27 +140,25 @@ function UnBloc({ encore }: { encore: () => void }) {
   const noter = (juste: boolean) => enregistrer(juste, [{ element: e.cle, resultat: e.genre === 'tri' ? (juste ? 'connu' : 'a_apprendre') : juste ? 'su' : 'rate' }])
   const test = { noter, continuer: () => void continuer(), signaler }
   return (
-    <>
-      <AideExercice key={position} element={e} type={plan.type} question={question} />
-      <article data-role="carte" data-genre={e.genre} data-type={plan.type}>
-        <header>
-          <h1>{NOMS_BLOCS[plan.type]}</h1>
-          <label><Nombre valeur={position + 1} /> / {plan.file.length} <progress max={plan.file.length} value={position} /></label>{' '}
-          <button type="button" data-role="arreter" onClick={arreter}>Arrêter</button>
-        </header>
-        {question
-          ? <CarteQuestion key={position} question={question} test={plan.type === 'test'} valider={valider}
-              continuer={() => void continuer()} passer={() => void continuer()} signaler={signaler} />
-          : e.genre === 'voir'
-            ? estGrammaire(e.cle)
-              ? <VoirGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
-              : <VoirMot key={position} mot={motsParId.get(motDe(e.cle))!} {...test} />
-            : estGrammaire(e.cle)
-              ? <TestGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
-              : <TestMot key={position} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} {...test} />}
-        {erreur && <p role="alert">{erreur}</p>}
-      </article>
-    </>
+    <article data-role="carte" data-genre={e.genre} data-type={plan.type}>
+      <header>
+        <h1>{NOMS_BLOCS[plan.type]}</h1>
+        <AideExercice key={position} element={e} type={plan.type} question={question} />
+        <label><Nombre valeur={position + 1} /> / {plan.file.length} <progress max={plan.file.length} value={position} /></label>{' '}
+        <button type="button" data-role="arreter" onClick={arreter}>Arrêter</button>
+      </header>
+      {question
+        ? <CarteQuestion key={position} question={question} test={plan.type === 'test'} valider={valider}
+            continuer={() => void continuer()} passer={() => void continuer()} signaler={signaler} />
+        : e.genre === 'voir'
+          ? estGrammaire(e.cle)
+            ? <VoirGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
+            : <VoirMot key={position} mot={motsParId.get(motDe(e.cle))!} {...test} />
+          : estGrammaire(e.cle)
+            ? <TestGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
+            : <TestMot key={position} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} {...test} />}
+      {erreur && <p role="alert">{erreur}</p>}
+    </article>
   )
 }
 

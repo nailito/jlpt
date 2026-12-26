@@ -2,6 +2,6 @@
 .titre-info:has(> h1) { margin: 0 0 1.625rem }
 /* Classe doublée : passer devant les marges des titres de la feuille partagée. */
 .titre-info.titre-info > :is(h1, h2) { min-width: 0; margin: 0 }
-.titre-info > button { flex: none; width: 44px; margin-block: -8px; border-radius: 50%; color: var(--secondaire) }
-.titre-info > button[aria-expanded="true"] { color: var(--accent); background: var(--clair) }
+.bouton-info { flex: none; width: 44px; margin-block: -8px; border-radius: 50%; color: var(--secondaire) }
+.bouton-info[aria-expanded="true"] { color: var(--accent); background: var(--clair) }
 .explication-info { font-size: .8125rem; color: var(--secondaire) }

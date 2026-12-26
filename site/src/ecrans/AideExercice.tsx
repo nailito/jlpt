@@ -1,7 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useId, useState, type ReactNode } from 'react'
 import type { Element } from '../logique/blocs'
 import { estEcoute, estGrammaire } from '../logique/cartes'
 import type { Question, TypeBloc, TypeQuestion } from '../logique/types'
+import { BoutonInfo } from './Info'
 
 const CONSEILS: Record<TypeQuestion, string> = {
   lecture_kanji: 'Attention aux voyelles longues et aux consonnes doubles.',
@@ -95,13 +96,14 @@ function NeSaitPas() {
   return premiere ? <p><strong>Je ne sais pas</strong> compte comme une erreur.</p> : null
 }
 
-/** Ouverte à la première utilisation, repliée ensuite. On peut toujours la rouvrir. */
-function Guide({ cle, titre, children }: { cle: string; titre: string; children: React.ReactNode }) {
-  const ouverte = usePremiereFois(cle)
+/** Dans l'en-tête de la carte. Ouverte à la première utilisation, réduite à une icône ensuite. */
+function Guide({ cle, titre, children }: { cle: string; titre: string; children: ReactNode }) {
+  const [ouvert, setOuvert] = useState(usePremiereFois(cle))
+  const id = useId()
   return (
-    <details className="aide-exercice" open={ouverte}>
-      <summary>{titre}</summary>
-      {children}
-    </details>
+    <>
+      <BoutonInfo libelle={`Aide : ${titre}`} ouvert={ouvert} id={id} basculer={() => setOuvert(!ouvert)} />
+      <div id={id} className="aide-exercice" hidden={!ouvert}>{children}</div>
+    </>
   )
 }

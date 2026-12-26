@@ -20,7 +20,7 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
   justify-content: center;
   min-height: 54px;
   padding: .5rem 1rem;
-  border-radius: 9px;
+  border-radius: var(--rayon);
   background: var(--clair);
   color: var(--accent);
   font-weight: 600;
@@ -95,7 +95,7 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .atelier p { min-height: 1.5em }
 :is(.trace, .atelier) :is(path, polyline) { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4 }
 :is(.trace, .atelier) .grille { stroke: var(--trait); stroke-width: .6; stroke-dasharray: 3 3 }
-:is(.trace, .atelier) .modele { stroke: var(--vide) }
+:is(.trace, .atelier) .modele { stroke: color-mix(in srgb, var(--encre) 18%, var(--papier)) }
 .trace .anime { stroke: var(--encre); stroke-dasharray: 1; stroke-dashoffset: 1; animation: tracer-trait .5s ease-in-out forwards }
 .atelier .aide { stroke: color-mix(in srgb, var(--accent) 45%, var(--papier)) }
 .atelier .depart { fill: var(--accent) }
@@ -140,14 +140,14 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .enonce { font-size: 2.75rem; line-height: 1.25; display: grid; gap: .25rem }
 .enonce .precision { font-size: 1rem; color: var(--secondaire) }
 .choix-lecon { display: grid; gap: .5rem; width: 100% }
-.choix-lecon button { min-height: 52px; padding: .5rem 1rem; border-radius: 9px; box-shadow: inset 0 0 0 1px var(--trait); background: var(--papier); color: var(--encre); font-weight: 400 }
+.choix-lecon button { min-height: 52px; padding: .5rem 1rem; border-radius: var(--rayon); box-shadow: inset 0 0 0 1px var(--trait); background: var(--pastille); color: var(--encre); font-weight: 400 }
 .choix-lecon [lang="ja"] { font-size: 1.25rem }
 .choix-lecon [aria-disabled="true"] { cursor: default; text-decoration: none }
 .choix-lecon [data-etat="juste"] { background: var(--fond-juste); box-shadow: inset 0 0 0 2px var(--juste); font-weight: 600 }
 .choix-lecon [data-etat="faux"] { background: var(--alerte); box-shadow: inset 0 0 0 2px var(--danger) }
 /* Place gardée : la correction ne déplace pas les choix. */
 .verdict { display: grid; place-items: center; min-height: 3.75rem }
-.verdict [data-resultat] { padding: .25rem .75rem; border-radius: 9px }
+.verdict [data-resultat] { padding: .25rem .75rem; border-radius: var(--rayon) }
 .verdict [data-resultat="faux"] { background: var(--alerte) }
 .quiz-suite { min-height: 54px }
 .verdict strong { color: var(--danger) }
@@ -179,10 +179,10 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 :is(.construire p, .piege span, .repliques dd)[lang="ja"] { font-size: 1.1875rem; line-height: 1.9 }
 .traduction { font-size: .875rem; color: var(--secondaire) }
 .construire { display: grid; gap: .5rem }
-.construire li { padding: .625rem .875rem; border-radius: 9px; background: var(--clair) }
+.construire li { padding: .625rem .875rem; border-radius: var(--rayon); background: var(--clair) }
 .construire .schema { color: var(--accent); font-weight: 600 }
 .piege { display: grid; gap: .375rem }
-.piege li { position: relative; padding: .25rem .875rem .25rem 2.25rem; border-radius: 9px }
+.piege li { position: relative; padding: .25rem .875rem .25rem 2.25rem; border-radius: var(--rayon) }
 .piege li::before { position: absolute; left: .875rem; top: .625rem; font-weight: 700 }
 .piege [data-etat="faux"] { background: var(--alerte) }
 .piege [data-etat="faux"]::before { content: "✗" / ""; color: var(--danger) }
@@ -220,7 +220,7 @@ main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [d
 .reserve { visibility: hidden }
 .phrase-posee[data-etat="juste"] { background: var(--fond-juste); box-shadow: inset 0 0 0 2px var(--juste) }
 .phrase-posee[data-etat="faux"] { background: var(--alerte); box-shadow: inset 0 0 0 2px var(--danger) }
-.morceau { display: inline-flex; align-items: center; min-height: 52px; padding: .375rem .875rem; border-radius: 9px; background: var(--papier); box-shadow: inset 0 0 0 1px var(--trait); color: var(--encre); font-size: 1.25rem; font-weight: 400; line-height: 1.6 }
+.morceau { display: inline-flex; align-items: center; min-height: 52px; padding: .375rem .875rem; border-radius: var(--rayon); background: var(--papier); box-shadow: inset 0 0 0 1px var(--trait); color: var(--encre); font-size: 1.25rem; font-weight: 400; line-height: 1.6 }
 /* Le morceau posé garde sa place en bas : les autres ne bougent pas sous le doigt. */
 .morceaux button:disabled { opacity: .25 }
 .bonne-phrase { font-size: 1.375rem; line-height: 1.8 }
