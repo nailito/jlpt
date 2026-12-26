@@ -140,6 +140,7 @@
     100% { opacity: 0; transform: translateY(-3px) }
   }
 }
+[data-role="correction"], [data-verdict] { animation: fondu 170ms ease-out }
 @keyframes fondu { from { opacity: .5 } }
 @media (prefers-reduced-motion: reduce) {
   .confettis { display: none }

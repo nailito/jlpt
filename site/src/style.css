@@ -441,6 +441,16 @@ figcaption a { font-size: .8125rem }
 }
 
 /* Questions du test, leçons de grammaire et carnet d'erreurs */
+/* La correction allonge la page vers le bas sans recentrer le QCM. */
+:root:has([data-genre="qcm"]) { scrollbar-gutter: stable }
+main[data-page="bloc"]:has([data-genre="qcm"]) { margin-block: 0 auto }
+@media (min-width: 801px) {
+  main[data-page="bloc"]:has([data-genre="qcm"]) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
+}
+[data-genre="qcm"] [data-role="reponses"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+[data-verdict] { align-self: center; font-weight: 600; color: var(--juste) }
+[data-verdict="faux"] { color: var(--danger) }
+[data-role="dialogue"] p[aria-hidden="true"] { visibility: hidden }
 [data-role="question"][data-question]:not(:empty) { min-height: 0; padding-block: 1.125rem }
 [data-role="consigne"], [data-role="traduction"] { font-size: .9375rem; color: var(--secondaire) }
 [data-role="texte"] { text-align: left; white-space: pre-line; font-size: 1.125rem; line-height: 1.8; margin-top: .75rem }
@@ -457,6 +467,8 @@ mark { background: var(--actif); color: var(--accent); text-decoration: underlin
 [data-role="dialogue"] { font-size: .875rem; margin-block: .5rem }
 [data-role="ecouter"] { padding-inline: 1rem; background: var(--clair); border-radius: 9px; margin-top: .35rem }
 [data-role="choix"] { display: grid; min-width: 0; margin: 0; padding: 0; gap: .5rem; border: 0 }
+[data-role="choix"][data-entendus] { grid-template-columns: repeat(auto-fit, minmax(3.25rem, 1fr)) }
+[data-role="choix"][data-entendus] label { justify-content: center; padding-inline: .25rem }
 [data-role="choix"] label {
   position: relative;
   display: flex;
@@ -496,9 +508,8 @@ mark { background: var(--actif); color: var(--accent); text-decoration: underlin
 }
 [data-role="correction"] { text-align: left; margin-top: .875rem; padding: .875rem; background: var(--clair); border-radius: 9px }
 [data-resultat="juste"] { background: var(--fond-juste) }
-[data-role="correction"] h2 { font-size: 1.3125rem; color: var(--juste) }
-[data-resultat="faux"] h2 { color: var(--danger) }
-[data-role="correction"] p, [data-role="formation"], [data-role="explication"] { margin-top: .375rem }
+[data-role="correction"] ol { padding-left: 1.5em }
+[data-role="correction"] > * + *, [data-role="explication"] p + p, [data-role="formation"], [data-role="fiche"] [data-role="explication"] { margin-top: .375rem }
 [data-role="formation"] { color: var(--accent); font-weight: 600 }
 [data-genre="grammaire"] [data-role="mot"] { font-size: clamp(2rem, 5vw, 3rem) }
 summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }

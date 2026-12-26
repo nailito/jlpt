@@ -44,9 +44,9 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
   const [signalee, setSignalee] = useState(false)
   const bon = q.choix[0]
   const juste = choisi === bon
-  // Comme au vrai test, la question est seulement dite. Dans trois exercices, les choix aussi.
-  const phraseCachee = q.type.startsWith('ecoute_') && !corrige
-  const choixCaches = !!q.ordre && !corrige
+  // Révéler les passages entendus sous les commandes pour ne pas déplacer les choix.
+  const phraseEntendue = q.type.startsWith('ecoute_')
+  const choixEntendus = !!q.ordre
 
   const repondre = async (reponse: string | null) => {
     setChoisi(reponse)
@@ -59,26 +59,40 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
         <p data-role="consigne">{CONSIGNES[q.type]}</p>
         {q.situation && <p data-role="situation">{q.situation}</p>}
         {q.texte && <TexteALire>{q.texte}</TexteALire>}
-        {q.audio && <Dialogue key={String(corrige)} nom={q.audio} uneFois={test && !corrige} passer={corrige ? continuer : passer} />}
-        {!phraseCachee && <Phrase>{q.phrase}</Phrase>}
+        {q.audio && <Dialogue key={String(corrige)} nom={q.audio} test={test} corrige={corrige} passer={corrige ? continuer : passer} />}
+        {!phraseEntendue && <Phrase>{q.phrase}</Phrase>}
       </div>
-      <fieldset data-role="choix" data-entendus={choixCaches || undefined} disabled={corrige}>
+      <fieldset data-role="choix" data-entendus={choixEntendus || undefined} disabled={corrige}>
         <legend className="masque">Réponses</legend>
         {choix.map((c, i) => (
           <label key={c} data-etat={corrige ? (c === bon ? 'juste' : c === choisi ? 'faux' : 'autre') : undefined}>
             <input type="radio" name="choix" checked={choisi === c} onChange={() => setChoisi(c)} />{' '}
-            <span data-role="numero">{i + 1}</span>{!choixCaches && <> <span lang="ja"><Japonais>{c}</Japonais></span></>}
+            <span data-role="numero">{i + 1}</span>{!choixEntendus && <> <span lang="ja"><Japonais>{c}</Japonais></span></>}
           </label>
         ))}
       </fieldset>
-      {corrige && (
-        <section data-role="correction" data-resultat={juste ? 'juste' : 'faux'} role="status">
-          <h2>
+      <div data-role="reponses">
+        <button type="button" data-role="action-principale" disabled={!corrige && choisi === null}
+          onClick={corrige ? continuer : () => void repondre(choisi)}>
+          {corrige ? 'Continuer' : 'Valider'}
+        </button>
+        {corrige ? (
+          <span role="status" data-verdict={juste ? 'juste' : 'faux'}>
             {juste && <svg className="validation" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
               <path d="M5 12l5 5 9-10" pathLength="1" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>}
             {juste ? 'Juste' : 'Faux'}
-          </h2>
+          </span>
+        ) : (
+          <button type="button" data-role="ne-sait-pas" onClick={() => void repondre(null)}>Je ne sais pas</button>
+        )}
+      </div>
+      {corrige && (
+        <section data-role="correction" data-resultat={juste ? 'juste' : 'faux'} aria-label="Correction">
+          {phraseEntendue && <p lang="ja"><Japonais>{q.phrase}</Japonais></p>}
+          {choixEntendus && (
+            <ol lang="ja">{choix.map((c) => <li key={c}><Japonais>{c}</Japonais></li>)}</ol>
+          )}
           {!juste && <p data-role="bonne-reponse">Bonne réponse : <span lang="ja"><Japonais>{bon}</Japonais></span></p>}
           {!juste && choisi && <p data-role="raison"><span lang="ja"><Japonais>{choisi}</Japonais></span> : <Texte>{q.raisons[q.choix.indexOf(choisi) - 1]}</Texte></p>}
           <div data-role="explication">{q.explication.split('\n').map((l) => <p key={l}><Texte>{l}</Texte></p>)}</div>
@@ -90,14 +104,6 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
           )}
         </section>
       )}
-      <div data-role="reponses">
-        {corrige
-          ? <button type="button" data-role="action-principale" onClick={continuer}>Continuer</button>
-          : <>
-              <button type="button" data-role="action-principale" disabled={choisi === null} onClick={() => void repondre(choisi)}>Valider</button>{' '}
-              <button type="button" data-role="ne-sait-pas" onClick={() => void repondre(null)}>Je ne sais pas</button>
-            </>}
-      </div>
       {corrige && (signalee
         ? <p role="status">Signalée. Cette question ne sera plus posée.</p>
         : <button type="button" data-role="signaler" onClick={() => void signaler().then(() => setSignalee(true))}>Question douteuse ?</button>)}
