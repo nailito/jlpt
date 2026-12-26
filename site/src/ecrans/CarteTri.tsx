@@ -1,7 +1,7 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { melanger, phrasesDe } from '../logique/blocs'
 import { cleGrammaire } from '../logique/cartes'
-import { choixTri, type ChoixTri } from '../logique/tri'
+import { questionsMot, type QuestionsMot } from '../logique/tri'
 import type { Mot, PointGrammaire, Question } from '../logique/types'
 import { FicheGrammaire } from './CarteGrammaire'
 import { parler, useApplication, useProgression } from './contexte'
@@ -16,27 +16,38 @@ interface Commandes {
 }
 interface Signalable { signaler: () => Promise<void> }
 
-export interface Choix { cle: string; vue: ReactNode; raison?: ReactNode }
+interface Choix { cle: string; vue: ReactNode; raison?: ReactNode }
 
-export const enChoix = (choix: ChoixTri[]): Choix[] => choix.map((c) => ({
-  cle: `${c.lecture ?? ''}|${c.sens}`,
-  vue: <>{c.lecture && <span lang="ja">{c.lecture}</span>}<span>{c.sens}</span></>,
-}))
+/** Une question d'une carte. Le premier choix est le bon. */
+interface Etape { consigne: string; choix: Choix[] }
 
-/** Une question sur un mot, écrit ou entendu. */
+const enChoix = (textes: string[], lang?: 'ja'): Choix[] => textes.map((t) => ({ cle: t, vue: <span lang={lang}>{t}</span> }))
+
+/** Pour un mot : comment il se lit, puis ce qu'il veut dire. */
+export const etapesMot = ({ lectures, sens }: QuestionsMot): Etape[] => [
+  ...(lectures ? [{ consigne: 'Comment se lit ce mot ?', choix: enChoix(lectures, 'ja') }] : []),
+  { consigne: 'Que veut dire ce mot ?', choix: enChoix(sens) },
+]
+export const etapesKanji = (sens: string[]): Etape[] => [{ consigne: 'Que veut dire ce kanji ?', choix: enChoix(sens) }]
+
+/** Une carte sur un mot, écrit ou entendu. */
 export function TestMot({ mot, oreille, indice, signaler, ...commandes }: Commandes & Signalable & { mot: Mot; oreille?: boolean; indice?: boolean }) {
   const { mots, voix } = useApplication()
-  const [choix] = useState(() => choixTri(mot, mots, { oreille }))
+  const [etapes] = useState(() => etapesMot(questionsMot(mot, mots, { oreille })))
   useEffect(() => { if (oreille && voix) parler(mot.lecture, voix) }, [])
   return (
-    <CarteTest {...commandes} choix={enChoix(choix)} correction={<><FicheMot mot={mot} /><Signaler signaler={signaler} /></>}>
-      <div data-role="question" data-question="test">
-        <p data-role="consigne">{choix[0].lecture ? 'Lecture et sens de ce mot ?' : 'Que veut dire ce mot ?'}</p>
-        {oreille
-          ? <button type="button" data-role="ecouter" disabled={!voix} onClick={() => voix && parler(mot.lecture, voix)}>Écouter</button>
-          : <p data-role="mot" lang="ja">{mot.affixe && '～'}{mot.ecriture}</p>}
-        {!oreille && indice && mot.phrase && <p data-role="indice" lang="ja">{mot.phrase.jp}</p>}
-      </div>
+    <CarteTest {...commandes} etapes={etapes} correction={<><FicheMot mot={mot} /><Signaler signaler={signaler} /></>}>
+      {({ rang }) => (
+        <div data-role="question" data-question="test">
+          <p data-role="consigne" aria-live="polite">{etapes[rang].consigne}</p>
+          {oreille
+            ? <button type="button" data-role="ecouter" disabled={!voix} onClick={() => voix && parler(mot.lecture, voix)}>Écouter</button>
+            : <p data-role="mot" lang="ja">{mot.affixe && '～'}{mot.ecriture}</p>}
+          {/* La ligne est réservée dès la première question : les choix ne bougent pas. */}
+          {etapes.length > 1 && <p data-role="lecture" lang="ja">{rang > 0 ? mot.lecture : '\u00a0'}</p>}
+          {!oreille && indice && mot.phrase && <p data-role="indice" lang="ja">{mot.phrase.jp}</p>}
+        </div>
+      )}
     </CarteTest>
   )
 }
@@ -51,36 +62,52 @@ export function TestGrammaire({ point, signaler, ...commandes }: Commandes & Sig
     return melanger(sures.length ? sures : phrasesDe(cle, questions, []))[0]
   })
   return (
-    <CarteTest {...commandes} choix={q.choix.map((c, i) => ({
-      cle: c,
-      vue: <span lang="ja"><Japonais>{c}</Japonais></span>,
-      raison: i > 0 ? <><span lang="ja"><Japonais>{c}</Japonais></span> : <Texte>{q.raisons[i - 1]}</Texte></> : undefined,
-    }))} correction={<><FicheGrammaire point={point} exemples={[q.explication]} /><Signaler signaler={signaler} /></>}>
-      <div data-role="question" data-question="test">
-        <p data-role="consigne">Quelle forme complète la phrase ?</p>
-        <Phrase>{q.phrase}</Phrase>
-      </div>
+    <CarteTest {...commandes} etapes={[{
+      consigne: 'Quelle forme complète la phrase ?',
+      choix: q.choix.map((c, i) => ({
+        cle: c,
+        vue: <span lang="ja"><Japonais>{c}</Japonais></span>,
+        raison: i > 0 ? <><span lang="ja"><Japonais>{c}</Japonais></span> : <Texte>{q.raisons[i - 1]}</Texte></> : undefined,
+      })),
+    }]} correction={<><FicheGrammaire point={point} exemples={[q.explication]} /><Signaler signaler={signaler} /></>}>
+      {() => (
+        <div data-role="question" data-question="test">
+          <p data-role="consigne">Quelle forme complète la phrase ?</p>
+          <Phrase>{q.phrase}</Phrase>
+        </div>
+      )}
     </CarteTest>
   )
 }
 
+/** Un double appui ne doit pas répondre aussi à la question suivante. */
+const PAUSE = 350
+
 interface Proprietes extends Commandes {
-  /** Le premier est le bon. */
-  choix: Choix[]
+  /** Posées l'une après l'autre. Une erreur arrête la carte. */
+  etapes: Etape[]
   correction?: ReactNode
-  /** Ce qui est demandé. Une fonction peut changer d'aspect une fois la réponse donnée. */
-  children: ReactNode | ((corrige: boolean) => ReactNode)
+  /** Ce qui est demandé, au-dessus des choix. */
+  children: (etat: { rang: number; corrige: boolean }) => ReactNode
 }
 
 /** Quatre choix, « Je ne sais pas », puis la correction sous les boutons : rien ne bouge au-dessus. */
-export function CarteTest({ choix, correction, children, noter, continuer }: Proprietes) {
-  const [ordre] = useState(() => melanger(choix.map((c) => c.cle)))
+export function CarteTest({ etapes, correction, children, noter, continuer }: Proprietes) {
+  const [ordres] = useState(() => etapes.map((e) => melanger(e.choix.map((c) => c.cle))))
+  const [rang, setRang] = useState(0)
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
+  const affichee = useRef(0)
+  const { choix } = etapes[rang]
   const bon = choix[0].cle
   const juste = choisi === bon
   const repondre = async (cle: string | null) => {
-    if (corrige) return
+    if (corrige || Date.now() - affichee.current < PAUSE) return
+    if (cle === bon && rang + 1 < etapes.length) {
+      affichee.current = Date.now()
+      setRang(rang + 1)
+      return
+    }
     if (!await noter(cle === bon)) return
     setChoisi(cle)
     setCorrige(true)
@@ -89,10 +116,10 @@ export function CarteTest({ choix, correction, children, noter, continuer }: Pro
 
   return (
     <>
-      {typeof children === 'function' ? children(corrige) : children}
-      <div className="choix-lecon choix-tri">
-        {ordre.map((cle) => (
-          <button key={cle} type="button" aria-disabled={corrige} onClick={() => void repondre(cle)}
+      {children({ rang, corrige })}
+      <div className="choix-lecon">
+        {ordres[rang].map((cle) => (
+          <button key={`${rang}-${cle}`} type="button" aria-disabled={corrige} onClick={() => void repondre(cle)}
             data-etat={!corrige ? undefined : cle === bon ? 'juste' : cle === choisi ? 'faux' : 'autre'}>
             {choix.find((c) => c.cle === cle)!.vue}
           </button>

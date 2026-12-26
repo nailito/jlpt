@@ -83,7 +83,7 @@ export function AideExercice({ element, type, question }: Proprietes) {
   const ecoute = estEcoute(element.cle)
   return (
     <Guide cle={`test-${ecoute ? 'ecoute' : matiere}`} titre="Comment répondre ?">
-      <p>{ecoute ? 'Écoute le mot et choisis son sens.' : grammaire ? 'Regarde ce qui précède et ce qui suit le trou.' : 'La lecture et le sens doivent être justes tous les deux.'}</p>
+      <p>{ecoute ? 'Écoute le mot et choisis son sens.' : grammaire ? 'Regarde ce qui précède et ce qui suit le trou.' : 'D’abord la lecture, puis le sens. Il faut les deux.'}</p>
       <NeSaitPas />
     </Guide>
   )

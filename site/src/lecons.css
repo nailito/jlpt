@@ -131,7 +131,7 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .flashcard .moyen { font-size: 2rem; line-height: 1.2 }
 .flashcard .lecture { font-size: 1.25rem; color: var(--accent) }
 .lecon [data-role="reponses"] { width: 100% }
-.lecon .exemple { font-size: .875rem; color: var(--secondaire); line-height: 1.5 }
+.flashcard .demande, .lecon .exemple { font-size: .875rem; color: var(--secondaire); line-height: 1.5 }
 
 /* Quiz */
 .enonce { font-size: 2.75rem; line-height: 1.25; display: grid; gap: .25rem }
@@ -151,7 +151,6 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .verdict [data-resultat="juste"] strong { color: var(--juste) }
 
 /* Une question sur une carte : lecture et sens sur chaque choix */
-.choix-tri button { display: flex; flex-wrap: wrap; align-items: center; align-content: center; justify-content: center; gap: .125rem .75rem }
 :is([data-genre="tri"], [data-genre="question"]) [data-role="question"] [data-role="mot"] { margin-block: .25rem 0 }
 :is([data-genre="tri"], [data-genre="question"]) > .verdict { margin: .5rem 0 0 }
 :is([data-genre="tri"], [data-genre="question"]) > [data-role="signaler"] { display: block; margin-inline: auto }
