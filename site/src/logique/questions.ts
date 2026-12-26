@@ -21,6 +21,7 @@ const aEcouter = (q: Question) => causeDe(q) === 'ecoute'
 export type Competence = 'vocabulaire' | 'grammaire' | 'lecture' | 'ecoute'
 export const COMPETENCES: Competence[] = ['vocabulaire', 'grammaire', 'lecture', 'ecoute']
 const COMPETENCE: Record<Cause, Competence> = { mot: 'vocabulaire', kanji: 'vocabulaire', grammaire: 'grammaire', comprehension: 'lecture', ecoute: 'ecoute' }
+export const competenceDe = (q: Question) => COMPETENCE[causeDe(q)]
 
 /** Un bloc a surtout un type, complété par le suivant. */
 const DU_PREMIER_TYPE = 5
@@ -78,7 +79,7 @@ export interface LigneTest { niveau: 5 | 4 | 3; competence: Competence; justes: 
 export function resultatTest(questions: Question[], journal: Entree[]): LigneTest[] {
   const { reponses, douteuses } = historique(journal)
   return ([5, 4, 3] as const).flatMap((niveau) => COMPETENCES.map((competence) => {
-    const l = questions.filter((q) => q.test && q.niveau === niveau && COMPETENCE[causeDe(q)] === competence && !douteuses.has(q.id))
+    const l = questions.filter((q) => q.test && q.niveau === niveau && competenceDe(q) === competence && !douteuses.has(q.id))
     const premieres = l.map((q) => reponses.get(q.id)?.find((e) => e.typeBloc === 'test')).filter((e) => e !== undefined)
     return { niveau, competence, justes: premieres.filter((e) => e.resultat === 'juste').length, faites: premieres.length, total: l.length }
   }))
@@ -145,7 +146,7 @@ export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question
   const { questions, journal, maintenant, audio, niveauVise } = c
   if (bloc === 'ecoute' && !audio) return []
   // Le test de niveau d'abord, au moins pour cette partie.
-  if (questionsTest(c).some((q) => COMPETENCE[causeDe(q)] === bloc)) return []
+  if (questionsTest(c).some((q) => competenceDe(q) === bloc)) return []
   // Au niveau visé. En visant le N4, les textes N3 s'ouvrent quand la partie est prête.
   const n3 = niveauVise === 3 || suisJePret(questions, journal, 4).parties.some((p) => p.competence === bloc && p.etat === 'pret')
   const auNiveau = (q: Question) => q.niveau === niveauVise || (n3 && q.niveau === 3)
@@ -170,7 +171,8 @@ export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question
 }
 
 export type EtatPartie = 'trop_tot' | 'fragile' | 'pret'
-const ETATS: EtatPartie[] = ['trop_tot', 'fragile', 'pret']
+/** Du moins au plus avancé. */
+export const ETATS: EtatPartie[] = ['trop_tot', 'fragile', 'pret']
 export interface Partie { competence: Competence; etat: EtatPartie; reponses: number; justes: number }
 
 /** Estimation par partie de l'examen, sur les dernières réponses au niveau visé. L'état global est celui de la partie la plus faible. */
@@ -178,7 +180,7 @@ export function suisJePret(questions: Question[], journal: Entree[], niveau: 5 |
   const { reponses, douteuses } = historique(journal)
   const parties = COMPETENCES.map((competence): Partie => {
     const r = questions
-      .filter((q) => q.niveau === niveau && COMPETENCE[causeDe(q)] === competence && !douteuses.has(q.id))
+      .filter((q) => q.niveau === niveau && competenceDe(q) === competence && !douteuses.has(q.id))
       .flatMap((q) => (reponses.get(q.id) ?? []).filter((e, i, l) => i === 0 || Date.parse(e.date) - Date.parse(l[i - 1].date) >= OUBLI))
       .sort(comparer).slice(-REPONSES_PRET)
     const justes = r.filter((e) => e.resultat === 'juste').length

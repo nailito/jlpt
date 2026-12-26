@@ -1,6 +1,7 @@
 import { baseDe, cleGrammaire, cleLire, empreinte, estEcoute, type Carte } from './cartes'
 import { jourDe } from './jours'
 import { choisirQuestions, choisirTextes, cleQuestion, historique, questionsTest } from './questions'
+import type { Epreuve } from './epreuves'
 import type { Entree, Mot, PointGrammaire, Question, TypeBloc } from './types'
 
 const JOUR = 86_400_000
@@ -12,8 +13,8 @@ const PHRASES_PAR_LECON = 4
 /** Au-delà, trier davantage n'aide plus : il y a assez de mots d'avance. */
 const RESERVE_A_APPRENDRE = 40
 const RESERVE_GRAMMAIRE = 5
-/** Points de grammaire proposés au début d'un bloc de tri. */
-const GRAMMAIRE_PAR_TRI = 5
+/** Règles proposées dans un bloc de tri : elles sont plus longues à lire que des mots. */
+const GRAMMAIRE_PAR_TRI = 10
 export const QUESTIONS_PAR_TEST = 12
 /** Une carte ratée revient à la fin du bloc, deux fois au plus. */
 const RETOURS_MAX = 2
@@ -37,6 +38,8 @@ export interface Contexte {
   audio: boolean
   /** Niveau visé dans les réglages : il choisit les textes et les dialogues. */
   niveauVise: 4 | 3
+  /** Présent quand le contexte est réduit à une épreuve (voir epreuves.ts). */
+  epreuve?: Epreuve
 }
 
 export type Element = { genre: 'voir' | 'question' | 'tri' | 'qcm'; cle: string }
@@ -90,7 +93,8 @@ export function choisirBloc(c: Contexte): TypeBloc | null {
   if (reserveGrammaire > 0) possibles.push('grammaire')
   if (choisirQuestions(c).length > 0) possibles.push('questions')
   for (const t of ['lecture', 'ecoute'] as const) if (choisirTextes(t, c).length > 0) possibles.push(t)
-  if ((reserve < RESERVE_A_APPRENDRE && motsATrier(c).length > 0) || (reserveGrammaire < RESERVE_GRAMMAIRE && grammaireATrier(c).length > 0)) possibles.push('tri')
+  // En écoute, les mots arrivent seuls, une fois leur lecture acquise : rien à apprendre ni à trier.
+  if (c.epreuve !== 'ecoute' && ((reserve < RESERVE_A_APPRENDRE && motsATrier(c).length > 0) || (reserveGrammaire < RESERVE_GRAMMAIRE && grammaireATrier(c).length > 0))) possibles.push('tri')
   if (possibles.length === 0 && testEnCours) return 'test'
   if (possibles.length === 0) return null
 

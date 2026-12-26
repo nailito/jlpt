@@ -1,5 +1,6 @@
-import { useRef } from 'react'
-import { choisirBloc, prochaineDate } from '../logique/blocs'
+import { useMemo, useRef } from 'react'
+import { cartesDues, choisirBloc, prochaineDate, type Contexte } from '../logique/blocs'
+import { adresseEpreuve, conseiller, contexteEpreuve, EPREUVES, NOMS_EPREUVES, type Raison } from '../logique/epreuves'
 import { blocsParJour, decaler, feuilleDuMois, jourDe, joursActifs } from '../logique/jours'
 import type { TypeBloc } from '../logique/types'
 import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
@@ -7,8 +8,13 @@ import { EtatCompte } from './EtatCompte'
 
 export const NOMS_BLOCS: Record<TypeBloc, string> = {
   revisions: 'Révisions', nouveaux: 'Nouveaux mots', tri: 'Trier les cartes',
-  test: 'Test de niveau', questions: 'Questions', grammaire: 'Grammaire',
-  lecture: 'Lecture', ecoute: 'Écoute',
+  test: 'Test de niveau', questions: 'Questions', grammaire: 'Leçon de grammaire',
+  lecture: 'Textes à lire', ecoute: 'Exercices d’écoute',
+}
+const RAISONS: Record<Raison, string> = {
+  retard: 'beaucoup de révisions t’y attendent',
+  moins_avancee: 'c’est ta partie la moins avancée',
+  peu_travaillee: 'c’est la moins travaillée cette semaine',
 }
 const CASES = 5
 const dateDuJour = (jour: string) => new Date(`${jour}T12:00:00`)
@@ -21,13 +27,40 @@ function Fleche() {
   )
 }
 
+/** Une épreuve de l'examen et ce qui y attend. */
+function Epreuve({ contexte, conseillee }: { contexte: Contexte; conseillee: boolean }) {
+  const epreuve = contexte.epreuve!
+  const suivant = choisirBloc(contexte)
+  if (!suivant) {
+    const prochaine = prochaineDate(contexte)
+    return (
+      <p data-role="epreuve" data-epreuve={epreuve}>
+        <strong>{NOMS_EPREUVES[epreuve]}</strong>
+        <span>{epreuve === 'ecoute' && !contexte.audio ? 'Le son est coupé'
+          : prochaine === null ? 'Rien pour l’instant'
+          : `Suite ${new Date(prochaine).toLocaleString('fr-FR', { weekday: 'long', hour: '2-digit', minute: '2-digit' })}`}</span>
+      </p>
+    )
+  }
+  const dues = cartesDues(contexte).length
+  return (
+    <a data-role={conseillee ? 'action-principale' : 'epreuve'} data-epreuve={epreuve} href={adresseEpreuve(epreuve)}>
+      <strong>{NOMS_EPREUVES[epreuve]}</strong>
+      <span>{suivant === 'revisions' ? '' : NOMS_BLOCS[suivant]}{suivant !== 'revisions' && dues > 0 && ', '}{dues > 0 && `${dues} à réviser`}</span>
+      <Fleche />
+    </a>
+  )
+}
+
 export function Aujourdhui() {
   const { sansSon, changerSansSon, voix, synchro } = useApplication()
   const { journal, reglages } = useProgression()
   const contexte = useContexteBloc()
   const { maintenant } = contexte
-  const suivant = choisirBloc(contexte)
-  const prochaine = suivant ? null : prochaineDate(contexte)
+  const [epreuves, conseil] = useMemo(() => {
+    const l = EPREUVES.map((e) => contexteEpreuve(e, contexte))
+    return [l, conseiller(contexte, l)] as const
+  }, [contexte])
   const aujourdhui = jourDe(maintenant)
   const date = dateDuJour(aujourdhui)
   const parJour = blocsParJour(journal)
@@ -40,16 +73,14 @@ export function Aujourdhui() {
       <h1 className="masque">Accueil</h1>
       <div className="panneau">
         <section data-role="suivant">
-          {suivant ? (
-            <a data-role="action-principale" href="#/bloc">
-              {suivant === 'revisions' ? 'Réviser' : NOMS_BLOCS[suivant]}
-              <span>3 min</span><Fleche />
-            </a>
-          ) : (
-            <p>Rien à réviser pour l’instant.{prochaine !== null && ` Prochaine carte le ${new Date(prochaine).toLocaleString('fr-FR', { weekday: 'long', hour: '2-digit', minute: '2-digit' })}.`}</p>
-          )}
+          <h2 className="masque">Les trois parties du JLPT</h2>
+          {epreuves.map((c) => <Epreuve key={c.epreuve} contexte={c} conseillee={c.epreuve === conseil?.epreuve} />)}
+          {conseil && <p className="info">Commence par {NOMS_EPREUVES[conseil.epreuve]}{conseil.raison && ` : ${RAISONS[conseil.raison]}`}.</p>}
+        </section>
+
+        <section data-role="options" aria-label="Son et compte">
           <label className="son"><input type="checkbox" role="switch" checked={sansSon} onChange={(e) => changerSansSon(e.target.checked)} /> Sans le son</label>
-          {!voix && !sansSon && suivant !== 'test' && <p className="info">Voix japonaise indisponible. Les cartes à l’oreille attendent.</p>}
+          {!voix && !sansSon && <p className="info">Voix japonaise indisponible. Les cartes à l’oreille attendent.</p>}
           {synchro.etat !== 'non_configure' && <EtatCompte />}
         </section>
 

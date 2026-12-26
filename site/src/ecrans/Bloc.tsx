@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { apresReponse, choisirBloc, composerBloc, dureeMax, type Element } from '../logique/blocs'
 import { estEcoute, estGrammaire, motDe } from '../logique/cartes'
+import { conseiller, contexteEpreuve, epreuveDuHash, NOMS_EPREUVES } from '../logique/epreuves'
 import { CAUSES, composerSerie, effets, estQuestion, idQuestion } from '../logique/questions'
 import type { Mot, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
@@ -22,7 +23,7 @@ export function Bloc() {
 }
 
 function UnBloc({ encore }: { encore: () => void }) {
-  const contexte = useContexteBloc()
+  const complet = useContexteBloc()
   const [plan, setPlan] = useState<{ id: string; type: TypeBloc; file: Element[] } | null>(null)
   const { progression, motsParId, grammaireParId, questionsParId, synchroniserMaintenant, voix } = useApplication()
   const [position, setPosition] = useState(0)
@@ -37,6 +38,9 @@ function UnBloc({ encore }: { encore: () => void }) {
 
   // #/bloc/kanji : série du carnet d'erreurs sur une seule cause.
   const [cause] = useState(() => CAUSES.find((c) => location.hash === `#/bloc/${c}`))
+  // #/bloc/partie/ecoute : une épreuve. Sans précision, celle qui est conseillée.
+  const [epreuve] = useState(() => (cause ? null : epreuveDuHash(location.hash) ?? conseiller(complet)?.epreuve ?? 'vocabulaire'))
+  const contexte = useMemo(() => (epreuve ? contexteEpreuve(epreuve, complet) : complet), [epreuve, complet])
   const suivant = cause ? 'questions' : choisirBloc(contexte)
   const commencer = () => {
     if (!suivant) return
@@ -51,8 +55,8 @@ function UnBloc({ encore }: { encore: () => void }) {
   if (!plan) {
     return (
       <>
-        <h1>Bloc</h1>
-        <p>{cause ? 'Rien à refaire sur cette cause pour l’instant.' : 'Rien à réviser pour l’instant.'}</p>
+        <h1>{epreuve ? NOMS_EPREUVES[epreuve] : 'Bloc'}</h1>
+        <p>{cause ? 'Rien à refaire sur cette cause pour l’instant.' : 'Rien à faire dans cette partie pour l’instant.'}</p>
         <a href={cause ? '#/erreurs' : '#/aujourdhui'}>Retour</a>
       </>
     )

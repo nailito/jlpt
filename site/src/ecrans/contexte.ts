@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useState, useSyncExternalStore } from 'react'
+import { createContext, useContext, useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import type { Contexte } from '../logique/blocs'
 import type { FicheKanji, Mot, PointGrammaire, Question, Reglages } from '../logique/types'
 import type { Progression } from '../donnees/progression'
@@ -78,7 +78,12 @@ export const niveauDe = (r: Reglages) => (r.niveauVise === 'N3' ? 3 : 4)
 export function useContexteBloc(): Contexte {
   const { mots, grammaire, questions, sansSon, voix } = useApplication()
   const { cartes, journal, reglages } = useProgression()
-  return { maintenant: useMaintenant(), mots, grammaire, questions, cartes, journal, son: voix !== null && !sansSon, audio: !sansSon, niveauVise: niveauDe(reglages) }
+  const maintenant = useMaintenant()
+  const niveauVise = niveauDe(reglages)
+  return useMemo(
+    () => ({ maintenant, mots, grammaire, questions, cartes, journal, son: voix !== null && !sansSon, audio: !sansSon, niveauVise }),
+    [maintenant, mots, grammaire, questions, cartes, journal, voix, sansSon, niveauVise],
+  )
 }
 
 export const pluriel = (n: number, un: string, plusieurs: string) => `${n} ${n < 2 ? un : plusieurs}`
