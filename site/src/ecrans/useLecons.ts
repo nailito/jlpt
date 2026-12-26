@@ -34,6 +34,8 @@ export const useLecons = creerChargement<ContenuLecons>(async () => {
 })
 export const useTraits = creerChargement<Traits>(() => charger('traits'))
 export const useTraitsKana = creerChargement<Traits>(() => charger('kana'))
+/** Un MP3 par son, en base64 : un seul fichier, donc tout marche hors ligne. */
+export const useSonsKana = creerChargement<Record<string, string>>(() => charger('sons-kana'))
 export const useGrammaire = creerChargement<ContenuGrammaire>(() => charger('lecons-grammaire'))
 
 /** Étape où une leçon a été laissée, sur cet appareil. Une place par sorte de leçon. */

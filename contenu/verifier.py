@@ -155,6 +155,9 @@ for l in lecons:
 # Révision des kana : un tracé pour chaque kana simple, avec ou sans accent.
 kana = json.loads((D / "kana.json").read_text(encoding="utf-8"))
 if len(kana) != 142 or not all(re.fullmatch("[ぁ-ゖァ-ヺ]", k) and 1 <= len(t) <= 6 for k, t in kana.items()): erreurs.append(f"kana : {len(kana)} tracés, 142 attendus")
+# Un son enregistré par lecture. Les 104 kana en ont 101 : を se lit comme お, ぢ comme じ et づ comme ず.
+sons_kana = json.loads((D / "sons-kana.json").read_text(encoding="utf-8"))
+if len(sons_kana) != 101 or min(map(len, sons_kana.values())) < 2000: erreurs.append(f"kana : {len(sons_kana)} sons, 101 attendus")
 # Leçons de grammaire : chaque règle une seule fois, avec toute son explication et ses exercices.
 g = json.loads((D / "lecons-grammaire.json").read_text(encoding="utf-8"))
 niveaux = {x["id"]: x["niveau"] for x in grammaire}

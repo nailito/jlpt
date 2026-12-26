@@ -6,7 +6,7 @@ import { juger, pointsDe } from '../src/logique/trace'
 import type { Mot } from '../src/logique/types'
 
 const lire = <T>(nom: string): T => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
-const mots = lire<Mot[]>('mots'), traits = lire<Record<string, string[]>>('kana')
+const mots = lire<Mot[]>('mots'), traits = lire<Record<string, string[]>>('kana'), sons = lire<Record<string, string>>('sons-kana')
 const ECRITURES: Ecriture[] = ['katakana', 'hiragana']
 const SOURCES: Source[] = ['tous', 'ressemblants', 'accents', 'composes', 'erreurs']
 const des = (graine: number) => () => ((graine = (graine * 1103515245 + 12345) % 2147483648) / 2147483648)
@@ -27,6 +27,11 @@ describe('tableaux', () => {
         expect(!!traits[kana], kana).toBe(kana.length === 1)
       }
     }
+  })
+  it('ont tous un son enregistré, et aucun en trop', () => {
+    expect(new Set(ECRITURES.flatMap((e) => tous(e).map((k) => k.son)))).toEqual(new Set(Object.keys(sons)))
+    // Début d'un MP3 : 11 bits à 1.
+    for (const [s, b] of Object.entries(sons)) { const o = Buffer.from(b, 'base64'); expect(o[0] === 0xff && o[1] >= 0xe0, s).toBe(true) }
   })
   it('donnent le bon son', () => {
     for (const [k, s] of Object.entries({ シ: 'shi', ツ: 'tsu', ソ: 'so', ン: 'n', ヲ: 'o', ヨ: 'yo', ふ: 'fu', ぢ: 'ji', ジョ: 'jo', ぴゅ: 'pyu' })) expect(sonDe(k)).toBe(s)
@@ -55,7 +60,7 @@ describe('séries', () => {
       } else expect(new Set(q.choix.map((c) => sonDe(c.kana!))).size).toBe(4)
     }
   })
-  it('utilisent les quatre sortes de questions, sans écoute quand il n’y a pas de voix', () => {
+  it('utilisent les quatre sortes de questions, sans écoute quand les sons manquent', () => {
     expect(new Set(series.filter((x) => x.s === 'tous').flatMap((x) => x.serie.map((q) => q.type))).size).toBe(4)
     for (const e of ECRITURES) expect(composerSerie('tous', e, [], { mots, son: false }).some((q) => q.type === 'entendre')).toBe(false)
   })

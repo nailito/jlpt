@@ -58,7 +58,7 @@ export interface QuestionKana {
 export const TAILLE = 10
 const TYPES: TypeKana[] = ['lire', 'entendre', 'ecrire', 'lire', 'mot']
 
-type Contexte = { mots: Mot[]; /** L'appareil a une voix japonaise. */ son: boolean; hasard?: () => number }
+type Contexte = { mots: Mot[]; /** Les sons sont chargés. */ son: boolean; hasard?: () => number }
 
 /** Comment un mot s'écrit en kana, s'il s'écrit bien dans cette écriture. */
 function enKana(m: Mot, ecriture: Ecriture): string | null {

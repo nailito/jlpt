@@ -1,26 +1,34 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { composerSerie, ecritureDe, enKatakana, exemple, groupeMontre, lignes, noterKana, sonDe, type ChoixKana, type Ecriture, type Partie, type QuestionKana, type Source, type TypeKana } from '../logique/kana'
 import { Atelier, Trace } from './Atelier'
-import { parler, useApplication } from './contexte'
+import { useApplication } from './contexte'
 import { Avancement } from './Etapes'
-import { ecrireKana, lireKana, useTraitsKana, type EtatKana } from './useLecons'
+import { ecrireKana, lireKana, useSonsKana, useTraitsKana, type EtatKana } from './useLecons'
 import './kana.css'
 
 type Traits = Record<string, string[]>
-/** En katakana : la voix ne peut pas confondre は avec la particule « wa ». */
-const dire = (k: string, voix: SpeechSynthesisVoice) => parler(enKatakana(k), voix, 0.8)
+/** Vraies voix enregistrées, une par son. Un seul lecteur : l'iPhone ne laisse jouer que celui qu'on a déjà touché. */
+type Sons = Record<string, string>
+let lecteur: HTMLAudioElement | null = null
+function dire(k: string, sons: Sons) {
+  lecteur ??= new Audio()
+  lecteur.src = `data:audio/mpeg;base64,${sons[sonDe(k)]}`
+  lecteur.play().catch(() => { /* Refusé ou interrompu : le bouton reste là. */ })
+}
 
 /** Révision libre : rien ici ne compte dans le test, les révisions, l'examen ni la page Progrès. */
 export function Kana({ haut }: { haut: ReactNode }) {
   const { contenu: traits, erreur, reessayer } = useTraitsKana()
-  const { mots, voix } = useApplication()
+  // Sans les sons, la révision marche quand même : elle ne pose pas de question à l'oreille.
+  const { contenu: sons } = useSonsKana()
+  const { mots } = useApplication()
   const [etat, setEtat] = useState(lireKana)
   const [serie, setSerie] = useState<{ source: Source; questions: QuestionKana[]; numero: number } | null>(null)
   const [fiche, setFiche] = useState<string | null>(null)
 
   const garder = (e: EtatKana) => { setEtat(e); ecrireKana(e) }
   const demarrer = (source: Source) => {
-    setSerie({ source, questions: composerSerie(source, etat.ecriture, etat.erreurs, { mots, son: voix !== null }), numero: (serie?.numero ?? 0) + 1 })
+    setSerie({ source, questions: composerSerie(source, etat.ecriture, etat.erreurs, { mots, son: sons !== null }), numero: (serie?.numero ?? 0) + 1 })
     scrollTo(0, 0)
   }
   const quitter = () => { setSerie(null); scrollTo(0, 0) }
@@ -30,11 +38,11 @@ export function Kana({ haut }: { haut: ReactNode }) {
   return (
     <>
       {serie
-        ? <Serie key={serie.numero} questions={serie.questions} traits={traits} ouvrir={setFiche} quitter={quitter}
+        ? <Serie key={serie.numero} questions={serie.questions} traits={traits} sons={sons} ouvrir={setFiche} quitter={quitter}
             noter={(k, juste, rate) => garder({ ...etat, erreurs: noterKana(etat.erreurs, k, juste, rate) })}
             refaire={(rates) => demarrer(rates ? 'erreurs' : serie.source)} />
         : <>{haut}<Tableaux etat={etat} choisir={(ecriture) => garder({ ...etat, ecriture })} demarrer={demarrer} ouvrir={setFiche} /></>}
-      {fiche && <Fiche key={fiche} kana={fiche} traits={traits[fiche]} fermer={() => setFiche(null)} />}
+      {fiche && <Fiche key={fiche} kana={fiche} traits={traits[fiche]} sons={sons} fermer={() => setFiche(null)} />}
     </>
   )
 }
@@ -94,8 +102,8 @@ function Dessin({ kana, traits }: { kana: string; traits?: string[] }) {
   return <svg className="dessin-kana" viewBox="0 0 109 109" role="img" aria-label={kana}>{traits.map((d) => <path key={d} d={d} />)}</svg>
 }
 
-function Fiche({ kana, traits, fermer }: { kana: string; traits?: string[]; fermer: () => void }) {
-  const { mots, voix } = useApplication()
+function Fiche({ kana, traits, sons, fermer }: { kana: string; traits?: string[]; sons: Sons | null; fermer: () => void }) {
+  const { mots } = useApplication()
   const fenetre = useRef<HTMLDialogElement>(null)
   useEffect(() => { fenetre.current?.showModal() }, [])
   const [mot] = useState(() => exemple(kana, mots))
@@ -106,7 +114,7 @@ function Fiche({ kana, traits, fermer }: { kana: string; traits?: string[]; ferm
         <h2>{sonDe(kana)}</h2>
         {mot && <p><span lang="ja">{mot.mot}</span>{mot.sens}</p>}
         <div className="commandes">
-          {voix && <button type="button" className="secondaire" onClick={() => dire(kana, voix)}>Écouter</button>}
+          {sons && <button type="button" className="secondaire" onClick={() => dire(kana, sons)}>Écouter</button>}
           <button type="button" className="secondaire" onClick={() => fenetre.current?.close()}>Fermer</button>
         </div>
       </div>
@@ -122,6 +130,7 @@ interface Reponse { juste: boolean; choix: ChoixKana | null; aide: boolean }
 interface ProprietesSerie {
   questions: QuestionKana[]
   traits: Traits
+  sons: Sons | null
   /** `rate` : ce kana a déjà été raté dans cette série. */
   noter: (kana: string, juste: boolean, rate: boolean) => void
   refaire: (rates: boolean) => void
@@ -129,15 +138,15 @@ interface ProprietesSerie {
   ouvrir: (k: string) => void
 }
 
-function Serie({ questions, traits, noter, refaire, quitter, ouvrir }: ProprietesSerie) {
-  const { voix } = useApplication()
+function Serie({ questions, traits, sons, noter, refaire, quitter, ouvrir }: ProprietesSerie) {
   const [rang, setRang] = useState(0)
   const [justes, setJustes] = useState(0)
   const [rates, setRates] = useState<string[]>([])
   const [reponse, setReponse] = useState<Reponse | null>(null)
   const q = questions.at(rang)
 
-  useEffect(() => { if (q?.type === 'entendre' && voix) dire(q.kana, voix) }, [q])
+  useEffect(() => { if (q?.type === 'entendre' && sons) dire(q.kana, sons) }, [q])
+  useEffect(() => () => lecteur?.pause(), [])
 
   if (!q) {
     return (
@@ -173,7 +182,7 @@ function Serie({ questions, traits, noter, refaire, quitter, ouvrir }: Propriete
         {q.type === 'mot' && <span className="mot-kana" lang="ja">{q.mot}</span>}
         {(q.type === 'lire' || (q.type === 'entendre' && reponse)) && <Dessin kana={q.kana} traits={traits[q.kana]} />}
         {q.type === 'entendre' && !reponse && (
-          <button type="button" className="son-kana" onClick={() => voix && dire(q.kana, voix)} aria-label="Écouter encore">
+          <button type="button" className="son-kana" onClick={() => sons && dire(q.kana, sons)} aria-label="Écouter encore">
             <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M4 10v4h4l5 4V6l-5 4Zm12.5-1a4 4 0 0 1 0 6m2.5-8.5a8 8 0 0 1 0 11" />
             </svg>

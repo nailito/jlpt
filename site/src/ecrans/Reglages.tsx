@@ -169,6 +169,7 @@ function Credits() {
           <li>Tracé des kanji : {l('https://kanjivg.tagaini.net/', 'KanjiVG, Ulrich Apel')}, {l('https://creativecommons.org/licenses/by-sa/3.0/deed.fr', 'CC BY-SA 3.0')}. Seuls les traits des kanji du site sont repris.</li>
           <li>Phrases : {l('https://tatoeba.org/', 'Tatoeba')}, {l('https://creativecommons.org/licenses/by/2.0/fr/', 'CC BY 2.0 FR')}. Le lien sous la phrase mène à son auteur. Les phrases sans lien ont été écrites pour ce site.</li>
           <li>Voix des dialogues : {l('https://voicevox.hiroshiba.jp/nemo/', 'VOICEVOX Nemo')}.</li>
+          <li>Sons des kana, coupés et mis au même volume : {l('https://guidetojapanese.org/learn/', 'Tae Kim')}, {l('https://creativecommons.org/licenses/by-sa/3.0/deed.fr', 'CC BY-SA 3.0')} ; {l('https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation-jpn', 'Fukujinzuke, Lingua Libre')}, {l('https://creativecommons.org/licenses/by/4.0/deed.fr', 'CC BY 4.0')} ; {l('https://amitaro.net/', '小春音アミ, あみたろの声素材工房')} (<a href="https://amitaro.net/utau/licence01.html" target="_blank" rel="noreferrer">conditions</a>) ; VOICEVOX Nemo.</li>
           <li>Fiches de grammaire et questions : écrites pour ce site avec une IA, sans relecture par une personne japonaise.</li>
         </ul>
       </details>
