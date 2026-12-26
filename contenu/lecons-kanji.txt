@@ -65,7 +65,7 @@ Le calendrier : 週 semaine > 今週 先週 | 曜 jour de la semaine | 度 fois 
 Le monde : 世 monde ; génération | 界 monde ; domaine | 代 époque ; remplacer | 主 principal ; maître > ご主人
 Pareil ou différent : 同 même | 別 autre ; séparé | 特 spécial | 不 non, négation
 Soi et les autres : 自 soi-même | 有 avoir ; exister | 公 public | 用 usage ; chose à faire
-Petits mots utiles : 方 direction ; manière > 方|かた | 以 à partir de | 発 départ ; émettre | 住 habiter | 元 origine
+Petits mots utiles : 方 direction ; manière > 方|かた | 以 à partir de > 以上 以下 | 発 départ ; émettre | 住 habiter | 元 origine
 
 == 3
 Le visage : 耳 oreille | 歯 dent | 顔 visage | 髪 cheveux
@@ -83,17 +83,17 @@ Les objets : 箱 boîte | 靴 chaussure | 絵 dessin ; tableau | 具 outil
 Une place pour chacun : 園 parc | 席 place assise | 座 s’asseoir | 宿 auberge ; loger
 Le couple : 夫 mari | 妻 épouse | 婦 femme mariée | 婚 mariage
 Les générations : 娘 fille | 祖 ancêtre | 老 âgé | 若 jeune
-Lui, toi, nous tous : 彼 il ; lui | 君 toi | 達 atteindre ; pluriel | 皆 tout le monde
+Lui, toi, nous tous : 彼 il ; lui > 彼 彼女 | 君 toi | 達 atteindre ; pluriel | 皆 tout le monde
 Les gens : 客 client ; invité | 師 maître ; professionnel > 医師 技師 | 徒 élève ; à pied | 王 roi
 La joie : 喜 se réjouir | 笑 rire | 幸 heureux | 福 bonne fortune
-Peur et colère : 悲 triste | 怒 se fâcher | 恐 craindre | 怖 effrayant
+Peur et colère : 悲 triste | 怒 se fâcher | 恐 craindre > 恐怖 恐れる | 怖 effrayant
 Les sentiments : 感 ressentir | 情 sentiment ; compassion | 愛 amour | 恥 honte
 Les envies : 好 aimer | 欲 vouloir ; désir | 望 espérer | 願 souhaiter ; prier
 Les difficultés : 困 être embêté | 苦 pénible ; amer | 難 difficile | 貧 pauvre
 L’effort : 努 s’efforcer | 労 peine ; travail | 助 aider ; sauver | 守 protéger ; respecter
 L’emploi : 働 travailler | 職 emploi | 勤 être employé | 務 fonction ; devoir > 務め 事務所
 Vite ou lentement : 忙 occupé | 遅 lent ; en retard | 速 rapide | 途 chemin ; en route
-Hier et avant : 昔 autrefois | 昨 précédent | 晩 soir | 暮 fin du jour ; vivre
+Hier et avant : 昔 autrefois | 昨 précédent | 晩 soir | 暮 fin du jour ; vivre > 暮れる 暮らし
 L’ordre : 次 suivant | 初 premier ; début | 末 fin | 最 le plus
 Les périodes : 期 période | 歳 âge ; années | 刻 graver ; moment | 候 climat ; signe
 Monter et descendre : 乗 monter (véhicule) | 降 descendre ; tomber (pluie) | 登 grimper | 落 tomber > 落ちる 落とす
@@ -102,7 +102,7 @@ Retours et visites : 返 rendre | 戻 revenir en arrière | 迎 accueillir | 訪
 Fuir et avancer : 逃 fuir | 追 poursuivre | 退 reculer ; se retirer | 進 avancer
 Sur la route : 迷 se perdre ; hésiter | 遠 loin | 遊 jouer ; s’amuser | 探 chercher
 Pousser et tirer : 押 pousser ; appuyer | 引 tirer | 打 frapper | 投 lancer
-Les mains (1) : 払 payer | 折 plier ; casser | 掛 accrocher | 抱 serrer dans ses bras > 抱く|だく 抱える
+Les mains (1) : 払 payer | 折 plier ; casser | 掛 accrocher > 掛ける 見掛ける | 抱 serrer dans ses bras > 抱く|だく 抱える
 Les mains (2) : 取 prendre | 受 recevoir | 抜 extraire ; retirer | 捕 attraper
 Guider et soutenir : 指 doigt ; indiquer | 招 inviter | 支 soutenir | 配 distribuer
 Donner : 与 donner ; accorder | 供 offrir ; accompagner > 供給 | 給 fournir ; salaire | 付 attacher ; joindre
@@ -115,7 +115,7 @@ La mémoire : 想 idée ; imaginer | 念 pensée ; attention | 忘 oublier | 慣
 Croire ou douter : 信 croire ; confiance | 疑 douter | 頼 demander ; compter sur | 誤 se tromper
 Vrai ou faux : 確 sûr ; certain | 違 différent ; faux | 判 juger | 断 trancher ; refuser
 Dire non : 否 nier | 非 non ; défaut | 未 pas encore | 反 contre ; opposé > 反対 違反
-Les nombres : 数 nombre ; compter | 両 les deux | 番 numéro ; tour | 号 numéro
+Les nombres : 数 nombre ; compter > 数学 数字 | 両 les deux | 番 numéro ; tour | 号 numéro
 Comparer : 等 égal ; et cetera | 似 ressembler | 差 écart > 差 差す | 互 mutuel
 Compter : 回 fois ; tourner | 杯 verre ; bol | 点 point > 点 欠点 | 段 marche ; étape
 Le tout et les parties : 全 tout ; entier | 部 partie ; service | 他 autre | 余 reste ; surplus
@@ -130,34 +130,34 @@ Le crime : 犯 commettre un crime | 罪 crime ; faute | 盗 voler (dérober) | �
 La police : 警 avertir ; surveiller > 警官 | 察 deviner ; examiner > 警察 観察 | 官 fonctionnaire | 局 bureau ; service > 郵便局 結局
 Le combat : 戦 combattre | 争 se disputer | 勝 gagner | 敗 défaite
 Les responsabilités : 負 perdre ; porter une charge | 責 responsabilité ; reprocher | 任 charge ; confier | 役 rôle ; utilité
-La politique : 政 politique | 治 gouverner ; guérir | 民 peuple | 市 ville ; marché
+La politique : 政 politique | 治 gouverner ; guérir | 民 peuple | 市 ville ; marché > 市|し 市場|いちば
 Les règles : 法 loi ; méthode | 規 règle | 制 système ; contrôler | 権 droit ; pouvoir
 Choisir : 選 choisir | 決 décider | 定 fixer | 約 promesse ; environ
-Le Japon et le monde : 都 capitale | 首 cou ; chef | 米 riz ; États-Unis | 和 harmonie ; japonais
+Le Japon et le monde : 都 capitale > 都|と 都会 | 首 cou ; chef | 米 riz ; États-Unis | 和 harmonie ; japonais
 L’économie : 経 passer ; gérer > 経つ 経営 | 済 finir ; régler > 経済 済む | 財 biens ; fortune | 産 produire ; mettre au monde
 L’argent : 費 dépense ; frais | 値 valeur ; prix > 値段 価値 | 資 ressources ; capital | 富 richesse
 Le commerce : 商 commerce | 利 avantage ; profit | 得 obtenir | 増 augmenter
-Changer : 変 changer ; étrange | 化 se transformer | 更 renouveler ; de plus | 成 devenir ; réussir
+Changer : 変 changer ; étrange > 大変 変える | 化 se transformer | 更 renouveler ; de plus | 成 devenir ; réussir
 Ajouter : 加 ajouter | 積 empiler | 満 plein ; satisfait | 収 encaisser ; ranger
 Diviser : 除 enlever | 割 diviser ; casser | 限 limite | 単 simple ; unité
 Les liens (1) : 関 rapport ; lien | 係 lien ; responsable | 連 emmener ; relier | 対 face à ; contre > 対する
-Les liens (2) : 交 croiser ; échanger | 際 occasion ; bord | 合 aller ensemble | 組 groupe ; assembler
+Les liens (2) : 交 croiser ; échanger | 際 occasion ; bord | 合 aller ensemble | 組 groupe ; assembler > 番組 組む
 Ensemble : 参 participer ; venir (humble) | 共 ensemble | 相 l’un l’autre ; aspect | 当 toucher juste ; concerné
-Montrer : 報 rapport ; nouvelle | 示 montrer | 表 exprimer ; surface | 現 apparaître ; actuel
+Montrer : 報 rapport ; nouvelle | 示 montrer | 表 exprimer ; surface | 現 apparaître ; actuel > 現金 現代
 Les sortes : 例 exemple | 類 genre ; sorte | 種 graine ; espèce | 式 cérémonie ; formule
 Les causes : 因 cause | 果 résultat ; fruit | 由 raison ; origine | 原 origine ; plaine
-Ce qu’il faut : 求 demander ; rechercher | 必 forcément | 要 nécessaire ; essentiel | 予 à l’avance
+Ce qu’il faut : 求 demander ; rechercher | 必 forcément | 要 nécessaire ; essentiel | 予 à l’avance > 予定 予約
 La technique : 科 matière ; discipline | 術 technique ; art | 機 machine ; occasion | 能 capacité
 Les caractères : 構 structure ; se soucier | 格 statut ; règle | 状 état ; lettre | 性 nature ; sexe
 Comme d’habitude : 常 habituel | 然 ainsi ; naturel | 静 calme | 良 bon
 Les qualités : 美 beau | 優 supérieur ; gentil | 偉 admirable | 完 complet ; achevé
 Ce qui convient : 適 convenir | 程 mesure ; degré | 便 pratique ; courrier > 便利 不便 | 易 facile
-Exister : 実 réalité ; fruit | 在 se trouver | 存 exister ; savoir | 活 vie ; activité
+Exister : 実 réalité ; fruit > 実験 実現 | 在 se trouver | 存 exister ; savoir | 活 vie ; activité
 Le spectacle : 演 jouer un rôle | 舞 danser | 観 contempler ; point de vue | 才 talent ; âge
 La vie et l’esprit : 神 dieu | 命 vie ; ordre | 精 énergie ; précision | 育 élever ; grandir
 Régler un problème : 備 préparer ; équiper | 処 traiter ; endroit | 解 résoudre ; comprendre | 放 lâcher ; libérer
 Permettre et quitter : 許 permettre | 辞 démissionner ; mot | 件 affaire ; cas | 寄 s’approcher ; passer voir
 Sur le terrain : 路 route | 球 balle ; globe | 列 file ; rangée | 太 gros ; épais
 Un peu de tout : 頂 sommet ; recevoir (humble) > 頂上 | 突 heurter ; soudain | 緒 début ; fil | 雑 mélangé ; négligé
-De petits mots qui changent tout : 無 ne pas avoir | 可 possible ; permis | 的 cible ; « -ique » > 目的 具体的 | 身 corps ; soi-même
+De petits mots qui changent tout : 無 ne pas avoir | 可 possible ; permis | 的 cible ; « -ique » > 目的 具体的 | 身 corps ; soi-même > 身体 身長
 Encore trois : 幾 combien | 偶 par hasard ; pair | 容 contenir ; apparence
