@@ -1,0 +1,98 @@
+/* Page Progrès. Trois forces d'une même teinte : l'eau le jour, les lanternes la nuit. */
+[data-page="progres"] { --force-1: #7fb1dd; --force-2: #4186c1; --force-3: #124f85; --creux: rgb(23 62 99 / 13%); --repere: #fff }
+[data-theme="nuit"] [data-page="progres"] { --force-1: #8a6a55; --force-2: #c4915f; --force-3: #ffbc7b; --creux: rgb(222 240 255 / 13%); --repere: #0b2340 }
+[data-page="progres"] > section + section { margin-top: 1.875rem }
+[data-page="progres"] .titre-info { margin: 0 }
+[data-page="progres"] .explication-info { margin: .25rem 0 .75rem }
+[data-page="progres"] .verdict-pret { margin-top: .25rem; font-size: 1rem; color: var(--secondaire) }
+
+/* Cercles */
+.parties { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; margin-top: 1rem }
+.parties button { display: grid; justify-items: center; align-content: start; gap: 2px; padding: 10px 4px 12px; border-radius: 18px; color: var(--encre); font-weight: 400; text-align: center }
+.parties button[aria-expanded="true"] { background: var(--clair) }
+@media (hover: hover) { .parties button:hover { background: var(--clair) } }
+.parties strong { font-size: .875rem; font-weight: 600 }
+.parties .etat { display: inline-flex; align-items: center; gap: 4px; font-size: .8125rem; color: var(--secondaire) }
+.parties [data-etat="pret"] .etat { color: color-mix(in srgb, var(--juste) 75%, var(--encre)); font-weight: 600 }
+.anneau { position: relative; width: 92px; aspect-ratio: 1; margin-bottom: 6px }
+.anneau svg { width: 100%; height: 100%; transform: rotate(-90deg) }
+.anneau circle { fill: none; stroke: var(--creux); stroke-width: 8 }
+.anneau .arc { stroke: var(--force-3); stroke-linecap: round }
+.anneau .arc[data-attente] { stroke: var(--force-1) }
+.anneau line { stroke: var(--encre); stroke-width: 2.5 }
+.anneau line[data-atteint] { stroke: var(--repere) }
+.anneau b { position: absolute; inset: 0; display: grid; place-content: center; font: 400 1.5625rem/1 var(--serif); letter-spacing: -.03em }
+.anneau small { display: block; margin-top: 3px; font: 500 .6875rem/1 "Avenir Next", "Helvetica Neue", Arial, sans-serif; letter-spacing: 0; color: var(--secondaire) }
+.detail-partie { margin-top: 8px; padding: 1rem 1.125rem; border-radius: 16px; background: var(--clair) }
+.suite { display: grid; align-items: end; gap: 2px; height: 22px; margin-top: .625rem }
+.suite i { height: 9px; border-radius: 2px; box-shadow: inset 0 0 0 1px var(--force-2) }
+.suite [data-juste="true"] { height: 100%; background: var(--force-3); box-shadow: none }
+.bouts { display: flex; margin-top: .25rem; justify-content: space-between; font-size: .75rem; color: var(--secondaire) }
+.faits { margin: .25rem 0 -.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.375rem; font-size: .875rem }
+.faits a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600 }
+
+/* Calendrier */
+.tete { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 .75rem }
+.tete p { font-size: .875rem; color: var(--secondaire) }
+.mois, .cases { display: grid; grid-template-columns: repeat(26, minmax(0, 1fr)); gap: 3px }
+.mois { height: 1.125rem; margin-top: .75rem; font-size: .75rem; line-height: 1.4; color: var(--secondaire) }
+.mois span { grid-area: 1 / var(--semaine); white-space: nowrap }
+.cases { grid-template-rows: repeat(7, auto); grid-auto-flow: column }
+.cases button { min-height: 0; aspect-ratio: 1; border-radius: 4px }
+[data-page="progres"] [data-blocs] { background: var(--creux) }
+[data-page="progres"] [data-blocs="1"] { background: var(--force-1) }
+[data-page="progres"] [data-blocs="2"] { background: var(--force-2) }
+[data-page="progres"] [data-blocs="3"] { background: var(--force-3) }
+.cases [aria-pressed="true"] { box-shadow: 0 0 0 2px var(--encre) }
+.echelle { display: flex; align-items: center; gap: 4px; font-size: .75rem; color: var(--secondaire) }
+[data-page="progres"] .echelle { margin-top: .625rem }
+.echelle i { width: 12px; height: 12px; border-radius: 3px }
+
+/* Jauges */
+[data-role="connaissances"] { position: relative }
+[data-page="progres"] .cle { position: absolute; top: .4rem; right: 0; display: flex; gap: .875rem; font-size: .75rem; color: var(--secondaire) }
+.cle span { display: flex; align-items: center; gap: 5px }
+.cle i { width: 14px; height: 7px; border-radius: 4px }
+[data-part="acquis"] { background: var(--force-3) }
+[data-part="rencontre"] { background: var(--force-1) }
+.groupes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.375rem 1.875rem; margin-top: .875rem }
+.groupes > div { display: grid; align-content: start; gap: .75rem }
+.groupes h3 { margin: 0; font-size: .875rem; font-weight: 600; line-height: 1.3 }
+.groupes p { display: flex; justify-content: space-between; font-size: .8125rem; font-variant-numeric: tabular-nums }
+.niveau-jauge { position: relative; height: 7px; margin-top: 4px; overflow: hidden; border-radius: 4px; background: var(--creux) }
+.niveau-jauge i { position: absolute; inset: 0 auto 0 0; border-radius: 4px }
+.niveau-jauge [data-part="acquis"] { box-shadow: 2px 0 0 var(--repere) }
+
+/* Le reste, replié */
+.plis { margin-top: 1.75rem }
+.plis > * { border-top: 1px solid var(--trait) }
+.plis :is(summary, [data-role="memoire"]) { display: flex; align-items: center; justify-content: space-between; min-height: 50px; padding: 0; color: var(--encre); list-style: none }
+.plis small { margin-left: .375rem; font-size: .8125rem; color: var(--secondaire) }
+.plis summary::-webkit-details-marker { display: none }
+.plis summary b::after { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 3px 3px 10px; border: solid var(--accent); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg) }
+.plis [open] summary b::after { margin-bottom: 0; transform: rotate(225deg) }
+.plis ul { margin: 0 0 .875rem; padding: 0; list-style: none; font-size: .875rem }
+
+@media (max-width: 600px) {
+  .parties { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .groupes { grid-template-columns: minmax(0, 1fr) }
+  [data-page="progres"] .cle { position: static; margin-top: .5rem }
+  /* Quatre mois au lieu de six : les cases restent assez grandes. */
+  .mois, .cases { grid-template-columns: repeat(18, minmax(0, 1fr)) }
+  .mois span { grid-column: calc(var(--semaine) - 8) }
+  [data-role="activite"] [data-ancienne] { display: none }
+}
+@media (max-width: 360px) {
+  [data-page="progres"] h1 { font-size: 1.75rem }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .anneau .arc { animation: remplir 600ms cubic-bezier(.3, .9, .3, 1) }
+  @keyframes remplir { from { stroke-dasharray: 0 252 } }
+  .detail-partie:not([hidden]) { animation: fondu 170ms ease-out }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .cases button:hover { scale: 1.25 } }
+@media (forced-colors: active) {
+  .cases button, .echelle i, .niveau-jauge { border: 1px solid CanvasText }
+  .cases [data-blocs="0"] { border-style: dotted }
+  [data-part], .suite i, .cases :not([data-blocs="0"]) { forced-color-adjust: none }
+}

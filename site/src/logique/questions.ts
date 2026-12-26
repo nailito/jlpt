@@ -49,7 +49,7 @@ const TEXTES: Partial<Record<TypeQuestion, { bloc: 'lecture' | 'ecoute'; nombre:
 /** Réponses regardées pour dire si une partie est prête, et parts de réussite demandées. */
 export const REPONSES_PRET = 40
 const SEUIL_FRAGILE = 0.5
-const SEUIL_PRET = 0.7
+export const SEUIL_PRET = 0.7
 /** Dernières réponses regardées pour passer des textes N5 aux textes N4. */
 const REPONSES_N5 = 10
 /** Avant ce délai, on se souvient de la réponse : la question ne mesure plus rien. */
@@ -300,7 +300,14 @@ export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question
 export type EtatPartie = 'trop_tot' | 'fragile' | 'pret'
 /** Du moins au plus avancé. */
 export const ETATS: EtatPartie[] = ['trop_tot', 'fragile', 'pret']
-export interface Partie { competence: Competence; etat: EtatPartie; reponses: number; justes: number }
+export interface Partie {
+  competence: Competence
+  etat: EtatPartie
+  reponses: number
+  justes: number
+  /** Juste ou non, de la plus ancienne à la plus récente. */
+  suite: boolean[]
+}
 
 /** Estimation par partie de l'examen, sur les dernières réponses au niveau visé. L'état global est celui de la partie la plus faible. */
 export function suisJePret(questions: Question[], journal: Entree[], niveau: 5 | 4 | 3): { parties: Partie[]; global: EtatPartie } {
@@ -310,9 +317,10 @@ export function suisJePret(questions: Question[], journal: Entree[], niveau: 5 |
       .filter((q) => q.niveau === niveau && competenceDe(q) === competence && !douteuses.has(q.id))
       .flatMap((q) => (reponses.get(q.id) ?? []).filter((e, i, l) => i === 0 || Date.parse(e.date) - Date.parse(l[i - 1].date) >= OUBLI))
       .sort(comparer).slice(-REPONSES_PRET)
-    const justes = r.filter((e) => e.resultat === 'juste').length
+    const suite = r.map((e) => e.resultat === 'juste')
+    const justes = suite.filter(Boolean).length
     const taux = justes / REPONSES_PRET
-    return { competence, reponses: r.length, justes, etat: r.length < REPONSES_PRET || taux < SEUIL_FRAGILE ? 'trop_tot' : taux < SEUIL_PRET ? 'fragile' : 'pret' }
+    return { competence, reponses: r.length, justes, suite, etat: r.length < REPONSES_PRET || taux < SEUIL_FRAGILE ? 'trop_tot' : taux < SEUIL_PRET ? 'fragile' : 'pret' }
   })
   return { parties, global: ETATS[Math.min(...parties.map((p) => ETATS.indexOf(p.etat)))] }
 }

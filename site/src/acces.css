@@ -45,6 +45,5 @@ main.acces.acces { width: min(100%, 440px) }
 .options label:has(:disabled) { color: var(--secondaire); background: none; border-style: dashed; cursor: default }
 .options small { margin-left: auto; font-size: .8125rem }
 
-[data-role="niveaux"] small { display: block; font-weight: 400; color: var(--secondaire) }
 main.acces.acces form p { margin: .375rem 0 0 }
 main.acces.acces form > p { margin: 0 }

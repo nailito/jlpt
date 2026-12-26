@@ -47,6 +47,18 @@ export function feuilleDuMois(journal: Entree[], maintenant: Date): LigneFeuille
   return res
 }
 
+/** Les dernières semaines, du premier lundi jusqu'à aujourd'hui. */
+export function dernieresSemaines(journal: Entree[], maintenant: Date, nombre: number): LigneFeuille[] {
+  const parJour = blocsParJour(journal)
+  const aujourdhui = jourDe(maintenant)
+  const depuisLundi = (new Date(`${aujourdhui}T00:00:00Z`).getUTCDay() + 6) % 7
+  const total = (nombre - 1) * 7 + depuisLundi + 1
+  return Array.from({ length: total }, (_, i) => {
+    const jour = decaler(aujourdhui, i - total + 1)
+    return { jour, blocs: parJour.get(jour) ?? 0 }
+  })
+}
+
 /** Jours avec au moins un bloc terminé, sur les 7 derniers jours, aujourd'hui compris. */
 export function joursActifs(journal: Entree[], maintenant: Date): number {
   const parJour = blocsParJour(journal)
