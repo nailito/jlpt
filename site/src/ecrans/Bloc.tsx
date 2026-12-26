@@ -186,10 +186,14 @@ function Carte({ element, mot, voix, repondre, signaler }: ProprietesCarte) {
         {!revele && !ecoute && <p data-role="mot" lang="ja">{mot.affixe && '～'}{mot.ecriture}</p>}
         {!revele && !ecoute && difficile && mot.phrase && <p data-role="indice" lang="ja">{mot.phrase.jp}</p>}
       </div>
-      {revele && <FicheMot mot={mot} />}
+      {(revele || element.genre === 'tri') && <FicheMot key={String(revele)} mot={mot} masquee={!revele} />}
       <div data-role="reponses">
         {element.genre === 'voir' && <button type="button" data-role="action-principale" onClick={() => repondre(null)}>Suivant</button>}
-        {element.genre !== 'voir' && !revele && <button type="button" data-role="reveler" onClick={() => setRevele(true)}>Voir la réponse</button>}{' '}
+        {(!revele || element.genre === 'tri') && (
+          <button type="button" data-role="reveler" aria-expanded={revele} onClick={() => setRevele(!revele)}>
+            {revele ? 'Masquer' : 'Voir la réponse'}
+          </button>
+        )}{' '}
         {element.genre === 'question' && revele && NOTES.map(([r, texte]) => <button key={r} type="button" data-note={r} onClick={() => repondre(r)}>{texte}</button>)}
         {element.genre === 'tri' && TRI.map(([r, texte]) => <button key={r} type="button" data-note={r} onClick={() => repondre(r)}>{texte}</button>)}
       </div>
