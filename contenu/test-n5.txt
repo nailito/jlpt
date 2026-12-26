@@ -105,9 +105,9 @@
 # n5-v18 | orthographe | 5 | 天気|てんき
 ? きょうは、【てんき】が　いいですね。
 + 天気
-- 天汽 = 汽 veut dire « vapeur »
+- 元気 = 元気（げんき）, « en forme »
 - 大気 = 大気（たいき）, « atmosphère »
-- 大汽 = 大 veut dire « grand », et 汽 « vapeur »
+- 電気 = 電気（でんき）, « électricité »
 = 天気（てんき） : temps qu'il fait. Il fait beau aujourd'hui.
 
 # n5-v19 | orthographe | 5 | 高い|たかい
@@ -122,7 +122,7 @@
 ? スーパーで　さかなを　【かいました】。
 + 買いました
 - 見いました = 見る（みる）, « voir »
-- 貝いました = 貝（かい） veut dire « coquillage »
+- 売いました = 売る（うる）, « vendre », le contraire
 - 員いました = 員 veut dire « membre » : 店員
 = 買う（かう） : acheter. J'ai acheté du poisson au supermarché.
 

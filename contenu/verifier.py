@@ -110,6 +110,12 @@ for type_ in ("lecture_kanji", "orthographe"):
                 for ruse, but in (("proche", min(loin)), ("éloignée", max(loin))):
                     gains[ruse].append((loin[0] == but) / loin.count(but))
         erreurs += [f"{type_} N{n} : {100 * sum(l) / len(l):.0f} % de bonnes réponses en prenant la plus {ruse} des autres" for ruse, l in gains.items() if sum(l) / len(l) > 0.35]
+# Ni en écartant les kanji que le site n'enseigne pas.
+for n in (5, 4, 3):
+    for test in (False, True):
+        l = [[sum("㐀" <= c <= "鿿" and c not in kanji for c in x) for x in q["choix"]] for q in questions if q["type"] == "orthographe" and q["niveau"] == n and bool(q.get("test")) == test]
+        gain = sum((x[0] == min(x)) / x.count(min(x)) for x in l) / len(l)
+        if gain > 0.35: erreurs.append(f"orthographe N{n}{' (test)' if test else ''} : {100 * gain:.0f} % de bonnes réponses en écartant les kanji que le site n'enseigne pas")
 # Réserve du test de niveau : de quoi tirer dix tests différents. Un test est décrit par TEST dans site/src/logique/questions.ts.
 TEST = {"lecture_kanji": 1, "orthographe": 1, "contexte": 1, "paraphrase": 1, "forme": 2, "ordre": 1, "lecture": 2, "ecoute": 3}
 for n in (5, 4, 3):

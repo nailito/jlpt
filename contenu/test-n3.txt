@@ -81,48 +81,48 @@
 # n3-v15 | orthographe | 3 | 観光|かんこう
 ? 夏は、【かんこう】に来る人が多い。
 + 観光
-- 歓光 = 歓 veut dire « se réjouir » : 歓迎
-- 勧光 = 勧 veut dire « conseiller » : 勧める
-- 権光 = 権 veut dire « droit » : 権利
+- 観行 = 行 veut dire « aller »
+- 館光 = 館 désigne un grand bâtiment : 図書館
+- 館行 = 館 désigne un grand bâtiment, et 行 veut dire « aller »
 = 観光（かんこう） : tourisme. À droite, 見, « voir ». Il y a beaucoup de touristes en été.
 
 # n3-v16 | orthographe | 3 | 招待|しょうたい
 ? 友人の｛結婚式|けっこんしき｝に【しょうたい】された。
 + 招待
-- 紹待 = 紹 veut dire « présenter » : 紹介
+- 消待 = 消 veut dire « effacer, éteindre » : 消す
 - 招持 = 持 veut dire « tenir » : 持つ
-- 紹持 = 紹 veut dire « présenter », et 持 « tenir »
+- 消持 = 消 veut dire « effacer, éteindre », et 持 « tenir »
 = 招待（しょうたい） : invitation. J'ai été invité au mariage d'un ami.
 
 # n3-v17 | orthographe | 3 | 疑う|うたがう
 ? ｛警察|けいさつ｝は、その男を【うたがって】いる。
 + 疑って
-- 凝って = 凝る（こる）, « se passionner pour »
-- 擬って = 擬 veut dire « imiter »
+- 議って = 議 se lit aussi ぎ, mais veut dire « discussion » : 会議
+- 違って = 違う（ちがう）, « être différent »
 - 誤って = 誤る（あやまる）, « se tromper »
 = 疑う（うたがう） : soupçonner, douter. La police soupçonne cet homme.
 
 # n3-v18 | orthographe | 3 | 性格|せいかく
 ? 兄と私は、【せいかく】が｛全然|ぜんぜん｝ちがう。
 + 性格
-- 姓格 = 姓 veut dire « nom de famille »
-- 性各 = 各 veut dire « chaque »
-- 姓各 = 姓 veut dire « nom de famille », et 各 « chaque »
+- 正格 = 正 veut dire « correct »
+- 性確 = 確 veut dire « certain » : 確か
+- 正確 = 正確（せいかく） se lit pareil, mais veut dire « exact »
 = 性格（せいかく） : caractère. Mon grand frère et moi avons des caractères tout à fait différents.
 
 # n3-v19 | orthographe | 3 | 最初|さいしょ
 ? 【さいしょ】は、だれも｛信|しん｝じてくれなかった。
 + 最初
 - 最始 = 始 veut dire « commencer », mais se lit し
-- 再初 = 再 veut dire « de nouveau »
-- 再始 = 再 veut dire « de nouveau », et 始 se lit し
+- 際初 = 際 veut dire « occasion, bord » : 国際
+- 際始 = 際 veut dire « occasion, bord », et 始 se lit し
 = 最初（さいしょ） : au début. À gauche de 初, 衤, la clé du vêtement. Au début, personne ne m'a cru.
 
 # n3-v20 | orthographe | 3 | 払う|はらう
 ? 電気代を、コンビニで【はらった】。
 + 払った
-- 仏った = 仏 veut dire « bouddha »
-- 拾った = 拾う（ひろう）, « ramasser »
+- 打った = 打つ（うつ）, « frapper »
+- 持った = 持つ（もつ）, « tenir, avoir »
 - 投った = 投 veut dire « lancer » : 投げる
 = 払う（はらう） : payer. J'ai payé l'électricité à la supérette.
 
@@ -130,8 +130,8 @@
 ? この｛湖|みずうみ｝は、とても【ふかい】。
 + 深い
 - 探い = 探す（さがす）, « chercher », avec la main 扌
-- 浅い = 浅い（あさい）, « peu profond », le contraire
-- 涙い = 涙（なみだ） veut dire « larme »
+- 寒い = 寒い（さむい）, « froid »
+- 流い = 流 veut dire « couler » : 流れる
 = 深い（ふかい） : profond. À gauche, l'eau 氵. Ce lac est très profond.
 
 # n3-v22 | orthographe | 3 | 商品|しょうひん
