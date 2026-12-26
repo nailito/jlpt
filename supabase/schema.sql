@@ -65,3 +65,38 @@ as $$
 $$;
 revoke all on function public.signaler() from public;
 grant execute on function public.signaler() to anon, authenticated;
+
+-- Le code que les amis tapent pour créer leur compte. Il s'enregistre à la main, jamais ici : ce fichier est public.
+create table if not exists public.invitation (
+  id integer primary key check (id = 1),
+  code text not null check (length(trim(code)) >= 8)
+);
+alter table public.invitation enable row level security;
+revoke all on public.invitation from anon, authenticated;
+
+-- Appelée par Supabase avant chaque création de compte (Authentication > Hooks > Before User Created).
+-- Sans code enregistré, elle refuse tout.
+create or replace function public.verifier_invitation(event jsonb) returns jsonb
+language plpgsql security definer set search_path = ''
+as $$
+declare
+  refus text;
+begin
+  if coalesce(event->'user'->>'email', '') !~ '^[a-z0-9_-]{3,20}@jlpt\.invalid$' then
+    refus := 'pseudo_invalide';
+  elsif not exists (
+    select 1 from public.invitation
+    where lower(trim(code)) = lower(trim(event->'user'->'user_metadata'->>'invitation'))
+  ) then
+    refus := 'code_invalide';
+  end if;
+  if refus is null then
+    return '{}'::jsonb;
+  end if;
+  return jsonb_build_object('error', jsonb_build_object('http_code', 403, 'message', refus));
+end;
+$$;
+-- Supabase donne sinon l'exécution à tous par défaut.
+revoke all on function public.verifier_invitation(jsonb) from public, anon, authenticated;
+grant usage on schema public to supabase_auth_admin;
+grant execute on function public.verifier_invitation(jsonb) to supabase_auth_admin;

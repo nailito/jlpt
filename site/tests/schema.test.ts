@@ -1,6 +1,6 @@
 import { PGlite } from '@electric-sql/pglite'
 import { readFileSync } from 'node:fs'
-import { beforeAll, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it } from 'vitest'
 import { uuid } from './outils'
 
 // Vrai moteur Postgres, avec le strict nécessaire de ce que Supabase fournit.
@@ -9,7 +9,7 @@ const AUTRE = '22222222-2222-4222-8222-222222222222'
 const sql = readFileSync(new URL('../../supabase/schema.sql', import.meta.url), 'utf8')
 let db: PGlite
 
-async function en<T = Record<string, unknown>>(role: 'anon' | 'authenticated', user: string, requete: string, p: unknown[] = []) {
+async function en<T = Record<string, unknown>>(role: 'anon' | 'authenticated' | 'supabase_auth_admin', user: string, requete: string, p: unknown[] = []) {
   return db.transaction(async (tx) => {
     await tx.query(`select set_config('test.uid', $1, true)`, [user])
     await tx.exec(`set local role ${role}`)
@@ -21,11 +21,12 @@ const ajout = (user: string, id: string): [string, unknown[]] => [`insert into p
 
 beforeAll(async () => {
   db = new PGlite()
-  await db.exec(`create role anon; create role authenticated; create schema auth;
+  await db.exec(`create role anon; create role authenticated; create role supabase_auth_admin; create schema auth;
     create table auth.users (id uuid primary key);
     create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('test.uid', true), '')::uuid $$;
     grant usage on schema auth, public to anon, authenticated;
     alter default privileges in schema public grant all on tables to anon, authenticated;
+    alter default privileges in schema public grant execute on functions to anon, authenticated;
     insert into auth.users values ('${MOI}'), ('${AUTRE}');`)
   await db.exec(sql)
   await db.exec(sql)
@@ -62,4 +63,30 @@ it('accepte tous les types de bloc du site, et eux seuls', async () => {
     values ($1, $2, 'mac', now(), $2, $3, 'q:a', 'juste', 10)`, [MOI, uuid(), type])
   for (const t of ['revisions', 'nouveaux', 'tri', 'grammaire', 'questions', 'lecture', 'ecoute', 'test']) await ajouter(t)
   await expect(ajouter('inconnu')).rejects.toThrow(/check constraint/)
+})
+
+describe('code du groupe', () => {
+  const creer = async (email: string, invitation?: string) => (await en<{ r: unknown }>('supabase_auth_admin', '',
+    'select public.verifier_invitation($1::jsonb) as r', [JSON.stringify({ user: { email, user_metadata: invitation === undefined ? {} : { invitation } } })])).rows[0].r
+  const refus = (message: string) => ({ error: { http_code: 403, message } })
+
+  it('refuse tout tant qu’aucun code n’est enregistré', async () => {
+    expect(await creer('lea@jlpt.invalid', '')).toEqual(refus('code_invalide'))
+    expect(await creer('lea@jlpt.invalid')).toEqual(refus('code_invalide'))
+  })
+  it('accepte le bon code, sans tenir compte des majuscules ni des espaces autour', async () => {
+    await db.query(`insert into public.invitation (id, code) values (1, 'Fuji-Essai-42')`)
+    expect(await creer('lea@jlpt.invalid', ' fuji-essai-42 ')).toEqual({})
+    for (const c of ['fuji-essai-43', '', undefined]) expect(await creer('lea@jlpt.invalid', c)).toEqual(refus('code_invalide'))
+  })
+  it('refuse une vraie adresse ou un pseudo non valable, même avec le bon code', async () => {
+    for (const e of ['lea@gmail.com', 'le@jlpt.invalid', 'léa@jlpt.invalid', 'a'.repeat(21) + '@jlpt.invalid', 'lea@jlpt.invalid.fr'])
+      expect(await creer(e, 'Fuji-Essai-42')).toEqual(refus('pseudo_invalide'))
+  })
+  it('le site ne peut ni lire le code ni appeler la fonction', async () => {
+    for (const r of ['anon', 'authenticated'] as const) {
+      await expect(en(r, MOI, 'select * from public.invitation')).rejects.toThrow(/permission denied/)
+      await expect(en(r, MOI, `select public.verifier_invitation('{}')`)).rejects.toThrow(/permission denied/)
+    }
+  })
 })
