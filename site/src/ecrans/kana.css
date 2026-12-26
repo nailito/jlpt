@@ -1,0 +1,76 @@
+/* Révision des kana. Le tableau reprend la page Leçons, la série garde des hauteurs fixes : la correction ne déplace rien. */
+.niveaux.ecritures { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+.prochaine[data-sorte="kana"] .kanji { --nombre: 5 }
+.series-kana { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; margin-top: -.375rem }
+.series-kana button { display: block; padding: 12px 16px 13px; border-radius: 16px; background: var(--clair); color: var(--secondaire); font-size: .875rem; font-weight: 400; text-align: left }
+.series-kana [lang="ja"] { display: block; font-size: 1.375rem; line-height: 1.35; letter-spacing: .22em; white-space: nowrap; color: var(--encre) }
+
+/* Tableau */
+.tableau-kana { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0 -12px }
+.tableau-kana[data-partie="composes"] { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+.tableau-kana button, .rates-kana button { display: grid; justify-items: center; align-content: start; gap: 0; padding: 9px 0 10px; border-radius: var(--rayon); color: var(--encre); font-weight: 400 }
+.tableau-kana [lang="ja"] { font-size: 2.125rem; line-height: 1.25; white-space: nowrap }
+.tableau-kana small, .rates-kana small { font-size: .8125rem; line-height: 1.3; color: var(--secondaire) }
+.tableau-kana [data-rate] { background: var(--clair); box-shadow: inset 0 0 0 1px var(--trait) }
+.tableau-kana [data-rate] small { color: var(--accent); font-weight: 600 }
+.pli-kana { border-top: 1px solid var(--trait) }
+.pli-kana + .pli-kana { margin-top: -1rem }
+.pli-kana summary { display: flex; align-items: center; justify-content: space-between; min-height: 52px; padding: 0; color: var(--encre); list-style: none }
+.pli-kana summary::-webkit-details-marker { display: none }
+.pli-kana summary small { font-size: .875rem; color: var(--secondaire) }
+.pli-kana summary small::after { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 3px 3px 10px; border: solid var(--accent); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg) }
+.pli-kana[open] summary small::after { margin-bottom: 0; transform: rotate(225deg) }
+.pli-kana .secondaire { width: 100% }
+.pli-kana .tableau-kana { margin-block: .75rem 1.25rem }
+@media (hover: hover) { :is(.tableau-kana, .series-kana, .rates-kana) button:hover { background: var(--pastille) } }
+
+/* Fiche d'un kana */
+.fiche-kana { width: min(90%, 21rem); padding: 0; border-radius: 26px; text-align: center }
+.fiche-kana > div { display: grid; justify-items: center; padding: 1.375rem }
+.fiche-kana .trace { width: 12rem }
+.fiche-kana .grand-kana { line-height: 12rem }
+.fiche-kana h2 { margin-top: .5rem; font-size: 1.75rem; line-height: 1.2 }
+.fiche-kana h2::first-letter { text-transform: none }
+.fiche-kana p { font-size: .875rem; color: var(--secondaire) }
+.fiche-kana p [lang="ja"] { display: block; margin-top: .5rem; font-size: 1.1875rem; line-height: 1.4; color: var(--encre) }
+.fiche-kana .commandes { margin-top: 1.125rem }
+
+/* Série */
+.serie-kana, .fin-kana { display: grid; text-align: center }
+.entete-kana { display: flex; align-items: center; gap: .875rem; margin-top: -.625rem }
+.entete-kana .avancement { flex: 1; width: auto; min-width: 0; max-width: none }
+.entete-kana button { width: 44px; margin-right: -12px; border-radius: 50%; color: var(--encre) }
+.serie-kana .consigne { margin-top: .5rem; color: var(--secondaire) }
+.serie-kana .consigne strong { font-size: 1.1875rem; line-height: 1; color: var(--encre) }
+.sujet-kana { display: grid; place-items: center; height: 14rem }
+.dessin-kana { width: 11.5rem; height: 11.5rem; fill: none; stroke: var(--encre); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round }
+.grand-kana { font-size: 6.5rem; line-height: 1.2; white-space: nowrap }
+.mot-kana { font-size: min(3.375rem, 11.5vw); line-height: 1.2; white-space: nowrap }
+.son-kana { width: 92px; height: 92px; border-radius: 50%; background: var(--lueur); box-shadow: inset 0 0 0 1px var(--bord-lueur), 0 10px 30px #0f395514 }
+.choix-kana { grid-template-columns: repeat(4, minmax(0, 1fr)); align-content: center; height: 8rem }
+.choix-kana button { min-height: 64px; padding: 0 .25rem; font-size: 1.25rem }
+.choix-kana [lang="ja"] { font-size: 2rem; white-space: nowrap }
+[data-type="mot"] .choix-kana { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+[data-type="mot"] .choix-kana button { min-height: 60px; padding: 0 .5rem; font-size: 1rem }
+/* Sans choix à montrer, la place sert à dessiner plus grand. */
+[data-type="ecrire"] .sujet-kana { height: 22rem }
+[data-type="ecrire"] :is(.trace, .atelier svg) { width: min(100%, 18rem) }
+[data-type="ecrire"] .trace { margin-bottom: 2rem }
+.serie-kana .verdict { height: 3.5rem; min-height: 0 }
+
+/* Fin */
+.fin-kana { gap: .5rem }
+.fin-kana h1 { font-size: 4rem; font-variant-numeric: lining-nums }
+.fin-kana h1 span { font-size: .5em }
+.fin-kana p { color: var(--secondaire) }
+.rates-kana { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 1rem 0 }
+.rates-kana button { min-width: 74px; background: var(--clair) }
+.rates-kana [lang="ja"] { font-size: 2.125rem; line-height: 1.25 }
+
+@media (max-width: 600px) {
+  .tableau-kana { margin-inline: -8px }
+  .tableau-kana [lang="ja"] { font-size: 1.9375rem }
+  .series-kana button { padding: 11px 12px 12px; font-size: .8125rem }
+  .series-kana [lang="ja"] { font-size: 1.1875rem }
+}
+@media (max-width: 360px) { .choix-kana [lang="ja"] { font-size: 1.5rem } }

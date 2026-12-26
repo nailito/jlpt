@@ -66,11 +66,12 @@ export function useChargerVoix(): SpeechSynthesisVoice | null {
   return voix
 }
 
-export function parler(texte: string, voix: SpeechSynthesisVoice) {
+export function parler(texte: string, voix: SpeechSynthesisVoice, vitesse = 1) {
   speechSynthesis.cancel()
   const u = new SpeechSynthesisUtterance(texte)
   u.voice = voix
   u.lang = 'ja-JP'
+  u.rate = vitesse
   speechSynthesis.speak(u)
 }
 

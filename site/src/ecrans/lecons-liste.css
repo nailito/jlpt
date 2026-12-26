@@ -55,8 +55,7 @@
 
 @media (max-width: 600px) {
   .sortes { width: 100% }
-  .sortes a { flex: 1; padding: 0 .375rem }
-  .sortes a:first-child { flex: 1.5 }
+  .sortes a { flex: auto; padding: 0 .375rem }
   .prochaine { margin-top: 0; padding: 1.125rem }
   .aller { width: 100% }
   .niveaux { gap: 4px; margin: .25rem -8px 0 }

@@ -47,6 +47,8 @@ Les livrets d'exemple officiels (2012 et 2018) ne sont ni dans le dépôt, ni da
 
 Les leçons viennent de `contenu/lecons-kanji.txt`. Leur numéro (`n5-1`) suit leur place dans le fichier et sert à retenir celles qui sont faites : ajouter une leçon seulement à la fin de son niveau, ne pas changer l'ordre.
 
+L'onglet Kana des leçons est une révision libre : il ne compte ni dans le test, ni dans les révisions, ni dans la page Progrès. Les kana ratés restent sur l'appareil. `lecons.py` prépare les tracés dans `kana.json`, et les questions se fabriquent dans `site/src/logique/kana.ts`.
+
 Les leçons de grammaire sont dans `contenu/lecons-grammaire-n5.txt`, `n4.txt` et `n3.txt`. Leur numéro (`g5-1`) est écrit au début de chaque leçon : ne jamais le changer, mais on peut insérer une leçon où on veut, avec le numéro libre suivant. Chaque règle du niveau y a sa leçon, une seule. Le format est décrit au début de `contenu/lecons_grammaire.py`. Après un changement de dialogue, relancer `contenu/audio.py`.
 
 ## Fichiers

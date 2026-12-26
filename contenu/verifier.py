@@ -152,6 +152,9 @@ for l in lecons:
         if not f["sens"] or not (f["on"] or f["kun"]): erreurs.append(f"leçon {l['id']} : {k} incomplet")
         if any(m not in vus or k not in m for m in f["mots"]): erreurs.append(f"leçon {l['id']} : mot inconnu pour {k}")
         if not traits.get(k) or len(traits[k]) != kanji.get(k, {}).get("traits", len(traits.get(k, []))): erreurs.append(f"leçon {l['id']} : tracé de {k} absent ou faux")
+# Révision des kana : un tracé pour chaque kana simple, avec ou sans accent.
+kana = json.loads((D / "kana.json").read_text(encoding="utf-8"))
+if len(kana) != 142 or not all(re.fullmatch("[ぁ-ゖァ-ヺ]", k) and 1 <= len(t) <= 6 for k, t in kana.items()): erreurs.append(f"kana : {len(kana)} tracés, 142 attendus")
 # Leçons de grammaire : chaque règle une seule fois, avec toute son explication et ses exercices.
 g = json.loads((D / "lecons-grammaire.json").read_text(encoding="utf-8"))
 niveaux = {x["id"]: x["niveau"] for x in grammaire}

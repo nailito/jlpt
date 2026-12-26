@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { estKana, type Ecriture } from '../logique/kana'
 import type { Lecon } from '../logique/lecons'
 import type { ContenuGrammaire } from '../logique/lecons-grammaire'
 
@@ -32,6 +33,7 @@ export const useLecons = creerChargement<ContenuLecons>(async () => {
   return { lecons, traits }
 })
 export const useTraits = creerChargement<Traits>(() => charger('traits'))
+export const useTraitsKana = creerChargement<Traits>(() => charger('kana'))
 export const useGrammaire = creerChargement<ContenuGrammaire>(() => charger('lecons-grammaire'))
 
 /** Étape où une leçon a été laissée, sur cet appareil. Une place par sorte de leçon. */
@@ -39,6 +41,7 @@ const CLES = { kanji: 'jlpt-lecon', grammaire: 'jlpt-lecon-grammaire' }
 export type Sorte = keyof typeof CLES
 /** Les deux listes de leçons. */
 export const ADRESSES: Record<Sorte, string> = { kanji: '#/lecons', grammaire: '#/lecons/grammaire' }
+export const ADRESSE_KANA = '#/lecons/kana'
 
 export function lireReprise(sorte: Sorte): { id: string; etape: number } | null {
   try {
@@ -53,8 +56,23 @@ export function ecrireReprise(sorte: Sorte, r: { id: string; etape: number } | n
   } catch { /* La leçon recommencera au début. */ }
 }
 
-/** Pour ne pas proposer à un compte la leçon commencée par un autre. */
-export const oublierReprises = () => (Object.keys(CLES) as Sorte[]).forEach((s) => ecrireReprise(s, null))
+/** Kana ratés, le plus récent d'abord. Gardés sur cet appareil, hors du journal : cette révision ne compte nulle part. */
+export interface EtatKana { ecriture: Ecriture; erreurs: string[] }
+const CLE_KANA = 'jlpt-kana'
+export function lireKana(): EtatKana {
+  let r: Partial<EtatKana> | null = null
+  try { r = JSON.parse(localStorage.getItem(CLE_KANA) ?? 'null') } catch { /* On repart sans erreur. */ }
+  return { ecriture: r?.ecriture === 'hiragana' ? 'hiragana' : 'katakana', erreurs: Array.isArray(r?.erreurs) ? r.erreurs.filter(estKana) : [] }
+}
+export function ecrireKana(e: EtatKana) {
+  try { localStorage.setItem(CLE_KANA, JSON.stringify(e)) } catch { /* Les erreurs durent le temps de la visite. */ }
+}
+
+/** Pour ne pas proposer à un compte la leçon commencée ou les kana ratés par un autre. */
+export const oublierReprises = () => {
+  (Object.keys(CLES) as Sorte[]).forEach((s) => ecrireReprise(s, null))
+  try { localStorage.removeItem(CLE_KANA) } catch { /* Rien à oublier. */ }
+}
 
 /** Adresse complète après le #, tenue à jour. */
 export function useAdresse(): string[] {

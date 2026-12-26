@@ -1,8 +1,8 @@
-"""Prépare les leçons de kanji et l'ordre des traits.
+"""Prépare les leçons de kanji et l'ordre des traits, kana compris.
 
 Usage : python3 -I contenu/lecons.py
 Entrées : contenu/lecons-kanji.txt, contenu/sources/kanjivg.xml.gz, mots.json et kanji.json déjà préparés
-Sorties : site/public/contenu/lecons.json, traits.json
+Sorties : site/public/contenu/lecons.json, traits.json, kana.json
 """
 import collections, gzip, json, re, sys, tarfile
 from pathlib import Path
@@ -15,6 +15,7 @@ AJOUTS = {"分": 5, "無": 3, "身": 3, "的": 3, "可": 3}
 KANJI = re.compile(r"[㐀-鿿々]")
 VERS_HIRAGANA = {i: i - 0x60 for i in range(0x30A1, 0x30F7)}
 SONORES = dict(zip("かきくけこさしすせそたちつてとはひふへほ", "がぎぐげござじずぜぞだぢづでどばびぶべぼ"))
+KANA = {chr(c + d) for c in range(ord("あ"), ord("ん") + 1) for d in (0, 0x60)} - set("ぃぅぇぉっゃゅょゎゐゑィゥェォッャュョヮヰヱ")
 PLOSIVES = dict(zip("はひふへほ", "ぱぴぷぺぽ"))
 
 
@@ -141,10 +142,13 @@ def main():
     faux = [k for k in kanji if len(traits.get(k, [])) != kanji[k]["traits"]]
     if faux:
         sys.exit(f"nombre de traits différent de KANJIDIC2 : {faux}")
-    for nom, x in (("lecons", sorties), ("traits", traits)):
+    kana = dict(sorted(lire_traits(KANA).items()))
+    if len(kana) != 142:
+        sys.exit(f"tracé absent : {KANA - set(kana)}")
+    for nom, x in (("lecons", sorties), ("traits", traits), ("kana", kana)):
         (D / f"{nom}.json").write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     n = [len(f["mots"]) for l in sorties for f in l["kanji"]]
-    print(dict(rangs), "leçons,", sum(n), "mots,", n.count(0), "kanji sans mot,", len(traits), "tracés")
+    print(dict(rangs), "leçons,", sum(n), "mots,", n.count(0), "kanji sans mot,", len(traits), "tracés,", len(kana), "kana")
     if "--liste" in sys.argv:
         par = {m["id"]: m for m in mots}
         for l in sorties:

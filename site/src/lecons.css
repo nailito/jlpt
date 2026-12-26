@@ -72,7 +72,8 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 :is(.trace, .atelier) :is(path, polyline) { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4 }
 :is(.trace, .atelier) .grille { stroke: var(--trait); stroke-width: .6; stroke-dasharray: 3 3 }
 :is(.trace, .atelier) .modele { stroke: color-mix(in srgb, var(--encre) 18%, var(--papier)) }
-.trace .anime { stroke: var(--encre); stroke-dasharray: 1; stroke-dashoffset: 1; animation: tracer-trait .5s ease-in-out forwards }
+/* « 1 2 » : avec « 1 » seul, un point paraît au bout du trait avant qu'il commence. */
+.trace .anime { stroke: var(--encre); stroke-dasharray: 1 2; stroke-dashoffset: 1; animation: tracer-trait .5s ease-in-out forwards }
 .atelier .aide { stroke: color-mix(in srgb, var(--accent) 45%, var(--papier)) }
 .atelier .depart { fill: var(--accent) }
 .atelier .fait { stroke: var(--encre) }

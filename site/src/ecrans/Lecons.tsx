@@ -3,23 +3,28 @@ import { etatsLecons, prochaineLecon, type Lecon } from '../logique/lecons'
 import type { LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Niveau } from '../logique/niveaux'
 import { useAcquis, useApplication, useProgression } from './contexte'
-import { ADRESSES, lireReprise, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
+import { Kana } from './Kana'
+import { ADRESSE_KANA, ADRESSES, lireReprise, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
 import './lecons-liste.css'
 
-/** #/lecons : kanji et vocabulaire. #/lecons/grammaire : grammaire. */
+/** #/lecons : kanji et mots. #/lecons/grammaire : grammaire. #/lecons/kana : révision libre des kana. */
 export function Lecons() {
   const [, sorte] = useAdresse()
-  const grammaire = sorte === 'grammaire'
+  const actuelle = sorte === 'grammaire' || sorte === 'kana' ? sorte : 'kanji'
+  const onglet = (nom: typeof actuelle, adresse: string, texte: string) => <a href={adresse} aria-current={actuelle === nom ? 'page' : undefined}>{texte}</a>
+  const haut = (
+    <div className="haut-lecons">
+      <h1>Leçons</h1>
+      <nav className="sortes" aria-label="Sorte de leçon">
+        {onglet('kanji', ADRESSES.kanji, 'Kanji et mots')}
+        {onglet('grammaire', ADRESSES.grammaire, 'Grammaire')}
+        {onglet('kana', ADRESSE_KANA, 'Kana')}
+      </nav>
+    </div>
+  )
   return (
     <div className="lecons">
-      <div className="haut-lecons">
-        <h1>Leçons</h1>
-        <nav className="sortes" aria-label="Sorte de leçon">
-          <a href={ADRESSES.kanji} aria-current={grammaire ? undefined : 'page'}>Kanji et vocabulaire</a>
-          <a href={ADRESSES.grammaire} aria-current={grammaire ? 'page' : undefined}>Grammaire</a>
-        </nav>
-      </div>
-      {grammaire ? <DeGrammaire /> : <DeKanji />}
+      {actuelle === 'kana' ? <Kana haut={haut} /> : <>{haut}{actuelle === 'grammaire' ? <DeGrammaire /> : <DeKanji />}</>}
     </div>
   )
 }

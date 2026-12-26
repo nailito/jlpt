@@ -27,7 +27,13 @@ export function Trace({ kanji, traits }: { kanji: string; traits: string[] }) {
   )
 }
 
-interface Proprietes { kanji: string; traits: string[]; mode: 'modele' | 'memoire'; fini: () => void }
+interface Proprietes {
+  kanji: string
+  traits: string[]
+  mode: 'modele' | 'memoire'
+  /** `aide` : un trait a été montré après plusieurs ratés. */
+  fini: (aide: boolean) => void
+}
 
 /** On dessine au doigt ou à la souris. Chaque trait accepté est remplacé par le trait modèle. */
 export function Atelier({ kanji, traits, mode, fini }: Proprietes) {
@@ -36,6 +42,7 @@ export function Atelier({ kanji, traits, mode, fini }: Proprietes) {
   const [rates, setRates] = useState(0)
   const [message, setMessage] = useState('')
   const [dessin, setDessin] = useState<Point[]>([])
+  const aidee = useRef(false)
   const encours = useRef<Point[] | null>(null)
   const termine = rang === traits.length
   const aide = !termine && (mode === 'modele' || rates >= ESSAIS_AVANT_AIDE)
@@ -63,13 +70,14 @@ export function Atelier({ kanji, traits, mode, fini }: Proprietes) {
     const verdict = juger(trait, attendus, rang, mode)
     if (verdict !== 'juste') {
       setRates(rates + 1)
+      if (rates + 1 >= ESSAIS_AVANT_AIDE) aidee.current = true
       setMessage(MESSAGES[verdict])
       return
     }
     setRang(rang + 1)
     setRates(0)
     setMessage('')
-    if (rang + 1 === traits.length) fini()
+    if (rang + 1 === traits.length) fini(aidee.current)
   }
   const abandonner = () => { encours.current = null; setDessin([]) }
   const debut = attendus[rang]?.[0]
