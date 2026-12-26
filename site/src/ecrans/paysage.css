@@ -2,7 +2,7 @@
 .paysage .vie { overflow: hidden; mask-image: none !important }
 .vie[data-prete="false"] { visibility: hidden }
 .vie * { position: absolute }
-:is(.voilier, .vol, .plane) { inset: 0 }
+:is(.voilier, .vol, .plane, .halo) { inset: 0 }
 /* Paysage.tsx avance les animations lui-même, à un rythme économe. */
 .vie * { animation-play-state: paused !important }
 
@@ -43,3 +43,42 @@
 .plane:nth-child(2) img { animation-duration: 4.3s; animation-delay: -2.2s }
 .plane:nth-child(3) img { animation-duration: 6.4s; animation-delay: -3.9s }
 @keyframes battre { 0%, 58%, 72%, 86%, 100% { transform: none } 65%, 79%, 93% { transform: scaleY(.42) } }
+
+/* Passage du jour à la nuit. Chaque couche a deux horaires (durée, retard), un pour la nuit qui tombe et un pour le jour qui se lève :
+   un second clic repart de là où on en est. Hors de l'accueil, rien de tout cela : l'image change en fondu. */
+.ombre { position: absolute; inset: 0 0 -60%; visibility: hidden; background: linear-gradient(#3558b4 60%, #fff); mix-blend-mode: multiply; transform: translateY(-100%) }
+[data-nuit="true"] > .ombre { transform: none }
+/* Seulement pendant le passage : un mélange sur tout l'écran coûte cher. */
+[data-passage="true"] > .ombre { visibility: visible }
+.eteint, .ciel-nu { opacity: 1 }
+.astre, .halo { opacity: 0 }
+.astre { transform: translateY(34%) }
+[data-nuit="true"] :is(.eteint, .ciel-nu) { opacity: 0 }
+[data-nuit="true"] :is(.astre, .halo) { opacity: 1; transform: none }
+
+/* Simple fondu : les lumières ne changent qu'une fois l'image partie. */
+.paysage-nuit[data-passage="false"][data-nuit="false"] :is(.eteint, .ciel-nu, .astre, .halo) { transition: opacity 0s 440ms, transform 0s 440ms }
+.paysage[data-passage="true"] :is(.ombre, .eteint, .ciel-nu, .astre, .halo), .paysage-nuit[data-passage="true"] {
+  transition: opacity var(--duree) var(--allure, ease-in-out) var(--retard), transform var(--duree) var(--allure, ease-in-out) var(--retard);
+}
+/* Le jour se lève */
+.ombre { --duree: 560ms; --retard: 260ms }
+.paysage-nuit { --duree: 380ms; --retard: 190ms }
+.ciel-nu { --duree: 1ms; --retard: 0ms }
+.astre { --duree: 200ms; --retard: 60ms }
+.eau { --duree: 180ms; --retard: 60ms }
+.lampe, .halo { --duree: 90ms; --retard: 0ms }
+.fenetre { --duree: 90ms; --retard: 50ms }
+/* La nuit tombe : le ciel, la lune, son reflet, les fenêtres, puis la lanterne */
+[data-nuit="true"] > .ombre { --duree: 640ms; --retard: 0ms; --allure: cubic-bezier(.35, .1, .5, 1) }
+.paysage-nuit[data-nuit="true"] { --duree: 430ms }
+[data-nuit="true"] .ciel-nu { --retard: 900ms }
+[data-nuit="true"] .astre { --duree: 380ms; --retard: 430ms; --allure: cubic-bezier(.2, .8, .3, 1) }
+[data-nuit="true"] .eau { --duree: 330ms; --retard: 560ms }
+[data-nuit="true"] .fenetre { --duree: 110ms; --retard: 660ms; --allure: ease-out }
+[data-nuit="true"] .fenetre + .fenetre { --retard: 750ms }
+[data-nuit="true"] :is(.lampe, .halo) { --duree: 120ms; --retard: 820ms; --allure: ease-out }
+
+/* Aube : une lumière chaude passe à l'horizon. */
+.paysage .aube { mask-image: none !important; background: radial-gradient(58% 27% at 62% 45%, rgb(255 196 140 / 75%), rgb(255 214 176 / 35%) 45%, transparent); opacity: 0; animation: aube 900ms ease-in-out }
+@keyframes aube { 0%, 20% { opacity: 0 } 58% { opacity: .9 } 100% { opacity: 0 } }

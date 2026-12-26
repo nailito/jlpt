@@ -14,7 +14,7 @@ import { Examen } from './Examen'
 import { Lecon } from './Lecon'
 import { Lecons } from './Lecons'
 import { Onboarding } from './Onboarding'
-import { Paysage } from './Paysage'
+import { DUREE_PASSAGE, mouvementReduit, Paysage } from './Paysage'
 import { Progres } from './Progres'
 import { Reglages } from './Reglages'
 import { oublierReprises } from './useLecons'
@@ -45,6 +45,13 @@ function memoriser(cle: string, valeur: string) {
   } catch { /* La préférence reste active pour cette session. */ }
 }
 
+/** Le reste de la page suit le ciel avec un petit retard : un texte clair sur un ciel encore clair ne se lirait pas. */
+const RETARD_PAGE = 200
+function poserTheme(nuit: boolean) {
+  document.documentElement.dataset.theme = nuit ? 'nuit' : 'clair'
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', nuit ? '#0c2337' : '#ffffff')
+}
+
 function BoutonTheme({ nuit, changer }: { nuit: boolean; changer: () => void }) {
   const action = nuit ? 'Passer en mode clair' : 'Passer en mode nuit'
   return (
@@ -65,17 +72,22 @@ function BoutonTheme({ nuit, changer }: { nuit: boolean; changer: () => void }) 
 export function Application({ progression, lie, bloque, mots, kanji, grammaire, questions }: Proprietes) {
   const [page, setPage] = useState(pageActuelle)
   const [nuit, setNuit] = useState(() => document.documentElement.dataset.theme === 'nuit')
+  /** Le passage du jour à la nuit se joue en entier, sur l'accueil seulement. */
+  const [passage, setPassage] = useState(false)
+  const minuteurs = useRef<ReturnType<typeof setTimeout>[]>([])
   const [synchro, setSynchro] = useState<EtatSynchro>({ etat: distant ? 'en_cours' : 'non_configure' })
   const [acces, setAcces] = useState(() => accesInitial(!!distant, lie, estNeuf(progression.etat), bloque))
   const voix = useChargerVoix()
   const file = useRef<Promise<void>>(Promise.resolve())
 
   function changerTheme() {
-    const theme = nuit ? 'clair' : 'nuit'
-    document.documentElement.dataset.theme = theme
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', nuit ? '#ffffff' : '#0c2337')
-    setNuit(!nuit)
-    memoriser('jlpt-theme', theme)
+    const voulu = !nuit, complet = page === 'aujourdhui' && !mouvementReduit()
+    minuteurs.current.forEach(clearTimeout)
+    setNuit(voulu)
+    setPassage(complet)
+    if (complet) minuteurs.current = [setTimeout(poserTheme, RETARD_PAGE, voulu), setTimeout(setPassage, DUREE_PASSAGE, false)]
+    else poserTheme(voulu)
+    memoriser('jlpt-theme', voulu ? 'nuit' : 'clair')
   }
 
   // Une seule synchronisation à la fois, dans l'ordre des demandes.
@@ -150,7 +162,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
 
   return (
     <ContexteApplication.Provider value={valeur}>
-      <Paysage nuit={nuit} anime={ouvert && page === 'aujourdhui'} />
+      <Paysage nuit={nuit} anime={ouvert && page === 'aujourdhui'} passage={passage} />
       {ouvert && page !== 'bloc' && (
         <header className="entete" data-role="parties">
           <nav data-role="entrainement" aria-label="Navigation principale" data-actif={rubrique} style={{ '--actif': ONGLETS.indexOf(rubrique) } as CSSProperties}>

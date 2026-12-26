@@ -1,4 +1,4 @@
-"""Découpe les petites couches qui animent le paysage de l'accueil. Les paysages restent intacts.
+"""Découpe les petites couches qui animent le paysage de l'accueil et le passage du jour à la nuit. Les paysages restent intacts.
 
 Usage : uv run --with numpy --with pillow python contenu/paysage.py
 Entrées : les quatre images fuji-baie de site/public
@@ -53,15 +53,54 @@ P = {
         oiseaux=[(880, 316, 928, 344), (832, 355, 873, 376), (950, 351, 1008, 381)]),
     'nuit': dict(
         bateau=[(895.5, 455), (908.5, 505), (912, 507.5), (904, 517), (878, 517), (869.5, 507), (876.5, 505.5)], lanterne=(890, 506.5),
-        reflets=[(278, 470, 396, 612), (292, 690, 384, 880), (872, 640, 950, 756)], feu=(874, 517, 908, 556)),
+        reflets=[(278, 470, 396, 612), (292, 690, 384, 880), (872, 640, 950, 756)], feu=(874, 517, 908, 556),
+        lune=(282, 176, 366, 258), eaux=[(278, 470, 396, 612), (292, 690, 384, 880), (668, 676, 764, 880), (872, 640, 950, 756)],
+        fenetres=[(1466, 438, 1492, 463), (1312, 432, 1342, 466)], lampe=(868, 478, 914, 524)),
     'jour-m': dict(
         bateau=[(274, 879), (286.5, 924), (290, 925), (283, 933), (261, 933), (254, 925), (259.5, 924)],
         reflets=[(156, 906, 222, 970), (254, 933, 293, 992)],
         oiseaux=[(494, 774, 530, 796), (456, 806, 490, 822), (540, 804, 582, 827)]),
     'nuit-m': dict(
         bateau=[(509, 898), (518, 937), (523, 939), (516, 949), (496, 949), (488.5, 938.5), (495.5, 937)], lanterne=(506, 938.5),
-        reflets=[(152, 907, 236, 1012)], feu=(490, 948, 522, 984)),
+        reflets=[(152, 907, 236, 1012)], feu=(490, 948, 522, 984),
+        lune=(164, 662, 228, 736), eaux=[(152, 907, 236, 1012)],
+        fenetres=[(828, 884, 848, 904), (720, 884, 744, 908)], lampe=(486, 916, 526, 954)),
 }
+
+
+def bords(h, w, n):
+    x, y = (np.minimum(np.arange(k) + 1, np.arange(k, 0, -1)) / n for k in (w, h))
+    return S(x)[None] * S(y)[:, None]
+
+
+def passage(nom, a, p, T):
+    """La même nuit, lumières éteintes. Posées sur l'image, ces couches s'effacent quand la nuit est tombée."""
+    def morceau(b):
+        return a[b[1]:b[3], b[0]:b[2]]
+
+    b = p['lune']
+    c, r = morceau(b), {}
+    ciel = np.asarray(Image.fromarray(remplir(a, *b).clip(0, 255).astype('uint8')).filter(ImageFilter.GaussianBlur(3)), float)
+    al = bords(*c.shape[:2], 10)
+    r['ciel_nu'] = ecrire(f'{nom}-ciel-nu', ciel, al, b, T)
+    r['lune'] = ecrire(f'{nom}-lune', c, S((np.abs((c - ciel) @ LUM) - 3) / 26) * al, b, T)
+    r['eaux'] = []
+    for i, b in enumerate(p['eaux']):
+        fond = remplir(a, *b)
+        r['eaux'].append(ecrire(f'{nom}-eau{i}', fond, S(((morceau(b) - fond) @ LUM - 6) / 34) * bords(*fond.shape[:2], 5), b, T))
+    # Lanterne et fenêtres : ce qui est chaud devient bleu.
+    b = p['feu']
+    c, fond = morceau(b), remplir(a, *b)
+    al = np.maximum(S(((c - fond) @ LUM - 4) / 14), S((c[..., 0] - .3 * c[..., 2] - 4) / 14))
+    r['feu_eteint'] = ecrire(f'{nom}-feu-eteint', fond, al * bords(*fond.shape[:2], 1.5), b, T)
+    b = p['lampe']
+    c = morceau(b)
+    r['lampe'] = ecrire(f'{nom}-lampe', (c @ LUM)[..., None] * [.3, .52, .95], S((c[..., 0] - .6 * c[..., 2] - 4) / 22) * bords(*c.shape[:2], 9), b, T)
+    r['fenetres'] = []
+    for i, b in enumerate(p['fenetres']):
+        c = morceau(b)
+        r['fenetres'].append(ecrire(f'{nom}-f{i}', (c @ LUM)[..., None] * [.13, .26, .5] + [6, 18, 40], S((c[..., 0] - .42 * c[..., 2] - 4) / 22) * bords(*c.shape[:2], 2), b, T))
+    return r
 
 
 def eteindre(a, b):
@@ -108,6 +147,8 @@ for nom, p in P.items():
         fond, al = eteindre(a, p['feu'])
         r['feu'] = ecrire(f'{nom}-feu', fond, al, p['feu'], T)
         r['lanterne'] = [round(100 * p['lanterne'][0] / L, 4), round(100 * p['lanterne'][1] / H, 4)]
+    if 'lune' in p:
+        r['passage'] = passage(nom, a, p, T)
     if 'oiseaux' in p:
         r['oiseaux'], r['ciel'] = [], []
         for i, b in enumerate(p['oiseaux']):
