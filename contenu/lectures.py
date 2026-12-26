@@ -1,7 +1,7 @@
 """Prépare l'aide à la lecture des exercices d'entraînement, comme dans les sujets d'exemple officiels du JLPT.
 
 Usage : uv run --with sudachipy --with sudachidict_core python contenu/lectures.py
-Entrée : les exercices, tels que questions.py les fabrique. Sortie : lectures.json, que questions.py relit.
+Entrée : les exercices et les fiches, tels que questions.py les fabrique, et les leçons de grammaire. Sortie : lectures.json, que questions.py relit.
 À relancer quand questions.py dit qu'il manque des lectures. Relire ensuite les lignes nouvelles de lectures.json :
 l'outil se trompe parfois, et les corrections se mettent dans lectures-corrections.json.
 """
@@ -10,7 +10,8 @@ from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
-from questions import COURANTS, SORTIE, aides, assembler, sans_lectures  # noqa: E402
+from lecons_grammaire import aider_lecons, tout_lire  # noqa: E402
+from questions import COURANTS, SORTIE, aider_points, aides, assembler, sans_lectures  # noqa: E402
 from sudachipy import dictionary, tokenizer  # noqa: E402
 
 FICHES = json.loads((SORTIE / "kanji.json").read_text(encoding="utf-8"))
@@ -118,7 +119,8 @@ def en_kana(texte, niveau):
 
 def main():
     table = {}
-    for q in assembler()[1]:
+    points, questions = assembler()
+    for q in questions:
         for cle, texte in aides(q):
             texte, niveau = sans_lectures(texte), q["niveau"]
             tout = CORRECTIONS.get(cle, CORRECTIONS.get(f"seul:{texte}") if cle[0] == "r" else None)
@@ -130,6 +132,13 @@ def main():
                 table[cle] = m[1] + f(m[2], niveau) + m[3]
             else:
                 table[cle] = "\n".join("｜".join(f(c, niveau) for c in l.split("｜")) for l in texte.split("\n"))
+
+    def lire(t):
+        cle = f"r5:{t}"
+        table[cle] = CORRECTIONS.get(cle) or CORRECTIONS.get(f"seul:{t}") or "".join(au_dessus(x, 5) for x in re.split("(（.*?）)", t))  # 以上（は） : « （は） » n'est pas la lecture
+        return table[cle]
+    aider_points(points, lire)
+    aider_lecons(*tout_lire(), lire)
     (ICI / "lectures.json").write_text(json.dumps(table, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     print(len(table), "textes")
 

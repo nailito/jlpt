@@ -79,6 +79,32 @@ def aides(q):
                 yield cle_aide(q, champ, t), t
 
 
+def morceaux_francais(texte):
+    """Un texte français avec du japonais dedans, découpé en (morceau, à aider)."""
+    # Une lecture entre parenthèses est au moins aussi longue que son mot : 方（かた） est déjà lu, 以上（は） non.
+    deja_lu = lambda t: any(len(l) >= len(mot) for mot, l in re.findall("([㐀-鿿々][㐀-鿿々ぁ-ゖ]*)（([ぁ-ゖー、]+)）", t))
+    return [(t, bool(KANJI.search(t)) and not deja_lu(t)) for t in re.split(r"((?:｛[^｝]+｝|[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef])+)", texte)]
+
+
+def aider_francais(texte, lire):
+    """Dans les fiches et les leçons de grammaire, tous les kanji ont leur lecture, à tous les niveaux. « lire » reçoit un morceau et renvoie son aide."""
+    return "".join(lire(sans_lectures(t)) if a_lire else t for t, a_lire in morceaux_francais(texte))
+
+
+def lire_dans(table):
+    def lire(t):
+        if f"r5:{t}" not in table:
+            raise Erreur(f"{t} : lectures à préparer avec contenu/lectures.py")
+        return table[f"r5:{t}"]
+    return lire
+
+
+def aider_points(points, lire):
+    for p in points:
+        for champ in ("titre", "formation", "explication"):
+            p[champ] = aider_francais(p[champ], lire)
+
+
 def morceaux_aides(q, champ, rang, texte):
     """Le texte découpé en (morceau, à aider). Le mot marqué d'un exercice de kanji du N3 et le français d'une correction ne changent pas."""
     exercice_kanji = q["type"] in ("lecture_kanji", "orthographe")
@@ -87,8 +113,7 @@ def morceaux_aides(q, champ, rang, texte):
     if q["type"].startswith("ecoute") or champ in ("explication", "raisons") and not phrase:
         # « F: », le français et un mot déjà suivi de sa lecture entre parenthèses restent tels quels.
         # Un kanji seul aussi dans un exercice de kanji : la correction parle du signe, pas d'un mot.
-        return [(t, bool(KANJI.search(t)) and not re.search("（[ぁ-ゖー、]+）", t) and not (exercice_kanji and len(t) == 1))
-                for t in re.split(r"((?:｛[^｝]+｝|[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef])+)", texte)]
+        return [(t, a_lire and not (exercice_kanji and len(t) == 1)) for t, a_lire in morceaux_francais(texte)]
     if exercice_kanji and q["niveau"] == 3:
         return [(t, not t.startswith("【") and bool(KANJI.search(t))) for t in re.split("(【.+?】)", texte)]
     return [(texte, bool(KANJI.search(texte)))]
@@ -655,6 +680,7 @@ def main():
         table = json.loads((ICI / "lectures.json").read_text(encoding="utf-8"))
         for q in questions:
             aider(q, table)
+        aider_points(points, lire_dans(table))
     except Erreur as e:
         sys.exit(str(e))
     for nom, x in (("grammaire", points), ("questions", questions)):

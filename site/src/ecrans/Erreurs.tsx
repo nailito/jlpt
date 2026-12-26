@@ -57,7 +57,7 @@ export function Erreurs() {
         <section data-role="signales">
           <h2>Signalements</h2>
           <ul>
-            {pointsSignales.map((g) => <li key={g.id}><span lang="ja">{g.titre}</span> {g.sens}</li>)}
+            {pointsSignales.map((g) => <li key={g.id}><span lang="ja"><Japonais>{g.titre}</Japonais></span> {g.sens}</li>)}
             {questionsSignalees.map((q) => <li key={q.id}><Phrase>{q.phrase}</Phrase></li>)}
           </ul>
         </section>

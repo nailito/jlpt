@@ -17,7 +17,7 @@ export const Exemple = ({ explication }: { explication: string }) => {
 export function FicheGrammaire({ point, exemples }: { point: PointGrammaire; exemples: string[] }) {
   return (
     <div data-role="fiche" data-genre="grammaire">
-      <p data-role="mot" lang="ja">{point.titre}</p>
+      <p data-role="mot" lang="ja"><Japonais>{point.titre}</Japonais></p>
       <p data-role="sens">{point.sens}</p>
       <p data-role="formation"><Texte>{point.formation}</Texte></p>
       <p data-role="explication"><Texte>{point.explication}</Texte></p>

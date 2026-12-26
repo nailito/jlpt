@@ -161,6 +161,7 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .fiches-regles > li { padding: .75rem 0; border-top: 1px solid var(--trait) }
 .fiches-regles .titre-regle { font-size: 1.375rem }
 .regles-apprises { font-size: 1.5rem; line-height: 1.5 }
+.regles-apprises > span { display: block }
 
 /* Dialogue */
 .repliques { display: grid; gap: .625rem; width: 100%; text-align: left }

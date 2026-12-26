@@ -158,6 +158,11 @@ if len(kana) != 142 or not all(re.fullmatch("[ぁ-ゖァ-ヺ]", k) and 1 <= len(
 # Leçons de grammaire : chaque règle une seule fois, avec toute son explication et ses exercices.
 g = json.loads((D / "lecons-grammaire.json").read_text(encoding="utf-8"))
 niveaux = {x["id"]: x["niveau"] for x in grammaire}
+# Le japonais cité en français a toutes ses lectures, sauf un mot déjà suivi de la sienne : 方（かた）.
+cites = [(x["id"], x[c]) for x in grammaire for c in ("titre", "formation", "explication")] + [(l["id"], x["fr"]) for l in g["lecons"] for x in l["dialogue"]]
+for nom, x in g["regles"].items():
+    cites += [(nom, t) for t in [*(c["schema"] for c in x["construire"]), x["quand"], x["piege"]["pourquoi"], x["dire"]["situation"], *x["dire"]["raisons"]]]
+erreurs += [f"{nom} : kanji sans lecture : {t}" for nom, t in cites if re.search("[㐀-鿿]", re.sub("｛.+?｝|[㐀-鿿]（[ぁ-ゖ]{2,}）", "", t))]
 vues = collections.Counter(r for l in g["lecons"] for r in l["regles"])
 erreurs += [f"leçons de grammaire : {r} {vues[r]} fois" for r in niveaux if vues[r] != 1]
 erreurs += [f"leçon {q['audio']} : audio absent ou à refaire" for q in dialogues() if q["audio"].startswith("lecon-") and not ((D / "audio" / f"{q['audio']}.mp3").is_file() and sons.get(q["audio"]) == empreinte(q))]

@@ -10,7 +10,7 @@ export function Repliques({ lignes, traduites }: { lignes: Replique[]; traduites
         <div key={i} data-qui={l.qui}>
           <dt>{l.qui === 'F' ? 'Femme' : 'Homme'}</dt>
           <dd lang="ja"><Japonais>{l.jp}</Japonais></dd>
-          {traduites && <dd className="traduction">{l.fr}</dd>}
+          {traduites && <dd className="traduction"><Texte>{l.fr}</Texte></dd>}
         </div>
       ))}
     </dl>
@@ -20,8 +20,8 @@ export function Repliques({ lignes, traduites }: { lignes: Replique[]; traduites
 /** La règle entière : dans le dialogue, comment la construire, quand l'utiliser, le piège. */
 export function Regle({ point, contenu }: { point: PointGrammaire; contenu: ContenuGrammaire }) {
   return (
-    <section className="regle" aria-label={point.titre}>
-      <p className="titre-regle" lang="ja">{point.titre}</p>
+    <section className="regle" aria-label={point.titre.replace(/｛(.+?)\|.+?｝/g, '$1')}>
+      <p className="titre-regle" lang="ja"><Japonais>{point.titre}</Japonais></p>
       <p className="sens">{point.sens}</p>
       <CorpsRegle id={point.id} contenu={contenu} />
     </section>

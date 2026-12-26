@@ -4,6 +4,7 @@ import type { LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Niveau } from '../logique/niveaux'
 import { useAcquis, useApplication, useProgression } from './contexte'
 import { Kana } from './Kana'
+import { Japonais } from './Texte'
 import { ADRESSE_KANA, ADRESSES, lireReprise, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
 import './lecons-liste.css'
 
@@ -48,7 +49,7 @@ function DeGrammaire() {
 
 /** Une règle par ligne, coupée seulement après une virgule. */
 function Regle({ titre }: { titre: string }) {
-  return <span>{titre.split(/(?<=、)/).map((m, i) => <Fragment key={i}>{i > 0 && <wbr />}<span>{m}</span></Fragment>)}</span>
+  return <span>{titre.split(/(?<=、)/).map((m, i) => <Fragment key={i}>{i > 0 && <wbr />}<span><Japonais>{m}</Japonais></span></Fragment>)}</span>
 }
 
 function Coche({ texte }: { texte: string }) {

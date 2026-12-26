@@ -7,6 +7,7 @@ import { pluriel, useAcquis, useApplication, useProgression } from './contexte'
 import { Decouvrir, Ecrire, Flashcards, Lectures, MotsLecon, Quiz, type Position } from './Etapes'
 import { EtapeDialogue, EtapeMots, EtapeRegles, Exercices } from './EtapesGrammaire'
 import { TouteLaRegle } from './Regle'
+import { Japonais } from './Texte'
 import { ADRESSES, ecrireReprise, lireReprise, useAdresse, useGrammaire, useLecons, type ContenuLecons, type Sorte } from './useLecons'
 
 /** Temps compté au plus pour une carte : au-delà, l'écran a été laissé ouvert. */
@@ -84,11 +85,11 @@ function coursGrammaire(lecon: LeconGrammaire, contenu: ContenuGrammaire, gramma
       <>
         <p>{lecon.situation}</p>
         <ul className="fiches-regles">
-          {points.map((p) => <li key={p.id}><p className="titre-regle" lang="ja">{p.titre}</p><p>{p.sens}</p><TouteLaRegle id={p.id} /></li>)}
+          {points.map((p) => <li key={p.id}><p className="titre-regle" lang="ja"><Japonais>{p.titre}</Japonais></p><p>{p.sens}</p><TouteLaRegle id={p.id} /></li>)}
         </ul>
       </>
     ),
-    appris: <p className="regles-apprises" lang="ja">{points.map((p) => p.titre).join('　')}</p>,
+    appris: <p className="regles-apprises" lang="ja">{points.map((p) => <span key={p.id}><Japonais>{p.titre}</Japonais></span>)}</p>,
     etape: (cle, pas) => {
       const p = { lecon, contenu, suite: pas.suite, position: pas.position }
       const { noter } = pas

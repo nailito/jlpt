@@ -1,7 +1,7 @@
 """Prépare les leçons de grammaire, après questions.py.
 
 Usage : python3 -I contenu/lecons_grammaire.py
-Entrées : lecons-grammaire-n5.txt, n4 et n3, grammaire.json et mots.json déjà préparés
+Entrées : lecons-grammaire-n5.txt, n4 et n3, lectures.json, grammaire.json et mots.json déjà préparés
 Sortie : site/public/contenu/lecons-grammaire.json
 
 Une leçon : « # numéro | titre | situation », le dialogue « F: 文 = traduction », une question « ? demande | bon | faux | faux »,
@@ -12,17 +12,15 @@ faux: phrase fausse > phrase juste = pourquoi
 dire: situation | bon | faux = raison | faux = raison
 ordre: morceau / morceau = traduction, et « ou: » pour un autre ordre juste
 Le numéro (g5-1) retient les leçons faites et nomme l'audio : ne jamais le changer. L'ordre des leçons est celui du fichier.
-Les lectures s'écrivent ｛漢字|かんじ｝.
+Les lectures des phrases s'écrivent ｛漢字|かんじ｝. Celles du japonais cité en français (schéma, quand, pourquoi, raisons) viennent de lectures.py.
 """
 import json, re, sys
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 D = ICI.parent / "site" / "public" / "contenu"
-
-
-class Erreur(Exception):
-    pass
+sys.path.insert(0, str(ICI))
+from questions import Erreur, aider_francais, lire_dans  # noqa: E402
 
 
 def couper(texte, separateur, nombre):
@@ -84,17 +82,37 @@ def lire(chemin, niveau, par_forme):
     return lecons, regles
 
 
-def main():
+def aider_lecons(lecons, regles, lire):
+    """Les textes français où du japonais est cité."""
+    for l in lecons:
+        for x in l["dialogue"]:
+            x["fr"] = aider_francais(x["fr"], lire)
+    for r in regles.values():
+        for x in r["construire"]:
+            x["schema"] = aider_francais(x["schema"], lire)
+        r["quand"] = aider_francais(r["quand"], lire)
+        r["piege"]["pourquoi"] = aider_francais(r["piege"]["pourquoi"], lire)
+        r["dire"]["situation"] = aider_francais(r["dire"]["situation"], lire)
+        r["dire"]["raisons"] = [aider_francais(x, lire) for x in r["dire"]["raisons"]]
+
+
+def tout_lire():
     par_forme = {}
     for m in json.loads((D / "mots.json").read_text(encoding="utf-8")):
         for f in {m["ecriture"], m["id"]}:
             par_forme.setdefault(f, []).append(m["id"])
     lecons, regles = [], {}
+    for n in (5, 4, 3):
+        l, r = lire(ICI / f"lecons-grammaire-n{n}.txt", n, par_forme)
+        lecons += l
+        regles |= r
+    return lecons, regles
+
+
+def main():
     try:
-        for n in (5, 4, 3):
-            l, r = lire(ICI / f"lecons-grammaire-n{n}.txt", n, par_forme)
-            lecons += l
-            regles |= r
+        lecons, regles = tout_lire()
+        aider_lecons(lecons, regles, lire_dans(json.loads((ICI / "lectures.json").read_text(encoding="utf-8"))))
     except Erreur as e:
         sys.exit(str(e))
     texte = json.dumps(dict(lecons=lecons, regles=regles), ensure_ascii=False, separators=(",", ":")).replace("'", "’")
