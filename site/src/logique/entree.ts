@@ -43,7 +43,7 @@ export function lireReglages(v: unknown): Reglages | null {
   if (typeof v !== 'object' || v === null) return null
   const r = v as Record<string, unknown>
   const ok =
-    (r.niveauVise === 'N4' || r.niveauVise === 'N3') &&
+    (r.niveauVise === 'N5' || r.niveauVise === 'N4' || r.niveauVise === 'N3') &&
     Number.isInteger(r.objectif) && (r.objectif as number) >= 1 && (r.objectif as number) <= 20 &&
     typeof r.dateExamen === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(r.dateExamen) && !Number.isNaN(Date.parse(r.dateExamen)) &&
     (r.retracer === undefined || typeof r.retracer === 'boolean') &&

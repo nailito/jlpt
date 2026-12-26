@@ -25,7 +25,6 @@ main.acces.acces { width: min(100%, 440px) }
 
 .acces .etape { margin: 0 0 .5rem; font-weight: 600; font-variant-numeric: tabular-nums }
 .options { display: grid; gap: .5rem; min-width: 0; margin: 0; padding: 0; border: 0 }
-.options[data-nombre="2"] { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)) }
 .options legend { padding: 0; margin-bottom: .5rem; font-weight: 600 }
 .options label {
   display: flex;
@@ -43,6 +42,8 @@ main.acces.acces { width: min(100%, 440px) }
 .options label:has(:checked) { background: var(--actif); border-color: var(--accent) }
 .options label:has(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px }
 .options input:focus-visible { outline: none }
+.options label:has(:disabled) { color: var(--secondaire); background: none; border-style: dashed; cursor: default }
+.options small { margin-left: auto; font-size: .8125rem }
 
 [data-role="niveaux"] small { display: block; font-weight: 400; color: var(--secondaire) }
 main.acces.acces form p { margin: .375rem 0 0 }

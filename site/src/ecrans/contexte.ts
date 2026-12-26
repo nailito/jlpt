@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import type { Contexte } from '../logique/blocs'
+import type { Niveau } from '../logique/niveaux'
 import { graineTest, niveauAcquis } from '../logique/questions'
 import type { FicheKanji, Mot, PointGrammaire, Question, Reglages } from '../logique/types'
 import type { Progression } from '../donnees/progression'
@@ -74,7 +75,7 @@ export function parler(texte: string, voix: SpeechSynthesisVoice) {
 }
 
 /** Niveau visé, en nombre. */
-export const niveauDe = (r: Reglages) => (r.niveauVise === 'N3' ? 3 : 4)
+export const niveauDe = (r: Reglages) => (Number(r.niveauVise[1]) as Niveau)
 
 /** Niveau acquis d'après le test (voir niveauAcquis). */
 export function useAcquis(): 5 | 4 | undefined {

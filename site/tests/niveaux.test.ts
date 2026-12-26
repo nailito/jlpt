@@ -18,3 +18,7 @@ it('le N4 acquis comprend le N5', () => {
   expect(([5, 4, 3] as const).map((n) => dejaAcquis(n, 5))).toEqual([true, false, false])
   expect(dejaAcquis(5, undefined)).toBe(false)
 })
+it('accepte les niveaux du site comme objectif, pas ceux à venir', () => {
+  for (const niveauVise of ['N5', 'N4', 'N3']) expect(lireReglages({ ...base, niveauVise })!.niveauVise).toBe(niveauVise)
+  for (const niveauVise of ['N2', 'N1']) expect(lireReglages({ ...base, niveauVise })).toBeNull()
+})

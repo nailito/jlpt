@@ -1,6 +1,6 @@
 import { baseDe, cleGrammaire, cleLire, estEcoute, melangeFixe, type Carte } from './cartes'
 import { jourDe } from './jours'
-import { dejaAcquis } from './niveaux'
+import { dejaAcquis, type Niveau } from './niveaux'
 import { choisirQuestions, choisirTextes, cleQuestion, historique, questionsTest } from './questions'
 import type { Epreuve } from './epreuves'
 import type { Entree, Mot, PointGrammaire, Question, TypeBloc } from './types'
@@ -39,7 +39,7 @@ export interface Contexte {
   /** Faux en mode « Sans le son ». Les dialogues n'ont pas besoin de la voix de l'appareil. */
   audio: boolean
   /** Niveau visé dans les réglages : il choisit les textes et les dialogues. */
-  niveauVise: 4 | 3
+  niveauVise: Niveau
   /** Niveau acquis d'après le test, avec ceux d'avant (voir niveauAcquis). */
   acquis?: 5 | 4
   /** Date de la dernière remise à zéro : elle change l'ordre des mots, des questions, des textes et des dialogues. */

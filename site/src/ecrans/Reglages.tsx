@@ -38,7 +38,7 @@ function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; en
   }
   return (
     <form key={reglages.modifieLe} data-role="reglages" onSubmit={envoyer}>
-      <p><label>Niveau visé <select name="niveau" defaultValue={reglages.niveauVise}><option>N4</option><option>N3</option></select></label></p>
+      <p><label>Niveau visé <select name="niveau" defaultValue={reglages.niveauVise}><option>N5</option><option>N4</option><option>N3</option><option disabled>N2, bientôt</option><option disabled>N1, bientôt</option></select></label></p>
       <p><label>Blocs par jour <input name="objectif" type="number" inputMode="numeric" min={1} max={20} required defaultValue={reglages.objectif} /></label></p>
       <p><label>Retracer les kanji ratés <input name="retracer" type="checkbox" defaultChecked={!!reglages.retracer} /></label></p>
       <button type="submit">Enregistrer</button>

@@ -80,7 +80,7 @@ export interface Entree {
 }
 
 export interface Reglages {
-  niveauVise: 'N4' | 'N3'
+  niveauVise: 'N5' | 'N4' | 'N3'
   objectif: number
   /** Plus demandée ni utilisée. Gardée car une ancienne version du site refuse des réglages sans elle. */
   dateExamen: string

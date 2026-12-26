@@ -5,16 +5,9 @@ import { useApplication, useContexteBloc } from './contexte'
 
 type Vise = Reglages['niveauVise']
 
-function Options<T extends string>({ titre, nom, options, choix, choisir }: { titre: string; nom: string; options: [T, string][]; choix: T | null; choisir: (v: T) => void }) {
-  return (
-    <fieldset className="options" data-nombre={options.length}>
-      <legend>{titre}</legend>
-      {options.map(([v, texte]) => (
-        <label key={v}><input type="radio" name={nom} checked={choix === v} onChange={() => choisir(v)} /> {texte}</label>
-      ))}
-    </fieldset>
-  )
-}
+const NIVEAUX: Vise[] = ['N5', 'N4', 'N3']
+/** Montrés pour dire ce qui viendra, sans pouvoir les choisir. */
+const A_VENIR = ['N2', 'N1']
 
 /** Deux écrans après la création du compte : l'examen visé, puis le test qui estime le niveau. */
 export function Onboarding({ terminer }: { terminer: (adresse: string) => void }) {
@@ -54,7 +47,11 @@ export function Onboarding({ terminer }: { terminer: (adresse: string) => void }
       <>
         {entete('Quel examen ?')}
         <form onSubmit={(e) => void enregistrer(e)}>
-          <Options titre="Niveau visé" nom="vise" options={[['N4', 'N4'], ['N3', 'N3']]} choix={vise} choisir={setVise} />
+          <fieldset className="options">
+            <legend>Niveau visé</legend>
+            {NIVEAUX.map((n) => <label key={n}><input type="radio" name="vise" checked={vise === n} onChange={() => setVise(n)} /> {n}</label>)}
+            {A_VENIR.map((n) => <label key={n}><input type="radio" name="vise" disabled /> {n} <small>Bientôt</small></label>)}
+          </fieldset>
           {erreur && <p role="alert">{erreur}</p>}
           <button type="submit" data-role="action-principale" disabled={!vise}>Continuer</button>
         </form>

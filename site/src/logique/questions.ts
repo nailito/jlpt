@@ -115,11 +115,11 @@ function lignesTest(test: Question[], journal: Entree[]): LigneTest[] {
 }
 
 /**
- * Niveaux posés dans une partie du test. Pour le N4 : N5 et N4. Pour le N3 : le N4 d'abord,
+ * Niveaux posés dans une partie du test. Pour le N5 : le N5. Pour le N4 : N5 et N4. Pour le N3 : le N4 d'abord,
  * puis le N3 s'il est solide, le N5 sinon. Un N3 déjà commencé se finit.
  */
-function niveauxPoses(lignes: LigneTest[], competence: Competence, vise: 4 | 3): Niveau[] {
-  if (vise === 4) return [5, 4]
+function niveauxPoses(lignes: LigneTest[], competence: Competence, vise: Niveau): Niveau[] {
+  if (vise > 3) return vise === 5 ? [5] : [5, 4]
   const ligne = (niveau: Niveau) => lignes.find((l) => l.niveau === niveau && l.competence === competence)!
   return finie(ligne(4)) && !solide(ligne(4)) && !ligne(3).faites ? [5, 4] : [4, 3]
 }
@@ -132,13 +132,13 @@ export function questionsTest({ questions, journal, audio, niveauVise, graineTes
   const reste = test.filter((q) => niveauxPoses(lignes, competenceDe(q), niveauVise).includes(q.niveau) && !douteuses.has(q.id)
     && (audio || !aEcouter(q)) && !reponses.get(q.id)?.some((e) => e.typeBloc === 'test'))
   // Le premier niveau en entier : c'est lui qui décide de la suite.
-  const premier = niveauVise === 4 ? 5 : 4
+  const premier = niveauVise === 3 ? 4 : 5
   const suite = reste.filter((q) => q.niveau !== premier)
   return [...reste.filter((q) => q.niveau === premier), ...COMPETENCES.flatMap((c) => suite.filter((q) => competenceDe(q) === c))]
 }
 
 /** Résultat du test par niveau et par compétence. Une partie hors du test reste affichée si elle avait été finie. */
-export function resultatTest(questions: Question[], journal: Entree[], vise: 4 | 3): LigneTest[] {
+export function resultatTest(questions: Question[], journal: Entree[], vise: Niveau): LigneTest[] {
   const lignes = lignesTest(tirerTest(questions, journal), journal)
   return lignes.filter((l) => finie(l) || niveauxPoses(lignes, l.competence, vise).includes(l.niveau))
 }
@@ -270,7 +270,7 @@ export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question
   // Le test de niveau d'abord, au moins pour cette partie.
   if (questionsTest(c).some((q) => competenceDe(q) === bloc)) return []
   // Au niveau visé. En visant le N4, on commence par le N5 tant qu'il n'est pas réussi, et les textes N3 s'ouvrent quand la partie est prête.
-  const n3 = niveauVise === 3 || suisJePret(questions, journal, 4).parties.some((p) => p.competence === bloc && p.etat === 'pret')
+  const n3 = niveauVise === 3 || niveauVise === 4 && suisJePret(questions, journal, 4).parties.some((p) => p.competence === bloc && p.etat === 'pret')
   const auNiveau = (q: Question) => q.niveau === niveauVise || (n3 && q.niveau === 3)
   const h = historique(journal)
   const aujourdhui = jourDe(maintenant)

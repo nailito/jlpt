@@ -46,8 +46,8 @@ export function Depart() {
   const niveau = estimerNiveau(resultatTest(questions, journal, vise))
   const solide = (n: number) => `Ton vocabulaire et ta grammaire N${n} sont solides.`
   const [titre, texte] = niveau === null ? ['Test terminé', '']
-    : niveau === 'aucun' ? ['On commence par le N5', `C’est la base du N${vise}.`]
+    : niveau === 'aucun' ? ['On commence par le N5', vise < 5 ? `C’est la base du N${vise}.` : '']
     : niveau > vise ? [`On commence par le N${niveau - 1}`, solide(niveau)]
-    : [`Ton N${niveau} est déjà solide`, niveau === 4 ? 'On le consolide. Tu peux aussi viser le N3 dans les Réglages.' : 'On le consolide.']
+    : [`Ton N${niveau} est déjà solide`, niveau > 3 ? `On le consolide. Tu peux aussi viser le N${niveau - 1} dans les Réglages.` : 'On le consolide.']
   return <><h1>{titre}</h1>{texte && <p data-role="bilan">{texte}</p>}</>
 }

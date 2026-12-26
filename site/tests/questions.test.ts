@@ -101,7 +101,7 @@ describe('test de niveau', () => {
   const rates = (niveau: number, ...types: TypeQuestion[]) => test.filter((q) => q.niveau === niveau && types.includes(q.type)).map((q) => q.id)
   const VOCABULAIRE = ['lecture_kanji', 'orthographe', 'contexte', 'paraphrase'] as const
   /** Répond question après question, comme sur le site : la suite dépend des réponses. */
-  const passer = (niveauVise: 4 | 3, faux: string[] = []) => {
+  const passer = (niveauVise: 5 | 4 | 3, faux: string[] = []) => {
     const journal: Entree[] = []
     for (let i = 0; i < 60; i++) {
       const q = questionsTest(ctx({ questions: test, niveauVise, journal: [...journal] }))[0]
@@ -113,6 +113,10 @@ describe('test de niveau', () => {
   it('en visant le N4, pose le N5 puis le N4', () => {
     expect(passer(4).niveaux).toEqual([...Array(12).fill(5), ...Array(12).fill(4)])
     expect(passer(4, test.map((q) => q.id)).niveaux).toEqual(passer(4).niveaux)
+  })
+  it('en visant le N5, ne pose que le N5', () => {
+    expect(passer(5).niveaux).toEqual(Array(12).fill(5))
+    expect(niveaux(resultatTest(test, passer(5).journal, 5))).toEqual([5])
   })
   it('en visant le N3, commence par le N4, puis monte au N3 ou descend au N5 selon la partie', () => {
     expect(passer(3).niveaux).toEqual([...Array(12).fill(4), ...Array(12).fill(3)])
@@ -133,7 +137,9 @@ describe('test de niveau', () => {
     expect(niveaux(questionsTest(ctx({ questions: test, niveauVise: 3, journal: repondre([...n4, n3[0]], rates(4, ...VOCABULAIRE)) })).filter((q) => (VOCABULAIRE as readonly string[]).includes(q.type)))).toEqual([3])
   })
   it('estime le niveau sur le vocabulaire et la grammaire, le plus faible décide', () => {
-    const estime = (vise: 4 | 3, faux: string[] = []) => estimerNiveau(resultatTest(test, passer(vise, faux).journal, vise))
+    const estime = (vise: 5 | 4 | 3, faux: string[] = []) => estimerNiveau(resultatTest(test, passer(vise, faux).journal, vise))
+    expect(estime(5)).toBe(5)
+    expect(estime(5, rates(5, 'forme'))).toBe('aucun')
     expect(estime(4)).toBe(4)
     expect(estime(4, rates(4, 'forme'))).toBe(5)
     expect(estime(4, rates(5, 'forme'))).toBe('aucun')
@@ -147,10 +153,11 @@ describe('test de niveau', () => {
   describe('niveau acquis', () => {
     const n5 = mots(12, 5)
     const controles = n5.map((m, i) => question(`c${i}`, { lien: cleLire(m.id) }))
-    const acquis = (niveauVise: 4 | 3, journal: Entree[]) => niveauAcquis({ questions: [...test, ...controles], mots: n5, grammaire: [], journal, niveauVise })
+    const acquis = (niveauVise: 5 | 4 | 3, journal: Entree[]) => niveauAcquis({ questions: [...test, ...controles], mots: n5, grammaire: [], journal, niveauVise })
     const controle = (nb: number, juste: boolean, de = 0) => Array.from({ length: nb }, (_, i) => rep(`c${de + i}`, juste, T0 + JOUR + (de + i) * 1000, { typeBloc: 'questions' }))
     it('vient du test fini, sans jamais atteindre le niveau visé', () => {
       expect(acquis(4, [])).toBeUndefined()
+      expect(acquis(5, passer(5).journal)).toBeUndefined()
       expect(acquis(4, passer(4).journal)).toBe(5)
       expect(acquis(3, passer(3).journal)).toBe(4)
       expect(acquis(3, passer(3, rates(4, 'forme')).journal)).toBe(5)
