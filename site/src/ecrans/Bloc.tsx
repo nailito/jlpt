@@ -248,7 +248,7 @@ function UnBloc({ encore }: { encore: () => void }) {
           : estGrammaire(e.cle)
             ? <TestGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
             : <TestMot key={vue} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} passerEcoute={passerEcoute} {...test} />}
-      {e.genre === 'voir' && <ToucheContinuer key={vue} continuer={test.continuer} />}
+      {e.genre === 'voir' && <ToucheContinuer key={`touche ${vue}`} continuer={test.continuer} />}
       {erreur && <p role="alert">{erreur}</p>}
     </article>
   )
