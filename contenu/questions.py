@@ -1,7 +1,7 @@
 """Prépare la grammaire et les questions pour le site, après preparer.py.
 
 Usage : python3 -I contenu/questions.py [--rapport]
-Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, questions-mots-n3.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, examen-n5.txt à n3, examen-lecture-n4.txt et n3, mots.json, kanji.json, sources/
+Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, questions-mots-n3.txt, kanji-n4.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, examen-n5.txt à n3, examen-lecture-n4.txt et n3, mots.json, kanji.json, sources/
 Sorties : site/public/contenu/grammaire.json, questions.json, et les lectures des phrases N5 dans mots.json
 """
 import collections, itertools, json, re, sys, zlib
@@ -163,6 +163,16 @@ def aider(q, table):
         elif champ == "script": q["script"] = "\n".join(texte if i == rang else l for i, l in enumerate(q["script"].split("\n")))
         elif champ == "explication" and rang is not None: q["explication"] = "\n".join(texte if i == rang else l for i, l in enumerate(q["explication"].split("\n")))
         else: q[champ] = texte
+
+
+def espacer(questions):
+    """« ナイフでパンを【きります】。 » n'a pas de kanji, donc pas d'aide : ses espaces viennent de la même phrase dans l'exercice de lecture."""
+    modeles = {q["lien"]: q["phrase"] for q in questions if q["type"] == "lecture_kanji" and not q.get("test") and not q.get("examen") and q["niveau"] > 3}
+    for q in questions:
+        if q["type"] == "orthographe" and not q.get("test") and q.get("lien") in modeles and "\u3000" not in q["phrase"]:
+            modele = re.sub("【.+?】", re.search("【.+?】", q["phrase"])[0], modeles[q["lien"]])
+            if modele.replace("\u3000", "") == q["phrase"]:
+                q["phrase"] = modele
 
 
 # --- Grammaire ---
@@ -628,8 +638,53 @@ def mots_proches(mot, mots):
             yield y, res[y][1]
 
 
-def questions_kanji(mots, fiches, ressemblances, niveaux):
-    """Questions sur les mots des niveaux demandés. « mots » et « fiches » servent aussi à trouver les mauvais choix."""
+# Fins d'un mot conjugué, à la place de son dernier kana. L'examen souligne le mot entier : 【切って】.
+MASU = "ま(?:した|せん|しょう|す)"
+FINS = {"い": "くない|かった|い|く", "う": f"って|った|わない|い{MASU}|う", "く": f"いて|いた|って|った|かない|き{MASU}|く", "ぐ": f"いで|いだ|がない|ぎ{MASU}|ぐ",
+        "す": f"して|した|さない|し{MASU}|す", "つ": f"って|った|たない|ち{MASU}|つ", "ぬ": f"んで|んだ|に{MASU}|ぬ", "ぶ": f"んで|んだ|ばない|び{MASU}|ぶ",
+        "む": f"んで|んだ|まれた|まない|み{MASU}|む", "る": f"って|った|らない|り{MASU}|て|た|ない|{MASU}|る"}
+
+
+def situer(e, jp):
+    """Place d'un mot dans sa phrase, même conjugué : (avant, mot tel qu'écrit, après). None si le mot y est deux fois, ou collé à un autre kanji."""
+    motif = re.escape(e[:-1]) + f"(?:{FINS[e[-1]]})" if e[-1] in FINS and len(e) > 1 else re.escape(e)
+    trouve = list(re.finditer(motif, jp))
+    if len(trouve) != 1:
+        return None
+    avant, vu, apres = jp[:trouve[0].start()], trouve[0][0], jp[trouve[0].end():]
+    if KANJI.match(e) and KANJI.match(avant[-1:] or "x") or KANJI.match(e[-1]) and KANJI.match(apres[:1] or "x"):
+        return None
+    return avant, vu, apres
+
+
+def situer_simple(m, jp):
+    """(avant, après) pour un mot écrit tel quel. None si le mot est conjugué, ou collé à un autre kanji."""
+    e = m["ecriture"]
+    trouve = [x.start() for x in re.finditer(re.escape(e), jp)]
+    if len(trouve) != 1 or not motif(m).search(jp):
+        return None
+    d = trouve[0]
+    # Un kanji collé au mot peut changer sa lecture ou son sens.
+    if KANJI.match(jp[d - 1:d] or "x") or KANJI.match(jp[d + len(e):][:1] or "x"):
+        return None
+    return jp[:d], jp[d + len(e):]
+
+
+def lire_kanji_n4():
+    """kanji-n4.txt : pour un mot, ses trois fausses lectures et ses trois faux kanji, choisis à la main."""
+    res = {}
+    for l in (ICI / "kanji-n4.txt").read_text(encoding="utf-8").splitlines():
+        if l and l[0] != "#":
+            ident, lectures, kanji = (x.split() for x in l.split(" : "))
+            if ident[0] in res or any(x != ["-"] and len(set(x)) != 3 for x in (lectures, kanji)):
+                raise Erreur(f"kanji-n4.txt : {l}")
+            res[ident[0]] = [None if x == ["-"] else x for x in (lectures, kanji)]
+    return res
+
+
+def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
+    """Questions sur les mots des niveaux demandés. « mots » et « fiches » servent aussi à trouver les mauvais choix.
+    « choisis » (kanji-n4.txt) : questions du N4 sur des mots d'un seul kanji, conjugués, ou avec un kanji enseigné au N3."""
     lectures, ecritures, kanji = lire_dictionnaires()
     proches = candidats(ressemblances)
     par_lecture = {}
@@ -637,43 +692,55 @@ def questions_kanji(mots, fiches, ressemblances, niveaux):
         par_lecture.setdefault(m["lecture"], m)
     res = []
     for m in mots:
-        if m["niveau"] not in niveaux:
+        if m["niveau"] not in niveaux or choisis is not None and m.get("lireDes", m["niveau"]) != 4:
             continue
         e, l, p = m["ecriture"], m["lecture"], m.get("phrase")
         cibles = KANJI.findall(e)
         # 朝 est un mot N5, mais son kanji n'est demandé qu'au N4 : la question aussi.
         niveau = m.get("lireDes") or m["niveau"]
-        if m["id"] in SANS_QUESTION or not p or not cibles or any(k not in fiches for k in cibles) or e not in lectures or l not in lectures[e] or not motif(m):
+        if m["id"] in SANS_QUESTION or not p or not cibles or any(k not in fiches for k in cibles):
             continue
-        trouve = [x.start() for x in re.finditer(re.escape(e), p["jp"])]
-        if len(trouve) != 1 or not motif(m).search(p["jp"]):
+        # 直る manque dans le dictionnaire français, mais il est choisi à la main.
+        if l not in lectures.get(e, ()) and m["id"] not in (choisis or {}):
             continue
-        d = trouve[0]
-        # Un kanji collé au mot peut changer sa lecture ou son sens.
-        if KANJI.match(p["jp"][d - 1:d] or "x") or KANJI.match(p["jp"][d + len(e):][:1] or "x"):
+        a_la_main = (choisis or {}).get(m["id"], [None, None])
+        if choisis is None and not motif(m) or choisis is not None and len(cibles) < 2 and m["id"] not in choisis:
             continue
-        avant, apres = p["jp"][:d], p["jp"][d + len(e):]
+        if choisis is not None:
+            if not (place := situer(e, p["jp"])):
+                if m["id"] in choisis:
+                    raise Erreur(f"{m['id']} : introuvable dans sa phrase, {p['jp']}")
+                continue
+            avant, vu, apres = place
+        elif not (place := situer_simple(m, p["jp"])):
+            continue
+        else:
+            (avant, apres), vu = place, e
+        # Les mauvais choix prennent la même forme : あそぶ devient あそんで pour 並んで.
+        forme = lambda f: f if vu == e else f[:-1] + vu[len(e) - 1:]
         sens = ", ".join(m["sens"][:2])
         base = dict(niveau=niveau, lien=f"mot:{m['id']}", explication=f"{e}（{l}） : {sens}\n{p['fr']}")
 
         parts = decouper(e, l, kanji)
         permis = lambda f: f != l and f not in lectures[e] and not IMPOSSIBLE.search(f)
         # Une autre lecture juste du mot, comme きのう pour 昨日, ne peut pas servir de mauvais choix.
-        faux, variantes = {f: f"{e} ne se lit pas « {f} »" for f in FAUSSES_LECTURES.get(m["id"], [])}, {}
+        faux, variantes = {f: f"{e} ne se lit pas « {f} »" for f in a_la_main[0] or FAUSSES_LECTURES.get(m["id"], [])}, {}
         if not all(map(permis, faux)):
             raise Erreur(f"{m['id']} : lecture juste ou impossible parmi {list(faux)}")
         if not faux and parts and (len(cibles) > 1 or not KANJI.match(e[0])):
             variantes = {i: variantes_lecture(parts[i], c, i == 0, kanji, proches.get(c, []), fiches) for i, c in enumerate(e) if KANJI.match(c)}
             faux = croiser(parts, variantes, permis, f"lecture:{m['id']}")
-        if not faux:
+        if not faux and len(cibles) < 2 and choisis is not None:
+            pass  # « - » dans kanji-n4.txt
+        elif not faux:
             seules = [("".join([*parts[:i], v, *parts[i + 1:]]), r) for i, l_ in variantes.items() for v, r in l_[:3]]
             for f, r in [*seules, *mots_proches(m, mots)]:
                 if permis(f):
                     faux.setdefault(f, r)
             faux = equilibrer(l, faux, f"lecture:{m['id']}") if len(faux) >= 3 else {}
         if faux:
-            res.append(dict(id=f"lecture_kanji:{m['id']}", type="lecture_kanji", phrase=f"{avant}【{e}】{apres}",
-                            choix=[l, *faux], raisons=[f"{v['ecriture']} : « {v['sens'][0]} »" if (v := par_lecture.get(f)) else r for f, r in faux.items()], **base))
+            res.append(dict(id=f"lecture_kanji:{m['id']}", type="lecture_kanji", phrase=f"{avant}【{vu}】{apres}",
+                            choix=[*map(forme, [l, *faux])], raisons=[f"{v['ecriture']} : « {v['sens'][0]} »" if (v := par_lecture.get(f)) else r for f, r in faux.items()], **base))
 
         # Une autre écriture correcte du même son ne peut pas servir de mauvais choix.
         permis = lambda f: f != e and f not in ecritures[l]
@@ -690,14 +757,22 @@ def questions_kanji(mots, fiches, ressemblances, niveaux):
             variantes[i] = [(a, f"{a} veut dire « {sens_de(a)[0]} »") for a in autres if sens_de(a)]
         enseignes = {i: [x for x in l_ if x[0] in fiches] or l_ for i, l_ in variantes.items()}
         faux = croiser(list(e), enseignes, permis, f"orthographe:{m['id']}")
-        if not faux:
+        if a_la_main[1]:
+            faux = {}
+            for a in a_la_main[1]:
+                f = a if len(cibles) > 1 else e.replace(cibles[0], a)
+                autre = next(c for c in f if c not in e)
+                faux[f] = f"{autre} veut dire « {sens_de(autre)[0]} »"
+            if not all(map(permis, faux)):
+                raise Erreur(f"{m['id']} : écriture juste parmi {list(faux)}")
+        elif not faux and not (len(cibles) < 2 and choisis is not None):
             for i, l_ in variantes.items():
                 seuls = {f: r for a, r in l_ if permis(f := e[:i] + a + e[i + 1:])}
                 if len(seuls) >= 3 and not faux:
                     faux = dict(list(seuls.items())[:3])
         if faux:
-            res.append(dict(id=f"orthographe:{m['id']}", type="orthographe", phrase=f"{avant}【{l}】{apres}",
-                            choix=[e, *faux], raisons=list(faux.values()), **base))
+            res.append(dict(id=f"orthographe:{m['id']}", type="orthographe", phrase=f"{avant}【{forme(l)}】{apres}",
+                            choix=[*map(forme, [e, *faux])], raisons=list(faux.values()), **base))
     return res
 
 
@@ -715,6 +790,8 @@ def assembler():
     anciennes = {k: f for k, f in fiches.items() if "ajoute" not in f}
     questions += questions_kanji(mots, anciennes, RESSEMBLANCES_N3 + RESSEMBLANCES, (3,))
     questions += [q for q in questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES + RESSEMBLANCES_AJOUTS, (3,)) if set(KANJI.findall(q["lien"].partition("|")[0])) - set(anciennes)]
+    deja = {q["id"] for q in questions}
+    questions += [q for q in questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES + RESSEMBLANCES_AJOUTS, (5, 4), lire_kanji_n4()) if q["id"] not in deja]
     for n in (5, 4, 3):
         questions += lire_lecture(ICI / f"lecture-n{n}.txt", n) + lire_questions(ICI / f"ecoute-n{n}.txt", mots)
     questions += lire_questions(ICI / "test.txt", mots, test=True)
@@ -740,6 +817,7 @@ def main():
         for q in questions:
             aider(q, table)
             separer_traduction(q, mots)
+        espacer(questions)
         aider_points(points, lire_dans(table))
     except Erreur as e:
         sys.exit(str(e))

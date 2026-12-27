@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { expect, it } from 'vitest'
 import { lireReglages } from '../src/logique/entree'
 import { dejaAcquis, lectureDonnee } from '../src/logique/niveaux'
-import type { Mot } from '../src/logique/types'
+import type { Mot, Question } from '../src/logique/types'
 
 const base = { niveauVise: 'N3', objectif: 2, dateExamen: '2027-07-04', modifieLe: '2026-12-26T10:00:00.000Z' }
 
@@ -34,4 +34,12 @@ it('montre la lecture d’un mot N4 ou N3 seulement si un de ses kanji est trop 
 it('écrit en hiragana les mots qu’on écrit rarement en kanji', () => {
   const mots: Mot[] = JSON.parse(readFileSync('public/contenu/mots.json', 'utf8'))
   expect(['良い|よい', '済ませる|すませる', '一層|いっそう'].map((id) => mots.find((m) => m.id === id)!.ecriture)).toEqual(['よい', 'すませる', 'いっそう'])
+})
+it('interroge au N4 les kanji que ses livrets officiels demandent', () => {
+  const lire = (nom: string) => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
+  const questions: Question[] = lire('questions'), mots: Mot[] = lire('mots')
+  for (const id of ['港|みなと', '石|いし', '切る|きる', '貸す|かす', '反対|はんたい', '経験|けいけん', '小説|しょうせつ', '雪|ゆき', '便利|べんり'])
+    for (const type of ['lecture_kanji', 'orthographe']) expect(questions.find((q) => q.id === `${type}:${id}`)?.niveau, `${type}:${id}`).toBe(4)
+  expect(lectureDonnee(mots.find((m) => m.id === '便利|べんり')!, 5)).toBe(true)
+  expect(lectureDonnee(mots.find((m) => m.id === '便利|べんり')!, 4)).toBe(false)
 })

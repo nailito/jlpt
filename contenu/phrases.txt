@@ -2183,3 +2183,60 @@
 良い|よい = よい週末を。 = Bon week-end.
 済ませる|すませる = もう仕事はすませたよ。 = J'ai déjà fini mon travail.
 狩り|かり = 父は冬に山で狩りをする。 = Mon père chasse dans la montagne en hiver.
+
+# Phrases plus claires pour les mots N5 et N4 : elles servent aussi aux exercices de kanji (kanji-n4.txt)
+泳ぐ|およぐ = 夏は海で泳ぎます。 = En été, je nage dans la mer.
+覚える|おぼえる = 毎日、漢字を五つ覚えます。 = Chaque jour, j'apprends cinq kanji.
+疲れる|つかれる = 一日中歩いて、疲れました。 = J'ai marché toute la journée, je suis fatigué.
+晴れる|はれる = 朝は雨でしたが、午後は晴れました。 = Il a plu le matin, mais il a fait beau l'après-midi.
+祈る|いのる = 家族がいつも元気なように祈ります。 = Je prie pour que ma famille soit toujours en bonne santé.
+決める|きめる = 旅行に行く日を決めました。 = Nous avons fixé la date du voyage.
+始める|はじめる = 来月から、英語の勉強を始めます。 = Je commence à étudier l'anglais le mois prochain.
+探す|さがす = 新しい家を探しています。 = Je cherche une nouvelle maison.
+思い出す|おもいだす = 子どものころを思い出しました。 = Je me suis souvenu de mon enfance.
+太る|ふとる = 食べすぎて、少し太りました。 = J'ai trop mangé, j'ai un peu grossi.
+払う|はらう = 店の人にお金を払いました。 = J'ai payé le vendeur.
+考える|かんがえる = 答えをよく考えてください。 = Réfléchissez bien à la réponse.
+動く|うごく = 止まっていた電車が動きました。 = Le train, qui était arrêté, s'est remis en marche.
+泣く|なく = 赤ちゃんが夜中に泣きました。 = Le bébé a pleuré en pleine nuit.
+投げる|なげる = 兄にボールを投げました。 = J'ai lancé la balle à mon grand frère.
+変わる|かわる = 駅の近くの店が、本屋に変わりました。 = Le magasin près de la gare est devenu une librairie.
+変える|かえる = 家を出る時間を変えました。 = J'ai changé l'heure à laquelle je pars de chez moi.
+悲しい|かなしい = 犬が死んで、とても悲しいです。 = Mon chien est mort, je suis très triste.
+怒る|おこる = 弟がうそをついて、母が怒っています。 = Mon petit frère a menti, et ma mère est en colère.
+間違える|まちがえる = 駅で電車を間違えました。 = À la gare, je me suis trompé de train.
+捕まえる|つかまえる = 川で大きな魚を捕まえました。 = J'ai attrapé un gros poisson dans la rivière.
+逃げる|にげる = 犬を見て、ねこが逃げました。 = Le chat s'est enfui en voyant le chien.
+立てる|たてる = 夏休みの計画を立てました。 = J'ai fait le programme de mes vacances d'été.
+勝つ|かつ = 日本のチームがアメリカに勝ちました。 = L'équipe du Japon a battu les États-Unis.
+負ける|まける = がんばりましたが、私たちのチームは負けました。 = Nous avons fait de notre mieux, mais notre équipe a perdu.
+引っ越す|ひっこす = 来月、大きな家に引っ越します。 = Le mois prochain, je déménage dans une grande maison.
+見つける|みつける = 家の近くに、おいしい店を見つけました。 = J'ai trouvé un bon restaurant près de chez moi.
+見つかる|みつかる = やっと新しい仕事が見つかりました。 = J'ai enfin trouvé un nouveau travail.
+手伝う|てつだう = 母の料理を手伝いました。 = J'ai aidé ma mère à faire la cuisine.
+恥ずかしい|はずかしい = みんなの前で歌うのは恥ずかしいです。 = Chanter devant tout le monde, ça me gêne.
+失礼|しつれい = お先に失礼します。 = Je pars avant vous, excusez-moi.
+喜ぶ|よろこぶ = 花をもらって、母は喜びました。 = Ma mère était contente de recevoir des fleurs.
+聞こえる|きこえる = となりの家から、ピアノの音が聞こえます。 = On entend un piano chez les voisins.
+沸かす|わかす = お茶をいれるので、おゆを沸かしてください。 = Je vais faire du thé, fais bouillir de l'eau, s'il te plaît.
+調べる|しらべる = 駅までの道を、地図で調べました。 = J'ai cherché le chemin de la gare sur un plan.
+過ぎる|すぎる = もう午後二時を過ぎました。 = Il est déjà plus de quatorze heures.
+選ぶ|えらぶ = 友だちにあげる本を選びました。 = J'ai choisi un livre à offrir à un ami.
+増える|ふえる = この町は、去年より人が増えました。 = Il y a plus d'habitants dans cette ville que l'an dernier.
+倒れる|たおれる = 強い風で、木が倒れました。 = Un arbre est tombé à cause du vent fort.
+知らせる|しらせる = 駅に着いたら、電話で知らせてください。 = Prévenez-moi par téléphone quand vous arrivez à la gare.
+法律|ほうりつ = 大学で法律を勉強しています。 = J'étudie le droit à l'université.
+起こす|おこす = 明日の朝、六時に起こしてください。 = Réveillez-moi à six heures demain matin.
+準備|じゅんび = 旅行の準備はもうできましたか。 = Les préparatifs du voyage sont-ils finis ?
+日記|にっき = 毎日、日記を書いています。 = J'écris mon journal tous les jours.
+忘れ物|わすれもの = 電車に忘れ物をしました。 = J'ai oublié quelque chose dans le train.
+予約|よやく = 駅の近くのホテルを予約しました。 = J'ai réservé un hôtel près de la gare.
+連絡|れんらく = 駅に着いたら連絡してください。 = Contactez-moi quand vous arrivez à la gare.
+説明|せつめい = 先生の説明は、とてもわかりやすいです。 = Les explications du professeur sont très claires.
+再来週|さらいしゅう = 再来週、友だちと旅行に行きます。 = Dans deux semaines, je pars en voyage avec un ami.
+彼女|かのじょ = 彼女は、日本語の先生です。 = Elle est professeur de japonais.
+簡単|かんたん = この料理は簡単に作れます。 = Ce plat se prépare facilement.
+お見舞い|おみまい = 友だちのお見舞いに、病院へ行きました。 = Je suis allé à l'hôpital rendre visite à un ami.
+怖い|こわい = 夜の道は、とても怖いです。 = Les rues la nuit, ça me fait très peur.
+決まる|きまる = 試験の日が決まりました。 = La date de l'examen est fixée.
+踊る|おどる = みんなで歌って踊りました。 = Nous avons tous chanté et dansé.

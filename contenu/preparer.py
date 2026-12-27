@@ -199,12 +199,15 @@ def lire_kanji(ids):
     voulus = {k: v["jlpt_new"] for k, v in niveaux.items() if v.get("jlpt_new") in NIVEAUX}
     # Les kanji du N3 que cette liste oublie viennent des leçons, avec leur sens. Ils ont « ajoute ».
     ajoutes = {k: sens for l in lire_lecons() if l["niveau"] == 3 for k, sens in l["fiches"] if k not in voulus}
-    res, durs = {}, set()
+    res, durs, n4 = {}, set(), set()
     for c in lire_tgz("kanjidic2-all.tgz")["characters"]:
         k, misc = c["literal"], c["misc"]
         # Trop dur pour l'examen N3 : absent des anciennes listes officielles jusqu'au 2級, et appris après l'école primaire.
         if (misc["jlptLevel"] or 1) < 2 and (misc["grade"] or 9) > 6:
             durs.add(k)
+        # L'examen N4 demande la lecture de kanji de l'ancien 2級 (便利, 雪, 港), jamais plus dur.
+        if (misc["jlptLevel"] or 1) >= 2:
+            n4.add(k)
         if k not in voulus and k not in ajoutes:
             continue
         g = c["readingMeaning"]["groups"]
@@ -219,7 +222,7 @@ def lire_kanji(ids):
             # Les lectures des mots du site d'abord : きたない pour 汚, pas けがす.
             res[k]["kun"].sort(key=lambda r: f"{k}{r.partition('.')[2]}|{r.replace('.', '')}" not in ids)
         res[k]["kun"] = res[k]["kun"][:4]
-    return res, durs
+    return res, durs, n4
 
 
 def lire_phrases():
@@ -300,7 +303,7 @@ def trouver_phrase(mot, phrases, connus, ambigus):
 
 def main():
     mots, index, phrases = lire_mots(), index_francais(), lire_phrases()
-    kanji, durs = lire_kanji({m["id"] for m in mots})
+    kanji, durs, n4 = lire_kanji({m["id"] for m in mots})
     f = ICI / "traductions.json"
     ajouts = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     inconnus = set(ajouts) - {m["id"] for m in mots}
@@ -328,9 +331,10 @@ def main():
         d = dict(id=m["id"], ecriture=m["ecriture"], lecture=m["lecture"], niveau=m["niveau"], sens=sens,
                  kanji=[k for k in dict.fromkeys(KANJI.findall(m["ecriture"])) if k in kanji])
         # Un mot N5 avec un kanji plus difficile : à l'examen N5, sa lecture est écrite au-dessus. Le site ne la demande qu'à partir
-        # du niveau où tous ses kanji sont connus, ou jamais (0) quand un kanji n'est enseigné à aucun niveau.
+        # du niveau où tous ses kanji sont connus, ou jamais (0) quand un kanji n'est enseigné à aucun niveau. L'examen N4 demande déjà
+        # 便利 et 雪, dont les kanji sont enseignés au N3.
         if m["niveau"] == 5 and (des := min([kanji[k]["niveau"] if k in kanji else 5 * (k in KANJI_OUBLIES[5]) for k in KANJI.findall(m["ecriture"]) if k != "々"], default=5)) < 5:
-            d["lireDes"] = des
+            d["lireDes"] = 4 if des == 3 and set(KANJI.findall(m["ecriture"])) <= n4 | {"々"} else des
         # Au N4 et au N3, l'examen demande aussi des kanji hors de la liste du site (雲, 訓練), mais jamais un kanji trop dur (挨拶, 雰囲気) :
         # sa lecture est au-dessus, ou le mot est en hiragana.
         if set(m["ecriture"]) & durs:
