@@ -1,0 +1,4887 @@
+# m4-fumu | contexte | 4 | 踏む|ふむ
+? 電車が急に止まって、となりの人に足を（　）しまいました。
++ 踏まれて
+- 選ばれて = 選ぶ, « choisir, sélectionner »
+- 植えられて = 植える, « planter »
+- 払われて = 払う, « payer »
+= Le train s'est arrêté brusquement et mon voisin m'a marché sur le pied.
+
+# m4-ku | contexte | 4 | 区|く
+? 東京には、二十三の（　）があります。
++ 区
+- 階 = « étage » : un immeuble en a, pas une ville
+- 番 = « numéro »
+- 件 = compteur d'affaires ou d'incidents
+= Tokyo compte vingt-trois arrondissements.
+
+# m4-sutto | contexte | 4 | すっと|すっと
+? 彼は何も言わないで、（　）立って部屋を出ていきました。
++ すっと
+- ちっとも = « pas du tout », avec une négation
+- もっとも = « le plus »
+- ずいぶん = « vraiment, très » : ne dit pas comment on se lève
+= Sans rien dire, il s'est levé d'un trait et a quitté la pièce.
+
+# m4-nusumu | contexte | 4 | 盗む|ぬすむ
+? 駅で自転車を（　）ので、警察に行きました。
++ 盗まれた
+- 届けられた = 届ける, « livrer, remettre »
+- 直された = 直す, « corriger, réparer »
+- 見つけられた = 見つける, « trouver, découvrir »
+= On m'a volé mon vélo à la gare, alors je suis allé à la police.
+
+# m4-toutou | contexte | 4 | とうとう|とうとう
+? 五年も使ったパソコンが、（　）動かなくなりました。
++ とうとう
+- なるべく = « autant que possible »
+- ぜひ = « absolument », pour une demande ou un souhait
+- たとえば = « par exemple »
+= L'ordinateur que j'utilisais depuis cinq ans a fini par ne plus marcher.
+
+# m4-gasorin | contexte | 4 | ガソリン|ガソリン
+? 車に（　）を入れてから、高い山へ向かいました。
++ ガソリン
+- エスカレーター = « escalator, escalier roulant »
+- アルコール = « alcool » : une voiture n'en boit pas
+- ステレオ = « stéréo »
+= J'ai mis de l'essence dans la voiture, puis je suis parti vers la montagne.
+
+# m4-naru | contexte | 4 | 鳴る|なる
+? 朝六時に、目覚まし時計が（　）。
++ 鳴りました
+- 光りました = 光る, « briller, étinceler »
+- 泣きました = « pleurer » : pour une personne ou un animal
+- 笑いました = 笑う, « rire, sourire »
+= Le réveil a sonné à six heures du matin.
+
+# m4-ikiru | contexte | 4 | 生きる|いきる
+? 祖父は百さいまで（　）。
++ 生きました
+- 起きました = « se réveiller, se lever »
+- 建ちました = « être construit »
+- 止まりました = « s'arrêter »
+= Mon grand-père a vécu jusqu'à cent ans.
+
+# m4-nigai | contexte | 4 | 苦い|にがい
+? この薬はとても（　）から、子どもは飲みたがりません。
++ 苦い
+- 浅い = « peu profond »
+- 細かい = « petit, fin »
+- 眠い = « avoir sommeil »
+= Ce médicament est très amer, alors les enfants ne veulent pas le prendre.
+
+# m4-waku | contexte | 4 | 沸く|わく
+? おふろが（　）から、先に入ってください。
++ 沸きました
+- 焼けました = 焼ける, « être grillé, brûler »
+- 晴れました = « faire beau », pour le temps
+- 生まれました = « naître »
+= Le bain est chaud, allez-y en premier.
+
+# m4-iken | contexte | 4 | 意見|いけん
+? 会議で、自分の（　）をはっきり言いました。
++ 意見
+- 経験 = « expérience »
+- 発音 = « prononciation »
+- 予約 = « réservation »
+= J'ai dit clairement mon avis à la réunion.
+
+# m4-yahari | contexte | 4 | やはり|やはり
+? 山田さんは来ないと思っていましたが、（　）来ませんでした。
++ やはり
+- ぜひ = « absolument », pour une demande ou un souhait
+- もし = « si », avec たら ou なら
+- たまに = « de temps en temps » : pas pour une seule fois
+= Je pensais que Yamada ne viendrait pas et, comme prévu, on ne l'a pas vu.
+
+# m4-manga | contexte | 4 | 漫画|まんが
+? 弟は絵が好きなので、いつも（　）を読んでいます。
++ 漫画
+- 地理 = « géographie »
+- 番組 = « émission » : on la regarde
+- 切手 = « timbre » : on n'en lit pas
+= Mon petit frère aime les dessins, alors il lit toujours des mangas.
+
+# m4-sutereo | contexte | 4 | ステレオ|ステレオ
+? 新しい（　）を買ったので、音楽がとてもいい音で聞けます。
++ ステレオ
+- カーテン = « rideau »
+- エレベーター = « ascenseur »
+- ハンカチ = « mouchoir »
+= J'ai acheté une nouvelle chaîne stéréo, alors la musique a un très beau son.
+
+# m4-igaku | contexte | 4 | 医学|いがく
+? 兄は医者になりたいので、大学で（　）を勉強しています。
++ 医学
+- 文学 = « littérature »
+- 貿易 = « commerce extérieur, négoce »
+- 政治 = « politique »
+= Mon grand frère veut devenir médecin, alors il étudie la médecine à l'université.
+
+# m4-tekisuto | contexte | 4 | テキスト|テキスト
+? 授業を始めます。（　）の二十ページを開いてください。
++ テキスト
+- スクリーン = « écran »
+- ガラス = « verre »
+- テープ = « bande, cassette » : n'a pas de pages
+= Le cours commence. Ouvrez votre manuel à la page vingt.
+
+# m4-tsuki | contexte | 4 | 月|つき
+? 今夜は雲がないので、丸い（　）がよく見えます。
++ 月
+- 虹 = « arc-en-ciel » : on le voit le jour, après la pluie
+- 音 = « bruit, son »
+- 風 = « vent » : il n'est pas rond
+= Ce soir, il n'y a pas de nuages, on voit bien la lune toute ronde.
+
+# m4-oru | contexte | 4 | 折る|おる
+? この紙を半分に（　）、ふうとうに入れてください。
++ 折って
+- 沸かして = 沸かす, « amener à ébullition, chauffer »
+- 塗って = 塗る, « peindre, enduire »
+- 釣って = 釣る, « pêcher (à la ligne) »
+= Pliez cette feuille en deux et mettez-la dans une enveloppe.
+
+# m4-kai | contexte | 4 | 会|かい
+? 来週、新しい先生を迎える（　）があるので、みんなで集まります。
++ 会
+- 駅 = « gare »
+- 熱 = « fièvre, chaleur »
+- 夢 = « rêve »
+= La semaine prochaine, il y a une réunion pour accueillir le nouveau professeur, tout le monde sera là.
+
+# m4-ukagau | contexte | 4 | うかがう|うかがう
+? 先生、ちょっと（　）たいことがあるんですが、今よろしいですか。
++ うかがい
+- めしあがり = « manger, boire », en parlant de l'autre avec respect
+- おっしゃり = « dire », en parlant de l'autre avec respect
+- いらっしゃり = « venir, être », en parlant de l'autre avec respect
+= Professeur, je voudrais vous demander quelque chose, avez-vous un moment ?
+
+# m4-kikoeru | contexte | 4 | 聞こえる|きこえる
+? 電話の声が小さくて、よく（　）。
++ 聞こえません
+- 触りません = 触る, « toucher »
+- 光りません = 光る, « briller, étinceler »
+- 起きません = « se réveiller »
+= La voix au téléphone est faible, je n'entends pas bien.
+
+# m4-boku | contexte | 4 | 僕|ぼく
+? 「この本、だれの？」「あ、それは（　）のだよ。」
++ 僕
+- いつ = « quand »
+- どこ = « où »
+- 今度 = « cette fois, la prochaine fois »
+= « C'est à qui, ce livre ? — Ah, c'est à moi. »
+
+# m4-kanarazu | contexte | 4 | 必ず|かならず
+? 大事な会議ですから、明日は（　）来てください。
++ 必ず
+- 全然 = « pas du tout », avec une négation
+- 決して = « jamais », avec une négation
+- ちっとも = « pas du tout », avec une négation
+= C'est une réunion importante, venez demain sans faute.
+
+# m4-kowasu | contexte | 4 | 壊す|こわす
+? 子どもが、大事なカメラを落として（　）しまいました。
++ 壊して
+- 壊れて = 壊れる, « se casser », ne prend pas を
+- 渡して = « remettre, donner »
+- 集めて = 集める, « collecter, réunir »
+= Mon enfant a fait tomber mon appareil photo préféré et l'a cassé.
+
+# m4-okoru | contexte | 4 | 怒る|おこる
+? 約束を忘れて、友だちを（　）しまいました。
++ 怒らせて
+- 泳がせて = « faire nager »
+- 太らせて = 太る, « grossir »
+- 通わせて = 通う, « fréquenter, faire la navette »
+= J'ai oublié notre rendez-vous et j'ai mis mon ami en colère.
+
+# m4-tokoya | contexte | 4 | 床屋|とこや
+? かみが長くなったので、（　）で切ってもらいました。
++ 床屋
+- 八百屋 = « marchand de légumes »
+- 本屋 = « librairie »
+- 花屋 = « fleuriste »
+= J'avais les cheveux longs, alors je les ai fait couper chez le coiffeur.
+
+# m4-ootobai | contexte | 4 | オートバイ|オートバイ
+? 兄は毎朝、ヘルメットをかぶって（　）で会社へ行きます。
++ オートバイ
+- タクシー = « taxi » : on n'y porte pas de casque
+- エスカレーター = « escalator, escalier roulant »
+- アパート = « appartement »
+= Tous les matins, mon grand frère met son casque et va au bureau à moto.
+
+# m4-undou | contexte | 4 | 運動|うんどう
+? 体のために、毎日三十分（　）をしています。
++ 運動
+- 戦争 = « guerre »
+- 輸出 = « exportation »
+- 入学 = « entrée à l'école »
+= Pour ma santé, je fais trente minutes d'exercice tous les jours.
+
+# m4-yamu | contexte | 4 | 止む|やむ
+? 雨が（　）から、散歩に行きましょう。
++ 止んだ
+- 済んだ = 済む, « se terminer, être fini »
+- 乾いた = « sécher »
+- 閉まった = « se fermer »
+= La pluie s'est arrêtée, allons nous promener.
+
+# m4-moshi | contexte | 4 | もし|もし
+? （　）明日雨が降ったら、試合は来週になります。
++ もし
+- たとえ = « même si », avec ても
+- いくら = « même si… beaucoup », avec ても
+- なぜ = « pourquoi »
+= S'il pleut demain, le match sera la semaine prochaine.
+
+# m4-omote | contexte | 4 | 表|おもて
+? ふうとうの（　）には相手の名前を、裏には自分の名前を書きます。
++ 表
+- 横 = « côté »
+- 中 = « intérieur »
+- 隅 = « coin, angle »
+= Sur le devant de l'enveloppe, on écrit le nom du destinataire, et au dos, le sien.
+
+# m4-daigakusei | contexte | 4 | 大学生|だいがくせい
+? 姉は（　）で、文学を勉強しています。
++ 大学生
+- 小学生 = « élève de primaire » : on n'y étudie pas la littérature
+- 店員 = « employé de magasin, vendeur »
+- 運転手 = « chauffeur, conducteur »
+= Ma grande sœur est étudiante, elle étudie la littérature.
+
+# m4-untenshu | contexte | 4 | 運転手|うんてんしゅ
+? タクシーの（　）に、行きたい場所を伝えました。
++ 運転手
+- 校長 = « directeur d'école, proviseur »
+- 看護婦 = « infirmière »
+- 歯医者 = « dentiste »
+= J'ai dit au chauffeur de taxi où je voulais aller.
+
+# m4-yoshuu | contexte | 4 | 予習|よしゅう
+? 明日の授業の前に、テキストを読んで（　）をしておきます。
++ 予習
+- 復習 = « révision » : elle se fait après le cours
+- 出席 = « présence »
+- 案内 = « visite guidée, information »
+= Avant le cours de demain, je lis le manuel pour me préparer.
+
+# m4-shinpai | contexte | 4 | 心配|しんぱい
+? 娘が夜遅くなっても帰ってこないので、とても（　）です。
++ 心配
+- 安心 = « soulagement, tranquillité d'esprit »
+- 親切 = « gentillesse »
+- 丁寧 = « poli, soigné »
+= Ma fille ne rentre pas alors qu'il est tard, je suis très inquiet.
+
+# m4-betsu | contexte | 4 | 別|べつ
+? この店はいっぱいですね。（　）の店へ行きましょう。
++ 別
+- 同じ = « même » : et on dit 同じ店, sans の
+- 普通 = « ordinaire, normal »
+- 両方 = « les deux cotés, les deux partis »
+= Ce restaurant est plein. Allons ailleurs.
+
+# m4-hijouni | contexte | 4 | 非常に|ひじょうに
+? 今年の夏は（　）暑くて、病気になる人が多かったです。
++ 非常に
+- 全然 = « pas du tout », avec une négation
+- 必ず = « sans faute »
+- 決して = « jamais », avec une négation
+= Cet été, il a fait extrêmement chaud et beaucoup de gens sont tombés malades.
+
+# m4-otaku | contexte | 4 | お宅|おたく
+? 「先生の（　）はどちらですか。」「駅の近くです。」
++ お宅
+- お祝い = « fête, félicitations »
+- おつり = « monnaie rendue »
+- お見舞い = « visite à un malade »
+= « Où habitez-vous, professeur ? — Près de la gare. »
+
+# m4-yawarakai | contexte | 4 | 柔らかい|やわらかい
+? このパンは焼いたばかりなので、（　）ておいしいです。
++ 柔らかく
+- 難しく = « difficile »
+- 厳しく = 厳しい, « sévère, strict »
+- 寂しく = 寂しい, « seul, triste (de solitude) »
+= Ce pain sort du four, il est moelleux et délicieux.
+
+# m4-gozaimasu | contexte | 4 | ございます|ございます
+? 「すみません、お手洗いはどこですか。」「二階に（　）。」
++ ございます
+- 参ります = « aller, venir », en parlant de soi
+- いただきます = « recevoir, manger », en parlant de soi
+- なさいます = « faire », en parlant de l'autre
+= « Excusez-moi, où sont les toilettes ? — Au premier étage. »
+
+# m4-ki | contexte | 4 | 気|き
+? 外は危ないですから、（　）をつけて帰ってください。
++ 気
+- 目 = « œil »
+- 手 = « main »
+- 力 = « force, puissance »
+= C'est dangereux dehors, faites attention en rentrant.
+
+# m4-kuraberu | contexte | 4 | 比べる|くらべる
+? 去年と（　）、今年の冬は暖かいです。
++ 比べて
+- 並べて = « aligner »
+- 調べて = 調べる, « chercher (une information), examiner »
+- 続けて = « continuer »
+= Comparé à l'an dernier, cet hiver est doux.
+
+# m4-hotondo | contexte | 4 | ほとんど|ほとんど
+? 宿題は（　）終わりました。あと一ページだけです。
++ ほとんど
+- ちっとも = « pas du tout », avec une négation
+- なかなか = « pas facilement », avec une négation
+- けっして = « jamais », avec une négation
+= J'ai presque fini mes devoirs. Plus qu'une page.
+
+# m4-tsumori | contexte | 4 | つもり|つもり
+? 夏休みは国へ帰る（　）です。もう切符も買いました。
++ つもり
+- ばかり = « venir de », après une forme en た
+- まま = « tel quel », après une forme en た
+- おかげ = « grâce à »
+= J'ai l'intention de rentrer au pays cet été. J'ai déjà acheté mon billet.
+
+# m4-kougai | contexte | 4 | 郊外|こうがい
+? 町の真ん中は高いので、（　）に家を買いました。
++ 郊外
+- 会場 = « lieu, salle (d'un événement) »
+- 屋上 = « toit-terrasse, toit »
+- 講堂 = « auditorium »
+= Le centre-ville est cher, alors j'ai acheté une maison en banlieue.
+
+# m4-dame | contexte | 4 | だめ|だめ
+? ここに車を止めては（　）ですよ。
++ だめ
+- 大丈夫 = « pas de problème » : 止めても大丈夫
+- 上手 = « doué »
+- 丈夫 = « solide »
+= Il ne faut pas garer sa voiture ici.
+
+# m4-uriba | contexte | 4 | 売り場|うりば
+? 「すみません、くつの（　）は何階ですか。」「三階です。」
++ 売り場
+- 受付 = « accueil, réception »
+- 教室 = « salle de classe »
+- 会議室 = « salle de réunion, salle du conseil »
+= « Excusez-moi, à quel étage est le rayon des chaussures ? — Au deuxième. »
+
+# m4-shougatsu | contexte | 4 | 正月|しょうがつ
+? 日本では、（　）に家族が集まって、新しい年を祝います。
++ 正月
+- 昼間 = « jour, journée »
+- 誕生日 = « anniversaire » : on n'y fête pas la nouvelle année
+- 週末 = « week-end »
+= Au Japon, la famille se réunit au Nouvel An pour fêter la nouvelle année.
+
+# m4-kisoku | contexte | 4 | 規則|きそく
+? 学校の（　）で、くつは青いのをはかなければなりません。
++ 規則
+- 景色 = « panorama, paysage »
+- 機会 = « occasion »
+- 趣味 = « loisir, passe-temps »
+= D'après le règlement de l'école, on doit porter des chaussures bleues.
+
+# m4-un | contexte | 4 | うん|うん
+? 「一緒に帰る？」「（　）、帰ろう。」
++ うん
+- ううん = « non », entre amis
+- いいえ = « non »
+- さようなら = « au revoir »
+= « On rentre ensemble ? — Oui, on y va. »
+
+# m4-hatsuon | contexte | 4 | 発音|はつおん
+? 山田先生の英語は、（　）がきれいで聞きやすいです。
++ 発音
+- 放送 = « diffusion, émission »
+- 線 = « ligne »
+- 返事 = « réponse »
+= L'anglais de monsieur Yamada a une belle prononciation, facile à comprendre.
+
+# m4-yaku | contexte | 4 | 焼く|やく
+? ケーキを（　）いるので、部屋がいいにおいです。
++ 焼いて
+- 沸かして = 沸かす, « amener à ébullition, chauffer »
+- 洗って = « laver »
+- 塗って = 塗る, « peindre, enduire »
+= Je fais cuire un gâteau, alors ça sent bon dans la pièce.
+
+# m4-okujou | contexte | 4 | 屋上|おくじょう
+? このビルの（　）に上がると、町が全部見えます。
++ 屋上
+- 地下 = « sous-sol » : on y descend
+- 受付 = « accueil, réception »
+- 廊下 = « couloir »
+= Quand on monte sur le toit de cet immeuble, on voit toute la ville.
+
+# m4-shitsurei | contexte | 4 | 失礼|しつれい
+? もう遅いので、そろそろ（　）します。
++ 失礼
+- 失敗 = « échec, erreur »
+- 心配 = « angoisse, anxiété »
+- 遠慮 = « retenue, réserve »
+= Il se fait tard, je vais vous laisser.
+
+# m4-gomi | contexte | 4 | ごみ|ごみ
+? 部屋を片付けたら、（　）がたくさん出ました。
++ ごみ
+- におい = « odeur »
+- 光 = « lumière »
+- すり = « pickpocket »
+= En rangeant ma chambre, j'ai sorti plein de déchets.
+
+# m4-afurika | contexte | 4 | アフリカ|アフリカ
+? ケニアやエジプトは（　）にある国です。
++ アフリカ
+- アジア = « Asie (en part. l'Extrême-Orient), asiatique »
+- アメリカ = « Amérique, États-Unis d'Amérique »
+- ヨーロッパ = « Europe »
+= Le Kenya et l'Égypte sont des pays d'Afrique.
+
+# m4-ten | contexte | 4 | 点|てん
+? 今度のテストは難しくて、五十（　）しか取れませんでした。
++ 点
+- 枚 = compteur d'objets plats
+- 度 = « degré », ou « fois »
+- 軒 = compteur de maisons
+= Le contrôle était difficile, je n'ai eu que cinquante points.
+
+# m4-isshoukenmei | contexte | 4 | 一生懸命|いっしょうけんめい
+? 試験に合格したいので、毎日（　）勉強しています。
++ 一生懸命
+- 久しぶり = « ça faisait longtemps »
+- 大体 = « en gros »
+- 絶対 = « absolument » : ne dit pas comment on étudie
+= Je veux réussir l'examen, alors j'étudie de toutes mes forces chaque jour.
+
+# m4-kondo | contexte | 4 | 今度|こんど
+? 今日は忙しいので、（　）ゆっくり話しましょう。
++ 今度
+- さっき = « tout à l'heure (passé) »
+- この間 = « l'autre jour, récemment »
+- 昨日 = « hier »
+= Je n'ai pas le temps aujourd'hui, on parlera tranquillement la prochaine fois.
+
+# m4-kikai | contexte | 4 | 機会|きかい
+? 日本人と話す（　）が少ないので、なかなか上手になりません。
++ 機会
+- 用事 = « chose à faire »
+- 規則 = « règles, règlements »
+- 番組 = « émission (Télévision), programme »
+= J'ai peu d'occasions de parler avec des Japonais, alors je progresse lentement.
+
+# m4-tateru | contexte | 4 | 建てる|たてる
+? 両親は海の近くに家を（　）つもりです。
++ 建てる
+- 植える = « planter »
+- 届ける = « livrer, remettre »
+- 着る = « porter un vêtement »
+= Mes parents comptent construire une maison près de la mer.
+
+# m4-kare | contexte | 4 | 彼|かれ
+? 田中さんは私の友だちです。（　）とは学校で会いました。
++ 彼
+- だれ = « qui »
+- 君 = « tu, toi (familier) »
+- 親 = « parent, parents »
+= Tanaka est mon ami. Je l'ai rencontré à l'école.
+
+# m4-irassharu | contexte | 4 | いらっしゃる|いらっしゃる
+? 「先生は今どちらに（　）か。」「研究室です。」
++ いらっしゃいます
+- おります = « être », en parlant de soi
+- 参ります = « aller, venir », en parlant de soi
+- ございます = « y avoir », pour une chose
+= « Où est le professeur ? — Dans son bureau. »
+
+# m4-futon | contexte | 4 | 布団|ふとん
+? 日本の旅館では、たたみの上に（　）をしいて寝ます。
++ 布団
+- 棚 = « étagère, rayon »
+- 鏡 = « miroir »
+- カーテン = « rideau »
+= Dans les auberges japonaises, on dort sur un futon posé sur les tatamis.
+
+# m4-daiji | contexte | 4 | 大事|だいじ
+? これは祖母にもらった（　）な時計ですから、なくさないようにしています。
++ 大事
+- 無理 = « impossible, déraisonnable »
+- 残念 = « dommage, regrettable »
+- 邪魔 = « gêne, obstacle »
+= Cette montre me vient de ma grand-mère, elle m'est précieuse, alors je fais attention à ne pas la perdre.
+
+# m4-okurimono | contexte | 4 | 贈り物|おくりもの
+? 誕生日にもらった（　）を開けたら、かわいい時計が入っていました。
++ 贈り物
+- 忘れ物 = « objet oublié »
+- 乗り物 = « moyen de transport, véhicule »
+- 食べ物 = « nourriture »
+= En ouvrant le cadeau reçu pour mon anniversaire, j'ai trouvé une jolie montre.
+
+# m4-dorobou | contexte | 4 | 泥棒|どろぼう
+? 夜中に（　）が入って、お金を全部とられました。
++ 泥棒
+- 警官 = « policier » : il n'emporte pas l'argent
+- 客 = « client, invité »
+- 赤ちゃん = « bébé, nourrisson »
+= Un voleur est entré dans la nuit et a pris tout l'argent.
+
+# m4-sei | contexte | 4 | 製|せい
+? このカメラは日本（　）です。
++ 製
+- 人 = « personne » : un appareil n'est pas un Japonais
+- 語 = « langue »
+- 式 = « à la manière » : 日本式 parle d'une façon de faire
+= Cet appareil photo est fabriqué au Japon.
+
+# m4-chuui | paraphrase | 4 | 注意|ちゅうい
+? 【車に注意してください。】
++ 車に気をつけてください。
+- 車に乗ってください。 = « Montez dans la voiture. »
+- 車を止めてください。 = « Arrêtez la voiture. »
+- 車を洗ってください。 = « Lavez la voiture. »
+= 注意する et 気をつける : faire attention. Faites attention aux voitures.
+
+# m4-taifuu | contexte | 4 | 台風|たいふう
+? 大きい（　）が来て、電車が全部止まりました。
++ 台風
+- 台所 = « cuisine »
+- 季節 = « saison »
+- 天気予報 = « prévisions météo »
+= Un gros typhon est arrivé et tous les trains se sont arrêtés.
+
+# m4-hi | contexte | 4 | 日|ひ
+? 天気のいい（　）は、公園でお弁当を食べます。
++ 日
+- 傘 = « parapluie »
+- 席 = « place, siège »
+- 雲 = « nuage »
+= Les jours de beau temps, je mange mon bento au parc.
+
+# m4-ken | contexte | 4 | 軒|けん
+? 駅の前に、新しい店が三（　）できました。
++ 軒
+- 枚 = compteur d'objets plats
+- 冊 = compteur de livres
+- 杯 = compteur de verres ou de bols
+= Trois nouvelles boutiques ont ouvert devant la gare.
+
+# m4-tooru | contexte | 4 | 通る|とおる
+? 学校へ行くとき、いつもこの公園の中を（　）ます。
++ 通り
+- 泊まり = 泊まる, « loger, passer la nuit »
+- 送り = 送る, « envoyer »
+- 乗り = « monter dans » : 公園に乗る ne se dit pas
+= Pour aller à l'école, je traverse toujours ce parc.
+
+# m4-sugiru | contexte | 4 | 過ぎる|すぎる
+? もう十二時を（　）から、早く寝なさい。
++ 過ぎた
+- 増えた = 増える, « augmenter, se multiplier »
+- 済んだ = 済む, « se terminer, être fini »
+- 終えた = « terminer quelque chose »
+= Il est minuit passé, dépêche-toi de dormir.
+
+# m4-repooto | contexte | 4 | レポート|レポート
+? 日本の経済について（　）を書いて、先生に出しました。
++ レポート
+- ガソリン = « essence »
+- スクリーン = « écran »
+- コンサート = « concert »
+= J'ai écrit un rapport sur l'économie japonaise et je l'ai rendu au professeur.
+
+# m4-ha | contexte | 4 | 葉|は
+? 秋になると、公園の木の（　）が赤や黄色になります。
++ 葉
+- 砂 = « sable »
+- 枝 = « branche, rameau »
+- 石 = « pierre »
+= En automne, les feuilles des arbres du parc deviennent rouges ou jaunes.
+
+# m4-hitsuyou | contexte | 4 | 必要|ひつよう
+? 外国へ行くときは、パスポートが（　）です。
++ 必要
+- 不便 = « peu pratique, incommode »
+- 簡単 = « simple, facile »
+- 熱心 = « enthousiasme, zèle »
+= Il faut un passeport pour aller à l'étranger.
+
+# m4-kachou | contexte | 4 | 課長|かちょう
+? 会社の（　）に、仕事のことで相談しました。
++ 課長
+- 校長 = « directeur d'école, proviseur »
+- お嬢さん = « fille (de quelqu'un, poli), mademoiselle »
+- 客 = « client, invité »
+= J'ai demandé conseil à mon chef de section pour le travail.
+
+# m4-jishin | contexte | 4 | 地震|じしん
+? 昨日の夜、大きい（　）があって、家がとても揺れました。
++ 地震
+- 火事 = « incendie »
+- 授業 = « cours »
+- 試合 = « compétition, match »
+= Hier soir, il y a eu un gros séisme et la maison a beaucoup tremblé.
+
+# m4-suruto | contexte | 4 | すると|すると
+? 部屋の窓を開けました。（　）、鳥が中に入ってきました。
++ すると
+- だから = « c'est pourquoi » : l'oiseau n'est pas une conséquence voulue
+- または = « ou, ou bien »
+- けれども = « mais » : rien ne s'oppose ici
+= J'ai ouvert la fenêtre. Alors, un oiseau est entré.
+
+# m4-yameru | contexte | 4 | 止める|やめる
+? 父は体のために、たばこを（　）ました。
++ やめ
+- 決め = 決める, « décider »
+- 始め = « commencer » : ce serait mauvais pour la santé
+- 集め = 集める, « collecter, réunir »
+= Mon père a arrêté de fumer pour sa santé.
+
+# m4-garasu | contexte | 4 | ガラス|ガラス
+? ボールが当たって、窓の（　）が割れてしまいました。
++ ガラス
+- カーテン = « rideau » : il ne se brise pas
+- ガス = « gaz »
+- ドラマ = « série télévisée »
+= Un ballon a frappé la vitre et elle s'est cassée.
+
+# m4-gakubu | contexte | 4 | 学部|がくぶ
+? 兄は大学の経済（　）で勉強しています。
++ 学部
+- 会社 = « entreprise »
+- 会議 = « réunion, conférence »
+- 番組 = « émission (Télévision), programme »
+= Mon grand frère étudie à la faculté d'économie.
+
+# m4-esukareetaa | contexte | 4 | エスカレーター|エスカレーター
+? 階段は大変ですから、（　）で三階へ上がりましょう。
++ エスカレーター
+- オートバイ = « moto »
+- スクリーン = « écran »
+- ステレオ = « stéréo »
+= L'escalier est fatigant, prenons l'escalator jusqu'au deuxième.
+
+# m4-jinkou | paraphrase | 4 | 人口|じんこう
+? 【この町は人口が多いです。】
++ この町には、人がおおぜい住んでいます。
+- この町には、店がたくさんあります。 = « Il y a beaucoup de magasins dans cette ville. »
+- この町には、車がたくさん走っています。 = « Beaucoup de voitures roulent dans cette ville. »
+- この町には、外国人がよく来ます。 = « Des étrangers viennent souvent dans cette ville. »
+= 人口（じんこう） : population. Cette ville compte beaucoup d'habitants.
+
+# m4-kinu | contexte | 4 | 絹|きぬ
+? このネクタイは（　）でできているので、とても軽くて、きれいに光ります。
++ 絹
+- ガラス = « verre »
+- 米 = « riz (cru) »
+- 石 = « pierre »
+= Cette cravate est en soie, elle est très légère et brille joliment.
+
+# m4-chittomo | contexte | 4 | ちっとも|ちっとも
+? 薬を飲みましたが、（　）よくなりません。
++ ちっとも
+- きっと = « sûrement »
+- もうすぐ = « bientôt »
+- たいへん = « très »
+= J'ai pris le médicament, mais ça ne va pas mieux du tout.
+
+# m4-kowareru | contexte | 4 | 壊れる|こわれる
+? テレビが（　）ので、新しいのを買いました。
++ 壊れた
+- 壊した = 壊す, « casser quelque chose », demande を
+- 増えた = 増える, « augmenter, se multiplier »
+- 遅れた = 遅れる, « être en retard »
+= La télévision est tombée en panne, alors j'en ai acheté une neuve.
+
+# m4-yureru | contexte | 4 | 揺れる|ゆれる
+? 地震で、家が大きく（　）。
++ 揺れました
+- 光りました = 光る, « briller, étinceler »
+- 続きました = 続く, « continuer, durer »
+- 沸きました = 沸く, « bouillir »
+= La maison a beaucoup tremblé pendant le séisme.
+
+# m4-ochiru | contexte | 4 | 落ちる|おちる
+? 階段から（　）、足にけがをしました。
++ 落ちて
+- 落として = 落とす, « faire tomber quelque chose »
+- 割れて = 割れる, « se briser, se fendre »
+- 折って = 折る, « plier, casser »
+= Je suis tombé dans l'escalier et je me suis blessé au pied.
+
+# m4-dekirudake | paraphrase | 4 | できるだけ|できるだけ
+? 【できるだけ早く来てください。】
++ なるべく早く来てください。
+- たまに早く来てください。 = « Venez tôt de temps en temps. »
+- もう少し遅く来てください。 = « Venez un peu plus tard. »
+- 明日の朝来てください。 = « Venez demain matin. »
+= できるだけ et なるべく : autant que possible. Venez le plus tôt possible.
+
+# m4-kanashii | contexte | 4 | 悲しい|かなしい
+? 大切にしていた猫が死んで、とても（　）です。
++ 悲しい
+- 正しい = « juste, correct »
+- うれしい = « content », le contraire
+- うるさい = « bruyant »
+= Mon chat adoré est mort, je suis très triste.
+
+# m4-chuugakkou | contexte | 4 | 中学校|ちゅうがっこう
+? 小学校を卒業したら、四月から（　）に入ります。
++ 中学校
+- 大学 = « université » : on y entre après le lycée
+- 工場 = « usine »
+- 病院 = « hôpital »
+= Après l'école primaire, il entre au collège en avril.
+
+# m4-gasu | contexte | 4 | ガス|ガス
+? 料理が終わったら、（　）を止めてください。
++ ガス
+- ガラス = « verre »
+- サラダ = « salade »
+- スーツ = « complet, costume »
+= Quand tu auras fini de cuisiner, coupe le gaz.
+
+# m4-inoru | contexte | 4 | 祈る|いのる
+? 教会で、家族の幸せを（　）ました。
++ 祈り
+- 踊り = 踊る, « danser »
+- 釣り = 釣る, « pêcher (à la ligne) »
+- 送り = 送る, « envoyer »
+= À l'église, j'ai prié pour le bonheur de ma famille.
+
+# m4-okosu | contexte | 4 | 起こす|おこす
+? 明日は早く出かけるので、五時に（　）ください。
++ 起こして
+- 起きて = « se réveiller » soi-même : ici, on demande de l'aide
+- 戻して = 戻す, « remettre à sa place, rendre »
+- 倒して = « renverser »
+= Je pars tôt demain, alors réveille-moi à cinq heures.
+
+# m4-itasu | contexte | 4 | 致す|いたす
+? お荷物は、私がお持ち（　）。
++ 致します
+- なさいます = « faire », en parlant de l'autre
+- いらっしゃいます = « être, venir », en parlant de l'autre
+- ございます = « y avoir »
+= Permettez-moi de porter vos bagages.
+
+# m4-kamu | contexte | 4 | 噛む|かむ
+? 食べ物は、よく（　）から飲んでください。
++ 噛んで
+- 踏んで = 踏む, « marcher sur, piétiner »
+- 包んで = 包む, « envelopper, emballer »
+- 運んで = 運ぶ, « transporter, porter »
+= Mâchez bien avant d'avaler.
+
+# m4-akachan | contexte | 4 | 赤ちゃん|あかちゃん
+? 姉に（　）が生まれました。とても小さくてかわいいです。
++ 赤ちゃん
+- お客さん = « client, invité »
+- お嬢さん = « fille de quelqu'un », jamais pour sa famille
+- 運転手 = « chauffeur, conducteur »
+= Ma grande sœur a eu un bébé. Il est tout petit et adorable.
+
+# m4-asai | contexte | 4 | 浅い|あさい
+? この川は（　）から、子どもが遊んでも安全です。
++ 浅い
+- 深い = « profond » : ce serait dangereux
+- 苦い = « amer »
+- 固い = « dur »
+= Cette rivière est peu profonde, les enfants peuvent y jouer sans danger.
+
+# m4-uso | contexte | 4 | 嘘|うそ
+? 彼はよく（　）をつくので、だれも信じません。
++ 嘘
+- 夢 = « rêve »
+- 趣味 = « loisir, passe-temps »
+- 声 = « voix »
+= Comme il ment souvent, personne ne le croit.
+
+# m4-shousetsu | contexte | 4 | 小説|しょうせつ
+? この（　）は長いですが、話がおもしろくて、一日で読みました。
++ 小説
+- 切符 = « billet » : il n'a pas d'histoire
+- 番組 = « émission (Télévision), programme »
+- 景色 = « panorama, paysage »
+= Ce roman est long, mais l'histoire est si prenante que je l'ai lu en un jour.
+
+# m4-oya | contexte | 4 | 親|おや
+? 子どもは、（　）と一緒でなければこのプールに入れません。
++ 親
+- 糸 = « fil »
+- 皆 = « tous, tout »
+- 島 = « île »
+= Les enfants ne peuvent entrer dans cette piscine qu'avec un parent.
+
+# m4-soreni | contexte | 4 | それに|それに
+? この店は安いです。（　）、料理もおいしいです。
++ それに
+- それで = « c'est pourquoi » : le prix ne rend pas le plat bon
+- けれども = « mais » : rien ne s'oppose, et も ajoute
+- すると = « alors, là-dessus »
+= Ce restaurant n'est pas cher. En plus, on y mange bien.
+
+# m4-seiyou | contexte | 4 | 西洋|せいよう
+? 日本の着物とは違って、（　）の服は動きやすいです。
++ 西洋
+- 田舎 = « campagne, région natale »
+- 季節 = « saison »
+- 昔 = « autrefois, jadis »
+= Contrairement au kimono japonais, les vêtements occidentaux sont pratiques pour bouger.
+
+# m4-omou | contexte | 4 | 思う|おもう
+? この映画はとてもおもしろいと（　）。
++ 思います
+- 比べます = 比べる, « comparer »
+- 進みます = 進む, « avancer, progresser »
+- 探します = 探す, « chercher, rechercher »
+= Je trouve ce film très intéressant.
+
+# m4-paato | contexte | 4 | パート|パート
+? 母は週に三日、スーパーで（　）をしています。
++ パート
+- デパート = « grand magasin »
+- レポート = « compte-rendu, rapport »
+- ノート = « cahier »
+= Ma mère travaille à temps partiel dans un supermarché, trois jours par semaine.
+
+# m4-jidai | contexte | 4 | 時代|じだい
+? 江戸（　）には、東京は「江戸」とよばれていました。
++ 時代
+- 季節 = « saison »
+- 時間 = « temps, heure »
+- 正月 = « le Nouvel An »
+= À l'époque d'Edo, Tokyo s'appelait « Edo ».
+
+# m4-moushiageru | contexte | 4 | 申し上げる|もうしあげる
+? 皆様に、心からお礼を（　）。
++ 申し上げます
+- めしあがります = « manger, boire », en parlant de l'autre
+- ごらんになります = « regarder », en parlant de l'autre
+- おいでになります = « venir, être », en parlant de l'autre
+= Je vous adresse à tous mes remerciements sincères.
+
+# m4-shiki | contexte | 4 | 式|しき
+? 明日は大学の入学（　）なので、スーツを着ていきます。
++ 式
+- 祭り = « fête, festival »
+- 席 = « place, siège »
+- 線 = « ligne »
+= Demain, c'est la cérémonie d'entrée à l'université, je mettrai un costume.
+
+# m4-shusseki | paraphrase | 4 | 出席|しゅっせき
+? 【明日の会議に出席します。】
++ 明日の会議に出ます。
+- 明日の会議を休みます。 = « Je n'irai pas à la réunion de demain. »
+- 明日の会議の準備をします。 = « Je prépare la réunion de demain. »
+- 明日の会議に遅れます。 = « J'arriverai en retard à la réunion de demain. »
+= 出席する et 出る : être présent, participer. Je serai à la réunion de demain.
+
+# m4-ka | contexte | 4 | 家|か
+? 姉はピアノが上手で、有名な音楽（　）になりました。
++ 家
+- 屋 = « marchand de » : 音楽屋 ne se dit pas
+- 場 = « lieu »
+- 製 = « fabriqué en »
+= Ma grande sœur joue bien du piano, elle est devenue une musicienne célèbre.
+
+# m4-sawaru | contexte | 4 | 触る|さわる
+? この絵には、手で（　）ないでください。
++ 触ら
+- 閉まら = « se fermer »
+- 曲がら = « tourner »
+- 渡ら = « traverser »
+= Ne touchez pas ce tableau avec les mains.
+
+# m4-date | contexte | 4 | 建て|だて
+? このビルは十階（　）で、この町でいちばん高いです。
++ 建て
+- 立ち = « debout » : jamais pour des étages
+- 付き = « avec, muni de »
+- 向き = « orienté vers »
+= Cet immeuble a dix étages, c'est le plus haut de la ville.
+
+# m4-shachou | contexte | 4 | 社長|しゃちょう
+? 父は、この会社を作った（　）です。社員は百人います。
++ 社長
+- 店員 = « employé de magasin, vendeur »
+- 校長 = « directeur d'école, proviseur »
+- 客 = « client, invité »
+= Mon père est le président qui a créé cette entreprise. Elle compte cent employés.
+
+# m4-doubutsuen | contexte | 4 | 動物園|どうぶつえん
+? 昨日、（　）でパンダとライオンを見ました。
++ 動物園
+- 美術館 = « musée d'art »
+- 飛行場 = « aéroport »
+- 図書館 = « bibliothèque »
+= Hier, j'ai vu des pandas et des lions au zoo.
+
+# m4-tsukamaeru | contexte | 4 | 捕まえる|つかまえる
+? 警官が、逃げた泥棒を（　）ました。
++ 捕まえ
+- 間違え = « se tromper »
+- 着替え = « se changer »
+- 乗り換え = 乗り換える, « changer (de train), faire un changement »
+= Un policier a attrapé le voleur en fuite.
+
+# m4-kisetsu | contexte | 4 | 季節|きせつ
+? 日本には春、夏、秋、冬の四つの（　）があります。
++ 季節
+- 時代 = « âge, ère »
+- 天気 = « temps qu'il fait »
+- 番組 = « émission (Télévision), programme »
+= Le Japon a quatre saisons : le printemps, l'été, l'automne et l'hiver.
+
+# m4-yoru | contexte | 4 | 寄る|よる
+? 会社の帰りに、スーパーに（　）買い物をしました。
++ 寄って
+- 通って = « aller régulièrement à » : pas pour un seul jour
+- 送って = 送る, « envoyer »
+- 過ぎて = 過ぎる, « dépasser, passer »
+= En rentrant du bureau, je suis passé faire des courses au supermarché.
+
+# m4-kimaru | contexte | 4 | 決まる|きまる
+? 旅行の日が（　）ので、ホテルを予約しました。
++ 決まった
+- 決めた = 決める demande を : 日を決めた
+- 壊れた = 壊れる, « se briser, se casser »
+- 集まった = 集まる, « se réunir, se rassembler »
+= La date du voyage est fixée, alors j'ai réservé l'hôtel.
+
+# m4-hiraku | contexte | 4 | 開く|ひらく
+? 銀行で口座を（　）たいんですが、どうすればいいですか。
++ 開き
+- 起き = « se réveiller »
+- 届け = 届ける, « livrer, remettre »
+- 建て = 建てる, « construire »
+= Je voudrais ouvrir un compte à la banque, comment faut-il faire ?
+
+# m4-nigeru | contexte | 4 | 逃げる|にげる
+? 鳥かごを開けたら、鳥が外へ（　）しまいました。
++ 逃げて
+- 投げて = 投げる, « jeter, lancer »
+- 捨てて = 捨てる, « jeter »
+- 負けて = 負ける, « perdre, être vaincu »
+= J'ai ouvert la cage et l'oiseau s'est enfui.
+
+# m4-dakara | contexte | 4 | だから|だから
+? 昨日はあまり寝ていません。（　）、今日はとても眠いです。
++ だから
+- けれども = « mais » : le manque de sommeil est la cause
+- または = « ou, ou bien »
+- 例えば = « par exemple »
+= Hier, j'ai peu dormi. C'est pourquoi j'ai très sommeil aujourd'hui.
+
+# m4-zannen | contexte | 4 | 残念|ざんねん
+? 雨で花見が中止になって、とても（　）でした。
++ 残念
+- 安全 = « sécurité »
+- 親切 = « gentillesse »
+- 便利 = « pratique »
+= La fête des cerisiers a été annulée à cause de la pluie, c'est vraiment dommage.
+
+# m4-tatami | contexte | 4 | 畳|たたみ
+? 日本の古い家には、（　）の部屋があります。くつを脱いで入ります。
++ 畳
+- 砂 = « sable »
+- 糸 = « fil »
+- 草 = « herbe »
+= Les vieilles maisons japonaises ont des pièces à tatamis. On y entre sans chaussures.
+
+# m4-chiri | contexte | 4 | 地理|ちり
+? （　）の授業で、世界の山や川の名前を覚えました。
++ 地理
+- 音楽 = « musique »
+- 文法 = « grammaire »
+- 数学 = « mathématiques »
+= En cours de géographie, j'ai appris les noms des montagnes et des fleuves du monde.
+
+# m4-sakki | contexte | 4 | さっき|さっき
+? 「田中さんは？」「（　）帰りましたよ。まだ駅にいるかもしれません。」
++ さっき
+- これから = « à present, dès maintenant »
+- もうすぐ = « bientôt »
+- 今度 = « cette fois, la prochaine fois »
+= « Et Tanaka ? — Il vient de partir. Il est peut-être encore à la gare. »
+
+# m4-kowai | contexte | 4 | 怖い|こわい
+? 夜、一人で暗い道を歩くのは（　）です。
++ 怖い
+- 浅い = « peu profond »
+- 甘い = « sucré »
+- 柔らかい = « doux, moelleux »
+= J'ai peur de marcher seul la nuit dans une rue sombre.
+
+# m4-tsutsumu | contexte | 4 | 包む|つつむ
+? プレゼントを、きれいな紙で（　）もらいました。
++ 包んで
+- 噛んで = かむ, « mordre, mâcher »
+- 頼んで = « demander, commander »
+- 踏んで = 踏む, « marcher sur, piétiner »
+= On m'a emballé le cadeau dans un joli papier.
+
+# m4-narubeku | contexte | 4 | なるべく|なるべく
+? 体に悪いので、お酒は（　）飲まないようにしています。
++ なるべく
+- もうすぐ = « bientôt »
+- やっと = « enfin, finalement »
+- とうとう = « à la fin, enfin »
+= C'est mauvais pour la santé, alors j'évite autant que possible de boire de l'alcool.
+
+# m4-muri | paraphrase | 4 | 無理|むり
+? 【この仕事を一人でするのは無理です。】
++ この仕事は、一人ではできません。
+- この仕事は、一人でもすぐ終わります。 = « Même seul, on finit vite ce travail. »
+- この仕事は、一人でするほうがいいです。 = « Il vaut mieux faire ce travail seul. »
+- この仕事は、一人でしてもおもしろいです。 = « Ce travail est intéressant même seul. »
+= 無理（むり） : impossible. On ne peut pas faire ce travail seul.
+
+# m4-sandoitchi | contexte | 4 | サンドイッチ|サンドイッチ
+? 昼ご飯に、パンと卵で（　）を作りました。
++ サンドイッチ
+- ジャム = « confiture » : on la fait avec des fruits
+- ステーキ = « steak »
+- アルコール = « alcool »
+= Pour le déjeuner, j'ai fait des sandwichs avec du pain et des œufs.
+
+# m4-kaigishitsu | contexte | 4 | 会議室|かいぎしつ
+? 午後の会議は、二階の（　）で行います。
++ 会議室
+- 駐車場 = « parking »
+- 動物園 = « jardin zoologique, zoo »
+- 押し入れ = « placard »
+= La réunion de l'après-midi aura lieu dans la salle de réunion du premier étage.
+
+# m4-shinamono | contexte | 4 | 品物|しなもの
+? あの店は、いい（　）を安く売っています。
++ 品物
+- 建物 = « bâtiment »
+- 忘れ物 = « objet oublié »
+- 飲み会 = « soirée entre collègues »
+= Ce magasin vend de bons articles à bas prix.
+
+# m4-ningyou | contexte | 4 | 人形|にんぎょう
+? 娘は、小さい（　）に服を着せて遊んでいます。
++ 人形
+- 石 = « pierre »
+- 引き出し = « tiroir »
+- 指輪 = « bague »
+= Ma fille s'amuse à habiller une petite poupée.
+
+# m4-riyou | paraphrase | 4 | 利用|りよう
+? 【学生は、このコンピュータを自由に利用できます。】
++ 学生は、このコンピュータを自由に使えます。
+- 学生は、このコンピュータを安く買えます。 = « Les étudiants peuvent acheter cet ordinateur à bas prix. »
+- 学生は、このコンピュータを直せます。 = « Les étudiants peuvent réparer cet ordinateur. »
+- 学生は、このコンピュータを家へ持って帰れます。 = « Les étudiants peuvent emporter cet ordinateur chez eux. »
+= 利用する et 使う : utiliser. Les étudiants peuvent se servir librement de cet ordinateur.
+
+# m4-kazaru | contexte | 4 | 飾る|かざる
+? 玄関に、きれいな花を（　）ました。
++ 飾り
+- 光り = 光る, « briller, étinceler »
+- 沸かし = 沸かす, « amener à ébullition, chauffer »
+- 比べ = 比べる, « comparer »
+= J'ai décoré l'entrée avec de jolies fleurs.
+
+# m4-tomeru | contexte | 4 | 止める|とめる
+? すみませんが、ここに車を（　）ないでください。
++ 止め
+- 止まら = 止まる, « s'arrêter », ne prend pas を
+- 終わら = « se terminer »
+- 閉め = « fermer », pour une porte ou une fenêtre
+= Excusez-moi, ne garez pas votre voiture ici.
+
+# m4-hazukashii | contexte | 4 | 恥ずかしい|はずかしい
+? みんなの前で名前を間違えて、とても（　）です。
++ 恥ずかしかった
+- 優しかった = 優しい, « gentil, doux »
+- 苦かった = 苦い, « amer »
+- 細かかった = 細かい, « petit, fin »
+= Je me suis trompé de nom devant tout le monde, j'ai eu très honte.
+
+# m4-ikurademo | contexte | 4 | いくらでも|いくらでも
+? 食べ物はたくさんありますから、（　）食べてください。
++ いくらでも
+- どこでも = « n'importe où »
+- だれでも = « n'importe qui »
+- いつ = « quand »
+= Il y a beaucoup à manger, prenez-en autant que vous voulez.
+
+# m4-youji | paraphrase | 4 | 用事|ようじ
+? 【明日は用事があります。】
++ 明日はしなければならないことがあります。
+- 明日は何もすることがありません。 = « Demain, je n'ai rien à faire. »
+- 明日は会社が休みです。 = « Demain, mon entreprise est fermée. »
+- 明日は友だちの誕生日です。 = « Demain, c'est l'anniversaire d'un ami. »
+= 用事（ようじ） : chose à faire. Demain, j'ai quelque chose à faire.
+
+# m4-biru | contexte | 4 | ビル|ビル
+? 駅の前に、三十階建ての（　）ができました。
++ ビル
+- ベル = « sonnerie, sonnette »
+- ビール = « bière » : attention à la voyelle longue
+- プール = « piscine »
+= Un immeuble de trente étages a été construit devant la gare.
+
+# m4-kenkasuru | contexte | 4 | けんかする|けんかする
+? 弟とゲームのことで（　）、母にしかられました。
++ けんかして
+- 安心して = « être soulagé »
+- 出席して = « assister à »
+- 紹介して = « présenter »
+= Je me suis disputé avec mon petit frère à cause d'un jeu et ma mère nous a grondés.
+
+# m4-ganbaru | contexte | 4 | 頑張る|がんばる
+? 明日は大事な試合ですね。（　）ください。
++ 頑張って
+- 間違って = « se tromper »
+- 怒って = 怒る, « se mettre en colère »
+- 笑って = « rire » : pas ce qu'on souhaite pour un match
+= C'est un match important demain. Bon courage !
+
+# m4-nageru | contexte | 4 | 投げる|なげる
+? 犬にボールを（　）と、すぐに取ってきます。
++ 投げる
+- 逃げる = « fuir, s'enfuir »
+- 忘れる = « oublier »
+- 着る = « porter un vêtement »
+= Quand je lance la balle au chien, il la rapporte tout de suite.
+
+# m4-chikara | contexte | 4 | 力|ちから
+? 兄は（　）があるので、重い机を一人で運べます。
++ 力
+- 熱 = « fièvre, chaleur »
+- 用事 = « chose à faire »
+- 夢 = « rêve »
+= Mon grand frère a de la force, il peut porter seul un bureau lourd.
+
+# m4-ukeru | contexte | 4 | 受ける|うける
+? 来月、大学の試験を（　）つもりです。
++ 受ける
+- もらう = « recevoir un objet »
+- 乗る = « monter dans »
+- 出る = « participer à » : avec に
+= J'ai l'intention de passer l'examen d'entrée à l'université le mois prochain.
+
+# m4-kibun | contexte | 4 | 気分|きぶん
+? 食べすぎて、（　）が悪くなりました。
++ 気分
+- 天気 = « temps qu'il fait »
+- 返事 = « réponse »
+- 意見 = « avis, opinion »
+= J'ai trop mangé et je me suis senti mal.
+
+# m4-sonna | contexte | 4 | そんな|そんな
+? 「彼、会社をやめるそうですよ。」「えっ、（　）話は聞いていませんよ。」
++ そんな
+- どんな = « quel genre de », pour une question
+- いろんな = « toutes sortes de »
+- 大きな = « grand »
+= « Il paraît qu'il quitte l'entreprise. — Quoi ? Je n'ai pas entendu dire ça. »
+
+# m4-hoshi | contexte | 4 | 星|ほし
+? 山の上は空気がきれいなので、夜は（　）がたくさん見えます。
++ 星
+- 雲 = « nuage »
+- 月 = « lune » : il n'y en a qu'une
+- 島 = « île »
+= L'air est pur en haut de la montagne, la nuit on voit beaucoup d'étoiles.
+
+# m4-baai | contexte | 4 | 場合|ばあい
+? 雨の（　）は、試合を中止します。
++ 場合
+- 場所 = « endroit »
+- 予定 = « projet, programme »
+- 理由 = « raison »
+= En cas de pluie, le match sera annulé.
+
+# m4-yatto | contexte | 4 | やっと|やっと
+? 三時間かかって、（　）宿題が終わりました。
++ やっと
+- もっと = « plus »
+- ずっと = « tout le temps »
+- ちっとも = « pas du tout », avec une négation
+= Après trois heures, j'ai enfin fini mes devoirs.
+
+# m4-okonau | paraphrase | 4 | 行う|おこなう
+? 【会議は二階で行います。】
++ 会議は二階でします。
+- 会議は二階で終わりました。 = « La réunion s'est terminée au premier étage. »
+- 会議は三階でします。 = « La réunion a lieu au deuxième étage. »
+- 会議は二階ではできません。 = « On ne peut pas faire la réunion au premier étage. »
+= 行う（おこなう） et する : faire, tenir. La réunion a lieu au premier étage.
+
+# m4-budou | contexte | 4 | ぶどう|ぶどう
+? ワインは（　）から作られます。
++ ぶどう
+- みそ = « miso »
+- 肉 = « viande »
+- 卵 = « œuf »
+= Le vin est fait avec du raisin.
+
+# m4-nakunaru | contexte | 4 | 無くなる|なくなる
+? 毎日使うので、もう石けんが（　）。
++ 無くなりました
+- 増えました = « augmenter », le contraire
+- 済みました = 済む, « se terminer, être fini »
+- 遅れました = 遅れる, « être en retard »
+= On s'en sert tous les jours, alors il n'y a déjà plus de savon.
+
+# m4-junbi | contexte | 4 | 準備|じゅんび
+? 明日から旅行なので、今晩、荷物の（　）をします。
++ 準備
+- 予習 = « préparation d'un cours »
+- 失敗 = « échec, erreur »
+- 競争 = « compétition, concours »
+= Je pars en voyage demain, alors ce soir je prépare mes bagages.
+
+# m4-sekai | contexte | 4 | 世界|せかい
+? いつか（　）のいろいろな国へ行ってみたいです。
++ 世界
+- 社会 = « société »
+- 近所 = « proximité, voisinage »
+- 会場 = « lieu, salle (d'un événement) »
+= Un jour, je voudrais visiter toutes sortes de pays du monde.
+
+# m4-juusho | contexte | 4 | 住所|じゅうしょ
+? 手紙を送りたいので、（　）を教えてください。
++ 住所
+- 近所 = « voisinage »
+- 趣味 = « loisir, passe-temps »
+- 台所 = « cuisine »
+= Je voudrais vous envoyer une lettre, donnez-moi votre adresse.
+
+# m4-saraigetsu | contexte | 4 | 再来月|さらいげつ
+? 今は三月です。（　）、五月に国へ帰ります。
++ 再来月
+- 来月 = « le mois prochain » : ce serait avril
+- 先月 = « le mois dernier »
+- 再来週 = « dans deux semaines, semaine après la prochaine »
+= Nous sommes en mars. Je rentre au pays dans deux mois, en mai.
+
+# m4-hayashi | contexte | 4 | 林|はやし
+? 家の後ろに小さい（　）があって、木の間を歩くと気持ちがいいです。
++ 林
+- 港 = « port »
+- 海 = « mer »
+- 棚 = « étagère, rayon »
+= Derrière la maison, il y a un petit bois où il est agréable de marcher entre les arbres.
+
+# m4-bai | contexte | 4 | 倍|ばい
+? 去年は五人でしたが、今年は十人で、クラスの人数が（　）になりました。
++ 倍
+- 半分 = « moitié » : on est passé de cinq à dix
+- 以下 = « moins de, en dessous de »
+- 最後 = « dernier, fin »
+= Nous étions cinq l'an dernier et dix cette année : la classe a doublé.
+
+# m4-yaseru | contexte | 4 | 痩せる|やせる
+? 毎日走っていたら、三キロ（　）。
++ 痩せました
+- 太りました = « grossir », le contraire de l'effet attendu
+- 増えました = « augmenter » : courir fait plutôt maigrir
+- 冷えました = « refroidir »
+= À force de courir tous les jours, j'ai maigri de trois kilos.
+
+# m4-sen | contexte | 4 | 線|せん
+? 大切なところに、赤いペンで（　）を引いてください。
++ 線
+- 点 = « point » : on ne le « tire » pas, 引く
+- 字 = « caractère » : avec 書く
+- 葉 = « feuille »
+= Tirez un trait au stylo rouge sous les passages importants.
+
+# m4-sensou | contexte | 4 | 戦争|せんそう
+? （　）が終わって、町に平和が戻りました。
++ 戦争
+- 放送 = « diffusion, émission »
+- 運動 = « activité, exercice »
+- 食事 = « repas »
+= La guerre a pris fin et la paix est revenue dans la ville.
+
+# m4-kimeru | contexte | 4 | 決める|きめる
+? 旅行の行き先は、みんなで相談して（　）ましょう。
++ 決め
+- 決まり = 決まる, « être décidé », ne se fait pas « ensemble »
+- 集め = 集める, « collecter, réunir »
+- 届け = 届ける, « livrer, remettre »
+= Décidons tous ensemble où partir en voyage.
+
+# m4-shiraberu | paraphrase | 4 | 調べる|しらべる
+? 【分からない言葉を辞書で調べました。】
++ 分からない言葉の意味を、辞書を見て知りました。
+- 分からない言葉を、ノートに書きました。 = « J'ai écrit dans mon cahier les mots que je ne connaissais pas. »
+- 分からない言葉を、先生に聞きました。 = « J'ai demandé au professeur les mots que je ne connaissais pas. »
+- 分からない言葉が、辞書にありませんでした。 = « Les mots que je ne connaissais pas n'étaient pas dans le dictionnaire. »
+= 調べる（しらべる） : chercher une information. J'ai cherché dans le dictionnaire les mots que je ne connaissais pas.
+
+# m4-papa | contexte | 4 | パパ|パパ
+? 「（　）、早く帰ってきてね。」と、娘が電話で父親に言いました。
++ パパ
+- ママ = « maman » : l'enfant parle à son père
+- 息子 = « fils »
+- 君 = « tu, toi (familier) »
+= « Papa, rentre vite ! », a dit la fille à son père au téléphone.
+
+# m4-hikaru | contexte | 4 | 光る|ひかる
+? 暗い部屋の中で、猫の目が（　）います。
++ 光って
+- 焼けて = 焼ける, « être grillé, brûler »
+- 折れて = 折れる, « céder, se briser »
+- 鳴って = 鳴る, « sonner, retentir »
+= Les yeux du chat brillent dans la pièce sombre.
+
+# m4-otto | contexte | 4 | 夫|おっと
+? 結婚して十年になります。（　）は料理が上手で、私より早く起きて朝ご飯を作ってくれます。
++ 夫
+- 祖父 = « grand-père »
+- 客 = « client, invité »
+- 赤ん坊 = « bébé, nourrisson »
+= Nous sommes mariés depuis dix ans. Mon mari cuisine bien, il se lève avant moi et prépare le petit déjeuner.
+
+# m4-kumo | contexte | 4 | 雲|くも
+? 空に黒い（　）が出てきたので、雨が降りそうです。
++ 雲
+- 星 = « étoile » : elle n'annonce pas la pluie
+- 月 = « lune »
+- 雪 = « neige » : elle est blanche
+= Des nuages noirs sont apparus dans le ciel, on dirait qu'il va pleuvoir.
+
+# m4-saka | contexte | 4 | 坂|さか
+? 学校は高い所にあるので、毎日長い（　）を上らなければなりません。
++ 坂
+- 橋 = « pont » : on le traverse, 渡る
+- 枝 = « branche, rameau »
+- 港 = « port »
+= L'école est en hauteur, il faut monter une longue côte tous les jours.
+
+# m4-shimau | contexte | 4 | しまう|しまう
+? 使ったはさみは、引き出しに（　）ください。
++ しまって
+- 閉めて = « fermer », pour une porte ou une fenêtre
+- 直って = 直る, « être réparé »
+- 捨てて = « jeter » : on ne jette pas des ciseaux dans un tiroir
+= Rangez dans le tiroir les ciseaux que vous avez utilisés.
+
+# m4-hikoujou | contexte | 4 | 飛行場|ひこうじょう
+? 飛行機に乗るので、二時間前に（　）に着きました。
++ 飛行場
+- 駐車場 = « parking »
+- 工場 = « usine »
+- 講堂 = « auditorium »
+= Je prenais l'avion, alors je suis arrivé à l'aéroport deux heures avant.
+
+# m4-juudou | contexte | 4 | 柔道|じゅうどう
+? 兄は体が大きくて、（　）がとても強いです。
++ 柔道
+- ピアノ = « piano »
+- 文法 = « grammaire »
+- 予習 = « préparation d'un cours »
+= Mon grand frère est costaud et très fort au judo.
+
+# m4-kesshite | contexte | 4 | 決して|けっして
+? この約束は、（　）忘れません。
++ 決して
+- 必ず = « sans faute » : avec une phrase positive
+- きっと = « sûrement »
+- ぜひ = « absolument » : pour un souhait
+= Je n'oublierai jamais cette promesse.
+
+# m4-jimusho | contexte | 4 | 事務所|じむしょ
+? 父の会社の（　）は、このビルの五階にあります。
++ 事務所
+- 飛行場 = « aéroport »
+- 動物園 = « jardin zoologique, zoo »
+- 屋上 = « toit » : il n'est pas au milieu de l'immeuble
+= Les bureaux de l'entreprise de mon père sont au quatrième étage de cet immeuble.
+
+# m4-renraku | contexte | 4 | 連絡|れんらく
+? 会社に遅れるときは、必ず電話で（　）してください。
++ 連絡
+- 予習 = « préparation d'un cours »
+- 運転 = « conduite »
+- 参加 = « participation »
+= Si vous êtes en retard au bureau, prévenez toujours par téléphone.
+
+# m4-shougakkou | contexte | 4 | 小学校|しょうがっこう
+? 娘は今年六さいになったので、来年から（　）に通います。
++ 小学校
+- 中学校 = « collège » : on y entre à douze ans
+- 高校 = « lycée »
+- 会社 = « entreprise »
+= Ma fille a eu six ans, elle ira à l'école primaire l'an prochain.
+
+# m4-kyaku | contexte | 4 | 客|きゃく
+? 日曜日のデパートは、買い物をする（　）でいっぱいです。
++ 客
+- 泥棒 = « cambrioleur, personne qui dérobe »
+- 店員 = « vendeur » : ce n'est pas lui qui achète
+- 小鳥 = « petit oiseau »
+= Le dimanche, les grands magasins sont pleins de clients.
+
+# m4-mukashi | contexte | 4 | 昔|むかし
+? （　）、この町には電車がありませんでした。五十年前のことです。
++ 昔
+- 将来 = « futur, perspectives »
+- 最近 = « ces jours-ci, récemment »
+- さっき = « tout à l'heure »
+= Autrefois, il n'y avait pas de train dans cette ville. C'était il y a cinquante ans.
+
+# m4-suteru | contexte | 4 | 捨てる|すてる
+? 古い新聞はもういらないので、（　）ください。
++ 捨てて
+- 立てて = 立てる, « dresser, mettre debout »
+- 植えて = 植える, « planter »
+- 慣れて = 慣れる, « s'habituer à »
+= Je n'ai plus besoin des vieux journaux, jetez-les.
+
+# m4-nasaru | contexte | 4 | なさる|なさる
+? 「先生、お飲み物は何に（　）か。」「コーヒーをください。」
++ なさいます
+- 致します = « faire », en parlant de soi
+- 申します = « dire », en parlant de soi
+- おります = « être », en parlant de soi
+= « Que désirez-vous boire, professeur ? — Un café, s'il vous plaît. »
+
+# m4-koto | contexte | 4 | 事|こと
+? ちょっとお話ししたい（　）があるんですが、今いいですか。
++ 事
+- ところ = « endroit », ou « moment »
+- 者 = « personne », en parlant de soi
+- 日 = « jour »
+= J'ai quelque chose à vous dire, avez-vous un moment ?
+
+# m4-dondon | contexte | 4 | どんどん|どんどん
+? 暑い日が続いて、アイスクリームが（　）売れています。
++ どんどん
+- なかなか = « pas facilement », avec une négation
+- そろそろ = « bientôt, il est temps de »
+- 決して = « jamais », avec une négation
+= Avec cette chaleur qui dure, les glaces se vendent à toute vitesse.
+
+# m4-shiai | contexte | 4 | 試合|しあい
+? 今日のサッカーの（　）は、三対一で勝ちました。
++ 試合
+- 試験 = « examen »
+- 会議 = « réunion, conférence »
+- 競争 = « compétition » : on dit サッカーの試合 pour un match
+= Aujourd'hui, nous avons gagné le match de foot trois à un.
+
+# m4-tekitou | contexte | 4 | 適当|てきとう
+? レポートを書くために、図書館で（　）な本を何冊か選びました。
++ 適当
+- 残念 = « dommage, regrettable »
+- 急 = « soudain, urgent »
+- 邪魔 = « gêne, obstacle »
+= J'ai choisi à la bibliothèque quelques livres adaptés pour écrire mon rapport.
+
+# m4-subarashii | contexte | 4 | 素晴らしい|すばらしい
+? 山の上から見た景色は、本当に（　）です。
++ 素晴らしかった
+- 恥ずかしかった = 恥ずかしい, « déshonorant, gêné »
+- 眠かった = 眠い, « avoir sommeil »
+- 細かかった = « fin, minutieux »
+= La vue du haut de la montagne était vraiment magnifique.
+
+# m4-bijutsukan | contexte | 4 | 美術館|びじゅつかん
+? 日曜日に（　）で、有名な絵を見ました。
++ 美術館
+- 映画館 = « cinéma »
+- 体育館 = « gymnase »
+- 研究室 = « bureau de recherche, laboratoire »
+= Dimanche, j'ai vu des tableaux célèbres au musée d'art.
+
+# m4-bunpou | contexte | 4 | 文法|ぶんぽう
+? 日本語の（　）は難しいです。特に「は」と「が」の使い方が分かりません。
++ 文法
+- 発音 = « prononciation » : l'emploi de は et が n'en fait pas partie
+- 会場 = « lieu, salle (d'un événement) »
+- 天気 = « temps qu'il fait »
+= La grammaire japonaise est difficile. Je ne comprends surtout pas l'emploi de は et が.
+
+# m4-owari | contexte | 4 | 終わり|おわり
+? 夏休みの（　）に、急いで宿題をしました。
++ 終わり
+- 壁 = « mur »
+- 周り = « alentours, circonférence »
+- お祭り = « festival, fête »
+= À la fin des vacances d'été, je me suis dépêché de faire mes devoirs.
+
+# m4-kabe | contexte | 4 | 壁|かべ
+? 部屋の（　）に、世界の地図がはってあります。
++ 壁
+- 湯 = « eau chaude »
+- 庭 = « jardin »
+- 押し入れ = « placard » : on y range les choses
+= Une carte du monde est collée au mur de la chambre.
+
+# m4-ichido | contexte | 4 | 一度|いちど
+? 日本へはまだ（　）も行ったことがありません。
++ 一度
+- 一枚 = « une feuille »
+- 一人 = « une personne »
+- 一本 = pour un objet long et fin
+= Je ne suis encore jamais allé au Japon.
+
+# m4-shinsetsu | contexte | 4 | 親切|しんせつ
+? 道が分からなくて困っていたら、知らない人が（　）に教えてくれました。
++ 親切
+- 残念 = « dommage, regrettable »
+- 不便 = « peu pratique, incommode »
+- 邪魔 = « gêne, obstacle »
+= J'étais perdu et une personne que je ne connaissais pas m'a gentiment indiqué le chemin.
+
+# m4-shiraseru | contexte | 4 | 知らせる|しらせる
+? 病院の名前が分かったら、すぐに家族に（　）ください。
++ 知らせて
+- 驚いて = 驚く, « être surpris, s'étonner de »
+- 叱って = 叱る, « réprimander »
+- 済んで = 済む, « se terminer, être fini »
+= Dès que vous connaîtrez le nom de l'hôpital, prévenez vite la famille.
+
+# m4-haisha | contexte | 4 | 歯医者|はいしゃ
+? 歯が痛いので、（　）へ行きました。
++ 歯医者
+- 床屋 = « coiffeur, salon de coiffure »
+- 動物園 = « jardin zoologique, zoo »
+- 警察 = « police »
+= J'avais mal aux dents, alors je suis allé chez le dentiste.
+
+# m4-hajimeru | contexte | 4 | 始める|はじめる
+? では、授業を（　）ましょう。本を開いてください。
++ 始め
+- 始まり = 始まる, « commencer », ne prend pas を
+- やめ = « arrêter » : on n'ouvrirait pas les livres
+- 建て = 建てる, « construire »
+= Bien, commençons le cours. Ouvrez vos livres.
+
+# m4-morau | contexte | 4 | もらう|もらう
+? 私は友だちに、おもしろい本を（　）。
++ もらいました
+- くれました = « donner à moi » : avec 友だちが
+- いらっしゃいました = « venir, être », avec respect
+- 着きました = « arriver »
+= Un ami m'a donné un livre intéressant.
+
+# m4-naku | contexte | 4 | 泣く|なく
+? 赤ちゃんは、おなかがすくと大きな声で（　）。
++ 泣きます
+- 鳴ります = « sonner », pour un objet
+- 揺れます = 揺れる, « osciller, secouer »
+- 光ります = 光る, « briller, étinceler »
+= Quand un bébé a faim, il pleure très fort.
+
+# m4-naoru | contexte | 4 | 治る|なおる
+? 薬を飲んで寝たら、風邪が（　）。
++ 治りました
+- 済みました = « être terminé » : pas pour une maladie
+- 壊れました = 壊れる, « se briser, se casser »
+- 戻りました = 戻る, « revenir, retourner »
+= J'ai pris un médicament et dormi, et mon rhume est guéri.
+
+# m4-netsu | contexte | 4 | 熱|ねつ
+? 頭が痛くて（　）が三十八度もあるので、今日は学校を休みます。
++ 熱
+- 風邪 = « rhume » : il ne se mesure pas en degrés
+- 具合 = « état de santé » : 具合が悪い
+- 力 = « force, puissance »
+= J'ai mal à la tête et 38 de fièvre, alors je ne vais pas à l'école aujourd'hui.
+
+# m4-omatsuri | contexte | 4 | お祭り|おまつり
+? 今日は神社の（　）で、おおぜいの人が歌ったり踊ったりしています。
++ お祭り
+- お見舞い = « visite à un malade »
+- 注射 = « injection, piqûre »
+- お土産 = « souvenir (objet, cadeau) »
+= C'est la fête du sanctuaire aujourd'hui, une foule de gens chantent et dansent.
+
+# m4-suidou | contexte | 4 | 水道|すいどう
+? この国では、（　）の水をそのまま飲めます。
++ 水道
+- 海 = « mer » : son eau est salée
+- 柔道 = « judo »
+- 電灯 = « lampe, lumière électrique »
+= Dans ce pays, on peut boire l'eau du robinet.
+
+# m4-nioi | contexte | 4 | 匂い|におい
+? 台所から、おいしそうな（　）がします。母がカレーを作っています。
++ 匂い
+- 味 = « goût » : on ne le sent pas de loin
+- 音 = « bruit, son »
+- 色 = « couleur »
+= Une odeur appétissante vient de la cuisine. Ma mère prépare un curry.
+
+# m4-beru | contexte | 4 | ベル|ベル
+? 玄関の（　）が鳴ったので、ドアを開けました。
++ ベル
+- ビル = « immeuble »
+- カーテン = « rideau »
+- テーブル = « table »
+= On a sonné à l'entrée, alors j'ai ouvert la porte.
+
+# m4-akanbou | contexte | 4 | 赤ん坊|あかんぼう
+? 生まれたばかりの（　）は、一日のほとんどを寝ています。
++ 赤ん坊
+- 大学生 = « étudiant (université) »
+- 社長 = « président (d'entreprise), directeur »
+- 祖母 = « grand-mère »
+= Un bébé qui vient de naître dort presque toute la journée.
+
+# m4-okashii | contexte | 4 | おかしい|おかしい
+? このパソコン、朝から音が出ないんです。何か（　）ですね。
++ おかしい
+- うれしい = « heureux, content »
+- 正しい = « juste »
+- 優しい = « gentil, doux »
+= Cet ordinateur n'a plus de son depuis ce matin. C'est bizarre.
+
+# m4-jiko | contexte | 4 | 事故|じこ
+? 車の（　）で道が込んでいて、会社に遅れました。
++ 事故
+- 運転手 = « chauffeur, conducteur »
+- 席 = « place, siège »
+- 花見 = « contemplation des cerisiers en fleurs »
+= Un accident de voiture a créé un bouchon et je suis arrivé en retard au bureau.
+
+# m4-hen | contexte | 4 | 変|へん
+? この牛乳は（　）な味がしますよ。飲まないほうがいいです。
++ 変
+- 普通 = « normal » : on pourrait le boire
+- 元気 = « en forme »
+- 熱心 = « enthousiasme, zèle »
+= Ce lait a un goût bizarre. Il vaut mieux ne pas le boire.
+
+# m4-jiten | contexte | 4 | 辞典|じてん
+? 知らない言葉があったら、（　）を引いてください。
++ 辞典
+- 小説 = « histoire, roman »
+- 日記 = « journal intime »
+- 番組 = « émission (Télévision), programme »
+= Si vous ne connaissez pas un mot, cherchez-le dans le dictionnaire.
+
+# m4-nokoru | contexte | 4 | 残る|のこる
+? みんな帰りましたが、私は一人で会社に（　）仕事をしました。
++ 残って
+- 通って = « aller régulièrement à » : pas pour un seul soir
+- 届いて = « arriver à destination », pour une lettre
+- 戻して = « remettre à sa place »
+= Tout le monde est rentré, mais je suis resté seul au bureau pour travailler.
+
+# m4-tateru-2 | contexte | 4 | 立てる|たてる
+? 夏休みの前に、旅行の計画を（　）ましょう。
++ 立て
+- 立ち = « se lever, être debout », ne prend pas を
+- 開け = « ouvrir »
+- 植え = 植える, « planter »
+= Faisons le programme du voyage avant les vacances d'été.
+
+# m4-kureru | contexte | 4 | くれる|くれる
+? 兄が誕生日に、時計を（　）。
++ くれました
+- もらいました = « recevoir » : avec 兄に
+- いただきました = « recevoir », très poli : avec に
+- やりました = « donner à un petit frère, un animal »
+= Mon grand frère m'a offert une montre pour mon anniversaire.
+
+# m4-in | contexte | 4 | 員|いん
+? 兄は駅で働いています。駅（　）です。
++ 員
+- 家 = « spécialiste » : 音楽家
+- 者 = « personne qui » : 研究者
+- 屋 = « marchand » : 本屋
+= Mon grand frère travaille à la gare. C'est un employé de gare.
+
+# m4-odoroku | paraphrase | 4 | 驚く|おどろく
+? 【その話を聞いて、みんな驚きました。】
++ その話を聞いて、みんなびっくりしました。
+- その話を聞いて、みんな喜びました。 = « Tout le monde s'est réjoui de cette nouvelle. »
+- その話を聞いて、みんな怒りました。 = « Tout le monde s'est mis en colère. »
+- その話を聞いて、みんな安心しました。 = « Tout le monde a été rassuré. »
+= 驚く（おどろく） et びっくりする : être surpris. Tout le monde a été surpris par cette histoire.
+
+# m4-itadaku | contexte | 4 | いただく|いただく
+? 先生の奥様に、おいしいお茶を（　）。
++ いただきました
+- くださいました = « donner à moi », avec respect : avec が
+- いらっしゃいました = « venir, être », en parlant de l'autre
+- 召し上がりました = « boire », en parlant de l'autre
+= La femme du professeur m'a offert un délicieux thé.
+
+# m4-sobo | contexte | 4 | 祖母|そぼ
+? 母の母、つまり私の（　）は、今年八十さいになります。
++ 祖母
+- 娘 = « fille »
+- 妻 = « épouse, femme »
+- 祖父 = « grand-père » : on parle de la mère de ma mère
+= La mère de ma mère, donc ma grand-mère, a quatre-vingts ans cette année.
+
+# m4-basho | contexte | 4 | 場所|ばしょ
+? この部屋は狭くて、ベッドを置く（　）がありません。
++ 場所
+- 住所 = « adresse »
+- 近所 = « proximité, voisinage »
+- 時間 = « temps » : pour un lit, c'est la place qui manque
+= Cette chambre est petite, il n'y a pas de place pour un lit.
+
+# m4-kotae | contexte | 4 | 答え|こたえ
+? 問題を読んで、正しい（　）に丸をつけてください。
++ 答え
+- 声 = « voix »
+- 会話 = « conversation »
+- 住所 = « adresse, domicile »
+= Lisez la question et entourez la bonne réponse.
+
+# m4-mochiron | contexte | 4 | もちろん|もちろん
+? 「パーティーに行ってもいいですか。」「（　）いいですよ。ぜひ来てください。」
++ もちろん
+- ちっとも = « pas du tout », avec une négation
+- 決して = « jamais », avec une négation
+- とうとう = « à la fin, enfin »
+= « Je peux venir à la fête ? — Bien sûr ! Venez, je vous en prie. »
+
+# m4-tsukeru | contexte | 4 | 漬ける|つける
+? この野菜は、塩に（　）一日置くと、おいしくなります。
++ 漬けて
+- 植えて = 植える, « planter »
+- 開けて = « ouvrir »
+- 並べて = « aligner »
+= Si on laisse ces légumes une journée dans le sel, ils deviennent délicieux.
+
+# m4-uketsuke | contexte | 4 | 受付|うけつけ
+? 病院に着いたら、まず（　）で名前を言ってください。
++ 受付
+- 屋上 = « toit-terrasse, toit »
+- 台所 = « cuisine »
+- 売り場 = « rayon de magasin »
+= En arrivant à l'hôpital, donnez d'abord votre nom à l'accueil.
+
+# m4-uchi | paraphrase | 4 | 内|うち
+? 【三人の内、一人は外国人です。】
++ 三人の中の一人は、外国人です。
+- 三人とも外国人です。 = « Les trois sont étrangers. »
+- 三人とも外国人ではありません。 = « Aucun des trois n'est étranger. »
+- 外国人は三人います。 = « Il y a trois étrangers. »
+= 〜の内（うち） et 〜の中 : parmi. Sur les trois, une personne est étrangère.
+
+# m4-sukuriin | contexte | 4 | スクリーン|スクリーン
+? 映画が始まるので、みんな（　）のほうを見ました。
++ スクリーン
+- ガソリン = « essence »
+- スーツケース = « valise »
+- アクセサリー = « accessoire, bijou »
+= Le film commençait, tout le monde a regardé l'écran.
+
+# m4-fueru | contexte | 4 | 増える|ふえる
+? 最近、日本へ来る外国人が（　）、町でいろいろな言葉が聞こえます。
++ 増えて
+- 減って = « diminuer » : on entendrait moins de langues
+- 倒れて = « tomber, s'écrouler »
+- 変えて = « changer quelque chose », avec を
+= Ces derniers temps, les étrangers viennent plus nombreux au Japon, on entend toutes sortes de langues en ville.
+
+# m4-mataha | contexte | 4 | または|または
+? 黒（　）青のペンで書いてください。鉛筆はだめです。
++ または
+- だから = « donc, c'est pourquoi »
+- すると = « alors, là-dessus »
+- けれど = « mais, pourtant »
+= Écrivez au stylo noir ou bleu. Pas de crayon.
+
+# m4-kegasuru | contexte | 4 | けがする|けがする
+? サッカーをしていて、足を（　）しまいました。
++ けがして
+- 病気して = « être malade » : pas pour un pied
+- 掃除して = « faire le ménage »
+- 利用して = « utiliser »
+= Je me suis blessé au pied en jouant au foot.
+
+# m4-ika | contexte | 4 | 以下|いか
+? このエレベーターは、十人（　）で乗ってください。十一人はだめです。
++ 以下
+- 以上 = « dix ou plus » : onze serait permis
+- 以外 = « sauf dix »
+- ごろ = « vers », pour une heure
+= Dix personnes au plus dans cet ascenseur. Pas onze.
+
+# m4-erabu | contexte | 4 | 選ぶ|えらぶ
+? 好きなケーキを一つ（　）ください。
++ 選んで
+- 遊んで = « s'amuser »
+- 呼んで = « appeler »
+- 並んで = « faire la queue »
+= Choisissez un gâteau qui vous plaît.
+
+# m4-bakari | contexte | 4 | ばかり|ばかり
+? 日本に来た（　）なので、まだ何も分かりません。
++ ばかり
+- つもり = « intention »
+- はず = « devrait » : on ne devine pas sa propre arrivée
+- まま = « tel quel »
+= Je viens d'arriver au Japon, alors je ne connais encore rien.
+
+# m4-kokoro | contexte | 4 | 心|こころ
+? あの人は（　）が優しくて、だれにでも親切です。
++ 心
+- 頭 = « tête »
+- 味 = « goût »
+- 腕 = « bras »
+= Cette personne a bon cœur, elle est gentille avec tout le monde.
+
+# m4-dasu | contexte | 4 | だす|だす
+? 空が暗くなったと思ったら、急に雨が降り（　）。
++ だしました
+- おわりました = « finir de » : le ciel s'assombrit, la pluie commence
+- すぎました = « trop » : pas avec 急に
+- やすいです = « facile à »
+= À peine le ciel s'est-il assombri que la pluie s'est mise à tomber.
+
+# m4-sarada | contexte | 4 | サラダ|サラダ
+? 野菜をたくさん食べたいので、毎日（　）を作ります。
++ サラダ
+- ジャム = « confiture »
+- ステーキ = « steak »
+- サンダル = « sandale »
+= Je veux manger beaucoup de légumes, alors je fais une salade tous les jours.
+
+# m4-todokeru | contexte | 4 | 届ける|とどける
+? 道で拾った財布を、交番に（　）。
++ 届けました
+- 届きました = « arriver à destination », ne prend pas を
+- 比べました = 比べる, « comparer »
+- 捕まえました = 捕まえる, « attraper, arrêter »
+= J'ai porté au poste de police le portefeuille trouvé dans la rue.
+
+# m4-aisatsu | contexte | 4 | 挨拶|あいさつ
+? 朝、先生に会ったら「おはようございます」と（　）をします。
++ 挨拶
+- 返事 = « réponse » : ici, on parle en premier
+- 約束 = « accord, engagement »
+- 電話 = « téléphone »
+= Quand on rencontre le professeur le matin, on le salue en disant « bonjour ».
+
+# m4-keshiki | paraphrase | 4 | 景色|けしき
+? 【ここは景色がいいです。】
++ ここから、きれいな山や海が見えます。
+- ここには、おいしい店がたくさんあります。 = « Il y a beaucoup de bons restaurants ici. »
+- ここは、とても静かです。 = « C'est très calme ici. »
+- ここは、駅から近くて便利です。 = « C'est pratique ici, près de la gare. »
+= 景色（けしき） : paysage, vue. D'ici, la vue est belle.
+
+# m4-tashika | contexte | 4 | 確か|たしか
+? 田中さんの家は、（　）この近くだったと思います。
++ 確か
+- 決して = « jamais », avec une négation
+- なるべく = « autant que possible »
+- 全然 = « pas du tout », avec une négation
+= Si je me souviens bien, la maison de Tanaka est près d'ici.
+
+# m4-suteeki | contexte | 4 | ステーキ|ステーキ
+? レストランで、大きい肉の（　）を食べました。
++ ステーキ
+- ジャム = « confiture »
+- サンダル = « sandale »
+- スーツ = « complet, costume »
+= J'ai mangé un gros steak au restaurant.
+
+# m4-shokuryouhin | contexte | 4 | 食料品|しょくりょうひん
+? このデパートの地下では、肉や野菜などの（　）を売っています。
++ 食料品
+- 贈り物 = « cadeau »
+- 乗り物 = « moyen de transport, véhicule »
+- 道具 = « instrument, outil »
+= Au sous-sol de ce grand magasin, on vend de la viande, des légumes et d'autres aliments.
+
+# m4-mori | contexte | 4 | 森|もり
+? あの山の（　）には、大きい木がたくさんあって、くまもいるそうです。
++ 森
+- 庭 = « jardin »
+- 湖 = « lac »
+- 坂 = « pente, côte »
+= Dans la forêt de cette montagne, il y a de grands arbres et, paraît-il, des ours.
+
+# m4-inai | contexte | 4 | 以内|いない
+? この本は、二週間（　）に返してください。
++ 以内
+- 以上 = « plus de » : on aurait tout son temps
+- 以外 = « sauf »
+- 最後 = « dernier, fin »
+= Rendez ce livre dans les deux semaines.
+
+# m4-yotei | paraphrase | 4 | 予定|よてい
+? 【来月、国へ帰る予定です。】
++ 来月、国へ帰るつもりです。
+- 先月、国へ帰りました。 = « Je suis rentré au pays le mois dernier. »
+- 来月、国へ帰れなくなりました。 = « Je ne peux plus rentrer au pays le mois prochain. »
+- 来月、国から家族が来ます。 = « Ma famille vient du pays le mois prochain. »
+= 予定（よてい） : ce qui est prévu. つもり : intention. Je prévois de rentrer au pays le mois prochain.
+
+# m4-oobaa | contexte | 4 | オーバー|オーバー
+? 今日は雪が降りそうですから、（　）を着て出かけたほうがいいですよ。
++ オーバー
+- サンダル = « sandale » : on dit はく
+- ハンカチ = « mouchoir »
+- アクセサリー = « bijou » : on dit つける
+= On dirait qu'il va neiger, tu ferais mieux de mettre un manteau.
+
+# m4-ishi | contexte | 4 | 石|いし
+? 川の水がきれいで、底の白い（　）まで見えます。
++ 石
+- 雲 = « nuage »
+- 星 = « étoile »
+- 畳 = « tatami »
+= L'eau de la rivière est claire, on voit même les pierres blanches au fond.
+
+# m4-omoidasu | contexte | 4 | 思い出す|おもいだす
+? この歌を聞くと、子どものころを（　）。
++ 思い出します
+- 乗り換えます = 乗り換える, « changer (de train), faire un changement »
+- 間違えます = « se tromper »
+- 忘れます = « oublier » : une vieille chanson rappelle, elle ne fait pas oublier
+= Quand j'écoute cette chanson, je repense à mon enfance.
+
+# m4-odoru | contexte | 4 | 踊る|おどる
+? 音楽が始まると、みんな立って（　）はじめました。
++ 踊り
+- 沸き = 沸く, « bouillir »
+- 折れ = 折れる, « céder, se briser »
+- 建て = 建てる, « construire »
+= Quand la musique a commencé, tout le monde s'est levé et s'est mis à danser.
+
+# m4-komakai | contexte | 4 | 細かい|こまかい
+? 一万円札しかないので、（　）お金に換えてもらえませんか。
++ 細かい
+- 浅い = « peu profond »
+- 薄い = « fin, clair »
+- 若い = « jeune »
+= Je n'ai qu'un billet de dix mille yens, pourriez-vous me faire de la monnaie ?
+
+# m4-nuru | contexte | 4 | 塗る|ぬる
+? 壁が汚くなったので、白いペンキを（　）。
++ 塗りました
+- 踏みました = 踏む, « marcher sur, piétiner »
+- 釣りました = 釣る, « pêcher (à la ligne) »
+- 焼きました = 焼く, « griller, cuire »
+= Le mur était sale, alors j'y ai passé de la peinture blanche.
+
+# m4-goshujin | contexte | 4 | ご主人|ごしゅじん
+? 「奥さん、（　）は今日お仕事ですか。」「ええ、夫は会社です。」
++ ご主人
+- 家内 = « ma femme »
+- 彼女 = « elle, petite amie »
+- お嬢さん = « fille (de quelqu'un, poli), mademoiselle »
+= « Madame, votre mari travaille aujourd'hui ? — Oui, il est au bureau. »
+
+# m4-you | contexte | 4 | 用|よう
+? 今晩は（　）があるので、パーティーには行けません。
++ 用
+- 夢 = « rêve »
+- 味 = « goût »
+- 線 = « ligne »
+= J'ai quelque chose à faire ce soir, je ne peux pas aller à la fête.
+
+# m4-koumuin | contexte | 4 | 公務員|こうむいん
+? 父は（　）で、市役所で働いています。
++ 公務員
+- 看護婦 = « infirmière »
+- 店員 = « employé de magasin, vendeur »
+- 運転手 = « chauffeur, conducteur »
+= Mon père est fonctionnaire, il travaille à la mairie.
+
+# m4-ojousan | contexte | 4 | お嬢さん|おじょうさん
+? 「社長の（　）は、もう大学生だそうですね。」「ええ、娘は今、二年生です。」
++ お嬢さん
+- 息子さん = « fils » : on répond 娘
+- 奥さん = « épouse »
+- ご主人 = « mari (d'une autre personne) »
+= « Il paraît que votre fille est déjà à l'université, monsieur le président. — Oui, elle est en deuxième année. »
+
+# m4-youi | paraphrase | 4 | 用意|ようい
+? 【食事の用意ができました。】
++ もうご飯が食べられます。
+- もうご飯を全部食べました。 = « On a déjà tout mangé. »
+- 今からご飯を作ります。 = « Je vais faire à manger maintenant. »
+- ご飯を食べる時間がありません。 = « Il n'y a pas le temps de manger. »
+= 用意（ようい） : préparation. Le repas est prêt.
+
+# m4-sagasu | contexte | 4 | 探す|さがす
+? かぎをなくしたので、部屋の中を（　）いますが、まだ見つかりません。
++ 探して
+- 触って = 触る, « toucher »
+- 渡して = « remettre à quelqu'un »
+- 決めて = 決める, « décider »
+= J'ai perdu ma clé, je la cherche dans la chambre, mais je ne la trouve pas.
+
+# m4-katachi | contexte | 4 | 形|かたち
+? このケーキは星の（　）をしていて、かわいいです。
++ 形
+- 味 = « goût »
+- 音 = « bruit, son »
+- 力 = « force, puissance »
+= Ce gâteau a la forme d'une étoile, il est mignon.
+
+# m4-unten | contexte | 4 | 運転|うんてん
+? お酒を飲んだら、車を（　）してはいけません。
++ 運転
+- 案内 = « visite guidée, information »
+- 入学 = « entrée à l'école »
+- 出発 = « départ » : ne prend pas « voiture » avec を
+= Il ne faut pas conduire quand on a bu.
+
+# m4-anaunsaa | contexte | 4 | アナウンサー|アナウンサー
+? 弟は、テレビでニュースを読む（　）になりたいそうです。
++ アナウンサー
+- エレベーター = « ascenseur »
+- コンピュータ = « ordinateur »
+- オーバー = « pardessus, dépassement »
+= Mon petit frère voudrait devenir présentateur et lire les informations à la télévision.
+
+# m4-omiyage | paraphrase | 4 | お土産|おみやげ
+? 【友だちが、京都のお土産をくれました。】
++ 友だちが、京都へ行って買ったものをくれました。
+- 友だちが、京都へ行くお金をくれました。 = « Un ami m'a donné de l'argent pour aller à Kyoto. »
+- 友だちが、京都を案内してくれました。 = « Un ami m'a fait visiter Kyoto. »
+- 友だちが、京都の写真を見せてくれました。 = « Un ami m'a montré des photos de Kyoto. »
+= お土産（おみやげ） : cadeau rapporté d'un voyage. Un ami m'a offert un souvenir de Kyoto.
+
+# m4-keshigomu | contexte | 4 | 消しゴム|けしゴム
+? 字を間違えたので、（　）で消しました。
++ 消しゴム
+- 鉛筆 = « crayon » : il sert à écrire
+- はさみ = « ciseaux »
+- 封筒 = « enveloppe »
+= Je m'étais trompé en écrivant, alors j'ai effacé avec une gomme.
+
+# m4-ryokan | contexte | 4 | 旅館|りょかん
+? 京都では、たたみの部屋がある古い（　）に泊まりました。
++ 旅館
+- 神社 = « sanctuaire » : on n'y passe pas la nuit
+- 会場 = « lieu, salle (d'un événement) »
+- 工場 = « usine »
+= À Kyoto, j'ai dormi dans une vieille auberge avec des chambres à tatamis.
+
+# m4-kaigan | contexte | 4 | 海岸|かいがん
+? 夏の（　）は、泳ぎに来た人でいっぱいです。
++ 海岸
+- 屋上 = « toit-terrasse, toit »
+- 坂 = « pente, côte »
+- 神社 = « sanctuaire shinto »
+= En été, le bord de mer est plein de gens venus nager.
+
+# m4-sabishii | contexte | 4 | 寂しい|さびしい
+? 友だちがみんな国へ帰ってしまって、とても（　）です。
++ 寂しい
+- うれしい = « content », le contraire
+- 丸い = « rond »
+- 正しい = « juste »
+= Tous mes amis sont rentrés dans leur pays, je me sens très seul.
+
+# m4-hi-2 | contexte | 4 | 火|ひ
+? 山では、たばこの（　）に気をつけてください。木が燃えてしまいますから。
++ 火
+- 色 = « couleur »
+- 葉 = « feuille »
+- におい = « odeur » : elle ne brûle pas les arbres
+= En montagne, faites attention au feu de vos cigarettes. Les arbres pourraient brûler.
+
+# m4-miso | contexte | 4 | 味噌|みそ
+? 日本人は、朝ご飯によく（　）のスープを飲みます。
++ みそ
+- ジャム = « confiture »
+- 砂 = « sable »
+- 絹 = « soie »
+= Les Japonais boivent souvent une soupe au miso au petit déjeuner.
+
+# m4-oiwai | contexte | 4 | お祝い|おいわい
+? 友だちが結婚するので、（　）に何かプレゼントをしたいです。
++ お祝い
+- お見舞い = « visite à un malade »
+- お礼 = « remerciement » : l'ami n'a rien fait pour nous
+- お祭り = « festival, fête »
+= Un ami se marie, je voudrais lui offrir quelque chose pour le féliciter.
+
+# m4-norimono | contexte | 4 | 乗り物|のりもの
+? 自転車は、体にも町にもいい（　）です。
++ 乗り物
+- 忘れ物 = « objet oublié »
+- 食べ物 = « nourriture »
+- 贈り物 = « cadeau »
+= Le vélo est un moyen de transport bon pour le corps et pour la ville.
+
+# m4-annai | contexte | 4 | 案内|あんない
+? 京都を初めて見る友だちを、有名なお寺に（　）しました。
++ 案内
+- 紹介 = « présentation » : on présente une personne à une autre, pas à un temple
+- 相談 = « consultation, discussion »
+- 説明 = « éclaircissements, explication »
+= J'ai emmené visiter des temples célèbres un ami qui voyait Kyoto pour la première fois.
+
+# m4-kayou | contexte | 4 | 通う|かよう
+? 弟は、毎日バスで学校に（　）います。
++ 通って
+- 向かって = « se diriger vers » : pas pour une habitude de tous les jours
+- 運んで = 運ぶ, « transporter, porter »
+- 続いて = 続く, « continuer, durer »
+= Mon petit frère va à l'école en bus tous les jours.
+
+# m4-tsureru | contexte | 4 | 連れる|つれる
+? 日曜日に、子どもを動物園へ（　）行きました。
++ 連れて
+- 持って = « porter » : pour un objet, pas pour une personne
+- 伝えて = 伝える, « transmettre, communiquer »
+- 飾って = 飾る, « décorer, orner »
+= Dimanche, j'ai emmené mes enfants au zoo.
+
+# m4-gijutsu | contexte | 4 | 技術|ぎじゅつ
+? 医学の（　）が進んで、治る病気が増えました。
++ 技術
+- 規則 = « règles, règlements »
+- 習慣 = « habitude »
+- 趣味 = « loisir, passe-temps »
+= Les techniques médicales ont progressé et on guérit davantage de maladies.
+
+# m4-kotori | contexte | 4 | 小鳥|ことり
+? 朝、庭の木で（　）が鳴いています。
++ 小鳥
+- 牛 = « vache » : elle ne monte pas aux arbres
+- 虫歯 = « carie »
+- 人形 = « marionnette, poupée »
+= Le matin, de petits oiseaux chantent dans l'arbre du jardin.
+
+# m4-geshuku | contexte | 4 | 下宿|げしゅく
+? 大学が家から遠いので、大学の近くに（　）しています。
++ 下宿
+- 出発 = « départ »
+- 注射 = « injection, piqûre »
+- 運転 = « conduite (d'un véhicule) »
+= L'université est loin de chez moi, alors je loge en pension tout près.
+
+# m4-jamu | contexte | 4 | ジャム|ジャム
+? パンにいちごの（　）を塗って食べます。
++ ジャム
+- ガム = « chewing-gum » : on ne l'étale pas
+- サラダ = « salade »
+- ぶどう = « raisin » : pas « de fraise »
+= Je mange mon pain avec de la confiture de fraises.
+
+# m4-kagami | contexte | 4 | 鏡|かがみ
+? 出かける前に、（　）を見てかみを直します。
++ 鏡
+- 引き出し = « tiroir »
+- 壁 = « mur »
+- 時計 = « montre, horloge » : on n'y voit pas ses cheveux
+= Avant de sortir, je me recoiffe devant le miroir.
+
+# m4-hazu | contexte | 4 | はず|はず
+? 二時の電車に乗ったと言っていたから、もうすぐ着く（　）です。
++ はず
+- つもり = « intention » : on parle de quelqu'un d'autre et d'une déduction
+- ばかり = « venir de, seulement »
+- まま = « tel quel »
+= Il a dit qu'il avait pris le train de deux heures, alors il devrait bientôt arriver.
+
+# m4-houritsu | contexte | 4 | 法律|ほうりつ
+? 日本の（　）では、二十さいまでお酒を飲んではいけません。
++ 法律
+- 地理 = « géographie »
+- 趣味 = « loisir, passe-temps »
+- 経済 = « économie »
+= Selon la loi japonaise, on n'a pas le droit de boire d'alcool avant vingt ans.
+
+# m4-susumu | contexte | 4 | 進む|すすむ
+? 工事は予定より早く（　）います。来月には終わるでしょう。
++ 進んで
+- 逃げて = 逃げる, « fuir, s'enfuir »
+- 並んで = « faire la queue »
+- 遅れて = « prendre du retard » : le contraire de 早く
+= Les travaux avancent plus vite que prévu. Ils seront sans doute finis le mois prochain.
+
+# m4-tanoshimu | contexte | 4 | 楽しむ|たのしむ
+? 旅行では、おいしい食べ物と温泉を（　）ました。
++ 楽しみ
+- 喜び = « se réjouir de » : pas pour un bain ou un plat que l'on goûte
+- 怒り = 怒る, « se mettre en colère »
+- 頼み = « commander » : pas des sources chaudes
+= En voyage, j'ai profité de la bonne cuisine et des sources chaudes.
+
+# m4-boueki | contexte | 4 | 貿易|ぼうえき
+? この会社は外国と（　）をしていて、車を売ったり、米を買ったりしています。
++ 貿易
+- 戦争 = « guerre »
+- 会話 = « conversation »
+- 競争 = « compétition » : vendre et acheter, c'est du commerce
+= Cette entreprise fait du commerce avec l'étranger : elle vend des voitures et achète du riz.
+
+# m4-hantai | paraphrase | 4 | 反対|はんたい
+? 【私はその意見に反対です。】
++ 私はその意見はよくないと思います。
+- 私はその意見はいいと思います。 = « Je trouve cet avis bon », le contraire
+- 私はその意見を知りませんでした。 = « Je ne connaissais pas cet avis. »
+- 私はその意見をもう一度聞きたいです。 = « Je voudrais réentendre cet avis. »
+= 反対（はんたい） : contre, opposé. Je suis contre cet avis.
+
+# m4-oru-2 | contexte | 4 | おる|おる
+? 「お父さんはいらっしゃいますか。」「父は今、出かけて（　）。」
++ おります
+- いらっしゃいます = « être », avec respect : jamais pour son propre père
+- ございます = ne suit pas un verbe en て comme 出かけて
+- なさいます = « faire », en parlant de l'autre
+= « Votre père est-il là ? — Il est sorti pour le moment. »
+
+# m4-mousu | contexte | 4 | 申す|もうす
+? はじめまして。私はスミスと（　）。
++ 申します
+- おっしゃいます = « dire, s'appeler », avec respect : jamais pour soi
+- なさいます = « faire », en parlant de l'autre
+- 伺います = « demander, rendre visite »
+= Enchanté. Je m'appelle Smith.
+
+# m4-shiken | contexte | 4 | 試験|しけん
+? 来週、漢字の（　）があるので、毎晩勉強しています。
++ 試験
+- 試合 = « match »
+- 食事 = « repas »
+- 天気 = « temps qu'il fait »
+= J'ai un examen de kanji la semaine prochaine, alors j'étudie tous les soirs.
+
+# m4-majime | contexte | 4 | 真面目|まじめ
+? 兄は（　）で、一度も学校を休んだことがありません。
++ 真面目
+- 残念 = « dommage, regrettable »
+- 不便 = « peu pratique, incommode »
+- 複雑 = « compliqué »
+= Mon grand frère est sérieux, il n'a jamais manqué l'école.
+
+# m4-goranninaru | contexte | 4 | ごらんになる|ごらんになる
+? 先生、この写真はもう（　）か。
++ ごらんになりました
+- 拝見しました = « voir », en parlant de soi
+- 召し上がりました = « manger, boire »
+- おっしゃいました = « dire »
+= Professeur, avez-vous déjà vu cette photo ?
+
+# m4-tenin | contexte | 4 | 店員|てんいん
+? 服の大きさが分からなかったので、（　）に聞きました。
++ 店員
+- 警官 = « policier »
+- 赤ん坊 = « bébé, nourrisson »
+- アナウンサー = « présentateur »
+= Je ne connaissais pas la taille du vêtement, alors j'ai demandé au vendeur.
+
+# m4-tomaru | contexte | 4 | 泊まる|とまる
+? 旅行のとき、海の近くのホテルに（　）。
++ 泊まりました
+- 止めました = « arrêter, garer », avec を
+- 住みました = « habiter » : pas à l'hôtel pendant un voyage
+- 建てました = 建てる, « construire »
+= En voyage, j'ai dormi dans un hôtel près de la mer.
+
+# m4-yoroshii | contexte | 4 | よろしい|よろしい
+? 「すみません、こちらに座っても（　）ですか。」「ええ、どうぞ。」
++ よろしい
+- 素晴らしい = « magnifique, splendide »
+- 優しい = « gentil, doux »
+- うれしい = « heureux, content »
+= « Excusez-moi, puis-je m'asseoir ici ? — Oui, je vous en prie. »
+
+# m4-konya | paraphrase | 4 | 今夜|こんや
+? 【今夜、駅で会いましょう。】
++ 今日の夜、駅で会いましょう。
+- 明日の夜、駅で会いましょう。 = « Retrouvons-nous à la gare demain soir. »
+- 今日の朝、駅で会いましょう。 = « Retrouvons-nous à la gare ce matin. »
+- 昨日の夜、駅で会いました。 = « Nous nous sommes vus à la gare hier soir. »
+= 今夜（こんや） : ce soir, cette nuit. Retrouvons-nous à la gare ce soir.
+
+# m4-chiekkusuru | contexte | 4 | チェックする|チェックする
+? レポートを出す前に、間違いがないかどうか（　）ください。
++ チェックして
+- 運転して = 運転, « conduite (d'un véhicule) »
+- 入学して = « entrer à l'école »
+- 注射して = 注射, « injection, piqûre »
+= Avant de rendre votre rapport, vérifiez qu'il n'y a pas d'erreur.
+
+# m4-kaiwa | contexte | 4 | 会話|かいわ
+? 本は読めますが、（　）が下手で、日本人とうまく話せません。
++ 会話
+- 小説 = « histoire, roman »
+- 食事 = « repas »
+- 計算 = « calcul »
+= Je sais lire des livres, mais je suis mauvais en conversation et j'ai du mal à parler avec des Japonais.
+
+# m4-kuuki | contexte | 4 | 空気|くうき
+? この町は車が多くて、（　）が汚いです。
++ 空気
+- 気分 = « humeur »
+- 季節 = « saison »
+- 人口 = « population »
+= Il y a beaucoup de voitures dans cette ville, l'air est pollué.
+
+# m4-koutsuu | contexte | 4 | 交通|こうつう
+? この町は（　）が便利で、どこへでもバスや電車で行けます。
++ 交通
+- 経済 = « économie, affaires »
+- 放送 = « diffusion, émission »
+- 産業 = « industrie »
+= Les transports sont pratiques dans cette ville, on va partout en bus ou en train.
+
+# m4-waapuro | contexte | 4 | ワープロ|ワープロ
+? パソコンがなかったころは、（　）で手紙を書いて印刷しました。
++ ワープロ
+- ラジオ = « radio »
+- ステレオ = « stéréo »
+- ピアノ = « piano »
+= Avant les ordinateurs, on écrivait et imprimait les lettres avec une machine de traitement de texte.
+
+# m4-yorokobu | contexte | 4 | 喜ぶ|よろこぶ
+? プレゼントをあげたら、妹はとても（　）くれました。
++ 喜んで
+- 踏んで = 踏む, « marcher sur, piétiner »
+- 転んで = « tomber »
+- 運んで = 運ぶ, « transporter, porter »
+= Ma petite sœur a été très contente de mon cadeau.
+
+# m4-kyuukou | contexte | 4 | 急行|きゅうこう
+? 普通電車は遅いので、（　）に乗ったほうが早く着きます。
++ 急行
+- 階段 = « escalier »
+- 坂 = « pente, côte »
+- 乗り物 = « moyen de transport » : tous ne vont pas plus vite
+= Le train omnibus est lent, on arrive plus vite en prenant l'express.
+
+# m4-mina | paraphrase | 4 | 皆|みな
+? 【家族は皆、元気です。】
++ 家族は全員、元気です。
+- 家族の一人は、病気です。 = « Un membre de la famille est malade. »
+- 家族はあまり、元気ではありません。 = « Ma famille ne va pas très bien. »
+- 家族は五人です。 = « Nous sommes cinq dans la famille. »
+= 皆（みな） et 全員（ぜんいん） : tous. Toute ma famille va bien.
+
+# m4-aji | contexte | 4 | 味|あじ
+? このスープは（　）が薄いので、少し塩を入れてください。
++ 味
+- 色 = « couleur » : le sel ne la change pas
+- 熱 = « chaleur »
+- 形 = « forme »
+= Cette soupe manque de goût, ajoutez un peu de sel.
+
+# m4-kuukou | contexte | 4 | 空港|くうこう
+? 国から来る友だちを迎えに、（　）へ行きました。飛行機は三時に着きました。
++ 空港
+- 港 = « port » : pour les bateaux
+- 神社 = « sanctuaire shinto »
+- 会場 = « lieu, salle (d'un événement) »
+= Je suis allé à l'aéroport chercher un ami qui venait du pays. L'avion est arrivé à trois heures.
+
+# m4-tebukuro | contexte | 4 | 手袋|てぶくろ
+? 外は寒くて手が冷たくなるので、（　）をしていきましょう。
++ 手袋
+- 指輪 = « bague » : elle ne tient pas chaud
+- 靴下 = « chaussettes » : on dit はく, et c'est pour les pieds
+- 引き出し = « tiroir »
+= Il fait froid dehors et on a vite les mains gelées, mettons des gants.
+
+# m4-kouchou | contexte | 4 | 校長|こうちょう
+? この学校の（　）は、毎朝、門の前で学生に挨拶をします。
++ 校長
+- 社長 = « président d'entreprise »
+- 部長 = « chef de département »
+- 市民 = « citadin, citoyen (d'une ville) »
+= Le directeur de cette école salue les élèves devant la porte tous les matins.
+
+# m4-gochisou | contexte | 4 | ごちそう|ごちそう
+? 今日は私の誕生日なので、母が作った（　）をみんなで食べました。
++ ごちそう
+- おもちゃ = « jouet »
+- 手袋 = « gants »
+- 下着 = « sous-vêtements »
+= C'est mon anniversaire, alors nous avons tous mangé le festin préparé par ma mère.
+
+# m4-odori | contexte | 4 | 踊り|おどり
+? お祭りで、日本の古い（　）を習って、みんなで一緒に踊りました。
++ 踊り
+- 祈り = « prière »
+- 通り = « rue, avenue »
+- 釣り = « pêche »
+= À la fête, on m'a appris une vieille danse japonaise et nous avons dansé tous ensemble.
+
+# m4-reibou | contexte | 4 | 冷房|れいぼう
+? 部屋が暑いので、（　）をつけてもいいですか。
++ 冷房
+- 暖房 = « chauffage » : il ferait encore plus chaud
+- 電灯 = « lampe, lumière électrique »
+- ガス = « gaz »
+= Il fait chaud dans la pièce, je peux mettre la climatisation ?
+
+# m4-nakunaru-2 | paraphrase | 4 | 亡くなる|なくなる
+? 【祖父は去年、亡くなりました。】
++ 祖父は去年、死にました。
+- 祖父は去年、病気になりました。 = « Mon grand-père est tombé malade l'an dernier. »
+- 祖父は去年、いなくなりました。 = « Mon grand-père a disparu l'an dernier. »
+- 祖父は去年、引っ越しました。 = « Mon grand-père a déménagé l'an dernier. »
+= 亡くなる（なくなる） : façon polie de dire 死ぬ, mourir. Mon grand-père est décédé l'an dernier.
+
+# m4-kagaku | contexte | 4 | 科学|かがく
+? （　）の授業で、空がなぜ青いのかを勉強しました。
++ 科学
+- 文学 = « littérature »
+- 会話 = « conversation, dialogue »
+- 地理 = « géographie » : elle parle des pays, pas de la lumière
+= En cours de sciences, j'ai appris pourquoi le ciel est bleu.
+
+# m4-hakkiri | contexte | 4 | はっきり|はっきり
+? 声が小さくて聞こえません。もっと（　）話してください。
++ はっきり
+- すっかり = « complètement »
+- びっくり = « surprise »
+- そろそろ = « bientôt »
+= On ne vous entend pas. Parlez plus distinctement.
+
+# m4-sashiageru | contexte | 4 | 差し上げる|さしあげる
+? お客様に、お茶を（　）ください。
++ 差し上げて
+- 召し上がって = « manger, boire » : c'est le client qui boit
+- いただいて = « recevoir »
+- なさって = « faire »
+= Offrez du thé au client.
+
+# m4-kimochi | contexte | 4 | 気持ち|きもち
+? 「ありがとう」という（　）を、手紙に書きました。
++ 気持ち
+- 味 = « goût »
+- 力 = « force, puissance »
+- 形 = « forme »
+= J'ai écrit ma reconnaissance dans une lettre.
+
+# m4-sofu | contexte | 4 | 祖父|そふ
+? 父の父、つまり私の（　）は、若いころ船で働いていました。
++ 祖父
+- 祖母 = « grand-mère » : on parle du père de mon père
+- 息子 = « fils »
+- 夫 = « époux, (mon) mari »
+= Le père de mon père, donc mon grand-père, travaillait sur un bateau dans sa jeunesse.
+
+# m4-minato | contexte | 4 | 港|みなと
+? 大きい船が（　）に着いて、おおぜいの人が降りてきました。
++ 港
+- 空港 = « aéroport » : pour les avions
+- 湖 = « lac » : on ne « descend » pas dans un lac
+- 駐車場 = « parking »
+= Un grand bateau est arrivé au port et une foule de gens en est descendue.
+
+# m4-sugoi | contexte | 4 | 凄い|すごい
+? 窓が割れるくらい、（　）風が吹きました。
++ 凄い
+- 弱い = « faible » : il ne casserait rien
+- 苦い = « amer »
+- 優しい = « gentil, doux »
+= Il a soufflé un vent terrible, à casser les vitres.
+
+# m4-nyuugaku | paraphrase | 4 | 入学|にゅうがく
+? 【妹は四月に大学に入学しました。】
++ 妹は四月から大学生です。
+- 妹は四月に大学を出ました。 = « Ma petite sœur a fini l'université en avril. »
+- 妹は四月に大学の試験を受けます。 = « Ma petite sœur passe l'examen d'entrée en avril. »
+- 妹は四月から大学で働いています。 = « Ma petite sœur travaille à l'université depuis avril. »
+= 入学する（にゅうがくする） : entrer dans une école. Ma petite sœur est entrée à l'université en avril.
+
+# m4-utsusu | contexte | 4 | 写す|うつす
+? 授業を休んだので、友だちのノートを（　）もらいました。
++ 写させて
+- 起こさせて = « laisser réveiller »
+- 泣かせて = « faire pleurer »
+- 沸かさせて = « laisser faire bouillir »
+= J'avais manqué le cours, alors un ami m'a laissé copier son cahier.
+
+# m4-pasokon | contexte | 4 | パソコン|パソコン
+? 兄は、（　）でメールを書いたり、レポートを作ったりします。
++ パソコン
+- スーツケース = « valise »
+- エスカレーター = « escalator, escalier roulant »
+- カーテン = « rideau »
+= Mon grand frère écrit ses mails et ses rapports sur son ordinateur.
+
+# m4-buchou | contexte | 4 | 部長|ぶちょう
+? 会社の（　）に「明日の会議の準備はできた？」と聞かれました。
++ 部長
+- 校長 = « directeur d'école »
+- 歯医者 = « dentiste »
+- 赤ちゃん = « bébé, nourrisson »
+= Mon chef de département m'a demandé si la réunion de demain était prête.
+
+# m4-kaji | contexte | 4 | 火事|かじ
+? 近くの家が（　）になって、消防車が何台も来ました。
++ 火事
+- 台風 = « typhon »
+- 地震 = « tremblement de terre, séisme »
+- お祭り = « festival, fête »
+= Une maison du voisinage a pris feu et plusieurs camions de pompiers sont venus.
+
+# m4-tasu | contexte | 4 | 足す|たす
+? 三に五を（　）と、八になります。
++ 足す
+- 引く = « soustraire » : avec から
+- 踏む = « marcher sur, piétiner »
+- 比べる = « comparer »
+= Trois plus cinq font huit.
+
+# m4-kyoukai | contexte | 4 | 教会|きょうかい
+? 二人は、町の小さい（　）で結婚式をしました。
++ 教会
+- 事務所 = « bureau (bâtiment) »
+- 研究室 = « bureau de recherche, laboratoire »
+- 工場 = « usine »
+= Ils se sont mariés dans la petite église de la ville.
+
+# m4-karera | contexte | 4 | 彼ら|かれら
+? あそこにいる三人は留学生です。（　）は中国から来ました。
++ 彼ら
+- 私たち = « nous »
+- 彼女 = « elle » : une seule personne
+- どれ = « lequel »
+= Les trois personnes là-bas sont des étudiants étrangers. Ils viennent de Chine.
+
+# m4-ippai | contexte | 4 | 一杯|いっぱい
+? 荷物が（　）で、もうかばんに何も入りません。
++ 一杯
+- 少し = « un peu »
+- 半分 = « moitié » : il resterait de la place
+- 簡単 = « simple, facile »
+= Mon sac est plein, on ne peut plus rien y mettre.
+
+# m4-amerika | contexte | 4 | アメリカ|アメリカ
+? ニューヨークは（　）にある大きい町です。
++ アメリカ
+- アフリカ = « Afrique »
+- ヨーロッパ = « Europe »
+- アジア = « Asie (en part. l'Extrême-Orient), asiatique »
+= New York est une grande ville des États-Unis.
+
+# m4-dansei | contexte | 4 | 男性|だんせい
+? ここは（　）のトイレです。女性は、二階のをお使いください。
++ 男性
+- 子供 = « enfant »
+- 店員 = « employé de magasin, vendeur »
+- お客さん = « client »
+= Ces toilettes sont pour les hommes. Les femmes, utilisez celles du premier étage.
+
+# m4-riyuu | paraphrase | 4 | 理由|りゆう
+? 【会社をやめた理由を話してください。】
++ どうして会社をやめたか話してください。
+- いつ会社をやめたか話してください。 = « Dites-moi quand vous avez quitté l'entreprise. »
+- どんな会社をやめたか話してください。 = « Dites-moi quel genre d'entreprise vous avez quitté. »
+- だれが会社をやめたか話してください。 = « Dites-moi qui a quitté l'entreprise. »
+= 理由（りゆう） : raison. Dites-moi pourquoi vous avez quitté l'entreprise.
+
+# m4-seisan | contexte | 4 | 生産|せいさん
+? この工場では、一日に千台の車を（　）しています。
++ 生産
+- 予約 = « réservation »
+- 競争 = « compétition, concours »
+- 利用 = « utilisation »
+= Cette usine produit mille voitures par jour.
+
+# m4-kimono | contexte | 4 | 着物|きもの
+? 結婚式で、姉は赤い（　）を着ました。日本の古い服です。
++ 着物
+- 絵本 = « livre d'images »
+- 指輪 = « bague » : on dit つける ou はめる
+- 畳 = « tatami »
+= Au mariage, ma grande sœur portait un kimono rouge. C'est un vêtement traditionnel japonais.
+
+# m4-omocha | contexte | 4 | おもちゃ|おもちゃ
+? 子どもの誕生日に、電車の（　）を買ってあげました。
++ おもちゃ
+- におい = « odeur »
+- 音 = « bruit, son »
+- 交通 = « circulation, transports »
+= J'ai acheté un petit train à mon enfant pour son anniversaire.
+
+# m4-kureru-2 | contexte | 4 | 暮れる|くれる
+? 冬は、五時には日が（　）暗くなります。
++ 暮れて
+- 晴れて = « faire beau »
+- 汚れて = « se salir »
+- 割れて = 割れる, « se briser, se fendre »
+= En hiver, le soleil se couche dès cinq heures et il fait nuit.
+
+# m4-tsuru | contexte | 4 | 釣る|つる
+? 父は海で、大きい魚を三匹（　）。
++ 釣りました
+- 折りました = 折る, « plier, casser »
+- 塗りました = 塗る, « peindre, enduire »
+- 植えました = 植える, « planter »
+= Mon père a pêché trois gros poissons en mer.
+
+# m4-chan | contexte | 4 | ちゃん|ちゃん
+? 五さいの妹の名前は、ゆきです。みんな「ゆき（　）」と呼びます。
++ ちゃん
+- くん = pour un garçon
+- 様 = très respectueux, pour un client par exemple
+- 員 = « membre »
+= Ma petite sœur de cinq ans s'appelle Yuki. Tout le monde l'appelle « petite Yuki ».
+
+# m4-utsu | contexte | 4 | 打つ|うつ
+? 転んで、頭を強く（　）しまいました。
++ 打って
+- 釣って = 釣る, « pêcher (à la ligne) »
+- 飾って = 飾る, « décorer, orner »
+- 噛んで = « mordre » : on ne se mord pas la tête
+= Je suis tombé et je me suis cogné fort la tête.
+
+# m4-anna | contexte | 4 | あんな|あんな
+? 「あの人、急に怒りましたね。」「ええ、（　）人だとは思いませんでした。」
++ あんな
+- どんな = « quel genre de », pour une question
+- いろんな = « toutes sortes de »
+- 小さな = « petit »
+= « Il s'est mis en colère d'un coup. — Oui, je ne pensais pas qu'il était comme ça. »
+
+# m4-hiruma | contexte | 4 | 昼間|ひるま
+? 父は（　）働いて、夜は学校で勉強しています。
++ 昼間
+- 今夜 = « ce soir, cette nuit »
+- 正月 = « le Nouvel An »
+- 夜中 = « pleine nuit » : il étudie déjà le soir
+= Mon père travaille le jour et étudie le soir à l'école.
+
+# m4-kyouiku | contexte | 4 | 教育|きょういく
+? 子どもの（　）のために、いい学校がある町へ引っ越しました。
++ 教育
+- 輸出 = « exportation »
+- 産業 = « industrie »
+- 政治 = « politique »
+= Nous avons déménagé dans une ville où il y a de bonnes écoles, pour l'éducation des enfants.
+
+# m4-josei | contexte | 4 | 女性|じょせい
+? この会社では、（　）の社長が働いています。彼女は三十さいです。
++ 女性
+- 男性 = « homme » : on dit ensuite 彼女, « elle »
+- 息子 = « fils »
+- 夫 = « époux, (mon) mari »
+= Dans cette entreprise, le président est une femme. Elle a trente ans.
+
+# m4-kome | contexte | 4 | 米|こめ
+? 日本人は（　）をよく食べます。朝も昼も夜もご飯だという人もいます。
++ 米
+- 草 = « herbe »
+- みそ = « miso »
+- ジャム = « confiture »
+= Les Japonais mangent beaucoup de riz. Certains en prennent matin, midi et soir.
+
+# m4-jama | contexte | 4 | 邪魔|じゃま
+? 道の真ん中に自転車があって、歩く人の（　）になっています。
++ 邪魔
+- 約束 = « promesse »
+- お祝い = « fête, félicitations »
+- 練習 = « entraînement »
+= Il y a un vélo au milieu du chemin, il gêne les passants.
+
+# m4-kokusai | contexte | 4 | 国際|こくさい
+? 留学生が多い大学で、いろいろな国の人と（　）交流をしています。
++ 国際
+- 簡単 = « simple, facile »
+- 全然 = « pas du tout (avec négation) »
+- 国民 = « peuple, citoyens »
+= Dans une université avec beaucoup d'étudiants étrangers, je participe à des échanges internationaux.
+
+# m4-sumi | contexte | 4 | 隅|すみ
+? ごみ箱は、部屋の（　）に置いてあります。
++ 隅
+- 首 = « cou »
+- 線 = « ligne »
+- 島 = « île »
+= La poubelle est posée dans un coin de la pièce.
+
+# m4-ukagau-2 | contexte | 4 | 伺う|うかがう
+? 明日の三時に、先生のお宅へ（　）つもりです。
++ 伺う
+- おいでになる = « venir », en parlant de l'autre
+- 召し上がる = « manger, boire »
+- おっしゃる = « dire », en parlant de l'autre
+= J'ai l'intention de rendre visite au professeur demain à trois heures.
+
+# m4-saraishuu | contexte | 4 | 再来週|さらいしゅう
+? 今週と来週は忙しいので、（　）会いませんか。
++ 再来週
+- 先週 = « la semaine dernière »
+- この間 = « l'autre jour, récemment »
+- 毎週 = « toutes les semaines » : cette semaine et la prochaine sont déjà prises
+= Je suis pris cette semaine et la prochaine. On se voit dans deux semaines ?
+
+# m4-yume | contexte | 4 | 夢|ゆめ
+? 昨日、空を飛ぶ（　）を見ました。
++ 夢
+- 熱 = « fièvre, chaleur »
+- 味 = « goût »
+- 形 = « forme »
+= Hier, j'ai rêvé que je volais.
+
+# m4-nodo | contexte | 4 | 喉|のど
+? カラオケで三時間も歌ったので、（　）が痛いです。
++ のど
+- 足 = « pied, jambe » : chanter ne fatigue pas les jambes
+- 背中 = « dos »
+- 指 = « doigt »
+= J'ai chanté trois heures au karaoké, alors j'ai mal à la gorge.
+
+# m4-saikin | contexte | 4 | 最近|さいきん
+? （　）、このレストランは有名になりました。去年まではだれも知りませんでした。
++ 最近
+- 昔 = « autrefois » : personne ne le connaissait alors
+- 将来 = « futur, perspectives »
+- もうすぐ = « bientôt »
+= Ce restaurant est devenu célèbre récemment. Jusqu'à l'an dernier, personne ne le connaissait.
+
+# m4-mawari | contexte | 4 | 周り|まわり
+? 池の（　）を、犬と一緒に走りました。
++ 周り
+- 底 = « fond »
+- お祭り = « festival, fête »
+- 終わり = « fin »
+= J'ai couru autour de l'étang avec mon chien.
+
+# m4-rekishi | contexte | 4 | 歴史|れきし
+? この町は（　）が長くて、千年前のお寺もあります。
++ 歴史
+- 地理 = « géographie »
+- 番組 = « émission (Télévision), programme »
+- 人口 = « population » : on ne la dit pas « longue »
+= Cette ville a une longue histoire, on y trouve même un temple vieux de mille ans.
+
+# m4-fuben | contexte | 4 | 不便|ふべん
+? この村にはバスも電車もなくて、車がないととても（　）です。
++ 不便
+- 便利 = « pratique », le contraire
+- 安全 = « sécurité »
+- 丁寧 = « poli, soigné »
+= Il n'y a ni bus ni train dans ce village, c'est très peu pratique sans voiture.
+
+# m4-chi | contexte | 4 | 血|ち
+? ナイフで指を切って、（　）がたくさん出ました。
++ 血
+- 汗 = « sueur » : on n'en a pas en se coupant
+- 熱 = « fièvre, chaleur »
+- 息 = « souffle »
+= Je me suis coupé le doigt avec un couteau et j'ai beaucoup saigné.
+
+# m4-ke | contexte | 4 | 毛|け
+? 夏になると、うちの犬は（　）がたくさん抜けます。
++ 毛
+- 首 = « cou »
+- 血 = « sang »
+- 腕 = « bras »
+= En été, notre chien perd beaucoup de poils.
+
+# m4-hidoi | contexte | 4 | ひどい|ひどい
+? 昨日は（　）雨で、前がよく見えませんでした。
++ ひどい
+- 静かな = « calme »
+- 弱い = « faible » : on verrait bien
+- 眠い = « avoir sommeil »
+= Hier, il pleuvait si fort qu'on n'y voyait presque rien.
+
+# m4-tatoeba | contexte | 4 | 例えば|たとえば
+? 私は甘い物、（　）、ケーキやチョコレートが大好きです。
++ 例えば
+- すると = « alors, là-dessus »
+- 最初 = « premier, début »
+- それで = « alors, c'est pourquoi »
+= J'adore les choses sucrées, par exemple les gâteaux et le chocolat.
+
+# m4-zuibun | contexte | 4 | 随分|ずいぶん
+? 十年ぶりに来たら、町が（　）変わっていて、びっくりしました。
++ 随分
+- 全然 = « pas du tout », avec une négation
+- もし = « si, au cas où »
+- ぜひ = « absolument », pour un souhait
+= Je revenais après dix ans et la ville avait tellement changé que j'ai été surpris.
+
+# m4-yasui | contexte | 4 | やすい|やすい
+? 山田先生の説明は、とても分かり（　）です。
++ やすい
+- たい = « avoir envie de »
+- 高い = « haut, cher » : ne suit pas un verbe
+- うまい = « doué, bon » : ne suit pas un verbe
+= Les explications de monsieur Yamada sont très faciles à comprendre.
+
+# m4-oshiire | contexte | 4 | 押し入れ|おしいれ
+? 朝起きたら、布団をたたんで（　）にしまいます。
++ 押し入れ
+- 鏡 = « miroir »
+- 引き出し = « tiroir » : un futon n'y tient pas
+- 台所 = « cuisine »
+= Le matin, je plie mon futon et je le range dans le placard.
+
+# m4-dentou | contexte | 4 | 電灯|でんとう
+? 部屋が暗いので、（　）をつけました。
++ 電灯
+- 冷房 = « climatisation » : elle n'éclaire pas
+- 電話 = « téléphone »
+- 暖房 = « chauffage » : il n'éclaire pas
+= La pièce était sombre, alors j'ai allumé la lumière.
+
+# m4-shikaru | contexte | 4 | 叱る|しかる
+? 宿題をしなかったので、先生に（　）。
++ 叱られました
+- 褒められました = « être félicité » : pas pour un devoir oublié
+- 運ばれました = 運ぶ, « transporter, porter »
+- 誘われました = « être invité »
+= Je n'avais pas fait mes devoirs, alors le professeur m'a grondé.
+
+# m4-sandaru | contexte | 4 | サンダル|サンダル
+? 海へ行くので、くつではなくて（　）をはいていきます。
++ サンダル
+- オーバー = « manteau » : on dit 着る
+- 帽子 = « chapeau » : on dit かぶる
+- 手袋 = « gants »
+= Je vais à la mer, alors je mets des sandales et pas des chaussures.
+
+# m4-bikkurisuru | paraphrase | 4 | びっくりする|びっくりする
+? 【急に大きな音がして、びっくりしました。】
++ 急に大きな音がして、驚きました。
+- 急に大きな音がして、起きました。 = « Un grand bruit m'a réveillé. »
+- 急に大きな音がして、泣きました。 = « Un grand bruit m'a fait pleurer. »
+- 急に大きな音がして、逃げました。 = « Un grand bruit m'a fait fuir. »
+= びっくりする et 驚く（おどろく） : être surpris. Un grand bruit m'a surpris.
+
+# m4-umai | paraphrase | 4 | うまい|うまい
+? 【兄は歌がうまいです。】
++ 兄は歌が上手です。
+- 兄は歌が好きです。 = « Mon grand frère aime chanter. »
+- 兄は歌が下手です。 = « Mon grand frère chante mal. »
+- 兄は歌をたくさん知っています。 = « Mon grand frère connaît beaucoup de chansons. »
+= うまい et 上手（じょうず） : doué. Mon grand frère chante bien.
+
+# m4-kaeru | contexte | 4 | 変える|かえる
+? かみの形を（　）ら、友だちに「似合うね」と言われました。
++ 変えた
+- 変わった = 変わる, « changer », ne prend pas を
+- 伝えた = 伝える, « transmettre, communiquer »
+- 増えた = 増える, « augmenter, se multiplier »
+= J'ai changé de coiffure et un ami m'a dit : « Ça te va bien. »
+
+# m4-koudou | contexte | 4 | 講堂|こうどう
+? 学校の（　）に全部の学生が集まって、校長先生の話を聞きました。
++ 講堂
+- 引き出し = « tiroir »
+- 押し入れ = « placard »
+- 台所 = « cuisine »
+= Tous les élèves se sont réunis dans l'auditorium de l'école pour écouter le directeur.
+
+# m4-ko | contexte | 4 | 子|こ
+? あの赤い帽子をかぶっている（　）は、私の娘です。
++ 子
+- 客 = « client »
+- 親 = « parent » : votre fille est plus jeune que vous
+- 夫 = « mari »
+= L'enfant au chapeau rouge là-bas, c'est ma fille.
+
+# m4-wakasu | contexte | 4 | 沸かす|わかす
+? お茶を飲みたいので、お湯を（　）ください。
++ 沸かして
+- 沸いて = 沸く, « bouillir », ne prend pas を
+- 焼いて = 焼く, « griller, cuire »
+- 折って = 折る, « plier, casser »
+= Je voudrais boire du thé, faites chauffer de l'eau.
+
+# m4-shibaraku | contexte | 4 | しばらく|しばらく
+? 山田さんはもうすぐ来ますから、ここで（　）お待ちください。
++ しばらく
+- さっき = « tout à l'heure (passé) »
+- この間 = « l'autre jour, récemment »
+- なかなか = « pas facilement », avec une négation
+= Yamada arrive bientôt, attendez ici un moment, je vous prie.
+
+# m4-tokuni | contexte | 4 | 特に|とくに
+? 果物は何でも好きですが、（　）りんごが好きです。
++ 特に
+- 決して = « jamais », avec une négation
+- または = « ou, ou bien »
+- だから = « donc, c'est pourquoi »
+= J'aime tous les fruits, surtout les pommes.
+
+# m4-aku | contexte | 4 | 空く|あく
+? 「この席、（　）いますか。」「はい、だれもいませんよ。どうぞ。」
++ 空いて
+- 開けて = « ouvrir quelque chose »
+- 続いて = 続く, « continuer, durer »
+- 泊まって = 泊まる, « loger, passer la nuit »
+= « Cette place est libre ? — Oui, il n'y a personne. Je vous en prie. »
+
+# m4-keikaku | contexte | 4 | 計画|けいかく
+? 夏休みに北海道を旅行する（　）を立てています。
++ 計画
+- 約束 = « promesse » : on dit 約束をする
+- 練習 = « entraînement »
+- 意見 = « avis, opinion »
+= Je prépare un projet de voyage à Hokkaido pour les vacances d'été.
+
+# m4-toori | contexte | 4 | 通り|とおり
+? この（　）には、有名な洋服の店が並んでいます。
++ 通り
+- 踊り = « danse »
+- 祈り = « prière »
+- 終わり = « fin »
+= Des magasins de vêtements célèbres sont alignés dans cette rue.
+
+# m4-shitagi | contexte | 4 | 下着|したぎ
+? 旅行に行くとき、シャツやズボンの下に着る（　）も忘れないでください。
++ 下着
+- オーバー = « manteau » : il se porte par-dessus
+- 手袋 = « gants »
+- 帽子 = « chapeau »
+= En voyage, n'oubliez pas non plus les sous-vêtements à porter sous la chemise et le pantalon.
+
+# m4-keizai | contexte | 4 | 経済|けいざい
+? 国の（　）が悪くなって、会社をやめさせられた人が増えました。
++ 経済
+- 発音 = « prononciation »
+- 気分 = « humeur » : 国の気分 ne se dit pas
+- 景色 = « panorama, paysage »
+= L'économie du pays s'est dégradée et davantage de gens ont été licenciés.
+
+# m4-kou | contexte | 4 | こう|こう
+? 「この漢字はどう書きますか。」「（　）書きます。よく見てくださいね。」
++ こう
+- どう = « comment », pour la question
+- この = « ce… -ci » : devant un nom
+- これ = « ceci » : il faudrait を
+= « Comment s'écrit ce kanji ? — Comme ceci. Regardez bien. »
+
+# m4-zehi | contexte | 4 | 是非|ぜひ
+? 来月、日本に来たら、（　）うちに遊びに来てください。
++ 是非
+- 決して = « jamais », avec une négation
+- ちっとも = « pas du tout », avec une négation
+- さっき = « tout à l'heure (passé) »
+= Si tu viens au Japon le mois prochain, passe absolument nous voir.
+
+# m4-ura | contexte | 4 | 裏|うら
+? 紙の表に名前を、（　）に住所を書いてください。
++ 裏
+- 底 = « fond » : une feuille n'en a pas
+- 周り = « tour »
+- 奥 = « fond » d'une pièce
+= Écrivez votre nom au recto de la feuille et votre adresse au verso.
+
+# m4-tame | contexte | 4 | 為|ため
+? 家を買う（　）に、お金をためています。
++ 為
+- まま = « tel quel »
+- ばかり = « venir de », avec 買った
+- はず = « devrait »
+= J'économise pour acheter une maison.
+
+# m4-oideninaru | contexte | 4 | おいでになる|おいでになる
+? 「社長は何時ごろ（　）か。」「三時ごろ、こちらに着くそうです。」
++ おいでになります
+- 参ります = « venir », en parlant de soi
+- 召し上がります = « manger, boire »
+- 申します = « dire », en parlant de soi
+= « Vers quelle heure viendra le président ? — Il arrivera ici vers trois heures. »
+
+# m4-kawaru | contexte | 4 | 変わる|かわる
+? 信号が赤から青に（　）ので、道を渡りました。
++ 変わった
+- 変えた = 変える, « changer quelque chose », demande を
+- 壊れた = « tomber en panne »
+- 下がった = 下がる, « baisser, descendre »
+= Le feu est passé du rouge au vert, alors j'ai traversé.
+
+# m4-igai | contexte | 4 | 以外|いがい
+? 私は魚（　）の食べ物なら、何でも食べられます。魚だけがだめなんです。
++ 以外
+- 以内 = « en moins de »
+- 以上 = « plus de »
+- 以下 = « moins de »
+= Je mange de tout sauf du poisson. Il n'y a que le poisson que je ne peux pas manger.
+
+# m4-sumu | paraphrase | 4 | 済む|すむ
+? 【仕事はもう済みました。】
++ 仕事はもう終わりました。
+- 仕事はもう始まりました。 = « Le travail a déjà commencé. »
+- 仕事はまだ残っています。 = « Il reste encore du travail. »
+- 仕事はもうやめました。 = « J'ai déjà quitté mon travail. »
+= 済む（すむ） et 終わる : se terminer. Le travail est déjà fini.
+
+# m4-hanbaagu | contexte | 4 | ハンバーグ|ハンバーグ
+? 今日の晩ご飯は、肉を小さくして焼いた（　）です。
++ ハンバーグ
+- サラダ = « salade » : elle se mange crue
+- ケーキ = « gâteau, patisserie »
+- ジャム = « confiture »
+= Ce soir, au dîner, c'est un steak haché.
+
+# m4-shi | contexte | 4 | 市|し
+? この（　）には三十万人が住んでいて、大きい病院もあります。
++ 市
+- 村 = « village » : il ne compte pas trois cent mille personnes
+- 寺 = « temple bouddhique »
+- 駅 = « gare »
+= Trois cent mille personnes habitent cette ville, qui a aussi un grand hôpital.
+
+# m4-hikidashi | contexte | 4 | 引き出し|ひきだし
+? 祖母は、机の（　）の中に、古い手紙を入れています。
++ 引き出し
+- 押し入れ = « placard » : un bureau n'en a pas
+- 壁 = « mur »
+- 屋上 = « toit-terrasse, toit »
+= Ma grand-mère garde de vieilles lettres dans le tiroir de son bureau.
+
+# m4-asobi | contexte | 4 | 遊び|あそび
+? 昔の子どもは、外でいろいろな（　）をしました。今は家でゲームをする子が多いです。
++ 遊び
+- 会議 = « réunion, conférence »
+- 貿易 = « commerce extérieur, négoce »
+- 注射 = « injection, piqûre »
+= Autrefois, les enfants jouaient à toutes sortes de jeux dehors. Aujourd'hui, beaucoup jouent aux jeux vidéo à la maison.
+
+# m4-shitaku | paraphrase | 4 | 支度|したく
+? 【母は食事の支度をしています。】
++ 母はご飯を作っています。
+- 母はご飯を食べています。 = « Ma mère est en train de manger. »
+- 母はお皿を洗っています。 = « Ma mère fait la vaisselle. »
+- 母はレストランで働いています。 = « Ma mère travaille dans un restaurant. »
+= 支度（したく） : préparation. Ma mère prépare le repas.
+
+# m4-mieru | contexte | 4 | 見える|みえる
+? 今日は天気がいいので、遠くの山がよく（　）。
++ 見えます
+- 聞こえます = « s'entendre » : une montagne ne fait pas de bruit
+- 見つかります = « être trouvé »
+- 見ます = « regarder » : avec を
+= Il fait beau aujourd'hui, on voit bien les montagnes au loin.
+
+# m4-oto | contexte | 4 | 音|おと
+? 夜中に、台所から変な（　）が聞こえました。
++ 音
+- 味 = « goût »
+- 色 = « couleur »
+- 光 = « lumière »
+= En pleine nuit, j'ai entendu un drôle de bruit venant de la cuisine.
+
+# m4-kitto | contexte | 4 | きっと|きっと
+? 山田さんは約束を守る人だから、（　）来ますよ。
++ きっと
+- 決して = « jamais », avec une négation
+- 全然 = « pas du tout », avec une négation
+- なかなか = « pas facilement », avec une négation
+= Yamada tient toujours ses promesses, il viendra sûrement.
+
+# m4-mazu | contexte | 4 | まず|まず
+? カレーの作り方です。（　）野菜を切って、次に肉と一緒に焼きます。
++ まず
+- 最後 = « dernier » : on dit ensuite 次に, « puis »
+- やっと = « enfin, finalement »
+- また = « encore, de nouveau »
+= Voici comment faire un curry. D'abord, coupez les légumes, puis faites-les revenir avec la viande.
+
+# m4-tooku | contexte | 4 | 遠く|とおく
+? 学校は家から（　）て、バスで一時間もかかります。
++ 遠く
+- 近く = « près » : une heure de bus, c'est loin
+- 浅く = 浅い, « peu profond »
+- 眠く = 眠い, « avoir sommeil »
+= L'école est loin de chez moi, il faut une heure en bus.
+
+# m4-daitai | contexte | 4 | 大体|だいたい
+? 「説明は分かりましたか。」「全部ではありませんが、（　）分かりました。」
++ 大体
+- 全然 = « pas du tout », avec une négation
+- 決して = « jamais », avec une négation
+- 必ず = « sans faute »
+= « Avez-vous compris l'explication ? — Pas tout, mais en gros, oui. »
+
+# m4-oreru | contexte | 4 | 折れる|おれる
+? 強い風で、庭の木の枝が（　）しまいました。
++ 折れて
+- 折って = 折る, « casser quelque chose », demande を
+- 割れて = « se briser en morceaux » : pour une assiette, du verre
+- 濡れて = « être mouillé » : le vent ne mouille pas
+= Une branche de l'arbre du jardin s'est cassée à cause du vent.
+
+# m4-tadashii | contexte | 4 | 正しい|ただしい
+? この文の中から、（　）答えを一つ選んでください。
++ 正しい
+- うれしい = « heureux, content »
+- 優しい = « gentil, doux »
+- 涼しい = « frais »
+= Choisissez la bonne réponse dans ce texte.
+
+# m4-yunyuu | contexte | 4 | 輸入|ゆにゅう
+? 日本は、石油を外国から（　）しています。
++ 輸入
+- 輸出 = « exportation » : ce serait 外国へ
+- 生産 = « production »
+- 入院 = « hospitalisation »
+= Le Japon importe du pétrole de l'étranger.
+
+# m4-henji | paraphrase | 4 | 返事|へんじ
+? 【彼から、まだ返事が来ません。】
++ 彼に手紙を出しましたが、彼からの手紙はまだです。
+- 彼に手紙を出したいですが、住所が分かりません。 = « Je veux lui écrire, mais je n'ai pas son adresse. »
+- 彼から手紙をもらいましたが、まだ読んでいません。 = « J'ai reçu sa lettre, mais je ne l'ai pas encore lue. »
+- 彼は、もう私の家に来ています。 = « Il est déjà chez moi. »
+= 返事（へんじ） : réponse. Il ne m'a pas encore répondu.
+
+# m4-to | contexte | 4 | 都|と
+? 東京（　）には、大きい公園もたくさんあります。
++ 都
+- 県 = « département » : Tokyo n'en est pas un
+- 区 = « arrondissement » : Tokyo en a vingt-trois
+- 国 = « pays »
+= La métropole de Tokyo compte aussi beaucoup de grands parcs.
+
+# m4-sangyou | contexte | 4 | 産業|さんぎょう
+? 車を作るのが、この町のいちばん大きい（　）です。
++ 産業
+- 趣味 = « loisir, passe-temps »
+- 放送 = « diffusion, émission »
+- 文学 = « littérature »
+= La construction automobile est la plus grande industrie de cette ville.
+
+# m4-tsutaeru | contexte | 4 | 伝える|つたえる
+? 田中さんに会ったら、「明日の会議は三時からだ」と（　）ください。
++ 伝えて
+- 考えて = 考える, « réfléchir, penser »
+- 比べて = 比べる, « comparer »
+- 覚えて = « retenir »
+= Si vous voyez Tanaka, dites-lui que la réunion de demain commence à trois heures.
+
+# m4-okanemochi | contexte | 4 | お金持ち|おかねもち
+? あの人は（　）で、大きい家と車を五台も持っています。
++ お金持ち
+- お子さん = « enfant (d'une autre personne) »
+- 泥棒 = « cambrioleur, personne qui dérobe »
+- 公務員 = « fonctionnaire »
+= Cette personne est riche, elle a une grande maison et cinq voitures.
+
+# m4-setsumei | contexte | 4 | 説明|せつめい
+? 先生の（　）を聞いても分からなかったので、もう一度質問しました。
++ 説明
+- 音 = « bruit, son »
+- 返事 = « réponse » : il faudrait avoir déjà posé une question
+- 失敗 = « échec, erreur »
+= Je n'avais pas compris l'explication du professeur, alors j'ai posé une autre question.
+
+# m4-shima | contexte | 4 | 島|しま
+? 海の中にある小さい（　）へは、船でしか行けません。
++ 島
+- 坂 = « pente, côte »
+- 駅 = « gare »
+- 森 = « forêt »
+= On ne peut aller qu'en bateau sur cette petite île au milieu de la mer.
+
+# m4-dougu | contexte | 4 | 道具|どうぐ
+? ナイフやなべなど、料理に使う（　）を買いました。
++ 道具
+- 食料品 = « produits alimentaires » : un couteau ne se mange pas
+- 小説 = « histoire, roman »
+- 機会 = « occasion »
+= J'ai acheté des ustensiles de cuisine, comme un couteau et une casserole.
+
+# m4-suberu | contexte | 4 | 滑る|すべる
+? 雪の日は道が（　）やすいですから、ゆっくり歩いてください。
++ 滑り
+- 折れ = 折れる, « céder, se briser »
+- 光り = 光る, « briller, étinceler »
+- 進み = 進む, « avancer, progresser »
+= Les jours de neige, les rues sont glissantes, marchez lentement.
+
+# m4-sorehodo | contexte | 4 | それほど|それほど
+? 「昨日の試験は難しかった？」「ううん、（　）難しくなかったよ。」
++ それほど
+- とても = « très » : pas avec une négation
+- もうすぐ = « bientôt »
+- もちろん = « bien sûr »
+= « L'examen d'hier était difficile ? — Non, pas tant que ça. »
+
+# m4-ijou | contexte | 4 | 以上|いじょう
+? 身長が百四十センチ（　）ないと、この乗り物には乗れません。小さい子は危ないです。
++ 以上
+- 以下 = « au plus » : ce serait réservé aux petits
+- 以外 = « sauf »
+- 以内 = « dans la limite de »
+= Il faut mesurer au moins un mètre quarante pour monter dans ce manège. C'est dangereux pour les petits.
+
+# m4-mama | contexte | 4 | まま|まま
+? テレビをつけた（　）、寝てしまいました。
++ まま
+- そう = « paraît-il »
+- ばかり = « venir de, seulement »
+- はず = « devrait, être censé »
+= Je me suis endormi en laissant la télévision allumée.
+
+# m4-tokkyuu | contexte | 4 | 特急|とっきゅう
+? 急いでいるので、普通電車ではなくて（　）に乗りました。
++ 特急
+- 階段 = « escalier »
+- 自転車 = « vélo » : plus lent encore
+- 特別 = « spécial »
+= J'étais pressé, alors j'ai pris un train rapide au lieu de l'omnibus.
+
+# m4-purezento | contexte | 4 | プレゼント|プレゼント
+? 母の誕生日に、花を（　）しました。
++ プレゼント
+- パーティー = « fête » : ne prend pas « fleurs » avec を
+- チェック = « vérification »
+- レポート = « compte-rendu, rapport »
+= J'ai offert des fleurs à ma mère pour son anniversaire.
+
+# m4-yoruto | contexte | 4 | よると|よると
+? 天気予報に（　）、明日は雪が降るそうです。
++ よると
+- ついて = « au sujet de »
+- とって = « pour, du point de vue de »
+- なると = « quand on devient »
+= D'après la météo, il va neiger demain.
+
+# m4-tsuma | contexte | 4 | 妻|つま
+? 結婚して五年です。（　）は病院で働いていて、私は家で小説を書いています。
++ 妻
+- 娘 = « fille » : une fille d'un jeune couple ne travaille pas
+- 祖母 = « grand-mère »
+- お嬢さん = « fille (de quelqu'un, poli), mademoiselle »
+= Nous sommes mariés depuis cinq ans. Ma femme travaille à l'hôpital, et moi, j'écris des romans à la maison.
+
+# m4-kaeri | contexte | 4 | 帰り|かえり
+? 会社の（　）に、友だちとご飯を食べました。
++ 帰り
+- 踊り = « danse »
+- お祭り = « festival, fête »
+- 通り = « rue »
+= En rentrant du bureau, j'ai mangé avec un ami.
+
+# m4-guai | contexte | 4 | 具合|ぐあい
+? 「顔色が悪いですね。（　）が悪いんですか。」「ええ、頭が痛くて。」
++ 具合
+- 都合 = « disponibilité » : 都合が悪い, « ne pas être libre »
+- 天気 = « temps qu'il fait »
+- 味 = « goût »
+= « Vous êtes pâle. Vous ne vous sentez pas bien ? — Oui, j'ai mal à la tête. »
+
+# m4-katai | contexte | 4 | 堅い|かたい
+? このパンは三日前のなので、（　）て食べられません。
++ 堅く
+- 柔らかく = « mou » : on pourrait le manger
+- 優しく = 優しい, « gentil, doux »
+- 浅く = 浅い, « peu profond »
+= Ce pain a trois jours, il est trop dur pour être mangé.
+
+# m4-chuushajou | contexte | 4 | 駐車場|ちゅうしゃじょう
+? 店の（　）がいっぱいで、車を止められませんでした。
++ 駐車場
+- 屋上 = « toit »
+- 会議室 = « salle de réunion, salle du conseil »
+- 押し入れ = « placard »
+= Le parking du magasin était plein, je n'ai pas pu me garer.
+
+# m4-suutsu | contexte | 4 | スーツ|スーツ
+? 明日は会社の面接なので、（　）を着て、ネクタイをします。
++ スーツ
+- サンダル = « sandale » : on dit はく
+- 着物 = « kimono » : il ne va pas avec une cravate
+- 指輪 = « bague »
+= Demain, j'ai un entretien d'embauche, je mettrai un costume et une cravate.
+
+# m4-kami | contexte | 4 | 髪|かみ
+? 姉は（　）が長いので、洗うのに時間がかかります。
++ 髪
+- 首 = « cou » : un long cou ne prend pas plus de temps à laver
+- 指 = « doigt »
+- 声 = « voix »
+= Ma grande sœur a les cheveux longs, elle met du temps à les laver.
+
+# m4-tenkiyohou | contexte | 4 | 天気予報|てんきよほう
+? （　）で、明日は雨が降ると言っていました。傘を持っていきましょう。
++ 天気予報
+- 展覧会 = « exposition »
+- 法律 = « loi »
+- 日記 = « journal intime » : il raconte ce qui s'est passé
+= La météo annonce de la pluie pour demain. Prenons un parapluie.
+
+# m4-kanojo | contexte | 4 | 彼女|かのじょ
+? あの女の人は田中さんです。（　）は私の会社の先輩です。
++ 彼女
+- 彼 = « il »
+- 僕 = « je », pour un garçon
+- 君 = « tu »
+= Cette femme, c'est Tanaka. Elle est plus ancienne que moi dans l'entreprise.
+
+# m4-aida | contexte | 4 | 間|あいだ
+? 本屋と銀行の（　）に、小さい花屋があります。
++ 間
+- 中 = « intérieur » : il ne faut pas deux lieux
+- 最後 = « dernier, fin »
+- 底 = « fond »
+= Il y a un petit fleuriste entre la librairie et la banque.
+
+# m4-sorede | contexte | 4 | それで|それで
+? 昨日、熱がありました。（　）、学校を休みました。
++ それで
+- 例えば = « par exemple »
+- しかし = « mais » : rien ne s'oppose
+- または = « ou, ou bien »
+= Hier, j'avais de la fièvre. C'est pour cela que je ne suis pas allé à l'école.
+
+# m4-eda | contexte | 4 | 枝|えだ
+? 桜の木の（　）を折ってはいけません。
++ 枝
+- 石 = « pierre »
+- 森 = « forêt »
+- 湯 = « eau chaude »
+= Il ne faut pas casser les branches des cerisiers.
+
+# m4-senmon | contexte | 4 | 専門|せんもん
+? 「大学での（　）は何ですか。」「日本の歴史です。」
++ 専門
+- 用事 = « chose à faire »
+- 番組 = « émission (Télévision), programme »
+- 席 = « place, siège »
+= « Quelle est votre spécialité à l'université ? — L'histoire du Japon. »
+
+# m4-okuru | contexte | 4 | 送る|おくる
+? 国の母に、写真を（　）ら、とても喜んでくれました。
++ 送った
+- 折った = « plier »
+- 塗った = 塗る, « peindre, enduire »
+- 沸かした = 沸かす, « amener à ébullition, chauffer »
+= J'ai envoyé des photos à ma mère, au pays, et elle a été ravie.
+
+# m4-ageru | contexte | 4 | あげる|あげる
+? 私は友だちに、誕生日のプレゼントを（　）。
++ あげました
+- くれました = « donner à moi » : avec 友だちが
+- 下げました = 下げる, « baisser, abaisser »
+- いらっしゃいました = « venir, être », avec respect
+= J'ai offert un cadeau d'anniversaire à un ami.
+
+# m4-tazuneru | paraphrase | 4 | 尋ねる|たずねる
+? 【警官に道を尋ねました。】
++ 警官に道を聞きました。
+- 警官に道を教えました。 = « J'ai indiqué le chemin à un policier. »
+- 警官と道を歩きました。 = « J'ai marché dans la rue avec un policier. »
+- 警官に道で会いました。 = « J'ai rencontré un policier dans la rue. »
+= 尋ねる（たずねる） et 聞く : demander. J'ai demandé mon chemin à un policier.
+
+# m4-housou | contexte | 4 | 放送|ほうそう
+? このニュースは、夜九時からテレビで（　）されます。
++ 放送
+- 運転 = « conduite (d'un véhicule) »
+- 出席 = « présence »
+- 予約 = « réservation »
+= Ces informations seront diffusées à la télévision à partir de vingt et une heures.
+
+# m4-seiji | contexte | 4 | 政治|せいじ
+? 新聞で、国の（　）についてのニュースを毎日読んでいます。来月、選挙があります。
++ 政治
+- 科学 = « science »
+- 音楽 = « musique »
+- 文法 = « grammaire »
+= Je lis chaque jour dans le journal les nouvelles politiques du pays. Il y a des élections le mois prochain.
+
+# m4-shimin | contexte | 4 | 市民|しみん
+? このプールは、この町の（　）なら、だれでも安く使えます。
++ 市民
+- 海岸 = « bord de mer, côte »
+- 動物 = « animal »
+- 交通 = « circulation, transports »
+= Tous les habitants de cette ville peuvent utiliser cette piscine à bas prix.
+
+# m4-fuakkusu | contexte | 4 | ファックス|ファックス
+? 地図をかいて、会社の（　）に送ってください。
++ ファックス
+- カーテン = « rideau »
+- オートバイ = « moto »
+- ガソリン = « essence »
+= Dessinez un plan et envoyez-le au fax de l'entreprise.
+
+# m4-makeru | contexte | 4 | 負ける|まける
+? 一生懸命走りましたが、最後に弟に（　）しまいました。
++ 負けて
+- 勝って = 勝つ, « gagner » : て しまいました exprime ici un regret
+- 晴れて = « faire beau »
+- 沸いて = 沸く, « bouillir »
+= J'ai couru de toutes mes forces, mais mon petit frère a fini par me battre.
+
+# m4-yubiwa | contexte | 4 | 指輪|ゆびわ
+? 結婚した二人は、同じ（　）を指にしています。
++ 指輪
+- 時計 = « montre » : elle se porte au poignet
+- 靴下 = « chaussettes »
+- 鏡 = « miroir »
+= Les deux mariés portent la même bague au doigt.
+
+# m4-inaka | contexte | 4 | 田舎|いなか
+? 東京のような大きい町より、静かな（　）に住みたいです。
++ 田舎
+- 都会 = « grande ville » : elle n'est pas calme
+- 社会 = « société »
+- 空港 = « aéroport »
+= Plutôt qu'une grande ville comme Tokyo, je préfère vivre à la campagne, au calme.
+
+# m4-mitsukeru | contexte | 4 | 見つける|みつける
+? なくしたかぎを、ソファーの下で（　）。
++ 見つけました
+- 見つかりました = 見つかる, « être trouvé », ne prend pas を
+- 植えました = 植える, « planter »
+- 決めました = 決める, « décider »
+= J'ai retrouvé sous le canapé la clé que j'avais perdue.
+
+# m4-koukousei | contexte | 4 | 高校生|こうこうせい
+? 弟は（　）で、来年、大学の試験を受けます。
++ 高校生
+- 小学生 = « élève de primaire »
+- 赤ちゃん = « bébé, nourrisson »
+- 公務員 = « fonctionnaire »
+= Mon petit frère est au lycée, il passe l'examen d'entrée à l'université l'an prochain.
+
+# m4-kougi | contexte | 4 | 講義|こうぎ
+? 大学で、有名な先生の（　）を聞きました。
++ 講義
+- 試験 = « examen » : on ne l'écoute pas
+- 景色 = « panorama, paysage »
+- 掃除 = « ménage »
+= À l'université, j'ai assisté au cours d'un professeur célèbre.
+
+# m4-sonnani | contexte | 4 | そんなに|そんなに
+? まだ時間がありますから、（　）急がなくてもいいですよ。
++ そんなに
+- きっと = « sûrement »
+- 少し = « un peu »
+- たぶん = « peut-être »
+= On a encore du temps, pas la peine de se presser autant.
+
+# m4-hiruyasumi | contexte | 4 | 昼休み|ひるやすみ
+? 十二時から一時までの（　）に、銀行へ行きました。
++ 昼休み
+- 夏休み = « vacances d'été »
+- 夕方 = « fin d'après-midi »
+- 今夜 = « ce soir, cette nuit »
+= Je suis allé à la banque pendant la pause déjeuner, de midi à une heure.
+
+# m4-wasuremono | paraphrase | 4 | 忘れ物|わすれもの
+? 【教室に忘れ物をしました。】
++ 教室に物を置いたまま、帰りました。
+- 教室で、物を買いました。 = « J'ai acheté quelque chose en classe. »
+- 教室の物を、壊しました。 = « J'ai cassé quelque chose en classe. »
+- 教室に行くのを、忘れました。 = « J'ai oublié d'aller en classe. »
+= 忘れ物（わすれもの） : objet oublié. J'ai oublié quelque chose en classe.
+
+# m4-oriru | contexte | 4 | 下りる|おりる
+? エレベーターが動かないので、階段で一階まで（　）。
++ 下りました
+- 上がりました = « monter » : le rez-de-chaussée est en bas
+- 落としました = « faire tomber »
+- 過ぎました = 過ぎる, « dépasser, passer »
+= L'ascenseur ne marche pas, je suis descendu au rez-de-chaussée par l'escalier.
+
+# m4-ude | contexte | 4 | 腕|うで
+? 時計は、左の（　）にしています。
++ 腕
+- 首 = « cou »
+- 背中 = « dos »
+- のど = « gorge »
+= Je porte ma montre au bras gauche.
+
+# m4-wake | contexte | 4 | 訳|わけ
+? 会議に遅れた（　）を、課長に話しました。
++ 訳
+- 夢 = « rêve »
+- 味 = « goût »
+- 線 = « ligne »
+= J'ai expliqué au chef de section pourquoi j'étais arrivé en retard à la réunion.
+
+# m4-shouchi | contexte | 4 | 承知|しょうち
+? 「明日までに、この書類をお願いします。」「はい、（　）しました。」
++ 承知
+- 失敗 = « échec, erreur »
+- 予約 = « réservation »
+- 遠慮 = « retenue, réserve »
+= « Ce document pour demain, s'il vous plaît. — Oui, c'est entendu. »
+
+# m4-nikki | contexte | 4 | 日記|にっき
+? その日にあったことを、毎晩（　）に書いています。
++ 日記
+- 辞典 = « dictionnaire »
+- 壁 = « mur »
+- 小説 = « roman » : il raconte une histoire inventée
+= Chaque soir, j'écris dans mon journal ce qui s'est passé dans la journée.
+
+# m4-koukou | contexte | 4 | 高校|こうこう
+? 中学校を卒業して、来月から（　）に通います。
++ 高校
+- 小学校 = « école primaire » : elle vient avant
+- 会場 = « lieu, salle (d'un événement) »
+- 神社 = « sanctuaire shinto »
+= J'ai fini le collège, j'irai au lycée à partir du mois prochain.
+
+# m4-owaru | contexte | 4 | おわる|おわる
+? 本を読み（　）ら、図書館に返してください。
++ おわった
+- だした = « se mettre à » : on ne rend pas un livre à peine commencé
+- すぎた = « trop »
+- にくかった = « difficile à »
+= Quand vous aurez fini de lire le livre, rendez-le à la bibliothèque.
+
+# m4-danbou | contexte | 4 | 暖房|だんぼう
+? 寒いですね。（　）をつけましょうか。
++ 暖房
+- 冷房 = « climatisation » : il ferait encore plus froid
+- 電灯 = « lampe » : elle ne chauffe pas
+- ラジオ = « radio »
+= Il fait froid. J'allume le chauffage ?
+
+# m4-wariai | contexte | 4 | 割合|わりあい
+? このクラスは、男の学生の（　）が高くて、十人のうち八人が男です。
++ 割合
+- 値段 = « coût, prix »
+- 気分 = « humeur, état (physique) »
+- 以上 = « plus de, au-dessus »
+= Dans cette classe, la proportion de garçons est élevée : huit élèves sur dix.
+
+# m4-tera | contexte | 4 | 寺|てら
+? 京都で、古い（　）を見て、大きい仏像の写真を撮りました。
++ 寺
+- 空港 = « aéroport »
+- 工場 = « usine »
+- 湖 = « lac »
+= À Kyoto, j'ai visité un vieux temple et photographié une grande statue de Bouddha.
+
+# m4-nareru | contexte | 4 | 慣れる|なれる
+? こちらの寒い冬にも、だんだん（　）きました。
++ 慣れて
+- 入れて = « mettre dedans »
+- 投げて = 投げる, « jeter, lancer »
+- 痩せて = 痩せる, « maigrir, perdre du poids »
+= Je m'habitue peu à peu au froid de l'hiver d'ici.
+
+# m4-futsuu | contexte | 4 | 普通|ふつう
+? 私は（　）七時に起きますが、日曜日は九時まで寝ています。
++ 普通
+- 特別 = « spécial »
+- 全然 = « pas du tout (avec négation) »
+- 最後 = « dernier, fin »
+= D'habitude, je me lève à sept heures, mais le dimanche, je dors jusqu'à neuf heures.
+
+# m4-tetsudau | contexte | 4 | 手伝う|てつだう
+? 一人では大変なので、引っ越しを（　）ください。
++ 手伝って
+- 謝って = « s'excuser »
+- 比べて = 比べる, « comparer »
+- 間違って = « se tromper »
+= C'est dur tout seul, aidez-moi pour mon déménagement.
+
+# m4-naruhodo | contexte | 4 | なるほど|なるほど
+? 「このボタンを押すと、お湯が出ます。」「（　）、簡単ですね。」
++ なるほど
+- さようなら = « au revoir »
+- ごめんなさい = « pardon »
+- おかげさまで = « grâce à vous, bien » : on répond ainsi à « comment allez-vous ? »
+= « Si on appuie sur ce bouton, l'eau chaude sort. — Je vois, c'est simple. »
+
+# m4-kudasaru | contexte | 4 | くださる|くださる
+? これは、先生が私に（　）辞書です。
++ くださった
+- いただいた = « recevoir » : avec 先生に
+- 差し上げた = « offrir » : c'est nous qui donnerions
+- 召し上がった = « manger, boire »
+= C'est le dictionnaire que m'a offert mon professeur.
+
+# m4-musuko | contexte | 4 | 息子|むすこ
+? 「お子さんは？」「（　）が一人います。今、男子高校に通っています。」
++ 息子
+- 娘 = « fille » : 男子高校 est un lycée de garçons
+- 祖父 = « grand-père »
+- 主人 = « mari »
+= « Vous avez des enfants ? — J'ai un fils. Il est dans un lycée de garçons. »
+
+# m4-okosan | contexte | 4 | お子さん|おこさん
+? 「（　）はおいくつですか。」「息子が三さいで、娘が一さいです。」
++ お子さん
+- 祖父 = « grand-père »
+- 家内 = « ma femme » : jamais pour celle d'un autre
+- ご両親 = « vos parents »
+= « Quel âge ont vos enfants ? — Mon fils a trois ans et ma fille un an. »
+
+# m4-kaijou | contexte | 4 | 会場|かいじょう
+? コンサートの（　）は、駅から歩いて五分の所です。
++ 会場
+- 会話 = « conversation, dialogue »
+- 番組 = « émission (Télévision), programme »
+- 切符 = « billet » : il n'est pas à un endroit précis
+= La salle du concert est à cinq minutes à pied de la gare.
+
+# m4-warau | contexte | 4 | 笑う|わらう
+? 彼の話がおもしろくて、みんな大きな声で（　）。
++ 笑いました
+- 叱りました = 叱る, « réprimander »
+- 眠りました = 眠る, « dormir »
+- 光りました = 光る, « briller, étinceler »
+= Son histoire était drôle, tout le monde a ri aux éclats.
+
+# m4-hakobu | contexte | 4 | 運ぶ|はこぶ
+? この机は重いので、二人で（　）ましょう。
++ 運び
+- 選び = 選ぶ, « choisir, sélectionner »
+- 飛び = « voler »
+- 転び = « tomber »
+= Ce bureau est lourd, portons-le à deux.
+
+# m4-bungaku | contexte | 4 | 文学|ぶんがく
+? 姉は小説が好きで、大学で日本（　）を勉強しています。
++ 文学
+- 医学 = « médecine »
+- 数学 = « mathématiques »
+- 科学 = « science »
+= Ma grande sœur aime les romans, elle étudie la littérature japonaise à l'université.
+
+# m4-hikari | contexte | 4 | 光|ひかり
+? カーテンを開けると、朝の（　）が部屋に入ってきます。
++ 光
+- 影 = « ombre »
+- 味 = « goût »
+- 夢 = « rêve »
+= Quand j'ouvre les rideaux, la lumière du matin entre dans la pièce.
+
+# m4-omimai | contexte | 4 | お見舞い|おみまい
+? 祖母が入院しているので、明日、病院へ（　）に行きます。
++ お見舞い
+- お祝い = « félicitations » : une hospitalisation ne se fête pas
+- お祭り = « festival, fête »
+- 花見 = « contemplation des cerisiers en fleurs »
+= Ma grand-mère est hospitalisée, j'irai lui rendre visite à l'hôpital demain.
+
+# m4-seki | contexte | 4 | 席|せき
+? 電車で、お年寄りに（　）をゆずりました。
++ 席
+- 切符 = « billet » : on ne le cède pas dans le train
+- 坂 = « pente, côte »
+- 夢 = « rêve »
+= Dans le train, j'ai cédé ma place à une personne âgée.
+
+# m4-sama | contexte | 4 | 様|さま
+? お客（　）、こちらへどうぞ。
++ 様
+- くん = suffixe familier pour un garçon
+- 先生 = « professeur »
+- ちゃん = suffixe pour un enfant
+= Par ici, cher client.
+
+# m4-gozonji | paraphrase | 4 | ご存じ|ごぞんじ
+? 【田中さんの電話番号をご存じですか。】
++ 田中さんの電話番号を知っていますか。
+- 田中さんの電話番号を書きましたか。 = « Avez-vous écrit le numéro de Tanaka ? »
+- 田中さんの電話番号を忘れましたか。 = « Avez-vous oublié le numéro de Tanaka ? »
+- 田中さんの電話番号を聞きたいですか。 = « Voulez-vous demander le numéro de Tanaka ? »
+= ご存じ（ごぞんじ） : façon respectueuse de dire 知っている, savoir. Connaissez-vous le numéro de téléphone de Tanaka ?
+
+# m4-sagaru | contexte | 4 | 下がる|さがる
+? 薬を飲んで寝たら、熱が（　）。
++ 下がりました
+- 下げました = 下げる, « baisser quelque chose », demande を
+- 上がりました = « monter » : le médicament fait l'inverse
+- 落としました = « faire tomber », avec を
+= J'ai pris un médicament et dormi, et ma fièvre a baissé.
+
+# m4-ji | contexte | 4 | 字|じ
+? 弟は（　）が下手で、何と書いてあるか読めません。
++ 字
+- 絵 = « dessin » : on ne le lit pas
+- 歌 = « chanson »
+- 味 = « goût »
+= Mon petit frère écrit mal, on n'arrive pas à lire ce qui est écrit.
+
+# m4-ajia | contexte | 4 | アジア|アジア
+? 日本や中国、韓国は、（　）の国です。
++ アジア
+- アフリカ = « Afrique »
+- ヨーロッパ = « Europe »
+- アメリカ = « Amérique, États-Unis d'Amérique »
+= Le Japon, la Chine et la Corée sont des pays d'Asie.
+
+# m4-homeru | contexte | 4 | 褒める|ほめる
+? テストで百点を取って、母に（　）。
++ 褒められました
+- 叱られました = « être grondé » : pas pour cent points
+- 盗まれました = 盗む, « dérober, voler »
+- 踏まれました = 踏む, « marcher sur, piétiner »
+= J'ai eu cent points au contrôle et ma mère m'a félicité.
+
+# m4-a | contexte | 4 | あ|あ
+? 「（　）、かさを忘れた。ちょっと待ってて、取ってくる。」
++ あ
+- はい = « oui »
+- では = « bien, alors »
+- どうぞ = « je vous en prie »
+= « Ah, j'ai oublié mon parapluie. Attends, je vais le chercher. »
+
+# m4-mottomo | contexte | 4 | 最も|もっとも
+? 世界で（　）高い山は、エベレストです。
++ 最も
+- もっと = « plus » : pour comparer deux choses
+- ちっとも = « pas du tout », avec une négation
+- なるべく = « autant que possible »
+= La plus haute montagne du monde est l'Everest.
+
+# m4-au | contexte | 4 | 合う|あう
+? このくつは小さくて、私の足に（　）。
++ 合いません
+- 会話しません = « ne pas converser »
+- 集まりません = 集まる, « se réunir, se rassembler »
+- 決まりません = 決まる, « être décidé »
+= Ces chaussures sont petites, elles ne vont pas à mes pieds.
+
+# m4-dai | contexte | 4 | 代|だい
+? 毎月の電気（　）が高いので、使わない部屋の電気は消しています。
++ 代
+- 券 = « ticket »
+- 度 = « degré », ou « fois »
+- 点 = « point, note »
+= Ma facture d'électricité est élevée chaque mois, alors j'éteins dans les pièces inutilisées.
+
+# m4-saigo | contexte | 4 | 最後|さいご
+? 映画を（　）まで見ないで、途中で帰りました。
++ 最後
+- 最初 = « début »
+- 最近 = « ces jours-ci, récemment »
+- 以後 = « après »
+= Je n'ai pas regardé le film jusqu'à la fin, je suis parti au milieu.
+
+# m4-nedan | contexte | 4 | 値段|ねだん
+? このテレビは、（　）が半分になったので、買うことにしました。
++ 値段
+- 味 = « goût »
+- 機会 = « occasion »
+- 天気 = « temps qu'il fait »
+= Le prix de cette télévision a baissé de moitié, alors j'ai décidé de l'acheter.
+
+# m4-taiin | contexte | 4 | 退院|たいいん
+? 病気が治って、来週（　）できるそうです。
++ 退院
+- 入院 = « entrer à l'hôpital » : la maladie est guérie
+- 注射 = « injection, piqûre »
+- 失敗 = « échec, erreur »
+= Il est guéri et pourra, paraît-il, sortir de l'hôpital la semaine prochaine.
+
+# m4-tenrankai | contexte | 4 | 展覧会|てんらんかい
+? 美術館で、有名な絵の（　）をやっています。
++ 展覧会
+- 運動会 = « fête du sport »
+- 会話 = « conversation, dialogue »
+- 音楽会 = « concert » : on n'y montre pas des tableaux
+= Il y a une exposition de tableaux célèbres au musée d'art.
+
+# m4-hisashiburi | contexte | 4 | 久しぶり|ひさしぶり
+? 十年前の友だちに、（　）に会いました。
++ 久しぶり
+- はじめて = « première fois » : on se connaît déjà, et はじめて ne prend pas に
+- 毎日 = « tous les jours »
+- 一生懸命 = « de toutes ses forces »
+= J'ai revu un ami d'il y a dix ans, ça faisait longtemps.
+
+# m4-kaaten | contexte | 4 | カーテン|カーテン
+? 夜は外から見えないように、窓の（　）を閉めます。
++ カーテン
+- スクリーン = « écran »
+- ガラス = « vitre » : elle ne cache rien
+- 鏡 = « miroir »
+= Le soir, je ferme les rideaux pour qu'on ne nous voie pas de l'extérieur.
+
+# m4-kisha | contexte | 4 | 汽車|きしゃ
+? 昔の（　）は、黒い煙を出して走っていました。
++ 汽車
+- 自転車 = « vélo »
+- 牛 = « vache »
+- エスカレーター = « escalator, escalier roulant »
+= Autrefois, les trains à vapeur roulaient en crachant une fumée noire.
+
+# m4-okureru | contexte | 4 | 遅れる|おくれる
+? 電車が止まって、授業に（　）しまいました。
++ 遅れて
+- 間に合って = « arriver à temps » : て しまいました exprime ici un regret
+- 倒れて = « tomber, s'écrouler »
+- 汚れて = « se salir »
+= Le train s'est arrêté et je suis arrivé en retard au cours.
+
+# m4-mitsukaru | contexte | 4 | 見つかる|みつかる
+? 長い間探していた本が、古本屋で（　）。
++ 見つかりました
+- 見つけました = 見つける, « trouver », demande を
+- 済みました = 済む, « se terminer, être fini »
+- 起こりました = « se produire », pour un événement
+= J'ai trouvé chez un bouquiniste le livre que je cherchais depuis longtemps.
+
+# m4-meshiagaru | paraphrase | 4 | 召し上がる|めしあがる
+? 【先生は、もう昼ご飯を召し上がりましたか。】
++ 先生は、もう昼ご飯を食べましたか。
+- 先生は、もう昼ご飯を作りましたか。 = « Professeur, avez-vous déjà préparé le déjeuner ? »
+- 先生は、もう昼ご飯を注文しましたか。 = « Professeur, avez-vous déjà commandé le déjeuner ? »
+- 先生は、もう昼ご飯を買いましたか。 = « Professeur, avez-vous déjà acheté le déjeuner ? »
+= 召し上がる（めしあがる） : façon respectueuse de dire 食べる ou 飲む. Professeur, avez-vous déjà déjeuné ?
+
+# m4-futoru | contexte | 4 | 太る|ふとる
+? 甘い物を食べすぎて、五キロも（　）しまいました。
++ 太って
+- 痩せて = « maigrir » : le sucre fait l'inverse
+- 減って = « diminuer »
+- 送って = 送る, « envoyer »
+= J'ai mangé trop de sucreries et j'ai pris cinq kilos.
+
+# m4-chuusha | contexte | 4 | 注射|ちゅうしゃ
+? 病院で、腕に（　）をされました。少し痛かったです。
++ 注射
+- 運転 = « conduite (d'un véhicule) »
+- 退院 = « sortie de l'hôpital »
+- 薬 = « médicament » : on le prend, 飲む
+= On m'a fait une piqûre au bras à l'hôpital. Ça a fait un peu mal.
+
+# m4-you-2 | contexte | 4 | 様|よう
+? 今日は暖かくて、春の（　）です。
++ よう
+- そう = ne suit pas の
+- つもり = « intention »
+- ため = « à cause de »
+= Il fait doux aujourd'hui, on dirait le printemps.
+
+# m4-oki | contexte | 4 | おき|おき
+? この薬は、六時間（　）に飲んでください。一日に四回です。
++ おき
+- 以上 = « au moins » : avec あけて
+- ごろ = « vers », pour une heure
+- まで = « jusqu'à »
+= Prenez ce médicament toutes les six heures. Quatre fois par jour.
+
+# m4-saisho | paraphrase | 4 | 最初|さいしょ
+? 【最初に、手を洗ってください。】
++ はじめに、手を洗ってください。
+- おわりに、手を洗ってください。 = « Pour finir, lavez-vous les mains. »
+- 時々、手を洗ってください。 = « Lavez-vous les mains de temps en temps. »
+- もう一度、手を洗ってください。 = « Lavez-vous les mains encore une fois. »
+= 最初（さいしょ）に et はじめに : d'abord. Lavez-vous d'abord les mains.
+
+# m4-go | contexte | 4 | 御|ご
+? 「（　）両親はお元気ですか。」「はい、おかげさまで、二人とも元気です。」
++ 御
+- お = autre préfixe de politesse, mais 両親 prend ご
+- 様 = se met après un nom
+- 皆 = « tous, tout »
+= « Vos parents vont bien ? — Oui, tous les deux vont bien, merci. »
+
+# m4-anshin | contexte | 4 | 安心|あんしん
+? 母の病気が治ったと聞いて、（　）しました。
++ 安心
+- 心配 = « inquiétude » : la nouvelle est bonne
+- 失礼 = « impoli, excusez-moi »
+- 遠慮 = « retenue, réserve »
+= J'ai été soulagé d'apprendre que ma mère était guérie.
+
+# m4-naoru-2 | contexte | 4 | 直る|なおる
+? 壊れていた時計が（　）、また動くようになりました。
++ 直って
+- 直して = 直す, « réparer », demande を
+- 割れて = 割れる, « se briser, se fendre »
+- 止まって = « s'arrêter »
+= La montre cassée est réparée, elle marche de nouveau.
+
+# m4-atsumeru | contexte | 4 | 集める|あつめる
+? 妹は、かわいい人形を（　）のが好きです。
++ 集める
+- 集まる = 集まる, « se rassembler », ne prend pas を
+- 遅れる = « être en retard »
+- 決まる = « être décidé »
+= Ma petite sœur aime collectionner les jolies poupées.
+
+# m4-naosu | contexte | 4 | 直す|なおす
+? 自転車が壊れたので、父に（　）もらいました。
++ 直して
+- 直って = 直る, « être réparé », ne se demande pas à quelqu'un
+- 沸かして = 沸かす, « amener à ébullition, chauffer »
+- 捕まえて = 捕まえる, « attraper, arrêter »
+= Mon vélo était cassé, alors mon père me l'a réparé.
+
+# m4-tsuzuku | contexte | 4 | 続く|つづく
+? 先週からずっと、暑い日が（　）います。
++ 続いて
+- 続けて = 続ける, « continuer quelque chose », demande を
+- 届いて = « arriver à destination »
+- 動いて = 動く, « bouger, fonctionner »
+= Il fait chaud sans arrêt depuis la semaine dernière.
+
+# m4-senpai | contexte | 4 | 先輩|せんぱい
+? 田中さんは、同じ大学の（　）で、私より二年早く入学しました。
++ 先輩
+- 後輩 = « plus jeune » : il est entré avant moi
+- 赤ん坊 = « bébé, nourrisson »
+- 社長 = « président (d'entreprise), directeur »
+= Tanaka est un aîné de mon université, il y est entré deux ans avant moi.
+
+# m4-yakusoku | contexte | 4 | 約束|やくそく
+? 三時に駅で会う（　）だったのに、彼は来ませんでした。
++ 約束
+- 習慣 = « habitude »
+- 趣味 = « loisir, passe-temps »
+- 規則 = « règles, règlements »
+= On avait rendez-vous à trois heures à la gare, mais il n'est pas venu.
+
+# m4-kinjo | contexte | 4 | 近所|きんじょ
+? 家の（　）に新しいパン屋ができたので、歩いて買いに行けます。
++ 近所
+- 郊外 = « banlieue » : 家の郊外 ne se dit pas
+- 田舎 = « campagne, région natale »
+- 将来 = « futur, perspectives »
+= Une nouvelle boulangerie a ouvert près de chez moi, je peux y aller à pied.
+
+# m4-shourai | paraphrase | 4 | 将来|しょうらい
+? 【将来、外国で働きたいです。】
++ これから何年か後に、外国で働きたいです。
+- 今すぐ、外国で働きたいです。 = « Je veux travailler à l'étranger tout de suite. »
+- 昔、外国で働いていました。 = « Autrefois, je travaillais à l'étranger. »
+- 今、外国で働いています。 = « En ce moment, je travaille à l'étranger. »
+= 将来（しょうらい） : plus tard, dans l'avenir. Plus tard, je veux travailler à l'étranger.
+
+# m4-oku | contexte | 4 | 億|おく
+? 日本の人口は、一（　）人より多いです。
++ 億
+- 点 = « point, note »
+- 回 = « fois »
+- 倍 = « deux fois, double »
+= Le Japon compte plus de cent millions d'habitants.
+
+# m4-suugaku | contexte | 4 | 数学|すうがく
+? 妹は計算が好きで、（　）のテストはいつも百点です。
++ 数学
+- 文学 = « littérature »
+- 地理 = « géographie »
+- 歴史 = « Histoire »
+= Ma petite sœur aime le calcul, elle a toujours cent points en mathématiques.
+
+# m4-bunka | contexte | 4 | 文化|ぶんか
+? お茶や着物など、日本の（　）に興味があります。
++ 文化
+- 交通 = « circulation, transports »
+- 科学 = « science »
+- 天気 = « temps qu'il fait »
+= Je m'intéresse à la culture japonaise, comme le thé et le kimono.
+
+# m4-harau | contexte | 4 | 払う|はらう
+? すみません、ここでお金を（　）ください。
++ 払って
+- 祈って = 祈る, « prier, souhaiter »
+- 笑って = 笑う, « rire, sourire »
+- 通って = 通う, « fréquenter, faire la navette »
+= Excusez-moi, payez ici, s'il vous plaît.
+
+# m4-yakeru | contexte | 4 | 焼ける|やける
+? 肉が（　）ら、お皿に取って食べてください。
++ 焼けた
+- 焼いた = 焼く, « griller quelque chose », demande を
+- 晴れた = « faire beau »
+- 揺れた = 揺れる, « osciller, secouer »
+= Quand la viande sera grillée, servez-vous dans votre assiette.
+
+# m4-kimi | contexte | 4 | 君|きみ
+? 「この仕事、（　）にお願いしたいんだけど、できる？」と部長に言われました。
++ 君
+- 彼ら = « ils, eux »
+- だれ = « qui »
+- 僕 = « je, moi (masculin) »
+= Mon chef de département m'a dit : « Je voudrais te confier ce travail, tu peux ? »
+
+# m4-tsuku | contexte | 4 | 点く|つく
+? 部屋に電気が（　）いるから、だれかいるでしょう。
++ 点いて
+- 点けて = « allumer », demande を
+- 焼けて = 焼ける, « être grillé, brûler »
+- 続いて = 続く, « continuer, durer »
+= La lumière est allumée dans la pièce, il doit y avoir quelqu'un.
+
+# m4-konoaida | contexte | 4 | この間|このあいだ
+? （　）、駅で高校の先生に会いました。とても元気そうでした。
++ この間
+- 今度 = « la prochaine fois »
+- 将来 = « futur, perspectives »
+- もうすぐ = « bientôt »
+= L'autre jour, j'ai croisé mon professeur de lycée à la gare. Il avait l'air très en forme.
+
+# m4-kakkou | contexte | 4 | 格好|かっこう
+? 寒いのに、そんな薄い（　）で出かけたら、風邪をひきますよ。
++ 格好
+- 味 = « goût »
+- 壁 = « mur »
+- 景色 = « panorama, paysage »
+= Si tu sors habillé aussi légèrement par ce froid, tu vas t'enrhumer.
+
+# m4-kamau | contexte | 4 | かまう|かまう
+? 「ここで写真を撮ってもいいですか。」「ええ、（　）よ。」
++ かまいません
+- いけません = « il ne faut pas » : on a répondu ええ, « oui »
+- 足りません = « manquer »
+- 分かりません = « ne pas savoir »
+= « Je peux prendre des photos ici ? — Oui, pas de problème. »
+
+# m4-otosu | contexte | 4 | 落とす|おとす
+? 駅でさいふを（　）しまいましたが、親切な人が届けてくれました。
++ 落として
+- 落ちて = 落ちる, « tomber », ne prend pas を
+- 起こして = 起こす, « réveiller, relever »
+- 直して = 直す, « corriger, réparer »
+= J'ai perdu mon portefeuille à la gare, mais une personne gentille l'a rapporté.
+
+# m4-asu | contexte | 4 | 明日|あす
+? 今日は水曜日ですから、（　）は木曜日です。
++ 明日
+- 昨日 = « hier » : ce serait mardi
+- 再来週 = « dans deux semaines, semaine après la prochaine »
+- 今度 = « la prochaine fois »
+= Aujourd'hui, c'est mercredi, donc demain c'est jeudi.
+
+# m4-shuppatsu | contexte | 4 | 出発|しゅっぱつ
+? 飛行機は十時に（　）しますから、八時には空港に着いてください。
++ 出発
+- 出席 = « présence »
+- 利用 = « emploi, usage »
+- 下宿 = « logis, pension »
+= L'avion part à dix heures, soyez à l'aéroport à huit heures.
+
+# m4-haiken | contexte | 4 | 拝見|はいけん
+? 先生が書かれた本を、昨日（　）しました。とてもおもしろかったです。
++ 拝見
+- 案内 = « visite guidée, information »
+- 承知 = « accord, fait d'être au courant »
+- 紹介 = « présentation »
+= J'ai lu hier le livre que vous avez écrit, professeur. C'était très intéressant.
+
+# m4-wareru | contexte | 4 | 割れる|われる
+? コップを落としたら、（　）しまいました。
++ 割れて
+- 折れて = « se casser net », pour une branche ou un crayon
+- 揺れて = 揺れる, « osciller, secouer »
+- 沸いて = 沸く, « bouillir »
+= J'ai fait tomber un verre et il s'est brisé.
+
+# m4-senaka | contexte | 4 | 背中|せなか
+? リュックは、（　）に背負うかばんです。
++ 背中
+- 腕 = « bras »
+- 指 = « doigt »
+- 首 = « cou »
+= Un sac à dos est un sac qu'on porte sur le dos.
+
+# m4-shinbunsha | contexte | 4 | 新聞社|しんぶんしゃ
+? 兄は（　）で働いていて、毎日、ニュースを書いています。
++ 新聞社
+- 飛行場 = « aéroport »
+- 動物園 = « jardin zoologique, zoo »
+- 床屋 = « coiffeur, salon de coiffure »
+= Mon grand frère travaille dans un journal, il écrit des articles tous les jours.
+
+# m4-ijimeru | contexte | 4 | いじめる|いじめる
+? 小さい子を（　）はいけません。みんなで仲よくしなさい。
++ いじめて
+- 手伝って = « aider » : ce n'est pas interdit
+- 褒めて = « féliciter » : ce n'est pas interdit
+- 助けて = « secourir » : ce n'est pas interdit
+= Il ne faut pas embêter les petits. Soyez gentils entre vous.
+
+# m4-mawaru | contexte | 4 | 回る|まわる
+? 自転車で、池の周りを一周（　）ました。
++ 回り
+- 触り = 触る, « toucher »
+- 折り = 折る, « plier, casser »
+- 渡り = « traverser » : on ne traverse pas le tour de l'étang
+= J'ai fait le tour de l'étang à vélo.
+
+# m4-kun | contexte | 4 | 君|くん
+? 弟の友だちのけんた（　）は、とても元気な男の子です。
++ くん
+- 語 = « langue »
+- 製 = « fabriqué en »
+- 員 = « membre »
+= Kenta, l'ami de mon petit frère, est un garçon plein d'énergie.
+
+# m4-ossharu | paraphrase | 4 | おっしゃる|おっしゃる
+? 【先生は「宿題は金曜日までだ」とおっしゃいました。】
++ 先生は「宿題は金曜日までだ」と言いました。
+- 先生は「宿題は金曜日までだ」と書きました。 = « Le professeur a écrit que les devoirs étaient pour vendredi. »
+- 先生は「宿題は金曜日までだ」と思いました。 = « Le professeur a pensé que les devoirs étaient pour vendredi. »
+- 先生は「宿題は金曜日までだ」と聞きました。 = « Le professeur a entendu dire que les devoirs étaient pour vendredi. »
+= おっしゃる : façon respectueuse de dire 言う. Le professeur a dit que les devoirs étaient pour vendredi.
+
+# m4-nemui | contexte | 4 | 眠い|ねむい
+? 昨日三時まで起きていたので、今日は授業中（　）て困りました。
++ 眠く
+- 浅く = 浅い, « peu profond »
+- 細かく = 細かい, « petit, fin »
+- 正しく = « juste »
+= Je suis resté debout jusqu'à trois heures, alors j'ai eu du mal à rester éveillé en cours.
+
+# m4-nureru | contexte | 4 | 濡れる|ぬれる
+? 傘がなかったので、服が雨で（　）しまいました。
++ 濡れて
+- 晴れて = « faire beau »
+- 焼けて = 焼ける, « être grillé, brûler »
+- 乾いて = « sécher » : la pluie fait l'inverse
+= Je n'avais pas de parapluie, alors mes vêtements ont été trempés par la pluie.
+
+# m4-suupaa | contexte | 4 | スーパー|スーパー
+? （　）で、肉と野菜とパンを買ってきました。
++ スーパー
+- コンサート = « concert »
+- ガソリンスタンド = « station essence, station service »
+- スクリーン = « écran »
+= J'ai acheté de la viande, des légumes et du pain au supermarché.
+
+# m4-akusesarii | contexte | 4 | アクセサリー|アクセサリー
+? 姉は出かけるとき、指輪などの（　）をつけます。
++ アクセサリー
+- エスカレーター = « escalator, escalier roulant »
+- サンダル = « sandale » : on dit はく
+- オーバー = « manteau » : on dit 着る
+= Quand elle sort, ma grande sœur met des bijoux, une bague par exemple.
+
+# m4-kangaeru | contexte | 4 | 考える|かんがえる
+? 答えは急がなくてもいいですから、よく（　）ください。
++ 考えて
+- 捨てて = 捨てる, « jeter »
+- 増えて = 増える, « augmenter, se multiplier »
+- 建てて = 建てる, « construire »
+= Ne vous pressez pas de répondre, réfléchissez bien.
+
+# m4-mukau | contexte | 4 | 向かう|むかう
+? 今、電車で会社に（　）います。あと十分で着きます。
++ 向かって
+- 通って = « aller régulièrement à » : ici, on est en route
+- 残って = « rester » : on n'y est pas encore
+- 迎えて = « accueillir »
+= Je suis dans le train, en route pour le bureau. J'arrive dans dix minutes.
+
+# m4-jiyuu | contexte | 4 | 自由|じゆう
+? 日曜日は仕事がないので、（　）に時間を使えます。
++ 自由
+- 不便 = « peu pratique, incommode »
+- 急 = « soudain, urgent »
+- 複雑 = « compliqué »
+= Je ne travaille pas le dimanche, je peux donc utiliser mon temps librement.
+
+# m4-shikata | contexte | 4 | 仕方|しかた
+? 弟は、丁寧な挨拶の（　）を知りません。
++ 仕方
+- 住所 = « adresse, domicile »
+- 理由 = « raison » : il s'agit de la manière
+- 景色 = « panorama, paysage »
+= Mon petit frère ne sait pas saluer poliment.
+
+# m4-kubi | contexte | 4 | 首|くび
+? きりんは（　）が長いので、高い木の葉を食べられます。
++ 首
+- 毛 = « cheveu, poil »
+- 指 = « doigt »
+- 背中 = « dos »
+= La girafe a un long cou, elle peut manger les feuilles des grands arbres.
+
+# m4-hodo | contexte | 4 | 程|ほど
+? 昨日は、一時間（　）歩いて、少し疲れました。
++ 程
+- ごろ = « vers », pour une heure, pas pour une durée
+- おき = « tous les… »
+- 製 = « fabriqué en »
+= Hier, j'ai marché environ une heure et j'étais un peu fatigué.
+
+# m4-kawari | contexte | 4 | 代わり|かわり
+? 風邪をひいた山田さんの（　）に、私が会議に出ました。
++ 代わり
+- 終わり = « fin »
+- 周り = « tour »
+- 帰り = « retour »
+= J'ai assisté à la réunion à la place de Yamada, qui avait un rhume.
+
+# m4-shippai | contexte | 4 | 失敗|しっぱい
+? 料理に（　）して、カレーがとても辛くなってしまいました。
++ 失敗
+- 出席 = « présence »
+- 安心 = « soulagement, tranquillité d'esprit »
+- 成功 = « réussite » : て しまいました exprime un regret
+= J'ai raté ma cuisine, le curry est devenu très piquant.
+
+# m4-kougyou | contexte | 4 | 工業|こうぎょう
+? この町は（　）がさかんで、大きい工場がたくさんあります。
++ 工業
+- 農業 = « agriculture » : elle ne se fait pas en usine
+- 文学 = « littérature »
+- 会話 = « conversation, dialogue »
+= L'industrie est florissante dans cette ville, il y a beaucoup de grandes usines.
+
+# m4-utsuru | contexte | 4 | 移る|うつる
+? 事務所が狭くなったので、来月、駅前のビルに（　）ます。
++ 移り
+- 写し = « copier »
+- 光り = 光る, « briller, étinceler »
+- 泊まり = « passer la nuit » : un bureau ne loge pas à l'hôtel
+= Nos bureaux sont devenus trop petits, nous emménageons le mois prochain dans un immeuble devant la gare.
+
+# m4-suutsukeesu | contexte | 4 | スーツケース|スーツケース
+? 旅行の服を全部、大きい（　）に入れました。
++ スーツケース
+- ポケット = « poche » : trop petite pour tous les vêtements
+- カーテン = « rideau »
+- エレベーター = « ascenseur »
+= J'ai mis tous mes vêtements de voyage dans une grande valise.
+
+# m4-hige | contexte | 4 | ひげ|ひげ
+? 父は毎朝、顔の（　）をそってから会社へ行きます。
++ ひげ
+- 指 = « doigt »
+- 力 = « force, puissance »
+- 汗 = « sueur » : on l'essuie
+= Tous les matins, mon père se rase la barbe avant d'aller au bureau.
+
+# m4-kenkyuushitsu | contexte | 4 | 研究室|けんきゅうしつ
+? 先生は（　）で、新しい薬の実験をしています。
++ 研究室
+- 会議室 = « salle de réunion » : on n'y fait pas d'expériences
+- 教会 = « église »
+- 美術館 = « musée d'art »
+= Le professeur fait des expériences sur un nouveau médicament dans son laboratoire.
+
+# m4-koujou | contexte | 4 | 工場|こうじょう
+? あの（　）では、一日に三百台の車を作っています。
++ 工場
+- 駐車場 = « parking » : on y gare les voitures
+- 神社 = « sanctuaire shinto »
+- 新聞社 = « journal (entreprise) »
+= Dans cette usine, on fabrique trois cents voitures par jour.
+
+# m4-shoukai | contexte | 4 | 紹介|しょうかい
+? 友だちを、両親に（　）しました。二人は初めて会いました。
++ 紹介
+- 案内 = « visite guidée, information »
+- 説明 = « éclaircissements, explication »
+- 注射 = « injection, piqûre »
+= J'ai présenté un ami à mes parents. Ils se rencontraient pour la première fois.
+
+# m4-keredo | contexte | 4 | けれど|けれど
+? 薬を飲んだ（　）、まだ頭が痛いです。
++ けれど
+- から = « parce que » : le médicament devrait guérir
+- ので = « comme » : le médicament devrait guérir
+- し = « et en plus »
+= J'ai pris un médicament, mais j'ai encore mal à la tête.
+
+# m4-fune | contexte | 4 | 舟|ふね
+? 川を（　）で渡って、向こうの町へ行きました。
++ 舟
+- 坂 = « pente, côte »
+- 汽車 = « train (à vapeur) »
+- 階段 = « escalier »
+= J'ai traversé la rivière en barque pour aller à la ville d'en face.
+
+# m4-ugoku | contexte | 4 | 動く|うごく
+? 写真を撮りますから、（　）ないでください。
++ 動か
+- 止まら = « s'arrêter » : pour une photo, il faut justement ne pas bouger
+- 驚か = 驚く, « être surpris, s'étonner de »
+- 続か = 続く, « continuer, durer »
+= Je prends la photo, ne bougez pas.
+
+# m4-tsuite | contexte | 4 | ついて|ついて
+? 日本の歴史に（　）、レポートを書きました。
++ ついて
+- よって = « selon, à cause de »
+- 比べて = 比べる, « comparer »
+- とって = « pour, du point de vue de »
+= J'ai écrit un rapport sur l'histoire du Japon.
+
+# m4-konsaato | contexte | 4 | コンサート|コンサート
+? 好きな歌手の（　）に行って、有名な歌をたくさん聞きました。
++ コンサート
+- 展覧会 = « exposition » : on y regarde des œuvres
+- スーパー = « supermarché »
+- テニス = « tennis »
+= Je suis allé au concert d'un chanteur que j'aime et j'ai écouté beaucoup de ses chansons célèbres.
+
+# m4-mushi | contexte | 4 | 虫|むし
+? 夏の夜、窓を開けると、小さい（　）がたくさん入ってきます。
++ 虫
+- 星 = « étoile »
+- 石 = « pierre »
+- 枝 = « branche, rameau »
+= Les nuits d'été, quand on ouvre la fenêtre, plein de petits insectes entrent.
+
+# m4-yasashii | contexte | 4 | 優しい|やさしい
+? 祖母はとても（　）人で、怒ったところを見たことがありません。
++ 優しい
+- 怖い = « effrayant, avoir peur »
+- 厳しい = « sévère »
+- 浅い = « peu profond »
+= Ma grand-mère est très gentille, je ne l'ai jamais vue en colère.
+
+# m4-konpyuuta | contexte | 4 | コンピュータ|コンピュータ
+? 仕事では、一日中（　）の前に座って、メールやデータを見ています。
++ コンピュータ
+- カーテン = « rideau »
+- ピアノ = « piano »
+- 鏡 = « miroir »
+= Au travail, je suis assis toute la journée devant un ordinateur à regarder des mails et des données.
+
+# m4-ueru | contexte | 4 | 植える|うえる
+? 春になったら、庭に花を（　）たいです。
++ 植え
+- 増え = 増える, « augmenter, se multiplier »
+- 建て = 建てる, « construire »
+- 着替え = « se changer »
+= Au printemps, je voudrais planter des fleurs dans le jardin.
+
+# m4-ryouhou | contexte | 4 | 両方|りょうほう
+? ケーキもアイスクリームも好きなので、（　）食べたいです。
++ 両方
+- 全然 = « pas du tout », avec une négation
+- 別 = « autre, différent »
+- 以外 = « à l'exception de, sauf »
+= J'aime les gâteaux et la glace, alors je veux manger les deux.
+
+# m4-yogoreru | contexte | 4 | 汚れる|よごれる
+? 白いズボンをはいて雨の中を歩いたら、（　）しまいました。
++ 汚れて
+- 汚して = 汚す, « salir quelque chose », demande を
+- 晴れて = « faire beau »
+- 逃げて = 逃げる, « fuir, s'enfuir »
+= J'ai marché sous la pluie avec un pantalon blanc et il s'est sali.
+
+# m4-suiei | contexte | 4 | 水泳|すいえい
+? 夏は、毎日プールで（　）の練習をしています。
++ 水泳
+- テニス = « tennis »
+- 柔道 = « judo »
+- 運転 = « conduite (d'un véhicule) »
+= En été, je m'entraîne à nager tous les jours à la piscine.
+
+# m4-katsu | contexte | 4 | 勝つ|かつ
+? 一生懸命練習したので、試合に（　）ことができました。
++ 勝つ
+- 負ける = « perdre » : l'entraînement sert à gagner
+- 立つ = « se lever »
+- 打つ = « cogner, frapper »
+= Nous nous sommes entraînés dur et nous avons pu gagner le match.
+
+# m4-suna | contexte | 4 | 砂|すな
+? 海で遊んだので、くつの中に（　）が入っています。
++ 砂
+- 雪 = « neige » : pas à la mer en jouant
+- 森 = « forêt »
+- 雲 = « nuage »
+= J'ai joué à la mer, j'ai du sable dans mes chaussures.
+
+# m4-keisatsu | contexte | 4 | 警察|けいさつ
+? 家に泥棒が入ったので、すぐ（　）に電話しました。
++ 警察
+- 歯医者 = « dentiste »
+- 新聞社 = « journal (entreprise) »
+- 美術館 = « musée d'art »
+= Un voleur est entré chez moi, alors j'ai tout de suite appelé la police.
+
+# m4-torikaeru | contexte | 4 | 取り替える|とりかえる
+? 時計が止まったので、電池を（　）。
++ 取り替えました
+- 乗り換えました = « changer de train »
+- 着替えました = « se changer »
+- 間違えました = « se tromper »
+= Ma montre s'était arrêtée, alors j'ai changé la pile.
+
+# m4-isogu | paraphrase | 4 | 急ぐ|いそぐ
+? 【急いでください。】
++ 早くしてください。
+- 静かにしてください。 = « Taisez-vous, s'il vous plaît. »
+- ゆっくりしてください。 = « Prenez votre temps », le contraire
+- 注意してください。 = « Faites attention. »
+= 急ぐ（いそぐ） : se dépêcher. Dépêchez-vous.
+
+# m4-kantan | paraphrase | 4 | 簡単|かんたん
+? 【昨日の試験は簡単でした。】
++ 昨日の試験はやさしかったです。
+- 昨日の試験は難しかったです。 = « L'examen d'hier était difficile », le contraire
+- 昨日の試験は長かったです。 = « L'examen d'hier était long. »
+- 昨日の試験は大切でした。 = « L'examen d'hier était important. »
+= 簡単（かんたん） et 易しい（やさしい） : facile. L'examen d'hier était facile.
+
+# m4-mairu | contexte | 4 | 参る|まいる
+? 「何時にいらっしゃいますか。」「三時にそちらへ（　）。」
++ 参ります
+- おいでになります = « venir », en parlant de l'autre
+- いらっしゃいます = « venir », en parlant de l'autre : jamais pour soi
+- 召し上がります = « manger, boire »
+= « À quelle heure viendrez-vous ? — Je serai chez vous à trois heures. »
+
+# m4-zenzen | contexte | 4 | 全然|ぜんぜん
+? このテレビは古くて、もう（　）映りません。
++ 全然
+- とても = « très »
+- 必ず = « sans faute »
+- ぜひ = « absolument » : pour un souhait
+= Cette télévision est vieille, elle ne marche plus du tout.
+
+# m4-tokubetsu | contexte | 4 | 特別|とくべつ
+? 今日は結婚記念日なので、いつもと違う（　）な料理を作りました。
++ 特別
+- 普通 = « ordinaire » : ce serait comme d'habitude
+- 邪魔 = « gêne, obstacle »
+- 不便 = « peu pratique, incommode »
+= C'est notre anniversaire de mariage, alors j'ai préparé un plat spécial, pas comme d'habitude.
+
+# m4-fukushuu | contexte | 4 | 復習|ふくしゅう
+? 家に帰ってから、今日習ったことをもう一度（　）します。
++ 復習
+- 予習 = « préparation » : elle se fait avant le cours
+- 放送 = « diffusion, émission »
+- 案内 = « visite guidée, information »
+= En rentrant, je révise ce que j'ai appris aujourd'hui.
+
+# m4-yakunitatsu | contexte | 4 | 役に立つ|やくにたつ
+? この辞書は言葉が多くて、とても（　）。
++ 役に立ちます
+- 気をつけます = « faire attention »
+- 間に合います = « être à temps »
+- お腹が空きます = « avoir faim »
+= Ce dictionnaire contient beaucoup de mots, il est très utile.
+
+# m4-mousugu | contexte | 4 | もうすぐ|もうすぐ
+? 四月ですね。（　）桜が咲くでしょう。
++ もうすぐ
+- さっき = « tout à l'heure (passé) »
+- この間 = « l'autre jour, récemment »
+- やっと = « enfin », pour une chose déjà arrivée
+= Nous voilà en avril. Les cerisiers vont bientôt fleurir.
+
+# m4-mannaka | contexte | 4 | 真ん中|まんなか
+? 部屋の（　）に、大きいテーブルを置きました。みんなで周りに座れます。
++ 真ん中
+- 隅 = « coin » : on ne pourrait pas s'asseoir tout autour
+- 底 = « fond »
+- 裏 = « arrière, côté opposé »
+= J'ai mis une grande table au milieu de la pièce. On peut tous s'asseoir autour.
+
+# m4-modoru | contexte | 4 | 戻る|もどる
+? 忘れ物をしたので、教室に（　）。
++ 戻りました
+- 戻しました = 戻す, « remettre quelque chose », demande を
+- 続きました = 続く, « continuer, durer »
+- 直りました = 直る, « être réparé »
+= J'avais oublié quelque chose, alors je suis retourné en classe.
+
+# m4-kenkyuu | contexte | 4 | 研究|けんきゅう
+? 先生は大学で、海の魚について（　）しています。
++ 研究
+- 競争 = « compétition, concours »
+- 予約 = « réservation »
+- 出発 = « départ »
+= Le professeur fait des recherches sur les poissons de mer à l'université.
+
+# m4-keeki | contexte | 4 | ケーキ|ケーキ
+? 誕生日に、ろうそくを立てた（　）を食べました。
++ ケーキ
+- サラダ = « salade »
+- みそ = « miso »
+- ステーキ = « steak »
+= Pour mon anniversaire, j'ai mangé un gâteau avec des bougies.
+
+# m4-kusa | contexte | 4 | 草|くさ
+? 牛や馬は、（　）を食べます。
++ 草
+- 砂 = « sable »
+- 肉 = « viande »
+- 絹 = « soie »
+= Les vaches et les chevaux mangent de l'herbe.
+
+# m4-konogoro | contexte | 4 | この頃|このごろ
+? （　）、よく雨が降りますね。先週からずっとです。
++ この頃
+- 将来 = « futur, perspectives »
+- 昔 = « autrefois, jadis »
+- 再来週 = « dans deux semaines, semaine après la prochaine »
+= Il pleut souvent ces temps-ci. Ça dure depuis la semaine dernière.
+
+# m4-sageru | contexte | 4 | 下げる|さげる
+? 部屋が暑いので、エアコンの温度を少し（　）ください。
++ 下げて
+- 下がって = 下がる, « baisser », ne prend pas を
+- 上げて = « monter » : il ferait encore plus chaud
+- 投げて = 投げる, « jeter, lancer »
+= Il fait chaud dans la pièce, baissez un peu la température de la climatisation.
+
+# m4-hanami | contexte | 4 | 花見|はなみ
+? 春になったら、桜の木の下で（　）をしましょう。
++ 花見
+- 月見 = « contemplation de la lune », en automne
+- 入院 = « hospitalisation »
+- お見舞い = « visite à un malade »
+= Au printemps, allons admirer les fleurs sous les cerisiers.
+
+# m4-nyuuin | contexte | 4 | 入院|にゅういん
+? 祖父は病気が重くて、一か月も（　）しています。
++ 入院
+- 退院 = « sortie de l'hôpital » : la maladie est grave
+- 出席 = « présence »
+- 旅行 = « voyage »
+= Mon grand-père est gravement malade, il est hospitalisé depuis un mois.
+
+# m4-norikaeru | contexte | 4 | 乗り換える|のりかえる
+? 次の駅で、地下鉄に（　）ください。
++ 乗り換えて
+- 取り替えて = « échanger un objet »
+- 着替えて = « se changer »
+- 間違えて = « se tromper »
+= Changez à la prochaine station et prenez le métro.
+
+# m4-wakareru | contexte | 4 | 別れる|わかれる
+? 駅で友だちと（　）、一人で家に帰りました。
++ 別れて
+- 割れて = 割れる, « se briser, se fendre »
+- 並べて = « aligner »
+- 決めて = 決める, « décider »
+= J'ai quitté mon ami à la gare et je suis rentré seul.
+
+# m4-chou | contexte | 4 | 町|ちょう
+? 私の住所は、東京都中野区本（　）三丁目です。
++ 町
+- 軒 = « compteur de maisons »
+- 製 = « fabriqué en »
+- 駅 = « gare »
+= Mon adresse est : quartier de Honchō, 3e bloc, arrondissement de Nakano, Tokyo.
+
+# m4-anzen | contexte | 4 | 安全|あんぜん
+? ここは車が来ないので、子どもが遊んでも（　）です。
++ 安全
+- 危険 = « dangereux », le contraire
+- 不便 = « peu pratique, incommode »
+- 邪魔 = « gênant » : pour qui ? aucune voiture ne passe
+= Les voitures ne passent pas ici, les enfants peuvent jouer en sécurité.
+
+# m4-kangofu | contexte | 4 | 看護婦|かんごふ
+? 病院で、（　）が私の熱を測ってくれました。
++ 看護婦
+- 運転手 = « chauffeur, conducteur »
+- 床屋 = « coiffeur, salon de coiffure »
+- 小説家 = « romancier »
+= À l'hôpital, une infirmière a pris ma température.
+
+# m4-kenbutsu | contexte | 4 | 見物|けんぶつ
+? 初めて東京へ行って、有名な所をあちこち（　）しました。
++ 見物
+- 出席 = « présence »
+- 注射 = « injection, piqûre »
+- 研究 = « étude, investigation »
+= Je suis allé à Tokyo pour la première fois et j'ai visité plein d'endroits célèbres.
+
+# m4-soudan | paraphrase | 4 | 相談|そうだん
+? 【両親に相談しました。】
++ 両親に「どうしたらいいと思う？」と聞きました。
+- 両親に「ごめんなさい」と言いました。 = « J'ai dit pardon à mes parents. »
+- 両親に「行ってきます」と言いました。 = « J'ai dit au revoir à mes parents en partant. »
+- 両親に「おめでとう」と言いました。 = « J'ai félicité mes parents. »
+= 相談する（そうだんする） : demander conseil. J'ai demandé conseil à mes parents.
+
+# m4-gasorinsutando | contexte | 4 | ガソリンスタンド|ガソリンスタンド
+? 車のガソリンが少なくなったので、（　）に寄りました。
++ ガソリンスタンド
+- スーパー = « supermarché »
+- エスカレーター = « escalator, escalier roulant »
+- コンサート = « concert »
+= Il n'y avait presque plus d'essence, alors je me suis arrêté à la station-service.
+
+# m4-tenisu | contexte | 4 | テニス|テニス
+? ラケットとボールを持って、（　）をしに行きます。
++ テニス
+- 水泳 = « nage, natation »
+- 柔道 = « judo »
+- サッカー = « football » : on n'y utilise pas de raquette
+= Je prends ma raquette et des balles et je vais jouer au tennis.
+
+# m4-nemuru | paraphrase | 4 | 眠る|ねむる
+? 【赤ちゃんはよく眠っています。】
++ 赤ちゃんはよく寝ています。
+- 赤ちゃんはよく泣いています。 = « Le bébé pleure beaucoup. »
+- 赤ちゃんはよく笑っています。 = « Le bébé rit beaucoup. »
+- 赤ちゃんはよく遊んでいます。 = « Le bébé joue beaucoup. »
+= 眠る（ねむる） et 寝る : dormir. Le bébé dort bien.
+
+# m4-agaru | contexte | 4 | 上がる|あがる
+? 野菜の値段が（　）、買い物が大変です。
++ 上がって
+- 上げて = 上げる, « monter quelque chose », demande を
+- 下がって = « baisser » : ce serait plus facile
+- 揺れて = 揺れる, « osciller, secouer »
+= Le prix des légumes a augmenté, faire les courses devient difficile.
+
+# m4-shokuji | contexte | 4 | 食事|しょくじ
+? 今晩、レストランで一緒に（　）しませんか。
++ 食事
+- 入院 = « hospitalisation »
+- 発音 = « prononciation »
+- 故障 = « panne »
+= Ça te dit de dîner ensemble au restaurant ce soir ?
+
+# m4-okage | contexte | 4 | お陰|おかげ
+? 先生の（　）で、試験に合格しました。ありがとうございました。
++ お陰
+- 代わり = « à la place de » : avec に
+- お祝い = « fête, félicitations »
+- 都合 = « disponibilité »
+= Grâce à vous, professeur, j'ai réussi l'examen. Merci beaucoup.
+
+# m4-musume | contexte | 4 | 娘|むすめ
+? 私には子どもが二人います。息子は十さいで、（　）は八さいです。
++ 娘
+- 妻 = « épouse »
+- 祖母 = « grand-mère »
+- 息子さん = « votre fils » : jamais pour le sien
+= J'ai deux enfants. Mon fils a dix ans et ma fille huit.
+
+# m4-yu | contexte | 4 | 湯|ゆ
+? 寒い日は、熱いお（　）に入ると、体が温かくなります。
++ 湯
+- 米 = « riz (cru) »
+- 茶 = « thé » : on le boit, on n'y entre pas
+- 菓子 = « gâteau »
+= Quand il fait froid, un bain bien chaud réchauffe le corps.
+
+# m4-kyousou | contexte | 4 | 競争|きょうそう
+? どちらが早く走れるか、弟と（　）しました。
++ 競争
+- 相談 = « consultation, discussion »
+- 会話 = « conversation, dialogue »
+- 約束 = « accord, engagement »
+= J'ai fait la course avec mon petit frère pour voir qui courait le plus vite.
+
+# m4-kaigi | contexte | 4 | 会議|かいぎ
+? 今日は十時から（　）があって、新しい仕事について社員が話し合います。
++ 会議
+- 試合 = « compétition, match »
+- お祭り = « festival, fête »
+- 地震 = « tremblement de terre, séisme »
+= Il y a une réunion aujourd'hui à dix heures : les employés vont discuter d'un nouveau travail.
+
+# m4-mizuumi | contexte | 4 | 湖|みずうみ
+? 山の中に、きれいな（　）があって、ボートに乗れます。
++ 湖
+- 森 = « forêt » : on n'y fait pas de barque
+- 林 = « bois, petite forêt »
+- 坂 = « pente, côte »
+= Il y a un beau lac dans la montagne, on peut y faire de la barque.
+
+# m4-atsumaru | contexte | 4 | 集まる|あつまる
+? 明日は、九時に駅の前に（　）ください。みんなで一緒に出発します。
++ 集まって
+- 集めて = 集める, « rassembler », demande を
+- 決まって = 決まる, « être décidé »
+- 伝えて = 伝える, « transmettre, communiquer »
+= Retrouvez-vous demain à neuf heures devant la gare. Nous partirons tous ensemble.
+
+# m4-nikui | contexte | 4 | にくい|にくい
+? この魚は骨が多くて、食べ（　）です。
++ にくい
+- やすい = « facile à » : les arêtes gênent
+- たい = « avoir envie de »
+- 苦い = « amer »
+= Ce poisson a beaucoup d'arêtes, il est difficile à manger.
+
+# m4-seikatsu | contexte | 4 | 生活|せいかつ
+? 日本での（　）にはもう慣れましたか。食べ物や買い物は大丈夫ですか。
++ 生活
+- 人口 = « population »
+- 番組 = « émission (Télévision), programme »
+- 天気予報 = « prévisions météo »
+= Vous êtes-vous habitué à la vie au Japon ? La nourriture, les courses, ça va ?
+
+# m4-ito | contexte | 4 | 糸|いと
+? シャツのボタンが取れたので、針と（　）でつけました。
++ 糸
+- 石 = « pierre »
+- 紙 = « papier »
+- 砂 = « sable »
+= Un bouton de ma chemise s'était décousu, je l'ai recousu avec du fil et une aiguille.
+
+# m4-kankei | contexte | 4 | 関係|かんけい
+? 私はその事故とは何も（　）がありません。そこにいませんでした。
++ 関係
+- 興味 = « intérêt » : avec に
+- 約束 = « accord, engagement »
+- 意見 = « avis, opinion »
+= Je n'ai rien à voir avec cet accident. Je n'y étais pas.
+
+# m4-piano | contexte | 4 | ピアノ|ピアノ
+? 妹は（　）を習っていて、毎日、家で弾いています。
++ ピアノ
+- テニス = « tennis » : on dit する
+- ステレオ = « chaîne stéréo » : on ne la joue pas
+- 踊り = « danse » : on dit 踊る
+= Ma petite sœur apprend le piano et en joue tous les jours à la maison.
+
+# m4-bangumi | contexte | 4 | 番組|ばんぐみ
+? このテレビ（　）はおもしろいので、毎週見ています。
++ 番組
+- 新聞 = « journal »
+- 小説 = « histoire, roman »
+- 会話 = « conversation, dialogue »
+= Cette émission de télévision est intéressante, je la regarde toutes les semaines.
+
+# m4-kyuu | paraphrase | 4 | 急|きゅう
+? 【急に雨が降ってきました。】
++ 突然、雨が降ってきました。
+- だんだん、雨が降ってきました。 = « Il s'est mis peu à peu à pleuvoir. »
+- また、雨が降ってきました。 = « Il s'est remis à pleuvoir. »
+- やっと、雨が降ってきました。 = « Il s'est enfin mis à pleuvoir. »
+= 急（きゅう）に et 突然（とつぜん） : tout à coup. Il s'est mis tout à coup à pleuvoir.
+
+# m4-tana | contexte | 4 | 棚|たな
+? 読んだ本は、（　）に戻してください。
++ 棚
+- 鏡 = « miroir »
+- 屋上 = « toit-terrasse, toit »
+- 湖 = « lac »
+= Remettez les livres sur l'étagère après les avoir lus.
+
+# m4-momen | contexte | 4 | 木綿|もめん
+? このシャツは（　）でできていて、夏でも涼しいです。
++ 木綿
+- ガラス = « verre »
+- 米 = « riz (cru) »
+- 砂 = « sable »
+= Cette chemise est en coton, elle reste fraîche même en été.
+
+# m4-yushutsu | contexte | 4 | 輸出|ゆしゅつ
+? 日本は、車をたくさんの国へ（　）しています。
++ 輸出
+- 輸入 = « importation » : ce serait 国から
+- 入学 = « entrée à l'école, à l'université »
+- 引っ越し = « déménagement »
+= Le Japon exporte des voitures vers de nombreux pays.
+
+# m4-taipu | contexte | 4 | タイプ|タイプ
+? 父は、何でもすぐにやる（　）の人です。
++ タイプ
+- スーツ = « complet, costume »
+- レポート = « compte-rendu, rapport »
+- ベル = « sonnerie, sonnette »
+= Mon père est du genre à tout faire tout de suite.
+
+# m4-suri | contexte | 4 | すり|すり
+? 電車の中で（　）にあって、さいふをとられました。
++ すり
+- 火事 = « incendie »
+- 店員 = « employé de magasin, vendeur »
+- 台風 = « typhon »
+= J'ai été victime d'un pickpocket dans le train, on m'a pris mon portefeuille.
+
+# m4-ureshii | paraphrase | 4 | 嬉しい|うれしい
+? 【友だちに会えて、うれしかったです。】
++ 友だちに会って、いい気持ちになりました。
+- 友だちに会って、寂しい気持ちになりました。 = « Voir mon ami m'a rendu triste. »
+- 友だちに会えなくて、残念でした。 = « C'était dommage de ne pas voir mon ami. »
+- 友だちに会うのは、恥ずかしかったです。 = « J'étais gêné de voir mon ami. »
+= うれしい : content, heureux. J'étais content de voir mon ami.
+
+# m4-arukooru | contexte | 4 | アルコール|アルコール
+? ビールやワインには、（　）が入っています。
++ アルコール
+- ガソリン = « essence »
+- サラダ = « salade »
+- ジャム = « confiture »
+= La bière et le vin contiennent de l'alcool.
+
+# m4-sofuto | contexte | 4 | ソフト|ソフト
+? このパソコンに、絵をかくための（　）を入れました。
++ ソフト
+- カーテン = « rideau »
+- テキスト = « manuel, texte »
+- テープ = « bande, cassette »
+= J'ai installé sur cet ordinateur un logiciel de dessin.
+
+# m4-jinja | contexte | 4 | 神社|じんじゃ
+? お正月に、家族で近くの（　）へ行って、一年の幸せを祈りました。
++ 神社
+- 事務所 = « bureau (bâtiment) »
+- 工場 = « usine »
+- 駐車場 = « parking »
+= Au Nouvel An, nous sommes allés en famille au sanctuaire du quartier prier pour une année heureuse.
+
+# m4-daibu | contexte | 4 | 大分|だいぶ
+? 薬を飲んだので、昨日より（　）よくなりました。
++ 大分
+- 全然 = « pas du tout », avec une négation
+- もし = « si, au cas où »
+- 必ず = « sans faute »
+= J'ai pris le médicament, je vais nettement mieux qu'hier.
+
+# m4-tanoshimi | contexte | 4 | 楽しみ|たのしみ
+? 来週の旅行がとても（　）で、夜も眠れません。
++ 楽しみ
+- 残念 = « dommage, regrettable »
+- 上手 = « doué »
+- 丁寧 = « poli, soigné »
+= J'ai tellement hâte de partir en voyage la semaine prochaine que je n'en dors pas.
+
+# m4-shumi | contexte | 4 | 趣味|しゅみ
+? 私の（　）は、山の写真を撮ることです。休みの日はいつも山へ行きます。
++ 趣味
+- 規則 = « règles, règlements »
+- 約束 = « accord, engagement »
+- 用事 = « chose à faire » : pour une fois, pas pour tous les congés
+= Mon passe-temps est de photographier les montagnes. J'y vais à chaque jour de congé.
+
+# m4-denpou | contexte | 4 | 電報|でんぽう
+? 昔、電話がない家には、急いで知らせたいことを（　）で送りました。
++ 電報
+- 電灯 = « lampe, lumière électrique »
+- 放送 = « diffusion » : elle s'adresse à tout le monde
+- 日記 = « journal intime »
+= Autrefois, on envoyait un télégramme aux foyers sans téléphone pour les nouvelles urgentes.
+
+# m4-kanai | contexte | 4 | 家内|かない
+? 「奥様はお元気ですか。」「ええ、（　）も元気です。ありがとうございます。」
++ 家内
+- 奥さん = « épouse d'un autre » : jamais pour la sienne
+- 主人 = « mon mari »
+- お嬢さん = « fille (de quelqu'un, poli), mademoiselle »
+= « Votre épouse va bien ? — Oui, ma femme va bien aussi. Merci. »
+
+# m4-yubi | contexte | 4 | 指|ゆび
+? 結婚している人は、左手の薬（　）に指輪をします。
++ 指
+- 首 = « cou »
+- 手 = « main »
+- 腕 = « bras »
+= Les gens mariés portent une bague à l'annulaire gauche.
+
+# m4-korekara | paraphrase | 4 | これから|これから
+? 【これから出かけます。】
++ 今から出かけます。
+- 今、帰ってきました。 = « Je viens de rentrer. »
+- 後で出かけます。 = « Je sortirai plus tard. »
+- 昨日から出かけています。 = « Je suis parti depuis hier. »
+= これから et 今から : à partir de maintenant. Je vais sortir.
+
+# m4-tamani | paraphrase | 4 | たまに|たまに
+? 【たまに映画を見ます。】
++ 時々映画を見ますが、多くはありません。
+- 毎日映画を見ます。 = « Je regarde un film tous les jours. »
+- 映画は全然見ません。 = « Je ne regarde jamais de films. »
+- 今度映画を見ます。 = « Je regarderai un film la prochaine fois. »
+= たまに : de temps en temps, rarement. Je regarde un film de temps en temps.
+
+# m4-shakai | contexte | 4 | 社会|しゃかい
+? 学校を卒業して（　）に出ると、いろいろな人と働きます。
++ 社会
+- 島 = « île »
+- 展覧会 = « exposition »
+- 季節 = « saison »
+= Quand on finit l'école et qu'on entre dans la vie active, on travaille avec toutes sortes de gens.

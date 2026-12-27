@@ -37,7 +37,7 @@ Les phrases d'exemple des mots viennent de `contenu/phrases.txt`, écrites pour 
 
 « Signaler cette question » sert à montrer une question pour en discuter. Elle reste dans les exercices et compte comme les autres. Le site garde la réponse choisie et les choix, et la liste est en bas de Progrès > Carnet d'erreurs. `python3 -I contenu/signalements.py` affiche les dernières. Il lit la fonction `signalements` de `supabase/schema.sql`, ouverte sans compte : elle donne la question, la réponse et la date, jamais la personne.
 
-`contenu/questions-mots-n3.txt` donne une question d'entraînement à chacun des 1 518 mots N3 qui n'en avaient pas. Même format que `questions.txt` : une seule réponse possible, et une raison pour chaque mauvais choix.
+`contenu/questions-mots-n3.txt` donne une question d'entraînement à chacun des 1 518 mots N3 qui n'en avaient pas, et `contenu/questions-mots-n4.txt` aux 611 mots N4. Même format que `questions.txt` : une seule réponse possible, et une raison pour chaque mauvais choix. Au N4, les choix sont montrés en kana : deux choix ne doivent pas se prononcer pareil.
 
 Le test de niveau tire 24 questions, 12 pour chacun des deux niveaux testés (12 en tout quand on vise le N5), parmi les 360 de `contenu/test.txt` et `contenu/test-n5.txt` à `test-n3.txt`. Garder dix questions de réserve pour chaque place du test.
 
