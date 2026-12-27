@@ -140,10 +140,7 @@ function UnBloc({ encore }: { encore: () => void }) {
         <Depart activite={activite} />
         <ResultatTest compact />
         {accueilGuide(guide.phase) ? (
-          <>
-            <Sortie direct vers="#/aujourdhui" data-role="action-principale" className="encore"><Confettis />Découvrir l’accueil <Fleche /></Sortie>
-            {activite && <button type="button" onClick={commencer}>Travailler {activite}</button>}
-          </>
+          <Sortie direct vers="#/aujourdhui" data-role="action-principale" className="encore"><Confettis />Continuer <Fleche /></Sortie>
         ) : (
           <>
             {premiere && <button type="button" data-role="action-principale" className="encore" onClick={commencer}><Confettis />Commencer</button>}
