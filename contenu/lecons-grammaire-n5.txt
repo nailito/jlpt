@@ -11,10 +11,10 @@ mots: 学生 大学 先生 会社 車
 * wa-desu | 1 4
 + Nom + は + nom + です | ｛父|ちち｝は｛医者|いしゃ｝です。 | Mon père est médecin.
 + Négation : じゃありません | ｛学生|がくせい｝じゃありません。 | Je ne suis pas étudiant.
-+ Plus soigné, surtout à l'écrit : ではありません | ｛学生|がくせい｝ではありません。 | Je ne suis pas étudiant.
++ À l'écrit surtout : ではありません | ｛学生|がくせい｝ではありません。 | Je ne suis pas étudiant.
 + Passé : でした | ｛昨日|きのう｝は｛休|やす｝みでした。 | Hier, c'était un jour de congé.
 + Négation au passé : じゃありませんでした | ｛休|やす｝みじゃありませんでした。 | Ce n'était pas un jour de congé.
-+ Plus soigné, surtout à l'écrit : ではありませんでした | ｛休|やす｝みではありませんでした。 | Ce n'était pas un jour de congé.
++ À l'écrit surtout : ではありませんでした | ｛休|やす｝みではありませんでした。 | Ce n'était pas un jour de congé.
 quand: Pour dire qui est quelqu'un, ou ce qu'est une chose. Si on sait déjà de qui on parle, on ne le répète pas. じゃ est la forme courte de では, où は se lit « wa » : les deux sont justes.
 faux: ｛私|わたし｝は｛学生|がくせい｝ます。 > ｛私|わたし｝は｛学生|がくせい｝です。 = ます suit un verbe. Après un nom, c'est です.
 dire: Tu dis que tu n'es pas professeur. | ｛私|わたし｝は｛先生|せんせい｝じゃありません。 | ｛私|わたし｝は｛先生|せんせい｝ません。 = ません suit un verbe, pas un nom. | ｛私|わたし｝は｛先生|せんせい｝でした。 = « J'étais professeur. »
@@ -219,7 +219,7 @@ ordre: この / かばんは / ｛高|たか｝く / なかったです = Ce sac
 * na-adj | 6
 + Devant un nom : な | ｛静|しず｝かな｛町|まち｝ | une ville calme
 + Négation : じゃない | ｛静|しず｝かじゃないです。 | Ce n'est pas calme.
-+ Plus soigné, surtout à l'écrit : ではありません | ｛静|しず｝かではありません。 | Ce n'est pas calme.
++ À l'écrit surtout : ではありません | ｛静|しず｝かではありません。 | Ce n'est pas calme.
 + Passé : でした | ｛静|しず｝かでした。 | C'était calme.
 quand: Il se comporte comme un nom : c'est です qui change. な n'apparaît que devant un nom.
 faux: この｛部屋|へや｝はきれくないです。 > この｛部屋|へや｝はきれいじゃないです。 = きれい finit par い, mais c'est un adjectif en な.
