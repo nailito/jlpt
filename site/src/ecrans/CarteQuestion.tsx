@@ -47,7 +47,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
   const [signalee, setSignalee] = useState(false)
-  const [retrace, setRetrace] = useState(false)
+  const [libre, setLibre] = useState(false)
   /** À l'écoute, on ne répond pas avant d'avoir lancé le dialogue. */
   const [lance, setLance] = useState(!q.audio)
   const pret = useDelai(corrige)
@@ -64,7 +64,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
     setChoisi(reponse)
     setCorrige(true)
   }
-  const suite = () => { if (pret() && !(aRetracer && !retrace)) continuer() }
+  const suite = () => { if (pret() && !(aRetracer && !libre)) continuer() }
   useTouches(corrige ? { continuer: suite } : {
     repondre: (rang) => { if (lance && rang < choix.length) void repondre(choix[rang]) },
     passer: () => void repondre(null),
@@ -89,7 +89,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
         ))}
       </fieldset>
       <div data-role="reponses">
-        <button type="button" data-role={corrige ? 'action-principale' : 'ne-sait-pas'} disabled={aRetracer && !retrace}
+        <button type="button" data-role={corrige ? 'action-principale' : 'ne-sait-pas'} disabled={aRetracer && !libre}
           onClick={corrige ? suite : () => void repondre(null)}>
           {corrige ? 'Continuer' : 'Je ne sais pas'}
         </button>
@@ -102,7 +102,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
           </span>
         )}
       </div>
-      {aRetracer && <Retracer bon={bon} choisi={choisi} fini={() => setRetrace(true)} />}
+      {aRetracer && <Retracer bon={bon} choisi={choisi} fini={() => { setLibre(true); continuer() }} rienATracer={() => setLibre(true)} />}
       {corrige && (
         <section data-role="correction" data-resultat={juste ? 'juste' : 'faux'} aria-label="Correction">
           <Correction question={q} choix={choix} choisi={choisi} />

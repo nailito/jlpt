@@ -4,7 +4,7 @@ import { Atelier, Trace } from './Atelier'
 import { useApplication } from './contexte'
 import { Avancement } from './Etapes'
 import { useRetour } from './navigation'
-import { useDelai, useTouches } from './reponse'
+import { useDelai, useSuiteTrace, useTouches } from './reponse'
 import { ecrireKana, lireKana, useSonsKana, useTraitsKana, type EtatKana } from './useLecons'
 import './kana.css'
 
@@ -179,6 +179,7 @@ function Serie({ questions, traits, sons, noter, refaire, quitter, ouvrir }: Pro
     setReponse(null)
     setRang(rang + 1)
   }
+  useSuiteTrace(q?.type === 'ecrire' && !!reponse?.juste, continuer)
 
   if (!q) {
     return (

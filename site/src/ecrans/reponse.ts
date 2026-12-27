@@ -11,6 +11,20 @@ export function useDelai(vue: string | number | boolean): () => boolean {
   return () => Date.now() - affichee.current.date >= PAUSE
 }
 
+/** Temps pour voir ce qu'on vient de tracer avant la suite. */
+const PAUSE_TRACE = 700
+
+/** Un tracé juste mène à la suite sans rien toucher. */
+export function useSuiteTrace(fini: boolean, suite: () => void) {
+  const garde = useRef(suite)
+  garde.current = suite
+  useEffect(() => {
+    if (!fini) return
+    const t = setTimeout(() => garde.current(), PAUSE_TRACE)
+    return () => clearTimeout(t)
+  }, [fini])
+}
+
 /** Une action absente laisse sa touche sans effet. */
 interface Actions { repondre?: (rang: number) => void; passer?: () => void; continuer?: () => void }
 const CHOIX = '[data-role="choix"], .choix-lecon'

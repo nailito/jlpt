@@ -9,7 +9,7 @@ import { Atelier, Trace } from './Atelier'
 import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
 import { useApplication, useProgression } from './contexte'
 import { AutresChoix } from './Explication'
-import { useDelai, useTouches } from './reponse'
+import { useDelai, useSuiteTrace, useTouches } from './reponse'
 import { Retracer } from './Retracer'
 import type { ContenuLecons } from './useLecons'
 import { useVoixMot } from './voixMot'
@@ -121,6 +121,9 @@ export function Ecrire({ lecon, contenu, suite, position, place, garder }: Etape
     else if (rang + 1 < lecon.kanji.length) aller(rang + 1, 'modele')
     else suite()
   }
+  useSuiteTrace(fini, avancer)
+  // Un appui juste après le passage ne doit pas sauter le kanji suivant.
+  const pret = useDelai(`${rang}-${mode}`)
   return (
     <>
       <Avancement position={position} rang={rang} total={lecon.kanji.length} nom="Kanji" fait={rang + (mode === 'memoire' ? 0.5 : 0)} />
@@ -129,7 +132,7 @@ export function Ecrire({ lecon, contenu, suite, position, place, garder }: Etape
       <Atelier key={`${fiche.kanji}-${mode}-${essai}`} kanji={fiche.kanji} traits={contenu.traits[fiche.kanji]} mode={mode} fini={() => setFini(true)} />
       <div className="commandes">
         <button type="button" className="secondaire" onClick={recommencer}>Recommencer</button>
-        <button type="button" data-role={fini ? 'action-principale' : undefined} className={fini ? undefined : 'secondaire'} onClick={avancer}>{fini ? 'Continuer' : 'Passer'}</button>
+        <button type="button" className="secondaire" onClick={() => { if (pret()) avancer() }}>Passer</button>
       </div>
       <button type="button" className="lien" onClick={suite}>Passer toute l’écriture</button>
     </>
@@ -298,7 +301,7 @@ function QuestionQuiz({ question: q, repondu, continuer }: { question: QuestionL
   const { mots } = useApplication()
   /** Null : « Je ne sais pas ». */
   const [reponse, setReponse] = useState<{ choisi: string | null } | null>(null)
-  const [retrace, setRetrace] = useState(false)
+  const [libre, setLibre] = useState(false)
   const { reglages } = useProgression()
   // Nouvel ordre à chaque question, même quand la même revient.
   const [choix] = useState(() => melanger(q.choix))
@@ -312,7 +315,7 @@ function QuestionQuiz({ question: q, repondu, continuer }: { question: QuestionL
     setReponse({ choisi: c })
     repondu(c === bon)
   }
-  const fin = () => { if (pret() && !(aRetracer && !retrace)) continuer() }
+  const fin = () => { if (pret() && !(aRetracer && !libre)) continuer() }
   useTouches(corrige ? { continuer: fin } : { repondre: (n) => { if (n < choix.length) repondre(choix[n]) }, passer: () => repondre(null) })
   return (
     <>
@@ -331,11 +334,11 @@ function QuestionQuiz({ question: q, repondu, continuer }: { question: QuestionL
       </p>
       <div className="commandes quiz-suite">
         {corrige
-          ? <button key="suite" type="button" data-role="action-principale" autoFocus disabled={aRetracer && !retrace} onClick={fin}>Continuer</button>
+          ? <button key="suite" type="button" data-role="action-principale" autoFocus disabled={aRetracer && !libre} onClick={fin}>Continuer</button>
           : <button key="aide" type="button" className="secondaire" onClick={() => repondre(null)}>Je ne sais pas</button>}
       </div>
       {corrige && !juste && <div className="details-correction"><AutresChoix choix={q.choix} raisons={raisonsMot(q.type, q.mot, q.choix, mots)} choisi={null} /></div>}
-      {aRetracer && <Retracer bon={bon} choisi={choisi} fini={() => setRetrace(true)} />}
+      {aRetracer && <Retracer bon={bon} choisi={choisi} fini={continuer} rienATracer={() => setLibre(true)} />}
     </>
   )
 }
