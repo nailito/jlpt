@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { apresReponse, choisirBloc, composerBloc, dureeMax, type Element } from '../logique/blocs'
 import { estEcoute, estGrammaire, motDe } from '../logique/cartes'
 import { adresseEpreuve, conseiller, contexteEpreuve, epreuveDuHash, NOMS_EPREUVES } from '../logique/epreuves'
+import { accueilGuide } from '../logique/guide'
 import { ADRESSE_TEST, CAUSES, composerSerie, effets, estQuestion, idQuestion, questionsTest } from '../logique/questions'
 import type { Mot, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
@@ -26,7 +27,7 @@ export function Bloc() {
 function UnBloc({ encore }: { encore: () => void }) {
   const complet = useContexteBloc()
   const [plan, setPlan] = useState<{ id: string; type: TypeBloc; file: Element[] } | null>(null)
-  const { progression, motsParId, grammaireParId, questionsParId, synchroniserMaintenant } = useApplication()
+  const { progression, motsParId, grammaireParId, questionsParId, synchroniserMaintenant, guide } = useApplication()
   const { cartes } = useProgression()
   const [position, setPosition] = useState(0)
   const [bilan, setBilan] = useState({ reponses: 0, reussies: 0 })
@@ -124,12 +125,26 @@ function UnBloc({ encore }: { encore: () => void }) {
 
   if (fini && plan.type === 'test' && !questionsTest(complet).length) {
     const premiere = conseiller(complet)?.epreuve
+    const commencer = () => {
+      if (!premiere) return
+      location.hash = adresseEpreuve(premiere)
+      encore()
+    }
     return (
       <>
         <Depart />
         <ResultatTest />
-        {premiere && <button type="button" data-role="action-principale" className="encore" onClick={() => { location.hash = adresseEpreuve(premiere); encore() }}><Confettis />Commencer</button>}{' '}
-        <a href="#/aujourdhui">Accueil</a>
+        {accueilGuide(guide.phase) ? (
+          <div className="guide-depart">
+            <a href="#/aujourdhui" data-role="action-principale" className="encore"><Confettis />Découvrir l’accueil</a>
+            {premiere && <button type="button" className="secondaire" onClick={commencer}>S’entraîner en {NOMS_EPREUVES[premiere].toLowerCase()}</button>}
+          </div>
+        ) : (
+          <>
+            {premiere && <button type="button" data-role="action-principale" className="encore" onClick={commencer}><Confettis />Commencer</button>}{' '}
+            <a href="#/aujourdhui">Accueil</a>
+          </>
+        )}
         <EtatCompte />
       </>
     )

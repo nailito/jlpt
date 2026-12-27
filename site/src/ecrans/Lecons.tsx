@@ -1,8 +1,10 @@
-import { Fragment, useState, type CSSProperties, type ReactNode } from 'react'
+import { Fragment, useEffect, useState, type CSSProperties, type ReactNode } from 'react'
 import { etatsLecons, prochaineLecon, type Lecon } from '../logique/lecons'
 import type { LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Niveau } from '../logique/niveaux'
+import { apresLecon } from '../logique/guide'
 import { useAcquis, useApplication, useProgression } from './contexte'
+import { Guide } from './Guide'
 import { Kana } from './Kana'
 import { Japonais } from './Texte'
 import { Fleche } from './Transitions'
@@ -65,6 +67,13 @@ function Coche({ texte }: { texte: string }) {
   )
 }
 
+/** Sans leçon à proposer, le guide continue à l'accueil. */
+function SansLecon() {
+  const { guide: { phase, changer } } = useApplication()
+  useEffect(() => { if (apresLecon(phase) !== phase) changer(apresLecon(phase)) }, [phase, changer])
+  return null
+}
+
 interface Commune { id: string; niveau: Niveau; titre: string }
 interface Proprietes<T> { sorte: Sorte; lecons?: T[]; erreur: boolean; reessayer: () => void; grand: (l: T) => ReactNode; petit: (l: T) => ReactNode }
 
@@ -83,7 +92,7 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
   return (
     <>
       {prochaine ? (
-        <a className="prochaine" href={`#/lecon/${prochaine.id}`} data-sorte={sorte}>
+        <a className="prochaine" href={`#/lecon/${prochaine.id}`} data-sorte={sorte} data-guide-cible="prochaine">
           {grand(prochaine)}
           <span className="pied">
             <span>
@@ -93,7 +102,8 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
             <span className="aller">{commencee ? 'Reprendre' : 'Commencer'}</span>
           </span>
         </a>
-      ) : <p>Toutes les leçons sont faites. Bravo !</p>}
+      ) : <><p>Toutes les leçons sont faites. Bravo !</p><SansLecon /></>}
+      {prochaine && <Guide lieu="lecons" />}
       <div className="niveaux" role="group" aria-label="Niveau">
         {([5, 4, 3] as const).map((n) => {
           const total = duNiveau(n).length, faites = duNiveau(n).filter((l) => etats.has(l.id)).length

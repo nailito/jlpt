@@ -1,11 +1,13 @@
 import { useState, type ReactNode } from 'react'
 import { cleGrammaire, cleLire, type Carte } from '../logique/cartes'
 import { cleLecon, composerCartes, etatsLecons, marquerSues, prochaineLecon, type Lecon as TLecon } from '../logique/lecons'
+import { apresLecon } from '../logique/guide'
 import { estLeconGrammaire, marquerSueGrammaire, type ContenuGrammaire, type LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Entree, Mot, PointGrammaire, TypeBloc } from '../logique/types'
 import { pluriel, useAcquis, useApplication, useProgression } from './contexte'
 import { Decouvrir, Ecrire, Flashcards, Lectures, MotsLecon, Quiz, type Position } from './Etapes'
 import { EtapeDialogue, EtapeMots, EtapeRegles, Exercices } from './EtapesGrammaire'
+import { Guide, GuideBravo } from './Guide'
 import { TouteLaRegle } from './Regle'
 import { Japonais } from './Texte'
 import { ADRESSES, ecrireReprise, lireReprise, useAdresse, useGrammaire, useLecons, type ContenuLecons, type Sorte } from './useLecons'
@@ -156,7 +158,7 @@ function Presentation({ cours }: { cours: Cours }) {
       <h1>{cours.titre}</h1>
       <p className="compteur">N{cours.niveau} · {cours.compte}{etat && <> · <strong>{etat === 'faite' ? 'Leçon faite' : 'Déjà su'}</strong></>}</p>
       <div className="commandes">
-        <a data-role="action-principale" href={`#/lecon/${cours.id}/suivre`}>{commencee ? `Reprendre : ${cours.etapes[reprise.etape]?.nom ?? ''}` : etat ? 'Refaire la leçon' : 'Commencer la leçon'}</a>
+        <a data-role="action-principale" data-guide-cible="commencer" href={`#/lecon/${cours.id}/suivre`}>{commencee ? `Reprendre : ${cours.etapes[reprise.etape]?.nom ?? ''}` : etat ? 'Refaire la leçon' : 'Commencer la leçon'}</a>
       </div>
       {cours.apercu}
       <h2>S’entraîner librement</h2>
@@ -167,6 +169,7 @@ function Presentation({ cours }: { cours: Cours }) {
       {!etat && <a className="lien" href={`#/lecon/${cours.id}/test`}>Passer le test de la leçon</a>}
       {etat === 'sue' && <button type="button" className="lien" onClick={() => void reactiver()}>Réactiver la leçon</button>}
       {erreur && <p role="alert">Le changement n’a pas été enregistré. Réessaie.</p>}
+      <Guide lieu="lecon" />
     </div>
   )
 }
@@ -243,7 +246,7 @@ function Tester({ cours }: { cours: Cours }) {
 }
 
 function Suivre({ cours }: { cours: Cours }) {
-  const { progression, synchroniserMaintenant } = useApplication()
+  const { progression, synchroniserMaintenant, guide } = useApplication()
   const { journal } = useProgression()
   const acquis = useAcquis()
   const [bloc] = useState(() => crypto.randomUUID())
@@ -251,6 +254,8 @@ function Suivre({ cours }: { cours: Cours }) {
     const r = lireReprise(cours.sorte)
     return r?.id === cours.id && cours.etapes[r.etape] ? r.etape : 0
   })
+  /** Première leçon du guide, terminée et enregistrée. */
+  const [bravo, setBravo] = useState(false)
   const [bilan, setBilan] = useState<{ justes: number; total: number } | null>(null)
   const [erreur, setErreur] = useState(false)
   const suite = () => {
@@ -263,6 +268,10 @@ function Suivre({ cours }: { cours: Cours }) {
       await progression.ajouter({ bloc, typeBloc: cours.typeBloc, element: cleLecon(cours.id), resultat: 'termine', duree: 0 })
       ecrireReprise(cours.sorte, null)
       setErreur(false)
+      if (apresLecon(guide.phase) !== guide.phase) {
+        guide.changer(apresLecon(guide.phase))
+        setBravo(true)
+      }
     } catch { setErreur(true) }
     setBilan({ justes, total })
     window.scrollTo(0, 0)
@@ -274,12 +283,13 @@ function Suivre({ cours }: { cours: Cours }) {
       <div className="lecon" data-lecon="en-cours">
         <h1>Leçon terminée</h1>
         {cours.appris}
-        <p>{pluriel(bilan.justes, 'bonne réponse', 'bonnes réponses')} du premier coup sur {bilan.total}.</p>
+        <p data-guide-cible="bravo">{pluriel(bilan.justes, 'bonne réponse', 'bonnes réponses')} du premier coup sur {bilan.total}.</p>
         {erreur && <p role="alert">La fin de la leçon n’a pas été enregistrée. <button type="button" className="lien" onClick={() => void finir(bilan.justes, bilan.total)}>Réessayer</button></p>}
         <div className="commandes">
           {prochaine && <a className="secondaire" href={`#/lecon/${prochaine.id}`}>Leçon suivante</a>}
           <a data-role="action-principale" href={ADRESSES[cours.sorte]}>Terminer</a>
         </div>
+        {bravo && <GuideBravo />}
       </div>
     )
   }

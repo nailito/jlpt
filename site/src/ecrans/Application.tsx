@@ -3,6 +3,7 @@ import type { Progression } from '../donnees/progression'
 import { client, creerDistant } from '../donnees/supabase'
 import { quitter, synchroniser } from '../donnees/synchro'
 import { accesInitial, choisirAcces, estNeuf } from '../logique/acces'
+import { ADRESSE_TEST } from '../logique/questions'
 import type { FicheKanji, Mot, PointGrammaire, Question } from '../logique/types'
 import { Aujourdhui } from './Aujourdhui'
 import { Bloc } from './Bloc'
@@ -11,6 +12,7 @@ import { Connexion } from './Connexion'
 import { ContexteApplication, useChargerVoix, useMedia, type EtatSynchro } from './contexte'
 import { Erreurs } from './Erreurs'
 import { Examen } from './Examen'
+import { AttenteTest, useEtatGuide } from './Guide'
 import { Lecon } from './Lecon'
 import { Lecons } from './Lecons'
 import { Onboarding } from './Onboarding'
@@ -83,6 +85,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
   const [synchro, setSynchro] = useState<EtatSynchro>({ etat: distant ? 'en_cours' : 'non_configure' })
   const [acces, setAcces] = useState(() => accesInitial(!!distant, lie, estNeuf(progression.etat), bloque))
   const voix = useChargerVoix()
+  const guide = useEtatGuide(progression)
   const file = useRef<Promise<void>>(Promise.resolve())
 
   function changerAnimations(actives: boolean) {
@@ -164,19 +167,21 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
     () => ({
       progression, mots, motsParId: new Map(mots.map((m) => [m.id, m])), kanji,
       grammaire, grammaireParId: new Map(grammaire.map((g) => [g.id, g])), questions, questionsParId: new Map(questions.map((q) => [q.id, q])),
-      synchro, synchroniserMaintenant, seDeconnecter, voix, animations,
+      synchro, synchroniserMaintenant, seDeconnecter, voix, animations, guide,
     }),
-    [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, seDeconnecter, voix, animations],
+    [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, seDeconnecter, voix, animations, guide],
   )
   const ouvert = acces === 'site'
   const terminer = (adresse: string) => {
+    // Avec le test, le guide attend sa fin.
+    guide.changer(adresse === ADRESSE_TEST ? 'test' : 'bienvenue')
     location.hash = adresse
     setPage(pageActuelle())
     setAcces('site')
   }
   const rubrique = RUBRIQUES[page] ?? page
   const lien = (p: Page, contenu: ReactNode, nom?: string) => (
-    <a href={`#/${p}`} aria-label={nom} aria-current={page === p ? 'page' : rubrique === p ? 'true' : undefined}>{contenu}</a>
+    <a href={`#/${p}`} data-guide-cible={p === 'lecons' ? 'lecons' : undefined} aria-label={nom} aria-current={page === p ? 'page' : rubrique === p ? 'true' : undefined}>{contenu}</a>
   )
 
   return (
@@ -206,6 +211,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
           {(acces === 'autre_compte' || acces === 'panne') && <Blocage raison={acces} />}
         </main>
       )}
+      {ouvert && page !== 'bloc' && guide.phase === 'test' && <AttenteTest />}
       {ouvert && <main data-page={page}>
         {page === 'aujourdhui' && <Aujourdhui />}
         {page === 'bloc' && <Bloc />}

@@ -26,6 +26,7 @@ export function Reglages({ animationSouhaitee, mouvementReduit, changerAnimation
         </label>
         {mouvementReduit && <p>Les animations restent en pause tant que la réduction des mouvements est activée sur cet appareil.</p>}
       </section>
+      <Tutoriel />
       <Compte />
       <Recommencer />
       <Sauvegarde />
@@ -63,6 +64,16 @@ function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; en
       {confirmation > 0 && <span key={confirmation} className="confirmation" role="status">Enregistré</span>}
       {message && <p role="alert">{message}</p>}
     </form>
+  )
+}
+
+function Tutoriel() {
+  const { guide } = useApplication()
+  return (
+    <section data-role="tutoriel">
+      <h2>Tutoriel</h2>
+      <button type="button" onClick={() => { guide.changer('bienvenue'); location.hash = '#/aujourdhui' }}>Revoir le tutoriel</button>
+    </section>
   )
 }
 

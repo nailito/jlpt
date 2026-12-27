@@ -5,6 +5,7 @@ import { graineTest, niveauAcquis } from '../logique/questions'
 import type { FicheKanji, Mot, PointGrammaire, Question, Reglages } from '../logique/types'
 import type { Progression } from '../donnees/progression'
 import type { ResultatSynchro } from '../donnees/synchro'
+import type { EtatGuide } from './Guide'
 
 export type EtatSynchro = ResultatSynchro | { etat: 'non_configure' } | { etat: 'en_cours' }
 
@@ -24,6 +25,7 @@ export interface Application {
   seDeconnecter: () => Promise<boolean>
   /** Voix japonaise de l'appareil, ou null. */
   voix: SpeechSynthesisVoice | null
+  guide: EtatGuide
 }
 
 export const ContexteApplication = createContext<Application | null>(null)

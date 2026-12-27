@@ -5,6 +5,7 @@ import { blocsParJour, decaler, feuilleDuMois, jourDe, joursActifs } from '../lo
 import type { TypeBloc } from '../logique/types'
 import { pluriel, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
+import { Guide } from './Guide'
 import { Fleche, Nombre, ouvrirMois, reflet } from './Transitions'
 
 export const NOMS_BLOCS: Record<TypeBloc, string> = {
@@ -76,12 +77,12 @@ export function Aujourdhui() {
     <>
       <h1 className="masque">Accueil</h1>
       <div className="panneau">
-        <section data-role="suivant">
+        <section data-role="suivant" data-guide-cible="revisions">
           <h2 className="masque">Les trois parties du JLPT</h2>
           {epreuves.map((e) => <Epreuve key={e.contexte.epreuve} {...e} conseillee={e.contexte.epreuve === conseil?.epreuve} />)}
         </section>
 
-        <section data-role="objectif">
+        <section data-role="objectif" data-guide-cible="objectif">
           <div className="ligne">
             <h2>Objectif du jour</h2>
             <strong><Nombre valeur={faits} /> / <Nombre valeur={reglages.objectif} decalage={String(faits).length} /> {reglages.objectif > 1 ? 'blocs' : 'bloc'}</strong>
@@ -136,6 +137,7 @@ export function Aujourdhui() {
         </table>
         <EtatCompte />
       </dialog>
+      <Guide lieu="accueil" />
     </>
   )
 }

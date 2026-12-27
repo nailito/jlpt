@@ -11,7 +11,7 @@ const A_VENIR = ['N2', 'N1']
 
 /** Deux écrans après la création du compte : l'examen visé, puis le test qui estime le niveau. */
 export function Onboarding({ terminer }: { terminer: (adresse: string) => void }) {
-  const { progression, synchroniserMaintenant } = useApplication()
+  const { progression, synchroniserMaintenant, guide } = useApplication()
   const contexte = useContexteBloc()
   const [etape, setEtape] = useState<1 | 2>(1)
   const [vise, setVise] = useState<Vise | null>(null)
@@ -29,6 +29,8 @@ export function Onboarding({ terminer }: { terminer: (adresse: string) => void }
     if (!vise) return
     try {
       await progression.changerReglages({ niveauVise: vise })
+      // Page rechargée avant de choisir : le compte n'est plus neuf, le site s'ouvre sur l'accueil.
+      guide.changer('bienvenue')
       setErreur('')
       setEtape(2)
       void synchroniserMaintenant()

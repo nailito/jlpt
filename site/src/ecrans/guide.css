@@ -1,0 +1,121 @@
+.guide-depart { display: grid; gap: .75rem; justify-items: center }
+
+/* Le guide flotte hors du cadre du paysage. Le voile laisse passer les gestes. */
+.guide {
+  --voile-guide: rgb(5 29 51 / 38%);
+  --fond-guide: #f8fcff;
+  position: fixed;
+  inset: 0;
+  padding-block: var(--haut) var(--bas);
+  z-index: 10;
+  pointer-events: none;
+}
+[data-theme="nuit"] .guide {
+  --fond-guide: #112e45;
+  --voile-guide: rgb(1 12 26 / 54%);
+}
+.guide:not(:has(.guide-halo)) { background-color: var(--voile-guide) }
+.guide-halo {
+  position: fixed;
+  border-radius: 20px;
+  box-shadow: 0 0 0 2px var(--papier), 0 0 0 4px var(--focus), 0 0 0 150vmax var(--voile-guide);
+}
+.guide:is([data-etape="lecons"], [data-etape="prochaine"]) .guide-halo { border-radius: 26px }
+.guide-bulle {
+  position: fixed;
+  pointer-events: auto;
+  display: grid;
+  width: min(400px, 100vw - 32px);
+  grid-template-columns: clamp(68px, 22vw, 104px) minmax(0, 1fr);
+  align-items: center;
+  gap: 8px 12px;
+  padding: 20px 22px 12px 12px;
+  background-color: var(--fond-guide);
+  border-radius: 22px;
+  box-shadow: inset 0 0 0 1px var(--trait), 0 10px 38px #03193140;
+}
+.guide-bulle[data-position="centre"] {
+  top: calc((100% + var(--haut) - var(--bas)) / 2);
+  left: 50%;
+  translate: -50% -50%;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  text-align: center;
+  padding: 24px;
+  gap: 12px;
+  max-height: calc(100dvh - var(--haut) - var(--bas) - 32px);
+  overflow: auto;
+}
+/* Sur grand écran, garder la rangée d’activités visible sous le renard. */
+@media (min-width: 851px) and (min-height: 740px) {
+  .guide-bulle[data-position="centre"] {
+    top: 42%;
+    max-height: calc(84dvh - 32px);
+  }
+}
+.guide-bulle[data-fleche="oui"]::before {
+  content: "";
+  position: absolute;
+  left: clamp(24px, var(--pointe, 50%), 100% - 24px);
+  width: 14px;
+  height: 14px;
+  background: var(--fond-guide);
+  border: solid var(--trait);
+  border-width: 1px 0 0 1px;
+  rotate: 45deg;
+  translate: -50% -50%;
+}
+.guide-bulle[data-position="dessous"]::before { top: 0 }
+.guide-bulle[data-position="dessus"]::before { top: 100%; rotate: 225deg }
+.guide-renard { display: block; width: 100%; height: auto; aspect-ratio: 1 }
+[data-position="centre"] .guide-renard { width: clamp(88px, 20svh, 152px) }
+.guide-texte h2 { font-size: 1.375rem; line-height: 1.18; text-wrap: balance }
+[data-position="centre"] .guide-texte h2 { font-size: 1.875rem }
+.guide-texte p { margin-top: 6px; color: var(--secondaire); text-wrap: pretty }
+.guide-actions {
+  grid-column: 1 / -1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap-reverse;
+  gap: 4px 12px;
+}
+[data-position="centre"] .guide-actions { margin-top: 6px }
+.guide-actions button:only-child { margin-inline: auto }
+.guide-actions .guide-passer { font-size: .875rem; color: var(--secondaire); font-weight: 500 }
+.guide-actions .guide-passer:only-child { margin-right: 0 }
+.guide-actions .guide-suite {
+  padding: .6rem 1.25rem;
+  color: var(--texte-bouton);
+  background-color: var(--bouton);
+  border-radius: var(--rayon);
+  font-weight: 600;
+}
+.guide-bulle:focus-visible { outline-offset: 4px }
+.guide-actions button:active { opacity: .8 }
+@media (hover: hover) {
+  .guide-passer:hover { text-decoration: underline; text-underline-offset: .2em }
+  .guide-suite:hover { box-shadow: inset 0 0 0 99px #ffffff1c }
+}
+@media (max-width: 380px), (max-height: 480px) {
+  .guide-bulle, .guide-bulle[data-position="centre"] { padding: 14px; gap: 6px }
+  .guide-bulle:not([data-position="centre"]) { grid-template-columns: 58px minmax(0, 1fr) }
+  .guide-texte h2 { font-size: 1.25rem }
+  .guide-actions .guide-suite { padding-inline: .875rem }
+  .guide-actions { justify-content: space-around }
+}
+@media (max-height: 420px) {
+  .guide-renard { display: none }
+  .guide .guide-bulle:not([data-position="centre"]) { grid-template-columns: minmax(0, 1fr) }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-animations] .guide-bulle { animation: apparition-guide 220ms ease-out }
+  :root[data-animations] .guide-renard { animation: salut-guide 500ms ease-out; transform-origin: 50% 95% }
+}
+@keyframes apparition-guide { from { opacity: 0 } }
+@keyframes salut-guide { 45% { rotate: -5deg } }
+@media (forced-colors: active) {
+  .guide-bulle, .guide-suite { border: 1px solid CanvasText }
+  .guide-halo { outline: 3px solid Highlight }
+}
