@@ -1125,13 +1125,13 @@ Oui, d'accord.
 À huit heures et demie
 
 # ecoute_tache:t-byouin | 0d1230ae
-À l'hôpital, un médecin et une femme parlent. Que fait la femme en premier après cela ?
+À l'hôpital, un médecin et une femme parlent. Après cette conversation, que va faire la femme en premier ?
 C'est un rhume. Je vous donne un médicament, prenez-le pendant trois jours.
 Oui. Euh, je peux prendre un bain aujourd'hui ?
 Pas aujourd'hui, s'il vous plaît. Et puis, vous avez beaucoup de fièvre, alors on va vous faire une piqûre là-bas. Ensuite, on vous donnera le médicament au rez-de-chaussée.
 D'accord. Je paie aussi là-bas ?
 Oui, au moment où vous recevez le médicament.
-Que fait la femme en premier après cela ?
+Après cette conversation, que va faire la femme en premier ?
 Elle se fait faire une piqûre
 
 # ecoute_tache:t-kopii | 5001e494
@@ -1169,25 +1169,25 @@ Quel sac l'homme achète-t-il ?
 Un grand sac noir, à tenir à la main
 
 # ecoute_tache:t-denwa | 21340daa
-Au bureau, un homme et une femme parlent. À qui la femme téléphone-t-elle après cela ?
+Au bureau, un homme et une femme parlent. Après cette conversation, à qui va téléphoner la femme ?
 Un client vient à trois heures, mais Tanaka est absent. Tu peux le recevoir à sa place ?
 Désolée, à trois heures je dois aller à la banque.
 Ah bon. Et Aoki, alors ?
 Il est sorti déjeuner. Je l'appelle pour lui demander ?
 Oui, s'il te plaît. Si ce n'est pas possible, j'appellerai le client pour changer l'heure.
 D'accord.
-À qui la femme téléphone-t-elle après cela ?
+Après cette conversation, à qui va téléphoner la femme ?
 À Aoki
 
 # ecoute_tache:t-niku | 62315345
-À la maison, une femme et un homme cuisinent. Que fait l'homme en premier après cela ?
+À la maison, une femme et un homme cuisinent. Après cette conversation, que va faire l'homme en premier ?
 La viande est déjà coupée ?
 Oui, c'est fait. Je la fais cuire ?
 Attends un peu. Avant, mets du sel dessus et laisse reposer une dizaine de minutes.
 D'accord. Alors, en attendant, je fais la salade.
 La salade, je m'en occupe, pas besoin. Quand tu auras mis le sel, tu peux sortir les assiettes ?
 Oui.
-Que fait l'homme en premier après cela ?
+Après cette conversation, que va faire l'homme en premier ?
 Il met du sel sur la viande
 
 # ecoute_tache:t-sakubun | 95242207
@@ -1925,14 +1925,14 @@ Qu'est-ce qui est vrai à propos de ce club ?
 Si le jeudi est férié, le club ferme le vendredi.
 
 # ecoute_tache:t3-shiryou | 8c73e1e6
-Au bureau, une femme et un homme parlent. Que va d'abord faire l'homme après cela ?
+Au bureau, une femme et un homme parlent. Après cette conversation, que va faire l'homme en premier ?
 Les documents pour la réunion de demain, ils sont prêts ?
 Oui, c'est fait. J'allais justement en faire vingt copies.
 Ah, attends. Le graphique de la page trois a encore les chiffres de l'an dernier.
 Ah oui, c'est vrai. Je corrige tout de suite.
 Une fois corrigé, fais-le vérifier par le directeur. Les copies, ce sera après.
 D'accord. La salle de réunion est déjà réservée.
-Que va d'abord faire l'homme après cela ?
+Après cette conversation, que va faire l'homme en premier ?
 Corriger le graphique
 
 # ecoute_tache:t3-hikkoshi | 551eb7b1
@@ -2628,14 +2628,14 @@ Pourquoi « je » s'est-il mis à parler du temps en premier ?
 Parce qu'il a compris qu'une conversation simple suffit
 
 # test:n4-e1 | 531e5b75
-Au bureau, un homme et une femme parlent. Que fait d'abord la femme après cela ?
+Au bureau, un homme et une femme parlent. Après cette conversation, que va faire la femme en premier ?
 La réunion est à deux heures. Vous avez déjà photocopié les documents ?
 Oui, j'ai fait les copies hier.
 Merci. Et la salle de réunion, elle est prête ?
 Je vais justement installer les chaises.
 Alors, avant cela, vous pouvez appeler le directeur pour lui dire l'heure ?
 D'accord. Je le fais tout de suite.
-Que fait d'abord la femme après cela ?
+Après cette conversation, que va faire la femme en premier ?
 Elle téléphone au directeur
 
 # test:n4-e2 | ace48a4e
@@ -2743,7 +2743,7 @@ Quelqu'un de grand, aux cheveux courts
 
 # test:n5-l13 | aed358d7
 Tanaka, c'est au sujet du dîner de ce soir : mon travail n'est pas encore fini. Désolé, mais va au restaurant avant moi et commence à manger. J'arriverai vers huit heures. Si tu ne trouves pas le restaurant, téléphone-moi. Nakamura
-Que fait Tanaka après cela ?
+Après avoir lu ce message, que va faire Tanaka ?
 Il mange au restaurant sans attendre.
 
 # test:n5-l14 | 348ffb24
@@ -2842,11 +2842,11 @@ Combien paie l'homme ?
 Six mille yens
 
 # test:n5-e11 | 3c32c3bd
-Une femme et un homme parlent. Que fait la femme après cela ?
+Une femme et un homme parlent. Après cette conversation, que va faire la femme ?
 Il fait chaud aujourd'hui. J'ouvre la fenêtre ?
 Il y a du bruit dehors, alors la fenêtre, pas trop. Allumez la climatisation, s'il vous plaît.
 Oui, d'accord.
-Que fait la femme après cela ?
+Après cette conversation, que va faire la femme ?
 Elle allume la climatisation.
 
 # test:n5-e12 | 51f80d01
@@ -2925,12 +2925,12 @@ Comment la femme a-t-elle eu sa veste ?
 Sa mère la lui a donnée.
 
 # test:n5-e21 | 4696506f
-À la maison, une mère et son fils parlent. Que fait le garçon après cela ?
+À la maison, une mère et son fils parlent. Après cette conversation, que va faire le garçon ?
 Avant de sortir, fais tes devoirs.
 C'est déjà fait. J'ai aussi rangé ma chambre.
 Oh, tu as été rapide. Alors, va poster cette lettre.
 Oui, d'accord. J'y vais.
-Que fait le garçon après cela ?
+Après cette conversation, que va faire le garçon ?
 Il poste la lettre.
 
 # test:n5-e22 | 82596bed
@@ -3105,12 +3105,12 @@ Que fait « je » aujourd'hui ?
 Il rend le parapluie et dit merci.
 
 # test:n4-e4 | add7e021
-À l'université, une étudiante et un étudiant parlent. Que fait d'abord l'étudiant après cela ?
+À l'université, une étudiante et un étudiant parlent. Après cette conversation, que va faire l'étudiant en premier ?
 Ton exposé de demain, il est prêt ?
 Oui, à peu près. J'ai mis les photos, il ne reste plus qu'à m'entraîner à parler.
 Le professeur a dit de mettre un court résumé à la fin, tu sais.
 Ah bon ? Je ne l'ai pas encore écrit. Alors, il faut que je fasse ça avant de m'entraîner.
-Que fait d'abord l'étudiant après cela ?
+Après cette conversation, que va faire l'étudiant en premier ?
 Il écrit le résumé
 
 # test:n4-e5 | 55373fa3
@@ -3149,13 +3149,13 @@ Que mettra l'homme dans son curry la prochaine fois ?
 Du chocolat
 
 # test:n4-e9 | a418dadd
-Au bureau, une femme et un homme parlent. Que fait la femme après cela ?
+Au bureau, une femme et un homme parlent. Après cette conversation, que va faire la femme ?
 Tiens, Yamamoto, vous êtes encore là ?
 Oui, ce travail est pour demain.
 Je vous aide ?
 Merci. Mais j'ai bientôt fini. Ah, en partant, vous pouvez éteindre la lumière du premier étage ?
 D'accord. Alors, je pars avant vous, bonne soirée.
-Que fait la femme après cela ?
+Après cette conversation, que va faire la femme ?
 Elle éteint la lumière du premier étage et rentre
 
 # test:n4-e10 | 48e1a708
@@ -3247,12 +3247,12 @@ Comment est le vélo de la femme ?
 Son grand frère le lui a donné et elle l'a peint elle-même
 
 # test:n4-e20 | 952791f7
-À l'accueil de l'hôpital, un homme et une femme parlent. Que fait d'abord l'homme après cela ?
+À l'accueil de l'hôpital, un homme et une femme parlent. Après cette conversation, que va faire l'homme en premier ?
 Excusez-moi, j'ai mal à la gorge, et j'ai aussi de la fièvre.
 Alors, écrivez sur cette feuille votre nom et depuis quand vous êtes malade. Ensuite, prenez votre température et attendez sur cette chaise.
 La température, je viens de la prendre à la maison. J'avais trente-huit.
 Ah bon. Alors, écrivez-le aussi.
-Que fait d'abord l'homme après cela ?
+Après cette conversation, que va faire l'homme en premier ?
 Il écrit son nom et le reste sur la feuille
 
 # test:n4-e21 | 285939d0
@@ -3281,7 +3281,7 @@ Pourquoi la femme ne rentre-t-elle pas dans son pays cet été ?
 Parce que les billets sont chers
 
 # test:n4-e24 | ade98980
-Un homme et une femme parlent. Que fait l'homme après cela ?
+Un homme et une femme parlent. Après cette conversation, que va faire l'homme ?
 Cet ordinateur ne marche plus, d'un coup.
 Tu as essayé de l'éteindre une fois ?
 Oui, je l'ai fait deux fois, mais rien.
@@ -3289,7 +3289,7 @@ Alors, tu ferais mieux de le porter au magasin.
 Mais le magasin est fermé jusqu'à demain. Et je dois rendre mon devoir aujourd'hui.
 Dans ce cas, tu peux prendre le mien.
 C'est vrai ? Tu me sauves.
-Que fait l'homme après cela ?
+Après cette conversation, que va faire l'homme ?
 Il emprunte l'ordinateur de la femme
 
 # test:n4-e25 | 35dc5ce9
@@ -3437,14 +3437,14 @@ Pour l'auteur, qu'est-ce qui est bien dans une librairie ?
 Pouvoir y rencontrer des livres inattendus
 
 # test:n3-e4 | e399105a
-Au bureau, une femme et un homme parlent. Que fait d'abord l'homme après cela ?
+Au bureau, une femme et un homme parlent. Après cette conversation, que va faire l'homme en premier ?
 Yamada, où en est la préparation du séminaire de la semaine prochaine ?
 La salle est réservée. Les documents sont imprimés depuis hier aussi.
 Et la liste des participants ?
 Eh bien, trois personnes n'ont pas encore répondu. Je compte les appeler aujourd'hui.
 Bien. Une fois la liste faite, il faut encore préparer les badges, alors dépêchez-vous.
 Oui, j'appelle tout de suite.
-Que fait d'abord l'homme après cela ?
+Après cette conversation, que va faire l'homme en premier ?
 Il téléphone à ceux qui n'ont pas répondu
 
 # test:n3-e5 | 7f1d6387
@@ -3474,13 +3474,13 @@ D'après la femme, que vaut-il mieux faire en premier pour ranger une pièce ?
 Réduire les choses dont on ne se sert pas
 
 # test:n3-e8 | 1395aa1e
-À l'université, un étudiant et une étudiante parlent. Que fait d'abord l'étudiant après cela ?
+À l'université, un étudiant et une étudiante parlent. Après cette conversation, que va faire l'étudiant en premier ?
 Tu étais au cours d'hier ? Tu pourrais me montrer tes notes ?
 Désolée, j'étais absente aussi. Tanaka y était, je pense.
 Tanaka n'est pas là aujourd'hui.
 Il paraît que les documents sont sur le site du professeur. Regarde déjà ça.
 Ah bon ? Je ne savais pas. Alors, je demanderai à Tanaka demain.
-Que fait d'abord l'étudiant après cela ?
+Après cette conversation, que va faire l'étudiant en premier ?
 Il regarde le site du professeur
 
 # test:n3-e9 | e199df5e
@@ -3536,14 +3536,14 @@ Que fait la femme dimanche ?
 Elle distribue de l'eau à la course
 
 # test:n3-e15 | 8dfecbe2
-À la mairie, une femme interroge un employé. Que fait-elle d'abord après cela ?
+À la mairie, une femme interroge un employé. Après cette conversation, que va-t-elle faire en premier ?
 Excusez-moi, je viens d'emménager et je voudrais faire les démarches.
 Alors, remplissez ce formulaire. Avez-vous le certificat de la ville où vous habitiez avant ?
 Oui, le voici.
 Très bien. Et avez-vous un papier qui prouve votre identité, comme un permis de conduire ?
 Ah, je l'ai laissé dans la voiture. Je vais le chercher.
 Alors, vous remplirez le formulaire après.
-Que fait d'abord la femme après cela ?
+Après cette conversation, que va faire la femme en premier ?
 Elle va chercher son permis dans la voiture
 
 # test:n3-e16 | b7b44bcb
@@ -3996,14 +3996,14 @@ Que fait d'abord l'homme ?
 Il demande à ceux qui n'ont pas répondu
 
 # ecoute_tache:e3-t-nimotsu | 69e39f52
-À l'aéroport, un homme et une femme parlent. Que fait la femme juste après cela ?
+À l'aéroport, un homme et une femme parlent. Juste après cette conversation, que va faire la femme ?
 Notre avion est dans deux heures. On mange quelque chose ?
 Oui. Mais avant, je voudrais changer de l'argent à la banque.
 Pour l'argent, il vaut mieux attendre d'être arrivés. Il paraît que c'est plus avantageux là-bas.
 Ah bon ? Alors, je ferai ça. Ah, zut. Ma mère m'a demandé d'acheter un médicament.
 Les médicaments, on en vend aussi dans les boutiques à l'intérieur. Déposons d'abord ce gros bagage. Il est trop lourd pour marcher.
 C'est vrai. Je vais chercher le comptoir, attends-moi ici.
-Que fait la femme juste après cela ?
+Juste après cette conversation, que va faire la femme ?
 Elle cherche l'endroit où déposer les bagages
 
 # ecoute_tache:e3-t-pasokon | b0343428
@@ -4092,14 +4092,14 @@ Ah bon. Alors, aujourd'hui, seulement la coupe.
 Six heures et demie
 
 # ecoute_tache:e3-t-ressun | 3a9b60c3
-À l'accueil d'une école de cuisine, une femme parle. Que fait-elle après cela ?
+À l'accueil d'une école de cuisine, une femme parle. Après cette conversation, que va-t-elle faire ?
 Si c'est la première fois, remplissez cette feuille, s'il vous plaît.
 Oui. Euh, est-ce que je peux d'abord voir comment se passe le cours ?
 Oui. Il y a justement un cours de pain en ce moment, vous pouvez regarder. C'est gratuit.
 Alors, je veux bien. Je peux décider ensuite si je m'inscris ?
 Bien sûr. Je vous demanderai alors aussi votre taille de tablier.
 D'accord.
-Que fait la femme après cela ?
+Après cette conversation, que va faire la femme ?
 Elle regarde le cours de pain
 
 # ecoute_tache:e3-t-repooto | f3f49412
