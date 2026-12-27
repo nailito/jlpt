@@ -3,6 +3,7 @@ import { apresReponse, choisirBloc, composerBloc, dureeMax, type Element } from 
 import { estEcoute, estGrammaire, motDe } from '../logique/cartes'
 import { adresseEpreuve, conseiller, contexteEpreuve, epreuveDuHash, NOMS_EPREUVES } from '../logique/epreuves'
 import { accueilGuide } from '../logique/guide'
+import { adressePlacement } from '../logique/placement'
 import { ADRESSE_TEST, CAUSES, composerSerie, effets, estQuestion, idQuestion, questionsTest } from '../logique/questions'
 import type { Mot, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
@@ -13,10 +14,10 @@ import { Signaler, TestGrammaire, TestMot } from './CarteTri'
 import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
-import { remplacer, sortir, Sortie, useTitre } from './navigation'
+import { Remplace, remplacer, sortir, Sortie, useTitre } from './navigation'
 import { ToucheContinuer } from './reponse'
 import { PremiersPas } from './PremiersPas'
-import { Depart, ResultatTest } from './ResultatTest'
+import { Depart, ResultatTest, useDejaSolide } from './ResultatTest'
 import { Confettis, Fleche, Nombre } from './Transitions'
 import { precharger } from './voixMot'
 
@@ -38,6 +39,7 @@ function UnBloc({ encore }: { encore: () => void }) {
   const [fini, setFini] = useState(false)
   const debut = useRef(Date.now())
   const occupe = useRef(false)
+  const dejaSolide = useDejaSolide()
 
   // Une correction longue peut avoir fait défiler la page avant la carte suivante.
   useEffect(() => { window.scrollTo(0, 0) }, [position, fini])
@@ -140,7 +142,12 @@ function UnBloc({ encore }: { encore: () => void }) {
         {/* Le tutoriel mène à une leçon : ne pas annoncer un autre exercice. */}
         <Depart activite={accueilGuide(guide.phase) ? undefined : activite} />
         <ResultatTest compact />
-        {accueilGuide(guide.phase) ? (
+        {dejaSolide ? (
+          <>
+            <Remplace vers={adressePlacement('kanji', complet.niveauVise)} data-role="action-principale" className="encore"><Confettis />Continuer <Fleche /></Remplace>
+            <Sortie direct vers="#/aujourdhui">Plus tard</Sortie>
+          </>
+        ) : accueilGuide(guide.phase) ? (
           <Sortie direct vers="#/aujourdhui" data-role="action-principale" className="encore"><Confettis />Continuer <Fleche /></Sortie>
         ) : (
           <>

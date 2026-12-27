@@ -44,6 +44,14 @@ export function ResultatTest({ compact = false }: { compact?: boolean }) {
   )
 }
 
+/** Le test montre que le niveau visé est déjà solide : reste à trouver les leçons qui manquent. */
+export function useDejaSolide(): boolean {
+  const { questions } = useApplication()
+  const { journal, reglages } = useProgression()
+  const vise = niveauDe(reglages), niveau = estimerNiveau(resultatTest(questions, journal, vise))
+  return typeof niveau === 'number' && niveau <= vise
+}
+
 /** Ce que le test change pour la suite, en une phrase. */
 export function Depart({ activite }: { activite?: string }) {
   const { questions } = useApplication()
@@ -54,6 +62,6 @@ export function Depart({ activite }: { activite?: string }) {
   const [titre, texte] = niveau === null ? ['Test terminé', '']
     : niveau === 'aucun' ? ['Cap sur le N5 !', (vise < 5 ? `C’est la base du N${vise}.` : 'On avance à ton rythme.') + suite]
     : niveau > vise ? [`Cap sur le N${niveau - 1} !`, `Tes bases du N${niveau} sont solides.${suite}`]
-    : [`Ton N${niveau} est déjà solide`, 'On le consolide.']
+    : [`Ton N${niveau} est déjà solide`, 'On cherche ce qu’il te manque ?']
   return <><h1>{titre}</h1>{texte && <p className="introduction" data-role="bilan">{texte}</p>}</>
 }

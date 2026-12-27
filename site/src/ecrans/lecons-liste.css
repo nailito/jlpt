@@ -42,7 +42,7 @@
 .fil i { display: block; height: 100%; border-radius: 4px; background: var(--accent) }
 .coche { flex: none; width: 15px; height: 15px; fill: none; stroke: var(--juste); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round }
 
-/* Test de placement */
+/* Sauter ce que tu sais */
 .placement { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 44px; margin: .25rem 0; padding: .75rem 1rem; border-radius: 14px; background: var(--clair); font-size: .875rem }
 .placement > span > span { display: block; color: var(--secondaire) }
 .placement strong { font-weight: 600 }

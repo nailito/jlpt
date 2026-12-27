@@ -4,7 +4,9 @@ import type { Niveau } from './niveaux'
 import { niveauSolide, type LigneTest } from './questions'
 import type { Entree } from './types'
 
-/** Le placement : une ou deux questions par leçon. Tout juste, elle est « Déjà su ». À la première erreur, elle reste à faire. */
+/** La suite du test de niveau quand il est bon : une ou deux questions par leçon. Tout juste, elle est « Déjà su ». À la première erreur, elle reste à faire. */
+
+export const adressePlacement = (sorte: 'kanji' | 'grammaire', niveau: Niveau) => `#/lecon/placement/${sorte}/${niveau}`
 
 /** Proposé seulement quand le test de niveau est bon : sinon, les leçons se font dans l'ordre. */
 export function placementUtile(sorte: 'kanji' | 'grammaire', niveau: Niveau, lignes: LigneTest[]): boolean {

@@ -59,7 +59,7 @@ Le N5 du site compte 104 kanji : ceux de l'ancienne liste officielle, que les li
 
 Les leçons viennent de `contenu/lecons-kanji.txt`. Leur numéro (`n5-1`) suit leur place dans le fichier et sert à retenir celles qui sont faites : ajouter une leçon seulement à la fin de son niveau, ne pas changer l'ordre. `lecons.py` prépare aussi dans `traits-mots.json` le tracé des kanji qui n'ont pas de leçon, pour retracer un mot raté : le relancer après avoir ajouté un mot, sinon `verifier.py` refuse le contenu.
 
-Quand le test de niveau montre qu'un niveau est solide, la page Leçons propose un test de placement (`#/lecon/placement/kanji/5`, règles dans `site/src/logique/placement.ts`) : deux questions par leçon. Tout juste, la leçon est « Déjà su » et ses mots seront revérifiés une fois. À la première erreur, elle reste à faire, avant toutes les autres.
+Quand le test de niveau montre qu'un niveau est solide, la fin du test et la page Leçons proposent de chercher les leçons à sauter (`#/lecon/placement/kanji/5`, règles dans `site/src/logique/placement.ts`) : deux questions par leçon. Tout juste, la leçon est « Déjà su » et ses mots seront revérifiés une fois. À la première erreur, elle reste à faire, avant toutes les autres.
 
 L'onglet Kana des leçons est une révision libre : il ne compte ni dans le test, ni dans les révisions, ni dans la page Progrès. Les kana ratés restent sur l'appareil. `lecons.py` prépare les tracés dans `kana.json`, `uv run --with numpy python contenu/sons_kana.py` les sons dans `sons-kana.json` (de vraies voix : la voix de l'appareil dit mal un son isolé), et les questions se fabriquent dans `site/src/logique/kana.ts`.
 

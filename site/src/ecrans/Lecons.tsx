@@ -2,7 +2,7 @@ import { Fragment, useEffect, type CSSProperties, type ReactNode } from 'react'
 import { etatsLecons, prochaineLecon, type Lecon } from '../logique/lecons'
 import type { LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Niveau } from '../logique/niveaux'
-import { leconsAPlacer, placementUtile } from '../logique/placement'
+import { adressePlacement, leconsAPlacer, placementUtile } from '../logique/placement'
 import { resultatTest } from '../logique/questions'
 import { apresLecon } from '../logique/guide'
 import { niveauDe, pluriel, useAcquis, useApplication, useProgression } from './contexte'
@@ -124,7 +124,7 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
         })}
       </div>
       {aPlacer > 0 && placementUtile(sorte, niveau, resultatTest(questions, journal, niveauDe(reglages))) && (
-        <a className="placement" href={`#/lecon/placement/${sorte}/${niveau}`}>
+        <a className="placement" href={adressePlacement(sorte, niveau)}>
           <span><strong>Sauter ce que tu sais</strong><span>{pluriel(aPlacer, 'leçon', 'leçons')} à vérifier, 1 ou 2 questions chacune</span></span>
           <Fleche />
         </a>

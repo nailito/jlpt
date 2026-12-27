@@ -3,7 +3,8 @@ import type { Carte } from '../logique/cartes'
 import { cleLecon, composerQuiz, etatsLecons, marquerSues, prochaineLecon, type Lecon, type QuestionLecon } from '../logique/lecons'
 import { composerExercices, marquerSueGrammaire, type Exercice, type LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Niveau } from '../logique/niveaux'
-import { leconsAPlacer, placerGrammaire, placerKanji } from '../logique/placement'
+import { adressePlacement, leconsAPlacer, placementUtile, placerGrammaire, placerKanji } from '../logique/placement'
+import { resultatTest } from '../logique/questions'
 import type { Entree } from '../logique/types'
 import { pluriel, useAcquis, useApplication, useProgression, useVise } from './contexte'
 import { Avancement, QuestionQuiz } from './Etapes'
@@ -11,21 +12,26 @@ import { UnExercice } from './EtapesGrammaire'
 import { Remplace, Sortie, useTitre } from './navigation'
 import { ADRESSES, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
 
-/** #/lecon/placement/kanji/5 : une ou deux questions par leçon, pour ne garder que celles à faire. */
+const TITRE = 'Ce qu’il te manque'
+
+/** #/lecon/placement/kanji/5, à la fin d'un bon test de niveau ou depuis les Leçons : une ou deux questions par leçon, pour ne garder que celles à faire. */
 export function Placement() {
   const [, , sorte, n] = useAdresse()
   const niveau = ([5, 4, 3] as const).find((x) => String(x) === n) ?? 5
-  useTitre('Test de placement')
+  useTitre(TITRE)
   return sorte === 'grammaire' ? <DeGrammaire key={`g${niveau}`} niveau={niveau} /> : <DeKanji key={`k${niveau}`} niveau={niveau} />
 }
 
 function DeKanji({ niveau }: { niveau: Niveau }) {
-  const { motsParId } = useApplication()
+  const { motsParId, questions } = useApplication()
+  const { journal } = useProgression()
   const vise = useVise()
   const { contenu, erreur, reessayer } = useLecons()
+  const grammaire = useGrammaire().contenu
+  const ensuite = !!grammaire && placementUtile('grammaire', niveau, resultatTest(questions, journal, vise)) && leconsAPlacer(grammaire.lecons, journal, niveau).length > 0
   if (!contenu) return <Attente erreur={erreur} reessayer={reessayer} />
   return (
-    <Placer<Lecon, QuestionLecon> sorte="kanji" niveau={niveau} lecons={contenu.lecons}
+    <Placer<Lecon, QuestionLecon> sorte="kanji" niveau={niveau} lecons={contenu.lecons} ensuite={ensuite ? adressePlacement('grammaire', niveau) : undefined}
       composer={(l) => placerKanji(composerQuiz(l, contenu.lecons, motsParId, vise))}
       sues={(l, cartes, bloc) => marquerSues([l], cartes, bloc)}
       vue={(q, { noter, continuer }) => <QuestionQuiz rapide question={q} niveau={niveau} repondu={(juste) => void noter(juste)} continuer={continuer} />} />
@@ -47,7 +53,7 @@ function DeGrammaire({ niveau }: { niveau: Niveau }) {
 
 function Attente({ erreur, reessayer }: { erreur: boolean; reessayer: () => void }) {
   if (!erreur) return <p role="status">Chargement…</p>
-  return <><h1>Test de placement</h1><p role="alert">Les leçons n’ont pas pu se charger.</p><button type="button" className="secondaire" onClick={reessayer}>Réessayer</button></>
+  return <><h1>{TITRE}</h1><p role="alert">Les leçons n’ont pas pu se charger.</p><button type="button" className="secondaire" onClick={reessayer}>Réessayer</button></>
 }
 
 type Ajout = Omit<Entree, 'id' | 'appareil' | 'date'>
@@ -56,13 +62,15 @@ interface Proprietes<L, Q> {
   sorte: Sorte
   niveau: Niveau
   lecons: L[]
+  /** Après les kanji, la grammaire. */
+  ensuite?: string
   composer: (l: L) => Q[]
   /** Ce qu'une leçon déjà sue ajoute au journal. */
   sues: (l: L, cartes: Map<string, Carte>, bloc: string) => Ajout[]
   vue: (q: Q, commandes: Commandes) => ReactNode
 }
 
-function Placer<L extends { id: string; niveau: Niveau }, Q>({ sorte, niveau, lecons, composer, sues, vue }: Proprietes<L, Q>) {
+function Placer<L extends { id: string; niveau: Niveau }, Q>({ sorte, niveau, lecons, ensuite, composer, sues, vue }: Proprietes<L, Q>) {
   const { progression, synchroniserMaintenant } = useApplication()
   const { journal, cartes } = useProgression()
   const acquis = useAcquis()
@@ -98,12 +106,13 @@ function Placer<L extends { id: string; niveau: Niveau }, Q>({ sorte, niveau, le
     const reste = duNiveau.filter((l) => !etats.has(l.id)).length
     return (
       <div className="lecon" data-lecon="en-cours">
-        <h1>{file.length ? 'Placement terminé' : 'Rien à vérifier'}</h1>
-        <p>{reste === 0 ? `Plus aucune leçon N${niveau} à faire.` : `${pluriel(reste, 'leçon', 'leçons')} à faire sur les ${duNiveau.length} du N${niveau}.`}</p>
+        <h1>{file.length ? 'C’est vérifié' : 'Rien à vérifier'}</h1>
+        <p>{reste === 0 ? `Plus aucune leçon de ${sorte} N${niveau} à faire.` : `${pluriel(reste, 'leçon', 'leçons')} de ${sorte} à faire sur les ${duNiveau.length} du N${niveau}.`}</p>
         {alerte}
         <div className="commandes">
           <Sortie direct className="secondaire" vers={adresse}>Toutes les leçons</Sortie>
-          {prochaine && <Remplace data-role="action-principale" vers={`#/lecon/${prochaine.id}/suivre`}>{reste > 0 ? 'Première leçon à faire' : 'Leçon suivante'}</Remplace>}
+          {ensuite ? <Remplace data-role="action-principale" vers={ensuite}>Continuer avec la grammaire</Remplace>
+            : prochaine && <Remplace data-role="action-principale" vers={`#/lecon/${prochaine.id}/suivre`}>{reste > 0 ? 'Première leçon à faire' : 'Leçon suivante'}</Remplace>}
         </div>
       </div>
     )
@@ -125,7 +134,7 @@ function Placer<L extends { id: string; niveau: Niveau }, Q>({ sorte, niveau, le
   return (
     <div className="lecon" data-lecon="en-cours" data-etape={sorte === 'kanji' ? 'quiz' : 'exercices'}>
       <header className="entete-lecon">
-        <h1>Test de placement</h1>
+        <h1>{TITRE}</h1>
         <Sortie vers={adresse}>Quitter</Sortie>
       </header>
       <Avancement rang={rang} total={file.length} nom="Leçon" fait={rang + numero / questions.length} />
