@@ -120,6 +120,9 @@ export function bonneReponse(p: Paquet, id: string): number {
 export const pageDe = (pages: PageLivret[], rang: number) =>
   Math.max(0, pages.findIndex((p) => p.questions.length > 0 && p.questions[0]! <= rang && rang <= p.questions[1]!))
 
+/** Page du texte quand il est imprimé à part de ses questions. -1 s'il n'y en a pas. */
+export const pageDuTexte = (pages: PageLivret[], rang: number) => pages.findIndex((p) => !p.questions.length && p.avec && p.avec[0] <= rang && rang <= p.avec[1])
+
 /** Page à montrer à ce moment du son. La consigne d'un exercice s'affiche à la fin du précédent. */
 export function pageAuMoment(c: ContenuSon, secondes: number): number {
   const rang = c.temps.filter(([debut]) => debut <= secondes).length

@@ -4,7 +4,7 @@ import { client } from '../donnees/supabase'
 import { preuves } from '../logique/explication'
 import { noter, resultatsExamens, titreExamen, type Copie, type ExamenEnCours, type NotePartie } from '../logique/examen'
 import { NOMS_EPREUVES } from '../logique/epreuves'
-import { bonneReponse, LIVRETS, pageDe, type NomLivret, type Paquet, type QuestionLivret } from '../logique/livrets'
+import { bonneReponse, LIVRETS, pageDe, pageDuTexte, type NomLivret, type Paquet, type QuestionLivret } from '../logique/livrets'
 import { cleQuestion } from '../logique/questions'
 import type { Question, TypeQuestion } from '../logique/types'
 import { useApplication, useProgression } from './contexte'
@@ -149,9 +149,15 @@ function PagesCorrigees({ question: q, paquet }: { question: QuestionLivret; paq
   const rang = LIVRETS[paquet.nom][epreuve].indexOf(q)
   const { pages } = paquet.epreuves[epreuve]
   const [position, setPosition] = useState(() => pageDe(pages, rang + 1))
+  const texte = pageDuTexte(pages, rang + 1)
   return (
     <>
       {epreuve === 'ecoute' && <Passage paquet={paquet} rang={rang} />}
+      {texte >= 0 && (
+        <button type="button" className="secondaire" onClick={() => setPosition(position === texte ? pageDe(pages, rang + 1) : texte)}>
+          {position === texte ? 'Revenir à la question' : 'Voir le texte'}
+        </button>
+      )}
       <Page paquet={paquet} pages={pages} position={position} />
       <div className="autres">
         <button type="button" className="secondaire" disabled={position === 0} onClick={() => setPosition(position - 1)}>Page précédente</button>

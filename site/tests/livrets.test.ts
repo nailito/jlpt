@@ -9,7 +9,7 @@ import { creerCalcul, type Rejouer } from '../src/logique/cartes'
 import { lireEntree } from '../src/logique/entree'
 import { creerExamen, lancerLeSon, noter, ouvrirEpreuve, rendreCopie, resultatsExamens } from '../src/logique/examen'
 import { EPREUVES } from '../src/logique/epreuves'
-import { bonneReponse, LIVRETS, NOMS_LIVRETS, ouvrirPaquet, pageAuMoment, pageDe, QUESTIONS_LIVRETS, type NomLivret } from '../src/logique/livrets'
+import { bonneReponse, LIVRETS, NOMS_LIVRETS, ouvrirPaquet, pageAuMoment, pageDe, pageDuTexte, QUESTIONS_LIVRETS, type NomLivret, type PageLivret } from '../src/logique/livrets'
 import { suisJePret } from '../src/logique/questions'
 import type { Entree } from '../src/logique/types'
 import { entree, T0 } from './outils'
@@ -81,6 +81,10 @@ describe('pages et son', () => {
   const pages = [{ image: 0, questions: [] as [] }, { image: 1, questions: [1, 2] as [number, number] }, { image: 2, questions: [] as [] }, { image: 3, questions: [3, 3] as [number, number] }]
   const son = { pages, reponses: [1, 1, 1], son: 4, duree: 300, temps: [[100, 120], [132, 150], [250, 280]] as [number, number][], dialogues: [] }
   it('trouve la page d’une question', () => { expect([1, 2, 3].map((n) => pageDe(pages, n))).toEqual([1, 1, 3]) })
+  it('trouve le texte imprimé à part de ses questions', () => {
+    const l: PageLivret[] = [{ image: 0, questions: [1, 2] }, { image: 1, questions: [], avec: [3, 4] }, { image: 2, questions: [3, 4] }]
+    expect([2, 3, 4].map((n) => pageDuTexte(l, n))).toEqual([-1, 1, 1])
+  })
   it('tourne la page avec le son, consignes comprises', () => {
     expect([0, 99, 100, 140, 161, 162, 249, 250, 299].map((t) => pageAuMoment(son, t))).toEqual([0, 0, 1, 1, 1, 2, 2, 3, 3])
   })
