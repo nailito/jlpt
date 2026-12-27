@@ -617,13 +617,13 @@
 # m3-mi-2 | contexte | 3 | 身|み
 ? 地震のときは、まず自分の（　）を守りなさい。
 + 身
-- ｛実|み｝ = Même son み, mais 実 veut dire « fruit, contenu »
+- ｛実|み｝ = Même son み, mais ｛実|み｝ veut dire « fruit, contenu »
 - 姿 = « silhouette, allure »
 - 胸 = « poitrine »
 = En cas de séisme, protège-toi d'abord toi-même.
 
 # m3-yaku | contexte | 3 | 約|やく
-? 駅まで歩いて（　）十分です。
+? 駅まで歩いて（　）｛十分|じゅっぷん｝です。
 + 約
 - 各 = « chaque »
 - 全 = « tout, en tout »
@@ -3527,7 +3527,7 @@
 = Il fait froid, j'ai enroulé une écharpe autour de mon cou.
 
 # m3-utsu-2 | contexte | 3 | 討つ|うつ
-? 昔の話には、親の敵を（　）物語が多い。
+? 昔の話には、親の｛敵|かたき｝を（　）物語が多い。
 + 討つ
 - 誘う = « inviter, proposer de venir »
 - 救う = « sauver, secourir »
@@ -5983,7 +5983,7 @@
 = Ce magasin est ouvert de dix heures à vingt heures.
 
 # m3-oni | contexte | 3 | 鬼|おに
-? 昔話に出てくる（　）は、頭に角があって、体が赤い。
+? 昔話に出てくる（　）は、頭に｛角|つの｝があって、体が赤い。
 + 鬼
 - ｛仏|ほとけ｝ = « Bouddha, défunt »
 - 神 = « dieu »
