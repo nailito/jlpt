@@ -1,7 +1,7 @@
 """Prépare la grammaire et les questions pour le site, après preparer.py.
 
 Usage : python3 -I contenu/questions.py [--rapport]
-Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, examen-n5.txt à n3, examen-lecture-n4.txt et n3, mots.json, kanji.json, sources/
+Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, questions-mots-n3.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, examen-n5.txt à n3, examen-lecture-n4.txt et n3, mots.json, kanji.json, sources/
 Sorties : site/public/contenu/grammaire.json, questions.json, et les lectures des phrases N5 dans mots.json
 """
 import collections, itertools, json, re, sys, zlib
@@ -153,6 +153,9 @@ def aider(q, table):
             aide = table.get(cle_aide(q, champ, t)) if a_lire else t
             if aide is None:
                 raise Erreur(f"{q['id']} : lectures à préparer avec contenu/lectures.py")
+            # Une lecture écrite dans le fichier, ｛値|ね｝, passe avant celle trouvée automatiquement.
+            for mot, lue in re.findall(r"｛(.+?)\|(.+?)｝", t) if a_lire else ():
+                aide = re.sub(rf"｛{re.escape(mot)}\|[^｝]+｝", f"｛{mot}|{lue}｝", aide)
             morceaux.append(aide)
         texte = "".join(morceaux)
         if champ in ("choix", "raisons"): q[champ][rang] = texte
@@ -687,7 +690,7 @@ def assembler():
         points += p
         questions += q
     # Le N5 et le N4 sont fabriqués sans regarder le N3 : leurs questions ne changent pas.
-    questions += lire_questions(ICI / "questions.txt", mots)
+    questions += lire_questions(ICI / "questions.txt", mots) + lire_questions(ICI / "questions-mots-n3.txt", mots)
     questions += questions_kanji([m for m in mots if m["niveau"] > 3], {k: f for k, f in fiches.items() if f["niveau"] > 3}, RESSEMBLANCES, (5, 4))
     questions += questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES, (3,))
     for n in (5, 4, 3):
