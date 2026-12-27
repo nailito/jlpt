@@ -72,6 +72,7 @@ for q in questions:
     if len(q["choix"]) != nb or len(set(q["choix"])) != nb or not all(q["choix"]): erreurs.append(f"{i} : il faut {nb} choix différents")
     if len(q["raisons"]) != nb - 1 or not all(q["raisons"]): erreurs.append(f"{i} : raison manquante")
     if not q["phrase"] or not q["explication"]: erreurs.append(f"{i} : texte manquant")
+    if q["type"] in VOCABULAIRE | {"forme", "ordre"} and "\n" not in q["explication"]: erreurs.append(f"{i} : le sens ou la règle, puis la traduction, sur deux lignes")
     if q.get("lien") and q["lien"] not in liens: erreurs.append(f"{i} : carte inconnue {q['lien']}")
     if not q.get("lien") and not q.get("test") and q["type"] not in LECTURE | ECOUTE: erreurs.append(f"{i} : sans carte liée")
     marque = {"forme": "（　）", "contexte": "（　）", "ordre": "★", "lecture_kanji": "【", "orthographe": "【", "paraphrase": "【", "usage": "【", "texte_trous": "（　）"}.get(q["type"], "")

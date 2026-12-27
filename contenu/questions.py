@@ -119,6 +119,26 @@ def morceaux_aides(q, champ, rang, texte):
     return [(texte, bool(KANJI.search(texte)))]
 
 
+def separer_traduction(q, mots):
+    """« mot : sens. Phrase traduite. » devient deux lignes. Quand l'explication n'a que la traduction, le mot et son sens passent devant."""
+    if q["type"] not in (*TYPES_VOCABULAIRE, "forme") or "\n" in q["explication"]:
+        return
+    morceaux = re.split(r"(?<=[.?!…»])(?<!M\.)\s+(?=[A-ZÀÂÉÈÊÎÔÇ«—])", q["explication"])
+    if q["type"] == "contexte" and not re.search("[ぁ-ヿ㐀-鿿]", q["explication"]):
+        m = mots[q["lien"][4:]]
+        mot = m["ecriture"] if m["ecriture"] == m["lecture"] else f"{m['ecriture']}（{m['lecture']}）"
+        q["explication"] = f"{mot} : {', '.join(m['sens'][:3])}\n{q['explication']}"
+        return
+    phrase = sans_lectures(q["choix"][0] if q["type"] == "usage" else q["phrase"]).strip("【】")
+    # Autant de phrases en français qu'en japonais ; ce qui dépasse est l'explication, toujours au moins une phrase.
+    n = max(1, len(morceaux) - max(1, len(re.findall(r"[。？！](?!」)|」$", phrase))))
+    # Un petit dialogue traduit reste entier.
+    while 1 < n < len(morceaux) and morceaux[n][0] in "«—" and morceaux[n - 1][0] == "«":
+        n -= 1
+    if len(morceaux) > 1:
+        q["explication"] = f"{' '.join(morceaux[:n])}\n{' '.join(morceaux[n:])}"
+
+
 def aider(q, table):
     for champ, rang, texte in list(champs_aides(q)):
         morceaux = []
@@ -678,8 +698,10 @@ def main():
     try:
         points, questions = assembler()
         table = json.loads((ICI / "lectures.json").read_text(encoding="utf-8"))
+        mots = {m["id"]: m for m in json.loads((SORTIE / "mots.json").read_text(encoding="utf-8"))}
         for q in questions:
             aider(q, table)
+            separer_traduction(q, mots)
         aider_points(points, lire_dans(table))
     except Erreur as e:
         sys.exit(str(e))

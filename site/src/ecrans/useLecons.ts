@@ -32,6 +32,8 @@ export const useLecons = creerChargement<ContenuLecons>(async () => {
   const [lecons, traits] = await Promise.all([charger<Lecon[]>('lecons'), charger<Traits>('traits')])
   return { lecons, traits }
 })
+/** Les leçons sans les tracés : une correction n'a besoin que du sens et des lectures. */
+export const useFichesKanji = creerChargement<Lecon[]>(() => charger('lecons'))
 export const useTraits = creerChargement<Traits>(() => charger('traits'))
 export const useTraitsKana = creerChargement<Traits>(() => charger('kana'))
 /** Un MP3 par son, en base64 : un seul fichier, donc tout marche hors ligne. */

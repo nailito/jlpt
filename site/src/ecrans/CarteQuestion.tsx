@@ -3,6 +3,7 @@ import { melanger } from '../logique/blocs'
 import type { Question, TypeQuestion } from '../logique/types'
 import { useProgression } from './contexte'
 import { Dialogue } from './Dialogue'
+import { Details, Explication } from './Explication'
 import { Retracer } from './Retracer'
 import { Japonais, Phrase, Texte, TexteALire } from './Texte'
 
@@ -101,7 +102,8 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
           )}
           {!juste && <p data-role="bonne-reponse">Bonne réponse : <span lang="ja"><Japonais>{bon}</Japonais></span></p>}
           {!juste && choisi && <p data-role="raison"><span lang="ja"><Japonais>{choisi}</Japonais></span> : <Texte>{q.raisons[q.choix.indexOf(choisi) - 1]}</Texte></p>}
-          <div data-role="explication">{q.explication.split('\n').map((l) => <p key={l}><Texte>{l}</Texte></p>)}</div>
+          <Explication question={q} />
+          <Details question={q} choisi={choisi} replie={juste} />
           {q.script && (
             <details data-role="script">
               <summary>Lire le dialogue</summary>

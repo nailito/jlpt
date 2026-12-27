@@ -1,8 +1,9 @@
 import { cleGrammaire } from '../logique/cartes'
 import { CAUSES, erreurs, historique, SERIE, type Cause } from '../logique/questions'
 import { pluriel, useApplication, useMaintenant, useProgression } from './contexte'
+import { Explication } from './Explication'
 import { Info } from './Info'
-import { Japonais, Phrase, Texte, TexteALire } from './Texte'
+import { Japonais, Phrase, TexteALire } from './Texte'
 
 export const NOMS_CAUSES: Record<Cause, string> = { mot: 'Mots', kanji: 'Kanji', grammaire: 'Grammaire', comprehension: 'Compréhension', ecoute: 'Écoute' }
 
@@ -44,7 +45,7 @@ export function Erreurs() {
                     <summary><Phrase>{q.phrase}</Phrase></summary>
                     {q.texte && <TexteALire>{q.texte}</TexteALire>}
                     <p>Réponse : <span lang="ja"><Japonais>{q.choix[0]}</Japonais></span></p>
-                    {q.explication.split('\n').map((x) => <p key={x}><Texte>{x}</Texte></p>)}
+                    <Explication question={q} />
                   </details>
                   <span data-role="reussites">{reussites} / 2</span>
                 </li>

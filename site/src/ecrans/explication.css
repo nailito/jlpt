@@ -1,0 +1,8 @@
+[data-role="explication"] .etiquette { color: var(--secondaire) }
+.details-correction { display: grid; gap: .875rem; margin-top: .875rem }
+.details-correction h2 { margin: 0 0 .25rem; font-size: .9375rem }
+.details-correction ul { margin: 0; padding: 0; list-style: none }
+.details-correction li + li, .details-correction p + p { margin-top: .375rem }
+.kanji-explique { display: flex; gap: .75rem }
+.kanji-explique .signe { flex: none; font-size: 2rem; line-height: 1.2 }
+.kanji-explique p + p { margin-top: .125rem }

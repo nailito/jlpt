@@ -9,6 +9,7 @@ import type { Question, TypeQuestion } from '../logique/types'
 import { useApplication, useProgression } from './contexte'
 import { Dialogue } from './Dialogue'
 import { nomQuestion, Page } from './EpreuveLivret'
+import { Details, Explication } from './Explication'
 import { Info } from './Info'
 import { Japonais, Phrase, Texte, TexteALire } from './Texte'
 
@@ -98,7 +99,8 @@ function Corrige({ question: q, juste, vide, choisi, signaler }: Copie['reponses
             <p>Bonne réponse : <span lang="ja"><Japonais>{q.choix[0]}</Japonais></span></p>
             {!juste && vide && <p>Tu n’as pas répondu.</p>}
             {!juste && !!choisi && <p>Ta réponse : <span lang="ja"><Japonais>{q.choix[choisi]}</Japonais></span>. <Texte>{q.raisons[choisi - 1]}</Texte></p>}
-            {q.explication.split('\n').map((l) => <p key={l}><Texte>{l}</Texte></p>)}
+            <Explication question={q} />
+            <Details question={q} choisi={choisi ? q.choix[choisi] : null} />
             {q.script && (
               <details data-role="script">
                 <summary>Lire le dialogue</summary>
