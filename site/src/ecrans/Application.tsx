@@ -6,6 +6,7 @@ import { accesInitial, choisirAcces, estNeuf } from '../logique/acces'
 import { ADRESSE_TEST } from '../logique/questions'
 import { titreDe } from '../logique/titres'
 import type { FicheKanji, Mot, PointGrammaire, Question } from '../logique/types'
+import { Admin } from './Admin'
 import { Aujourdhui } from './Aujourdhui'
 import { Bloc } from './Bloc'
 import { Blocage } from './Blocage'
@@ -174,7 +175,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
     [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, seDeconnecter, voix, animations, guide],
   )
   const ouvert = acces === 'site'
-  useTitre(ouvert ? titreDe(page) : null)
+  useTitre(ouvert ? titreDe(page) : acces === 'admin' ? 'Comptes' : null)
   const terminer = (adresse: string) => {
     // Avec le test, le guide attend sa fin.
     guide.changer(adresse === ADRESSE_TEST ? 'test' : 'bienvenue')
@@ -206,7 +207,8 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
           </nav>
         </header>
       )}
-      {!ouvert && (
+      {acces === 'admin' && <main data-page="admin"><Admin /></main>}
+      {!ouvert && acces !== 'admin' && (
         <main data-page={acces} className="acces">
           {acces === 'attente' && <p role="status">Chargement…</p>}
           {acces === 'connexion' && <Connexion />}

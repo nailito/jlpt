@@ -112,7 +112,7 @@ function Compte() {
 }
 
 /** L'ancien mot de passe n'est pas demandé : c'est ce qui permet de s'en sortir quand on l'a oublié. */
-function MotDePasse({ email }: { email: string }) {
+export function MotDePasse({ email }: { email: string }) {
   const [ouvert, setOuvert] = useState(false)
   const [envoi, setEnvoi] = useState(false)
   const [erreur, setErreur] = useState('')

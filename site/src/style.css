@@ -336,8 +336,8 @@ main:not([data-page="aujourdhui"],[data-page="bloc"],[data-page="progres"]) h2 {
 main:not([data-page="aujourdhui"],[data-page="bloc"],[data-page="progres"]) p { margin: .75rem 0 }
 main ul { padding-left: 1.25rem }
 main ul li + li { margin-top: .5rem }
-[data-page="reglages"] label { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: .5rem }
-[data-page="reglages"] input, select {
+:is([data-page="reglages"], [data-page="admin"]) label { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: .5rem }
+:is([data-page="reglages"], [data-page="admin"]) input, select {
   min-width: 0;
   background: var(--papier);
   padding: .5rem .75rem;
@@ -346,11 +346,11 @@ main ul li + li { margin-top: .5rem }
   min-height: 44px;
   font-size: 1rem;
 }
-[data-page="reglages"] label:has([type="checkbox"]) { min-height: 44px; cursor: pointer }
-[data-page="reglages"] [type="checkbox"] { width: 1.5rem; height: 1.5rem; min-height: 0; margin: 0; padding: 0; accent-color: var(--accent); cursor: inherit }
-[data-page="reglages"] section { margin-top: 1.5rem; border-top: 1px solid var(--trait) }
+:is([data-page="reglages"], [data-page="admin"]) label:has([type="checkbox"]) { min-height: 44px; cursor: pointer }
+:is([data-page="reglages"], [data-page="admin"]) [type="checkbox"] { width: 1.5rem; height: 1.5rem; min-height: 0; margin: 0; padding: 0; accent-color: var(--accent); cursor: inherit }
+:is([data-page="reglages"], [data-page="admin"]) section { margin-top: 1.5rem; border-top: 1px solid var(--trait) }
 /* Place gardée : le message ne pousse pas la page. */
-[data-page="reglages"] .etat-reglages { min-height: 2rem; margin: 0 }
+:is([data-page="reglages"], [data-page="admin"]) .etat-reglages { min-height: 2rem; margin: 0 }
 .etat-reglages .confirmation { margin-left: 0 }
 [data-role="credits"] { font-size: .875rem }
 [data-role="credits"] summary { margin-top: .75rem; font: 1.56rem/1.2 var(--serif); color: var(--encre) }
@@ -415,7 +415,7 @@ figcaption a { font-size: .8125rem }
 [data-role="reponses"] button { flex: 1 1 4.5rem; max-width: 310px; padding-inline: .5rem }
 [data-role="signaler"] { font-size: .8125rem; color: var(--secondaire) }
 [data-role="action-principale"],
-[data-page="bloc"] > a, [data-page="reglages"] button, #racine > button {
+[data-page="bloc"] > a, :is([data-page="reglages"], [data-page="admin"]) button, #racine > button {
   color: var(--texte-bouton);
   background: var(--bouton);
   font-weight: 600;
@@ -424,15 +424,15 @@ figcaption a { font-size: .8125rem }
   border-radius: var(--rayon);
 }
 [data-page="bloc"] > a,
-[data-page="reglages"] button:not([type="submit"]) { background: var(--clair); color: var(--accent) }
-[data-page="reglages"] button:is([data-role="effacer"], [role="alertdialog"] button:first-of-type) {
+:is([data-page="reglages"], [data-page="admin"]) button:not([type="submit"]) { background: var(--clair); color: var(--accent) }
+:is([data-page="reglages"], [data-page="admin"]) button:is([data-role="effacer"], [role="alertdialog"] button:first-of-type) {
   color: var(--danger);
   background: var(--alerte);
 }
-[data-page="reglages"] button { margin-block: .25rem }
+:is([data-page="reglages"], [data-page="admin"]) button { margin-block: .25rem }
 /* Le même « Afficher » discret qu'à la connexion. */
-[data-page="reglages"] .champ button[aria-pressed] { margin: 0; padding: 0; min-height: 44px; background: none; box-shadow: none; font-size: .875rem }
-[data-page="reglages"] button:disabled { opacity: .6 }
+:is([data-page="reglages"], [data-page="admin"]) .champ button[aria-pressed] { margin: 0; padding: 0; min-height: 44px; background: none; box-shadow: none; font-size: .875rem }
+:is([data-page="reglages"], [data-page="admin"]) button:disabled { opacity: .6 }
 
 @media (max-width: 850px) {
   .panneau { column-gap: 12px; padding: 14px 20px 14px 10px }

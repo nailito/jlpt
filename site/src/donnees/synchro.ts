@@ -7,6 +7,8 @@ import type { Progression } from './progression'
 export interface Distant {
   /** Identifiant du compte connecté, ou null. */
   utilisateur(): Promise<string | null>
+  /** Le compte connecté gère les autres. Absent : non. */
+  admin?(): Promise<boolean>
   /** Ajoute des réponses. Une réponse déjà présente est ignorée. */
   envoyer(utilisateur: string, entrees: Entree[]): Promise<void>
   /** Réponses dont le numéro est supérieur à `apres`, dans l'ordre. Liste vide quand il n'y en a plus. */
@@ -19,6 +21,7 @@ export type ResultatSynchro =
   | { etat: 'ok'; recues: number; envoyees: number }
   | { etat: 'deconnecte' }
   | { etat: 'autre_compte' }
+  | { etat: 'admin' }
   | { etat: 'erreur'; message: string }
 
 const PAQUET = 500
@@ -34,6 +37,8 @@ export async function synchroniser(p: Progression, distant: Distant): Promise<Re
       await p.base.ecrireMeta('autreCompte', false)
       return { etat: 'deconnecte' }
     }
+    // Il n'a pas de progression : l'appareil et ce qu'il contient ne deviennent pas les siens.
+    if (await distant.admin?.()) return { etat: 'admin' }
     const proprietaire = await p.base.lireMeta<string>('proprietaire')
     const autre = !!proprietaire && proprietaire !== moi
     // Gardé sur l'appareil : hors ligne, rien d'autre ne dirait qui est connecté.

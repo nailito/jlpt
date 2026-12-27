@@ -100,3 +100,121 @@ $$;
 revoke all on function public.verifier_invitation(jsonb) from public, anon, authenticated;
 grant usage on schema public to supabase_auth_admin;
 grant execute on function public.verifier_invitation(jsonb) to supabase_auth_admin;
+
+-- Page de gestion des comptes. Le compte qui y a droit porte {"admin": true} dans raw_app_meta_data,
+-- que personne ne peut changer depuis le site. Chaque fonction ci-dessous le vérifie elle-même.
+create or replace function public.admin_exiger() returns void
+language plpgsql stable security definer set search_path = ''
+as $$
+begin
+  if not exists (select 1 from auth.users where id = auth.uid() and raw_app_meta_data -> 'admin' = 'true'::jsonb) then
+    raise exception 'acces_refuse' using errcode = '42501';
+  end if;
+end;
+$$;
+
+-- Le compte à modifier doit exister et ne pas être celui qui gère les autres.
+create or replace function public.admin_exiger_cible(compte uuid) returns void
+language plpgsql stable security definer set search_path = ''
+as $$
+begin
+  perform public.admin_exiger();
+  if not exists (select 1 from auth.users where id = compte) then
+    raise exception 'compte_introuvable';
+  elsif exists (select 1 from auth.users where id = compte and raw_app_meta_data -> 'admin' = 'true'::jsonb) then
+    raise exception 'compte_protege';
+  end if;
+end;
+$$;
+
+create or replace function public.admin_comptes()
+returns table (id uuid, adresse text, cree_le timestamptz, niveau text, reponses bigint, derniere timestamptz)
+language plpgsql stable security definer set search_path = ''
+as $$
+begin
+  perform public.admin_exiger();
+  return query
+    select u.id, u.email::text, u.created_at, r.donnees ->> 'niveauVise', count(j.numero), max(j.date)
+    from auth.users u
+    left join public.reglages r on r.user_id = u.id
+    left join public.journal j on j.user_id = u.id
+    where u.raw_app_meta_data -> 'admin' is distinct from 'true'::jsonb
+    group by u.id, r.user_id
+    order by max(j.date) desc nulls last, u.created_at desc;
+end;
+$$;
+
+create or replace function public.admin_renommer(compte uuid, pseudo text) returns void
+language plpgsql security definer set search_path = ''
+as $$
+declare
+  nouvelle text := lower(trim(coalesce(pseudo, ''))) || '@jlpt.invalid';
+begin
+  perform public.admin_exiger_cible(compte);
+  -- La même règle que verifier_invitation.
+  if nouvelle !~ '^[a-z0-9_-]{3,20}@jlpt\.invalid$' then
+    raise exception 'pseudo_invalide';
+  end if;
+  update auth.users set email = nouvelle, updated_at = now(),
+    raw_user_meta_data = coalesce(raw_user_meta_data, '{}') || jsonb_build_object('email', nouvelle)
+  where auth.users.id = compte;
+  update auth.identities set identity_data = identity_data || jsonb_build_object('email', nouvelle), updated_at = now()
+  where user_id = compte and provider = 'email';
+exception when unique_violation then
+  raise exception 'pseudo_pris';
+end;
+$$;
+
+-- Les appareils du compte devront se reconnecter.
+create or replace function public.admin_mot_de_passe(compte uuid, mot_de_passe text) returns void
+language plpgsql security definer set search_path = ''
+as $$
+begin
+  perform public.admin_exiger_cible(compte);
+  if length(coalesce(mot_de_passe, '')) < 8 then
+    raise exception 'weak_password';
+  end if;
+  update auth.users set encrypted_password = extensions.crypt(mot_de_passe, extensions.gen_salt('bf', 10)), updated_at = now()
+  where auth.users.id = compte;
+  delete from auth.sessions where user_id = compte;
+end;
+$$;
+
+-- Ses réponses et ses réglages partent avec lui (on delete cascade).
+create or replace function public.admin_supprimer(compte uuid) returns void
+language plpgsql security definer set search_path = ''
+as $$
+begin
+  perform public.admin_exiger_cible(compte);
+  delete from auth.users where auth.users.id = compte;
+end;
+$$;
+
+create or replace function public.admin_invitation() returns text
+language plpgsql stable security definer set search_path = ''
+as $$
+begin
+  perform public.admin_exiger();
+  return (select i.code from public.invitation i where i.id = 1);
+end;
+$$;
+
+create or replace function public.admin_changer_invitation(nouveau text) returns void
+language plpgsql security definer set search_path = ''
+as $$
+begin
+  perform public.admin_exiger();
+  if length(trim(coalesce(nouveau, ''))) < 8 then
+    raise exception 'code_trop_court';
+  end if;
+  insert into public.invitation (id, code) values (1, trim(nouveau))
+  on conflict (id) do update set code = excluded.code;
+end;
+$$;
+
+revoke all on function public.admin_exiger(), public.admin_exiger_cible(uuid), public.admin_comptes(), public.admin_renommer(uuid, text),
+  public.admin_mot_de_passe(uuid, text), public.admin_supprimer(uuid), public.admin_invitation(), public.admin_changer_invitation(text)
+  from public, anon, authenticated;
+grant execute on function public.admin_comptes(), public.admin_renommer(uuid, text),
+  public.admin_mot_de_passe(uuid, text), public.admin_supprimer(uuid), public.admin_invitation(), public.admin_changer_invitation(text)
+  to authenticated;

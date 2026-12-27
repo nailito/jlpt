@@ -4,7 +4,7 @@ export function EtatCompte({ detail = false }: { detail?: boolean }) {
   const { synchro } = useApplication()
   const { aEnvoyer } = useProgression()
   // Les réglages décrivent déjà un compte non configuré ou un autre compte.
-  if (synchro.etat === 'non_configure' || (synchro.etat === 'deconnecte' && !aEnvoyer)) return null
+  if (synchro.etat === 'non_configure' || synchro.etat === 'admin' || (synchro.etat === 'deconnecte' && !aEnvoyer)) return null
   if (detail && synchro.etat === 'autre_compte') return null
   if (!detail && (synchro.etat === 'en_cours' || (synchro.etat === 'ok' && !aEnvoyer))) return null
   const attente = aEnvoyer > 0 ? `${pluriel(aEnvoyer, 'réponse', 'réponses')} à envoyer` : ''

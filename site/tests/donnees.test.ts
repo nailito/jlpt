@@ -344,6 +344,17 @@ describe('se déconnecter', () => {
     expect((await quitter(p, panne, fermer)).etat).toBe('deconnecte')
     expect((await synchroniser(p, s.pour('autre'))).etat).toBe('ok')
   })
+  it('le compte admin ne prend pas l’appareil et n’y efface rien', async () => {
+    const p = await ouvrir()
+    await rep(p, 'su')
+    const { distant, fermer } = session('admin')
+    const gerant: Distant = { ...distant, admin: async () => true }
+    expect(await synchroniser(p, gerant)).toEqual({ etat: 'admin' })
+    expect(await p.base.lireMeta('proprietaire')).toBeUndefined()
+    expect(s.lignes).toHaveLength(0)
+    expect((await quitter(p, gerant, fermer)).etat).toBe('deconnecte')
+    expect(p.etat.journal).toHaveLength(1)
+  })
   it('un autre onglet oublie aussi les réponses effacées', async () => {
     const p = await ouvrir('onglets'), q = await ouvrir('onglets')
     await rep(p, 'su'); await q.recharger()

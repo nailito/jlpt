@@ -1,0 +1,14 @@
+/* Gestion des comptes. Champs et boutons : mêmes règles que les réglages, dans style.css. */
+main .comptes { list-style: none; padding: 0; margin: 0 }
+main .comptes li { margin: 0; padding: .875rem 0; border-top: 1px solid var(--trait) }
+.compte { display: flex; align-items: center; justify-content: space-between; gap: 1rem }
+.compte strong { font-size: 1.0625rem; font-weight: 600 }
+main[data-page="admin"] .compte p { margin: .125rem 0 0; font-size: .875rem; color: var(--secondaire) }
+main[data-page="admin"] :is(.compte, .actions-compte) button { min-height: 44px; padding-inline: 1rem }
+.actions-compte { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem }
+.formulaire-admin input { flex: 1 1 14rem }
+main[data-page="admin"] button[data-danger="true"] { background: var(--danger); color: var(--papier) }
+main[data-page="admin"] .message-admin { margin: 0 0 .75rem; color: var(--juste); font-weight: 600 }
+main[data-page="admin"] .message-admin:empty { margin: 0 }
+main[data-page="admin"] button[type="submit"] { margin-top: .75rem }
+main[data-page="admin"] section > button { margin-right: .5rem }

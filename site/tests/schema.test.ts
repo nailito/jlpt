@@ -1,4 +1,5 @@
 import { PGlite } from '@electric-sql/pglite'
+import { pgcrypto } from '@electric-sql/pglite/contrib/pgcrypto'
 import { readFileSync } from 'node:fs'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { uuid } from './outils'
@@ -20,14 +21,18 @@ const ajout = (user: string, id: string): [string, unknown[]] => [`insert into p
   values ($1, $2, 'mac', now(), $2, 'tri', 'mot:a|a', 'connu', 10) on conflict (user_id, id) do nothing`, [user, id]]
 
 beforeAll(async () => {
-  db = new PGlite()
+  db = new PGlite({ extensions: { pgcrypto } })
   await db.exec(`create role anon; create role authenticated; create role supabase_auth_admin; create schema auth;
-    create table auth.users (id uuid primary key);
+    create schema extensions; create extension pgcrypto schema extensions;
+    create table auth.users (id uuid primary key, email text unique, encrypted_password text, raw_app_meta_data jsonb, raw_user_meta_data jsonb,
+      created_at timestamptz default now(), updated_at timestamptz);
+    create table auth.identities (user_id uuid references auth.users on delete cascade, provider text, identity_data jsonb, updated_at timestamptz);
+    create table auth.sessions (user_id uuid references auth.users on delete cascade);
     create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('test.uid', true), '')::uuid $$;
     grant usage on schema auth, public to anon, authenticated;
     alter default privileges in schema public grant all on tables to anon, authenticated;
     alter default privileges in schema public grant execute on functions to anon, authenticated;
-    insert into auth.users values ('${MOI}'), ('${AUTRE}');`)
+    insert into auth.users (id, email) values ('${MOI}', 'moi@jlpt.invalid'), ('${AUTRE}', 'autre@jlpt.invalid');`)
   await db.exec(sql)
   await db.exec(sql)
 })
@@ -88,5 +93,75 @@ describe('code du groupe', () => {
       await expect(en(r, MOI, 'select * from public.invitation')).rejects.toThrow(/permission denied/)
       await expect(en(r, MOI, `select public.verifier_invitation('{}')`)).rejects.toThrow(/permission denied/)
     }
+  })
+})
+
+describe('gestion des comptes', () => {
+  const ADMIN = '33333333-3333-4333-8333-333333333333'
+  const LEA = '44444444-4444-4444-8444-444444444444'
+  const ACTIONS: [string, unknown[]][] = [
+    ['select * from public.admin_comptes()', []],
+    ['select public.admin_renommer($1, $2)', [LEA, 'pirate']],
+    ['select public.admin_mot_de_passe($1, $2)', [LEA, 'motdepasse']],
+    ['select public.admin_supprimer($1)', [LEA]],
+    ['select public.admin_invitation()', []],
+    ['select public.admin_changer_invitation($1)', ['Nouveau-Code']],
+  ]
+  const lea = async () => (await db.query<{ email: string; encrypted_password: string | null }>('select * from auth.users where id = $1', [LEA])).rows[0]
+  const admin = (requete: string, p: unknown[] = []) => en<any>('authenticated', ADMIN, requete, p)
+
+  beforeAll(async () => {
+    await db.exec(`insert into auth.users (id, email, raw_app_meta_data) values ('${ADMIN}', 'admin@jlpt.invalid', '{"admin": true}'), ('${LEA}', 'lea@jlpt.invalid', '{}');
+      insert into auth.identities values ('${LEA}', 'email', '{"email": "lea@jlpt.invalid"}');
+      insert into auth.sessions values ('${LEA}');`)
+    await en('authenticated', LEA, ...ajout(LEA, uuid()))
+    await en('authenticated', LEA, 'insert into public.reglages (user_id, donnees) values ($1, $2)', [LEA, '{"niveauVise":"N4"}'])
+    // Ce que chacun peut écrire dans son propre compte ne donne aucun droit.
+    await db.query(`update auth.users set raw_user_meta_data = '{"admin": true}' where id = $1`, [MOI])
+  })
+
+  it('refuse tout à un compte ordinaire et sans connexion', async () => {
+    for (const [r, p] of ACTIONS) {
+      await expect(en('authenticated', MOI, r, p)).rejects.toThrow(/acces_refuse/)
+      await expect(en('anon', '', r, p)).rejects.toThrow(/permission denied/)
+    }
+    expect((await lea()).email).toBe('lea@jlpt.invalid')
+  })
+  it('liste les comptes sans le sien', async () => {
+    const { rows } = await admin('select * from public.admin_comptes()')
+    expect(rows.map((l) => l.adresse).sort()).toEqual(['autre@jlpt.invalid', 'lea@jlpt.invalid', 'moi@jlpt.invalid'])
+    expect(rows.find((l) => l.id === LEA)).toMatchObject({ niveau: 'N4', reponses: 1, derniere: expect.any(Date) })
+    expect(rows.find((l) => l.id === AUTRE)).toMatchObject({ niveau: null, reponses: 0, derniere: null })
+  })
+  it('renomme, sauf vers un pseudo pris ou non valable', async () => {
+    await admin('select public.admin_renommer($1, $2)', [LEA, ' Lea-2 '])
+    expect((await lea()).email).toBe('lea-2@jlpt.invalid')
+    expect((await db.query('select identity_data from auth.identities')).rows).toEqual([{ identity_data: { email: 'lea-2@jlpt.invalid' } }])
+    await expect(admin('select public.admin_renommer($1, $2)', [LEA, 'moi'])).rejects.toThrow(/pseudo_pris/)
+    for (const p of ['le', 'léa', 'a b c', null]) await expect(admin('select public.admin_renommer($1, $2)', [LEA, p])).rejects.toThrow(/pseudo_invalide/)
+  })
+  it('remplace un mot de passe et ferme les sessions', async () => {
+    await expect(admin('select public.admin_mot_de_passe($1, $2)', [LEA, 'court'])).rejects.toThrow(/weak_password/)
+    await admin('select public.admin_mot_de_passe($1, $2)', [LEA, 'nouveau-mdp'])
+    const { encrypted_password: h } = await lea()
+    expect((await db.query(`select extensions.crypt('nouveau-mdp', $1) = $1 as bon`, [h])).rows).toEqual([{ bon: true }])
+    expect((await db.query('select * from auth.sessions')).rows).toEqual([])
+  })
+  it('lit et change le code d’invitation', async () => {
+    await admin('select public.admin_changer_invitation($1)', [' Code-Suivant '])
+    expect((await admin('select public.admin_invitation() as code')).rows).toEqual([{ code: 'Code-Suivant' }])
+    await expect(admin('select public.admin_changer_invitation($1)', ['court'])).rejects.toThrow(/code_trop_court/)
+  })
+  it('ne touche pas au compte admin', async () => {
+    for (const [r, p] of ACTIONS.slice(1, 4)) await expect(admin(r, [ADMIN, ...p.slice(1)])).rejects.toThrow(/compte_protege/)
+  })
+  it('supprime un compte avec ses réponses et ses réglages, et lui seul', async () => {
+    const reste = async () => (await db.query<{ n: number }>('select count(*)::int n from public.journal where user_id <> $1', [LEA])).rows[0].n
+    const avant = await reste()
+    await admin('select public.admin_supprimer($1)', [LEA])
+    expect(await lea()).toBeUndefined()
+    for (const t of ['journal', 'reglages']) expect((await db.query(`select * from public.${t} where user_id = $1`, [LEA])).rows).toEqual([])
+    expect(await reste()).toBe(avant)
+    await expect(admin('select public.admin_supprimer($1)', [LEA])).rejects.toThrow(/compte_introuvable/)
   })
 })

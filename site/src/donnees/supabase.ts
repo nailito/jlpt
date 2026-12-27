@@ -1,5 +1,5 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
-import { adresseDe, messageAuth } from '../logique/compte'
+import { adresseDe, messageAuth, pseudoDe } from '../logique/compte'
 import { lireEntree, lireReglages } from '../logique/entree'
 import type { Entree } from '../logique/types'
 import type { Distant } from './synchro'
@@ -35,6 +35,11 @@ export function creerDistant(c: SupabaseClient): Distant {
       if (error) throw error
       return data.session?.user.id ?? null
     },
+    async admin() {
+      const { data, error } = await c.auth.getSession()
+      if (error) throw error
+      return data.session?.user.app_metadata?.admin === true
+    },
     async envoyer(utilisateur, entrees) {
       const { error } = await c.from('journal').upsert(
         entrees.map((e) => ({
@@ -62,5 +67,35 @@ export function creerDistant(c: SupabaseClient): Distant {
       const { error } = await c.from('reglages').upsert({ user_id: utilisateur, donnees: r }, { onConflict: 'user_id' })
       if (error) throw error
     },
+  }
+}
+
+export interface CompteGere {
+  id: string
+  pseudo: string
+  creeLe: string
+  niveau: string | null
+  reponses: number
+  derniere: string | null
+}
+
+/** Gestion des comptes. La base vérifie elle-même le droit à chaque appel : voir supabase/schema.sql. */
+export function creerGestion(c: SupabaseClient) {
+  /** Lève une erreur dont le message peut être montré tel quel. */
+  const appeler = async (fonction: string, p?: Record<string, string>) => {
+    const { data, error } = await c.rpc(fonction, p)
+    if (error) throw new Error(messageAuth(error))
+    return data
+  }
+  return {
+    async comptes(): Promise<CompteGere[]> {
+      const lignes = await appeler('admin_comptes') as { id: string; adresse: string; cree_le: string; niveau: string | null; reponses: number; derniere: string | null }[]
+      return lignes.map((l) => ({ id: l.id, pseudo: pseudoDe(l.adresse ?? ''), creeLe: l.cree_le, niveau: l.niveau, reponses: l.reponses, derniere: l.derniere }))
+    },
+    invitation: async () => (await appeler('admin_invitation') as string | null) ?? '',
+    renommer: (compte: string, pseudo: string) => appeler('admin_renommer', { compte, pseudo }),
+    changerMotDePasse: (compte: string, motDePasse: string) => appeler('admin_mot_de_passe', { compte, mot_de_passe: motDePasse }),
+    supprimer: (compte: string) => appeler('admin_supprimer', { compte }),
+    changerInvitation: (nouveau: string) => appeler('admin_changer_invitation', { nouveau }),
   }
 }

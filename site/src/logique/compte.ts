@@ -14,7 +14,7 @@ export function pseudoDe(adresse: string): string {
 export const pseudoValable = (pseudo: string) => /^[a-z0-9_-]{3,20}$/.test(pseudo.trim().toLowerCase())
 export const LONGUEUR_MOT_DE_PASSE = 8
 
-const REGLE_PSEUDO = 'Pseudo : 3 à 20 caractères, lettres sans accent, chiffres, - ou _.'
+export const REGLE_PSEUDO = 'Pseudo : 3 à 20 caractères, lettres sans accent, chiffres, - ou _.'
 const REGLE_MOT_DE_PASSE = `Le mot de passe doit avoir au moins ${LONGUEUR_MOT_DE_PASSE} caractères.`
 const MESSAGES: Record<string, string> = {
   AuthRetryableFetchError: 'Pas de réseau. Réessaie une fois connecté.',
@@ -26,6 +26,11 @@ const MESSAGES: Record<string, string> = {
   invalid_credentials: 'Pseudo ou mot de passe incorrect.',
   same_password: 'C’est déjà ton mot de passe.',
   reauthentication_needed: 'Déconnecte-toi, reconnecte-toi, puis réessaie.',
+  pseudo_pris: 'Ce pseudo est déjà pris.',
+  code_trop_court: 'Le code doit avoir au moins 8 caractères.',
+  compte_introuvable: 'Ce compte n’existe plus.',
+  compte_protege: 'Ce compte ne se modifie pas ici.',
+  acces_refuse: 'Ce compte n’a pas le droit de gérer les autres.',
   signup_disabled: 'La création de compte est fermée pour l’instant.',
 }
 

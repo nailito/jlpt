@@ -37,3 +37,8 @@ it('ne mélange pas deux comptes, même si le réseau se coupe ou si la page se 
   expect(choisirAcces('autre_compte', 'erreur', true)).toBe('panne')
   expect(choisirAcces('autre_compte', 'ok', true)).toBe('onboarding')
 })
+it('le compte qui gère les autres garde son écran, même sur un appareil neuf ou si le réseau se coupe', () => {
+  for (const neuf of [true, false]) expect(choisirAcces('connexion', 'admin', neuf)).toBe('admin')
+  for (const e of ['en_cours', 'erreur'] as const) expect(choisirAcces('admin', e, true)).toBe('admin')
+  expect(choisirAcces('admin', 'deconnecte', true)).toBe('connexion')
+})
