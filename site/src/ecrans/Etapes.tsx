@@ -304,7 +304,8 @@ export function Quiz({ lecon, contenu, suite, position, place, garder }: Omit<Et
   )
 }
 
-function QuestionQuiz({ question: q, niveau, repondu, continuer }: { question: QuestionLecon; niveau: Niveau; repondu: (juste: boolean) => void; continuer: () => void }) {
+/** `rapide` : rien à retracer après une erreur. */
+export function QuestionQuiz({ question: q, niveau, rapide, repondu, continuer }: { question: QuestionLecon; niveau: Niveau; rapide?: boolean; repondu: (juste: boolean) => void; continuer: () => void }) {
   const { mots } = useApplication()
   /** Null : « Je ne sais pas ». */
   const [reponse, setReponse] = useState<{ choisi: string | null } | null>(null)
@@ -314,7 +315,7 @@ function QuestionQuiz({ question: q, niveau, repondu, continuer }: { question: Q
   const lu = lectureDonnee(q.mot, viseEnLecon(useVise(), niveau))
   const corrige = reponse !== null, choisi = reponse?.choisi ?? null
   const juste = choisi === bon
-  const { bloque, retracer } = useRetracer(corrige && !juste ? { bon: q.mot.ecriture, choisi: q.type === 'ecriture' ? choisi : null } : null, continuer)
+  const { bloque, retracer } = useRetracer(corrige && !juste && !rapide ? { bon: q.mot.ecriture, choisi: q.type === 'ecriture' ? choisi : null } : null, continuer)
   const pret = useDelai(corrige)
   const repondre = (c: string | null) => {
     if (corrige || !pret()) return

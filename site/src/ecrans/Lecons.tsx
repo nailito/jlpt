@@ -2,8 +2,10 @@ import { Fragment, useEffect, type CSSProperties, type ReactNode } from 'react'
 import { etatsLecons, prochaineLecon, type Lecon } from '../logique/lecons'
 import type { LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Niveau } from '../logique/niveaux'
+import { leconsAPlacer, placementUtile } from '../logique/placement'
+import { resultatTest } from '../logique/questions'
 import { apresLecon } from '../logique/guide'
-import { useAcquis, useApplication, useProgression } from './contexte'
+import { niveauDe, pluriel, useAcquis, useApplication, useProgression } from './contexte'
 import { Guide } from './Guide'
 import { Kana } from './Kana'
 import { Remplace, useVue } from './navigation'
@@ -79,6 +81,7 @@ interface Commune { id: string; niveau: Niveau; titre: string }
 interface Proprietes<T> { sorte: Sorte; lecons?: T[]; erreur: boolean; reessayer: () => void; grand: (l: T) => ReactNode; petit: (l: T) => ReactNode }
 
 function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, petit }: Proprietes<T>) {
+  const { questions } = useApplication()
   const { journal, reglages } = useProgression()
   const acquis = useAcquis()
   const [choisi, setChoisi] = useVue<Niveau | null>('niveau', null)
@@ -90,6 +93,7 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
   const prochaine: T | null = commencee ?? prochaineLecon(lecons, journal, acquis)
   const duNiveau = (n: Niveau) => lecons.filter((l) => l.niveau === n)
   const niveau = choisi ?? prochaine?.niveau ?? 5
+  const aPlacer = leconsAPlacer(lecons, journal, niveau).length
   return (
     <>
       {prochaine ? (
@@ -119,6 +123,12 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
           )
         })}
       </div>
+      {aPlacer > 0 && placementUtile(sorte, niveau, resultatTest(questions, journal, niveauDe(reglages))) && (
+        <a className="placement" href={`#/lecon/placement/${sorte}/${niveau}`}>
+          <span><strong>Sauter ce que tu sais</strong><span>{pluriel(aPlacer, 'leçon', 'leçons')} à vérifier, 1 ou 2 questions chacune</span></span>
+          <Fleche />
+        </a>
+      )}
       <ol className="liste-lecons" data-sorte={sorte} aria-label={`Leçons N${niveau}`}>
         {duNiveau(niveau).map((l) => {
           const etat = etats.get(l.id)

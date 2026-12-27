@@ -27,7 +27,7 @@ export function etatsLecons(journal: Entree[]): Map<string, EtatLecon> {
   return res
 }
 
-/** La première leçon pas encore faite après la dernière faite, sinon la première qui reste. Les niveaux acquis passent en dernier. Null quand tout est fait. */
+/** D'abord une leçon ratée à un test ou réactivée, sinon la première pas encore faite après la dernière faite, sinon la première qui reste. Les niveaux acquis passent en dernier. Null quand tout est fait. */
 export function prochaineLecon<T extends { id: string; niveau: 5 | 4 | 3 }>(lecons: T[], journal: Entree[], acquis?: 5 | 4): T | null {
   const etats = etatsLecons(journal)
   const rangs = new Map(lecons.map((l, i) => [l.id, i]))
@@ -42,7 +42,8 @@ export function prochaineLecon<T extends { id: string; niveau: 5 | 4 | 3 }>(leco
   }
   const reste = (l: T) => !etats.has(l.id)
   const utile = (l: T) => reste(l) && !dejaAcquis(l.niveau, acquis)
-  return lecons.slice(derniere + 1).find(utile) ?? lecons.find(utile) ?? lecons.find(reste) ?? null
+  const ratees = new Set(journal.filter((e) => estLecon(e.element) && e.resultat === 'a_apprendre').map((e) => e.element.slice(6)))
+  return lecons.find((l) => reste(l) && ratees.has(l.id)) ?? lecons.slice(derniere + 1).find(utile) ?? lecons.find(utile) ?? lecons.find(reste) ?? null
 }
 
 export const motsDe = (l: Lecon) => l.kanji.flatMap((k) => k.mots)

@@ -10,6 +10,7 @@ import { Decouvrir, Ecrire, Flashcards, Lectures, MotsLecon, Quiz, type Position
 import { EtapeDialogue, EtapeMots, EtapeRegles, Exercices } from './EtapesGrammaire'
 import { Guide, GuideBravo } from './Guide'
 import { Remplace, sortirVers, Sortie, useQuitter, useRetour, useTitre } from './navigation'
+import { Placement } from './Placement'
 import { Quitter } from './Quitter'
 import { TouteLaRegle } from './Regle'
 import { Japonais } from './Texte'
@@ -107,9 +108,10 @@ function coursGrammaire(lecon: LeconGrammaire, contenu: ContenuGrammaire, gramma
   }
 }
 
-/** #/lecon/n5-1 : présentation. /suivre : la leçon entière. /test : pour sauter une leçon déjà sue. /quiz : une étape seule. */
+/** #/lecon/placement/kanji/5 : voir Placement. #/lecon/n5-1 : présentation. /suivre : la leçon entière. /test : pour sauter une leçon déjà sue. /quiz : une étape seule. */
 export function Lecon() {
   const [, id = ''] = useAdresse()
+  if (id === 'placement') return <Placement />
   return estLeconGrammaire(id) ? <LeconDeGrammaire id={id} /> : <LeconDeKanji id={id} />
 }
 

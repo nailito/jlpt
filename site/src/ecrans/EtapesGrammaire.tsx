@@ -126,7 +126,7 @@ export function Exercices({ lecon, contenu, suite, noter, position, place, garde
 interface ProprietesExercice { exercice: Exercice; contenu: ContenuGrammaire; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }
 
 /** Après une erreur, la règle entière revient sous la correction. */
-function UnExercice({ exercice, contenu, noter, continuer }: ProprietesExercice) {
+export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesExercice) {
   const { grammaireParId } = useApplication()
   const [rate, setRate] = useState(false)
   const regle = contenu.regles[exercice.regle]
