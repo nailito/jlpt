@@ -19,7 +19,7 @@
   :is(.choix-lecon button, .morceau):hover:not(:disabled, [aria-disabled="true"]) {
     box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 50%, transparent), inset 0 0 0 99px color-mix(in srgb, var(--accent) 7%, transparent);
   }
-  :is([data-role="choix"]:not(:disabled), .options) label:hover:not(:has(:checked, :disabled)) {
+  :is(:is([data-role="choix"]:not(:disabled), .options) label:hover:not(:has(:checked, :disabled)), [data-role="choix"]:not(:disabled) button:hover) {
     border-color: color-mix(in srgb, var(--accent) 50%, transparent);
     box-shadow: inset 0 0 0 99px color-mix(in srgb, var(--accent) 7%, transparent);
   }

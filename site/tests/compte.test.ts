@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { adresseDe, messageAuth, pseudoDe, pseudoValable, refusCreation } from '../src/logique/compte'
+import { adresseDe, messageAuth, pseudoDe, pseudoValable, refusCreation, refusMotDePasse } from '../src/logique/compte'
 
 test('un pseudo devient une adresse, même avec une majuscule ou une espace ajoutée par le clavier', () => {
   expect(adresseDe(' Nailito ')).toBe('nailito@jlpt.invalid')
@@ -33,4 +33,6 @@ test('prévient avant d’envoyer un pseudo ou un mot de passe refusé', () => {
   expect(refusCreation('léa', 'motdepasse')).toMatch(/^Pseudo/)
   expect(refusCreation('lea', '1234567')).toMatch(/8 caractères/)
   expect(refusCreation(' Lea ', '12345678')).toBeNull()
+  expect(refusMotDePasse('1234567')).toBe('Le mot de passe doit avoir au moins 8 caractères.')
+  expect(refusMotDePasse('12345678')).toBeNull()
 })

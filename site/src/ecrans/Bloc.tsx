@@ -13,7 +13,8 @@ import { Signaler, TestGrammaire, TestMot } from './CarteTri'
 import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
-import { remplacer, sortir, Sortie } from './navigation'
+import { remplacer, sortir, Sortie, useTitre } from './navigation'
+import { ToucheContinuer } from './reponse'
 import { Depart, ResultatTest } from './ResultatTest'
 import { Confettis, Nombre } from './Transitions'
 import { precharger } from './voixMot'
@@ -49,6 +50,7 @@ function UnBloc({ encore }: { encore: () => void }) {
   const [epreuve] = useState(() => (cause || toutLeTest ? null : epreuveDuHash(location.hash) ?? conseiller(complet)?.epreuve ?? 'vocabulaire'))
   const contexte = useMemo(() => (epreuve ? contexteEpreuve(epreuve, complet) : complet), [epreuve, complet])
   const suivant = cause ? 'questions' : toutLeTest ? 'test' : choisirBloc(contexte)
+  useTitre(plan ? NOMS_BLOCS[plan.type] : epreuve ? NOMS_EPREUVES[epreuve] : null)
   const commencer = () => {
     if (!suivant) return
     const file = cause ? composerSerie(cause, contexte) : composerBloc(suivant, contexte)
@@ -161,7 +163,7 @@ function UnBloc({ encore }: { encore: () => void }) {
         </p>
         {plan.type === 'test' && <ResultatTest />}
         <button type="button" data-role="action-principale" className="encore" onClick={encore}><Confettis />Encore un</button>{' '}
-        <Sortie vers={retour}>Stop</Sortie>
+        <Sortie vers={retour}>Retour</Sortie>
         <EtatCompte />
       </>
     )
@@ -180,7 +182,7 @@ function UnBloc({ encore }: { encore: () => void }) {
         <h1>{NOMS_BLOCS[plan.type]}</h1>
         {plan.type !== 'test' && <AideExercice key={position} element={e} question={question} />}
         <label><Nombre valeur={position + 1} /> / {plan.file.length} <progress max={plan.file.length} value={position} /></label>{' '}
-        <button type="button" data-role="arreter" onClick={arreter}>Arrêter</button>
+        <button type="button" data-role="arreter" onClick={arreter}>Quitter</button>
       </header>
       {question
         ? <CarteQuestion key={position} question={question} test={plan.type === 'test'} valider={valider}
@@ -192,6 +194,7 @@ function UnBloc({ encore }: { encore: () => void }) {
           : estGrammaire(e.cle)
             ? <TestGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
             : <TestMot key={position} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} {...test} />}
+      {e.genre === 'voir' && <ToucheContinuer key={position} continuer={test.continuer} />}
       {erreur && <p role="alert">{erreur}</p>}
     </article>
   )

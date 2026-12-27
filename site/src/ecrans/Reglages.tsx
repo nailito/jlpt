@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
-import { client } from '../donnees/supabase'
-import { pseudoDe } from '../logique/compte'
+import { changerMotDePasse, client } from '../donnees/supabase'
+import { pseudoDe, refusMotDePasse } from '../logique/compte'
 import type { Reglages as TReglages } from '../logique/types'
 import { EffacerAppareil, exporter } from './Appareil'
+import { ChampMotDePasse } from './Connexion'
 import { pluriel, useApplication, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 
@@ -13,12 +14,10 @@ interface Affichage {
 }
 
 export function Reglages({ animationSouhaitee, mouvementReduit, changerAnimations }: Affichage) {
-  const { progression } = useApplication()
-  const { reglages } = useProgression()
   return (
     <>
       <h1>Réglages</h1>
-      <FormulaireReglages reglages={reglages} enregistrer={(r) => progression.changerReglages(r)} />
+      <Entrainement />
       <section>
         <h2>Affichage</h2>
         <label>Animations sur cet appareil
@@ -35,35 +34,36 @@ export function Reglages({ animationSouhaitee, mouvementReduit, changerAnimation
   )
 }
 
-function FormulaireReglages({ reglages, enregistrer }: { reglages: TReglages; enregistrer: (r: Partial<TReglages>) => Promise<void> }) {
-  const { synchroniserMaintenant } = useApplication()
-  const [message, setMessage] = useState('')
+/** Chaque choix s'enregistre tout de suite. S'il échoue, l'ancienne valeur revient : l'écran montre toujours ce qui est gardé. */
+function Entrainement() {
+  const { progression, synchroniserMaintenant } = useApplication()
+  const { reglages } = useProgression()
+  const [erreur, setErreur] = useState(false)
   const [confirmation, setConfirmation] = useState(0)
   useEffect(() => {
     if (!confirmation) return
     const fin = setTimeout(() => setConfirmation(0), 2000)
     return () => clearTimeout(fin)
   }, [confirmation])
-  const envoyer = async (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault()
-    setMessage('')
-    setConfirmation(0)
-    const f = new FormData(e.currentTarget)
+  const changer = async (r: Partial<TReglages>) => {
     try {
-      await enregistrer({ niveauVise: f.get('niveau') as TReglages['niveauVise'], objectif: Number(f.get('objectif')), retracer: f.has('retracer') || undefined })
+      await progression.changerReglages(r)
+      setErreur(false)
       setConfirmation(Date.now())
       void synchroniserMaintenant()
-    } catch { setMessage('Réglages non enregistrés : une valeur n’est pas valable.') }
+    } catch {
+      setConfirmation(0)
+      setErreur(true)
+    }
   }
   return (
-    <form key={reglages.modifieLe} data-role="reglages" onSubmit={envoyer}>
-      <p><label>Niveau visé <select name="niveau" defaultValue={reglages.niveauVise}><option>N5</option><option>N4</option><option>N3</option><option disabled>N2, bientôt</option><option disabled>N1, bientôt</option></select></label></p>
-      <p><label>Blocs par jour <input name="objectif" type="number" inputMode="numeric" min={1} max={20} required defaultValue={reglages.objectif} /></label></p>
-      <p><label>Retracer les kanji ratés <input name="retracer" type="checkbox" defaultChecked={!!reglages.retracer} /></label></p>
-      <button type="submit">Enregistrer</button>
-      {confirmation > 0 && <span key={confirmation} className="confirmation" role="status">Enregistré</span>}
-      {message && <p role="alert">{message}</p>}
-    </form>
+    <div data-role="reglages">
+      <p><label>Niveau visé <select name="niveau" value={reglages.niveauVise} onChange={(e) => void changer({ niveauVise: e.target.value as TReglages['niveauVise'] })}><option>N5</option><option>N4</option><option>N3</option><option disabled>N2, bientôt</option><option disabled>N1, bientôt</option></select></label></p>
+      <p><label>Blocs par jour <select name="objectif" value={reglages.objectif} onChange={(e) => void changer({ objectif: Number(e.target.value) })}>{Array.from({ length: 20 }, (_, i) => <option key={i}>{i + 1}</option>)}</select></label></p>
+      <p><label>Retracer les kanji ratés <input name="retracer" type="checkbox" checked={!!reglages.retracer} onChange={(e) => void changer({ retracer: e.target.checked || undefined })} /></label></p>
+      <p className="etat-reglages" role="status">{confirmation > 0 && <span key={confirmation} className="confirmation">Enregistré</span>}</p>
+      {erreur && <p role="alert">Réglage non enregistré. Réessaie.</p>}
+    </div>
   )
 }
 
@@ -102,11 +102,54 @@ function Compte() {
           <button type="button" onClick={() => void synchroniserMaintenant()} disabled={synchro.etat === 'en_cours'}>Synchroniser</button>{' '}
           <button type="button" onClick={() => void partir()} disabled={depart === 'en_cours'}>{depart === 'en_cours' ? 'Déconnexion…' : 'Se déconnecter'}</button>
           {depart === 'refuse' && <p role="alert">Le site n’a pas pu vérifier que tout est dans ton compte. Ton compte reste ouvert et rien n’est effacé. Vérifie le réseau, puis réessaie.</p>}
+          <MotDePasse email={email} />
         </>
       )}
       <EtatCompte detail />
       {synchro.etat === 'erreur' && <p>Détail : {synchro.message}</p>}
     </section>
+  )
+}
+
+/** L'ancien mot de passe n'est pas demandé : c'est ce qui permet de s'en sortir quand on l'a oublié. */
+function MotDePasse({ email }: { email: string }) {
+  const [ouvert, setOuvert] = useState(false)
+  const [envoi, setEnvoi] = useState(false)
+  const [erreur, setErreur] = useState('')
+  const [change, setChange] = useState(false)
+  /** Le curseur suit : dans le champ à l'ouverture, sur le bouton au retour. */
+  const [dejaOuvert, setDejaOuvert] = useState(false)
+  const fermer = () => { setOuvert(false); setErreur('') }
+  const envoyer = async (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault()
+    if (envoi) return
+    const nouveau = String(new FormData(e.currentTarget).get('mot-de-passe'))
+    setErreur('')
+    setEnvoi(true)
+    const probleme = refusMotDePasse(nouveau) ?? await changerMotDePasse(client!, nouveau).catch(() => 'Ça n’a pas marché. Réessaie.')
+    setEnvoi(false)
+    if (probleme) return setErreur(probleme)
+    fermer()
+    setChange(true)
+  }
+  if (!ouvert) {
+    return (
+      <>
+        <button type="button" autoFocus={dejaOuvert} onClick={() => { setChange(false); setDejaOuvert(true); setOuvert(true) }}>Changer mon mot de passe</button>
+        {change && <p role="status">Mot de passe changé</p>}
+      </>
+    )
+  }
+  return (
+    <form data-role="mot-de-passe" onSubmit={(e) => void envoyer(e)}>
+      {/* Pour que le téléphone range le mot de passe avec le bon pseudo. */}
+      <input type="text" name="identifiant" autoComplete="username" value={pseudoDe(email)} readOnly hidden />
+      <ChampMotDePasse nouveau curseur libelle="Nouveau mot de passe" />
+      <p>Tes autres appareils devront se reconnecter.</p>
+      {erreur && <p role="alert">{erreur}</p>}
+      <button type="submit" disabled={envoi}>{envoi ? 'Un instant…' : 'Enregistrer'}</button>{' '}
+      <button type="button" disabled={envoi} onClick={fermer}>Annuler</button>
+    </form>
   )
 }
 

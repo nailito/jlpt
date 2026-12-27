@@ -24,6 +24,8 @@ const MESSAGES: Record<string, string> = {
   weak_password: REGLE_MOT_DE_PASSE,
   over_request_rate_limit: 'Trop d’essais. Réessaie dans quelques minutes.',
   invalid_credentials: 'Pseudo ou mot de passe incorrect.',
+  same_password: 'C’est déjà ton mot de passe.',
+  reauthentication_needed: 'Déconnecte-toi, reconnecte-toi, puis réessaie.',
   signup_disabled: 'La création de compte est fermée pour l’instant.',
 }
 
@@ -31,6 +33,8 @@ const MESSAGES: Record<string, string> = {
 export const messageAuth = (e: { name?: string; code?: string; message: string }) =>
   MESSAGES[e.code ?? ''] ?? MESSAGES[e.message] ?? MESSAGES[e.name ?? ''] ?? 'Ça n’a pas marché. Réessaie.'
 
+export const refusMotDePasse = (motDePasse: string) => (motDePasse.length < LONGUEUR_MOT_DE_PASSE ? REGLE_MOT_DE_PASSE : null)
+
 /** Ce qui empêche de créer le compte, avant tout envoi. */
 export const refusCreation = (pseudo: string, motDePasse: string) =>
-  !pseudoValable(pseudo) ? REGLE_PSEUDO : motDePasse.length < LONGUEUR_MOT_DE_PASSE ? REGLE_MOT_DE_PASSE : null
+  !pseudoValable(pseudo) ? REGLE_PSEUDO : refusMotDePasse(motDePasse)

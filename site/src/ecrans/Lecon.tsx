@@ -9,7 +9,7 @@ import { pluriel, useAcquis, useApplication, useProgression } from './contexte'
 import { Decouvrir, Ecrire, Flashcards, Lectures, MotsLecon, Quiz, type Position, type Reprise } from './Etapes'
 import { EtapeDialogue, EtapeMots, EtapeRegles, Exercices } from './EtapesGrammaire'
 import { Guide, GuideBravo } from './Guide'
-import { Remplace, sortirVers, Sortie, useQuitter, useRetour } from './navigation'
+import { Remplace, sortirVers, Sortie, useQuitter, useRetour, useTitre } from './navigation'
 import { Quitter } from './Quitter'
 import { TouteLaRegle } from './Regle'
 import { Japonais } from './Texte'
@@ -129,6 +129,7 @@ function LeconDeGrammaire({ id }: { id: string }) {
 
 function Page({ erreur, pret, reessayer, cours }: { erreur: boolean; pret: boolean; reessayer: () => void; cours?: Cours }) {
   const [, , action] = useAdresse()
+  useTitre(cours?.titre ?? 'Leçon')
   if (erreur) return <><h1>Leçon</h1><p role="alert">La leçon n’a pas pu se charger.</p><button type="button" className="secondaire" onClick={reessayer}>Réessayer</button></>
   if (!pret) return <p role="status">Chargement…</p>
   if (!cours) return <><h1>Leçon introuvable</h1><a href="#/lecons">Toutes les leçons</a></>
@@ -182,13 +183,13 @@ function Presentation({ cours }: { cours: Cours }) {
   )
 }
 
-/** `parent` : où mène « Arrêter » quand la page s'est ouverte directement ici. */
+/** `parent` : où mène « Quitter » quand la page s'est ouverte directement ici. */
 function EnCours({ cours, etape, parent = `#/lecon/${cours.id}`, demander, children }: { cours: Cours; etape: string; parent?: string; demander?: () => void; children: ReactNode }) {
   return (
     <div className="lecon" data-lecon="en-cours" data-etape={etape}>
       <header className="entete-lecon">
         <h1>{nomEtape(cours, etape)}</h1>
-        <Sortie vers={parent} demander={demander}>Arrêter</Sortie>
+        <Sortie vers={parent} demander={demander}>Quitter</Sortie>
       </header>
       {children}
     </div>
@@ -205,7 +206,7 @@ function Libre({ cours, etape }: { cours: Cours; etape: string }) {
         <p>{fini}</p>
         <div className="commandes">
           <button type="button" className="secondaire" onClick={() => { setTour(tour + 1); setFini('') }}>Encore une fois</button>
-          <Sortie data-role="action-principale" vers={`#/lecon/${cours.id}`}>Retour à la leçon</Sortie>
+          <Sortie data-role="action-principale" vers={`#/lecon/${cours.id}`}>Retour</Sortie>
         </div>
       </div>
     )
@@ -311,7 +312,7 @@ function Suivre({ cours }: { cours: Cours }) {
         {erreur && <p role="alert">La fin de la leçon n’a pas été enregistrée. <button type="button" className="lien" onClick={() => void finir(bilan.justes, bilan.total)}>Réessayer</button></p>}
         <div className="commandes">
           {prochaine && <Remplace className="secondaire" vers={`#/lecon/${prochaine.id}/suivre`}>Leçon suivante</Remplace>}
-          <Sortie direct data-role="action-principale" vers={ADRESSES[cours.sorte]}>Terminer</Sortie>
+          <Sortie direct data-role="action-principale" vers={ADRESSES[cours.sorte]}>Toutes les leçons</Sortie>
         </div>
         {bravo && <GuideBravo />}
       </div>

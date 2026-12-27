@@ -10,6 +10,7 @@ import { useApplication, useProgression } from './contexte'
 import { Dialogue } from './Dialogue'
 import { Avancement, Flashcards, MotsLecon, useFile, type Position, type Reprise } from './Etapes'
 import { Regle, Repliques } from './Regle'
+import { useDelai, useTouches } from './reponse'
 import { Japonais, Phrase, Texte } from './Texte'
 
 interface Proprietes extends Reprise { lecon: LeconGrammaire; suite: () => void; position?: Position }
@@ -170,10 +171,14 @@ function Ordre({ ordre, rappel, noter, continuer }: ProprietesOrdre) {
   const [verdict, setVerdict] = useState<'juste' | 'faux' | 'passe' | null>(null)
   const corrige = verdict !== null
   const complet = poses.length === morceaux.length
+  const pret = useDelai(corrige)
   const repondre = async (passe: boolean) => {
+    if (corrige || !pret()) return
     const juste = !passe && ordreJuste(ordre, poses.map((i) => morceaux[i]))
     if (await noter(juste)) setVerdict(passe ? 'passe' : juste ? 'juste' : 'faux')
   }
+  const fin = () => { if (pret()) continuer() }
+  useTouches(corrige ? { continuer: fin } : { passer: () => void repondre(true) })
   return (
     <>
       <p className="consigne">Remets la phrase en ordre</p>
@@ -193,7 +198,7 @@ function Ordre({ ordre, rappel, noter, continuer }: ProprietesOrdre) {
         ))}
       </div>
       <div data-role="reponses">
-        <button type="button" data-role={corrige || complet ? 'action-principale' : 'ne-sait-pas'} onClick={corrige ? continuer : () => void repondre(!complet)}>
+        <button type="button" data-role={corrige || complet ? 'action-principale' : 'ne-sait-pas'} onClick={corrige ? fin : () => void repondre(!complet)}>
           {corrige ? 'Continuer' : complet ? 'Vérifier' : 'Je ne sais pas'}
         </button>
       </div>

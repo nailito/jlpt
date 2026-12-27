@@ -45,5 +45,8 @@ main.acces.acces { width: min(100%, 440px) }
 .options label:has(:disabled) { color: var(--secondaire); background: none; border-style: dashed; cursor: default }
 .options small { margin-left: auto; font-size: .8125rem }
 
+.oubli { margin-top: .5rem }
+.oubli summary { text-align: center; font-size: .9375rem }
+
 main.acces.acces form p { margin: .375rem 0 0 }
 main.acces.acces form > p { margin: 0 }

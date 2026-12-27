@@ -22,6 +22,12 @@ export async function creerCompte(c: SupabaseClient, pseudo: string, motDePasse:
   return error || !data.session ? messageAuth(error ?? { message: '' }) : null
 }
 
+/** Supabase déconnecte les autres appareils du compte. */
+export async function changerMotDePasse(c: SupabaseClient, motDePasse: string): Promise<string | null> {
+  const { error } = await c.auth.updateUser({ password: motDePasse })
+  return error && messageAuth(error)
+}
+
 export function creerDistant(c: SupabaseClient): Distant {
   return {
     async utilisateur() {

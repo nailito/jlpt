@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { melanger, phrasesDe } from '../logique/blocs'
 import { cleGrammaire } from '../logique/cartes'
 import { raisonsKanji, raisonsMot } from '../logique/explication'
@@ -9,6 +9,7 @@ import { FicheGrammaire } from './CarteGrammaire'
 import { useApplication, useProgression } from './contexte'
 import { AutresChoix } from './Explication'
 import { FicheMot } from './FicheMot'
+import { useDelai, useTouches } from './reponse'
 import { Japonais, Phrase, Texte } from './Texte'
 import { useVoixMot } from './voixMot'
 
@@ -86,9 +87,6 @@ export function TestGrammaire({ point, signaler, ...commandes }: Commandes & Sig
   )
 }
 
-/** Un double appui ne doit pas répondre aussi à la question suivante. */
-const PAUSE = 350
-
 interface Proprietes extends Commandes {
   /** Posées l'une après l'autre. Une erreur arrête la carte. */
   etapes: Etape[]
@@ -103,14 +101,13 @@ export function CarteTest({ etapes, correction, children, noter, continuer }: Pr
   const [rang, setRang] = useState(0)
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
-  const affichee = useRef(0)
+  const pret = useDelai(corrige ? -1 : rang)
   const { choix, raisons } = etapes[rang]
   const bon = choix[0].cle
   const juste = choisi === bon
   const repondre = async (cle: string | null) => {
-    if (corrige || Date.now() - affichee.current < PAUSE) return
+    if (corrige || !pret()) return
     if (cle === bon && rang + 1 < etapes.length) {
-      affichee.current = Date.now()
       setRang(rang + 1)
       return
     }
@@ -118,6 +115,11 @@ export function CarteTest({ etapes, correction, children, noter, continuer }: Pr
     setChoisi(cle)
     setCorrige(true)
   }
+  const suite = () => { if (pret()) continuer() }
+  useTouches(corrige ? { continuer: suite } : {
+    repondre: (n) => { if (n < ordres[rang].length) void repondre(ordres[rang][n]) },
+    passer: () => void repondre(null),
+  })
   const raison = raisons?.[choix.findIndex((c) => c.cle === choisi) - 1]
 
   return (
@@ -132,7 +134,7 @@ export function CarteTest({ etapes, correction, children, noter, continuer }: Pr
         ))}
       </div>
       <div data-role="reponses">
-        <button type="button" data-role={corrige ? 'action-principale' : 'ne-sait-pas'} onClick={corrige ? continuer : () => void repondre(null)}>
+        <button type="button" data-role={corrige ? 'action-principale' : 'ne-sait-pas'} onClick={corrige ? suite : () => void repondre(null)}>
           {corrige ? 'Continuer' : 'Je ne sais pas'}
         </button>
       </div>

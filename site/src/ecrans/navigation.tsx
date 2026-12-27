@@ -1,5 +1,6 @@
-import { useCallback, useLayoutEffect, useRef, useState, type AnchorHTMLAttributes, type MouseEvent } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type AnchorHTMLAttributes, type MouseEvent } from 'react'
 import { adresseDe, entreeSuivante, lireEtat, pasPrecedent, pasVers, type EtatNavigation } from '../logique/navigation'
+import { titreOnglet } from '../logique/titres'
 
 /** L'entrée affichée. Gardée ici : quand le navigateur prévient d'un retour, il est déjà sur la suivante. */
 let courante: { etat: EtatNavigation; adresse: string }
@@ -133,6 +134,11 @@ export function useVue<T>(nom: string, initial: T): [T, (v: T) => void] {
     courante = { ...courante, etat }
   }, [nom])
   return [valeur, changer]
+}
+
+/** Le titre de l'onglet. `undefined` : un autre composant s'en charge. */
+export function useTitre(nom: string | null | undefined) {
+  useEffect(() => { if (nom !== undefined) document.title = titreOnglet(nom) }, [nom])
 }
 
 type ProprietesLien = Omit<AnchorHTMLAttributes<HTMLAnchorElement>, 'href' | 'onClick'> & { vers: string }

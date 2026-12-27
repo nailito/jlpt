@@ -5,6 +5,7 @@ import type { Question, TypeQuestion } from '../logique/types'
 import { useProgression } from './contexte'
 import { Dialogue } from './Dialogue'
 import { Correction } from './Correction'
+import { useDelai, useTouches } from './reponse'
 import { Retracer } from './Retracer'
 import { Japonais, Phrase, TexteALire } from './Texte'
 
@@ -47,6 +48,9 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
   const [corrige, setCorrige] = useState(false)
   const [signalee, setSignalee] = useState(false)
   const [retrace, setRetrace] = useState(false)
+  /** À l'écoute, on ne répond pas avant d'avoir lancé le dialogue. */
+  const [lance, setLance] = useState(!q.audio)
+  const pret = useDelai(corrige)
   const { reglages } = useProgression()
   const bon = q.choix[0]
   const juste = choisi === bon
@@ -56,9 +60,15 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
   const choixEntendus = !!q.ordre
 
   const repondre = async (reponse: string | null) => {
+    if (corrige || !pret() || !await valider(reponse === bon)) return
     setChoisi(reponse)
-    if (await valider(reponse === bon)) setCorrige(true)
+    setCorrige(true)
   }
+  const suite = () => { if (pret() && !(aRetracer && !retrace)) continuer() }
+  useTouches(corrige ? { continuer: suite } : {
+    repondre: (rang) => { if (lance && rang < choix.length) void repondre(choix[rang]) },
+    passer: () => void repondre(null),
+  })
 
   return (
     <>
@@ -66,32 +76,30 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
         <p data-role="consigne">{CONSIGNES[q.type]}</p>
         {q.situation && <p data-role="situation">{q.situation}</p>}
         {q.texte && <TexteALire preuves={corrige ? preuves(q) : undefined}>{q.texte}</TexteALire>}
-        {q.audio && <Dialogue key={String(corrige)} nom={q.audio} test={test} corrige={corrige} passer={corrige ? continuer : passer} />}
+        {q.audio && <Dialogue key={String(corrige)} nom={q.audio} test={test} corrige={corrige} lancer={() => setLance(true)} passer={corrige ? continuer : passer} />}
         {!phraseEntendue && <Phrase>{q.phrase}</Phrase>}
       </div>
-      <fieldset data-role="choix" data-entendus={choixEntendus || undefined} disabled={corrige}>
+      <fieldset data-role="choix" data-entendus={choixEntendus || undefined} data-attente={!lance || undefined} disabled={corrige || !lance}>
         <legend className="masque">Réponses</legend>
         {choix.map((c, i) => (
-          <label key={c} data-etat={corrige ? (c === bon ? 'juste' : c === choisi ? 'faux' : 'autre') : undefined}>
-            <input type="radio" name="choix" checked={choisi === c} onChange={() => setChoisi(c)} />{' '}
+          <button key={c} type="button" onClick={() => void repondre(c)} data-choisi={(corrige && c === choisi) || undefined}
+            data-etat={corrige ? (c === bon ? 'juste' : c === choisi ? 'faux' : 'autre') : undefined}>
             <span data-role="numero">{i + 1}</span>{!choixEntendus && <> <span lang="ja"><Japonais>{c}</Japonais></span></>}
-          </label>
+          </button>
         ))}
       </fieldset>
       <div data-role="reponses">
-        <button type="button" data-role="action-principale" disabled={corrige ? aRetracer && !retrace : choisi === null}
-          onClick={corrige ? continuer : () => void repondre(choisi)}>
-          {corrige ? 'Continuer' : 'Valider'}
+        <button type="button" data-role={corrige ? 'action-principale' : 'ne-sait-pas'} disabled={aRetracer && !retrace}
+          onClick={corrige ? suite : () => void repondre(null)}>
+          {corrige ? 'Continuer' : 'Je ne sais pas'}
         </button>
-        {corrige ? (
+        {corrige && (
           <span role="status" data-verdict={juste ? 'juste' : 'faux'}>
             {juste && <svg className="validation" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
               <path d="M5 12l5 5 9-10" pathLength="1" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>}
-            {juste ? 'Juste' : 'Faux'}
+            {juste ? 'Juste' : choisi === null ? 'À apprendre' : 'Faux'}
           </span>
-        ) : (
-          <button type="button" data-role="ne-sait-pas" onClick={() => void repondre(null)}>Je ne sais pas</button>
         )}
       </div>
       {aRetracer && <Retracer bon={bon} choisi={choisi} fini={() => setRetrace(true)} />}

@@ -1,6 +1,6 @@
 import { createClient } from '@supabase/supabase-js'
 import { expect, it, vi } from 'vitest'
-import { connecter, creerCompte, creerDistant } from '../src/donnees/supabase'
+import { changerMotDePasse, connecter, creerCompte, creerDistant } from '../src/donnees/supabase'
 import { entree, T0 } from './outils'
 
 const MOI = '11111111-1111-4111-8111-111111111111'
@@ -63,4 +63,24 @@ it('hors ligne, une session expirée n’est pas une déconnexion', async () => 
     await vi.advanceTimersByTimeAsync(120_000)
     await essai
   } finally { vi.useRealTimers() }
+})
+
+it('change le mot de passe du compte ouvert, et dit pourquoi quand c’est refusé', async () => {
+  const session = JSON.stringify({ access_token: 'a', refresh_token: 'r', token_type: 'bearer', expires_in: 3600, expires_at: Math.floor(Date.now() / 1000) + 3600, user: { id: MOI } })
+  const essai = async (reponse: unknown, statut = 200) => {
+    const vues: { methode: string; chemin: string; corps: unknown }[] = []
+    const c = createClient('https://exemple.test', 'sb_publishable_test', {
+      auth: { persistSession: true, autoRefreshToken: false, storageKey: 'essai', storage: { getItem: (k) => (k === 'essai' ? session : null), setItem: () => {}, removeItem: () => {} } },
+      global: { fetch: async (u, o) => {
+        vues.push({ methode: o!.method!, chemin: new URL(String(u)).pathname, corps: JSON.parse(String(o!.body)) })
+        return new Response(JSON.stringify(reponse), { status: statut, headers: { 'Content-Type': 'application/json' } })
+      } },
+    })
+    return { message: await changerMotDePasse(c, 'nouveau-mdp'), vues }
+  }
+  const { message, vues } = await essai({ id: MOI })
+  expect(message).toBeNull()
+  expect(vues).toMatchObject([{ methode: 'PUT', chemin: '/auth/v1/user', corps: { password: 'nouveau-mdp' } }])
+  expect((await essai({ error_code: 'same_password', msg: 'x' }, 422)).message).toBe('C’est déjà ton mot de passe.')
+  expect((await essai({ error_code: 'reauthentication_needed', msg: 'x' }, 400)).message).toBe('Déconnecte-toi, reconnecte-toi, puis réessaie.')
 })

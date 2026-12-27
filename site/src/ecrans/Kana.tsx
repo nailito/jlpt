@@ -4,6 +4,7 @@ import { Atelier, Trace } from './Atelier'
 import { useApplication } from './contexte'
 import { Avancement } from './Etapes'
 import { useRetour } from './navigation'
+import { useDelai, useTouches } from './reponse'
 import { ecrireKana, lireKana, useSonsKana, useTraitsKana, type EtatKana } from './useLecons'
 import './kana.css'
 
@@ -156,9 +157,28 @@ function Serie({ questions, traits, sons, noter, refaire, quitter, ouvrir }: Pro
   const [rates, setRates] = useState<string[]>([])
   const [reponse, setReponse] = useState<Reponse | null>(null)
   const q = questions.at(rang)
+  const pret = useDelai(reponse ? -1 : rang)
+  useTouches(!q ? {} : reponse ? { continuer: () => continuer() } : q.type === 'ecrire' ? {} : {
+    repondre: (n) => { const c = q.choix[n]; if (c) repondre(c.texte === q.bon, c) },
+    passer: () => repondre(false, null),
+  })
 
   useEffect(() => { if (q?.type === 'entendre' && sons) dire(q.kana, sons) }, [q])
   useEffect(() => () => lecteur?.pause(), [])
+
+  const poser = (juste: boolean, choix: ChoixKana | null, aide = false) => {
+    if (!q || reponse) return
+    setReponse({ juste, choix, aide })
+    noter(q.kana, juste, rates.includes(q.kana))
+    if (juste) setJustes(justes + 1)
+    else if (!rates.includes(q.kana)) setRates([...rates, q.kana])
+  }
+  const repondre = (juste: boolean, choix: ChoixKana | null) => { if (pret()) poser(juste, choix) }
+  const continuer = () => {
+    if (!pret()) return
+    setReponse(null)
+    setRang(rang + 1)
+  }
 
   if (!q) {
     return (
@@ -167,27 +187,16 @@ function Serie({ questions, traits, sons, noter, refaire, quitter, ouvrir }: Pro
         <p>{rates.length ? 'À revoir' : 'Tout est juste.'}</p>
         {rates.length > 0 && <div className="rates-kana">{rates.map((k) => <button key={k} type="button" onClick={() => ouvrir(k)}><span lang="ja">{k}</span><small>{sonDe(k)}</small></button>)}</div>}
         <button type="button" data-role="action-principale" onClick={() => refaire(rates.length > 0)}>{rates.length ? 'Réviser ces erreurs' : 'Encore une série'}</button>
-        <button type="button" className="secondaire" onClick={quitter}>Retour aux kana</button>
+        <button type="button" className="secondaire" onClick={quitter}>Retour</button>
       </div>
     )
   }
-
-  const repondre = (juste: boolean, choix: ChoixKana | null, aide = false) => {
-    if (reponse) return
-    setReponse({ juste, choix, aide })
-    noter(q.kana, juste, rates.includes(q.kana))
-    if (juste) setJustes(justes + 1)
-    else if (!rates.includes(q.kana)) setRates([...rates, q.kana])
-  }
-  const continuer = () => { setReponse(null); setRang(rang + 1) }
 
   return (
     <div className="serie-kana" data-type={q.type}>
       <div className="entete-kana">
         <Avancement rang={rang} total={questions.length} nom="Question" />
-        <button type="button" onClick={quitter} aria-label="Quitter la série">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg>
-        </button>
+        <button type="button" onClick={quitter}>Quitter</button>
       </div>
       <p className="consigne">{q.type === 'ecrire' ? <>Écris <strong>{sonDe(q.kana)}</strong> en {ecritureDe(q.kana)}</> : CONSIGNES[q.type]}</p>
       <div className="sujet-kana" key={rang}>
@@ -202,7 +211,7 @@ function Serie({ questions, traits, sons, noter, refaire, quitter, ouvrir }: Pro
         )}
         {q.type === 'ecrire' && (reponse && !reponse.juste
           ? <Trace kanji={q.kana} traits={traits[q.kana]} />
-          : <Atelier kanji={q.kana} traits={traits[q.kana]} mode="memoire" fini={(aide) => repondre(!aide, null, aide)} />)}
+          : <Atelier kanji={q.kana} traits={traits[q.kana]} mode="memoire" fini={(aide) => poser(!aide, null, aide)} />)}
       </div>
       {q.choix.length > 0 && (
         <div className="choix-lecon choix-kana">
@@ -226,6 +235,7 @@ const SeLit = ({ kana }: { kana: string }) => <><span lang="ja">{kana}</span> se
 function Verdict({ q, juste, choix, aide }: { q: QuestionKana } & Reponse) {
   if (juste) return <strong>Juste</strong>
   if (aide) return 'À revoir : un trait t’a été montré'
-  if (q.type === 'mot') return <><span lang="ja">{q.mot}</span> : {q.bon}</>
-  return <><SeLit kana={q.kana} />{choix?.kana && <>, <SeLit kana={choix.kana} /></>}</>
+  const passe = !choix && <><strong>À apprendre</strong>{' '}</>
+  if (q.type === 'mot') return <>{passe}<span lang="ja">{q.mot}</span> : {q.bon}</>
+  return <>{passe}<SeLit kana={q.kana} />{choix?.kana && <>, <SeLit kana={choix.kana} /></>}</>
 }

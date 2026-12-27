@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 
 /** Lecteur d'un dialogue. Le fichier est lu en entier d'abord : il marche ainsi hors ligne, iPhone compris. */
-export function Dialogue({ nom, test, corrige, passer }: { nom: string; test: boolean; corrige: boolean; passer: () => void }) {
+export function Dialogue({ nom, test, corrige, lancer, passer }: { nom: string; test: boolean; corrige: boolean; lancer?: () => void; passer: () => void }) {
   const uneFois = test && !corrige
   const [etat, setEtat] = useState<'charge' | 'pret' | 'joue' | 'fini' | 'erreur'>('charge')
   const [essai, setEssai] = useState(0)
@@ -35,7 +35,7 @@ export function Dialogue({ nom, test, corrige, passer }: { nom: string; test: bo
     if (!son.current) return
     son.current.currentTime = 0
     setEtat('joue')
-    son.current.play().catch(() => setEtat('erreur'))
+    son.current.play().then(lancer, () => setEtat('erreur'))
   }
 
   if (etat === 'erreur') {

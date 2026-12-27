@@ -124,6 +124,14 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .choix-lecon [aria-disabled="true"] { cursor: default; text-decoration: none }
 .choix-lecon [data-etat="juste"] { background: var(--fond-juste); box-shadow: inset 0 0 0 2px var(--juste); font-weight: 600 }
 .choix-lecon [data-etat="faux"] { background: var(--alerte); box-shadow: inset 0 0 0 2px var(--danger) }
+/* Au clavier, chaque choix montre sa touche. */
+@media (hover: hover) and (pointer: fine) {
+  .choix-lecon { counter-reset: choix }
+  .choix-lecon button { position: relative; counter-increment: choix; padding-inline: 2.5rem }
+  .choix-lecon button::before { content: counter(choix) / ""; position: absolute; left: 1rem; font-size: .8125rem; font-weight: 400; color: var(--secondaire) }
+  .choix-lecon.choix-kana button { padding-inline: .25rem }
+  .choix-lecon.choix-kana button::before { top: .25rem; left: .5rem }
+}
 /* Place gardée : la correction ne déplace pas les choix. */
 .verdict { display: grid; place-items: center; min-height: 3.75rem }
 .verdict [data-resultat] { padding: .25rem .75rem; border-radius: var(--rayon) }

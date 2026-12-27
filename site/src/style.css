@@ -349,6 +349,9 @@ main ul li + li { margin-top: .5rem }
 [data-page="reglages"] label:has([type="checkbox"]) { min-height: 44px; cursor: pointer }
 [data-page="reglages"] [type="checkbox"] { width: 1.5rem; height: 1.5rem; min-height: 0; margin: 0; padding: 0; accent-color: var(--accent); cursor: inherit }
 [data-page="reglages"] section { margin-top: 1.5rem; border-top: 1px solid var(--trait) }
+/* Place gardée : le message ne pousse pas la page. */
+[data-page="reglages"] .etat-reglages { min-height: 2rem; margin: 0 }
+.etat-reglages .confirmation { margin-left: 0 }
 [data-role="credits"] { font-size: .875rem }
 [data-role="credits"] summary { margin-top: .75rem; font: 1.56rem/1.2 var(--serif); color: var(--encre) }
 [role="alert"], [data-etat="erreur"], [data-etat="autre_compte"] { color: var(--danger) }
@@ -426,6 +429,8 @@ figcaption a { font-size: .8125rem }
   background: var(--alerte);
 }
 [data-page="reglages"] button { margin-block: .25rem }
+/* Le même « Afficher » discret qu'à la connexion. */
+[data-page="reglages"] .champ button[aria-pressed] { margin: 0; padding: 0; min-height: 44px; background: none; box-shadow: none; font-size: .875rem }
 [data-page="reglages"] button:disabled { opacity: .6 }
 
 @media (max-width: 850px) {
@@ -484,6 +489,7 @@ main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"], [data-gen
   main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"], [data-genre="question"])) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
 }
 [data-genre="qcm"] [data-role="reponses"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+[data-genre="qcm"] [data-role="ne-sait-pas"] { grid-column: 1 / -1; justify-self: center; width: 100% }
 [data-verdict] { align-self: center; font-weight: 600; color: var(--juste) }
 [data-verdict="faux"] { color: var(--danger) }
 [data-role="dialogue"] p[aria-hidden="true"] { visibility: hidden }
@@ -516,8 +522,8 @@ mark { background: var(--actif); color: var(--accent); text-decoration: underlin
 [data-role="ecouter"] { padding-inline: 1rem; background: var(--clair); border-radius: var(--rayon); margin-top: .35rem }
 [data-role="choix"] { display: grid; min-width: 0; margin: 0; padding: 0; gap: .5rem; border: 0 }
 [data-role="choix"][data-entendus] { grid-template-columns: repeat(auto-fit, minmax(3.25rem, 1fr)) }
-[data-role="choix"][data-entendus] label { justify-content: center; padding-inline: .25rem }
-[data-role="choix"] label {
+[data-role="choix"][data-entendus] :is(label, button) { justify-content: center; padding-inline: .25rem }
+[data-role="choix"] :is(label, button) {
   position: relative;
   display: flex;
   align-items: center;
@@ -530,6 +536,9 @@ mark { background: var(--actif); color: var(--accent); text-decoration: underlin
   font-size: 1.125rem;
   cursor: pointer;
 }
+[data-role="choix"] button { justify-content: flex-start; color: var(--encre); font-weight: inherit; opacity: 1 }
+/* Avant le dialogue, on lit les choix sans pouvoir répondre. */
+[data-role="choix"][data-attente] [data-role="numero"] { opacity: .4 }
 [data-role="choix"] input { position: absolute; width: 1px; height: 1px; opacity: 0 }
 [data-role="choix"] label:has(:focus-visible) { outline: 3px solid var(--focus) }
 [data-role="numero"] {
@@ -544,9 +553,10 @@ mark { background: var(--actif); color: var(--accent); text-decoration: underlin
 }
 [data-role="choix"] label:has(:checked) { background: var(--actif); border-color: var(--accent) }
 [data-role="choix"] :checked + span { background: var(--encre); color: var(--papier) }
-[data-role="choix"] label[data-etat="faux"]:has(:checked) { background: var(--alerte); color: var(--danger); border-color: currentColor }
-[data-role="choix"]:disabled label { cursor: default }
-[data-role="choix"] label[data-etat="juste"] { border-color: var(--juste); background: var(--fond-juste) }
+[data-role="choix"] [data-choisi] [data-role="numero"] { background: var(--encre); color: var(--papier) }
+[data-role="choix"] [data-etat="faux"] { background: var(--alerte); color: var(--danger); border-color: currentColor }
+[data-role="choix"]:disabled button { cursor: default }
+[data-role="choix"] [data-etat="juste"] { border-color: var(--juste); background: var(--fond-juste) }
 [data-role="choix"] [data-etat="juste"] [data-role="numero"] {
   outline: 2px solid var(--juste);
   outline-offset: 2px;
@@ -573,7 +583,7 @@ summary { padding: .625rem 0; cursor: pointer; color: var(--accent) }
 [data-page="bloc"] [data-role="resultat-test"] p { margin-top: .75rem; color: var(--secondaire) }
 @media (max-width: 490px) {
   [data-role="question"] p[data-role="phrase"] { font-size: 1.25rem }
-  [data-role="choix"] label { font-size: 1rem }
+  [data-role="choix"] :is(label, button) { font-size: 1rem }
   [data-role="resultat-test"] table { font-size: .8125rem }
 }
 

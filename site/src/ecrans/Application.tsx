@@ -4,6 +4,7 @@ import { client, creerDistant } from '../donnees/supabase'
 import { quitter, synchroniser } from '../donnees/synchro'
 import { accesInitial, choisirAcces, estNeuf } from '../logique/acces'
 import { ADRESSE_TEST } from '../logique/questions'
+import { titreDe } from '../logique/titres'
 import type { FicheKanji, Mot, PointGrammaire, Question } from '../logique/types'
 import { Aujourdhui } from './Aujourdhui'
 import { Bloc } from './Bloc'
@@ -15,7 +16,7 @@ import { Examen } from './Examen'
 import { AttenteTest, useEtatGuide } from './Guide'
 import { Lecon } from './Lecon'
 import { Lecons } from './Lecons'
-import { placerDefilement } from './navigation'
+import { placerDefilement, useTitre } from './navigation'
 import { Onboarding } from './Onboarding'
 import { DUREE_PASSAGE, Paysage } from './Paysage'
 import { Progres } from './Progres'
@@ -173,6 +174,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
     [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, seDeconnecter, voix, animations, guide],
   )
   const ouvert = acces === 'site'
+  useTitre(ouvert ? titreDe(page) : null)
   const terminer = (adresse: string) => {
     // Avec le test, le guide attend sa fin.
     guide.changer(adresse === ADRESSE_TEST ? 'test' : 'bienvenue')

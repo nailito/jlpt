@@ -5,13 +5,29 @@ import { useApplication } from './contexte'
 
 const saisieLibre = { autoCapitalize: 'none', autoCorrect: 'off', spellCheck: false } as const
 
+/** Un nouveau mot de passe dit sa longueur pendant la saisie. */
+export function ChampMotDePasse({ nouveau, curseur, libelle = 'Mot de passe' }: { nouveau: boolean; curseur?: boolean; libelle?: string }) {
+  const [visible, setVisible] = useState(false)
+  const [longueur, setLongueur] = useState(0)
+  const id = useId()
+  return (
+    <div className="champ">
+      <label htmlFor={id}>{libelle}</label>
+      <button type="button" aria-pressed={visible} aria-controls={id} onClick={() => setVisible(!visible)}>
+        {visible ? 'Masquer' : 'Afficher'}<span className="masque"> le mot de passe</span>
+      </button>
+      <input id={id} name="mot-de-passe" type={visible ? 'text' : 'password'} {...saisieLibre}
+        autoComplete={nouveau ? 'new-password' : 'current-password'} onChange={(e) => setLongueur(e.target.value.length)} autoFocus={curseur} required />
+      {nouveau && longueur > 0 && longueur < LONGUEUR_MOT_DE_PASSE && <p role="status">{LONGUEUR_MOT_DE_PASSE} caractères au moins</p>}
+    </div>
+  )
+}
+
 /** Porte d'entrée : se connecter, ou créer son compte avec le code d’invitation. */
 export function Connexion() {
   const { synchroniserMaintenant } = useApplication()
   const [creation, setCreation] = useState(false)
-  const [visible, setVisible] = useState(false)
   const [envoi, setEnvoi] = useState(false)
-  const [longueur, setLongueur] = useState(0)
   const [erreur, setErreur] = useState('')
   const titre = useRef<HTMLHeadingElement>(null)
   const premier = useRef(true)
@@ -22,7 +38,7 @@ export function Connexion() {
     else titre.current?.focus()
   }, [creation])
 
-  const changer = () => { setCreation(!creation); setErreur(''); setVisible(false); setLongueur(0) }
+  const changer = () => { setCreation(!creation); setErreur('') }
 
   const envoyer = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
@@ -52,15 +68,7 @@ export function Connexion() {
           <label htmlFor={`${id}-pseudo`}>Pseudo</label>
           <input id={`${id}-pseudo`} name="identifiant" type="text" autoComplete="username" {...saisieLibre} required />
         </div>
-        <div className="champ">
-          <label htmlFor={`${id}-mdp`}>Mot de passe</label>
-          <button type="button" aria-pressed={visible} aria-controls={`${id}-mdp`} onClick={() => setVisible(!visible)}>
-            {visible ? 'Masquer' : 'Afficher'}<span className="masque"> le mot de passe</span>
-          </button>
-          <input key={String(creation)} id={`${id}-mdp`} name="mot-de-passe" type={visible ? 'text' : 'password'} {...saisieLibre}
-            autoComplete={creation ? 'new-password' : 'current-password'} onChange={(e) => setLongueur(e.target.value.length)} required />
-          {creation && longueur > 0 && longueur < LONGUEUR_MOT_DE_PASSE && <p role="status">{LONGUEUR_MOT_DE_PASSE} caractères au moins</p>}
-        </div>
+        <ChampMotDePasse key={String(creation)} nouveau={creation} />
         {creation && (
           <div className="champ">
             <label htmlFor={`${id}-code`}>Code d’invitation</label>
@@ -70,6 +78,13 @@ export function Connexion() {
         {erreur && <p role="alert">{erreur}</p>}
         <button type="submit" data-role="action-principale" disabled={envoi}>{envoi ? 'Un instant…' : creation ? 'Créer mon compte' : 'Se connecter'}</button>
       </form>
+      {!creation && (
+        <details className="oubli">
+          <summary>Mot de passe oublié ?</summary>
+          <p>Demande un nouveau mot de passe à la personne qui t’a donné le code d’invitation. Ta progression est gardée.</p>
+          <p>Si tu es encore connecté sur un autre appareil, change-le là-bas, dans Réglages.</p>
+        </details>
+      )}
       <button type="button" disabled={envoi} onClick={changer}>{creation ? 'J’ai déjà un compte' : 'Créer mon compte'}</button>
     </>
   )

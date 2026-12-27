@@ -9,6 +9,7 @@ import { Atelier, Trace } from './Atelier'
 import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
 import { useApplication, useProgression } from './contexte'
 import { AutresChoix } from './Explication'
+import { useDelai, useTouches } from './reponse'
 import { Retracer } from './Retracer'
 import type { ContenuLecons } from './useLecons'
 import { useVoixMot } from './voixMot'
@@ -295,18 +296,24 @@ export function Quiz({ lecon, contenu, suite, position, place, garder }: Omit<Et
 
 function QuestionQuiz({ question: q, repondu, continuer }: { question: QuestionLecon; repondu: (juste: boolean) => void; continuer: () => void }) {
   const { mots } = useApplication()
-  const [choisi, setChoisi] = useState<string | null>(null)
+  /** Null : « Je ne sais pas ». */
+  const [reponse, setReponse] = useState<{ choisi: string | null } | null>(null)
   const [retrace, setRetrace] = useState(false)
   const { reglages } = useProgression()
   // Nouvel ordre à chaque question, même quand la même revient.
   const [choix] = useState(() => melanger(q.choix))
   const bon = q.choix[0]
-  const aRetracer = choisi !== null && choisi !== bon && q.type === 'ecriture' && !!reglages.retracer
-  const repondre = (c: string) => {
-    if (choisi !== null) return
-    setChoisi(c)
+  const corrige = reponse !== null, choisi = reponse?.choisi ?? null
+  const juste = choisi === bon
+  const aRetracer = corrige && !juste && q.type === 'ecriture' && !!reglages.retracer
+  const pret = useDelai(corrige)
+  const repondre = (c: string | null) => {
+    if (corrige || !pret()) return
+    setReponse({ choisi: c })
     repondu(c === bon)
   }
+  const fin = () => { if (pret() && !(aRetracer && !retrace)) continuer() }
+  useTouches(corrige ? { continuer: fin } : { repondre: (n) => { if (n < choix.length) repondre(choix[n]) }, passer: () => repondre(null) })
   return (
     <>
       <p className="consigne">{CONSIGNES[q.type]}</p>
@@ -315,17 +322,19 @@ function QuestionQuiz({ question: q, repondu, continuer }: { question: QuestionL
         : <p className="enonce" lang="ja">{q.mot.ecriture}</p>}
       <div className="choix-lecon">
         {choix.map((c) => (
-          <button key={c} type="button" lang={q.type === 'sens' ? undefined : 'ja'} aria-disabled={choisi !== null} onClick={() => repondre(c)}
-            data-etat={choisi === null ? undefined : c === bon ? 'juste' : c === choisi ? 'faux' : 'autre'}>{c}</button>
+          <button key={c} type="button" lang={q.type === 'sens' ? undefined : 'ja'} aria-disabled={corrige} onClick={() => repondre(c)}
+            data-etat={!corrige ? undefined : c === bon ? 'juste' : c === choisi ? 'faux' : 'autre'}>{c}</button>
         ))}
       </div>
       <p className="verdict" role="status">
-        {choisi !== null && <span data-resultat={choisi === bon ? 'juste' : 'faux'}><strong>{choisi === bon ? 'Juste' : 'Faux'}</strong> <span lang="ja">{q.mot.ecriture}（{q.mot.lecture}）</span> {sensCourt(q.mot)}</span>}
+        {corrige && <span data-resultat={juste ? 'juste' : 'faux'}><strong>{juste ? 'Juste' : choisi === null ? 'À apprendre' : 'Faux'}</strong> <span lang="ja">{q.mot.ecriture}（{q.mot.lecture}）</span> {sensCourt(q.mot)}</span>}
       </p>
       <div className="commandes quiz-suite">
-        {choisi !== null && <button type="button" data-role="action-principale" autoFocus disabled={aRetracer && !retrace} onClick={continuer}>Continuer</button>}
+        {corrige
+          ? <button key="suite" type="button" data-role="action-principale" autoFocus disabled={aRetracer && !retrace} onClick={fin}>Continuer</button>
+          : <button key="aide" type="button" className="secondaire" onClick={() => repondre(null)}>Je ne sais pas</button>}
       </div>
-      {choisi !== null && choisi !== bon && <div className="details-correction"><AutresChoix choix={q.choix} raisons={raisonsMot(q.type, q.mot, q.choix, mots)} choisi={null} /></div>}
+      {corrige && !juste && <div className="details-correction"><AutresChoix choix={q.choix} raisons={raisonsMot(q.type, q.mot, q.choix, mots)} choisi={null} /></div>}
       {aRetracer && <Retracer bon={bon} choisi={choisi} fini={() => setRetrace(true)} />}
     </>
   )

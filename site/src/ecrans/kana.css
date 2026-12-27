@@ -39,7 +39,6 @@
 .serie-kana, .fin-kana { display: grid; text-align: center }
 .entete-kana { display: flex; align-items: center; gap: .875rem; margin-top: -.625rem }
 .entete-kana .avancement { flex: 1; width: auto; min-width: 0; max-width: none }
-.entete-kana button { width: 44px; margin-right: -12px; border-radius: 50%; color: var(--encre) }
 .serie-kana .consigne { margin-top: .5rem; color: var(--secondaire) }
 .serie-kana .consigne strong { font-size: 1.1875rem; line-height: 1; color: var(--encre) }
 .sujet-kana { display: grid; place-items: center; height: 14rem }
