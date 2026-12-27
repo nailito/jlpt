@@ -1,10 +1,11 @@
 import { melanger } from './blocs'
 import { finKana, sensCourt, sensNus, type KanjiLecon, type Lecon } from './lecons'
+import { lectureDonnee, type Niveau } from './niveaux'
 import type { Mot } from './types'
 
 /** Dans chaque liste, quatre choix, le bon en premier : l'écran les mélange. */
 export interface QuestionsMot {
-  /** Absent quand la lecture est déjà donnée : mot en kana, ou mot entendu. */
+  /** Absent quand la lecture est déjà donnée : mot en kana, mot entendu, ou kanji plus difficile que le niveau visé. */
   lectures?: string[]
   sens: string[]
 }
@@ -121,9 +122,9 @@ function fauxSens(mot: Mot, mots: Mot[], nb: number, hasard?: () => number): str
 }
 
 /** La lecture, puis le sens : deux questions simples, il faut les deux pour connaître le mot. */
-export function questionsMot(mot: Mot, mots: Mot[], { oreille = false, hasard }: { oreille?: boolean; hasard?: () => number } = {}): QuestionsMot {
+export function questionsMot(mot: Mot, mots: Mot[], vise: Niveau, { oreille = false, hasard }: { oreille?: boolean; hasard?: () => number } = {}): QuestionsMot {
   const sens = [sensCourt(mot), ...fauxSens(mot, mots, 3, hasard)]
-  return oreille || nbKanji(mot) === 0 ? { sens } : { lectures: [mot.lecture, ...faussesLectures(mot, mots, hasard)], sens }
+  return oreille || nbKanji(mot) === 0 || lectureDonnee(mot, vise) ? { sens } : { lectures: [mot.lecture, ...faussesLectures(mot, mots, hasard)], sens }
 }
 
 /** Le sens d'un kanji parmi quatre. Les mauvais choix viennent des leçons les plus proches du même niveau. */

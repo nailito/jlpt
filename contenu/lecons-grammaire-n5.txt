@@ -72,7 +72,7 @@ F: いいえ、｛泳|およ｝ぎませんでした。｛魚|さかな｝を｛
 M: ｛私|わたし｝は｛毎週|まいしゅう｝、｛家|いえ｝でテレビを｛見|み｝ます。どこへも｛行|い｝きません。 = Moi, toutes les semaines, je regarde la télé chez moi. Je ne vais nulle part.
 F: そうですか。｛来週|らいしゅう｝は｛私|わたし｝も｛家|いえ｝にいます。 = Ah bon. La semaine prochaine, moi aussi, je reste chez moi.
 ? Qu'a-t-elle fait à la mer ? | Elle a mangé du poisson. | Elle a nagé. | Elle a regardé la télé.
-mots: 友達 海 魚 毎週 来週
+mots: 友だち 海 魚 毎週 来週
 
 * masu | 2 4 5
 + Présent, habitude, futur : ます | ｛毎日|まいにち｝、コーヒーを｛飲|の｝みます。 | Je bois du café tous les jours.

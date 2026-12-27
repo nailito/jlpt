@@ -89,6 +89,8 @@ export function parler(texte: string, voix: SpeechSynthesisVoice, vitesse = 1) {
 /** Niveau visé, en nombre. */
 export const niveauDe = (r: Reglages) => (Number(r.niveauVise[1]) as Niveau)
 
+export const useVise = () => niveauDe(useProgression().reglages)
+
 /** Niveau acquis d'après le test (voir niveauAcquis). */
 export function useAcquis(): 5 | 4 | undefined {
   const { questions, mots, grammaire } = useApplication()

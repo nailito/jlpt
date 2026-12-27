@@ -1,6 +1,6 @@
 import { melanger } from './blocs'
 import { cleLire, type Carte } from './cartes'
-import { dejaAcquis } from './niveaux'
+import { dejaAcquis, lectureDonnee, viseEnLecon, type Niveau } from './niveaux'
 import type { Entree, Mot } from './types'
 
 export interface KanjiLecon { kanji: string; sens: string; on: string[]; kun: string[]; mots: string[] }
@@ -92,7 +92,7 @@ export function sensNus(m: Pick<Mot, 'sens'>): string[] {
 }
 
 /** Mini-quiz sur les mots de la leçon. Les mauvais choix viennent des leçons voisines du même niveau. */
-export function composerQuiz(l: Lecon, lecons: Lecon[], motsParId: Map<string, Mot>, hasard?: () => number): QuestionLecon[] {
+export function composerQuiz(l: Lecon, lecons: Lecon[], motsParId: Map<string, Mot>, vise: Niveau, hasard?: () => number): QuestionLecon[] {
   const lire = (x: Lecon) => motsDe(x).map((id) => motsParId.get(id)).filter((m) => m !== undefined)
   const rang = lecons.findIndex((x) => x.id === l.id)
   // Les plus proches d'abord : les mauvais choix sont des mots vus à peu près au même moment.
@@ -124,7 +124,9 @@ export function composerQuiz(l: Lecon, lecons: Lecon[], motsParId: Map<string, M
 
   const TYPES = ['lecture', 'sens', 'ecriture'] as const
   const avecKanji = lire(l)
-  const toutes = melanger(avecKanji, hasard).flatMap((m, i) => [0, 1].map((k) => ({ k, q: question(m, TYPES[(i + k) % 3]) })))
+  const toutes = melanger(avecKanji, hasard).flatMap((m, i) => (lectureDonnee(m, viseEnLecon(vise, l.niveau))
+    ? [{ k: 0, q: question(m, 'sens') }]
+    : [0, 1].map((k) => ({ k, q: question(m, TYPES[(i + k) % 3]) }))))
   // Un premier tour sur tous les mots, puis un second avec un autre type de question.
   return [...toutes.filter((x) => x.k === 0), ...toutes.filter((x) => x.k === 1)].map((x) => x.q).filter((q) => q !== null).slice(0, QUESTIONS_MAX)
 }

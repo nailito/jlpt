@@ -3,14 +3,16 @@ import { melanger } from '../logique/blocs'
 import { raisonsMot } from '../logique/explication'
 import { composerQuiz, sensCourt, type CarteFlash, type KanjiLecon, type Lecon, type QuestionLecon } from '../logique/lecons'
 import { fileApres, lirePlaceFile, lireRang } from '../logique/reprise'
+import { lectureDonnee, viseEnLecon, type Niveau } from '../logique/niveaux'
 import { choixKanji, questionsMot } from '../logique/tri'
 import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
 import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
-import { useApplication } from './contexte'
+import { useApplication, useVise } from './contexte'
 import { AutresChoix } from './Explication'
 import { useDelai, useSuiteTrace, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
+import { Exemple, MotEcrit } from './Texte'
 import type { ContenuLecons } from './useLecons'
 import { useVoixMot } from './voixMot'
 
@@ -196,6 +198,8 @@ export function useFile<T>({ composer, ecrire, lire, place, garder, fin }: Propr
 interface ProprietesCartes extends Reprise {
   composer: () => CarteFlash[]
   lecons: Lecon[]
+  /** Niveau de la leçon. */
+  niveau: Niveau
   /** Kanji de la leçon, pour retrouver leurs cartes. */
   kanji: KanjiLecon[]
   suite: () => void
@@ -204,7 +208,7 @@ interface ProprietesCartes extends Reprise {
   noter?: (mot: Mot, su: boolean, duree: number) => Promise<void>
 }
 
-export function Flashcards({ composer, lecons, kanji, suite, noter, position, place, garder }: ProprietesCartes) {
+export function Flashcards({ composer, lecons, niveau, kanji, suite, noter, position, place, garder }: ProprietesCartes) {
   const { motsParId } = useApplication()
   const { actuel, rang, total, premiere, repondre, continuer } = useFile<CarteFlash>({
     composer, place, garder, fin: suite,
@@ -218,18 +222,20 @@ export function Flashcards({ composer, lecons, kanji, suite, noter, position, pl
   return (
     <>
       <Avancement position={position} rang={rang} total={total} nom="Carte" />
-      <Flashcard key={rang} carte={actuel} lecons={lecons} noter={premiere ? noter : undefined} repondu={repondre} continuer={continuer} />
+      <Flashcard key={rang} carte={actuel} lecons={lecons} niveau={niveau} noter={premiere ? noter : undefined} repondu={repondre} continuer={continuer} />
     </>
   )
 }
 
-interface ProprietesFlashcard { carte: CarteFlash; lecons: Lecon[]; noter: ProprietesCartes['noter']; repondu: (juste: boolean) => void; continuer: () => void }
+interface ProprietesFlashcard { carte: CarteFlash; lecons: Lecon[]; niveau: Niveau; noter: ProprietesCartes['noter']; repondu: (juste: boolean) => void; continuer: () => void }
 
 /** Des questions, puis la carte se retourne sur la réponse. */
-function Flashcard({ carte, lecons, noter, repondu, continuer }: ProprietesFlashcard) {
+function Flashcard({ carte, lecons, niveau, noter, repondu, continuer }: ProprietesFlashcard) {
   const { mots } = useApplication()
   const mot = carte.genre === 'mot' ? carte.mot : null
-  const [etapes] = useState(() => (carte.genre === 'mot' ? etapesMot(carte.mot, questionsMot(carte.mot, mots), mots) : etapesKanji(carte.kanji, choixKanji(carte.kanji, lecons), lecons)))
+  const vise = viseEnLecon(useVise(), niveau)
+  const [lu] = useState(() => mot !== null && lectureDonnee(mot, vise))
+  const [etapes] = useState(() => (carte.genre === 'mot' ? etapesMot(carte.mot, questionsMot(carte.mot, mots, vise), mots) : etapesKanji(carte.kanji, choixKanji(carte.kanji, lecons), lecons)))
   const [debut] = useState(() => Date.now())
   const [erreur, setErreur] = useState(false)
   const repondre = async (juste: boolean) => {
@@ -250,13 +256,13 @@ function Flashcard({ carte, lecons, noter, repondu, continuer }: ProprietesFlash
       <CarteTest etapes={etapes} retrace={{ bon: devant }} noter={repondre} continuer={continuer} correction={mot && (
         <>
           <Ecouter mot={mot} />
-          {mot.phrase && <p className="exemple"><span lang="ja">{mot.phrase.jp}</span><br />{mot.phrase.fr}</p>}
+          {mot.phrase && <p className="exemple"><Exemple de={mot.phrase} /><br />{mot.phrase.fr}</p>}
         </>
       )}>
         {({ rang, corrige: retournee }) => (
           <div className="flashcard" data-genre={carte.genre} data-retournee={retournee}>
             <div className="face devant" aria-hidden={retournee}>
-              <span className="grand" lang="ja">{devant}</span>
+              <span className="grand" lang="ja">{lu ? <MotEcrit mot={mot!} lu /> : devant}</span>
               {rang > 0 && <span className="lecture" lang="ja">{lecture}</span>}
               <span className="demande" aria-live="polite">{etapes[rang].consigne}</span>
             </div>
@@ -284,26 +290,28 @@ function lireQuestion(texte: string, motsParId: Map<string, Mot>): QuestionLecon
 
 export function Quiz({ lecon, contenu, suite, position, place, garder }: Omit<Etape, 'suite'> & { suite: (justes: number, total: number) => void }) {
   const { motsParId } = useApplication()
+  const vise = useVise()
   const { actuel, rang, total, repondre, continuer } = useFile<QuestionLecon>({
-    composer: () => composerQuiz(lecon, contenu.lecons, motsParId),
+    composer: () => composerQuiz(lecon, contenu.lecons, motsParId, vise),
     ecrire: ecrireQuestion, lire: (t) => lireQuestion(t, motsParId), place, garder, fin: suite,
   })
   if (!actuel) return null
   return (
     <>
       <Avancement position={position} rang={rang} total={total} nom="Question" />
-      <QuestionQuiz key={rang} question={actuel} repondu={repondre} continuer={continuer} />
+      <QuestionQuiz key={rang} question={actuel} niveau={lecon.niveau} repondu={repondre} continuer={continuer} />
     </>
   )
 }
 
-function QuestionQuiz({ question: q, repondu, continuer }: { question: QuestionLecon; repondu: (juste: boolean) => void; continuer: () => void }) {
+function QuestionQuiz({ question: q, niveau, repondu, continuer }: { question: QuestionLecon; niveau: Niveau; repondu: (juste: boolean) => void; continuer: () => void }) {
   const { mots } = useApplication()
   /** Null : « Je ne sais pas ». */
   const [reponse, setReponse] = useState<{ choisi: string | null } | null>(null)
   // Nouvel ordre à chaque question, même quand la même revient.
   const [choix] = useState(() => melanger(q.choix))
   const bon = q.choix[0]
+  const lu = lectureDonnee(q.mot, viseEnLecon(useVise(), niveau))
   const corrige = reponse !== null, choisi = reponse?.choisi ?? null
   const juste = choisi === bon
   const { bloque, retracer } = useRetracer(corrige && !juste ? { bon: q.mot.ecriture, choisi: q.type === 'ecriture' ? choisi : null } : null, continuer)
@@ -320,7 +328,7 @@ function QuestionQuiz({ question: q, repondu, continuer }: { question: QuestionL
       <p className="consigne">{CONSIGNES[q.type]}</p>
       {q.type === 'ecriture'
         ? <p className="enonce"><span lang="ja">{q.mot.lecture}</span><span className="precision">{sensCourt(q.mot)}</span></p>
-        : <p className="enonce" lang="ja">{q.mot.ecriture}</p>}
+        : <p className="enonce" lang="ja"><MotEcrit mot={q.mot} lu={lu} /></p>}
       <div className="choix-lecon">
         {choix.map((c) => (
           <button key={c} type="button" lang={q.type === 'sens' ? undefined : 'ja'} aria-disabled={corrige} onClick={() => repondre(c)}

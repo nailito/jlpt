@@ -1,4 +1,6 @@
 import { surligner } from '../logique/explication'
+import { avecLecture } from '../logique/niveaux'
+import type { Mot, Phrase as PhraseMot } from '../logique/types'
 
 const JAPONAIS = /((?:｛[^｝]+｝|[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef])+)/
 
@@ -36,6 +38,16 @@ function Morceaux({ children }: { children: string }) {
       })}
     </>
   )
+}
+
+/** Un mot, avec sa lecture au-dessus quand elle est donnée. */
+export function MotEcrit({ mot, lu }: { mot: Mot; lu: boolean }) {
+  return lu ? <Morceaux>{avecLecture(mot)}</Morceaux> : <>{mot.ecriture}</>
+}
+
+/** La phrase d'exemple d'un mot, avec ses lectures quand elle en a. */
+export function Exemple({ de }: { de: PhraseMot }) {
+  return <span lang="ja"><Japonais>{de.lu ?? de.jp}</Japonais></span>
 }
 
 export function Phrase({ children }: { children: string }) {

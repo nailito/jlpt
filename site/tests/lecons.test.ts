@@ -69,8 +69,8 @@ describe('contenu de chaque leçon', () => {
     for (const l of lecons) expect(composerCartes(l, parId), l.id).toHaveLength(l.kanji.length + motsDe(l).length)
   })
   it('a un quiz d’au moins 4 questions, avec 4 choix différents et une seule bonne réponse', { timeout: 60_000 }, () => {
-    for (const l of lecons) for (let i = 0; i < 5; i++) {
-      const quiz = composerQuiz(l, lecons, parId)
+    for (const l of lecons) for (const vise of [5, 4, 3, 3] as const) {
+      const quiz = composerQuiz(l, lecons, parId, vise)
       expect(quiz.length, l.id).toBeGreaterThanOrEqual(4)
       for (const { type, mot, choix } of quiz) {
         const ou = `${l.id} ${type} ${mot.id} ${choix}`
@@ -87,5 +87,11 @@ describe('contenu de chaque leçon', () => {
       // Jamais deux fois la même question.
       expect(new Set(quiz.map((q) => q.type + q.mot.id)).size).toBe(quiz.length)
     }
+  })
+  it('ne demande que le sens d’un mot dont la lecture est donnée à l’examen', () => {
+    const l = lecons.find((x) => motsDe(x).includes('火曜日|かようび'))!
+    const types = (vise: 5 | 3) => Array.from({ length: 10 }, () => composerQuiz(l, lecons, parId, vise)).flat().filter((q) => q.mot.id === '火曜日|かようび').map((q) => q.type)
+    expect(new Set(types(5))).toEqual(new Set(['sens']))
+    expect(new Set(types(3)).size).toBeGreaterThan(1)
   })
 })

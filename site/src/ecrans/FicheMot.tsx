@@ -1,5 +1,6 @@
 import type { Mot } from '../logique/types'
 import { useApplication } from './contexte'
+import { Exemple } from './Texte'
 import { useVoixMot } from './voixMot'
 
 /** Tout ce qu'on sait d'un mot : affiché en leçon et après une réponse. */
@@ -15,7 +16,7 @@ export function FicheMot({ mot }: { mot: Mot }) {
       <button type="button" data-role="ecouter" onClick={dire}>Écouter</button>
       {mot.phrase && (
         <figure data-role="phrase">
-          <blockquote lang="ja">{mot.phrase.jp}</blockquote>
+          <blockquote><Exemple de={mot.phrase} /></blockquote>
           <figcaption>
             {mot.phrase.fr}
             {mot.phrase.id && <> <a href={`https://tatoeba.org/fr/sentences/show/${mot.phrase.id}`} target="_blank" rel="noreferrer">Tatoeba</a></>}

@@ -15,6 +15,9 @@ SRC = ICI / "sources"
 SORTIE = ICI.parent / "site" / "public" / "contenu"
 KANJI = re.compile(r"[一-龯々]")
 NIVEAUX = (5, 4, 3)
+# Kanji demandés au N5, que la liste d'origine range au N4 ou au N3. Ils sont dans l'ancienne liste officielle du 4級 (103 kanji),
+# qui couvre tous les mots à lire et à écrire des livrets N5 de 2012 et 2018, sauf 元 (元気, livret de 2018).
+KANJI_N5 = set("口目手足耳買飲魚店駅道会社花空立元新古安多少言週")
 
 
 # Coquilles relevées dans la liste d'origine : écriture|lecture -> forme correcte.
@@ -200,10 +203,11 @@ def lire_kanji():
             continue
         g = c["readingMeaning"]["groups"]
         lect = [r for x in g for r in x["readings"]]
+        niveau = 5 if k in KANJI_N5 else voulus[k]
         res[k] = dict(sens=[m["value"] for x in g for m in x["meanings"] if m["lang"] == "fr"][:4],
                       on=[r["value"] for r in lect if r["type"] == "ja_on"][:3],
                       kun=[r["value"] for r in lect if r["type"] == "ja_kun"][:4],
-                      niveau=voulus[k], traits=c["misc"]["strokeCounts"][0])
+                      niveau=niveau, traits=c["misc"]["strokeCounts"][0])
     return res
 
 
@@ -311,6 +315,10 @@ def main():
             doutes.append((m, sens))
         d = dict(id=m["id"], ecriture=m["ecriture"], lecture=m["lecture"], niveau=m["niveau"], sens=sens,
                  kanji=[k for k in dict.fromkeys(KANJI.findall(m["ecriture"])) if k in kanji])
+        # Un mot N5 avec un kanji plus difficile : à l'examen N5, sa lecture est écrite au-dessus. Le site ne la demande qu'à partir
+        # du niveau où tous ses kanji sont connus, ou jamais (0) quand un kanji n'est enseigné à aucun niveau.
+        if m["niveau"] == 5 and (des := min([kanji[k]["niveau"] if k in kanji else 5 * (k in KANJI_OUBLIES[5]) for k in KANJI.findall(m["ecriture"]) if k != "々"], default=5)) < 5:
+            d["lireDes"] = des
         if m["affixe"]:
             d["affixe"] = True
         if autre := en_kanji(m["id"], m["ecriture"]):

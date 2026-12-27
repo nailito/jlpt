@@ -7,7 +7,7 @@ sys.path.insert(0, str(ICI))
 import textes_fr  # noqa: E402
 from audio import dialogues, empreinte, nom  # noqa: E402
 from ecritures import en_kanji, en_trop, lire_ecritures  # noqa: E402
-from questions import ecart  # noqa: E402
+from questions import COURANTS, ecart  # noqa: E402
 
 D = Path(__file__).resolve().parent.parent / "site" / "public" / "contenu"
 mots, kanji, grammaire, questions, lecons, traits = (json.loads((D / f"{n}.json").read_text(encoding="utf-8")) for n in ("mots", "kanji", "grammaire", "questions", "lecons", "traits"))
@@ -25,8 +25,19 @@ def sans_lectures(t):
 # dans les questions de vocabulaire du N5 et du N4. À l'écoute, seuls les kanji d'un niveau plus difficile ont une lecture.
 KANJI = re.compile(r"[㐀-鿿]")
 du_niveau = lambda n: {k for k, f in kanji.items() if f["niveau"] >= n}
-COURANTS = du_niveau(5) | set("会社言古新立週少飲買店花私多")
 SANS_AIDE = {5: lambda t: du_niveau(5) if t == "ecoute" else set(), 4: lambda t: du_niveau(4) if t == "ecoute" else COURANTS, 3: lambda t: du_niveau(3) if t == "ecoute" else du_niveau(4)}
+# Mots dont la lecture change dans une phrase : 来ます, 二杯.
+LUS_AUTREMENT = {"来る|くる", "杯|はい"}
+hira = lambda t: "".join(chr(ord(c) - 96) if "ァ" <= c <= "ヶ" else c for c in t)
+
+
+def bien_lu(i, lu):
+    """Le mot de la carte a la même lecture dans sa phrase : 鶏肉 se lit とりにく, pas けいにく."""
+    e, l = map(hira, i.split("|"))
+    while e and l and e[-1] == l[-1]: e, l = e[:-1], l[:-1]
+    return not KANJI.search(e) or e not in sans_lectures(hira(lu)) or l in hira(re.sub(r"｛.+?\|(.+?)｝", r"\1", lu))
+
+
 VOCABULAIRE = {"lecture_kanji", "orthographe", "contexte", "paraphrase", "usage"}
 
 
@@ -59,6 +70,8 @@ for m in mots:
     if m["niveau"] not in (3, 4, 5): erreurs.append(f"{i} : niveau inconnu")
     if any(k not in kanji for k in m["kanji"]): erreurs.append(f"{i} : kanji sans fiche")
     p = m.get("phrase")
+    if m["niveau"] == 5 and p and KANJI.search(p["jp"]) and (sans_lectures(p.get("lu", "")) != p["jp"] or KANJI.search(re.sub("｛.+?｝", "", p["lu"]))): erreurs.append(f"{i} : phrase N5 sans toutes ses lectures. Lancer lectures.py puis questions.py")
+    if m["niveau"] == 5 and p and p.get("lu") and i not in LUS_AUTREMENT and not bien_lu(i, p["lu"]): erreurs.append(f"{i} : lecture différente dans sa phrase, {p['lu']}. À corriger dans lectures-corrections.json")
     if p and not (p["jp"] and p["fr"]): erreurs.append(f"{i} : phrase incomplète")
 # Deux cartes qui montrent le même mot et le même sens : une seule suffit.
 memes = collections.defaultdict(list)

@@ -66,6 +66,10 @@ def se_lit(k, lecture, mot):
     return any(x in l[1:] for x in f)
 
 
+# 上手 se lit じょうず d'un bloc : ズ n'est pas une lecture à apprendre pour 手.
+EXCEPTIONS = {("手", "ズ")}
+
+
 def lectures_utiles(k, fiche, mots, niveau, choisis):
     """Seulement les lectures qui servent dans les mots du site, ceux du niveau d'abord. Sinon la première."""
     # Une lecture reste montrée quand son mot s'écrit plutôt en hiragana : サン dans 沢山. Seuls les mots d'exemple changent.
@@ -77,6 +81,7 @@ def lectures_utiles(k, fiche, mots, niveau, choisis):
     par = {r: {m["id"] for m in composes if se_lit(k, r.translate(VERS_HIRAGANA), m)} for r in fiche["on"]}
     # ツ ne compte pas pour un mot que ツウ explique déjà.
     on = [r for r in par if par[r] - set().union(*(par[x] for x in par if x != r and x.startswith(r)))]
+    on = [r for r in on if (k, r) not in EXCEPTIONS]
     kun = []
     for r in fiche["kun"]:
         base, _, suite = r.strip("-").partition(".")

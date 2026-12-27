@@ -1,5 +1,11 @@
 /** « id » : numéro de la phrase sur Tatoeba. Absent quand la phrase a été écrite pour ce site. */
-export interface Phrase { id?: number; jp: string; fr: string }
+export interface Phrase {
+  id?: number
+  jp: string
+  /** Pour un mot N5 : la même phrase, avec la lecture au-dessus de tous les kanji, comme à l'examen N5. */
+  lu?: string
+  fr: string
+}
 
 export interface Mot {
   id: string
@@ -10,6 +16,8 @@ export interface Mot {
   kanji: string[]
   /** 沢山 pour un mot montré en hiragana, たくさん : dit seulement après la réponse. Voir contenu/ecritures.txt. */
   enKanji?: string
+  /** Mot N5 avec un kanji plus difficile : niveau visé à partir duquel sa lecture est demandée. 0 : jamais. Voir lectureDonnee. */
+  lireDes?: 4 | 3 | 0
   affixe?: true
   traductionAjoutee?: true
   phrase?: Phrase

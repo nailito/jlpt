@@ -11,7 +11,7 @@ from pathlib import Path
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
 from lecons_grammaire import aider_lecons, tout_lire  # noqa: E402
-from questions import COURANTS, SORTIE, aider_points, aides, assembler, sans_lectures  # noqa: E402
+from questions import COURANTS, SORTIE, aider_mots, aider_points, aides, assembler, sans_lectures  # noqa: E402
 from sudachipy import dictionary, tokenizer  # noqa: E402
 
 FICHES = json.loads((SORTIE / "kanji.json").read_text(encoding="utf-8"))
@@ -138,6 +138,7 @@ def main():
         table[cle] = CORRECTIONS.get(cle) or CORRECTIONS.get(f"seul:{t}") or "".join(au_dessus(x, 5) for x in re.split("(（.*?）)", t))  # 以上（は） : « （は） » n'est pas la lecture
         return table[cle]
     aider_points(points, lire)
+    aider_mots(json.loads((SORTIE / "mots.json").read_text(encoding="utf-8")), lire)
     aider_lecons(*tout_lire(), lire)
     (ICI / "lectures.json").write_text(json.dumps(table, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     print(len(table), "textes")

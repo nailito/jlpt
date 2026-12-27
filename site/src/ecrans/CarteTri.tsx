@@ -3,15 +3,16 @@ import { melanger, phrasesDe } from '../logique/blocs'
 import { cleGrammaire } from '../logique/cartes'
 import { raisonsKanji, raisonsMot } from '../logique/explication'
 import type { KanjiLecon, Lecon } from '../logique/lecons'
+import { lectureDonnee } from '../logique/niveaux'
 import { questionsMot, type QuestionsMot } from '../logique/tri'
 import type { Mot, PointGrammaire, Question } from '../logique/types'
 import { FicheGrammaire } from './CarteGrammaire'
-import { useApplication, useProgression } from './contexte'
+import { useApplication, useProgression, useVise } from './contexte'
 import { AutresChoix } from './Explication'
 import { FicheMot } from './FicheMot'
 import { useDelai, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
-import { Japonais, Phrase, Texte } from './Texte'
+import { Exemple, Japonais, MotEcrit, Phrase, Texte } from './Texte'
 import { useVoixMot } from './voixMot'
 
 /** Le site ne demande jamais « Tu le savais ? » : il pose une question, et la réponse note la carte. */
@@ -40,8 +41,10 @@ export const etapesKanji = (fiche: KanjiLecon, sens: string[], lecons: Lecon[]):
 /** Une carte sur un mot, écrit ou entendu. */
 export function TestMot({ mot, oreille, indice, signaler, ...commandes }: Commandes & Signalable & { mot: Mot; oreille?: boolean; indice?: boolean }) {
   const { mots } = useApplication()
+  const vise = useVise()
   const dire = useVoixMot(mot)
-  const [etapes] = useState(() => etapesMot(mot, questionsMot(mot, mots, { oreille }), mots))
+  const [lu] = useState(() => lectureDonnee(mot, vise))
+  const [etapes] = useState(() => etapesMot(mot, questionsMot(mot, mots, vise, { oreille }), mots))
   useEffect(() => { if (oreille) dire() }, [])
   return (
     <CarteTest {...commandes} etapes={etapes} retrace={oreille ? undefined : { bon: mot.ecriture, mot }} correction={<><FicheMot mot={mot} /><Signaler signaler={signaler} /></>}>
@@ -50,10 +53,11 @@ export function TestMot({ mot, oreille, indice, signaler, ...commandes }: Comman
           <p data-role="consigne" aria-live="polite">{etapes[rang].consigne}</p>
           {oreille
             ? <button type="button" data-role="ecouter" onClick={dire}>Écouter</button>
-            : <p data-role="mot" lang="ja">{mot.affixe && '～'}{mot.ecriture}</p>}
+            : <p data-role="mot" lang="ja">{mot.affixe && '～'}<MotEcrit mot={mot} lu={lu} /></p>}
           {/* La ligne est réservée dès la première question : les choix ne bougent pas. */}
           {etapes.length > 1 && <p data-role="lecture" lang="ja">{rang > 0 ? mot.lecture : '\u00a0'}</p>}
-          {!oreille && indice && mot.phrase && <p data-role="indice" lang="ja">{mot.phrase.jp}</p>}
+          {/* Les lectures de la phrase diraient celle du mot : seulement quand elle est déjà donnée. */}
+          {!oreille && indice && mot.phrase && <p data-role="indice" lang="ja">{lu ? <Exemple de={mot.phrase} /> : mot.phrase.jp}</p>}
         </div>
       )}
     </CarteTest>

@@ -2,21 +2,21 @@
 
 Usage : python3 -I contenu/questions.py [--rapport]
 Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, examen-n5.txt à n3, examen-lecture-n4.txt et n3, mots.json, kanji.json, sources/
-Sorties : site/public/contenu/grammaire.json, questions.json
+Sorties : site/public/contenu/grammaire.json, questions.json, et les lectures des phrases N5 dans mots.json
 """
 import collections, itertools, json, re, sys, zlib
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
-from preparer import KANJI, SORTIE, lire_tgz, motif  # noqa: E402
+from preparer import KANJI, KANJI_N5, SORTIE, lire_tgz, motif  # noqa: E402
 
 TYPES_LECTURE = {"texte_trous", "lecture_courte", "lecture_moyenne", "lecture_longue", "lecture_info"}
 # Dialogue avec quatre choix (entendus pour ecoute_generale), ou trois choix entendus.
 TYPES_DIALOGUE, TYPES_ORAUX = {"ecoute_tache", "ecoute_points", "ecoute_generale"}, {"ecoute_expression", "ecoute_reponse"}
 TYPES_VOCABULAIRE = {"lecture_kanji", "orthographe", "contexte", "paraphrase", "usage"}
 # Kanji du N5 au vrai examen, jamais aidés à partir du N4 : ceux de la liste du site et quelques autres.
-COURANTS = {k for k, f in json.loads((SORTIE / "kanji.json").read_text(encoding="utf-8")).items() if f["niveau"] == 5} | set("会社言古新立週少飲買店花私多")
+COURANTS = {k for k, f in json.loads((SORTIE / "kanji.json").read_text(encoding="utf-8")).items() if f["niveau"] == 5 and k not in KANJI_N5} | set("会社言古新立週少飲買店花私多")
 TYPES_TEXTE = {"contexte", "paraphrase", "usage", "ordre", "lecture_kanji", "orthographe", "forme", "lecture", "ecoute"} | TYPES_DIALOGUE | TYPES_ORAUX
 
 
@@ -89,6 +89,13 @@ def morceaux_francais(texte):
 def aider_francais(texte, lire):
     """Dans les fiches et les leçons de grammaire, tous les kanji ont leur lecture, à tous les niveaux. « lire » reçoit un morceau et renvoie son aide."""
     return "".join(lire(sans_lectures(t)) if a_lire else t for t, a_lire in morceaux_francais(texte))
+
+
+def aider_mots(mots, lire):
+    """La phrase d'exemple d'un mot N5 a la lecture au-dessus de tous ses kanji, comme les textes de l'examen N5."""
+    for m in mots:
+        if m["niveau"] == 5 and KANJI.search(m["phrase"]["jp"]):
+            m["phrase"]["lu"] = lire(m["phrase"]["jp"])
 
 
 def lire_dans(table):
@@ -608,6 +615,8 @@ def questions_kanji(mots, fiches, ressemblances, niveaux):
             continue
         e, l, p = m["ecriture"], m["lecture"], m.get("phrase")
         cibles = KANJI.findall(e)
+        # 朝 est un mot N5, mais son kanji n'est demandé qu'au N4 : la question aussi.
+        niveau = m.get("lireDes") or m["niveau"]
         if m["id"] in SANS_QUESTION or not p or not cibles or any(k not in fiches for k in cibles) or e not in lectures or l not in lectures[e] or not motif(m):
             continue
         trouve = [x.start() for x in re.finditer(re.escape(e), p["jp"])]
@@ -619,7 +628,7 @@ def questions_kanji(mots, fiches, ressemblances, niveaux):
             continue
         avant, apres = p["jp"][:d], p["jp"][d + len(e):]
         sens = ", ".join(m["sens"][:2])
-        base = dict(niveau=m["niveau"], lien=f"mot:{m['id']}", explication=f"{e}（{l}） : {sens}\n{p['fr']}")
+        base = dict(niveau=niveau, lien=f"mot:{m['id']}", explication=f"{e}（{l}） : {sens}\n{p['fr']}")
 
         parts = decouper(e, l, kanji)
         permis = lambda f: f != l and f not in lectures[e] and not IMPOSSIBLE.search(f)
@@ -699,12 +708,14 @@ def main():
         points, questions = assembler()
         table = json.loads((ICI / "lectures.json").read_text(encoding="utf-8"))
         mots = {m["id"]: m for m in json.loads((SORTIE / "mots.json").read_text(encoding="utf-8"))}
+        aider_mots(mots.values(), lire_dans(table))
         for q in questions:
             aider(q, table)
             separer_traduction(q, mots)
         aider_points(points, lire_dans(table))
     except Erreur as e:
         sys.exit(str(e))
+    (SORTIE / "mots.json").write_text(json.dumps(list(mots.values()), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     for nom, x in (("grammaire", points), ("questions", questions)):
         (SORTIE / f"{nom}.json").write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("'", "’"), encoding="utf-8")
     if "--rapport" in sys.argv:

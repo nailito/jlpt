@@ -69,7 +69,7 @@ export function EtapeMots({ lecon, suite, position, noter, place, garder }: Prop
     )
   }
   return (
-    <Flashcards lecons={[]} kanji={[]} suite={suite} noter={noter} position={position} place={place} garder={garder}
+    <Flashcards niveau={lecon.niveau} lecons={[]} kanji={[]} suite={suite} noter={noter} position={position} place={place} garder={garder}
       composer={() => melanger(lecon.mots).map((id) => motsParId.get(id)).filter((m) => m !== undefined).map((mot) => ({ genre: 'mot', mot }))} />
   )
 }

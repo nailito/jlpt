@@ -71,7 +71,7 @@ function coursKanji(lecon: TLecon, contenu: ContenuLecons, motsParId: Map<string
       const { suite, position, place, garder } = pas, p = { lecon, contenu, suite, position, place, garder }
       if (cle === 'decouvrir') return <Decouvrir {...p} />
       if (cle === 'ecrire') return <Ecrire {...p} />
-      if (cle === 'cartes') return <Flashcards composer={() => composerCartes(lecon, motsParId)} lecons={contenu.lecons} kanji={lecon.kanji} suite={suite} position={position} place={place} garder={garder} noter={noterMot(pas)} />
+      if (cle === 'cartes') return <Flashcards composer={() => composerCartes(lecon, motsParId)} lecons={contenu.lecons} niveau={lecon.niveau} kanji={lecon.kanji} suite={suite} position={position} place={place} garder={garder} noter={noterMot(pas)} />
       return <Quiz {...p} suite={pas.finir} />
     },
     sues: (cartes, bloc) => marquerSues([lecon], cartes, bloc),
