@@ -562,6 +562,7 @@
 私|わたし = 私は学生です。 = Je suis étudiant.
 私|わたくし = 私、山川ともうします。 = Je m'appelle Yamakawa. (très poli)
 四|よん = 四ばんのバスにのります。 = Je prends le bus numéro quatre.
+洋服|ようふく = とてもすてきな洋服ですね。 = Vous avez de très jolis vêtements.
 
 == 4
 沸く|わく = おふろが沸きました。 = Le bain est prêt, l'eau est chaude.
@@ -925,6 +926,12 @@
 電報|でんぽう = むかしは、急ぐ時に電報を送りました。 = Autrefois, quand c'était urgent, on envoyait un télégramme.
 指|ゆび = 料理をしていて、指を切りました。 = Je me suis coupé le doigt en faisant la cuisine.
 社会|しゃかい = 日本の社会について勉強します。 = J'étudie la société japonaise.
+例えば|たとえば = 例えば、これはペンです。 = Par exemple, ceci est un stylo.
+校長|こうちょう = 校長が先生の後ろから入ってきた。 = Le principal est entré derrière le professeur.
+医学|いがく = 二人のいしゃが医学の話をしていた。 = Deux médecins parlaient de médecine.
+眠い|ねむい = 眠いですか？ = As-tu sommeil ?
+空港|くうこう = 空港で父に会いました。 = J'ai retrouvé mon père à l'aéroport.
+輸入|ゆにゅう = この車はドイツから輸入されました。 = Cette voiture a été importée d'Allemagne.
 
 == 3
 争う|あらそう = 二つのチームが優勝を争っています。 = Deux équipes se disputent la victoire.
@@ -2242,3 +2249,83 @@
 踊る|おどる = みんなで歌って踊りました。 = Nous avons tous chanté et dansé.
 行く|いく = 明日、東京へ行きます。 = Demain, je vais à Tokyo.
 産業|さんぎょう = この町の産業は何ですか。 = Quelle est l'industrie de cette ville ?
+集中|しゅうちゅう = 大切なことは集中することです。 = L'important, c'est de se concentrer.
+種類|しゅるい = どんな種類のビールがありますか。 = Quelles sortes de bière avez-vous ?
+使用|しよう = この部屋は、今、会議で使用しています。 = Cette pièce est utilisée en ce moment pour une réunion.
+処理|しょり = あの問題をどうやって処理しましたか。 = Comment avez-vous réglé ce problème ?
+信頼|しんらい = 君を信頼してるよ。 = Je te fais confiance.
+世間|せけん = 多くの科学者は世間に変人呼ばわりされている。 = Beaucoup de scientifiques passent pour des excentriques.
+相変わらず|あいかわらず = 彼女は相変わらずよく勉強する。 = Elle étudie toujours autant.
+相手|あいて = 相手が悪かったな。 = Tu es mal tombé : l'adversaire était trop fort.
+集まり|あつまり = 集まりは年に一度開かれる。 = La réunion a lieu une fois par an.
+誤り|あやまり = 誤りを直せ。 = Corrige les erreurs.
+意外|いがい = 彼は意外に料理が上手だ。 = Il cuisine étonnamment bien.
+王様|おうさま = 彼はまさしく王様だった。 = C'était vraiment un roi.
+学者|がくしゃ = 彼は決して学者ではない。 = Il n'a rien d'un savant.
+活動|かつどう = 夜に活動する動物もいる。 = Certains animaux sont actifs la nuit.
+完成|かんせい = 彼の仕事は完成している。 = Son travail est terminé.
+関連|かんれん = コンピューター関連の仕事をしています。 = Je travaille dans l'informatique.
+期間|きかん = 期間はどのくらい？ = Ça dure combien de temps ?
+記者|きしゃ = 私はその女性を記者だと思っていた。 = Je croyais que cette femme était journaliste.
+急に|きゅうに = 急に、雨が降ってきた。 = Il s'est mis à pleuvoir tout d'un coup.
+教科書|きょうかしょ = 学校で新しい教科書をもらった。 = On m'a donné un nouveau manuel à l'école.
+供給|きょうきゅう = この会社は、町に電気を供給している。 = Cette entreprise fournit l'électricité à la ville.
+苦痛|くつう = やっと苦痛がなくなった。 = La douleur a enfin disparu.
+欠点|けってん = 彼女には欠点もある。 = Elle a aussi des défauts.
+現状|げんじょう = 現状のままにしておきます。 = Je le laisse en l'état.
+後者|こうしゃ = 後者の方が前者よりもいいよ。 = Le second est mieux que le premier.
+前者|ぜんしゃ = 後者の方が前者よりもいいよ。 = Le second est mieux que le premier.
+行動|こうどう = 考える前に行動するな。 = N'agis pas avant de réfléchir.
+強盗|ごうとう = 警察は強盗を現行犯で捕まえた。 = La police a arrêté le voleur en flagrant délit.
+好み|このみ = この色は私の好みです。 = Cette couleur est à mon goût.
+最高|さいこう = この映画は最高だ。 = Ce film est génial.
+見舞い|みまい = お見舞いありがとう。 = Merci d'être venu me voir à l'hôpital.
+迎え|むかえ = お迎えが来たよ。 = On est venu te chercher.
+友情|ゆうじょう = 二人の友情は、今も続いている。 = Leur amitié dure encore aujourd'hui.
+友人|ゆうじん = 昨日、友人と食事をした。 = Hier, j'ai mangé avec un ami.
+予期|よき = 彼がくることを予期している。 = Je m'attends à ce qu'il vienne.
+理解|りかい = 彼の怒りも理解できる。 = Sa colère est compréhensible.
+料金|りょうきん = 急行の料金はいくらですか。 = Combien coûte l'express ?
+前進|ぜんしん = 車は少しずつ前進した。 = La voiture a avancé petit à petit.
+大使|たいし = 彼は日本の大使です。 = C'est l'ambassadeur du Japon.
+代表|だいひょう = 彼をクラスの代表に選んだ。 = Nous l'avons choisi comme délégué de classe.
+直ちに|ただちに = 直ちにここを出てください。 = Sortez d'ici immédiatement.
+試す|ためす = 新しい方法を試すことにした。 = J'ai décidé d'essayer une nouvelle méthode.
+便り|たより = 便りをください。 = Donne-moi de tes nouvelles.
+地位|ちい = 彼は会社で高い地位にいる。 = Il occupe un poste élevé dans l'entreprise.
+知能|ちのう = 犬は知能が高い動物だ。 = Le chien est un animal intelligent.
+注目|ちゅうもく = 彼の言っていることに注目した。 = J'ai prêté attention à ce qu'il disait.
+通過|つうか = 急行は、この駅を通過します。 = L'express ne s'arrête pas à cette gare.
+程度|ていど = ある程度まで君に賛成だ。 = Je suis d'accord avec toi dans une certaine mesure.
+出来事|できごと = 昨日悲しい出来事があった。 = Hier, il s'est passé quelque chose de triste.
+問い|とい = この問いに対する答えは間違っている。 = La réponse à cette question est fausse.
+同時|どうじ = 彼らは同時に出発した。 = Ils sont partis en même temps.
+似合う|にあう = 黒が似合うね。 = Le noir te va bien.
+破産|はさん = 彼は事業に失敗して破産した。 = Son affaire a échoué et il a fait faillite.
+発見|はっけん = ついに彼は真実を発見した。 = Il a fini par découvrir la vérité.
+犯人|はんにん = 私は犯人と疑われた。 = On m'a soupçonné d'être le coupable.
+表面|ひょうめん = 彼は月の表面に立った。 = Il s'est tenu debout sur la surface de la Lune.
+不利|ふり = 今度は、私が不利な立場に立っているようだ。 = Cette fois, c'est moi qui semble désavantagé.
+文明|ぶんめい = 古い文明について本で読んだ。 = J'ai lu un livre sur une civilisation ancienne.
+方法|ほうほう = 何かいい方法はないかな。 = N'y aurait-il pas un bon moyen ?
+都市|とし = 東京は大きな都市だ。 = Tokyo est une grande ville.
+訪問|ほうもん = 先生のお宅を訪問した。 = J'ai rendu visite à mon professeur chez lui.
+本物|ほんもの = これは本物の金ですか？ = Est-ce que c'est du vrai or ?
+資格|しかく = 彼は医者の資格があるそうだ。 = On dit qu'il a son diplôme de médecin.
+予想|よそう = そのことは全く予想していませんでした。 = Je ne m'y attendais pas du tout.
+宿泊|しゅくはく = ここに宿泊している人と話をしたいのですが。 = J'aimerais parler à une personne qui loge ici.
+植物|しょくぶつ = 庭にいろいろな植物がある。 = Il y a toutes sortes de plantes dans le jardin.
+税金|ぜいきん = 買い物をすると、税金がかかる。 = On paie une taxe quand on fait des achats.
+製造|せいぞう = 日本は数多くのすぐれたカメラを製造している。 = Le Japon fabrique beaucoup d'excellents appareils photo.
+印象|いんしょう = この本の印象を話してください。 = Donnez-moi votre impression sur ce livre.
+価格|かかく = 価格を値引きする店もあります。 = Certains magasins baissent les prix.
+協力|きょうりょく = 私は彼と協力した。 = J'ai coopéré avec lui.
+講演|こうえん = ラジオで彼の講演を聞いた。 = Nous avons écouté sa conférence à la radio.
+無料|むりょう = これ無料です。 = C'est gratuit.
+予算|よさん = 予算が限られています。 = Le budget est limité.
+航海|こうかい = 人生はしばしば航海に例えられる。 = On compare souvent la vie à un voyage en mer.
+独身|どくしん = 独身ですか。 = Êtes-vous célibataire ?
+農業|のうぎょう = 農業はその国の経済のもとである。 = L'agriculture est la base de l'économie de ce pays.
+支店|してん = 駅の前に銀行の支店がある。 = Il y a une agence de la banque devant la gare.
+支給|しきゅう = 彼は彼らに食べ物と金を支給した。 = Il leur a fourni de la nourriture et de l'argent.
+人生|じんせい = 人生は長い旅のようだ。 = La vie est comme un long voyage.

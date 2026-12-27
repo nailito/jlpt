@@ -313,7 +313,7 @@
 # n5-g7 | forme | 5 | gram:kara-made
 ? ｛銀行|ぎんこう｝は、｛九時|くじ｝から｛三時|さんじ｝（　）です。
 + まで
-- ごろ = « vers » : après から, il faut la fin de la durée
+- に = « à » : après から, il faut la fin de la durée
 - へ = marque une direction, pas une heure
 - を = marque l'objet du verbe
 = 〜から〜まで : de… à… La banque est ouverte de neuf heures à trois heures.

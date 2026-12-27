@@ -533,7 +533,7 @@
 # n3-jutai | contexte | 3 | 渋滞|じゅうたい
 ? 道が（　）していて、約束の時間に三十分も遅れてしまった。
 + 渋滞
-- 混乱
+- 満員 = 満員 : « complet, bondé », pour un train ou une salle
 - 衝突
 - 停止 = 停止 : « arrêt » d'une machine ou d'un véhicule, pas d'une route
 = Il y avait des embouteillages, je suis arrivé avec trente minutes de retard.
@@ -869,7 +869,7 @@
 # n3-u-mukaeru | usage | 3 | 迎える|むかえる
 ? 【迎える】
 + 空港まで、国から来る両親を迎えに行った。
-- 家に帰る友達を、駅で手を振って迎えた。 = Quand quelqu'un part : 見送る
+- 国へ帰る友達を、空港で手を振って迎えた。 = Quand quelqu'un part : 見送る
 - 道で、偶然先生を迎えた。 = On croise quelqu'un : 会う
 - 風邪を引いたので、薬を迎えに行った。 = On va chercher un médicament : 取りに行く
 = 迎える（むかえる） : accueillir, aller chercher. Je suis allé chercher à l'aéroport mes parents qui arrivaient du pays.
@@ -3503,7 +3503,7 @@
 = Hier, je suis allé au grand magasin avec un ami.
 
 # o5-to-e-2 | ordre | 5 | gram:to-e
-? 来週、{姉/と/京都/へ}行きます。 | 1
+? 来週、姉{と/京都/へ/行き}ます。 | 2
 = La semaine prochaine, je vais à Kyoto avec ma grande sœur.
 
 # o5-o-1 | ordre | 5 | gram:o
@@ -3763,8 +3763,8 @@
 = Je n'ai rien compris au test d'hier.
 
 # o5-dake-1 | ordre | 5 | gram:dake
-? このクラスでは、{私/だけ/が/日本人}です。 | 1
-= Dans cette classe, je suis la seule personne japonaise.
+? 今日は、私{だけ/が/宿題を/忘れ}ました。 | 1
+= Aujourd'hui, je suis la seule personne à avoir oublié ses devoirs.
 
 # o5-dake-2 | ordre | 5 | gram:dake
 ? 今朝は、牛乳{だけ/飲んで/学校/へ}行きました。 | 4
@@ -4211,8 +4211,8 @@
 = Je ne suis pas aussi grand que mon frère.
 
 # o4-te-hoshii-1 | ordre | 4 | gram:te-hoshii
-? 母には{いつ/まで/も/元気で}いてほしいです。 | 3
-= J'aimerais que ma mère reste toujours en bonne santé.
+? 病気の母には、{早く/元気に/なって/ほしい}です。 | 3
+= Ma mère est malade, j'aimerais qu'elle se remette vite.
 
 # o4-te-hoshii-2 | ordre | 4 | gram:te-hoshii
 ? 弟は{新しい/ゲーム/を/ほし}がっています。 | 4

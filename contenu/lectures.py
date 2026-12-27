@@ -79,6 +79,7 @@ def au_dessus(texte, niveau):
         return f"｛{mot}|{CORRECTIONS.get(f"={mot}", m[2] + m[4])}｝"
     res = re.sub(rf"｛([一二三四五六七八九十百千]+)\|([^｝]+)｝｛({COMPTEURS})\|([^｝]+)｝", reunir, res)
     res = res.replace("｛一|いち｝か｛月", "｛一|いっ｝か｛月").replace("｛六|ろく｝か｛月", "｛六|ろっ｝か｛月")
+    res = re.sub(r"｛何曜\|なんよう｝(?:｛日\|[^｝]+｝|日)", "｛何曜日|なんようび｝", res)
     # Le nombre reste nu à partir du N4 : seul 分 a sa lecture, qui dépend du nombre.
     res = re.sub(r"(?<=[二三四五])｛十分\|じゅっぷん｝", "十｛分|ぷん｝", res)
     return re.sub(r"(?<=[一三四六八十何013468])｛分\|ふん｝|(?<=[一三四六八十])｛分\|ぶん｝(?!の[一二三])", "｛分|ぷん｝", res)

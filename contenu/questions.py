@@ -514,7 +514,13 @@ def lire_dictionnaires():
         lect = list(dict.fromkeys(hira(r["value"]).strip("-") for x in g for r in x["readings"] if r["type"] in ("ja_on", "ja_kun")))
         on = [hira(r["value"]).strip("-") for x in g for r in x["readings"] if r["type"] == "ja_on"]
         kanji[c["literal"]] = dict(lectures=lect, on=on, sens=[m["value"] for x in g for m in x["meanings"] if m["lang"] == "fr"])
-    return lectures, ecritures, kanji
+    # Le dictionnaire français oublie des lectures et des écritures justes : ちゅうじき pour 昼食, 政事 pour せいじ.
+    rares = collections.defaultdict(set)
+    for w in lire_tgz("jmdict-eng.tgz")["words"]:
+        for k, r in itertools.product(w["kanji"], w["kana"]):
+            rares[k["text"]].add(hira(r["text"]))
+            rares[hira(r["text"])].add(k["text"])
+    return lectures, ecritures, kanji, rares
 
 
 def decouper(ecriture, lecture, kanji):
@@ -566,7 +572,7 @@ def variantes_lecture(part, c, debut, kanji, ressemblants, fiches):
     return [(l, r) for l, (_, r) in sorted(res.items(), key=lambda x: x[1][0]) if l != part]
 
 
-def croiser(parts, variantes, permis, cle):
+def croiser(parts, variantes, permis, cle, rares=()):
     """Trois mauvais choix comme dans le vrai test : une erreur, une autre, puis les deux ensemble.
 
     Le bon choix ressemble alors autant aux autres que les mauvais entre eux. Avec une seule erreur à chaque fois,
@@ -582,12 +588,16 @@ def croiser(parts, variantes, permis, cle):
             trois = {mot((i, v)): r, mot((j, w)): t, mot((i, v), (j, w)): f"{r} ; {t[0].lower() + t[1:]}"}
             if v != w and len(trois) == 3 and all(permis(x) for x in trois):
                 grilles.append((a + b, len(grilles), trois))
-    if not grilles:
-        return {}
     # Parmi les meilleures, une grille fixe par mot : le même type de piège ne revient pas toujours.
-    mieux = sorted(grilles, key=lambda x: x[:2])
-    mieux = [g for g in mieux if g[0] <= mieux[0][0] + 1][:3]
-    return mieux[zlib.crc32(cle.encode()) % len(mieux)][2]
+    # Si elle contient un mot rare mais juste, on en tire une autre.
+    for essai in (grilles, [g for g in grilles if not set(g[2]) & set(rares)]):
+        if not essai:
+            return {}
+        mieux = sorted(essai, key=lambda x: x[:2])
+        mieux = [g for g in mieux if g[0] <= mieux[0][0] + 1][:3]
+        choix = mieux[zlib.crc32(cle.encode()) % len(mieux)][2]
+        if not set(choix) & set(rares):
+            return choix
 
 
 def ecart(a, b):
@@ -687,7 +697,7 @@ def lire_kanji(niveau):
 def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
     """Questions sur les mots des niveaux demandés. « mots » et « fiches » servent aussi à trouver les mauvais choix.
     « choisis » (kanji-n5.txt, kanji-n4.txt) : questions sur des mots d'un seul kanji, conjugués, ou avec un kanji d'un autre niveau."""
-    lectures, ecritures, kanji = lire_dictionnaires()
+    lectures, ecritures, kanji, rares = lire_dictionnaires()
     proches = candidats(ressemblances)
     par_lecture = {}
     for m in mots:
@@ -735,7 +745,7 @@ def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
             raise Erreur(f"{m['id']} : lecture juste ou impossible parmi {list(faux)}")
         if not faux and parts and (len(cibles) > 1 or not KANJI.match(e[0])):
             variantes = {i: variantes_lecture(parts[i], c, i == 0, kanji, proches.get(c, []), fiches) for i, c in enumerate(e) if KANJI.match(c)}
-            faux = croiser(parts, variantes, permis, f"lecture:{m['id']}")
+            faux = croiser(parts, variantes, permis, f"lecture:{m['id']}", rares[e])
         if not faux and len(cibles) < 2 and choisis is not None:
             pass  # « - » dans kanji-n4.txt
         elif not faux:
@@ -762,7 +772,7 @@ def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
             sens_de = lambda k: (fiches.get(k) or kanji.get(k, {})).get("sens")
             variantes[i] = [(a, f"{a} veut dire « {sens_de(a)[0]} »") for a in autres if sens_de(a)]
         enseignes = {i: [x for x in l_ if x[0] in fiches] or l_ for i, l_ in variantes.items()}
-        faux = croiser(list(e), enseignes, permis, f"orthographe:{m['id']}")
+        faux = croiser(list(e), enseignes, permis, f"orthographe:{m['id']}", rares[l])
         if a_la_main[1]:
             faux = {}
             for a in a_la_main[1]:

@@ -97,7 +97,7 @@ Donne une cause, dans un style sérieux : annonces, informations. Au N4, ため�
 = V-る / V-た / nom + の → かわりに
 Remplacement ou échange. 〜にかわって s'emploie pour une personne qui en remplace une autre, plus écrit.
 - コーヒーの（かわりに）、お茶を飲むことにした。 / おかげで / たびに / 最中に / J'ai décidé de boire du thé à la place du café.
-- 英語を教えてもらう（かわりに）、日本語を教えてあげています。 / うちに / たびに / せいで / On m'apprend l'anglais et, en échange, j'enseigne le japonais.
+- 英語を教えてもらう（かわりに）、日本語を教えてあげています。 / 最中に / とたんに / せいで / On m'apprend l'anglais et, en échange, j'enseigne le japonais.
 - 映画館に行く（かわりに）、家でビデオを見た。 / たびに / おかげで / うちに / Au lieu d'aller au cinéma, j'ai regardé une vidéo à la maison.
 - 社長（にかわって）、私がごあいさついたします。 / に比べて / に反して / にしては / Je prends la parole au nom du président.
 
@@ -133,7 +133,7 @@ On ajoute une action à une autre, prévue au départ.
 - スーパーに行く（ついでに）、この手紙を出してきて。 / たびに / おかげで / とたんに / Puisque tu vas au supermarché, poste cette lettre au passage.
 - 散歩の（ついでに）、パンを買ってきた。 / せいで / おかげで / とおりに / J'ai profité de ma promenade pour acheter du pain.
 - 京都へ出張した（ついでに）、友達に会ってきた。 / くせに / とたんに / とおりに / J'ai profité d'un voyage d'affaires à Kyoto pour voir un ami.
-- 自分の部屋を掃除する（ついでに）、弟の部屋も片付けた。 / せいで / たびに / くせに / En nettoyant ma chambre, j'ai aussi rangé celle de mon frère.
+- 自分の部屋を掃除する（ついでに）、弟の部屋も片付けた。 / せいで / とたんに / くせに / En nettoyant ma chambre, j'ai aussi rangé celle de mon frère.
 
 # toori-ni | 〜とおりに、〜どおりに | 3 | exactement comme
 = V-る / V-た / nom + の → とおりに ／ nom + どおりに
@@ -161,15 +161,15 @@ La suite contient souvent も.
 - この店は安い（だけでなく）、味もいい。 / とおりに / かわりに / せいで / Ce restaurant est non seulement bon marché, mais aussi bon.
 - 彼は英語（だけでなく）、中国語も話せる。 / にとって / によると / に比べて / Il parle non seulement anglais, mais aussi chinois.
 - 子供（ばかりでなく）、大人もこのゲームに夢中だ。 / にとって / に対して / によると / Pas seulement les enfants : les adultes aussi sont fous de ce jeu.
-- この薬は苦い（ばかりでなく）、値段も高い。 / くせに / かわりに / おかげで / Ce médicament est non seulement amer, mais cher.
+- この薬は苦い（ばかりでなく）、値段も高い。 / とたんに / かわりに / おかげで / Ce médicament est non seulement amer, mais cher.
 
 # sae | 〜さえ、〜でさえ | 3 | même
 = nom + さえ ／ nom + でさえ
 On cite un cas extrême : le reste va de soi. La particule が ou を disparaît.
-- 忙しくて、食事をする時間（さえ）ない。 / だけ / ばかり / ほど / Je suis si occupé que je n'ai même pas le temps de manger.
+- 忙しくて、食事をする時間（さえ）ない。 / こそ / ばかり / ほど / Je suis si occupé que je n'ai même pas le temps de manger.
 - この問題は、先生（でさえ）答えられなかった。 / ばかり / ほど / なら / Même le professeur n'a pas su répondre à cette question.
 - 彼は自分の名前（さえ）漢字で書けない。 / ほど / ばかり / こそ / Il ne sait même pas écrire son nom en kanji.
-- 歩くこと（さえ）できないほど、足が痛い。 / だけ / ばかり / こそ / J'ai si mal au pied que je ne peux même pas marcher.
+- 歩くこと（さえ）できないほど、足が痛い。 / なら / ばかり / こそ / J'ai si mal au pied que je ne peux même pas marcher.
 
 # sae-ba | 〜さえ〜ば | 3 | il suffit que
 = nom + さえ + 〜ば ／ V-ます sans ます + さえすれば
@@ -319,7 +319,7 @@ Le résultat surprend par rapport à ce qu'on attend.
 # ni-motozuite | 〜に基づいて、〜に反して | 3 | en se basant sur, contrairement à
 = nom + に基づいて ／ nom + に反して
 に反して suit souvent 予想, 期待, 規則.
-- この映画は、本当にあった話（に基づいて）作られた。 / に反して / にとって / に対して / Ce film est basé sur une histoire vraie.
+- この映画は、本当にあった話（に基づいて）作られた。 / にしては / にとって / に対して / Ce film est basé sur une histoire vraie.
 - 調査の結果（に基づいて）、計画を立てましょう。 / に反して / にしては / にとって / Établissons un plan à partir des résultats de l'enquête.
 - 予想（に反して）、弱いチームが勝った。 / に基づいて / によって / として / Contre toute attente, l'équipe la plus faible a gagné.
 - 親の期待（に反して）、彼は大学をやめてしまった。 / に基づいて / によると / をはじめ / Contrairement aux espoirs de ses parents, il a quitté l'université.
@@ -348,8 +348,7 @@ La suite est un devoir, une décision ou une demande.
 - 終電に乗り遅れたから、歩いて帰る（しかない）。 / わけがない / ようがない / おそれがある / J'ai raté le dernier train : il ne reste qu'à rentrer à pied.
 - 電話番号も住所も分からないので、連絡し（ようがない）。 / しかない / ことはない / つもりだ / Sans numéro ni adresse, impossible de le joindre.
 ! つもりだ : « avoir l'intention de », après la forme du dictionnaire
-- だれも手伝ってくれないなら、自分でやる（しかない）。 / ようがない / わけがない / べきではない / Si personne ne m'aide, je n'ai plus qu'à le faire moi-même.
-! べきではない : « il ne faut pas »
+- だれも手伝ってくれないなら、自分でやる（しかない）。 / ようがない / わけがない / おそれがある / Si personne ne m'aide, je n'ai plus qu'à le faire moi-même.
 - このパソコンは古すぎて、直し（ようがない）。 / しかない / ことはない / べきだ / Cet ordinateur est trop vieux, il est irréparable.
 
 # koto-da | 〜ことだ、〜ことはない | 3 | il faut, pas la peine de
@@ -365,8 +364,8 @@ Conseil donné à quelqu'un. ことはない rassure : ce n'est pas nécessaire.
 # koto-ni-natte-iru | 〜ことになっている | 3 | il est prévu que, c'est la règle
 = V-る / V-ない → ことになっている
 Règle ou programme fixé par d'autres. À distinguer de ことにしている, une habitude choisie.
-- この学校では、制服を着る（ことになっている）。 / ところだった / わけがない / ようがない / Dans cette école, l'uniforme est de règle.
-! ところだった : « j'ai failli »
+- この学校では、制服を着る（ことになっている）。 / ところだった / ばかりだ / ようがない / Dans cette école, l'uniforme est de règle.
+! ところだった : « j'ai failli » ; ばかりだ : « ne faire que »
 - 明日、社長に会う（ことになっています）。 / ところでした / ばかりです / ようがありません / Il est prévu que je rencontre le président demain.
 ! ところでした : « j'ai failli » ; ばかりです : « ne faire que » ; ようがありません : « il n'y a aucun moyen de »
 - 健康のために、去年から毎朝走る（ことにしている）。 / ことになる / わけがない / ところだった / Pour ma santé, je cours chaque matin depuis l'an dernier.
@@ -411,9 +410,9 @@ Certitude que c'est faux.
 = forme neutre → わけではない ／ とは限らない ／ からといって〜わけではない
 Nie une partie seulement. Souvent avec いつも, 全部, 必ずしも.
 - 料理が嫌いな（わけではない）が、忙しくてなかなか作れない。 / わけだ / わけがない / わけにはいかない / Ce n'est pas que je n'aime pas cuisiner, mais je n'ai pas le temps.
-- 値段が高いものが、いつもいい（とは限らない）。 / に限る / に違いない / わけだ / Ce qui est cher n'est pas toujours bon.
+- 値段が高いものが、いつもいい（とは限らない）。安くていいものもある。 / に限る / に違いない / わけだ / Ce qui est cher n'est pas toujours bon. Il y a aussi de bonnes choses pas chères.
 ! に限る : « rien ne vaut »
-- 日本人なら、だれでもすしが好きな（わけではない）。 / わけだ / わけにはいかない / に違いない / Tous les Japonais n'aiment pas forcément les sushis.
+- 日本人なら、だれでもすしが好きな（わけではない）。私の兄は魚が嫌いだ。 / わけだ / わけにはいかない / に違いない / Tous les Japonais n'aiment pas forcément les sushis. Mon grand frère déteste le poisson.
 - 努力すれば必ず成功する（とは限らない）。 / に限る / わけにはいかない / ことにする / Faire des efforts ne garantit pas la réussite.
 ! に限る : « rien ne vaut » ; ことにする : « décider de »
 
@@ -564,7 +563,7 @@ Suggestion directe. いかが est plus poli.
 - 駅（を中心に）、新しい店が増えている。 / に対して / によると / にしては / De nouvelles boutiques ouvrent, surtout autour de la gare.
 - 京都には、金閣寺（をはじめ）、有名なお寺がたくさんある。 / に比べて / によって / にとって / Il y a beaucoup de temples célèbres à Kyoto, à commencer par le Kinkaku-ji.
 - この番組は、若い人（を中心に）人気がある。 / によって / によると / に反して / Cette émission est populaire surtout chez les jeunes.
-- 社長（をはじめ）、会社の全員がパーティーに参加した。 / を通じて / によると / に反して / Toute l'entreprise, à commencer par le président, a participé à la fête.
+- 社長（をはじめ）、会社の全員がパーティーに参加した。 / に関して / によると / に反して / Toute l'entreprise, à commencer par le président, a participé à la fête.
 
 # wo-tsuujite | 〜を通じて、〜を通して | 3 | par l'intermédiaire de, tout au long de
 = nom + を通じて ／ を通して
@@ -577,11 +576,11 @@ Intermédiaire ou période entière.
 # kake | 〜かけ、〜かける | 3 | à moitié fait
 = V-ます sans ます + かけの + nom ／ かけだ ／ かける
 Action commencée et pas finie.
-! 食べたきり : « je n'ai rien mangé depuis » ; 読みだらけ : だらけ suit un nom ; 読みがち : « qui lit trop souvent » ; 読みたて : たて ne va pas avec 読む ; やりがち : « avoir tendance à faire » ; やりだらけ : だらけ suit un nom ; やりぎみ : ぎみ ne va pas avec やる ; 言いきって : « affirmer jusqu'au bout », le contraire de s'arrêter ; 言いすぎて : « en disant trop » ; 言いなおして : « en reformulant »
+! 食べたきり : « je n'ai rien mangé depuis » ; 読みだらけ : だらけ suit un nom ; 読みがち : « qui lit trop souvent » ; 読みたて : たて ne va pas avec 読む ; やりがち : « avoir tendance à faire » ; やりだらけ : だらけ suit un nom ; やりぎみ : ぎみ ne va pas avec やる ; 言いきって : « affirmer jusqu'au bout », le contraire de s'arrêter ; 言いがちで : « avoir tendance à dire » ; 言いなおして : « en reformulant »
 - テーブルの上に、（食べかけ）のパンが置いてある。 / 食べたきり / 食べ向け / 食べだらけ / Il y a un pain entamé sur la table.
 ! 食べ向け : 向け suit un nom ; 食べだらけ : だらけ suit un nom
 - （読みかけ）の本を、電車に忘れてしまった。 / 読みだらけ / 読みがち / 読みたて / J'ai oublié dans le train le livre que j'étais en train de lire.
-- 彼は何か（言いかけて）、急に黙った。 / 言いきって / 言いすぎて / 言いなおして / Il a commencé à dire quelque chose, puis s'est tu.
+- 彼は何か（言いかけて）、急に黙った。 / 言いきって / 言いがちで / 言いなおして / Il a commencé à dire quelque chose, puis s'est tu.
 - 宿題がまだ（やりかけ）だから、遊びに行けない。 / やりがち / やりだらけ / やりぎみ / Mes devoirs ne sont pas finis, je ne peux pas sortir m'amuser.
 
 # kiru | 〜きる、〜きれない | 3 | jusqu'au bout, trop pour
@@ -731,7 +730,7 @@ Pour retrouver un souvenir ou vérifier. Oral.
 Celui qui parle demande la permission de faire lui-même.
 ! 休んで : « reposez-vous », c'est l'autre qui se repose ; 休まれて : le passif ne demande pas la permission ; 休みて : cette forme n'existe pas ; 考えて : « réfléchissez », c'est l'autre qui réfléchit ; 考えられて : le passif ne demande pas la permission ; 考えさせられて : « être amené à réfléchir » ; やって : « faites-le », c'est l'autre qui agit ; やられて : le passif ne demande pas la permission ; やらせられて : « être forcé de faire » ; 使わせて : « laisser utiliser »
 - 私は頭が痛いので、今日は（休ませて）ください。 / 休んで / 休まれて / 休みて / J'ai mal à la tête, permettez-moi d'être absent aujourd'hui.
-- 私一人では決められません。明日まで（考えさせて）ください。 / 考えて / 考えられて / 考えさせられて / Je ne peux pas décider seul. Laissez-moi réfléchir jusqu'à demain.
+- すぐには決められません。明日まで私に（考えさせて）ください。 / 考えて / 考えられて / 考えさせられて / Je ne peux pas décider tout de suite. Laissez-moi réfléchir jusqu'à demain.
 - この仕事は得意です。ぜひ私に（やらせて）ください。 / やって / やられて / やらせられて / Je suis fort pour ce travail. Laissez-moi le faire.
 - すみません、写真を（撮らせて）いただけませんか。 / 撮られて / 撮らせられて / 撮りて / Excusez-moi, pourrais-je prendre une photo ?
 ! 撮られて : le passif ne demande pas la permission ; 撮らせられて : « être forcé de prendre » ; 撮りて : cette forme n'existe pas

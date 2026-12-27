@@ -133,15 +133,15 @@ Examen blanc N4 : questions jamais posées à l'entraînement. Même format que 
 = Hier soir, je me suis endormi en laissant la lumière allumée.
 
 # e4-o-youniiu | ordre | 4 | gram:you-ni-iu
-? 先生は、学生に{毎日/漢字を/五つ/覚える}ように言いました。 | 2
-= Le professeur a dit aux élèves d'apprendre cinq kanji chaque jour.
+? 先生は、学生に{教室の/窓を/閉める/ように}言いました。 | 2
+= Le professeur a dit aux élèves de fermer la fenêtre de la classe.
 
 # e4-o-tameni | ordre | 4 | gram:tame-ni
 ? 弟は、{新しい/車を/買う/ために}お金をためています。 | 3
 = Mon petit frère économise pour acheter une nouvelle voiture.
 
 # e4-o-saseru | ordre | 4 | gram:causatif
-? 母は{弟に/部屋の/そうじを/させて}から、出かけました。 | 3
+? 母は弟に{部屋/の/そうじを/させて}から、出かけました。 | 3
 = Ma mère est sortie après avoir fait ranger sa chambre à mon petit frère.
 
 # e4-t-ensoku | ecoute_tache | 4
@@ -389,7 +389,7 @@ N: 会社の人に、赤ちゃんが生まれました。何と言いますか�
 = おめでとうございます : félicitations.
 
 # e4-x-denki | ecoute_expression | 4
-situation: Tu sors le dernier et tu demandes si tu dois éteindre.
+situation: Tu sors d’une pièce où quelqu’un reste. Tu demandes s’il faut éteindre.
 N: 部屋を出ます。電気がついています。中の人に何と言いますか。
 + 電気、消しましょうか。
 - 電気、消えましたか。 = « La lumière s'est éteinte ? »

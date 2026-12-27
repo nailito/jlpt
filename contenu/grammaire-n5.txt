@@ -282,8 +282,8 @@ Demande polie. ないでください demande de ne pas faire.
 # te-iru | 〜ています | 5 | être en train de, état qui dure
 = V-て + います
 Action en cours, habitude ou état qui dure : 結婚している veut dire « être marié ».
-! 読みました : action finie, ne va pas avec « maintenant » ; 読んで : la phrase n'est pas finie ; 読みませんでした : passé négatif ; 住みます : pour l'endroit où l'on habite déjà, on dit 住んでいます ; 住みました : l'état dure encore ; 住みましょう : « habitons », une proposition ; 結婚します : « va se marier », ne va pas avec « déjà » ; 結婚しましょう : « marions-nous » ; 結婚したい : « veut se marier » ; 降りました : ne va pas avec « maintenant » pour une pluie en cours ; 降って : la phrase n'est pas finie ; 降りましょう : une proposition, impossible pour la pluie
-- 父は今、新聞を（読んでいます）。 / 読みました / 読んで / 読みませんでした / Mon père lit le journal en ce moment.
+! 読みましょう : « lisons », une proposition ; 読んで : la phrase n'est pas finie ; 読みませんでした : passé négatif ; 住みます : pour l'endroit où l'on habite déjà, on dit 住んでいます ; 住みました : l'état dure encore ; 住みましょう : « habitons », une proposition ; 結婚します : « va se marier », ne va pas avec « déjà » ; 結婚しましょう : « marions-nous » ; 結婚したい : « veut se marier » ; 降りました : ne va pas avec « maintenant » pour une pluie en cours ; 降って : la phrase n'est pas finie ; 降りましょう : une proposition, impossible pour la pluie
+- 父は今、新聞を（読んでいます）。 / 読みましょう / 読んで / 読みませんでした / Mon père lit le journal en ce moment.
 - 私は三年前から東京に（住んでいます）。 / 住みます / 住みました / 住みましょう / J'habite à Tokyo depuis trois ans.
 - 姉はもう（結婚しています）。子どもが二人います。 / 結婚します / 結婚しましょう / 結婚したいです / Ma grande sœur est déjà mariée. Elle a deux enfants.
 ! 結婚したいです : « veut se marier »
@@ -302,10 +302,10 @@ La deuxième action vient seulement après la première. À ne pas confondre ave
 # mae-ato | 〜前に、〜あとで | 5 | avant, après
 = V-る / Nom の + 前に、V-た / Nom の + あとで
 前に suit toujours la forme du dictionnaire, même pour le passé. あとで suit toujours la forme en た.
-! 寝た : 前に suit la forme du dictionnaire ; 寝て : 前に suit la forme du dictionnaire ; 寝ます : 前に suit la forme du dictionnaire ; 食べる : あとで suit la forme en た ; 食べて : あとで suit la forme en た ; 食べます : あとで suit la forme en た ; 食事 : il manque の entre le nom et 前に ; 食事に : un nom prend の devant 前に ; 食事を : un nom prend の devant 前に ; 来た : 前に suit la forme du dictionnaire, même au passé ; 来て : 前に suit la forme du dictionnaire ; 来ました : 前に suit la forme du dictionnaire
+! 寝た : 前に suit la forme du dictionnaire ; 寝て : 前に suit la forme du dictionnaire ; 寝ます : 前に suit la forme du dictionnaire ; 食べる : あとで suit la forme en た ; 食べて : あとで suit la forme en た ; 食べます : あとで suit la forme en た ; 食事で : un nom prend の devant 前に ; 食事に : un nom prend の devant 前に ; 食事を : un nom prend の devant 前に ; 来た : 前に suit la forme du dictionnaire, même au passé ; 来て : 前に suit la forme du dictionnaire ; 来ました : 前に suit la forme du dictionnaire
 - （寝る）前に、歯をみがきます。 / 寝た / 寝て / 寝ます / Je me brosse les dents avant de dormir.
 - 晩ご飯を（食べた）あとで、お風呂に入ります。 / 食べる / 食べて / 食べます / Je prends un bain après avoir dîné.
-- （食事の）前に、手を洗いましょう。 / 食事 / 食事に / 食事を / Lavons-nous les mains avant le repas.
+- （食事の）前に、手を洗いましょう。 / 食事で / 食事に / 食事を / Lavons-nous les mains avant le repas.
 - 日本へ（来る）前に、少し日本語を習いました。 / 来た / 来て / 来ました / J'avais un peu appris le japonais avant de venir au Japon.
 
 # toki | 〜とき | 5 | quand

@@ -33,10 +33,10 @@ Permission et interdiction. いいですか à la fin demande la permission.
 # nakereba-naranai | 〜なければならない、〜なくてもいい | 4 | devoir, ne pas être obligé
 = V-ない → なければならない / なくてはいけない ／ なくてもいい
 なくてもいい dit qu'on n'est pas obligé, et non que c'est interdit.
-! 飲んでは : avec ならない, ce serait une interdiction ; 飲まないで : « sans boire », ne va pas avec なりません ; 飲んだら : « si on boit », ne va pas avec なりません ; 来なければ : demande なりません ensuite ; 来なくては : demande いけません ensuite ; 来ないで : demande ください ensuite ; いいです : après なくては, on attend いけません ; ください : ne suit pas なくては ; できます : ne suit pas なくては ; 脱ぐなければ : なければ suit la forme en ない ; 脱ぎなければ : なければ suit la forme en ない ; 脱がなくても : demande いい ensuite
+! 飲んでは : avec ならない, ce serait une interdiction ; 飲まないで : « sans boire », ne va pas avec なりません ; 飲んだら : « si on boit », ne va pas avec なりません ; 来なくて : il manque も devant いい ; 来なくては : demande いけません ensuite ; 来ないで : demande ください ensuite ; いいです : après なくては, on attend いけません ; ください : ne suit pas なくては ; できます : ne suit pas なくては ; 脱ぐなければ : なければ suit la forme en ない ; 脱ぎなければ : なければ suit la forme en ない ; 脱がなくても : demande いい ensuite
 - この薬は毎日（飲まなければ）なりません。 / 飲んだら / 飲まないで / 飲んでから / Il faut prendre ce médicament tous les jours.
 ! 飲んでから : « après avoir bu », ne va pas avec なりません
-- 明日は休みですから、会社に（来なくても）いいですよ。 / 来なければ / 来なくては / 来ないで / Demain est un jour de congé, vous n'êtes pas obligé de venir au bureau.
+- 明日は休みですから、会社に（来なくても）いいですよ。 / 来なくて / 来なくては / 来ないで / Demain est un jour de congé, vous n'êtes pas obligé de venir au bureau.
 - 明日は試験だから、今晩は勉強しなくては（いけません）。 / いいです / ください / できます / J'ai un examen demain, je dois étudier ce soir.
 - 日本の家では、くつを（脱がなければ）なりません。 / 脱ぐなければ / 脱ぎなければ / 脱がなくても / Dans une maison japonaise, il faut enlever ses chaussures.
 
@@ -66,8 +66,8 @@ Intention déjà décidée. On ne pose pas cette question à un supérieur.
 - 夏休みに北海道へ（行く）つもりです。 / 行って / 行き / 行きます / J'ai l'intention d'aller à Hokkaidō cet été.
 - 体に悪いから、もうたばこは（吸わない）つもりです。 / 吸わなくて / 吸って / 吸いない / C'est mauvais pour la santé, j'ai l'intention de ne plus fumer.
 - 大学を出たら、国で（働く）つもりです。 / 働いて / 働き / 働こう / Après l'université, je compte travailler dans mon pays.
-- 私は、車は買わない（つもり）です。電車が便利ですから。 / まま / ながら / あいだ / Je n'ai pas l'intention d'acheter de voiture. Le train est pratique.
-! まま : « en restant dans cet état » ; ながら : « tout en faisant » ; あいだ : « pendant »
+- 私は、車は買わない（つもり）です。電車が便利ですから。 / ばかり / ながら / あいだ / Je n'ai pas l'intention d'acheter de voiture. Le train est pratique.
+! ばかり : « ne faire que » ; ながら : « tout en faisant » ; あいだ : « pendant »
 
 # you-to-omou | 〜（よ）うと思う | 4 | penser faire
 = Forme volitive + と思う / と思っている
@@ -441,9 +441,9 @@ Le résultat se conjugue comme un adjectif en い, ou comme un nom pour 方（�
 # aida-ni | 〜間、〜間に | 4 | pendant
 = V-ている / Nom の + 間 / 間に
 間 : pendant toute la durée. 間に : à un moment de cette durée.
-! 寝て : il manque いる devant 間に ; 寝た : 間に suit un état qui dure ; 寝よう : 間に suit un état qui dure ; 夏休み : il manque の devant 間 ; 夏休みに : un nom prend の devant 間 ; 夏休みな : un nom prend の devant 間 ; までに : « avant », pour une limite ; ながら : ne suit pas いる ici ; まで : « jusqu'à » ; ところ : « au moment de », ne relie pas ainsi ; 間は : pendant toute la durée, or un vol se fait à un moment ; ために : « pour » ou « à cause de »
+! 寝て : il manque いる devant 間に ; 寝た : 間に suit un état qui dure ; 寝よう : 間に suit un état qui dure ; 夏休みを : un nom prend の devant 間 ; 夏休みに : un nom prend の devant 間 ; 夏休みな : un nom prend の devant 間 ; までに : « avant », pour une limite ; ながら : ne suit pas いる ici ; まで : « jusqu'à » ; ところ : « au moment de », ne relie pas ainsi ; 間は : pendant toute la durée, or un vol se fait à un moment ; ために : « pour » ou « à cause de »
 - 赤ちゃんが（寝ている）間に、掃除をしました。 / 寝て / 寝た / 寝よう / J'ai fait le ménage pendant que le bébé dormait.
-- （夏休みの）間、ずっと国に帰っていました。 / 夏休み / 夏休みに / 夏休みな / Je suis rentré au pays pendant toutes les vacances d'été.
+- （夏休みの）間、ずっと国に帰っていました。 / 夏休みを / 夏休みに / 夏休みな / Je suis rentré au pays pendant toutes les vacances d'été.
 - 出かけている（間に）、どろぼうに入られました。 / ながら / まで / ほど / J'ai été cambriolé pendant que j'étais sorti.
 - 日本にいる（間に）、富士山に登りたいです。 / ながら / まで / ほど / Je veux monter au mont Fuji pendant que je suis au Japon.
 

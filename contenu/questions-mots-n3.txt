@@ -25,7 +25,7 @@
 # m3-de | contexte | 3 | 出|で
 ? 今日は雨のせいか、町は人の（　）が少ない。
 + 出
-- 入り = L'entrée dans un lieu fermé
+- 乗り = « le fait de monter dans un véhicule »
 - 帰り = « le retour »
 - 行き = « l'aller »
 = Est-ce à cause de la pluie ? Il y a peu de monde dehors aujourd'hui.
@@ -74,7 +74,7 @@
 ? あの先生は、（　）はあるが、教えるのは上手ではない。
 + 学
 - 席 = « place, siège »
-- 熱 = « fièvre, chaleur »
+- 汗 = « la sueur »
 - 傷 = « blessure, rayure »
 = Ce professeur a beaucoup de savoir, mais il n'enseigne pas bien.
 
@@ -115,7 +115,7 @@
 + 上
 - ｛表|おもて｝ = « face, devant »
 - 頂上 = « sommet »
-- 下 = « l'aval » : l'eau y est moins propre
+- ｛角|かど｝ = « le coin, l'angle »
 = Plus haut dans cette rivière, l'eau est encore plus propre.
 
 # m3-noboru | contexte | 3 | 上る|のぼる
@@ -163,7 +163,7 @@
 + はあ
 - ねえ = Pour appeler quelqu'un
 - やあ = Pour saluer un ami
-- さあ = « allez ! » ou « je ne sais pas »
+- いいえ = « non » : cela refuserait la proposition
 = « Tu peux rentrer. — Ah bon… Alors, je vous laisse. »
 
 # m3-zen | contexte | 3 | 全|ぜん
@@ -179,7 +179,7 @@
 + 全く
 - 必ず = « certainement, invariablement »
 - たぶん = « peut-être » : va avec でしょう
-- 特に = « surtout »
+- ぜひ = « absolument », pour un souhait ou une invitation
 = Je n'étais absolument pas au courant.
 
 # m3-yori | contexte | 3 | より|より
@@ -193,7 +193,7 @@
 # m3-shimo | contexte | 3 | 下|しも
 ? 電話番号の（　）四けたを、ここに書いてください。
 + 下
-- 上 = « le début » : on demande d'habitude la fin, 下四けた
+- 奥 = « le fond »
 - 裏 = « arrière, côté opposé »
 - 底 = « fond »
 = Écrivez ici les quatre derniers chiffres de votre numéro de téléphone.
@@ -299,14 +299,14 @@
 + 名
 - 声 = « voix »
 - 形 = « forme »
-- 顔 = « visage » : on ne le dit pas d'une ville et de son thé
+- 足 = « le pied, la jambe »
 = Cette ville est connue pour son thé.
 
 # m3-tomo | contexte | 3 | 供|とも
 ? 昔、王は大勢の（　）を連れて旅をした。
 + 供
 - 敵 = « ennemi, adversaire »
-- 客 = « client, invité »
+- 宝 = « un trésor »
 - 神 = « dieu »
 = Autrefois, le roi voyageait avec une grande suite.
 
@@ -329,7 +329,7 @@
 # m3-saku | contexte | 3 | 作|さく
 ? この絵は、有名な画家の（　）だ。
 + 作
-- 業 = « métier, activité »
+- 客 = « un client, un invité »
 - 術 = « technique, art »
 - 案 = « idée, projet »
 = Ce tableau est l'œuvre d'un peintre célèbre.
@@ -393,16 +393,16 @@
 # m3-hakaru | contexte | 3 | 計る|はかる
 ? 百メートルを走る時間を（　）もらった。
 + 計って
-- 数えて = 数える, « compter »
-- 比べて = 比べる, « comparer »
+- 加えて = « ajouter »
+- 届けて = « livrer, apporter »
 - 量って = Même son はかる, mais 量る sert pour un poids
 = On m'a chronométré sur cent mètres.
 
 # m3-yo | contexte | 3 | 夜|よ
 ? （　）が明けて、空が明るくなった。
 + 夜
-- 年 = 年が明ける : la nouvelle année
-- 幕 = « rideau » : 幕が開く
+- 星 = « une étoile »
+- 雲 = « un nuage »
 - 春 = « printemps »
 = La nuit s'est achevée et le ciel s'est éclairci.
 
@@ -521,7 +521,7 @@
 # m3-wareware | contexte | 3 | 我々|われわれ
 ? （　）は、最後まであきらめずに戦います。
 + 我々
-- 自分 = « soi-même » : pas pour un groupe qui parle
+- だれか = « quelqu'un » : だれかは ne se dit pas ici
 - 各々 = « chacun » : ne désigne pas « nous »
 - あちこち = « çà et là, ici et là »
 = Nous nous battrons jusqu'au bout sans renoncer.
@@ -569,7 +569,7 @@
 # m3-shi | contexte | 3 | 死|し
 ? 祖父の（　）を聞いて、家族はみんな泣いた。
 + 死
-- 罪 = « crime, faute »
+- 皿 = « une assiette »
 - 傷 = « blessure, rayure »
 - 毒 = « poison »
 = En apprenant la mort de grand-père, toute la famille a pleuré.
@@ -603,7 +603,7 @@
 + 難
 - 害 = « tort, nuisible (〜がある) »
 - 罪 = « crime, faute »
-- 損 = « perte, désavantage »
+- 差 = « une différence »
 = Ce nouveau produit est pratique, son seul défaut est son prix.
 
 # m3-muku | contexte | 3 | 向く|むく
@@ -619,7 +619,7 @@
 + 身
 - ｛実|み｝ = Même son み, mais ｛実|み｝ veut dire « fruit, contenu »
 - 姿 = « silhouette, allure »
-- 胸 = « poitrine »
+- 影 = « une ombre »
 = En cas de séisme, protège-toi d'abord toi-même.
 
 # m3-yaku | contexte | 3 | 約|やく
@@ -665,7 +665,7 @@
 # m3-hou-2 | contexte | 3 | 法|ほう
 ? 学生の時、大学で（　）を学んで、弁護士になった。
 + 法
-- 税 = « impôt, taxe »
+- 鉄 = « le fer »
 - 罪 = « crime, faute »
 - 宝 = « trésor »
 = J'ai étudié le droit à l'université et je suis devenu avocat.
@@ -707,14 +707,14 @@
 + ｛他|た｝
 - 又 = « de plus » : relie deux phrases
 - 別 = « autre, différent »
-- 全 = « en tout » : deux personnes sont déjà nommées
+- 各 = « chaque », placé avant un nom
 = M. Tanaka, Mme Yamamoto et trois autres personnes ont participé.
 
 # m3-hoka | contexte | 3 | 他|ほか
 ? この店は高いから、（　）の店で買おう。
 + 他
 - 同じ = « même » : s'emploie sans の
-- 奥 = « le fond, l'intérieur »
+- 倍 = « le double »
 - 逆 = « contraire, inverse »
 = Ce magasin est cher, achetons ailleurs.
 
@@ -730,7 +730,7 @@
 ? 難しい言葉には、ページの下に（　）がある。
 + 注
 - 券 = « billet, ticket »
-- 印 = Une marque se met sur le mot, pas en bas de page
+- 罰 = « une punition »
 - 題 = « titre, sujet »
 = Les mots difficiles sont expliqués par une note en bas de page.
 
@@ -763,7 +763,7 @@
 + 嫌って
 - 好んで = 好む, « aimer, préférer »
 - 失って = 失う, « perdre »
-- 恐れて = 恐れる, « craindre »
+- 運んで = « transporter »
 = Mon petit frère déteste les carottes, il les laisse toujours.
 
 # m3-okoru | contexte | 3 | 起こる|おこる
@@ -819,14 +819,14 @@
 + 経て
 - 得て = 得る, « acquérir, gagner »
 - 減って = 減る, « diminuer »
-- 越えて = 越える, « franchir, passer par-dessus »
+- 植えて = « planter »
 = Après de longues années, ce pont a enfin été achevé.
 
 # m3-shina | contexte | 3 | 品|しな
 ? 店の人は、並んでいる（　）を一つ一つていねいに説明した。
 + 品
 - 客 = « client, invité »
-- 棚 = « étagère, rayon »
+- 雲 = « un nuage »
 - 列 = « file, rangée »
 = Le vendeur a présenté avec soin chaque article exposé.
 
@@ -849,7 +849,7 @@
 # m3-ton | contexte | 3 | トン|トン
 ? 一台のトラックで、十（　）の荷物を運べる。
 + トン
-- メートル = « mètre » : une longueur
+- ページ = « page »
 - リットル = « litre » : un liquide
 - 度 = « degré »
 = Un camion peut transporter dix tonnes de marchandises.
@@ -866,7 +866,7 @@
 ? 静かな湖に、山がきれいに（　）いる。
 + 映って
 - 移って = Même son うつって, mais 移る veut dire « changer de place »
-- 光って = 光る, « briller, étinceler »
+- 泳いで = « nager »
 - 沈んで = 沈む, « couler, se coucher (soleil) »
 = La montagne se reflète joliment dans le lac calme.
 
@@ -954,7 +954,7 @@
 ? 使ったはさみは、元の場所に（　）ください。
 + 戻して
 - 直って = 直る, « être réparé »
-- 残して = 残す, « laisser »
+- 倒して = « faire tomber »
 - 戻って = 戻る, « revenir, retourner »
 = Remettez les ciseaux à leur place après usage.
 
@@ -1067,7 +1067,7 @@
 + 球
 - 玉 = Même son たま, mais 玉 se dit d'une bille, d'une pièce
 - 糸 = « corde, fil »
-- 線 = « ligne »
+- 券 = « un billet »
 = L'ampoule de la chambre a grillé, je l'ai changée.
 
 # m3-umu | contexte | 3 | 産む|うむ
@@ -1233,7 +1233,7 @@
 # m3-shoku | contexte | 3 | 職|しょく
 ? 会社がつぶれて、父は（　）を失った。
 + 職
-- 席 = « place, siège »
+- 熱 = « la fièvre, la chaleur »
 - 罪 = « crime, faute »
 - 塾 = « cours du soir »
 = L'entreprise a fait faillite et mon père a perdu son emploi.
@@ -1242,7 +1242,7 @@
 ? たばこは（　）に悪いから、やめたほうがいい。
 + 健康
 - 病気 = « maladie, malade »
-- 経済 = « économie, affaires »
+- 天気 = « le temps qu'il fait »
 - 規則 = « règles, règlements »
 = Fumer est mauvais pour la santé, tu ferais mieux d'arrêter.
 
@@ -1330,14 +1330,14 @@
 ? コーヒーは、砂糖（　）でお願いします。
 + なし
 - ない = « il n'y a pas » : ne suit pas directement 砂糖 devant で
-- だけ = « seulement » : on demanderait du sucre seul
+- まで = « jusqu'à »
 - ただ = « gratuit, simplement »
 = Un café sans sucre, s'il vous plaît.
 
 # m3-kakari | contexte | 3 | 係|かかり
 ? 入り口で、（　）の人に切符を見せた。
 + 係
-- 隣 = « à côté, voisin »
+- 箱 = « une boîte »
 - 客 = « client, invité »
 - 敵 = « ennemi, adversaire »
 = À l'entrée, j'ai montré mon billet à l'employé.
@@ -1570,7 +1570,7 @@
 ? 年（　）は、大掃除や買い物で忙しい。
 + ｛末|まつ｝
 - 先 = « devant »
-- 始 = 年始, « début de l'année » : le grand ménage se fait avant
+- 代 = « l'époque, le prix » : ne se place pas ainsi après 年
 - 度 = 年度 : « année scolaire »
 = En fin d'année, on est occupé par le grand ménage et les courses.
 
@@ -1657,7 +1657,7 @@
 # m3-kiri | contexte | 3 | 切り|きり
 ? 欲しい物を言い始めたら、（　）がない。
 + きり
-- 底 = « fond »
+- 罰 = « une punition »
 - きっかけ = « occasion, déclic »
 - 目的 = « but, objectif »
 = Si je commence à dire tout ce que je veux, il n'y a plus de fin.
@@ -1729,7 +1729,7 @@
 # m3-mitsu | contexte | 3 | 密|みつ
 ? 二つの国は、昔から（　）な関係にある。
 + 密
-- 楽 = « confortable, facile »
+- 急 = « soudain, pressé »
 - 派手 = « voyant, tape-à-l'œil »
 - 無駄 = « inutile, gaspillage »
 = Les deux pays ont depuis longtemps des liens étroits.
@@ -1769,7 +1769,7 @@
 # m3-sei-4 | contexte | 3 | せい|せい
 ? 弟が大きな声で歌う（　）で、勉強できなかった。
 + せい
-- おかげ = « grâce à » : pour un bon résultat
+- とおり = « comme, selon » : そのとおり
 - ため = ために veut dire « à cause de », mais ne se dit pas avec で seul
 - 代わり = « à la place »
 = Je n'ai pas pu travailler à cause de mon frère qui chantait à tue-tête.
@@ -1787,13 +1787,13 @@
 + 破って
 - 割って = « casser » : pour du verre, une assiette
 - 編んで = 編む, « tricoter, tresser »
-- 刻んで = « hacher » : pour un légume, avec un couteau
+- 沸かして = « faire bouillir »
 = Furieuse, elle a déchiré la lettre et l'a jetée.
 
 # m3-chimu | contexte | 3 | チーム|チーム
 ? わたしの好きな（　）が、今年優勝した。
 + チーム
-- グループ = « groupe » : pas pour un championnat
+- スープ = « une soupe »
 - コース = « parcours, cours »
 - ゲーム = « jeu »
 = Mon équipe préférée a gagné le championnat cette année.
@@ -1802,7 +1802,7 @@
 ? この色が（　）ので、同じシャツを二枚買った。
 + 気に入った
 - 気が付いた = « remarquer » : va avec に
-- 気になった = « intriguer, inquiéter »
+- 気がした = « avoir l'impression » : se dit avec ような
 - 気を付けた = « faire attention » : va avec に
 = Cette couleur m'a plu, alors j'ai acheté deux chemises identiques.
 
@@ -1817,7 +1817,7 @@
 # m3-ushi | contexte | 3 | 牛|うし
 ? この（　）からは、毎朝たくさんのミルクが取れる。
 + 牛
-- 馬 = « cheval »
+- 魚 = « un poisson »
 - 鶏 = « poule »
 - 豚 = « cochon »
 = Cette vache donne beaucoup de lait chaque matin.
@@ -1866,8 +1866,8 @@
 ? この（　）で、かばんを作ろうと思っている。
 + 布
 - 布団 = « futon »
-- 糸 = « corde, fil »
-- 針 = « aiguille »
+- 塩 = « le sel »
+- 油 = « l'huile »
 = Je pense faire un sac avec ce tissu.
 
 # m3-ne-3 | contexte | 3 | 根|ね
@@ -2019,7 +2019,7 @@
 + ミス
 - パス = « laissez-passer, réussir (un examen) (〜する) »
 - ヒント = « indice »
-- テスト = « test »
+- ノック = « frapper à la porte »
 = J'ai fait une erreur de calcul et j'ai perdu dix points au contrôle.
 
 # m3-ryou | contexte | 3 | 量|りょう
@@ -2043,7 +2043,7 @@
 + 撃った
 - 打った = Même son うった, mais 打つ veut dire « frapper »
 - 売った = « vendre » : même son うった
-- 投げた = 投げる, « jeter, lancer »
+- 飲んだ = « boire »
 = Un policier a tiré un coup de feu en l'air.
 
 # m3-ataru | contexte | 3 | 当たる|あたる
@@ -2058,7 +2058,7 @@
 ? 着物に合う（　）を選ぶのは楽しい。
 + 帯
 - 腰 = « reins, hanches »
-- 靴下 = « chaussettes »
+- 天気 = « le temps qu'il fait »
 - 布団 = « futon »
 = C'est agréable de choisir une ceinture assortie au kimono.
 
@@ -2234,7 +2234,7 @@
 ? 水道から、水がすごい（　）で出てきた。
 + 勢い
 - 重さ = « poids »
-- 温度 = « température »
+- 深さ = « la profondeur »
 - 向き = « direction »
 = L'eau est sortie du robinet avec une force terrible.
 
@@ -2707,7 +2707,7 @@
 + 郵便
 - 電話 = « téléphone »
 - 看板 = « enseigne »
-- 荷物 = « bagage, colis »
+- 切手 = « un timbre » : on n'envoie pas « par timbre »
 = Envoyez ce document par la poste, pas par e-mail.
 
 # m3-hitai | contexte | 3 | 額|ひたい
@@ -2994,7 +2994,7 @@
 ? だれもいない部屋から、（　）な音が聞こえた。
 + 妙
 - 楽 = « confortable, facile »
-- 急 = « soudain, urgent »
+- 無理 = « impossible, forcé »
 - 無事 = « sain et sauf »
 = Un bruit étrange venait de la pièce vide.
 
@@ -3082,7 +3082,7 @@
 ? この小説は、最後の（　）がいちばん面白い。
 + 部分
 - 自分 = « soi-même »
-- 半分 = « moitié »
+- 身分 = « le rang, la position sociale »
 - 気分 = « humeur »
 = La partie la plus intéressante de ce roman, c'est la fin.
 
@@ -3146,7 +3146,7 @@
 ? 母の日に、母に花を（　）。
 + 贈った
 - 植えた = 植える, « planter »
-- もらった = « recevoir » : ce jour-là, on offre à sa mère
+- 捨てた = « jeter »
 - 過ごした = 過ごす, « passer (le temps) »
 = Pour la fête des mères, j'ai offert des fleurs à la mienne.
 
@@ -3841,7 +3841,7 @@
 # m3-geijutsu | contexte | 3 | 芸術|げいじゅつ
 ? 大学で、音楽や絵などの（　）を学んでいる。
 + 芸術
-- 技術 = « technique »
+- 放送 = « l'émission, la diffusion »
 - 手術 = « opération (médicale) »
 - 科学 = « science »
 = J'étudie à l'université des arts comme la musique et la peinture.
@@ -3865,7 +3865,7 @@
 # m3-shijin | contexte | 3 | 詩人|しじん
 ? この（　）は、短く美しい言葉で愛を書いた。
 + 詩人
-- 歌手 = « chanteur » : il chante
+- 選手 = « sportif, joueur »
 - 画家 = « peintre »
 - 患者 = « patient (malade) »
 = Ce poète a écrit sur l'amour avec des mots courts et beaux.
@@ -3881,7 +3881,7 @@
 # m3-kakaku | contexte | 3 | 価格|かかく
 ? 石油の（　）が上がって、ガソリンも高くなった。
 + 価格
-- 価値 = « valeur »
+- 効果 = « l'effet »
 - 性格 = « caractère »
 - 資格 = « qualification »
 = Le prix du pétrole a monté et l'essence aussi est devenue chère.
@@ -3947,7 +3947,7 @@
 + 瓶
 - 便 = « vol » : même son びん
 - 棚 = « étagère, rayon »
-- 袋 = « sac »
+- 味 = « le goût »
 = Je lave le bocal de confiture vide et je m'en ressers.
 
 # m3-kusai | contexte | 3 | 臭い|くさい
@@ -4235,7 +4235,7 @@
 + 企業
 - 工事 = « travaux »
 - 作業 = « tâche »
-- 産業 = « industrie » : le secteur entier, pas un employeur
+- 作品 = « une œuvre »
 = Après mes études, j'aimerais travailler dans une entreprise étrangère.
 
 # m3-moeru | contexte | 3 | 燃える|もえる
@@ -4577,7 +4577,7 @@
 # m3-menkyo | contexte | 3 | 免許|めんきょ
 ? 車を運転するには、（　）が必要だ。
 + 免許
-- 許可 = « autorisation » : on ne le dit pas pour le permis de conduire
+- 応援 = « encouragement »
 - 宿題 = « devoirs »
 - 会員 = « membre »
 = Il faut un permis pour conduire une voiture.
@@ -4649,7 +4649,7 @@
 # m3-kashi | contexte | 3 | 菓子|かし
 ? お（　）ばかり食べていると、歯が悪くなりますよ。
 + 菓子
-- 米 = « riz (cru) »
+- 花 = « une fleur »
 - 茶 = « thé » : il se boit
 - 皿 = « assiette, plat »
 = À ne manger que des gâteaux, tu vas t'abîmer les dents.
@@ -4809,7 +4809,7 @@
 # m3-hanbai | contexte | 3 | 販売|はんばい
 ? この切符は、駅の機械で（　）しています。
 + 販売
-- 購入 = « acheter » : c'est le client qui achète
+- 入学 = « entrer dans une école »
 - 乗車 = « monter à bord »
 - 貯金 = « épargner »
 = Ce billet est vendu aux distributeurs de la gare.
@@ -4921,7 +4921,7 @@
 # m3-sekiyu | contexte | 3 | 石油|せきゆ
 ? ガソリンは、（　）から作られる。
 + 石油
-- 石炭 = « charbon, houille »
+- 空気 = « l'air »
 - 牛乳 = « lait »
 - 海水 = « eau de mer »
 = L'essence est faite à partir du pétrole.
@@ -5114,7 +5114,7 @@
 ? 食べすぎて、（　）が痛くなった。
 + 胃
 - 肩 = « épaule »
-- 舌 = « langue (anat.) »
+- 爪 = « un ongle »
 - 膝 = « genou »
 = J'ai trop mangé et j'ai mal à l'estomac.
 
@@ -5251,7 +5251,7 @@
 + グループ
 - グラウンド = « terrain de sport »
 - グラフ = « graphique »
-- コース = « parcours »
+- ガラス = « le verre »
 = Nous nous sommes répartis en groupes de cinq pour discuter.
 
 # m3-tamatama | paraphrase | 3 | 偶々|たまたま
@@ -5291,7 +5291,7 @@
 + サイズ
 - サイン = « autographe, signature »
 - 量 = « quantité » : pas pour un vêtement
-- タイプ = « genre, type » : il ne se dit pas grand ou petit
+- ニュース = « les nouvelles »
 = Ce vêtement est un peu petit, avez-vous une plus grande taille ?
 
 # m3-ase | contexte | 3 | 汗|あせ
@@ -5314,7 +5314,7 @@
 ? このマンションは、専門の会社が（　）している。
 + 管理
 - 整理 = « rangement, mettre en ordre (〜する) »
-- 修理 = « réparer » : pour une panne, pas en permanence
+- 料理 = « la cuisine »
 - 看病 = « soigner un malade »
 = Cet immeuble est géré par une société spécialisée.
 
@@ -5323,7 +5323,7 @@
 + 吐いて
 - 掃いて = Même son はいて, mais 掃く veut dire « balayer »
 - 履いて = « porter (aux pieds) » : même son はいて
-- 泣いて = « pleurer » : rien à voir avec trop boire
+- 咲いて = « fleurir »
 = J'avais trop bu et j'ai vomi aux toilettes.
 
 # m3-bakuhatsu | contexte | 3 | 爆発|ばくはつ
@@ -5369,7 +5369,7 @@
 # m3-o | contexte | 3 | 尾|お
 ? 犬は、うれしい時に（　）を振る。
 + 尾
-- 首 = « cou »
+- 息 = « le souffle »
 - 羽 = « aile, plume »
 - 根 = « racine »
 = Un chien remue la queue quand il est content.
@@ -5427,7 +5427,7 @@
 + あんまり
 - とても = « très » : ne va pas avec なかった
 - ぜひ = « absolument » : pour un souhait
-- たぶん = « peut-être » : va avec だろう
+- 必ず = « sans faute » : une chose sûre
 = « Ce film n'était pas très intéressant, hein. »
 
 # m3-iwayuru | contexte | 3 | いわゆる|いわゆる
@@ -5466,7 +5466,7 @@
 ? この切符は、買った日から三日間（　）です。
 + 有効
 - 有名 = « célèbre »
-- 必要 = « nécessaire »
+- 親切 = « gentil »
 - 有料 = « payant »
 = Ce billet est valable trois jours à partir de la date d'achat.
 
@@ -5521,9 +5521,9 @@
 # m3-gyougi | contexte | 3 | 行儀|ぎょうぎ
 ? 食事中に歩き回るのは、（　）が悪い。
 + 行儀
-- 都合 = « disponibilité »
+- 天気 = « le temps qu'il fait »
 - 景気 = « conjoncture »
-- 具合 = « état » : 具合が悪い veut dire « être malade »
+- 気温 = « la température de l'air »
 = Se promener pendant le repas, c'est mal élevé.
 
 # m3-kensa | contexte | 3 | 検査|けんさ
@@ -5754,7 +5754,7 @@
 ? 山と山の間の（　）に、小さな村がある。
 + 谷
 - 沖 = « le large (mer) »
-- 丘 = « colline » : une hauteur
+- 空 = « le ciel »
 - 塔 = « tour, pagode »
 = Dans la vallée, entre les montagnes, il y a un petit village.
 
@@ -5769,7 +5769,7 @@
 # m3-honoo | contexte | 3 | 炎|ほのお
 ? ろうそくの（　）が、風で揺れている。
 + 炎
-- 煙 = « fumée »
+- 芽 = « un bourgeon »
 - 灰 = « cendre »
 - 泡 = « bulle, mousse »
 = La flamme de la bougie vacille au vent.
@@ -5817,7 +5817,7 @@
 # m3-nokku | contexte | 3 | ノック|ノック
 ? 部屋に入る前に、ドアを（　）してください。
 + ノック
-- ロック = « verrouiller » : on ne pourrait plus entrer
+- ダンス = « danser »
 - スタート = « départ »
 - パス = « laissez-passer, réussir (un examen) (〜する) »
 = Frappez à la porte avant d'entrer.
@@ -5833,7 +5833,7 @@
 # m3-kyougi | contexte | 3 | 競技|きょうぎ
 ? 百メートル走は、いちばん人気がある（　）だ。
 + 競技
-- 行事 = « événement annuel »
+- 景色 = « un paysage »
 - 演技 = « jeu d'acteur »
 - 会議 = « réunion »
 = Le cent mètres est l'épreuve la plus populaire.
@@ -5874,7 +5874,7 @@
 ? （　）が長くなったので、切りに行った。
 + 髪の毛
 - 髪型 = « coiffure » : elle ne devient pas longue
-- 爪 = « ongle » : on ne sort pas pour cela
+- 耳 = « une oreille »
 - 首 = « cou »
 = Mes cheveux avaient poussé, je suis allé les faire couper.
 
@@ -5889,7 +5889,7 @@
 # m3-wan | contexte | 3 | 碗|わん
 ? みそ汁を、（　）に入れて出した。
 + わん
-- なべ = « marmite » : on y cuit, on n'y sert pas à chacun
+- はし = « des baguettes »
 - びん = « bouteille »
 - かご = « panier, cage »
 = J'ai servi la soupe miso dans des bols.
@@ -5921,7 +5921,7 @@
 # m3-omenikakaru | contexte | 3 | お目に掛かる|おめにかかる
 ? 先生に（　）ことができて、うれしいです。
 + お目にかかる
-- お世話になる = « être aidé par » : on ne le souhaite pas ainsi
+- お待ちになる = « attendre » : respect pour l'autre, jamais pour soi
 - ご覧になる = « regarder (poli) » : pour l'autre, pas pour soi
 - お越しになる = « venir (poli) » : pour l'autre, pas pour soi
 = Je suis heureux d'avoir pu vous rencontrer, professeur.
@@ -5937,8 +5937,8 @@
 # m3-soshiki | contexte | 3 | 組織|そしき
 ? 一人では弱いので、働く人たちは（　）を作った。
 + 組織
-- 家族 = « famille »
-- 制度 = « système » : un ensemble de règles, pas de gens
+- 季節 = « une saison »
+- 天気 = « le temps qu'il fait »
 - 知識 = « savoir »
 = Seuls, ils étaient faibles : les travailleurs ont créé une organisation.
 
@@ -5978,7 +5978,7 @@
 ? この店は、朝十時から夜八時まで（　）しています。
 + 営業
 - 経営 = « gestion, diriger (une entreprise) (〜する) »
-- 工事 = « travaux »
+- 成長 = « grandir »
 - 開始 = « début » : ne dure pas de dix heures à vingt heures
 = Ce magasin est ouvert de dix heures à vingt heures.
 
@@ -6035,7 +6035,7 @@
 + 縁
 - 円 = « cercle, yen » : même son えん
 - 味 = « goût »
-- 罰 = « punition »
+- 皿 = « une assiette »
 = Le destin a voulu qu'ils travaillent dans la même entreprise.
 
 # m3-fuchi | contexte | 3 | 縁|ふち
@@ -6058,8 +6058,8 @@
 ? 患者は、医者に頭の痛みを（　）。
 + 訴えた
 - 抱えた = 抱える, « porter dans ses bras, avoir (un problème) »
-- 覚えた = « retenir »
-- 与えた = « donner »
+- 植えた = « planter »
+- 冷えた = « refroidir »
 = Le patient s'est plaint au médecin d'un mal de tête.
 
 # m3-motozuku | contexte | 3 | 基づく|もとづく
@@ -6075,7 +6075,7 @@
 + ダイヤ
 - タイヤ = « pneu » : un train n'en a pas
 - ドア = « porte »
-- ルール = « règle »
+- スープ = « une soupe »
 = À cause de la neige, les horaires des trains sont perturbés.
 
 # m3-herasu | contexte | 3 | 減らす|へらす
@@ -6145,9 +6145,9 @@
 # m3-kadai | contexte | 3 | 課題|かだい
 ? ごみをどう減らすかは、大きな（　）だ。
 + 課題
-- 話題 = « sujet de conversation » : on en parle, mais ici il faut résoudre
+- 出題 = « poser un sujet d'examen »
 - 題名 = « titre »
-- 宿題 = « devoirs »
+- 課長 = « chef de section »
 = Comment réduire les déchets, voilà un grand défi.
 
 # m3-tsunagaru | contexte | 3 | 繋がる|つながる
@@ -6177,7 +6177,7 @@
 # m3-itazura | contexte | 3 | いたずら|いたずら
 ? 弟は（　）が好きで、いつも人を困らせる。
 + いたずら
-- うわさ = « potin, rumeur »
+- めまい = « un vertige »
 - まじめ = « sérieux »
 - おとな = « adulte »
 = Mon petit frère adore faire des farces, il embête toujours tout le monde.
@@ -6305,7 +6305,7 @@
 # m3-kenchiku | contexte | 3 | 建築|けんちく
 ? 大学で（　）を学んで、家の設計をしたい。
 + 建築
-- 建物 = « bâtiment » : on n'étudie pas « le bâtiment » avec 学ぶ
+- 動物 = « un animal »
 - 農業 = « agriculture »
 - 演奏 = « interprétation musicale, jouer (〜する) »
 = J'aimerais étudier l'architecture à l'université et concevoir des maisons.
@@ -6314,7 +6314,7 @@
 ? 太い柱が、この大きな屋根を（　）いる。
 + 支えて
 - 与えて = « donner »
-- 抱えて = 抱える, « porter dans ses bras, avoir (un problème) »
+- 迎えて = « accueillir »
 - 伝えて = « transmettre »
 = De gros piliers soutiennent ce grand toit.
 
@@ -6377,7 +6377,7 @@
 # m3-oikakeru | contexte | 3 | 追いかける|おいかける
 ? 逃げていく泥棒を、警官が（　）。
 + 追いかけた
-- 見かけた = 見かける, « apercevoir »
+- 腰かけた = « s'asseoir » : avec に
 - 話しかけた = 話しかける, « adresser la parole »
 - 出かけた = « sortir »
 = Un policier a poursuivi le voleur qui s'enfuyait.
@@ -6387,7 +6387,7 @@
 + 資源
 - 資格 = « qualification »
 - 人口 = « population »
-- 水源 = « source d'un cours d'eau »
+- 祭日 = « un jour de fête »
 = Le Japon a peu de ressources, il importe donc du pétrole et d'autres matières.
 
 # m3-ume | contexte | 3 | 梅|うめ
@@ -6466,7 +6466,7 @@
 ? 耳に（　）がある人のために、手話のニュースがある。
 + 障害
 - 失敗 = « échec »
-- 興味 = « intérêt »
+- 発音 = « la prononciation »
 - 不満 = « mécontentement »
 = Pour les personnes malentendantes, il existe des informations en langue des signes.
 
@@ -6529,17 +6529,17 @@
 # m3-funiki | contexte | 3 | 雰囲気|ふんいき
 ? この喫茶店は、静かで（　）がいい。
 + 雰囲気
-- 気分 = « humeur » : pour une personne
-- 空気 = « air » : il est bon à la montagne
+- 順番 = « l'ordre, le tour »
+- 成績 = « les notes, les résultats »
 - 行儀 = « tenue, manières »
 = Ce café est calme, l'ambiance est agréable.
 
 # m3-boi | contexte | 3 | ボーイ|ボーイ
 ? ホテルの（　）が、荷物を部屋まで運んでくれた。
 + ボーイ
-- ガイド = « guide » : il fait visiter
+- ガラス = « le verre »
 - パイロット = « pilote »
-- ドライバー = « conducteur »
+- ドラマ = « une série télévisée »
 = Le garçon d'hôtel a porté mes bagages jusqu'à la chambre.
 
 # m3-shiri | contexte | 3 | 尻|しり
@@ -6577,7 +6577,7 @@
 # m3-konran | contexte | 3 | 混乱|こんらん
 ? 大きな事故で、町の交通が（　）した。
 + 混乱
-- 混雑 = « être bondé » : pour une foule, un train
+- 合格 = « réussir un examen »
 - 完成 = « être achevé »
 - 流行 = « être à la mode »
 = Un grave accident a semé la confusion dans la circulation.
@@ -6587,7 +6587,7 @@
 + 命令
 - 生命 = « vie »
 - 発明 = « invention »
-- 注文 = « commande » : pour un plat, un article
+- 年齢 = « l'âge »
 = Un soldat doit obéir aux ordres de ses supérieurs.
 
 # m3-tou-3 | contexte | 3 | 塔|とう
@@ -6603,7 +6603,7 @@
 + ペンキ
 - ペンチ = « pince »
 - ベンチ = « banc »
-- インク = « encre » : elle sert à écrire
+- リボン = « un ruban »
 = J'ai passé de la peinture blanche sur une vieille chaise.
 
 # m3-kouzui | contexte | 3 | 洪水|こうずい
@@ -6617,7 +6617,7 @@
 # m3-toridasu | contexte | 3 | 取り出す|とりだす
 ? かばんから、本を一冊（　）。
 + 取り出した
-- 引き出した = « retirer (de l'argent) » : pour un sac, on dit 取り出す
+- 引き受けた = « accepter, se charger de »
 - 飛び出した = « surgir »
 - 追い出した = « chasser »
 = J'ai sorti un livre de mon sac.
@@ -6649,7 +6649,7 @@
 # m3-hadaka | contexte | 3 | 裸|はだか
 ? 子どもたちが、（　）になって川で泳いでいる。
 + 裸
-- 裸足 = « pieds nus » : il ne suffit pas pour nager
+- 留守 = « l'absence de la maison »
 - 空 = « vide »
 - 病気 = « malade »
 = Les enfants se baignent tout nus dans la rivière.
@@ -6770,7 +6770,7 @@
 ? 交差点で、バスとトラックが（　）した。
 + 衝突
 - 交換 = « échanger »
-- 競争 = « faire la course »
+- 応募 = « poser sa candidature »
 - 突然 = « soudain »
 = Un bus et un camion sont entrés en collision au carrefour.
 
@@ -6810,7 +6810,7 @@
 ? 毎週月曜日の夜、テレビで（　）の続きを見る。
 + ドラマ
 - ドライブ = « promenade en voiture »
-- ニュース = « informations » : elles n'ont pas de suite
+- アイロン = « un fer à repasser »
 - ゴム = « caoutchouc »
 = Chaque lundi soir, je regarde la suite d'une série à la télé.
 
@@ -6962,7 +6962,7 @@
 ? 面接には、きちんとした（　）で行ったほうがいい。
 + 服装
 - 包装 = « emballage »
-- 態勢 = « dispositif »
+- 体重 = « le poids du corps »
 - 布団 = « futon »
 = Mieux vaut aller à un entretien dans une tenue correcte.
 
@@ -7001,7 +7001,7 @@
 # m3-sate | contexte | 3 | さて|さて
 ? 「（　）、そろそろ始めましょうか。」
 + さて
-- やはり = « comme prévu »
+- めったに = « rarement », avec une négation
 - なぜなら = « car »
 - まさか = « ce n'est pas possible »
 = « Bon, on commence ? »
@@ -7153,7 +7153,7 @@
 # m3-bunya | contexte | 3 | 分野|ぶんや
 ? 彼は、医学の（　）で有名な学者だ。
 + 分野
-- 範囲 = « limites » : d'un examen, d'une recherche
+- 天気 = « le temps qu'il fait »
 - 気分 = « humeur »
 - 田舎 = « campagne »
 = C'est un savant connu dans le domaine de la médecine.
@@ -7186,7 +7186,7 @@
 ? 叱られることを（　）して、本当のことを話した。
 + 覚悟
 - 感覚 = « sensation »
-- 我慢 = « supporter » : on n'est pas encore grondé
+- 角度 = « un angle »
 - 期待 = « attendre avec espoir »
 = Prêt à me faire gronder, j'ai dit la vérité.
 
@@ -7202,8 +7202,8 @@
 ? クリスマスに、（　）と二人で食事に行った。
 + 恋人
 - 敵 = « ennemi, adversaire »
-- 客 = « client, invité »
-- 老人 = « personne âgée » : ne dit pas le lien avec toi
+- 台所 = « la cuisine »
+- 電池 = « une pile »
 = À Noël, je suis allé dîner en tête à tête avec ma copine.
 
 # m3-saitei | contexte | 3 | 最低|さいてい
@@ -7329,7 +7329,7 @@
 # m3-hotto | contexte | 3 | ほっと|ほっと
 ? 息子が無事だと聞いて、（　）した。
 + ほっと
-- はっと = « sursauter en réalisant » : pour une mauvaise surprise
+- もっと = « plus, davantage »
 - じっと = « sans bouger, fixement »
 - ずっと = « tout le temps, beaucoup plus »
 = J'ai été soulagé d'apprendre que mon fils était sain et sauf.
@@ -7355,7 +7355,7 @@
 + 税金
 - 貯金 = « économies »
 - 借金 = « dettes »
-- 料金 = « tarif » : on le paie pour un service
+- 針金 = « du fil de fer »
 = L'État construit des routes et des écoles avec les impôts des citoyens.
 
 # m3-kuwawaru | contexte | 3 | 加わる|くわわる
@@ -7363,7 +7363,7 @@
 + 加わる
 - 加える = « ajouter » : il faudrait を
 - 変わる = « changer » : il deviendrait un groupe
-- 関わる = « concerner »
+- 終わる = « finir »
 = À partir du mois prochain, un nouveau professeur se joint au groupe de recherche.
 
 # m3-kouken | contexte | 3 | 貢献|こうけん
@@ -7394,7 +7394,7 @@
 ? 火事で、家は全部（　）になってしまった。
 + 灰
 - 肺 = « poumon » : même son はい
-- 炎 = « flamme »
+- 泡 = « la mousse, les bulles »
 - 氷 = « glaçon, glace »
 = Dans l'incendie, toute la maison est partie en cendres.
 
@@ -7449,9 +7449,9 @@
 # m3-seki | contexte | 3 | 咳|せき
 ? 風邪を引いて、一日中（　）が出る。
 + せき
-- 涙 = « larme »
-- あくび = « bâillement » : dû au sommeil
-- しわ = « ride »
+- つめ = « un ongle »
+- うで = « le bras »
+- かみ = « le papier, les cheveux »
 = J'ai un rhume et je tousse toute la journée.
 
 # m3-idou | contexte | 3 | 移動|いどう
@@ -7473,7 +7473,7 @@
 # m3-itameru | contexte | 3 | 炒める|いためる
 ? 野菜を切って、フライパンで（　）ください。
 + いためて
-- ゆでて = « cuire à l'eau » : pas dans une poêle
+- ためて = « économiser, accumuler »
 - むいて = « éplucher » : pas avec une poêle
 - つめて = « remplir »
 = Coupez les légumes et faites-les sauter à la poêle.
@@ -7529,7 +7529,7 @@
 # m3-shoubou | contexte | 3 | 消防|しょうぼう
 ? 火事の時は、一一九番に電話をして（　）車を呼ぶ。
 + 消防
-- 救急 = « urgences » : pour un malade
+- 自動 = « automatique » : 自動車 est une voiture ordinaire
 - 乗用 = « particulier » : 乗用車, « voiture »
 - 消費 = « consommation »
 = En cas d'incendie, on appelle les pompiers en composant le 119.
@@ -7539,7 +7539,7 @@
 + 化粧
 - 洗濯 = « lessive »
 - 下車 = « descendre du train »
-- 仮装 = « se déguiser » : pas avant chaque sortie
+- 通勤 = « aller au travail »
 = Avant de sortir, ma sœur se maquille devant le miroir.
 
 # m3-zairyou | contexte | 3 | 材料|ざいりょう
@@ -7579,7 +7579,7 @@
 + 鳴らした
 - 鳴った = « sonner » : il faudrait が
 - 慣らした = « habituer » : même son ならした
-- 押さえた = 押さえる, « maintenir, contenir »
+- 比べた = « comparer »
 = J'ai sonné à la porte, mais personne n'est venu.
 
 # m3-hansamu | contexte | 3 | ハンサム|ハンサム
@@ -7595,7 +7595,7 @@
 + 塀
 - 縄 = « corde »
 - 床 = « sol, plancher »
-- 棚 = « étagère, rayon »
+- 泡 = « la mousse, les bulles »
 = Il y a un haut mur entre la maison voisine et la nôtre.
 
 # m3-dezato | contexte | 3 | デザート|デザート
@@ -7697,7 +7697,7 @@
 # m3-shuukaku | contexte | 3 | 収穫|しゅうかく
 ? 今年は天気がよかったので、米の（　）が多い。
 + 収穫
-- 収入 = « revenus » : de l'argent
+- 入学 = « entrer dans une école »
 - 吸収 = « absorption »
 - 食卓 = « table à manger »
 = Il a fait beau cette année, la récolte de riz est abondante.
@@ -7730,7 +7730,7 @@
 ? 運転手さん、次の角で（　）ください。
 + 降ろして
 - 降りて = « descendre » : c'est le client qui descend
-- 乗せて = « faire monter » : il est déjà dans le taxi
+- 焼いて = « faire griller »
 - 残して = 残す, « laisser »
 = Chauffeur, déposez-moi au prochain coin de rue.
 
@@ -7874,7 +7874,7 @@
 ? 花火は、（　）で消えてしまった。
 + 一瞬
 - 一生 = « toute la vie »
-- 一晩 = « une nuit » : bien trop long
+- 一番 = « le premier, le plus »
 - 一般 = « général, ordinaire »
 = Le feu d'artifice s'est éteint en un instant.
 
@@ -8131,7 +8131,7 @@
 + 模様
 - 様子 = « aspect, air »
 - 種 = « graine »
-- 香り = « parfum »
+- 水 = « l'eau »
 = Ce rideau a un motif de fleurs.
 
 # m3-wakareru | contexte | 3 | 分かれる|わかれる
@@ -8257,7 +8257,7 @@
 # m3-sonchou | contexte | 3 | 尊重|そんちょう
 ? 相手の意見も（　）しながら、話し合いましょう。
 + 尊重
-- 重視 = « accorder de l'importance » : on dit 意見を重視, mais pour choisir une priorité
+- 無視 = « ignorer » : le contraire
 - 貴重 = « précieux »
 - 慎重 = « prudent »
 = Discutons en respectant aussi l'avis des autres.
@@ -8297,7 +8297,7 @@
 # m3-hihyou | contexte | 3 | 批評|ひひょう
 ? 新聞に、新しい映画の（　）が出ていた。
 + 批評
-- 評判 = « réputation » : elle court, elle ne « paraît » pas
+- 標準 = « la norme »
 - 投票 = « vote, voter (〜する) »
 - 表情 = « expression du visage »
 = Une critique du nouveau film a paru dans le journal.
@@ -8337,8 +8337,8 @@
 # m3-kokuban | contexte | 3 | 黒板|こくばん
 ? 先生が、チョークで（　）に字を書いた。
 + 黒板
-- 看板 = « enseigne »
-- 床 = « sol, plancher »
+- 電話 = « le téléphone »
+- 水道 = « l'eau courante »
 - 天井 = « plafond »
 = Le professeur a écrit au tableau à la craie.
 
@@ -8369,7 +8369,7 @@
 # m3-souzou | contexte | 3 | 創造|そうぞう
 ? 芸術家の仕事は、新しいものを（　）することだ。
 + 創造
-- 想像 = « imaginer » : même son そうぞう, mais un artiste fait exister l'œuvre
+- 相談 = « demander conseil »
 - 製造 = « fabriquer (en usine) »
 - 相続 = « hériter »
 = Le travail d'un artiste est de créer du nouveau.
@@ -8449,7 +8449,7 @@
 # m3-tetsuya | contexte | 3 | 徹夜|てつや
 ? 試験の前の日、（　）で勉強したので、とても眠い。
 + 徹夜
-- 早起き = « se lever tôt » : on dit 早起きして
+- 早口 = « le fait de parler vite »
 - 昼寝 = « sieste »
 - 夜行 = « (train) de nuit »
 = La veille de l'examen, j'ai révisé toute la nuit, j'ai très sommeil.
@@ -8521,8 +8521,8 @@
 # m3-sakarau | contexte | 3 | 逆らう|さからう
 ? 川の流れに（　）泳ぐのは大変だ。
 + 逆らって
-- 沿って = « le long de, en suivant » : ce serait facile
-- 向かって = « en direction de » : on ne nage pas « vers le courant »
+- 似合って = « aller bien à quelqu'un »
+- 加わって = « se joindre à »
 - 通って = « en passant par » : il faudrait を
 = Nager à contre-courant est épuisant.
 
@@ -8641,7 +8641,7 @@
 # m3-kokufuku | contexte | 3 | 克服|こくふく
 ? 彼は病気を（　）して、また走れるようになった。
 + 克服
-- 征服 = « conquérir (un pays) »
+- 予約 = « réserver »
 - 発生 = « se produire »
 - 継続 = « continuer »
 = Il a vaincu la maladie et peut de nouveau courir.
@@ -8649,9 +8649,9 @@
 # m3-kozutsumi | contexte | 3 | 小包|こづつみ
 ? 郵便局から、友達に（　）を送った。
 + 小包
-- 小銭 = « petite monnaie »
+- 小声 = « une voix basse »
 - 小屋 = « cabane »
-- 小麦 = « blé »
+- 小指 = « le petit doigt »
 = J'ai envoyé un colis à un ami depuis la poste.
 
 # m3-tettei | contexte | 3 | 徹底|てってい
@@ -8851,14 +8851,14 @@
 + 食糧
 - 食堂 = « réfectoire »
 - 食欲 = « appétit »
-- 資料 = « documents » : ce n'est pas l'urgence après un séisme
+- 食後 = « après le repas »
 = On a transporté des vivres par hélicoptère vers le village coupé de la ville par le séisme.
 
 # m3-shosai | contexte | 3 | 書斎|しょさい
 ? 父は（　）で、一人で本を読んだり書いたりしている。
 + 書斎
 - 書類 = « documents »
-- 玄関 = « entrée (d'une maison) »
+- 書物 = « un livre » : ce n'est pas un lieu
 - 書道 = « calligraphie »
 = Mon père lit et écrit seul dans son bureau.
 
@@ -9010,7 +9010,7 @@
 ? この本の（　）は、有名な医者だ。
 + 著者
 - 著書 = « livre écrit par quelqu'un »
-- 読者 = « lecteur » : le livre en a beaucoup, pas un seul
+- 歩行者 = « un piéton »
 - 患者 = « patient »
 = L'auteur de ce livre est un médecin célèbre.
 
@@ -9033,7 +9033,7 @@
 # m3-kyanseru | contexte | 3 | キャンセル|キャンセル
 ? 急に用事ができて、ホテルの予約を（　）した。
 + キャンセル
-- チェンジ = « changer » : on ne dit pas 予約をチェンジする
+- チャレンジ = « relever un défi »
 - カンニング = « tricher à un examen »
 - アクセス = « accéder »
 = J'ai eu un empêchement et j'ai annulé la réservation de l'hôtel.
@@ -9075,7 +9075,7 @@
 + ラケット
 - ロケット = « fusée »
 - バケツ = « seau »
-- ジャケット = « veste »
+- ポケット = « une poche »
 = J'ai acheté une raquette de tennis, j'ai hâte de jouer un match.
 
 # m3-renzoku | contexte | 3 | 連続|れんぞく
@@ -9089,7 +9089,7 @@
 # m3-bimyou | contexte | 3 | 微妙|びみょう
 ? 二つの色は似ているが、（　）に違う。
 + 微妙
-- 奇妙 = « étrange » : 奇妙に違う ne se dit pas
+- 有名 = « célèbre »
 - 盛ん = « prospère, actif »
 - 親切 = « gentillesse »
 = Les deux couleurs se ressemblent mais diffèrent subtilement.
@@ -9195,7 +9195,7 @@
 + 粋
 - 息 = « souffle » : même son いき
 - 行き = « aller » : même son いき
-- 嫌 = « désagréable » : la phrase est un compliment
+- 満員 = « complet, bondé »
 = Assortir un chapeau à un kimono, quelle classe !
 
 # m3-nouka | contexte | 3 | 農家|のうか
@@ -9241,7 +9241,7 @@
 # m3-shukuhaku | contexte | 3 | 宿泊|しゅくはく
 ? このホテルの（　）料金は、一晩八千円だ。
 + 宿泊
-- 駐車 = « stationnement »
+- 帰宅 = « rentrer chez soi »
 - 宿題 = « devoirs (d'école) »
 - 往復 = « aller-retour »
 = Le prix d'une nuit dans cet hôtel est de huit mille yens.
@@ -9339,7 +9339,7 @@
 + 終了
 - 終点 = « terminus »
 - 完成 = « être achevé (un bâtiment) »
-- 開始 = « commencer » : le contraire
+- 発生 = « se produire »
 = Il est cinq heures, l'accueil est fermé pour aujourd'hui.
 
 # m3-katahou | contexte | 3 | 片方|かたほう
@@ -9402,7 +9402,7 @@
 ? 古い（　）を壊して、新しい教室を作るそうだ。
 + 校舎
 - 校長 = « directeur d'école »
-- 車庫 = « garage »
+- 車輪 = « une roue »
 - 校則 = « règlement de l'école »
 = On va démolir le vieux bâtiment de l'école pour faire de nouvelles classes.
 
@@ -9617,7 +9617,7 @@
 # m3-sekitan | contexte | 3 | 石炭|せきたん
 ? 昔の汽車は、黒い（　）を燃やして走った。
 + 石炭
-- 石油 = « pétrole » : c'est un liquide
+- 岩石 = « la roche »
 - 宝石 = « pierre précieuse »
 - 石けん = « savon »
 = Les anciens trains roulaient en brûlant du charbon noir.
@@ -9633,8 +9633,8 @@
 # m3-ketsueki | contexte | 3 | 血液|けつえき
 ? 病院で（　）を調べたら、病気が見つかった。
 + 血液
-- 血圧 = « tension » : on dit 測る
-- 血管 = « vaisseau sanguin » : on ne l'« analyse » pas
+- 天気 = « le temps qu'il fait »
+- 法律 = « une loi »
 - 水道 = « eau courante »
 = On a analysé mon sang à l'hôpital et trouvé une maladie.
 
@@ -9889,7 +9889,7 @@
 # m3-tsubasa | contexte | 3 | 翼|つばさ
 ? 白い鳥が、大きな（　）を広げて飛んでいった。
 + 翼
-- 尾 = « queue »
+- 息 = « le souffle »
 - 肩 = « épaule »
 - 巣 = « nid »
 = Un oiseau blanc a déployé ses grandes ailes et s'est envolé.
@@ -10018,7 +10018,7 @@
 ? 寒い朝、畑の草に白い（　）が降りていた。
 + 霜
 - 塩 = « sel »
-- ｛露|つゆ｝ = « rosée » : elle n'est pas blanche
+- 泡 = « la mousse, les bulles »
 - 雷 = « tonnerre »
 = Un matin froid, du givre blanc couvrait l'herbe du champ.
 
@@ -10226,7 +10226,7 @@
 ? 会社の面接に、その赤い服は（　）すぎるよ。もっと地味なのにしなさい。
 + 派手
 - 地味 = « sobre » : le contraire
-- 上品 = « élégant » : ce ne serait pas un défaut
+- 無事 = « sain et sauf »
 - 苦手 = « être mauvais en, ne pas aimer »
 = Cette tenue rouge est trop voyante pour un entretien. Mets quelque chose de plus sobre.
 
@@ -10257,7 +10257,7 @@
 # m3-kyuugeki | contexte | 3 | 急激|きゅうげき
 ? この町の人口は、三年で二倍になり、（　）に増えた。
 + 急激
-- 徐々 = « peu à peu » : doubler en trois ans est rapide
+- 静か = « calme »
 - 過激 = « extrême (idées) »
 - 冷静 = « calme »
 = La population de la ville a doublé en trois ans, une hausse brutale.
@@ -10323,7 +10323,7 @@
 + 農民
 - 漁師 = « pêcheur » : il travaille en mer
 - 国民 = « peuple »
-- 市民 = « citadin »
+- 歌手 = « chanteur »
 = Les paysans travaillaient aux champs dès l'aube.
 
 # m3-sou-3 | contexte | 3 | 僧|そう
@@ -10346,7 +10346,7 @@
 ? 試合に勝つために、毎日きびしい（　）をしている。
 + トレーニング
 - リラックス = « se détendre »
-- ミーティング = « réunion » : elle ne se dit pas きびしい, et ne suffit pas pour gagner
+- ランチ = « le déjeuner »
 - クリーニング = « nettoyage à sec »
 = Pour gagner le match, je m'entraîne dur tous les jours.
 
@@ -10394,7 +10394,7 @@
 ? 鼻に粉が入って、（　）が出た。
 + くしゃみ
 - あくび = « bâillement » : on bâille de sommeil
-- なみだ = « larme »
+- いねむり = « somnoler »
 - いびき = « ronflement »
 = De la poudre m'est entrée dans le nez et j'ai éternué.
 
@@ -10442,7 +10442,7 @@
 ? 海岸で、きれいな（　）を拾った。
 + 貝
 - 会 = « réunion » : même son かい
-- 魚 = « poisson » : on ne le ramasse pas, on le pêche
+- 星 = « une étoile »
 - 波 = « vague »
 = J'ai ramassé de jolis coquillages sur la plage.
 
@@ -10562,7 +10562,7 @@
 ? 選手がゴールを決めると、観客から（　）が上がった。
 + 歓声
 - 完成 = « achèvement » : même son かんせい
-- 悲鳴 = « cri de peur ou de douleur »
+- 秘密 = « un secret »
 - 歓迎 = « bon accueil »
 = Quand le joueur a marqué, des cris de joie sont montés du public.
 
@@ -10754,7 +10754,7 @@
 ? 皿を洗いたいが、（　）がなくなってしまった。
 + 洗剤
 - 薬品 = « produit pharmaceutique »
-- 洗面器 = « cuvette » : elle ne « s'épuise » pas
+- 洗濯物 = « le linge »
 - 調味料 = « assaisonnement »
 = Je veux faire la vaisselle mais il n'y a plus de produit.
 
@@ -10802,7 +10802,7 @@
 ? 釣った魚が小さかったので、川に（　）やった。
 + 逃がして
 - 逃げて = 逃げる veut dire « s'enfuir » : il ne prend pas を
-- 流して = « faire couler (de l'eau) »
+- 燃やして = « brûler »
 - 隠して = « cacher »
 = Le poisson pêché était petit, je l'ai relâché dans la rivière.
 
@@ -10834,7 +10834,7 @@
 ? 試合は同点だったので、三十分（　）した。
 + 延長
 - 成長 = « grandir »
-- 延期 = « reporter à une autre date » : pas de trente minutes en plein match
+- 遠慮 = « se retenir par politesse »
 - 短縮 = « raccourcir » : à égalité, on joue plus longtemps
 = Les équipes étaient à égalité, on a prolongé le match de trente minutes.
 
@@ -10867,7 +10867,7 @@
 + かゆい
 - ゆるい = « lâche, desserré »
 - くさい = « qui sent mauvais »
-- だるい = « sans force » : pas à cause d'un moustique
+- まるい = « rond »
 = Un moustique m'a piqué, le bras me démange.
 
 # m3-kouhai | contexte | 3 | 後輩|こうはい
@@ -10923,7 +10923,7 @@
 + 空席
 - 欠席 = « absence, être absent (〜する) »
 - 空港 = « aéroport »
-- 客席 = « places des spectateurs » : pour une salle
+- 特急 = « un train express »
 = Le train était bondé, il n'y avait pas une place libre.
 
 # m3-kafun | contexte | 3 | 花粉|かふん
@@ -11201,7 +11201,7 @@
 # m3-atena | contexte | 3 | 宛名|あてな
 ? 封筒に、相手の（　）と住所を書いた。
 + 宛名
-- 本名 = « vrai nom »
+- 有名 = « célèbre »
 - 題名 = « titre »
 - 件名 = « objet (d'un mail) »
 = J'ai écrit sur l'enveloppe le nom et l'adresse du destinataire.
@@ -11395,7 +11395,7 @@
 + 協調
 - 強調 = « insister sur » : même son きょうちょう
 - 緊張 = « tension, être nerveux (〜する) »
-- 競争 = « rivaliser »
+- 故障 = « une panne »
 = Pour travailler en équipe, l'esprit de coopération est essentiel.
 
 # m3-kekkan-2 | contexte | 3 | 血管|けっかん
@@ -11771,7 +11771,7 @@
 + 有機
 - 勇気 = « courage » : même son ゆうき
 - 有名 = « célèbre, connu »
-- 冷凍 = « surgelé » : cela ne dit rien des pesticides
+- 無理 = « impossible »
 = On dit que les légumes bio, sans pesticides, sont bons pour la santé.
 
 # m3-teikiken | contexte | 3 | 定期券|ていきけん
@@ -11826,7 +11826,7 @@
 ? 乗り越したので、駅の機械で足りない分を（　）した。
 + 精算
 - 生産 = « produire » : même son せいさん
-- 計算 = « calculer » : la machine sert à payer
+- 清掃 = « nettoyer »
 - 予算 = « budget »
 = J'ai dépassé ma station et j'ai réglé la différence à la machine de la gare.
 
@@ -11977,7 +11977,7 @@
 # m3-teika-2 | contexte | 3 | 定価|ていか
 ? この本の（　）は千円だが、古本屋で五百円で買った。
 + 定価
-- 半額 = « moitié prix » : c'est cinq cents yens
+- 反対 = « le contraire »
 - 低下 = « baisse » : même son ていか
 - 評価 = « évaluation »
 = Le prix affiché de ce livre est de mille yens, mais je l'ai eu à cinq cents chez un bouquiniste.
@@ -12090,7 +12090,7 @@
 ? 着物を着るときは、足に白い（　）をはく。
 + 足袋
 - 手袋 = « gants »
-- 草履 = « sandales de paille » : on les met par-dessus, dehors
+- 帽子 = « un chapeau »
 - 袴 = « pantalon large japonais » : pas aux pieds
 = Avec un kimono, on porte aux pieds des chaussettes japonaises blanches.
 
