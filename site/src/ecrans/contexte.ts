@@ -112,4 +112,4 @@ export function useContexteBloc(): Contexte {
   )
 }
 
-export const pluriel = (n: number, un: string, plusieurs: string) => `${n} ${n < 2 ? un : plusieurs}`
+export { pluriel } from '../logique/pluriel'

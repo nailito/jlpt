@@ -18,7 +18,7 @@ import { ADRESSES, ecrirePlace, lireToutesPlaces, useAdresse, useGrammaire, useL
 /** Temps compté au plus pour une carte : au-delà, l'écran a été laissé ouvert. */
 const DUREE_MAX = 60_000
 
-/** Fautes permises au test d'une leçon pour la compter « Déjà su ». */
+/** Fautes permises au test d'une leçon pour la compter « Déjà su ». Le nombre est aussi écrit dans Presentation. */
 const FAUTES_PERMISES = 1
 
 /** Ce qu'une étape reçoit : la suite, et de quoi enregistrer quand la leçon est suivie. */
@@ -163,13 +163,18 @@ function Presentation({ cours }: { cours: Cours }) {
         <a data-role="action-principale" data-guide-cible="commencer" href={`#/lecon/${cours.id}/suivre`}>{reprise ? `Reprendre : ${[reprise.nom, repere(reprise.cle, place.detail)].filter(Boolean).join(', ')}` : etat ? 'Refaire la leçon' : 'Commencer la leçon'}</a>
       </div>
       {reprise && <a className="lien" href={`#/lecon/${cours.id}/suivre`} onClick={() => ecrirePlace(cours.id, null)}>Recommencer au début</a>}
+      {!etat && (
+        <>
+          <div className="commandes"><a className="secondaire" href={`#/lecon/${cours.id}/test`}>Passer le test</a></div>
+          <p>Une faute permise. Réussi, la leçon est notée «&nbsp;Déjà su&nbsp;».</p>
+        </>
+      )}
       {cours.apercu}
       <h2>S’entraîner librement</h2>
       <p>Sans enregistrement</p>
       <div className="commandes">
         {cours.libres.map((e) => <a key={e} className="secondaire" href={`#/lecon/${cours.id}/${e}`}>{nomEtape(cours, e)}</a>)}
       </div>
-      {!etat && <a className="lien" href={`#/lecon/${cours.id}/test`}>Passer le test de la leçon</a>}
       {etat === 'sue' && <button type="button" className="lien" onClick={() => void reactiver()}>Réactiver la leçon</button>}
       {erreur && <p role="alert">Le changement n’a pas été enregistré. Réessaie.</p>}
       <Guide lieu="lecon" />

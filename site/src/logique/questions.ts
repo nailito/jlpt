@@ -2,6 +2,7 @@ import type { Contexte, Element } from './blocs'
 import { cleGrammaire, cleLire, comparer, melangeFixe } from './cartes'
 import { jourDe } from './jours'
 import { dejaAcquis, type Niveau } from './niveaux'
+import { pluriel } from './pluriel'
 import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types'
 
 export const cleQuestion = (id: string) => `q:${id}`
@@ -137,6 +138,13 @@ export function questionsTest({ questions, journal, audio, niveauVise, graineTes
   const premier = niveauVise === 3 ? 4 : 5
   const suite = reste.filter((q) => q.niveau !== premier)
   return [...reste.filter((q) => q.niveau === premier), ...COMPETENCES.flatMap((c) => suite.filter((q) => competenceDe(q) === c))]
+}
+
+/** Ce qui reste du test, et comment le dire. Un signalement ne le commence pas. */
+export function resteTest(c: Contexte): { nb: number; commence: boolean; texte: string } {
+  const nb = questionsTest(c).length
+  const commence = c.journal.some((e) => e.typeBloc === 'test' && e.resultat !== 'signale')
+  return { nb, commence, texte: commence ? pluriel(nb, 'question restante', 'questions restantes') : pluriel(nb, 'question', 'questions') }
 }
 
 /** Résultat du test par niveau et par compétence. Une partie hors du test reste affichée si elle avait été finie. */
@@ -347,6 +355,13 @@ export function erreurs(questions: Question[], journal: Entree[], maintenant: Da
     if (jours.size < REUSSITES) res.push({ question, cause: causeDe(question), reussites: jours.size, refaiteAujourdhui: jours.has(jourDe(maintenant)), depuis: r[faute].date })
   }
   return res.sort((a, b) => (a.depuis < b.depuis ? -1 : 1)).map(({ depuis: _, ...e }) => e)
+}
+
+export const aRevoir = (liste: Erreur[]) => liste.filter((e) => !e.refaiteAujourdhui).length
+
+export function texteCarnet(liste: Erreur[]): string {
+  const nb = aRevoir(liste)
+  return nb ? `${nb} à revoir` : liste.length ? 'Terminé pour aujourd’hui' : 'Rien à revoir'
 }
 
 /** Série sur une seule cause. Refaire deux fois une faute le même jour ne la ferait pas sortir du carnet. */

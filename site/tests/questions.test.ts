@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest'
 import { apresReponse, cartesDues, choisirBloc, composerBloc, type Contexte } from '../src/logique/blocs'
 import { cleGrammaire, cleLire, creerCalcul, type Carte, type Etat, type Rejouer } from '../src/logique/cartes'
-import { choisirQuestions, choisirTextes, cleQuestion, composerSerie, effets, erreurs, graineTest, estimerNiveau, niveauAcquis, niveauSolide, questionsTest, resultatTest } from '../src/logique/questions'
+import { choisirQuestions, choisirTextes, cleQuestion, composerSerie, effets, erreurs, graineTest, estimerNiveau, niveauAcquis, niveauSolide, questionsTest, resteTest, resultatTest, texteCarnet } from '../src/logique/questions'
 import type { Entree, Question, TypeQuestion } from '../src/logique/types'
 import { entree, JOUR, mots, point, question, T0 } from './outils'
 
@@ -255,6 +255,37 @@ describe('carnet d’erreurs', () => {
     const serie = (cause: 'mot' | 'kanji', plus: Entree[] = []) => composerSerie(cause, ctx({ questions, journal: [rep('a', false, T0 - JOUR), rep('k', false, T0 - JOUR), ...plus] }))
     expect(serie('kanji')).toEqual([{ genre: 'qcm', cle: 'q:k' }])
     expect(serie('mot', [rep('a', true, T0 - 1000)])).toEqual([])
+  })
+})
+
+describe('annonce du test', () => {
+  const questions = ['a', 'b', 'c'].map((id) => question(id, { test: true }))
+  const reste = (journal: Entree[] = []) => resteTest(ctx({ questions, journal }))
+  const test = { typeBloc: 'test' as const }
+  it('dit combien de questions attendent, puis combien il en reste', () => {
+    const pool = [question('m', { test: true }), question('f', { type: 'forme', test: true }), question('g', { type: 'forme', test: true })]
+    expect(resteTest(ctx({ questions: pool }))).toEqual({ nb: 3, commence: false, texte: '3 questions' })
+    expect(resteTest(ctx({ questions: pool, journal: [rep('m', true, T0, test)] }))).toEqual({ nb: 2, commence: true, texte: '2 questions restantes' })
+    expect(resteTest(ctx({ questions: pool, journal: [rep('m', true, T0, test), rep('f', false, T0 + 1, test)] })).texte).toBe('1 question restante')
+  })
+  it('met « question » au singulier, et ne reste rien une fois fini', () => {
+    expect(reste().texte).toBe('1 question')
+    expect(reste([rep('a', true, T0, test)]).nb).toBe(0)
+  })
+  it('n’est pas commencé par un simple signalement', () => {
+    expect(reste([entree('q:a', 'signale', T0, test)]).commence).toBe(false)
+  })
+})
+
+describe('annonce du carnet', () => {
+  const questions = ['a', 'b'].map((id) => question(id))
+  const texte = (journal: Entree[]) => texteCarnet(erreurs(questions, journal, new Date(T0)))
+  const fautes = [rep('a', false, T0 - JOUR), rep('b', false, T0 - JOUR)]
+  it('compte ce qui reste à revoir aujourd’hui', () => {
+    expect(texte([])).toBe('Rien à revoir')
+    expect(texte(fautes)).toBe('2 à revoir')
+    expect(texte([...fautes, rep('a', true, T0 - 2000)])).toBe('1 à revoir')
+    expect(texte([...fautes, rep('a', true, T0 - 2000), rep('b', true, T0 - 1000)])).toBe('Terminé pour aujourd’hui')
   })
 })
 

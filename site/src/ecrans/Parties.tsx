@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-import { ADRESSE_TEST, COMPETENCES, competenceDe, erreurs, questionsTest, REPONSES_PRET, resultatTest, SEUIL_PRET, suisJePret, type Competence, type EtatPartie, type Partie } from '../logique/questions'
+import { ADRESSE_TEST, aRevoir, COMPETENCES, competenceDe, erreurs, REPONSES_PRET, resteTest, resultatTest, SEUIL_PRET, suisJePret, texteCarnet, type Competence, type EtatPartie, type Partie } from '../logique/questions'
 import { niveauDe, pluriel, useApplication, useContexteBloc, useMaintenant, useProgression } from './contexte'
 import { Info } from './Info'
 import { useVue } from './navigation'
@@ -39,13 +39,27 @@ function Anneau({ partie: p }: { partie: Partie }) {
 
 function LienTest() {
   const contexte = useContexteBloc()
-  const reste = useMemo(() => questionsTest(contexte).length, [contexte])
-  if (!reste) return null
-  const commence = contexte.journal.some((e) => e.typeBloc === 'test' && e.resultat !== 'signale')
+  const { nb, commence, texte } = useMemo(() => resteTest(contexte), [contexte])
+  if (!nb) return null
   return (
     <a className="lien-test" href={ADRESSE_TEST}>
       <strong>{commence ? 'Reprendre le test' : 'Test de niveau'}</strong>
-      <span>{commence ? pluriel(reste, 'question restante', 'questions restantes') : pluriel(reste, 'question', 'questions')}</span>
+      <span>{texte}</span>
+      <Fleche />
+    </a>
+  )
+}
+
+/** Toujours là, même sans erreur : le carnet garde aussi les signalements. */
+function LienCarnet() {
+  const { questions } = useApplication()
+  const { journal } = useProgression()
+  const maintenant = useMaintenant()
+  const texte = useMemo(() => texteCarnet(erreurs(questions, journal, maintenant)), [questions, journal, maintenant])
+  return (
+    <a className="lien-test" href="#/erreurs">
+      <strong>Carnet d’erreurs</strong>
+      <span>{texte}</span>
       <Fleche />
     </a>
   )
@@ -68,6 +82,7 @@ export function Parties() {
       </Info>
       <p className="verdict-pret">{verdict(parties, global)}</p>
       <LienTest />
+      <LienCarnet />
       <div className="parties">
         {COMPETENCES.map((c) => {
           const p = parties.find((x) => x.competence === c)!
@@ -94,7 +109,7 @@ function Detail({ partie: p, maintenant }: { partie: Partie; maintenant: Date })
   const { questions } = useApplication()
   const { journal, reglages } = useProgression()
   const test = resultatTest(questions, journal, niveauDe(reglages)).filter((l) => l.competence === p.competence && l.total > 0 && l.faites === l.total)
-  const nb = erreurs(questions, journal, maintenant).filter((e) => competenceDe(e.question) === p.competence).length
+  const nb = aRevoir(erreurs(questions, journal, maintenant).filter((e) => competenceDe(e.question) === p.competence))
   return (
     <>
       <p>
@@ -107,10 +122,12 @@ function Detail({ partie: p, maintenant }: { partie: Partie; maintenant: Date })
         </div>
       )}
       {assez(p) && <p className="bouts" aria-hidden="true"><span>Les plus anciennes</span><span>Les dernières</span></p>}
-      <p className="faits">
-        {test.length > 0 && <span>Test de niveau : {test.map((l) => `N${l.niveau} ${l.justes}\u00a0/\u00a0${l.total}`).join(', ')}</span>}
-        <a href="#/erreurs">{nb ? pluriel(nb, 'erreur à revoir', 'erreurs à revoir') : 'Carnet d’erreurs'}</a>
-      </p>
+      {(test.length > 0 || nb > 0) && (
+        <p className="faits">
+          {test.length > 0 && <span>Test de niveau : {test.map((l) => `N${l.niveau} ${l.justes}\u00a0/\u00a0${l.total}`).join(', ')}</span>}
+          {nb > 0 && <span>{pluriel(nb, 'erreur à revoir', 'erreurs à revoir')}</span>}
+        </p>
+      )}
     </>
   )
 }

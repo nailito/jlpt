@@ -3,6 +3,7 @@ import { cartesDues, choisirBloc, prochaineDate, type Contexte } from '../logiqu
 import { adresseEpreuve, conseiller, contexteEpreuve, EPREUVES, NOMS_EPREUVES, type Epreuve as TypeEpreuve } from '../logique/epreuves'
 import { rappelExamen, type ExamenEnCours } from '../logique/examen'
 import { blocsParJour, decaler, feuilleDuMois, jourDe, joursActifs } from '../logique/jours'
+import { resteTest } from '../logique/questions'
 import type { TypeBloc } from '../logique/types'
 import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
@@ -47,8 +48,9 @@ function Epreuve({ contexte, suivant, conseillee }: Partie & { conseillee: boole
     )
   }
   const dues = cartesDues(contexte).length
-  const bloc = suivant === 'revisions' || suivant === 'test' ? '' : NOMS_BLOCS[suivant]
-  const detail = [bloc, dues > 0 && `${dues} à réviser`].filter(Boolean).join(', ')
+  // Le test s'annonce seul : les révisions attendent le bloc suivant.
+  const detail = suivant === 'test' ? `${NOMS_BLOCS.test}, ${resteTest(contexte).texte}`
+    : [suivant !== 'revisions' && NOMS_BLOCS[suivant], dues > 0 && `${dues} à réviser`].filter(Boolean).join(', ')
   return (
     <a data-role={conseillee ? 'action-principale' : 'epreuve'} data-epreuve={epreuve} href={adresseEpreuve(epreuve)}
       onPointerMove={reflet} onPointerDown={reflet}>
