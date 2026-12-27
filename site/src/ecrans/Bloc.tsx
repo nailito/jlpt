@@ -137,7 +137,8 @@ function UnBloc({ encore }: { encore: () => void }) {
     }
     return (
       <PremiersPas pose="bravo">
-        <Depart activite={activite} />
+        {/* Le tutoriel mène à une leçon : ne pas annoncer un autre exercice. */}
+        <Depart activite={accueilGuide(guide.phase) ? undefined : activite} />
         <ResultatTest compact />
         {accueilGuide(guide.phase) ? (
           <Sortie direct vers="#/aujourdhui" data-role="action-principale" className="encore"><Confettis />Continuer <Fleche /></Sortie>
