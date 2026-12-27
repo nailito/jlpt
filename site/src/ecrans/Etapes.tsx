@@ -7,10 +7,10 @@ import { choixKanji, questionsMot } from '../logique/tri'
 import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
 import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
-import { useApplication, useProgression } from './contexte'
+import { useApplication } from './contexte'
 import { AutresChoix } from './Explication'
 import { useDelai, useSuiteTrace, useTouches } from './reponse'
-import { Retracer } from './Retracer'
+import { useRetracer } from './Retracer'
 import type { ContenuLecons } from './useLecons'
 import { useVoixMot } from './voixMot'
 
@@ -247,7 +247,7 @@ function Flashcard({ carte, lecons, noter, repondu, continuer }: ProprietesFlash
   const lecture = carte.genre === 'kanji' ? [...carte.kanji.on, ...carte.kanji.kun].join('、') : carte.mot.lecture
   return (
     <>
-      <CarteTest etapes={etapes} noter={repondre} continuer={continuer} correction={mot && (
+      <CarteTest etapes={etapes} retrace={{ bon: devant }} noter={repondre} continuer={continuer} correction={mot && (
         <>
           <Ecouter mot={mot} />
           {mot.phrase && <p className="exemple"><span lang="ja">{mot.phrase.jp}</span><br />{mot.phrase.fr}</p>}
@@ -301,21 +301,19 @@ function QuestionQuiz({ question: q, repondu, continuer }: { question: QuestionL
   const { mots } = useApplication()
   /** Null : « Je ne sais pas ». */
   const [reponse, setReponse] = useState<{ choisi: string | null } | null>(null)
-  const [libre, setLibre] = useState(false)
-  const { reglages } = useProgression()
   // Nouvel ordre à chaque question, même quand la même revient.
   const [choix] = useState(() => melanger(q.choix))
   const bon = q.choix[0]
   const corrige = reponse !== null, choisi = reponse?.choisi ?? null
   const juste = choisi === bon
-  const aRetracer = corrige && !juste && q.type === 'ecriture' && !!reglages.retracer
+  const { bloque, retracer } = useRetracer(corrige && !juste ? { bon: q.mot.ecriture, choisi: q.type === 'ecriture' ? choisi : null } : null, continuer)
   const pret = useDelai(corrige)
   const repondre = (c: string | null) => {
     if (corrige || !pret()) return
     setReponse({ choisi: c })
     repondu(c === bon)
   }
-  const fin = () => { if (pret() && !(aRetracer && !libre)) continuer() }
+  const fin = () => { if (pret() && !bloque) continuer() }
   useTouches(corrige ? { continuer: fin } : { repondre: (n) => { if (n < choix.length) repondre(choix[n]) }, passer: () => repondre(null) })
   return (
     <>
@@ -334,11 +332,11 @@ function QuestionQuiz({ question: q, repondu, continuer }: { question: QuestionL
       </p>
       <div className="commandes quiz-suite">
         {corrige
-          ? <button key="suite" type="button" data-role="action-principale" autoFocus disabled={aRetracer && !libre} onClick={fin}>Continuer</button>
+          ? <button key="suite" type="button" data-role="action-principale" autoFocus disabled={bloque} onClick={fin}>Continuer</button>
           : <button key="aide" type="button" className="secondaire" onClick={() => repondre(null)}>Je ne sais pas</button>}
       </div>
       {corrige && !juste && <div className="details-correction"><AutresChoix choix={q.choix} raisons={raisonsMot(q.type, q.mot, q.choix, mots)} choisi={null} /></div>}
-      {aRetracer && <Retracer bon={bon} choisi={choisi} fini={continuer} rienATracer={() => setLibre(true)} />}
+      {retracer}
     </>
   )
 }

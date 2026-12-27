@@ -10,6 +10,7 @@ import { useApplication, useProgression } from './contexte'
 import { AutresChoix } from './Explication'
 import { FicheMot } from './FicheMot'
 import { useDelai, useTouches } from './reponse'
+import { useRetracer } from './Retracer'
 import { Japonais, Phrase, Texte } from './Texte'
 import { useVoixMot } from './voixMot'
 
@@ -43,7 +44,7 @@ export function TestMot({ mot, oreille, indice, signaler, ...commandes }: Comman
   const [etapes] = useState(() => etapesMot(mot, questionsMot(mot, mots, { oreille }), mots))
   useEffect(() => { if (oreille) dire() }, [])
   return (
-    <CarteTest {...commandes} etapes={etapes} correction={<><FicheMot mot={mot} /><Signaler signaler={signaler} /></>}>
+    <CarteTest {...commandes} etapes={etapes} retrace={oreille ? undefined : { bon: mot.ecriture, mot }} correction={<><FicheMot mot={mot} /><Signaler signaler={signaler} /></>}>
       {({ rang }) => (
         <div data-role="question" data-question="test">
           <p data-role="consigne" aria-live="polite">{etapes[rang].consigne}</p>
@@ -91,12 +92,14 @@ interface Proprietes extends Commandes {
   /** Posées l'une après l'autre. Une erreur arrête la carte. */
   etapes: Etape[]
   correction?: ReactNode
+  /** Ce qu'il faut retracer après une erreur. Absent si la carte ne montre pas de kanji à apprendre. */
+  retrace?: { bon: string; mot?: Mot }
   /** Ce qui est demandé, au-dessus des choix. */
   children: (etat: { rang: number; corrige: boolean }) => ReactNode
 }
 
 /** Quatre choix, « Je ne sais pas », puis la correction sous les boutons : rien ne bouge au-dessus. */
-export function CarteTest({ etapes, correction, children, noter, continuer }: Proprietes) {
+export function CarteTest({ etapes, correction, retrace, children, noter, continuer }: Proprietes) {
   const [ordres] = useState(() => etapes.map((e) => melanger(e.choix.map((c) => c.cle))))
   const [rang, setRang] = useState(0)
   const [choisi, setChoisi] = useState<string | null>(null)
@@ -115,7 +118,8 @@ export function CarteTest({ etapes, correction, children, noter, continuer }: Pr
     setChoisi(cle)
     setCorrige(true)
   }
-  const suite = () => { if (pret()) continuer() }
+  const { bloque, retracer } = useRetracer(corrige && !juste && retrace ? retrace : null, continuer)
+  const suite = () => { if (pret() && !bloque) continuer() }
   useTouches(corrige ? { continuer: suite } : {
     repondre: (n) => { if (n < ordres[rang].length) void repondre(ordres[rang][n]) },
     passer: () => void repondre(null),
@@ -134,7 +138,7 @@ export function CarteTest({ etapes, correction, children, noter, continuer }: Pr
         ))}
       </div>
       <div data-role="reponses">
-        <button type="button" data-role={corrige ? 'action-principale' : 'ne-sait-pas'} onClick={corrige ? suite : () => void repondre(null)}>
+        <button type="button" data-role={corrige ? 'action-principale' : 'ne-sait-pas'} disabled={bloque} onClick={corrige ? suite : () => void repondre(null)}>
           {corrige ? 'Continuer' : 'Je ne sais pas'}
         </button>
       </div>
@@ -142,6 +146,7 @@ export function CarteTest({ etapes, correction, children, noter, continuer }: Pr
         {corrige && <span data-resultat={juste ? 'juste' : 'faux'}><strong>{juste ? 'Juste' : choisi === null ? 'À apprendre' : 'Faux'}</strong></span>}
       </p>
       {corrige && raison && <p data-role="raison"><Texte>{choisi!}</Texte> : <Texte>{raison}</Texte></p>}
+      {retracer}
       {corrige && !juste && raisons && <div className="details-correction"><AutresChoix choix={choix.map((c) => c.cle)} raisons={raisons} choisi={choisi} /></div>}
       {corrige && correction}
     </>

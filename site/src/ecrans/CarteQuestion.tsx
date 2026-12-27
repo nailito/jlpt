@@ -2,11 +2,11 @@ import { useState } from 'react'
 import { melanger } from '../logique/blocs'
 import { preuves } from '../logique/explication'
 import type { Question, TypeQuestion } from '../logique/types'
-import { useProgression } from './contexte'
+import { useApplication } from './contexte'
 import { Dialogue } from './Dialogue'
 import { Correction } from './Correction'
 import { useDelai, useTouches } from './reponse'
-import { Retracer } from './Retracer'
+import { useRetracer } from './Retracer'
 import { Japonais, Phrase, TexteALire } from './Texte'
 
 export const CONSIGNES: Record<TypeQuestion, string> = {
@@ -47,14 +47,16 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
   const [signalee, setSignalee] = useState(false)
-  const [libre, setLibre] = useState(false)
   /** À l'écoute, on ne répond pas avant d'avoir lancé le dialogue. */
   const [lance, setLance] = useState(!q.audio)
   const pret = useDelai(corrige)
-  const { reglages } = useProgression()
+  const { motsParId } = useApplication()
   const bon = q.choix[0]
   const juste = choisi === bon
-  const aRetracer = corrige && !juste && !test && q.type === 'orthographe' && !!reglages.retracer
+  const mot = q.lien?.startsWith('mot:') ? motsParId.get(q.lien.slice(4)) : undefined
+  const { bloque, retracer } = useRetracer(!corrige || juste || test ? null
+    : q.type === 'orthographe' ? { bon, choisi, mot }
+      : q.type === 'lecture_kanji' && mot ? { bon: mot.ecriture, mot } : null, continuer)
   // Révéler les passages entendus sous les commandes pour ne pas déplacer les choix.
   const phraseEntendue = q.type.startsWith('ecoute_')
   const choixEntendus = !!q.ordre
@@ -64,7 +66,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
     setChoisi(reponse)
     setCorrige(true)
   }
-  const suite = () => { if (pret() && !(aRetracer && !libre)) continuer() }
+  const suite = () => { if (pret() && !bloque) continuer() }
   useTouches(corrige ? { continuer: suite } : {
     repondre: (rang) => { if (lance && rang < choix.length) void repondre(choix[rang]) },
     passer: () => void repondre(null),
@@ -89,7 +91,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
         ))}
       </fieldset>
       <div data-role="reponses">
-        <button type="button" data-role={corrige ? 'action-principale' : 'ne-sait-pas'} disabled={aRetracer && !libre}
+        <button type="button" data-role={corrige ? 'action-principale' : 'ne-sait-pas'} disabled={bloque}
           onClick={corrige ? suite : () => void repondre(null)}>
           {corrige ? 'Continuer' : 'Je ne sais pas'}
         </button>
@@ -102,7 +104,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
           </span>
         )}
       </div>
-      {aRetracer && <Retracer bon={bon} choisi={choisi} fini={() => { setLibre(true); continuer() }} rienATracer={() => setLibre(true)} />}
+      {retracer}
       {corrige && (
         <section data-role="correction" data-resultat={juste ? 'juste' : 'faux'} aria-label="Correction">
           <Correction question={q} choix={choix} choisi={choisi} />
