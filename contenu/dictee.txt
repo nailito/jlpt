@@ -1,0 +1,893 @@
+Dictées : on écoute une phrase, puis on la recompose avec ses morceaux.
+
+Une ligne « # nom | niveau », puis les morceaux dans l'ordre entendu, séparés par « / ». La phrase finit par 。, ou par ？ s'il est écrit à la fin.
+« - morceau en trop = son sens ». Il doit s'entendre autrement que le bon : jamais は et わ, ni deux mots qui se prononcent pareil.
+« = traduction ».
+Le nom et le niveau donnent le fichier audio (d5-eki) : ne pas les changer. Après un ajout : lectures.py, questions.py, audio.py, verifier.py.
+
+# eki | 5
+友だちと / 駅の / 前で / 会いました
+- 後ろで = derrière
+= J'ai retrouvé un ami devant la gare.
+
+# asa | 5
+毎朝 / 七時に / 起きて / 新聞を / 読みます
+- 一時に = à une heure
+- 毎晩 = tous les soirs
+= Tous les matins, je me lève à sept heures et je lis le journal.
+
+# hon | 5
+この / 本は / あまり / おもしろくなかったです
+- おもしろくないです = au présent : « n'est pas intéressant »
+= Ce livre n'était pas très intéressant.
+
+# kasa | 5
+雨が / 降っていますから / 傘を / 持って / 行きましょう
+- 待って = de 待つ, attendre
+= Il pleut, alors prenons un parapluie.
+
+# youka | 5
+来月の / 八日に / 国へ / 帰ります
+- 四日に = le quatre, よっか. Le huit se dit ようか
+= Je rentre dans mon pays le huit du mois prochain.
+
+# ojiisan | 5
+おじいさんは / 庭で / 花の / 写真を / 撮っています
+- おじさんは = l'oncle, avec un い court
+= Le grand-père prend des photos de fleurs dans le jardin.
+
+# suwatte | 5
+どうぞ / こちらに / 座って / ください
+- あちらに = là-bas
+- 立って = de 立つ, se lever
+= Je vous en prie, asseyez-vous ici.
+
+# kaban | 5
+この / 赤い / かばんは / 三千円です
+- 三万円です = trente mille yens
+- 青い = bleu
+= Ce sac rouge coûte trois mille yens.
+
+# kippu | 5
+駅で / 切符を / 二枚 / 買いました
+- 切手を = un timbre
+- 一枚 = un seul
+= J'ai acheté deux billets à la gare.
+
+# asagohan | 5
+朝ご飯を / 食べてから / 学校へ / 行きます
+- 食べないで = sans manger
+= Je prends mon petit déjeuner, puis je vais à l'école.
+
+# ongaku | 5
+音楽を / 聞いて / ゆっくり / 休みました
+- 書いて = de 書く, écrire
+- 休みます = au présent
+= J'ai écouté de la musique et je me suis bien reposé.
+
+# heya | 5
+私の / 部屋は / 狭いですが / 静かです
+- 広いですが = grand, mais…
+= Ma chambre est petite, mais calme.
+
+# atama | 5
+昨日は / 頭が / 痛くて / 学校を / 休みました
+- おなかが = le ventre
+= Hier, j'avais mal à la tête et j'ai manqué l'école.
+
+# koohii | 5
+あの / 店の / コーヒーは / 安くて / おいしいです
+- 高くて = cher
+- この = ce… -ci, près de moi
+= Le café de ce magasin là-bas est bon et pas cher.
+
+# neko | 5
+妹は / 犬より / 猫の / ほうが / 好きです
+- 弟は = mon petit frère
+= Ma petite sœur préfère les chats aux chiens.
+
+# toire | 5
+すみません、 / トイレは / どこに / ありますか
+- いますか = pour une personne ou un animal
+= Excusez-moi, où sont les toilettes ?
+
+# basu | 5
+次の / バスは / 何時に / 来ますか
+- 行きますか = de 行く, aller
+- 何曜日に = quel jour de la semaine
+= À quelle heure arrive le prochain bus ?
+
+# tenki | 5
+昨日は / 雨でしたが / 今日は / いい / 天気です
+- 雪でしたが = il neigeait, mais…
+- 明日は = demain
+= Hier, il pleuvait, mais aujourd'hui, il fait beau.
+
+# shukudai | 5
+宿題が / たくさん / ありますから / 今日は / 出かけません
+- 出かけます = je sors
+- ありませんから = comme il n'y en a pas
+= J'ai beaucoup de devoirs, alors je ne sors pas aujourd'hui.
+
+# satou | 5
+コーヒーに / 砂糖を / 入れないで / ください
+- 入れて = mettez
+= Ne mettez pas de sucre dans le café, s'il vous plaît.
+
+# daidokoro | 5
+母は / 台所で / 晩ご飯を / 作っています
+- 昼ご飯を = le déjeuner
+- 使っています = de 使う, utiliser
+= Ma mère prépare le dîner dans la cuisine.
+
+# tegami | 5
+おとといの / 夜、 / 友だちに / 手紙を / 書きました
+- 朝、 = le matin
+- 聞きました = de 聞く, écouter ou demander
+= Avant-hier soir, j'ai écrit une lettre à un ami.
+
+# mizu | 5
+冷たい / 水を / 一杯 / ください
+- 温かい = chaud
+- 二杯 = deux verres
+= Un verre d'eau fraîche, s'il vous plaît.
+
+# yama | 5
+日本で / いちばん / 高い / 山は / 富士山です
+- 長い = long
+- 川は = la rivière
+= La plus haute montagne du Japon est le mont Fuji.
+
+# aruite | 5
+駅まで / 歩いて / 十五分 / かかります
+- 五十分 = cinquante minutes
+- 駅から = depuis la gare
+= Il faut quinze minutes à pied jusqu'à la gare.
+
+# juusho | 5
+ここに / 名前と / 住所を / 書いて / ください
+- 電話番号を = le numéro de téléphone
+- 切って = de 切る, couper
+= Écrivez ici votre nom et votre adresse, s'il vous plaît.
+
+# nekutai | 5
+父の / 誕生日に / ネクタイを / あげました
+- もらいました = j'ai reçu
+- 母の = de ma mère
+= J'ai offert une cravate à mon père pour son anniversaire.
+
+# umi | 5
+夏は / 暑いですから / 海で / 泳ぎたいです
+- 遊びたいです = j'ai envie de m'amuser
+- 寒いですから = comme il fait froid
+= En été, il fait chaud, alors j'ai envie de nager dans la mer.
+
+# kazoku | 5
+家族は / 父と / 母と / 姉と / 私の / 四人です
+- 兄と = et mon grand frère
+= Nous sommes quatre dans la famille : mon père, ma mère, ma grande sœur et moi.
+
+# kusuri | 5
+この / 薬は / ご飯の / 前に / 飲んで / ください
+- 後に = après
+- 読んで = de 読む, lire
+= Prenez ce médicament avant le repas.
+
+# eiga | 5
+日曜日に / 映画を / 見に / 行きませんか
+- 土曜日に = samedi
+- 行きましたか = es-tu allé ?
+= Ça te dit d'aller voir un film dimanche ?
+
+# mado | 5
+暑いですから / 窓を / 開けて / ください
+- 閉めて = fermez
+- 暗いですから = comme il fait sombre
+= Il fait chaud, alors ouvrez la fenêtre, s'il vous plaît.
+
+# hikouki | 5
+飛行機は / 九時半に / 東京に / 着きます
+- 六時半に = à six heures et demie
+- 七時半に = à sept heures et demie
+= L'avion arrive à Tokyo à neuf heures et demie.
+
+# suupaa | 5
+スーパーで / 肉と / 野菜を / 買って / 帰りました
+- 魚と = du poisson et…
+- 帰ります = au présent
+= J'ai acheté de la viande et des légumes au supermarché, puis je suis rentré.
+
+# jugyou | 5
+授業は / 九時に / 始まって / 三時に / 終わります
+- 五時に = à cinq heures
+- 十時に = à dix heures
+= Les cours commencent à neuf heures et finissent à trois heures.
+
+# jitensha | 5
+兄は / 毎日 / 自転車で / 会社へ / 行きます
+- 自動車で = en voiture
+- 姉は = ma grande sœur
+= Mon grand frère va au bureau à vélo tous les jours.
+
+# fuyu | 5
+去年の / 冬は / あまり / 寒くなかったです
+- 寒くないです = au présent : « il ne fait pas froid »
+- 秋は = l'automne
+= L'hiver dernier, il n'a pas fait très froid.
+
+# keeki | 5
+だれが / この / ケーキを / 作りましたか
+- 買いましたか = a acheté ?
+- だれと = avec qui
+= Qui a fait ce gâteau ?
+
+# denki | 5
+寝る / 前に / 電気を / 消して / ください
+- つけて = allumez
+- 出る = sortir
+= Éteignez la lumière avant de dormir, s'il vous plaît.
+
+# nihongo | 5
+日本語の / 勉強は / 難しいですが / おもしろいです
+- 難しいですから = parce que c'est difficile
+= Apprendre le japonais est difficile, mais intéressant.
+
+# ginkou | 5
+月曜日から / 金曜日まで / 銀行で / 働いています
+- 木曜日まで = jusqu'au jeudi
+- 火曜日から = du mardi
+= Je travaille dans une banque du lundi au vendredi.
+
+# niku | 5
+私は / 肉も / 魚も / 食べません
+- 食べます = je mange
+- 肉は = la viande, elle
+= Je ne mange ni viande ni poisson.
+
+# furisou | 4
+雨が / 降りそうだから / 傘を / 持っていったほうが / いいですよ
+- 降ったから = parce qu'il a plu
+- 置いていったほうが = mieux vaut laisser
+= On dirait qu'il va pleuvoir, tu ferais mieux de prendre un parapluie.
+
+# kaigi | 4
+会議は / 十時から / 始まる / はずです
+- 始める = commencer quelque chose. Ici, la réunion commence d'elle-même
+- つもりです = avoir l'intention de
+= La réunion devrait commencer à dix heures.
+
+# samuku | 4
+窓が / 開いていたので / 部屋が / 寒くなっていました
+- 窓を = avec を, quelqu'un ouvre la fenêtre
+- 開けていたので = de 開ける, ouvrir quelque chose
+= La fenêtre était ouverte, alors la chambre s'était refroidie.
+
+# senpai | 4
+先輩に / 仕事を / 手伝って / もらいました
+- 先輩が = la personne qui aide, avec くれました
+- くれました = quelqu'un l'a fait pour moi
+= Un collègue plus ancien m'a aidé dans mon travail.
+
+# goukaku | 4
+試験に / 合格できるように / 毎日 / 勉強しています
+- 合格したから = parce que j'ai réussi
+- 毎朝 = tous les matins
+= J'étudie tous les jours pour réussir l'examen.
+
+# netsu | 4
+この / 薬を / 飲めば / すぐに / 熱が / 下がります
+- 飲んでも = même si on le prend
+- 上がります = monte
+= Si tu prends ce médicament, ta fièvre baissera tout de suite.
+
+# okaeri | 4
+先生は / もう / お帰りに / なりました
+- お休みに = se reposer, ou dormir, en langage respectueux
+- なります = au présent
+= Le professeur est déjà rentré chez lui.
+
+# denwa | 4
+ご飯を / 食べている / ときに / 電話が / かかってきました
+- 食べた = une fois le repas fini
+- 電話を = avec を, on appelle quelqu'un
+= Le téléphone a sonné pendant que je mangeais.
+
+# okurete | 4
+約束の / 時間に / 遅れて / しまって / すみません
+- 送って = de 送る, envoyer
+- 約束を = avec を : « un rendez-vous » que l'on prend
+= Excusez-moi d'être arrivé après l'heure du rendez-vous.
+
+# yomenai | 4
+日本に / 来たばかりの / ころは / 漢字が / 読めませんでした
+- 読みませんでした = je ne lisais pas
+- 来る前の = d'avant ma venue
+= Quand je venais d'arriver au Japon, je ne savais pas lire les kanji.
+
+# yasai | 4
+子どもの / とき、 / 母に / 野菜を / 食べさせられました
+- 食べさせました = j'ai fait manger
+- 母は = ma mère, qui fait l'action
+= Quand j'étais enfant, ma mère me forçait à manger des légumes.
+
+# hokkaidou | 4
+夏休みに / 北海道へ / 旅行する / つもりです
+- 冬休みに = pendant les vacances d'hiver
+- ところです = être sur le point de
+= J'ai l'intention d'aller à Hokkaido pendant les vacances d'été.
+
+# shimeta | 4
+出かける / 前に / 窓を / 閉めたかどうか / 見て / ください
+- 開けたかどうか = si tu l'as ouverte
+- 後に = après
+= Avant de sortir, regarde si tu as fermé la fenêtre.
+
+# koe | 4
+もう少し / 大きい / 声で / 話して / いただけませんか
+- 小さい = petit
+- 声を = avec を, la voix serait ce que l'on dit
+= Pourriez-vous parler un peu plus fort ?
+
+# hana | 4
+花に / 水を / やるのを / 忘れないで / ください
+- 忘れて = oubliez
+- 花が = avec が, la fleur ferait l'action
+= N'oublie pas d'arroser les fleurs.
+
+# unten | 4
+やっと / 車の / 運転が / できるように / なりました
+- しました = avec ように : faire en sorte que
+- もっと = plus, davantage
+= J'arrive enfin à conduire une voiture.
+
+# saifu | 4
+電車の / 中で / 財布を / とられました
+- とりました = j'ai pris
+- 外で = dehors
+= On m'a volé mon portefeuille dans le train.
+
+# kaze | 4
+風邪を / ひいた / ようなので / 早く / 帰っても / いいですか
+- 帰っては = avec いけません : interdit de rentrer
+- ひきそうな = sur le point d'attraper
+= Je crois que j'ai attrapé un rhume. Est-ce que je peux rentrer plus tôt ?
+
+# omosou | 4
+荷物が / 重そうですから / 一つ / お持ちしましょうか
+- 重いですから = parce que c'est lourd
+- 二つ = deux
+= Vos bagages ont l'air lourds, voulez-vous que j'en porte un ?
+
+# chuugokugo | 4
+兄は / 英語だけでなく / 中国語も / 話せます
+- 話します = parle
+- 英語だけ = seulement l'anglais
+= Mon grand frère sait parler non seulement l'anglais, mais aussi le chinois.
+
+# kikoeru | 4
+公園で / 遊んでいる / 子どもたちの / 声が / 聞こえます
+- 聞きます = j'écoute
+- 遊んだ = qui ont joué
+= On entend la voix des enfants qui jouent dans le parc.
+
+# tabako | 4
+ここで / たばこを / 吸っては / いけません
+- 吸っても = même si on fume. Avec かまいません : on peut
+- かまいません = ça ne me dérange pas
+= Il est interdit de fumer ici.
+
+# kaimono | 4
+母に / 頼まれた / 買い物を / 忘れて / 帰ってきました
+- 頼んだ = que j'ai demandé
+- 帰っていきました = est reparti, en s'éloignant
+= J'ai oublié les courses que ma mère m'avait demandées et je suis rentré.
+
+# jisho | 4
+辞書を / 使わないで / この / 文を / 読んで / みてください
+- 使って = en utilisant
+- 呼んで = de 呼ぶ, appeler
+= Essayez de lire cette phrase sans dictionnaire.
+
+# kaesu | 4
+図書館で / 借りた / 本を / 来週までに / 返さなければ / なりません
+- 貸した = que j'ai prêté
+- 来週まで = jusqu'à la semaine prochaine, sans date limite
+= Je dois rendre avant la semaine prochaine les livres empruntés à la bibliothèque.
+
+# atsuku | 4
+私の / 国の / 夏は / 日本ほど / 暑くないです
+- 日本より = plus que le Japon
+- 暑いです = il fait chaud
+= L'été de mon pays n'est pas aussi chaud qu'au Japon.
+
+# shinaiyouni | 4
+電車の / 中では / 電話を / しないように / しましょう
+- するように = de façon à le faire
+- なりましょう = de なる, devenir
+= Évitons de téléphoner dans le train.
+
+# michi | 4
+道が / すいていたので / 三十分しか / かかりませんでした
+- 込んでいたので = comme il y avait du monde
+- 三十分も = trente minutes, et c'est long
+= La route était dégagée, alors il n'a fallu que trente minutes.
+
+# tokei | 4
+友だちが / 誕生日に / 時計を / くれました
+- 友だちに = avec もらいました
+- もらいました = j'ai reçu
+= Un ami m'a offert une montre pour mon anniversaire.
+
+# kikinagara | 4
+音楽を / 聞きながら / 勉強するのが / 好きです
+- 聞いてから = après avoir écouté
+- 聞かないで = sans écouter
+= J'aime étudier en écoutant de la musique.
+
+# kekkon | 4
+姉は / 来年の / 春に / 結婚することに / なりました
+- 秋に = en automne
+- しました = avec ことに : elle a décidé
+= Il est prévu que ma grande sœur se marie au printemps prochain.
+
+# pasokon | 4
+パソコンが / 壊れて / しまったので / 直して / もらいました
+- 壊して = de 壊す, casser quelque chose
+- あげました = je l'ai fait pour quelqu'un
+= Mon ordinateur est tombé en panne, alors je l'ai fait réparer.
+
+# nomisugi | 4
+お酒を / 飲みすぎて / 気分が / 悪くなりました
+- よくなりました = s'est amélioré
+- 飲みはじめて = en commençant à boire
+= J'ai trop bu et je me suis senti mal.
+
+# kabe | 4
+壁に / 家族の / 写真が / はってあります
+- 写真を = avec を et はっています
+- はっています = quelqu'un est en train de coller
+= Une photo de ma famille est accrochée au mur.
+
+# taiin | 4
+祖母は / 来週 / 退院できる / そうです
+- 祖父は = mon grand-père
+- 入院する = entrer à l'hôpital
+= On m'a dit que ma grand-mère pourrait sortir de l'hôpital la semaine prochaine.
+
+# kinishinai | 4
+何を / 言われても / 気に / しないほうが / いいですよ
+- 言っても = quoi que tu dises
+- したほうが = mieux vaut le faire
+= Quoi qu'on te dise, tu ferais mieux de ne pas t'en soucier.
+
+# shiai | 4
+明日 / 雨が / 降ったら / 試合は / 中止です
+- 降っても = même s'il pleut
+- 昨日 = hier
+= S'il pleut demain, le match est annulé.
+
+# nenasai | 4
+もう / 遅いから / テレビを / 消して / 寝なさい
+- 寝ました = a dormi
+- 早いから = parce qu'il est tôt
+= Il est déjà tard, éteins la télé et va dormir.
+
+# mieru | 4
+天気の / いい / 日は / ここから / 富士山が / 見えます
+- 見ます = je regarde
+- 雨の = de pluie
+= Les jours de beau temps, on voit le mont Fuji d'ici.
+
+# wasuremono | 4
+忘れ物を / しないように / もう一度 / 見て / ください
+- もう一つ = encore un
+- 忘れ物が = avec が, il y aurait un oubli
+= Regardez encore une fois pour ne rien oublier.
+
+# maniau | 4
+早く / 行かないと / 電車に / 間に合いませんよ
+- 行けば = si on y va
+- 間に合いますよ = on sera à l'heure
+= Si on ne part pas vite, on n'aura pas le train.
+
+# sakubun | 4
+先生に / 作文を / 直して / いただきました
+- 先生が = la personne qui corrige, avec くださいました
+- くださいました = a eu la gentillesse de le faire
+= Le professeur a bien voulu corriger ma rédaction.
+
+# noni | 4
+友だちは / 来ると / 言っていたのに / 来ませんでした
+- 言っていたので = comme il l'avait dit
+- 来ました = est venu
+= Mon ami avait dit qu'il viendrait, mais il n'est pas venu.
+
+# shokuji | 4
+仕事が / 終わったら / 一緒に / 食事に / 行きませんか
+- 終わっても = même si c'est fini
+- 食事を = avec を et します
+= On va manger ensemble après le travail ?
+
+# isoide | 4
+空が / 暗くなって / きたから / 急いで / 帰ろう
+- 明るくなって = en s'éclairant
+- 帰った = est rentré
+= Le ciel s'assombrit, dépêchons-nous de rentrer.
+
+# seide | 3
+電車が / 遅れた / せいで / 大事な / 会議に / 間に合わなかった
+- おかげで = grâce à
+- 間に合った = je suis arrivé à temps
+= À cause du retard du train, je suis arrivé trop tard à une réunion importante.
+
+# saichuu | 3
+会議の / 最中に / 携帯電話が / 鳴って / 困ってしまった
+- 最後に = à la fin
+- 鳴らないで = sans sonner
+= Mon portable a sonné en pleine réunion et j'étais bien embêté.
+
+# okagede | 3
+何度も / 練習した / おかげで / 上手に / 話せる / ようになった
+- 話す = parler
+- せいで = à cause de
+= À force de m'entraîner, j'ai fini par bien savoir parler.
+
+# toorini | 3
+先生に / 言われた / とおりに / やってみたら / うまくいった
+- 言った = que j'ai dit
+- やってみても = même en essayant
+= J'ai essayé comme le professeur me l'avait dit, et ça a marché.
+
+# kangaeru | 3
+この / 問題は / 考えれば / 考えるほど / 分からなくなる
+- 考えても = même en réfléchissant
+- 分かるようになる = on finit par comprendre
+= Plus je réfléchis à ce problème, moins je le comprends.
+
+# uchini | 3
+若い / うちに / いろいろな / 国を / 旅行してみたい
+- 旅行したがる = une autre personne en a envie
+- ころに = à l'époque où
+= Je voudrais voyager dans toutes sortes de pays tant que je suis jeune.
+
+# tsuideni | 3
+買い物の / ついでに / この / 手紙を / 出してきて / くれませんか
+- かわりに = à la place de
+- もらえませんか = même demande avec もらう, mais ce n'est pas ce qui est dit
+= Tu pourrais poster cette lettre en allant faire les courses ?
+
+# totan | 3
+家を / 出た / とたんに / 雨が / 降り出した
+- 降りやんだ = s'est arrêtée
+- うちに = pendant que
+= La pluie s'est mise à tomber au moment où je suis sorti de chez moi.
+
+# nishite | 3
+祖父は / 八十歳に / しては / とても / 元気だ
+- とっては = pour, du point de vue de
+- 六十歳に = soixante ans
+= Mon grand-père est très en forme pour ses quatre-vingts ans.
+
+# keigo | 3
+外国人に / とって / 敬語は / 難しい / ものだ
+- 対して = envers, par opposition à
+- はずだ = devrait être
+= Pour un étranger, le langage de politesse est une chose difficile.
+
+# uso | 3
+あの / 人が / そんな / うそを / つく / わけがない
+- わけだ = c'est pour cela que
+- こんな = comme ceci
+= Il est impossible que cette personne dise un tel mensonge.
+
+# yasumenai | 3
+熱が / あっても / 今日は / 休む / わけにはいかない
+- あるから = parce que j'en ai
+- 行く = aller
+= Même avec de la fièvre, je ne peux pas me permettre de m'absenter aujourd'hui.
+
+# ryuugaku | 3
+留学するかどうか / 両親と / 相談してから / 決める / つもりだ
+- 相談しないで = sans en parler
+- ところだ = être sur le point de
+= Je compte en parler avec mes parents avant de décider si je pars étudier à l'étranger.
+
+# tsurete | 3
+町が / 大きくなる / につれて / 緑が / 少なく / なってきた
+- 多く = nombreux
+- について = au sujet de
+= À mesure que la ville grandit, il y a de moins en moins de verdure.
+
+# enryo | 3
+何か / 言いたい / ことが / あれば / 遠慮しないで / 言ってください
+- 遠慮して = en se retenant
+- 言うべき = qu'il faut dire
+= Si vous avez quelque chose à dire, dites-le sans vous gêner.
+
+# chiketto | 3
+チケットは / 発売と / 同時に / 売り切れて / しまった
+- 同様に = de la même façon
+- 売り切って = en vendant tout soi-même
+= Les billets se sont vendus en un instant dès la mise en vente.
+
+# niyotte | 3
+子どもは / 遊ぶことに / よって / いろいろな / ことを / 学ぶ
+- とって = pour, du point de vue de
+- 選ぶ = choisir
+= Les enfants apprennent toutes sortes de choses en jouant.
+
+# choushoku | 3
+朝食を / 食べないのは / 体に / よくないと / 言われている
+- 言っている = quelqu'un le dit
+- よいと = que c'est bon
+= On dit que ne pas prendre de petit déjeuner est mauvais pour la santé.
+
+# toshitara | 3
+彼の / 話が / 本当だと / したら / 大変な / ことになる
+- しても = même si c'était
+- 大切な = important
+= Si ce qu'il raconte est vrai, ça va être grave.
+
+# tsuzukeru | 3
+一日 / 三十分でも / 続ける / ことが / 大切だ
+- 三十分しか = seulement trente minutes, avec un verbe négatif
+- 続く = durer, continuer tout seul
+= Même trente minutes par jour, l'important est de continuer.
+
+# shinkansen | 3
+新幹線は / 飛行機に / 比べて / 荷物の / 検査が / ないので / 楽だ
+- よって = selon, à cause de
+- あるので = comme il y en a
+= Le Shinkansen est plus commode que l'avion, car il n'y a pas de contrôle des bagages.
+
+# kitamama | 3
+疲れていたので / 服を / 着たまま / ソファーで / 寝てしまった
+- 着ないで = sans mettre
+- 寝ていた = je dormais
+= J'étais si fatigué que je me suis endormi tout habillé sur le canapé.
+
+# karaniwa | 3
+一度 / 始めた / からには / 最後まで / やりたい
+- 最後に = à la fin
+- からでも = même à partir de
+= Maintenant que j'ai commencé, je veux aller jusqu'au bout.
+
+# manga | 3
+弟は / 暇さえ / あれば / 漫画ばかり / 読んでいる
+- あっても = même s'il en a
+- 漫画まで = jusqu'à des mangas
+= Dès qu'il a un moment, mon petit frère ne fait que lire des mangas.
+
+# mochiron | 3
+この / 店は / 味は / もちろん、 / サービスも / すばらしい
+- 値段も = le prix aussi
+- むしろ、 = plutôt
+= Dans ce restaurant, la cuisine est excellente, bien sûr, mais le service aussi.
+
+# nioite | 3
+来月、 / 京都に / おいて / 国際会議が / 開かれる
+- ついて = au sujet de
+- 開かれた = a eu lieu
+= Une conférence internationale se tiendra à Kyoto le mois prochain.
+
+# dokoroka | 3
+漢字を / 書く / どころか、 / ひらがなも / 読めない
+- 読まない = ne lit pas
+- ところが、 = or, pourtant
+= Loin d'écrire les kanji, il ne sait même pas lire les hiragana.
+
+# nomikai | 3
+飲み会に / 誘われたが、 / 用事が / あると / 言って / 断った
+- 誘ったが、 = j'ai invité, mais…
+- ないと = que je n'en ai pas
+= On m'a invité à aller boire, mais j'ai refusé en disant que j'étais pris.
+
+# okiwasure | 3
+また / どこかに / 傘を / 置いてきて / しまった / みたいだ
+- 持ってきて = en l'apportant
+- まだ = encore, toujours pas
+= On dirait que j'ai encore oublié mon parapluie quelque part.
+
+# okini | 3
+ゆうべは / 暑くて、 / 一時間 / おきに / 目が / 覚めた
+- ごとに = chaque. Presque pareil ici, mais ce n'est pas ce qui est dit
+- 寒くて、 = il faisait froid et…
+= Cette nuit, il faisait si chaud que je me suis réveillé toutes les heures.
+
+# omouhodo | 3
+彼女は / 日本人かと / 思うほど / 日本語が / うまい
+- 思うから = parce que je pense
+- うまくなった = est devenu bon
+= Elle parle si bien japonais qu'on la croirait japonaise.
+
+# isha | 3
+できるだけ / 早い / うちに / 医者に / 診てもらった / ほうがいい
+- 診てあげた = examiner pour rendre service
+- 早く = vite
+= Tu ferais mieux de voir un médecin le plus tôt possible.
+
+# shimekiri | 3
+締め切りに / 間に合うように / 急いで / レポートを / 書き終えた
+- 書き始めた = j'ai commencé à écrire
+- 間に合わないと = si on n'est pas à temps
+= Je me suis dépêché de finir mon rapport pour respecter la date limite.
+
+# tamaranai | 3
+娘から / 連絡が / ないので / 心配で / たまらない
+- あるので = comme j'en ai
+- 娘への = destiné à ma fille
+= Je n'ai pas de nouvelles de ma fille, je suis mort d'inquiétude.
+
+# nyuuin | 3
+母が / 入院している / 間、 / 私が / 食事を / 作ることに / なっている
+- 退院している = être sorti de l'hôpital
+- している = avec ことに : j'ai pour règle de
+= Il est prévu que je prépare les repas pendant que ma mère est à l'hôpital.
+
+# karatoitte | 3
+英語が / 話せない / からといって、 / 旅行を / あきらめる / ことはない
+- 話せる = savoir parler
+- ことにした = j'ai décidé
+= Ce n'est pas parce qu'on ne parle pas anglais qu'il faut renoncer à voyager.
+
+# kigatsuku | 3
+財布を / 落とした / ことに / 店を / 出てから / 気がついた
+- 出る前に = avant de sortir
+- 気をつけた = j'ai fait attention
+= C'est après être sorti du magasin que j'ai remarqué que j'avais perdu mon portefeuille.
+
+# kashu | 3
+この / 歌手は / 若い / 人だけでなく、 / お年寄りにも / 人気がある
+- お年寄りには = auprès des personnes âgées, seulement
+- 人だけに = seulement aux personnes
+= Ce chanteur plaît non seulement aux jeunes, mais aussi aux personnes âgées.
+
+# monoda | 3
+子どもの / ころは / よく / この / 川で / 泳いだ / ものだ
+- 泳ぐ = au présent
+- ことがある = ça arrive, ou ça m'est arrivé
+= Quand j'étais enfant, je nageais souvent dans cette rivière.
+
+# kanjikata | 3
+同じ / 経験を / しても、 / 人に / よって / 感じ方は / 違う
+- とって = pour, du point de vue de
+- すれば、 = si on le fait
+= Même en vivant la même expérience, chacun la ressent différemment.
+
+# shikanai | 3
+時間が / ないから、 / タクシーで / 行く / しかない
+- あるから、 = parce qu'on a le temps
+- ことはない = ce n'est pas la peine de
+= On n'a pas le temps, il n'y a plus qu'à prendre un taxi.
+
+# mitete | 3
+悪いけど、 / ちょっと / この / 荷物を / 見ててくれる ？
+- 見せてくれる = tu me montres ?
+- その = ce… -là, près de toi
+= Désolé, tu peux surveiller mes affaires un instant ?
+
+# tabechatta | 3
+冷蔵庫に / あった / ケーキ、 / だれが / 食べちゃったの ？
+- 食べてたの = était en train de manger ?
+- だれか = quelqu'un
+= Qui a mangé le gâteau qui était au frigo ?
+
+# kaeranakya | 3
+もう / 遅いから、 / そろそろ / 帰らなきゃ
+- 帰ったら = si tu rentres
+- まだ = encore
+= Il est déjà tard, il faut que j'y aille.
+
+# kurutte | 3
+田中さんも / 来るって / 言ってたけど、 / まだ / 来てないね
+- 来ないって = qu'il ne viendrait pas
+- もう = déjà
+= Tanaka a dit qu'il viendrait aussi, mais il n'est pas encore là.
+
+# tsukuttoku | 3
+会議の / 資料は / 明日までに / 作っとくよ
+- 作ってるよ = je suis en train de les faire
+- 明日から = à partir de demain
+= Je préparerai les documents de la réunion d'ici demain.
+
+# kigasuru | 3
+あの / 人には / どこかで / 会ったことが / ある / ような / 気がする
+- 見たことが = le fait d'avoir vu
+- 気になる = ça m'intrigue
+= J'ai l'impression d'avoir déjà rencontré cette personne quelque part.
+
+# yamada | 3
+先ほど / お電話いたしました / 山田と / 申しますが、 / 部長は / いらっしゃいますか
+- おりますか = forme humble : jamais pour la personne que l'on respecte
+- 伺いますが、 = je viens, ou je demande, mais…
+= Je suis Yamada, je vous ai appelé tout à l'heure. Le directeur est-il là ?
+
+# honjitsu | 3
+申し訳ございませんが、 / 本日は / 予約で / いっぱいで / ございます
+- 予約が = avec が, la réservation serait le sujet
+- 昨日は = hier
+= Nous sommes désolés, mais nous sommes complets aujourd'hui.
+
+# okaki | 3
+初めて / ご利用の / 方は、 / こちらに / お名前を / お書きください
+- お呼びください = appelez
+- あちらに = là-bas
+= Si vous venez pour la première fois, écrivez votre nom ici.
+
+# uchigawa | 3
+電車が / まいりますので、 / 黄色い / 線の / 内側に / お下がりください
+- 外側に = à l'extérieur
+- お上がりください = montez, entrez
+= Un train arrive, veuillez reculer derrière la ligne jaune.
+
+# osore | 3
+台風の / 影響で / 電車が / 止まる / おそれがある
+- 止める = arrêter quelque chose
+- はずがない = il est impossible que
+= À cause du typhon, les trains risquent d'être arrêtés.
+
+# chousa | 3
+最近の / 調査に / よると、 / 朝ご飯を / 食べない / 若者が / 増えているそうだ
+- 減っているそうだ = seraient moins nombreux
+- よって、 = selon, à cause de
+= D'après une enquête récente, de plus en plus de jeunes ne prennent pas de petit déjeuner.
+
+# hanashiai | 3
+何時間も / 話し合ったのに、 / 結局 / 何も / 決まらなかった
+- 決めなかった = on n'a pas décidé, exprès
+- 話し合ったので、 = comme on a discuté
+= On a discuté pendant des heures, mais finalement, rien n'a été décidé.
+
+# nareru | 3
+日本での / 一人暮らしにも / だんだん / 慣れてきた
+- 離れてきた = s'est éloigné
+- どんどん = à toute vitesse
+= Je m'habitue peu à peu à vivre seul au Japon.
+
+# kotowarareta | 3
+忙しそうだったので / 手伝おうと / したら、 / 断られて / しまった
+- 断って = en refusant
+- 手伝ってと = en demandant de l'aide
+= Elle avait l'air débordée, alors j'ai voulu l'aider, mais elle a refusé.
+
+# kagiranai | 3
+お金が / あれば / 幸せに / なれるとは / 限らない
+- 変わらない = ne change pas
+- なれば = si on devient
+= On n'est pas forcément heureux parce qu'on a de l'argent.
+
+# bekida | 3
+人に / 頼らずに / 自分の / 力で / 解決する / べきだ
+- 頼って = en comptant sur
+- べきではない = on ne devrait pas
+= On devrait régler les choses soi-même, sans compter sur les autres.
+
+# piano | 3
+子どもの / ころ、 / 母に / ピアノを / 習わされていた
+- 習っていた = j'apprenais, sans y être forcé
+- 父に = par mon père
+= Quand j'étais enfant, ma mère m'obligeait à apprendre le piano.
+
+# karakoso | 3
+最後まで / あきらめなかった / からこそ / 優勝できたのだと / 思う
+- からには = puisque, maintenant que
+- 優勝したいと = vouloir gagner
+= Je pense que si nous avons gagné, c'est justement parce que nous n'avons jamais abandonné.
+
+# tabini | 3
+この / 曲を / 聞く / たびに / 学生時代を / 思い出す
+- うちに = pendant que
+- 思い出した = je me suis souvenu
+= Chaque fois que j'écoute ce morceau, je repense à mes années d'étudiant.
+
+# iwaretatte | 3
+そんな / ことを / 急に / 言われたって / 困るよ
+- 言ったって = même si je dis
+- 困ったよ = j'ai été embêté
+= Tu me dis ça tout d'un coup, je fais quoi, moi ?
+
+# tochuu | 3
+駅へ / 行く / 途中で / 高校時代の / 友人に / 会った
+- 中学時代の = du collège
+- 行った = où je suis allé
+= En allant à la gare, je suis tombé sur un ami du lycée.

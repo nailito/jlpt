@@ -47,6 +47,8 @@ Dans les questions de kanji (lecture et écriture), les mauvais choix sont const
 
 Les textes et dialogues d'entraînement sont dans `contenu/lecture-n5.txt`, `n4` et `n3`, et dans `contenu/ecoute-n5.txt`, `n4` et `n3`. Le format est décrit au début de chaque fichier. En visant le N4, le site propose ceux du N5 d'abord, partie par partie : ceux du N4 arrivent quand le test de niveau est réussi au N5 pour cette partie, ou après 7 bonnes réponses sur les 10 dernières.
 
+Les dictées (`ecoute_dictee`) sont dans `contenu/dictee.txt` : on écoute une phrase, puis on la recompose avec ses morceaux, plus un ou deux morceaux en trop qui lui ressemblent (四日 et 八日). Seule la phrase entendue est juste. Elles viennent dans l’épreuve Écoute, mais ne comptent pas dans « prêt ou non » : cet exercice n’est pas au JLPT.
+
 « Pas d’écoute pendant 15 min », sous chaque exercice d’écoute, met l’écoute en pause sur cet appareil (`site/src/logique/pauseEcoute.ts`). Rien n’est noté : les questions reviennent après. Les examens blancs n’ont pas ce bouton, comme le vrai.
 
 Les examens blancs suivent `PLAN`, dans `site/src/logique/examen.ts` : mêmes épreuves, mêmes durées et mêmes nombres de questions que le vrai, à peu près. Les questions de `contenu/examen-n5.txt`, `examen-n3.txt`, `examen-lecture-n3.txt`, `examen-n4.txt` et `examen-lecture-n4.txt` leur sont réservées : de quoi passer deux examens N5, deux N3 et un N4 sans rien revoir. Le reste vient des questions d'entraînement, celles jamais vues d'abord. Pour ajouter un examen, compléter ces fichiers et changer `EXAMEN` dans `verifier.py`. L'écoute dure environ 20 minutes, moins que la vraie. Au N5, les textes et les dialogues viennent tous de l'entraînement.

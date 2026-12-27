@@ -48,14 +48,14 @@ def ecrit(q):
 
 
 ORAUX = {"ecoute_expression", "ecoute_reponse"}
-ECOUTE = {"ecoute", "ecoute_tache", "ecoute_points", "ecoute_generale"} | ORAUX
+ECOUTE = {"ecoute", "ecoute_tache", "ecoute_points", "ecoute_generale", "ecoute_dictee"} | ORAUX
 # Longueur des textes, en caractères, autour de celle annoncée pour chaque niveau.
 LONGUEURS = {5: {"lecture_courte": (70, 150), "lecture_moyenne": (200, 340), "lecture_info": (110, 330), "texte_trous": (130, 260)},
              4: {"lecture_courte": (90, 230), "lecture_moyenne": (350, 520), "lecture_info": (180, 450), "texte_trous": (180, 420)},
              3: {"lecture_courte": (130, 250), "lecture_moyenne": (330, 450), "lecture_longue": (500, 720), "lecture_info": (330, 650), "texte_trous": (250, 450)}}
 LECTURE = {"lecture", "lecture_courte", "lecture_moyenne", "lecture_longue", "lecture_info"}
 # Exercices qui ne sont pas fabriqués à partir des mots : 15 questions au moins de chaque.
-MINIMUM = {"contexte", "paraphrase", "usage", "ordre", "texte_trous", "lecture_courte", "lecture_moyenne", "lecture_info", "ecoute_tache", "ecoute_points"} | ORAUX
+MINIMUM = {"contexte", "paraphrase", "usage", "ordre", "texte_trous", "lecture_courte", "lecture_moyenne", "lecture_info", "ecoute_tache", "ecoute_points", "ecoute_dictee"} | ORAUX
 MINIMUM = {5: MINIMUM - {"usage"}, 4: MINIMUM, 3: MINIMUM | {"lecture_longue", "ecoute_generale"}}
 sons = json.loads((ICI / "audio.json").read_text()) if (ICI / "audio.json").exists() else {}
 ecritures = lire_ecritures()
@@ -93,8 +93,18 @@ for g in grammaire:
 for q in questions:
     i = q["id"]
     nb = 3 if q["type"] in ORAUX else 4
-    if len(q["choix"]) != nb or len(set(q["choix"])) != nb or not all(q["choix"]): erreurs.append(f"{i} : il faut {nb} choix différents")
-    if len(q["raisons"]) != nb - 1 or not all(q["raisons"]): erreurs.append(f"{i} : raison manquante")
+    if q["type"] == "ecoute_dictee":
+        l = [*q["morceaux"], *q["pieges"]]
+        if "".join(q["morceaux"]) != q["phrase"][:-1] or q["choix"] != [q["phrase"]]: erreurs.append(f"{i} : les morceaux ne font pas la phrase")
+        if len(set(map(sans_lectures, l))) != len(l) or len(q["morceaux"]) < 4 or not 1 <= len(q["pieges"]) <= 2 or len(l) > 9: erreurs.append(f"{i} : 4 morceaux au moins, 1 ou 2 en trop, 9 en tout, tous différents")
+        if len(q["raisons"]) != len(q["pieges"]) or not all(q["raisons"]): erreurs.append(f"{i} : raison manquante")
+        # Deux mots qui se prononcent pareil ne se distinguent pas à l'oreille.
+        lus = [hira(re.sub(r"｛.+?\|(.+?)｝", r"\1", x)) for x in l]
+        if len(set(lus)) != len(lus): erreurs.append(f"{i} : deux morceaux se prononcent pareil")
+        nus = "".join(sorted(set(KANJI.findall(re.sub(r"｛.+?｝", "", "".join(l)))) - SANS_AIDE[q["niveau"]]("texte")))
+        if nus: erreurs.append(f"{i} : kanji sans lecture {nus}")
+    elif len(q["choix"]) != nb or len(set(q["choix"])) != nb or not all(q["choix"]): erreurs.append(f"{i} : il faut {nb} choix différents")
+    if q["type"] != "ecoute_dictee" and len(q["raisons"]) != nb - 1 or not all(q["raisons"]): erreurs.append(f"{i} : raison manquante")
     if not q["phrase"] or not q["explication"]: erreurs.append(f"{i} : texte manquant")
     if q["type"] in VOCABULAIRE | {"forme", "ordre"} and "\n" not in q["explication"]: erreurs.append(f"{i} : le sens ou la règle, puis la traduction, sur deux lignes")
     if q.get("lien") and q["lien"] not in liens: erreurs.append(f"{i} : carte inconnue {q['lien']}")

@@ -24,6 +24,7 @@ const CONSEILS: Record<TypeQuestion, string> = {
   ecoute_generale: 'Repère le sujet et l’intention de la personne.',
   ecoute_expression: 'Imagine d’abord ce que tu dirais.',
   ecoute_reponse: 'Cherche la réplique la plus naturelle.',
+  ecoute_dictee: 'Tu peux réécouter. Certains morceaux se ressemblent : écoute bien les fins de mots.',
 }
 
 interface Proprietes { element: Element; question?: Question }

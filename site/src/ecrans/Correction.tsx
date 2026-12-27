@@ -20,6 +20,7 @@ interface Proprietes {
 export function Correction({ question: q, choix, choisi, seule, fr: donnee }: Proprietes) {
   const { contenu } = useTextesFr()
   const fr = donnee ?? (contenu && traductionDe(q, contenu))
+  if (q.pieges) return <CorrectionDictee question={q} choisi={choisi} seule={seule} />
   const bon = q.choix[0]
   const juste = choisi === bon
   const passages = preuves(q)
@@ -61,6 +62,22 @@ export function Correction({ question: q, choix, choisi, seule, fr: donnee }: Pr
           </dl>
         </details>
       )}
+    </>
+  )
+}
+
+function CorrectionDictee({ question: q, choisi, seule }: Pick<Proprietes, 'question' | 'choisi' | 'seule'>) {
+  return (
+    <>
+      {/* Dans le carnet d'erreurs, la phrase est déjà le titre. */}
+      {!seule && choisi !== q.choix[0] && <p data-role="bonne-reponse">On entend : <Choix>{q.phrase}</Choix></p>}
+      <div data-role="explication"><p><span className="etiquette">Traduction :</span> <Texte>{q.explication}</Texte></p></div>
+      <div className="details-correction">
+        <section>
+          <h2>{q.pieges!.length > 1 ? 'Les morceaux en trop' : 'Le morceau en trop'}</h2>
+          <ul>{q.pieges!.map((p, i) => <li key={p}><Choix>{p.replace(/、$/, '')}</Choix> : <Texte>{q.raisons[i]}</Texte></li>)}</ul>
+        </section>
+      </div>
     </>
   )
 }

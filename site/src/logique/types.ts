@@ -31,12 +31,13 @@ export interface FicheKanji { sens: string[]; on: string[]; kun: string[]; nivea
  * lecture 短文, 中文, 長文, 情報検索 ; écoute 課題理解, ポイント理解, 概要理解, 発話表現, 即時応答.
  * 長文 et 概要理解 n'existent qu'à partir du N3.
  * « lecture » et « ecoute » tout court ne servent qu'au test de niveau.
+ * « ecoute_dictee » n'existe pas à l'examen : recomposer une phrase entendue.
  */
 export type TypeQuestion =
   | 'lecture_kanji' | 'orthographe' | 'contexte' | 'paraphrase' | 'usage'
   | 'forme' | 'ordre' | 'texte_trous'
   | 'lecture' | 'lecture_courte' | 'lecture_moyenne' | 'lecture_longue' | 'lecture_info'
-  | 'ecoute' | 'ecoute_tache' | 'ecoute_points' | 'ecoute_generale' | 'ecoute_expression' | 'ecoute_reponse'
+  | 'ecoute' | 'ecoute_tache' | 'ecoute_points' | 'ecoute_generale' | 'ecoute_expression' | 'ecoute_reponse' | 'ecoute_dictee'
 
 export interface Question {
   id: string
@@ -61,6 +62,10 @@ export interface Question {
   audio?: string
   /** Choix entendus et non écrits : leur rang dans « choix », dans l'ordre du son. */
   ordre?: number[]
+  /** Dictée : les morceaux de la phrase, dans l'ordre entendu. */
+  morceaux?: string[]
+  /** Dictée : les morceaux en trop. « raisons » donne le sens de chacun. */
+  pieges?: string[]
   /** Texte du dialogue, montré après la réponse. */
   script?: string
   /** Réservée au test de niveau. */

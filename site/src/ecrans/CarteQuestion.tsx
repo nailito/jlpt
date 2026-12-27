@@ -32,6 +32,7 @@ export const CONSIGNES: Record<TypeQuestion, string> = {
   ecoute_generale: 'Écoute l’idée générale. La question et les choix ne sont lus qu’à la fin.',
   ecoute_expression: 'Que dit-on dans cette situation ?',
   ecoute_reponse: 'Écoute la phrase, puis choisis la bonne réponse.',
+  ecoute_dictee: 'Écoute et recompose la phrase. Tout ne sert pas.',
 }
 
 interface Proprietes {

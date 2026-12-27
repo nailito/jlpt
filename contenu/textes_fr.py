@@ -42,7 +42,8 @@ def a_traduire(questions):
     """{clé: [(rôle, japonais)]}. Rôles : « t » une ligne du texte ou du dialogue, « ? » la question, « + » la bonne réponse."""
     groupes = {}
     for q in questions:
-        if q.get("texte") or q.get("script"):
+        # La traduction d'une dictée est déjà dans son explication.
+        if (q.get("texte") or q.get("script")) and q["type"] != "ecoute_dictee":
             groupes.setdefault(cle(q), []).append(q)
     res = {}
     for k, l in groupes.items():

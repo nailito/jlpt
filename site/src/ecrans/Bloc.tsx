@@ -11,6 +11,7 @@ import type { Mot, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
 import { NOMS_BLOCS } from './Aujourdhui'
 import { VoirGrammaire } from './CarteGrammaire'
+import { CarteDictee } from './CarteDictee'
 import { CarteQuestion } from './CarteQuestion'
 import { TestGrammaire, TestMot } from './CarteTri'
 import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
@@ -239,7 +240,8 @@ function UnBloc({ encore }: { encore: () => void }) {
       </header>
       {passee === e.cle && pauseEcoute.fin && <p role="status" className="avis-pause">Écoute en pause jusqu’à {heureDe(pauseEcoute.fin)}</p>}
       {question
-        ? <CarteQuestion key={vue} question={question} test={plan.type === 'test'} valider={valider}
+        ? question.morceaux ? <CarteDictee key={vue} question={question} valider={valider} continuer={() => void continuer()} passerEcoute={passerEcoute} />
+          : <CarteQuestion key={vue} question={question} test={plan.type === 'test'} valider={valider}
             continuer={() => void continuer()} passer={() => void continuer()} passerEcoute={passerEcoute} />
         : e.genre === 'voir'
           ? estGrammaire(e.cle)

@@ -19,7 +19,7 @@ const NOMS_TYPES: Record<TypeQuestion, string> = {
   lecture_kanji: 'Lire les kanji', orthographe: 'Écrire en kanji', contexte: 'Mot à trouver', paraphrase: 'Même sens', usage: 'Bon emploi du mot',
   forme: 'Phrase à compléter', ordre: 'Phrase à remettre en ordre', texte_trous: 'Texte à trous',
   lecture: 'Lecture', lecture_courte: 'Textes courts', lecture_moyenne: 'Textes moyens', lecture_longue: 'Texte long', lecture_info: 'Recherche d’information',
-  ecoute: 'Écoute', ecoute_tache: 'Que faut-il faire ?', ecoute_points: 'Point précis', ecoute_generale: 'Idée générale', ecoute_expression: 'Que dire ?', ecoute_reponse: 'Réponse rapide',
+  ecoute: 'Écoute', ecoute_tache: 'Que faut-il faire ?', ecoute_points: 'Point précis', ecoute_generale: 'Idée générale', ecoute_expression: 'Que dire ?', ecoute_reponse: 'Réponse rapide', ecoute_dictee: 'Dictée',
 }
 
 /** Note estimée, détail par exercice et correction. */

@@ -1,7 +1,7 @@
 """Prépare la grammaire et les questions pour le site, après preparer.py.
 
 Usage : python3 -I contenu/questions.py [--rapport]
-Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, questions-mots-n3.txt, kanji-n5.txt et n4, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, examen-n5.txt à n3, examen-lecture-n4.txt et n3, mots.json, kanji.json, sources/
+Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, questions-mots-n3.txt, kanji-n5.txt et n4, lecture-n4.txt et n3, ecoute-n4.txt et n3, dictee.txt, test.txt, test-n5.txt à n3, examen-n5.txt à n3, examen-lecture-n4.txt et n3, mots.json, kanji.json, sources/
 Sorties : site/public/contenu/grammaire.json, questions.json, et les lectures des phrases N5 dans mots.json
 """
 import collections, itertools, json, re, sys, zlib
@@ -39,6 +39,14 @@ def sans_lectures(texte):
 
 def champs_aides(q):
     """Les textes d'un exercice qui reçoivent une aide : (champ, rang, texte). Le mot testé dans un exercice de kanji n'en a pas."""
+    if q["type"] == "ecoute_dictee":
+        # Le reste vient de la phrase aidée (voir finir_dictee).
+        yield "phrase", None, q["phrase"]
+        for i, p in enumerate(q["pieges"]):
+            yield "pieges", i, p
+        for i, r in enumerate(q["raisons"]):
+            yield "raisons", i, r
+        return
     if q["type"].startswith("ecoute"):
         # À l'écoute, seulement ce qui s'affiche après la réponse : le dialogue écrit et la correction.
         for i, l in enumerate(q["script"].split("\n")):
@@ -159,10 +167,23 @@ def aider(q, table):
                 aide = re.sub(rf"｛{re.escape(mot)}\|[^｝]+｝", f"｛{mot}|{lue}｝", aide)
             morceaux.append(aide)
         texte = "".join(morceaux)
-        if champ in ("choix", "raisons"): q[champ][rang] = texte
+        if champ in ("choix", "raisons", "pieges"): q[champ][rang] = texte
         elif champ == "script": q["script"] = "\n".join(texte if i == rang else l for i, l in enumerate(q["script"].split("\n")))
         elif champ == "explication" and rang is not None: q["explication"] = "\n".join(texte if i == rang else l for i, l in enumerate(q["explication"].split("\n")))
         else: q[champ] = texte
+
+
+def finir_dictee(q):
+    """La phrase aidée devient la réponse, le texte entendu et les morceaux : 八日 a la même lecture partout."""
+    signes, morceaux = re.findall(r"｛.+?｝|[^｛]", q["phrase"]), []
+    for m in q["morceaux"]:
+        pris = ""
+        while len(sans_lectures(pris)) < len(m) and signes:
+            pris += signes.pop(0)
+        if sans_lectures(pris) != m:
+            raise Erreur(f"{q['id']} : « {m} » coupe un mot en deux")
+        morceaux.append(pris)
+    q["morceaux"], q["choix"], q["script"] = morceaux, [q["phrase"]], f"{q['script'][:3]}{q['phrase']}"
 
 
 def espacer(questions):
@@ -291,6 +312,24 @@ def lire_questions(chemin, mots, test=False, examen=False):
         if script:
             q["script"], q["audio"] = "\n".join(script), ident
         res.append(q)
+    return res
+
+
+def lire_dictees(chemin):
+    res = []
+    for bloc in re.split(r"\n(?=# )", chemin.read_text(encoding="utf-8"))[1:]:
+        tete, phrase, *suite = [l.strip() for l in bloc.strip().splitlines()]
+        nom, niveau = paire(tete[2:], " | ")
+        phrase, fin = (phrase[:-1], "？") if phrase.endswith("？") else (phrase, "。")
+        morceaux = [m.strip() for m in phrase.split(" / ")]
+        pieges = [paire(l[2:], " = ") for l in suite if l.startswith("- ")]
+        traduction, = [l[2:] for l in suite if l.startswith("= ")]
+        if len(pieges) + 1 != len(suite) or any(not r for _, r in pieges):
+            raise Erreur(f"dictée {nom} : ligne inconnue ou sens manquant")
+        entiere = "".join(morceaux) + fin
+        res.append(dict(id=f"ecoute_dictee:{nom}", type="ecoute_dictee", niveau=int(niveau), phrase=entiere, choix=[entiere], morceaux=morceaux,
+                        pieges=[p for p, _ in pieges], raisons=[r[0].upper() + r[1:] for _, r in pieges], explication=traduction,
+                        script=f"{'FM'[zlib.crc32(nom.encode()) % 2]}: {entiere}", audio=f"d{niveau}-{nom}"))
     return res
 
 
@@ -811,6 +850,7 @@ def assembler():
     questions += [q for q in questions_kanji([m for m in mots if m["niveau"] == 5], {k: f for k, f in fiches.items() if f["niveau"] == 5}, RESSEMBLANCES, (5,), lire_kanji(5)) if q["id"] not in deja]
     for n in (5, 4, 3):
         questions += lire_lecture(ICI / f"lecture-n{n}.txt", n) + lire_questions(ICI / f"ecoute-n{n}.txt", mots)
+    questions += lire_dictees(ICI / "dictee.txt")
     questions += lire_questions(ICI / "test.txt", mots, test=True)
     for n in (5, 4, 3):
         questions += lire_questions(ICI / f"test-n{n}.txt", mots, test=True)
@@ -833,6 +873,8 @@ def main():
         aider_mots(mots.values(), lire_dans(table))
         for q in questions:
             aider(q, table)
+            if q["type"] == "ecoute_dictee":
+                finir_dictee(q)
             separer_traduction(q, mots)
         espacer(questions)
         aider_points(points, lire_dans(table))

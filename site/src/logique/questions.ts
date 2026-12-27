@@ -17,7 +17,7 @@ const CAUSE: Record<TypeQuestion, Cause> = {
   contexte: 'mot', paraphrase: 'mot', usage: 'mot', lecture_kanji: 'kanji', orthographe: 'kanji',
   forme: 'grammaire', ordre: 'grammaire', texte_trous: 'grammaire',
   lecture: 'comprehension', lecture_courte: 'comprehension', lecture_moyenne: 'comprehension', lecture_longue: 'comprehension', lecture_info: 'comprehension',
-  ecoute: 'ecoute', ecoute_tache: 'ecoute', ecoute_points: 'ecoute', ecoute_generale: 'ecoute', ecoute_expression: 'ecoute', ecoute_reponse: 'ecoute',
+  ecoute: 'ecoute', ecoute_tache: 'ecoute', ecoute_points: 'ecoute', ecoute_generale: 'ecoute', ecoute_expression: 'ecoute', ecoute_reponse: 'ecoute', ecoute_dictee: 'ecoute',
 }
 export const causeDe = (q: Question) => CAUSE[q.type]
 const aEcouter = (q: Question) => causeDe(q) === 'ecoute'
@@ -45,8 +45,10 @@ const TEXTES: Partial<Record<TypeQuestion, { bloc: 'lecture' | 'ecoute'; nombre:
   lecture_longue: { bloc: 'lecture', nombre: 1 }, lecture_info: { bloc: 'lecture', nombre: 1 },
   texte_trous: { bloc: 'lecture', nombre: 1 },
   ecoute_tache: { bloc: 'ecoute', nombre: 2 }, ecoute_points: { bloc: 'ecoute', nombre: 2 }, ecoute_generale: { bloc: 'ecoute', nombre: 2 },
-  ecoute_expression: { bloc: 'ecoute', nombre: 5 }, ecoute_reponse: { bloc: 'ecoute', nombre: 5 },
+  ecoute_expression: { bloc: 'ecoute', nombre: 5 }, ecoute_reponse: { bloc: 'ecoute', nombre: 5 }, ecoute_dictee: { bloc: 'ecoute', nombre: 5 },
 }
+/** Une dictée entraîne l'oreille, mais n'est pas à l'examen : elle ne dit pas si une partie est prête. */
+const aLExamen = (q: Question) => q.type !== 'ecoute_dictee'
 /** Réponses regardées pour dire si une partie est prête, et parts de réussite demandées. */
 export const REPONSES_PRET = 40
 const SEUIL_FRAGILE = 0.5
@@ -281,7 +283,7 @@ function textesN5Reussis(bloc: 'lecture' | 'ecoute', questions: Question[], jour
   const reponses = historique(journal)
   return [5, 4].some((niveau) => {
     const r = questions
-      .filter((q) => !q.test && q.niveau === niveau && TEXTES[q.type]?.bloc === bloc)
+      .filter((q) => !q.test && aLExamen(q) && q.niveau === niveau && TEXTES[q.type]?.bloc === bloc)
       .flatMap((q) => reponses.get(q.id) ?? []).sort(comparer).slice(-REPONSES_N5)
     return r.length === REPONSES_N5 && r.filter((e) => e.resultat === 'juste').length / REPONSES_N5 >= SEUIL_PRET
   })
@@ -336,7 +338,7 @@ export function suisJePret(questions: Question[], journal: Entree[], niveau: 5 |
   const reponses = historique(journal)
   const parties = COMPETENCES.map((competence): Partie => {
     const r = questions
-      .filter((q) => q.niveau === niveau && competenceDe(q) === competence)
+      .filter((q) => q.niveau === niveau && aLExamen(q) && competenceDe(q) === competence)
       .flatMap((q) => (reponses.get(q.id) ?? []).filter((e, i, l) => i === 0 || Date.parse(e.date) - Date.parse(l[i - 1].date) >= OUBLI))
       .sort(comparer).slice(-REPONSES_PRET)
     const suite = r.map((e) => e.resultat === 'juste')

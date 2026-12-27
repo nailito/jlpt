@@ -6,6 +6,7 @@ import { lirePlaceFile, lireRang } from '../logique/reprise'
 import type { Mot } from '../logique/types'
 import { Exemple } from './CarteGrammaire'
 import { CarteTest, etapeTrou, type Etape } from './CarteTri'
+import { Composer } from './Composer'
 import { useApplication } from './contexte'
 import { Dialogue } from './Dialogue'
 import { Avancement, Flashcards, MotsLecon, useFile, type Position, type Reprise } from './Etapes'
@@ -164,7 +165,6 @@ export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesEx
 
 interface ProprietesOrdre { cle: string; ordre: TRegle['ordre']; rappel: ReactNode; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }
 
-/** Toucher un morceau le pose dans la phrase, le toucher encore l'enlève. */
 function Ordre({ cle, ordre, rappel, noter, continuer }: ProprietesOrdre) {
   const [morceaux] = useState(() => melangerMorceaux(ordre))
   const [poses, setPoses] = useState<number[]>([])
@@ -183,20 +183,7 @@ function Ordre({ cle, ordre, rappel, noter, continuer }: ProprietesOrdre) {
     <>
       <p className="consigne">Remets la phrase en ordre</p>
       <p className="demande-lecon">{ordre.fr}</p>
-      <div className="phrase-posee" data-etat={verdict === 'juste' ? 'juste' : verdict === 'faux' ? 'faux' : undefined}>
-        {/* Garde la place de la phrase entière : rien ne bouge pendant qu'on la compose. */}
-        <div className="rangee reserve" aria-hidden="true">{morceaux.map((m, i) => <span key={i} className="morceau" lang="ja"><span><Japonais>{m}</Japonais></span></span>)}</div>
-        <div className="rangee" role="group" aria-label="Ta phrase">
-          {poses.map((i) => (
-            <button key={i} type="button" className="morceau" lang="ja" aria-disabled={corrige} onClick={() => { if (!corrige) setPoses(poses.filter((x) => x !== i)) }}><span><Japonais>{morceaux[i]}</Japonais></span></button>
-          ))}
-        </div>
-      </div>
-      <div className="rangee morceaux" role="group" aria-label="Morceaux">
-        {morceaux.map((m, i) => (
-          <button key={i} type="button" className="morceau" lang="ja" disabled={corrige || poses.includes(i)} onClick={() => setPoses([...poses, i])}><span><Japonais>{m}</Japonais></span></button>
-        ))}
-      </div>
+      <Composer morceaux={morceaux} poses={poses} poser={setPoses} etat={verdict === 'juste' ? 'juste' : verdict === 'faux' ? 'faux' : undefined} fige={corrige} />
       <div data-role="reponses">
         <button type="button" data-role={corrige || complet ? 'action-principale' : 'ne-sait-pas'} onClick={corrige ? fin : () => void repondre(!complet)}>
           {corrige ? 'Continuer' : complet ? 'Vérifier' : 'Je ne sais pas'}
