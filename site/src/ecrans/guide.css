@@ -1,5 +1,3 @@
-.guide-depart { display: grid; gap: .75rem; justify-items: center }
-
 /* Le guide flotte hors du cadre du paysage. Le voile laisse passer les gestes. */
 .guide {
   --voile-guide: rgb(5 29 51 / 38%);

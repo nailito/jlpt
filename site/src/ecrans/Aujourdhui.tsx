@@ -19,7 +19,7 @@ export const NOMS_BLOCS: Record<TypeBloc, string> = {
 const CASES = 5
 const dateDuJour = (jour: string) => new Date(`${jour}T12:00:00`)
 
-function IconeEpreuve({ epreuve }: { epreuve: TypeEpreuve }) {
+export function IconeEpreuve({ epreuve }: { epreuve: TypeEpreuve }) {
   return (
     <span className="icone-epreuve" aria-hidden="true">
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">

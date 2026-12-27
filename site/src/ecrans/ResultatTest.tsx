@@ -4,7 +4,7 @@ import { niveauDe, pluriel, useApplication, useProgression } from './contexte'
 export const NOMS_PARTIES: Record<Competence, string> = { vocabulaire: 'Vocabulaire et kanji', grammaire: 'Grammaire', lecture: 'Lecture', ecoute: 'Écoute' }
 
 /** Résultat du test par compétence. Rien tant qu'aucune question n'a de réponse. */
-export function ResultatTest() {
+export function ResultatTest({ compact = false }: { compact?: boolean }) {
   const { questions } = useApplication()
   const { journal, reglages } = useProgression()
   const lignes = resultatTest(questions, journal, niveauDe(reglages))
@@ -14,9 +14,15 @@ export function ResultatTest() {
   if (!faites) return null
   return (
     <section data-role="resultat-test" data-fini={faites === total}>
-      <h2>Test de niveau</h2>
+      <h2 className={compact ? 'masque' : undefined}>Test de niveau</h2>
       <table>
-        <thead><tr><th scope="col">Compétence</th>{niveaux.map((n) => <th key={n} scope="col">N{n}</th>)}<th scope="col">Solide</th></tr></thead>
+        <thead>
+          <tr>
+            <th scope="col">{compact ? 'Bonnes réponses' : 'Compétence'}</th>
+            {niveaux.map((n) => <th key={n} scope="col">N{n}</th>)}
+            {!compact && <th scope="col">Solide</th>}
+          </tr>
+        </thead>
         <tbody>
           {COMPETENCES.map((c) => {
             const solide = niveauSolide(lignes, c)
@@ -27,7 +33,7 @@ export function ResultatTest() {
                   const l = lignes.find((x) => x.niveau === n && x.competence === c)
                   return <td key={n}>{!l || l.faites < l.total ? '–' : `${l.justes} / ${l.total}`}</td>
                 })}
-                <td>{solide === null ? 'À finir' : solide === 'aucun' ? `N${lignes.find((l) => l.competence === c)!.niveau} à revoir` : `N${solide}`}</td>
+                {!compact && <td>{solide === null ? 'À finir' : solide === 'aucun' ? `N${lignes.find((l) => l.competence === c)!.niveau} à revoir` : `N${solide}`}</td>}
               </tr>
             )
           })}
@@ -39,15 +45,15 @@ export function ResultatTest() {
 }
 
 /** Ce que le test change pour la suite, en une phrase. */
-export function Depart() {
+export function Depart({ activite }: { activite?: string }) {
   const { questions } = useApplication()
   const { journal, reglages } = useProgression()
   const vise = niveauDe(reglages)
   const niveau = estimerNiveau(resultatTest(questions, journal, vise))
-  const solide = (n: number) => `Ton vocabulaire et ta grammaire N${n} sont solides.`
+  const suite = activite ? ` On commence par ${activite}.` : ''
   const [titre, texte] = niveau === null ? ['Test terminé', '']
-    : niveau === 'aucun' ? ['On commence par le N5', vise < 5 ? `C’est la base du N${vise}.` : '']
-    : niveau > vise ? [`On commence par le N${niveau - 1}`, solide(niveau)]
+    : niveau === 'aucun' ? ['Cap sur le N5 !', (vise < 5 ? `C’est la base du N${vise}.` : 'On avance à ton rythme.') + suite]
+    : niveau > vise ? [`Cap sur le N${niveau - 1} !`, `Tes bases du N${niveau} sont solides.${suite}`]
     : [`Ton N${niveau} est déjà solide`, niveau > 3 ? `On le consolide. Tu peux aussi viser le N${niveau - 1} dans les Réglages.` : 'On le consolide.']
-  return <><h1>{titre}</h1>{texte && <p data-role="bilan">{texte}</p>}</>
+  return <><h1>{titre}</h1>{texte && <p className="introduction" data-role="bilan">{texte}</p>}</>
 }

@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import { client, connecter, creerCompte } from '../donnees/supabase'
 import { LONGUEUR_MOT_DE_PASSE, refusCreation } from '../logique/compte'
+import { PremiersPas } from './PremiersPas'
 import { useApplication } from './contexte'
 
 const saisieLibre = { autoCapitalize: 'none', autoCorrect: 'off', spellCheck: false } as const
@@ -14,7 +15,11 @@ export function ChampMotDePasse({ nouveau, curseur, libelle = 'Mot de passe' }: 
     <div className="champ">
       <label htmlFor={id}>{libelle}</label>
       <button type="button" aria-pressed={visible} aria-controls={id} onClick={() => setVisible(!visible)}>
-        {visible ? 'Masquer' : 'Afficher'}<span className="masque"> le mot de passe</span>
+        <span className="libelle-oeil">{visible ? 'Masquer' : 'Afficher'}<span className="masque"> le mot de passe</span></span>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" aria-hidden="true">
+          <path d="M2 12Q12 -3 22 12Q12 27 2 12Z" /><circle cx="12" cy="12" r="3" />
+          {visible && <path d="M3 3l18 18" />}
+        </svg>
       </button>
       <input id={id} name="mot-de-passe" type={visible ? 'text' : 'password'} {...saisieLibre}
         autoComplete={nouveau ? 'new-password' : 'current-password'} onChange={(e) => setLongueur(e.target.value.length)} autoFocus={curseur} required />
@@ -61,7 +66,7 @@ export function Connexion() {
   }
 
   return (
-    <>
+    <PremiersPas pose="bienvenue">
       <h1 ref={titre} tabIndex={-1}>{creation ? 'Créer mon compte' : 'S’entraîner au JLPT'}</h1>
       <form onSubmit={envoyer} data-role={creation ? 'creation' : 'connexion'}>
         <div className="champ">
@@ -86,6 +91,6 @@ export function Connexion() {
         </details>
       )}
       <button type="button" disabled={envoi} onClick={changer}>{creation ? 'J’ai déjà un compte' : 'Créer mon compte'}</button>
-    </>
+    </PremiersPas>
   )
 }

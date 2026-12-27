@@ -15,8 +15,9 @@ import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
 import { remplacer, sortir, Sortie, useTitre } from './navigation'
 import { ToucheContinuer } from './reponse'
+import { PremiersPas } from './PremiersPas'
 import { Depart, ResultatTest } from './ResultatTest'
-import { Confettis, Nombre } from './Transitions'
+import { Confettis, Fleche, Nombre } from './Transitions'
 import { precharger } from './voixMot'
 
 
@@ -128,28 +129,29 @@ function UnBloc({ encore }: { encore: () => void }) {
 
   if (fini && plan.type === 'test' && !questionsTest(complet).length) {
     const premiere = conseiller(complet)?.epreuve
+    const activite = premiere && { vocabulaire: 'le vocabulaire et les kanji', grammaire: 'la grammaire et la lecture', ecoute: 'l’écoute' }[premiere]
     const commencer = () => {
       if (!premiere) return
       remplacer(adresseEpreuve(premiere))
       encore()
     }
     return (
-      <>
-        <Depart />
-        <ResultatTest />
+      <PremiersPas pose="bravo">
+        <Depart activite={activite} />
+        <ResultatTest compact />
         {accueilGuide(guide.phase) ? (
-          <div className="guide-depart">
-            <Sortie direct vers="#/aujourdhui" data-role="action-principale" className="encore"><Confettis />Découvrir l’accueil</Sortie>
-            {premiere && <button type="button" className="secondaire" onClick={commencer}>S’entraîner en {NOMS_EPREUVES[premiere].toLowerCase()}</button>}
-          </div>
+          <>
+            <Sortie direct vers="#/aujourdhui" data-role="action-principale" className="encore"><Confettis />Découvrir l’accueil <Fleche /></Sortie>
+            {activite && <button type="button" onClick={commencer}>Travailler {activite}</button>}
+          </>
         ) : (
           <>
-            {premiere && <button type="button" data-role="action-principale" className="encore" onClick={commencer}><Confettis />Commencer</button>}{' '}
+            {premiere && <button type="button" data-role="action-principale" className="encore" onClick={commencer}><Confettis />Commencer</button>}
             <Sortie direct vers="#/aujourdhui">Accueil</Sortie>
           </>
         )}
         <EtatCompte />
-      </>
+      </PremiersPas>
     )
   }
   if (fini) {
