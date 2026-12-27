@@ -1,10 +1,13 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { melanger, phrasesDe } from '../logique/blocs'
 import { cleGrammaire } from '../logique/cartes'
+import { raisonsKanji, raisonsMot } from '../logique/explication'
+import type { KanjiLecon, Lecon } from '../logique/lecons'
 import { questionsMot, type QuestionsMot } from '../logique/tri'
 import type { Mot, PointGrammaire, Question } from '../logique/types'
 import { FicheGrammaire } from './CarteGrammaire'
 import { useApplication, useProgression } from './contexte'
+import { AutresChoix } from './Explication'
 import { FicheMot } from './FicheMot'
 import { Japonais, Phrase, Texte } from './Texte'
 import { useVoixMot } from './voixMot'
@@ -17,25 +20,26 @@ interface Commandes {
 }
 interface Signalable { signaler: () => Promise<void> }
 
-interface Choix { cle: string; vue: ReactNode; raison?: ReactNode }
+interface Choix { cle: string; vue: ReactNode }
 
-/** Une question d'une carte. Le premier choix est le bon. */
-export interface Etape { consigne: string; choix: Choix[] }
+/** Une question d'une carte. Le premier choix est le bon. « raisons » : ce qu'était chaque mauvais choix, dans l'ordre. */
+export interface Etape { consigne: string; choix: Choix[]; raisons?: string[] }
 
 const enChoix = (textes: string[], lang?: 'ja'): Choix[] => textes.map((t) => ({ cle: t, vue: <span lang={lang}>{t}</span> }))
 
 /** Pour un mot : comment il se lit, puis ce qu'il veut dire. */
-export const etapesMot = ({ lectures, sens }: QuestionsMot): Etape[] => [
-  ...(lectures ? [{ consigne: 'Comment se lit ce mot ?', choix: enChoix(lectures, 'ja') }] : []),
-  { consigne: 'Que veut dire ce mot ?', choix: enChoix(sens) },
+export const etapesMot = (mot: Mot, { lectures, sens }: QuestionsMot, mots: Mot[]): Etape[] => [
+  ...(lectures ? [{ consigne: 'Comment se lit ce mot ?', choix: enChoix(lectures, 'ja'), raisons: raisonsMot('lecture', mot, lectures, mots) }] : []),
+  { consigne: 'Que veut dire ce mot ?', choix: enChoix(sens), raisons: raisonsMot('sens', mot, sens, mots) },
 ]
-export const etapesKanji = (sens: string[]): Etape[] => [{ consigne: 'Que veut dire ce kanji ?', choix: enChoix(sens) }]
+export const etapesKanji = (fiche: KanjiLecon, sens: string[], lecons: Lecon[]): Etape[] =>
+  [{ consigne: 'Que veut dire ce kanji ?', choix: enChoix(sens), raisons: raisonsKanji(fiche, sens, lecons) }]
 
 /** Une carte sur un mot, écrit ou entendu. */
 export function TestMot({ mot, oreille, indice, signaler, ...commandes }: Commandes & Signalable & { mot: Mot; oreille?: boolean; indice?: boolean }) {
   const { mots } = useApplication()
   const dire = useVoixMot(mot)
-  const [etapes] = useState(() => etapesMot(questionsMot(mot, mots, { oreille })))
+  const [etapes] = useState(() => etapesMot(mot, questionsMot(mot, mots, { oreille }), mots))
   useEffect(() => { if (oreille) dire() }, [])
   return (
     <CarteTest {...commandes} etapes={etapes} correction={<><FicheMot mot={mot} /><Signaler signaler={signaler} /></>}>
@@ -57,11 +61,8 @@ export function TestMot({ mot, oreille, indice, signaler, ...commandes }: Comman
 /** Compléter une phrase : chaque mauvais choix a sa raison. */
 export const etapeTrou = (q: Question): Etape => ({
   consigne: 'Quelle forme complète la phrase ?',
-  choix: q.choix.map((c, i) => ({
-    cle: c,
-    vue: <span lang="ja"><Japonais>{c}</Japonais></span>,
-    raison: i > 0 ? <><span lang="ja"><Japonais>{c}</Japonais></span> : <Texte>{q.raisons[i - 1]}</Texte></> : undefined,
-  })),
+  choix: q.choix.map((c) => ({ cle: c, vue: <span lang="ja"><Japonais>{c}</Japonais></span> })),
+  raisons: q.raisons,
 })
 
 /** Une phrase à trou sur une règle. */
@@ -103,7 +104,7 @@ export function CarteTest({ etapes, correction, children, noter, continuer }: Pr
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
   const affichee = useRef(0)
-  const { choix } = etapes[rang]
+  const { choix, raisons } = etapes[rang]
   const bon = choix[0].cle
   const juste = choisi === bon
   const repondre = async (cle: string | null) => {
@@ -117,7 +118,7 @@ export function CarteTest({ etapes, correction, children, noter, continuer }: Pr
     setChoisi(cle)
     setCorrige(true)
   }
-  const raison = choix.find((c) => c.cle === choisi)?.raison
+  const raison = raisons?.[choix.findIndex((c) => c.cle === choisi) - 1]
 
   return (
     <>
@@ -138,7 +139,8 @@ export function CarteTest({ etapes, correction, children, noter, continuer }: Pr
       <p className="verdict" role="status">
         {corrige && <span data-resultat={juste ? 'juste' : 'faux'}><strong>{juste ? 'Juste' : choisi === null ? 'À apprendre' : 'Faux'}</strong></span>}
       </p>
-      {corrige && raison && <p data-role="raison">{raison}</p>}
+      {corrige && raison && <p data-role="raison"><Texte>{choisi!}</Texte> : <Texte>{raison}</Texte></p>}
+      {corrige && !juste && raisons && <div className="details-correction"><AutresChoix choix={choix.map((c) => c.cle)} raisons={raisons} choisi={choisi} /></div>}
       {corrige && correction}
     </>
   )

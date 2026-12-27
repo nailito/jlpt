@@ -1,7 +1,11 @@
+import { useState } from 'react'
 import { cleGrammaire } from '../logique/cartes'
+import { preuves } from '../logique/explication'
 import { CAUSES, erreurs, historique, SERIE, type Cause } from '../logique/questions'
+import type { Question } from '../logique/types'
 import { pluriel, useApplication, useMaintenant, useProgression } from './contexte'
-import { Explication } from './Explication'
+import { Correction } from './Correction'
+import { Dialogue } from './Dialogue'
 import { Info } from './Info'
 import { Japonais, Phrase, TexteALire } from './Texte'
 
@@ -41,12 +45,7 @@ export function Erreurs() {
             <ul>
               {l.map(({ question: q, reussites }) => (
                 <li key={q.id}>
-                  <details>
-                    <summary><Phrase>{q.phrase}</Phrase></summary>
-                    {q.texte && <TexteALire>{q.texte}</TexteALire>}
-                    <p>Réponse : <span lang="ja"><Japonais>{q.choix[0]}</Japonais></span></p>
-                    <Explication question={q} />
-                  </details>
+                  <Faute question={q} />
                   <span data-role="reussites">{reussites} / 2</span>
                 </li>
               ))}
@@ -65,5 +64,23 @@ export function Erreurs() {
       )}
       <a href="#/progres">Retour</a>
     </>
+  )
+}
+
+/** Son contenu ne se charge qu'à l'ouverture. */
+function Faute({ question: q }: { question: Question }) {
+  const [ouvert, setOuvert] = useState(false)
+  return (
+    <details onToggle={(e) => setOuvert(e.currentTarget.open)}>
+      <summary><Phrase>{q.phrase}</Phrase></summary>
+      {ouvert && (
+        <>
+          {q.situation && <p>{q.situation}</p>}
+          {q.texte && <TexteALire preuves={preuves(q)}>{q.texte}</TexteALire>}
+          {q.audio && <Dialogue nom={q.audio} test={false} corrige passer={() => setOuvert(false)} />}
+          <Correction question={q} choisi={null} seule />
+        </>
+      )}
+    </details>
   )
 }

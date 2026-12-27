@@ -1,4 +1,5 @@
-import { autresChoix, kanjiExpliques, lireExplication } from '../logique/explication'
+import { Fragment } from 'react'
+import { autresChoix, kanjiExpliques, lireExplication, morceauxEnOrdre } from '../logique/explication'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
 import { Japonais, Texte } from './Texte'
@@ -21,16 +22,19 @@ interface Proprietes {
   choisi: string | null
   /** Après une bonne réponse, le détail reste fermé. */
   replie?: boolean
+  /** Quand chaque choix est déjà expliqué ailleurs. */
+  sansAutres?: boolean
 }
 
 /** Pourquoi c'est la bonne réponse, et pourquoi les autres sont fausses. */
-export function Details({ question: q, choisi, replie }: Proprietes) {
+export function Details({ question: q, choisi, replie, sansAutres }: Proprietes) {
   const { grammaireParId, motsParId } = useApplication()
   const { contenu: lecons } = useFichesKanji()
   const kanji = kanjiExpliques(q, lecons ?? [], motsParId)
   const point = q.lien?.startsWith('gram:') ? grammaireParId.get(q.lien.slice(5)) : undefined
-  const autres = autresChoix(q, choisi)
-  if (!kanji.length && !point && !autres.length) return null
+  // Une phrase à remettre en ordre est montrée en entier.
+  const autres = !sansAutres && q.type !== 'ordre' && autresChoix(q, choisi).length > 0
+  if (!kanji.length && !point && !autres) return null
   const contenu = (
     <div className="details-correction">
       {kanji.length > 0 && (
@@ -58,19 +62,37 @@ export function Details({ question: q, choisi, replie }: Proprietes) {
           <p><Texte>{point.explication}</Texte></p>
         </section>
       )}
-      {autres.length > 0 && (
-        <section>
-          <h2>{choisi && choisi !== q.choix[0] ? 'Les autres choix' : 'Pourquoi pas les autres'}</h2>
-          <ul>
-            {autres.map(({ choix, raison }) => (
-              <li key={raison}>
-                {choix.map((c, i) => <span key={c} lang="ja">{i > 0 && '、'}<Japonais>{c}</Japonais></span>)} : <Texte>{raison}</Texte>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      {autres && <AutresChoix choix={q.choix} raisons={q.raisons} choisi={choisi} />}
     </div>
   )
   return replie ? <details><summary>Voir l’explication</summary>{contenu}</details> : contenu
+}
+
+/** Ce qui ne va pas dans les mauvais choix que l'élève n'a pas pris. */
+export function AutresChoix({ choix, raisons, choisi }: Pick<Question, 'choix' | 'raisons'> & { choisi: string | null }) {
+  const autres = autresChoix({ choix, raisons }, choisi)
+  if (!autres.length) return null
+  return (
+    <section>
+      <h2>{choisi && choisi !== choix[0] ? 'Les autres choix' : 'Pourquoi pas les autres'}</h2>
+      <ul>
+        {autres.map(({ choix: l, raison }) => (
+          <li key={raison}>
+            {l.map((c, i) => <Fragment key={c}>{i > 0 && ' ; '}<Texte>{c}</Texte></Fragment>)} : <Texte>{raison}</Texte>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+/** Les morceaux d'une phrase remis dans l'ordre, avec la place de ★. */
+export function MorceauxEnOrdre({ question }: { question: Question }) {
+  return (
+    <ol className="morceaux-en-ordre">
+      {morceauxEnOrdre(question).map(({ morceau, etoile }) => (
+        <li key={morceau} lang="ja" data-etoile={etoile || undefined}>{etoile && <span aria-hidden="true">★ </span>}<Japonais>{morceau}</Japonais></li>
+      ))}
+    </ol>
+  )
 }

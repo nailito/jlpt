@@ -23,6 +23,7 @@ sh contenu/telecharger.sh
 python3 -I contenu/preparer.py
 uv run --with sudachipy --with sudachidict_core python contenu/lectures.py
 python3 -I contenu/questions.py
+python3 -I contenu/textes_fr.py
 python3 -I contenu/lecons.py
 python3 -I contenu/lecons_grammaire.py
 python3 -I contenu/audio.py
@@ -43,6 +44,8 @@ Les textes et dialogues d'entraînement sont dans `contenu/lecture-n5.txt`, `n4`
 Les examens blancs suivent `PLAN`, dans `site/src/logique/examen.ts` : mêmes épreuves, mêmes durées et mêmes nombres de questions que le vrai, à peu près. Les questions de `contenu/examen-n5.txt`, `examen-n3.txt`, `examen-lecture-n3.txt`, `examen-n4.txt` et `examen-lecture-n4.txt` leur sont réservées : de quoi passer deux examens N5, deux N3 et un N4 sans rien revoir. Le reste vient des questions d'entraînement, celles jamais vues d'abord. Pour ajouter un examen, compléter ces fichiers et changer `EXAMEN` dans `verifier.py`. L'écoute dure environ 20 minutes, moins que la vraie. Au N5, les textes et les dialogues viennent tous de l'entraînement.
 
 Les livrets d'exemple officiels (2012 et 2018) ne sont ni dans le dépôt, ni dans le site public. `uv run --with pdfplumber --with pillow python contenu/livrets.py` les télécharge et les prépare dans `prive/`. Chacun les ajoute à son compte sur la page `#/examen/livrets`, après avoir lancé une fois `supabase/livrets.sql`. Seul ce compte peut les lire.
+
+Chaque texte à lire et chaque dialogue est traduit dans `contenu/textes-fr.txt`, une ligne de français par ligne de japonais : la correction les montre l'un sous l'autre. Après avoir ajouté un texte, `python3 -I contenu/textes_fr.py --manque` montre ce qui reste à traduire. Quand le japonais change, `verifier.py` refuse le contenu tant que la traduction n'a pas été relue.
 
 `audio.py` demande ffmpeg et le moteur VOICEVOX Nemo lancé. Il ne refait que les dialogues modifiés, et `verifier.py` refuse un audio qui ne correspond plus à son texte.
 

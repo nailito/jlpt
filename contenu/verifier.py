@@ -4,6 +4,7 @@ from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
+import textes_fr  # noqa: E402
 from audio import dialogues, empreinte, nom  # noqa: E402
 from questions import ecart  # noqa: E402
 
@@ -191,5 +192,10 @@ for l in g["lecons"]:
         textes += [c["jp"] for c in x["construire"]] + [x["piege"]["faux"], x["piege"]["juste"], *x["dire"]["choix"], *m]
     nus = [t for t in textes if re.search("[㐀-鿿]", re.sub("｛.+?｝", "", t))]
     erreurs += [f"{i} : kanji sans lecture : {t}" for t in nus]
+# Chaque texte et chaque dialogue a sa traduction pour la correction, et elle suit le japonais.
+traductions, manques = textes_fr.assembler(questions)
+erreurs += manques
+fichier = D / "textes-fr.json"
+if not manques and (not fichier.is_file() or json.loads(fichier.read_text(encoding="utf-8")) != textes_fr.typographie(traductions)): erreurs.append("textes-fr.json n'est pas à jour : relancer textes_fr.py")
 print("\n".join(erreurs) or f"Contenu valide : {len(mots)} mots, {len(kanji)} kanji, {len(grammaire)} points de grammaire, {len(questions)} questions, {len(lecons)} leçons de kanji, {len(g['lecons'])} de grammaire")
 sys.exit(bool(erreurs))

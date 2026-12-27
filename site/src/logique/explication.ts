@@ -1,4 +1,4 @@
-import type { KanjiLecon, Lecon } from './lecons'
+import { sensCourt, type KanjiLecon, type Lecon } from './lecons'
 import type { Mot, Question, TypeQuestion } from './types'
 
 const AVEC_TRADUCTION: TypeQuestion[] = ['lecture_kanji', 'orthographe', 'contexte', 'paraphrase', 'usage', 'forme', 'ordre']
@@ -10,15 +10,13 @@ export function lireExplication(q: Question): { lignes: string[]; traduction?: s
 }
 
 /** Les mauvais choix que l'élève n'a pas pris, avec leur raison. Une même raison n'est dite qu'une fois. */
-export function autresChoix(q: Question, choisi: string | null): { choix: string[]; raison: string }[] {
-  // Une phrase à remettre en ordre est déjà montrée en entier.
-  if (q.type === 'ordre') return []
+export function autresChoix({ choix, raisons }: Pick<Question, 'choix' | 'raisons'>, choisi: string | null): { choix: string[]; raison: string }[] {
   const res = new Map<string, string[]>()
-  q.raisons.forEach((r, i) => {
-    const c = q.choix[i + 1]
-    if (c !== choisi) res.set(r, [...(res.get(r) ?? []), c])
+  raisons.forEach((r, i) => {
+    const c = choix[i + 1]
+    if (r && c !== choisi) res.set(r, [...(res.get(r) ?? []), c])
   })
-  return [...res].map(([raison, choix]) => ({ choix, raison }))
+  return [...res].map(([raison, c]) => ({ choix: c, raison }))
 }
 
 export interface KanjiExplique { fiche: KanjiLecon; autre?: Mot }
@@ -32,5 +30,78 @@ export function kanjiExpliques(q: Question, lecons: Lecon[], mots: Map<string, M
   return [...new Set(mot.ecriture)].flatMap((c) => {
     const fiche = fiches.get(c)
     return fiche ? [{ fiche, autre: fiche.mots.map((id) => mots.get(id)).find((m) => m && m.id !== mot.id) }] : []
+  })
+}
+
+const PLACES = ['En première place', 'En deuxième place', 'En troisième place', 'En quatrième place']
+
+/** Les quatre morceaux dans le bon ordre. Le premier choix est celui de ★. */
+export function morceauxEnOrdre(q: Question): { morceau: string; etoile: boolean }[] {
+  const rangs = q.raisons.map((r) => PLACES.indexOf(r))
+  return PLACES.map((_, i) => ({ morceau: q.choix[rangs.indexOf(i) + 1], etoile: !rangs.includes(i) }))
+}
+
+/** Français d'un texte ou d'un dialogue, ligne à ligne, et d'une question avec sa bonne réponse. */
+export interface TexteFr { lignes?: string[]; question?: string; reponse?: string }
+
+/** Sans les lectures au-dessus des kanji. */
+const nu = (t: string) => t.replace(/｛(.+?)\|.+?｝/g, '$1')
+
+/** La traduction d'une question sur un texte ou un dialogue. « choix » : ceux qu'on entend, dans l'ordre de q.choix. */
+export function traductionDe(q: Question, textes: Record<string, TexteFr>): { lignes: string[]; question?: string; reponse?: string; choix?: string[] } | null {
+  const lignes = textes[q.groupe ?? q.id]?.lignes
+  if (!lignes) return null
+  if (!q.script) return { lignes, question: textes[q.id]?.question, reponse: textes[q.id]?.reponse }
+  const dites = q.script.split('\n').map((l) => nu(l.slice(3)))
+  const dire = (jp: string) => lignes[dites.lastIndexOf(nu(jp))]
+  return { lignes, question: dire(q.phrase) ?? lignes.at(-1), reponse: textes[q.id]?.reponse, choix: q.ordre && q.choix.map(dire) }
+}
+
+const AVEC_PREUVE: TypeQuestion[] = ['lecture', 'lecture_courte', 'lecture_moyenne', 'lecture_longue', 'lecture_info', 'ecoute', 'ecoute_tache', 'ecoute_points', 'ecoute_generale']
+
+/** Les passages du texte ou du dialogue que l'explication cite. */
+export function preuves(q: Question): string[] {
+  const source = nu(q.texte ?? q.script ?? '').replace(/\u3000/g, '')
+  if (!source || !AVEC_PREUVE.includes(q.type)) return []
+  return nu(q.explication).replace(/\u3000/g, '').split(/[^\u3001-\u30ff\u3400-\u9fff\uff00-\uffef0-9]+|[「」：]/)
+    .map((p) => p.replace(/^[、。〜]+|[、。〜]+$/g, ''))
+    .filter((p) => p.length > 2 && !/^\d+$/.test(p) && source.includes(p))
+}
+
+/** Entoure les passages de ⟦ et ⟧. Un mot avec sa lecture et une case de tableau ne sont jamais coupés. */
+export function surligner(ligne: string, passages: string[]): string {
+  const signes = (ligne.match(/｛.+?｝|[^]/gu) ?? []).map((s) => ({ s, nu: nu(s).replace('\u3000', ''), marque: false }))
+  const plein = signes.map((x) => x.nu).join('')
+  for (const p of passages) {
+    const debut = plein.indexOf(p)
+    if (debut < 0) continue
+    let i = 0
+    for (const x of signes) {
+      if (i < debut + p.length && i + x.nu.length > debut && x.s !== '｜') x.marque = true
+      i += x.nu.length
+    }
+  }
+  return signes.map(({ s, marque }, i) => (marque && !signes[i - 1]?.marque ? '⟦' : '') + s + (marque && !signes[i + 1]?.marque ? '⟧' : '')).join('')
+}
+
+const ecrit = (m: Mot) => (m.ecriture === m.lecture ? m.ecriture : `｛${m.ecriture}|${m.lecture}｝`)
+
+/** Ce qu'était chaque mauvais choix d'une question sur un mot. Vide quand aucun mot du site ne lui correspond. */
+export function raisonsMot(type: 'sens' | 'lecture' | 'ecriture', mot: Mot, choix: string[], mots: Mot[]): string[] {
+  const valeur = { sens: sensCourt, lecture: (m: Mot) => m.lecture, ecriture: (m: Mot) => m.ecriture }[type]
+  return choix.slice(1).map((c) => {
+    const trouves = mots.filter((m) => valeur(m) === c)
+    const m = trouves.find((x) => x.niveau === mot.niveau) ?? trouves[0]
+    if (!m) return ''
+    return { sens: `se dit ${ecrit(m)}`, lecture: `c’est ${ecrit(m)}, ${sensCourt(m)}`, ecriture: `se lit ${m.lecture}, ${sensCourt(m)}` }[type]
+  })
+}
+
+/** Le kanji qui a chacun des mauvais sens. */
+export function raisonsKanji(fiche: KanjiLecon, choix: string[], lecons: Lecon[]): string[] {
+  const niveau = lecons.find((l) => l.kanji.some((k) => k.kanji === fiche.kanji))?.niveau
+  return choix.slice(1).map((c) => {
+    const k = lecons.filter((l) => l.niveau === niveau).flatMap((l) => l.kanji).find((x) => x.sens === c)
+    return k ? `c’est ${k.kanji}` : ''
   })
 }

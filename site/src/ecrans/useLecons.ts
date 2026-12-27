@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { estKana, type Ecriture } from '../logique/kana'
 import type { Lecon } from '../logique/lecons'
+import type { TexteFr } from '../logique/explication'
 import type { ContenuGrammaire } from '../logique/lecons-grammaire'
 
 export interface ContenuLecons { lecons: Lecon[]; traits: Record<string, string[]> }
@@ -34,6 +35,8 @@ export const useLecons = creerChargement<ContenuLecons>(async () => {
 })
 /** Les leçons sans les tracés : une correction n'a besoin que du sens et des lectures. */
 export const useFichesKanji = creerChargement<Lecon[]>(() => charger('lecons'))
+/** Le français des textes à lire et des dialogues, pour les corrections. */
+export const useTextesFr = creerChargement<Record<string, TexteFr>>(() => charger('textes-fr'))
 export const useTraits = creerChargement<Traits>(() => charger('traits'))
 export const useTraitsKana = creerChargement<Traits>(() => charger('kana'))
 /** Un MP3 par son, en base64 : un seul fichier, donc tout marche hors ligne. */

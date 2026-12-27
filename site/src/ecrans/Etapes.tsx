@@ -1,11 +1,13 @@
 import { Fragment, useState } from 'react'
 import { melanger } from '../logique/blocs'
+import { raisonsMot } from '../logique/explication'
 import { composerQuiz, sensCourt, type CarteFlash, type KanjiLecon, type Lecon, type QuestionLecon } from '../logique/lecons'
 import { choixKanji, questionsMot } from '../logique/tri'
 import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
 import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
 import { useApplication, useProgression } from './contexte'
+import { AutresChoix } from './Explication'
 import { Retracer } from './Retracer'
 import type { ContenuLecons } from './useLecons'
 import { useVoixMot } from './voixMot'
@@ -167,7 +169,7 @@ interface ProprietesFlashcard { carte: CarteFlash; lecons: Lecon[]; noter: Propr
 function Flashcard({ carte, lecons, noter, suivre }: ProprietesFlashcard) {
   const { mots } = useApplication()
   const mot = carte.genre === 'mot' ? carte.mot : null
-  const [etapes] = useState(() => (carte.genre === 'mot' ? etapesMot(questionsMot(carte.mot, mots)) : etapesKanji(choixKanji(carte.kanji, lecons))))
+  const [etapes] = useState(() => (carte.genre === 'mot' ? etapesMot(carte.mot, questionsMot(carte.mot, mots), mots) : etapesKanji(carte.kanji, choixKanji(carte.kanji, lecons), lecons)))
   const [debut] = useState(() => Date.now())
   const [rate, setRate] = useState(false)
   const [erreur, setErreur] = useState(false)
@@ -214,7 +216,7 @@ function Flashcard({ carte, lecons, noter, suivre }: ProprietesFlashcard) {
 const CONSIGNES: Record<QuestionLecon['type'], string> = { lecture: 'Comment se lit ce mot ?', sens: 'Que veut dire ce mot ?', ecriture: 'Comment s’écrit ce mot ?' }
 
 export function Quiz({ lecon, contenu, suite, position }: Omit<Etape, 'suite'> & { suite: (justes: number, total: number) => void }) {
-  const { motsParId } = useApplication()
+  const { mots, motsParId } = useApplication()
   const { actuel: q, rang, total, premiere, suivre } = useFile<QuestionLecon>(() => composerQuiz(lecon, contenu.lecons, motsParId))
   const [nombre] = useState(total)
   const [justes, setJustes] = useState(0)
@@ -256,6 +258,7 @@ export function Quiz({ lecon, contenu, suite, position }: Omit<Etape, 'suite'> &
       <div className="commandes quiz-suite">
         {choisi !== null && <button type="button" data-role="action-principale" autoFocus disabled={aRetracer && !retrace} onClick={continuer}>Continuer</button>}
       </div>
+      {choisi !== null && choisi !== bon && <div className="details-correction"><AutresChoix choix={q.choix} raisons={raisonsMot(q.type, q.mot, q.choix, mots)} choisi={null} /></div>}
       {aRetracer && <Retracer key={rang} bon={bon} choisi={choisi} fini={() => setRetrace(true)} />}
     </>
   )

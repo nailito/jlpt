@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { autresChoix, kanjiExpliques, lireExplication } from '../src/logique/explication'
+import { autresChoix, kanjiExpliques, lireExplication, morceauxEnOrdre, preuves, raisonsKanji, raisonsMot, surligner, traductionDe } from '../src/logique/explication'
 import type { Lecon } from '../src/logique/lecons'
 import type { Mot } from '../src/logique/types'
 import { question } from './outils'
@@ -18,7 +18,7 @@ describe('correction', () => {
   })
   it('ne répète pas le choix déjà expliqué', () => {
     expect(autresChoix(q, 'B')).toEqual([{ choix: ['C'], raison: 'r2' }, { choix: ['D'], raison: 'r1' }])
-    expect(autresChoix({ ...q, type: 'ordre' }, null)).toEqual([])
+    expect(autresChoix({ choix: ['A', 'B', 'C'], raisons: ['', 'r'] }, null)).toEqual([{ choix: ['C'], raison: 'r' }])
   })
   it('explique chaque kanji avec un autre mot', () => {
     const fiche = { kanji: '正', sens: 'juste', on: ['ショウ'], kun: ['ただしい'], mots: ['正しい|ただしい', '正月|しょうがつ'] }
@@ -26,5 +26,37 @@ describe('correction', () => {
     const mots = new Map([mot('正しい', 'ただしい'), mot('正月', 'しょうがつ')].map((m) => [m.id, m]))
     expect(kanjiExpliques(q, lecons, mots)).toEqual([{ fiche, autre: mots.get('正月|しょうがつ') }])
     expect(kanjiExpliques({ ...q, type: 'contexte' }, lecons, mots)).toEqual([])
+  })
+})
+
+describe('texte et dialogue', () => {
+  const texte = question('t:0', { type: 'lecture_courte', groupe: 't', texte: '｛昼|ひる｝から｛雨|あめ｝が降りました。\n店は休みです。', explication: '｛昼|ひる｝から｛雨|あめ｝が… : il pleut.' })
+  it('retrouve dans le texte le passage cité, sans couper un mot', () => {
+    expect(preuves(texte)).toEqual(['昼から雨が'])
+    expect(surligner('さて、｛昼|ひる｝から｛雨|あめ｝が降りました。', ['から雨'])).toBe('さて、｛昼|ひる｝⟦から｛雨|あめ｝⟧が降りました。')
+    expect(surligner('水｜千円', ['水｜千円'])).toBe('⟦水⟧｜⟦千円⟧')
+    expect(surligner('店', ['雨'])).toBe('店')
+  })
+  it('donne le français de la question, de la réponse et des choix entendus', () => {
+    const fr = { t: { lignes: ['a', 'b'] }, 't:0': { question: 'q', reponse: 'r' }, d: { lignes: ['s', '', 'un', '', 'deux'] } }
+    expect(traductionDe(texte, fr)).toEqual({ lignes: ['a', 'b'], question: 'q', reponse: 'r' })
+    const dialogue = question('d', { type: 'ecoute_expression', phrase: '｛何|なん｝？', choix: ['に', 'いち'], ordre: [1, 0], script: 'N: 何？\nN: 1\nF: いち\nN: 2\nF: に' })
+    expect(traductionDe(dialogue, fr)).toMatchObject({ question: 's', choix: ['deux', 'un'] })
+    expect(traductionDe(texte, {})).toBeNull()
+  })
+})
+
+describe('autres corrections', () => {
+  it('remet les morceaux dans l’ordre', () => {
+    const o = question('o', { type: 'ordre', choix: ['c', 'a', 'd', 'b'], raisons: ['En première place', 'En quatrième place', 'En deuxième place'] })
+    expect(morceauxEnOrdre(o).map((m) => (m.etoile ? '★' : '') + m.morceau)).toEqual(['a', 'b', '★c', 'd'])
+  })
+  it('dit ce qu’était chaque mauvais choix', () => {
+    const manger: Mot = { ...mot('食べる', 'たべる'), sens: ['manger'] }, boire: Mot = { ...mot('飲む', 'のむ'), sens: ['boire'] }
+    expect(raisonsMot('sens', manger, ['manger', 'boire', 'inconnu'], [manger, boire])).toEqual(['se dit ｛飲む|のむ｝', ''])
+    expect(raisonsMot('lecture', manger, ['たべる', 'のむ'], [manger, boire])).toEqual(['c’est ｛飲む|のむ｝, boire'])
+    expect(raisonsMot('ecriture', manger, ['食べる', '飲む'], [manger, boire])).toEqual(['se lit のむ, boire'])
+    const k = (kanji: string, sens: string) => ({ kanji, sens, on: [], kun: [], mots: [] })
+    expect(raisonsKanji(k('水', 'eau'), ['eau', 'feu'], [{ id: 'l', niveau: 5, titre: 't', kanji: [k('水', 'eau'), k('火', 'feu')] }])).toEqual(['c’est 火'])
   })
 })

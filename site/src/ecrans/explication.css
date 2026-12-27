@@ -6,3 +6,23 @@
 .kanji-explique { display: flex; gap: .75rem }
 .kanji-explique .signe { flex: none; font-size: 2rem; line-height: 1.2 }
 .kanji-explique p + p { margin-top: .125rem }
+[data-role="correction"] .traduction, [data-role="erreurs"] .traduction, [data-role="copie"] .traduction { font-size: .9375rem; color: var(--secondaire) }
+[data-role="script"] dd:has(+ .traduction) { margin-bottom: 0 }
+[data-role="texte-fr"] [data-role="texte"] { font-size: 1rem; line-height: 1.5; margin-top: 0 }
+[data-role="texte-fr"] p + p { margin-top: .5rem }
+mark[data-role="preuve"] { background: var(--fond-juste); color: inherit; border: 0; text-decoration: none; box-shadow: inset 0 -2px 0 var(--juste); -webkit-box-decoration-break: clone; box-decoration-break: clone }
+[data-resultat="juste"] mark[data-role="preuve"] { background: none }
+.choix-entendus > li + li { margin-top: .625rem }
+.choix-entendus strong { white-space: nowrap; font-size: .8125rem; margin-left: .375rem }
+.choix-entendus [data-etat="juste"] strong { color: var(--juste) }
+.choix-entendus [data-etat="faux"] strong { color: var(--danger) }
+[data-role] .morceaux-en-ordre { display: flex; flex-wrap: wrap; gap: .375rem; padding: 0; list-style: none }
+.morceaux-en-ordre > li { padding: .125rem .625rem; border-radius: var(--rayon); box-shadow: inset 0 0 0 1px var(--trait); background: var(--pastille) }
+.morceaux-en-ordre > [data-etoile] { box-shadow: inset 0 0 0 2px var(--juste); font-weight: 600 }
+main > .details-correction, .lecon > .details-correction { width: 100%; text-align: left }
+[data-role="correction"] > :is([data-role="bonne-reponse"], [data-role="raison"], [data-role="explication"], ol) { margin-top: .75rem }
+[data-role="correction"] > :first-child { margin-top: 0 }
+[data-role="correction"] > .traduction { margin-top: .125rem }
+[data-role="correction"] > [data-role="bonne-reponse"] { font-weight: 600 }
+.choix-entendus p, [data-role="erreurs"] .details-correction p { margin: 0 }
+[data-role="correction"] > [data-role="explication"] + .traduction { margin-top: .375rem }

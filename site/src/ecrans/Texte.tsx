@@ -1,3 +1,5 @@
+import { surligner } from '../logique/explication'
+
 const JAPONAIS = /((?:｛[^｝]+｝|[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef])+)/
 
 /** Un guillemet, « : » ou « ? » ne passe jamais seul à la ligne. */
@@ -20,8 +22,9 @@ export function Japonais({ children }: { children: string }) {
 function Morceaux({ children }: { children: string }) {
   return (
     <>
-      {children.split(/(【.+?】|（　）|＿＿|★|〔\d〕|｛.+?｝)/).map((t, i) => {
+      {children.split(/(⟦.+?⟧|【.+?】|（　）|＿＿|★|〔\d〕|｛.+?｝)/).map((t, i) => {
         if (t.startsWith('【')) return <mark key={i} data-role="cible"><Japonais>{t.slice(1, -1)}</Japonais></mark>
+        if (t.startsWith('⟦')) return <mark key={i} data-role="preuve"><Morceaux>{t.slice(1, -1)}</Morceaux></mark>
         if (t.startsWith('｛')) {
           const [mot, lecture] = t.slice(1, -1).split('|')
           return <ruby key={i}>{mot}<rp>（</rp><rt>{lecture}</rt><rp>）</rp></ruby>
@@ -39,19 +42,30 @@ export function Phrase({ children }: { children: string }) {
   return <p data-role="phrase" lang="ja"><Japonais>{children}</Japonais></p>
 }
 
+interface ProprietesTexte {
+  children: string
+  /** Passages à surligner, une fois la réponse donnée. */
+  preuves?: string[]
+  /** Absent pour le japonais. */
+  langue?: 'fr'
+}
+
 /** Texte ou document à lire. Les lignes avec ｜ qui se suivent forment un tableau. */
-export function TexteALire({ children }: { children: string }) {
+export function TexteALire({ children, preuves = [], langue }: ProprietesTexte) {
+  const Ligne = langue ? Texte : Japonais
   const parties: { tableau: boolean; lignes: string[] }[] = []
-  for (const l of children.split('\n')) {
+  for (const brute of children.split('\n')) {
+    const l = preuves.length ? surligner(brute, preuves) : brute
     const tableau = l.includes('｜')
-    if (parties.at(-1)?.tableau === tableau) parties.at(-1)!.lignes.push(l)
+    // En français, un paragraphe par ligne.
+    if (parties.at(-1)?.tableau === tableau && (tableau || !langue)) parties.at(-1)!.lignes.push(l)
     else parties.push({ tableau, lignes: [l] })
   }
   return (
-    <div data-role="texte" lang="ja">
+    <div data-role="texte" lang={langue ?? 'ja'}>
       {parties.map((p, i) => p.tableau
-        ? <table key={i}><tbody>{p.lignes.map((l, j) => <tr key={j}>{l.split('｜').map((c, k) => <td key={k}><Japonais>{c}</Japonais></td>)}</tr>)}</tbody></table>
-        : <p key={i}><Japonais>{p.lignes.join('\n')}</Japonais></p>)}
+        ? <table key={i}><tbody>{p.lignes.map((l, j) => <tr key={j}>{l.split('｜').map((c, k) => <td key={k}><Ligne>{c}</Ligne></td>)}</tr>)}</tbody></table>
+        : <p key={i}><Ligne>{p.lignes.join('\n')}</Ligne></p>)}
     </div>
   )
 }

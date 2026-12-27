@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { melanger } from '../logique/blocs'
+import { preuves } from '../logique/explication'
 import type { Question, TypeQuestion } from '../logique/types'
 import { useProgression } from './contexte'
 import { Dialogue } from './Dialogue'
-import { Details, Explication } from './Explication'
+import { Correction } from './Correction'
 import { Retracer } from './Retracer'
-import { Japonais, Phrase, Texte, TexteALire } from './Texte'
+import { Japonais, Phrase, TexteALire } from './Texte'
 
 export const CONSIGNES: Record<TypeQuestion, string> = {
   lecture_kanji: 'Comment se lit le mot marqué ?',
@@ -64,7 +65,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
       <div data-role="question" data-question={q.type}>
         <p data-role="consigne">{CONSIGNES[q.type]}</p>
         {q.situation && <p data-role="situation">{q.situation}</p>}
-        {q.texte && <TexteALire>{q.texte}</TexteALire>}
+        {q.texte && <TexteALire preuves={corrige ? preuves(q) : undefined}>{q.texte}</TexteALire>}
         {q.audio && <Dialogue key={String(corrige)} nom={q.audio} test={test} corrige={corrige} passer={corrige ? continuer : passer} />}
         {!phraseEntendue && <Phrase>{q.phrase}</Phrase>}
       </div>
@@ -96,20 +97,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
       {aRetracer && <Retracer bon={bon} choisi={choisi} fini={() => setRetrace(true)} />}
       {corrige && (
         <section data-role="correction" data-resultat={juste ? 'juste' : 'faux'} aria-label="Correction">
-          {phraseEntendue && <p lang="ja"><Japonais>{q.phrase}</Japonais></p>}
-          {choixEntendus && (
-            <ol lang="ja">{choix.map((c) => <li key={c}><Japonais>{c}</Japonais></li>)}</ol>
-          )}
-          {!juste && <p data-role="bonne-reponse">Bonne réponse : <span lang="ja"><Japonais>{bon}</Japonais></span></p>}
-          {!juste && choisi && <p data-role="raison"><span lang="ja"><Japonais>{choisi}</Japonais></span> : <Texte>{q.raisons[q.choix.indexOf(choisi) - 1]}</Texte></p>}
-          <Explication question={q} />
-          <Details question={q} choisi={choisi} replie={juste} />
-          {q.script && (
-            <details data-role="script">
-              <summary>Lire le dialogue</summary>
-              <dl>{q.script.split('\n').map((l, i) => <div key={i}><dt>{{ N: 'Voix', F: 'Femme', M: 'Homme' }[l[0]]}</dt><dd lang="ja"><Japonais>{l.slice(3)}</Japonais></dd></div>)}</dl>
-            </details>
-          )}
+          <Correction question={q} choix={choix} choisi={choisi} />
         </section>
       )}
       {corrige && (signalee

@@ -140,7 +140,8 @@ function UnExercice({ exercice, contenu, noter, continuer }: ProprietesExercice)
   const { situation, choix, raisons } = regle.dire
   const etape: Etape = {
     consigne: 'Que dis-tu ?',
-    choix: choix.map((c, i) => ({ cle: c, vue: <span lang="ja"><Japonais>{c}</Japonais></span>, raison: i > 0 ? <Texte>{raisons[i - 1]}</Texte> : undefined })),
+    choix: choix.map((c) => ({ cle: c, vue: <span lang="ja"><Japonais>{c}</Japonais></span> })),
+    raisons,
   }
   return (
     <CarteTest etapes={[etape]} {...commandes} correction={rappel}>

@@ -1,17 +1,18 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { lireLivret } from '../donnees/livrets'
 import { client } from '../donnees/supabase'
+import { preuves } from '../logique/explication'
 import { noter, resultatsExamens, type Copie, type ExamenEnCours, type NotePartie } from '../logique/examen'
 import { NOMS_EPREUVES } from '../logique/epreuves'
 import { bonneReponse, LIVRETS, pageDe, titreLivret, type NomLivret, type Paquet, type QuestionLivret } from '../logique/livrets'
 import { cleQuestion } from '../logique/questions'
 import type { Question, TypeQuestion } from '../logique/types'
 import { useApplication, useProgression } from './contexte'
+import { Correction } from './Correction'
 import { Dialogue } from './Dialogue'
 import { nomQuestion, Page } from './EpreuveLivret'
-import { Details, Explication } from './Explication'
 import { Info } from './Info'
-import { Japonais, Phrase, Texte, TexteALire } from './Texte'
+import { Phrase, TexteALire } from './Texte'
 
 const NOMS_NOTES: Record<NotePartie['nom'], string> = { langue: 'Vocabulaire et grammaire', lecture: 'Lecture', langue_lecture: 'Vocabulaire, grammaire et lecture', ecoute: 'Écoute' }
 const NOMS_TYPES: Record<TypeQuestion, string> = {
@@ -94,19 +95,10 @@ function Corrige({ question: q, juste, vide, choisi, signaler }: Copie['reponses
         {ouvert && (
           <>
             {q.situation && <p>{q.situation}</p>}
-            {q.texte && <TexteALire>{q.texte}</TexteALire>}
+            {q.texte && <TexteALire preuves={preuves(q)}>{q.texte}</TexteALire>}
             {q.audio && <Dialogue nom={q.audio} test={false} corrige passer={() => setOuvert(false)} />}
-            <p>Bonne réponse : <span lang="ja"><Japonais>{q.choix[0]}</Japonais></span></p>
             {!juste && vide && <p>Tu n’as pas répondu.</p>}
-            {!juste && !!choisi && <p>Ta réponse : <span lang="ja"><Japonais>{q.choix[choisi]}</Japonais></span>. <Texte>{q.raisons[choisi - 1]}</Texte></p>}
-            <Explication question={q} />
-            <Details question={q} choisi={choisi ? q.choix[choisi] : null} />
-            {q.script && (
-              <details data-role="script">
-                <summary>Lire le dialogue</summary>
-                <dl>{q.script.split('\n').map((l, i) => <div key={i}><dt>{{ N: 'Voix', F: 'Femme', M: 'Homme' }[l[0]]}</dt><dd lang="ja"><Japonais>{l.slice(3)}</Japonais></dd></div>)}</dl>
-              </details>
-            )}
+            <Correction question={q} choisi={juste ? q.choix[0] : choisi ? q.choix[choisi] : null} seule />
             <button type="button" data-role="signaler" onClick={() => void signaler()}>Question douteuse ?</button>
           </>
         )}
