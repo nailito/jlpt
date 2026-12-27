@@ -54,6 +54,6 @@ export function Depart({ activite }: { activite?: string }) {
   const [titre, texte] = niveau === null ? ['Test terminé', '']
     : niveau === 'aucun' ? ['Cap sur le N5 !', (vise < 5 ? `C’est la base du N${vise}.` : 'On avance à ton rythme.') + suite]
     : niveau > vise ? [`Cap sur le N${niveau - 1} !`, `Tes bases du N${niveau} sont solides.${suite}`]
-    : [`Ton N${niveau} est déjà solide`, niveau > 3 ? `On le consolide. Tu peux aussi viser le N${niveau - 1} dans les Réglages.` : 'On le consolide.']
+    : [`Ton N${niveau} est déjà solide`, 'On le consolide.']
   return <><h1>{titre}</h1>{texte && <p className="introduction" data-role="bilan">{texte}</p>}</>
 }
