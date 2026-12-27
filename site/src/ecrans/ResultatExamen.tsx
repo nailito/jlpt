@@ -1,10 +1,10 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { lireLivret } from '../donnees/livrets'
 import { client } from '../donnees/supabase'
 import { preuves } from '../logique/explication'
-import { noter, resultatsExamens, type Copie, type ExamenEnCours, type NotePartie } from '../logique/examen'
+import { noter, resultatsExamens, titreExamen, type Copie, type ExamenEnCours, type NotePartie } from '../logique/examen'
 import { NOMS_EPREUVES } from '../logique/epreuves'
-import { bonneReponse, LIVRETS, pageDe, titreLivret, type NomLivret, type Paquet, type QuestionLivret } from '../logique/livrets'
+import { bonneReponse, LIVRETS, pageDe, type NomLivret, type Paquet, type QuestionLivret } from '../logique/livrets'
 import { cleQuestion } from '../logique/questions'
 import type { Question, TypeQuestion } from '../logique/types'
 import { useApplication, useProgression } from './contexte'
@@ -12,6 +12,7 @@ import { Correction } from './Correction'
 import { Dialogue } from './Dialogue'
 import { nomQuestion, Page } from './EpreuveLivret'
 import { Info } from './Info'
+import { Sortie } from './navigation'
 import { Phrase, TexteALire } from './Texte'
 
 const NOMS_NOTES: Record<NotePartie['nom'], string> = { langue: 'Vocabulaire et grammaire', lecture: 'Lecture', langue_lecture: 'Vocabulaire, grammaire et lecture', ecoute: 'Écoute' }
@@ -23,13 +24,13 @@ const NOMS_TYPES: Record<TypeQuestion, string> = {
 }
 
 /** Note estimée, détail par exercice et correction. */
-export function ResultatExamen({ id, examen }: { id: string; examen: ExamenEnCours | null }) {
+export function ResultatExamen({ id, examen, avis }: { id: string; examen: ExamenEnCours | null; avis: ReactNode }) {
   const { questions, progression } = useApplication()
   const { journal } = useProgression()
   const [signalee, setSignalee] = useState(false)
   const { paquet, erreur, charger } = usePaquet()
   const resultat = useMemo(() => resultatsExamens(questions, journal).find((x) => x.id === id), [questions, journal, id])
-  if (!resultat) return <><h1>Examen blanc</h1><p>Ce résultat n’est pas sur cet appareil.</p><a href="#/examen">Retour</a></>
+  if (!resultat) return <><h1>Examen blanc</h1><p>Ce résultat n’est pas sur cet appareil.</p><Sortie direct vers="#/examen">Retour</Sortie></>
   const note = noter(resultat)
   // Les choix faits ne sont gardés que sur l'appareil, pour le dernier examen.
   const choix = examen?.id === id ? examen.reponses : {}
@@ -41,7 +42,8 @@ export function ResultatExamen({ id, examen }: { id: string; examen: ExamenEnCou
   }
   return (
     <div className="examen">
-      <h1>{resultat.livret ? titreLivret(resultat.livret) : `Examen blanc N${resultat.niveau}`}</h1>
+      <h1>{titreExamen(resultat)}</h1>
+      {avis}
       {note && (
         <section data-role="note" data-recu={note.recu}>
           <p className="total"><strong>{note.total}</strong> / 180</p>
@@ -80,7 +82,7 @@ export function ResultatExamen({ id, examen }: { id: string; examen: ExamenEnCou
           </section>
         )
       })}
-      <a href="#/examen">Retour</a>
+      <Sortie direct vers="#/examen">Retour</Sortie>
     </div>
   )
 }

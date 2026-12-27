@@ -4,6 +4,7 @@ import { ecrireGuide, etapeGuide, lireGuide, phaseSuivante, type EtapeGuide, typ
 import { questionsTest } from '../logique/questions'
 import { BulleGuide } from './BulleGuide'
 import { useApplication, useContexteBloc, useProgression } from './contexte'
+import { sortirVers } from './navigation'
 
 const CLE = 'jlpt-guide'
 
@@ -50,7 +51,8 @@ function Bulle({ etape }: { etape: EtapeGuide }) {
   const { reglages } = useProgression()
   const suite = () => {
     changer(phaseSuivante(etape))
-    if (etape === 'bravo') location.hash = '#/aujourdhui'
+    // Retour ne doit pas rouvrir la leçon finie.
+    if (etape === 'bravo') sortirVers('#/aujourdhui')
   }
   return <BulleGuide etape={etape} niveau={reglages.niveauVise} suite={suite} passer={() => changer(null)} />
 }

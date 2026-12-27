@@ -31,7 +31,7 @@ export function EpreuveLivret({ examen, epreuve, modifier, rendre, paquet }: Pro
   const demander = () => (vides ? setConfirmer(true) : void rendre())
   return (
     <div className="epreuve livret" data-examen="en-cours" data-epreuve={epreuve}>
-      <Entete epreuve={epreuve}>
+      <Entete examen={examen} epreuve={epreuve} maintenant={maintenant} perte={examen.son ? 'Le son continue sans toi.' : undefined}>
         <span role="timer" aria-label="Temps restant" data-presse={(epreuve !== 'ecoute' && reste < CINQ_MINUTES) || undefined}>{chrono(examen.fin!, maintenant)}</span>
       </Entete>
       <div ref={haut} className="cote-page"><Page paquet={paquet} pages={pages} position={position} /></div>

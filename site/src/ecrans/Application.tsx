@@ -15,6 +15,7 @@ import { Examen } from './Examen'
 import { AttenteTest, useEtatGuide } from './Guide'
 import { Lecon } from './Lecon'
 import { Lecons } from './Lecons'
+import { placerDefilement } from './navigation'
 import { Onboarding } from './Onboarding'
 import { DUREE_PASSAGE, Paysage } from './Paysage'
 import { Progres } from './Progres'
@@ -146,7 +147,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
   useEffect(() => {
     const surHash = () => {
       setPage(pageActuelle())
-      window.scrollTo(0, 0)
+      placerDefilement()
     }
     const surRetour = () => {
       if (document.visibilityState === 'visible') void progression.recharger().then(synchroniserMaintenant)

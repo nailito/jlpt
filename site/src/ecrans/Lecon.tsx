@@ -1,16 +1,19 @@
-import { useState, type ReactNode } from 'react'
+import { useLayoutEffect, useState, type ReactNode } from 'react'
 import { cleGrammaire, cleLire, type Carte } from '../logique/cartes'
 import { cleLecon, composerCartes, etatsLecons, marquerSues, prochaineLecon, type Lecon as TLecon } from '../logique/lecons'
 import { apresLecon } from '../logique/guide'
+import { repere } from '../logique/reprise'
 import { estLeconGrammaire, marquerSueGrammaire, type ContenuGrammaire, type LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Entree, Mot, PointGrammaire, TypeBloc } from '../logique/types'
 import { pluriel, useAcquis, useApplication, useProgression } from './contexte'
-import { Decouvrir, Ecrire, Flashcards, Lectures, MotsLecon, Quiz, type Position } from './Etapes'
+import { Decouvrir, Ecrire, Flashcards, Lectures, MotsLecon, Quiz, type Position, type Reprise } from './Etapes'
 import { EtapeDialogue, EtapeMots, EtapeRegles, Exercices } from './EtapesGrammaire'
 import { Guide, GuideBravo } from './Guide'
+import { Remplace, sortirVers, Sortie, useQuitter, useRetour } from './navigation'
+import { Quitter } from './Quitter'
 import { TouteLaRegle } from './Regle'
 import { Japonais } from './Texte'
-import { ADRESSES, ecrireReprise, lireReprise, useAdresse, useGrammaire, useLecons, type ContenuLecons, type Sorte } from './useLecons'
+import { ADRESSES, ecrirePlace, lireToutesPlaces, useAdresse, useGrammaire, useLecons, type ContenuLecons, type Sorte } from './useLecons'
 
 /** Temps compté au plus pour une carte : au-delà, l'écran a été laissé ouvert. */
 const DUREE_MAX = 60_000
@@ -19,7 +22,7 @@ const DUREE_MAX = 60_000
 const FAUTES_PERMISES = 1
 
 /** Ce qu'une étape reçoit : la suite, et de quoi enregistrer quand la leçon est suivie. */
-interface Pas {
+interface Pas extends Reprise {
   suite: () => void
   /** Fin de la dernière étape, avec les bonnes réponses du premier coup. */
   finir: (justes: number, total: number) => void
@@ -65,10 +68,10 @@ function coursKanji(lecon: TLecon, contenu: ContenuLecons, motsParId: Map<string
     ),
     appris: <p className="kanji-appris" lang="ja">{lecon.kanji.map((k) => k.kanji).join(' ')}</p>,
     etape: (cle, pas) => {
-      const p = { lecon, contenu, suite: pas.suite, position: pas.position }
+      const { suite, position, place, garder } = pas, p = { lecon, contenu, suite, position, place, garder }
       if (cle === 'decouvrir') return <Decouvrir {...p} />
       if (cle === 'ecrire') return <Ecrire {...p} />
-      if (cle === 'cartes') return <Flashcards composer={() => composerCartes(lecon, motsParId)} lecons={contenu.lecons} suite={pas.suite} position={pas.position} noter={noterMot(pas)} />
+      if (cle === 'cartes') return <Flashcards composer={() => composerCartes(lecon, motsParId)} lecons={contenu.lecons} kanji={lecon.kanji} suite={suite} position={position} place={place} garder={garder} noter={noterMot(pas)} />
       return <Quiz {...p} suite={pas.finir} />
     },
     sues: (cartes, bloc) => marquerSues([lecon], cartes, bloc),
@@ -93,8 +96,7 @@ function coursGrammaire(lecon: LeconGrammaire, contenu: ContenuGrammaire, gramma
     ),
     appris: <p className="regles-apprises" lang="ja">{points.map((p) => <span key={p.id}><Japonais>{p.titre}</Japonais></span>)}</p>,
     etape: (cle, pas) => {
-      const p = { lecon, contenu, suite: pas.suite, position: pas.position }
-      const { noter } = pas
+      const { suite, position, place, garder, noter } = pas, p = { lecon, contenu, suite, position, place, garder }
       if (cle === 'dialogue') return <EtapeDialogue {...p} />
       if (cle === 'regles') return <EtapeRegles {...p} />
       if (cle === 'mots') return <EtapeMots {...p} noter={noterMot(pas)} />
@@ -140,10 +142,10 @@ const nomEtape = (cours: Cours, cle: string) => cours.etapes.find((e) => e.cle =
 
 function Presentation({ cours }: { cours: Cours }) {
   const { progression, synchroniserMaintenant } = useApplication()
-  const { journal } = useProgression()
+  const { journal, reglages } = useProgression()
   const etat = etatsLecons(journal).get(cours.id)
-  const reprise = lireReprise(cours.sorte)
-  const commencee = reprise?.id === cours.id && !etat
+  const place = lireToutesPlaces(reglages.repartirDe)[cours.id]
+  const reprise = place && cours.etapes[place.etape]
   const [erreur, setErreur] = useState(false)
   const reactiver = async () => {
     try {
@@ -154,12 +156,13 @@ function Presentation({ cours }: { cours: Cours }) {
   }
   return (
     <div className="lecon">
-      <a className="retour" href={ADRESSES[cours.sorte]}>Toutes les leçons</a>
+      <Sortie direct className="retour" vers={ADRESSES[cours.sorte]}>Toutes les leçons</Sortie>
       <h1>{cours.titre}</h1>
       <p className="compteur">N{cours.niveau} · {cours.compte}{etat && <> · <strong>{etat === 'faite' ? 'Leçon faite' : 'Déjà su'}</strong></>}</p>
       <div className="commandes">
-        <a data-role="action-principale" data-guide-cible="commencer" href={`#/lecon/${cours.id}/suivre`}>{commencee ? `Reprendre : ${cours.etapes[reprise.etape]?.nom ?? ''}` : etat ? 'Refaire la leçon' : 'Commencer la leçon'}</a>
+        <a data-role="action-principale" data-guide-cible="commencer" href={`#/lecon/${cours.id}/suivre`}>{reprise ? `Reprendre : ${[reprise.nom, repere(reprise.cle, place.detail)].filter(Boolean).join(', ')}` : etat ? 'Refaire la leçon' : 'Commencer la leçon'}</a>
       </div>
+      {reprise && <a className="lien" href={`#/lecon/${cours.id}/suivre`} onClick={() => ecrirePlace(cours.id, null)}>Recommencer au début</a>}
       {cours.apercu}
       <h2>S’entraîner librement</h2>
       <p>Sans enregistrement</p>
@@ -174,12 +177,13 @@ function Presentation({ cours }: { cours: Cours }) {
   )
 }
 
-function EnCours({ cours, etape, children }: { cours: Cours; etape: string; children: ReactNode }) {
+/** `parent` : où mène « Arrêter » quand la page s'est ouverte directement ici. */
+function EnCours({ cours, etape, parent = `#/lecon/${cours.id}`, demander, children }: { cours: Cours; etape: string; parent?: string; demander?: () => void; children: ReactNode }) {
   return (
     <div className="lecon" data-lecon="en-cours" data-etape={etape}>
       <header className="entete-lecon">
         <h1>{nomEtape(cours, etape)}</h1>
-        <a href={`#/lecon/${cours.id}`}>Arrêter</a>
+        <Sortie vers={parent} demander={demander}>Arrêter</Sortie>
       </header>
       {children}
     </div>
@@ -196,7 +200,7 @@ function Libre({ cours, etape }: { cours: Cours; etape: string }) {
         <p>{fini}</p>
         <div className="commandes">
           <button type="button" className="secondaire" onClick={() => { setTour(tour + 1); setFini('') }}>Encore une fois</button>
-          <a data-role="action-principale" href={`#/lecon/${cours.id}`}>Retour à la leçon</a>
+          <Sortie data-role="action-principale" vers={`#/lecon/${cours.id}`}>Retour à la leçon</Sortie>
         </div>
       </div>
     )
@@ -217,6 +221,10 @@ function Tester({ cours }: { cours: Cours }) {
   const { cartes } = useProgression()
   const [bilan, setBilan] = useState<{ justes: number; total: number } | null>(null)
   const [erreur, setErreur] = useState(false)
+  /** Avant la première réponse, quitter ne fait rien perdre. */
+  const [repondu, setRepondu] = useState(false)
+  const quitter = () => sortirVers(`#/lecon/${cours.id}`)
+  const { ouvert, demander, rester } = useQuitter(repondu && !bilan, quitter)
   const finir = async (justes: number, total: number) => {
     setBilan({ justes, total })
     window.scrollTo(0, 0)
@@ -229,7 +237,12 @@ function Tester({ cours }: { cours: Cours }) {
   }
   if (!bilan) {
     const derniere = cours.etapes.at(-1)!.cle
-    return <EnCours cours={cours} etape={derniere}>{cours.etape(derniere, { suite: () => {}, finir: (j, t) => void finir(j, t) })}</EnCours>
+    return (
+      <EnCours cours={cours} etape={derniere} demander={repondu ? demander : undefined}>
+        {cours.etape(derniere, { suite: () => {}, finir: (j, t) => void finir(j, t), garder: (d) => { if ('rang' in d && d.rang) setRepondu(true) } })}
+        {ouvert && <Quitter titre="Quitter le test ?" continuer="Continuer le test" rester={rester} quitter={quitter}><p>Tu recommenceras au début.</p></Quitter>}
+      </EnCours>
+    )
   }
   const reussi = bilan.total - bilan.justes <= FAUTES_PERMISES
   return (
@@ -238,8 +251,8 @@ function Tester({ cours }: { cours: Cours }) {
       <p>{pluriel(bilan.justes, 'bonne réponse', 'bonnes réponses')} du premier coup sur {bilan.total}.</p>
       {erreur && <p role="alert">Le résultat n’a pas été enregistré. <button type="button" className="lien" onClick={() => void finir(bilan.justes, bilan.total)}>Réessayer</button></p>}
       <div className="commandes">
-        <a className={reussi ? undefined : 'secondaire'} data-role={reussi ? 'action-principale' : undefined} href={ADRESSES[cours.sorte]}>Toutes les leçons</a>
-        {!reussi && <a data-role="action-principale" href={`#/lecon/${cours.id}/suivre`}>Faire la leçon</a>}
+        <Sortie direct className={reussi ? undefined : 'secondaire'} data-role={reussi ? 'action-principale' : undefined} vers={ADRESSES[cours.sorte]}>Toutes les leçons</Sortie>
+        {!reussi && <Remplace data-role="action-principale" vers={`#/lecon/${cours.id}/suivre`}>Faire la leçon</Remplace>}
       </div>
     </div>
   )
@@ -247,26 +260,32 @@ function Tester({ cours }: { cours: Cours }) {
 
 function Suivre({ cours }: { cours: Cours }) {
   const { progression, synchroniserMaintenant, guide } = useApplication()
-  const { journal } = useProgression()
+  const { journal, reglages } = useProgression()
   const acquis = useAcquis()
-  const [bloc] = useState(() => crypto.randomUUID())
-  const [rang, setRang] = useState(() => {
-    const r = lireReprise(cours.sorte)
-    return r?.id === cours.id && cours.etapes[r.etape] ? r.etape : 0
+  const [depart] = useState(() => {
+    const p = lireToutesPlaces(reglages.repartirDe)[cours.id]
+    return p && cours.etapes[p.etape] ? p : null
   })
+  const [bloc] = useState(() => depart?.bloc ?? crypto.randomUUID())
+  const [rang, setRang] = useState(depart?.etape ?? 0)
   /** Première leçon du guide, terminée et enregistrée. */
   const [bravo, setBravo] = useState(false)
   const [bilan, setBilan] = useState<{ justes: number; total: number } | null>(null)
   const [erreur, setErreur] = useState(false)
+  const garder = (etape: number, detail?: unknown) => ecrirePlace(cours.id, { etape, date: new Date().toISOString(), bloc, detail })
+  // La liste propose la dernière leçon ouverte. Avant l'étape, qui garde ensuite sa propre place.
+  useLayoutEffect(() => { if (depart) garder(depart.etape, depart.detail) }, [])
+  // Une leçon finie ne se relance pas avec retour.
+  useRetour(bilan !== null, () => sortirVers(ADRESSES[cours.sorte]))
   const suite = () => {
-    ecrireReprise(cours.sorte, { id: cours.id, etape: rang + 1 })
+    garder(rang + 1)
     setRang(rang + 1)
     window.scrollTo(0, 0)
   }
   const finir = async (justes: number, total: number) => {
     try {
       await progression.ajouter({ bloc, typeBloc: cours.typeBloc, element: cleLecon(cours.id), resultat: 'termine', duree: 0 })
-      ecrireReprise(cours.sorte, null)
+      ecrirePlace(cours.id, null)
       setErreur(false)
       if (apresLecon(guide.phase) !== guide.phase) {
         guide.changer(apresLecon(guide.phase))
@@ -286,8 +305,8 @@ function Suivre({ cours }: { cours: Cours }) {
         <p data-guide-cible="bravo">{pluriel(bilan.justes, 'bonne réponse', 'bonnes réponses')} du premier coup sur {bilan.total}.</p>
         {erreur && <p role="alert">La fin de la leçon n’a pas été enregistrée. <button type="button" className="lien" onClick={() => void finir(bilan.justes, bilan.total)}>Réessayer</button></p>}
         <div className="commandes">
-          {prochaine && <a className="secondaire" href={`#/lecon/${prochaine.id}`}>Leçon suivante</a>}
-          <a data-role="action-principale" href={ADRESSES[cours.sorte]}>Terminer</a>
+          {prochaine && <Remplace className="secondaire" vers={`#/lecon/${prochaine.id}/suivre`}>Leçon suivante</Remplace>}
+          <Sortie direct data-role="action-principale" vers={ADRESSES[cours.sorte]}>Terminer</Sortie>
         </div>
         {bravo && <GuideBravo />}
       </div>
@@ -295,9 +314,10 @@ function Suivre({ cours }: { cours: Cours }) {
   }
   const { cle, nom } = cours.etapes[rang]
   return (
-    <EnCours key={cle} cours={cours} etape={cle}>
+    <EnCours key={cle} cours={cours} etape={cle} parent={ADRESSES[cours.sorte]}>
       {cours.etape(cle, {
         suite, finir: (j, t) => void finir(j, t), position: { rang, total: cours.etapes.length, nom },
+        place: rang === depart?.etape ? depart.detail : undefined, garder: (detail) => garder(rang, detail),
         noter: (element, typeBloc, su, duree) => progression.ajouter({ bloc, typeBloc, element, resultat: su ? 'su' : 'rate', duree: Math.min(duree, DUREE_MAX) }),
       })}
     </EnCours>

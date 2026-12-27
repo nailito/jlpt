@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { apresLeSon, avantLeSon, chrono, estFinie, ordreChoix, pages, texteCommun, type ExamenEnCours } from '../logique/examen'
+import { apresLeSon, avantLeSon, chrono, estFinie, minutesRestantes, ordreChoix, pages, texteCommun, type ExamenEnCours } from '../logique/examen'
 import { NOMS_EPREUVES, type Epreuve } from '../logique/epreuves'
 import type { Question } from '../logique/types'
 import { CONSIGNES } from './CarteQuestion'
 import { pluriel, useApplication } from './contexte'
+import { sortirVers, useQuitter } from './navigation'
+import { Quitter } from './Quitter'
 import { Japonais, Phrase, TexteALire } from './Texte'
 
 export interface Proprietes {
@@ -44,8 +46,22 @@ export function useEcranAllume() {
   }, [])
 }
 
-export function Entete({ epreuve, children }: { epreuve: Epreuve; children: ReactNode }) {
-  return <header><h1>{NOMS_EPREUVES[epreuve]}</h1>{children}<a href="#/lecons">Quitter</a></header>
+/** Quitter demande toujours : le temps ne s'arrête pas. `perte` : ce que l'écoute perd en plus. */
+export function Entete({ examen, epreuve, maintenant, perte, children }: Pick<Proprietes, 'examen' | 'epreuve'> & { maintenant: number; perte?: string; children: ReactNode }) {
+  const quitter = () => sortirVers('#/aujourdhui')
+  const { ouvert, demander, rester } = useQuitter(true, quitter)
+  return (
+    <header>
+      <h1>{NOMS_EPREUVES[epreuve]}</h1>
+      {children}
+      <button type="button" onClick={demander}>Quitter</button>
+      {ouvert && (
+        <Quitter titre="Quitter l’épreuve ?" continuer="Continuer l’épreuve" rester={rester} quitter={quitter}>
+          <p>Le temps continue : {minutesRestantes(examen.fin!, maintenant)} min.{perte && ` ${perte}`}</p>
+        </Quitter>
+      )}
+    </header>
+  )
 }
 
 function Choix({ question: q, examen, modifier }: { question: Question } & Pick<Proprietes, 'examen' | 'modifier'>) {
@@ -94,7 +110,7 @@ export function EpreuveEcrite({ examen, epreuve, modifier, rendre }: Proprietes)
   const demander = () => (vides ? setConfirmer(true) : void rendre())
   return (
     <div className="epreuve" data-examen="en-cours">
-      <Entete epreuve={epreuve}>
+      <Entete examen={examen} epreuve={epreuve} maintenant={maintenant}>
         <span role="timer" aria-label="Temps restant" data-presse={reste < CINQ_MINUTES || undefined}>{chrono(examen.fin!, maintenant)}</span>
       </Entete>
       <p data-role="consigne">{trous ? 'Lis le texte, puis complète les trous.' : CONSIGNES[page[0].type]}</p>
@@ -166,7 +182,7 @@ type Phase = 'attente' | 'avant' | 'son' | 'apres' | 'bloque'
 /** L'écoute avance toute seule, comme le jour de l'examen. Revenir après avoir quitté ne fait pas repasser un son. */
 export function Ecoute({ examen, epreuve, modifier, rendre }: Proprietes) {
   const { questionsParId } = useApplication()
-  useChrono(examen, rendre)
+  const maintenant = useChrono(examen, rendre)
   useEcranAllume()
   const questions = useMemo(() => pages(examen.tirage[epreuve], questionsParId).flat(), [examen.tirage, epreuve, questionsParId])
   const noms = useMemo(() => questions.map((q) => q.audio!), [questions])
@@ -213,7 +229,7 @@ export function Ecoute({ examen, epreuve, modifier, rendre }: Proprietes) {
 
   return (
     <div className="epreuve" data-examen="en-cours">
-      <Entete epreuve={epreuve}><span>{Math.max(1, rang + 1)} / {questions.length}</span></Entete>
+      <Entete examen={examen} epreuve={epreuve} maintenant={maintenant} perte="Un dialogue commencé ne repassera pas."><span>{Math.max(1, rang + 1)} / {questions.length}</span></Entete>
       {q && (
         <section data-role="question" data-question={q.type} aria-label={`Question ${rang + 1}`}>
           <p data-role="consigne">{CONSIGNES[q.type]}</p>

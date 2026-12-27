@@ -1,23 +1,25 @@
 import { useRef, useState, type ReactNode } from 'react'
 import { melanger } from '../logique/blocs'
+import { cleGrammaire } from '../logique/cartes'
 import { composerExercices, melangerMorceaux, ordreJuste, type ContenuGrammaire, type Exercice, type LeconGrammaire, type Regle as TRegle } from '../logique/lecons-grammaire'
+import { lirePlaceFile, lireRang } from '../logique/reprise'
 import type { Mot } from '../logique/types'
 import { Exemple } from './CarteGrammaire'
 import { CarteTest, etapeTrou, type Etape } from './CarteTri'
 import { useApplication, useProgression } from './contexte'
 import { Dialogue } from './Dialogue'
-import { Avancement, Flashcards, MotsLecon, useFile, type Position } from './Etapes'
+import { Avancement, Flashcards, MotsLecon, useFile, type Position, type Reprise } from './Etapes'
 import { Regle, Repliques } from './Regle'
 import { Japonais, Phrase, Texte } from './Texte'
 
-interface Proprietes { lecon: LeconGrammaire; suite: () => void; position?: Position }
+interface Proprietes extends Reprise { lecon: LeconGrammaire; suite: () => void; position?: Position }
 
 /** Écouter et lire, puis une question sur le sens. Elle ne note rien : elle vérifie que le dialogue est compris. */
-export function EtapeDialogue({ lecon, suite, position }: Proprietes) {
-  const [question, setQuestion] = useState(false)
+export function EtapeDialogue({ lecon, suite, position, place, garder }: Proprietes) {
+  const [question, setQuestion] = useState((place as { question?: unknown } | undefined)?.question === true)
   const [traduit, setTraduit] = useState(false)
   const { demande, choix } = lecon.question
-  const poser = () => { setQuestion(true); setTraduit(false); window.scrollTo(0, 0) }
+  const poser = () => { setQuestion(true); garder?.({ question: true }); setTraduit(false); window.scrollTo(0, 0) }
   const traduire = <button type="button" className="lien" aria-pressed={traduit} onClick={() => setTraduit(!traduit)}>{traduit ? 'Cacher la traduction' : 'Afficher la traduction'}</button>
   return (
     <>
@@ -36,10 +38,10 @@ export function EtapeDialogue({ lecon, suite, position }: Proprietes) {
   )
 }
 
-export function EtapeRegles({ lecon, contenu, suite, position }: Proprietes & { contenu: ContenuGrammaire }) {
+export function EtapeRegles({ lecon, contenu, suite, position, place, garder }: Proprietes & { contenu: ContenuGrammaire }) {
   const { grammaireParId } = useApplication()
-  const [rang, setRang] = useState(0)
-  const aller = (n: number) => { setRang(n); window.scrollTo(0, 0) }
+  const [rang, setRang] = useState(() => lireRang(place, lecon.regles.length))
+  const aller = (n: number) => { setRang(n); garder?.({ rang: n }); window.scrollTo(0, 0) }
   return (
     <>
       <Avancement position={position} rang={rang} total={lecon.regles.length} nom="Règle" />
@@ -53,9 +55,9 @@ export function EtapeRegles({ lecon, contenu, suite, position }: Proprietes & { 
 }
 
 /** La liste, puis des questions sur chaque mot. */
-export function EtapeMots({ lecon, suite, position, noter }: Proprietes & { noter?: (mot: Mot, su: boolean, duree: number) => Promise<void> }) {
+export function EtapeMots({ lecon, suite, position, noter, place, garder }: Proprietes & { noter?: (mot: Mot, su: boolean, duree: number) => Promise<void> }) {
   const { motsParId } = useApplication()
-  const [liste, setListe] = useState(true)
+  const [liste, setListe] = useState(() => !lirePlaceFile(place))
   if (liste) {
     return (
       <>
@@ -66,7 +68,7 @@ export function EtapeMots({ lecon, suite, position, noter }: Proprietes & { note
     )
   }
   return (
-    <Flashcards lecons={[]} suite={suite} noter={noter} position={position}
+    <Flashcards lecons={[]} kanji={[]} suite={suite} noter={noter} position={position} place={place} garder={garder}
       composer={() => melanger(lecon.mots).map((id) => motsParId.get(id)).filter((m) => m !== undefined).map((mot) => ({ genre: 'mot', mot }))} />
   )
 }
@@ -78,19 +80,28 @@ interface ProprietesExercices extends Omit<Proprietes, 'suite'> {
   noter?: (regle: string, su: boolean, duree: number) => Promise<void>
 }
 
-export function Exercices({ lecon, contenu, suite, noter, position }: ProprietesExercices) {
-  const { questions } = useApplication()
+export function Exercices({ lecon, contenu, suite, noter, position, place, garder }: ProprietesExercices) {
+  const { questions, questionsParId } = useApplication()
   const { journal } = useProgression()
-  const { actuel, rang, total, premiere, suivre } = useFile<Exercice>(() => composerExercices(lecon, questions, journal))
-  const [nombre] = useState(total)
-  const [justes, setJustes] = useState(0)
+  const { actuel, rang, total, premiere, repondre: repondu, continuer: suivant } = useFile<Exercice>({
+    composer: () => composerExercices(lecon, questions, journal), place, garder, fin: suite,
+    ecrire: (e) => (e.type === 'trou' ? `trou:${e.question.id}` : `${e.type}:${e.regle}`),
+    lire: (t) => {
+      const i = t.indexOf(':'), type = t.slice(0, i), id = t.slice(i + 1)
+      const question = type === 'trou' ? questionsParId.get(id) : undefined
+      const regle = lecon.regles.find((r) => (question ? question.lien === cleGrammaire(r) : r === id))
+      if (!regle) return null
+      return question ? { type: 'trou', regle, question } : type === 'dire' || type === 'ordre' ? { type, regle } : null
+    },
+  })
   const [erreur, setErreur] = useState(false)
   const debut = useRef({ rang: -1, date: 0 })
   if (debut.current.rang !== rang) debut.current = { rang, date: Date.now() }
+  if (!actuel) return null
   const repondre = async (juste: boolean) => {
     try {
       if (premiere && noter) await noter(actuel.regle, juste, Date.now() - debut.current.date)
-      if (premiere && juste) setJustes(justes + 1)
+      repondu(juste)
       setErreur(false)
       return true
     } catch {
@@ -98,8 +109,8 @@ export function Exercices({ lecon, contenu, suite, noter, position }: Proprietes
       return false
     }
   }
-  const continuer = (rate: boolean) => {
-    suivre(rate, () => suite(justes, nombre))
+  const continuer = () => {
+    suivant()
     window.scrollTo(0, 0)
   }
   return (
@@ -111,7 +122,7 @@ export function Exercices({ lecon, contenu, suite, noter, position }: Proprietes
   )
 }
 
-interface ProprietesExercice { exercice: Exercice; contenu: ContenuGrammaire; noter: (juste: boolean) => Promise<boolean>; continuer: (rate: boolean) => void }
+interface ProprietesExercice { exercice: Exercice; contenu: ContenuGrammaire; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }
 
 /** Après une erreur, la règle entière revient sous la correction. */
 function UnExercice({ exercice, contenu, noter, continuer }: ProprietesExercice) {
@@ -124,7 +135,7 @@ function UnExercice({ exercice, contenu, noter, continuer }: ProprietesExercice)
       if (fait) setRate(!juste)
       return fait
     },
-    continuer: () => continuer(rate),
+    continuer,
   }
   const rappel = rate && <Regle point={grammaireParId.get(exercice.regle)!} contenu={contenu} />
 

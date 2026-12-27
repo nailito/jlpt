@@ -19,7 +19,7 @@ function textes(etape: EtapeGuide, niveau: string): { titre: string; texte: stri
   switch (etape) {
     case 'bienvenue': return { titre: 'Bienvenue !', texte: `Tu prépares le JLPT ${niveau}. Je te montre par où commencer ?`, suite: 'C’est parti' }
     case 'lecons': return { titre: 'On commence ?', texte: 'Ouvre l’onglet Leçons pour découvrir les kanji, les mots et la grammaire.' }
-    case 'prochaine': return { titre: 'Ta prochaine leçon', texte: 'Ouvre cette fiche pour voir ce que tu vas apprendre.' }
+    case 'prochaine': return { titre: 'Ta prochaine leçon', texte: 'Appuie ici pour la lancer. Je te retrouve à la fin !' }
     case 'commencer': return { titre: 'À toi d’essayer', texte: 'Lance la leçon. Je te retrouve à la fin !' }
     case 'bravo': return { titre: 'おめでとう！', texte: 'Leçon terminée ! Voyons comment organiser tes révisions.', suite: 'Voir l’accueil' }
     case 'revisions': return { titre: 'Quand réviser ?', texte: 'Tes réponses déterminent quand les mots reviennent. Tu verras ici combien sont à réviser.', suite: 'Mon objectif' }

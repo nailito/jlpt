@@ -7,6 +7,7 @@ import { pluriel, useApplication, useMaintenant, useProgression } from './contex
 import { Correction } from './Correction'
 import { Dialogue } from './Dialogue'
 import { Info } from './Info'
+import { Sortie } from './navigation'
 import { Japonais, Phrase, TexteALire } from './Texte'
 
 export const NOMS_CAUSES: Record<Cause, string> = { mot: 'Mots', kanji: 'Kanji', grammaire: 'Grammaire', comprehension: 'Compréhension', ecoute: 'Écoute' }
@@ -62,7 +63,7 @@ export function Erreurs() {
           </ul>
         </section>
       )}
-      <a href="#/progres">Retour</a>
+      <Sortie vers="#/progres">Retour</Sortie>
     </>
   )
 }

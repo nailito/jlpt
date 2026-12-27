@@ -1,14 +1,15 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { lireLivret } from '../donnees/livrets'
 import { client } from '../donnees/supabase'
-import { creerExamen, epreuveSuivante, minutesDe, noter, ouvrirEpreuve, rendreCopie, resultatsExamens, type ExamenEnCours } from '../logique/examen'
+import { avisTempsEcoule, creerExamen, epreuveSuivante, estFinie, minutesDe, noter, ouvrirEpreuve, rendreCopie, resultatsExamens, titreExamen, type ExamenEnCours } from '../logique/examen'
 import { EPREUVES, NOMS_EPREUVES, type Epreuve } from '../logique/epreuves'
-import { bonneReponse, estLivret, niveauLivret, titreLivret, type NomLivret, type Paquet } from '../logique/livrets'
+import { bonneReponse, estLivret, niveauLivret, type NomLivret, type Paquet } from '../logique/livrets'
 import type { Niveau } from '../logique/niveaux'
 import { niveauDe, useApplication, useProgression } from './contexte'
 import { Ecoute, EpreuveEcrite } from './Epreuve'
 import { EpreuveLivret } from './EpreuveLivret'
 import { Livrets, useLivrets } from './Livrets'
+import { remplacer, Sortie, useVue } from './navigation'
 import { ResultatExamen } from './ResultatExamen'
 import { useAdresse } from './useLecons'
 
@@ -22,9 +23,11 @@ export function Examen() {
   const { progression, questions, questionsParId, synchroniserMaintenant } = useApplication()
   const { cartes, journal, reglages } = useProgression()
   const [examen, setExamen] = useState<ExamenEnCours | null | undefined>(undefined)
-  const [niveau, setNiveau] = useState<Niveau>(() => niveauDe(reglages))
+  const [niveau, setNiveau] = useVue<Niveau>('niveau', niveauDe(reglages))
   const [abandon, setAbandon] = useState(false)
   const [erreur, setErreur] = useState('')
+  /** Copie partie toute seule : expliqué jusqu'à l'épreuve suivante. */
+  const [ecoule, setEcoule] = useState<{ examen: string; texte: string } | null>(null)
   const [paquet, setPaquet] = useState<Paquet | null>(null)
   const [chargement, setChargement] = useState(false)
   const { livrets, relire } = useLivrets()
@@ -62,13 +65,19 @@ export function Examen() {
     const e = x && epreuveSuivante(x)
     if (!x || !e || occupe.current || (x.livret && paquet?.nom !== x.livret)) return
     occupe.current = true
+    const trop = estFinie(x, Date.now())
     try {
       const suite = { ...x, rendues: [...x.rendues, e], fin: null, son: undefined, position: 0 }
       const fait = await progression.rendreCopie(rendreCopie(x, e, questionsParId, cartes, Date.now(), x.livret ? (q) => bonneReponse(paquet!, q) : undefined), suite)
       montrer(fait ? suite : await progression.lireExamen())
+      if (fait && trop) setEcoule({ examen: x.id, texte: avisTempsEcoule(x, e) })
       setErreur('')
       window.scrollTo(0, 0)
-      if (suite.rendues.length === EPREUVES.length) location.hash = `#/examen/${x.id}`
+      if (suite.rendues.length === EPREUVES.length) {
+        // Depuis la page d'un livret, le résultat prend sa place : retour mène à la page de l'examen.
+        if (id) remplacer(`#/examen/${x.id}`)
+        else location.hash = `#/examen/${x.id}`
+      }
       void synchroniserMaintenant()
     } catch {
       setErreur('La copie n’a pas été enregistrée. Réessaie.')
@@ -79,7 +88,7 @@ export function Examen() {
 
   if (examen === undefined) return <p role="status">Chargement…</p>
   if (id === 'livrets') return <Livrets livrets={livrets} relire={relire} />
-  if (id && !estLivret(id)) return <ResultatExamen id={id} examen={examen} />
+  if (id && !estLivret(id)) return <ResultatExamen id={id} examen={examen} avis={ecoule?.examen === id && <p role="status">{ecoule.texte}</p>} />
 
   const enCours = examen && examen.rendues.length < EPREUVES.length ? examen : null
   const suivante = enCours ? epreuveSuivante(enCours)! : 'vocabulaire'
@@ -96,6 +105,7 @@ export function Examen() {
     // Le temps ne part qu'une fois le livret chargé.
     if (livret && paquet?.nom !== livret && !await charger(livret)) return
     window.scrollTo(0, 0)
+    setEcoule(null)
     changer(ouvrirEpreuve(enCours ?? creerExamen(questions, journal, n, reglages.repartirDe, livret), Date.now()))
   }
   const n = enCours?.niveau ?? (livret ? niveauLivret(livret) : niveau)
@@ -103,7 +113,8 @@ export function Examen() {
   const dernier = (l: NomLivret) => passes.find((x) => x.livret === l)
   return (
     <div className="examen">
-      <h1>{livret ? titreLivret(livret) : `Examen blanc N${n}`}</h1>
+      <h1>{titreExamen({ niveau: n, livret })}</h1>
+      {enCours && ecoule?.examen === enCours.id && <p role="status">{ecoule.texte}</p>}
       <ol className="epreuves">
         {EPREUVES.map((e) => (
           <li key={e} data-etat={enCours?.rendues.includes(e) ? 'rendue' : e === suivante ? 'suivante' : undefined}>
@@ -155,7 +166,7 @@ export function Examen() {
           </ul>
         </section>
       )}
-      <a href={livret && !enCours ? '#/examen' : '#/lecons'}>Retour</a>
+      <Sortie vers={livret && !enCours ? '#/examen' : '#/lecons'}>Retour</Sortie>
     </div>
   )
 }

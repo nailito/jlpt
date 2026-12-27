@@ -41,7 +41,7 @@ main[data-page="examen"] :is(.examen, .epreuve) :is(h1, h2, p, section) { margin
 }
 .epreuve h1 { font-size: 1.25rem; letter-spacing: -.01em }
 .epreuve > header span { font-weight: 600; font-variant-numeric: tabular-nums }
-.epreuve > header a { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem }
+.epreuve > header > button { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem }
 [data-presse] { color: var(--danger) }
 .epreuve [data-role="question"]:not(:empty) { display: block; justify-items: stretch; min-height: 0; padding: 0; text-align: center }
 .epreuve [data-role="question"] + [data-role="question"] { padding-top: 1.25rem; border-top: 1px solid var(--trait) }

@@ -6,7 +6,7 @@ import { Progression } from '../src/donnees/progression'
 import { choisirBloc, composerBloc, grammaireATrier, phrasesDe, type Contexte } from '../src/logique/blocs'
 import { cleGrammaire, cleLire, creerCalcul, type Carte, type Rejouer } from '../src/logique/cartes'
 import { lireEntree } from '../src/logique/entree'
-import { chrono, creerExamen, epreuveSuivante, estFinie, noter, ordreChoix, ouvrirEpreuve, pages, PLAN, rendreCopie, resultatsExamens, texteCommun, tirerExamen, type ExamenEnCours } from '../src/logique/examen'
+import { avisTempsEcoule, chrono, creerExamen, epreuveSuivante, estFinie, noter, ordreChoix, ouvrirEpreuve, pages, PLAN, rappelExamen, rendreCopie, resultatsExamens, texteCommun, tirerExamen, type ExamenEnCours } from '../src/logique/examen'
 import { contexteEpreuve, EPREUVES } from '../src/logique/epreuves'
 import type { Niveau } from '../src/logique/niveaux'
 import { choisirQuestions, choisirTextes, cleQuestion, effets, erreurs, estQuestion } from '../src/logique/questions'
@@ -96,6 +96,37 @@ describe('chrono', () => {
     expect(epreuveSuivante(x)).toBe('vocabulaire')
     expect(ouvrirEpreuve({ ...x, rendues: ['vocabulaire'], position: 9 }, T0)).toMatchObject({ position: 0, fin: T0 + 55 * 60_000 })
     expect(epreuveSuivante({ ...x, rendues: [...EPREUVES] })).toBe(null)
+  })
+})
+
+describe('rappel sur l’accueil', () => {
+  const debut = T0
+  const ouvert = ouvrirEpreuve(creerExamen(site, [], 4), debut)
+  it('nomme l’épreuve ouverte et le temps restant, en minutes entamées', () => {
+    expect(rappelExamen(ouvert, debut + 60_000)).toBe('Examen en cours : Vocabulaire et kanji, 24 min')
+    expect(rappelExamen(ouvert, debut + 60_001)).toBe('Examen en cours : Vocabulaire et kanji, 24 min')
+    expect(rappelExamen(ouvert, debut + 25 * 60_000 - 1)).toBe('Examen en cours : Vocabulaire et kanji, 1 min')
+  })
+  it('dit quand le temps est écoulé', () => {
+    expect(rappelExamen(ouvert, debut + 25 * 60_000)).toBe('Temps écoulé : voir l’examen')
+  })
+  it('compte les épreuves qui restent', () => {
+    expect(rappelExamen({ ...ouvert, fin: null, rendues: ['vocabulaire'] }, debut)).toBe('Examen blanc N4 : il reste 2 épreuves')
+    expect(rappelExamen({ ...ouvert, fin: null, rendues: ['vocabulaire', 'grammaire'] }, debut)).toBe('Examen blanc N4 : il reste 1 épreuve')
+    expect(rappelExamen({ ...ouvert, livret: '2018-n4', fin: null, rendues: ['vocabulaire'] }, debut)).toBe('Livret officiel N4, 2018 : il reste 2 épreuves')
+  })
+  it('se tait sans examen, ou quand il est fini', () => {
+    expect(rappelExamen(null, debut)).toBe(null)
+    expect(rappelExamen({ ...ouvert, fin: null, rendues: [...EPREUVES] }, debut)).toBe(null)
+  })
+  it('explique une copie rendue par le chrono', () => {
+    const ids = ouvert.tirage.vocabulaire
+    const avec = (n: number) => ({ ...ouvert, reponses: Object.fromEntries([...ids.slice(0, n), ...ouvert.tirage.grammaire.slice(0, 2)].map((id) => [id, 0])) })
+    expect(ids).toHaveLength(28)
+    expect(avisTempsEcoule(avec(12), 'vocabulaire')).toBe('Le temps est écoulé. Ta copie de Vocabulaire et kanji a été rendue avec 12 réponses sur 28.')
+    expect(avisTempsEcoule(avec(1), 'vocabulaire')).toBe('Le temps est écoulé. Ta copie de Vocabulaire et kanji a été rendue avec 1 réponse sur 28.')
+    expect(avisTempsEcoule(avec(0), 'ecoute')).toBe('Le temps est écoulé. Ta copie d’Écoute a été rendue avec 0 réponse sur 28.')
+    expect(avisTempsEcoule(avec(0), 'vocabulaire')).toBe('Le temps est écoulé. Ta copie de Vocabulaire et kanji a été rendue avec 0 réponse sur 28.')
   })
 })
 

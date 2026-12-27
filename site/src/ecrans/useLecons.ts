@@ -3,6 +3,7 @@ import { estKana, type Ecriture } from '../logique/kana'
 import type { Lecon } from '../logique/lecons'
 import type { TexteFr } from '../logique/explication'
 import type { ContenuGrammaire } from '../logique/lecons-grammaire'
+import { lirePlaces, type Place } from '../logique/reprise'
 
 export interface ContenuLecons { lecons: Lecon[]; traits: Record<string, string[]> }
 
@@ -43,23 +44,38 @@ export const useTraitsKana = creerChargement<Traits>(() => charger('kana'))
 export const useSonsKana = creerChargement<Record<string, string>>(() => charger('sons-kana'))
 export const useGrammaire = creerChargement<ContenuGrammaire>(() => charger('lecons-grammaire'))
 
-/** Étape où une leçon a été laissée, sur cet appareil. Une place par sorte de leçon. */
-const CLES = { kanji: 'jlpt-lecon', grammaire: 'jlpt-lecon-grammaire' }
-export type Sorte = keyof typeof CLES
+export type Sorte = 'kanji' | 'grammaire'
 /** Les deux listes de leçons. */
 export const ADRESSES: Record<Sorte, string> = { kanji: '#/lecons', grammaire: '#/lecons/grammaire' }
 export const ADRESSE_KANA = '#/lecons/kana'
 
-export function lireReprise(sorte: Sorte): { id: string; etape: number } | null {
+/** Où chaque leçon commencée a été laissée, sur cet appareil. */
+const CLE_PLACES = 'jlpt-places'
+/** Avant, une seule leçon de chaque sorte, à l'étape près. */
+const ANCIENNES_CLES = ['jlpt-lecon', 'jlpt-lecon-grammaire']
+
+/** `depuis` : dernière remise à zéro du compte. */
+export function lireToutesPlaces(depuis?: string): Record<string, Place> {
   try {
-    const r = JSON.parse(localStorage.getItem(CLES[sorte]) ?? 'null')
-    return typeof r?.id === 'string' && Number.isInteger(r.etape) ? r : null
-  } catch { return null }
+    const places = lirePlaces(localStorage.getItem(CLE_PLACES))
+    const anciennes = ANCIENNES_CLES.flatMap((cle) => { const t = localStorage.getItem(cle); return t === null ? [] : [t] })
+    if (anciennes.length) {
+      for (const t of anciennes) {
+        try {
+          const r = JSON.parse(t)
+          if (typeof r?.id === 'string') places[r.id] ??= { etape: r.etape, date: new Date().toISOString(), bloc: crypto.randomUUID() }
+        } catch { /* Illisible : cette leçon recommencera au début. */ }
+      }
+      localStorage.setItem(CLE_PLACES, JSON.stringify(places))
+      ANCIENNES_CLES.forEach((cle) => localStorage.removeItem(cle))
+    }
+    return lirePlaces(JSON.stringify(places), depuis)
+  } catch { return {} }
 }
-export function ecrireReprise(sorte: Sorte, r: { id: string; etape: number } | null) {
+export function ecrirePlace(id: string, place: Place | null) {
   try {
-    if (r) localStorage.setItem(CLES[sorte], JSON.stringify(r))
-    else localStorage.removeItem(CLES[sorte])
+    const { [id]: _, ...autres } = lireToutesPlaces()
+    localStorage.setItem(CLE_PLACES, JSON.stringify(place ? { ...autres, [id]: place } : autres))
   } catch { /* La leçon recommencera au début. */ }
 }
 
@@ -75,10 +91,9 @@ export function ecrireKana(e: EtatKana) {
   try { localStorage.setItem(CLE_KANA, JSON.stringify(e)) } catch { /* Les erreurs durent le temps de la visite. */ }
 }
 
-/** Pour ne pas proposer à un compte la leçon commencée ou les kana ratés par un autre. */
+/** Pour ne pas proposer à un compte les leçons commencées ou les kana ratés par un autre. */
 export const oublierReprises = () => {
-  (Object.keys(CLES) as Sorte[]).forEach((s) => ecrireReprise(s, null))
-  try { localStorage.removeItem(CLE_KANA) } catch { /* Rien à oublier. */ }
+  try { [CLE_PLACES, ...ANCIENNES_CLES, CLE_KANA].forEach((cle) => localStorage.removeItem(cle)) } catch { /* Rien à oublier. */ }
 }
 
 /** Adresse complète après le #, tenue à jour. */

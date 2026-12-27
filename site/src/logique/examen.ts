@@ -1,6 +1,6 @@
 import { comparer, empreinte, melangeFixe, type Carte } from './cartes'
-import { EPREUVES, type Epreuve } from './epreuves'
-import { estLivret, LIVRETS, MINUTES, QUESTIONS_LIVRETS, type NomLivret } from './livrets'
+import { EPREUVES, NOMS_EPREUVES, type Epreuve } from './epreuves'
+import { estLivret, LIVRETS, MINUTES, QUESTIONS_LIVRETS, titreLivret, type NomLivret } from './livrets'
 import type { Niveau } from './niveaux'
 import { cleQuestion, competenceDe, estExamen, estQuestion, historique, idQuestion } from './questions'
 import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types'
@@ -118,6 +118,26 @@ export const estFinie = (x: ExamenEnCours, maintenant: number) => x.fin !== null
 export function chrono(fin: number, maintenant: number): string {
   const s = Math.max(0, Math.ceil((fin - maintenant) / 1000))
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
+}
+
+/** Une minute entamée compte : jamais « 0 min » avant la fin. */
+export const minutesRestantes = (fin: number, maintenant: number) => Math.max(0, Math.ceil((fin - maintenant) / 60_000))
+export const titreExamen = (x: { niveau: Niveau; livret?: NomLivret }) => (x.livret ? titreLivret(x.livret) : `Examen blanc N${x.niveau}`)
+
+/** Ligne de l'accueil quand un examen attend. */
+export function rappelExamen(x: ExamenEnCours | null, maintenant: number): string | null {
+  const e = x && epreuveSuivante(x)
+  if (!x || !e) return null
+  if (estFinie(x, maintenant)) return 'Temps écoulé : voir l’examen'
+  if (x.fin !== null) return `Examen en cours : ${NOMS_EPREUVES[e]}, ${minutesRestantes(x.fin, maintenant)} min`
+  const reste = EPREUVES.length - x.rendues.length
+  return `${titreExamen(x)} : il reste ${reste} ${reste > 1 ? 'épreuves' : 'épreuve'}`
+}
+
+/** Pourquoi la copie est partie toute seule. */
+export function avisTempsEcoule(x: ExamenEnCours, e: Epreuve): string {
+  const faites = x.tirage[e].filter((id) => x.reponses[id] !== undefined).length
+  return `Le temps est écoulé. Ta copie ${e === 'ecoute' ? 'd’' : 'de '}${NOMS_EPREUVES[e]} a été rendue avec ${faites} ${faites > 1 ? 'réponses' : 'réponse'} sur ${x.tirage[e].length}.`
 }
 
 /** Une page par question, ou par texte avec toutes ses questions. */

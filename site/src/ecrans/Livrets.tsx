@@ -3,6 +3,7 @@ import { ajouterLivret, listerLivrets } from '../donnees/livrets'
 import { client } from '../donnees/supabase'
 import { titreLivret, type NomLivret } from '../logique/livrets'
 import { useApplication } from './contexte'
+import { Sortie } from './navigation'
 
 export function useLivrets() {
   const { progression } = useApplication()
@@ -53,7 +54,7 @@ export function Livrets({ livrets, relire }: ReturnType<typeof useLivrets>) {
       <input ref={choix} type="file" hidden multiple accept=".livret" onChange={(e) => { const l = [...e.target.files ?? []]; e.target.value = ''; if (l.length) void ajouter(l) }} />
       {message && <p role="status">{message}</p>}
       {erreur && <p role="alert">{erreur}</p>}
-      <a href="#/examen">Retour</a>
+      <Sortie vers="#/examen">Retour</Sortie>
     </div>
   )
 }

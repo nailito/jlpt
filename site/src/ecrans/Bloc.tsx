@@ -13,6 +13,7 @@ import { Signaler, TestGrammaire, TestMot } from './CarteTri'
 import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
+import { remplacer, sortir, Sortie } from './navigation'
 import { Depart, ResultatTest } from './ResultatTest'
 import { Confettis, Nombre } from './Transitions'
 import { precharger } from './voixMot'
@@ -65,7 +66,7 @@ function UnBloc({ encore }: { encore: () => void }) {
       <>
         <h1>{epreuve ? NOMS_EPREUVES[epreuve] : toutLeTest ? NOMS_BLOCS.test : 'Bloc'}</h1>
         <p>{cause ? 'Rien à refaire sur cette cause pour l’instant.' : toutLeTest ? 'Le test est déjà fini. Son résultat est dans Progrès.' : 'Rien à faire dans cette partie pour l’instant.'}</p>
-        <a href={retour}>Retour</a>
+        <Sortie vers={retour}>Retour</Sortie>
       </>
     )
   }
@@ -120,14 +121,14 @@ function UnBloc({ encore }: { encore: () => void }) {
 
   const arreter = () => {
     void synchroniserMaintenant()
-    location.hash = retour
+    sortir(retour)
   }
 
   if (fini && plan.type === 'test' && !questionsTest(complet).length) {
     const premiere = conseiller(complet)?.epreuve
     const commencer = () => {
       if (!premiere) return
-      location.hash = adresseEpreuve(premiere)
+      remplacer(adresseEpreuve(premiere))
       encore()
     }
     return (
@@ -136,13 +137,13 @@ function UnBloc({ encore }: { encore: () => void }) {
         <ResultatTest />
         {accueilGuide(guide.phase) ? (
           <div className="guide-depart">
-            <a href="#/aujourdhui" data-role="action-principale" className="encore"><Confettis />Découvrir l’accueil</a>
+            <Sortie direct vers="#/aujourdhui" data-role="action-principale" className="encore"><Confettis />Découvrir l’accueil</Sortie>
             {premiere && <button type="button" className="secondaire" onClick={commencer}>S’entraîner en {NOMS_EPREUVES[premiere].toLowerCase()}</button>}
           </div>
         ) : (
           <>
             {premiere && <button type="button" data-role="action-principale" className="encore" onClick={commencer}><Confettis />Commencer</button>}{' '}
-            <a href="#/aujourdhui">Accueil</a>
+            <Sortie direct vers="#/aujourdhui">Accueil</Sortie>
           </>
         )}
         <EtatCompte />
@@ -160,7 +161,7 @@ function UnBloc({ encore }: { encore: () => void }) {
         </p>
         {plan.type === 'test' && <ResultatTest />}
         <button type="button" data-role="action-principale" className="encore" onClick={encore}><Confettis />Encore un</button>{' '}
-        <a href={retour}>Stop</a>
+        <Sortie vers={retour}>Stop</Sortie>
         <EtatCompte />
       </>
     )

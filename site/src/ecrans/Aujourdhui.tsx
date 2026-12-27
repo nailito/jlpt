@@ -1,11 +1,13 @@
-import { useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { cartesDues, choisirBloc, prochaineDate, type Contexte } from '../logique/blocs'
 import { adresseEpreuve, conseiller, contexteEpreuve, EPREUVES, NOMS_EPREUVES, type Epreuve as TypeEpreuve } from '../logique/epreuves'
+import { rappelExamen, type ExamenEnCours } from '../logique/examen'
 import { blocsParJour, decaler, feuilleDuMois, jourDe, joursActifs } from '../logique/jours'
 import type { TypeBloc } from '../logique/types'
-import { pluriel, useContexteBloc, useProgression } from './contexte'
+import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 import { Guide } from './Guide'
+import { useRetour } from './navigation'
 import { Fleche, Nombre, ouvrirMois, reflet } from './Transitions'
 
 export const NOMS_BLOCS: Record<TypeBloc, string> = {
@@ -58,6 +60,25 @@ function Epreuve({ contexte, suivant, conseillee }: Partie & { conseillee: boole
   )
 }
 
+/** Un examen commencé sur cet appareil ne se fait pas oublier : son temps court toujours. */
+function RappelExamen() {
+  const { progression } = useApplication()
+  const { reglages } = useProgression()
+  const [examen, setExamen] = useState<ExamenEnCours | null>(null)
+  const [maintenant, setMaintenant] = useState(Date.now)
+  useEffect(() => { progression.lireExamen().then(setExamen, () => setExamen(null)) }, [progression, reglages.repartirDe])
+  const ouvert = !!examen?.fin
+  useEffect(() => {
+    if (!ouvert) return
+    const f = () => setMaintenant(Date.now())
+    const id = setInterval(f, 1000)
+    document.addEventListener('visibilitychange', f)
+    return () => { clearInterval(id); document.removeEventListener('visibilitychange', f) }
+  }, [ouvert])
+  const texte = rappelExamen(examen, maintenant)
+  return texte && <a href="#/examen" data-role="rappel-examen">{texte}<Fleche /></a>
+}
+
 export function Aujourdhui() {
   const { journal, reglages } = useProgression()
   const contexte = useContexteBloc()
@@ -72,6 +93,8 @@ export function Aujourdhui() {
   const faits = parJour.get(aujourdhui) ?? 0
   const semaine = Array.from({ length: 7 }, (_, i) => decaler(aujourdhui, i - 6))
   const feuille = useRef<HTMLDialogElement>(null)
+  const [mois, setMois] = useState(false)
+  useRetour(mois, () => feuille.current?.close())
 
   return (
     <>
@@ -79,6 +102,7 @@ export function Aujourdhui() {
       <div className="panneau">
         <section data-role="suivant" data-guide-cible="revisions">
           <h2 className="masque">Les trois parties du JLPT</h2>
+          <RappelExamen />
           {epreuves.map((e) => <Epreuve key={e.contexte.epreuve} {...e} conseillee={e.contexte.epreuve === conseil?.epreuve} />)}
         </section>
 
@@ -92,7 +116,7 @@ export function Aujourdhui() {
           </div>
           <div className="ligne">
             <span>{joursActifs(journal, maintenant)} / 5 jours actifs</span>
-            <button type="button" aria-haspopup="dialog" onClick={(e) => ouvrirMois(e.currentTarget, feuille.current)}>
+            <button type="button" aria-haspopup="dialog" onClick={(e) => { ouvrirMois(e.currentTarget, feuille.current); setMois(true) }}>
               <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
                 <rect x="3" y="5" width="18" height="16" rx="2" /><path d="M7 3v4m10-4v4M3 10h18" />
               </svg>
@@ -116,7 +140,7 @@ export function Aujourdhui() {
         <EtatCompte />
       </div>
 
-      <dialog ref={feuille} data-role="feuille" aria-labelledby="titre-mois">
+      <dialog ref={feuille} onClose={() => setMois(false)} data-role="feuille" aria-labelledby="titre-mois">
         <form method="dialog" className="ligne">
           <h2 id="titre-mois">{date.toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' })}</h2>
           <button>Fermer</button>

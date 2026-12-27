@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { composerSerie, ecritureDe, enKatakana, exemple, groupeMontre, lignes, noterKana, sonDe, type ChoixKana, type Ecriture, type Partie, type QuestionKana, type Source, type TypeKana } from '../logique/kana'
 import { Atelier, Trace } from './Atelier'
 import { useApplication } from './contexte'
 import { Avancement } from './Etapes'
+import { useRetour } from './navigation'
 import { ecrireKana, lireKana, useSonsKana, useTraitsKana, type EtatKana } from './useLecons'
 import './kana.css'
 
@@ -25,23 +26,33 @@ export function Kana({ haut }: { haut: ReactNode }) {
   const [etat, setEtat] = useState(lireKana)
   const [serie, setSerie] = useState<{ source: Source; questions: QuestionKana[]; numero: number } | null>(null)
   const [fiche, setFiche] = useState<string | null>(null)
+  const hauteur = useRef<number | null>(null)
 
   const garder = (e: EtatKana) => { setEtat(e); ecrireKana(e) }
   const demarrer = (source: Source) => {
     setSerie({ source, questions: composerSerie(source, etat.ecriture, etat.erreurs, { mots, son: sons !== null }), numero: (serie?.numero ?? 0) + 1 })
+    if (!serie) hauteur.current = scrollY
     scrollTo(0, 0)
   }
-  const quitter = () => { setSerie(null); scrollTo(0, 0) }
+  const quitter = () => setSerie(null)
+  // Le tableau revient où il était. Au premier affichage, la page s'en occupe.
+  useLayoutEffect(() => { if (!serie && hauteur.current !== null) scrollTo(0, hauteur.current) }, [serie])
+  useRetour(serie !== null, quitter)
 
   if (erreur) return <>{haut}<p role="alert">Les kana n’ont pas pu se charger.</p><button type="button" className="secondaire" onClick={reessayer}>Réessayer</button></>
   if (!traits) return <>{haut}<p role="status">Chargement…</p></>
   return (
     <>
-      {serie
-        ? <Serie key={serie.numero} questions={serie.questions} traits={traits} sons={sons} ouvrir={setFiche} quitter={quitter}
-            noter={(k, juste, rate) => garder({ ...etat, erreurs: noterKana(etat.erreurs, k, juste, rate) })}
-            refaire={(rates) => demarrer(rates ? 'erreurs' : serie.source)} />
-        : <>{haut}<Tableaux etat={etat} choisir={(ecriture) => garder({ ...etat, ecriture })} demarrer={demarrer} ouvrir={setFiche} /></>}
+      {serie && (
+        <Serie key={serie.numero} questions={serie.questions} traits={traits} sons={sons} ouvrir={setFiche} quitter={quitter}
+          noter={(k, juste, rate) => garder({ ...etat, erreurs: noterKana(etat.erreurs, k, juste, rate) })}
+          refaire={(rates) => demarrer(rates ? 'erreurs' : serie.source)} />
+      )}
+      {/* Caché pendant une série : on le retrouve tel quel. */}
+      <div className="accueil-kana" hidden={serie !== null}>
+        {haut}
+        <Tableaux etat={etat} choisir={(ecriture) => garder({ ...etat, ecriture })} demarrer={demarrer} ouvrir={setFiche} />
+      </div>
       {fiche && <Fiche key={fiche} kana={fiche} traits={traits[fiche]} sons={sons} fermer={() => setFiche(null)} />}
     </>
   )
@@ -106,6 +117,7 @@ function Fiche({ kana, traits, sons, fermer }: { kana: string; traits?: string[]
   const { mots } = useApplication()
   const fenetre = useRef<HTMLDialogElement>(null)
   useEffect(() => { fenetre.current?.showModal() }, [])
+  useRetour(true, fermer)
   const [mot] = useState(() => exemple(kana, mots))
   return (
     <dialog ref={fenetre} className="fiche-kana" aria-label={`${kana}, ${sonDe(kana)}`} onClose={fermer} onClick={(e) => { if (e.target === e.currentTarget) e.currentTarget.close() }}>

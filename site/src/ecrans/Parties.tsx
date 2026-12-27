@@ -1,7 +1,8 @@
-import { useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { ADRESSE_TEST, COMPETENCES, competenceDe, erreurs, questionsTest, REPONSES_PRET, resultatTest, SEUIL_PRET, suisJePret, type Competence, type EtatPartie, type Partie } from '../logique/questions'
 import { niveauDe, pluriel, useApplication, useContexteBloc, useMaintenant, useProgression } from './contexte'
 import { Info } from './Info'
+import { useVue } from './navigation'
 import { NOMS_PARTIES } from './ResultatTest'
 import { Fleche } from './Transitions'
 
@@ -55,7 +56,7 @@ export function Parties() {
   const { questions } = useApplication()
   const { journal, reglages } = useProgression()
   const maintenant = useMaintenant()
-  const [ouverte, setOuverte] = useState<Competence | null>(null)
+  const [ouverte, setOuverte] = useVue<Competence | null>('partie', null)
   const niveau = niveauDe(reglages)
   const { parties, global } = useMemo(() => suisJePret(questions, journal, niveau), [questions, journal, niveau])
   const partie = parties.find((p) => p.competence === ouverte)

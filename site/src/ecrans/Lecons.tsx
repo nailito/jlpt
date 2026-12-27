@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useState, type CSSProperties, type ReactNode } from 'react'
+import { Fragment, useEffect, type CSSProperties, type ReactNode } from 'react'
 import { etatsLecons, prochaineLecon, type Lecon } from '../logique/lecons'
 import type { LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Niveau } from '../logique/niveaux'
@@ -6,16 +6,17 @@ import { apresLecon } from '../logique/guide'
 import { useAcquis, useApplication, useProgression } from './contexte'
 import { Guide } from './Guide'
 import { Kana } from './Kana'
+import { Remplace, useVue } from './navigation'
 import { Japonais } from './Texte'
 import { Fleche } from './Transitions'
-import { ADRESSE_KANA, ADRESSES, lireReprise, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
+import { ADRESSE_KANA, ADRESSES, lireToutesPlaces, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
 import './lecons-liste.css'
 
 /** #/lecons : kanji et mots. #/lecons/grammaire : grammaire. #/lecons/kana : révision libre des kana. */
 export function Lecons() {
   const [, sorte] = useAdresse()
   const actuelle = sorte === 'grammaire' || sorte === 'kana' ? sorte : 'kanji'
-  const onglet = (nom: typeof actuelle, adresse: string, texte: string) => <a href={adresse} aria-current={actuelle === nom ? 'page' : undefined}>{texte}</a>
+  const onglet = (nom: typeof actuelle, adresse: string, texte: string) => <Remplace vers={adresse} aria-current={actuelle === nom ? 'page' : undefined}>{texte}</Remplace>
   const haut = (
     <div className="haut-lecons">
       <div className="ligne">
@@ -78,21 +79,21 @@ interface Commune { id: string; niveau: Niveau; titre: string }
 interface Proprietes<T> { sorte: Sorte; lecons?: T[]; erreur: boolean; reessayer: () => void; grand: (l: T) => ReactNode; petit: (l: T) => ReactNode }
 
 function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, petit }: Proprietes<T>) {
-  const { journal } = useProgression()
+  const { journal, reglages } = useProgression()
   const acquis = useAcquis()
-  const [choisi, setChoisi] = useState<Niveau | null>(null)
+  const [choisi, setChoisi] = useVue<Niveau | null>('niveau', null)
   if (erreur) return <><p role="alert">Les leçons n’ont pas pu se charger.</p><button type="button" className="secondaire" onClick={reessayer}>Réessayer</button></>
   if (!lecons) return <p role="status">Chargement…</p>
   const etats = etatsLecons(journal)
-  const reprise = lireReprise(sorte)
-  const commencee = reprise && !etats.has(reprise.id) ? lecons.find((l) => l.id === reprise.id) : undefined
-  const prochaine = commencee ?? prochaineLecon(lecons, journal, acquis)
+  const places = lireToutesPlaces(reglages.repartirDe)
+  const [commencee] = lecons.filter((l) => places[l.id] && !etats.has(l.id)).sort((a, b) => (places[a.id].date < places[b.id].date ? 1 : -1))
+  const prochaine: T | null = commencee ?? prochaineLecon(lecons, journal, acquis)
   const duNiveau = (n: Niveau) => lecons.filter((l) => l.niveau === n)
   const niveau = choisi ?? prochaine?.niveau ?? 5
   return (
     <>
       {prochaine ? (
-        <a className="prochaine" href={`#/lecon/${prochaine.id}`} data-sorte={sorte} data-guide-cible="prochaine">
+        <a className="prochaine" href={`#/lecon/${prochaine.id}/suivre`} data-sorte={sorte} data-guide-cible="prochaine">
           {grand(prochaine)}
           <span className="pied">
             <span>

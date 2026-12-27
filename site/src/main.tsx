@@ -9,9 +9,11 @@ import { createRoot } from 'react-dom/client'
 import { Base } from './donnees/base'
 import { Progression } from './donnees/progression'
 import { Application } from './ecrans/Application'
+import { demarrerNavigation } from './ecrans/navigation'
 import { creerCalcul } from './logique/cartes'
 import type { FicheKanji, Mot, PointGrammaire, Question } from './logique/types'
 
+demarrerNavigation()
 const racine = createRoot(document.getElementById('racine')!)
 
 async function charger<T>(nom: string): Promise<T> {
