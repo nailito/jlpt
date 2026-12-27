@@ -1691,12 +1691,12 @@
 = 言い訳（いいわけ） : excuse, prétexte. À chaque retard, il trouve une excuse.
 
 # n3-u-zeitaku | usage | 3 | 贅沢|ぜいたく
-? 【贅沢】
-+ 誕生日ぐらいは、高いレストランで贅沢をしたい。
-- 彼は毎日遅くまで贅沢に勉強して、試験に合格した。 = On étudie avec ardeur : 熱心に、一生懸命
-- 昨日は贅沢な雨が降って、電車が止まった。 = Une forte pluie : 激しい雨、大雨
-- この荷物は贅沢で、一人では持てない。 = Un bagage est lourd : 重い
-= 贅沢（ぜいたく） : luxe. Au moins pour mon anniversaire, je veux m'offrir un restaurant cher.
+? 【ぜいたく】
++ 誕生日ぐらいは、高いレストランでぜいたくをしたい。
+- 彼は毎日遅くまでぜいたくに勉強して、試験に合格した。 = On étudie avec ardeur : 熱心に、一生懸命
+- 昨日はぜいたくな雨が降って、電車が止まった。 = Une forte pluie : 激しい雨、大雨
+- この荷物はぜいたくで、一人では持てない。 = Un bagage est lourd : 重い
+= ぜいたく : luxe. Au moins pour mon anniversaire, je veux m'offrir un restaurant cher.
 
 # n3-u-nobiru | usage | 3 | 伸びる|のびる
 ? 【伸びる】
@@ -1711,7 +1711,7 @@
 + 道を渡るとき、子供は母の手をしっかり握った。
 - 帽子を頭に握って、出かけた。 = On met un chapeau : かぶる
 - 山に登る人たちは、重いかばんを背中に握っている。 = On porte sur le dos : 背負う
-- 壁に、大きな絵が握ってある。 = Un tableau est accroché : 掛ける
+- 壁に、大きな絵が握ってある。 = Un tableau est accroché : かける
 = 握る（にぎる） : serrer dans la main. En traversant, l'enfant a serré fort la main de sa mère.
 
 # n3-u-jodan | usage | 3 | 冗談|じょうだん
@@ -1725,7 +1725,7 @@
 # n3-u-tsumeru | usage | 3 | 詰める|つめる
 ? 【詰める】
 + 旅行の前の日、かばんに着替えを詰めた。
-- 部屋の壁に、カレンダーを詰めた。 = On accroche au mur : 掛ける、貼る
+- 部屋の壁に、カレンダーを詰めた。 = On accroche au mur : かける、貼る
 - 外の風が冷たくて寒いので、窓を詰めて寝た。 = On ferme la fenêtre : 閉める
 - 友達を、車で駅まで詰めた。 = On accompagne quelqu'un : 送る
 = 詰める（つめる） : bourrer, remplir. La veille du voyage, j'ai mis des vêtements de rechange dans mon sac.
@@ -1759,7 +1759,7 @@
 + 火が強すぎて、魚が真っ黒に焦げてしまった。
 - 台風で、庭の木が焦げてしまった。 = Un arbre est renversé : 倒れる
 - 冷凍庫に入れておいた水が、朝には焦げていた。 = L'eau gèle : 凍る
-- 雨の中を歩いて、靴が焦げてしまった。 = Des chaussures sont mouillées : 濡れる
+- 雨の中を歩いて、靴が焦げてしまった。 = Des chaussures sont mouillées : ぬれる
 = 焦げる（こげる） : brûler, en parlant d'un aliment. Le feu était trop fort et le poisson a complètement brûlé.
 
 # n3-u-hikiukeru | usage | 3 | 引き受ける|ひきうける
@@ -1856,7 +1856,7 @@
 - ぼうし = un chapeau, on dit かぶる
 - ネクタイ = une cravate, on dit しめる
 - くつ = des chaussures, on dit はく
-= 眼鏡（めがね） : lunettes. On dit めがねをかける. Mon père a de mauvais yeux, il porte des lunettes.
+= めがね : lunettes. On dit めがねをかける. Mon père a de mauvais yeux, il porte des lunettes.
 
 # v5-reizouko | contexte | 5 | 冷蔵庫|れいぞうこ
 ? 肉と牛乳を（　）に入れてください。
@@ -1888,7 +1888,7 @@
 - さとう
 - しお
 - しょうゆ
-= 石鹸（せっけん） : savon. Je me lave les mains avec du savon avant de manger.
+= せっけん : savon. Je me lave les mains avec du savon avant de manger.
 
 # v5-kabin | contexte | 5 | 花瓶|かびん
 ? きれいな花ですね。（　）に入れましょう。
@@ -2256,7 +2256,7 @@
 - きっぷ
 - かぎ
 - ちず
-= 葉書（はがき） : carte postale. J'ai envoyé une carte postale à un ami pendant mon voyage.
+= はがき : carte postale. J'ai envoyé une carte postale à un ami pendant mon voyage.
 
 # v5-deguchi | contexte | 5 | 出口|でぐち
 ? 入口はこちらです。（　）はあちらですから、あちらから出てください。
@@ -2288,7 +2288,7 @@
 - おじいさん = le grand-père, avec un い long
 - おばさん = la tante
 - おとうと
-= 伯父さん（おじさん） : oncle. Le grand frère de ma mère est mon oncle.
+= おじさん : oncle. Le grand frère de ma mère est mon oncle.
 
 # v5-asatte | contexte | 5 | 明後日|あさって
 ? 今日は月曜日ですから、（　）は水曜日です。
@@ -2328,7 +2328,7 @@
 - はいて = はく : porter aux pieds ou aux jambes
 - あびて = あびる : prendre une douche
 - のんで = のむ : boire
-= 掛ける（かける） : accrocher. Accrochez votre veste ici.
+= かける : accrocher. Accrochez votre veste ici.
 
 # v5-abiru | contexte | 5 | 浴びる|あびる
 ? 朝起きて、シャワーを（　）。
@@ -2504,7 +2504,7 @@
 - みがきました = みがく : brosser
 - ならいました = ならう : apprendre
 - あびました = あびる : prendre une douche
-= 無くす（なくす） : perdre. J'ai perdu ma clé, je ne peux pas entrer chez moi.
+= なくす : perdre. J'ai perdu ma clé, je ne peux pas entrer chez moi.
 
 # v5-komaru | contexte | 5 | 困る|こまる
 ? 道が分からなくて、（　）います。
@@ -2680,7 +2680,7 @@
 - あつい = chaud : il l'est déjà
 - さむい = さむい se dit du temps qu'il fait
 - からい
-= 温い（ぬるい） : tiède, pas assez chaud. Ce bain est tiède, chauffez-le un peu plus.
+= ぬるい : tiède, pas assez chaud. Ce bain est tiède, chauffez-le un peu plus.
 
 # v5-karai | contexte | 5 | 辛い|からい
 ? このカレーは（　）ですから、水をたくさん飲みました。
@@ -2952,7 +2952,7 @@
 - とても
 - ちょうど
 - もっと
-= 余り（あまり） : pas beaucoup, avec un verbe à la forme négative. Mon grand frère ne regarde pas beaucoup la télé. Seulement les informations.
+= あまり : pas beaucoup, avec un verbe à la forme négative. Mon grand frère ne regarde pas beaucoup la télé. Seulement les informations.
 
 # v5-dandan | contexte | 5 | 段々|だんだん
 ? 春ですね。これから（　）暖かくなります。
@@ -2960,7 +2960,7 @@
 - まっすぐ
 - ちょうど
 - おおぜい
-= 段々（だんだん） : peu à peu. C'est le printemps. Il va faire de plus en plus doux.
+= だんだん : peu à peu. C'est le printemps. Il va faire de plus en plus doux.
 
 # v5-massugu | contexte | 5 | まっすぐ|まっすぐ
 ? この道を（　）行って、銀行の角を右に曲がってください。
@@ -2976,7 +2976,7 @@
 - まっすぐ
 - だんだん
 - おおぜい
-= 丁度（ちょうど） : juste, exactement. Il est exactement trois heures.
+= ちょうど : juste, exactement. Il est exactement trois heures.
 
 # v5-tokidoki | contexte | 5 | 時々|ときどき
 ? 学校へはバスで行きますが、（　）歩いて行きます。
@@ -3176,7 +3176,7 @@
 - あの人は、父の妹です。 = Ce serait おばさん, ma tante
 - あの人は、父のお父さんです。 = Ce serait おじいさん, mon grand-père, avec un い long
 - あの人は、父の友達です。 = « un ami de mon père »
-= 伯父さん（おじさん） : oncle, le frère du père ou de la mère. Cette personne est le petit frère de mon père.
+= おじさん : oncle, le frère du père ou de la mère. Cette personne est le petit frère de mon père.
 
 # v5-p-obaasan | paraphrase | 5 | おばあさん|おばあさん
 ? 【おばあさんは、京都に住んでいます。】

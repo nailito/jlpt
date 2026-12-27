@@ -9,8 +9,9 @@ export function FicheMot({ mot }: { mot: Mot }) {
   return (
     <div data-role="fiche">
       <p data-role="mot" lang="ja">{mot.affixe && '～'}{mot.ecriture}</p>
-      <p data-role="lecture" lang="ja">{mot.lecture}</p>
+      {mot.lecture !== mot.ecriture && <p data-role="lecture" lang="ja">{mot.lecture}</p>}
       <p data-role="sens">{mot.sens.join(', ')}</p>
+      {mot.enKanji && <p data-role="en-kanji">S’écrit parfois <span lang="ja">{mot.enKanji}</span></p>}
       <button type="button" data-role="ecouter" onClick={dire}>Écouter</button>
       {mot.phrase && (
         <figure data-role="phrase">

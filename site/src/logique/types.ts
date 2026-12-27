@@ -8,6 +8,8 @@ export interface Mot {
   niveau: 5 | 4 | 3
   sens: string[]
   kanji: string[]
+  /** 沢山 pour un mot montré en hiragana, たくさん : dit seulement après la réponse. Voir contenu/ecritures.txt. */
+  enKanji?: string
   affixe?: true
   traductionAjoutee?: true
   phrase?: Phrase

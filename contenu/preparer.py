@@ -1,11 +1,14 @@
 """Prépare les mots et kanji N5 à N3 pour le site.
 
 Usage : python3 -I contenu/preparer.py [--rapport N]
-Entrées : contenu/sources/, contenu/traductions.json et contenu/phrases.txt
+Entrées : contenu/sources/, contenu/traductions.json, contenu/phrases.txt et contenu/ecritures.txt
 Sorties : site/public/contenu/mots.json, kanji.json
 """
 import bz2, collections, csv, json, re, sys, tarfile
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ecritures import Erreur, en_kanji, en_trop, lire_ecritures, signaux  # noqa: E402
 
 ICI = Path(__file__).resolve().parent
 SRC = ICI / "sources"
@@ -89,6 +92,8 @@ MOTS_ECARTES = set("""為る|する 為る|なる 否|いや 異|い 意|い 加
 頬|ほほ 日本|にっぽん 文字|もんじ 無|ぶ 不|ぶ 分|ぶ 魚|うお 上|うわ 行き|ゆき 得る|うる 出合い|であい 中味|なかみ 年月|としつき 生る|なる 添う|そう 女史|じょし 享受|きょうじゅ
 丘陵|きゅうりょう 唯|ただ 只|ただ 磁気|じき 磁器|じき 盾|たて 露|つゆ 接ぐ|つぐ 諮る|はかる 年鑑|ねんかん 梅雨|ばいう 酸化|さんか 真理|しんり タイプライター|タイプライター 殖やす|ふやす 放れる|はなれる
 生長|せいちょう 同志|どうし 銅貨|どうか""".split())
+# Même mot qu'un autre une fois écrit en hiragana : 有る et 在る donnent ある, 従兄弟 et 従姉妹 donnent いとこ.
+MOTS_ECARTES |= {"在る|ある", "従姉妹|いとこ", "被る|かぶる", "位|くらい", "椀|わん"}
 # Phrases de Tatoeba peu naturelles ou trop obscures, relevées à la relecture.
 PHRASES_ECARTEES = {"5765380", "1106414", "74036", "79060", "137483", "193882", "233545", "235158", "738506", "1106413", "3697648", "5765378"}
 
@@ -126,7 +131,7 @@ def lire_mots():
                 if len(l) > 2 and l.endswith("する") and not e.endswith("る"):
                     l = l[:-2]
                 cle = f"{e}|{l}"
-                if cle not in vus and not (niveau == 3 and cle in MOTS_ECARTES):
+                if cle not in vus and cle not in MOTS_ECARTES:
                     vus[cle] = dict(id=cle, ecriture=e, lecture=l, niveau=5 if cle in BASES_N5 else niveau, anglais=r["meaning"],
                                     affixe=bool(re.search(r"[～~〜]", r["expression"])))
     for cle in MOTS_AJOUTES_N3:
@@ -134,7 +139,25 @@ def lire_mots():
             sys.exit(f"MOTS_AJOUTES_N3 : {cle} est déjà dans la liste")
         e, l = cle.split("|")
         vus[cle] = dict(id=cle, ecriture=e, lecture=l, niveau=3, anglais="", affixe=False)
-    return list(vus.values())
+    return choisir_ecritures(list(vus.values()))
+
+
+def choisir_ecritures(mots):
+    """Montre chaque mot comme on l'écrit d'habitude : たくさん et non 沢山. Refuse un mot signalé par le dictionnaire et sans décision."""
+    try:
+        choisies = lire_ecritures()
+    except Erreur as e:
+        sys.exit(str(e))
+    absents = set(choisies) - {m["id"] for m in mots}
+    if absents:
+        sys.exit(f"ecritures.txt contient des mots absents de la liste : {sorted(absents)}")
+    dire = signaux()
+    a_decider = [f"  {m['id']} : {', '.join(s)}" for m in mots if m["id"] not in choisies and KANJI.search(m["ecriture"]) and (s := dire(m["ecriture"], m["lecture"]))]
+    if a_decider:
+        sys.exit("Écriture à décider dans ecritures.txt, en kana ou en kanji :\n" + "\n".join(a_decider))
+    for m in mots:
+        m["ecriture"] = choisies.get(m["id"], m["ecriture"])
+    return mots
 
 
 def index_francais():
@@ -153,7 +176,8 @@ def index_francais():
 
 def trouver_sens(mot, index):
     """Renvoie (sens, nombre d'entrées possibles)."""
-    for e, l in ((mot["ecriture"], mot["lecture"]), (re.sub("する$", "", mot["ecriture"]), re.sub("する$", "", mot["lecture"]))):
+    ecriture = mot["id"].partition("|")[0]
+    for e, l in ((ecriture, mot["lecture"]), (re.sub("する$", "", ecriture), re.sub("する$", "", mot["lecture"]))):
         c = [x for x in index.get(e, []) if l in x[0]]
         c.sort(key=lambda x: not x[2])
         if c:
@@ -249,7 +273,7 @@ def lire_phrases_ecrites(mots, connus):
 
 
 def trouver_phrase(mot, phrases, connus, ambigus):
-    m = None if mot["affixe"] or (mot["niveau"] == 3 and mot["ecriture"] in SANS_PHRASE_N3) or mot["ecriture"] in ambigus else motif(mot)
+    m = None if mot["affixe"] or (mot["niveau"] == 3 and mot["id"].partition("|")[0] in SANS_PHRASE_N3) or mot["ecriture"] in ambigus else motif(mot)
     if not m:
         return None
     permis = connus | set(KANJI.findall(mot["ecriture"]))
@@ -267,6 +291,8 @@ def main():
     if inconnus:
         sys.exit(f"traductions.json contient des mots absents de la liste : {sorted(inconnus)}")
     # Pour chaque niveau, seulement ce qui est appris jusque-là : le N3 ne change rien aux phrases N5-N4.
+    trop = en_trop([m["id"] for m in mots], lire_ecritures())
+    phrases = [p for p in phrases if not trop.search(p[1])]
     connus = {n: {k for k, v in kanji.items() if v["niveau"] >= n} for n in NIVEAUX}
     ambigus = {n: {e for e, x in collections.Counter(m["ecriture"] for m in mots if m["niveau"] >= n).items() if x > 1} for n in NIVEAUX}
     ecrites = lire_phrases_ecrites(mots, connus)
@@ -287,6 +313,8 @@ def main():
                  kanji=[k for k in dict.fromkeys(KANJI.findall(m["ecriture"])) if k in kanji])
         if m["affixe"]:
             d["affixe"] = True
+        if autre := en_kanji(m["id"], m["ecriture"]):
+            d["enKanji"] = autre
         if a:
             d["traductionAjoutee"] = True
         p = ecrites.get(m["id"]) or trouver_phrase(m, phrases, connus[4 if m["niveau"] > 3 else 3], ambigus[4 if m["niveau"] > 3 else 3])

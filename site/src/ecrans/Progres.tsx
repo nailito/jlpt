@@ -41,7 +41,7 @@ function Mots({ titre, role, mots }: { titre: string; role: string; mots: Mot[] 
   return (
     <details data-role={role}>
       <summary><span>{titre}</span><b>{mots.length}</b></summary>
-      <ul>{mots.map((m) => <li key={m.id}><span lang="ja">{m.ecriture}（{m.lecture}）</span> {m.sens.join(', ')}</li>)}</ul>
+      <ul>{mots.map((m) => <li key={m.id}><span lang="ja">{m.ecriture}{m.lecture !== m.ecriture && `（${m.lecture}）`}</span> {m.sens.join(', ')}</li>)}</ul>
     </details>
   )
 }

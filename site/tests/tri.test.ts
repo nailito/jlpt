@@ -62,6 +62,22 @@ describe('des mauvais sens du même genre', () => {
   })
 })
 
+describe('mots que l’on écrit en hiragana', () => {
+  const mot = (id: string) => mots.find((m) => m.id === id)!
+  it('montre たくさん et non 沢山, sans changer l’identifiant qui porte la progression', () => {
+    expect(mot('沢山|たくさん')).toMatchObject({ ecriture: 'たくさん', lecture: 'たくさん', enKanji: '沢山' })
+    expect(mot('山|やま').ecriture).toBe('山')
+  })
+  it('ne demande jamais leur lecture', () => {
+    for (const m of mots.filter((x) => x.ecriture === x.lecture)) expect(questionsMot(m, mots).lectures, m.id).toBeUndefined()
+    expect(questionsMot(mot('御飯|ごはん'), mots).lectures![0]).toBe('ごはん')
+  })
+  it('ne montre pas deux cartes pour le même mot et le même sens', () => {
+    const vus = mots.flatMap((m) => m.sens.map((s) => `${m.ecriture}|${m.lecture}|${s}`))
+    expect(vus.length).toBe(new Set(vus).size)
+  })
+})
+
 describe('à l’oreille et en leçon', () => {
   it('ne demande que le sens à l’oreille : la lecture est entendue', () => {
     const q = questionsMot(mots.find((m) => m.ecriture === '水')!, mots, { oreille: true })

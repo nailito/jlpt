@@ -42,7 +42,7 @@ export function MotsLecon({ ids }: { ids: string[] }) {
     <ul className="mots">
       {mots.map((m) => (
         <li key={m.id}>
-          <span className="mot-ja" lang="ja"><ruby>{m.ecriture}<rp>（</rp><rt>{m.lecture}</rt><rp>）</rp></ruby></span>
+          <span className="mot-ja" lang="ja">{m.lecture === m.ecriture ? m.ecriture : <ruby>{m.ecriture}<rp>（</rp><rt>{m.lecture}</rt><rp>）</rp></ruby>}</span>
           <span>{sensCourt(m)}</span>
           <Ecouter mot={m} />
         </li>
@@ -244,7 +244,7 @@ function Flashcard({ carte, lecons, noter, repondu, continuer }: ProprietesFlash
     }
   }
   const devant = carte.genre === 'kanji' ? carte.kanji.kanji : carte.mot.ecriture
-  const lecture = carte.genre === 'kanji' ? [...carte.kanji.on, ...carte.kanji.kun].join('、') : carte.mot.lecture
+  const lecture = carte.genre === 'kanji' ? [...carte.kanji.on, ...carte.kanji.kun].join('、') : carte.mot.lecture === devant ? '' : carte.mot.lecture
   return (
     <>
       <CarteTest etapes={etapes} retrace={{ bon: devant }} noter={repondre} continuer={continuer} correction={mot && (
@@ -261,7 +261,7 @@ function Flashcard({ carte, lecons, noter, repondu, continuer }: ProprietesFlash
               <span className="demande" aria-live="polite">{etapes[rang].consigne}</span>
             </div>
             <div className="face dos" aria-hidden={!retournee}>
-              {retournee && <><span className="moyen" lang="ja">{devant}</span><span className="lecture" lang="ja">{lecture}</span>
+              {retournee && <><span className="moyen" lang="ja">{devant}</span>{lecture && <span className="lecture" lang="ja">{lecture}</span>}
                 <span className="sens">{carte.genre === 'kanji' ? carte.kanji.sens : sensCourt(carte.mot)}</span></>}
             </div>
           </div>

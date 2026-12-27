@@ -388,7 +388,7 @@ def candidats(groupes):
     return res
 
 # Phrases correctes mais peu claires pour une question, relevées à la relecture.
-SANS_QUESTION = {"自殺|じさつ"}
+SANS_QUESTION = {"茶碗|ちゃわん", "自殺|じさつ"}
 
 VOISE = dict(zip("かきくけこさしすせそたちつてとはひふへほ", "がぎぐげござじずぜぞだぢづでどばびぶべぼ"))
 SOURD = {v: k for k, v in VOISE.items()}

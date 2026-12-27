@@ -22,7 +22,8 @@ function genre(m: Mot): string {
   const nombre = m.ecriture.match(NOMBRE)
   if (nombre) return nombre[1] === '日' ? 'date' : 'nombre'
   if (/[うくぐすつぬぶむる]$/.test(m.ecriture) && INFINITIF.test(m.sens[0])) return 'verbe'
-  return nbKanji(m) > 0 && /い$/.test(m.ecriture) ? 'adjectif' : 'autre'
+  // かわいい compte comme 可愛い : le même mot, montré en hiragana.
+  return /[㐀-鿿々].*い$/.test(m.enKanji ?? m.ecriture) ? 'adjectif' : 'autre'
 }
 
 /** Une suite de kanji dans un mot, avec sa lecture : 食 se lit た dans 食べる. */

@@ -52,13 +52,10 @@
   "pas très (avec négation)",
   "reste"
  ],
- "在る|ある": [
-  "être",
-  "se trouver (choses)"
- ],
  "有る|ある": [
-  "avoir",
-  "y avoir (choses)"
+  "se trouver (choses)",
+  "y avoir",
+  "avoir"
  ],
  "いいえ|いいえ": [
   "non"
@@ -1420,8 +1417,7 @@
  ],
  "一杯|いっぱい": [
   "plein",
-  "beaucoup",
-  "un verre"
+  "beaucoup"
  ],
  "男性|だんせい": [
   "homme"
@@ -1963,8 +1959,7 @@
  ],
  "かける|かける": [
   "téléphoner",
-  "s'asseoir",
-  "accrocher"
+  "s'asseoir"
  ],
  "がる|がる": [
   "montrer des signes de"
@@ -2039,8 +2034,7 @@
   "ce …-là"
  ],
  "そば|そば": [
-  "à côté",
-  "nouilles de sarrasin"
+  "à côté"
  ],
  "台|だい": [
   "compteur de véhicules et machines"
@@ -3448,7 +3442,8 @@
   "se déplacer (〜する)"
  ],
  "従兄弟|いとこ": [
-  "cousin"
+  "cousin",
+  "cousine"
  ],
  "稲|いね": [
   "riz (la plante)"
@@ -4092,10 +4087,6 @@
   "action (bourse)",
   "souche"
  ],
- "被る|かぶる": [
-  "mettre (un chapeau)",
-  "être couvert de"
- ],
  "我慢|がまん": [
   "supporter, se retenir (〜する)",
   "patience"
@@ -4589,10 +4580,6 @@
  "悔しい|くやしい": [
   "rageant",
   "vexé"
- ],
- "位|くらい": [
-  "environ",
-  "au point de"
  ],
  "暮らし|くらし": [
   "vie quotidienne"
@@ -5928,11 +5915,8 @@
   "baie",
   "golfe"
  ],
- "椀|わん": [
-  "bol (en bois)"
- ],
  "碗|わん": [
-  "bol (en céramique)"
+  "bol"
  ],
  "当たり|あたり": [
   "coup réussi",

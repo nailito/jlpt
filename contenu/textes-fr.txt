@@ -2736,7 +2736,7 @@ Tous les jours, je vais à l'université en train. Il y a dix minutes à pied de
 Comment « je » va-t-il de la gare à l'université ?
 Il y va à pied.
 
-# test:n5-l12 | 3e27aaf7
+# test:n5-l12 | 1c6e7a6d
 Yamakawa travaille dans mon entreprise. C'est quelqu'un de grand, qui porte toujours des lunettes noires. Ses cheveux sont courts. Avant, ils étaient longs, mais il les a coupés le mois dernier. Yamakawa est quelqu'un de très drôle, et tout le monde l'aime.
 Comment est Yamakawa maintenant ?
 Quelqu'un de grand, aux cheveux courts
@@ -2865,7 +2865,7 @@ Avant, je partais tous les matins à sept heures et je prenais le train de huit 
 Comment la femme va-t-elle au travail maintenant ?
 Elle y va à pied.
 
-# test:n5-e14 | 015ce7a6
+# test:n5-e14 | be8641c8
 Un homme et une femme parlent en regardant une photo. Qui est Tanaka ?
 Cette personne, c'est Tanaka ?
 Non, celui qui porte un chapeau, c'est mon grand frère. Tanaka est à sa droite, avec des lunettes.

@@ -10,7 +10,7 @@ Les jours de la semaine (1) : 日 jour ; soleil > 日|ひ 毎日 | 月 mois ; lu
 Les jours de la semaine (2) : 木 arbre > 木 木曜日 | 金 or ; argent > お金 金曜日 | 土 terre > 土 土曜日
 Les personnes : 人 personne | 女 femme | 男 homme | 子 enfant > 子供 子
 Les proches : 父 père | 母 mère | 友 ami > 友達 | 名 nom > 名前 有名
-Où est-ce ? : 上 dessus > 上 上げる | 下 dessous > 下 下さい | 中 milieu ; dedans > 中|なか | 外 dehors
+Où est-ce ? : 上 dessus > 上 上げる | 下 dessous > 下 地下鉄 | 中 milieu ; dedans > 中|なか | 外 dehors
 De chaque côté : 左 gauche | 右 droite | 前 devant ; avant > 前 午前 | 後 derrière ; après
 Les points cardinaux : 東 est | 西 ouest | 南 sud | 北 nord
 La taille : 大 grand | 小 petit | 高 haut ; cher | 長 long ; chef
@@ -31,7 +31,7 @@ Les frères et sœurs : 兄 grand frère | 姉 grande sœur | 弟 petit frère |
 La famille : 親 parent ; proche | 族 famille ; tribu | 私 je ; privé | 家 maison > 家|いえ 家庭
 Les couleurs : 赤 rouge | 青 bleu | 黒 noir | 色 couleur
 Les animaux : 犬 chien | 牛 bœuf ; vache | 鳥 oiseau | 魚 poisson
-Manger et boire : 飲 boire | 飯 riz cuit ; repas > 御飯 夕飯 | 肉 viande | 茶 thé
+Manger et boire : 飲 boire | 飯 riz cuit ; repas > ご飯 夕飯 | 肉 viande | 茶 thé
 La cuisine : 料 ingrédient ; tarif > 料理 | 理 logique ; raison > 理由 無理 | 味 goût | 品 article ; produit
 Le corps : 口 bouche | 目 œil | 手 main | 足 pied ; suffire
 Le corps et l’esprit : 体 corps | 心 cœur ; esprit | 力 force | 死 mort
@@ -102,7 +102,7 @@ Retours et visites : 返 rendre | 戻 revenir en arrière | 迎 accueillir | 訪
 Fuir et avancer : 逃 fuir | 追 poursuivre | 退 reculer ; se retirer > 退院 退学 | 進 avancer
 Sur la route : 迷 se perdre ; hésiter | 遠 loin | 遊 jouer ; s’amuser | 探 chercher
 Pousser et tirer : 押 pousser ; appuyer | 引 tirer | 打 frapper | 投 lancer
-Les mains (1) : 払 payer | 折 plier ; casser | 掛 accrocher > 掛ける 見掛ける | 抱 serrer dans ses bras > 抱く|だく 抱える
+Les mains (1) : 払 payer | 折 plier ; casser | 掛 accrocher | 抱 serrer dans ses bras > 抱く|だく 抱える
 Les mains (2) : 取 prendre | 受 recevoir | 抜 extraire ; retirer | 捕 attraper
 Guider et soutenir : 指 doigt ; indiquer | 招 inviter | 支 soutenir | 配 distribuer
 Donner : 与 donner ; accorder | 供 offrir ; accompagner > 供給 | 給 fournir ; salaire | 付 attacher ; joindre
@@ -110,7 +110,7 @@ Discuter : 談 discuter | 論 argumenter | 議 débattre | 説 expliquer
 Savoir : 記 noter | 認 reconnaître ; admettre | 識 connaissance | 調 examiner ; état
 Transmettre : 告 annoncer | 申 dire (humble) | 伝 transmettre | 呼 appeler
 La voix et le souffle : 声 voix | 曲 morceau de musique ; tourner | 吹 souffler | 吸 aspirer
-La politesse : 礼 politesse ; remerciement | 御 marque de respect > 晩御飯 | 様 M., Mme ; façon | 賛 approuver
+La politesse : 礼 politesse ; remerciement | 御 marque de respect | 様 M., Mme ; façon | 賛 approuver
 La mémoire : 想 idée ; imaginer | 念 pensée ; attention | 忘 oublier | 慣 s’habituer
 Croire ou douter : 信 croire ; confiance | 疑 douter | 頼 demander ; compter sur | 誤 se tromper
 Vrai ou faux : 確 sûr ; certain | 違 différent ; faux | 判 juger | 断 trancher ; refuser

@@ -6,6 +6,7 @@ ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
 import textes_fr  # noqa: E402
 from audio import dialogues, empreinte, nom  # noqa: E402
+from ecritures import en_kanji, en_trop, lire_ecritures  # noqa: E402
 from questions import ecart  # noqa: E402
 
 D = Path(__file__).resolve().parent.parent / "site" / "public" / "contenu"
@@ -46,17 +47,25 @@ LECTURE = {"lecture", "lecture_courte", "lecture_moyenne", "lecture_longue", "le
 MINIMUM = {"contexte", "paraphrase", "usage", "ordre", "texte_trous", "lecture_courte", "lecture_moyenne", "lecture_info", "ecoute_tache", "ecoute_points"} | ORAUX
 MINIMUM = {5: MINIMUM - {"usage"}, 4: MINIMUM, 3: MINIMUM | {"lecture_longue", "ecoute_generale"}}
 sons = json.loads((ICI / "audio.json").read_text()) if (ICI / "audio.json").exists() else {}
+ecritures = lire_ecritures()
 for m in mots:
     i = m["id"]
     if i in vus: erreurs.append(f"{i} : en double")
     vus.add(i)
-    if i != f"{m['ecriture']}|{m['lecture']}": erreurs.append(f"{i} : identifiant incohérent")
+    origine, _, lecture = i.partition("|")
+    if lecture != m["lecture"] or m["ecriture"] != ecritures.get(i, origine) or m.get("enKanji") != en_kanji(i, m["ecriture"]): erreurs.append(f"{i} : écriture différente de ecritures.txt. Lancer preparer.py")
     if not KANA.fullmatch(m["lecture"]): erreurs.append(f"{i} : lecture pas en kana")
     if not m["sens"] or any(not s.strip() for s in m["sens"]): erreurs.append(f"{i} : sens vide")
     if m["niveau"] not in (3, 4, 5): erreurs.append(f"{i} : niveau inconnu")
     if any(k not in kanji for k in m["kanji"]): erreurs.append(f"{i} : kanji sans fiche")
     p = m.get("phrase")
     if p and not (p["jp"] and p["fr"]): erreurs.append(f"{i} : phrase incomplète")
+# Deux cartes qui montrent le même mot et le même sens : une seule suffit.
+memes = collections.defaultdict(list)
+for m in mots:
+    for x in m["sens"]: memes[m["ecriture"], m["lecture"], x].append(m["id"])
+erreurs += [f"{' et '.join(l)} : même mot et même sens" for l in memes.values() if len(l) > 1]
+erreurs += [f"ecritures.txt : mot absent du site : {i}" for i in ecritures if i not in vus]
 for k, v in kanji.items():
     if not v["sens"] or not (v["on"] or v["kun"]): erreurs.append(f"{k} : fiche incomplète")
 if len(mots) < 3400 or len(kanji) != 612: erreurs.append(f"volume inattendu : {len(mots)} mots, {len(kanji)} kanji")
@@ -103,6 +112,15 @@ for q in questions:
     if q["type"] in ECOUTE - ORAUX - {"ecoute"}:
         hors = sorted(set(re.findall(r"[㐀-鿿]", re.sub(r"｛.+?｝", "", "".join(q["choix"])))) - {k for k, f in kanji.items() if f["niveau"] >= q["niveau"]})
         if hors: erreurs.append(f"{i} : kanji hors niveau {''.join(hors)}")
+# Un mot que l'on écrit en hiragana ne revient nulle part en kanji : ni question sur ses kanji, ni phrase, ni explication.
+en_kana = {i for i, f in ecritures.items() if not KANJI.search(f)}
+erreurs += [f"{q['id']} : question de kanji sur un mot écrit en hiragana" for q in questions if q["type"] in ("lecture_kanji", "orthographe") and q.get("lien", "")[4:] in en_kana]
+interdits = en_trop(vus, ecritures)
+textes = [(m["id"], m["phrase"]["jp"]) for m in mots if m.get("phrase")] + [(x.get("id", "?"), json.dumps(x, ensure_ascii=False)) for x in [*grammaire, *questions, *(y for v in json.loads((D / "lecons-grammaire.json").read_text(encoding="utf-8")).values() for y in (v if isinstance(v, list) else [{"id": k, **z} for k, z in v.items()]))]]
+for i, t in textes:
+    # Les identifiants « 沢山|たくさん » ne sont jamais montrés.
+    t = re.sub(r'"(?:id|lien|mots)": (?:"[^"]*"|\[[^\]]*\])', "", t)
+    if x := interdits.search(sans_lectures(t)): erreurs.append(f"{i} : {x[0]} s'écrit en hiragana")
 for n, types in MINIMUM.items():
     volumes = collections.Counter(q["type"] for q in questions if not q.get("test") and not q.get("examen") and q["niveau"] == n)
     erreurs += [f"{t} : {volumes[t]} questions N{n} au lieu de 15" for t in sorted(types) if volumes[t] < 15]
@@ -152,7 +170,7 @@ for l in lecons:
     for f in l["kanji"]:
         k = f["kanji"]
         if not f["sens"] or not (f["on"] or f["kun"]): erreurs.append(f"leçon {l['id']} : {k} incomplet")
-        if any(m not in vus or k not in m for m in f["mots"]): erreurs.append(f"leçon {l['id']} : mot inconnu pour {k}")
+        if any(m not in vus or k not in ecritures.get(m, m) for m in f["mots"]): erreurs.append(f"leçon {l['id']} : mot inconnu pour {k}")
         if not traits.get(k) or len(traits[k]) != kanji.get(k, {}).get("traits", len(traits.get(k, []))): erreurs.append(f"leçon {l['id']} : tracé de {k} absent ou faux")
 # Révision des kana : un tracé pour chaque kana simple, avec ou sans accent.
 kana = json.loads((D / "kana.json").read_text(encoding="utf-8"))

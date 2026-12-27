@@ -56,7 +56,7 @@ def hauteur(f):
 
 def enregistrements(mots):
     """(écriture, lecture) : sources possibles, la meilleure d'abord."""
-    voulus = {(m["ecriture"], m["lecture"]) for m in mots}
+    voulus = {tuple(m["id"].split("|")) for m in mots}
     trouves = {}
     for f in sorted(TOFUGU.iterdir()):
         n = unicodedata.normalize("NFC", f.stem); m = re.fullmatch("(.+?)【(.+?)】", n)
@@ -96,8 +96,8 @@ def appeler(chemin, corps=b"", **p):
 
 
 def requete(m):
-    """D'abord l'écriture, qui donne la bonne mélodie. Si le moteur la lit autrement, les kana."""
-    for t in (m["ecriture"], m["lecture"], en_katakana(m["lecture"])):
+    """D'abord l'écriture en kanji, qui donne la bonne mélodie. Si le moteur la lit autrement, les kana."""
+    for t in (*m["id"].split("|"), en_katakana(m["lecture"])):
         q = json.loads(appeler("/audio_query", text=t, speaker=NARRATRICE))
         lu = "".join(x["text"] for a in q["accent_phrases"] for x in a["moras"])
         # は et へ se lisent wa et e dans こんにちは : le moteur le sait.
@@ -126,7 +126,7 @@ def main():
     tmp = ICI / "sources" / "nemo-mots"; tmp.mkdir(exist_ok=True)
     for m in mots:
         i = m["id"]
-        source = next((s for s in reels.get((m["ecriture"], m["lecture"]), []) if s not in ECARTES), None)
+        source = next((s for s in reels.get(tuple(i.split("|")), []) if s not in ECARTES), None)
         fait = (VOIX / f"{nom(i)}.mp3").exists() and avant.get(i)
         if source is None and fait and fait.startswith("nemo:"): index[i] = fait; continue
         wav = None

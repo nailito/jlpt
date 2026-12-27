@@ -65,6 +65,8 @@ def se_lit(k, lecture, mot):
 
 def lectures_utiles(k, fiche, mots, niveau, choisis):
     """Seulement les lectures qui servent dans les mots du site, ceux du niveau d'abord. Sinon la première."""
+    # Une lecture reste montrée quand son mot s'écrit plutôt en hiragana : サン dans 沢山. Seuls les mots d'exemple changent.
+    mots = [m | dict(ecriture=m["enKanji"]) if "enKanji" in m else m for m in mots]
     concernes = [m for m in mots if k in m["ecriture"]]
     concernes = [m for m in concernes if m["niveau"] >= niveau or m["id"] in choisis] or concernes
     # Un mot fait d'un kanji et de kana montre une lecture japonaise, les composés surtout une lecture chinoise.
