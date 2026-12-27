@@ -23,6 +23,7 @@
 }
 .prochaine .kanji { display: block; margin-left: -.04em; font-size: min(5.5rem, calc(90cqw / var(--nombre))); line-height: 1.18; letter-spacing: .08em; white-space: nowrap }
 .prochaine .regles { font-size: clamp(1.375rem, 5.4cqw, 1.8125rem); line-height: 1.45 }
+.raison-lecon { display: block; margin-bottom: .5rem; font-size: .9375rem; line-height: 1.7; color: var(--danger); font-weight: 600 }
 .pied { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .875rem 1.25rem; margin-top: .75rem; font-size: .875rem; color: var(--secondaire) }
 .pied strong { display: block; font: 400 1.4375rem/1.25 var(--serif); letter-spacing: -.02em; color: var(--encre) }
 .aller { display: grid; place-items: center; min-height: 50px; padding: 0 1.625rem; border-radius: var(--rayon); background-color: var(--bouton); color: var(--texte-bouton); font-size: .9375rem; font-weight: 600 }

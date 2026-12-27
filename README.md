@@ -67,6 +67,8 @@ L'onglet Kana des leçons est une révision libre : il ne compte ni dans le test
 
 Les leçons de grammaire sont dans `contenu/lecons-grammaire-n5.txt`, `n4.txt` et `n3.txt`. Leur numéro (`g5-1`) est écrit au début de chaque leçon : ne jamais le changer, mais on peut insérer une leçon où on veut, avec le numéro libre suivant. Chaque règle du niveau y a sa leçon, une seule. Les corrections reprennent son « quand », sa situation « dire » et ses exemples : ils doivent se comprendre sans avoir jamais vu la règle. Le format est décrit au début de `contenu/lecons_grammaire.py`. Après un changement de dialogue, relancer `contenu/audio.py`.
 
+Une règle ratée met sa leçon en avant dans Leçons (`site/src/logique/lecon-ratee.ts`) : une erreur suffit si la leçon n'a jamais été faite, deux si elle l'a été. Une seule leçon à la fois, la plus facile. Finir la leçon, réussir son test, ou réussir la règle deux jours différents l'enlève.
+
 La page **Comptes** s'ouvre en se connectant avec le compte `admin` : renommer, donner un nouveau mot de passe, supprimer, changer le code d'invitation. Ce compte ne s'entraîne pas et sa connexion ne touche pas à la progression gardée sur l'appareil. Le droit vient de `"admin": true` dans `raw_app_meta_data` (table `auth.users`), et les fonctions `admin_*` de `supabase/schema.sql` le vérifient à chaque appel : cacher la page ne suffirait pas, le code est public.
 
 ## Fichiers

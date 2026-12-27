@@ -4,6 +4,7 @@ import { cleLire, estEcoute, estGrammaire, motDe } from '../logique/cartes'
 import { adresseEpreuve, conseiller, contexteEpreuve, epreuveDuHash, NOMS_EPREUVES } from '../logique/epreuves'
 import { accueilGuide } from '../logique/guide'
 import { adressePlacement } from '../logique/placement'
+import { reglesDuBloc } from '../logique/lecon-ratee'
 import { ADRESSE_TEST, CAUSES, composerSerie, effets, estQuestion, idQuestion, questionsTest } from '../logique/questions'
 import type { Mot, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
@@ -19,7 +20,9 @@ import { Remplace, remplacer, sortir, Sortie, useTitre } from './navigation'
 import { ToucheContinuer } from './reponse'
 import { PremiersPas } from './PremiersPas'
 import { Depart, ResultatTest, useDejaSolide } from './ResultatTest'
+import { Japonais } from './Texte'
 import { Confettis, Fleche, Nombre } from './Transitions'
+import { useGrammaire } from './useLecons'
 import { precharger } from './voixMot'
 
 
@@ -170,7 +173,7 @@ function UnBloc({ encore }: { encore: () => void }) {
             ? `Déjà connu : ${bilan.reussies}. À apprendre : ${bilan.reponses - bilan.reussies}.`
             : `${pluriel(bilan.reussies, 'réponse réussie', 'réponses réussies')} sur ${bilan.reponses}.`}
         </p>
-        {plan.type === 'test' && <ResultatTest />}
+        {plan.type === 'test' ? <ResultatTest /> : <LeconsUtiles bloc={plan.id} />}
         <button type="button" data-role="action-principale" className="encore" onClick={encore}><Confettis />Encore un</button>{' '}
         <Sortie vers={retour}>Retour</Sortie>
         <EtatCompte />
@@ -205,6 +208,22 @@ function UnBloc({ encore }: { encore: () => void }) {
       {e.genre === 'voir' && <ToucheContinuer key={position} continuer={test.continuer} />}
       {erreur && <p role="alert">{erreur}</p>}
     </article>
+  )
+}
+
+/** Règles ratées pendant l'exercice, avec leur leçon : trois au plus, les plus faciles. Les autres attendent dans Leçons. */
+function LeconsUtiles({ bloc }: { bloc: string }) {
+  const { grammaireParId } = useApplication()
+  const { journal } = useProgression()
+  const { contenu } = useGrammaire()
+  const ratees = contenu ? reglesDuBloc(contenu.lecons, journal, bloc).slice(0, 3) : []
+  if (!ratees.length) return null
+  return (
+    <ul className="lecons-utiles" aria-label="Leçons à voir">
+      {ratees.map(({ lecon, regle }) => (
+        <li key={regle}><Remplace vers={`#/lecon/${lecon.id}`}><span lang="ja"><Japonais>{grammaireParId.get(regle)!.titre}</Japonais></span><span>Voir la leçon <Fleche /></span></Remplace></li>
+      ))}
+    </ul>
   )
 }
 

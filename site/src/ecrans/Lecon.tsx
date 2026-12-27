@@ -1,5 +1,6 @@
 import { useLayoutEffect, useState, type ReactNode } from 'react'
 import { cleGrammaire, cleLire, type Carte } from '../logique/cartes'
+import { prochaineGrammaire } from '../logique/lecon-ratee'
 import { cleLecon, composerCartes, etatsLecons, marquerSues, prochaineLecon, type Lecon as TLecon } from '../logique/lecons'
 import { apresLecon } from '../logique/guide'
 import { repere } from '../logique/reprise'
@@ -104,7 +105,7 @@ function coursGrammaire(lecon: LeconGrammaire, contenu: ContenuGrammaire, gramma
       return <Exercices {...p} suite={pas.finir} noter={noter && ((regle, su, duree) => noter(cleGrammaire(regle), 'grammaire', su, duree))} />
     },
     sues: (cartes, bloc) => marquerSueGrammaire(lecon, cartes, bloc),
-    prochaine: (journal, acquis) => prochaineLecon(contenu.lecons, journal, acquis),
+    prochaine: (journal, acquis) => prochaineGrammaire(contenu.lecons, journal, acquis),
   }
 }
 

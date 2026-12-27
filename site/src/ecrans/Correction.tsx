@@ -39,7 +39,7 @@ export function Correction({ question: q, choix, choisi, seule, fr: donnee }: Pr
       {q.type === 'ordre' && <MorceauxEnOrdre question={q} />}
       <Explication question={q} />
       {q.texte && passages.length > 0 && <p className="traduction">Le passage qui le dit est surligné dans le texte.</p>}
-      <Details question={q} choisi={choisi} replie={juste} sansAutres={!!q.ordre} />
+      <Details question={q} choisi={choisi} replie={juste} sansAutres={!!q.ordre} versLecon={seule} />
       {!q.script && !!fr?.lignes.length && (
         <details data-role="texte-fr">
           <summary>Lire le texte en français</summary>

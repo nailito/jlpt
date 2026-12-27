@@ -25,10 +25,12 @@ interface Proprietes {
   replie?: boolean
   /** Quand chaque choix est déjà expliqué ailleurs. */
   sansAutres?: boolean
+  /** Hors d'un exercice en cours : la règle mène à sa leçon. */
+  versLecon?: boolean
 }
 
 /** Pourquoi c'est la bonne réponse, et pourquoi les autres sont fausses. */
-export function Details({ question: q, choisi, replie, sansAutres }: Proprietes) {
+export function Details({ question: q, choisi, replie, sansAutres, versLecon }: Proprietes) {
   const { grammaireParId, motsParId, kanji: fiches } = useApplication()
   const { contenu: lecons } = useFichesKanji()
   const kanji = kanjiExpliques(q, lecons ?? [], motsParId, fiches)
@@ -60,7 +62,7 @@ export function Details({ question: q, choisi, replie, sansAutres }: Proprietes)
         <section>
           <h2>La règle</h2>
           <p><span lang="ja"><Japonais>{point.titre}</Japonais></span> : {point.sens}</p>
-          <RegleSimple point={point} />
+          <RegleSimple point={point} lien={versLecon} />
         </section>
       )}
       {autres && <AutresChoix choix={q.choix} raisons={q.raisons} choisi={choisi} />}

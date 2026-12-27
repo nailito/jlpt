@@ -1,4 +1,5 @@
-import { Fragment, useEffect, type CSSProperties, type ReactNode } from 'react'
+import { Fragment, useEffect, useMemo, type CSSProperties, type ReactNode } from 'react'
+import { leconRatee } from '../logique/lecon-ratee'
 import { etatsLecons, prochaineLecon, type Lecon } from '../logique/lecons'
 import type { LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Niveau } from '../logique/niveaux'
@@ -51,9 +52,14 @@ function DeKanji() {
 
 function DeGrammaire() {
   const { grammaireParId } = useApplication()
+  const { journal } = useProgression()
   const { contenu, ...charge } = useGrammaire()
+  const ratee = useMemo(() => (contenu ? leconRatee(contenu.lecons, journal) : null), [contenu, journal])
   const regles = (l: LeconGrammaire) => <span className="regles" lang="ja">{l.regles.map((id) => <Regle key={id} titre={grammaireParId.get(id)!.titre} />)}</span>
-  return <Liste<LeconGrammaire> {...charge} sorte="grammaire" lecons={contenu?.lecons} grand={regles} petit={regles} />
+  return <Liste<LeconGrammaire> {...charge} sorte="grammaire" lecons={contenu?.lecons} grand={regles} petit={regles}
+    ratee={ratee && { lecon: ratee.lecon, raison: (faite) => (
+      <>Tu as fait {faite ? 'deux erreurs' : 'une erreur'} sur {ratee.regles.map((id, i) => <Fragment key={id}>{i > 0 && ' et '}<span lang="ja"><Japonais>{grammaireParId.get(id)!.titre}</Japonais></span></Fragment>)}</>
+    ) }} />
 }
 
 /** Une règle par ligne, coupée seulement après une virgule. */
@@ -78,9 +84,9 @@ function SansLecon() {
 }
 
 interface Commune { id: string; niveau: Niveau; titre: string }
-interface Proprietes<T> { sorte: Sorte; lecons?: T[]; erreur: boolean; reessayer: () => void; grand: (l: T) => ReactNode; petit: (l: T) => ReactNode }
+interface Proprietes<T> { sorte: Sorte; lecons?: T[]; erreur: boolean; reessayer: () => void; grand: (l: T) => ReactNode; petit: (l: T) => ReactNode; ratee?: { lecon: T; raison: (faite: boolean) => ReactNode } | null }
 
-function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, petit }: Proprietes<T>) {
+function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, petit, ratee }: Proprietes<T>) {
   const { questions } = useApplication()
   const { journal, reglages } = useProgression()
   const acquis = useAcquis()
@@ -90,7 +96,9 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
   const etats = etatsLecons(journal)
   const places = lireToutesPlaces(reglages.repartirDe)
   const [commencee] = lecons.filter((l) => places[l.id] && !etats.has(l.id)).sort((a, b) => (places[a.id].date < places[b.id].date ? 1 : -1))
-  const prochaine: T | null = commencee ?? prochaineLecon(lecons, journal, acquis)
+  // Une erreur passe avant tout : la leçon commencée reste proposée juste en dessous.
+  const prochaine: T | null = ratee?.lecon ?? commencee ?? prochaineLecon(lecons, journal, acquis)
+  const enPlace = !!prochaine && !!places[prochaine.id]
   const duNiveau = (n: Niveau) => lecons.filter((l) => l.niveau === n)
   const niveau = choisi ?? prochaine?.niveau ?? 5
   const aPlacer = leconsAPlacer(lecons, journal, niveau).length
@@ -98,16 +106,23 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
     <>
       {prochaine ? (
         <a className="prochaine" href={`#/lecon/${prochaine.id}/suivre`} data-sorte={sorte} data-guide-cible="prochaine">
+          {ratee && <span className="raison-lecon">{ratee.raison(etats.has(ratee.lecon.id))}</span>}
           {grand(prochaine)}
           <span className="pied">
             <span>
               <strong>{prochaine.titre}</strong>
               <span>N{prochaine.niveau}, leçon {duNiveau(prochaine.niveau).indexOf(prochaine) + 1} sur {duNiveau(prochaine.niveau).length}</span>
             </span>
-            <span className="aller">{commencee ? 'Reprendre' : 'Commencer'}</span>
+            <span className="aller">{enPlace ? 'Reprendre' : etats.has(prochaine.id) ? 'Refaire' : 'Commencer'}</span>
           </span>
         </a>
       ) : <><p>Toutes les leçons sont faites. Bravo !</p><SansLecon /></>}
+      {commencee && commencee !== prochaine && (
+        <a className="placement" href={`#/lecon/${commencee.id}/suivre`}>
+          <span><strong>Reprendre ta leçon commencée</strong><span>{commencee.titre}</span></span>
+          <Fleche />
+        </a>
+      )}
       {prochaine && <Guide lieu="lecons" />}
       <div className="niveaux" role="group" aria-label="Niveau">
         {([5, 4, 3] as const).map((n) => {

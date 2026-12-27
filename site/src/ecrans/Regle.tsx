@@ -64,8 +64,8 @@ function Construire({ regle }: { regle: TRegle }) {
   )
 }
 
-/** La règle dans une correction, pour quelqu'un qui ne l'a jamais vue : quand elle sert, une situation avec sa phrase, puis chaque forme avec son exemple. La fiche courte seulement si la leçon ne se charge pas. */
-export function RegleSimple({ point }: { point: PointGrammaire }) {
+/** La règle dans une correction, pour quelqu'un qui ne l'a jamais vue : quand elle sert, une situation avec sa phrase, puis chaque forme avec son exemple. La fiche courte seulement si la leçon ne se charge pas. « lien » : vers la leçon, hors d'un exercice en cours. */
+export function RegleSimple({ point, lien }: { point: PointGrammaire; lien?: boolean }) {
   const { contenu, erreur } = useGrammaire()
   const r = contenu?.regles[point.id]
   if (!r) return (contenu || erreur) && (
@@ -75,6 +75,7 @@ export function RegleSimple({ point }: { point: PointGrammaire }) {
     </>
   )
   const formes = formesExpliquees(r)
+  const lecon = lien && contenu.lecons.find((l) => l.regles.includes(point.id))
   return (
     <div className="regle-simple">
       <p><Texte>{r.quand}</Texte></p>
@@ -84,6 +85,7 @@ export function RegleSimple({ point }: { point: PointGrammaire }) {
       </div>
       <Construire regle={r} />
       {formes.length > 0 && <ul className="formes">{formes.map((f) => <li key={f}><Texte>{f}</Texte></li>)}</ul>}
+      {lecon && <p><a className="lien" href={`#/lecon/${lecon.id}`}>Voir la leçon</a></p>}
     </div>
   )
 }
