@@ -224,6 +224,7 @@ function UnBloc({ encore }: { encore: () => void }) {
 
   const e = plan.file[position]
   const question = estQuestion(e.cle) ? questionsParId.get(idQuestion(e.cle)) : undefined
+  const niveau = (question ?? (estGrammaire(e.cle) ? grammaireParId.get(e.cle.slice(5)) : motsParId.get(motDe(e.cle))))!.niveau
   const valider = (juste: boolean) => enregistrer(juste, effets(plan.type, question!, juste))
   /** Une question sur une carte : c'est la réponse qui la note, jamais la personne. */
   const noter = (juste: boolean) => enregistrer(juste, [{ element: e.cle, resultat: e.genre === 'tri' ? (juste ? 'connu' : 'a_apprendre') : juste ? 'su' : 'rate' }])
@@ -239,6 +240,7 @@ function UnBloc({ encore }: { encore: () => void }) {
         <button type="button" data-role="arreter" onClick={arreter}>Quitter</button>
       </header>
       {passee === e.cle && pauseEcoute.fin && <p role="status" className="avis-pause">Écoute en pause jusqu’à {heureDe(pauseEcoute.fin)}</p>}
+      {e.genre !== 'voir' && <p className="niveau-question"><span className="masque">Niveau </span>N{niveau}</p>}
       {question
         ? question.morceaux ? <CarteDictee key={vue} question={question} valider={valider} continuer={() => void continuer()} passerEcoute={passerEcoute} />
           : <CarteQuestion key={vue} question={question} test={plan.type === 'test'} valider={valider}

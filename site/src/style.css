@@ -496,6 +496,10 @@ main[data-page="bloc"]:has(:is([data-genre="qcm"], [data-genre="tri"], [data-gen
 [data-role="dialogue"] p[aria-hidden="true"] { visibility: hidden }
 [data-role="question"][data-question]:not(:empty) { min-height: 0; padding-block: 1.125rem }
 [data-role="consigne"], [data-role="traduction"] { font-size: .9375rem; color: var(--secondaire) }
+/* Le niveau, à droite de la consigne et sans prendre de hauteur. Au test de niveau, seulement après la réponse : il ne doit pas décourager d'essayer. */
+.niveau-question { position: relative; height: 0; top: 1.25rem; text-align: right; font-size: .8125rem; color: var(--secondaire); pointer-events: none }
+[data-type="test"]:not(:has([data-role="correction"])) > .niveau-question { visibility: hidden }
+[data-role="carte"] [data-role="consigne"] { padding-inline: 1.75rem }
 [data-role="texte"] { text-align: left; white-space: pre-line; font-size: 1.125rem; line-height: 1.8; margin-top: .75rem }
 /* Un mot ou un prix n'est jamais coupé : un tableau trop large défile de côté. */
 .tableau { width: 0; min-width: 100%; overflow-x: auto }
