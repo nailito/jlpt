@@ -1299,12 +1299,12 @@
 = Ce pull rouge vous va très bien.
 
 # n3-p-sumaseru | paraphrase | 3 | 済ませる|すませる
-? 【宿題は夕飯の前に済ませた。】
+? 【宿題は夕飯の前にすませた。】
 + 宿題は夕飯の前に終わらせた。
 - 宿題は夕飯の前に始めた。 = « J'ai commencé mes devoirs avant le dîner. »
 - 宿題は夕飯のあとでした。 = « J'ai fait mes devoirs après le dîner. »
 - 宿題は夕飯のせいでできなかった。 = « Je n'ai pas pu les faire à cause du dîner. »
-= 済ませる（すませる） et 終わらせる : terminer. J'ai fini mes devoirs avant le dîner.
+= すませる et 終わらせる : terminer. J'ai fini mes devoirs avant le dîner.
 
 # n3-p-kutabireru | paraphrase | 3 | くたびれる|くたびれる
 ? 【一日中歩いて、くたびれた。】

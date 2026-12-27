@@ -46,7 +46,8 @@ export function prochaineLecon<T extends { id: string; niveau: 5 | 4 | 3 }>(leco
   return lecons.find((l) => reste(l) && ratees.has(l.id)) ?? lecons.slice(derniere + 1).find(utile) ?? lecons.find(utile) ?? lecons.find(reste) ?? null
 }
 
-export const motsDe = (l: Lecon) => l.kanji.flatMap((k) => k.mots)
+/** Les mots de la leçon, une fois chacun : 健康 sert à 健 et à 康. */
+export const motsDe = (l: Lecon) => [...new Set(l.kanji.flatMap((k) => k.mots))]
 
 type Reponse = Omit<Entree, 'id' | 'appareil' | 'date'>
 

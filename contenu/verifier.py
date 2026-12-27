@@ -71,7 +71,8 @@ for m in mots:
     if any(k not in kanji for k in m["kanji"]): erreurs.append(f"{i} : kanji sans fiche")
     p = m.get("phrase")
     if m["niveau"] == 5 and p and KANJI.search(p["jp"]) and (sans_lectures(p.get("lu", "")) != p["jp"] or KANJI.search(re.sub("｛.+?｝", "", p["lu"]))): erreurs.append(f"{i} : phrase N5 sans toutes ses lectures. Lancer lectures.py puis questions.py")
-    if m["niveau"] == 5 and p and p.get("lu") and i not in LUS_AUTREMENT and not bien_lu(i, p["lu"]): erreurs.append(f"{i} : lecture différente dans sa phrase, {p['lu']}. À corriger dans lectures-corrections.json")
+    if p and p.get("lu") and i not in LUS_AUTREMENT and not bien_lu(i, p["lu"]): erreurs.append(f"{i} : lecture différente dans sa phrase, {p['lu']}. À corriger dans lectures-corrections.json")
+    if m.get("lireDes") == 0 and p and KANJI.search(p["jp"]) and sans_lectures(p.get("lu", "")) != p["jp"]: erreurs.append(f"{i} : phrase d'un mot trop dur sans ses lectures. Lancer lectures.py puis questions.py")
     if p and not (p["jp"] and p["fr"]): erreurs.append(f"{i} : phrase incomplète")
 # Deux cartes qui montrent le même mot et le même sens : une seule suffit.
 memes = collections.defaultdict(list)
@@ -81,7 +82,7 @@ erreurs += [f"{' et '.join(l)} : même mot et même sens" for l in memes.values(
 erreurs += [f"ecritures.txt : mot absent du site : {i}" for i in ecritures if i not in vus]
 for k, v in kanji.items():
     if not v["sens"] or not (v["on"] or v["kun"]): erreurs.append(f"{k} : fiche incomplète")
-if len(mots) < 3400 or len(kanji) != 612: erreurs.append(f"volume inattendu : {len(mots)} mots, {len(kanji)} kanji")
+if len(mots) < 3400 or len(kanji) != 898: erreurs.append(f"volume inattendu : {len(mots)} mots, {len(kanji)} kanji")
 liens = {f"mot:{m['id']}" for m in mots} | {f"gram:{g['id']}" for g in grammaire}
 ids = [g["id"] for g in grammaire] + [q["id"] for q in questions]
 erreurs += [f"{i} : en double" for i, n in collections.Counter(ids).items() if n > 1]

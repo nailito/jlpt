@@ -16,7 +16,7 @@ export interface Mot {
   kanji: string[]
   /** 沢山 pour un mot montré en hiragana, たくさん : dit seulement après la réponse. Voir contenu/ecritures.txt. */
   enKanji?: string
-  /** Mot N5 avec un kanji plus difficile : niveau visé à partir duquel sa lecture est demandée. 0 : jamais. Voir lectureDonnee. */
+  /** Mot avec un kanji plus difficile que son niveau : niveau visé à partir duquel sa lecture est demandée. 0 : jamais (挨拶). Voir lectureDonnee. */
   lireDes?: 4 | 3 | 0
   affixe?: true
   traductionAjoutee?: true

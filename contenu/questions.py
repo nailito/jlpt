@@ -92,17 +92,18 @@ def aider_francais(texte, lire):
 
 
 def aider_mots(mots, lire):
-    """La phrase d'exemple d'un mot N5 a la lecture au-dessus de tous ses kanji, comme les textes de l'examen N5."""
+    """La phrase d'exemple d'un mot N5 a la lecture au-dessus de tous ses kanji, comme les textes de l'examen N5.
+    Celle d'un mot trop dur du N4 ou du N3 est aidée comme un texte de son niveau."""
     for m in mots:
-        if m["niveau"] == 5 and KANJI.search(m["phrase"]["jp"]):
-            m["phrase"]["lu"] = lire(m["phrase"]["jp"])
+        if (m["niveau"] == 5 or m.get("lireDes") == 0) and KANJI.search(m["phrase"]["jp"]):
+            m["phrase"]["lu"] = lire(m["phrase"]["jp"], m["niveau"])
 
 
 def lire_dans(table):
-    def lire(t):
-        if f"r5:{t}" not in table:
+    def lire(t, niveau=5):
+        if f"r{niveau}:{t}" not in table:
             raise Erreur(f"{t} : lectures à préparer avec contenu/lectures.py")
-        return table[f"r5:{t}"]
+        return table[f"r{niveau}:{t}"]
     return lire
 
 
@@ -392,6 +393,17 @@ RESSEMBLANCES_N3 = """愛受授 暗晴明 位泣倍 偉違緯 易場湯 育盲�
 平半年 閉問開 米来番 変恋赤 返近迷 便更使 捕補浦 暮墓募 報服幸 抱泡包 放訪族 法去汰 訪放計 亡忘忙 忘忙亡 忙忘亡 望盟忘 末未本 満両漏 未末味 眠眼民 民眠氏 務勢努 夢蒙茂 娘嬢良 命令念 迷米返 鳴鳥島 面固首 戻涙房 役投没 約的糸 薬楽草 優憂傷 由申田 遊游族 予矛子
 余途除 与写号 容浴欲 様洋樣 葉棄草 要妻票 陽場湯 欲浴容 頼瀬頭 落絡洛 利和別 流洗統 留貿番 両雨画 良食浪 類数頼 例列別 冷令次 礼札社 列例別 連運達 路格略 労学営 老考者 論輪倫 和私利""".split()
 
+# Pour les kanji ajoutés au N3 (« ajoute » dans kanji.json). À part : les questions déjà relues ne changent pas.
+RESSEMBLANCES_AJOUTS = """訓計記 練連紅 協力助 応広店 健建律 康庫床 温湿湯 暖温晴 税説秋 輸輪論 貨貸資 貿買質 募暮夢 案安要 課果誌 講構議 波破流 湖港池 池地他 岸屋庫 島鳥馬 量重童 倍部位 億意低 減感満 豆頭登 菜葉草薬 皿血品 塩温増 雲雪曇震 星早昇
+昇易星 結絡給 接授妻 絡給結 混温湿 価値個 賞質資 宝室客 豊農登 器品員 械機職 設説役 装製衣 検険験 査相省 測側則 算箱管 営宿党 専厚尊 準集進 競境続 保係休 防坊訪 救球求 禁祭察 片版反 角用負 丸九力 型形列 血皿面 骨背育 毛手羽 腕服肉
+延庭建 張強引 伸神申 超起越 換投接 替賛春 改放政 補捕布 独触犯 個固価 団因困 仲伸件 製制装 造告達 築箱管 基暮台 技枝投 操採探 効郊故 録緑線 再両冊 復複腹 逆送退 並普業 囲回困 周週同 辺近込 隅偶働 境競増 帯常席 区医匹 郊効都
+弱羽張 低底任 短知豆 軽経転 厚原暑 薄荷菓 浅残洗 狭独犯 簡間管 複復腹 異黄共 故放政 評許訪 批比指 比北化 善美着 整正数 順頭訓 修候終 省看首 極板様 普昔曇 勢熱努 快決情 歴庫床 史更央 久欠夕 永水泳 授受接 詞話語 第弟筒 了子予
+齢歯冷 卒座平 将状財 翌習昔 鉄銀録 停低体 駐駅験 輪輸論 移秋和 航船服 陸階際 舟船母 包角勉 袋貨代 封村付 筒箱第 届屋居 郵部都 贈増財 預頭類 汚流浮 掃帰婦 濯曜洗 磨歴床 祭察際 祝祖福 踊通路 劇刻別 季秋和 節箱第 暑者昔 涼京冷
+焼燃灯 燃然焼 蒸茶葉 沸払湯 乾朝吹 湿温混 溶浴容 泥池泊 柔要業 硬便更 細紙組 触解独 象色魚 像象係 印収卵 刷制別 著者若 版板坂 誌認読 章音意 紹招組 介会今 敬故数 尊専寄 拝押抱 伺何向 召台右 承永求 捨拾招 拾捨指 埋理場 刺制利
+農豊業 村林付 林森村 森林村 植値直 根限枝 枝技板 咲笑吸 虫中出 羽弱習 卵印迎 匹区四 枚板放 冊両再 軒軽転 零雪雲 布市右 綿線緑 糸紙系 衣表依 階陸際 門問間 庫車床 蔵歳薬 床庫広 壁境堂 畳曇量 戸声所 橋機構 坂板版 寺守等 線綿緑 湯温場
+泉原線 浴溶流 泊油白 机林村 帽昨晴 筆書箱 荷何菜 板坂枚 棒様林 管官館 灯打燃 券勝負 札礼机 符付等 額顔頭 黄横異 緑線録 紅給絡 塗途塩 甘世耳 辛幸立 菓果薬 喫咲吸 油由泊 乳浮卵 液夜浴 毒母青 粉料分 灰反火 砂破研 脂指服 療病疲
+看着省 泣位浴 鼻算首 児元見 童量章 坊防訪 恋変愛 志忘念 祈折祝 依衣位 珍参現 党堂賞 軍車連 則側財 律建係 奥歯粉 裏表量 底低広 含今合 照熱昨 展屋庭 震雲雪 損員捕 姓性始 無然黒 身自目 的約白 可何司""".split()
+
 
 def candidats(groupes):
     res = collections.defaultdict(list)
@@ -461,7 +473,15 @@ FAUSSES_LECTURES = {l.split()[0]: l.split()[1:] for l in """今日|きょう き
 日本|にほん にぼん にちほん にちぼん
 前もって|まえもって ぜんもって まいもって せんもって
 違いない|ちがいない まちがいない いちがいない ちかいない
-大した|たいした おおした だいした たくした""".splitlines()}
+大した|たいした おおした だいした たくした
+両替|りょうがえ りょうかえ りょうたい りょがえ
+小包|こづつみ こつつみ しょうほう こづみ
+足袋|たび あしぶくろ そくたい あしたい
+再び|ふたたび よろこび さけび まなび
+混ぜる|まぜる こぜる わぜる かぜる
+夕焼け|ゆうやけ ゆやけ ゆうあけ ゆあけ
+塩辛い|しおからい しおつらい えんからい えんつらい
+禁煙|きんえん ぎんえん きんけん ぎんけん""".splitlines()}
 LONGUE = {**{c: "う" for c in "こごそぞとどのほぼもよろゅょくぐすずつぬふぶむゆる"}, "せ": "い", "て": "い", "め": "い", "れ": "い", "け": "い", "え": "い"}
 
 
@@ -692,7 +712,9 @@ def assembler():
     # Le N5 et le N4 sont fabriqués sans regarder le N3 : leurs questions ne changent pas.
     questions += lire_questions(ICI / "questions.txt", mots) + lire_questions(ICI / "questions-mots-n3.txt", mots)
     questions += questions_kanji([m for m in mots if m["niveau"] > 3], {k: f for k, f in fiches.items() if f["niveau"] > 3}, RESSEMBLANCES, (5, 4))
-    questions += questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES, (3,))
+    anciennes = {k: f for k, f in fiches.items() if "ajoute" not in f}
+    questions += questions_kanji(mots, anciennes, RESSEMBLANCES_N3 + RESSEMBLANCES, (3,))
+    questions += [q for q in questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES + RESSEMBLANCES_AJOUTS, (3,)) if set(KANJI.findall(q["lien"].partition("|")[0])) - set(anciennes)]
     for n in (5, 4, 3):
         questions += lire_lecture(ICI / f"lecture-n{n}.txt", n) + lire_questions(ICI / f"ecoute-n{n}.txt", mots)
     questions += lire_questions(ICI / "test.txt", mots, test=True)
@@ -702,7 +724,7 @@ def assembler():
     for n in (4, 3):
         questions += lire_questions(ICI / f"examen-n{n}.txt", mots, examen=True) + lire_lecture(ICI / f"examen-lecture-n{n}.txt", n, examen=True)
     # Écoute : seuls les choix écrits ont une aide. Au N3, un mot dont tous les kanji sont dans le site n'en a pas besoin.
-    regles_n3 = list(regles_lectures([l for l in LECTURES_N3 + LECTURES if any(k not in fiches for k in KANJI.findall(l))]))
+    regles_n3 = list(regles_lectures([l for l in LECTURES_N3 + LECTURES if any(k not in anciennes for k in KANJI.findall(l))]))
     for q in questions:
         if q["type"] in TYPES_DIALOGUE:
             q["choix"] = [annoter(c, regles_n3 if q["niveau"] == 3 else REGLES) for c in q["choix"]]

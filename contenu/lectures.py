@@ -133,9 +133,9 @@ def main():
             else:
                 table[cle] = "\n".join("｜".join(f(c, niveau) for c in l.split("｜")) for l in texte.split("\n"))
 
-    def lire(t):
-        cle = f"r5:{t}"
-        table[cle] = CORRECTIONS.get(cle) or CORRECTIONS.get(f"seul:{t}") or "".join(au_dessus(x, 5) for x in re.split("(（.*?）)", t))  # 以上（は） : « （は） » n'est pas la lecture
+    def lire(t, niveau=5):
+        cle = f"r{niveau}:{t}"
+        table[cle] = CORRECTIONS.get(cle) or CORRECTIONS.get(f"seul:{t}") or "".join(au_dessus(x, niveau) for x in re.split("(（.*?）)", t))  # 以上（は） : « （は） » n'est pas la lecture
         return table[cle]
     aider_points(points, lire)
     aider_mots(json.loads((SORTIE / "mots.json").read_text(encoding="utf-8")), lire)

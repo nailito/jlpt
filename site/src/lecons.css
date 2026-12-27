@@ -41,6 +41,8 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .mots li { display: grid; grid-template-columns: minmax(6rem, auto) minmax(0, 1fr) 44px; align-items: center; gap: .75rem; min-height: 48px }
 .mots .mot-ja { font-size: 1.375rem; line-height: 1.9 }
 .mots rt { font-size: .625rem }
+/* Sur téléphone, la place va au français : « entraînement » tient sur une ligne. */
+@media (max-width: 480px) { .mots li { grid-template-columns: minmax(4.5rem, auto) minmax(0, 1fr) 44px; gap: .5rem } }
 .ecouter-mot { width: 44px; border-radius: 50%; color: var(--accent) }
 
 /* Leçon en cours */

@@ -167,3 +167,76 @@ Sur le terrain : 路 route | 球 balle ; globe | 列 file ; rangée | 太 gros ;
 Un peu de tout : 頂 sommet ; recevoir (humble) > 頂上 | 突 heurter ; soudain | 緒 début ; fil | 雑 mélangé ; négligé
 De petits mots qui changent tout : 無 ne pas avoir | 可 possible ; permis | 的 cible ; « -ique » > 目的 具体的 | 身 corps ; soi-même > 身体 身長
 Encore trois : 幾 combien | 偶 par hasard ; pair | 容 contenir ; apparence
+# Kanji que la liste d'origine range plus haut, mais que l'examen N3 demande : 11 des 28 questions de kanji des livrets officiels N3
+# (2012 et 2018) en ont un. Ce sont ceux de l'ancienne liste officielle du 2級 qui servent dans deux mots du site, dans un mot N5 ou N4,
+# ou dans un livret, et 豆. Les plus utiles d'abord. preparer.py lit ici lesquels ajouter.
+S’entraîner ensemble : 訓 instruction ; lecture japonaise | 練 s’exercer | 協 coopérer | 応 répondre ; réagir
+La santé et la chaleur : 健 en bonne santé | 康 paix ; santé | 温 chaud ; température | 暖 doux (temps) ; chauffer
+Les échanges de marchandises : 税 impôt ; taxe | 輸 transporter | 貨 marchandise ; monnaie | 貿 commerce
+Recruter et guider : 募 recruter ; rassembler | 案 idée ; proposition | 課 leçon ; service | 講 cours ; conférence
+Au bord de l’eau : 波 vague | 湖 lac | 池 étang | 岸 rive ; côte | 島 île
+Combien ? : 量 quantité ; mesurer | 倍 double ; fois | 億 cent millions | 減 diminuer
+À table : 豆 haricot ; graine | 菜 légume | 皿 assiette | 塩 sel
+Le ciel : 雲 nuage | 曇 se couvrir (ciel) | 星 étoile | 昇 s’élever
+Nouer et mélanger : 結 nouer ; conclure | 接 toucher ; contact | 絡 s’emmêler ; relier | 混 mélanger
+Ce qui a de la valeur : 価 prix ; valeur | 賞 prix ; récompense | 宝 trésor | 豊 abondant
+Les appareils : 器 récipient ; appareil > 楽器 器用 | 械 machine | 設 installer ; établir | 装 équiper ; habiller
+Vérifier et calculer : 検 examiner | 査 enquêter | 測 mesurer | 算 calculer
+L’entreprise (2) : 営 gérer (une affaire) | 専 spécialité ; exclusif | 準 norme ; préparer | 競 rivaliser
+Protéger : 保 garder ; garantir | 防 empêcher ; défendre | 救 sauver | 禁 interdire
+Les formes (2) : 片 un seul côté ; morceau | 角 angle ; coin > 角|かど 四角 | 丸 rond | 型 modèle ; type
+Le corps (2) : 血 sang | 骨 os | 毛 poil ; cheveu | 腕 bras ; talent
+Allonger : 延 prolonger | 張 tendre ; étirer | 伸 s’étirer ; grandir | 超 dépasser
+Remplacer : 換 échanger | 替 remplacer | 改 corriger ; réformer | 補 compléter
+Seul ou en groupe : 独 seul | 個 individu ; unité | 団 groupe | 仲 relation (entre personnes)
+Fabriquer : 製 fabriquer ; produit | 造 créer ; construire | 築 bâtir | 基 base
+Technique et résultat : 技 technique ; habileté | 操 manœuvrer | 効 avoir de l’effet | 録 enregistrer
+Encore une fois : 再 à nouveau | 復 revenir ; répéter | 逆 inverse | 並 s’aligner
+Autour de nous : 囲 entourer | 周 tour ; alentours | 辺 environs | 隅 coin
+Les frontières : 境 frontière ; limite | 帯 ceinture ; zone | 区 arrondissement ; séparer | 郊 banlieue
+Fort ou faible : 弱 faible | 低 bas | 短 court | 軽 léger
+Les épaisseurs : 厚 épais | 薄 fin ; léger (goût) | 浅 peu profond | 狭 étroit
+Simple ou compliqué : 簡 simple | 複 multiple ; compliqué | 異 différent ; étrange | 故 cause ; accident
+Porter un jugement : 評 évaluer | 批 critiquer | 比 comparer | 善 bien ; bon
+Mettre en ordre : 整 ranger ; organiser | 順 ordre ; tour | 修 réparer ; étudier | 省 omettre ; réfléchir sur soi
+Aux extrêmes : 極 extrême ; pôle | 普 général ; ordinaire | 勢 force ; élan | 快 agréable
+L’histoire : 歴 parcours ; passé | 史 histoire | 久 longtemps | 永 éternel
+En classe : 授 donner ; enseigner | 詞 mot (en grammaire) | 第 numéro ; rang > 次第に | 了 terminer
+Le temps d’une vie : 齢 âge | 卒 finir ses études | 将 chef ; à venir | 翌 suivant (jour, année)
+Le train et la voiture : 鉄 fer | 停 s’arrêter | 駐 stationner | 輪 roue ; anneau
+Se déplacer : 移 déplacer | 航 naviguer ; voler | 陸 terre ferme | 舟 barque
+Les paquets : 包 emballer | 袋 sac | 封 fermer (une lettre) | 筒 tube
+Envoyer et confier : 届 livrer ; arriver | 郵 courrier | 贈 offrir | 預 confier ; déposer
+Le ménage : 汚 sale | 掃 balayer | 濯 laver (le linge) | 磨 polir ; brosser
+La fête : 祭 fête (traditionnelle) | 祝 célébrer | 踊 danser | 劇 théâtre
+Les saisons (2) : 季 saison | 節 période ; économiser > 節約 | 暑 chaud (temps) | 涼 frais (temps)
+La cuisson : 焼 griller ; cuire | 燃 brûler | 蒸 cuire à la vapeur | 沸 bouillir
+Sec ou mouillé : 乾 sécher | 湿 humide | 溶 fondre | 泥 boue
+Au toucher : 柔 souple ; tendre | 硬 dur | 細 fin ; détaillé | 触 toucher
+Les images (2) : 象 éléphant ; forme | 像 statue ; image | 印 marque ; tampon | 刷 imprimer
+Écrire et publier : 著 écrire (un livre) | 版 édition | 誌 revue | 章 chapitre
+Présenter avec respect : 紹 présenter > 紹介 | 介 être entre deux > 紹介 | 敬 respecter | 尊 estimer ; précieux | 姓 nom de famille
+Les mots polis : 拝 saluer ; prier (humble) | 伺 rendre visite (humble) | 召 appeler ; manger (honorifique) | 承 accepter ; comprendre
+Jeter et ramasser : 捨 jeter | 拾 ramasser | 埋 enterrer | 刺 piquer
+À la campagne : 農 agriculture | 村 village | 林 bois | 森 forêt
+Les plantes : 植 planter | 根 racine | 枝 branche | 咲 fleurir
+Les bêtes : 虫 insecte | 羽 aile ; plume | 卵 œuf | 匹 petit animal (pour compter)
+Compter les choses : 枚 feuille (pour compter) | 冊 livre (pour compter) | 軒 maison (pour compter) | 零 zéro
+Les tissus : 布 tissu | 綿 coton | 糸 fil | 衣 vêtement
+Les bâtiments (2) : 階 étage | 門 portail | 庫 entrepôt | 蔵 réserve ; conserver
+Dans la maison : 床 sol ; plancher | 壁 mur | 畳 tatami | 戸 porte
+En ville (2) : 橋 pont | 坂 pente | 寺 temple | 線 ligne
+Au bain : 湯 eau chaude | 泉 source | 浴 se baigner | 泊 passer la nuit
+Les objets du quotidien : 机 bureau (meuble) | 帽 chapeau | 筆 pinceau ; écrire | 荷 bagage
+Bois, tubes et lampes : 板 planche | 棒 bâton | 管 tube ; gérer | 灯 lampe
+Les billets : 券 billet ; bon | 札 billet de banque ; étiquette | 符 marque ; ticket | 額 somme ; front
+Les couleurs (2) : 黄 jaune | 緑 vert | 紅 rouge vif | 塗 peindre
+Le goût : 甘 sucré | 辛 piquant | 菓 gâteau | 喫 boire ; fumer
+Les liquides (2) : 油 huile | 乳 lait | 液 liquide | 毒 poison
+En poudre : 粉 farine ; poudre | 灰 cendre | 砂 sable | 脂 graisse
+Chez les malades : 療 soigner | 看 veiller sur | 泣 pleurer | 鼻 nez
+Les enfants et l’amour : 児 petit enfant | 童 enfant | 坊 petit garçon ; moine | 恋 amour (d’un couple)
+Ce qu’on veut : 志 volonté ; but | 祈 prier | 依 dépendre de | 珍 rare
+Le pouvoir : 党 parti (politique) | 軍 armée | 則 règle | 律 loi
+Au fond des choses : 奥 fond ; intérieur | 裏 envers ; derrière | 底 fond ; bas | 含 contenir ; inclure
+Lumière et mouvement : 照 éclairer | 展 déployer | 震 trembler | 損 perte ; abîmer

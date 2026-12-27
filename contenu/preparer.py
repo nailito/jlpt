@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ecritures import Erreur, en_kanji, en_trop, lire_ecritures, signaux  # noqa: E402
+from lecons import lire_lecons  # noqa: E402
 
 ICI = Path(__file__).resolve().parent
 SRC = ICI / "sources"
@@ -193,22 +194,32 @@ def trouver_sens(mot, index):
     return [], 0
 
 
-def lire_kanji():
+def lire_kanji(ids):
     niveaux = json.loads((SRC / "kanji-niveaux.json").read_text(encoding="utf-8"))
     voulus = {k: v["jlpt_new"] for k, v in niveaux.items() if v.get("jlpt_new") in NIVEAUX}
-    res = {}
+    # Les kanji du N3 que cette liste oublie viennent des leçons, avec leur sens. Ils ont « ajoute ».
+    ajoutes = {k: sens for l in lire_lecons() if l["niveau"] == 3 for k, sens in l["fiches"] if k not in voulus}
+    res, durs = {}, set()
     for c in lire_tgz("kanjidic2-all.tgz")["characters"]:
-        k = c["literal"]
-        if k not in voulus:
+        k, misc = c["literal"], c["misc"]
+        # Trop dur pour l'examen N3 : absent des anciennes listes officielles jusqu'au 2級, et appris après l'école primaire.
+        if (misc["jlptLevel"] or 1) < 2 and (misc["grade"] or 9) > 6:
+            durs.add(k)
+        if k not in voulus and k not in ajoutes:
             continue
         g = c["readingMeaning"]["groups"]
         lect = [r for x in g for r in x["readings"]]
-        niveau = 5 if k in KANJI_N5 else voulus[k]
+        niveau = 5 if k in KANJI_N5 else voulus.get(k, 3)
         res[k] = dict(sens=[m["value"] for x in g for m in x["meanings"] if m["lang"] == "fr"][:4],
                       on=[r["value"] for r in lect if r["type"] == "ja_on"][:3],
-                      kun=[r["value"] for r in lect if r["type"] == "ja_kun"][:4],
-                      niveau=niveau, traits=c["misc"]["strokeCounts"][0])
-    return res
+                      kun=[r["value"] for r in lect if r["type"] == "ja_kun"],
+                      niveau=niveau, traits=misc["strokeCounts"][0])
+        if k in ajoutes:
+            res[k] |= dict(sens=ajoutes[k].partition(" > ")[0].split(" ; "), ajoute=True)
+            # Les lectures des mots du site d'abord : きたない pour 汚, pas けがす.
+            res[k]["kun"].sort(key=lambda r: f"{k}{r.partition('.')[2]}|{r.replace('.', '')}" not in ids)
+        res[k]["kun"] = res[k]["kun"][:4]
+    return res, durs
 
 
 def lire_phrases():
@@ -288,7 +299,8 @@ def trouver_phrase(mot, phrases, connus, ambigus):
 
 
 def main():
-    mots, index, kanji, phrases = lire_mots(), index_francais(), lire_kanji(), lire_phrases()
+    mots, index, phrases = lire_mots(), index_francais(), lire_phrases()
+    kanji, durs = lire_kanji({m["id"] for m in mots})
     f = ICI / "traductions.json"
     ajouts = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     inconnus = set(ajouts) - {m["id"] for m in mots}
@@ -297,7 +309,7 @@ def main():
     # Pour chaque niveau, seulement ce qui est appris jusque-là : le N3 ne change rien aux phrases N5-N4.
     trop = en_trop([m["id"] for m in mots], lire_ecritures())
     phrases = [p for p in phrases if not trop.search(p[1])]
-    connus = {n: {k for k, v in kanji.items() if v["niveau"] >= n} for n in NIVEAUX}
+    connus = {n: {k for k, v in kanji.items() if v["niveau"] >= n and "ajoute" not in v} for n in NIVEAUX}
     ambigus = {n: {e for e, x in collections.Counter(m["ecriture"] for m in mots if m["niveau"] >= n).items() if x > 1} for n in NIVEAUX}
     ecrites = lire_phrases_ecrites(mots, connus)
     sorties, manquants, doutes, revue = [], [], [], []
@@ -319,6 +331,10 @@ def main():
         # du niveau où tous ses kanji sont connus, ou jamais (0) quand un kanji n'est enseigné à aucun niveau.
         if m["niveau"] == 5 and (des := min([kanji[k]["niveau"] if k in kanji else 5 * (k in KANJI_OUBLIES[5]) for k in KANJI.findall(m["ecriture"]) if k != "々"], default=5)) < 5:
             d["lireDes"] = des
+        # Au N4 et au N3, l'examen demande aussi des kanji hors de la liste du site (雲, 訓練), mais jamais un kanji trop dur (挨拶, 雰囲気) :
+        # sa lecture est au-dessus, ou le mot est en hiragana.
+        if set(m["ecriture"]) & durs:
+            d["lireDes"] = 0
         if m["affixe"]:
             d["affixe"] = True
         if autre := en_kanji(m["id"], m["ecriture"]):

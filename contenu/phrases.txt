@@ -980,7 +980,7 @@
 入場|にゅうじょう = 入場は午後五時までです。 = On peut entrer jusqu'à cinq heures de l'après-midi.
 冷やす|ひやす = ビールを冷やしておきます。 = Je mets la bière au frais.
 当てる|あてる = ボールを木に当てました。 = J'ai touché l'arbre avec la balle.
-一層|いっそう = 風が吹いて、一層さむくなりました。 = Avec le vent, il fait encore plus froid.
+一層|いっそう = 風が吹いて、いっそう寒くなりました。 = Avec le vent, il fait encore plus froid.
 次第|しだい = 分かり次第、電話します。 = Je vous appelle dès que je le sais.
 要点|ようてん = 話の要点をノートに書きました。 = J'ai noté les points essentiels dans mon cahier.
 挙げる|あげる = 質問がある人は手を挙げてください。 = Levez la main si vous avez une question.
@@ -1660,7 +1660,7 @@
 飯|めし = 今夜、いっしょに飯を食いに行こう。 = Allons manger un morceau ensemble ce soir.
 滅多に|めったに = 父はめったに怒らない。 = Mon père se fâche rarement.
 メモ = 電話の内容をメモしておいた。 = J'ai noté le contenu de l'appel.
-面|めん = この計画には良い面も悪い面もある。 = Ce projet a de bons et de mauvais côtés.
+面|めん = この計画にはよい面も悪い面もある。 = Ce projet a de bons et de mauvais côtés.
 綿|めん = 夏は綿のシャツが気持ちいい。 = En été, les chemises en coton sont agréables.
 もしも = もしも空を飛べたら、どこへ行きたいですか。 = Si jamais vous pouviez voler, où aimeriez-vous aller ?
 もっとも = 彼が怒るのももっともだ。 = Il est bien normal qu'il se fâche.
@@ -2180,3 +2180,6 @@
 代金|だいきん = 代金はレジでお払いください。 = Veuillez payer à la caisse.
 照明|しょうめい = 十一時に部屋の照明を消した。 = J'ai éteint l'éclairage de la chambre à onze heures.
 平等|びょうどう = 人間はみな平等である。 = Tous les hommes sont égaux.
+良い|よい = よい週末を。 = Bon week-end.
+済ませる|すませる = もう仕事はすませたよ。 = J'ai déjà fini mon travail.
+狩り|かり = 父は冬に山で狩りをする。 = Mon père chasse dans la montagne en hiver.

@@ -67,7 +67,7 @@ def se_lit(k, lecture, mot):
 
 
 # 上手 se lit じょうず d'un bloc : ズ n'est pas une lecture à apprendre pour 手.
-EXCEPTIONS = {("手", "ズ")}
+EXCEPTIONS = {("手", "ズ"), ("結", "ケチ"), ("蔵", "ソウ")}
 
 
 def lectures_utiles(k, fiche, mots, niveau, choisis):
@@ -118,6 +118,9 @@ def choisir_mots(lecons, mots):
             lisibles = [m for m in possibles if set(KANJI.findall(m["ecriture"])) <= connus]
             choix[k] = [m["id"] for m in [m for m in lisibles if m["niveau"] >= l["niveau"]][:MOTS_PAR_KANJI] or lisibles[:1] or possibles[:1]]
             pris |= set(choix[k])
+    # Tous ses mots sont déjà pris : 康 montre 健康, comme 健.
+    for k in choix:
+        choix[k] = choix[k] or [m["id"] for m in sorted((m for m in mots if k in m["ecriture"] and set(KANJI.findall(m["ecriture"])) <= connus), key=lambda m: -m["niveau"])][:1]
     return choix
 
 

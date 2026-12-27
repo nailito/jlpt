@@ -432,10 +432,10 @@
 
 # m3-yoi | contexte | 3 | 良い|よい
 ? 体のために、もっと野菜を食べたほうが（　）と医者に言われた。
-+ 良い
-- 悪い = « mauvais, mal »
-- 早い = « tôt »
-- 多い = « beaucoup, nombreux »
++ よい
+- ひどい = « terrible »
+- ずるい = « malhonnête, tricheur »
+- うるさい = « bruyant »
 = Le médecin m'a dit que je ferais mieux de manger plus de légumes.
 
 # m3-un | contexte | 3 | 運|うん
@@ -4369,7 +4369,7 @@
 # m3-makaseru | contexte | 3 | 任せる|まかせる
 ? この仕事は、経験のある山田さんに（　）。
 + 任せよう
-- 済ませよう = « finir (une tâche) »
+- すませよう = « finir (une tâche) »
 - 知らせよう = « informer » : il faudrait を seul
 - 合わせよう = 合わせる, « joindre, accorder, régler »
 = Confions ce travail à Yamada, qui a de l'expérience.
@@ -4657,9 +4657,9 @@
 # m3-kyuukei | paraphrase | 3 | 休憩|きゅうけい
 ? 【十｛分間|ぷんかん｝、休憩しましょう。】
 + 十｛分間|ぷんかん｝、休みましょう。
-- ｛十｛分間|ぷんかん｝、歩きましょう。｝ = « Marchons. »
-- ｛十｛分間|ぷんかん｝、話し合いましょう。｝ = « Discutons. »
-- ｛十｛分間|ぷんかん｝、待ちましょう。｝ = « Attendons. »
+- 十｛分間|ぷんかん｝、歩きましょう。 = « Marchons. »
+- 十｛分間|ぷんかん｝、話し合いましょう。 = « Discutons. »
+- 十｛分間|ぷんかん｝、待ちましょう。 = « Attendons. »
 = 休憩（きゅうけい） : pause, faire une pause (〜する). Faisons une pause de dix minutes.
 
 # m3-hitori | contexte | 3 | 独り|ひとり
@@ -7794,7 +7794,7 @@
 ? 【姉は、今、妊娠している。】
 + 姉のおなかには、赤ちゃんがいる。
 - 姉は、赤ちゃんを産んだところだ。 = « Elle vient d'accoucher. »
-- ｛姉は、赤ちゃんを｛抱|だ｝いている。｝ = « Elle tient un bébé dans ses bras. »
+- 姉は、赤ちゃんを｛抱|だ｝いている。 = « Elle tient un bébé dans ses bras. »
 - 姉は、赤ちゃんを欲しがっている。 = « Elle veut un bébé. »
 = 妊娠（にんしん） : grossesse, être enceinte (〜する). Ma sœur est enceinte en ce moment.
 
