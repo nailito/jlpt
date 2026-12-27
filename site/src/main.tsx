@@ -13,8 +13,10 @@ import { Application } from './ecrans/Application'
 import { demarrerNavigation } from './ecrans/navigation'
 import { creerCalcul } from './logique/cartes'
 import type { FicheKanji, Mot, PointGrammaire, Question } from './logique/types'
+import { suivreMisesAJour } from './miseAJour'
 
 demarrerNavigation()
+suivreMisesAJour()
 const racine = createRoot(document.getElementById('racine')!)
 
 async function charger<T>(nom: string): Promise<T> {

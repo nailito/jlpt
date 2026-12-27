@@ -146,7 +146,8 @@ function UnBloc({ encore }: { encore: () => void }) {
         {dejaSolide ? (
           <>
             <Remplace vers={adressePlacement('kanji', complet.niveauVise)} data-role="action-principale" className="encore"><Confettis />Continuer <Fleche /></Remplace>
-            <Sortie direct vers="#/aujourdhui">Plus tard</Sortie>
+            {/* Pendant le tutoriel, un seul chemin : « Quitter » attend sur l'écran suivant. */}
+            {!accueilGuide(guide.phase) && <Sortie direct vers="#/aujourdhui">Plus tard</Sortie>}
           </>
         ) : accueilGuide(guide.phase) ? (
           <Sortie direct vers="#/aujourdhui" data-role="action-principale" className="encore"><Confettis />Continuer <Fleche /></Sortie>
