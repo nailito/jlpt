@@ -83,6 +83,12 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .atelier .encre { stroke: var(--accent) }
 @keyframes tracer-trait { to { stroke-dashoffset: 0 } }
 
+/* Pas d'écoute pendant 15 min */
+.pas-ecoute { display: flex; justify-content: center; margin: .5rem auto 0; color: var(--secondaire) }
+.pause-ecoute { display: grid; justify-content: center; gap: .625rem; margin-top: 1.25rem }
+.pause-ecoute > * { text-decoration: none; display: flex; align-items: center; justify-content: center; min-height: 48px; margin: 0; padding-inline: 1.25rem }
+.avis-pause { margin-top: .75rem; font-size: .875rem; color: var(--secondaire) }
+
 /* Retracer après une erreur, en leçon et à l'entraînement */
 .retracer { display: grid; justify-items: center; gap: .5rem; width: 100%; margin-top: 1rem; scroll-margin-block: 5.5rem 1rem; text-align: center }
 .retracer p { margin: 0 }

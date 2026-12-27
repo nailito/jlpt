@@ -6,6 +6,7 @@ import type { FicheKanji, Mot, PointGrammaire, Question, Reglages } from '../log
 import type { Progression } from '../donnees/progression'
 import type { ResultatSynchro } from '../donnees/synchro'
 import type { EtatGuide } from './Guide'
+import type { PauseEcoute } from './usePauseEcoute'
 
 export type EtatSynchro = ResultatSynchro | { etat: 'non_configure' } | { etat: 'en_cours' }
 
@@ -26,6 +27,7 @@ export interface Application {
   /** Voix japonaise de l'appareil, ou null. */
   voix: SpeechSynthesisVoice | null
   guide: EtatGuide
+  pauseEcoute: PauseEcoute
 }
 
 export const ContexteApplication = createContext<Application | null>(null)
@@ -100,17 +102,18 @@ export function useAcquis(): 5 | 4 | undefined {
 }
 
 export function useContexteBloc(): Contexte {
-  const { progression, mots, grammaire, questions } = useApplication()
+  const { progression, mots, grammaire, questions, pauseEcoute } = useApplication()
+  const ecoute = !pauseEcoute.fin
   const { cartes, journal, reglages } = useProgression()
   const maintenant = useMaintenant()
   const niveauVise = niveauDe(reglages)
   const acquis = useAcquis()
   return useMemo(
     () => ({
-      maintenant, mots, grammaire, questions, cartes, journal, son: true, audio: true, niveauVise, acquis,
+      maintenant, mots, grammaire, questions, cartes, journal, son: ecoute, audio: ecoute, niveauVise, acquis,
       graine: reglages.repartirDe, graineTest: graineTest(journal, progression.appareil, reglages.repartirDe),
     }),
-    [progression, maintenant, mots, grammaire, questions, cartes, journal, niveauVise, acquis, reglages.repartirDe],
+    [progression, maintenant, mots, grammaire, questions, cartes, journal, ecoute, niveauVise, acquis, reglages.repartirDe],
   )
 }
 

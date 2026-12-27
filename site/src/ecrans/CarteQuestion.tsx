@@ -5,6 +5,7 @@ import type { Question, TypeQuestion } from '../logique/types'
 import { useApplication } from './contexte'
 import { Dialogue } from './Dialogue'
 import { Correction } from './Correction'
+import { PasDEcoute } from './PauseEcoute'
 import { useDelai, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
 import { Signaler } from './Signaler'
@@ -40,9 +41,11 @@ interface Proprietes {
   valider: (juste: boolean) => Promise<boolean>
   continuer: () => void
   passer: () => void
+  /** Met l'écoute en pause. */
+  passerEcoute: () => void
 }
 
-export function CarteQuestion({ question: q, test, valider, continuer, passer }: Proprietes) {
+export function CarteQuestion({ question: q, test, valider, continuer, passer, passerEcoute }: Proprietes) {
   const [choix] = useState(() => q.ordre?.map((i) => q.choix[i]) ?? melanger(q.choix))
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
@@ -103,6 +106,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer }:
           </span>
         )}
       </div>
+      {q.audio && !corrige && <PasDEcoute passer={() => { if (pret()) passerEcoute() }} />}
       {retracer}
       {corrige && (
         <section data-role="correction" data-resultat={juste ? 'juste' : 'faux'} aria-label="Correction">

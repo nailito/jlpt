@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { contexteEpreuve, EPREUVES, NOMS_EPREUVES } from '../logique/epreuves'
-import { ADRESSE_TEST, questionsTest } from '../logique/questions'
+import { ADRESSE_TEST, resteTest } from '../logique/questions'
 import type { Reglages } from '../logique/types'
 import { IconeEpreuve } from './Aujourdhui'
 import { PremiersPas } from './PremiersPas'
@@ -70,7 +70,7 @@ export function Onboarding({ terminer }: { terminer: (adresse: string) => void }
       </PremiersPas>
     )
   }
-  const parties = EPREUVES.map((epreuve) => ({ epreuve, nombre: questionsTest(contexteEpreuve(epreuve, contexte)).length }))
+  const parties = EPREUVES.map((epreuve) => ({ epreuve, nombre: resteTest(contexteEpreuve(epreuve, contexte)).nb }))
   const total = parties.reduce((n, p) => n + p.nombre, 0)
   return (
     <PremiersPas pose="guide" retour={() => setEtape(1)}>

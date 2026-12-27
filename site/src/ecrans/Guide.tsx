@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import type { Progression } from '../donnees/progression'
 import { ecrireGuide, etapeGuide, lireGuide, phaseSuivante, type EtapeGuide, type LieuGuide, type PhaseGuide } from '../logique/guide'
-import { questionsTest } from '../logique/questions'
+import { testFini } from '../logique/questions'
 import { BulleGuide } from './BulleGuide'
 import { useApplication, useContexteBloc, useProgression } from './contexte'
 import { sortirVers } from './navigation'
@@ -41,7 +41,7 @@ export function useEtatGuide(progression: Progression): EtatGuide {
 /** Le test peut se finir en plusieurs fois, par ses parties ou sur un autre appareil : seules ses réponses disent qu'il est fini. */
 export function AttenteTest() {
   const { guide: { changer } } = useApplication()
-  const fini = questionsTest(useContexteBloc()).length === 0
+  const fini = testFini(useContexteBloc())
   useEffect(() => { if (fini) changer('bienvenue') }, [fini, changer])
   return null
 }

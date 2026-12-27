@@ -1,6 +1,6 @@
 import { cartesDues, choisirBloc, SEUIL_PAUSE, type Contexte } from './blocs'
 import { estEcoute, estGrammaire } from './cartes'
-import { COMPETENCES, competenceDe, ETATS, estExamen, estQuestion, idQuestion, noteTest, questionsTest, resultatTest, suisJePret, type Competence } from './questions'
+import { COMPETENCES, competenceDe, ETATS, estExamen, estQuestion, idQuestion, noteTest, resultatTest, suisJePret, testFini, type Competence } from './questions'
 import type { Question } from './types'
 
 /** Les trois épreuves du JLPT, dans l'ordre de l'examen. La lecture se passe avec la grammaire. */
@@ -37,13 +37,13 @@ export function conseiller(c: Contexte, contextes = EPREUVES.map((e) => contexte
   const etats = suisJePret(c.questions, c.journal, c.niveauVise).parties
   const limite = c.maintenant.getTime() - SEMAINE
   // Le test mesure, il n'entraîne pas : une fois fini, ses blocs ne comptent plus comme du travail sur une partie.
-  const testFini = !questionsTest(c).length
-  const lignes = testFini ? resultatTest(c.questions, c.journal, c.niveauVise) : []
+  const mesure = testFini(c)
+  const lignes = mesure ? resultatTest(c.questions, c.journal, c.niveauVise) : []
   const possibles = contextes.filter((x) => choisirBloc(x) !== null).map((x) => ({
     epreuve: x.epreuve!,
     dues: cartesDues(x).length,
     etat: Math.min(...etats.filter((p) => EPREUVE[p.competence] === x.epreuve).map((p) => ETATS.indexOf(p.etat))),
-    blocs: new Set(x.journal.filter((e) => Date.parse(e.date) >= limite && !(testFini && e.typeBloc === 'test')).map((e) => e.bloc)).size,
+    blocs: new Set(x.journal.filter((e) => Date.parse(e.date) >= limite && !(mesure && e.typeBloc === 'test')).map((e) => e.bloc)).size,
     test: Math.min(...COMPETENCES.filter((k) => EPREUVE[k] === x.epreuve).map((k) => noteTest(lignes, k))),
   }))
   if (!possibles.length) return null

@@ -135,6 +135,10 @@ function composer(k: string, type: TypeKana, c: Contexte): QuestionKana {
   return { type: 'lire', kana: k, bon: sonDe(k), choix: choix.map((x) => ({ texte: sonDe(x), kana: x })) }
 }
 
+/** La même question sans le son, pendant une pause de l'écoute : le kana s'affiche et on choisit sa lecture. */
+export const sansSon = (q: QuestionKana): QuestionKana =>
+  q.type === 'entendre' ? { type: 'lire', kana: q.kana, bon: sonDe(q.kana), choix: q.choix.map((x) => ({ ...x, texte: sonDe(x.kana!) })) } : q
+
 /** Dix kana à demander. Peu d'erreurs : chacune revient deux fois au plus, puis ceux qui leur ressemblent. */
 function choisir(source: Source, ecriture: Ecriture, erreurs: string[], hasard?: () => number): string[] {
   const tous = melanger(liste(ecriture, source === 'accents' || source === 'composes' ? source : 'base').map((k) => k.kana), hasard)

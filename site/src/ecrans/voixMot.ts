@@ -30,6 +30,12 @@ function direMot(mot: Mot, secours: SpeechSynthesisVoice | null) {
   lecteur.play().catch(() => { /* Refusé ou interrompu : le bouton reste là. */ })
 }
 
+/** Coupe le mot en cours. */
+export function taire() {
+  lecteur?.pause()
+  if ('speechSynthesis' in window) speechSynthesis.cancel()
+}
+
 /** Dit ce mot, et charge le son dès l'affichage. */
 export function useVoixMot(mot: Mot): () => void {
   const { voix } = useApplication()

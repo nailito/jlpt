@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { apresReponse, choisirBloc, composerBloc, dureeMax, type Element } from '../logique/blocs'
+import { apresReponse, choisirBloc, composerBloc, dureeMax, type Contexte, type Element } from '../logique/blocs'
 import { cleLire, estEcoute, estGrammaire, motDe } from '../logique/cartes'
 import { adresseEpreuve, conseiller, contexteEpreuve, epreuveDuHash, NOMS_EPREUVES } from '../logique/epreuves'
 import { accueilGuide } from '../logique/guide'
 import { adressePlacement } from '../logique/placement'
 import { reglesDuBloc } from '../logique/lecon-ratee'
-import { ADRESSE_TEST, CAUSES, composerSerie, effets, estQuestion, idQuestion, questionsTest } from '../logique/questions'
+import { sansEcoute, seFaitALOreille } from '../logique/pauseEcoute'
+import { ADRESSE_TEST, CAUSES, composerSerie, effets, estQuestion, idQuestion, testFini } from '../logique/questions'
 import type { Mot, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
 import { NOMS_BLOCS } from './Aujourdhui'
@@ -17,14 +18,15 @@ import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
 import { Signaler } from './Signaler'
 import { Remplace, remplacer, sortir, Sortie, useTitre } from './navigation'
+import { EcouteEnPause } from './PauseEcoute'
 import { ToucheContinuer } from './reponse'
 import { PremiersPas } from './PremiersPas'
 import { Depart, ResultatTest, useDejaSolide } from './ResultatTest'
 import { Japonais } from './Texte'
 import { Confettis, Fleche, Nombre } from './Transitions'
 import { useGrammaire } from './useLecons'
-import { precharger } from './voixMot'
-
+import { heureDe } from './usePauseEcoute'
+import { precharger, taire } from './voixMot'
 
 /** Enchaîne les blocs. La clé remet tout à zéro à chaque nouveau bloc. */
 export function Bloc() {
@@ -35,7 +37,7 @@ export function Bloc() {
 function UnBloc({ encore }: { encore: () => void }) {
   const complet = useContexteBloc()
   const [plan, setPlan] = useState<{ id: string; type: TypeBloc; file: Element[] } | null>(null)
-  const { progression, motsParId, grammaireParId, questionsParId, synchroniserMaintenant, guide } = useApplication()
+  const { progression, motsParId, grammaireParId, questionsParId, synchroniserMaintenant, guide, pauseEcoute } = useApplication()
   const { cartes } = useProgression()
   const [position, setPosition] = useState(0)
   const [bilan, setBilan] = useState({ reponses: 0, reussies: 0 })
@@ -58,18 +60,31 @@ function UnBloc({ encore }: { encore: () => void }) {
   const contexte = useMemo(() => (epreuve ? contexteEpreuve(epreuve, complet) : complet), [epreuve, complet])
   const suivant = cause ? 'questions' : toutLeTest ? 'test' : choisirBloc(contexte)
   useTitre(plan ? NOMS_BLOCS[plan.type] : epreuve ? NOMS_EPREUVES[epreuve] : null)
+  const composer = (type: TypeBloc | null, c: Contexte) => (cause ? composerSerie(cause, c) : type ? composerBloc(type, c) : [])
+  /** Il ne reste que de l'écoute, en pause : on attend un geste pour la reprendre. */
+  const [attente, setAttente] = useState(() => {
+    const avec = { ...contexte, son: true, audio: true }
+    return !!pauseEcoute.fin && !composer(suivant, contexte).length && composer(suivant ?? choisirBloc(avec), avec).length > 0
+  })
+  /** La question affichée juste après avoir passé l'écoute. */
+  const [passee, setPassee] = useState<string | null>(null)
   const commencer = () => {
-    if (!suivant) return
-    const file = cause ? composerSerie(cause, contexte) : composerBloc(suivant, contexte)
+    if (!suivant || attente) return
+    const file = composer(suivant, contexte)
     if (!file.length) return
     debut.current = Date.now()
+    setPosition(0)
     setPlan({ id: crypto.randomUUID(), type: suivant, file })
   }
   // Le contenu est figé au départ : la voix ou une synchronisation qui arrive ensuite ne change pas un bloc commencé.
-  useEffect(() => { if (!plan) commencer() }, [suivant])
+  useEffect(() => { if (!plan) commencer() }, [suivant, attente])
   // Un bloc commencé avec du réseau se finit sans : tous ses mots sont chargés au départ.
   useEffect(() => { if (plan) precharger(plan.file.flatMap((e) => motsParId.get(motDe(e.cle)) ?? [])) }, [plan?.id])
 
+  if (attente) {
+    const titre = epreuve ? NOMS_EPREUVES[epreuve] : toutLeTest ? NOMS_BLOCS.test : NOMS_BLOCS.ecoute
+    return <EcouteEnPause titre={titre} retour={retour} encore={encore} reprendre={() => { pauseEcoute.finir(); setAttente(false) }} />
+  }
   if (!plan) {
     return (
       <>
@@ -128,12 +143,35 @@ function UnBloc({ encore }: { encore: () => void }) {
     }
   }
 
+  /** Rien n'est noté : ces questions reviendront telles quelles. */
+  const passerEcoute = () => {
+    if (occupe.current) return
+    taire()
+    pauseEcoute.lancer()
+    void synchroniserMaintenant()
+    const file = plan.type === 'test'
+      ? [...plan.file.slice(0, position), ...composerBloc('test', { ...contexte, son: false, audio: false })]
+      : sansEcoute(plan.file, position, questionsParId)
+    if (position < file.length) {
+      setPlan({ ...plan, file })
+      setPassee(file[position].cle)
+      debut.current = Date.now()
+    } else if (plan.file.slice(0, position).some((x) => !seFaitALOreille(x, questionsParId))) {
+      // Tout le reste est fait : le bloc compte.
+      occupe.current = true
+      avancer(file).then(() => setErreur(''), () => setErreur('La fin du bloc n’a pas été enregistrée. Réessaie.')).finally(() => { occupe.current = false })
+    } else {
+      setPlan(null)
+      setAttente(true)
+    }
+  }
+
   const arreter = () => {
     void synchroniserMaintenant()
     sortir(retour)
   }
 
-  if (fini && plan.type === 'test' && !questionsTest(complet).length) {
+  if (fini && plan.type === 'test' && testFini(complet)) {
     const premiere = conseiller(complet)?.epreuve
     const activite = premiere && { vocabulaire: 'le vocabulaire et les kanji', grammaire: 'la grammaire et la lecture', ecoute: 'l’écoute' }[premiere]
     const commencer = () => {
@@ -174,7 +212,9 @@ function UnBloc({ encore }: { encore: () => void }) {
             : `${pluriel(bilan.reussies, 'réponse réussie', 'réponses réussies')} sur ${bilan.reponses}.`}
         </p>
         {plan.type === 'test' ? <ResultatTest /> : <LeconsUtiles bloc={plan.id} />}
-        <button type="button" data-role="action-principale" className="encore" onClick={encore}><Confettis />Encore un</button>{' '}
+        {toutLeTest && pauseEcoute.fin
+          ? <p>Il reste l’écoute, en pause jusqu’à {heureDe(pauseEcoute.fin)}.</p>
+          : <><button type="button" data-role="action-principale" className="encore" onClick={encore}><Confettis />Encore un</button>{' '}</>}
         <Sortie vers={retour}>Retour</Sortie>
         <EtatCompte />
       </>
@@ -186,26 +226,29 @@ function UnBloc({ encore }: { encore: () => void }) {
   const valider = (juste: boolean) => enregistrer(juste, effets(plan.type, question!, juste))
   /** Une question sur une carte : c'est la réponse qui la note, jamais la personne. */
   const noter = (juste: boolean) => enregistrer(juste, [{ element: e.cle, resultat: e.genre === 'tri' ? (juste ? 'connu' : 'a_apprendre') : juste ? 'su' : 'rate' }])
+  /** Une question retirée laisse sa place à la suivante : la position ne suffit pas à les distinguer. */
+  const vue = `${position} ${e.cle}`
   const test = { noter, continuer: () => void continuer() }
   return (
     <article data-role="carte" data-genre={e.genre} data-type={plan.type}>
       <header>
         <h1>{NOMS_BLOCS[plan.type]}</h1>
-        {plan.type !== 'test' && <AideExercice key={position} element={e} question={question} />}
+        {plan.type !== 'test' && <AideExercice key={vue} element={e} question={question} />}
         <label><Nombre valeur={position + 1} /> / {plan.file.length} <progress max={plan.file.length} value={position} /></label>{' '}
         <button type="button" data-role="arreter" onClick={arreter}>Quitter</button>
       </header>
+      {passee === e.cle && pauseEcoute.fin && <p role="status" className="avis-pause">Écoute en pause jusqu’à {heureDe(pauseEcoute.fin)}</p>}
       {question
-        ? <CarteQuestion key={position} question={question} test={plan.type === 'test'} valider={valider}
-            continuer={() => void continuer()} passer={() => void continuer()} />
+        ? <CarteQuestion key={vue} question={question} test={plan.type === 'test'} valider={valider}
+            continuer={() => void continuer()} passer={() => void continuer()} passerEcoute={passerEcoute} />
         : e.genre === 'voir'
           ? estGrammaire(e.cle)
-            ? <VoirGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
-            : <VoirMot key={position} mot={motsParId.get(motDe(e.cle))!} {...test} />
+            ? <VoirGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
+            : <VoirMot key={vue} mot={motsParId.get(motDe(e.cle))!} {...test} />
           : estGrammaire(e.cle)
-            ? <TestGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
-            : <TestMot key={position} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} {...test} />}
-      {e.genre === 'voir' && <ToucheContinuer key={position} continuer={test.continuer} />}
+            ? <TestGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
+            : <TestMot key={vue} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} passerEcoute={passerEcoute} {...test} />}
+      {e.genre === 'voir' && <ToucheContinuer key={vue} continuer={test.continuer} />}
       {erreur && <p role="alert">{erreur}</p>}
     </article>
   )

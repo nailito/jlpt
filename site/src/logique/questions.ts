@@ -126,7 +126,7 @@ function niveauxPoses(lignes: LigneTest[], competence: Competence, vise: Niveau)
   return finie(ligne(4)) && !solide(ligne(4)) && !ligne(3).faites ? [5, 4] : [4, 3]
 }
 
-/** Questions du test sans réponse, dans l'ordre : elles dépendent des réponses déjà données. L'écoute attend en mode « Sans le son ». */
+/** Questions du test sans réponse, dans l'ordre : elles dépendent des réponses déjà données. Celles d'écoute attendent la fin d'une pause (`audio` faux). */
 export function questionsTest({ questions, journal, audio, niveauVise, graineTest }: Contexte): Question[] {
   const reponses = historique(journal)
   const test = tirerTest(questions, journal, graineTest)
@@ -139,9 +139,12 @@ export function questionsTest({ questions, journal, audio, niveauVise, graineTes
   return [...reste.filter((q) => q.niveau === premier), ...COMPETENCES.flatMap((c) => suite.filter((q) => competenceDe(q) === c))]
 }
 
-/** Ce qui reste du test, et comment le dire. */
+/** Une pause de l'écoute retarde des questions : elle ne finit pas le test. */
+export const testFini = (c: Contexte) => questionsTest({ ...c, audio: true }).length === 0
+
+/** Ce qui reste du test, écoute en pause comprise, et comment le dire. */
 export function resteTest(c: Contexte): { nb: number; commence: boolean; texte: string } {
-  const nb = questionsTest(c).length
+  const nb = questionsTest({ ...c, audio: true }).length
   const commence = c.journal.some((e) => e.typeBloc === 'test')
   return { nb, commence, texte: commence ? pluriel(nb, 'question restante', 'questions restantes') : pluriel(nb, 'question', 'questions') }
 }

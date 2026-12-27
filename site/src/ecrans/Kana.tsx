@@ -1,9 +1,10 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
-import { composerSerie, ecritureDe, enKatakana, exemple, groupeMontre, lignes, noterKana, sonDe, type ChoixKana, type Ecriture, type Partie, type QuestionKana, type Source, type TypeKana } from '../logique/kana'
+import { composerSerie, ecritureDe, enKatakana, exemple, groupeMontre, lignes, noterKana, sansSon, sonDe, type ChoixKana, type Ecriture, type Partie, type QuestionKana, type Source, type TypeKana } from '../logique/kana'
 import { Atelier, Trace } from './Atelier'
 import { useApplication } from './contexte'
 import { Avancement } from './Etapes'
 import { useRetour } from './navigation'
+import { PasDEcoute } from './PauseEcoute'
 import { useDelai, useSuiteTrace, useTouches } from './reponse'
 import { ecrireKana, lireKana, useSonsKana, useTraitsKana, type EtatKana } from './useLecons'
 import './kana.css'
@@ -23,7 +24,7 @@ export function Kana({ haut }: { haut: ReactNode }) {
   const { contenu: traits, erreur, reessayer } = useTraitsKana()
   // Sans les sons, la révision marche quand même : elle ne pose pas de question à l'oreille.
   const { contenu: sons } = useSonsKana()
-  const { mots } = useApplication()
+  const { mots, pauseEcoute } = useApplication()
   const [etat, setEtat] = useState(lireKana)
   const [serie, setSerie] = useState<{ source: Source; questions: QuestionKana[]; numero: number } | null>(null)
   const [fiche, setFiche] = useState<string | null>(null)
@@ -31,7 +32,7 @@ export function Kana({ haut }: { haut: ReactNode }) {
 
   const garder = (e: EtatKana) => { setEtat(e); ecrireKana(e) }
   const demarrer = (source: Source) => {
-    setSerie({ source, questions: composerSerie(source, etat.ecriture, etat.erreurs, { mots, son: sons !== null }), numero: (serie?.numero ?? 0) + 1 })
+    setSerie({ source, questions: composerSerie(source, etat.ecriture, etat.erreurs, { mots, son: sons !== null && !pauseEcoute.fin }), numero: (serie?.numero ?? 0) + 1 })
     if (!serie) hauteur.current = scrollY
     scrollTo(0, 0)
   }
@@ -151,7 +152,9 @@ interface ProprietesSerie {
   ouvrir: (k: string) => void
 }
 
-function Serie({ questions, traits, sons, noter, refaire, quitter, ouvrir }: ProprietesSerie) {
+function Serie({ questions: posees, traits, sons, noter, refaire, quitter, ouvrir }: ProprietesSerie) {
+  const { pauseEcoute } = useApplication()
+  const [questions, setQuestions] = useState(posees)
   const [rang, setRang] = useState(0)
   const [justes, setJustes] = useState(0)
   const [rates, setRates] = useState<string[]>([])
@@ -178,6 +181,12 @@ function Serie({ questions, traits, sons, noter, refaire, quitter, ouvrir }: Pro
     if (!pret()) return
     setReponse(null)
     setRang(rang + 1)
+  }
+  const passerEcoute = () => {
+    if (!pret()) return
+    lecteur?.pause()
+    pauseEcoute.lancer()
+    setQuestions(questions.map((x, i) => (i < rang ? x : sansSon(x))))
   }
   useSuiteTrace(q?.type === 'ecrire' && !!reponse?.juste, continuer)
 
@@ -226,6 +235,7 @@ function Serie({ questions, traits, sons, noter, refaire, quitter, ouvrir }: Pro
       {reponse
         ? <button key="suite" type="button" data-role="action-principale" autoFocus onClick={continuer}>Continuer</button>
         : <button key="aide" type="button" className="secondaire" onClick={() => repondre(false, null)}>Je ne sais pas</button>}
+      {q.type === 'entendre' && !reponse && <PasDEcoute passer={passerEcoute} />}
     </div>
   )
 }

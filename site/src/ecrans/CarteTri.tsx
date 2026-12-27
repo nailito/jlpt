@@ -10,6 +10,7 @@ import { FicheGrammaire } from './CarteGrammaire'
 import { useApplication, useVise } from './contexte'
 import { AutresChoix } from './Explication'
 import { FicheMot } from './FicheMot'
+import { PasDEcoute } from './PauseEcoute'
 import { useDelai, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
 import { Signaler } from './Signaler'
@@ -39,7 +40,7 @@ export const etapesKanji = (fiche: KanjiLecon, sens: string[], lecons: Lecon[]):
   [{ consigne: 'Que veut dire ce kanji ?', choix: enChoix(sens), raisons: raisonsKanji(fiche, sens, lecons) }]
 
 /** Une carte sur un mot, écrit ou entendu. */
-export function TestMot({ mot, oreille, indice, ...commandes }: Commandes & { mot: Mot; oreille?: boolean; indice?: boolean }) {
+export function TestMot({ mot, oreille, indice, passerEcoute, ...commandes }: Commandes & { mot: Mot; oreille?: boolean; indice?: boolean; passerEcoute?: () => void }) {
   const { mots } = useApplication()
   const vise = useVise()
   const dire = useVoixMot(mot)
@@ -47,7 +48,7 @@ export function TestMot({ mot, oreille, indice, ...commandes }: Commandes & { mo
   const [etapes] = useState(() => etapesMot(mot, questionsMot(mot, mots, vise, { oreille }), mots))
   useEffect(() => { if (oreille) dire() }, [])
   return (
-    <CarteTest {...commandes} etapes={etapes} retrace={oreille ? undefined : { bon: mot.ecriture, mot }} cle={`${oreille ? 'ecoute' : 'mot'}:${mot.id}`} correction={<FicheMot mot={mot} />}>
+    <CarteTest {...commandes} etapes={etapes} passerEcoute={oreille ? passerEcoute : undefined} retrace={oreille ? undefined : { bon: mot.ecriture, mot }} cle={`${oreille ? 'ecoute' : 'mot'}:${mot.id}`} correction={<FicheMot mot={mot} />}>
       {({ rang }) => (
         <div data-role="question" data-question="test">
           <p data-role="consigne" aria-live="polite">{etapes[rang].consigne}</p>
@@ -97,12 +98,14 @@ interface Proprietes extends Commandes {
   cle: string
   /** Ce qu'il faut retracer après une erreur. Absent si la carte ne montre pas de kanji à apprendre. */
   retrace?: { bon: string; mot?: Mot }
+  /** Met l'écoute en pause. Absent si la carte se fait sans le son. */
+  passerEcoute?: () => void
   /** Ce qui est demandé, au-dessus des choix. */
   children: (etat: { rang: number; corrige: boolean }) => ReactNode
 }
 
 /** Quatre choix, « Je ne sais pas », puis la correction sous les boutons : rien ne bouge au-dessus. */
-export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, children, noter, continuer }: Proprietes) {
+export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, passerEcoute, children, noter, continuer }: Proprietes) {
   const [ordres] = useState(() => etapes.map((e) => melanger(e.choix.map((c) => c.cle))))
   const [rang, setRang] = useState(0)
   const [choisi, setChoisi] = useState<string | null>(null)
@@ -145,6 +148,7 @@ export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, c
           {corrige ? 'Continuer' : 'Je ne sais pas'}
         </button>
       </div>
+      {passerEcoute && !corrige && <PasDEcoute passer={() => { if (pret()) passerEcoute() }} />}
       <p className="verdict" role="status">
         {corrige && <span data-resultat={juste ? 'juste' : 'faux'}><strong>{juste ? 'Juste' : choisi === null ? 'À apprendre' : 'Faux'}</strong></span>}
       </p>

@@ -10,6 +10,7 @@ import { EtatCompte } from './EtatCompte'
 import { Guide } from './Guide'
 import { useRetour } from './navigation'
 import { Fleche, Nombre, ouvrirMois, reflet } from './Transitions'
+import { heureDe } from './usePauseEcoute'
 
 export const NOMS_BLOCS: Record<TypeBloc, string> = {
   revisions: 'Révisions', nouveaux: 'Nouveaux mots', tri: 'Ce que tu sais déjà',
@@ -36,7 +37,9 @@ interface Partie { contexte: Contexte; suivant: TypeBloc | null }
 /** Une épreuve de l'examen et ce qui y attend. */
 function Epreuve({ contexte, suivant, conseillee }: Partie & { conseillee: boolean }) {
   const epreuve = contexte.epreuve!
-  if (!suivant) {
+  const { pauseEcoute: { fin } } = useApplication()
+  const enPause = !suivant && fin && choisirBloc({ ...contexte, son: true, audio: true }) !== null
+  if (!suivant && !enPause) {
     const prochaine = prochaineDate(contexte)
     return (
       <p data-role="epreuve" data-epreuve={epreuve}>
@@ -49,8 +52,8 @@ function Epreuve({ contexte, suivant, conseillee }: Partie & { conseillee: boole
   }
   const dues = cartesDues(contexte).length
   // Le test s'annonce seul : les révisions attendent le bloc suivant.
-  const detail = suivant === 'test' ? `${NOMS_BLOCS.test}, ${resteTest(contexte).texte}`
-    : [suivant !== 'revisions' && NOMS_BLOCS[suivant], dues > 0 && `${dues} à réviser`].filter(Boolean).join(', ')
+  const detail = enPause ? `En pause jusqu’à ${heureDe(fin)}` : suivant === 'test' ? `${NOMS_BLOCS.test}, ${resteTest(contexte).texte}`
+    : [suivant && suivant !== 'revisions' && NOMS_BLOCS[suivant], dues > 0 && `${dues} à réviser`].filter(Boolean).join(', ')
   return (
     <a data-role={conseillee ? 'action-principale' : 'epreuve'} data-epreuve={epreuve} href={adresseEpreuve(epreuve)}
       onPointerMove={reflet} onPointerDown={reflet}>

@@ -34,9 +34,9 @@ export interface Contexte {
   questions: Question[]
   cartes: Map<string, Carte>
   journal: Entree[]
-  /** Faux en mode « Sans le son ». */
+  /** Faux pendant une pause de l’écoute (voir pauseEcoute.ts). */
   son: boolean
-  /** Faux en mode « Sans le son ». */
+  /** Faux pendant une pause de l’écoute (voir pauseEcoute.ts). */
   audio: boolean
   /** Niveau visé dans les réglages : il choisit les textes et les dialogues. */
   niveauVise: Niveau

@@ -23,6 +23,7 @@ import { DUREE_PASSAGE, Paysage } from './Paysage'
 import { Progres } from './Progres'
 import { Reglages } from './Reglages'
 import { oublierReprises } from './useLecons'
+import { usePauseEcoute } from './usePauseEcoute'
 
 const distant = client && creerDistant(client)
 const PAGES = ['aujourdhui', 'progres', 'reglages', 'bloc', 'erreurs', 'lecons', 'lecon', 'examen'] as const
@@ -89,6 +90,7 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
   const [acces, setAcces] = useState(() => accesInitial(!!distant, lie, estNeuf(progression.etat), bloque))
   const voix = useChargerVoix()
   const guide = useEtatGuide(progression)
+  const pauseEcoute = usePauseEcoute()
   const file = useRef<Promise<void>>(Promise.resolve())
 
   function changerAnimations(actives: boolean) {
@@ -170,9 +172,9 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
     () => ({
       progression, mots, motsParId: new Map(mots.map((m) => [m.id, m])), kanji,
       grammaire, grammaireParId: new Map(grammaire.map((g) => [g.id, g])), questions, questionsParId: new Map(questions.map((q) => [q.id, q])),
-      synchro, synchroniserMaintenant, seDeconnecter, voix, animations, guide,
+      synchro, synchroniserMaintenant, seDeconnecter, voix, animations, guide, pauseEcoute,
     }),
-    [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, seDeconnecter, voix, animations, guide],
+    [progression, mots, kanji, grammaire, questions, synchro, synchroniserMaintenant, seDeconnecter, voix, animations, guide, pauseEcoute],
   )
   const ouvert = acces === 'site'
   useTitre(ouvert ? titreDe(page) : acces === 'admin' ? 'Comptes' : null)

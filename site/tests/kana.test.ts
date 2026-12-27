@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { composerSerie, ecritureDe, enKatakana, estKana, exemple, lignes, noterKana, sonDe, TAILLE, type Ecriture, type Source } from '../src/logique/kana'
+import { composerSerie, ecritureDe, enKatakana, estKana, exemple, lignes, noterKana, sansSon, sonDe, TAILLE, type Ecriture, type Source } from '../src/logique/kana'
 import { sensNus, sensCourt } from '../src/logique/lecons'
 import { juger, pointsDe } from '../src/logique/trace'
 import type { Mot } from '../src/logique/types'
@@ -46,6 +46,15 @@ describe('séries', () => {
       expect(serie, `${e} ${s}`).toHaveLength(TAILLE)
       for (const q of serie) expect(ecritureDe(q.kana)).toBe(e)
       if (s !== 'erreurs') expect(new Set(serie.map((q) => q.kana)).size).toBe(TAILLE)
+    }
+  })
+  it('remplacent l’oreille par la lecture pendant une pause de l’écoute', () => {
+    for (const { serie } of series) for (const q of serie) {
+      const r = sansSon(q)
+      if (q.type !== 'entendre') { expect(r).toBe(q); continue }
+      expect(r).toMatchObject({ type: 'lire', kana: q.kana, bon: sonDe(q.kana) })
+      expect(new Set(r.choix.map((c) => c.texte)).size).toBe(4)
+      expect(r.choix.filter((c) => c.texte === r.bon)).toHaveLength(1)
     }
   })
   it('n’ont jamais deux bonnes réponses', () => {
