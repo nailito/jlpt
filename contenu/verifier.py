@@ -174,14 +174,19 @@ for champ in ("phrase", "texte"):
     erreurs += [f"test : {champ} en double, {x}" for x, nb in vues.items() if nb > 1]
 entrainement = {sans_lectures(q["phrase"]) for q in questions if not q.get("test")}
 erreurs += [f"{q['id']} : phrase déjà vue à l'entraînement" for q in questions if q.get("test") and q["type"] not in ("lecture", "ecoute") and sans_lectures(q["phrase"]) in entrainement]
-# Réserve des examens blancs : de quoi en passer deux au N5 et au N3, et un au N4, sans revoir une question. Au N5, le reste vient de l'entraînement. Un examen est décrit par PLAN dans site/src/logique/examen.ts.
+# Réserve des examens blancs : de quoi en passer quatre au N3, deux au N5 et un au N4, sans revoir une question. Au N5, le reste vient de l'entraînement. Un examen est décrit par PLAN dans site/src/logique/examen.ts.
 EXAMEN = {5: (2, {"contexte": 6, "paraphrase": 3, "ordre": 2}),
           4: (1, {"contexte": 8, "paraphrase": 4, "usage": 4, "ordre": 4, "texte_trous": 1, "lecture_courte": 3, "lecture_moyenne": 1, "lecture_info": 1, "ecoute_tache": 8, "ecoute_points": 7, "ecoute_expression": 5, "ecoute_reponse": 8}),
-          3: (2, {"contexte": 11, "paraphrase": 5, "usage": 5, "ordre": 5, "texte_trous": 1, "lecture_courte": 4, "lecture_moyenne": 2, "lecture_longue": 1, "lecture_info": 1, "ecoute_tache": 6, "ecoute_points": 6, "ecoute_generale": 3, "ecoute_expression": 4, "ecoute_reponse": 9})}
+          3: (4, {"contexte": 11, "paraphrase": 5, "usage": 5, "ordre": 5, "texte_trous": 1, "lecture_courte": 4, "lecture_moyenne": 2, "lecture_longue": 1, "lecture_info": 1, "ecoute_tache": 6, "ecoute_points": 6, "ecoute_generale": 3, "ecoute_expression": 4, "ecoute_reponse": 9})}
 for n, (nb, plan) in EXAMEN.items():
     # Un texte à lire compte pour un, avec toutes ses questions.
     c = collections.Counter(t for t, _ in {(q["type"], q.get("groupe") or q["id"]) for q in questions if q.get("examen") and q["niveau"] == n})
     if c != {t: nb * x for t, x in plan.items()}: erreurs.append(f"examen N{n} : répartition {dict(c)}")
+    # Le tirage écarte deux questions sur le même mot ou la même règle : dans la réserve, chacun ne sert qu'une fois, sauf entre deux textes.
+    liens = {}
+    for q in questions:
+        if q.get("examen") and q["niveau"] == n and q.get("lien"): liens.setdefault(q["lien"], []).append(q)
+    erreurs += [f"examen N{n} : {k} sert deux fois, {' et '.join(q['id'] for q in l)}" for k, l in liens.items() if len(l) > 1 and not all(q.get("groupe") for q in l)]
 hors_examen = {(sans_lectures(q.get("texte", "")), sans_lectures(q["phrase"]), q.get("script", "")) for q in questions if not q.get("examen")}
 erreurs += [f"{q['id']} : question d'examen déjà vue à l'entraînement" for q in questions if q.get("examen") and (sans_lectures(q.get("texte", "")), sans_lectures(q["phrase"]), q.get("script", "")) in hors_examen]
 # Leçons : chaque kanji une seule fois, avec son tracé et des mots qui existent.

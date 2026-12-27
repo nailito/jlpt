@@ -56,8 +56,12 @@ export function tirerExamen(questions: Question[], journal: Entree[], niveau: Ni
   const exercices = EPREUVES.flatMap((e) => PLAN[niveau][e].exercices)
   const choisis = new Map<TypeQuestion, Question[]>()
   const liens = new Set<string>()
-  // Les exercices au plus petit choix d'abord : une question de kanji sur le même mot ne doit pas leur prendre une question réservée.
-  for (const [type, nombre] of [...exercices].sort((a, b) => (parType.get(a[0])?.size ?? 0) - (parType.get(b[0])?.size ?? 0))) {
+  // Les exercices qui ont une réserve d'abord, puis au plus petit choix : une question de kanji sur le même mot ne doit pas leur prendre une question réservée.
+  const taille = (type: TypeQuestion) => {
+    const l = [...(parType.get(type)?.values() ?? [])]
+    return l.length + (l.some((x) => x[0].examen) ? 0 : questions.length)
+  }
+  for (const [type, nombre] of [...exercices].sort((a, b) => taille(a[0]) - taille(b[0]))) {
     const l = candidats(type)
     // Une question peut donner la réponse d'une autre sur le même mot ou la même règle.
     const libre = (x: (typeof l)[number]) => x.l.length > 1 || !x.l[0].lien || !liens.has(x.l[0].lien)

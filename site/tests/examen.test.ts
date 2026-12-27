@@ -53,14 +53,18 @@ describe('tirage d’un examen', () => {
   it('garde toutes les questions d’un même texte', () => {
     for (const p of pages(tirerExamen(site, [], 3, 'a').grammaire, parId)) if (p[0].groupe) expect(p).toHaveLength(site.filter((q) => q.groupe === p[0].groupe).length)
   })
-  it('sert la réserve d’abord : deux examens N3 sans question déjà vue', () => {
-    const un = Object.values(tirerExamen(site, [], 3, 'a')).flat()
-    const deux = Object.values(tirerExamen(site, vues(un), 3, 'b')).flat()
-    expect(deux.filter((id) => un.includes(id))).toEqual([])
-    const reserve = site.filter((q) => q.examen && q.niveau === 3).map((q) => q.id)
-    expect(reserve.filter((id) => !un.includes(id) && !deux.includes(id))).toEqual([])
-    const trois = tirerExamen(site, vues([...un, ...deux]), 3, 'c')
-    expect(Object.values(trois).flat().some((id) => parId.get(id)!.examen)).toBe(false)
+  it('sert la réserve d’abord : quatre examens N3 sans question déjà vue', () => {
+    for (const graine of ['', 'x', 'y', 'z']) {
+      const passes: string[] = []
+      for (const id of ['a', 'b', 'c', 'd']) {
+        const l = Object.values(tirerExamen(site, vues(passes), 3, graine + id)).flat()
+        expect(l.filter((x) => passes.includes(x))).toEqual([])
+        passes.push(...l)
+      }
+      expect(site.filter((q) => q.examen && q.niveau === 3 && !passes.includes(q.id)).map((q) => q.id)).toEqual([])
+      const cinq = tirerExamen(site, vues(passes), 3, graine + 'e')
+      expect(Object.values(cinq).flat().some((id) => parId.get(id)!.examen)).toBe(false)
+    }
   })
   it('ne pose pas deux questions seules sur le même mot', () => {
     for (const graine of ['a', 'b', 'c']) for (const niveau of NIVEAUX) {
