@@ -7,11 +7,12 @@ import { lectureDonnee } from '../logique/niveaux'
 import { questionsMot, type QuestionsMot } from '../logique/tri'
 import type { Mot, PointGrammaire, Question } from '../logique/types'
 import { FicheGrammaire } from './CarteGrammaire'
-import { useApplication, useProgression, useVise } from './contexte'
+import { useApplication, useVise } from './contexte'
 import { AutresChoix } from './Explication'
 import { FicheMot } from './FicheMot'
 import { useDelai, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
+import { Signaler } from './Signaler'
 import { Exemple, Japonais, MotEcrit, Phrase, Texte } from './Texte'
 import { useVoixMot } from './voixMot'
 
@@ -21,7 +22,6 @@ interface Commandes {
   noter: (juste: boolean) => Promise<boolean>
   continuer: () => void
 }
-interface Signalable { signaler: () => Promise<void> }
 
 interface Choix { cle: string; vue: ReactNode }
 
@@ -39,7 +39,7 @@ export const etapesKanji = (fiche: KanjiLecon, sens: string[], lecons: Lecon[]):
   [{ consigne: 'Que veut dire ce kanji ?', choix: enChoix(sens), raisons: raisonsKanji(fiche, sens, lecons) }]
 
 /** Une carte sur un mot, écrit ou entendu. */
-export function TestMot({ mot, oreille, indice, signaler, ...commandes }: Commandes & Signalable & { mot: Mot; oreille?: boolean; indice?: boolean }) {
+export function TestMot({ mot, oreille, indice, ...commandes }: Commandes & { mot: Mot; oreille?: boolean; indice?: boolean }) {
   const { mots } = useApplication()
   const vise = useVise()
   const dire = useVoixMot(mot)
@@ -47,7 +47,7 @@ export function TestMot({ mot, oreille, indice, signaler, ...commandes }: Comman
   const [etapes] = useState(() => etapesMot(mot, questionsMot(mot, mots, vise, { oreille }), mots))
   useEffect(() => { if (oreille) dire() }, [])
   return (
-    <CarteTest {...commandes} etapes={etapes} retrace={oreille ? undefined : { bon: mot.ecriture, mot }} correction={<><FicheMot mot={mot} /><Signaler signaler={signaler} /></>}>
+    <CarteTest {...commandes} etapes={etapes} retrace={oreille ? undefined : { bon: mot.ecriture, mot }} cle={`${oreille ? 'ecoute' : 'mot'}:${mot.id}`} correction={<FicheMot mot={mot} />}>
       {({ rang }) => (
         <div data-role="question" data-question="test">
           <p data-role="consigne" aria-live="polite">{etapes[rang].consigne}</p>
@@ -72,16 +72,11 @@ export const etapeTrou = (q: Question): Etape => ({
 })
 
 /** Une phrase à trou sur une règle. */
-export function TestGrammaire({ point, signaler, ...commandes }: Commandes & Signalable & { point: PointGrammaire }) {
+export function TestGrammaire({ point, ...commandes }: Commandes & { point: PointGrammaire }) {
   const { questions } = useApplication()
-  const { journal } = useProgression()
-  const [q] = useState<Question>(() => {
-    const cle = cleGrammaire(point.id), sures = phrasesDe(cle, questions, journal)
-    // Toutes signalées : la carte reste à réviser, on en reprend une.
-    return melanger(sures.length ? sures : phrasesDe(cle, questions, []))[0]
-  })
+  const [q] = useState<Question>(() => melanger(phrasesDe(cleGrammaire(point.id), questions))[0])
   return (
-    <CarteTest {...commandes} etapes={[etapeTrou(q)]} correction={<><FicheGrammaire point={point} exemples={[q.explication]} /><Signaler signaler={signaler} /></>}>
+    <CarteTest {...commandes} etapes={[etapeTrou(q)]} cle={q.id} correction={<FicheGrammaire point={point} exemples={[q.explication]} />}>
       {() => (
         <div data-role="question" data-question="test">
           <p data-role="consigne">Quelle forme complète la phrase ?</p>
@@ -96,6 +91,10 @@ interface Proprietes extends Commandes {
   /** Posées l'une après l'autre. Une erreur arrête la carte. */
   etapes: Etape[]
   correction?: ReactNode
+  /** Une règle entière, longue : sous le bouton pour signaler. */
+  rappel?: ReactNode
+  /** Ce qui est posé, pour le signaler. */
+  cle: string
   /** Ce qu'il faut retracer après une erreur. Absent si la carte ne montre pas de kanji à apprendre. */
   retrace?: { bon: string; mot?: Mot }
   /** Ce qui est demandé, au-dessus des choix. */
@@ -103,7 +102,7 @@ interface Proprietes extends Commandes {
 }
 
 /** Quatre choix, « Je ne sais pas », puis la correction sous les boutons : rien ne bouge au-dessus. */
-export function CarteTest({ etapes, correction, retrace, children, noter, continuer }: Proprietes) {
+export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, children, noter, continuer }: Proprietes) {
   const [ordres] = useState(() => etapes.map((e) => melanger(e.choix.map((c) => c.cle))))
   const [rang, setRang] = useState(0)
   const [choisi, setChoisi] = useState<string | null>(null)
@@ -153,13 +152,8 @@ export function CarteTest({ etapes, correction, retrace, children, noter, contin
       {retracer}
       {corrige && !juste && raisons && <div className="details-correction"><AutresChoix choix={choix.map((c) => c.cle)} raisons={raisons} choisi={choisi} /></div>}
       {corrige && correction}
+      {corrige && <Signaler cle={signale} choisi={choisi ?? ''} choix={choix.map((c) => c.cle)} />}
+      {corrige && rappel}
     </>
   )
-}
-
-export function Signaler({ signaler }: Signalable) {
-  const [signalee, setSignalee] = useState(false)
-  return signalee
-    ? <p role="status">Signalé ✓</p>
-    : <button type="button" data-role="signaler" onClick={() => void signaler().then(() => setSignalee(true))}>Signaler une erreur</button>
 }

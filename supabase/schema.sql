@@ -66,6 +66,16 @@ $$;
 revoke all on function public.signaler() from public;
 grant execute on function public.signaler() to anon, authenticated;
 
+-- Les 100 dernières questions signalées, pour en discuter : contenu/signalements.py les lit.
+-- Lisible sans compte, comme le site : la question, la réponse choisie et la date, jamais qui l'a signalée.
+create or replace function public.signalements() returns table (date timestamptz, element text)
+language sql stable security definer set search_path = ''
+as $$
+  select j.date, j.element from public.journal j where j.resultat = 'signale' order by j.date desc limit 100;
+$$;
+revoke all on function public.signalements() from public;
+grant execute on function public.signalements() to anon, authenticated;
+
 -- Le code que les amis tapent pour créer leur compte. Il s'enregistre à la main, jamais ici : ce fichier est public.
 create table if not exists public.invitation (
   id integer primary key check (id = 1),

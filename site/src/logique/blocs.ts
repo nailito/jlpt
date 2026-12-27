@@ -1,7 +1,7 @@
 import { baseDe, cleGrammaire, cleLire, estEcoute, melangeFixe, type Carte } from './cartes'
 import { jourDe } from './jours'
 import { dejaAcquis, type Niveau } from './niveaux'
-import { choisirQuestions, choisirTextes, cleQuestion, historique, questionsTest } from './questions'
+import { choisirQuestions, choisirTextes, cleQuestion, questionsTest } from './questions'
 import type { Epreuve } from './epreuves'
 import type { Entree, Mot, PointGrammaire, Question, TypeBloc } from './types'
 
@@ -78,13 +78,12 @@ const ordre = (graine?: string) => {
 export const motsAApprendre = ({ mots, cartes, graine }: Contexte) => mots.filter((m) => cartes.get(cleLire(m.id))?.etat === 'a_apprendre').sort(ordre(graine))
 export const motsATrier = ({ mots, cartes, acquis, graine }: Contexte) => mots.filter((m) => !dejaAcquis(m.niveau, acquis) && !cartes.has(cleLire(m.id))).sort(ordre(graine))
 
-/** Phrases à trou d'un point de grammaire, sans celles signalées. */
-export const phrasesDe = (cle: string, questions: Question[], journal: Entree[]) =>
-  questions.filter((q) => q.type === 'forme' && q.lien === cle && !q.test && !q.examen && !historique(journal).douteuses.has(q.id))
+/** Phrases à trou d'un point de grammaire. */
+export const phrasesDe = (cle: string, questions: Question[]) =>
+  questions.filter((q) => q.type === 'forme' && q.lien === cle && !q.test && !q.examen)
 /** Dans l'ordre du fichier : une fiche peut s'appuyer sur les précédentes. */
-const avecPhrases = ({ grammaire, questions, journal }: Contexte, garder: (g: PointGrammaire) => boolean) => {
-  const { douteuses } = historique(journal)
-  const liens = new Set(questions.filter((q) => q.type === 'forme' && !q.test && !q.examen && !douteuses.has(q.id)).map((q) => q.lien))
+const avecPhrases = ({ grammaire, questions }: Contexte, garder: (g: PointGrammaire) => boolean) => {
+  const liens = new Set(questions.filter((q) => q.type === 'forme' && !q.test && !q.examen).map((q) => q.lien))
   return grammaire.filter((g) => garder(g) && liens.has(cleGrammaire(g.id)))
 }
 export const grammaireAApprendre = (c: Contexte) => avecPhrases(c, (g) => c.cartes.get(cleGrammaire(g.id))?.etat === 'a_apprendre')
@@ -125,7 +124,7 @@ export function choisirBloc(c: Contexte): TypeBloc | null {
 export function tailleBloc(type: 'revisions' | 'tri', journal: Entree[]): number {
   const { depart, min, max } = TAILLES[type]
   const durees = journal
-    .filter((e) => e.typeBloc === type && e.resultat !== 'termine' && e.resultat !== 'signale')
+    .filter((e) => e.typeBloc === type && e.resultat !== 'termine')
     .sort((a, b) => (a.date < b.date ? 1 : -1))
     .slice(0, 50)
     .map((e) => Math.min(e.duree, DUREE_MAX))
@@ -161,7 +160,7 @@ export function composerBloc(type: TypeBloc, c: Contexte, hasard?: () => number)
     const point = grammaireAApprendre(c)[0]
     if (!point) return []
     const cle = cleGrammaire(point.id)
-    return [{ genre: 'voir', cle }, ...melanger(phrasesDe(cle, c.questions, c.journal), hasard).slice(0, PHRASES_PAR_LECON).map(enQcm)]
+    return [{ genre: 'voir', cle }, ...melanger(phrasesDe(cle, c.questions), hasard).slice(0, PHRASES_PAR_LECON).map(enQcm)]
   }
   const cles = motsAApprendre(c).slice(0, MOTS_PAR_LECON).map((m) => cleLire(m.id))
   const tour1 = melanger(cles, hasard)

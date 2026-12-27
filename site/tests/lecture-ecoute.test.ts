@@ -31,10 +31,6 @@ describe('bloc de lecture', () => {
     expect(ids(possibles)).toEqual(ids(premier.slice(1)))
     expect(ids(choisirTextes('lecture', ctx({ questions: moyens, journal })))).not.toContain(premier[0].id)
   })
-  it('garde le texte quand une de ses questions est signalée', () => {
-    const journal = [entree('q:lecture_moyenne:a:1', 'signale', T0 - JOUR, { typeBloc: 'lecture' })]
-    expect(ids(choisirTextes('lecture', ctx({ questions: texte('lecture_moyenne', 'a', 3), journal })))).toEqual(['lecture_moyenne:a:0', 'lecture_moyenne:a:2'])
-  })
   it('commence par un type jamais vu, puis ne reprend pas le type du bloc précédent', () => {
     expect(types(choisirTextes('lecture', ctx({ questions, journal: [rep('lecture_moyenne:a:0', false, T0 - 3 * JOUR)] })))).toEqual(['lecture_courte'])
     const journal = [rep('lecture_courte:a:0', true, T0 - 3 * JOUR), rep('lecture_moyenne:a:0', false, T0 - 2 * JOUR)]
@@ -107,9 +103,9 @@ describe('suis-je prêt ?', () => {
     expect(etat([...dix, ...encore(2), ...encore(4), ...encore(6)], 'vocabulaire')).toMatchObject({ reponses: 10, justes: 0 })
     expect(etat([...dix, ...encore(31)], 'vocabulaire')).toMatchObject({ reponses: 20, justes: 10 })
   })
-  it('ignore les autres niveaux et les questions signalées', () => {
-    const journal = [...serie('usage', 5, 5), entree('q:usage-0', 'signale', T0 + 99)]
-    expect(etat(journal, 'vocabulaire').reponses).toBe(4)
+  it('ignore les autres niveaux', () => {
+    const journal = serie('usage', 5, 5)
+    expect(etat(journal, 'vocabulaire').reponses).toBe(5)
     expect(suisJePret(questions, journal, 3).parties.map((p) => p.reponses)).toEqual([0, 0, 0, 0])
   })
 })

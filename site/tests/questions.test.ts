@@ -55,10 +55,6 @@ describe('test de niveau', () => {
     expect(lignes.reduce((n, l) => n + l.justes, 0)).toBe(24)
     expect(lignes.reduce((n, l) => n + l.total, 0)).toBe(24)
   })
-  it('ne remplace pas une question signalée pendant le test', () => {
-    const [q, ...reste] = tirage('a')
-    expect(ids(tirage('a', [entree(cleQuestion(q.id), 'signale', T0, { typeBloc: 'test' })]))).toEqual(ids(reste))
-  })
   it('le tirage dépend de l’appareil qui a commencé le test et de la remise à zéro', () => {
     const debut = [rep('x', true, T0 + 5, { typeBloc: 'test', appareil: 'mac' }), rep('y', true, T0, { typeBloc: 'test', appareil: 'iphone' })]
     expect(graineTest([], 'mac')).not.toBe(graineTest([], 'iphone'))
@@ -83,10 +79,9 @@ describe('test de niveau', () => {
     expect(choisirBloc(ctx({ questions: test }))).toBe('test')
     expect(choisirBloc(ctx({ questions: test, journal: [rep(test[0].id, true, T0 - 1, { typeBloc: 'test' })] }))).toBe('tri')
   })
-  it('garde la première réponse et ne compte pas une question signalée', () => {
-    const journal = [rep('t5-forme-0', false, T0, { typeBloc: 'test' }), rep('t5-forme-0', true, T0 + JOUR), rep('t5-forme-1', true, T0 + 1, { typeBloc: 'test' }),
-      rep('t5-ordre-0', false, T0 + 2, { typeBloc: 'test' }), entree(cleQuestion('t5-ordre-0'), 'signale', T0 + 3, { typeBloc: 'test' })]
-    expect(resultatTest(test, journal, 4).find((r) => r.niveau === 5 && r.competence === 'grammaire')).toEqual({ niveau: 5, competence: 'grammaire', justes: 1, faites: 2, total: 2 })
+  it('garde la première réponse', () => {
+    const journal = [rep('t5-forme-0', false, T0, { typeBloc: 'test' }), rep('t5-forme-0', true, T0 + JOUR), rep('t5-forme-1', true, T0 + 1, { typeBloc: 'test' })]
+    expect(resultatTest(test, journal, 4).find((r) => r.niveau === 5 && r.competence === 'grammaire')).toEqual({ niveau: 5, competence: 'grammaire', justes: 1, faites: 2, total: 3 })
   })
   it('donne le plus haut niveau solide, sans sauter de niveau ni conclure trop tôt', () => {
     const tout = (faux: string[]) => resultatTest(test, test.map((q, i) => rep(q.id, !faux.includes(q.id), T0 + i, { typeBloc: 'test' })), 4)
@@ -207,10 +202,10 @@ describe('bloc de questions', () => {
     expect(types([...vu('contexte', false), ...vu('orthographe', true)]).slice(0, 6)).toEqual([...Array(5).fill('paraphrase'), 'contexte'])
     expect(types([...vu('contexte', true), ...vu('orthographe', false), ...vu('paraphrase', true)])[0]).toBe('orthographe')
   })
-  it('écarte les questions signalées, celles du jour et celles du test', () => {
+  it('écarte les questions du jour et celles du test', () => {
     const questions = lot(8, 'contexte')
     const ids = (journal: Entree[], q = questions) => choisirQuestions(ctx({ questions: q, journal, liste: connues(8) })).map((x) => x.id)
-    expect(ids([entree('q:contexte-0', 'signale', T0 - 9 * JOUR, { typeBloc: 'questions' }), rep('contexte-1', true, T0 - 1000)]).sort()).toEqual([2, 3, 4, 5, 6, 7].map((i) => `contexte-${i}`))
+    expect(ids([rep('contexte-1', true, T0 - 1000)]).sort()).toEqual([0, 2, 3, 4, 5, 6, 7].map((i) => `contexte-${i}`))
     expect(ids([], questions.map((q) => ({ ...q, test: true })))).toEqual([])
   })
 })
@@ -229,9 +224,9 @@ describe('contrôle des niveaux acquis', () => {
     expect(controle(choisies({ acquis: undefined }))).toEqual([])
   })
   it('ne suffit pas à faire un bloc', () => expect(choisies({ liste: travaillees(4) })).toEqual([]))
-  it('passe d’abord par les questions jamais posées, et laisse les signalées', () => {
-    const journal = [0, 1, 2].map((i) => rep(`q5-${i}`, true, T0 - 2 * JOUR)).concat(entree('q:q5-3', 'signale', T0 - 2 * JOUR, { typeBloc: 'questions' }))
-    expect(controle(choisies({ journal })).sort()).toEqual(['q5-4', 'q5-5'])
+  it('passe d’abord par les questions jamais posées', () => {
+    const journal = [0, 1, 2].map((i) => rep(`q5-${i}`, true, T0 - 2 * JOUR))
+    expect(controle(choisies({ journal })).sort()).toEqual(['q5-3', 'q5-4'])
   })
   it('laisse les mots qui ont déjà une carte', () => {
     const liste = [...travaillees(12), ...n5.map((m) => carte(cleLire(m.id), 'a_apprendre'))]
@@ -248,8 +243,8 @@ describe('carnet d’erreurs', () => {
     expect(ids([rep('a', false, T0), rep('a', true, T0 + 1000), rep('a', true, T0 + JOUR)])).toEqual([])
     expect(ids([rep('a', false, T0), rep('a', true, T0 + 1000), rep('a', false, T0 + JOUR), rep('a', true, T0 + 2 * JOUR)])).toEqual(['a'])
   })
-  it('oublie une question signalée ou retirée du contenu', () => {
-    expect(ids([rep('a', false, T0), entree('q:a', 'signale', T0 + 1, { typeBloc: 'questions' }), rep('disparue', false, T0)])).toEqual([])
+  it('oublie une question retirée du contenu', () => {
+    expect(ids([rep('disparue', false, T0)])).toEqual([])
   })
   it('lance une série sur une seule cause, sans les fautes déjà refaites aujourd’hui', () => {
     const serie = (cause: 'mot' | 'kanji', plus: Entree[] = []) => composerSerie(cause, ctx({ questions, journal: [rep('a', false, T0 - JOUR), rep('k', false, T0 - JOUR), ...plus] }))
@@ -271,9 +266,6 @@ describe('annonce du test', () => {
   it('met « question » au singulier, et ne reste rien une fois fini', () => {
     expect(reste().texte).toBe('1 question')
     expect(reste([rep('a', true, T0, test)]).nb).toBe(0)
-  })
-  it('n’est pas commencé par un simple signalement', () => {
-    expect(reste([entree('q:a', 'signale', T0, test)]).commence).toBe(false)
   })
 })
 

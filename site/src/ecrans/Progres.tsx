@@ -14,12 +14,11 @@ interface Compte { niveau: Niveau; acquis: number; rencontres: number; total: nu
 
 export function Progres() {
   const { motsParId } = useApplication()
-  const { cartes, journal } = useProgression()
+  const { cartes } = useProgression()
   let controles = 0, reussis = 0
   for (const c of cartes.values()) { controles += c.controles; reussis += c.controlesReussis }
   const liste = (ids: Iterable<string>) => [...new Set(ids)].map((id) => motsParId.get(id)).filter((m) => m !== undefined)
   const difficiles = liste([...cartes.values()].filter((c) => c.difficile).map((c) => motDe(c.cle)))
-  const signales = liste(journal.filter((e) => e.resultat === 'signale').map((e) => motDe(e.element)))
 
   return (
     <>
@@ -29,7 +28,6 @@ export function Progres() {
       <div className="plis">
         {controles >= 20 && <p data-role="memoire"><span>Réussite aux révisions espacées <small>visé : 90 %</small></span><b>{Math.round((100 * reussis) / controles)}&#8239;%</b></p>}
         <Mots titre="Mots difficiles" role="difficiles" mots={difficiles} />
-        <Mots titre="Mots signalés" role="signales" mots={signales} />
       </div>
       <EtatCompte />
     </>

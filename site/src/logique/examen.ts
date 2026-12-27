@@ -37,7 +37,7 @@ const groupeDe = (q: Question) => q.groupe ?? q.id
 
 /** Tire un examen : la réserve jamais vue d'abord, puis le reste jamais vu, puis ce qui a été vu il y a le plus longtemps. */
 export function tirerExamen(questions: Question[], journal: Entree[], niveau: Niveau, id: string): Tirage {
-  const { reponses, douteuses } = historique(journal)
+  const reponses = historique(journal)
   const melange = melangeFixe(id)
   const parType = new Map<TypeQuestion, Map<string, Question[]>>()
   for (const q of questions) {
@@ -47,7 +47,6 @@ export function tirerExamen(questions: Question[], journal: Entree[], niveau: Ni
     groupes.set(groupeDe(q), [...(groupes.get(groupeDe(q)) ?? []), q])
   }
   const candidats = (type: TypeQuestion) => [...(parType.get(type) ?? [])]
-    .filter(([, l]) => !l.some((q) => douteuses.has(q.id)))
     .map(([nom, l]) => {
       const vue = l.map((q) => reponses.get(q.id)?.at(-1)?.date ?? '').sort().at(-1)!
       return { nom, l, rang: vue ? 2 : l[0].examen ? 0 : 1, vue }
@@ -192,7 +191,6 @@ export interface ResultatExamen { id: string; niveau: Niveau; livret?: NomLivret
 /** Examens rendus, le plus récent d'abord. Tout vient du journal : ils se retrouvent sur les autres appareils. */
 export function resultatsExamens(questions: Question[], journal: Entree[]): ResultatExamen[] {
   const parId = new Map([...questions.map((q) => [q.id, q] as const), ...QUESTIONS_LIVRETS])
-  const { douteuses } = historique(journal)
   const examens = new Map<string, ResultatExamen>()
   const blocs = new Map<string, Copie>()
   for (const e of journal.filter((x) => estExamen(x.element) && x.resultat === 'termine').sort(comparer)) {
@@ -208,9 +206,9 @@ export function resultatsExamens(questions: Question[], journal: Entree[]): Resu
   }
   if (!examens.size) return []
   for (const e of journal) {
-    const copie = estQuestion(e.element) && e.resultat !== 'signale' ? blocs.get(e.bloc) : undefined
+    const copie = estQuestion(e.element) ? blocs.get(e.bloc) : undefined
     const question = copie && parId.get(idQuestion(e.element))
-    if (!question || douteuses.has(question.id) || copie.reponses.some((r) => r.question === question)) continue
+    if (!question || copie.reponses.some((r) => r.question === question)) continue
     copie.reponses.push({ question, juste: e.resultat === 'juste', vide: e.resultat === 'faux' && e.duree === 0 })
   }
   const place = new Map([...parId.values()].map((q, i) => [q, i]))

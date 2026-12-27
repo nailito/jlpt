@@ -39,8 +39,8 @@ export const estLeconGrammaire = (id: string) => id.startsWith('g')
 export type Exercice = { regle: string } & ({ type: 'dire' | 'ordre' } | { type: 'trou'; question: Question })
 
 /** Choisir la bonne phrase, compléter, remettre en ordre, puis compléter encore : chaque tour passe par toutes les règles. */
-export function composerExercices(l: LeconGrammaire, questions: Question[], journal: Entree[], hasard?: () => number): Exercice[] {
-  const trous = new Map(l.regles.map((r) => [r, melanger(phrasesDe(cleGrammaire(r), questions, journal), hasard)]))
+export function composerExercices(l: LeconGrammaire, questions: Question[], hasard?: () => number): Exercice[] {
+  const trous = new Map(l.regles.map((r) => [r, melanger(phrasesDe(cleGrammaire(r), questions), hasard)]))
   const tour = (faire: (regle: string) => Exercice | null) => melanger(l.regles, hasard).map(faire).filter((e) => e !== null)
   const trou = (rang: number) => (regle: string): Exercice | null => {
     const question = trous.get(regle)![rang]

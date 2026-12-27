@@ -40,12 +40,11 @@ function DeKanji({ niveau }: { niveau: Niveau }) {
 
 function DeGrammaire({ niveau }: { niveau: Niveau }) {
   const { questions } = useApplication()
-  const { journal } = useProgression()
   const { contenu, erreur, reessayer } = useGrammaire()
   if (!contenu) return <Attente erreur={erreur} reessayer={reessayer} />
   return (
     <Placer<LeconGrammaire, Exercice> sorte="grammaire" niveau={niveau} lecons={contenu.lecons}
-      composer={(l) => placerGrammaire(composerExercices(l, questions, journal))}
+      composer={(l) => placerGrammaire(composerExercices(l, questions))}
       sues={marquerSueGrammaire}
       vue={(e, commandes) => <UnExercice exercice={e} contenu={contenu} {...commandes} />} />
   )

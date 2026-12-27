@@ -1,5 +1,6 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { melanger } from '../logique/blocs'
+import { cleLire } from '../logique/cartes'
 import { raisonsMot } from '../logique/explication'
 import { composerQuiz, sensCourt, type CarteFlash, type KanjiLecon, type Lecon, type QuestionLecon } from '../logique/lecons'
 import { fileApres, lirePlaceFile, lireRang } from '../logique/reprise'
@@ -12,6 +13,7 @@ import { useApplication, useVise } from './contexte'
 import { AutresChoix } from './Explication'
 import { useDelai, useSuiteTrace, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
+import { Signaler } from './Signaler'
 import { Exemple, MotEcrit } from './Texte'
 import type { ContenuLecons } from './useLecons'
 import { useVoixMot } from './voixMot'
@@ -253,7 +255,7 @@ function Flashcard({ carte, lecons, niveau, noter, repondu, continuer }: Proprie
   const lecture = carte.genre === 'kanji' ? [...carte.kanji.on, ...carte.kanji.kun].join('、') : carte.mot.lecture === devant ? '' : carte.mot.lecture
   return (
     <>
-      <CarteTest etapes={etapes} retrace={{ bon: devant }} noter={repondre} continuer={continuer} correction={mot && (
+      <CarteTest etapes={etapes} cle={carte.genre === 'kanji' ? `kanji:${carte.kanji.kanji}` : cleLire(carte.mot.id)} retrace={{ bon: devant }} noter={repondre} continuer={continuer} correction={mot && (
         <>
           <Ecouter mot={mot} />
           {mot.phrase && <p className="exemple"><Exemple de={mot.phrase} /><br />{mot.phrase.fr}</p>}
@@ -346,6 +348,7 @@ export function QuestionQuiz({ question: q, niveau, rapide, repondu, continuer }
       </div>
       {corrige && !juste && <div className="details-correction"><AutresChoix choix={q.choix} raisons={raisonsMot(q.type, q.mot, q.choix, mots)} choisi={null} /></div>}
       {retracer}
+      {corrige && <Signaler cle={`${q.type}:${q.mot.id}`} choisi={choisi ?? ''} choix={q.choix} />}
     </>
   )
 }

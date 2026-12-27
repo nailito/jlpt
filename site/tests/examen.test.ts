@@ -68,13 +68,12 @@ describe('tirage d’un examen', () => {
       expect(new Set(liens).size).toBe(liens.length)
     }
   })
-  it('reprend les plus anciennes quand tout a été vu, et laisse les questions douteuses', () => {
+  it('reprend les plus anciennes quand tout a été vu', () => {
     const l = Array.from({ length: 7 }, (_, i) => question(`c${i}`, { niveau: 3, type: 'contexte' }))
     const journal = l.flatMap((q, i) => vues([q.id], T0 - i * JOUR))
-    const pool = [...l, ...Array.from({ length: 5 }, (_, i) => question(`n${i}`, { niveau: 3, type: 'contexte' })), question('d', { niveau: 3, type: 'contexte', examen: true })]
-    const t = tirerExamen(pool, [...journal, entree('q:d', 'signale', T0)], 3, 'a').vocabulaire
+    const pool = [...l, ...Array.from({ length: 5 }, (_, i) => question(`n${i}`, { niveau: 3, type: 'contexte' }))]
+    const t = tirerExamen(pool, journal, 3, 'a').vocabulaire
     expect(t).toHaveLength(11)
-    expect(t).not.toContain('d')
     expect(t).not.toContain('c0')
   })
 })
@@ -192,15 +191,12 @@ describe('résultat', () => {
     for (const c of r.copies) expect(new Set(c.reponses.map((a) => a.question.id))).toEqual(new Set(x.tirage[c.epreuve]))
     expect([...new Set(r.copies[0].reponses.map((a) => a.question.type))]).toEqual(PLAN[4].vocabulaire.exercices.map(([t]) => t))
   })
-  it('attend les trois copies, écarte une question signalée et classe les examens', () => {
+  it('attend les trois copies et classe les examens', () => {
     const un = passer(creerExamen(site, [], 4), () => 0)
     const deux = passer(creerExamen(site, un.journal, 3), () => 0, T0 + 5 * JOUR)
     expect(resultatsExamens(site, [...un.journal, ...deux.journal]).map((r) => r.niveau)).toEqual([3, 4])
     const debut = un.journal.filter((e) => e.bloc === un.x.blocs.vocabulaire)
     expect(noter(resultatsExamens(site, debut)[0])).toBe(null)
-    const q = un.x.tirage.ecoute[0]
-    const [r] = resultatsExamens(site, [...un.journal, entree(cleQuestion(q), 'signale', T0 + 9 * JOUR)])
-    expect(r.copies[2].reponses).toHaveLength(un.x.tirage.ecoute.length - 1)
   })
   it('ne change pas quand une question est refaite ensuite', () => {
     const { x, journal } = passer(creerExamen(site, [], 4), () => 1)
@@ -228,7 +224,7 @@ describe('entraînement', () => {
   })
   it('n’utilise pas une phrase réservée dans une leçon ou un tri', () => {
     const q = question('e', { type: 'forme', lien: cleGrammaire('g'), examen: true })
-    expect(phrasesDe(cleGrammaire('g'), [q], [])).toEqual([])
+    expect(phrasesDe(cleGrammaire('g'), [q])).toEqual([])
     expect(grammaireATrier({ ...contexte(), questions: [q], grammaire: [point('g')] })).toEqual([])
   })
   it('met les fautes de l’examen dans le carnet', () => {

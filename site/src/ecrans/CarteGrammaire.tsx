@@ -2,9 +2,9 @@ import { useState } from 'react'
 import { phrasesDe } from '../logique/blocs'
 import { cleGrammaire } from '../logique/cartes'
 import type { PointGrammaire } from '../logique/types'
-import { Signaler } from './CarteTri'
-import { useApplication, useProgression } from './contexte'
+import { useApplication } from './contexte'
 import { Regle, TouteLaRegle } from './Regle'
+import { Signaler } from './Signaler'
 import { Japonais, Texte } from './Texte'
 import { useGrammaire } from './useLecons'
 
@@ -27,20 +27,19 @@ export function FicheGrammaire({ point, exemples }: { point: PointGrammaire; exe
   )
 }
 
-interface Proprietes { point: PointGrammaire; continuer: () => void; signaler: () => Promise<void> }
+interface Proprietes { point: PointGrammaire; continuer: () => void }
 
 /** Début d'une leçon de grammaire : un seul exemple, les autres phrases servent juste après. */
-export function VoirGrammaire({ point, continuer, signaler }: Proprietes) {
+export function VoirGrammaire({ point, continuer }: Proprietes) {
   const { questions } = useApplication()
-  const { journal } = useProgression()
   const { contenu, erreur } = useGrammaire()
-  const [exemples] = useState(() => phrasesDe(cleGrammaire(point.id), questions, journal).slice(0, 1).map((q) => q.explication))
+  const [exemples] = useState(() => phrasesDe(cleGrammaire(point.id), questions).slice(0, 1).map((q) => q.explication))
   if (!contenu && !erreur) return <p role="status">Chargement…</p>
   return (
     <>
       {contenu?.regles[point.id] ? <Regle point={point} contenu={contenu} /> : <FicheGrammaire point={point} exemples={exemples} />}
       <div data-role="reponses"><button type="button" data-role="action-principale" onClick={continuer}>Suivant</button></div>
-      <Signaler signaler={signaler} />
+      <Signaler fiche cle={cleGrammaire(point.id)} />
     </>
   )
 }

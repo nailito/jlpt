@@ -7,6 +7,7 @@ import { Dialogue } from './Dialogue'
 import { Correction } from './Correction'
 import { useDelai, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
+import { Signaler } from './Signaler'
 import { Japonais, Phrase, TexteALire } from './Texte'
 
 export const CONSIGNES: Record<TypeQuestion, string> = {
@@ -39,14 +40,12 @@ interface Proprietes {
   valider: (juste: boolean) => Promise<boolean>
   continuer: () => void
   passer: () => void
-  signaler: () => Promise<void>
 }
 
-export function CarteQuestion({ question: q, test, valider, continuer, passer, signaler }: Proprietes) {
+export function CarteQuestion({ question: q, test, valider, continuer, passer }: Proprietes) {
   const [choix] = useState(() => q.ordre?.map((i) => q.choix[i]) ?? melanger(q.choix))
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
-  const [signalee, setSignalee] = useState(false)
   /** À l'écoute, on ne répond pas avant d'avoir lancé le dialogue. */
   const [lance, setLance] = useState(!q.audio)
   const pret = useDelai(corrige)
@@ -110,9 +109,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, s
           <Correction question={q} choix={choix} choisi={choisi} />
         </section>
       )}
-      {corrige && (signalee
-        ? <p role="status">Signalée ✓ Elle ne sera plus posée.</p>
-        : <button type="button" data-role="signaler" onClick={() => void signaler().then(() => setSignalee(true))}>Question douteuse ?</button>)}
+      {corrige && <Signaler cle={q.id} choisi={choisi ?? ''} choix={q.choix} />}
     </>
   )
 }

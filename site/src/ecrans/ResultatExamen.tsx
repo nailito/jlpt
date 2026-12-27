@@ -4,14 +4,14 @@ import { preuves } from '../logique/explication'
 import { noter, resultatsExamens, titreExamen, type Copie, type ExamenEnCours, type NotePartie } from '../logique/examen'
 import { NOMS_EPREUVES } from '../logique/epreuves'
 import { bonneReponse, pageDe, pageDuTexte, placeDe, questionExpliquee, type NomLivret, type Paquet, type QuestionLivret } from '../logique/livrets'
-import { cleQuestion } from '../logique/questions'
-import type { Question, TypeQuestion } from '../logique/types'
+import type { TypeQuestion } from '../logique/types'
 import { useApplication, useProgression } from './contexte'
 import { Correction, nomVoix } from './Correction'
 import { Dialogue } from './Dialogue'
 import { nomQuestion, Page } from './EpreuveLivret'
 import { Info } from './Info'
 import { Sortie } from './navigation'
+import { Signaler } from './Signaler'
 import { Phrase, TexteALire } from './Texte'
 
 const NOMS_NOTES: Record<NotePartie['nom'], string> = { langue: 'Vocabulaire et grammaire', lecture: 'Lecture', langue_lecture: 'Vocabulaire, grammaire et lecture', ecoute: 'Écoute' }
@@ -24,9 +24,8 @@ const NOMS_TYPES: Record<TypeQuestion, string> = {
 
 /** Note estimée, détail par exercice et correction. */
 export function ResultatExamen({ id, examen, avis }: { id: string; examen: ExamenEnCours | null; avis: ReactNode }) {
-  const { questions, progression } = useApplication()
+  const { questions } = useApplication()
   const { journal } = useProgression()
-  const [signalee, setSignalee] = useState(false)
   const { paquet, erreur, charger } = usePaquet()
   const resultat = useMemo(() => resultatsExamens(questions, journal).find((x) => x.id === id), [questions, journal, id])
   if (!resultat) return <><h1>Examen blanc</h1><p>Ce résultat n’est pas sur cet appareil.</p><Sortie direct vers="#/examen">Retour</Sortie></>
@@ -34,11 +33,6 @@ export function ResultatExamen({ id, examen, avis }: { id: string; examen: Exame
   // Les choix faits ne sont gardés que sur l'appareil, pour le dernier examen.
   const choix = examen?.id === id ? examen.reponses : {}
 
-  const signaler = async (q: Question) => {
-    const ligne = journal.find((e) => e.element === cleQuestion(q.id) && e.resultat !== 'signale')!
-    await progression.ajouter({ bloc: ligne.bloc, typeBloc: ligne.typeBloc, element: cleQuestion(q.id), resultat: 'signale', duree: 0 })
-    setSignalee(true)
-  }
   return (
     <div className="examen">
       <h1>{titreExamen(resultat)}</h1>
@@ -58,14 +52,13 @@ export function ResultatExamen({ id, examen, avis }: { id: string; examen: Exame
           </table>
         </section>
       )}
-      {signalee && <p role="status">Question signalée ✓ Elle ne compte plus.</p>}
       {resultat.copies.map((c) => {
         const types = [...new Set(c.reponses.map((r) => r.question.type))]
         const fautes = c.reponses.filter((r) => !r.juste)
         const reussies = c.reponses.filter((r) => r.juste)
         const item = (r: Copie['reponses'][number]) => resultat.livret ? (
           <CorrigeLivret key={r.question.id} question={r.question as QuestionLivret} juste={r.juste} vide={r.vide} choisi={choix[r.question.id]} paquet={paquet} erreur={erreur} charger={() => charger(resultat.livret!)} />
-        ) : <Corrige key={r.question.id} {...r} choisi={choix[r.question.id]} signaler={() => signaler(r.question)} />
+        ) : <Corrige key={r.question.id} {...r} choisi={choix[r.question.id]} />
         return (
           <section key={c.epreuve} data-role="copie">
             <h2>{NOMS_EPREUVES[c.epreuve]}</h2>
@@ -87,8 +80,9 @@ export function ResultatExamen({ id, examen, avis }: { id: string; examen: Exame
 }
 
 /** Une question corrigée. Son contenu ne se charge qu'à l'ouverture. */
-function Corrige({ question: q, juste, vide, choisi, signaler }: Copie['reponses'][number] & { choisi?: number; signaler: () => Promise<void> }) {
+function Corrige({ question: q, juste, vide, choisi }: Copie['reponses'][number] & { choisi?: number }) {
   const [ouvert, setOuvert] = useState(false)
+  const reponse = juste ? q.choix[0] : choisi ? q.choix[choisi] : null
   return (
     <li>
       <details onToggle={(e) => setOuvert(e.currentTarget.open)}>
@@ -99,8 +93,8 @@ function Corrige({ question: q, juste, vide, choisi, signaler }: Copie['reponses
             {q.texte && <TexteALire preuves={preuves(q)}>{q.texte}</TexteALire>}
             {q.audio && <Dialogue nom={q.audio} test={false} corrige passer={() => setOuvert(false)} />}
             {!juste && vide && <p>Tu n’as pas répondu.</p>}
-            <Correction question={q} choisi={juste ? q.choix[0] : choisi ? q.choix[choisi] : null} seule />
-            <button type="button" data-role="signaler" onClick={() => void signaler()}>Question douteuse ?</button>
+            <Correction question={q} choisi={reponse} seule />
+            <Signaler cle={q.id} choisi={reponse ?? undefined} choix={q.choix} />
           </>
         )}
       </details>
@@ -141,6 +135,7 @@ function CorrigeLivret({ question: q, juste, vide, choisi, paquet, erreur, charg
               </>
             )}
             <PagesCorrigees question={q} paquet={paquet} />
+            <Signaler cle={q.id} />
           </>
         )}
       </details>

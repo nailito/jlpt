@@ -6,11 +6,12 @@ import { lirePlaceFile, lireRang } from '../logique/reprise'
 import type { Mot } from '../logique/types'
 import { Exemple } from './CarteGrammaire'
 import { CarteTest, etapeTrou, type Etape } from './CarteTri'
-import { useApplication, useProgression } from './contexte'
+import { useApplication } from './contexte'
 import { Dialogue } from './Dialogue'
 import { Avancement, Flashcards, MotsLecon, useFile, type Position, type Reprise } from './Etapes'
 import { Regle, Repliques } from './Regle'
 import { useDelai, useTouches } from './reponse'
+import { Signaler } from './Signaler'
 import { Japonais, Phrase, Texte } from './Texte'
 
 interface Proprietes extends Reprise { lecon: LeconGrammaire; suite: () => void; position?: Position }
@@ -30,7 +31,7 @@ export function EtapeDialogue({ lecon, suite, position, place, garder }: Proprie
       <Repliques lignes={lecon.dialogue} traduites={traduit} />
       {question
         ? (
-          <CarteTest etapes={[{ consigne: demande, choix: choix.map((c) => ({ cle: c, vue: c })) }]} noter={() => Promise.resolve(true)} continuer={suite} correction={traduire}>
+          <CarteTest etapes={[{ consigne: demande, choix: choix.map((c) => ({ cle: c, vue: c })) }]} noter={() => Promise.resolve(true)} continuer={suite} cle={`dialogue:${lecon.id}`} correction={traduire}>
             {() => <p className="demande-lecon">{demande}</p>}
           </CarteTest>
         )
@@ -83,9 +84,8 @@ interface ProprietesExercices extends Omit<Proprietes, 'suite'> {
 
 export function Exercices({ lecon, contenu, suite, noter, position, place, garder }: ProprietesExercices) {
   const { questions, questionsParId } = useApplication()
-  const { journal } = useProgression()
   const { actuel, rang, total, premiere, repondre: repondu, continuer: suivant } = useFile<Exercice>({
-    composer: () => composerExercices(lecon, questions, journal), place, garder, fin: suite,
+    composer: () => composerExercices(lecon, questions), place, garder, fin: suite,
     ecrire: (e) => (e.type === 'trou' ? `trou:${e.question.id}` : `${e.type}:${e.regle}`),
     lire: (t) => {
       const i = t.indexOf(':'), type = t.slice(0, i), id = t.slice(i + 1)
@@ -140,11 +140,11 @@ export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesEx
   }
   const rappel = rate && <Regle point={grammaireParId.get(exercice.regle)!} contenu={contenu} />
 
-  if (exercice.type === 'ordre') return <Ordre ordre={regle.ordre} rappel={rappel} {...commandes} />
+  if (exercice.type === 'ordre') return <Ordre cle={`ordre:${exercice.regle}`} ordre={regle.ordre} rappel={rappel} {...commandes} />
   if (exercice.type === 'trou') {
     const etape = etapeTrou(exercice.question)
     return (
-      <CarteTest etapes={[etape]} {...commandes} correction={<><Exemple explication={exercice.question.explication} />{rappel}</>}>
+      <CarteTest etapes={[etape]} {...commandes} cle={exercice.question.id} correction={<Exemple explication={exercice.question.explication} />} rappel={rappel}>
         {() => <><p className="consigne">{etape.consigne}</p><Phrase>{exercice.question.phrase}</Phrase></>}
       </CarteTest>
     )
@@ -156,16 +156,16 @@ export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesEx
     raisons,
   }
   return (
-    <CarteTest etapes={[etape]} {...commandes} correction={rappel}>
+    <CarteTest etapes={[etape]} {...commandes} cle={`dire:${exercice.regle}`} rappel={rappel}>
       {() => <><p className="consigne">{etape.consigne}</p><p className="demande-lecon"><Texte>{situation}</Texte></p></>}
     </CarteTest>
   )
 }
 
-interface ProprietesOrdre { ordre: TRegle['ordre']; rappel: ReactNode; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }
+interface ProprietesOrdre { cle: string; ordre: TRegle['ordre']; rappel: ReactNode; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }
 
 /** Toucher un morceau le pose dans la phrase, le toucher encore l'enlève. */
-function Ordre({ ordre, rappel, noter, continuer }: ProprietesOrdre) {
+function Ordre({ cle, ordre, rappel, noter, continuer }: ProprietesOrdre) {
   const [morceaux] = useState(() => melangerMorceaux(ordre))
   const [poses, setPoses] = useState<number[]>([])
   const [verdict, setVerdict] = useState<'juste' | 'faux' | 'passe' | null>(null)
@@ -206,6 +206,7 @@ function Ordre({ ordre, rappel, noter, continuer }: ProprietesOrdre) {
         {corrige && <span data-resultat={verdict === 'juste' ? 'juste' : 'faux'}><strong>{{ juste: 'Juste', faux: 'Faux', passe: 'À apprendre' }[verdict]}</strong></span>}
       </p>
       {corrige && verdict !== 'juste' && <p className="bonne-phrase" lang="ja"><Japonais>{`${ordre.morceaux.join('')}。`}</Japonais></p>}
+      {corrige && <Signaler cle={cle} choisi={poses.map((i) => morceaux[i]).join('')} choix={[ordre.morceaux.join('')]} />}
       {rappel}
     </>
   )

@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import { cleGrammaire } from '../logique/cartes'
 import { preuves } from '../logique/explication'
-import { CAUSES, erreurs, historique, SERIE, type Cause } from '../logique/questions'
+import { sensCourt } from '../logique/lecons'
+import { CAUSES, erreurs, SERIE, type Cause } from '../logique/questions'
+import { clesSignalees } from '../logique/signalement'
 import type { Question } from '../logique/types'
 import { pluriel, useApplication, useMaintenant, useProgression } from './contexte'
 import { Correction } from './Correction'
@@ -14,13 +15,10 @@ export const NOMS_CAUSES: Record<Cause, string> = { mot: 'Mots', kanji: 'Kanji',
 
 /** Carnet d'erreurs, rangé par cause. */
 export function Erreurs() {
-  const { questions, grammaire } = useApplication()
-  const { journal } = useProgression()
+  const { questions } = useApplication()
+  const { journal, signalements } = useProgression()
   const liste = erreurs(questions, journal, useMaintenant())
-  const { douteuses } = historique(journal)
-  const signales = new Set(journal.filter((e) => e.resultat === 'signale').map((e) => e.element))
-  const questionsSignalees = questions.filter((q) => douteuses.has(q.id))
-  const pointsSignales = grammaire.filter((g) => signales.has(cleGrammaire(g.id)))
+  const signalees = clesSignalees(signalements)
 
   return (
     <>
@@ -54,18 +52,28 @@ export function Erreurs() {
           </section>
         )
       })}
-      {questionsSignalees.length + pointsSignales.length > 0 && (
+      {signalees.length > 0 && (
         <section data-role="signales">
           <h2>Signalements</h2>
-          <ul>
-            {pointsSignales.map((g) => <li key={g.id}><span lang="ja"><Japonais>{g.titre}</Japonais></span> {g.sens}</li>)}
-            {questionsSignalees.map((q) => <li key={q.id}><Phrase>{q.phrase}</Phrase></li>)}
-          </ul>
+          <p>Pour en discuter. Elles restent dans tes exercices.</p>
+          <ul>{signalees.map((cle) => <li key={cle}><Signalee cle={cle} /></li>)}</ul>
         </section>
       )}
       <Sortie vers="#/progres">Retour</Sortie>
     </>
   )
+}
+
+/** De quoi reconnaître une question signalée, qu'elle vienne d'une leçon, d'une révision ou d'un exercice. */
+function Signalee({ cle }: { cle: string }) {
+  const { questionsParId, motsParId, grammaireParId } = useApplication()
+  const q = questionsParId.get(cle), id = cle.slice(cle.indexOf(':') + 1)
+  const mot = motsParId.get(id), point = grammaireParId.get(id)
+  if (q) return <Phrase>{q.phrase}</Phrase>
+  if (mot) return <><span lang="ja">{mot.ecriture}</span> {sensCourt(mot)}</>
+  if (point) return <><span lang="ja"><Japonais>{point.titre}</Japonais></span> {point.sens}</>
+  if (cle.startsWith('dialogue:')) return <>Question sur un dialogue</>
+  return <span lang="ja">{id}</span>
 }
 
 /** Son contenu ne se charge qu'à l'ouverture. */

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { apresReponse, choisirBloc, composerBloc, dureeMax, type Element } from '../logique/blocs'
-import { estEcoute, estGrammaire, motDe } from '../logique/cartes'
+import { cleLire, estEcoute, estGrammaire, motDe } from '../logique/cartes'
 import { adresseEpreuve, conseiller, contexteEpreuve, epreuveDuHash, NOMS_EPREUVES } from '../logique/epreuves'
 import { accueilGuide } from '../logique/guide'
 import { adressePlacement } from '../logique/placement'
@@ -10,10 +10,11 @@ import { AideExercice } from './AideExercice'
 import { NOMS_BLOCS } from './Aujourdhui'
 import { VoirGrammaire } from './CarteGrammaire'
 import { CarteQuestion } from './CarteQuestion'
-import { Signaler, TestGrammaire, TestMot } from './CarteTri'
+import { TestGrammaire, TestMot } from './CarteTri'
 import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 import { FicheMot } from './FicheMot'
+import { Signaler } from './Signaler'
 import { Remplace, remplacer, sortir, Sortie, useTitre } from './navigation'
 import { ToucheContinuer } from './reponse'
 import { PremiersPas } from './PremiersPas'
@@ -178,11 +179,10 @@ function UnBloc({ encore }: { encore: () => void }) {
 
   const e = plan.file[position]
   const question = estQuestion(e.cle) ? questionsParId.get(idQuestion(e.cle)) : undefined
-  const signaler = () => progression.ajouter({ bloc: plan.id, typeBloc: plan.type, element: e.cle, resultat: 'signale', duree: 0 })
   const valider = (juste: boolean) => enregistrer(juste, effets(plan.type, question!, juste))
   /** Une question sur une carte : c'est la réponse qui la note, jamais la personne. */
   const noter = (juste: boolean) => enregistrer(juste, [{ element: e.cle, resultat: e.genre === 'tri' ? (juste ? 'connu' : 'a_apprendre') : juste ? 'su' : 'rate' }])
-  const test = { noter, continuer: () => void continuer(), signaler }
+  const test = { noter, continuer: () => void continuer() }
   return (
     <article data-role="carte" data-genre={e.genre} data-type={plan.type}>
       <header>
@@ -193,7 +193,7 @@ function UnBloc({ encore }: { encore: () => void }) {
       </header>
       {question
         ? <CarteQuestion key={position} question={question} test={plan.type === 'test'} valider={valider}
-            continuer={() => void continuer()} passer={() => void continuer()} signaler={signaler} />
+            continuer={() => void continuer()} passer={() => void continuer()} />
         : e.genre === 'voir'
           ? estGrammaire(e.cle)
             ? <VoirGrammaire key={position} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
@@ -207,12 +207,12 @@ function UnBloc({ encore }: { encore: () => void }) {
   )
 }
 
-function VoirMot({ mot, continuer, signaler }: { mot: Mot; continuer: () => void; signaler: () => Promise<void> }) {
+function VoirMot({ mot, continuer }: { mot: Mot; continuer: () => void }) {
   return (
     <>
       <FicheMot mot={mot} />
       <div data-role="reponses"><button type="button" data-role="action-principale" onClick={continuer}>Suivant</button></div>
-      <Signaler signaler={signaler} />
+      <Signaler fiche cle={cleLire(mot.id)} />
     </>
   )
 }

@@ -22,7 +22,7 @@ describe('questions du placement', () => {
   })
   it('pose deux exercices rapides sur chaque leçon de grammaire, sur deux règles quand il y en a deux', () => {
     for (const l of grammaire) {
-      const e = placerGrammaire(composerExercices(l, questions, []))
+      const e = placerGrammaire(composerExercices(l, questions))
       expect(e, l.id).toHaveLength(2)
       expect(e.some((x) => x.type === 'ordre')).toBe(false)
       if (l.regles.length > 1) expect(e[0].regle, l.id).not.toBe(e[1].regle)

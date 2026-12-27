@@ -198,6 +198,15 @@ describe('synchronisation', () => {
   })
 })
 
+it('met les signalements à part : rien ne change dans les réponses, et l’export les garde', async () => {
+  const p = await ouvrir('signalements')
+  await rep(p, 'su')
+  const { journal, cartes } = p.etat
+  await rep(p, 'signale', 'q:a')
+  for (const x of [p, await ouvrir('signalements')]) expect([x.etat.journal, x.etat.cartes, x.etat.signalements.length, x.etat.aEnvoyer]).toEqual([journal, cartes, 1, 2])
+  expect(JSON.parse(p.exporter()).journal).toHaveLength(2)
+})
+
 describe('remise à zéro', () => {
   const attendre = () => new Promise((r) => setTimeout(r, 5))
   const zero = async (p: Progression) => { await attendre(); await p.remettreAZero(); await attendre() }

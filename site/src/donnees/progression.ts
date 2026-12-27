@@ -13,7 +13,10 @@ const compte = (e: Entree, r: Reglages) => !r.repartirDe || e.date > r.repartirD
 type Reponse = Omit<Entree, 'id' | 'appareil' | 'date'>
 
 export interface Etat {
+  /** Les réponses. */
   journal: Entree[]
+  /** À part : signaler une question ne change rien aux exercices ni aux résultats. */
+  signalements: Entree[]
   cartes: Map<string, Carte>
   reglages: Reglages
   aEnvoyer: number
@@ -24,7 +27,7 @@ export class Progression {
   private parElement = new Map<string, Entree[]>()
   private ids = new Set<string>()
   private abonnes = new Set<() => void>()
-  etat: Etat = { journal: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0 }
+  etat: Etat = { journal: [], signalements: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0 }
 
   private constructor(readonly base: Base, private rejouer: Rejouer, public appareil: string) {}
 
@@ -45,6 +48,8 @@ export class Progression {
   }
   lire = () => this.etat
 
+  private toutes = () => [...this.etat.journal, ...this.etat.signalements]
+
   private publier(plus: Partial<Etat>) {
     this.etat = { ...this.etat, ...plus }
     this.abonnes.forEach((f) => f())
@@ -54,7 +59,7 @@ export class Progression {
     this.appareil = appareil
     this.parElement.clear()
     this.ids.clear()
-    this.etat = { journal: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0 }
+    this.etat = { journal: [], signalements: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0 }
   }
 
   /** Relit l'appareil : utile quand un autre onglet a ajouté des réponses, ou tout effacé. */
@@ -66,10 +71,10 @@ export class Progression {
     const lignes: Entree[] = (await this.base.journal.toArray()).map(({ envoye: _, ...e }) => e)
     if (reglages.repartirDe !== this.etat.reglages.repartirDe) {
       // Remise à zéro : la mémoire repart des seules réponses qui comptent encore.
-      lignes.push(...this.etat.journal.filter((e) => compte(e, reglages)))
+      lignes.push(...this.toutes().filter((e) => compte(e, reglages)))
       this.parElement.clear()
       this.ids.clear()
-      this.etat = { ...this.etat, journal: [], cartes: new Map(), reglages }
+      this.etat = { ...this.etat, journal: [], signalements: [], cartes: new Map(), reglages }
     }
     this.integrer(lignes)
     this.publier({ reglages })
@@ -78,8 +83,9 @@ export class Progression {
 
   /** Ajoute des entrées en mémoire et recalcule seulement les cartes concernées. */
   private integrer(entrees: Entree[]) {
-    const neuves = entrees.filter((e) => !this.ids.has(e.id) && this.ids.add(e.id))
-    if (!neuves.length) return
+    const ajoutees = entrees.filter((e) => !this.ids.has(e.id) && this.ids.add(e.id))
+    if (!ajoutees.length) return
+    const signalements = ajoutees.filter((e) => e.resultat === 'signale'), neuves = ajoutees.filter((e) => e.resultat !== 'signale')
     const touches = new Set<string>()
     for (const e of neuves) {
       // Une question, une leçon ou un examen n'a pas de carte : ses résultats se lisent dans le journal.
@@ -99,7 +105,11 @@ export class Progression {
         ?? (lire?.ecouteDepuis != null ? carteEcouteInitiale(mot, lire.ecouteDepuis) : null)
       if (ecoute) cartes.set(ecoute.cle, ecoute)
     }
-    this.publier({ journal: [...this.etat.journal, ...neuves], cartes })
+    this.publier({
+      cartes,
+      ...(neuves.length > 0 && { journal: [...this.etat.journal, ...neuves] }),
+      ...(signalements.length > 0 && { signalements: [...this.etat.signalements, ...signalements] }),
+    })
   }
 
   /** Enregistre une réponse et ses effets. Ils sont sur l'appareil quand la promesse se termine. */
@@ -189,12 +199,12 @@ export class Progression {
   async remettreAZero(): Promise<void> {
     const maintenant = new Date().toISOString()
     // Une réponse peut porter une date un peu en avance, si l'horloge d'un autre appareil l'était.
-    const repartirDe = this.etat.journal.reduce((d, e) => (e.date > d ? e.date : d), maintenant)
+    const repartirDe = this.toutes().reduce((d, e) => (e.date > d ? e.date : d), maintenant)
     await this.poserReglages({ ...this.etat.reglages, modifieLe: maintenant, repartirDe })
   }
 
   exporter(): string {
-    return JSON.stringify({ format: FORMAT, version: 1, exporteLe: new Date().toISOString(), reglages: this.etat.reglages, journal: this.etat.journal })
+    return JSON.stringify({ format: FORMAT, version: 1, exporteLe: new Date().toISOString(), reglages: this.etat.reglages, journal: this.toutes() })
   }
 
   /** Vérifie tout le fichier avant de toucher à quoi que ce soit. */

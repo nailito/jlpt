@@ -56,6 +56,16 @@ it('sans connexion, rien n’est lisible, seul le signal passe', async () => {
   await en('anon', '', 'select public.signaler()')
   expect((await db.query('select * from public.signal')).rows).toHaveLength(1)
 })
+it('les questions signalées se lisent sans compte, sans dire par qui', async () => {
+  const ajouter = (user: string, element: string, resultat: string, date: string) => en('authenticated', user, `insert into public.journal (user_id, id, appareil, date, bloc, type_bloc, element, resultat, duree)
+    values ($1, $2, 'mac', $5, $2, 'questions', $3, $4, 0)`, [user, uuid(), element, resultat, date])
+  await ajouter(MOI, 'q:a¦non¦oui¦non', 'signale', '2026-01-01')
+  await ajouter(MOI, 'q:b', 'signale', '2026-01-02')
+  await ajouter(MOI, 'q:c', 'faux', '2026-01-03')
+  const { rows } = await en<{ element: string }>('anon', '', 'select * from public.signalements()')
+  expect(rows.map((l) => l.element)).toEqual(['q:b', 'q:a¦non¦oui¦non'])
+  expect(Object.keys(rows[0])).toEqual(['date', 'element'])
+})
 it('chacun ne change que ses réglages', async () => {
   const maj = `insert into public.reglages (user_id, donnees) values ($1, $2) on conflict (user_id) do update set donnees = excluded.donnees`
   await en('authenticated', MOI, maj, [MOI, '{"a":1}'])

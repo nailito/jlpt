@@ -60,19 +60,18 @@ const SEUIL_SOLIDE = 2 / 3
 /** Jours différents de réussite avant qu'une faute quitte le carnet. */
 const REUSSITES = 2
 
-interface Historique { reponses: Map<string, Entree[]>; douteuses: Set<string> }
+type Historique = Map<string, Entree[]>
 const cache = new WeakMap<Entree[], Historique>()
 
-/** Réponses par question, de la plus ancienne à la plus récente, et questions signalées. */
+/** Réponses par question, de la plus ancienne à la plus récente. */
 export function historique(journal: Entree[]): Historique {
   const connu = cache.get(journal)
   if (connu) return connu
-  const h: Historique = { reponses: new Map(), douteuses: new Set() }
+  const h: Historique = new Map()
   for (const e of journal.filter((x) => estQuestion(x.element)).sort(comparer)) {
     const id = idQuestion(e.element)
-    if (e.resultat === 'signale') h.douteuses.add(id)
-    else if (h.reponses.has(id)) h.reponses.get(id)!.push(e)
-    else h.reponses.set(id, [e])
+    if (h.has(id)) h.get(id)!.push(e)
+    else h.set(id, [e])
   }
   cache.set(journal, h)
   return h
@@ -109,9 +108,9 @@ const solide = (l: LigneTest) => l.justes / l.total >= SEUIL_SOLIDE
 
 /** Seule la première réponse compte. */
 function lignesTest(test: Question[], journal: Entree[]): LigneTest[] {
-  const { reponses, douteuses } = historique(journal)
+  const reponses = historique(journal)
   return ([5, 4, 3] as const).flatMap((niveau) => COMPETENCES.map((competence) => {
-    const l = test.filter((q) => q.niveau === niveau && competenceDe(q) === competence && !douteuses.has(q.id))
+    const l = test.filter((q) => q.niveau === niveau && competenceDe(q) === competence)
     const premieres = l.map((q) => reponses.get(q.id)?.find((e) => e.typeBloc === 'test')).filter((e) => e !== undefined)
     return { niveau, competence, justes: premieres.filter((e) => e.resultat === 'juste').length, faites: premieres.length, total: l.length }
   }))
@@ -129,10 +128,10 @@ function niveauxPoses(lignes: LigneTest[], competence: Competence, vise: Niveau)
 
 /** Questions du test sans réponse, dans l'ordre : elles dépendent des réponses déjà données. L'écoute attend en mode « Sans le son ». */
 export function questionsTest({ questions, journal, audio, niveauVise, graineTest }: Contexte): Question[] {
-  const { reponses, douteuses } = historique(journal)
+  const reponses = historique(journal)
   const test = tirerTest(questions, journal, graineTest)
   const lignes = lignesTest(test, journal)
-  const reste = test.filter((q) => niveauxPoses(lignes, competenceDe(q), niveauVise).includes(q.niveau) && !douteuses.has(q.id)
+  const reste = test.filter((q) => niveauxPoses(lignes, competenceDe(q), niveauVise).includes(q.niveau)
     && (audio || !aEcouter(q)) && !reponses.get(q.id)?.some((e) => e.typeBloc === 'test'))
   // Le premier niveau en entier : c'est lui qui décide de la suite.
   const premier = niveauVise === 3 ? 4 : 5
@@ -140,10 +139,10 @@ export function questionsTest({ questions, journal, audio, niveauVise, graineTes
   return [...reste.filter((q) => q.niveau === premier), ...COMPETENCES.flatMap((c) => suite.filter((q) => competenceDe(q) === c))]
 }
 
-/** Ce qui reste du test, et comment le dire. Un signalement ne le commence pas. */
+/** Ce qui reste du test, et comment le dire. */
 export function resteTest(c: Contexte): { nb: number; commence: boolean; texte: string } {
   const nb = questionsTest(c).length
-  const commence = c.journal.some((e) => e.typeBloc === 'test' && e.resultat !== 'signale')
+  const commence = c.journal.some((e) => e.typeBloc === 'test')
   return { nb, commence, texte: commence ? pluriel(nb, 'question restante', 'questions restantes') : pluriel(nb, 'question', 'questions') }
 }
 
@@ -192,7 +191,7 @@ function reussiteControles(niveau: Niveau, { questions, journal, mots, grammaire
   for (const e of journal) if (cles.has(e.element) && !(debut.get(e.element)! <= e.date)) debut.set(e.element, e.date)
   const l = journal.filter((e) => {
     // Une question laissée vide dans un examen (durée nulle) ne dit rien.
-    const lien = e.typeBloc === 'questions' && e.resultat !== 'signale' && e.duree > 0 ? liens.get(e.element) : undefined
+    const lien = e.typeBloc === 'questions' && e.duree > 0 ? liens.get(e.element) : undefined
     // Une faute marque la carte à la même date : elle reste un contrôle.
     return lien !== undefined && !(debut.get(lien)! < e.date)
   }).sort(comparer).slice(-CONTROLES_REGARDES)
@@ -212,11 +211,11 @@ export function niveauAcquis(c: Pick<Contexte, 'questions' | 'journal' | 'mots' 
 }
 
 /** Types à travailler : jamais vus d'abord, puis du plus faible au plus fort sur les dernières réponses. */
-function classerTypes(possibles: Question[], questions: Question[], { reponses, douteuses }: Historique): TypeQuestion[] {
+function classerTypes(possibles: Question[], questions: Question[], reponses: Historique): TypeQuestion[] {
   const parType = new Map<TypeQuestion, Entree[]>()
   for (const q of questions) {
     const r = reponses.get(q.id)
-    if (r && !douteuses.has(q.id)) parType.set(q.type, [...(parType.get(q.type) ?? []), ...r])
+    if (r) parType.set(q.type, [...(parType.get(q.type) ?? []), ...r])
   }
   const taux = (t: TypeQuestion) => {
     const r = parType.get(t)?.sort(comparer).slice(-DERNIERES)
@@ -228,12 +227,12 @@ function classerTypes(possibles: Question[], questions: Question[], { reponses, 
 /** Questions du bloc suivant : un type jamais vu, sinon le plus faible. Vide s'il n'y en a pas assez. */
 export function choisirQuestions({ questions, journal, cartes, maintenant, mots, grammaire, acquis, graine }: Contexte): Question[] {
   const melange = melangeFixe(graine)
-  const { reponses, douteuses } = historique(journal)
+  const reponses = historique(journal)
   const aujourdhui = jourDe(maintenant)
   const derniere = (q: Question) => reponses.get(q.id)?.at(-1)?.date ?? ''
   const parAnciennete = (a: Question, b: Question) => (derniere(a) < derniere(b) ? -1 : derniere(a) > derniere(b) ? 1 : melange(a.id, b.id))
   const posables = questions.filter((q) => {
-    if (q.test || q.examen || !q.lien || douteuses.has(q.id) || TEXTES[q.type]) return false
+    if (q.test || q.examen || !q.lien || TEXTES[q.type]) return false
     const d = derniere(q)
     return !d || jourDe(new Date(d)) !== aujourdhui
   })
@@ -243,7 +242,7 @@ export function choisirQuestions({ questions, journal, cartes, maintenant, mots,
     return etat && etat !== 'a_apprendre' && etat !== 'apprise'
   })
 
-  const types = classerTypes(possibles, questions, historique(journal))
+  const types = classerTypes(possibles, questions, reponses)
   const choisies: Question[] = []
   const liens = new Set<string>()
   types.forEach((t, rang) => {
@@ -276,10 +275,10 @@ export function choisirQuestions({ questions, journal, cartes, maintenant, mots,
 function textesN5Reussis(bloc: 'lecture' | 'ecoute', questions: Question[], journal: Entree[]): boolean {
   const test = resultatTest(questions, journal, 4).find((l) => l.niveau === 5 && l.competence === bloc)
   if (test && test.total > 0 && test.faites === test.total && test.justes / test.total >= SEUIL_SOLIDE) return true
-  const { reponses, douteuses } = historique(journal)
+  const reponses = historique(journal)
   return [5, 4].some((niveau) => {
     const r = questions
-      .filter((q) => !q.test && q.niveau === niveau && TEXTES[q.type]?.bloc === bloc && !douteuses.has(q.id))
+      .filter((q) => !q.test && q.niveau === niveau && TEXTES[q.type]?.bloc === bloc)
       .flatMap((q) => reponses.get(q.id) ?? []).sort(comparer).slice(-REPONSES_N5)
     return r.length === REPONSES_N5 && r.filter((e) => e.resultat === 'juste').length / REPONSES_N5 >= SEUIL_PRET
   })
@@ -295,17 +294,17 @@ export function choisirTextes(bloc: 'lecture' | 'ecoute', c: Contexte): Question
   // Au niveau visé. En visant le N4, on commence par le N5 tant qu'il n'est pas réussi, et les textes N3 s'ouvrent quand la partie est prête.
   const n3 = niveauVise === 3 || niveauVise === 4 && suisJePret(questions, journal, 4).parties.some((p) => p.competence === bloc && p.etat === 'pret')
   const auNiveau = (q: Question) => q.niveau === niveauVise || (n3 && q.niveau === 3)
-  const h = historique(journal)
+  const reponses = historique(journal)
   const aujourdhui = jourDe(maintenant)
-  const derniere = (q: Question) => h.reponses.get(q.id)?.at(-1)?.date ?? ''
-  const posables = questions.filter((q) => !q.test && !q.examen && TEXTES[q.type]?.bloc === bloc && !h.douteuses.has(q.id) && (!derniere(q) || jourDe(new Date(derniere(q))) !== aujourdhui))
+  const derniere = (q: Question) => reponses.get(q.id)?.at(-1)?.date ?? ''
+  const posables = questions.filter((q) => !q.test && !q.examen && TEXTES[q.type]?.bloc === bloc && (!derniere(q) || jourDe(new Date(derniere(q))) !== aujourdhui))
   const n5 = niveauVise === 4 && !textesN5Reussis(bloc, questions, journal) ? posables.filter((q) => q.niveau === 5) : []
   const possibles = n5.length ? n5 : posables.filter(auNiveau)
 
   const parId = new Map(questions.map((q) => [q.id, q]))
   const precedente = journal.filter((e) => e.typeBloc === bloc && estQuestion(e.element)).sort(comparer).at(-1)
   const typePrecedent = precedente && parId.get(idQuestion(precedente.element))?.type
-  const types = classerTypes(possibles, questions, h)
+  const types = classerTypes(possibles, questions, reponses)
   const type = types.find((t) => t !== typePrecedent) ?? types[0]
   if (!type) return []
 
@@ -331,10 +330,10 @@ export interface Partie {
 
 /** Estimation par partie de l'examen, sur les dernières réponses au niveau visé. L'état global est celui de la partie la plus faible. */
 export function suisJePret(questions: Question[], journal: Entree[], niveau: 5 | 4 | 3): { parties: Partie[]; global: EtatPartie } {
-  const { reponses, douteuses } = historique(journal)
+  const reponses = historique(journal)
   const parties = COMPETENCES.map((competence): Partie => {
     const r = questions
-      .filter((q) => q.niveau === niveau && competenceDe(q) === competence && !douteuses.has(q.id))
+      .filter((q) => q.niveau === niveau && competenceDe(q) === competence)
       .flatMap((q) => (reponses.get(q.id) ?? []).filter((e, i, l) => i === 0 || Date.parse(e.date) - Date.parse(l[i - 1].date) >= OUBLI))
       .sort(comparer).slice(-REPONSES_PRET)
     const suite = r.map((e) => e.resultat === 'juste')
@@ -357,10 +356,10 @@ export interface Erreur { question: Question; cause: Cause; reussites: number; r
 
 /** Carnet d'erreurs, la faute la plus ancienne d'abord. */
 export function erreurs(questions: Question[], journal: Entree[], maintenant: Date): Erreur[] {
-  const { reponses, douteuses } = historique(journal)
+  const reponses = historique(journal)
   const res: (Erreur & { depuis: string })[] = []
   for (const question of questions) {
-    const r = douteuses.has(question.id) ? undefined : reponses.get(question.id)
+    const r = reponses.get(question.id)
     const faute = r?.findLastIndex((e) => e.resultat === 'faux') ?? -1
     if (!r || faute < 0) continue
     const jours = new Set(r.slice(faute + 1).map((e) => jourDe(new Date(e.date))))

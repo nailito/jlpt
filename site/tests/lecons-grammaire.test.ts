@@ -29,7 +29,7 @@ describe('leçons de grammaire', () => {
 describe('exercices', () => {
   it('passe quatre fois par chaque règle, et un tour complet avant le suivant', () => {
     for (const l of lecons) {
-      const ex = composerExercices(l, questions, [])
+      const ex = composerExercices(l, questions)
       expect(ex.length, l.id).toBe(l.regles.length * 4)
       const n = l.regles.length
       for (let t = 0; t < 4; t++) expect(ex.slice(t * n, (t + 1) * n).map((e) => e.regle).sort(), l.id).toEqual([...l.regles].sort())
