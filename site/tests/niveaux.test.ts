@@ -9,8 +9,9 @@ it('lit les anciens réglages, et laisse le niveau qu’on y déclarait', () => 
   expect(lireReglages({ ...base, acquis: 'N4' })).toEqual(base)
 })
 it('lit le réglage « Retracer les kanji ratés »', () => {
-  expect(lireReglages({ ...base, retracer: true })).toEqual({ ...base, retracer: true })
-  for (const retracer of [false, undefined]) expect(lireReglages({ ...base, retracer })).not.toHaveProperty('retracer')
+  expect(lireReglages({ ...base, retracer: false })).toEqual({ ...base, retracer: false })
+  // Activé par défaut : seul le refus se garde.
+  for (const retracer of [true, undefined]) expect(lireReglages({ ...base, retracer })).not.toHaveProperty('retracer')
   expect(lireReglages({ ...base, retracer: 'oui' })).toBeNull()
 })
 it('le N4 acquis comprend le N5', () => {

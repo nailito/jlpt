@@ -60,7 +60,7 @@ function Entrainement() {
     <div data-role="reglages">
       <p><label>Niveau visé <select name="niveau" value={reglages.niveauVise} onChange={(e) => void changer({ niveauVise: e.target.value as TReglages['niveauVise'] })}><option>N5</option><option>N4</option><option>N3</option><option disabled>N2, bientôt</option><option disabled>N1, bientôt</option></select></label></p>
       <p><label>Blocs par jour <select name="objectif" value={reglages.objectif} onChange={(e) => void changer({ objectif: Number(e.target.value) })}>{Array.from({ length: 20 }, (_, i) => <option key={i}>{i + 1}</option>)}</select></label></p>
-      <p><label>Retracer les kanji ratés <input name="retracer" type="checkbox" checked={!!reglages.retracer} onChange={(e) => void changer({ retracer: e.target.checked || undefined })} /></label></p>
+      <p><label>Retracer les kanji ratés <input name="retracer" type="checkbox" checked={reglages.retracer !== false} onChange={(e) => void changer({ retracer: e.target.checked ? undefined : false })} /></label></p>
       <p className="etat-reglages" role="status">{confirmation > 0 && <span key={confirmation} className="confirmation">Enregistré</span>}</p>
       {erreur && <p role="alert">Réglage non enregistré. Réessaie.</p>}
     </div>

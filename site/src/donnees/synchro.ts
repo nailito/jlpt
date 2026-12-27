@@ -28,7 +28,7 @@ const PAQUET = 500
 /** On relit un peu en arrière : deux appareils peuvent écrire au même moment. */
 const MARGE = 200
 /** À augmenter quand le journal ou les réglages acceptent du nouveau : l'appareil relit alors ce que son ancienne version avait ignoré. */
-export const VERSION_JOURNAL = 6
+export const VERSION_JOURNAL = 7
 
 export async function synchroniser(p: Progression, distant: Distant): Promise<ResultatSynchro> {
   try {

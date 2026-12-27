@@ -161,9 +161,9 @@ describe('synchronisation', () => {
   })
   it('partage un réglage facultatif entre appareils, et son retrait aussi', async () => {
     const a = await ouvrir(), b = await ouvrir()
-    await a.changerReglages({ niveauVise: 'N3', retracer: true })
+    await a.changerReglages({ niveauVise: 'N3', retracer: false })
     await synchroniser(a, s.pour('moi')); await synchroniser(b, s.pour('moi'))
-    expect(b.etat.reglages.retracer).toBe(true)
+    expect(b.etat.reglages.retracer).toBe(false)
     await new Promise((r) => setTimeout(r, 5))
     await b.changerReglages({ retracer: undefined })
     await synchroniser(b, s.pour('moi')); await synchroniser(a, s.pour('moi'))
@@ -171,15 +171,15 @@ describe('synchronisation', () => {
   })
   it('retrouve un réglage que l’ancienne version avait ignoré', async () => {
     const a = await ouvrir(), b = await ouvrir()
-    await a.changerReglages({ retracer: true })
+    await a.changerReglages({ retracer: false })
     await synchroniser(a, s.pour('moi')); await synchroniser(b, s.pour('moi'))
-    expect(b.etat.reglages.retracer).toBe(true)
+    expect(b.etat.reglages.retracer).toBe(false)
     const { retracer: _, ...ancien } = b.etat.reglages
     await b.base.ecrireMeta('versionJournal', 4)
     await b.poserReglages(ancien)
     await synchroniser(b, s.pour('moi'))
     expect(b.etat.reglages).toEqual(a.etat.reglages)
-    expect(s.reglages.get('moi')!.retracer).toBe(true)
+    expect(s.reglages.get('moi')!.retracer).toBe(false)
   })
   it('relit tout après une mise à jour du site, pour retrouver ce que l’ancienne version ignorait', async () => {
     const a = await ouvrir(), b = await ouvrir()

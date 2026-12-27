@@ -22,12 +22,12 @@ interface Proprietes {
 
 interface Rate { bon: string; choisi?: string | null; mot?: Mot }
 
-/** Après une erreur sur un kanji, si le réglage est activé. `rate` : null sans erreur. `bloque` : il reste à tracer avant de continuer. */
+/** Après une erreur sur un kanji, sauf si le réglage est désactivé. `rate` : null sans erreur. `bloque` : il reste à tracer avant de continuer. */
 export function useRetracer(rate: Rate | null, continuer: () => void): { bloque: boolean; retracer: ReactNode } {
   const { reglages } = useProgression()
   const [libre, setLibre] = useState(false)
   // Un mot en kana n'attend pas le chargement des tracés.
-  if (!rate || !reglages.retracer || !/\p{Script=Han}/u.test(rate.bon)) return { bloque: false, retracer: null }
+  if (!rate || reglages.retracer === false || !/\p{Script=Han}/u.test(rate.bon)) return { bloque: false, retracer: null }
   return {
     bloque: !libre,
     retracer: <Retracer bon={rate.bon} choisi={rate.choisi ?? null} mot={rate.mot} fini={() => { setLibre(true); continuer() }} rienATracer={() => setLibre(true)} />,

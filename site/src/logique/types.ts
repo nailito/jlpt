@@ -96,8 +96,8 @@ export interface Reglages {
   objectif: number
   /** Plus demandée ni utilisée. Gardée car une ancienne version du site refuse des réglages sans elle. */
   dateExamen: string
-  /** Redessiner les kanji confondus après une erreur d'écriture. Absent : non. */
-  retracer?: true
+  /** Redessiner les kanji confondus après une erreur d'écriture. Absent : oui. */
+  retracer?: false
   /** Date ISO de la dernière modification : la plus récente l'emporte. */
   modifieLe: string
   /** Date ISO de la dernière remise à zéro : les réponses données jusque-là ne comptent plus. */

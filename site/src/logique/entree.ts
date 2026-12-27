@@ -51,7 +51,7 @@ export function lireReglages(v: unknown): Reglages | null {
   if (!ok) return null
   return {
     niveauVise: r.niveauVise as Reglages['niveauVise'], objectif: r.objectif as number, dateExamen: r.dateExamen as string, modifieLe: r.modifieLe as string,
-    ...(r.retracer === true && { retracer: true as const }),
+    ...(r.retracer === false && { retracer: false as const }),
     ...(r.repartirDe !== undefined && { repartirDe: new Date(r.repartirDe as string).toISOString() }),
   }
 }
