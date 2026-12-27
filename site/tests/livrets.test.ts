@@ -1,22 +1,20 @@
 import 'fake-indexeddb/auto'
-import { createClient } from '@supabase/supabase-js'
 import { readFileSync } from 'node:fs'
-import { beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { Base } from '../src/donnees/base'
-import { ajouterLivret, lireLivret, listerLivrets } from '../src/donnees/livrets'
+import { lireLivret } from '../src/donnees/livrets'
 import { Progression } from '../src/donnees/progression'
 import { creerCalcul, type Rejouer } from '../src/logique/cartes'
 import { lireEntree } from '../src/logique/entree'
 import { creerExamen, lancerLeSon, noter, ouvrirEpreuve, rendreCopie, resultatsExamens } from '../src/logique/examen'
 import { EPREUVES } from '../src/logique/epreuves'
-import { bonneReponse, LIVRETS, NOMS_LIVRETS, ouvrirPaquet, pageAuMoment, pageDe, pageDuTexte, QUESTIONS_LIVRETS, type NomLivret, type PageLivret } from '../src/logique/livrets'
+import { bonneReponse, LIVRETS, NOMS_LIVRETS, ouvrirPaquet, pageAuMoment, pageDe, pageDuTexte, questionExpliquee, QUESTIONS_LIVRETS, type NomLivret, type PageLivret } from '../src/logique/livrets'
 import { suisJePret } from '../src/logique/questions'
 import type { Entree } from '../src/logique/types'
 import { entree, T0 } from './outils'
 
 let rejouer: Rejouer
 beforeAll(async () => { rejouer = await creerCalcul() })
-const MOI = '11111111-1111-4111-8111-111111111111'
 
 /** Faux livret de même forme qu'un vrai : une page par épreuve, réponse 2 partout. */
 function fichier(nom: NomLivret = '2018-n3', plus: object = {}): Blob {
@@ -29,18 +27,6 @@ function fichier(nom: NomLivret = '2018-n3', plus: object = {}): Blob {
   taille.setUint32(0, tete.length)
   return new Blob(['JLPT', taille.buffer, tete, 'img', 'so'])
 }
-function compte(reponse: (methode: string, chemin: string) => Response) {
-  const vues: string[] = []
-  const c = createClient('https://exemple.test', 'sb_publishable_test', { auth: { persistSession: false }, global: { fetch: async (u, o) => {
-    const { pathname } = new URL(String(u))
-    vues.push(`${o!.method} ${pathname}`)
-    return reponse(o!.method!, pathname)
-  } } })
-  vi.spyOn(c.auth, 'getSession').mockResolvedValue({ data: { session: { user: { id: MOI } } }, error: null } as never)
-  return { c, vues }
-}
-const json = (v: unknown, status = 200) => new Response(JSON.stringify(v), { status, headers: { 'Content-Type': 'application/json' } })
-
 describe('forme des livrets', () => {
   it('a le nombre de questions des livrets officiels', () => {
     const total = (n: NomLivret) => EPREUVES.map((e) => LIVRETS[n][e].length)
@@ -50,7 +36,7 @@ describe('forme des livrets', () => {
     expect(QUESTIONS_LIVRETS.size).toBe(576)
   })
   it('est la même que dans le script qui prépare les livrets', () => {
-    const py = readFileSync('../contenu/livrets.py', 'utf8')
+    const py = readFileSync('../contenu/livrets_forme.py', 'utf8')
     for (const n of NOMS_LIVRETS) {
       const ligne = JSON.parse(py.match(new RegExp(`'${n}': (\\[\\[.*\\]\\]),`))![1])
       expect(ligne.map((x: number[]) => x.reduce((a, b) => a + b))).toEqual(EPREUVES.map((e) => LIVRETS[n][e].length))
@@ -74,6 +60,35 @@ describe('fichier', () => {
     for (const b of [new Blob(['']), new Blob(['%PDF-1.7 bonjour']), new Blob(['JLPT\0\0\0\x05salut']), fichier('2018-n3', { nom: '2018-n1' })]) await expect(ouvrirPaquet(b)).rejects.toThrow(/pas un livret/)
     const b = fichier()
     await expect(ouvrirPaquet(b.slice(0, b.size - 1))).rejects.toThrow(/incomplet/)
+  })
+})
+
+describe('explications', () => {
+  const x = (choix: string[], plus: object) => ({ choix, raisons: choix.map((_, i) => (i === 1 ? '' : `raison ${i + 1}`)), explication: 'Parce que', ...plus })
+  const ouvrir = async (epreuve: 'vocabulaire' | 'grammaire' | 'ecoute', rang: number, e: object) => {
+    const explications = { vocabulaire: [], grammaire: [], ecoute: [], [epreuve]: Object.assign([], { [rang]: e }) }
+    return questionExpliquee(await ouvrirPaquet(fichier('2018-n5', { explications })), LIVRETS['2018-n5'][epreuve][rang])!
+  }
+  it('met le bon choix en premier, avec les numéros et les raisons du livret', async () => {
+    const { question, choisi, fr } = await ouvrir('vocabulaire', 0, x(['か', 'き', 'く', 'け'], { lien: 'mot:木|き' }))
+    expect(question.choix).toEqual(['2. き', '1. か', '3. く', '4. け'])
+    expect(question.raisons).toEqual(['raison 1', 'raison 3', 'raison 4'])
+    expect([question.lien, choisi(3), fr.lignes]).toEqual(['mot:木|き', '3. く', []])
+  })
+  it('écrit et traduit les choix entendus, dans l’ordre du son', async () => {
+    const dialogue = [['F', 'いつ', 'Quand ?'], ['M', '1. あ', 'A'], ['M', '2. い', 'I'], ['M', '3. う', 'U']]
+    const { question: q, fr } = await ouvrir('ecoute', 18, x(['あ', 'い', 'う'], { dialogue }))
+    expect(q.ordre!.map((i) => q.choix[i])).toEqual(['あ', 'い', 'う'])
+    expect(q.choix.map((c, i) => [c, fr.choix![i]])).toEqual([['い', 'I'], ['あ', 'A'], ['う', 'U']])
+    expect(fr.question).toBe('Quand ?')
+    expect(q.script).toBe('F: いつ\nM: 1. あ\nM: 2. い\nM: 3. う')
+  })
+  it('traduit la question dite à la fin d’un dialogue', async () => {
+    const { fr } = await ouvrir('ecoute', 0, x(['1', '2', '3', '4'], { dialogue: [['N', 'あ', 'Début'], ['N', 'い', 'Où va-t-il ?']] }))
+    expect(fr).toMatchObject({ lignes: ['Début', 'Où va-t-il ?'], question: 'Où va-t-il ?' })
+  })
+  it('laisse un livret sans explications comme avant', async () => {
+    expect(questionExpliquee(await ouvrirPaquet(fichier()), LIVRETS['2018-n3'].vocabulaire[0])).toBeNull()
   })
 })
 
@@ -127,30 +142,42 @@ describe('examen avec un livret', () => {
   })
 })
 
-describe('espace privé', () => {
-  it('range le livret dans le dossier du compte, puis le lit hors ligne', async () => {
-    const base = new Base('livret-ajout')
-    const { c, vues } = compte((m) => (m === 'POST' ? json({ Id: 'a', Key: 'b' }) : json({}, 500)))
-    expect(await ajouterLivret(base, c, fichier())).toBe('2018-n3')
-    expect(vues).toEqual([`POST /storage/v1/object/livrets/${MOI}/2018-n3.livret`])
-    expect((await lireLivret(base, null, '2018-n3')).nom).toBe('2018-n3')
-    expect(await listerLivrets(base, null)).toEqual([{ nom: '2018-n3', compte: false }])
+describe('fichiers du site', () => {
+  /** Le site sert ces fichiers ; « coupe » : plus de connexion. */
+  function servir(f: Blob) {
+    const etat = { fichier: f, coupe: false, vues: [] as string[] }
+    vi.stubGlobal('fetch', async (u: string, o?: RequestInit) => {
+      if (etat.coupe) throw new TypeError('Failed to fetch')
+      etat.vues.push(`${o?.method ?? 'GET'} ${u}`)
+      return new Response(o?.method === 'HEAD' ? null : etat.fichier, { headers: { 'Content-Length': String(etat.fichier.size) } })
+    })
+    return etat
+  }
+  afterEach(() => { vi.unstubAllGlobals() })
+
+  it.each(NOMS_LIVRETS)('%s est complet', async (nom) => {
+    const p = await ouvrirPaquet(new Blob([readFileSync(`public/livrets/${nom}.livret`)]))
+    expect(p.nom).toBe(nom)
+    if (p.explications) for (const q of EPREUVES.flatMap((e) => LIVRETS[nom][e])) {
+      const { question } = questionExpliquee(p, q)!
+      expect([q.id, question.choix.length, question.raisons.every((r) => r)]).toEqual([q.id, q.choix.length, true])
+    }
   })
-  it('n’envoie pas un mauvais fichier, et dit quand l’espace n’existe pas', async () => {
-    const base = new Base('livret-refus')
-    const { c, vues } = compte(() => json({ statusCode: '404', error: 'Bucket not found', message: 'Bucket not found' }, 400))
-    await expect(ajouterLivret(base, c, new Blob(['non']))).rejects.toThrow(/pas un livret/)
-    expect(vues).toEqual([])
-    await expect(ajouterLivret(base, c, fichier())).rejects.toThrow(/espace privé/)
-    expect(await base.livrets.count()).toBe(0)
-  })
-  it('télécharge une seule fois un livret du compte', async () => {
+  it('se télécharge une seule fois, puis marche hors ligne', async () => {
     const base = new Base('livret-charge')
-    const { c, vues } = compte((m) => (m === 'POST' ? json([{ name: '2012-n4.livret' }, { name: 'autre' }]) : new Response(fichier('2012-n4'))))
-    expect(await listerLivrets(base, c)).toEqual([{ nom: '2012-n4', compte: true }])
-    await lireLivret(base, c, '2012-n4')
-    await lireLivret(base, c, '2012-n4')
-    expect(vues.filter((v) => v.startsWith('GET'))).toHaveLength(1)
+    const etat = servir(fichier('2012-n4'))
+    for (let i = 0; i < 2; i++) expect((await lireLivret(base, '2012-n4')).nom).toBe('2012-n4')
+    etat.coupe = true
+    expect((await lireLivret(base, '2012-n4')).nom).toBe('2012-n4')
+    expect(etat.vues).toEqual(['GET /livrets/2012-n4.livret', 'HEAD /livrets/2012-n4.livret'])
+    await expect(lireLivret(base, '2018-n4')).rejects.toThrow(/connexion/)
+  })
+  it('remplace un livret qui a changé', async () => {
+    const base = new Base('livret-change')
+    const etat = servir(fichier('2018-n5'))
+    expect((await lireLivret(base, '2018-n5')).explications).toBeUndefined()
+    etat.fichier = fichier('2018-n5', { explications: { vocabulaire: [], grammaire: [], ecoute: [] } })
+    expect((await lireLivret(base, '2018-n5')).explications).toBeDefined()
   })
   it('part avec le compte quand on se déconnecte', async () => {
     const base = new Base('livret-efface')

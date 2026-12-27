@@ -1,10 +1,11 @@
 import type { Epreuve } from './epreuves'
+import type { Traduction } from './explication'
 import type { Niveau } from './niveaux'
 import type { Question, TypeQuestion } from './types'
 
 /**
- * Les livrets d'exemple officiels. Leur contenu n'est pas dans le site : contenu/livrets.py le prépare sur le Mac,
- * et chacun l'ajoute dans l'espace privé de son compte. Ici, seulement les durées et le nombre de questions.
+ * Les livrets d'exemple officiels. Leur contenu est dans public/livrets/, préparé par contenu/livrets.py et chargé au besoin.
+ * Ici, seulement les durées et le nombre de questions.
  */
 export const NOMS_LIVRETS = ['2018-n3', '2012-n3', '2018-n4', '2012-n4', '2018-n5', '2012-n5'] as const
 export type NomLivret = (typeof NOMS_LIVRETS)[number]
@@ -85,10 +86,26 @@ interface ContenuSon extends Contenu {
   /** Voix et phrases de chaque question. */
   dialogues: [string, string][][]
 }
+/** Écrite sur le Mac (contenu/livrets_explications.py). Les choix et leurs raisons sont dans l'ordre du livret. */
+interface ExplicationLivret {
+  choix: string[]
+  /** Vide pour la bonne réponse. */
+  raisons: string[]
+  explication: string
+  lien?: string
+  /** En français : la question, sa bonne réponse, le texte ligne à ligne. */
+  question?: string
+  reponse?: string
+  texte?: string[]
+  /** Voix, phrase avec ses lectures, français. */
+  dialogue?: [string, string, string][]
+}
 export interface Paquet {
   nom: NomLivret
   epreuves: { vocabulaire: Contenu; grammaire: Contenu; ecoute: ContenuSon }
   fichiers: Blob[]
+  /** Absentes des livrets préparés sans elles. */
+  explications?: Record<Epreuve, ExplicationLivret[]>
 }
 
 /** Lit un fichier .livret : « JLPT », la taille de l'en-tête, l'en-tête JSON, puis les images et le son bout à bout. */
@@ -96,7 +113,7 @@ export async function ouvrirPaquet(b: Blob): Promise<Paquet> {
   const refus = new Error('Ce fichier n’est pas un livret préparé pour ce site.')
   if (b.size < 8 || await b.slice(0, 4).text() !== 'JLPT') throw refus
   const taille = new DataView(await b.slice(4, 8).arrayBuffer()).getUint32(0)
-  let t: { format?: unknown; version?: unknown; nom?: unknown; epreuves: Paquet['epreuves']; fichiers: [string, number][] }
+  let t: { format?: unknown; version?: unknown; nom?: unknown; epreuves: Paquet['epreuves']; fichiers: [string, number][]; explications?: Paquet['explications'] }
   try { t = JSON.parse(await b.slice(8, 8 + taille).text()) } catch { throw refus }
   if (t.format !== 'jlpt-livret' || t.version !== 1 || !estLivret(t.nom)) throw refus
   let place = 8 + taille
@@ -107,13 +124,46 @@ export async function ouvrirPaquet(b: Blob): Promise<Paquet> {
     return c.reponses.length === attendus[e].length && c.pages.every((p) => p.image < fichiers.length)
   })
   if (place !== b.size || !complet || t.epreuves.ecoute.temps.length !== attendus.ecoute.length) throw new Error('Ce livret est incomplet. Prépare-le à nouveau.')
-  return { nom: t.nom, epreuves: t.epreuves, fichiers }
+  return { nom: t.nom, epreuves: t.epreuves, fichiers, explications: t.explications }
+}
+
+/** Épreuve d'une question de livret, et sa place dedans à partir de 0. */
+export function placeDe(nom: NomLivret, id: string): { epreuve: Epreuve; rang: number } {
+  const epreuve = (['vocabulaire', 'grammaire', 'ecoute'] as const).find((e) => LIVRETS[nom][e].some((q) => q.id === id))!
+  return { epreuve, rang: LIVRETS[nom][epreuve].findIndex((q) => q.id === id) }
 }
 
 /** Bonne réponse d'une question, de 1 à 4. */
 export function bonneReponse(p: Paquet, id: string): number {
-  const e = (['vocabulaire', 'grammaire', 'ecoute'] as const).find((x) => LIVRETS[p.nom][x].some((q) => q.id === id))!
-  return p.epreuves[e].reponses[LIVRETS[p.nom][e].findIndex((q) => q.id === id)]
+  const { epreuve, rang } = placeDe(p.nom, id)
+  return p.epreuves[epreuve].reponses[rang]
+}
+
+/** La question écrite comme celles du site, pour la corriger pareil. Rien si le livret n'a pas d'explications. */
+export function questionExpliquee(p: Paquet, q: QuestionLivret): { question: Question; fr: Traduction; choisi: (n: number) => string } | null {
+  const { epreuve, rang } = placeDe(p.nom, q.id)
+  const x = p.explications?.[epreuve][rang]
+  if (!x) return null
+  const bonne = p.epreuves[epreuve].reponses[rang] - 1
+  // Le bon choix d'abord, puis les autres dans l'ordre du livret.
+  const places = [bonne, ...x.choix.keys()].filter((n, i) => i === 0 || n !== bonne)
+  const entendus = q.type === 'ecoute_expression' || q.type === 'ecoute_reponse'
+  // Le numéro aide à retrouver le choix sur la page. Les morceaux à remettre en ordre se lisent sans.
+  const ecrire = (n: number) => (entendus || q.type === 'ordre' ? x.choix[n] : `${n + 1}. ${x.choix[n]}`)
+  const lignes = x.dialogue?.map(([, , fr]) => fr) ?? x.texte ?? []
+  return {
+    question: {
+      ...q, lien: x.lien, choix: places.map(ecrire), raisons: places.slice(1).map((n) => x.raisons[n]), explication: x.explication,
+      ...(x.dialogue && { script: x.dialogue.map(([voix, jp]) => `${voix}: ${jp}`).join('\n') }),
+      ...(entendus && { ordre: x.choix.map((_, n) => places.indexOf(n)) }),
+    },
+    // La question est dite à la fin du dialogue ; pour une réponse rapide, c'est la première phrase.
+    fr: {
+      lignes, question: x.question ?? (entendus ? lignes[0] : x.dialogue && lignes.at(-1)), reponse: x.reponse,
+      ...(entendus && { choix: places.map((n) => lignes[lignes.length - x.choix.length + n]) }),
+    },
+    choisi: (n) => ecrire(n - 1),
+  }
 }
 
 /** Page où est imprimée la question de ce rang (à partir de 1). */

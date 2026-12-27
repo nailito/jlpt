@@ -1,4 +1,4 @@
-import { preuves, surligner, traductionDe } from '../logique/explication'
+import { preuves, surligner, traductionDe, type Traduction } from '../logique/explication'
 import type { Question } from '../logique/types'
 import { Details, Explication, MorceauxEnOrdre } from './Explication'
 import { Japonais, Texte, TexteALire } from './Texte'
@@ -12,12 +12,14 @@ interface Proprietes {
   choisi: string | null
   /** La question est revue plus tard, sans ses choix à l'écran. */
   seule?: boolean
+  /** Traduction d'un livret officiel, qui n'est pas dans les textes du site. */
+  fr?: Traduction
 }
 
 /** Toute la correction d'une question : la réponse, sa raison, la traduction, puis les autres choix. */
-export function Correction({ question: q, choix, choisi, seule }: Proprietes) {
+export function Correction({ question: q, choix, choisi, seule, fr: donnee }: Proprietes) {
   const { contenu } = useTextesFr()
-  const fr = contenu && traductionDe(q, contenu)
+  const fr = donnee ?? (contenu && traductionDe(q, contenu))
   const bon = q.choix[0]
   const juste = choisi === bon
   const passages = preuves(q)
@@ -29,16 +31,16 @@ export function Correction({ question: q, choix, choisi, seule }: Proprietes) {
         ? <ChoixEntendus question={q} choix={choix ?? q.ordre.map((i) => q.choix[i])} choisi={choisi} traductions={fr?.choix} />
         : (
           <>
-            {(!juste || seule) && <p data-role="bonne-reponse">Bonne réponse : <span lang="ja"><Japonais>{bon}</Japonais></span></p>}
+            {(!juste || seule) && <p data-role="bonne-reponse">Bonne réponse : <Choix>{bon}</Choix></p>}
             {!juste && fr?.reponse && /[ぁ-ヿ㐀-鿿]/.test(bon.replace('円', '')) && <p className="traduction"><Texte>{fr.reponse}</Texte></p>}
-            {!juste && choisi && <p data-role="raison">{seule && 'Ta réponse : '}<span lang="ja"><Japonais>{choisi}</Japonais></span> : <Texte>{q.raisons[q.choix.indexOf(choisi) - 1]}</Texte></p>}
+            {!juste && choisi && <p data-role="raison">{seule && 'Ta réponse : '}<Choix>{choisi}</Choix> : <Texte>{q.raisons[q.choix.indexOf(choisi) - 1]}</Texte></p>}
           </>
         )}
       {q.type === 'ordre' && <MorceauxEnOrdre question={q} />}
       <Explication question={q} />
       {q.texte && passages.length > 0 && <p className="traduction">Le passage qui le dit est surligné dans le texte.</p>}
       <Details question={q} choisi={choisi} replie={juste} sansAutres={!!q.ordre} />
-      {q.texte && fr && (
+      {!q.script && !!fr?.lignes.length && (
         <details data-role="texte-fr">
           <summary>Lire le texte en français</summary>
           <TexteALire langue="fr">{fr.lignes.join('\n')}</TexteALire>
@@ -51,8 +53,8 @@ export function Correction({ question: q, choix, choisi, seule }: Proprietes) {
             {/* Le numéro dit avant chaque choix n'apprend rien ici. */}
             {q.script.split('\n').map((l, i) => !/^N: \d$/.test(l) && (
               <div key={i}>
-                <dt>{{ N: 'Voix', F: 'Femme', M: 'Homme' }[l[0]]}</dt>
-                <dd lang="ja"><Japonais>{surligner(l.slice(3), passages)}</Japonais></dd>
+                <dt>{nomVoix(l.split(':')[0])}</dt>
+                <dd lang="ja"><Japonais>{surligner(l.slice(l.indexOf(' ') + 1), passages)}</Japonais></dd>
                 {fr?.lignes[i] && <dd className="traduction"><Texte>{fr.lignes[i]}</Texte></dd>}
               </div>
             ))}
@@ -61,6 +63,14 @@ export function Correction({ question: q, choix, choisi, seule }: Proprietes) {
       )}
     </>
   )
+}
+
+/** « F2 » : Femme 2, quand plusieurs femmes parlent. */
+export const nomVoix = (voix: string) => `${{ N: 'Voix', F: 'Femme', M: 'Homme' }[voix[0]]}${voix[1] ? ` ${voix[1]}` : ''}`
+
+/** Un choix, le plus souvent en japonais. Un dessin d'un livret est décrit en français. */
+function Choix({ children }: { children: string }) {
+  return /[a-zà-ÿ]{2}/.test(children) ? <Texte>{children}</Texte> : <span lang="ja"><Japonais>{children}</Japonais></span>
 }
 
 /** Les choix qu'on a seulement entendus : écrits, traduits, avec la raison de chacun. */

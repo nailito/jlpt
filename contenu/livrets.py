@@ -1,9 +1,8 @@
-"""Prépare les livrets d'exemple officiels du JLPT (2012 et 2018) pour un usage personnel.
+"""Prépare les livrets d'exemple officiels du JLPT (2012 et 2018).
 
     uv run --with pdfplumber --with pillow python contenu/livrets.py
 
-Tout reste dans prive/, jamais publié : prive/livrets/sources reçoit les fichiers officiels, prive/livrets/paquets
-un fichier par livret, à ajouter dans son compte depuis le site (#/examen/livrets).
+prive/livrets/sources reçoit les fichiers officiels, site/public/livrets un fichier par livret.
 Ce fichier-ci ne contient aucun sujet : seulement les numéros des questions de chaque page.
 Demande curl, ffmpeg et pdftoppm.
 """
@@ -20,22 +19,15 @@ from pathlib import Path
 import pdfplumber
 from PIL import Image
 
+from livrets_forme import NOMBRES
+
 logging.disable(logging.ERROR)
 RACINE = Path(__file__).resolve().parent.parent
 PRIVE = RACINE / 'prive/livrets'
-SOURCES, PAQUETS = PRIVE / 'sources', PRIVE / 'paquets'
+SOURCES, PAQUETS = PRIVE / 'sources', RACINE / 'site/public/livrets'
 SITE = 'https://www.jlpt.jp/samples'
 LARGEUR = 1400  # pixels, pour une page entière
 
-# Nombre de questions par exercice, comme dans site/src/logique/livrets.ts.
-NOMBRES = {
-    '2012-n5': [[10, 8, 10, 5], [16, 5, 5, 3, 2, 1], [7, 6, 5, 6]],
-    '2018-n5': [[12, 8, 10, 5], [16, 5, 5, 3, 2, 1], [7, 6, 5, 6]],
-    '2012-n4': [[9, 6, 9, 5, 5], [15, 5, 5, 4, 4, 2], [8, 7, 5, 8]],
-    '2018-n4': [[9, 6, 10, 5, 5], [15, 5, 5, 4, 4, 2], [8, 7, 5, 8]],
-    '2012-n3': [[8, 6, 9, 5, 5], [13, 5, 5, 4, 6, 4, 2], [6, 6, 3, 4, 8]],
-    '2018-n3': [[8, 6, 11, 5, 5], [13, 5, 5, 4, 6, 4, 2], [6, 6, 3, 4, 9]],
-}
 # Dernière question de chaque page, à partir de la troisième (la première de la lecture).
 # « t » : page de texte ou de document, sans question à elle. « x » : page vide, retirée.
 PAGES = {

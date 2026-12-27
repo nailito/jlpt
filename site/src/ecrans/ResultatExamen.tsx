@@ -1,14 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { lireLivret } from '../donnees/livrets'
-import { client } from '../donnees/supabase'
 import { preuves } from '../logique/explication'
 import { noter, resultatsExamens, titreExamen, type Copie, type ExamenEnCours, type NotePartie } from '../logique/examen'
 import { NOMS_EPREUVES } from '../logique/epreuves'
-import { bonneReponse, LIVRETS, pageDe, pageDuTexte, type NomLivret, type Paquet, type QuestionLivret } from '../logique/livrets'
+import { bonneReponse, pageDe, pageDuTexte, placeDe, questionExpliquee, type NomLivret, type Paquet, type QuestionLivret } from '../logique/livrets'
 import { cleQuestion } from '../logique/questions'
 import type { Question, TypeQuestion } from '../logique/types'
 import { useApplication, useProgression } from './contexte'
-import { Correction } from './Correction'
+import { Correction, nomVoix } from './Correction'
 import { Dialogue } from './Dialogue'
 import { nomQuestion, Page } from './EpreuveLivret'
 import { Info } from './Info'
@@ -119,13 +118,14 @@ function usePaquet() {
     if (lance.current) return
     lance.current = true
     setErreur('')
-    lireLivret(progression.base, client, nom).then(setPaquet, (e: Error) => { lance.current = false; setErreur(e.message) })
+    lireLivret(progression.base, nom).then(setPaquet, (e: Error) => { lance.current = false; setErreur(e.message) })
   }, [progression])
   return { paquet, erreur, charger }
 }
 
 function CorrigeLivret({ question: q, juste, vide, choisi, paquet, erreur, charger }: { question: QuestionLivret; juste: boolean; vide: boolean; choisi?: number; paquet: Paquet | null; erreur: string; charger: () => void }) {
   const [ouvert, setOuvert] = useState(false)
+  const x = ouvert && paquet && questionExpliquee(paquet, q)
   return (
     <li>
       <details onToggle={(e) => { setOuvert(e.currentTarget.open); if (e.currentTarget.open) charger() }}>
@@ -133,9 +133,13 @@ function CorrigeLivret({ question: q, juste, vide, choisi, paquet, erreur, charg
         {ouvert && !paquet && (erreur ? <><p role="alert">{erreur}</p><button type="button" onClick={charger}>Réessayer</button></> : <p role="status">Chargement du livret…</p>)}
         {ouvert && paquet && (
           <>
-            <p>Bonne réponse : {bonneReponse(paquet, q.id)}</p>
             {!juste && vide && <p>Tu n’as pas répondu.</p>}
-            {!juste && !!choisi && <p>Ta réponse : {choisi}</p>}
+            {x ? <Correction question={x.question} fr={x.fr} choisi={juste ? x.question.choix[0] : choisi ? x.choisi(choisi) : null} seule /> : (
+              <>
+                <p>Bonne réponse : {bonneReponse(paquet, q.id)}</p>
+                {!juste && !!choisi && <p>Ta réponse : {choisi}</p>}
+              </>
+            )}
             <PagesCorrigees question={q} paquet={paquet} />
           </>
         )}
@@ -145,8 +149,7 @@ function CorrigeLivret({ question: q, juste, vide, choisi, paquet, erreur, charg
 }
 
 function PagesCorrigees({ question: q, paquet }: { question: QuestionLivret; paquet: Paquet }) {
-  const epreuve = q.type.startsWith('ecoute') ? 'ecoute' : LIVRETS[paquet.nom].vocabulaire.includes(q) ? 'vocabulaire' : 'grammaire'
-  const rang = LIVRETS[paquet.nom][epreuve].indexOf(q)
+  const { epreuve, rang } = placeDe(paquet.nom, q.id)
   const { pages } = paquet.epreuves[epreuve]
   const [position, setPosition] = useState(() => pageDe(pages, rang + 1))
   const texte = pageDuTexte(pages, rang + 1)
@@ -163,10 +166,10 @@ function PagesCorrigees({ question: q, paquet }: { question: QuestionLivret; paq
         <button type="button" className="secondaire" disabled={position === 0} onClick={() => setPosition(position - 1)}>Page précédente</button>
         <button type="button" className="secondaire" disabled={position === pages.length - 1} onClick={() => setPosition(position + 1)}>Page suivante</button>
       </div>
-      {epreuve === 'ecoute' && (
+      {epreuve === 'ecoute' && !paquet.explications && (
         <details data-role="script">
           <summary>Lire le dialogue</summary>
-          <dl>{paquet.epreuves.ecoute.dialogues[rang].map(([voix, phrase], i) => <div key={i}><dt>{{ N: 'Voix', F: 'Femme', M: 'Homme' }[voix[0]]}{voix[1] && ` ${voix[1]}`}</dt><dd lang="ja">{phrase}</dd></div>)}</dl>
+          <dl>{paquet.epreuves.ecoute.dialogues[rang].map(([voix, phrase], i) => <div key={i}><dt>{nomVoix(voix)}</dt><dd lang="ja">{phrase}</dd></div>)}</dl>
         </details>
       )}
     </>

@@ -83,8 +83,10 @@ export interface TexteFr { lignes?: string[]; question?: string; reponse?: strin
 /** Sans les lectures au-dessus des kanji. */
 const nu = (t: string) => t.replace(/｛(.+?)\|.+?｝/g, '$1')
 
+export interface Traduction { lignes: string[]; question?: string; reponse?: string; choix?: string[] }
+
 /** La traduction d'une question sur un texte ou un dialogue. « choix » : ceux qu'on entend, dans l'ordre de q.choix. */
-export function traductionDe(q: Question, textes: Record<string, TexteFr>): { lignes: string[]; question?: string; reponse?: string; choix?: string[] } | null {
+export function traductionDe(q: Question, textes: Record<string, TexteFr>): Traduction | null {
   const lignes = textes[q.groupe ?? q.id]?.lignes
   if (!lignes) return null
   if (!q.script) return { lignes, question: textes[q.id]?.question, reponse: textes[q.id]?.reponse }

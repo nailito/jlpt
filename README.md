@@ -43,7 +43,7 @@ Les textes et dialogues d'entraînement sont dans `contenu/lecture-n5.txt`, `n4`
 
 Les examens blancs suivent `PLAN`, dans `site/src/logique/examen.ts` : mêmes épreuves, mêmes durées et mêmes nombres de questions que le vrai, à peu près. Les questions de `contenu/examen-n5.txt`, `examen-n3.txt`, `examen-lecture-n3.txt`, `examen-n4.txt` et `examen-lecture-n4.txt` leur sont réservées : de quoi passer deux examens N5, deux N3 et un N4 sans rien revoir. Le reste vient des questions d'entraînement, celles jamais vues d'abord. Pour ajouter un examen, compléter ces fichiers et changer `EXAMEN` dans `verifier.py`. L'écoute dure environ 20 minutes, moins que la vraie. Au N5, les textes et les dialogues viennent tous de l'entraînement.
 
-Les livrets d'exemple officiels (2012 et 2018) ne sont ni dans le dépôt, ni dans le site public. `uv run --with pdfplumber --with pillow python contenu/livrets.py` les télécharge et les prépare dans `prive/`. Chacun les ajoute à son compte sur la page `#/examen/livrets`, après avoir lancé une fois `supabase/livrets.sql`. Seul ce compte peut les lire.
+Les livrets d'exemple officiels (2012 et 2018) viennent de jlpt.jp et appartiennent à leurs auteurs, la Fondation du Japon et JEES. `uv run --with pdfplumber --with pillow python contenu/livrets.py` les télécharge et les prépare dans `site/public/livrets/`. `uv run --with sudachipy --with sudachidict_core python contenu/livrets_explications.py 2018-n5` y ajoute les explications écrites dans `prive/livrets/explications/` (à relancer après `livrets.py`).
 
 Chaque texte à lire et chaque dialogue est traduit dans `contenu/textes-fr.txt`, une ligne de français par ligne de japonais : la correction les montre l'un sous l'autre. Après avoir ajouté un texte, `python3 -I contenu/textes_fr.py --manque` montre ce qui reste à traduire. Quand le japonais change, `verifier.py` refuse le contenu tant que la traduction n'a pas été relue.
 
@@ -78,7 +78,6 @@ Les dossiers `conception/`, `plans/` et `recherche/` ne sont pas dans le dépôt
 | `site/` | Code du site et tests |
 | `contenu/` | Scripts qui préparent le contenu, traductions, fiches de grammaire, questions, textes, dialogues et test |
 | `supabase/schema.sql` | Tables et règles d'accès |
-| `supabase/livrets.sql` | Espace privé des livrets officiels |
 | `.github/workflows/` | Mise en ligne et signal quotidien |
 | [recherche/01-examen.md](recherche/01-examen.md) | Épreuves, durées, notation, dates en France |
 | [recherche/02-projets-existants.md](recherche/02-projets-existants.md) | Projets GitHub étudiés, ce qu'on réutilise ou non |

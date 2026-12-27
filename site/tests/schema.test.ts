@@ -7,7 +7,6 @@ import { uuid } from './outils'
 const MOI = '11111111-1111-4111-8111-111111111111'
 const AUTRE = '22222222-2222-4222-8222-222222222222'
 const sql = readFileSync(new URL('../../supabase/schema.sql', import.meta.url), 'utf8')
-const sqlLivrets = readFileSync(new URL('../../supabase/livrets.sql', import.meta.url), 'utf8')
 let db: PGlite
 
 async function en<T = Record<string, unknown>>(role: 'anon' | 'authenticated' | 'supabase_auth_admin', user: string, requete: string, p: unknown[] = []) {
@@ -31,15 +30,6 @@ beforeAll(async () => {
     insert into auth.users values ('${MOI}'), ('${AUTRE}');`)
   await db.exec(sql)
   await db.exec(sql)
-  // L'espace de fichiers de Supabase, réduit à ce que les règles regardent.
-  await db.exec(`create schema storage; grant usage on schema storage to anon, authenticated;
-    create table storage.buckets (id text primary key, name text, public boolean, file_size_limit bigint, allowed_mime_types text[]);
-    create table storage.objects (id uuid primary key default gen_random_uuid(), bucket_id text, name text);
-    alter table storage.objects enable row level security;
-    grant all on storage.objects to anon, authenticated;
-    create function storage.foldername(name text) returns text[] language sql immutable as $$ select (string_to_array(name, '/'))[1:cardinality(string_to_array(name, '/')) - 1] $$;`)
-  await db.exec(sqlLivrets)
-  await db.exec(sqlLivrets)
 })
 
 it('chacun ne lit et n’écrit que son journal, un double envoi est ignoré', async () => {
@@ -99,17 +89,4 @@ describe('code du groupe', () => {
       await expect(en(r, MOI, `select public.verifier_invitation('{}')`)).rejects.toThrow(/permission denied/)
     }
   })
-})
-
-it('chacun ne voit que ses livrets, dans un espace privé', async () => {
-  const ranger = (qui: string, nom: string, espace = 'livrets') => en('authenticated', qui, 'insert into storage.objects (bucket_id, name) values ($1, $2)', [espace, nom])
-  await ranger(MOI, `${MOI}/2018-n3.livret`)
-  expect((await en('authenticated', MOI, 'select * from storage.objects')).rows).toHaveLength(1)
-  expect((await en('authenticated', AUTRE, 'select * from storage.objects')).rows).toHaveLength(0)
-  expect((await en('anon', '', 'select * from storage.objects')).rows).toHaveLength(0)
-  for (const [qui, nom, espace] of [[AUTRE, `${MOI}/2018-n4.livret`], [MOI, `${MOI}/film.mp4`], [MOI, `${MOI}/a/2018-n3.livret`], [MOI, '2018-n3.livret'], [MOI, `${MOI}/2018-n3.livret`, 'autre']])
-    await expect(ranger(qui, nom, espace)).rejects.toThrow(/row-level security/)
-  await en('authenticated', AUTRE, 'delete from storage.objects')
-  expect((await db.query('select public from storage.buckets')).rows).toEqual([{ public: false }])
-  expect((await db.query('select * from storage.objects')).rows).toHaveLength(1)
 })
