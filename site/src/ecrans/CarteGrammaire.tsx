@@ -11,7 +11,7 @@ import { useGrammaire } from './useLecons'
 /** L'explication d'une phrase à trou contient la phrase entière, puis sa traduction. */
 export const Exemple = ({ explication }: { explication: string }) => {
   const [jp, fr] = explication.split('\n')
-  return <figure data-role="phrase"><blockquote lang="ja"><Japonais>{jp}</Japonais></blockquote><figcaption>{fr}</figcaption></figure>
+  return <figure data-role="phrase"><blockquote lang="ja"><Japonais>{jp}</Japonais></blockquote><figcaption>{fr && <Texte>{fr}</Texte>}</figcaption></figure>
 }
 
 export function FicheGrammaire({ point, exemples }: { point: PointGrammaire; exemples: string[] }) {

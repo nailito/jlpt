@@ -28,12 +28,14 @@ export function Regle({ point, contenu }: { point: PointGrammaire; contenu: Cont
   )
 }
 
-function CorpsRegle({ id, contenu }: { id: string; contenu: ContenuGrammaire }) {
+/** « contexte » : hors de la leçon, chaque réplique vient avec celle d'avant, sinon une réponse arrive sans sa question. */
+function CorpsRegle({ id, contenu, contexte }: { id: string; contenu: ContenuGrammaire; contexte?: boolean }) {
   const r = contenu.regles[id]
+  const rangs = contexte ? [...new Set(r.repliques.flatMap((i) => (i > 0 ? [i - 1, i] : [i])))].sort((a, b) => a - b) : r.repliques
   const lecon = contenu.lecons.find((l) => l.regles.includes(id))
   return (
     <>
-      {lecon && <Repliques lignes={r.repliques.map((i) => lecon.dialogue[i])} traduites />}
+      {lecon && <Repliques lignes={rangs.map((i) => lecon.dialogue[i])} traduites />}
       <h3>Construire</h3>
       <ul className="construire">
         {r.construire.map((c) => (
@@ -60,5 +62,5 @@ function CorpsRegle({ id, contenu }: { id: string; contenu: ContenuGrammaire }) 
 export function TouteLaRegle({ id }: { id: string }) {
   const { contenu } = useGrammaire()
   if (!contenu?.regles[id]) return null
-  return <details className="toute-la-regle"><summary>Toute la règle</summary><div className="regle"><CorpsRegle id={id} contenu={contenu} /></div></details>
+  return <details className="toute-la-regle"><summary>Toute la règle</summary><div className="regle"><CorpsRegle id={id} contenu={contenu} contexte /></div></details>
 }

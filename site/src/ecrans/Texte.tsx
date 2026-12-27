@@ -2,8 +2,8 @@ import { surligner } from '../logique/explication'
 
 const JAPONAIS = /((?:｛[^｝]+｝|[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef])+)/
 
-/** Un guillemet, « : » ou « ? » ne passe jamais seul à la ligne. */
-const insecables = (t: string) => t.replace(/« /g, '«\u00a0').replace(/ (?=[»:;?!])/g, '\u00a0')
+/** Un guillemet, « : » ou « ? » ne passe jamais seul à la ligne, et 20 000 n'est jamais coupé. */
+const insecables = (t: string) => t.replace(/« /g, '«\u00a0').replace(/ (?=[»:;?!])/g, '\u00a0').replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0')
 
 /** Texte français avec du japonais dedans : chaque passage japonais reçoit sa langue, pour les bons caractères sur iPhone. */
 export function Texte({ children }: { children: string }) {
@@ -50,6 +50,9 @@ interface ProprietesTexte {
   langue?: 'fr'
 }
 
+/** Un prix, une heure ou un nombre tient sur une ligne. */
+const estCourt = (c: string) => /\d/.test(c) && !c.includes('（') && c.replace(/｛(.+?)\|.+?｝|[⟦⟧]/g, '$1').length <= 8
+
 /** Texte ou document à lire. Les lignes avec ｜ qui se suivent forment un tableau. */
 export function TexteALire({ children, preuves = [], langue }: ProprietesTexte) {
   const Ligne = langue ? Texte : Japonais
@@ -64,7 +67,7 @@ export function TexteALire({ children, preuves = [], langue }: ProprietesTexte) 
   return (
     <div data-role="texte" lang={langue ?? 'ja'}>
       {parties.map((p, i) => p.tableau
-        ? <table key={i}><tbody>{p.lignes.map((l, j) => <tr key={j}>{l.split('｜').map((c, k) => <td key={k}><Ligne>{c}</Ligne></td>)}</tr>)}</tbody></table>
+        ? <div key={i} className="tableau"><table><tbody>{p.lignes.map((l, j) => <tr key={j}>{l.split('｜').map((c, k) => <td key={k} data-court={estCourt(c) || undefined}><Ligne>{c}</Ligne></td>)}</tr>)}</tbody></table></div>
         : <p key={i}><Ligne>{p.lignes.join('\n')}</Ligne></p>)}
     </div>
   )

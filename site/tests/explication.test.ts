@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { autresChoix, kanjiExpliques, lireExplication, morceauxEnOrdre, preuves, raisonsKanji, raisonsMot, surligner, traductionDe } from '../src/logique/explication'
+import { autresChoix, kanjiExpliques, lecturesDansMot, lireExplication, morceauxEnOrdre, preuves, raisonsKanji, raisonsMot, surligner, traductionDe } from '../src/logique/explication'
 import type { Lecon } from '../src/logique/lecons'
 import type { Mot } from '../src/logique/types'
 import { question } from './outils'
@@ -12,6 +12,7 @@ describe('correction', () => {
     expect(lireExplication(q)).toEqual({ lignes: ['正しい : juste'], traduction: 'Traduit.' })
     expect(lireExplication({ ...q, type: 'lecture' })).toEqual({ lignes: ['正しい : juste', 'Traduit.'] })
     expect(lireExplication({ ...q, explication: 'Seule.' })).toEqual({ lignes: ['Seule.'] })
+    expect(lireExplication({ ...q, type: 'ordre', explication: 'Phrase。\nば〜ほど : plus… plus. Plus on lit, plus on aime.' })).toEqual({ lignes: ['Phrase。', 'ば〜ほど : plus… plus.'], traduction: 'Plus on lit, plus on aime.' })
   })
   it('explique tous les mauvais choix après « Je ne sais pas »', () => {
     expect(autresChoix(q, null)).toEqual([{ choix: ['B', 'D'], raison: 'r1' }, { choix: ['C'], raison: 'r2' }])
@@ -24,8 +25,19 @@ describe('correction', () => {
     const fiche = { kanji: '正', sens: 'juste', on: ['ショウ'], kun: ['ただしい'], mots: ['正しい|ただしい', '正月|しょうがつ'] }
     const lecons: Lecon[] = [{ id: 'l', niveau: 4, titre: 't', kanji: [fiche] }]
     const mots = new Map([mot('正しい', 'ただしい'), mot('正月', 'しょうがつ')].map((m) => [m.id, m]))
-    expect(kanjiExpliques(q, lecons, mots)).toEqual([{ fiche, autre: mots.get('正月|しょうがつ') }])
-    expect(kanjiExpliques({ ...q, type: 'contexte' }, lecons, mots)).toEqual([])
+    expect(kanjiExpliques(q, lecons, mots, {})).toEqual([{ fiche, autre: mots.get('正月|しょうがつ') }])
+    const kanji = { 正: { sens: [], on: ['セイ', 'ショウ'], kun: ['ただ.しい', 'まさ'], niveau: 4 as const, traits: 5 } }
+    expect(kanjiExpliques(q, lecons, mots, kanji)[0].ici).toBeUndefined()
+    const correct = mot('正に', 'まさに')
+    expect(kanjiExpliques({ ...q, lien: 'mot:正に|まさに' }, lecons, new Map([[correct.id, correct]]), kanji)[0].ici).toBe('まさ')
+    expect(kanjiExpliques({ ...q, type: 'contexte' }, lecons, mots, {})).toEqual([])
+  })
+  it('trouve comment se lit chaque kanji dans un mot, ou ne dit rien', () => {
+    const kanji = { 学: { on: ['ガク'], kun: ['まな.ぶ'] }, 校: { on: ['コウ'], kun: [] }, 本: { on: ['ホン'], kun: ['もと'] }, 今: { on: ['コン'], kun: ['いま'] }, 日: { on: ['ニチ', 'ジツ'], kun: ['ひ', '-か'] } }
+    expect([...lecturesDansMot(mot('学校', 'がっこう'), kanji)]).toEqual([['学', 'がっ'], ['校', 'こう']])
+    expect([...lecturesDansMot(mot('日本', 'にっぽん'), kanji)]).toEqual([['日', 'にっ'], ['本', 'ぽん']])
+    expect([...lecturesDansMot(mot('学ぶ', 'まなぶ'), kanji)]).toEqual([['学', 'まな']])
+    expect(lecturesDansMot(mot('今日', 'きょう'), kanji).size).toBe(0)
   })
 })
 
@@ -55,6 +67,7 @@ describe('autres corrections', () => {
     const manger: Mot = { ...mot('食べる', 'たべる'), sens: ['manger'] }, boire: Mot = { ...mot('飲む', 'のむ'), sens: ['boire'] }
     expect(raisonsMot('sens', manger, ['manger', 'boire', 'inconnu'], [manger, boire])).toEqual(['se dit ｛飲む|のむ｝', ''])
     expect(raisonsMot('lecture', manger, ['たべる', 'のむ'], [manger, boire])).toEqual(['c’est ｛飲む|のむ｝, boire'])
+    expect(raisonsMot('lecture', manger, ['たべる', 'いべる', 'ぬ'], [manger, boire])).toEqual(['食 ne se lit pas « い » dans ce mot', '食べる ne se lit pas ainsi'])
     expect(raisonsMot('ecriture', manger, ['食べる', '飲む'], [manger, boire])).toEqual(['se lit のむ, boire'])
     const k = (kanji: string, sens: string) => ({ kanji, sens, on: [], kun: [], mots: [] })
     expect(raisonsKanji(k('水', 'eau'), ['eau', 'feu'], [{ id: 'l', niveau: 5, titre: 't', kanji: [k('水', 'eau'), k('火', 'feu')] }])).toEqual(['c’est 火'])

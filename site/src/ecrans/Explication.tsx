@@ -28,9 +28,9 @@ interface Proprietes {
 
 /** Pourquoi c'est la bonne réponse, et pourquoi les autres sont fausses. */
 export function Details({ question: q, choisi, replie, sansAutres }: Proprietes) {
-  const { grammaireParId, motsParId } = useApplication()
+  const { grammaireParId, motsParId, kanji: fiches } = useApplication()
   const { contenu: lecons } = useFichesKanji()
-  const kanji = kanjiExpliques(q, lecons ?? [], motsParId)
+  const kanji = kanjiExpliques(q, lecons ?? [], motsParId, fiches)
   const point = q.lien?.startsWith('gram:') ? grammaireParId.get(q.lien.slice(5)) : undefined
   // Une phrase à remettre en ordre est montrée en entier.
   const autres = !sansAutres && q.type !== 'ordre' && autresChoix(q, choisi).length > 0
@@ -41,12 +41,13 @@ export function Details({ question: q, choisi, replie, sansAutres }: Proprietes)
         <section>
           <h2>{kanji.length > 1 ? 'Les kanji' : 'Le kanji'}</h2>
           <ul>
-            {kanji.map(({ fiche: f, autre }) => (
+            {kanji.map(({ fiche: f, autre, ici }) => (
               <li key={f.kanji} className="kanji-explique">
                 <span lang="ja" className="signe">{f.kanji}</span>
                 <div>
                   <p>{f.sens}</p>
-                  <p>Se lit <span lang="ja">{[...f.kun, ...f.on].join('、')}</span></p>
+                  {ici && <p>Ici, se lit <strong lang="ja">{ici}</strong></p>}
+                  <p>{ici ? 'Se lit aussi' : 'Se lit'} <span lang="ja">{[...f.kun, ...f.on].join('、')}</span></p>
                   {autre && <p>Aussi dans <span lang="ja"><Japonais>{`｛${autre.ecriture}|${autre.lecture}｝`}</Japonais></span> : {autre.sens[0]}</p>}
                 </div>
               </li>

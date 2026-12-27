@@ -1,11 +1,14 @@
 import { sensCourt, type KanjiLecon, type Lecon } from './lecons'
-import type { Mot, Question, TypeQuestion } from './types'
+import type { FicheKanji, Mot, Question, TypeQuestion } from './types'
 
 const AVEC_TRADUCTION: TypeQuestion[] = ['lecture_kanji', 'orthographe', 'contexte', 'paraphrase', 'usage', 'forme', 'ordre']
 
 /** L'explication, et la traduction de la phrase quand la dernière ligne en est une. */
 export function lireExplication(q: Question): { lignes: string[]; traduction?: string } {
   const lignes = q.explication.split('\n')
+  // « おかげで : grâce à. J’ai réussi… » : le sens de la règle, puis la traduction.
+  const regle = q.type === 'ordre' && lignes.at(-1)!.match(/^([\u3000-\u30ff\u3400-\u9fff]+ : .+?[.…]) (?=\p{Lu})(.+)$/u)
+  if (regle) return { lignes: [...lignes.slice(0, -1), regle[1]], traduction: regle[2] }
   return AVEC_TRADUCTION.includes(q.type) && lignes.length > 1 ? { lignes: lignes.slice(0, -1), traduction: lignes.at(-1) } : { lignes }
 }
 
@@ -19,17 +22,50 @@ export function autresChoix({ choix, raisons }: Pick<Question, 'choix' | 'raison
   return [...res].map(([raison, c]) => ({ choix: c, raison }))
 }
 
-export interface KanjiExplique { fiche: KanjiLecon; autre?: Mot }
+const enHiragana = (t: string) => t.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96))
+const SONORES: Record<string, string> = Object.fromEntries([...'かきくけこさしすせそたちつてとはひふへほ'].map((c, i) => [c, 'がぎぐげござじずぜぞだぢづでどばびぶべぼ'[i]]))
+const PLOSIVES: Record<string, string> = Object.fromEntries([...'はひふへほ'].map((c, i) => [c, 'ぱぴぷぺぽ'[i]]))
+
+/** Une lecture et ses changements de son à l'intérieur d'un mot : ほん, ぼん, ぽん ; がく, がっ. */
+function formes(lecture: string): string[] {
+  const [c, reste] = [lecture[0], lecture.slice(1)]
+  const debuts = [lecture, ...(SONORES[c] ? [SONORES[c] + reste] : []), ...(PLOSIVES[c] ? [PLOSIVES[c] + reste] : [])]
+  return debuts.flatMap((l) => (l.length > 1 && /[くきつち]$/.test(l) ? [l, l.slice(0, -1) + 'っ'] : [l]))
+}
+/** Les lectures d'une fiche, sans la partie écrite en kana après le kanji (た.べる donne た et たべる). */
+const lecturesNues = (l: string[]) => l.map((x) => enHiragana(x).replaceAll('-', '')).flatMap((x) => [x.split('.')[0], x.replace('.', '')])
+
+/** Comment chaque kanji se lit dans un mot. Vide si on ne peut pas en être sûr : 今日 se lit きょう d'un seul bloc. */
+export function lecturesDansMot(mot: Pick<Mot, 'ecriture' | 'lecture'>, kanji: Record<string, Pick<FicheKanji, 'on' | 'kun'>>): Map<string, string> {
+  const decouper = (signes: string[], reste: string): string[][] => {
+    if (!signes.length) return reste ? [] : [[]]
+    const [c, ...suite] = signes
+    const f = kanji[c]
+    const possibles = f ? [...new Set(lecturesNues([...f.on, ...f.kun]).flatMap(formes))] : [enHiragana(c)]
+    return possibles.filter((l) => l && reste.startsWith(l)).flatMap((l) => decouper(suite, reste.slice(l.length)).map((d) => [l, ...d]))
+  }
+  const signes = [...mot.ecriture]
+  const trouves = decouper(signes, enHiragana(mot.lecture))
+  return new Map(trouves.length === 1 ? signes.flatMap((c, i) => (kanji[c] ? [[c, trouves[0][i]] as const] : [])) : [])
+}
+
+/** « ici » : la lecture dans le mot demandé, quand la fiche de la leçon ne la montre pas. */
+export interface KanjiExplique { fiche: KanjiLecon; autre?: Mot; ici?: string }
 
 /** Chaque kanji du mot demandé, avec un autre mot où il sert. */
-export function kanjiExpliques(q: Question, lecons: Lecon[], mots: Map<string, Mot>): KanjiExplique[] {
+export function kanjiExpliques(q: Question, lecons: Lecon[], mots: Map<string, Mot>, kanji: Record<string, FicheKanji>): KanjiExplique[] {
   if (q.type !== 'lecture_kanji' && q.type !== 'orthographe') return []
   const mot = mots.get(q.lien?.replace(/^mot:/, '') ?? '')
   if (!mot) return []
   const fiches = new Map(lecons.flatMap((l) => l.kanji.map((k) => [k.kanji, k] as const)))
+  const lues = lecturesDansMot(mot, kanji)
   return [...new Set(mot.ecriture)].flatMap((c) => {
     const fiche = fiches.get(c)
-    return fiche ? [{ fiche, autre: fiche.mots.map((id) => mots.get(id)).find((m) => m && m.id !== mot.id) }] : []
+    if (!fiche) return []
+    const ici = lues.get(c)
+    // 食べる : た est déjà dans たべる.
+    const montree = !ici || fiche.on.some((l) => enHiragana(l) === ici) || fiche.kun.some((l) => l.startsWith(ici))
+    return [{ fiche, autre: fiche.mots.map((id) => mots.get(id)).find((m) => m && m.id !== mot.id), ...(!montree && { ici }) }]
   })
 }
 
@@ -86,13 +122,23 @@ export function surligner(ligne: string, passages: string[]): string {
 
 const ecrit = (m: Mot) => (m.ecriture === m.lecture ? m.ecriture : `｛${m.ecriture}|${m.lecture}｝`)
 
-/** Ce qu'était chaque mauvais choix d'une question sur un mot. Vide quand aucun mot du site ne lui correspond. */
+/** Une lecture inventée ne change qu'un morceau du mot : on dit lequel. */
+function lectureInventee(mot: Mot, lecture: string): string {
+  const parts = mot.ecriture.match(/[㐀-鿿々]+|[^㐀-鿿々]+/g) ?? []
+  const kanji = parts.filter((p) => /^[㐀-鿿々]/.test(p))
+  const forme = new RegExp(`^${parts.map((p) => (kanji.includes(p) ? '(.+)' : p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).join('')}$`)
+  const [bonne, fausse] = [mot.lecture.match(forme), lecture.match(forme)]
+  const i = bonne && fausse ? kanji.findIndex((_, n) => bonne[n + 1] !== fausse[n + 1]) : -1
+  return i < 0 ? `${mot.ecriture} ne se lit pas ainsi` : `${kanji[i]} ne se lit pas « ${fausse![i + 1]} » dans ce mot`
+}
+
+/** Ce qu'était chaque mauvais choix d'une question sur un mot. Vide quand aucun mot du site n'a ce sens ou cette écriture. */
 export function raisonsMot(type: 'sens' | 'lecture' | 'ecriture', mot: Mot, choix: string[], mots: Mot[]): string[] {
   const valeur = { sens: sensCourt, lecture: (m: Mot) => m.lecture, ecriture: (m: Mot) => m.ecriture }[type]
   return choix.slice(1).map((c) => {
     const trouves = mots.filter((m) => valeur(m) === c)
     const m = trouves.find((x) => x.niveau === mot.niveau) ?? trouves[0]
-    if (!m) return ''
+    if (!m) return type === 'lecture' ? lectureInventee(mot, c) : ''
     return { sens: `se dit ${ecrit(m)}`, lecture: `c’est ${ecrit(m)}, ${sensCourt(m)}`, ecriture: `se lit ${m.lecture}, ${sensCourt(m)}` }[type]
   })
 }
