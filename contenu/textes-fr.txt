@@ -4627,3 +4627,1950 @@ Anne, étudiante étrangère, parle japonais et anglais. Elle a cours du mercred
 B
 Que font d'abord ceux qui veulent travailler dans cet hôtel ?
 Téléphoner dans la journée et fixer la date de l'entretien.
+
+# ecoute_tache:t3-kozutsumi | 2b2ddae0
+À la poste, une femme parle avec un employé. Comment la femme envoie-t-elle le colis ?
+Je voudrais envoyer ce colis à Osaka. Quand arrivera-t-il ?
+En envoi normal, dans trois jours. C'est huit cents yens.
+Trois jours ? L'anniversaire de mon ami est samedi, alors il faut qu'il arrive avant après-demain.
+Dans ce cas, que diriez-vous de l'express ? Il arrivera demain après-midi. Mais ce sera mille cent yens.
+Et par avion ?
+Pour Osaka, l'avion et l'express arrivent le même jour, et l'avion est plus cher.
+Alors, le plus rapide et le moins cher, s'il vous plaît.
+Comment la femme envoie-t-elle le colis ?
+En express
+
+# ecoute_tache:t3-mensetsu | 4a68c648
+À l'université, une professeure et un étudiant s'entraînent pour un entretien. À quoi l'étudiant va-t-il faire attention maintenant ?
+Bon, l'entraînement s'arrête là. Vous avez de l'énergie, c'est bien.
+Merci beaucoup. Je n'ai pas parlé trop vite, avec le trac ?
+La vitesse était très bien. Le contenu des réponses aussi était bien préparé. Seulement, en parlant, vous regardiez tout le temps vers le bas.
+Ah, j'ai regardé ma feuille pour ne pas oublier.
+Ce n'est pas grave d'oublier un peu les mots, alors parlez en regardant l'autre personne.
+Compris. Je vais essayer.
+À quoi l'étudiant va-t-il faire attention maintenant ?
+Regarder l'autre personne en parlant
+
+# ecoute_tache:t3-keeki | feda1021
+Une sœur et son petit frère parlent des préparatifs de l'anniversaire de leur père. Que fait d'abord le petit frère, après cela ?
+Papa a dit qu'il rentrait à six heures. Il ne reste que deux heures.
+La décoration de la pièce est finie. Maintenant, je vais chercher le gâteau ?
+Le gâteau sera prêt à cinq heures et demie, c'est encore trop tôt. Je fais la cuisine, alors tu peux débarrasser la table pendant ce temps ? Je ne peux pas poser les assiettes.
+D'accord. Et le cadeau ? Il est déjà emballé ?
+Ça, on me l'a fait hier au magasin.
+Que fait d'abord le petit frère, après cela ?
+Débarrasser la table
+
+# ecoute_tache:t3-kyanpu | 665a6ac5
+Un homme et une femme parlent des préparatifs d'un camping. Qu'est-ce que la femme apporte ?
+Pour le camping de la semaine prochaine, j'apporte la tente.
+Merci. Alors moi, je prépare à manger ?
+Pour manger, il y a un marché tout près, on achètera en arrivant. Ce sera plus frais.
+C'est vrai. Il fait froid la nuit ?
+Oui, ça se rafraîchit pas mal. On peut louer de quoi dormir là-bas, mais il faut apporter soi-même une veste épaisse.
+D'accord. Et la lumière ?
+Elle est rangée avec la tente, c'est bon.
+Qu'est-ce que la femme apporte ?
+Une veste épaisse
+
+# ecoute_tache:t3-enchou | ce06aa71
+À la bibliothèque, une étudiante parle avec un employé. Que fait l'étudiante après cela ?
+Excusez-moi, ces deux livres sont à rendre aujourd'hui, mais je voudrais les garder encore un peu.
+Je vérifie. Ce livre d'histoire, vous pouvez le garder une semaine de plus. L'autre, le dictionnaire, quelqu'un l'attend, donc on ne peut pas prolonger.
+Ah bon. Il y a pourtant un passage dont j'ai vraiment besoin.
+Si ce sont seulement quelques pages, vous pouvez les photocopier à la machine là-bas.
+Alors, je fais les copies et je le rends. Pour le livre d'histoire, prolongez, s'il vous plaît.
+Bien, je fais le nécessaire.
+Que fait l'étudiante après cela ?
+Elle photocopie le dictionnaire et le rend
+
+# ecoute_tache:t3-heyasagashi | 984448a1
+Dans une agence immobilière, une employée et un homme parlent. Quel appartement l'homme va-t-il voir ?
+Près de votre lieu de travail, il y en a trois. Le premier est à cinq minutes de la gare, à quatre-vingt mille yens.
+Mon budget est de soixante-dix mille yens maximum.
+Alors, que diriez-vous du deuxième ? Il est à soixante mille yens, à dix minutes de la gare. Seulement, il est au rez-de-chaussée, donc un peu sombre.
+Dans la journée, je suis au bureau, alors ça ne me gêne pas. Et le troisième ?
+Celui-ci est à cinquante mille yens, mais il faut prendre un bus depuis la gare.
+Le bus tous les matins, c'est dur. Alors, montrez-moi celui du rez-de-chaussée.
+Quel appartement l'homme va-t-il voir ?
+Celui à soixante mille yens, d'où l'on va à la gare à pied
+
+# ecoute_tache:t3-suidou | a0df7ad0
+Une femme téléphone au gardien de son immeuble. Que fait la femme en premier après l'appel ?
+Allô, c'est Kawaguchi, de l'appartement 203. L'eau de la cuisine ne s'arrête plus et le sol est mouillé.
+C'est embêtant. J'appelle tout de suite un réparateur, il devrait arriver dans une heure environ.
+Que dois-je faire en attendant ? J'essuie le sol ?
+Avant cela, il y a devant l'entrée une poignée pour couper l'eau, tournez-la vers la droite.
+Devant l'entrée, d'accord.
+Je préviens moi-même les gens de l'étage du dessous.
+Que fait la femme en premier après l'appel ?
+Elle coupe l'eau devant l'entrée
+
+# ecoute_tache:t3-chiketto | 16991d86
+Un étudiant et une étudiante parlent d'un concert. Comment vont-ils acheter les billets ?
+Pour le concert du mois prochain, tu as déjà acheté ton billet ?
+Pas encore. J'ai regardé sur Internet, c'était déjà complet.
+Quoi, c'est vrai ? Et par téléphone ?
+Par téléphone, c'est à partir de la semaine prochaine. Mais il paraît que ça ne répond jamais.
+Ah oui, la boutique de l'université en vend aussi quelques-uns. Demain matin, à partir de neuf heures.
+C'est bien, ça. C'est bien plus simple que de faire la queue sur place le jour même.
+Alors on se retrouve demain devant la boutique.
+Comment vont-ils acheter les billets ?
+À la boutique de l'université
+
+# ecoute_tache:t3-sofaa | 9f5b1c29
+Une femme téléphone à la mairie. Que fait la femme en premier, après cela ?
+Je voudrais jeter un vieux canapé, comment dois-je faire ?
+C'est un encombrant. D'abord, pouvez-vous me donner sa taille ? C'est elle qui fixe le prix.
+Ah, je ne l'ai pas encore mesuré.
+Alors, mesurez combien de centimètres fait le côté le plus long, puis rappelez-nous. On fixera aussi le jour du ramassage.
+Il faut acheter un autocollant et le coller, c'est ça ?
+Oui, une fois le prix connu, achetez les autocollants correspondants dans une supérette, et sortez le canapé devant chez vous le matin même.
+Que fait la femme en premier, après cela ?
+Elle mesure le canapé
+
+# ecoute_tache:t3-eigajikan | ccc87934
+Un homme et une femme parlent devant un cinéma. À quelle heure vont-ils voir le film ?
+Il est deux heures, on peut aller à la séance de deux heures dix.
+Mais là, il ne reste que des places tout devant. On va avoir mal au cou.
+Alors, la suivante, c'est quatre heures et demie. Ça fait un peu attendre, on prend un thé ?
+J'ai un rendez-vous à sept heures. Si ça finit à six heures quarante, je risque d'être en retard.
+Ah oui. Dans une autre salle, il y en a une aussi à trois heures, mais c'est en version japonaise.
+Moi, ça me va. Et il y a beaucoup de places.
+Alors, faisons ça.
+À quelle heure vont-ils voir le film ?
+Trois heures
+
+# ecoute_tache:t3-saifu | d7dde2ed
+À la gare, un homme parle avec une employée. Que va faire l'homme maintenant ?
+Excusez-moi, je crois que j'ai oublié mon portefeuille dans le train.
+Comment est-il ?
+Noir et rectangulaire. C'était sans doute le train d'environ trois heures, tout à l'arrière.
+Je vérifie, un instant s'il vous plaît. … Monsieur, un portefeuille noir a été rapporté à la gare de Nakayama, le terminus. Mais il n'y a pas de nom à l'intérieur, alors il faut que vous veniez le voir vous-même.
+On ne peut pas me l'envoyer ?
+Je suis désolée, il est remis au guichet. C'est ouvert jusqu'à huit heures ce soir.
+Alors, j'y vais tout de suite.
+Que va faire l'homme maintenant ?
+Il va voir le portefeuille à la gare de Nakayama
+
+# ecoute_tache:t3-inusewa | d893d66e
+Une femme demande à son voisin de s'occuper de son chien. Que fait l'homme pour le chien ?
+Pour ces deux jours à partir de demain, vous me sauvez. Pour la nourriture, ma petite sœur vient lui en donner, le matin seulement.
+Alors, moi, je lui en donne le soir.
+Non, le soir, une machine s'en charge toute seule, c'est bon. Ce que je voudrais vous demander, c'est la promenade. Une seule fois, en fin de journée.
+Oui, bien sûr. Et pour l'eau ?
+L'eau aussi, ma sœur la change.
+D'accord. Il faut le laver ?
+On l'a lavé au salon la semaine dernière.
+Que fait l'homme pour le chien ?
+Il l'emmène en promenade en fin de journée
+
+# ecoute_tache:t3-kanban | 814be751
+Dans un café, la patronne parle avec un employé à temps partiel. Comment l'homme corrige-t-il le panneau devant le café ?
+Tu as écrit le panneau. L'écriture est belle et facile à lire.
+Merci. J'ai aussi mis un dessin, qu'en pensez-vous ?
+Le dessin de café ? Il est mignon, laisse-le comme ça. Seulement, le prix du gâteau a augmenté de cinquante yens aujourd'hui.
+Ah, c'est vrai. Je le corrige.
+Et tu n'as pas besoin d'effacer « thé glacé ». Il fait plus froid, mais on en vend encore.
+Compris.
+Comment l'homme corrige-t-il le panneau devant le café ?
+Il change le prix du gâteau
+
+# ecoute_tache:t3-kankou | eb844bd0
+À l'hôtel, une femme et un homme parlent du programme du jour. Où vont-ils en premier ?
+On commence par le temple ? C'est tout près.
+Le temple est plus beau en fin de journée, d'après les gens de l'hôtel.
+Alors, on finira par là. Et le marché ? On peut y prendre le petit déjeuner.
+Oui. Mais le musée est à moitié prix si on entre avant dix heures. Il est déjà neuf heures.
+Si on mange d'abord au marché, on n'y sera pas à temps.
+On n'a qu'à manger un pain au café du musée, et aller au marché à midi.
+D'accord. Le château, demain, ça ira.
+Où vont-ils en premier ?
+Au musée
+
+# ecoute_tache:t3-kensa | 610b9977
+À l'hôpital, une infirmière explique à un homme l'examen de demain. Que peut faire l'homme demain matin ?
+L'examen de demain est à dix heures du matin. Ce soir, finissez votre repas avant neuf heures.
+Oui. Et le petit déjeuner de demain ?
+N'en prenez pas. Pas de lait ni de café non plus. Vous pouvez seulement boire de l'eau.
+J'ai un médicament que je prends tous les jours.
+Prenez-le après l'examen.
+Je cours tous les matins, et pour ça ?
+Évitez aussi l'effort intense demain.
+Que peut faire l'homme demain matin ?
+Boire de l'eau
+
+# ecoute_tache:t3-ryou | 2c4875d7
+Dans une résidence étudiante, un responsable parle aux nouveaux étudiants. Que doivent faire les étudiants quand ils veulent faire dormir un ami dans leur chambre ?
+Je vous explique le règlement. La porte ferme à onze heures du soir. Si vous rentrez tard, appuyez sur le bouton à côté de la porte. Vos amis peuvent venir vous voir librement, mais s'ils restent dormir, écrivez leur nom sur cette feuille et remettez-la au moins trois jours avant. Nous n'acceptons pas les demandes par téléphone ni le jour même. Et puis, tout le monde peut utiliser la cuisine, mais nettoyez-la toujours après.
+Que doivent faire les étudiants quand ils veulent faire dormir un ami dans leur chambre ?
+Remettre une feuille au moins trois jours avant
+
+# ecoute_tache:t3-hatsubi | d5f458a7
+Au supermarché, le gérant parle à une femme qui commence aujourd'hui. Que fait la femme aujourd'hui ?
+Bienvenue parmi nous. La caisse, ce sera la semaine prochaine, après un entraînement.
+Oui. Alors aujourd'hui, je range les produits en rayon ?
+Ça, l'équipe du petit matin l'a déjà fini. Aujourd'hui, je voudrais que vous deveniez capable de guider les clients qui cherchent un produit. Prenez donc ce plan, faites le tour du magasin et retenez où se trouve chaque chose.
+D'accord. Et le ménage ?
+Le ménage, on le fait tous ensemble après la fermeture. Vous finissez à cinq heures, Kawakami, alors ne vous en souciez pas.
+Que fait la femme aujourd'hui ?
+Elle apprend la place des produits
+
+# ecoute_tache:t3-shorui | bab597bb
+Au secrétariat d'une école, un étudiant étranger parle avec une employée. Qu'est-ce que l'homme apportera plus tard ?
+Je viens demander la bourse. Voici le formulaire.
+Voyons cela. … Le nom et l'adresse, c'est bon. La photo n'est pas collée.
+Ah, je l'ai sur moi. Je peux la coller maintenant ?
+Allez-y. Et la lettre de recommandation du professeur ?
+Mon professeur doit l'écrire aujourd'hui, je l'apporterai demain.
+D'accord. Le relevé de notes, nous le préparons ici, ce n'est pas la peine de l'apporter.
+Qu'est-ce que l'homme apportera plus tard ?
+Une lettre écrite par son professeur
+
+# ecoute_tache:t3-niwa | 39b4e500
+Une grand-mère et son petit-fils parlent dans le jardin. Que fait le garçon après cela ?
+Merci d'être venu m'aider. Je voulais commencer par arracher l'herbe, mais la pluie d'hier a rendu la terre molle, et j'ai fini dès ce matin.
+Ah bon. Alors, j'arrose les fleurs ?
+Il a plu, ce n'est pas la peine aujourd'hui. Tu vois plutôt les branches de cet arbre ? Elles ont trop poussé, elles dépassent sur la rue. Moi, je n'arrive pas à les atteindre.
+D'accord, il faut les couper. Et l'échelle ?
+Je l'ai déjà sortie de la remise.
+Que fait le garçon après cela ?
+Il coupe les branches de l'arbre
+
+# ecoute_tache:t3-kutsu | 051a0ebc
+Dans un magasin de chaussures, une femme parle avec un vendeur. Que décide de faire la femme ?
+Ces chaussures blanches, vous les avez en vingt-quatre centimètres ?
+Je suis désolé, cette taille est épuisée. En marron, nous l'avons.
+Je les veux en blanc. Si je les commande, combien de temps faut-il ?
+Environ deux semaines. Il y en a une paire dans notre magasin de la ville voisine. Si vous y allez aujourd'hui, je les préviens.
+Je veux les porter à un mariage la semaine prochaine. La ville voisine est à vingt minutes en voiture, j'y vais maintenant.
+Très bien.
+Que décide de faire la femme ?
+Elle va les acheter dans un autre magasin
+
+# ecoute_tache:t3-kurasu | 9d660853
+À l'accueil d'un centre sportif, un homme parle. À quel cours l'homme s'inscrit-il ?
+Je voudrais m'inscrire à un cours de natation.
+Merci. Il y a un cours pour débutants, un cours normal et un cours pour ceux qui font de la compétition.
+J'ai appris enfant, donc je sais nager, mais ça fait vingt ans que je n'ai pas nagé.
+Dans ce cas, je pense que le cours normal vous conviendra. C'est le mardi soir et le samedi matin.
+Le soir, je risque de ne pas avoir fini le travail. Je prends le matin.
+Le cours pour débutants est aussi le samedi matin, vous êtes sûr ?
+Oui, je sais nager.
+À quel cours l'homme s'inscrit-il ?
+Le cours normal du samedi matin
+
+# ecoute_tache:t3-bentou | 8c38c3e6
+Au bureau, une femme et un homme parlent du déjeuner de la réunion. Combien de repas l'homme commande-t-il ?
+Tu peux t'occuper des repas pour la réunion de demain ?
+Oui. Il y a vingt participants, c'est ça ?
+Justement, les trois d'Osaka repartent finalement dans la matinée.
+Alors, j'en enlève trois.
+Ah, mais le directeur a dit au dernier moment qu'il participait, ajoutes-en un.
+Un pour le directeur. Et le président ?
+Le président mange dehors. Il n'était pas compté au départ, donc ça ne change rien.
+Combien de repas l'homme commande-t-il ?
+Dix-huit
+
+# ecoute_tache:t3-ensoku | 98a298d0
+Une institutrice parle aux parents d'élèves. S'il pleut demain matin, que font les enfants ?
+Voici les informations sur la sortie de demain. Nous allons au parc en haut de la montagne, mais en cas de pluie, ce sera l'aquarium. L'heure du bus est la même, alors venez à l'école avant huit heures, comme d'habitude. Le repas est nécessaire dans les deux cas. La sortie n'est annulée que si le temps est vraiment mauvais, par exemple un typhon, et dans ce cas nous vous téléphonerons à six heures du matin.
+S'il pleut demain matin, que font les enfants ?
+Ils vont à l'école avec leur repas
+
+# ecoute_tache:t3-furima | 048167f9
+Un couple parle d'affaires qui ne servent plus. Que font-ils des vêtements de l'enfant ?
+Ces vêtements d'enfant sont devenus trop petits. On les vend sur Internet ?
+La dernière fois, c'était fatigant de prendre les photos et de tout envoyer, non ?
+Alors, on les porte au magasin de vêtements d'occasion ?
+Ils les achètent vraiment pour presque rien.
+Au fait, tu ne disais pas que la crèche en cherchait ?
+Ah oui, comme vêtements de rechange. Ils sont encore propres, ça me ferait plaisir qu'ils servent.
+Alors, je les apporterai demain en allant chercher le petit.
+Que font-ils des vêtements de l'enfant ?
+Ils les donnent à la crèche
+
+# ecoute_tache:t3-shitei | 5ba102a1
+Au guichet d'une gare, une femme parle avec un employé. Quelle place la femme achète-t-elle ?
+Une place côté fenêtre dans le Shinkansen de dix heures, s'il vous plaît.
+Je suis désolé, à dix heures, il n'y a plus de place côté fenêtre. Côté couloir, il en reste.
+Je veux voir le mont Fuji, alors je préfère la fenêtre.
+À dix heures et demie, il y a des fenêtres. Mais c'est du côté opposé au mont Fuji.
+Ah, alors ça ne sert à rien.
+À onze heures, il reste encore deux fenêtres du bon côté.
+C'est un peu plus tard, mais je prends ça.
+Quelle place la femme achète-t-elle ?
+Une fenêtre à onze heures
+
+# ecoute_tache:t3-kouban | 62ed5318
+Dans la rue, un homme demande à une femme le chemin de la salle municipale. Comment l'homme va-t-il à la salle municipale ?
+Excusez-moi, pour la salle municipale, c'est tout droit ?
+Oui, mais à pied, il faut environ trente minutes.
+Trente minutes ? Ça commence à deux heures, je n'y serai pas à temps. Il y a un bus ?
+Il vient de partir, et le prochain est après deux heures. On peut louer un vélo dans ce magasin. Vous y seriez en dix minutes environ.
+Un vélo… Mais j'ai ce gros bagage.
+Ah, alors ce n'est pas possible. Il y a toujours des taxis devant la banque, là-bas.
+Vous me sauvez. Je vais faire ça.
+Comment l'homme va-t-il à la salle municipale ?
+En taxi
+
+# ecoute_tache:t3-bunkasai | df659d37
+Au lycée, une élève et un élève parlent de l'affiche de la fête de l'école. Qu'est-ce que le garçon ajoute sur l'affiche ?
+L'affiche est bien. La date et le lieu sont grands et faciles à lire.
+Tant mieux. Mais le bas fait un peu vide, non ? J'ajoute un dessin ?
+Avec un dessin de plus, ce serait trop chargé. Par contre, tu n'as pas écrit à quelle heure ça commence.
+Ah, c'est vrai. C'est à dix heures, non ?
+Oui. On nous demandera peut-être le prix d'entrée, mais c'est gratuit, donc pas la peine.
+On ne l'avait pas mis l'an dernier non plus. Bon, je l'écris tout de suite.
+Qu'est-ce que le garçon ajoute sur l'affiche ?
+L'heure du début
+
+# ecoute_tache:t3-machiawase | a0f4942c
+Au téléphone, un homme et une femme parlent. Où vont-ils se retrouver ?
+Pour le rendez-vous d'aujourd'hui, au portique de la gare, ça te va ?
+C'est le feu d'artifice aujourd'hui, il y aura une foule énorme au portique. On risque de ne pas se trouver.
+Alors, le café devant la gare ?
+Il sera sûrement plein aussi. Et devant la librairie ? C'est un peu plus loin de la gare.
+La librairie… Mais on dirait qu'il va pleuvoir. Attendre dehors, bof.
+Alors, plutôt dans la librairie ? Au premier étage, près des livres de voyage.
+Bonne idée. Le premier arrivé pourra lire en attendant.
+Où vont-ils se retrouver ?
+Dans la librairie
+
+# ecoute_tache:t3-soubetsu | 447ceb9c
+Au bureau, une femme et un homme parlent d'un pot de départ. Que fait l'homme aujourd'hui ?
+Pour le pot de départ de Yamada, tu as pu réserver le restaurant ?
+Oui, vendredi à partir de sept heures. J'ai déjà donné aussi le nombre de participants.
+Merci. Et l'argent, tu le ramasses quand ?
+Je pense le faire le jour même, à l'entrée du restaurant.
+D'accord. Et la carte que tout le monde signe, on dirait que la moitié des gens ne l'a pas encore écrite. Demain, tu la donnes au fleuriste pour qu'il l'emballe avec les fleurs, non ?
+C'est ça. Je vais passer maintenant voir ceux qui ne l'ont pas écrite.
+Que fait l'homme aujourd'hui ?
+Il fait écrire la carte
+
+# ecoute_tache:t3-keitai | f29ea41a
+Dans une boutique de téléphones, un vendeur parle avec une femme. Que fait la femme de son téléphone ?
+L'écran est cassé. La réparation coûte environ vingt mille yens.
+Vingt mille yens ? Et si j'en achète un neuf ?
+Le même coûte quatre-vingt mille yens, mais les petits commencent à quarante mille.
+Hum. J'ai beaucoup de photos dedans, est-ce que la réparation les efface ?
+On ne répare que l'écran, elles ne s'effaceront pas. Mais nous le gardons environ trois jours. Pendant ce temps, nous vous prêtons un autre téléphone gratuitement.
+Alors, ça ne me gêne pas. Je ne l'ai que depuis un an, je vous le laisse.
+Que fait la femme de son téléphone ?
+Elle le laisse trois jours pour le faire réparer
+
+# ecoute_points:p3-nihongo | f90ae343
+Une femme parle avec un étudiant étranger. Pourquoi l'homme a-t-il commencé à étudier le japonais ?
+Vous parlez bien japonais. C'est parce que vous aimez les dessins animés ?
+On me le demande souvent, mais je n'en regarde presque pas.
+Alors, pour le travail ?
+Je m'en sers aussi au travail maintenant, mais au début, non. Quand j'étais lycéen, un vieil homme japonais m'a demandé son chemin en ville. Je n'ai rien pu répondre et je m'en suis beaucoup voulu. Je me suis dit que la prochaine fois je voulais pouvoir aider, et j'ai acheté un livre le jour même.
+Oh, quelle belle histoire.
+Pourquoi l'homme a-t-il commencé à étudier le japonais ?
+Il s'en voulait de n'avoir pas pu aider un Japonais
+
+# ecoute_points:p3-okoru | 77da7dd1
+Un homme et une femme parlent. Pourquoi la femme est-elle en colère ?
+Qu'est-ce qu'il y a ? Tu fais une de ces têtes.
+Mon petit frère a pris ma voiture.
+Ah, il l'a prise sans rien dire.
+Non, il m'a demandé de la prêter et j'ai dit oui. Ça, ce n'est rien, mais quand elle est revenue, il n'y avait plus d'essence du tout. Ce matin, j'ai failli tomber en panne en allant au travail.
+C'est pas sympa. Et elle n'est pas abîmée ?
+Non, ça non. Il l'avait même lavée.
+Pourquoi la femme est-elle en colère ?
+Son frère n'a pas remis d'essence
+
+# ecoute_points:p3-osake | 37640496
+Dans un restaurant, une femme et un homme parlent. Pourquoi l'homme ne boit-il pas d'alcool aujourd'hui ?
+Tiens, du thé aujourd'hui ? Tu es venu en voiture ?
+Non, en train.
+Alors, tu ne te sens pas bien ?
+Si, je vais bien. En fait, demain matin tôt, je participe à un marathon. Je me lève à quatre heures.
+Quoi, un marathon ? C'est pour ça que tu as maigri ces temps-ci.
+Oui. Avant, même quand le médecin me disait de réduire, je buvais tous les jours.
+Pourquoi l'homme ne boit-il pas d'alcool aujourd'hui ?
+Il a un marathon demain
+
+# ecoute_points:p3-henpin | 69c14f8d
+Une femme parle avec un vendeur. Pourquoi la femme vient-elle rendre le pull ?
+Je voudrais rendre ce pull que j'ai acheté hier.
+La taille n'allait pas ?
+Si, la taille est parfaite. La couleur aussi me plaît beaucoup.
+Alors, il a un défaut ?
+Non. En rentrant, j'ai bien regardé, et c'était écrit qu'il ne va pas à la machine. Je veux le mettre tous les jours, et le porter au pressing à chaque fois, c'est compliqué.
+Je comprends. Voulez-vous que je vous en apporte quelques-uns lavables chez vous ?
+Pourquoi la femme vient-elle rendre le pull ?
+Elle ne peut pas le laver chez elle
+
+# ecoute_points:p3-ryuugaku | 717a84c5
+Un étudiant et une étudiante parlent d'un séjour d'études à l'étranger. Qu'est-ce qui a été le plus dur pour l'étudiante pendant son séjour ?
+Bravo pour ton séjour. La langue, ça n'a pas été difficile ?
+Le premier mois, si. Mais je m'y suis vite habituée.
+Et la nourriture ?
+C'était tous les jours un peu pareil, mais je pouvais cuisiner, donc ça allait. Par contre, l'hiver, il faisait nuit dès trois heures de l'après-midi. Et le matin, il faisait tout noir jusqu'à neuf heures. Ça me rendait triste, et à ça, je ne m'y suis jamais habituée.
+C'était plus dur que le froid ?
+Oui, parce qu'à l'intérieur, il faisait chaud.
+Qu'est-ce qui a été le plus dur pour l'étudiante pendant son séjour ?
+Les journées courtes de l'hiver
+
+# ecoute_points:p3-kuruma | 146b1b3f
+Au bureau, une femme et un homme parlent. Pourquoi l'homme a-t-il vendu sa voiture ?
+Il paraît que vous avez vendu votre voiture ? C'est parce que l'essence est chère ?
+Il y a de ça, mais elle était déjà chère avant.
+Vous n'avez pas eu d'accident, quand même ?
+Jamais de la vie. En fait, près de chez moi, un endroit s'est ouvert où on peut louer une voiture pour peu de temps. Et en y réfléchissant, on ne roulait que deux fois par mois environ.
+Ah, il suffit de la louer quand on en a besoin.
+Oui. Ma famille dit quand même que c'est triste sans voiture.
+Pourquoi l'homme a-t-il vendu sa voiture ?
+Il peut maintenant en louer une quand il en a besoin
+
+# ecoute_points:p3-sakka | e0538644
+À la radio, un présentateur interroge une écrivaine. Où l'écrivaine dit-elle qu'elle trouve ses idées de romans ?
+Dans vos romans, les dialogues sont vraiment vivants. Où trouvez-vous vos idées ? On m'a dit que vous aimiez les voyages.
+J'aime les voyages, mais j'essaie d'y oublier le travail.
+Alors, dans les livres anciens ?
+Je lis beaucoup aussi, mais j'ai peur d'imiter. Moi, vous savez, je prends souvent le bus. Je n'ai rien à y faire. Assise au fond, j'écoute distraitement parler les gens autour de moi.
+Je vois. C'est de là que naissent vos histoires.
+Oui, et à mon bureau, chez moi, il m'arrive de ne pas écrire une ligne.
+Où l'écrivaine dit-elle qu'elle trouve ses idées de romans ?
+Dans le bus, en écoutant les gens parler
+
+# ecoute_points:p3-undoukai | b8e2686b
+Une mère et son fils écolier parlent. Pourquoi la fête du sport a-t-elle été repoussée à demain ?
+Tiens, tu rentres tôt. Et la fête du sport ?
+C'est repoussé à demain.
+Quoi, avec un temps pareil ? Quelqu'un s'est blessé ?
+Non. Il a plu jusqu'à hier, tu sais. Il y a encore plein de grandes flaques sur le terrain. Les maîtres ont mis du sable, mais ça n'a pas marché.
+Ah bon. Moi qui avais fait un bon repas exprès.
+Le repas, on le mange aujourd'hui en classe. Et l'après-midi, on a cours.
+Pourquoi la fête du sport a-t-elle été repoussée à demain ?
+Le terrain de sport est mouillé
+
+# ecoute_points:p3-musume | adea1907
+Au bureau, un homme et une femme parlent de leurs enfants. Qu'est-ce qui inquiète la femme au sujet de sa fille ?
+Votre fille est à l'université depuis cette année, non ? Elle vit seule ?
+Oui. Pour la cuisine et le ménage, elle se débrouille mieux que moi, donc je suis tranquille.
+Et les études ?
+Elle étudie ce qu'elle aime, elle a l'air contente tous les jours. Seulement, elle ne sait pas dire non quand on lui demande quelque chose. Un petit boulot, un coup de main à des amis, elle accepte tout, et l'autre jour elle a failli s'évanouir.
+Ah, c'est inquiétant. Ce n'est pas qu'elle manque d'argent.
+Non, ce n'est pas ça.
+Qu'est-ce qui inquiète la femme au sujet de sa fille ?
+Elle accepte tout et se surmène
+
+# ecoute_points:p3-homerareru | 0fd989c6
+À l'école, une élève et un élève parlent. De quoi le professeur a-t-il félicité le garçon ?
+Le prof t'a appelé tout à l'heure. Tu t'es fait gronder ?
+C'est ce que je croyais aussi, j'avais le cœur qui battait. Mais il m'a félicité.
+Ah bon, ta rédaction était bonne ?
+Non, la rédaction, il me l'a rendue en disant que j'écrivais mal. C'est autre chose : tous les matins, j'ouvre les fenêtres de la classe, tu sais. Je pensais que personne ne le voyait, mais le prof le savait.
+Ah, c'est vrai que tu arrives tôt.
+C'est juste que j'habite loin, et avec l'heure du bus, j'arrive en avance.
+De quoi le professeur a-t-il félicité le garçon ?
+D'ouvrir les fenêtres de la classe tous les matins
+
+# ecoute_points:p3-nouka | 632a499c
+À la télévision, une femme interroge un homme qui cultive des légumes. Pourquoi l'homme s'est-il mis à vendre des légumes au bord de la route ?
+Les légumes posés ici sont à cent yens le sac. Ça rapporte plus que de les vendre au supermarché ?
+Oh non, ça ne rapporte rien.
+Alors, pourquoi ici ?
+Les légumes mal formés, les magasins n'en veulent pas. Ils ont pourtant le même goût, et j'en jetais beaucoup chaque année. Je trouvais ça dommage.
+Je vois. Vos clients sont des voisins ?
+Oui, et maintenant il y en a qui viennent de loin, et j'ai pris plaisir à bavarder avec eux.
+Pourquoi l'homme s'est-il mis à vendre des légumes au bord de la route ?
+Il ne voulait pas jeter les légumes mal formés
+
+# ecoute_points:p3-kamera | 30de84d5
+Un homme et une femme parlent d'un nouvel appareil photo. Pourquoi la femme a-t-elle choisi cet appareil ?
+C'est ton nouvel appareil ? Il est vraiment petit et léger.
+Oui. Mais il y en avait de plus petits.
+Alors, tu l'as choisi pour le prix ?
+Le prix dépassait plutôt un peu mon budget. Celui-ci prend des photos même sous l'eau. Cet été, je vais faire de la plongée en mer, et je veux photographier les poissons.
+Chouette. Et les photos sont belles ?
+Pour ça, il est à peu près comme mon ancien.
+Pourquoi la femme a-t-elle choisi cet appareil ?
+Il marche aussi sous l'eau
+
+# ecoute_points:p3-hirune | e88130f5
+À la télévision, la présidente d'une entreprise parle du temps de sieste. Pourquoi cette entreprise a-t-elle créé un temps de sieste ?
+Dans notre entreprise, il y a vingt minutes de sieste après la pause de midi. Certains étaient contre, en disant que cela réduisait le temps de travail. Tout est parti du nombre d'erreurs en fin d'après-midi. En regardant de plus près, plus de la moitié des petites erreurs se produisaient entre trois et cinq heures. Depuis la sieste, elles ont beaucoup diminué. Résultat, il y a aussi moins d'heures supplémentaires, et les employés sont contents.
+Pourquoi cette entreprise a-t-elle créé un temps de sieste ?
+Pour réduire les erreurs au travail
+
+# ecoute_points:p3-suutsu | c7a4f95d
+Au bureau, une femme et un homme parlent. Pourquoi l'homme porte-t-il un costume aujourd'hui ?
+Tiens, tu es en costume aujourd'hui. C'est rare. Tu attends un client ?
+Non, aujourd'hui, je suis seul toute la journée devant l'ordinateur.
+Alors, tu vas à une fête de mariage ce soir ?
+Ce n'est pas si gai. Hier, je me suis endormi en laissant ma lessive dehors, et la pluie de la nuit a tout mouillé. Je n'avais plus que ça à mettre.
+Ah, ce n'est que ça. J'ai eu peur que tu aies un entretien pour changer de travail.
+Pourquoi l'homme porte-t-il un costume aujourd'hui ?
+Ses autres vêtements sont mouillés
+
+# ecoute_points:p3-tegaki | a8a80bda
+À la radio, un commerçant parle des cartes qu'il envoie à ses clients. Pourquoi le commerçant écrit-il les cartes à la main ?
+Je tiens une petite boutique de kimonos. J'envoie toujours une carte, un mois après, aux clients qui ont acheté quelque chose. On me dit : « Un courriel serait plus rapide et ne coûterait rien », et en vérité, j'écris mal. Si j'écris quand même à la main, c'est parce que, pendant que j'écris, je peux ne penser qu'à ce client. De quoi nous avons parlé, pour qui il choisissait. En écrivant avec ces souvenirs, la conversation vient naturellement quand on se revoit.
+Pourquoi le commerçant écrit-il les cartes à la main ?
+Cela l'aide à bien se souvenir du client
+
+# ecoute_points:p3-mura | 7b0e5271
+Une femme et un homme parlent d'une nouvelle sur un village. Pourquoi y a-t-il plus de touristes dans ce village depuis peu ?
+Dans ce village, il paraît qu'il y a de plus en plus de touristes étrangers.
+Ah bon, il y a un temple célèbre ?
+Non, rien de spécial, mais il paraît qu'on y voit très bien les étoiles. La nuit, ils baissent les lumières dans tout le village.
+Dans tout le village ? Tout le monde a bien coopéré.
+Au début, c'était pour payer moins d'électricité. Et puis une photo des étoiles prise par quelqu'un a fait le tour d'Internet.
+Ils ne manquent pas d'hôtels ?
+Il paraît qu'on dort chez les agriculteurs.
+Pourquoi y a-t-il plus de touristes dans ce village depuis peu ?
+On y voit bien les étoiles la nuit
+
+# ecoute_points:p3-kaze | 8754d23e
+Un homme et une femme parlent. Pourquoi la femme dit-elle qu'elle a attrapé froid ?
+Tu as une drôle de voix. Un rhume ? Il fait froid d'un coup ces temps-ci.
+Le froid ne me gêne pas, mais hier, je me suis endormie les cheveux mouillés.
+Quoi, pourquoi ?
+Mon sèche-cheveux est cassé. Je me suis dit que ça sécherait tout seul, et je me suis endormie sans m'en rendre compte.
+C'est ton enfant qui te l'a passé, non ? Il y en a beaucoup à la maternelle, il paraît.
+Mon petit va bien. Il n'y a que moi.
+Pourquoi la femme dit-elle qu'elle a attrapé froid ?
+Elle a dormi sans se sécher les cheveux
+
+# ecoute_points:p3-shuumatsu | d337a925
+Au bureau, une femme et un homme parlent du week-end. Qu'a fait l'homme dimanche ?
+Ce week-end, vous êtes allé à la pêche ?
+Eh bien, samedi, il faisait mauvais, j'ai regardé des films à la maison.
+Alors, dimanche ? Il faisait beau, non ?
+Oui, j'allais partir tôt le matin, mais mon fils s'est mis à dire qu'il voulait savoir faire du vélo. Finalement, je suis resté avec lui au parc toute la journée.
+Il y est arrivé ?
+Oui, enfin, en fin de journée. Moi, aujourd'hui, j'ai mal aux jambes. La pêche est remise à la semaine prochaine.
+Qu'a fait l'homme dimanche ?
+Il a appris à son enfant à faire du vélo.
+
+# ecoute_points:p3-tenin | 54b2d30f
+La directrice d'un magasin d'électronique parle d'un vendeur. Quelle qualité la directrice trouve-t-elle à ce vendeur ?
+Cette année, le meilleur vendeur est Kobayashi, qui est chez nous depuis deux ans. Kobayashi n'est en fait pas très fort pour expliquer les produits. Il parle lentement, aussi. Mais il pose beaucoup de questions aux clients : « Dans quelle pièce allez-vous l'utiliser ? », « Combien êtes-vous dans la famille ? » Et s'il comprend qu'un produit cher n'est pas utile, il conseille le moins cher. C'est pour cela que les clients ont confiance et reviennent le voir.
+Quelle qualité la directrice trouve-t-elle à ce vendeur ?
+Il écoute bien les clients
+
+# ecoute_points:p3-makeru | a2db57b4
+À la télévision, l'entraîneur d'une équipe de baseball parle. Selon l'entraîneur, pourquoi ont-ils perdu le match d'aujourd'hui ?
+Je suis désolé pour tous ceux qui nous ont encouragés aujourd'hui. L'adversaire était fort, c'est sûr, mais je pense que nous avons marqué assez de points. Les nouveaux joueurs aussi sont restés calmes et ont bien joué. Le problème, c'est le changement à la septième manche. Le lanceur voulait continuer, j'ai hésité, et je l'ai remplacé trop tard. C'est ma responsabilité, pas celle des joueurs. J'essaierai de ne pas refaire la même erreur.
+Selon l'entraîneur, pourquoi ont-ils perdu le match d'aujourd'hui ?
+Il a remplacé un joueur trop tard
+
+# ecoute_points:p3-kashu | 24efc204
+Une chanteuse répond à une interview. Qu'est-ce qui compte le plus pour la chanteuse quand elle chante ?
+Vos notes aiguës sont vraiment belles. Vous vous entraînez tous les jours ?
+Merci. Je travaille ma voix tous les jours, bien sûr. Mais c'est comme un sportif qui court, c'est normal.
+Alors, c'est la danse ?
+La danse n'est pas mon fort. Ce à quoi je pense toujours, c'est si les paroles arrivent clairement jusqu'à la personne du dernier rang. Même avec une belle voix, si on ne comprend pas ce que je chante, l'émotion ne passe pas.
+C'est pour ça qu'on comprend si bien le sens de vos chansons.
+Qu'est-ce qui compte le plus pour la chanteuse quand elle chante ?
+Que l'on entende bien les paroles
+
+# ecoute_points:p3-hikouki | a9986bcd
+À l'aéroport, une femme et un homme parlent. Pourquoi l'homme est-il venu tôt à l'aéroport ?
+Tu es en avance. Ton avion est dans trois heures, non ?
+Oui. D'habitude, je viens deux heures avant, au cas où il y aurait des bouchons.
+Aujourd'hui, c'est spécial ? Tu achètes des souvenirs ?
+Ça, je l'ai fait hier. En fait, j'aime regarder les avions depuis le toit d'ici. Aujourd'hui, un avion rare arrive, et je veux le prendre en photo.
+On dirait un enfant. Bon, moi, je prends un café en bas.
+Pourquoi l'homme est-il venu tôt à l'aéroport ?
+Il veut photographier un avion
+
+# ecoute_points:p3-chichi | 8c015443
+Une femme parle de son père. Qu'est-ce qui a surpris la femme chez son père ?
+Mon père est quelqu'un de très silencieux, il ne parlait presque pas à la maison. Il ne faisait que travailler et n'est pas venu souvent aux fêtes de l'école. C'était le mois dernier, quand il a quitté son entreprise et rangé ses affaires. Trente vieux carnets sont apparus. Je pensais qu'il y parlait de son travail, mais ce n'était que sur moi : « Premiers pas », « La fièvre est tombée », « Elle a ri ». Je n'aurais jamais imaginé que mon père me regardait autant.
+Qu'est-ce qui a surpris la femme chez son père ?
+Il avait écrit sur elle dans ses carnets
+
+# ecoute_points:p3-terebi | 01c2c65b
+Un homme et une femme parlent. Pourquoi la femme a-t-elle jeté sa télévision ?
+Tiens, et ta télé ? Elle est cassée ?
+Non, elle marchait encore, mais je l'ai jetée.
+Parce que tu ne la regardes pas ?
+C'est l'inverse. Quand elle est allumée, je la regarde malgré moi. Et puis c'est déjà le milieu de la nuit, et le lendemain j'ai sommeil au travail. En plus, la pièce est plus grande, c'est bien.
+Et pour les informations ?
+Je les écoute le matin à la radio.
+Pourquoi la femme a-t-elle jeté sa télévision ?
+Elle la regardait toujours trop
+
+# ecoute_points:p3-heiten | 72c5002f
+Une femme parle avec le patron d'un café. Pourquoi ce café ferme-t-il ?
+Vous fermez ce mois-ci ? Alors que c'est toujours plein.
+Oui, grâce à vous. J'ai de la chance.
+Vous avez un souci de santé ?
+Non, je vais bien. Le bâtiment va être refait l'an prochain. Il paraît que je pourrais continuer au même endroit, mais ce comptoir, ces murs, tout va disparaître. Je me suis dit que ce ne serait plus ce café.
+C'est vrai que je venais parce que j'aimais ce côté ancien.
+Ça me fait plaisir de l'entendre.
+Pourquoi ce café ferme-t-il ?
+Le bâtiment actuel va disparaître
+
+# ecoute_points:p3-yameru | a323b100
+Au téléphone, une femme et un homme parlent d'un voyage. Pourquoi la femme ne peut-elle plus partir en voyage ?
+Désolée. Le voyage de la semaine prochaine, je ne peux plus y aller.
+Quoi, tu n'as pas pu prendre de congés ?
+Les congés, je les ai bien eus, mais ma mère s'est cassé le bras.
+Oh là là. Elle est à l'hôpital ?
+Non, elle est chez elle, mais c'est le bras droit, elle ne peut même pas cuisiner. Pendant un moment, il faut que j'aille l'aider.
+Je comprends. Ne t'en fais pas pour l'argent. L'annulation est encore gratuite.
+Je suis vraiment désolée.
+Pourquoi la femme ne peut-elle plus partir en voyage ?
+Elle va aider sa mère blessée
+
+# ecoute_points:p3-sotsugyou | d87f57b5
+À l'université, un étudiant et une étudiante parlent. Que fait d'abord l'étudiante après l'université ?
+Après tes études, tu entres tout de suite dans l'entreprise de ton père ?
+Un jour, oui. Mais mon père veut que je travaille d'abord ailleurs.
+Alors, tu vas chercher un emploi quelque part.
+C'est ce que je pensais faire, mais j'en ai parlé à ma professeure, et elle m'a dit que dans notre métier il faut parler une langue étrangère, et de partir tant que je suis jeune. Alors, j'ai décidé d'aller un an dans une école au Canada. Pour travailler, il sera encore temps à mon retour.
+C'est courageux.
+Que fait d'abord l'étudiante après l'université ?
+Elle étudie à l'étranger.
+
+# ecoute_points:p3-pasokon | 985748b3
+Une personne du centre municipal parle d'un cours d'informatique. Pourquoi ce cours plaît-il aux personnes âgées ?
+Notre cours d'informatique s'adresse aux plus de soixante-cinq ans. Le prix est à peu près le même qu'ailleurs, et nous n'avons pas de matériel neuf. Pourtant, c'est toujours complet. En fait, ce sont les élèves du collège voisin qui donnent les cours. Avec des enfants qui pourraient être leurs petits-enfants, les gens disent qu'ils osent demander autant de fois qu'ils veulent, et que la conversation est agréable. Les élèves aussi prennent confiance en enseignant.
+Pourquoi ce cours plaît-il aux personnes âgées ?
+Ce sont des jeunes qui leur apprennent
+
+# ecoute_points:p3-tonari | d7ebd44c
+Un homme et une femme parlent dans un immeuble. Pourquoi la femme admire-t-elle le nouveau voisin ?
+Ton nouveau voisin, il est comment ?
+C'est un homme jeune, et il m'a impressionnée.
+Ah, il est venu se présenter avec un petit cadeau.
+Ça, c'est normal, non ? Non, notre grand-mère montait l'escalier avec un sac de courses lourd, et il l'a pris tout de suite, sans rien dire.
+Ah oui, c'est rare de nos jours. Il est calme ?
+On entend un peu sa guitare le soir. Mais bon, ça, ce n'est rien.
+Pourquoi la femme admire-t-elle le nouveau voisin ?
+Il l'a aidée en portant son sac
+
+# ecoute_points:p3-oyako | 96331da9
+Un couple parle des leçons de leur fils. Pourquoi leur fils dit-il qu'il veut arrêter le piano ?
+Le petit dit qu'il veut arrêter le piano.
+Quoi, lui qui aimait tant ça ? Le professeur est peut-être sévère.
+Il adore son professeur. Et les exercices n'ont pas l'air de l'ennuyer.
+Alors, il veut du temps pour jouer au football.
+Non plus. C'est le concert du mois prochain : il a peur de jouer devant beaucoup de monde.
+Ce n'est que ça. Alors, il n'a qu'à ne pas participer au concert.
+C'est vrai. Je vais en parler au professeur.
+Pourquoi leur fils dit-il qu'il veut arrêter le piano ?
+Il ne veut pas jouer devant du monde
+
+# ecoute_generale:g3-maigo | 0c17a782
+Dans un grand magasin, on écoute une annonce.
+Merci de votre visite aujourd'hui. Voici une annonce pour nos clients. Un petit garçon d'environ trois ans se trouve en ce moment à l'accueil du rez-de-chaussée. Il porte une chemise bleue et un chapeau blanc. Il dit s'appeler Ken. Si vous le connaissez, venez à l'accueil, à côté de l'entrée principale, au rez-de-chaussée.
+Qu'annonce ce message ?
+Que l'accueil a changé de place
+Qu'un chapeau a été oublié
+Qu'un enfant a perdu ses parents
+Que les vêtements d'enfant sont moins chers
+
+# ecoute_generale:g3-rajio | 2e77d13f
+À la radio, une femme parle.
+Cette émission reçoit beaucoup de courriels chaque jour, mais aussi, chaque semaine, quelques cartes et lettres. L'autre jour, un homme de quatre-vingt-dix ans nous a envoyé le souvenir d'un ami quitté il y a soixante ans. En regardant les traces de gomme et l'écriture un peu tremblante, on croit voir le visage de la personne. Bien sûr, je ne dis pas que les courriels sont mauvais. Mais dans une lettre en papier, j'ai l'impression qu'il y a autre chose que des mots.
+De quoi parle la femme ?
+De la façon d'envoyer un courriel à l'émission
+De ce que les lettres ont de bien
+Des souvenirs d'un ami de quatre-vingt-dix ans
+De la façon d'avoir une belle écriture
+
+# ecoute_generale:g3-warai | ce1a0efe
+Dans une conférence, un médecin parle.
+Avez-vous ri aux éclats récemment ? Dans un hôpital, on a fait écouter à des malades des histoires drôles pendant une heure. Ensuite, chez beaucoup d'entre eux, la force de lutter contre la maladie avait augmenté. Quand on rit, on respire beaucoup et on fait travailler les muscles du ventre. On oublie aussi un moment les choses désagréables. Je ne dirai pas que cela remplace les médicaments, mais c'est gratuit, alors faites-le entrer dans votre vie de tous les jours.
+De quoi parle le médecin ?
+De la façon d'inventer des histoires drôles
+D'un exercice pour muscler le ventre
+D'une façon de guérir sans médicament
+Du fait que rire est bon pour la santé
+
+# ecoute_generale:g3-kouji | bb24be61
+Une femme parle avec son voisin.
+Excusez-moi de venir si tard. C'est Nakagawa, d'à côté.
+Ah, Nakagawa. Que se passe-t-il ?
+En fait, à partir de lundi prochain, on refait notre toit. Pendant environ deux semaines, il y aura beaucoup de bruit dans la journée.
+Ah bon. Chez nous, il n'y a personne dans la journée, ne vous en faites pas.
+Merci. Des voitures seront garées devant aussi, mais on pourra passer. Tenez, c'est peu de chose, mais…
+Oh, merci, c'est très gentil.
+Que vient faire la femme ?
+Elle vient demander de déplacer la voiture.
+Elle vient demander qu'on répare son toit.
+Elle vient prévenir des travaux à l'avance.
+Elle vient se plaindre du bruit.
+
+# ecoute_generale:g3-e | 20a2b678
+Dans un musée, une guide parle.
+Regardez ce tableau. Une femme se tient devant une fenêtre. En fait, au début, il y avait un homme à côté d'elle. En l'examinant avec une machine, on a trouvé, sous la peinture, la silhouette très nette d'un homme. Le peintre l'a donc effacé exprès, après avoir fini le tableau. On dit que les deux fiancés s'étaient séparés, ou que le peintre était tombé amoureux de la femme, mais aujourd'hui encore, on ne connaît pas la vérité.
+Qu'explique la guide sur ce tableau ?
+Que quelqu'un en a été effacé
+Le lieu où le peintre l'a peint
+La beauté des vêtements de la femme
+La façon de le conserver longtemps
+
+# ecoute_generale:g3-nokori | 18f96639
+Dans une réunion d'habitants, une femme parle.
+Dans cette ville, il paraît que chaque personne jette en un an l'équivalent de cent trente bols de nourriture. C'est étonnant, n'est-ce pas ? Alors, j'ai décidé de toujours prendre mon réfrigérateur en photo avant d'aller faire les courses. En regardant la photo au magasin, je ne rachète plus ce que j'ai encore à la maison. Rien qu'avec ça, je jette deux fois moins. Pas besoin de se lancer dans des choses difficiles. Et vous, si vous cherchiez une seule chose à votre portée ?
+Que veut dire la femme ?
+Allons moins souvent faire les courses.
+Mangeons davantage de riz.
+Gardons toujours le réfrigérateur bien rangé.
+Trouvons une astuce simple pour ne pas jeter de nourriture.
+
+# ecoute_generale:g3-shinnyuu | ee51416a
+Au bureau, un directeur parle aux nouveaux employés.
+Bienvenue dans l'entreprise. Vous allez rencontrer beaucoup de choses que vous ne comprenez pas. Vous penserez peut-être que c'est honteux de poser telle ou telle question. Mais grâce aux « pourquoi ? » des nouveaux, il nous arrive aussi de remarquer que notre vieille façon de faire est bizarre. Quand on est habitué, on ne le voit plus. Alors, la première année, surtout, ne vous taisez pas. Cela aussi fait partie de votre travail.
+Que veut dire le directeur ?
+Pendant un an, écoutez les anciens en silence.
+Faites attention à ne pas commettre d'erreur honteuse.
+Apprenez vite les vieilles façons de faire.
+Si vous avez un doute, demandez sans vous gêner.
+
+# ecoute_generale:g3-yasai | 521050a9
+À la télévision, une professeure de cuisine parle.
+Avez-vous déjà acheté beaucoup de légumes en promotion, sans réussir à tout utiliser ? Les légumes à feuilles, mettez-les debout dans le réfrigérateur. Dans la même position qu'au champ, ils restent beaux longtemps. Pour les radis blancs et les carottes, coupez les feuilles, puis enveloppez-les dans du papier. Sinon, les feuilles leur prennent leur eau. C'est tout simple, mais cela fait gagner une semaine.
+De quoi parle la professeure ?
+De la façon de choisir des légumes pas chers
+De la façon de conserver les légumes longtemps
+De la façon de bien cuisiner les légumes
+De la façon de cultiver des légumes au champ
+
+# ecoute_generale:g3-sasoi | 149ba53d
+On écoute un message sur un répondeur.
+Allô, c'est Ishii, du club de tennis. Merci d'être venue nous voir l'autre jour. En fait, pour le tournoi du mois prochain, une de nos joueuses s'est blessée et ne peut plus participer. Hayashi, tu disais que tu avais déjà joué des matchs au lycée, non ? Tu viens d'arriver, alors je ne veux pas te forcer, mais si tu veux bien, est-ce que tu pourrais la remplacer ? Les inscriptions sont jusqu'à vendredi, alors réponds-moi avant. Merci d'avance.
+Pourquoi l'homme a-t-il téléphoné ?
+Pour annoncer que le tournoi est annulé
+Pour demander des nouvelles de la blessure
+Pour lui demander d'entrer au club
+Pour lui demander de participer au tournoi
+
+# ecoute_generale:g3-koutai | 244c8cd1
+Dans un magasin, un homme et une femme parlent.
+Kimura, tu as quelque chose de prévu vendredi ?
+Le soir, je mange avec des amis, mais la journée, je suis libre. Pourquoi ?
+En fait, vendredi midi, je dois travailler ici, mais ça tombe le jour d'un examen à la fac.
+Ah oui, la date de l'examen a changé.
+C'est ça. En échange, dimanche, je travaillerai à ta place.
+C'est vrai ? Avoir mon dimanche, ça me ferait plaisir. D'accord.
+Que demande l'homme à la femme ?
+De manger avec lui vendredi.
+De lui trouver un petit boulot.
+De l'aider à réviser l'examen.
+D'échanger leurs jours de travail.
+
+# ecoute_generale:g3-petto | 940f63ef
+À la télévision, un homme parle d'un refuge pour animaux.
+Chez nous, il y a plus de cent chiens et chats qui ont perdu leur maître. Beaucoup ont plus de dix ans. Comme ils ne sont plus jeunes, il est difficile de trouver quelqu'un qui les adopte. De leur côté, les personnes âgées nous disent souvent : « Je voudrais un animal, mais si je meurs avant lui, que deviendra-t-il ? » Nous avons donc décidé de confier les animaux âgés aux personnes âgées. Si elles ne peuvent plus s'en occuper, nous les reprenons. C'est rassurant pour les uns et pour les autres.
+De quelle activité parle l'homme ?
+Rendre visite aux personnes âgées avec un chien
+Confier des animaux âgés à des personnes âgées
+Rechercher des chiens qui ont perdu leur maître
+Donner de jeunes animaux à des enfants
+
+# ecoute_generale:g3-gekijou | 6610137b
+Au théâtre, on écoute une annonce.
+Le spectacle va commencer. Veuillez prendre place. Pendant la pièce, éteignez vos téléphones portables. Même sans le son, la lumière de l'écran gêne les spectateurs autour de vous. Il est strictement interdit de prendre des photos et d'enregistrer. Pour manger, allez dans le hall, s'il vous plaît. De plus, si vous vous penchez en avant, les personnes derrière vous voient mal, alors gardez le dos contre le siège.
+Sur quoi porte l'annonce ?
+Sur le retard du début de la pièce
+Sur les règles à respecter pendant la pièce
+Sur les repas vendus dans le hall
+Sur un téléphone portable oublié
+
+# ecoute_generale:g3-jitensha | 80b01893
+À l'université, une étudiante fait un exposé.
+Dans la rue devant l'université, il y a plus de dix accidents de vélo par an. Je pensais que c'était à cause de la vitesse, et je suis restée au bord de la rue chaque matin pendant une semaine pour observer. Or, la plupart des situations dangereuses n'avaient rien à voir avec la vitesse. Elles arrivaient quand un vélo se déportait d'un coup au milieu de la rue pour éviter une voiture garée devant un magasin. À mon avis, avertir seulement les cyclistes ne fera pas baisser les accidents.
+Qu'est-ce que l'étudiante a étudié ?
+La raison des accidents de vélo
+La vitesse moyenne des vélos
+Ce que pensent ceux qui se garent devant les magasins
+Le nombre de personnes qui viennent à vélo à l'université
+
+# ecoute_generale:g3-denshanaka | 56c06473
+Une femme parle des trains.
+Au Japon, on dit qu'il ne faut pas téléphoner dans le train. Dans mon pays, tout le monde le fait normalement. À mon arrivée au Japon, je trouvais ça trop strict. Bavarder entre amis, c'est permis, alors pourquoi pas téléphoner ? Mais depuis que je passe une heure par jour dans le train, j'ai changé d'avis. Les soirs où je rentre fatiguée, ce moment de calme m'aide énormément. Maintenant, quand je rentre dans mon pays, les trains sont si bruyants que je ne m'y sens pas à l'aise.
+Que pense la femme du téléphone dans le train ?
+Elle pense que bavarder et téléphoner devrait être libre.
+Elle pense encore que les règles japonaises sont trop strictes.
+Elle pense maintenant qu'il vaut mieux ne pas téléphoner.
+Elle pensait dès le début qu'il était bien de ne pas téléphoner.
+
+# ecoute_generale:g3-daijoubu | ac7885cc
+Dans une école de japonais, un professeur parle.
+Aujourd'hui, réfléchissons au mot « daijôbu ». Demander « daijôbu desu ka » à quelqu'un qui est tombé, c'est facile à comprendre. Mais si, dans un magasin, on vous demande « Voulez-vous un sac ? » et que vous répondez « daijôbu desu » ? Cela veut dire « Je n'en ai pas besoin ». Et pourtant, si vous répondez « daijôbu » à « Tu peux venir demain ? », cela veut dire « Je peux venir ». Le même mot peut sembler dire le contraire selon la situation. En cas de doute, redemandez.
+De quoi parle le professeur ?
+De ce qu'on dit à quelqu'un qui s'est blessé
+De la façon de donner rendez-vous à un ami
+D'une façon polie de refuser quand on fait des courses
+D'un mot dont le sens change selon la situation
+
+# ecoute_generale:g3-yama | 022b2173
+Au pied d'une montagne, une guide parle.
+Il fait beau aujourd'hui, et vous avez envie d'arriver vite au sommet, n'est-ce pas ? Mais en montagne, il y a bien plus d'accidents à la descente qu'à la montée. On est fatigué et les jambes n'ont plus de force. Et puis, on se détend, content d'être arrivé en haut. Montons lentement, pour ne pas avoir utilisé toutes nos forces au sommet. Il n'y a pas de honte à faire demi-tour en chemin. La montagne sera encore là l'an prochain.
+Que veut surtout dire la guide ?
+Allez jusqu'au sommet quoi qu'il arrive.
+Revenez à cette montagne l'an prochain.
+Montez vite tant qu'il fait beau.
+Gardez des forces pour le retour.
+
+# ecoute_generale:g3-gakki | a1325b18
+Dans une école de musique, un professeur parle avec la mère d'un élève.
+Mon enfant ne s'entraîne pas du tout à la maison. Pourtant, je lui dis « Joue ! » tous les jours.
+Et vous, vous jouez d'un instrument ?
+D'aucun. Alors, même s'il se trompe, je ne m'en rends pas compte.
+Eh bien, c'est justement ce qui est bien. Demandez à votre enfant : « Qu'est-ce que tu as appris aujourd'hui ? Apprends-moi. » Quand on veut apprendre quelque chose à quelqu'un, on se met à rejouer de soi-même.
+Je vois. C'est moi qui deviens l'élève.
+Oui, et même s'il ne joue pas bien, écoutez-le sans le corriger.
+Que conseille le professeur à la mère ?
+De lui dire de s'entraîner tous les jours
+De corriger tout de suite ses erreurs
+D'apprendre elle aussi un instrument à l'école
+De se faire apprendre à jouer par son enfant
+
+# ecoute_generale:g3-tenkin | fb2688f9
+Un homme et une femme parlent au téléphone.
+Allô, ça fait longtemps. Tu vas bien ?
+Très bien. Qu'est-ce qui t'arrive, tout d'un coup ?
+En fait, à partir d'avril, je vais travailler dans ta ville.
+Quoi, c'est vrai ? On sera de nouveau proches.
+Oui. Alors, je voulais te demander : l'entreprise est au nord de la gare. Pour habiter, quel coin est bien ?
+Voyons. Près de la gare, c'est cher, alors plutôt de l'autre côté de la rivière, non ? Il y a aussi beaucoup de magasins.
+L'autre côté de la rivière. J'irai voir ce week-end.
+Pourquoi l'homme a-t-il téléphoné ?
+Pour demander de l'aide pour son déménagement
+Pour fixer un rendez-vous ce week-end
+Pour demander conseil sur l'endroit où habiter
+Pour qu'on lui trouve un nouveau travail
+
+# ecoute_generale:g3-omocha | 361c838f
+À la radio, un homme parle de son activité.
+Depuis ma retraite, deux fois par mois, je tiens un « hôpital des jouets » à la maison de quartier. On dit hôpital, mais ce que je soigne, ce sont des poupées et des voitures qui ne bougent plus. Souvent, les pièces ne se vendent pas, alors il m'arrive de les fabriquer moi-même. Je ne prends pas d'argent. Je laisse les enfants regarder la réparation. Et leur visage, au moment où ça bouge ! Quand on me dit « Heureusement qu'on ne l'a pas jeté », c'est le plus beau des mercis.
+Quelle est l'activité de cet homme ?
+Il rend visite à des enfants malades
+Il répare des jouets cassés
+Il ramasse des jouets inutiles et les vend
+Il apprend aux enfants à fabriquer des jouets
+
+# ecoute_generale:g3-hoshi | fba980d6
+Une femme et un homme parlent d'un restaurant.
+Le restaurant où je suis allée hier était très bon, et pourtant, sur Internet, il n'avait que deux étoiles.
+Ah, ça arrive souvent. Et à l'inverse, on y va parce qu'il y a plein d'étoiles, et c'est ordinaire.
+J'ai lu les avis : « le parking est petit », « il n'y a pas de siège pour enfant », que des choses sans rapport avec le goût.
+Ce qui compte change selon les gens. Moi, plutôt que le nombre d'étoiles, je regarde ce qui est écrit.
+Tu as raison. Les chiffres seuls ne disent pas tout.
+De quoi parlent-ils ?
+De la façon de lire les avis sur un restaurant
+De la façon de faire un bon restaurant
+Du restaurant où aller avec des enfants
+De l'endroit où il y a un restaurant avec parking
+
+# ecoute_generale:g3-kodomoshokudou | 9d5170e0
+À la télévision, une femme présente une cantine.
+C'est une cantine qui n'ouvre que le mercredi soir. Elle est gratuite jusqu'au lycée, et coûte trois cents yens pour les adultes. Ce sont des femmes au foyer du quartier et des étudiants qui cuisinent. La responsable, Aoki, a eu l'idée en entendant un écolier du quartier dire : « Le soir, je mange toujours du pain, tout seul. » Elle s'est dit que ce n'était pas qu'une question de nourriture, et qu'il était important de manger en parlant avec quelqu'un. Aujourd'hui, c'est un lieu animé où viennent aussi des personnes âgées.
+Pourquoi cette cantine a-t-elle été créée ?
+Pour que les enfants n'aient pas à dîner seuls
+Pour que des femmes au foyer et des étudiants gagnent de l'argent
+Pour que les personnes âgées achètent des repas pas chers
+Pour apprendre aux enfants à cuisiner
+
+# ecoute_generale:g3-jishin | 36b66dcf
+Au bureau, un homme parle.
+Mercredi prochain, nous ferons un exercice en cas de séisme. D'habitude, on fixait une heure et tout le monde sortait. Mais un vrai séisme, on ne sait pas quand il viendra. Cette fois, nous avons donc décidé de ne pas annoncer l'heure. Ce sera peut-être au milieu d'une réunion, ou pendant la pause de midi. Quand vous entendrez l'annonce, protégez-vous d'abord, là où vous êtes. Ensuite, sortez en vous parlant entre voisins.
+De quoi parle l'homme ?
+Des endroits abîmés par le séisme de la semaine dernière
+Du changement dans la façon de faire l'exercice
+Du changement d'heure de la réunion
+De la façon de passer la pause de midi
+
+# ecoute_generale:g3-pengin | f2f6f192
+Dans un aquarium, une employée parle.
+Ces manchots se ressemblent tous, n'est-ce pas ? Moi aussi, quand j'ai commencé, je ne les distinguais pas du tout. En regardant bien, ils portent à l'aile des bagues de couleurs différentes, mais en fait, nous ne les regardons pas beaucoup. On les reconnaît à leur démarche et à leur cri. Celle qui marche en penchant à droite, c'est Hana, et celui qui a la voix la plus forte, c'est Tarô. En les voyant tous les jours, on finit même par connaître leur caractère. Prenez donc le temps de les observer un peu.
+De quoi parle l'employée au sujet des manchots ?
+De la façon de reconnaître chacun
+De leur façon de manger
+De la raison pour laquelle leurs ailes changent de couleur
+De la bonne façon de les élever
+
+# ecoute_generale:g3-ryokan | 92b4ea17
+Le patron d'une auberge répond à une interview.
+Votre auberge existe depuis cent ans, n'est-ce pas ?
+Oui. Jusqu'à l'an dernier, nous avions trente chambres. Nous sommes passés à dix.
+Quoi, vous en avez enlevé ? C'est parce que vous aviez moins de clients ?
+Non, c'était toujours complet. Mais nous étions trop occupés, je n'arrivais même pas à retenir le visage des clients. Du temps de ma mère, on les accueillait en disant « Bon retour chez vous ». J'ai voulu en refaire une auberge comme ça.
+Vous voulez prendre soin de chacun, en somme.
+Que veut faire le patron de son auberge ?
+Il veut un beau bâtiment neuf.
+Il veut arrêter, car il est trop occupé.
+Il veut une auberge qui prend soin de chaque client.
+Il veut plus de chambres et plus de clients.
+
+# ecoute_generale:g3-kantoku | 7af7fc7b
+Dans un gymnase, une professeure parle à ses joueurs.
+Demain, c'est enfin le dernier match. Vous pensez sans doute que l'adversaire est plus fort. C'est vrai que l'an dernier, nous n'avons pas gagné une seule fois. Mais vous savez, le résultat de demain, pour moi, peu importe. Il y a trois ans, vous ne saviez même pas tenir un ballon, et maintenant, vous vous parlez et vous vous aidez. Montrez simplement cela. Ce serait plus dommage de vous raidir à force de vouloir gagner.
+Que dit la professeure à ses joueurs ?
+Jouez comme d'habitude, sans penser au résultat.
+L'adversaire est fort, mieux vaut renoncer à gagner.
+Mieux vaut encore s'entraîner jusque tard ce soir.
+C'est le dernier match, il faut gagner à tout prix.
+
+# ecoute_generale:g3-hatsumei | 76242925
+À la télévision, une femme présente un nouveau produit.
+Pour vous qui avez du mal à vous lever le matin. Ce réveil ne fait pas de bruit. À l'heure dite, il éclaire peu à peu la chambre. En trente minutes, il devient aussi lumineux que le soleil du matin. Je l'ai essayé, et c'est bien plus agréable que d'être réveillé par un gros bruit. Il ne réveille pas non plus la personne qui dort à côté. Un petit modèle de voyage sera aussi mis en vente bientôt.
+Quel produit la femme présente-t-elle ?
+Un réveil qui sonne très fort
+Un réveil qui réveille par la lumière
+Un réveil qui marche à la lumière du soleil
+Un réveil qui enregistre le temps de sommeil
+
+# ecoute_generale:g3-furusato | 26a962b3
+Un homme parle d'un vieil ami.
+J'ai un ami depuis l'école primaire. On se voit environ une fois tous les deux ans. On ne se téléphone presque jamais. Chacun oublie l'anniversaire de l'autre. Ma femme se moque de moi : « Et tu appelles ça un ami ? » Mais quand on se voit, la conversation reprend comme si on s'était quittés la veille. Il y a cinq ans, quand j'ai perdu mon travail, je ne lui avais rien dit, et il m'a envoyé d'un coup dix kilos de riz. Ce n'est sans doute pas une question de nombre de rencontres.
+Que pense l'homme de son ami ?
+Il est un peu triste de ne pas avoir de nouvelles.
+Même s'ils se voient peu, c'est un ami précieux.
+Il voudrait le voir plus souvent.
+Il ne peut plus l'appeler un ami.
+
+# ecoute_generale:g3-machigai | bd754e24
+À la banque, une employée et un homme parlent.
+Personne suivante, je vous en prie. C'est pour un retrait ?
+Non, à la machine, je crois que j'ai envoyé de l'argent à quelqu'un que je ne connais pas.
+Vous vous êtes trompé de numéro.
+Oui, le dernier chiffre était faux. Est-ce qu'on va me le rendre ?
+La banque va contacter la personne et le lui demander. Cela prendra un peu de temps.
+Merci. C'était mon loyer, je suis embêté.
+Alors, écrivez sur cette feuille la date de l'envoi et le montant.
+Que vient faire l'homme à la banque ?
+Il vient parler d'un argent envoyé par erreur.
+Il vient retirer de l'argent.
+Il vient signaler une machine en panne.
+Il vient payer son loyer.
+
+# ecoute_generale:g3-seki | bc49c715
+En réunion, une femme parle d'un projet pour un restaurant.
+Le restaurant devant la gare est plein à midi, mais de trois à six heures, il n'y a presque personne. J'ai pensé à baisser les prix, mais il ne faudrait pas perdre aussi sur les ventes de midi pour remplir l'après-midi. Alors, si, pendant ces heures-là seulement, on laissait les gens utiliser les tables pour étudier ou travailler ? Pour une boisson, on pourrait rester trois heures. Il y a une université tout près, et certains resteront sûrement dîner.
+Que propose la femme ?
+De fermer le restaurant l'après-midi
+D'ouvrir un nouveau restaurant près de l'université
+De baisser le prix des plats de midi
+Une façon d'utiliser les tables quand il y a peu de clients
+
+# ecoute_generale:g3-esukareetaa | 392570b9
+À la gare, on écoute un homme parler.
+Mesdames et messieurs, pardon de vous déranger alors que vous êtes pressés. À la gare d'Higashi, nous avons une demande sur l'usage des escaliers mécaniques. Beaucoup laissent un côté libre pour les gens pressés, mais en marchant, on heurte des personnes et des sacs, et c'est très dangereux. De plus, quand les gens sont tous du même côté, la machine tombe plus facilement en panne. Mettez-vous sur deux files et restez immobiles. Si vous êtes pressé, prenez l'escalier.
+Que demande l'homme ?
+De ne pas monter avec un grand sac
+De prendre l'escalier, à cause d'une panne
+De ne pas marcher dans les escaliers mécaniques
+De laisser un côté libre pour les gens pressés
+
+# ecoute_expression:x3-kasu | 7c1e4421
+Une collègue cherche un stylo. Vous voulez lui prêter le vôtre. Que dites-vous ?
+Si vous voulez bien, prêtez-moi celui-ci.
+Si vous voulez, prenez celui-ci.
+Si vous voulez, je vous emprunte celui-ci ?
+
+# ecoute_expression:x3-chuumon | 5f2c099d
+Dans un café, vous voulez commander une boisson. Que dites-vous au serveur ?
+Excusez-moi, je voudrais commander.
+Excusez-moi, avez-vous choisi ?
+Excusez-moi, pourriez-vous commander ?
+
+# ecoute_expression:x3-seki | 7e906fc0
+Votre ami tousse depuis ce matin. Vous voulez lui dire d'aller chez le médecin. Que dites-vous ?
+Et si tu examinais quelqu'un à l'hôpital ?
+Et si tu te faisais examiner à l'hôpital ?
+Tu es allé à l'hôpital une fois ?
+
+# ecoute_expression:x3-oriru | aff19a2d
+Vous voulez descendre d'un bus bondé, mais il y a quelqu'un devant vous. Que dites-vous ?
+Pardon, j'ai réussi à descendre.
+Pardon, je descends.
+Pardon, vous êtes descendu ?
+
+# ecoute_expression:x3-shitsurei | a5de15c0
+Vous êtes chez une amie, il est tard et vous voulez rentrer. Que dites-vous ?
+Excusez-moi de vous déranger. (en entrant)
+Bonne journée ! (à quelqu'un qui part)
+Je vais bientôt y aller.
+
+# ecoute_expression:x3-chawan | 547b6924
+Vous avez cassé la tasse d'un ami. Que dites-vous ?
+Désolé, elle s'est cassée pour toi.
+Désolé, je l'ai cassée.
+Désolé, je l'ai fait casser par quelqu'un.
+
+# ecoute_expression:x3-shoukai | 0f8bf20b
+Vous présentez la directrice de votre entreprise à un client. Que dites-vous ?
+Voici Tanaka, la directrice.
+Voici Madame Tanaka, la directrice. (trop respectueux)
+Ici se trouve Tanaka, la directrice. (trop respectueux)
+
+# ecoute_expression:x3-hayaku | a538f363
+Le professeur parle vite et vous ne comprenez pas. Que dites-vous ?
+Pourriez-vous parler un peu plus lentement ?
+Vaut-il mieux que je parle un peu plus lentement ?
+Puis-je parler un peu plus lentement ?
+
+# ecoute_expression:x3-okaeshi | e76ada9a
+Hier, un voisin vous a donné des légumes. Aujourd'hui, vous le rencontrez. Que dites-vous ?
+Hier, avez-vous mangé de bons légumes ?
+Merci pour les bons légumes d'hier.
+Hier, je vous ai offert de bons légumes.
+
+# ecoute_expression:x3-tenpo | 64719fb0
+Dans un magasin, vous voulez savoir s'il y a un pull noir. Que dites-vous ?
+Ce pull, vous l'avez en noir ?
+Ce pull, il devient noir ?
+Ce pull, vous l'avez rendu noir ?
+
+# ecoute_expression:x3-osaki | f265f52c
+Devant l'ascenseur, vous voulez laisser quelqu'un monter en premier. Que dites-vous ?
+Merci, je passe devant.
+Bon, je pars avant vous.
+Je vous en prie, après vous.
+
+# ecoute_expression:x3-kowareta | 29ff880e
+La climatisation de votre chambre d'hôtel ne s'allume pas. Que dites-vous au téléphone à la réception ?
+La climatisation ne s'allume pas, vous irez la voir là-bas.
+La climatisation ne s'allume pas, pourriez-vous venir voir ?
+Je n'allume pas la climatisation, pourriez-vous venir voir ?
+
+# ecoute_expression:x3-mataseru | ef9ae03c
+Vous êtes en retard à un rendez-vous et le client vous attendait. Que dites-vous ?
+Je suis désolée de vous avoir fait attendre.
+Je suis désolée de vous attendre.
+Je suis désolée que vous attendiez.
+
+# ecoute_expression:x3-murishinai | dd672d5c
+Une amie travaille alors qu'elle est fatiguée. Vous vous inquiétez. Que dites-vous ?
+Ne te force pas trop.
+Il faut un peu te forcer.
+Ça, c'est impossible.
+
+# ecoute_expression:x3-shiharai | debb89f1
+Dans un magasin, vous voulez payer par carte. Que dites-vous ?
+Est-ce que la carte est utilisée ?
+Est-ce que je peux payer par carte ?
+Vous ne voulez pas utiliser une carte ?
+
+# ecoute_expression:x3-aite | bcd0ac8f
+Dans un café plein, vous voulez vous asseoir à côté d'un inconnu. Que dites-vous ?
+Cette place est libre ?
+Vous l'ouvrez, ici ?
+Vous êtes assis ici ?
+
+# ecoute_expression:x3-gochisou | d2f54431
+Votre chef a payé le repas. Que dites-vous en sortant du restaurant ?
+Merci pour ce repas.
+Bon travail, à bientôt.
+Bon appétit.
+
+# ecoute_expression:x3-kotowaru | 9073bdb2
+On vous invite samedi, mais vous avez quelque chose. Que dites-vous à votre ami ?
+Désolée, samedi, ça va être difficile.
+Désolée, samedi aussi, ça me va.
+Samedi, ça tombe bien.
+
+# ecoute_expression:x3-tsutaeru | e42ac7a5
+Vous avez téléphoné, mais Yamada n'était pas là. Que dites-vous à la personne qui a répondu ?
+Il a dit qu'il y avait eu un appel.
+S'il y a un appel, je lui dirai.
+Pourriez-vous lui dire que j'ai appelé ?
+
+# ecoute_expression:x3-tetsudatte | 3fc77d48
+La table est lourde, vous ne pouvez pas la porter seul. Que dites-vous à un ami ?
+Tu peux prendre ce côté-là ?
+Et si on aidait quelqu'un à porter ce côté-là ?
+Tu ne veux pas essayer de prendre ce côté-là ?
+
+# ecoute_expression:x3-omedetou | 6190cf3a
+Votre ami a réussi l'examen d'entrée à l'université. Que dites-vous ?
+Dommage. On refera des efforts.
+Félicitations. Tes efforts ont payé.
+Grâce à toi, j'ai réussi.
+
+# ecoute_expression:x3-kyouka | a4482c28
+Vous voulez utiliser la salle de réunion ce soir. Que dites-vous à votre chef ?
+Pourrais-je utiliser la salle de réunion ce soir ?
+Utiliserez-vous la salle de réunion ce soir ?
+Pourriez-vous utiliser la salle de réunion ce soir ?
+
+# ecoute_expression:x3-annai | 6ff9b6ef
+Vous conduisez un client à la salle de réunion. Que dites-vous ?
+Je vous conduis. Par ici, je vous en prie.
+Conduisez-moi. C'est par ici ?
+Il vous conduit. Par là-bas, je vous en prie.
+
+# ecoute_expression:x3-kikoeru | a7e8587b
+En cours, vous n'avez pas entendu le numéro de page donné par le professeur. Que dites-vous ?
+Pardon, quelle page avez-vous dit ?
+Pardon, quelle page ai-je dit ?
+Pardon, y a-t-il beaucoup de pages ?
+
+# ecoute_expression:x3-kinen | 7d728761
+Quelqu'un fume dans un endroit où c'est interdit. Que dites-vous ?
+Excusez-moi, vous pouvez fumer ici.
+Excusez-moi, il est interdit de fumer ici.
+Excusez-moi, et si on interdisait de fumer ici ?
+
+# ecoute_expression:x3-retsu | 6a46d8d5
+Il y a une longue file devant un magasin. Vous voulez faire la queue. Que dites-vous à quelqu'un de la file ?
+Excusez-moi, vous les faites attendre ici ?
+Excusez-moi, vous arrêtez la file ici ?
+Excusez-moi, la fin de la file, c'est ici ?
+
+# ecoute_expression:x3-renraku | 74e6f5b7
+Vous quittez une amie qui part vivre loin. Vous voulez rester en contact. Que dites-vous ?
+Te voilà. Tu rentres tard.
+Porte-toi bien. Je te donnerai des nouvelles.
+Soigne-toi bien. Remets-toi vite.
+
+# ecoute_expression:x3-kaisatsu | c824383c
+Vous êtes descendu par erreur à la mauvaise gare. Que dites-vous à l'employé ?
+Il paraît que je suis descendue par erreur, qu'en pensez-vous ?
+Je suis descendue par erreur, que dois-je faire ?
+Je risque de descendre par erreur, que dois-je faire ?
+
+# ecoute_expression:x3-kaimono | 3d3390f8
+Vous allez au supermarché. Vous demandez à l'amie avec qui vous vivez ce qu'il lui faut. Que dites-vous ?
+Je vais au supermarché, je te rapporte quelque chose ?
+Je vais au supermarché, on se fait acheter quelque chose ?
+Je vais au supermarché, tu vas nous acheter quelque chose ?
+
+# ecoute_expression:x3-memo | 8d669419
+Vous voulez écrire une adresse, mais vous n'avez rien pour écrire. Que dites-vous à l'accueil ?
+Excusez-moi, puis-je vous prêter de quoi écrire ?
+Excusez-moi, avez-vous quelque chose d'écrit ?
+Excusez-moi, puis-je vous emprunter de quoi écrire ?
+
+# ecoute_reponse:r3-ginkou | 1af444c8
+Il n'y aurait pas une banque près d'ici ?
+Oui, la banque est déjà fermée.
+Euh, tournez à ce coin, c'est tout de suite là.
+Non, je ne travaille pas dans une banque.
+
+# ecoute_reponse:r3-nemui | 9bea1849
+Hier, je suis resté debout jusqu'à trois heures.
+Alors, pas étonnant que tu aies sommeil.
+Alors, je te réveille à trois heures.
+Si tu t'étais couché à trois heures, tu aurais été à temps.
+
+# ecoute_reponse:r3-mado | 0d138b70
+Désolée, tu pourrais fermer cette fenêtre ?
+Non, tu peux l'ouvrir.
+Oui, je l'ai déjà fait fermer.
+Oui, tu avais froid ? Pardon.
+
+# ecoute_reponse:r3-meishi | d9f75bff
+Enchanté. Je m'appelle Yamada.
+Oui, je suis Yamada. Enchantée.
+Vous vous appelez Yamada. Cela fait longtemps.
+Je suis Kawaguchi. Tout le plaisir est pour moi.
+
+# ecoute_reponse:r3-muri | b52b03b3
+La date limite, impossible d'y arriver pour demain.
+Oui, en commençant demain, on aura bien le temps.
+On a fini à temps, tant mieux.
+Alors, si on demandait un jour de plus ?
+
+# ecoute_reponse:r3-hako | 90f65b1f
+Patronne, cette boîte, je la mets où ?
+Mets-la sur l'étagère du fond.
+Quelqu'un l'a déjà posée.
+Oui, il vaut mieux la poser.
+
+# ecoute_reponse:r3-jisho | 1027d918
+Ce dictionnaire est vieux, mais ce serait dommage de le jeter.
+Alors, tu l'as déjà jeté.
+Oui, c'est du gâchis, jetons-le.
+Et si tu le donnais à quelqu'un qui en a besoin ?
+
+# ecoute_reponse:r3-okure2 | 996eb6c1
+Il paraît que les trains sont arrêtés à cause d'un accident.
+Oui, le train est plus rapide.
+Quoi, alors il n'y a plus qu'à prendre le bus.
+Ah, heureusement qu'il n'y a pas eu d'accident.
+
+# ecoute_reponse:r3-kaigi2 | 32efa6e2
+La réunion d'aujourd'hui risque d'être longue.
+Non, la salle de réunion n'est pas si grande.
+Oui, elle a fini plus tôt que prévu.
+Oui, il y a beaucoup de choses à discuter.
+
+# ecoute_reponse:r3-kureru | 58122054
+Ce sac, c'est ma femme qui me l'a offert.
+Votre femme est gentille.
+Votre femme a dû être contente.
+Alors, il faut vite le rendre.
+
+# ecoute_reponse:r3-benkyou | 6e77df7b
+Quand on me dit d'étudier, j'en ai encore moins envie.
+Alors, il faudrait qu'on te le dise encore plus.
+Tu aimes tant que ça étudier.
+Je comprends. On préfère avancer à son rythme.
+
+# ecoute_reponse:r3-nokoru | d8425e36
+Moi qui pensais finir aujourd'hui…
+Tant mieux si tu as fini aujourd'hui.
+Tant pis. On fera la suite demain.
+Demain, c'était déjà fini ?
+
+# ecoute_reponse:r3-osusume | e02f7eb3
+Cette couleur aussi vous va bien.
+Oui, c'est parfait pour vous, madame.
+Non, c'est moi qui l'ai fait aller.
+Ah bon ? Alors, je vais peut-être l'essayer.
+
+# ecoute_reponse:r3-shitsumon | e4d87913
+Tu as une minute ?
+Non, je vais beaucoup mieux.
+Oui, c'était un tout petit peu bien.
+Oui, qu'est-ce qu'il y a ?
+
+# ecoute_reponse:r3-atsui2 | 8957df5f
+Cette chaleur est insupportable.
+Alors, on allume le chauffage ?
+Oui, on boit quelque chose de frais ?
+Oui, rien ne s'est accumulé.
+
+# ecoute_reponse:r3-kekkon | 09ab6c2a
+En fait, je me marie le mois prochain.
+C'est bien triste pour vous.
+Toutes mes félicitations.
+Et alors, qui s'est marié ?
+
+# ecoute_reponse:r3-wasureru | 4fcf2c91
+Tu as acheté le lait ?
+Oui, je veux bien te l'acheter.
+Non, tu n'as pas besoin de l'acheter.
+Ah zut. J'ai complètement oublié.
+
+# ecoute_reponse:r3-kaze2 | 7b6d24be
+Vous avez mauvaise mine. Vous ne feriez pas mieux de rentrer tôt ?
+C'est vrai. C'est ce que je vais faire.
+Non, je ne me suis pas encore lavé le visage.
+C'est vrai. Rentrez vite.
+
+# ecoute_reponse:r3-kopiiki | 5bb0e806
+Je ne sais pas utiliser cette photocopieuse…
+Ah, il suffit d'appuyer sur ce bouton.
+Alors, laissez-moi l'utiliser.
+Oui, elle est très facile à utiliser.
+
+# ecoute_reponse:r3-tabako | a936845f
+Tu n'avais pas arrêté de fumer ?
+J'ai bien l'intention d'arrêter, mais…
+Tant mieux. C'est bon pour la santé.
+Oui, je n'ai jamais fumé de ma vie.
+
+# ecoute_reponse:r3-hareru | b96742c3
+Pourvu qu'il fasse beau demain.
+Oui, pour une fois qu'on pique-nique.
+Oui, heureusement qu'il a fait beau.
+Non, hier, il pleuvait.
+
+# ecoute_reponse:r3-omoi | a1e22246
+Tes affaires ont l'air lourdes. J'en prends la moitié.
+C'est vrai ? Alors, prends ça, s'il te plaît.
+Oui, la moitié est devenue légère.
+D'accord, dis-moi si c'est lourd.
+
+# ecoute_reponse:r3-yasumi | 33de3f82
+Ce magasin est encore fermé. Je ne l'ai jamais vu ouvert.
+Alors, il est toujours ouvert.
+Oui, ils travaillent dur, sans se reposer.
+On se demande s'il ouvre vraiment.
+
+# ecoute_reponse:r3-tegami | b4354b94
+Je devrais peut-être écrire une lettre de remerciement au professeur.
+Non, le professeur n'a pas dit merci.
+Oui, ça lui fera sûrement plaisir.
+Oui, le professeur nous l'a écrite.
+
+# ecoute_reponse:r3-hima | 999a9360
+Dimanche prochain, si tu es libre, tu viendrais m'aider ?
+Oui, merci de m'avoir aidé dimanche.
+Désolé, dimanche, j'ai déjà quelque chose.
+D'accord, tu viens dimanche, alors.
+
+# ecoute_reponse:r3-manseki | c01d0bcb
+Je suis désolé, nous sommes complets pour le moment.
+Il faut attendre combien de temps ?
+Alors, je vous réserve une table ?
+Oui, j'ai le ventre plein.
+
+# ecoute_reponse:r3-michi2 | 9abbfe72
+On ne s'est pas trompés de chemin ? On est déjà passés devant ce magasin.
+Tant mieux. On est déjà arrivés.
+C'est vrai. Regardons le plan.
+Oui, on n'a pas encore vu ce magasin.
+
+# ecoute_reponse:r3-kaeru | ed924077
+Oh, déjà cinq heures. Il faut que je rentre.
+Quoi, tu pars déjà ?
+Non, dommage que tu ne sois pas rentré.
+Oui, reviens vite.
+
+# ecoute_reponse:r3-keeki | c5974cf8
+Ce gâteau n'est pas trop sucré, il est juste comme il faut.
+Désolé, j'ai mis trop de sucre.
+N'est-ce pas ? J'ai mis moitié moins de sucre.
+Alors, j'aurais dû le sucrer davantage.
+
+# ecoute_reponse:r3-natsukashii | 8c39e63b
+Cette chanson, je l'écoutais souvent au lycée.
+Oui, écoute-la quand tu entreras au lycée.
+Que de souvenirs. Je l'aimais aussi.
+Ah, tu as commencé récemment.
+
+# ecoute_reponse:r3-owaru | f6098cb9
+Pourriez-vous remplir ce questionnaire ? C'est très rapide.
+Oui, vous me l'avez rempli.
+Non, ce n'est pas encore fini.
+Oui, si c'est court, d'accord.
+
+# ecoute_reponse:r3-katazuke | 449b9b21
+Je viens de ranger la chambre, et elle est déjà en désordre.
+Avec des enfants, c'est tout de suite comme ça.
+Tu ne l'as pas encore rangée une seule fois ?
+Oui, elle est devenue très propre.
+
+# lecture_courte:m-tamago | 602e8d40
+Dans les livres de cuisine, il est souvent écrit « un peu de sel ». Quand je débutais en cuisine, je ne comprenais pas ce « un peu » et j'étais toujours embarrassé. Quand j'ai demandé à ma mère, elle m'a dit : « Mets-en autant que tu trouves bon. » Je me suis dit que ce n'était pas une réponse.
+Mais à force d'en refaire, j'ai compris que la bonne quantité change selon la douceur des légumes ce jour-là et les goûts de ceux qui mangent. C'est sans doute pour cela que les livres ne peuvent pas donner de chiffre précis.
+Selon l'auteur, pourquoi les livres de cuisine écrivent-ils « un peu » ?
+Parce que la bonne quantité de sel n'est pas toujours la même
+
+# lecture_courte:m-tonari | 1436451d
+(Mot posé sur un bureau, dans une entreprise)
+Kimura,
+Bonjour. Vers trois heures cet après-midi, Mori, de l'entreprise Tôzai Denki, est passé. Votre rendez-vous était demain, mais il se trouvait dans le quartier et s'est arrêté chez nous. Il m'a laissé le catalogue des nouveaux produits, je l'ai mis dans le tiroir de droite de votre bureau. Il souhaite annuler le rendez-vous de demain et fixer une nouvelle date quand vous aurez regardé ce catalogue. Quand vous l'aurez lu, téléphonez-lui.
+Hayashi
+Après avoir lu ce mot, que doit faire Kimura en premier ?
+Lire le catalogue.
+
+# lecture_courte:m-michi | 6b3d26b2
+Quand on se perd dans une ville inconnue, on regarde le plus souvent tout de suite le plan sur son téléphone. Moi aussi, je faisais ainsi. Mais pendant mon voyage du mois dernier, la batterie s'est vidée, et j'ai dû marcher en demandant mon chemin à des commerçants et à des étudiants. J'ai fait des détours, mais on m'a indiqué une bonne boulangerie, on a fait un bout de chemin avec moi.
+Rentré de voyage, ce dont je me souviens, ce sont les visages de ceux qui m'ont montré le chemin, plus que les lieux célèbres. Au prochain voyage, je compte laisser exprès mon téléphone dans mon sac.
+Que compte faire l'auteur à son prochain voyage ?
+Marcher en demandant son chemin aux gens, sans regarder le plan.
+
+# lecture_courte:m-kodomo | 3cedbf4c
+Un professeur explique que, si un enfant demande « Pourquoi le ciel est-il bleu ? », mieux vaut ne pas donner tout de suite la réponse. S'il l'entend, l'enfant s'en contente. Il vaut mieux lui demander à son tour : « À ton avis, pourquoi ? » L'enfant se met alors à réfléchir : « Parce que la couleur de la mer s'y reflète. » Même si sa réponse est fausse, ce n'est pas la peine de la corriger. Le plus important, selon lui, n'est pas de savoir la bonne réponse, mais de découvrir le plaisir de réfléchir par soi-même.
+Laquelle de ces phrases correspond à l'idée du professeur ?
+Mieux vaut renvoyer la question à l'enfant pour qu'il réfléchisse lui-même.
+
+# lecture_courte:m-tegami2 | 24fe49fa
+À tous les usagers de la bibliothèque
+Ces derniers temps, de plus en plus de livres nous reviennent avec des lignes tracées ou des pages pliées. Les livres de la bibliothèque appartiennent à tous les habitants. Prenez-en soin.
+Si vous avez déchiré ou mouillé un livre, ne le réparez pas vous-même et apportez-le tel quel à l'accueil. Si vous le collez avec le ruban adhésif que vous avez chez vous, le papier changera de couleur plus tard et le livre sera encore plus abîmé. La bibliothèque a un papier spécial pour les réparer.
+Bibliothèque municipale de Midori
+Que faut-il faire si un livre de la bibliothèque est déchiré ?
+L'apporter à l'accueil sans rien faire.
+
+# lecture_courte:m-neko | 0f7f7a36
+Dans une rue près de chez moi, il y a un panneau fait main : « Il y a des chats. Roulez doucement. » En ville, il y a aussi beaucoup de panneaux « Ralentissez », mais ceux-là, je les voyais sans y faire attention. Pourtant, devant le panneau des chats, je freine naturellement. C'est que j'imagine un petit chat surgissant de quelque part.
+On agit peut-être plus facilement quand on voit la raison que quand on reçoit un ordre.
+Pourquoi l'auteur roule-t-il doucement devant le panneau des chats ?
+Parce qu'il imagine un chat qui surgit
+
+# lecture_courte:m-bento | 78862571
+Pendant trois ans, chaque matin, j'ai préparé le repas de mon fils lycéen. Il parle peu et n'a jamais dit « C'était bon ». La boîte vide était simplement posée dans la cuisine. À vrai dire, certains jours, j'ai eu envie d'arrêter.
+Le jour de la remise des diplômes, la boîte habituelle était dans la cuisine. Je l'ai ouverte pour la laver : elle était déjà propre, et il y avait dedans un petit papier. « Tout était bon. » Ce sont des mots courts, mais j'ai eu l'impression de recevoir trois ans de réponses.
+Que désignent ces « trois ans de réponses » ?
+Les mots de remerciement écrits par son fils
+
+# lecture_courte:m-kaidan | 379a95ff
+Aux voyageurs de la gare de Higashi-Nakayama
+Du 1er au 20 mars, nous ferons des travaux sur l'ascenseur de la sortie nord. Pendant cette période, il ne pourra pas être utilisé. Si l'escalier est difficile pour vous, prenez l'ascenseur de la sortie sud. Si marcher jusque-là vous est pénible, adressez-vous à l'employé de la sortie nord, qui vous y conduira en fauteuil roulant.
+Par ailleurs, le matin du 10 mars seulement, l'ascenseur de la sortie sud sera lui aussi arrêté pour contrôle. Nous nous excusons pour la gêne et vous remercions.
+Que comprend-on grâce à cet avis ?
+Le matin du 10 mars, on ne peut utiliser aucun des deux ascenseurs.
+
+# lecture_courte:m-kutsushita | 1f77bac9
+Mon grand-père cire toujours ses chaussures avant de sortir. Il ne travaille plus, et il va le plus souvent au supermarché du quartier. Quand je lui ai dit « Personne ne regarde, pourtant », il a répondu en riant : « Il y a une personne qui regarde. » Je me demandais de qui il parlait, et il a dit : « Moi. Avec des chaussures propres, même ma façon de marcher change. »
+Après l'avoir entendu, j'ai ciré les miennes, pour la première fois depuis longtemps. C'est vrai que, sur le chemin habituel, j'ai eu l'impression de me tenir un peu plus droit.
+Pourquoi le grand-père cire-t-il ses chaussures ?
+Parce que cela le fait se sentir bien
+
+# lecture_courte:m-reizouko | 79865577
+(Sur une page d'achats en ligne)
+★★★☆☆ Umi no ko
+J'aime beaucoup le design. Il est blanc, et la pièce est plus claire. Il est silencieux aussi, il ne gêne pas même dans la chambre où l'on dort. Seulement, la porte ne s'ouvre que vers la droite, et dans ma cuisine, je dois me mettre de côté chaque fois que je l'ouvre. J'avais mesuré la taille avant d'acheter, mais je n'avais pas pensé au sens d'ouverture. Si vous comptez l'acheter, regardez bien l'endroit où vous le mettrez avant de vous décider. Le réfrigérateur lui-même est bon, je trouve.
+Qu'est-ce qui gêne cette personne ?
+Le sens d'ouverture de la porte ne convient pas à sa cuisine
+
+# lecture_courte:m-ame | 02d213a8
+Quand je dis que j'aime les jours de pluie, on me trouve bizarre. Les vêtements sont mouillés, les trains sont pleins, il n'y a rien de bien, dit un ami. Il a tout à fait raison. Mais les jours de pluie, il y a peu de monde dans mon café habituel. Je peux regarder tranquillement, seul, les parapluies bouger comme des fleurs derrière la vitre. Quand il fait beau, j'ai l'impression que ce serait dommage de ne pas sortir, et je ne suis pas tranquille. Il n'y a que les jours de pluie où j'ai l'impression qu'on me dit que je peux ne rien faire.
+Pourquoi l'auteur aime-t-il les jours de pluie ?
+Parce qu'il peut se détendre sans rien faire
+
+# lecture_courte:m-hisho | a3c9fac7
+Monsieur le professeur Yamashita,
+Il continue de faire froid, j'espère que vous allez bien.
+Merci beaucoup de m'avoir conseillée l'autre jour pour mon devoir, malgré votre emploi du temps chargé. J'ai lu le livre que vous m'avez indiqué, et mes idées se précisent.
+La date limite est vendredi prochain, mais serait-il possible que vous regardiez une fois ce que j'ai écrit avant cela ? Je compte avoir fini d'ici mercredi. Si vous me répondez, je vous l'enverrai par courriel.
+Lin Mei
+Que demande Lin à son professeur ?
+De lire son devoir avant qu'elle le rende.
+
+# lecture_courte:m-taimu | 01b3ff1e
+Dans l'école primaire d'une ville, on ouvre pendant la pause de midi une « salle pour être seul ». On peut lire, dessiner ou rester simplement assis. Il n'y a qu'une règle : ne pas parler.
+Avant de commencer, certains professeurs s'inquiétaient : « On va croire que c'est la salle des enfants sans amis. » Mais en réalité, il paraît que même des enfants qui courent d'habitude dans la cour y viennent souvent. Même un enfant plein d'énergie a parfois envie d'être au calme. Tout comme le temps passé avec les amis, le temps passé seul est nécessaire.
+Laquelle de ces phrases est juste au sujet de cette salle ?
+Des enfants qui ont beaucoup d'amis l'utilisent aussi.
+
+# lecture_courte:m-tokei2 | 81ca5c0e
+Les horloges des gares comptent depuis longtemps. Au temps où il n'y avait pas de téléphone portable, les gens les regardaient pour vérifier l'heure de leur train. Mais ces derniers temps, dans les petites gares, on les enlève peu à peu. Les réparer et les mettre à l'heure coûte de l'argent. La compagnie de train explique : « Presque tous nos clients ont un téléphone, donc cela ne pose pas de problème. »
+Pourtant, il y a des gares où trente pour cent des usagers ont plus de soixante-cinq ans. Je pense que c'est aller un peu vite que de décider en ne regardant que ceux à qui cela facilite la vie.
+Laquelle de ces phrases correspond à l'idée de l'auteur ?
+Certains ont besoin des horloges, mieux vaut donc ne pas se presser de les enlever.
+
+# lecture_courte:m-sentaku | 0945eb9d
+À tous les habitants de la résidence Sakura
+Ces derniers temps, de plus en plus de personnes se plaignent de ne pas pouvoir dormir à cause des machines à laver qui tournent tard le soir. Même si le bruit de la machine semble faible chez vous, il peut beaucoup résonner dans l'appartement du dessous. De dix heures du soir à sept heures du matin, merci de ne pas utiliser de machine à laver ni d'aspirateur.
+Si, à cause de votre travail par exemple, vous ne pouvez le faire qu'à ces heures-là, utilisez la buanderie du rez-de-chaussée. Elle est gratuite, vingt-quatre heures sur vingt-quatre.
+Le gardien
+Que doit faire une personne qui veut laver son linge à onze heures du soir ?
+Aller à la buanderie du rez-de-chaussée.
+
+# lecture_courte:m-hana | b00fa8da
+Quand j'ai commencé à travailler chez un fleuriste, une chose m'a surpris. Je croyais que ceux qui viennent acheter des fleurs aimaient tous les fleurs. Mais en réalité, il y a plus de gens qui entrent l'air embarrassé, en disant : « Je ne sais pas quoi choisir. » Quelqu'un qui s'est disputé avec sa femme, quelqu'un qui va voir un ami malade, quelqu'un qui a son premier rendez-vous.
+Avant le nom des fleurs, je demande : « À qui allez-vous les offrir ? » En écoutant, les fleurs se choisissent d'elles-mêmes. Ce que vend un fleuriste, ce sont peut-être des sentiments difficiles à mettre en mots.
+Que demande d'abord l'auteur aux clients ?
+Des choses sur la personne qui recevra les fleurs
+
+# lecture_courte:m-kekkon | 023bbfa9
+Tanaka, Takahashi,
+Les photos du mariage sont prêtes, je vous les envoie. Il y en a environ deux cents. Comme elles sont lourdes, regardez-les sur la page ci-dessous plutôt que par courriel. Le mot de passe, ce sont les quatre chiffres de la date de la cérémonie.
+La page disparaîtra à la fin du mois prochain, alors enregistrez d'ici là celles que vous aimez sur votre ordinateur. Et puis, choisissez vingt photos pour l'album et donnez-moi leurs numéros. Pour ça, rien ne presse, prenez votre temps.
+Kawaguchi
+Que faut-il faire avant la fin du mois prochain ?
+Enregistrer sur son ordinateur les photos qu'on aime.
+
+# lecture_courte:m-taiyou | 938eed3c
+J'ai décidé de ne pas utiliser le mot « occupé » pendant une semaine. Quand j'allais le dire, je disais autre chose : « En ce moment, j'écris un livre », « Je cherche des chaussures pour mon enfant. »
+En le faisant, j'ai compris que, si l'on dit « Je suis occupé », la conversation s'arrête là. L'autre ne peut que dire : « Ça doit être dur. » Mais si l'on raconte ce que l'on fait, la conversation suivante commence : « Quel genre de livre ? » Et chose étrange, je ne me sentais plus aussi occupé qu'avant.
+Qu'est-il arrivé quand l'auteur a cessé de dire « occupé » ?
+Les conversations avec les gens ont continué.
+
+# lecture_courte:m-suika | 2401e937
+Avez-vous déjà vu une pastèque carrée ? Si on la fait pousser dans une boîte carrée, elle grossit en prenant la forme de la boîte. Au départ, l'idée était de la ranger facilement au réfrigérateur et de l'empêcher de rouler. Mais comme elle demande beaucoup de travail, elle coûte plusieurs fois le prix d'une pastèque ordinaire. De plus, on la cueille avant qu'elle soit assez sucrée, et elle n'est pas bonne à manger.
+Aujourd'hui, il paraît qu'on l'achète pour décorer l'entrée des magasins, et non comme nourriture.
+Pourquoi achète-t-on aujourd'hui des pastèques carrées ?
+Pour décorer les magasins
+
+# lecture_courte:m-untenshu | 3205c6f7
+Dans le bus que je prends chaque matin, il y a un chauffeur qui dit toujours : « Pardon de vous avoir fait attendre. » Il le dit même les jours où il n'est pas en retard. Étonné, je lui ai demandé pourquoi en descendant. Il m'a répondu : « Les passagers arrivent en avance et attendent, non ? Qu'il fasse froid ou chaud. Alors, même à l'heure, je les fais attendre. »
+Je pensais qu'il n'y avait pas besoin de s'excuser quand on est à l'heure. Vu du côté de l'autre, le même matin paraît différent.
+Pourquoi le chauffeur dit-il « Pardon de vous avoir fait attendre » ?
+Parce que les passagers attendent avant l'arrivée du bus
+
+# lecture_courte:m-hikkoshi2 | f3b9af0d
+Appartement à reprendre
+J'habite un appartement près de l'université. Je pars à l'étranger en avril, alors je quitte l'appartement fin mars. Je cherche quelqu'un pour y habiter après moi.
+Le loyer est de quarante-cinq mille yens par mois, et la gare est à sept minutes à pied. Je donne gratuitement le bureau, le lit et la machine à laver, si vous en avez besoin. Seul le réfrigérateur n'y sera pas, car je l'ai promis à un ami.
+Si vous voulez voir l'appartement, écrivez-moi un courriel avant le 10 mars. Je ne peux souvent pas répondre au téléphone.
+Mike (mike@…)
+Que doit prévoir la personne qui va habiter cet appartement ?
+Un réfrigérateur
+
+# lecture_courte:m-warau | d1bb74db
+Quand on me dit « Souriez » pour une photo, mon visage se raidit au contraire. J'en ai parlé à un ami photographe, et il m'a appris que les professionnels ne disent pas « Souriez ». L'appareil à la main, il parle des plats que la personne aime ou de ses jeux d'enfant. Pendant qu'elle parle en se souvenant, un beau visage apparaît, dit-il.
+« Un sourire, ça ne se fait pas sur demande. On attend qu'il vienne », disait-il.
+Que fait l'ami photographe pour prendre un beau visage ?
+Il fait parler la personne de choses agréables.
+
+# lecture_courte:m-kenkou | 92351824
+On dit souvent qu'il faut marcher dix mille pas par jour pour sa santé. Mais il paraît qu'en fait, ce chiffre n'avait pas de raison claire. Il viendrait d'une entreprise qui, autrefois, l'a utilisé parce qu'il était facile à retenir, au moment de vendre un appareil qui compte les pas.
+Selon des recherches récentes, pour les personnes âgées, environ sept mille pas suffisent. Bien sûr, ce n'est pas mal de marcher beaucoup. Mais ce serait dommage de se décourager et d'arrêter parce qu'on n'atteint pas dix mille pas.
+Que veut surtout dire ce texte ?
+Même si l'on n'atteint pas dix mille pas, il vaut mieux continuer à marcher.
+
+# lecture_courte:m-enpitsu | 33562c38
+Les jours où j'échoue dans mon travail, je regarde un crayon court dans mon bureau. C'est un collègue plus ancien qui me l'a donné quand je débutais. J'étais abattu parce que j'avais fait une erreur dans un document, et il a posé côte à côte un crayon long et un crayon court, en disant : « Le court, c'est celui qui a bien travaillé. Si tu t'es trompé, c'est que tu as beaucoup écrit. »
+Il a quitté l'entreprise, mais ses mots m'aident encore. Un jour, je voudrais donner moi aussi ce crayon à un débutant.
+Que voulait dire le collègue ?
+Quand on travaille beaucoup, il arrive de se tromper.
+
+# lecture_courte:m-furoshiki | 69cb5467
+Le furoshiki est un tissu carré qui sert à emballer les choses. Autrefois, on transportait tout avec. Une boîte ou une bouteille ronde : en changeant la façon d'emballer, il va avec n'importe quelle forme. Quand on ne s'en sert pas, on le plie en petit et on le met dans son sac.
+Un sac choisit ce qu'on y met. Ce qui n'y entre pas, on ne peut pas l'emporter. Le furoshiki, lui, s'adapte à l'objet. Avec les gens, je voudrais être non pas comme un sac, mais comme un furoshiki.
+Qu'est-ce qu'une personne « comme un furoshiki » ?
+Une personne qui sait s'adapter à l'autre
+
+# lecture_courte:m-koukoku | 65fe668a
+Rencontres pour parler japonais : inscrivez-vous
+Japonais et étrangers y parlent japonais en buvant du thé. C'est tous les jeudis de sept heures à huit heures et demie du soir, au premier étage du centre municipal. La participation est de deux cents yens par séance, pour le thé. Il n'y a pas besoin de s'inscrire, venez directement le jour que vous voulez.
+Toutefois, le premier jeudi du mois, on parle en cuisinant. Comme nous préparons les ingrédients, inscrivez-vous par téléphone au plus tard la veille, pour ce jour-là seulement. Le prix est alors de cinq cents yens.
+Que doit faire une personne qui veut venir le premier jeudi ?
+Téléphoner au plus tard la veille et payer cinq cents yens le jour même.
+
+# lecture_courte:m-sakana | 431c8523
+Dans les aquariums, il arrive que de grands et de petits poissons nagent dans le même bassin. Pourquoi les petits ne sont-ils pas mangés ? Selon un employé, on donne chaque jour assez à manger aux grands. S'ils ont le ventre plein, ils n'ont pas de raison de les poursuivre. Mais les jours où l'on ajoute un nouveau poisson, il faut bien surveiller. Quand un inconnu arrive, il paraît qu'ils s'agitent et qu'ils mordent parfois.
+Cela ressemble un peu aux humains.
+Pourquoi les petits poissons ne sont-ils pas mangés ?
+Parce que les grands n'ont pas faim
+
+# lecture_courte:m-kaisha | 3b303160
+À tous les employés
+À partir du mois prochain, chaque mercredi sera le « jour où l'on rentre tôt ». Ce jour-là, tout le monde doit quitter l'entreprise avant six heures du soir. À six heures, la lumière s'éteint automatiquement.
+Si votre travail n'est pas fini, ne restez pas le mercredi : répartissez-le sur d'autres jours ou parlez-en tôt à votre chef. Si vous devez vraiment dépasser six heures, par exemple pour un rendez-vous avec un client, prévenez le service général au plus tard la veille. Nous laisserons la lumière dans cette salle seulement.
+Le service général
+Que fait une personne qui a rendez-vous avec un client dans l'entreprise, un mercredi à sept heures du soir ?
+Elle prévient le service général au plus tard le mardi.
+
+# lecture_courte:m-jisho | 3e58bece
+Ceux qui utilisent un dictionnaire papier sont devenus bien rares. Avec un dictionnaire électronique ou un téléphone, il suffit d'entrer un mot pour en avoir tout de suite le sens. Quand je suis pressé, je fais aussi comme ça.
+Pourtant, quand j'ai le temps, j'ouvre un dictionnaire papier. C'est qu'à côté du mot cherché s'alignent des mots inconnus. « Tiens, ce mot existe ? » À force de lire, j'oublie parfois ce que je cherchais. Cela peut paraître du temps perdu, mais beaucoup des mots que je connais, je les ai appris ainsi.
+Quel est, pour l'auteur, l'avantage du dictionnaire papier ?
+On y rencontre de nouveaux mots, en plus de celui qu'on cherche
+
+# lecture_courte:m-yuki | 0f521229
+C'était mon premier hiver après avoir déménagé dans une ville où il neige beaucoup. Un matin, en me levant, j'ai vu que la neige devant chez moi avait été bien dégagée. Je ne savais pas qui l'avait fait, et je suis allé remercier mon voisin. « Ce n'est pas moi. C'est celui qui se lève tôt qui le fait », m'a-t-il dit. Dans cette ville, il paraît que ceux qui se lèvent tôt dégagent toute la neige du passage, sans se demander devant chez qui elle est.
+Le lendemain, je me suis levé à cinq heures. Quand je suis sorti, trois personnes travaillaient déjà. Je suis encore loin d'être devenu quelqu'un de cette ville.
+Que fait-on de la neige dans cette ville ?
+Ceux qui se lèvent tôt la dégagent pour tout le monde.
+
+# lecture_moyenne:c-sentou | be1bd546
+Dans ma ville, il ne reste qu'un seul bain public. J'ai une salle de bains chez moi, et si je me suis mis à y aller quand même, c'est que ma baignoire est tombée en panne, l'hiver dernier. Je ne comptais y aller qu'une semaine, le temps de la réparation.
+Au début, j'étais gêné de prendre un bain avec des inconnus. Mais le troisième jour, une vieille dame qui vient toujours à la même heure m'a adressé la parole : « Il fait froid aujourd'hui. » Le lendemain, j'avais oublié mon savon, et une autre personne m'a prêté le sien. Je ne connais ni leur nom ni leur métier. Mais rien qu'en parlant du temps et du dîner dans l'eau chaude, curieusement, je me réchauffais jusqu'au fond du corps.
+Ma baignoire est réparée depuis longtemps. Je vais pourtant au bain public deux fois par semaine. Quand on vit seul, il arrive que la journée se termine sans avoir parlé à personne. Pour être propre, ma salle de bains devrait suffire. Ce que je reçois au bain public, c'est sans doute autre chose.
+Pourquoi l'auteur est-il allé au bain public la première fois ?
+Parce que sa baignoire ne marchait plus
+Que dit l'auteur des gens qu'il y rencontre ?
+Il ne les connaît pas bien, mais leur parler lui réchauffe le cœur.
+Qu'est-ce que cette « autre chose » ?
+De petites conversations avec les gens
+
+# lecture_moyenne:c-sumimasen | 4d86d786
+En parlant avec un ami japonais, je remarque qu'il dit « sumimasen » bien des fois par jour. Pour appeler un serveur, quand on lui tient la porte : « sumimasen ». Je me demandais depuis longtemps pourquoi il s'excuse alors qu'il n'a rien fait de mal.
+Un jour, je le lui ai demandé. Après avoir réfléchi un peu, il m'a répondu : « Je ne m'excuse pas vraiment. Ça veut plutôt dire : tu as pris du temps et de la peine pour moi, et je l'ai remarqué. » J'ai compris. « Arigatou » dit ma propre joie, et « sumimasen » montre que je vois la peine de l'autre.
+Depuis, j'utilise aussi « sumimasen ». Mais j'ai décidé une chose : à ma famille et à mes amis proches, je dis autant que possible « arigatou ». À ceux qui me sont proches, je veux dire ma joie plutôt que la peine que je leur ai donnée. Quand j'en ai parlé à mon ami, il a ri : « C'est bien aussi. »
+Qu'est-ce qui étonnait l'auteur ?
+Qu'on dise « sumimasen » même sans avoir rien fait de mal
+Selon l'ami, quel sentiment exprime « sumimasen » ?
+On a conscience que l'autre a fait quelque chose pour nous.
+Qu'est-ce que l'auteur a décidé ?
+D'utiliser « arigatou » avec ses proches.
+
+# lecture_moyenne:c-oto | d51283d4
+L'appartement où je venais d'emménager était pratique, près de la gare, mais le bruit des trains était pénible. Même la fenêtre fermée, on les entendait toutes les cinq minutes. La première semaine, je n'ai presque pas dormi, au point de téléphoner à un ami pour lui dire que je voulais encore déménager.
+Il a ri et m'a dit : « Si tu ne peux pas arrêter le bruit, donne-lui un nom. » J'ai trouvé l'idée bizarre, mais comme je n'avais rien d'autre à faire, j'ai essayé. Le premier train du matin s'appelle le « Bonjour », et le long train de marchandises qui passe la nuit, le « Bon travail ». Peu à peu, le bruit n'était plus un simple bruit. « Ah, c'est le Bonjour. Il faut que je me lève. » Le jour où la neige a arrêté les trains, c'était si calme que cela m'a réveillé.
+Qu'un son soit gênant ou non ne dépend pas, semble-t-il, de son seul volume. Quand on ne sait pas qui le fait ni pourquoi, on le trouve désagréable. C'est comme la voix de quelqu'un qu'on connaît : même un peu forte, elle ne gêne pas.
+Qu'a conseillé l'ami ?
+De donner un nom à chaque train.
+Pourquoi l'auteur s'est-il réveillé le jour de neige ?
+Parce que le bruit habituel des trains manquait
+Que veut surtout dire ce texte ?
+Qu'on trouve un son gênant ou non dépend de si on le connaît.
+
+# lecture_moyenne:c-homeru | 05f4b385
+Mon travail consiste à former les nouveaux de l'entreprise. Avant, je n'étais pas doué pour féliciter. Même quand je disais « Tu as bien travaillé », l'autre n'avait pas l'air très content.
+Un jour, ma fille m'a montré un dessin fait à l'école. « C'est bien », lui ai-je dit, et elle a répondu, mécontente : « Papa, tu dis toujours la même chose. » Embarrassé, j'ai regardé de nouveau le dessin. « Dis, sur cet arbre, chaque feuille a une couleur différente. » Son visage s'est éclairé d'un coup, et elle m'a raconté pendant trente minutes comment elle avait fait ses couleurs.
+J'ai enfin compris. Les gens ne veulent pas être notés. Ils veulent être regardés. « C'est bien », « Bravo », on peut le dire même sans regarder. Mais « la couleur des feuilles est différente », seul celui qui a vraiment regardé peut le dire.
+Depuis, au travail aussi, je dis simplement ce que je remarque : « Cette explication est claire, parce que tu as mis un schéma. » Je n'ai plus besoin de grands mots.
+Pourquoi sa fille était-elle mécontente et disait-elle « Papa, tu dis toujours la même chose » ?
+Parce qu'elle sentait qu'il ne regardait pas vraiment son dessin
+Qu'a compris l'auteur ?
+Que les gens veulent qu'on regarde ce qu'ils ont fait
+Laquelle de ces phrases correspond à sa façon de féliciter aujourd'hui ?
+« Sur la photo de la page deux, on comprend bien le lieu. »
+
+# lecture_moyenne:c-nimotsu | d176abb5
+Étudiant, j'emportais un grand sac à chaque voyage. Il pleuvra peut-être, il fera peut-être froid, j'aurai peut-être besoin de médicaments. En y mettant tous les « peut-être », mon sac était vite plein.
+Il y a trois ans, par une erreur de la compagnie aérienne, ce sac est parti tout seul dans un autre pays. Le voyage durait cinq jours. Je n'avais que mon portefeuille, mon téléphone et un livre. Le premier soir, j'avais envie de pleurer, mais le lendemain, j'ai acheté au marché une chemise bon marché et une brosse à dents, et j'ai emprunté un pull à l'auberge. Je lavais la chemise chaque soir et je la faisais sécher devant la fenêtre. Voilà à peu près tous mes ennuis.
+Le sac est revenu le dernier jour. En l'ouvrant, j'ai eu envie de rire. Il n'y avait, bien rangées, que des choses dont je m'étais très bien passé pendant cinq jours.
+Aujourd'hui, mon sac est tout petit. Plutôt que de transporter toutes mes inquiétudes, je peux demander de l'aide, sur place, pour ce qui me manque. Depuis que je pense ainsi, mes voyages sont plus légers et plus agréables.
+Pourquoi avait-il tant de bagages quand il était étudiant ?
+Parce qu'il s'inquiétait de beaucoup de choses
+Il dit qu'il a eu envie de rire. Qu'est-ce qui était drôle ?
+Des choses qu'il croyait nécessaires ne l'étaient pas en réalité
+Que pense-t-il aujourd'hui des bagages de voyage ?
+Même s'il manque quelque chose, on se débrouille.
+
+# lecture_moyenne:c-shippaikai | 713e979b
+Dans ma ville, il y a une « réunion pour écouter ceux qui ont échoué ». Une fois par mois, quelqu'un raconte son échec pendant une quinzaine de minutes, et les autres ne font qu'écouter. Quelqu'un qui a fait faillite, quelqu'un qui a raté un examen sept fois, quelqu'un qui s'est trompé de jour pour un mariage. En y allant la première fois, je pensais que ce serait sinistre.
+Or, la salle était pleine de rires. Celui qui parle ne se vante pas de son échec et ne cherche pas à donner de leçon. Il raconte seulement ce qui s'est passé, dans l'ordre. Ceux qui écoutent rient en disant « Je connais ça », ou hochent la tête en silence. Ce n'est que cela, et pourtant, en repartant, tout le monde a le visage un peu plus lumineux.
+Ishikawa, qui a créé la réunion, dit : « Après avoir écouté quelqu'un qui a réussi, on se dit qu'il faut faire des efforts, et parfois cela fatigue. Avec les histoires d'échec, on se dit que, même sans se forcer, on pourra vivre encore demain. »
+Il n'y a qu'une règle : ne pas dire « Tu aurais dû faire comme ça ». La réponse, c'est la personne elle-même qui la connaît le mieux.
+Avant d'y aller, comment l'auteur imaginait-il cette réunion ?
+Comme une réunion pas gaie
+Selon Ishikawa, qu'est-ce que les histoires d'échec ont de bien ?
+Elles soulagent ceux qui les écoutent
+Que ne faut-il pas faire dans cette réunion ?
+Apprendre à celui qui a échoué ce qu'il aurait dû faire
+
+# lecture_moyenne:c-gyouretsu | cc54d794
+Mes amis étrangers me disent souvent que les Japonais aiment faire la queue. Il y a des gens qui attendent une heure pour un bol de ramen, alors on ne peut pas leur en vouloir. Avant, je trouvais moi aussi que c'était du temps perdu.
+J'ai changé d'avis l'an dernier, en faisant la queue avec mon frère devant un restaurant à la mode. D'habitude, mon frère est occupé, et même quand on se voit, il regarde tout de suite son téléphone. Mais dans la file, il n'y a rien à faire. Et sa batterie était vide. Pendant plus d'une heure, nous avons parlé de notre enfance, de la maladie de notre père. Quand nous sommes entrés, mon frère a même dit : « C'est déjà notre tour ? »
+Le ramen, honnêtement, était ordinaire. Mais je repense encore souvent à ce jour-là. Si nous étions entrés sans attendre, nous aurions mangé et nous nous serions quittés au bout de vingt minutes.
+On croit que le temps d'attente est un temps où l'on ne peut rien faire. Mais c'est justement parce qu'on ne peut rien faire que certaines choses commencent. Je n'aime toujours pas faire la queue seul, mais avec quelqu'un, une longue file n'est pas si mal.
+Que faisaient l'auteur et son frère pendant qu'ils attendaient ?
+Ils parlaient de toutes sortes de choses.
+Pourquoi le frère a-t-il dit « C'est déjà notre tour ? » ?
+Parce que l'attente lui avait paru courte
+Que pense aujourd'hui l'auteur du fait de faire la queue ?
+Avec quelqu'un, cela devient un bon moment.
+
+# lecture_moyenne:c-yoru | 9f9de241
+J'enseigne le japonais dans un collège qui n'ouvre que le soir. Les élèves ont de seize à soixante-dix-huit ans et viennent de tous les pays. Beaucoup travaillent dans la journée, et certains s'endorment en cours. J'ai décidé de ne pas les réveiller de force. Je sais que rien que venir est déjà difficile.
+Takagi, soixante-dix-huit ans, n'a pas pu aller à l'école, car sa famille était pauvre. Le jour de son inscription, il disait : « Je veux écrire mon nom en beaux kanji. » Six mois plus tard, il a écrit pour la première fois son nom sur un papier de la mairie sans demander d'aide. « L'employé l'a simplement pris, normalement. C'est ça qui m'a fait plaisir », a-t-il dit en riant.
+Je repense souvent à ces mots. Ce que nous faisons chaque jour sans y penser est peut-être, pour quelqu'un, un rêve de longue date.
+Les jeunes élèves veulent s'asseoir à côté de Takagi. Quand ils lui apprennent des kanji, il leur raconte en échange la ville d'autrefois. Dans la classe, on ne sait parfois plus qui est le professeur et qui est l'élève.
+Pourquoi l'auteur ne réveille-t-il pas les élèves qui dorment ?
+Parce qu'il sait qu'ils sont fatigués après le travail
+Il est écrit « C'est ça qui m'a fait plaisir ». Qu'est-ce qui a fait plaisir à Takagi ?
+D'avoir pu écrire et remettre son nom comme tout le monde
+Pourquoi les jeunes élèves veulent-ils s'asseoir à côté de Takagi ?
+Parce qu'ils aiment écouter ses histoires d'autrefois
+
+# lecture_moyenne:c-robotto | 5af9cfc7
+Un petit robot aspirateur est arrivé chez ma grand-mère. C'est mon père qui le lui a offert, inquiet de la savoir seule. On appuie sur un bouton, et il parcourt toute la pièce en ramassant la poussière. Nous pensions tous que ma grand-mère aurait la vie plus facile.
+Un mois plus tard, quand je lui ai rendu visite, elle bougeait plus qu'avant. Pour que le robot puisse passer, elle range ce qui traîne par terre et soulève les chaises. S'il est bloqué par une marche, elle va l'aider. « Celui-là, il donne du travail », dit-elle, l'air contente. Elle lui a même donné un nom, Hachi.
+Mon père était embarrassé : « Mais alors, ça ne te facilite pas la vie. » Moi, je me suis dit que c'était bien ainsi. Depuis la mort de mon grand-père, ma grand-mère disait souvent : « Je ne sers plus à personne. » Ces mots, je ne les entends plus.
+Les machines pratiques sont faites pour réduire le travail des gens. Mais les gens ont peut-être aussi besoin de s'occuper de quelqu'un. Un robot qui donne un peu de travail, c'était juste ce qu'il fallait à ma grand-mère.
+Pourquoi le père a-t-il offert le robot ?
+Parce qu'il voulait réduire le ménage de la grand-mère
+Qu'est-il arrivé à la grand-mère depuis l'arrivée du robot ?
+Elle a plus de choses à faire, à cause du robot.
+Pourquoi l'auteur a-t-il pensé que « c'était bien ainsi » ?
+Parce que sa grand-mère se sent de nouveau utile
+
+# lecture_moyenne:c-tegakimemo | 56b93801
+Quand j'écoutais des explications au travail, je prenais toujours mes notes à l'ordinateur. Je tape vite, et je peux garder presque tous les mots de l'autre. Je trouvais ça pratique.
+Mais j'ai lu un texte sur une expérience faite dans une université, et je me suis un peu inquiété. On a partagé des étudiants en deux groupes pour le même cours : les uns prenaient des notes à l'ordinateur, les autres à la main. À l'examen, pour les chiffres à retenir et ce genre de choses, les notes étaient à peu près les mêmes. Mais pour les questions où il faut réfléchir au « pourquoi », ceux qui avaient écrit à la main avaient de meilleures notes.
+La raison, c'est qu'écrire à la main est lent. Comme on ne peut pas tout écrire, il faut choisir en écoutant ce qui est important. Autrement dit, la tête travaille avant d'écrire.
+J'ai décidé moi aussi d'écrire dans un cahier, au moins pour les réunions importantes. Quand je le relis, il y a peu de mots, et l'écriture est laide. Pourtant, en le lisant, la discussion du jour me revient clairement. À cinquante ans, j'ai appris qu'être lent peut parfois servir.
+Pourquoi l'auteur prenait-il autrefois ses notes à l'ordinateur ?
+Parce qu'il pouvait écrire presque tout ce qu'il entendait
+Qu'a montré l'expérience ?
+Ceux qui écrivaient à la main réussissaient bien les questions de réflexion.
+Selon lui, quel est l'avantage d'écrire à la main ?
+On se met à écouter en choisissant ce qui est important
+
+# lecture_longue:l-piano | f6171dc0
+C'est au printemps, il y a deux ans, qu'un piano ouvert à tous a été installé dans la gare près de chez moi. C'est un vieux piano qui servait dans une école primaire fermée depuis. Je passe à côté chaque matin, mais au début, presque personne n'en jouait. Jouer devant beaucoup de monde, c'est gênant pour n'importe qui. « À ce compte-là, ce n'est qu'un gros bagage », disait même l'employé de la gare, embarrassé.
+Un matin, un homme d'une soixantaine d'années, en tenue de travail, s'est assis devant le piano. Il s'est mis à jouer une chanson d'enfants que tout le monde connaît. Et en plus, il se trompait plusieurs fois au même endroit. Pourtant, sans avoir l'air de s'en soucier, il a joué jusqu'au bout, a légèrement incliné la tête et est monté dans le train. Seule une petite fille a applaudi.
+Le lendemain et le surlendemain, l'homme est revenu. Peu à peu, il a fait moins de fautes. Et là, il s'est passé une chose intéressante. Après son départ, des lycéens ont commencé à s'asseoir au piano. Une femme qui revenait des courses, un étranger en voyage ont joué aussi. Certains jouaient bien, d'autres avec un seul doigt.
+Un jour, j'ai osé lui parler. « Merci pour tous ces matins. » Il a eu l'air surpris et a ri : « Pardon de jouer si mal. » « Je pensais apprendre une fois à la retraite, mais à force d'attendre, on vieillit. »
+Si, ce matin-là, c'était un musicien professionnel qui s'était assis au piano, que se serait-il passé ? Tout le monde aurait seulement écouté, sans penser à jouer soi-même, j'en suis sûr. C'est parce qu'il y a eu une personne qui jouait mal mais avec plaisir que le piano est devenu celui de tous.
+Que se passait-il au début, quand on a installé le piano à la gare ?
+Peu de gens en jouaient, et l'employé de la gare était embarrassé.
+Laquelle de ces phrases est juste au sujet de l'homme ?
+Même en se trompant, il a joué jusqu'au bout sans s'arrêter.
+Quelle est cette « chose intéressante » ?
+Toutes sortes de gens se sont mis à jouer du piano
+Que veut surtout dire l'auteur ?
+Quand quelqu'un prend plaisir à faire une chose, même mal, les autres osent plus facilement s'y mettre.
+
+# lecture_longue:l-chuumon | 64b95133
+Invité par un ami, je suis allé dans un restaurant peu ordinaire. Il paraît que le plat commandé n'est parfois pas celui qui arrive. Ceux qui y travaillent sont des personnes âgées atteintes d'une maladie qui fait oublier les choses.
+Une fois assis, une femme en tablier est venue prendre notre commande, tout sourire. J'ai demandé un curry, et mon ami des udon. Peu après, deux currys sont arrivés. « Ah, j'avais aussi envie de curry », a dit mon ami en riant, et il s'est mis à manger. À la table d'à côté, on leur a apporté de l'eau trois fois, et tout le monde riait aux éclats. Personne n'était en colère. C'est qu'à l'entrée, il est écrit : « Nous pouvons nous tromper, mais c'est bon. Pardonnez-nous. »
+Oda, qui a créé ce restaurant, travaillait autrefois dans une maison pour personnes âgées. Là-bas, parce que c'était dangereux, parce qu'ils se tromperaient, c'était le personnel qui faisait tout, la cuisine comme le ménage. « Ils restaient assis toute la journée devant la télévision. Alors qu'avant la maladie, ils avaient préparé les repas de leur famille pendant cinquante ans. »
+Pour qu'ils ne se trompent pas, on fait tout à leur place. Cela ressemble à de la gentillesse, mais c'est aussi leur retirer leur travail. Oda a renversé l'idée : au lieu de supprimer les erreurs, créer un lieu où l'on peut se tromper.
+Au moment de partir, la femme qui avait pris notre commande nous a accompagnés à l'entrée. « Revenez nous voir. La prochaine fois, je vous apporterai bien des udon. » Elle ne l'avait pas oublié. « Non, la prochaine fois aussi, je vous laisse choisir », a répondu mon ami.
+Une fois dehors, j'ai pensé à mon entreprise. Chaque fois que quelqu'un fait une petite erreur, une règle s'ajoute. Autour de nous, n'y a-t-il pas trop peu de « lieux où l'on peut se tromper » ?
+Que sont devenus les udon de l'ami ?
+C'est un curry qui est arrivé, mais il l'a mangé avec plaisir.
+Pourquoi aucun client ne se met-il en colère ?
+Parce qu'ils savent dès le départ qu'il peut y avoir des erreurs
+Selon Oda, qu'est-ce qui posait problème dans la maison où elle travaillait avant ?
+On ne laissait rien faire aux personnes âgées
+Qu'a pensé l'auteur de sa propre entreprise ?
+Il vaudrait mieux y accepter un peu plus les erreurs.
+
+# lecture_longue:l-matsuri | 76c97c24
+Dans mon village natal, il y a une fête d'été vieille de trois cents ans. Les jeunes portent une grande barque en bois sur leurs épaules et marchent jusqu'à la mer. La barque est lourde, et il faut trente personnes pour la soulever. Or, le village se vide d'année en année, et il y a cinq ans, il ne restait que dix-huit personnes capables de la porter.
+À la réunion du village, les avis étaient partagés. Les uns disaient : « Nous ne sommes plus assez, arrêtons. » Les autres : « Ce serait un manque de respect pour nos ancêtres. Il faut continuer, si dur que ce soit. » La discussion n'en finissait pas, jusque tard dans la nuit.
+C'est alors que Yamaguchi, quatre-vingt-dix ans, qui s'était tu tout ce temps, a pris la parole : « Quand j'étais petit, la barque était plus petite. » Tout le monde a été surpris. En cherchant, on a vu qu'en effet, la barque actuelle avait été faite il y a soixante-dix ans. À une époque où l'on était nombreux et pleins de force, on l'avait refaite en grand. Celle d'avant faisait, paraît-il, à peu près la moitié.
+L'année suivante, le charpentier du village a fabriqué une petite barque en regardant de vieux dessins. Quinze personnes suffisaient pour la porter, et les femmes et les collégiens ont pu participer. Jusque-là, seuls les hommes les plus forts la portaient. Le jour de la fête, j'ai vu pour la première fois ma mère pleurer devant la mer. « J'avais envie de la porter, au moins une fois. »
+Je croyais que garder une tradition, c'était ne pas en changer la forme. Mais en trois cents ans, la fête a sans doute changé plusieurs fois de forme. Et c'est parce qu'on l'a changée qu'elle a duré.
+Cet été, des gens de la ville voisine et des étrangers qui travaillent au Japon sont venus aussi porter la barque. Ce n'est plus la fête d'autrefois. Pourtant, Yamaguchi avait l'air content : « Elle ressemble de plus en plus à celle de mon enfance. »
+Quel problème avait la fête du village il y a cinq ans ?
+Il n'y avait plus assez de monde pour porter la barque.
+Qu'a-t-on appris grâce à Yamaguchi ?
+Que la barque d'autrefois était plus petite que celle d'aujourd'hui
+Pourquoi la mère de l'auteur pleurait-elle ?
+Parce qu'elle avait pu porter la barque pour la première fois
+Que pense aujourd'hui l'auteur de la tradition ?
+Elle dure parce qu'on la change selon l'époque.
+
+# lecture_longue:l-marason | 14bdb68a
+À quarante-deux ans, j'ai participé pour la première fois de ma vie à un marathon. Je suis arrivé bon dernier.
+Tout est parti d'un bilan de santé. Le médecin m'a dit : « Si vous continuez comme ça, vous tomberez gravement malade », et je me suis mis à courir, à contrecœur. Au début, j'étais essoufflé après cinq minutes seulement. Puis ce fut quinze minutes, puis trente, et un an plus tard, je pouvais courir dix kilomètres. Tout content, et sans écouter mes amis qui voulaient m'en empêcher, je me suis inscrit à une course de quarante-deux kilomètres.
+Le jour même, après trente kilomètres, mes jambes n'avançaient plus. On me dépassait sans arrêt, et je me suis aperçu qu'il n'y avait plus personne derrière moi. Seulement la voiture de l'équipe qui remet la route en ordre. J'avais honte, et je ne pensais qu'à abandonner.
+À ce moment, un jeune de l'équipe est descendu de la voiture. Je croyais qu'il allait me dire de monter, mais il m'a dit : « Prenez votre temps. Tant que vous n'êtes pas passé, mon travail ne commence pas. » C'était sans doute une blague. Mais, je ne sais pourquoi, je me suis senti plus léger. Je n'étais pas quelqu'un qui gêne : j'étais celui à qui on avait confié la fin de la course.
+Au bord de la route, des gens qui avaient commencé à ranger se sont arrêtés pour m'applaudir. Le coureur de tête, lui, a dû passer en un éclair sous les encouragements. Courir en regardant chaque visage et en disant « Merci », seul le dernier le peut peut-être.
+Six heures et douze minutes. L'horloge de l'arrivée était déjà rangée. Mais ce jeune a regardé sa propre montre et a lu mon temps à voix haute.
+Aujourd'hui encore, je cours. Je ne deviens pas plus rapide. Seulement, à chaque course, je parle à ceux qui courent à l'arrière : « Prenez votre temps. »
+Pourquoi l'auteur s'est-il mis à courir ?
+Parce que le médecin lui a dit qu'il risquait de tomber malade
+Qu'a pensé l'auteur quand le jeune est descendu de la voiture ?
+Qu'on allait lui dire d'arrêter de courir et de monter.
+Comment son humeur a-t-elle changé après les paroles du jeune ?
+Il a senti qu'arriver dernier avait aussi un sens.
+Laquelle de ces phrases est juste au sujet de l'auteur aujourd'hui ?
+Il continue de courir, en parlant à ceux qui sont lents.
+
+# lecture_longue:l-kami | 0cc221aa
+Quand j'ai commencé à vivre à l'étranger, ce qui m'a demandé le plus de courage, c'est d'aller chez le coiffeur. La nourriture, on peut l'acheter en la montrant du doigt. Le train, on peut le prendre en regardant un plan. Mais une coiffure, il faut l'expliquer avec des mots. Et si l'on se trompe, on ne peut rien y faire pendant des mois.
+J'ai tenu quatre mois. Quand ma frange a fini par me tomber dans les yeux, je suis entrée dans un petit salon près de mon immeuble. Il n'y avait qu'un vieil homme, sans doute le patron. J'ai voulu dire les mots que j'avais préparés, mais j'étais si tendue qu'aucun ne sortait. Plusieurs fois, j'ai voulu chercher dans mon dictionnaire.
+Alors, le vieil homme a posé doucement sa main sur la mienne et a secoué la tête. Puis, en me regardant dans le miroir, il a mis ses ciseaux à l'horizontale et les a placés sous mon oreille, comme pour demander : « Ici ? » J'ai fait non de la tête. Un peu plus bas. « Ici ? » J'ai fait oui. C'est ainsi que nous avons décidé de tout, la frange, la longueur derrière, une chose après l'autre. Nous n'avons presque rien dit, ni l'un ni l'autre.
+Quarante minutes plus tard, dans le miroir, j'étais la même qu'au Japon. En voulant le remercier, je me suis mise à pleurer, et cela m'a surprise moi-même.
+Pendant les quatre mois depuis mon arrivée dans ce pays, je n'avais pensé qu'à parler avec les mots justes. J'avais peur de me tromper, et dans les magasins comme à l'école, je me taisais autant que possible. Mais le vieil homme n'a pas attendu que je parle correctement. Il a cherché à me comprendre.
+Les mots sont importants. Mais sans l'envie de comprendre, les mots les plus justes n'arrivent pas jusqu'à l'autre. À l'inverse, avec cette envie, même si les mots manquent, on se comprend assez bien.
+Dès le lendemain, je me suis mise à parler en faisant des fautes.
+Pourquoi était-ce si difficile, pour l'auteure, d'aller chez le coiffeur ?
+Parce qu'il faut expliquer avec des mots ce qu'on veut
+Comment le vieil homme a-t-il choisi la coiffure ?
+Il montrait avec ses ciseaux où couper, et vérifiait.
+Comment vivait l'auteure pendant les quatre mois avant d'aller au salon ?
+Elle avait peur de se tromper et parlait peu.
+Qu'est-ce que l'auteure a appris du vieil homme ?
+Quand on cherche à comprendre, beaucoup de choses passent.
+
+# lecture_longue:l-furuhon | c8d4d9c1
+Quand on achète un vieux livre, il garde parfois des traces de son ancien propriétaire. Un nom, une date, une page pliée. Comme les livres propres se vendent plus cher, ceux où l'on a écrit sont mis dans une caisse devant la boutique, à cent yens pièce. J'aime regarder cette caisse.
+L'an dernier, j'y ai acheté un livre de cuisine. Il a une quarantaine d'années. En l'ouvrant, j'ai été contente de l'avoir pris. Au bord des pages, il y avait plein de notes, d'une petite écriture soignée. « Moitié moins de sucre, ça suffit », « Mon mari en mange deux bols », « Visite imprévue. On s'en sort avec un œuf. » En lisant, je croyais voir la silhouette d'une femme debout dans sa cuisine.
+Vers le milieu, il y avait la page du curry. « Masao a tout mangé pour la première fois. » En dessous, d'une autre couleur : « Jour où Masao a réussi l'examen de l'université. » Puis, d'une écriture un peu tremblante : « Je l'apprends à la femme de Masao. » À côté d'un même plat s'alignaient plus de vingt années.
+Ce week-end-là, j'ai fait le curry en suivant les notes. J'y ai mis une pomme, et moitié moins de sucre. Le goût n'a rien d'extraordinaire. Pourtant, en mangeant, j'ai eu l'impression d'être invitée à la table d'une famille que je n'ai jamais rencontrée.
+Je ne sais pas pourquoi ce livre a été vendu. C'est peut-être pour une raison triste, ou simplement pour un déménagement. Si je demandais au vendeur, il me dirait sans doute : « Il est moins cher parce qu'on a écrit dedans. » Mais pour moi, ce qui fait le prix de ce livre, ce ne sont pas les lettres imprimées, mais les petites lettres écrites à côté.
+Moi aussi, dans un coin de la page du curry, j'ai écrit une seule ligne. La date, et : « Fait pour la première fois aujourd'hui. C'était bon. » Un jour, quelqu'un rouvrira peut-être ce livre. J'aimerais qu'alors ma ligne soit, elle aussi, une suite à l'histoire de cette famille.
+Pourquoi les livres où l'on a écrit sont-ils bon marché ?
+Parce que les acheteurs préfèrent les livres propres
+Qu'a ressenti l'auteure en lisant les notes ?
+Elle a eu l'impression de voir la vie de celle qui les a écrites.
+Que comprend-on grâce aux notes de la page du curry ?
+Que le même plat a été fait longtemps, pendant que le fils grandissait
+Pourquoi l'auteure a-t-elle écrit une ligne dans le livre ?
+Parce qu'elle voulait laisser aussi quelque chose d'elle à celui qui l'ouvrira ensuite
+
+# lecture_longue:l-hatake | 53fc47c1
+Après sa retraite, mon père a loué un champ. Il voulait vivre tranquillement dans la nature, disait-il, mais il n'est pas homme à rester tranquille. Dans son entreprise, il était connu, paraît-il, pour toujours suivre le plan prévu.
+Il a commencé par faire un tableau. Quel jour semer, tous les combien arroser, quand récolter. Il notait aussi chaque jour la température et la quantité de pluie. Sasaki, du champ voisin, une dame de plus de quatre-vingts ans, n'a pas de tableau. Certains jours, elle vient le matin, touche un peu la terre, dit « Pas encore », et repart. Mon père disait : « Comme ça, ça ne marchera sûrement pas. »
+L'été est venu. Les légumes de mon père n'avaient que de grandes feuilles et presque pas de fruits. Il avait pourtant mis l'eau et l'engrais exactement comme dans les livres. Dans le champ de Sasaki, les tomates comme les aubergines étaient magnifiques.
+Après avoir beaucoup hésité, mon père est allé lui demander conseil. Sasaki a regardé son tableau avec admiration, puis elle lui a dit, paraît-il : « Vous avez bien étudié. Mais les légumes, eux, n'ont pas lu ce tableau. »
+Quand l'eau manque, les légumes allongent leurs racines en profondeur pour en chercher. S'ils en reçoivent tous les jours, ils n'allongent plus leurs racines et s'affaiblissent. C'est pour cela que Sasaki regarde l'état des feuilles et n'arrose que lorsqu'ils en ont vraiment besoin.
+En me racontant cela, mon père m'a regardé et s'est tu un instant. Puis il a dit : « Toi aussi, je t'ai peut-être trop arrosé. » Quand j'étais enfant, les cours du soir, les activités, le choix des écoles, tout suivait le plan de mon père. Quand j'ai quitté l'université en cours de route, il m'a demandé bien des fois : « Qu'est-ce qui n'allait pas ? »
+Je lui ai répondu : « Mes racines, je suis en train de les allonger. » Mon père a ri, et dès le lendemain, il a cessé de remplir son tableau. Maintenant, chaque matin, il touche la terre et il rentre.
+Au début, comment le père cultivait-il ses légumes ?
+Il faisait un plan et arrosait en le suivant.
+Que veut dire « les légumes n'ont pas lu ce tableau » ?
+Les légumes ne poussent pas selon un plan.
+Pourquoi Sasaki n'arrose-t-elle pas tous les jours ?
+Pour que les légumes deviennent forts par eux-mêmes
+Que pensait le père en disant « Toi aussi, je t'ai peut-être trop arrosé » ?
+Qu'il a peut-être trop décidé à la place de son enfant.
+
+# lecture_longue:l-benchi | e9d54b7d
+Dans la rue commerçante, il y a un banc. C'est un banc en bois que Tamura, le fleuriste, a fabriqué lui-même et posé devant sa boutique, il y a cinq ans. Tout est parti d'une phrase d'une vieille dame du quartier : « Je voudrais aller à pied au supermarché, mais il n'y a aucun endroit où se reposer en chemin. »
+À la réunion des commerçants, beaucoup étaient contre. « Des jeunes se réuniront la nuit et feront du bruit », « Il y aura plus de déchets », « Plus de gens s'assoiront sans rien acheter. » Tamura a promis : « S'il y a un problème, je l'enlève tout de suite », et on lui a permis de le laisser un mois seulement.
+Un mois plus tard, personne ne s'était plaint du bruit. Le matin, des personnes âgées s'y reposent pendant leurs courses. À midi, des employés y mangent leur repas. En fin d'après-midi, des lycéens y attendent leurs amis. Selon l'heure, des gens différents utilisaient le même banc. Les déchets ont plutôt diminué. Peut-être que, sous le regard de ceux qui sont assis, on ose moins en jeter.
+Il y a eu aussi une chose imprévue. Ceux qui s'assoient sur le banc regardent tranquillement les boutiques d'en face. Alors, certains se demandent : « Qu'est-ce qu'on vend, dans ce magasin ? », et ils y entrent. En marchant, ils ne l'avaient pas remarqué. Six mois après, le marchand de chaussures, le plus opposé à la réunion, a posé un deuxième banc devant sa boutique.
+Aujourd'hui, la rue compte douze bancs, de formes et de couleurs différentes. C'est que chaque commerçant a fabriqué le sien.
+Tamura dit : « Quand on veut améliorer sa ville, on pense à de grandes choses, non ? Un nouveau bâtiment, faire venir quelqu'un de célèbre. Mais moi, j'ai seulement fait en sorte qu'on puisse s'asseoir. »
+Cette rue où l'on ne faisait que passer vite est devenue un endroit où l'on peut rester un moment. Et les gens ont envie de revenir là où ils peuvent rester.
+Pourquoi Tamura a-t-il fabriqué un banc ?
+Parce que des gens voulaient se reposer en marchant
+Que s'est-il passé pendant le mois qui a suivi l'installation du banc ?
+Toutes sortes de gens s'en sont servis, à des heures différentes.
+Pourquoi, pense-t-on, le marchand de chaussures a-t-il posé un banc ?
+Parce qu'il a compris qu'avec un banc, plus de gens entrent dans les boutiques
+Que veut surtout dire Tamura ?
+On peut améliorer sa ville même avec de petites choses.
+
+# lecture_info:i-basu | 5002df0e
+Chûô Kôtsû : bus de nuit Tokyo – Osaka
+Bus｜Départ de Tokyo｜Arrivée à Osaka｜Sièges｜Prix
+N° 1｜21 h 30｜6 h 00｜4 par rang｜4 500 yens
+N° 3｜22 h 30｜7 h 00｜3 par rang (sièges larges)｜7 000 yens
+N° 5｜23 h 00｜7 h 30｜4 par rang, réservé aux femmes｜5 000 yens
+N° 7｜23 h 50｜8 h 20｜3 par rang (sièges larges)｜6 500 yens
+● Le vendredi et la veille des jours de repos, tous les bus coûtent 1 000 yens de plus.
+● Les étudiants paient 500 yens de moins. Montrez votre carte d'étudiant en montant.
+● Les bus 3 et 7 ont des toilettes. Les bus 1 et 5 font deux pauses de quinze minutes en route.
+● Un gros bagage par personne est transporté gratuitement. À partir du deuxième, c'est 500 yens chacun.
+● Pour une annulation au plus tard trois jours avant le départ, les frais sont de 300 yens. À partir de deux jours avant, nous gardons la moitié du prix.
+● Les animaux de compagnie ne sont pas admis à bord.
+Yuri, étudiante, veut partir un jeudi soir et arriver à Osaka avant huit heures du matin. Elle veut un siège large. Combien paie-t-elle ? Ce jeudi n'est pas la veille d'un jour de repos. Elle a un seul bagage.
+6 500 yens
+Un vendredi soir, une femme voyage seule. Elle veut payer le moins cher possible. Elle n'est pas étudiante. Elle a un seul bagage. Quel bus prend-elle, et combien paie-t-elle ?
+Le bus 1, pour 5 500 yens
+Laquelle de ces phrases est juste au sujet de ces bus ?
+Dans le bus 3, on peut aller aux toilettes à bord.
+
+# lecture_info:i-gomi | db7cf5a8
+Aoba : comment sortir les déchets
+Type｜Jour｜Comment faire
+Déchets à brûler｜Lundi, jeudi｜Dans le sac jaune de la ville
+Plastique｜Mardi｜Le laver, puis le mettre dans un sac transparent
+Verre et canettes｜1er et 3e mercredis｜Enlever le bouchon et mettre dans la boîte bleue
+Journaux, revues, cartons｜2e et 4e mercredis｜Les attacher par type avec une ficelle
+Déchets qui ne brûlent pas｜4e vendredi｜Dans un sac transparent, en écrivant « ne brûle pas »
+● Sortez vos déchets le jour même, avant huit heures du matin. Ne les sortez pas la veille au soir.
+● Les jours de pluie, ne sortez pas les journaux ni les revues, attendez la fois suivante.
+● Les objets de plus de cinquante centimètres de long sont des « encombrants ». Inscrivez-vous par téléphone auprès du centre de nettoyage. Le prix commence à 500 yens par objet.
+● Pendant les fêtes de fin d'année (du 30 décembre au 3 janvier), aucun déchet n'est ramassé.
+● Les sacs jaunes s'achètent dans les supermarchés et les supérettes de la ville.
+Aujourd'hui, c'est le deuxième mercredi, et il pleut depuis ce matin. Que doit faire une personne qui veut jeter de vieilles revues ?
+Attendre le quatrième mercredi.
+On veut jeter une chaise cassée de quatre-vingts centimètres. Que faut-il faire ?
+Téléphoner au centre de nettoyage.
+Laquelle de ces phrases est juste au sujet des déchets ?
+Il faut laver le plastique avant de le sortir.
+
+# lecture_info:i-bijutsukan | 18284ece
+Musée de la Forêt : informations sur les entrées
+Type de billet｜Adultes｜Étudiants, lycéens｜Collégiens et plus jeunes
+Exposition habituelle｜800 yens｜500 yens｜Gratuit
+Exposition spéciale « Peindre la mer »｜1 500 yens｜1 000 yens｜500 yens
+Les deux｜2 000 yens｜1 300 yens｜500 yens
+Ouverture : de 9 h 30 à 17 h (dernière entrée à 16 h 30)
+Le vendredi, jusqu'à 20 h (dernière entrée à 19 h 30)
+Fermeture : le lundi (si le lundi est férié, le musée ouvre et ferme le lendemain)
+● À partir de soixante-cinq ans, tous les billets sont à moitié prix du tarif adulte. Montrez à l'accueil un papier avec votre âge.
+● Les groupes de dix personnes ou plus paient 200 yens de moins par personne. Inscrivez-vous par téléphone au moins une semaine avant.
+● Le troisième dimanche de chaque mois est la « Journée des familles ». L'exposition habituelle est gratuite pour les adultes accompagnés d'un enfant de l'âge du collège ou plus jeune.
+● Les photos sont interdites dans l'exposition spéciale. Dans l'exposition habituelle, elles sont permises sans flash.
+Taguchi, quarante ans, vient un samedi avec sa mère de soixante-dix ans et sa fille lycéenne, voir seulement l'exposition spéciale. Combien paient-ils en tout ?
+3 250 yens
+Une personne qui finit le travail à six heures du soir veut aller au musée ensuite. Quel jour doit-elle y aller ?
+Le vendredi
+Laquelle de ces phrases est juste au sujet de ce musée ?
+Dans l'exposition habituelle, on peut prendre des photos sans flash.
+
+# lecture_info:i-kouza | fb5f16c0
+Centre municipal : cours de printemps (avril à juin)
+Cours｜Jour et heure｜Nombre de séances｜Prix (en tout)｜À apporter
+Photo｜Samedi, 10 h – 12 h｜6 séances｜6 000 yens｜Un appareil photo
+Yoga facile｜Mardi, 19 h – 20 h｜10 séances｜8 000 yens｜Une serviette, une boisson
+Cuisine de famille｜Dimanche, 10 h – 13 h｜4 séances｜7 000 yens｜Un tablier
+Conversation anglaise (débutants)｜Jeudi, 19 h – 20 h 30｜10 séances｜9 000 yens｜Rien
+Mettre un kimono｜Samedi, 14 h – 16 h｜5 séances｜5 000 yens｜Un kimono (en location : 2 000 yens en tout)
+● Les cours sont ouverts à ceux qui habitent ou travaillent dans la ville.
+● Pour la cuisine de famille, le prix comprend les ingrédients.
+● Inscrivez-vous avant le 15 mars, par carte ou sur le site. S'il y a trop de demandes, nous tirons au sort. Le résultat vous est envoyé par carte avant le 25 mars.
+● Payez à l'accueil le jour de la première séance. À partir de la deuxième séance, l'argent n'est pas rendu en cas d'absence.
+Une personne habite la ville voisine et travaille du lundi au vendredi dans une entreprise de cette ville. Elle veut venir le samedi ou le dimanche. Elle peut payer sept mille yens au plus en tout. Elle n'a pas de kimono. Quel cours ne lui convient pas ?
+Le yoga facile
+Après l'inscription, comment sait-on si l'on est accepté ?
+On reçoit une carte.
+Laquelle de ces phrases est juste au sujet des cours ?
+Pour le cours de cuisine, pas besoin d'apporter les ingrédients.
+
+# lecture_info:i-jitensha | 7654a117
+Gare de Minato : location de vélos
+Type｜Jusqu'à trois heures｜Une journée (jusqu'à la fermeture)｜Jusqu'au lendemain
+Vélo ordinaire｜400 yens｜800 yens｜1 200 yens
+Vélo électrique｜800 yens｜1 500 yens｜2 200 yens
+Vélo d'enfant｜200 yens｜400 yens｜Pas de location
+Tandem｜1 000 yens｜1 800 yens｜Pas de location
+● Le magasin est ouvert de neuf heures à dix-huit heures.
+● Au moment de louer, montrez un papier avec votre nom et votre adresse. Pour un vélo électrique ou un tandem, nous gardons 1 000 yens par vélo, rendus au retour.
+● Au-delà de trois heures, c'est le tarif de la journée.
+● Vous pouvez aussi rendre le vélo au magasin devant le phare. Dans ce cas, c'est 300 yens par vélo. Le tandem ne se rend qu'au magasin où il a été loué.
+● Pour un vélo électrique, il faut avoir au moins seize ans et mesurer au moins cent quarante-cinq centimètres.
+● Si la pluie vous empêche de rouler, nous rendons la moitié du prix.
+Deux adultes et un enfant de huit ans louent des vélos à dix heures du matin et les rendent à quatorze heures au même magasin. Les adultes prennent des vélos ordinaires. Combien paient-ils en tout ?
+2 000 yens
+On a loué un vélo électrique pendant deux heures et on l'a rendu au magasin devant le phare. Une fois l'argent gardé rendu, combien a-t-on payé en tout ?
+1 100 yens
+Laquelle de ces phrases est juste ?
+Le tandem ne peut pas être rendu au magasin devant le phare.
+
+# lecture_info:i-furima | 6a722f8f
+10e marché aux puces du parc Sakura : nous cherchons des vendeurs
+Date｜Dimanche 18 mai, de 10 h à 15 h｜En cas de pluie : dimanche 25 mai
+Type d'emplacement｜Taille｜Prix｜Nombre de places
+A Sous les arbres｜2 m × 2 m｜2 000 yens｜20
+B Sur la place｜3 m × 3 m｜2 500 yens｜40
+C Près de la voiture (on vend à côté de sa voiture)｜3 m × 5 m｜4 000 yens｜10
+● Vous pouvez vendre des vêtements, des livres et des jouets dont vous ne vous servez plus, des choses que vous avez fabriquées, etc.
+● On ne peut pas vendre de nourriture, de médicaments ni d'animaux.
+● Apportez vous-même tables et chaises. Pour A et B aussi, vous pouvez entrer en voiture de huit heures à neuf heures et demie pour décharger.
+● Les groupes composés seulement de lycéens ou de plus jeunes paient moitié prix. Mais le jour même, un adulte doit rester à proximité.
+● Inscrivez-vous sur le site avant le 20 avril. Les places vont aux premiers inscrits. Envoyez le paiement par la banque avant le 10 mai.
+● L'argent n'est rendu que si le 25 est lui aussi annulé à cause de la pluie.
+Trois lycéens veulent vendre des livres dont ils ne se servent plus, sur un emplacement de trois mètres sur trois. Que doivent-ils faire ?
+Payer 1 250 yens et demander à un adulte de rester à proximité.
+Lequel de ces objets peut-on vendre ce jour-là ?
+Un sac qu'on a fabriqué soi-même
+Laquelle de ces phrases est juste au sujet de l'inscription ?
+S'il pleut le 18, le marché a lieu une semaine plus tard.
+
+# lecture_info:i-tsuaa | 85896ab0
+Excursions d'une journée en bus (octobre)
+Circuit｜Départ｜Programme｜Prix (déjeuner compris)
+A Pommes et sources chaudes｜Tous les samedis｜Cueillir des pommes, puis se baigner｜8 800 yens
+B Marcher dans la vieille ville｜Mercredis 3 et 17｜Marcher avec un guide et fabriquer du papier｜7 500 yens
+C Poisson de mer et marché｜Tous les dimanches｜Achats au marché, poisson à midi｜9 200 yens
+D La montagne en automne｜Tous les jours du 24 au 31｜Trois heures de marche en montagne｜6 800 yens
+● Tous les circuits partent à sept heures et demie de la sortie nord de la gare et reviennent vers six heures du soir.
+● Les écoliers paient 2 000 yens de moins. Les enfants de cinq ans et moins ne peuvent pas participer.
+● Le circuit B a beaucoup d'escaliers, nous le déconseillons à ceux qui marchent mal. Le circuit D n'est pas ouvert aux écoliers et aux plus jeunes.
+● Inscrivez-vous au moins cinq jours avant le départ, par téléphone ou au guichet. À moins de quinze participants, l'excursion est annulée, et nous vous prévenons au moins trois jours avant.
+● L'argent n'est pas rendu à ceux qui manquent le bus le jour même.
+Un couple et son enfant de neuf ans veulent participer un week-end. La mère ne peut pas manger de poisson. Quel circuit prennent-ils, et combien paient-ils en tout ?
+Le circuit A, pour 24 400 yens
+Jusqu'à quand faut-il s'inscrire pour l'excursion du 24 octobre ?
+Le 19 octobre
+Laquelle de ces phrases est juste au sujet des excursions ?
+S'il n'y a que dix participants, l'excursion est annulée.
+
+# lecture_info:i-bentou | 391635da
+Nous livrons des repas dans votre entreprise : « Magokoro Bentô »
+Repas｜Prix (l'unité)｜Contenu
+Plat du jour｜550 yens｜Un plat différent chaque jour. Grande portion de riz gratuite
+Poisson｜650 yens｜Poisson grillé ou mijoté. Grande portion de riz gratuite
+Plein de légumes｜600 yens｜Sans viande ni poisson
+Spécial｜1 000 yens｜Pour les réunions et les fêtes. À commander au moins deux jours avant
+● Nous livrons du lundi au vendredi, entre onze heures et midi.
+● Les commandes du jour sont prises jusqu'à neuf heures et demie du matin, par téléphone ou par courriel.
+● Nous livrons à partir de trois repas. Pour deux ou moins, venez les chercher au magasin. Si vous venez au magasin, c'est 50 yens de moins par repas.
+● La soupe de miso coûte 100 yens. À partir de cinq repas commandés, nous offrons une soupe par personne.
+● Nous venons chercher les boîtes le lendemain, laissez-les à l'entrée sans les laver. Celles du repas spécial sont en papier et se jettent.
+On se fait livrer au bureau quatre plats du jour et deux repas « Plein de légumes ». On veut aussi six soupes de miso. Combien cela coûte-t-il en tout ?
+3 400 yens
+Il est dix heures du matin, un mercredi. Quand peut-on être livré au plus tôt ? On commande trois plats du jour.
+Jeudi midi
+Laquelle de ces phrases est juste au sujet de ces repas ?
+Même un seul repas peut s'acheter, si on va au magasin.
+
+# lecture_info:i-kenshin | e1b8c562
+Ville de Midori : bilan de santé
+Âge｜Examens possibles｜Prix
+20 – 39 ans｜Examen de base｜1 000 yens
+40 – 64 ans｜Examen de base, examen de l'estomac｜2 000 yens
+65 ans et plus｜Examen de base, examen de l'estomac, examen des os｜Gratuit
+Période : du 1er juin au 30 septembre
+Lieux : hôpital municipal (du lundi au vendredi, le matin), clinique Ekimae (du lundi au samedi, matin et après-midi)
+● L'âge pris en compte est celui que vous aurez le 31 mars de l'an prochain.
+● Prenez rendez-vous vous-même en téléphonant à l'hôpital ou à la clinique. La mairie ne prend pas de rendez-vous.
+● Le jour même, apportez la feuille jaune envoyée par la mairie et votre carte d'assurance. Si vous avez perdu la feuille jaune, vous pouvez en redemander une au guichet de la mairie.
+● Pour l'examen de base seul, ne mangez rien pendant les cinq heures qui précèdent ; pour l'examen de l'estomac, ne mangez rien à partir de neuf heures la veille au soir. Vous pouvez boire de l'eau.
+● Ceux qui passent leur bilan de santé dans leur entreprise ne peuvent pas s'inscrire.
+Une personne qui travaille du lundi au vendredi veut passer l'examen sans manquer le travail. Que doit-elle faire ?
+Prendre rendez-vous un samedi à la clinique Ekimae.
+Une personne a trente-neuf ans et en aura quarante en février prochain. Laquelle de ces phrases est juste ?
+Elle peut passer aussi l'examen de l'estomac et paie 2 000 yens.
+Que ne doit pas faire une personne qui passe l'examen de l'estomac ?
+Manger du pain le matin de l'examen
+
+# lecture_info:i-takuhai | 1248d764
+À ceux qui envoient un colis
+Taille (longueur + largeur + hauteur)｜Poids｜Dans la ville｜Autres régions
+S Jusqu'à 60 cm｜Jusqu'à 2 kg｜700 yens｜900 yens
+M Jusqu'à 100 cm｜Jusqu'à 10 kg｜1 100 yens｜1 400 yens
+L Jusqu'à 140 cm｜Jusqu'à 20 kg｜1 600 yens｜2 000 yens
+● Entre la taille et le poids, c'est le plus grand des deux qui fixe le prix. Par exemple, un colis de 50 cm et de 5 kg est au tarif M.
+● Si vous apportez le colis directement au magasin, c'est 100 yens de moins.
+● Pour un envoi au froid, c'est 300 yens de plus. En taille L, l'envoi au froid n'est pas possible.
+● Dans la ville, le colis arrive le lendemain ; dans les autres régions, deux jours après. Les colis reçus après quinze heures mettent un jour de plus.
+● Vous pouvez choisir le moment de l'arrivée : matin, après-midi ou soir.
+● On ne peut pas envoyer d'argent liquide ni d'animaux vivants. Pour les objets fragiles, prévenez toujours à l'accueil.
+On envoie à un ami, dans un autre département, un colis de 55 cm et de 4 kg. On l'apporte au magasin. Il n'a pas besoin d'être au froid. Combien cela coûte-t-il ?
+1 300 yens
+Le 10, à seize heures, on a apporté au magasin un colis à envoyer dans la ville. Quand arrivera-t-il ?
+Le 12
+Laquelle de ces phrases est juste au sujet des envois ?
+On peut demander que le colis arrive le soir.
