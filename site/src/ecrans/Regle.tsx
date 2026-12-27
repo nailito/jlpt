@@ -1,4 +1,4 @@
-import type { ContenuGrammaire, Replique } from '../logique/lecons-grammaire'
+import { formesExpliquees, type ContenuGrammaire, type Regle as TRegle, type Replique } from '../logique/lecons-grammaire'
 import type { PointGrammaire } from '../logique/types'
 import { Japonais, Texte } from './Texte'
 import { useGrammaire } from './useLecons'
@@ -37,15 +37,7 @@ function CorpsRegle({ id, contenu, contexte }: { id: string; contenu: ContenuGra
     <>
       {lecon && <Repliques lignes={rangs.map((i) => lecon.dialogue[i])} traduites />}
       <h3>Construire</h3>
-      <ul className="construire">
-        {r.construire.map((c) => (
-          <li key={c.schema}>
-            <p className="schema"><Texte>{c.schema}</Texte></p>
-            <p lang="ja"><Japonais>{c.jp}</Japonais></p>
-            <p className="traduction">{c.fr}</p>
-          </li>
-        ))}
-      </ul>
+      <Construire regle={r} />
       <h3>Quand l’utiliser</h3>
       <p><Texte>{r.quand}</Texte></p>
       <h3>Le piège</h3>
@@ -55,6 +47,44 @@ function CorpsRegle({ id, contenu, contexte }: { id: string; contenu: ContenuGra
       </ul>
       <p><Texte>{r.piege.pourquoi}</Texte></p>
     </>
+  )
+}
+
+function Construire({ regle }: { regle: TRegle }) {
+  return (
+    <ul className="construire">
+      {regle.construire.map((c) => (
+        <li key={c.schema}>
+          <p className="schema"><Texte>{c.schema}</Texte></p>
+          <p lang="ja"><Japonais>{c.jp}</Japonais></p>
+          <p className="traduction">{c.fr}</p>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+/** La règle dans une correction, pour quelqu'un qui ne l'a jamais vue : quand elle sert, une situation avec sa phrase, puis chaque forme avec son exemple. La fiche courte seulement si la leçon ne se charge pas. */
+export function RegleSimple({ point }: { point: PointGrammaire }) {
+  const { contenu, erreur } = useGrammaire()
+  const r = contenu?.regles[point.id]
+  if (!r) return (contenu || erreur) && (
+    <>
+      <p data-role="formation"><Texte>{point.formation}</Texte></p>
+      <p><Texte>{point.explication}</Texte></p>
+    </>
+  )
+  const formes = formesExpliquees(r)
+  return (
+    <div className="regle-simple">
+      <p><Texte>{r.quand}</Texte></p>
+      <div className="exemple-regle">
+        <p><span className="etiquette">Exemple :</span> <Texte>{r.dire.situation}</Texte></p>
+        <p lang="ja"><Japonais>{r.dire.choix[0]}</Japonais></p>
+      </div>
+      <Construire regle={r} />
+      {formes.length > 0 && <ul className="formes">{formes.map((f) => <li key={f}><Texte>{f}</Texte></li>)}</ul>}
+    </div>
   )
 }
 

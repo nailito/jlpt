@@ -141,7 +141,7 @@ mots: 去年 今 毎日 早い 運動
 + う-verbe : u devient eru | ｛話|はな｝す → ｛話|はな｝せる | pouvoir parler
 + る-verbe : られる | ｛食|た｝べる → ｛食|た｝べられる | pouvoir manger
 + する、来る | できる、｛来|こ｝られる | pouvoir faire, pouvoir venir
-quand: Le même sens que ことができる, en plus court. L'objet prend souvent が : 漢字が読めます.
+quand: Tu sais le faire, ou c'est possible. Le même sens que ことができる, en plus court. L'objet prend souvent が : 漢字が読めます.
 faux: ｛漢字|かんじ｝が｛読|よ｝むられます。 > ｛漢字|かんじ｝が｛読|よ｝めます。 = 読む est un う-verbe : む devient め.
 dire: Tu ne peux pas venir demain. | ｛明日|あした｝は｛来|こ｝られません。 | ｛明日|あした｝は｛来|き｝ません。 = « Je ne viens pas » : tu ne dis pas que c'est impossible. | ｛明日|あした｝は｛来|く｝ることません。 = Il manque ができ : 来ることができません.
 ordre: ｛弟|おとうと｝は / ｛漢字|かんじ｝が / ｛百|ひゃく｝ / ｛書|か｝けます = Mon petit frère sait écrire cent kanji.
@@ -201,7 +201,7 @@ ou: ｛新|あたら｝しい｛言葉|ことば｝を / ｛授業|じゅぎょ�
 
 * te-aru | 2
 + Nom + が + forme en て + ある | かぎがかけてあります。 | C'est fermé à clé (quelqu'un l'a fait).
-quand: ておく parle de l'action, てある du résultat que l'on voit : quelqu'un l'a fait exprès.
+quand: Quelqu'un a fait l'action exprès, et tu en vois le résultat. ておく parle de l'action, てある de ce résultat.
 faux: ｛窓|まど｝が｛開|あ｝いてあります。 > ｛窓|まど｝が｛開|あ｝けてあります。 = てある suit un verbe d'action : 開ける (ouvrir), pas 開く (s'ouvrir).
 dire: Quelqu'un a écrit un nom sur le sac. Tu le constates. | かばんに｛名前|なまえ｝が｛書|か｝いてあります。 | かばんに｛名前|なまえ｝が｛書|か｝いています。 = Ce serait le nom qui est en train d'écrire. | かばんに｛名前|なまえ｝を｛書|か｝いておきます。 = « Je vais écrire mon nom sur le sac. »
 ordre: ｛切符|きっぷ｝は / もう / ｛買|か｝って / あります = Les billets sont déjà achetés.
@@ -322,7 +322,7 @@ mots: 聞く 時間 歩く 声 覚える
 + る-verbe : れば | ｛食|た｝べる → ｛食|た｝べれば | si on mange
 + Adjectif en い : ければ | ｛安|やす｝い → ｛安|やす｝ければ | si ce n'est pas cher
 + する、来る、いい | すれば、｛来|く｝れば、よければ | si on fait, si on vient, si c'est bien
-quand: La condition à remplir pour que ça marche.
+quand: Il y a une condition à remplir. Si elle l'est, la suite arrive.
 faux: ｛安|やす｝いば、｛買|か｝います。 > ｛安|やす｝ければ、｛買|か｝います。 = L'adjectif en い devient ければ.
 dire: Il suffit de lire l'explication pour comprendre. | ｛説明|せつめい｝を｛読|よ｝めば、｛分|わ｝かります。 | ｛説明|せつめい｝を｛読|よ｝むば、｛分|わ｝かります。 = む devient め : 読めば. | ｛説明|せつめい｝を｛読|よ｝んでも、｛分|わ｝かります。 = ても veut dire « même si ».
 ordre: ｛薬|くすり｝を / ｛飲|の｝めば / すぐ / ｛治|なお｝ります = Si on prend le médicament, ça guérit vite.
@@ -448,9 +448,10 @@ mots: 電気 消える 番号 知る
 
 * hazu | 2 6
 + Forme simple + はずだ | もう｛着|つ｝いたはずです。 | Il doit être arrivé.
++ Forme en ない + はずだ | ｛今日|きょう｝は｛来|こ｝ないはずです。 | Normalement, il ne viendra pas aujourd'hui.
 + Adjectif en な + な, nom + の + はずだ | ｛明日|あした｝は｛休|やす｝みのはずです。 | Demain doit être un jour de congé.
 + はずがない | できるはずがありません。 | C'est impossible que ça marche.
-quand: Tu as une bonne raison de le croire : un horaire, une promesse, un fait.
+quand: Tu ne l'as pas vu, mais tu as une bonne raison de le croire : un horaire, une promesse, un fait. En français : « normalement… ».
 faux: ｛私|わたし｝は｛明日|あした｝、｛京都|きょうと｝へ｛行|い｝くはずです。 > ｛私|わたし｝は｛明日|あした｝、｛京都|きょうと｝へ｛行|い｝くつもりです。 = Pour tes propres projets : つもり.
 dire: Ton ami a promis de venir. Tu es donc sûr qu'il viendra. | ｛友|とも｝だちは｛来|く｝るはずです。 | ｛友|とも｝だちは｛来|く｝るはずがありません。 = « Impossible qu'il vienne. » | ｛友|とも｝だちは｛来|き｝たほうがいいです。 = Tu lui conseilles de venir.
 ordre: かぎは / ｛机|つくえ｝の / ｛上|うえ｝にある / はずです = La clé devrait être sur le bureau.
@@ -552,7 +553,7 @@ ou: ｛友|とも｝だちは / ｛約束|やくそく｝した / のに / ｛�
 
 * hodo-nai | 3 4
 + A は B ほど + négation | ｛今日|きょう｝は｛昨日|きのう｝ほど｛寒|さむ｝くないです。 | Il fait moins froid qu'hier.
-quand: C'est B qui gagne. Ici, hier était plus froid.
+quand: Tu compares deux choses : la première l'est moins que l'autre. Celle qui gagne se place devant ほど.
 faux: ｛今日|きょう｝は｛昨日|きのう｝ほど｛寒|さむ｝いです。 > ｛今日|きょう｝は｛昨日|きのう｝ほど｛寒|さむ｝くないです。 = Pour comparer ainsi, ほど demande une négation.
 dire: Ton frère est plus grand que toi. | ｛私|わたし｝は｛兄|あに｝ほど｛背|せ｝が｛高|たか｝くないです。 | ｛兄|あに｝は｛私|わたし｝ほど｛背|せ｝が｛高|たか｝くないです。 = Inversé : c'est toi qui serais plus grand. | ｛私|わたし｝は｛兄|あに｝より｛背|せ｝が｛高|たか｝いです。 = « Je suis plus grand que mon frère. »
 ordre: テストは / ｛思|おも｝った / ほど / ｛難|むずか｝しくなかったです = Le test n'était pas aussi difficile que je le pensais.
@@ -578,7 +579,7 @@ mots: 引っ越す 手伝う 貸す 運転 来週
 + On fait pour moi : てくれる | ｛姉|あね｝が｛手伝|てつだ｝ってくれました。 | Ma grande sœur m'a aidé.
 + J'obtiens : personne + に + てもらう | ｛姉|あね｝に｛手伝|てつだ｝ってもらいました。 | Je me suis fait aider par ma grande sœur.
 + Je fais pour un autre : てあげる | ｛弟|おとうと｝に｛本|ほん｝を｛読|よ｝んであげました。 | J'ai lu un livre à mon petit frère.
-quand: Le même trajet que あげる, くれる et もらう, mais avec un service à la place du cadeau.
+quand: Quelqu'un rend service à quelqu'un. Suis le trajet du service, comme pour un cadeau : de toi vers un autre, てあげる. Vers toi, てくれる ou てもらう.
 faux: ｛先生|せんせい｝、｛手伝|てつだ｝ってあげます。 > ｛先生|せんせい｝、お｛手伝|てつだ｝いします。 = てあげる souligne ta faveur : impoli envers un supérieur.
 dire: Un ami t'a prêté de l'argent. | ｛友|とも｝だちがお｛金|かね｝を｛貸|か｝してくれました。 | ｛友|とも｝だちがお｛金|かね｝を｛貸|か｝してもらいました。 = Avec もらう, le sujet est celui qui profite : ici, ton ami. | ｛友|とも｝だちにお｛金|かね｝を｛貸|か｝してあげました。 = C'est toi qui as prêté.
 ordre: ｛母|はは｝に / ｛服|ふく｝を / ｛買|か｝って / もらいました = Je me suis fait acheter un vêtement par ma mère.
@@ -608,7 +609,7 @@ mots: 足 踏む 窓 開ける 部長
 + る-verbe : られる | ｛食|た｝べる → ｛食|た｝べられる | être mangé
 + する、来る | される、｛来|こ｝られる | être fait, subir une visite
 + Celui qui agit + に | ｛先生|せんせい｝に｛呼|よ｝ばれました。 | J'ai été appelé par le professeur.
-quand: Souvent pour quelque chose de désagréable qui t'arrive. L'auteur prend に.
+quand: Quelqu'un fait l'action, et toi, tu la reçois. Souvent, c'est désagréable. Celui qui agit prend に.
 faux: ｛私|わたし｝の｛足|あし｝が｛踏|ふ｝まれました。 > ｛私|わたし｝は｛足|あし｝を｛踏|ふ｝まれました。 = La victime, c'est toi : は. Ton pied garde を.
 dire: On t'a volé ton portefeuille. | ｛私|わたし｝はさいふを｛盗|ぬす｝まれました。 | ｛私|わたし｝はさいふを｛盗|ぬす｝みました。 = C'est toi le voleur. | ｛私|わたし｝はさいふに｛盗|ぬす｝まれました。 = に désigne l'auteur : le portefeuille t'aurait volé.
 ordre: ｛母|はは｝に / ｛日記|にっき｝を / ｛読|よ｝まれて / しまいました = Ma mère a lu mon journal, hélas.
@@ -637,7 +638,7 @@ mots: 厳しい 毎朝 練習 嫌 言う
 + る-verbe : させる | ｛食|た｝べる → ｛食|た｝べさせる | faire manger
 + する、来る | させる、｛来|こ｝させる | faire faire, faire venir
 + Demander la permission | ｛私|わたし｝に｛行|い｝かせてください。 | Laissez-moi y aller.
-quand: Obliger ou laisser faire : c'est le contexte qui décide. Avec てくれる, c'est une permission.
+quand: Tu obliges quelqu'un à faire quelque chose, ou tu le laisses faire : c'est le contexte qui décide. Avec てくれる, c'est une permission.
 faux: ｛先生|せんせい｝に｛説明|せつめい｝させました。 > ｛先生|せんせい｝に｛説明|せつめい｝していただきました。 = On n'oblige pas un supérieur.
 dire: Le père fait manger des légumes à son fils. | ｛父|ちち｝は｛息子|むすこ｝に｛野菜|やさい｝を｛食|た｝べさせます。 | ｛父|ちち｝は｛息子|むすこ｝に｛野菜|やさい｝を｛食|た｝べられます。 = Passif : le fils mange les légumes du père, qui le regrette. | ｛息子|むすこ｝は｛父|ちち｝に｛野菜|やさい｝を｛食|た｝べさせます。 = Inversé : c'est le fils qui fait manger son père.
 ordre: ｛子|こ｝どもに / ｛部屋|へや｝を / ｛掃除|そうじ｝ / させます = Je fais ranger sa chambre à mon enfant.
@@ -686,7 +687,7 @@ ordre: ｛母|はは｝が / ｛出|で｝かけている / ｛間|あいだ｝�
 + Personne + に + forme en て + ほしい | ｛母|はは｝に｛来|き｝てほしいです。 | Je voudrais que ma mère vienne.
 + ないで + ほしい | だれにも｛言|い｝わないでほしいです。 | Je voudrais que tu ne le dises à personne.
 + ほしがる、たがる | ｛子|こ｝どもが｛行|い｝きたがっています。 | Mon enfant a envie d'y aller.
-quand: ほしい et たい pour tes envies. がる pour celles d'un autre, que tu vois à son comportement.
+quand: てほしい : tu voudrais que quelqu'un d'autre fasse l'action. がる : l'envie d'un autre, que tu vois à son comportement.
 faux: ｛弟|おとうと｝は｛車|くるま｝がほしいです。 > ｛弟|おとうと｝は｛車|くるま｝をほしがっています。 = L'envie d'un autre : ほしがる, avec を.
 dire: Tu voudrais que ton ami t'écoute. | ｛友|とも｝だちに｛話|はなし｝を｛聞|き｝いてほしいです。 | ｛友|とも｝だちの｛話|はなし｝を｛聞|き｝きたいです。 = C'est toi qui veux l'écouter. | ｛友|とも｝だちに｛話|はなし｝を｛聞|き｝きほしいです。 = ほしい suit la forme en て.
 ordre: ｛部屋|へや｝で / たばこを / ｛吸|す｝わないで / ほしいです = Je voudrais que tu ne fumes pas dans la chambre.

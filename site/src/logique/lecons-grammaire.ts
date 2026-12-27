@@ -34,6 +34,25 @@ export interface Regle {
 
 export interface ContenuGrammaire { lecons: LeconGrammaire[]; regles: Record<string, Regle> }
 
+/** Les noms de formes employés dans les schémas, avec un verbe pour les reconnaître. */
+const FORMES: [RegExp, string][] = [
+  [/forme simple/i, 'Forme simple : sans です ni ます. ｛食|た｝べる、｛食|た｝べない、｛食|た｝べた'],
+  [/forme du dictionnaire/i, 'Forme du dictionnaire : ｛食|た｝べる、｛行|い｝く'],
+  [/en て/, 'Forme en て : ｛食|た｝べて、｛行|い｝って'],
+  [/en た(?!ら)/, 'Forme en た : ｛食|た｝べた、｛行|い｝った'],
+  [/en ない/, 'Forme en ない : ｛食|た｝べない、｛行|い｝かない'],
+  [/en よう/, 'Forme en よう : ｛食|た｝べよう、｛行|い｝こう'],
+  [/en ば/, 'Forme en ば : ｛食|た｝べれば、｛行|い｝けば'],
+  [/sans ます/, 'Sans ます : ｛食|た｝べます devient ｛食|た｝べ'],
+  [/う-verbe/, 'う-verbe : ｛行|い｝く、｛飲|の｝む'],
+  [/る-verbe/, 'る-verbe : ｛食|た｝べる、｛見|み｝る'],
+  [/adjectif en い/i, 'Adjectif en い : ｛高|たか｝い、｛寒|さむ｝い'],
+  [/adjectif en な/i, 'Adjectif en な : ｛元気|げんき｝な、きれいな'],
+]
+
+export const formesExpliquees = (regle: Pick<Regle, 'construire'>): string[] =>
+  FORMES.filter(([nom]) => regle.construire.some((c) => nom.test(c.schema))).map(([, aide]) => aide)
+
 export const estLeconGrammaire = (id: string) => id.startsWith('g')
 
 export type Exercice = { regle: string } & ({ type: 'dire' | 'ordre' } | { type: 'trou'; question: Question })

@@ -2,6 +2,7 @@ import { Fragment } from 'react'
 import { autresChoix, kanjiExpliques, lireExplication, morceauxEnOrdre } from '../logique/explication'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
+import { RegleSimple } from './Regle'
 import { Japonais, Texte } from './Texte'
 import { useFichesKanji } from './useLecons'
 import './explication.css'
@@ -59,8 +60,7 @@ export function Details({ question: q, choisi, replie, sansAutres }: Proprietes)
         <section>
           <h2>La règle</h2>
           <p><span lang="ja"><Japonais>{point.titre}</Japonais></span> : {point.sens}</p>
-          <p data-role="formation"><Texte>{point.formation}</Texte></p>
-          <p><Texte>{point.explication}</Texte></p>
+          <RegleSimple point={point} />
         </section>
       )}
       {autres && <AutresChoix choix={q.choix} raisons={q.raisons} choisi={choisi} />}

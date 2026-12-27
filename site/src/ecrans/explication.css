@@ -26,3 +26,10 @@ main > .details-correction, .lecon > .details-correction { width: 100%; text-ali
 [data-role="correction"] > [data-role="bonne-reponse"] { font-weight: 600 }
 .choix-entendus p, [data-role="erreurs"] .details-correction p { margin: 0 }
 [data-role="correction"] > [data-role="explication"] + .traduction { margin-top: .375rem }
+.regle-simple { display: grid; gap: .625rem; margin-top: .375rem; width: 100%; text-align: left }
+.regle-simple p, .regle-simple ul { margin: 0; padding: 0; list-style: none }
+.regle-simple .etiquette { color: var(--secondaire) }
+.regle-simple [lang="ja"]:is(p) { font-size: 1.125rem; line-height: 1.8 }
+.exemple-regle { padding-left: .875rem; border-left: 3px solid var(--accent) }
+.regle-simple .formes { font-size: .9375rem; color: var(--secondaire) }
+.regle-simple .construire li + li { margin-top: 0 }

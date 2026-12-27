@@ -3,7 +3,7 @@ import { phrasesDe } from '../logique/blocs'
 import { cleGrammaire } from '../logique/cartes'
 import type { PointGrammaire } from '../logique/types'
 import { useApplication } from './contexte'
-import { Regle, TouteLaRegle } from './Regle'
+import { Regle, RegleSimple, TouteLaRegle } from './Regle'
 import { Signaler } from './Signaler'
 import { Japonais, Texte } from './Texte'
 import { useGrammaire } from './useLecons'
@@ -19,9 +19,8 @@ export function FicheGrammaire({ point, exemples }: { point: PointGrammaire; exe
     <div data-role="fiche" data-genre="grammaire">
       <p data-role="mot" lang="ja"><Japonais>{point.titre}</Japonais></p>
       <p data-role="sens">{point.sens}</p>
-      <p data-role="formation"><Texte>{point.formation}</Texte></p>
-      <p data-role="explication"><Texte>{point.explication}</Texte></p>
       {exemples.map((e) => <Exemple key={e} explication={e} />)}
+      <RegleSimple point={point} />
       <TouteLaRegle id={point.id} />
     </div>
   )

@@ -3,7 +3,7 @@ import { beforeAll, describe, expect, it } from 'vitest'
 import { cleGrammaire, creerCalcul, type Rejouer } from '../src/logique/cartes'
 import { lireEntree } from '../src/logique/entree'
 import { cleLecon, prochaineLecon, type Lecon } from '../src/logique/lecons'
-import { composerExercices, marquerSueGrammaire, melangerMorceaux, ordreJuste, type ContenuGrammaire } from '../src/logique/lecons-grammaire'
+import { composerExercices, formesExpliquees, marquerSueGrammaire, melangerMorceaux, ordreJuste, type ContenuGrammaire } from '../src/logique/lecons-grammaire'
 import type { PointGrammaire, Question } from '../src/logique/types'
 import { entree, T0 } from './outils'
 
@@ -61,5 +61,16 @@ describe('journal', () => {
   it('une règle vue en leçon revient le lendemain, réussie ou ratée', () => {
     const cle = cleGrammaire(l.regles[0])
     for (const r of ['su', 'rate'] as const) expect(rejouer(cle, [entree(cle, r, T0, { typeBloc: 'grammaire' })])?.etat).toBe('apprise')
+  })
+})
+
+describe('la règle dans une correction', () => {
+  const schemas = (...s: string[]) => ({ construire: s.map((schema) => ({ schema, jp: '', fr: '' })) })
+  it('explique chaque nom de forme employé, une seule fois', () => {
+    expect(formesExpliquees(schemas('Forme simple + はずだ', 'Forme simple + と')).map((f) => f.split(' :')[0])).toEqual(['Forme simple'])
+    expect(formesExpliquees(schemas('Forme en たら + どう', 'Nom + だけ'))).toEqual([])
+  })
+  it('aucune règle ne nomme une forme sans l’expliquer', () => {
+    for (const [id, r] of Object.entries(regles)) if (r.construire.some((c) => /forme (simple|du|en (て|ない|よう|ば))/i.test(c.schema))) expect(formesExpliquees(r), id).not.toEqual([])
   })
 })

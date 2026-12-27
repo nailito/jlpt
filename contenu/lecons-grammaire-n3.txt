@@ -203,7 +203,7 @@ ordre: ｛先生|せんせい｝に / ｛教|おそ｝わった / とおりに /
 * zu-ni | 4 8
 + Forme en ない sans ない + ずに | ｛何|なに｝も｛食|た｝べずに｛寝|ね｝ました。 | J'ai dormi sans rien manger.
 + する : せずに | ｛連絡|れんらく｝せずに｛休|やす｝みました。 | Je me suis absenté sans prévenir.
-quand: C'est 〜ないで, « sans faire », en plus écrit.
+quand: Tu fais une chose sans en faire une autre. C'est 〜ないで, en plus écrit.
 faux: ｛予約|よやく｝しずに｛行|い｝きました。 > ｛予約|よやく｝せずに｛行|い｝きました。 = する devient せずに.
 dire: Tu es sorti sans parapluie. | かさを｛持|も｝たずに｛出|で｝かけました。 | かさを｛持|も｝ちずに｛出|で｝かけました。 = On part de 持たない : 持たずに. | かさを｛持|も｝たなくて｛出|で｝かけました。 = なくて donne une cause. « Sans » : ないで ou ずに.
 ordre: ｛彼|かれ｝は / ｛何|なに｝も / ｛言|い｝わずに / ｛帰|かえ｝りました = Il est rentré sans rien dire.
@@ -682,7 +682,7 @@ ou: ｛子|こ｝どもに / こんなに / ｛難|むずか｝しい｛問題|�
 + Forme en た + って | ｛急|いそ｝いだって、｛間|ま｝に｛合|あ｝わないよ。 | Même en se dépêchant, on n'arrivera pas à temps.
 + Adjectif en く + たって | ｛高|たか｝くたって、｛買|か｝うよ。 | Même si c'est cher, je l'achète.
 + Nom + だって | ｛子|こ｝どもだって｛知|し｝っているよ。 | Même un enfant le sait.
-quand: C'est ても, à l'oral, entre amis.
+quand: Même si tu le fais, le résultat ne change pas. C'est ても, à l'oral, entre amis.
 faux: いくら｛泣|な｝くって、だめだよ。 > いくら｛泣|な｝いたって、だめだよ。 = La forme en た, puis って.
 dire: Tu dis à un ami que pleurer ne changera rien. | ｛泣|な｝いたって、｛変|か｝わらないよ。 | ｛泣|な｝いたとたん、｛変|か｝わらないよ。 = とたん : « à l'instant où ». | ｛泣|な｝いたおかげで、｛変|か｝わらないよ。 = おかげで : « grâce à ».
 ordre: いくら / ｛考|かんが｝えた / って / ｛答|こた｝えは｛出|で｝ないよ = Tu peux réfléchir autant que tu veux, tu ne trouveras pas.
