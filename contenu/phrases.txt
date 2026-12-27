@@ -329,7 +329,7 @@
 伯母さん|おばさん = おばさんに電話をかけました。 = J'ai téléphoné à ma tante.
 おまわりさん = おまわりさんにみちを聞きました。 = J'ai demandé mon chemin à un policier.
 女|おんな = 女の子が本を読んでいます。 = Une petite fille lit un livre.
-回|かい = 日本へ二回行きました。 = Je suis allé deux fois au Japon.
+回|かい = テストは一年に二回あります。 = Il y a deux examens par an.
 階|かい = トイレは二階です。 = Les toilettes sont au premier étage (le 2e niveau, au Japon).
 顔|かお = 水で顔をあらいます。 = Je me lave le visage à l'eau.
 鍵|かぎ = 車の鍵はどこですか。 = Où est la clé de la voiture ?
@@ -385,7 +385,7 @@
 魚|さかな = 川に小さい魚がいます。 = Il y a de petits poissons dans la rivière.
 先|さき = お先にどうぞ。 = Après vous, je vous en prie.
 作文|さくぶん = 日本語で作文を書きました。 = J'ai écrit une rédaction en japonais.
-冊|さつ = 本を三冊読みました。 = J'ai lu trois livres.
+冊|さつ = かばんに本が三冊あります。 = Il y a trois livres dans le sac.
 さ来年|さらいねん = 再来年、大学を出ます。 = Dans deux ans, je finis l'université.
 さん = 山川さんは学生ですか。 = M. Yamakawa est-il étudiant ?
 三|さん = 三時に休みましょう。 = Faisons une pause à trois heures.
@@ -440,7 +440,7 @@
 では = では、本を読みましょう。 = Bien, lisons le livre.
 でも = うちは小さいです。でも、きれいです。 = Ma maison est petite. Mais elle est jolie.
 戸|と = 戸をしめてください。 = Fermez la porte, s'il vous plaît.
-度|ど = もう一度書いてください。 = Écrivez-le encore une fois.
+度|ど = もう一度、名前を書いてください。 = Écrivez encore une fois votre nom, s'il vous plaît.
 ドア = ドアの前に人がいます。 = Il y a quelqu'un devant la porte.
 どう = 日本はどうですか。 = Comment trouvez-vous le Japon ?
 十|とお = ここに、おさらが十あります。 = Il y a dix assiettes ici.
@@ -872,7 +872,7 @@
 褒める|ほめる = 先生が作文を褒めてくださいました。 = Le professeur m'a félicité pour ma rédaction.
 空く|すく = おなかが空きました。 = J'ai faim. (« mon ventre s'est vidé »)
 あ = あ、雨だ。 = Ah, il pleut !
-代|だい = バス代は二百円です。 = Le ticket de bus coûte deux cents yens.
+代|だい = 電話代は二千円です。 = La facture de téléphone est de deux mille yens.
 退院|たいいん = 父は明日、退院します。 = Mon père sort de l'hôpital demain.
 展覧会|てんらんかい = 花の写真の展覧会に行きました。 = Je suis allé à une exposition de photos de fleurs.
 カーテン = 朝、カーテンを開けます。 = Le matin, j'ouvre les rideaux.
@@ -880,7 +880,7 @@
 様|よう = まるでゆめのようです。 = On dirait un rêve.
 おき = 電車は十分おきに来ます。 = Il y a un train toutes les dix minutes.
 御|ご = ご家族はお元気ですか。 = Votre famille va bien ?
-億|おく = 日本には一億人以上の人がいます。 = Il y a plus de cent millions de personnes au Japon.
+億|おく = この家は一億円です。 = Cette maison coûte cent millions de yens.
 文化|ぶんか = 日本の文化を勉強したいです。 = Je veux étudier la culture japonaise.
 君|きみ = 君もいっしょに行く？ = Tu viens avec nous, toi aussi ?
 かまう = ここにすわってもかまいませんか。 = Ça ne vous dérange pas si je m'assieds ici ?
@@ -2241,3 +2241,4 @@
 決まる|きまる = 試験の日が決まりました。 = La date de l'examen est fixée.
 踊る|おどる = みんなで歌って踊りました。 = Nous avons tous chanté et dansé.
 行く|いく = 明日、東京へ行きます。 = Demain, je vais à Tokyo.
+産業|さんぎょう = この町の産業は何ですか。 = Quelle est l'industrie de cette ville ?

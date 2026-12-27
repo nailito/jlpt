@@ -700,7 +700,7 @@ def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
         seul, cibles = e, KANJI.findall(e)
         # 朝 est un mot N5, mais son kanji n'est demandé qu'au N4 : la question aussi.
         niveau = m.get("lireDes") or m["niveau"]
-        if m["id"] in SANS_QUESTION or not p or not cibles or any(k not in fiches and (k not in "分々" or m["id"] not in (choisis or {})) for k in cibles):
+        if m["id"] in SANS_QUESTION or not p or not cibles or any(k not in fiches and m["id"] not in (choisis or {}) for k in cibles):
             continue
         # 直る manque dans le dictionnaire français, mais il est choisi à la main.
         if l not in lectures.get(e, ()) and m["id"] not in (choisis or {}):

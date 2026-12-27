@@ -38,7 +38,7 @@ it('écrit en hiragana les mots qu’on écrit rarement en kanji', () => {
 it('interroge au N4 les kanji que ses livrets officiels demandent', () => {
   const lire = (nom: string) => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
   const questions: Question[] = lire('questions'), mots: Mot[] = lire('mots')
-  for (const id of ['港|みなと', '石|いし', '切る|きる', '貸す|かす', '反対|はんたい', '経験|けいけん', '小説|しょうせつ', '雪|ゆき', '便利|べんり'])
+  for (const id of ['港|みなと', '石|いし', '切る|きる', '貸す|かす', '反対|はんたい', '経験|けいけん', '小説|しょうせつ', '雪|ゆき', '便利|べんり', '冊|さつ', '匹|ひき', '枚|まい', '自分|じぶん', '田舎|いなか'])
     for (const type of ['lecture_kanji', 'orthographe']) expect(questions.find((q) => q.id === `${type}:${id}`)?.niveau, `${type}:${id}`).toBe(4)
   expect(lectureDonnee(mots.find((m) => m.id === '便利|べんり')!, 5)).toBe(true)
   expect(lectureDonnee(mots.find((m) => m.id === '便利|べんり')!, 4)).toBe(false)

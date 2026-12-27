@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { COTE, juger, kanjiARetracer, pointsDe, regulariser, type Point } from '../src/logique/trace'
+import { aRetracer, COTE, juger, kanjiARetracer, pointsDe, regulariser, type Point } from '../src/logique/trace'
 
 const lire = (nom: string): Record<string, string[]> => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
 const traits = { ...lire('traits'), ...lire('traits-mots') }
@@ -67,6 +67,12 @@ describe('kanji à retracer après une erreur', () => {
   it('les prend tous sans réponse, ou si seul l’ordre changeait', () => {
     expect(kanjiARetracer('明後日', null, traits)).toEqual(['明', '後', '日'])
     expect(kanjiARetracer('会社', '社会', traits)).toEqual(['会', '社'])
+  })
+  it('laisse de côté le nombre ou le nom collé au mot à apprendre', () => {
+    expect(aRetracer('一週間以内', { ecriture: '以内' })).toBe('以内')
+    expect(aRetracer('切ります', { ecriture: '切る' })).toBe('切る')
+    expect(aRetracer('赤い', undefined)).toBe('赤い')
+    expect(aRetracer('会社', { ecriture: '社長' })).toBe('会社')
   })
   it('ne demande ni kana, ni deux fois le même, ni un kanji sans tracé', () => {
     expect(kanjiARetracer('人人', null, traits)).toEqual(['人'])

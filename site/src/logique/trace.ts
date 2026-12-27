@@ -103,3 +103,7 @@ export function kanjiARetracer(bon: string, choisi: string | null, connus: Recor
   const confondus = tous.filter((c) => !choisi?.includes(c))
   return confondus.length ? confondus : tous
 }
+
+/** Le mot à retracer après une erreur d'écriture : 以内 quand la question montrait 一週間以内. Sinon, la bonne réponse. */
+export const aRetracer = (bon: string, mot?: { ecriture: string }) =>
+  mot && [...mot.ecriture].every((c) => !/\p{Script=Han}/u.test(c) || bon.includes(c)) ? mot.ecriture : bon

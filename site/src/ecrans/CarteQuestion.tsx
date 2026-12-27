@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { melanger } from '../logique/blocs'
 import { preuves } from '../logique/explication'
 import type { Question, TypeQuestion } from '../logique/types'
+import { aRetracer } from '../logique/trace'
 import { useApplication } from './contexte'
 import { Dialogue } from './Dialogue'
 import { Correction } from './Correction'
@@ -57,7 +58,7 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, p
   const juste = choisi === bon
   const mot = q.lien?.startsWith('mot:') ? motsParId.get(q.lien.slice(4)) : undefined
   const { bloque, retracer } = useRetracer(!corrige || juste || test ? null
-    : q.type === 'orthographe' ? { bon, choisi, mot }
+    : q.type === 'orthographe' ? { bon: aRetracer(bon, mot), choisi, mot }
       : q.type === 'lecture_kanji' && mot ? { bon: mot.ecriture, mot } : null, continuer)
   // Révéler les passages entendus sous les commandes pour ne pas déplacer les choix.
   const phraseEntendue = q.type.startsWith('ecoute_')
