@@ -367,7 +367,7 @@
 車|くるま = 父の車は大きいです。 = La voiture de mon père est grande.
 黒|くろ = 黒のセーターがほしいです。 = Je voudrais un pull noir.
 個|こ = たまごを六個かいました。 = J'ai acheté six œufs.
-五|ご = 学生が五人来ました。 = Cinq étudiants sont venus.
+五|ご = 店に学生が五人います。 = Il y a cinq étudiants dans le magasin.
 語|ご = 何語を話しますか。 = Quelle langue parlez-vous ?
 交差点|こうさてん = 交差点を左にまがります。 = Je tourne à gauche au croisement.
 交番|こうばん = 交番でみちを聞きました。 = J'ai demandé mon chemin au poste de police.
@@ -2240,3 +2240,4 @@
 怖い|こわい = 夜の道は、とても怖いです。 = Les rues la nuit, ça me fait très peur.
 決まる|きまる = 試験の日が決まりました。 = La date de l'examen est fixée.
 踊る|おどる = みんなで歌って踊りました。 = Nous avons tous chanté et dansé.
+行く|いく = 明日、東京へ行きます。 = Demain, je vais à Tokyo.

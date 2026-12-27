@@ -43,3 +43,11 @@ it('interroge au N4 les kanji que ses livrets officiels demandent', () => {
   expect(lectureDonnee(mots.find((m) => m.id === '便利|べんり')!, 5)).toBe(true)
   expect(lectureDonnee(mots.find((m) => m.id === '便利|べんり')!, 4)).toBe(false)
 })
+it('interroge au N5 les mots que ses livrets officiels demandent', () => {
+  const questions: Question[] = JSON.parse(readFileSync('public/contenu/questions.json', 'utf8'))
+  const trouver = (id: string) => questions.find((q) => q.id === id)
+  for (const id of ['雨|あめ', '山|やま', '空|そら', '魚|さかな', '中|なか', '外|そと', '後|あと', '車|くるま', '円|えん', '百|ひゃく', '半分|はんぶん', '言う|いう', '見る|みる', '来る|くる', '会う|あう', '飲む|のむ'])
+    for (const type of ['lecture_kanji', 'orthographe']) expect(trouver(`${type}:${id}`)?.niveau, `${type}:${id}`).toBe(5)
+  // Un nombre se demande avec son compteur : 四時 se lit よじ, et non しじ.
+  expect(trouver('lecture_kanji:時|じ')).toMatchObject({ phrase: expect.stringContaining('【四時】'), choix: ['よじ', 'しじ', 'よんじ', 'よし'] })
+})

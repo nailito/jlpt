@@ -1,7 +1,7 @@
 """Prépare la grammaire et les questions pour le site, après preparer.py.
 
 Usage : python3 -I contenu/questions.py [--rapport]
-Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, questions-mots-n3.txt, kanji-n4.txt, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, examen-n5.txt à n3, examen-lecture-n4.txt et n3, mots.json, kanji.json, sources/
+Entrées : lectures.json, grammaire-n5.txt à n3, questions.txt, questions-mots-n3.txt, kanji-n5.txt et n4, lecture-n4.txt et n3, ecoute-n4.txt et n3, test.txt, test-n5.txt à n3, examen-n5.txt à n3, examen-lecture-n4.txt et n3, mots.json, kanji.json, sources/
 Sorties : site/public/contenu/grammaire.json, questions.json, et les lectures des phrases N5 dans mots.json
 """
 import collections, itertools, json, re, sys, zlib
@@ -670,21 +670,23 @@ def situer_simple(m, jp):
     return jp[:d], jp[d + len(e):]
 
 
-def lire_kanji_n4():
-    """kanji-n4.txt : pour un mot, ses trois fausses lectures et ses trois faux kanji, choisis à la main."""
+def lire_kanji(niveau):
+    """kanji-n5.txt et kanji-n4.txt : pour un mot, ses trois fausses lectures, ses trois faux kanji, choisis à la main,
+    et le mot plus long à montrer (écriture, lecture) : 四時 pour 時."""
     res = {}
-    for l in (ICI / "kanji-n4.txt").read_text(encoding="utf-8").splitlines():
+    for l in (ICI / f"kanji-n{niveau}.txt").read_text(encoding="utf-8").splitlines():
         if l and l[0] != "#":
             ident, lectures, kanji = (x.split() for x in l.split(" : "))
-            if ident[0] in res or any(x != ["-"] and len(set(x)) != 3 for x in (lectures, kanji)):
-                raise Erreur(f"kanji-n4.txt : {l}")
-            res[ident[0]] = [None if x == ["-"] else x for x in (lectures, kanji)]
+            ident, _, entier = ident[0].partition("=")
+            if ident in res or any(x != ["-"] and len(set(x)) != 3 for x in (lectures, kanji)):
+                raise Erreur(f"kanji-n{niveau}.txt : {l}")
+            res[ident] = [*(None if x == ["-"] else x for x in (lectures, kanji)), tuple(entier.split("|")) if entier else None]
     return res
 
 
 def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
     """Questions sur les mots des niveaux demandés. « mots » et « fiches » servent aussi à trouver les mauvais choix.
-    « choisis » (kanji-n4.txt) : questions du N4 sur des mots d'un seul kanji, conjugués, ou avec un kanji enseigné au N3."""
+    « choisis » (kanji-n5.txt, kanji-n4.txt) : questions sur des mots d'un seul kanji, conjugués, ou avec un kanji d'un autre niveau."""
     lectures, ecritures, kanji = lire_dictionnaires()
     proches = candidats(ressemblances)
     par_lecture = {}
@@ -692,20 +694,24 @@ def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
         par_lecture.setdefault(m["lecture"], m)
     res = []
     for m in mots:
-        if m["niveau"] not in niveaux or choisis is not None and m.get("lireDes", m["niveau"]) != 4:
+        if m["niveau"] not in niveaux or choisis is not None and m.get("lireDes", m["niveau"]) != min(niveaux):
             continue
         e, l, p = m["ecriture"], m["lecture"], m.get("phrase")
-        cibles = KANJI.findall(e)
+        seul, cibles = e, KANJI.findall(e)
         # 朝 est un mot N5, mais son kanji n'est demandé qu'au N4 : la question aussi.
         niveau = m.get("lireDes") or m["niveau"]
-        if m["id"] in SANS_QUESTION or not p or not cibles or any(k not in fiches for k in cibles):
+        if m["id"] in SANS_QUESTION or not p or not cibles or any(k not in fiches and (k not in "分々" or m["id"] not in (choisis or {})) for k in cibles):
             continue
         # 直る manque dans le dictionnaire français, mais il est choisi à la main.
         if l not in lectures.get(e, ()) and m["id"] not in (choisis or {}):
             continue
-        a_la_main = (choisis or {}).get(m["id"], [None, None])
+        a_la_main = (choisis or {}).get(m["id"], [None] * 3)
         if choisis is None and not motif(m) or choisis is not None and len(cibles) < 2 and m["id"] not in choisis:
             continue
+        titre = f"{e}（{l}）"
+        if a_la_main[2]:
+            e, l = a_la_main[2]
+            titre = f"{e}（{l}）. {titre}"
         if choisis is not None:
             if not (place := situer(e, p["jp"])):
                 if m["id"] in choisis:
@@ -719,10 +725,10 @@ def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
         # Les mauvais choix prennent la même forme : あそぶ devient あそんで pour 並んで.
         forme = lambda f: f if vu == e else f[:-1] + vu[len(e) - 1:]
         sens = ", ".join(m["sens"][:2])
-        base = dict(niveau=niveau, lien=f"mot:{m['id']}", explication=f"{e}（{l}） : {sens}\n{p['fr']}")
+        base = dict(niveau=niveau, lien=f"mot:{m['id']}", explication=f"{titre} : {sens}\n{p['fr']}")
 
         parts = decouper(e, l, kanji)
-        permis = lambda f: f != l and f not in lectures[e] and not IMPOSSIBLE.search(f)
+        permis = lambda f: f != l and f not in lectures.get(e, ()) and not IMPOSSIBLE.search(f)
         # Une autre lecture juste du mot, comme きのう pour 昨日, ne peut pas servir de mauvais choix.
         faux, variantes = {f: f"{e} ne se lit pas « {f} »" for f in a_la_main[0] or FAUSSES_LECTURES.get(m["id"], [])}, {}
         if not all(map(permis, faux)):
@@ -743,7 +749,7 @@ def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
                             choix=[*map(forme, [l, *faux])], raisons=[f"{v['ecriture']} : « {v['sens'][0]} »" if (v := par_lecture.get(f)) else r for f, r in faux.items()], **base))
 
         # Une autre écriture correcte du même son ne peut pas servir de mauvais choix.
-        permis = lambda f: f != e and f not in ecritures[l]
+        permis = lambda f: f != e and f not in ecritures.get(l, ())
         variantes = {}
         for i, c in enumerate(e):
             if not KANJI.match(c):
@@ -751,7 +757,7 @@ def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
             # D'abord les kanji qui ressemblent, puis ceux de même lecture. Un kanji plus difficile se repère, et encore plus
             # s'il n'est pas enseigné par le site : il passe après.
             memes = [k for k in fiches if parts and k in kanji and parts[i] in kanji[k]["on"][:1]]
-            rang = lambda a: 3 if a not in fiches else (a not in proches.get(c, [])) + (fiches[a]["niveau"] < fiches[c]["niveau"])
+            rang = lambda a: 3 if a not in fiches else (a not in proches.get(c, [])) + (c in fiches and fiches[a]["niveau"] < fiches[c]["niveau"])
             autres = sorted((a for a in dict.fromkeys([*proches.get(c, []), *memes]) if a not in e), key=rang)
             sens_de = lambda k: (fiches.get(k) or kanji.get(k, {})).get("sens")
             variantes[i] = [(a, f"{a} veut dire « {sens_de(a)[0]} »") for a in autres if sens_de(a)]
@@ -760,7 +766,7 @@ def questions_kanji(mots, fiches, ressemblances, niveaux, choisis=None):
         if a_la_main[1]:
             faux = {}
             for a in a_la_main[1]:
-                f = a if len(cibles) > 1 else e.replace(cibles[0], a)
+                f = a if len(a) > 1 else e.replace(seul, seul.replace(cibles[0], a))
                 autre = next(c for c in f if c not in e)
                 faux[f] = f"{autre} veut dire « {sens_de(autre)[0]} »"
             if not all(map(permis, faux)):
@@ -791,7 +797,8 @@ def assembler():
     questions += questions_kanji(mots, anciennes, RESSEMBLANCES_N3 + RESSEMBLANCES, (3,))
     questions += [q for q in questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES + RESSEMBLANCES_AJOUTS, (3,)) if set(KANJI.findall(q["lien"].partition("|")[0])) - set(anciennes)]
     deja = {q["id"] for q in questions}
-    questions += [q for q in questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES + RESSEMBLANCES_AJOUTS, (5, 4), lire_kanji_n4()) if q["id"] not in deja]
+    questions += [q for q in questions_kanji(mots, fiches, RESSEMBLANCES_N3 + RESSEMBLANCES + RESSEMBLANCES_AJOUTS, (5, 4), lire_kanji(4)) if q["id"] not in deja]
+    questions += [q for q in questions_kanji([m for m in mots if m["niveau"] == 5], {k: f for k, f in fiches.items() if f["niveau"] == 5}, RESSEMBLANCES, (5,), lire_kanji(5)) if q["id"] not in deja]
     for n in (5, 4, 3):
         questions += lire_lecture(ICI / f"lecture-n{n}.txt", n) + lire_questions(ICI / f"ecoute-n{n}.txt", mots)
     questions += lire_questions(ICI / "test.txt", mots, test=True)
