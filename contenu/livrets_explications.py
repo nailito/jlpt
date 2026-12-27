@@ -82,7 +82,7 @@ def main(nom):
         exercices = [i for i, n in enumerate(NOMBRES[nom][list(EPREUVES).index(lettre)]) for _ in range(n)]
         sortie[epreuve] = []
         for i, bonne in enumerate(contenu['reponses']):
-            cle = f'{lettre}{i + 1}'
+            cle, entendus = f'{lettre}{i + 1}', False
             if cle not in questions:
                 erreurs.append(f'{cle} : absente')
                 continue
@@ -131,7 +131,8 @@ def main(nom):
                 q['dialogue'] = [[voix, annoter(jp, niveau, lectures), fr] for (voix, jp), fr in zip(dits, dialogue)]
                 dites = [l for l in q['dialogue'] if re.match(r'\d\. ', l[1])]
                 # Choix entendus : leur texte et leur traduction viennent du dialogue.
-                if not any(q['choix']):
+                entendus = not any(q['choix'])
+                if entendus:
                     q['choix'] = [re.sub(r'^\d\. ', '', l[1]) for l in dites]
             nombre = 3 if lettre == 'e' and exercices[i] >= len(NOMBRES[nom][2]) - 2 else 4
             if len(q['choix']) != nombre or not all(q['choix']) or len(set(q['choix'])) != nombre:
@@ -140,7 +141,8 @@ def main(nom):
                 q['texte'] = textes.pop(cle)
             # Les deux premiers exercices portent sur les kanji eux-mêmes : la lecture y est donnée autrement.
             if not (lettre == 'v' and exercices[i] < 2):
-                for t in [*q['choix'], *q['raisons'], *q['explication']]:
+                # Les choix entendus ont déjà les lectures de leur niveau : au N4, les kanji les plus simples restent nus.
+                for t in [*([] if entendus else q['choix']), *q['raisons'], *q['explication']]:
                     if KANJI.search(re.sub('｛.+?｝', '', t)):
                         erreurs.append(f'{cle} : kanji sans lecture dans « {t} »')
             q['explication'] = '\n'.join(q['explication'])
