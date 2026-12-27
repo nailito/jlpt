@@ -1,4 +1,4 @@
-/* Le guide flotte hors du cadre du paysage. Le voile laisse passer les gestes. */
+/* Le guide flotte hors du cadre du paysage. Le voile laisse passer les gestes, sauf à la bienvenue et à la fin, où la page est inerte. */
 .guide {
   --voile-guide: rgb(5 29 51 / 38%);
   --fond-guide: #f8fcff;

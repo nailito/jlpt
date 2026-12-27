@@ -172,6 +172,18 @@ export function estimerNiveau(lignes: LigneTest[]): Niveau | 'aucun' | null {
   return v === 'aucun' || g === 'aucun' ? 'aucun' : Math.max(v, g) as Niveau
 }
 
+/**
+ * Résultat d'une compétence au test : son niveau solide d'abord, puis sa part de bonnes réponses.
+ * Sans résultat complet, elle ne passe pas pour faible.
+ */
+export function noteTest(lignes: LigneTest[], competence: Competence): number {
+  const niveau = niveauSolide(lignes, competence)
+  if (niveau === null) return Infinity
+  const l = lignes.filter((x) => x.competence === competence)
+  const somme = (cle: 'justes' | 'total') => l.reduce((n, x) => n + x[cle], 0)
+  return (niveau === 'aucun' ? 0 : 6 - niveau) + somme('justes') / somme('total') / 2
+}
+
 /** Part de réussite des dernières questions de contrôle d'un niveau : celles sur un mot ou une règle jamais travaillés. Null s'il y en a trop peu. */
 function reussiteControles(niveau: Niveau, { questions, journal, mots, grammaire }: Pick<Contexte, 'questions' | 'journal' | 'mots' | 'grammaire'>): number | null {
   const cles = new Set([...mots.filter((m) => m.niveau === niveau).map((m) => cleLire(m.id)), ...grammaire.filter((g) => g.niveau === niveau).map((g) => cleGrammaire(g.id))])

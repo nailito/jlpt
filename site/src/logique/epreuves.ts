@@ -1,6 +1,6 @@
 import { cartesDues, choisirBloc, SEUIL_PAUSE, type Contexte } from './blocs'
 import { estEcoute, estGrammaire } from './cartes'
-import { competenceDe, ETATS, estExamen, estQuestion, idQuestion, suisJePret, type Competence } from './questions'
+import { COMPETENCES, competenceDe, ETATS, estExamen, estQuestion, idQuestion, noteTest, questionsTest, resultatTest, suisJePret, type Competence } from './questions'
 import type { Question } from './types'
 
 /** Les trois épreuves du JLPT, dans l'ordre de l'examen. La lecture se passe avec la grammaire. */
@@ -32,23 +32,28 @@ export function contexteEpreuve(epreuve: Epreuve, c: Contexte): Contexte {
 
 export type Raison = 'retard' | 'moins_avancee' | 'peu_travaillee'
 
-/** Épreuve à faire en priorité : trop de révisions en attente, sinon la moins avancée, sinon la moins travaillée de la semaine. */
+/** Épreuve à faire en priorité : trop de révisions en attente, sinon la moins avancée, sinon la moins travaillée de la semaine, sinon la moins réussie au test de niveau. */
 export function conseiller(c: Contexte, contextes = EPREUVES.map((e) => contexteEpreuve(e, c))): { epreuve: Epreuve; raison: Raison | null } | null {
   const etats = suisJePret(c.questions, c.journal, c.niveauVise).parties
   const limite = c.maintenant.getTime() - SEMAINE
+  // Le test mesure, il n'entraîne pas : une fois fini, ses blocs ne comptent plus comme du travail sur une partie.
+  const testFini = !questionsTest(c).length
+  const lignes = testFini ? resultatTest(c.questions, c.journal, c.niveauVise) : []
   const possibles = contextes.filter((x) => choisirBloc(x) !== null).map((x) => ({
     epreuve: x.epreuve!,
     dues: cartesDues(x).length,
     etat: Math.min(...etats.filter((p) => EPREUVE[p.competence] === x.epreuve).map((p) => ETATS.indexOf(p.etat))),
-    blocs: new Set(x.journal.filter((e) => Date.parse(e.date) >= limite).map((e) => e.bloc)).size,
+    blocs: new Set(x.journal.filter((e) => Date.parse(e.date) >= limite && !(testFini && e.typeBloc === 'test')).map((e) => e.bloc)).size,
+    test: Math.min(...COMPETENCES.filter((k) => EPREUVE[k] === x.epreuve).map((k) => noteTest(lignes, k))),
   }))
   if (!possibles.length) return null
 
   const retard = possibles.filter((p) => p.dues > SEUIL_PAUSE).sort((a, b) => b.dues - a.dues)[0]
   if (retard) return { epreuve: retard.epreuve, raison: 'retard' }
-  const min = (l: typeof possibles, cle: 'etat' | 'blocs') => l.filter((p) => p[cle] === Math.min(...l.map((x) => x[cle])))
+  const min = (l: typeof possibles, cle: 'etat' | 'blocs' | 'test') => l.filter((p) => p[cle] === Math.min(...l.map((x) => x[cle])))
   const faibles = min(possibles, 'etat')
   if (faibles.length === 1) return { epreuve: faibles[0].epreuve, raison: possibles.length > 1 ? 'moins_avancee' : null }
   const rares = min(faibles, 'blocs')
-  return { epreuve: rares[0].epreuve, raison: rares.length < faibles.length ? 'peu_travaillee' : null }
+  const ratees = min(rares, 'test')
+  return { epreuve: ratees[0].epreuve, raison: rares.length < faibles.length ? 'peu_travaillee' : ratees.length < rares.length ? 'moins_avancee' : null }
 }

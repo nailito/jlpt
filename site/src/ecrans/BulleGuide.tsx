@@ -123,6 +123,15 @@ export function BulleGuide({ etape, niveau, suite, passer }: Proprietes) {
     }
   }, [etape, niveau])
 
+  // Bienvenue et fin ne désignent rien : la page derrière attend. Aux autres étapes, elle doit répondre.
+  const seule = CENTREES.includes(etape)
+  useLayoutEffect(() => {
+    if (!seule) return
+    const page = document.getElementById('racine')!
+    page.inert = true
+    return () => { page.inert = false }
+  }, [seule])
+
   // La bulle prend le focus à chaque étape : elle est annoncée, et ses boutons sont à une tabulation.
   useEffect(() => {
     bulle.current?.focus({ preventScroll: true })
@@ -174,6 +183,7 @@ export function BulleGuide({ etape, niveau, suite, passer }: Proprietes) {
         data-fleche={placement.position !== 'centre' && placement.pointe !== null ? 'oui' : 'non'}
         style={style}
         role="dialog"
+        aria-modal={seule || undefined}
         aria-labelledby={`${id}titre`}
         aria-describedby={`${id}texte`}
         tabIndex={-1}

@@ -83,6 +83,28 @@ describe('épreuve conseillée', () => {
       : rep(x.id, T0 - 20 * JOUR, 'questions'))
     expect(conseiller(ctx({ questions: tout, journal }))).toEqual({ epreuve: 'grammaire', raison: 'moins_avancee' })
   })
+  describe('après le test de niveau', () => {
+    const epreuve = { mot: 'vocabulaire', gram: 'grammaire', lire: 'grammaire', ecoute: 'ecoute' } as const
+    /** Un test fini, où une seule partie est ratée. `blocs` : en combien de fois chaque partie a été faite. */
+    const fini = (ratee: string, blocs: (id: string, i: number) => string = () => 'test') => test.map((q, i) =>
+      entree(cleQuestion(q.id), q.id.split(':')[1] === ratee ? 'faux' : 'juste', T0 - JOUR + i, { typeBloc: 'test', bloc: blocs(q.id, i) }))
+    const tout = [...questions, ...test]
+    it.each(Object.entries(epreuve))('conseille la partie ratée : %s', (ratee, attendue) => {
+      expect(conseiller(ctx({ questions: tout, journal: fini(ratee) }))).toEqual({ epreuve: attendue, raison: 'moins_avancee' })
+    })
+    it('ne dépend pas du nombre de fois où le test a été repris', () => {
+      const journal = fini('mot', (id, i) => (id.startsWith('t:mot') ? `test${i}` : 'test'))
+      expect(conseiller(ctx({ questions: tout, journal }))?.epreuve).toBe('vocabulaire')
+    })
+    it('passe à une autre partie une fois celle-ci travaillée', () => {
+      const journal = [...fini('gram'), rep('l0', T0 - 1000, 'lecture', { bloc: 'apres' })]
+      expect(conseiller(ctx({ questions: tout, journal }))?.epreuve).not.toBe('grammaire')
+    })
+    it('attend la fin du test pour juger', () => {
+      const journal = fini('mot').filter((e) => e.element.includes('t:mot'))
+      expect(conseiller(ctx({ questions: tout, journal }))).toEqual({ epreuve: 'grammaire', raison: 'peu_travaillee' })
+    })
+  })
   it('ne conseille jamais une épreuve où il n’y a rien à faire', () => {
     expect(conseiller(ctx({ mots: [], grammaire: [], questions: dialogues }))?.epreuve).toBe('ecoute')
     expect(conseiller(ctx({ mots: [], grammaire: [], questions: dialogues, audio: false, son: false }))).toBeNull()
