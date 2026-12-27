@@ -55,7 +55,7 @@ Chaque texte à lire et chaque dialogue est traduit dans `contenu/textes-fr.txt`
 
 Le paysage de l'accueil bouge grâce à de petites couches posées sur l'image. Après un changement d'une image `fuji-baie`, corriger les places dans `contenu/paysage.py`, puis lancer `uv run --with numpy --with pillow python contenu/paysage.py`.
 
-Les leçons viennent de `contenu/lecons-kanji.txt`. Leur numéro (`n5-1`) suit leur place dans le fichier et sert à retenir celles qui sont faites : ajouter une leçon seulement à la fin de son niveau, ne pas changer l'ordre.
+Les leçons viennent de `contenu/lecons-kanji.txt`. Leur numéro (`n5-1`) suit leur place dans le fichier et sert à retenir celles qui sont faites : ajouter une leçon seulement à la fin de son niveau, ne pas changer l'ordre. `lecons.py` prépare aussi dans `traits-mots.json` le tracé des kanji qui n'ont pas de leçon, pour retracer un mot raté : le relancer après avoir ajouté un mot, sinon `verifier.py` refuse le contenu.
 
 L'onglet Kana des leçons est une révision libre : il ne compte ni dans le test, ni dans les révisions, ni dans la page Progrès. Les kana ratés restent sur l'appareil. `lecons.py` prépare les tracés dans `kana.json`, `uv run --with numpy python contenu/sons_kana.py` les sons dans `sons-kana.json` (de vraies voix : la voix de l'appareil dit mal un son isolé), et les questions se fabriquent dans `site/src/logique/kana.ts`.
 

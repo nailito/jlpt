@@ -2,7 +2,8 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { COTE, juger, kanjiARetracer, pointsDe, regulariser, type Point } from '../src/logique/trace'
 
-const traits: Record<string, string[]> = JSON.parse(readFileSync('public/contenu/traits.json', 'utf8'))
+const lire = (nom: string): Record<string, string[]> => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
+const traits = { ...lire('traits'), ...lire('traits-mots') }
 const KANJI = Object.entries(traits).map(([k, l]) => [k, l.map(pointsDe)] as const)
 /** Hasard reproductible. */
 const des = (graine: number) => () => ((graine = (graine * 1103515245 + 12345) % 2147483648) / 2147483648)
@@ -71,5 +72,6 @@ describe('kanji à retracer après une erreur', () => {
     expect(kanjiARetracer('人人', null, traits)).toEqual(['人'])
     expect(kanjiARetracer('きれい', null, traits)).toEqual([])
     expect(kanjiARetracer('鬱', null, traits)).toEqual([])
+    expect(kanjiARetracer('時々', null, traits)).toEqual(['時'])
   })
 })

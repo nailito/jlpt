@@ -172,6 +172,10 @@ for l in lecons:
         if not f["sens"] or not (f["on"] or f["kun"]): erreurs.append(f"leçon {l['id']} : {k} incomplet")
         if any(m not in vus or k not in ecritures.get(m, m) for m in f["mots"]): erreurs.append(f"leçon {l['id']} : mot inconnu pour {k}")
         if not traits.get(k) or len(traits[k]) != kanji.get(k, {}).get("traits", len(traits.get(k, []))): erreurs.append(f"leçon {l['id']} : tracé de {k} absent ou faux")
+# Un mot raté se retrace en entier, même avec des kanji sans leçon. Relancer lecons.py après avoir ajouté un mot.
+traits_mots = json.loads((D / "traits-mots.json").read_text(encoding="utf-8"))
+des_mots = {k for m in mots for k in KANJI.findall(m["ecriture"])}
+if des_mots - set(traits) != set(traits_mots): erreurs.append(f"traits-mots : à refaire avec lecons.py, écart sur {(des_mots - set(traits)) ^ set(traits_mots)}")
 # Révision des kana : un tracé pour chaque kana simple, avec ou sans accent.
 kana = json.loads((D / "kana.json").read_text(encoding="utf-8"))
 if len(kana) != 142 or not all(re.fullmatch("[ぁ-ゖァ-ヺ]", k) and 1 <= len(t) <= 6 for k, t in kana.items()): erreurs.append(f"kana : {len(kana)} tracés, 142 attendus")

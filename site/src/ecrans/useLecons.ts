@@ -38,7 +38,8 @@ export const useLecons = creerChargement<ContenuLecons>(async () => {
 export const useFichesKanji = creerChargement<Lecon[]>(() => charger('lecons'))
 /** Le français des textes à lire et des dialogues, pour les corrections. */
 export const useTextesFr = creerChargement<Record<string, TexteFr>>(() => charger('textes-fr'))
-export const useTraits = creerChargement<Traits>(() => charger('traits'))
+/** Tous les kanji des mots, même ceux qui n'ont pas de leçon. */
+export const useTraits = creerChargement<Traits>(async () => Object.assign({}, ...await Promise.all([charger<Traits>('traits'), charger<Traits>('traits-mots')])))
 export const useTraitsKana = creerChargement<Traits>(() => charger('kana'))
 /** Un MP3 par son, en base64 : un seul fichier, donc tout marche hors ligne. */
 export const useSonsKana = creerChargement<Record<string, string>>(() => charger('sons-kana'))

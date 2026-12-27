@@ -2,7 +2,7 @@
 
 Usage : python3 -I contenu/lecons.py
 Entrées : contenu/lecons-kanji.txt, contenu/sources/kanjivg.xml.gz, mots.json et kanji.json déjà préparés
-Sorties : site/public/contenu/lecons.json, traits.json, kana.json
+Sorties : site/public/contenu/lecons.json, traits.json, traits-mots.json (les kanji des mots qui n'ont pas de leçon), kana.json
 """
 import collections, gzip, json, re, sys, tarfile
 from pathlib import Path
@@ -31,9 +31,12 @@ def lire_lecons():
     return res
 
 
-def fiches_ajoutees():
+def kanjidic():
     with tarfile.open(ICI / "sources" / "kanjidic2-all.tgz") as t:
-        tous = json.load(t.extractfile(next(m for m in t.getmembers() if m.isfile())))["characters"]
+        return json.load(t.extractfile(next(m for m in t.getmembers() if m.isfile())))["characters"]
+
+
+def fiches_ajoutees(tous):
     res = {}
     for c in tous:
         if c["literal"] in AJOUTS:
@@ -124,7 +127,8 @@ def lire_traits(voulus):
 
 def main():
     mots, kanji = (json.loads((D / f"{n}.json").read_text(encoding="utf-8")) for n in ("mots", "kanji"))
-    kanji |= fiches_ajoutees()
+    tous = kanjidic()
+    kanji |= fiches_ajoutees(tous)
     lecons = lire_lecons()
     compte = collections.Counter(k for l in lecons for k, _ in l["fiches"])
     problemes = [f"en double : {k}" for k, n in compte.items() if n > 1] + [f"absent des leçons : {k} (N{kanji[k]['niveau']})" for k in kanji if k not in compte]
@@ -140,17 +144,22 @@ def main():
             on, kun = lectures_utiles(k, kanji[k], mots, l["niveau"], choix[k])
             fiches.append(dict(kanji=k, sens=sens.partition(" > ")[0], on=on, kun=kun, mots=choix[k]))
         sorties.append(dict(id=f"n{l['niveau']}-{rangs[l['niveau']]}", niveau=l["niveau"], titre=l["titre"], kanji=fiches))
-    traits = lire_traits(set(kanji))
+    # Pour retracer un mot raté en entier, même quand un de ses kanji n'a pas de leçon.
+    autres = {k for m in mots for k in KANJI.findall(m["ecriture"])} - set(kanji) - {"々"}
+    traits, traits_mots = lire_traits(set(kanji)), dict(sorted(lire_traits(autres).items()))
     faux = [k for k in kanji if len(traits.get(k, [])) != kanji[k]["traits"]]
+    # Quelques kanji ont deux formes admises, comme 謎.
+    comptes = {c["literal"]: c["misc"]["strokeCounts"] for c in tous}
+    faux += [k for k in autres if len(traits_mots.get(k, [])) not in comptes.get(k, [])]
     if faux:
         sys.exit(f"nombre de traits différent de KANJIDIC2 : {faux}")
     kana = dict(sorted(lire_traits(KANA).items()))
     if len(kana) != 142:
         sys.exit(f"tracé absent : {KANA - set(kana)}")
-    for nom, x in (("lecons", sorties), ("traits", traits), ("kana", kana)):
+    for nom, x in (("lecons", sorties), ("traits", traits), ("traits-mots", traits_mots), ("kana", kana)):
         (D / f"{nom}.json").write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     n = [len(f["mots"]) for l in sorties for f in l["kanji"]]
-    print(dict(rangs), "leçons,", sum(n), "mots,", n.count(0), "kanji sans mot,", len(traits), "tracés,", len(kana), "kana")
+    print(dict(rangs), "leçons,", sum(n), "mots,", n.count(0), "kanji sans mot,", len(traits), "tracés,", len(traits_mots), "tracés de plus pour les mots,", len(kana), "kana")
     if "--liste" in sys.argv:
         par = {m["id"]: m for m in mots}
         for l in sorties:
