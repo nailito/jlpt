@@ -1,289 +1,325 @@
 # yoyaku | contexte | 4 | 予約|よやく
 ? あのレストランは人が多いから、（　）しておいたほうがいいですよ。
 + 予約
-- 遠慮
-- 経験
-- 故障
+> « Réservation » : le restaurant est plein, donc on réserve une table avant d'y aller.
+- 遠慮 = « Retenue » : えんりょする, c'est se gêner, ne pas oser. Pour être sûr d'avoir une table, il faut よやく.
+- 経験 = « Expérience » : けいけん est ce que l'on a déjà vécu. Pour être sûr d'avoir une table, il faut よやく.
+- 故障 = « Panne » : こしょう se dit d'une machine. Pour être sûr d'avoir une table, il faut よやく.
 = Il y a du monde dans ce restaurant, il vaut mieux réserver.
 
 # kosho | contexte | 4 | 故障|こしょう
 ? エアコンが（　）して、部屋がとても暑いです。
 + 故障
-- 失敗
-- 心配
-- 失礼
+> « Panne » : le climatiseur ne marche plus, donc il fait très chaud.
+- 失敗 = « Échec » : しっぱいする se dit d'une personne qui rate quelque chose. Une machine, elle, tombe en panne : こしょう.
+- 心配 = « Inquiétude » : しんぱいする se dit d'une personne. Une machine tombe en panne : こしょう.
+- 失礼 = « Impolitesse » : しつれいする se dit d'une personne. Une machine tombe en panne : こしょう.
 = La climatisation est en panne, il fait très chaud dans la pièce.
 
 # keiken | contexte | 4 | 経験|けいけん
 ? 外国で働いた（　）がありますか。
 + 経験
-- 習慣
-- 約束
-- 原因
+> « Expérience » : 〜たけいけんがある veut dire « avoir déjà fait quelque chose », ici travailler à l'étranger.
+- 習慣 = « Habitude » : しゅうかん se dit de ce que l'on fait régulièrement. Pour ce que l'on a déjà vécu, はたらいた, il faut けいけん.
+- 約束 = « Promesse, rendez-vous » : やくそく parle de l'avenir. はたらいた est au passé, on parle de ce qu'on a vécu : けいけん.
+- 原因 = « Cause » : げんいん dit pourquoi une chose arrive. Ici, on demande si la personne l'a déjà fait : けいけん.
 = Avez-vous déjà travaillé à l'étranger ?
 
 # shukan | contexte | 4 | 習慣|しゅうかん
 ? 毎朝、公園を散歩するのが父の（　）です。
 + 習慣
-- 経験
-- 都合
-- 原因
+> « Habitude » : il se promène chaque matin, まいあさ, donc c'est une habitude.
+- 経験 = « Expérience » : けいけん est ce que l'on a vécu au moins une fois. Ce que l'on fait chaque matin est しゅうかん.
+- 都合 = « Disponibilité » : つごう dit si un moment convient. Ce que l'on fait chaque matin est しゅうかん.
+- 原因 = « Cause » : げんいん dit pourquoi une chose arrive. Ce que l'on fait chaque matin est しゅうかん.
 = Mon père a l'habitude de se promener au parc chaque matin.
 
 # tsugo | contexte | 4 | 都合|つごう
 ? 明日は（　）が悪いので、あさって会いませんか。
 + 都合
-- 用事
-- 予定
-- 約束
+> « Ce qui convient » : つごうがわるい veut dire « ce moment ne me convient pas ». On propose donc un autre jour.
+- 用事 = « Chose à faire » : on dit ようじがあります, pas ようじがわるい. Avec わるい, il faut つごう.
+- 予定 = « Programme » : on dit よていがあります, pas よていがわるい. Avec わるい, il faut つごう.
+- 約束 = « Rendez-vous » : on dit やくそくがあります, pas やくそくがわるい. Avec わるい, il faut つごう.
 = Demain ne m'arrange pas, on se voit après-demain ?
 
 # kyomi | contexte | 4 | 興味|きょうみ
 ? 私は日本の歴史に（　）があります。
 + 興味
-- 趣味
-- 経験
-- 都合
+> « Intérêt » : 〜にきょうみがあります veut dire « s'intéresser à ». Ici, c'est l'histoire du Japon.
+- 趣味 = « Loisir » : on dit しゅみはれきしです, « mon loisir est l'histoire ». Avec 〜にあります, il faut きょうみ.
+- 経験 = « Expérience » : on n'a pas l'expérience de l'histoire d'un pays. On s'y intéresse : きょうみがあります.
+- 都合 = « Disponibilité » : つごう dit si un moment convient. Pour dire que l'on s'intéresse à quelque chose, il faut きょうみ.
 = Je m'intéresse à l'histoire du Japon.
 
 # enryo | contexte | 4 | 遠慮|えんりょ
 ? たくさんありますから、（　）しないで食べてください。
 + 遠慮
-- 出席
-- 失敗
-- 利用
+> « Retenue » : えんりょしないで veut dire « ne vous gênez pas ». Il y en a beaucoup, on peut se servir.
+- 出席 = « Présence » : しゅっせき se dit d'un cours ou d'une réunion. Pour inviter à manger sans se gêner, il faut えんりょ.
+- 失敗 = « Échec » : しっぱいしないで veut dire « ne ratez pas ». Pour inviter à manger sans se gêner, il faut えんりょ.
+- 利用 = « Utilisation » : りようしないで veut dire « sans utiliser », mais quoi ? Pour inviter à manger sans se gêner, il faut えんりょ.
 = Il y en a beaucoup, mangez sans vous gêner.
 
 # rusu | contexte | 4 | 留守|るす
 ? 家に電話をかけましたが、山田さんは（　）でした。
 + 留守
-- 会話
-- 景色
-- 返事
+> « Absent de chez soi » : on a appelé chez Yamada, mais personne n'a répondu.
+- 会話 = « Conversation » : une personne n'est pas une conversation. Si l'appel n'a servi à rien, Yamada était るす, absent.
+- 景色 = « Paysage » : une personne n'est pas un paysage ! Si l'appel n'a servi à rien, Yamada était るす, absent.
+- 返事 = « Réponse » : justement, il n'y en a pas eu. Quelqu'un qui n'est pas chez lui est るす.
 = J'ai appelé chez Yamada, mais il n'y avait personne.
 
 # genin | contexte | 4 | 原因|げんいん
 ? 警察は、火事の（　）を調べています。
 + 原因
-- 約束
-- 習慣
-- 会話
+> « Cause » : la police cherche pourquoi l'incendie est arrivé.
+- 約束 = « Promesse, rendez-vous » : un incendie ne promet rien. La police cherche pourquoi il est arrivé : げんいん.
+- 習慣 = « Habitude » : un incendie n'a pas d'habitude. La police cherche pourquoi il est arrivé : げんいん.
+- 会話 = « Conversation » : un incendie ne parle pas. La police cherche pourquoi il est arrivé : げんいん.
 = La police cherche la cause de l'incendie.
 
 # shikkari | contexte | 4 | しっかり|しっかり
 ? 危ないですから、手すりに（　）つかまってください。
 + しっかり
-- はっきり
-- すっかり
-- そろそろ
+> « Fermement » : c'est dangereux, donc il faut bien se tenir à la rampe.
+- はっきり = « Clairement » : はっきり va avec voir, entendre ou dire. Pour se tenir solidement, il faut しっかり.
+- すっかり = « Complètement » : すっかり va avec oublier ou changer. Pour se tenir solidement, il faut しっかり.
+- そろそろ = « Bientôt » : そろそろ dit qu'il est temps de faire quelque chose. Ici, le danger est déjà là : il faut bien se tenir, しっかり.
 = C'est dangereux, tenez-vous bien à la rampe.
 
 # sukkari | contexte | 4 | すっかり|すっかり
 ? 忙しくて、友だちとの約束を（　）忘れていました。
 + すっかり
-- はっきり
-- しっかり
-- なるべく
+> « Complètement » : すっかりわすれる veut dire « oublier totalement ». C'est une expression très courante.
+- はっきり = « Clairement » : はっきり va avec おぼえる, « se souvenir clairement ». Pour un oubli total, il faut すっかり.
+- しっかり = « Fermement, sérieusement » : on n'oublie pas « sérieusement ». Pour un oubli total, il faut すっかり.
+- なるべく = « Autant que possible » : なるべく se dit d'un effort voulu. On n'a pas oublié exprès : il faut すっかり, « complètement ».
 = J'étais occupé et j'avais complètement oublié mon rendez-vous avec un ami.
 
 # sorosoro | contexte | 4 | そろそろ|そろそろ
 ? もう九時ですね。（　）失礼します。
 + そろそろ
-- ほとんど
-- ちっとも
-- はっきり
+> « Bientôt, il est temps de » : il est déjà neuf heures, donc on annonce qu'on va partir.
+- ほとんど = « Presque » : ほとんど parle d'une quantité, comme ほとんどおわった. Pour dire « il est temps de partir », il faut そろそろ.
+- ちっとも = « Pas du tout » : ちっとも demande un verbe négatif. Pour dire « il est temps de partir », il faut そろそろ.
+- はっきり = « Clairement » : はっきり va avec voir, entendre ou dire. Pour dire « il est temps de partir », il faut そろそろ.
 = Il est déjà neuf heures. Je vais bientôt y aller.
 
 # nakanaka | contexte | 4 | 中々|なかなか
 ? 三十分も待っていますが、バスが（　）来ません。
 + なかなか
-- なるべく
-- そろそろ
-- たまに
+> « Pas facilement, tarder à » : なかなか来ません veut dire que le bus met longtemps à venir. On attend depuis trente minutes.
+- なるべく = « Autant que possible » : なるべく se dit d'un effort voulu. Le bus qui tarde à venir, c'est なかなか来ません.
+- そろそろ = « Bientôt » : on dirait そろそろ来ます, « il va arriver ». Avec 来ません, la phrase dit qu'il tarde : なかなか.
+- たまに = « De temps en temps » : on n'attend qu'un seul bus, depuis trente minutes. Il tarde à venir : なかなか来ません.
 = J'attends depuis trente minutes, mais le bus tarde à venir.
 
 # mezurashii | contexte | 4 | 珍しい|めずらしい
 ? これは、日本ではほとんど見られない（　）花です。
 + 珍しい
-- 厳しい
-- 正しい
-- 恥ずかしい
+> « Rare » : on ne voit presque pas cette fleur au Japon.
+- 厳しい = « Sévère » : きびしい se dit d'une personne ou d'une règle. Une fleur que l'on ne voit presque pas est rare : めずらしい.
+- 正しい = « Juste, correct » : ただしい se dit d'une réponse. Une fleur que l'on ne voit presque pas est rare : めずらしい.
+- 恥ずかしい = « Honteux, gênant » : はずかしい se dit d'une situation. Une fleur que l'on ne voit presque pas est rare : めずらしい.
 = C'est une fleur rare, qu'on ne voit presque pas au Japon.
 
 # fukuzatsu | contexte | 4 | 複雑|ふくざつ
 ? この機械は使い方が（　）で、よく分かりません。
 + 複雑
-- 簡単
-- 熱心
-- 親切
+> « Compliqué » : on ne comprend pas comment utiliser la machine.
+- 簡単 = « Simple » : on comprendrait tout de suite. Avec よくわかりません, il faut le contraire : ふくざつ.
+- 熱心 = « Enthousiaste » : ねっしん se dit d'une personne qui fait des efforts. Un mode d'emploi difficile à comprendre est ふくざつ.
+- 親切 = « Gentil » : しんせつ se dit d'une personne. Un mode d'emploi difficile à comprendre est ふくざつ.
 = Le mode d'emploi de cette machine est compliqué, je ne comprends pas bien.
 
 # nesshin | contexte | 4 | 熱心|ねっしん
 ? リンさんは（　）に勉強しているので、日本語がどんどん上手になります。
 + 熱心
-- 残念
-- 複雑
-- 邪魔
+> « Avec ardeur » : Lin travaille beaucoup, donc son japonais progresse vite.
+- 残念 = « Dommage » : ざんねん exprime un regret. Pour quelqu'un qui étudie avec cœur, il faut ねっしん.
+- 複雑 = « Compliqué » : ふくざつ se dit d'une chose, pas de la façon d'étudier. Avec cœur, c'est ねっしん.
+- 邪魔 = « Gênant » : じゃま se dit de ce qui dérange. Pour quelqu'un qui étudie avec cœur, il faut ねっしん.
 = Lin étudie avec ardeur, son japonais progresse vite.
 
 # reji | contexte | 4 | レジ|レジ
 ? お金は、あちらの（　）で払ってください。
 + レジ
-- ベル
-- ガラス
-- スーツ
+> « Caisse » : はらう veut dire « payer », et on paie à la caisse.
+- ベル = « Sonnette » : elle sert à appeler quelqu'un. Pour payer, はらう, on va à la caisse : レジ.
+- ガラス = « Verre », la matière : une fenêtre est en ガラス. Pour payer, はらう, on va à la caisse : レジ.
+- スーツ = « Costume » : c'est un vêtement. Pour payer, はらう, on va à la caisse : レジ.
 = Veuillez payer à la caisse, là-bas.
 
 # arubaito | contexte | 4 | アルバイト|アルバイト
 ? 兄は大学に通いながら、週に三日、レストランで（　）をしています。
 + アルバイト
-- ガソリン
-- スーツ
-- アクセサリー
+> « Petit boulot » : il est étudiant et travaille trois jours par semaine dans un restaurant.
+- ガソリン = « Essence » : on en met dans une voiture. Ce qu'un étudiant fait dans un restaurant, c'est アルバイト, un petit boulot.
+- スーツ = « Costume » : on le porte, avec きる. Avec をしています, dans un restaurant, il faut アルバイト, un petit boulot.
+- アクセサリー = « Bijou » : on peut dire アクセサリーをしている, « porter un bijou », mais pas « trois jours par semaine au restaurant ». Il faut アルバイト.
 = Mon grand frère va à l'université et travaille trois jours par semaine dans un restaurant.
 
 # hirou | contexte | 4 | 拾う|ひろう
 ? 道で財布を（　）ので、交番に届けました。
 + 拾った
-- 捨てた = 捨てる, « jeter »
-- 投げた = 投げる, « lancer »
-- 選んだ = 選ぶ, « choisir »
+> « J'ai ramassé » : on a trouvé un portefeuille par terre et on l'a porté au poste de police.
+- 捨てた = « J'ai jeté » : on ne peut pas porter à la police ce que l'on a jeté. On l'a d'abord ramassé : ひろった.
+- 投げた = « J'ai lancé » : on ne lance pas un portefeuille avant de le porter à la police. On l'a ramassé : ひろった.
+- 選んだ = « J'ai choisi » : on choisit dans un magasin, pas dans la rue. Un objet trouvé par terre, on le ramasse : ひろった.
 = J'ai ramassé un portefeuille dans la rue, alors je l'ai porté au poste de police.
 
 # maniau | contexte | 4 | 間に合う|まにあう
 ? 駅まで走ったので、電車に（　）。
 + 間に合いました
-- 遅れました = 遅れる, « être en retard » : courir n'en serait pas la raison
-- 見つかりました = 見つかる, « être trouvé »
-- 過ぎました = 過ぎる, « dépasser », ne va pas avec に ici
+> « Je suis arrivé à temps » : j'ai couru, donc j'ai eu mon train.
+- 遅れました = « J'ai été en retard » : ので donne la raison. Courir fait arriver à temps, pas en retard : まにあいました.
+- 見つかりました = « A été trouvé » : 見つかる se dit d'une chose que l'on cherchait. Un train que l'on attrape en courant : まにあいました.
+- 過ぎました = « A dépassé » : すぎる se dit d'une heure ou d'un endroit. Un train que l'on attrape en courant : まにあいました.
 = J'ai couru jusqu'à la gare, j'ai donc eu mon train.
 
 # katazukeru | contexte | 4 | 片付ける|かたづける
 ? 友だちが来る前に、部屋を（　）。
 + 片付けました
-- 捨てました = 捨てる, « jeter »
-- 集めました = 集める, « rassembler », pour plusieurs choses
-- 続けました = 続ける, « continuer »
+> « J'ai rangé » : un ami vient, donc on met de l'ordre dans la chambre.
+- 捨てました = « J'ai jeté » : on jette des déchets, pas une chambre entière ! Avant une visite, on la range : かたづけました.
+- 集めました = « J'ai rassemblé » : あつめる se dit de plusieurs choses ou personnes. Une chambre, on la range : かたづけました.
+- 続けました = « J'ai continué » : つづける se dit d'une activité. Une chambre, avant une visite, on la range : かたづけました.
 = J'ai rangé ma chambre avant l'arrivée d'un ami.
 
 # p-rusu | paraphrase | 4 | 留守|るす
 ? 【両親は今、留守です。】
 + 両親は今、家にいません。
-- 両親は今、寝ています。 = « Mes parents dorment en ce moment. »
-- 両親は今、家で休んでいます。 = « Mes parents se reposent à la maison. »
-- 両親は今、料理をしています。 = « Mes parents font la cuisine. »
+> « Ne sont pas à la maison » : c'est exactement le sens de るす, « absent de chez soi ».
+- 両親は今、寝ています。 = « Ils dorment » : ils seraient donc à la maison. るす veut dire qu'ils n'y sont pas.
+- 両親は今、家で休んでいます。 = « Ils se reposent à la maison » : ils seraient chez eux. るす veut dire qu'ils n'y sont pas.
+- 両親は今、料理をしています。 = « Ils font la cuisine » : ils seraient donc à la maison. るす veut dire qu'ils n'y sont pas.
 = 留守 : absent de chez soi. Mes parents ne sont pas à la maison en ce moment.
 
 # p-ayamaru | paraphrase | 4 | 謝る|あやまる
 ? 【弟は母に謝りました。】
 + 弟は母に「ごめんなさい」と言いました。
-- 弟は母に「ありがとう」と言いました。 = Il aurait remercié : お礼を言う
-- 弟は母に「行ってきます」と言いました。 = Il aurait annoncé son départ
-- 弟は母に「おやすみなさい」と言いました。 = Il aurait souhaité bonne nuit
+> « A dit pardon » : あやまる veut dire « s'excuser », donc dire ごめんなさい.
+- 弟は母に「ありがとう」と言いました。 = « A dit merci » : ce serait おれいを言う. あやまる veut dire « s'excuser » : ごめんなさい.
+- 弟は母に「行ってきます」と言いました。 = « A dit j'y vais » : on le dit en partant de chez soi. あやまる veut dire « s'excuser » : ごめんなさい.
+- 弟は母に「おやすみなさい」と言いました。 = « A dit bonne nuit » : on le dit avant de dormir. あやまる veut dire « s'excuser » : ごめんなさい.
 = 謝る : s'excuser. Mon petit frère s'est excusé auprès de notre mère.
 
 # p-suku | paraphrase | 4 | 空く|すく
 ? 【電車は空いていました。】
 + 電車には、人が少ししかいませんでした。
-- 電車には、人がおおぜいいました。 = « Il y avait beaucoup de monde » : 込んでいました
-- 電車は、とても速かったです。 = « Le train était très rapide. »
-- 電車は、少し遅れました。 = « Le train a eu un peu de retard. »
+> « Il y avait peu de monde » : すいている se dit d'un train presque vide.
+- 電車には、人がおおぜいいました。 = « Il y avait beaucoup de monde » : c'est le contraire, こんでいました. すいている veut dire « presque vide ».
+- 電車は、とても速かったです。 = « Il était très rapide » : すいている ne parle pas de vitesse, mais du nombre de gens. Il y en avait peu.
+- 電車は、少し遅れました。 = « Il a eu un peu de retard » : すいている ne parle pas de l'heure, mais du nombre de gens. Il y en avait peu.
 = 空く（すく） : se vider, être peu rempli. Il y avait peu de monde dans le train.
 
 # p-kiken | paraphrase | 4 | 危険|きけん
 ? 【この川で泳ぐのは危険です。】
 + この川で泳ぐのは危ないです。
-- この川で泳ぐのは楽しいです。 = « Nager dans cette rivière est agréable. »
-- この川で泳ぐのは簡単です。 = « Nager dans cette rivière est facile. »
-- この川で泳ぐのは初めてです。 = « C'est la première fois que je nage dans cette rivière. »
+> « C'est dangereux » : あぶない et きけん veulent dire la même chose.
+- この川で泳ぐのは楽しいです。 = « C'est agréable » : きけん dit que l'on peut se faire mal. Le mot de même sens est あぶない.
+- この川で泳ぐのは簡単です。 = « C'est facile » : きけん ne dit pas si c'est facile, mais que l'on peut se faire mal : あぶない.
+- この川で泳ぐのは初めてです。 = « C'est la première fois » : きけん ne parle pas de cela. Il dit que l'on peut se faire mal : あぶない.
 = 危険 et 危ない : dangereux. Il est dangereux de nager dans cette rivière.
 
 # p-utsukushii | paraphrase | 4 | 美しい|うつくしい
 ? 【この町は景色が美しいです。】
 + この町は景色がきれいです。
-- この町は景色が有名です。 = « Le paysage de cette ville est connu. »
-- この町は景色が珍しいです。 = « Le paysage de cette ville est rare. »
-- この町は景色が変わりました。 = « Le paysage de cette ville a changé. »
+> « Est beau » : きれい et うつくしい veulent dire la même chose pour un paysage.
+- この町は景色が有名です。 = « Est célèbre » : un beau paysage peut être peu connu. うつくしい veut dire « beau » : きれい.
+- この町は景色が珍しいです。 = « Est rare » : めずらしい se dit de ce que l'on voit peu. うつくしい veut dire « beau » : きれい.
+- この町は景色が変わりました。 = « A changé » : うつくしい ne parle pas d'un changement. Il veut dire « beau » : きれい.
 = 美しい et きれい : beau. Le paysage de cette ville est beau.
 
 # p-jubun | paraphrase | 4 | 十分|じゅうぶん
 ? 【お金は十分あります。】
 + お金は足ります。
-- お金は足りません。 = « Il manque de l'argent », le contraire
-- お金は少ししかありません。 = « Il n'y a que peu d'argent. »
-- お金はもうありません。 = « Il n'y a plus d'argent. »
+> « Il y en a assez » : たりる veut dire « suffire », comme じゅうぶんある.
+- お金は足りません。 = « Il en manque » : c'est le contraire. じゅうぶん veut dire « assez » : たります.
+- お金は少ししかありません。 = « Il n'y en a que peu » : 少ししか dit que c'est trop peu. じゅうぶん veut dire « assez » : たります.
+- お金はもうありません。 = « Il n'y en a plus » : じゅうぶん veut dire « assez », donc il y a de l'argent : たります.
 = 十分（じゅうぶん） : suffisamment. Il y a assez d'argent.
 
 # p-hieru | paraphrase | 4 | 冷える|ひえる
 ? 【このビールはよく冷えています。】
 + このビールはとても冷たいです。
-- このビールはとても古いです。 = « Cette bière est très vieille. »
-- このビールはとてもおいしいです。 = « Cette bière est très bonne. »
-- このビールはまだ温かいです。 = « Cette bière est encore chaude », le contraire
+> « Est très froide » : une bière bien refroidie, ひえている, est froide : つめたい.
+- このビールはとても古いです。 = « Est très vieille » : ひえている ne parle pas de l'âge. La bière a refroidi, donc elle est つめたい.
+- このビールはとてもおいしいです。 = « Est très bonne » : une bière froide n'est pas toujours bonne. ひえている dit seulement qu'elle est つめたい.
+- このビールはまだ温かいです。 = « Est encore chaude » : c'est le contraire. ひえている veut dire qu'elle a refroidi : つめたい.
 = 冷える : refroidir. Cette bière est bien fraîche.
 
 # p-nebo | paraphrase | 4 | 寝坊|ねぼう
 ? 【今朝、寝坊しました。】
 + 今朝、起きるのが遅くなりました。
-- 今朝、いつもより早く起きました。 = « Je me suis levé plus tôt que d'habitude », le contraire
-- 昨日の夜、寝ませんでした。 = « Je n'ai pas dormi hier soir. »
-- 今朝、気分が悪くなりました。 = « Je me suis senti mal ce matin. »
+> « Je me suis levé tard » : ねぼうする veut dire « dormir trop longtemps le matin ».
+- 今朝、いつもより早く起きました。 = « Je me suis levé plus tôt que d'habitude » : c'est le contraire. ねぼうする veut dire « se lever trop tard ».
+- 昨日の夜、寝ませんでした。 = « Je n'ai pas dormi » : c'est l'inverse, on a trop dormi ! ねぼうする veut dire « se lever trop tard ».
+- 今朝、気分が悪くなりました。 = « Je me suis senti mal » : ねぼうする ne parle pas de santé. On s'est levé trop tard.
 = 寝坊する : se réveiller trop tard. Je me suis levé en retard ce matin.
 
 # p-orei | paraphrase | 4 | お礼|おれい
 ? 【田中さんにお礼を言いました。】
 + 田中さんに「ありがとうございました」と言いました。
-- 田中さんに「すみませんでした」と言いました。 = Ce serait s'excuser : 謝る
-- 田中さんに「おめでとうございます」と言いました。 = Ce serait féliciter
-- 田中さんに「お元気ですか」と言いました。 = Ce serait demander des nouvelles
+> « A dit merci » : おれいを言う veut dire « remercier », donc dire ありがとうございました.
+- 田中さんに「すみませんでした」と言いました。 = « A dit pardon » : ce serait あやまる. おれいを言う veut dire « remercier ».
+- 田中さんに「おめでとうございます」と言いました。 = « A dit félicitations » : on le dit pour un mariage ou une réussite. おれいを言う veut dire « remercier ».
+- 田中さんに「お元気ですか」と言いました。 = « A demandé comment il allait » : c'est une salutation. おれいを言う veut dire « remercier ».
 = お礼 : remerciement. J'ai remercié Tanaka.
 
 # p-sotsugyo | paraphrase | 4 | 卒業|そつぎょう
 ? 【兄は今年の三月に大学を卒業しました。】
 + 兄は今年の三月まで大学生でした。
-- 兄は今年の三月に大学に入りました。 = « Il est entré à l'université en mars » : 入学
-- 兄は今年の三月から大学で働いています。 = « Il travaille à l'université depuis mars. »
-- 兄は今年の三月に大学を見に行きました。 = « Il est allé voir l'université en mars. »
+> « Il était étudiant jusqu'en mars » : そつぎょうする veut dire « finir ses études ». Il ne l'est donc plus.
+- 兄は今年の三月に大学に入りました。 = « Il est entré à l'université en mars » : ce serait 入学する, le contraire de そつぎょうする.
+- 兄は今年の三月から大学で働いています。 = « Il travaille à l'université depuis mars » : il y a fini ses études, そつぎょう. On ne sait pas s'il y travaille.
+- 兄は今年の三月に大学を見に行きました。 = « Il est allé voir l'université » : そつぎょうする veut dire « finir ses études », pas « visiter ».
 = 卒業する : finir ses études. Mon grand frère a été étudiant jusqu'en mars.
 
 # p-kosho | paraphrase | 4 | 故障|こしょう
 ? 【うちのテレビは故障しています。】
 + うちのテレビは壊れています。
-- うちのテレビは古くなっています。 = « Notre télévision est devenue vieille. »
-- うちのテレビは消えています。 = « Notre télévision est éteinte. »
-- うちのテレビは汚れています。 = « Notre télévision est sale. »
+> « Est cassée » : こわれている et こしょうしている se disent d'une machine qui ne marche plus.
+- うちのテレビは古くなっています。 = « Est vieille » : une vieille télé peut encore marcher. こしょう veut dire qu'elle ne marche plus.
+- うちのテレビは消えています。 = « Est éteinte » : on peut la rallumer. こしょう veut dire qu'elle ne marche plus.
+- うちのテレビは汚れています。 = « Est sale » : elle peut quand même marcher. こしょう veut dire qu'elle ne marche plus.
 = 故障する et 壊れる : être en panne. Notre télévision est en panne.
 
 # p-tazuneru | paraphrase | 4 | 訪ねる|たずねる
 ? 【昨日、先生のお宅を訪ねました。】
 + 昨日、先生の家へ行きました。
-- 昨日、先生に家で電話をかけました。 = « J'ai téléphoné au professeur depuis chez moi. »
-- 昨日、先生が家へ来ました。 = « Le professeur est venu chez moi. »
-- 昨日、先生の家を探しました。 = « J'ai cherché la maison du professeur. »
+> « Je suis allé chez lui » : おたく est sa maison et たずねる veut dire « rendre visite ».
+- 昨日、先生に家で電話をかけました。 = « Je lui ai téléphoné de chez moi » : たずねる veut dire « rendre visite ». On est donc allé chez lui.
+- 昨日、先生が家へ来ました。 = « Il est venu chez moi » : c'est l'inverse. 先生のおたく est la maison du professeur, et c'est moi qui y vais.
+- 昨日、先生の家を探しました。 = « J'ai cherché sa maison » : ce serait さがす. たずねる veut dire « rendre visite ».
 = 訪ねる : rendre visite. お宅 : la maison d'une autre personne, dit poliment. Hier, je suis allé chez mon professeur.
 
 # p-taitei | paraphrase | 4 | 大抵|たいてい
 ? 【日曜日は、たいてい家にいます。】
 + 日曜日は、ほとんど家にいます。
-- 日曜日は、たまに家にいます。 = « Je suis parfois à la maison », trop rare
-- 日曜日は、一人で家にいます。 = « Je suis seul à la maison. »
-- 日曜日は、午後だけ家にいます。 = « Je suis à la maison l'après-midi seulement. »
+> « Presque toujours à la maison » : たいてい et ほとんど disent ici « la plupart du temps ».
+- 日曜日は、たまに家にいます。 = « Parfois à la maison » : たまに veut dire « rarement ». たいてい veut dire « la plupart du temps ».
+- 日曜日は、一人で家にいます。 = « Seul à la maison » : たいてい ne dit pas avec qui, mais combien de fois : la plupart du temps.
+- 日曜日は、午後だけ家にいます。 = « Seulement l'après-midi » : たいてい ne parle pas de l'heure. Il dit « la plupart des dimanches ».
 = たいてい : la plupart du temps. Le dimanche, je suis presque toujours à la maison.
 
 # p-shotai | paraphrase | 4 | 招待|しょうたい
 ? 【友だちに誕生日のパーティーに招待されました。】
 + 友だちに「誕生日のパーティーに来てください」と言われました。
-- 友だちに「誕生日のパーティーを手伝ってください」と言われました。 = L'ami aurait demandé de l'aide
-- 友だちに「誕生日のパーティーをやめましょう」と言われました。 = L'ami aurait proposé d'annuler
-- 友だちに「誕生日のパーティーは楽しかったです」と言われました。 = L'ami aurait parlé d'une fête passée
+> « Il m'a dit de venir » : しょうたいする veut dire « inviter », donc dire 来てください.
+- 友だちに「誕生日のパーティーを手伝ってください」と言われました。 = « Il m'a demandé de l'aide » : on vient travailler ! しょうたいされる veut dire « être invité » : 来てください.
+- 友だちに「誕生日のパーティーをやめましょう」と言われました。 = « Il a proposé d'annuler » : il n'y aurait plus de fête. しょうたいされる veut dire « être invité » : 来てください.
+- 友だちに「誕生日のパーティーは楽しかったです」と言われました。 = « Il a dit que c'était bien » : la fête serait passée. しょうたいされる veut dire « être invité » : 来てください.
 = 招待する : inviter. Un ami m'a invité à sa fête d'anniversaire.
 
 # p-komu | paraphrase | 4 | 込む|こむ
 ? 【今朝のバスは込んでいました。】
 + 今朝のバスには、人がたくさん乗っていました。
-- 今朝のバスには、だれも乗っていませんでした。 = « Il n'y avait personne », le contraire
-- 今朝のバスは、なかなか来ませんでした。 = « Le bus a tardé à venir. »
-- 今朝のバスは、とてもきれいでした。 = « Le bus était très propre. »
+> « Il y avait beaucoup de monde dedans » : こんでいる se dit d'un bus plein.
+- 今朝のバスには、だれも乗っていませんでした。 = « Il n'y avait personne » : c'est le contraire. こんでいる veut dire « plein de monde ».
+- 今朝のバスは、なかなか来ませんでした。 = « Il a tardé à venir » : こんでいる ne parle pas de l'heure, mais du nombre de gens. Il y en avait beaucoup.
+- 今朝のバスは、とてもきれいでした。 = « Il était très propre » : こんでいる ne parle pas de propreté, mais du nombre de gens. Il y en avait beaucoup.
 = 込む : être bondé. Il y avait beaucoup de monde dans le bus ce matin.
 
 # o-yori | ordre | 5 | gram:yori-hou
@@ -405,129 +441,145 @@
 # u-kawaku | usage | 4 | 乾く|かわく
 ? 【かわく】
 + 天気がよかったので、せんたくした服がすぐにかわきました。
-- 長い時間歩いて、足がかわきました。 = Il faut つかれました, « j'ai les jambes fatiguées »
-- れいぞうこに入れたら、ビールがよくかわきました。 = Il faut ひえました, « a bien refroidi »
-- みんなが電車をおりて、中がかわきました。 = Il faut すきました, « s'est vidé »
+> « A séché » : かわく se dit d'une chose mouillée qui n'a plus d'eau, ici le linge au soleil.
+- 長い時間歩いて、足がかわきました。 = Après une longue marche, les jambes sont fatiguées : つかれました. かわく se dit du linge mouillé.
+- れいぞうこに入れたら、ビールがよくかわきました。 = Au frigo, une bière devient froide : ひえました. かわく se dit du linge mouillé qui sèche.
+- みんなが電車をおりて、中がかわきました。 = Quand les gens descendent, le train se vide : すきました. かわく se dit du linge mouillé qui sèche.
 = 乾く（かわく） : sécher. Il faisait beau, le linge a vite séché.
 
 # u-hieru | usage | 4 | 冷える|ひえる
 ? 【ひえる】
 + れいぞうこに入れておいたお茶が、よくひえています。
-- くすりを飲んで一日ねていたら、高いねつがやっとひえました。 = Il faut 下がりました, « la fièvre est tombée »
-- 新しい先生は、学生にひえています。 = Il faut つめたいです, « froid » en parlant d'une personne
-- この時計は古いので、毎日五分ひえます。 = Il faut おくれます, « prend du retard »
+> « Est bien froid » : ひえる se dit d'une boisson qui devient froide, ici au frigo.
+- くすりを飲んで一日ねていたら、高いねつがやっとひえました。 = Une fièvre baisse : ねつが下がりました. ひえる se dit d'une boisson ou d'un plat qui refroidit.
+- 新しい先生は、学生にひえています。 = Une personne froide avec les autres est つめたい. ひえる se dit d'une boisson ou d'un plat qui refroidit.
+- この時計は古いので、毎日五分ひえます。 = Une montre qui perd cinq minutes prend du retard : おくれます. ひえる se dit d'une boisson qui refroidit.
 = 冷える（ひえる） : refroidir. Le thé mis au frigo est bien frais.
 
 # u-tariru | usage | 4 | 足りる|たりる
 ? 【たりる】
 + お金がたりなくて、そのかばんは買えませんでした。
-- 駅まで走ったら、電車の時間にたりました。 = Il faut 間に合いました, « j'ai eu mon train »
-- 今日の仕事は、五時に全部たりました。 = Il faut 終わりました, « a été fini »
-- この青い服は、あなたによくたりますね。 = Il faut にあいます, « te va bien »
+> « Ne pas suffire » : お金がたりない veut dire que l'on n'a pas assez d'argent pour le sac.
+- 駅まで走ったら、電車の時間にたりました。 = Quand on arrive à temps pour le train, on dit まにあいました. たりる veut dire « suffire ».
+- 今日の仕事は、五時に全部たりました。 = Un travail se finit : おわりました. たりる veut dire « suffire », comme pour de l'argent.
+- この青い服は、あなたによくたりますね。 = Un vêtement qui va bien à quelqu'un : にあいますね. たりる veut dire « suffire ».
 = 足りる（たりる） : suffire. Je n'avais pas assez d'argent pour acheter ce sac.
 
 # u-sawagu | usage | 4 | 騒ぐ|さわぐ
 ? 【さわぐ】
 + 子どもたちが夜おそくまでさわいでいて、ねむれませんでした。
-- だれもいないとなりのへやで、さっきから電話がさわいでいます。 = Il faut 鳴って, « sonne »
-- 朝から、強い雨がさわいでいます。 = Il faut ふって, « tombe »
-- 先生は、新しい漢字の読み方をさわぎました。 = Il faut 教えました, « a expliqué »
+> « Faire du bruit, s'agiter » : さわぐ se dit de personnes, ici d'enfants qui empêchent de dormir.
+- だれもいないとなりのへやで、さっきから電話がさわいでいます。 = Un téléphone sonne : なっています. さわぐ se dit de personnes qui font du bruit.
+- 朝から、強い雨がさわいでいます。 = La pluie tombe : ふっています. さわぐ se dit de personnes qui font du bruit.
+- 先生は、新しい漢字の読み方をさわぎました。 = Un professeur enseigne : おしえました. さわぐ se dit de personnes qui font du bruit.
 = 騒ぐ（さわぐ） : faire du bruit, s'agiter. Les enfants ont fait du bruit jusque tard.
 
 # u-hirou | usage | 4 | 拾う|ひろう
 ? 【ひろう】
 + 駅の前でさいふをひろったので、駅の人にとどけました。
-- つかれたので、近くのいすにひろいました。 = Il faut すわりました, « je me suis assis »
-- もういらない紙は、全部このはこの中にひろってください。 = Il faut すてて, « jetez »
-- 会社に電話をひろって、休むと言いました。 = Il faut かけて, « téléphoner »
+> « Ramasser, trouver » : ひろう se dit d'une chose qui est par terre, ici un portefeuille.
+- つかれたので、近くのいすにひろいました。 = Quand on est fatigué, on s'assoit sur une chaise : すわりました. ひろう veut dire « ramasser ».
+- もういらない紙は、全部このはこの中にひろってください。 = Du papier dont on n'a plus besoin, on le jette : すてて. C'est le contraire de ひろう, « ramasser ».
+- 会社に電話をひろって、休むと言いました。 = On dit 電話をかける pour « téléphoner ». ひろう veut dire « ramasser ».
 = 拾う（ひろう） : ramasser. J'ai trouvé un portefeuille devant la gare et je l'ai remis à un employé.
 
 # u-niru | usage | 4 | 似る|にる
 ? 【にる】
 + 私は、顔が母によくにていると言われます。
-- この青いシャツは、あなたによくにていますね。 = Il faut にあって, « te va bien »
-- 駅まで走ったので、バスににました。 = Il faut 間に合いました, « je l'ai eu à temps »
-- 古い時計を、新しいのとにてもらいました。 = Il faut とりかえて, « échanger »
+> « Ressembler » : 母ににている veut dire « ressembler à sa mère ». On parle du visage.
+- この青いシャツは、あなたによくにていますね。 = Un vêtement qui va bien à quelqu'un : にあっています. にる veut dire « ressembler ».
+- 駅まで走ったので、バスににました。 = Quand on court et que l'on a son bus, on dit まにあいました. にる veut dire « ressembler ».
+- 古い時計を、新しいのとにてもらいました。 = Une vieille montre contre une neuve, on l'échange : とりかえて. にる veut dire « ressembler ».
 = 似る（にる） : ressembler. On me dit que je ressemble beaucoup à ma mère.
 
 # u-tsuzukeru | usage | 4 | 続ける|つづける
 ? 【つづける】
 + 母は、十年前からピアノの練習をつづけています。
-- 昨日からずっと、雨がつづけています。 = Il faut つづいて : 続く pour ce qui dure tout seul
-- 私の家から会社までは、バスと電車で一時間つづけます。 = Il faut かかります, « prend une heure »
-- 花に水をやらなかったので、つづけてしまいました。 = Il faut かれて, « elles ont fané »
+> « Continuer » : れんしゅうをつづける se dit d'une personne qui n'arrête pas, ici depuis dix ans.
+- 昨日からずっと、雨がつづけています。 = La pluie dure toute seule : つづいています. つづける demande を et une personne qui continue.
+- 私の家から会社までは、バスと電車で一時間つづけます。 = Un trajet « prend » une heure : かかります. つづける veut dire « ne pas arrêter de faire ».
+- 花に水をやらなかったので、つづけてしまいました。 = Des fleurs sans eau meurent : かれて. つづける veut dire « ne pas arrêter de faire ».
 = 続ける（つづける） : continuer quelque chose. Ma mère pratique le piano depuis dix ans.
 
 # u-hikkosu | usage | 4 | 引っ越す|ひっこす
 ? 【ひっこす】
 + 来月、会社に近い町にひっこすつもりです。
-- つくえをまどの近くにひっこしてください。 = Il faut うごかして, « déplacer » un objet
-- 次の駅で、地下鉄にひっこしてください。 = Il faut のりかえて, « changer de train »
-- 明日は休みなので、一人で映画にひっこします。 = Il faut 行きます, « je vais »
+> « Déménager » : ひっこす veut dire « aller habiter ailleurs », ici plus près du travail.
+- つくえをまどの近くにひっこしてください。 = Un bureau, on le déplace : うごかして. ひっこす se dit d'une personne qui change de maison.
+- 次の駅で、地下鉄にひっこしてください。 = Du train au métro, on change : のりかえて. ひっこす se dit d'une personne qui change de maison.
+- 明日は休みなので、一人で映画にひっこします。 = Au cinéma, on y va, tout simplement : 行きます. ひっこす veut dire « changer de maison ».
 = 引っ越す（ひっこす） : déménager. Je compte déménager près de mon travail le mois prochain.
 
 # u-sewa | usage | 4 | 世話|せわ
 ? 【せわ】
 + 旅行の間、となりの人が犬のせわをしてくれました。
-- 大学に入るために、毎日、数学のせわをしています。 = Il faut 勉強, « étude »
-- 時計がこわれたので、店でせわをしてもらいました。 = Il faut しゅうり, « réparation »
-- 明日の旅行のせわは、もう全部かばんに入れました。 = Il faut にもつ, « bagages »
+> « S'occuper de » : いぬのせわをする, c'est lui donner à manger et le promener.
+- 大学に入るために、毎日、数学のせわをしています。 = Pour entrer à l'université, on étudie : べんきょう. せわ se dit d'une personne ou d'un animal dont on s'occupe.
+- 時計がこわれたので、店でせわをしてもらいました。 = Une montre cassée, on la répare : しゅうり. せわ se dit d'une personne ou d'un animal dont on s'occupe.
+- 明日の旅行のせわは、もう全部かばんに入れました。 = Ce que l'on met dans un sac, ce sont ses affaires : にもつ. せわ se dit d'une personne ou d'un animal.
 = 世話（せわ） : s'occuper de quelqu'un, d'un animal. Le voisin s'est occupé de mon chien.
 
 # u-tochuu | usage | 4 | 途中|とちゅう
 ? 【とちゅう】
 + 学校へ行くとちゅうで、先生に会いました。
-- くだもののとちゅうで、りんごがいちばん好きです。 = Il faut 中, « parmi »
-- つくえのとちゅうに、花がおいてあります。 = Il faut まん中, « au milieu »
-- 新しい家は、駅ととちゅうにあります。 = Il faut 駅と学校の間 ou 駅の近く : 途中 suit un trajet ou une action
+> « En chemin » : 学校へ行くとちゅうで veut dire « pendant que j'allais à l'école ».
+- くだもののとちゅうで、りんごがいちばん好きです。 = « Parmi les fruits » se dit くだものの中で. とちゅう se dit d'un trajet ou d'une action pas finie.
+- つくえのとちゅうに、花がおいてあります。 = « Au milieu du bureau » se dit まんなかに. とちゅう se dit d'un trajet ou d'une action pas finie.
+- 新しい家は、駅ととちゅうにあります。 = Une maison se trouve « entre » deux lieux : 間に. とちゅう se dit de ce qui arrive pendant un trajet.
 = 途中（とちゅう） : en chemin, en cours. J'ai croisé mon professeur en allant à l'école.
 
 # u-teinei | usage | 4 | 丁寧|ていねい
 ? 【ていねい】
 + 店の人は、使い方をていねいに教えてくれました。
-- 今日は天気がていねいだから、出かけましょう。 = Il faut いい, « il fait beau »
-- かぜが早くていねいになるといいですね。 = Il faut よくなる, « guérir »
-- 学校の前の道は、朝から車がていねいで、いつもあぶないです。 = Il faut 多くて, « il y en a beaucoup »
+> « Avec soin » : ていねいにおしえる veut dire « expliquer gentiment et en détail ».
+- 今日は天気がていねいだから、出かけましょう。 = Le temps est beau : 天気がいい. ていねい se dit d'une façon de faire, soignée ou polie.
+- かぜが早くていねいになるといいですね。 = Un rhume guérit : よくなる. ていねい se dit d'une façon de faire, soignée ou polie.
+- 学校の前の道は、朝から車がていねいで、いつもあぶないです。 = Des voitures sont nombreuses : 多くて. ていねい se dit d'une façon de faire, soignée ou polie.
 = 丁寧（ていねい） : soigneux, poli. Le vendeur m'a expliqué l'utilisation avec soin.
 
 # u-kibishii | usage | 4 | 厳しい|きびしい
 ? 【きびしい】
 + 兄の会社は、時間にとてもきびしいです。
-- このカレーはきびしくて、子どもは食べられません。 = Il faut からくて, « épicé »
-- このにもつはきびしくて、一人では持てません。 = Il faut 重くて, « lourd »
-- 昨日から頭がきびしいので、くすりを飲みました。 = Il faut いたい, « avoir mal »
+> « Strict » : 時間にきびしい veut dire qu'il ne faut jamais être en retard.
+- このカレーはきびしくて、子どもは食べられません。 = Un curry que les enfants ne peuvent pas manger est épicé : からくて. きびしい veut dire « sévère ».
+- このにもつはきびしくて、一人では持てません。 = Un bagage que l'on ne peut pas porter seul est lourd : おもくて. きびしい veut dire « sévère ».
+- 昨日から頭がきびしいので、くすりを飲みました。 = Une tête qui fait mal : いたい. きびしい veut dire « sévère », comme un professeur ou une règle.
 = 厳しい（きびしい） : strict, sévère. L'entreprise de mon frère est très stricte sur les horaires.
 
 # u-machigaeru | usage | 4 | 間違える|まちがえる
 ? 【まちがえる】
 + 電話ばんごうをまちがえて、知らない人にかけてしまいました。
-- 兄と私は、好きな食べ物がまちがえます。 = Il faut ちがいます, « sont différents »
-- 電車が雪で三十分まちがえました。 = Il faut おくれました, « a eu du retard »
-- かぎをどこかにまちがえて、家に入れません。 = Il faut なくして ou わすれて, « perdre, oublier »
+> « Se tromper » : 電話ばんごうをまちがえる, c'est faire un mauvais numéro.
+- 兄と私は、好きな食べ物がまちがえます。 = Deux goûts qui ne sont pas les mêmes sont différents : ちがいます. まちがえる veut dire « se tromper ».
+- 電車が雪で三十分まちがえました。 = Un train a du retard : おくれました. まちがえる se dit d'une personne qui se trompe.
+- かぎをどこかにまちがえて、家に入れません。 = Une clé que l'on ne trouve plus est perdue : なくして. まちがえる veut dire « se tromper ».
 = 間違える（まちがえる） : se tromper. Je me suis trompé de numéro et j'ai appelé un inconnu.
 
 # u-taoreru | usage | 4 | 倒れる|たおれる
 ? 【たおれる】
 + 強い風で、にわの木がたおれました。
-- 夕方から、雨がたおれてきました。 = Il faut ふって, « tomber » pour la pluie
-- 子どものねつがたおれたので、安心しました。 = Il faut 下がった, « baisser »
-- さいふがポケットからたおれて、なくなりました。 = Il faut おちて, « tomber » de quelque part
+> « Tomber » : たおれる se dit de ce qui était debout, ici un arbre dans le vent.
+- 夕方から、雨がたおれてきました。 = La pluie tombe : ふってきました. たおれる se dit de ce qui était debout.
+- 子どものねつがたおれたので、安心しました。 = Une fièvre baisse : 下がった. たおれる se dit de ce qui était debout.
+- さいふがポケットからたおれて、なくなりました。 = Un portefeuille tombe d'une poche : おちて. たおれる se dit de ce qui était debout.
 = 倒れる（たおれる） : tomber, se renverser, pour ce qui était debout. Un arbre du jardin est tombé.
 
 # u-fukai | usage | 4 | 深い|ふかい
 ? 【ふかい】
 + この川はふかいので、中に入らないでください。
-- このビルはふかくて、五十かいまであります。 = Il faut 高くて, « haut »
-- 学校から家までふかいので、バスで通っています。 = Il faut 遠い, « loin »
-- このシャツは少しふかいので、もっと小さいのをください。 = Il faut 大きい, « grand »
+> « Profonde » : ふかい se dit de l'eau. On ne doit pas y entrer, c'est dangereux.
+- このビルはふかくて、五十かいまであります。 = Un immeuble de cinquante étages est haut : 高くて. ふかい va vers le bas, pas vers le haut.
+- 学校から家までふかいので、バスで通っています。 = Entre l'école et la maison, c'est loin : とおい. ふかい se dit de l'eau ou d'un trou.
+- このシャツは少しふかいので、もっと小さいのをください。 = Si l'on en veut une plus petite, c'est que la chemise est grande : 大きい. ふかい se dit de l'eau.
 = 深い（ふかい） : profond. Cette rivière est profonde, n'y entrez pas.
 
 # u-sakan | usage | 4 | 盛ん|さかん
 ? 【さかん】
 + この町は、昔からサッカーがとてもさかんです。
-- 弟はとてもさかんで、病気をしたことがありません。 = Il faut 元気, « en bonne santé »
-- スープがさかんなうちに、飲んでください。 = Il faut あつい, « chaud »
-- このへやは、まどが大きくてさかんです。 = Il faut 明るい, « lumineux »
+> « Très pratiqué » : サッカーがさかん veut dire que beaucoup de gens en font dans la ville.
+- 弟はとてもさかんで、病気をしたことがありません。 = Quelqu'un qui n'est jamais malade est en forme : げんき. さかん se dit d'un sport ou d'une activité.
+- スープがさかんなうちに、飲んでください。 = Une soupe se boit chaude : あつい. さかん se dit d'un sport ou d'une activité.
+- このへやは、まどが大きくてさかんです。 = Une pièce avec une grande fenêtre est claire : あかるい. さかん se dit d'un sport ou d'une activité.
 = 盛ん（さかん） : très pratiqué, florissant. Le football est très pratiqué dans cette ville.
 
 # n3-jutai | contexte | 3 | 渋滞|じゅうたい

@@ -133,17 +133,19 @@ N: 男の人は、昨日、何をしましたか。
 # n4-v3 | contexte | 4 | 準備|じゅんび
 ? あしたから　りょこうに　行くので、こんばん、（　）を　しなければ　なりません。
 + じゅんび
-- ほうそう = 放送 : « diffusion, émission »
-- きょうそう = 競争 : « compétition, concours »
-- こしょう = 故障 : « dérèglement, dérangement »
+> « Préparation » : on part en voyage demain, donc on prépare ses affaires ce soir.
+- ほうそう = « Diffusion » : ほうそう passe à la radio ou à la télé. Avant un voyage, on fait ses じゅんび.
+- きょうそう = « Compétition » : on n'en fait pas une avant de partir. On prépare ses affaires : じゅんび.
+- こしょう = « Panne » : こしょう se dit d'une machine. Avant un voyage, on fait ses じゅんび.
 = 準備 : préparatifs. Je pars en voyage demain, je dois me préparer ce soir.
 
 # n4-v4 | paraphrase | 4 | 遅れる|おくれる
 ? 【みちが　こんで　いて、やくそくの　時間に　おくれました。】
 + やくそくの　時間より　後に　つきました。
-- やくそくの　時間より　前に　つきました。 = « Je suis arrivé en avance », le contraire
-- やくそくの　時間を　わすれました。 = « J'ai oublié l'heure du rendez-vous. »
-- やくそくの　時間を　かえました。 = « J'ai changé l'heure du rendez-vous. »
+> « Arrivé après l'heure » : 時間におくれる veut dire « être en retard ».
+- やくそくの　時間より　前に　つきました。 = « Arrivé avant l'heure » : c'est le contraire. おくれる veut dire « être en retard » : 後につきました.
+- やくそくの　時間を　わすれました。 = « Ai oublié l'heure » : on est en retard à cause de la route pleine, みちがこんでいて, pas d'un oubli.
+- やくそくの　時間を　かえました。 = « Ai changé l'heure » : l'heure est restée la même. On est arrivé après : 後につきました.
 = 遅れる : être en retard. Je suis arrivé après l'heure convenue.
 
 # n4-g1 | forme | 4 | gram:te-oku

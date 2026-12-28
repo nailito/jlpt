@@ -145,145 +145,163 @@
 # n4-v23 | contexte | 4 | 約束|やくそく
 ? 友だちと　３時に　会う　（　）を　しましたが、わすれて　しまいました。
 + やくそく
-- よてい = On dit 予定がある, pas 予定をする
-- ようじ = 用事 : « chose à faire »
-- ちゅうもん = « commande », dans un magasin
+> « Promesse » : 会うやくそくをする veut dire « promettre de se voir ». On a oublié.
+- よてい = « Programme » : on dit よていがある, pas よていをする. Avec をしました, il faut やくそく.
+- ようじ = « Chose à faire » : on dit ようじがある. Avec 友だちと et をしました, il faut やくそく.
+- ちゅうもん = « Commande » : on la passe dans un magasin ou un restaurant. Avec un ami, on fait une やくそく.
 = 約束（やくそく） : promesse, rendez-vous convenu. J'avais promis à un ami de le voir à trois heures, mais j'ai oublié.
 
 # n4-v24 | contexte | 4 | 経験|けいけん
 ? 外国で　はたらいた　（　）が　ある　人を　さがして　います。
 + けいけん
-- けんきゅう = 研究 : « étude, investigation »
-- せつめい = 説明 : « éclaircissements, explication »
-- しょうらい = 将来 : « futur, perspectives »
+> « Expérience » : はたらいたけいけんがある veut dire « avoir déjà travaillé ».
+- けんきゅう = « Recherches » : on dit けんきゅうをする. Pour « avoir déjà travaillé », il faut けいけんがある.
+- せつめい = « Explication » : はたらいたせつめい ne dit pas ce que l'on a fait. Pour « avoir déjà travaillé », il faut けいけん.
+- しょうらい = « Avenir » : はたらいた est au passé. Pour « avoir déjà travaillé », il faut けいけん.
 = 経験（けいけん） : expérience. Nous cherchons quelqu'un qui a déjà travaillé à l'étranger.
 
 # n4-v25 | contexte | 4 | 故障|こしょう
 ? エレベーターが　（　）して　いますから、かいだんを　つかって　ください。
 + こしょう
-- しっぱい = 失敗 : « échec, erreur »
-- じこ = « accident » : on dit 事故を起こす, pas 事故する
-- しんぱい = 心配 : « angoisse, anxiété »
+> « Panne » : l'ascenseur ne marche pas, donc on prend l'escalier.
+- しっぱい = « Échec » : しっぱい se dit d'une personne qui rate quelque chose. Une machine est en panne : こしょう.
+- じこ = « Accident » : on ne dit pas じこしています. Une machine qui ne marche plus est en panne : こしょう.
+- しんぱい = « Inquiétude » : un ascenseur ne s'inquiète pas ! Il est en panne : こしょう.
 = 故障（こしょう） : panne. L'ascenseur est en panne, prenez l'escalier.
 
 # n4-v26 | contexte | 4 | 泊まる|とまる
 ? りょこうの　ときは、えきの　ちかくの　ホテルに　（　）　つもりです。
 + とまる
-- すむ = « habiter » : on n'habite pas à l'hôtel pendant un voyage
-- かよう = 通う : « fréquenter, faire la navette »
-- とどく = 届く : « arriver (colis), atteindre »
+> « Passer la nuit » : ホテルにとまる veut dire « dormir à l'hôtel » pendant un voyage.
+- すむ = « Habiter » : すむ se dit de l'endroit où l'on vit. Pendant un voyage, il faut とまる.
+- かよう = « Aller régulièrement » : かよう se dit d'une école ou d'un travail. Pour dormir à l'hôtel, il faut とまる.
+- とどく = « Arriver » : とどく se dit d'un colis ou d'une lettre. Pour dormir à l'hôtel, il faut とまる.
 = 泊まる（とまる） : passer la nuit. Pendant le voyage, je compte dormir dans un hôtel près de la gare.
 
 # n4-v27 | contexte | 4 | 慣れる|なれる
 ? 日本に　来て　半年です。日本の　せいかつに、もう　（　）。
 + なれました
-- おぼえました = 覚える, « retenir », prend を
-- くらべました = 比べる, « comparer »
-- すぎました = 過ぎる, « passer, dépasser »
+> « Me suis habitué » : せいかつになれる veut dire « s'habituer à la vie ». Six mois ont passé.
+- おぼえました = « Ai retenu » : おぼえる demande を, comme ことばをおぼえる. Avec せいかつに, il faut なれました.
+- くらべました = « Ai comparé » : くらべる demande deux choses. Avec せいかつに et もう, « déjà », il faut なれました.
+- すぎました = « A dépassé » : すぎる se dit du temps ou d'un lieu. Avec せいかつに, il faut なれました.
 = 慣れる（なれる） : s'habituer à. Je suis au Japon depuis six mois, je suis déjà habitué à la vie d'ici.
 
 # n4-v28 | contexte | 4 | 似合う|にあう
 ? その　あおい　セーター、よく　（　）　いますね。
 + にあって
-- まにあって = 間に合う, « arriver à temps »
-- にて = 似る, « ressembler à quelqu'un »
-- きて = 着る prend を : セーターを着て
+> « Va bien » : よくにあう se dit d'un vêtement qui est joli sur quelqu'un.
+- まにあって = « Arriver à temps » : attention, まにあって ressemble à にあって. Un pull te va bien : にあって.
+- にて = « Ressembler » : にる se dit de deux personnes ou de deux choses. Un pull te va bien : にあって.
+- きて = « Porter » : きる demande を, comme セーターをきる. Pour « te va bien », il faut にあって.
 = 似合う（にあう） : aller bien à quelqu'un. Ce pull bleu te va bien.
 
 # n4-v29 | contexte | 4 | 丁寧|ていねい
 ? この　じしょは、ことばの　いみが　（　）に　せつめいされて　います。
 + ていねい
-- ねっしん = « avec ardeur », pour une personne
-- きゅう = « soudainement »
-- さかん = « très pratiqué »
+> « Avec soin » : ていねいにせつめいする veut dire « expliquer bien, en détail ».
+- ねっしん = « Avec passion » : ねっしん se dit d'une personne qui étudie, pas d'un dictionnaire. Il faut ていねい.
+- きゅう = « Soudain » : on n'explique pas un mot tout à coup. Un bon dictionnaire explique avec soin : ていねい.
+- さかん = « Très pratiqué » : さかん se dit d'un sport ou d'une industrie. Pour « avec soin », il faut ていねい.
 = 丁寧（ていねい） : soigné, poli. Dans ce dictionnaire, le sens des mots est expliqué avec soin.
 
 # n4-v30 | contexte | 4 | はっきり|はっきり
 ? めがねを　かけると、こくばんの　じが　（　）　見えます。
 + はっきり
-- しっかり = « solidement, sérieusement », ne va pas avec 見える
-- ゆっくり = « lentement »
-- そっくり = « tout à fait ressemblant »
+> « Nettement » : avec des lunettes, on voit bien les lettres au tableau.
+- しっかり = « Solidement, sérieusement » : しっかり se dit de quelqu'un qui tient ou étudie. Pour bien voir, il faut はっきり.
+- ゆっくり = « Lentement » : on ne voit pas lentement. Avec des lunettes, on voit nettement : はっきり.
+- そっくり = « Tout à fait ressemblant » : そっくり se dit de deux personnes. Pour bien voir, il faut はっきり.
 = はっきり : nettement. Avec mes lunettes, je vois nettement ce qui est écrit au tableau.
 
 # n4-v31 | contexte | 4 | お見舞い|おみまい
 ? 友だちが　にゅういんしたので、花を　もって　（　）に　行きました。
 + おみまい
-- おいわい = « féliciter » : une hospitalisation ne se fête pas
-- おみやげ = « souvenir de voyage »
-- おれい = « remerciement »
+> « Visite à un malade » : l'ami est à l'hôpital, donc on va le voir avec des fleurs.
+- おいわい = « Félicitations » : on félicite pour un mariage. Un ami à l'hôpital, on va le voir : おみまい.
+- おみやげ = « Souvenir de voyage » : on le rapporte à ses amis. Un ami à l'hôpital, on va le voir : おみまい.
+- おれい = « Remerciement » : l'ami ne nous a pas aidés, il est malade. On va le voir : おみまい.
 = お見舞い（おみまい） : visite à un malade. Un ami est hospitalisé, je suis allé le voir avec des fleurs.
 
 # n4-v32 | paraphrase | 4 | 留守|るす
 ? 【きのう、やまださんは　るすでした。】
 + きのう、やまださんは　いえに　いませんでした。
-- きのう、やまださんは　びょうきでした。 = « Yamada était malade. »
-- きのう、やまださんは　いそがしかったです。 = « Yamada était occupé. »
-- きのう、やまださんは　しごとを　休みました。 = « Yamada n'est pas allé au travail. »
+> « N'était pas chez lui » : c'est exactement le sens de るす.
+- きのう、やまださんは　びょうきでした。 = « Était malade » : un malade reste souvent chez lui. るす veut dire « absent de chez soi ».
+- きのう、やまださんは　いそがしかったです。 = « Était occupé » : on peut être occupé à la maison. るす veut dire « absent de chez soi ».
+- きのう、やまださんは　しごとを　休みました。 = « N'est pas allé au travail » : るす ne parle pas du travail, mais de la maison. Il n'y était pas.
 = 留守（るす） : absent de chez soi. Yamada n'était pas chez lui hier.
 
 # n4-v33 | paraphrase | 4 | 謝る|あやまる
 ? 【たなかさんは、リーさんに　あやまりました。】
 + たなかさんは、リーさんに「ごめんなさい」と　言いました。
-- たなかさんは、リーさんに「おめでとう」と　言いました。 = Ce serait 祝う, féliciter
-- たなかさんは、リーさんに「ありがとう」と　言いました。 = Ce serait お礼を言う, remercier
-- たなかさんは、リーさんに「おねがいします」と　言いました。 = Ce serait 頼む, demander un service
+> « A dit pardon » : あやまる veut dire « s'excuser », donc dire ごめんなさい.
+- たなかさんは、リーさんに「おめでとう」と　言いました。 = « A dit félicitations » : on le dit pour une bonne nouvelle. あやまる veut dire « s'excuser » : ごめんなさい.
+- たなかさんは、リーさんに「ありがとう」と　言いました。 = « A dit merci » : ce serait おれいを言う. あやまる veut dire « s'excuser » : ごめんなさい.
+- たなかさんは、リーさんに「おねがいします」と　言いました。 = « A demandé un service » : ce serait たのむ. あやまる veut dire « s'excuser » : ごめんなさい.
 = 謝る（あやまる） : s'excuser. Tanaka a demandé pardon à Lee.
 
 # n4-v34 | paraphrase | 4 | 空く|すく
 ? 【あさの　バスは、すいて　います。】
 + あさの　バスは、人が　少ないです。
-- あさの　バスは、人が　多いです。 = Ce serait 込んでいます, le contraire
-- あさの　バスは、とても　はやいです。 = « Le bus du matin est très rapide. »
-- あさの　バスは、かずが　少ないです。 = « Il y a peu de bus le matin. »
+> « Il y a peu de monde » : すいている se dit d'un bus presque vide.
+- あさの　バスは、人が　多いです。 = « Il y a beaucoup de monde » : ce serait こんでいます, le contraire de すいています.
+- あさの　バスは、とても　はやいです。 = « Il est très rapide » : すいている ne parle pas de vitesse, mais du nombre de gens. Il y en a peu.
+- あさの　バスは、かずが　少ないです。 = « Il y a peu de bus » : すいている parle des gens dans le bus, pas du nombre de bus.
 = すく : se vider, avoir peu de monde. Le bus du matin n'est pas bondé.
 
 # n4-v35 | paraphrase | 4 | 中止|ちゅうし
 ? 【雨で、しあいが　ちゅうしに　なりました。】
 + 雨だったので、しあいを　しませんでした。
-- 雨だったので、しあいに　まけました。 = « Nous avons perdu le match. »
-- 雨だったので、しあいが　おそく　はじまりました。 = « Le match a commencé en retard. »
-- 雨でしたが、しあいを　しました。 = Le contraire : le match aurait eu lieu
+> « On n'a pas joué » : ちゅうし veut dire « annulé ».
+- 雨だったので、しあいに　まけました。 = « On a perdu » : pour perdre, il faut avoir joué. ちゅうし veut dire « annulé ».
+- 雨だったので、しあいが　おそく　はじまりました。 = « Il a commencé en retard » : il a donc eu lieu. ちゅうし veut dire « annulé ».
+- 雨でしたが、しあいを　しました。 = « On a joué malgré la pluie » : c'est le contraire. ちゅうし veut dire « annulé ».
 = 中止（ちゅうし） : annulation. Le match a été annulé à cause de la pluie.
 
 # n4-v36 | paraphrase | 4 | 驚く|おどろく
 ? 【その　話を　聞いて、びっくりしました。】
 + その　話を　聞いて、おどろきました。
-- その　話を　聞いて、あんしんしました。 = « J'ai été rassuré. »
-- その　話を　聞いて、わらいました。 = « J'ai ri. »
-- その　話を　聞いて、おこりました。 = « Je me suis mis en colère. »
+> « J'ai été surpris » : おどろく et びっくりする veulent dire la même chose.
+- その　話を　聞いて、あんしんしました。 = « J'ai été rassuré » : あんしんする, c'est ne plus avoir peur. びっくりする veut dire « être surpris » : おどろきました.
+- その　話を　聞いて、わらいました。 = « J'ai ri » : on peut être surpris sans rire. びっくりする veut dire « être surpris » : おどろきました.
+- その　話を　聞いて、おこりました。 = « Je me suis fâché » : on peut être surpris sans se fâcher. Le mot de même sens est おどろきました.
 = びっくりする et 驚く（おどろく） : être surpris. Cette histoire m'a surpris.
 
 # n4-v37 | paraphrase | 4 | 減る|へる
 ? 【この　まちは、子どもの　かずが　へって　います。】
 + この　まちは、子どもが　前より　少なく　なって　います。
-- この　まちは、子どもが　前より　多く　なって　います。 = Ce serait 増えています, le contraire
-- この　まちは、子どもが　前より　げんきに　なって　います。 = « Les enfants sont plus en forme. »
-- この　まちは、前から　子どもが　一人も　いません。 = « Il n'y a jamais eu d'enfants. »
+> « Il y en a moins qu'avant » : かずがへる veut dire que le nombre diminue.
+- この　まちは、子どもが　前より　多く　なって　います。 = « Il y en a plus qu'avant » : ce serait ふえています. C'est le contraire de へっています.
+- この　まちは、子どもが　前より　げんきに　なって　います。 = « Ils sont plus en forme » : かず est un nombre. へる ne parle pas de santé : 少なくなっています.
+- この　まちは、前から　子どもが　一人も　いません。 = « Il n'y en a jamais eu » : si leur nombre diminue, へっています, c'est qu'il y en a.
 = 減る（へる） : diminuer. Le nombre d'enfants baisse dans cette ville.
 
 # n4-v38 | paraphrase | 4 | 夢|ゆめ
 ? 【おとうとの　ゆめは、いしゃに　なる　ことです。】
 + おとうとは　しょうらい、いしゃに　なりたいと　おもって　います。
-- おとうとは　むかし、いしゃでした。 = « Mon frère était médecin autrefois. »
-- おとうとは　来年、いしゃに　なります。 = C'est un souhait, pas un fait sûr
-- おとうとは、いしゃに　なるのを　やめました。 = « Il a renoncé à devenir médecin. »
+> « Veut le devenir plus tard » : ゆめ est ici ce que l'on veut faire dans la vie.
+- おとうとは　むかし、いしゃでした。 = « L'était autrefois » : ゆめ parle de l'avenir, むかし du passé. Il veut le devenir : なりたい.
+- おとうとは　来年、いしゃに　なります。 = « Le devient l'an prochain » : un rêve n'est pas un fait sûr, avec une date. Il veut le devenir : なりたい.
+- おとうとは、いしゃに　なるのを　やめました。 = « A renoncé » : c'est encore son rêve. Il veut le devenir : なりたい.
 = 夢（ゆめ） : rêve. Mon petit frère rêve de devenir médecin.
 
 # n4-v39 | paraphrase | 4 | 十分|じゅうぶん
 ? 【お金は、これで　じゅうぶんです。】
 + お金は、これで　たります。
-- お金は、これでは　たりません。 = Le contraire : « cela ne suffit pas »
-- お金は、これで　ぜんぶです。 = « C'est tout l'argent qu'il y a. »
-- お金は、これから　はらいます。 = « Je vais payer maintenant. »
+> « Cela suffit » : たりる et じゅうぶん veulent dire qu'il y en a assez.
+- お金は、これでは　たりません。 = « Cela ne suffit pas » : c'est le contraire. じゅうぶん veut dire « assez » : たります.
+- お金は、これで　ぜんぶです。 = « C'est tout ce qu'il y a » : tout ce que l'on a peut être trop peu. じゅうぶん veut dire « assez » : たります.
+- お金は、これから　はらいます。 = « Je vais payer » : じゅうぶん ne parle pas de payer. Il veut dire « assez » : たります.
 = 十分（じゅうぶん） : suffisant, comme 足りる. Cette somme suffit.
 
 # n4-v40 | paraphrase | 4 | 無理|むり
 ? 【一日で　ぜんぶ　おぼえるのは、むりです。】
 + 一日で　ぜんぶ　おぼえる　ことは、できません。
-- 一日で　ぜんぶ　おぼえる　ことは、かんたんです。 = Le contraire : « c'est facile »
-- 一日で　ぜんぶ　おぼえなくても、かまいません。 = « Ce n'est pas la peine de tout retenir. »
-- 一日で　ぜんぶ　おぼえた　ほうが　いいです。 = « Il vaut mieux tout retenir en un jour. »
+> « On ne peut pas » : むり veut dire « impossible ».
+- 一日で　ぜんぶ　おぼえる　ことは、かんたんです。 = « C'est facile » : c'est le contraire. むり veut dire « impossible » : できません.
+- 一日で　ぜんぶ　おぼえなくても、かまいません。 = « Pas besoin de tout retenir » : on pourrait le faire si on voulait. むり veut dire « impossible » : できません.
+- 一日で　ぜんぶ　おぼえた　ほうが　いいです。 = « Il vaut mieux tout retenir » : むり ne donne pas un conseil. Il veut dire « impossible » : できません.
 = 無理（むり） : impossible. On ne peut pas tout apprendre en un jour.
 
 # n4-g4 | forme | 4 | gram:te-mo-ii

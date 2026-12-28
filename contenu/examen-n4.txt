@@ -3,129 +3,145 @@ Examen blanc N4 : questions jamais posées à l'entraînement. Même format que 
 # e4-nedan | contexte | 4 | 値段|ねだん
 ? このかばんは、（　）が高くて買えません。
 + ねだん
-- おつり
-- おみやげ
-- レジ
+> « Prix » : il est trop élevé, 高い, donc on ne peut pas acheter le sac.
+- おつり = « Monnaie » : おつり est l'argent que l'on te rend. Ce qui est trop élevé, c'est ねだん.
+- おみやげ = « Souvenir de voyage » : un sac n'a pas « un souvenir cher ». Ce qui est trop élevé, c'est ねだん.
+- レジ = « Caisse » : on y paie. Ce qui est trop élevé, c'est le prix : ねだん.
 = Ce sac est trop cher, je ne peux pas l'acheter.
 
 # e4-dondon | contexte | 4 | どんどん|どんどん
 ? 雪がふって、道が（　）白くなっていきます。
 + どんどん
-- とうとう
-- しっかり
-- はっきり
+> « De plus en plus » : il neige, et la route devient toujours plus blanche, 〜ていきます.
+- とうとう = « Finalement » : とうとう dit la fin de quelque chose. Ici, cela continue : どんどん.
+- しっかり = « Solidement, sérieusement » : しっかり se dit d'une personne qui tient ou travaille. Pour ce qui avance vite, il faut どんどん.
+- はっきり = « Nettement » : はっきり se dit de ce que l'on voit ou dit. Pour ce qui avance vite, il faut どんどん.
 = Il neige, et la route devient de plus en plus blanche.
 
 # e4-soudan | contexte | 4 | 相談|そうだん
 ? 進む大学が決められないので、先生に（　）しました。
 + 相談
-- 紹介
-- 招待
-- 放送
+> « Demander conseil » : on n'arrive pas à choisir son université, donc on en parle au professeur.
+- 紹介 = « Présenter » : on fait se rencontrer des personnes. Quand on ne sait pas choisir, on demande conseil : そうだん.
+- 招待 = « Inviter » : inviter le professeur n'aide pas à choisir. On lui demande conseil : そうだん.
+- 放送 = « Diffuser » : ほうそう passe à la radio ou à la télé. Quand on ne sait pas choisir, il faut そうだん.
 = Comme je n'arrivais pas à choisir mon université, j'ai demandé conseil à mon professeur.
 
 # e4-yureru | contexte | 4 | 揺れる|ゆれる
 ? 昨日の夜、地震で家が（　）。
 + ゆれました
-- おれました = 折れる : se casser net, pour une branche ou un crayon
-- ぬれました = ぬれる : se mouiller
-- ふえました = 増える : augmenter
+> « A tremblé » : ゆれる se dit d'une maison pendant un séisme, じしん.
+- おれました = « S'est cassée » : おれる se dit d'une branche ou d'un crayon. Pendant un séisme, une maison tremble : ゆれました.
+- ぬれました = « A été mouillée » : c'est la pluie qui mouille. Pendant un séisme, une maison tremble : ゆれました.
+- ふえました = « A augmenté » : ふえる se dit d'un nombre. Pendant un séisme, une maison tremble : ゆれました.
 = La nuit dernière, la maison a tremblé à cause d'un séisme.
 
 # e4-hikidashi | contexte | 4 | 引き出し|ひきだし
 ? はさみは、つくえの（　）に入っています。
 + 引き出し
-- 屋上
-- カーテン
-- 受付
+> « Tiroir » : つくえのひきだし est le tiroir du bureau. Les ciseaux y sont rangés.
+- 屋上 = « Toit » : un bureau n'en a pas ! Les ciseaux sont dans le tiroir : ひきだし.
+- カーテン = « Rideau » : un bureau n'en a pas. Les ciseaux sont dans le tiroir : ひきだし.
+- 受付 = « Accueil » : on y reçoit les visiteurs. Les ciseaux sont dans le tiroir : ひきだし.
 = Les ciseaux sont dans le tiroir du bureau.
 
 # e4-nemui | contexte | 4 | 眠い|ねむい
 ? 昨日、三時間しか寝ていないので、とても（　）です。
 + ねむい
-- こわい
-- うれしい
-- にがい
+> « Avoir sommeil » : il n'a dormi que trois heures, 三時間しか.
+- こわい = « Effrayant » : dormir peu ne fait pas peur. Cela donne sommeil : ねむい.
+- うれしい = « Content » : on n'est pas content d'avoir peu dormi. On a sommeil : ねむい.
+- にがい = « Amer » : にがい se dit d'un goût. Quand on a peu dormi, on a sommeil : ねむい.
 = Je n'ai dormi que trois heures cette nuit, j'ai très sommeil.
 
 # e4-shiraberu | contexte | 4 | 調べる|しらべる
 ? 分からないことばは、辞書で（　）ください。
 + しらべて
-- くらべて = 比べる : comparer
-- えらんで = 選ぶ : choisir
-- つたえて = 伝える : transmettre
+> « Cherchez » : じしょでしらべる veut dire « chercher dans le dictionnaire ». On ne connaît pas le mot.
+- くらべて = « Comparez » : attention, くらべて ressemble à しらべて. Un mot que l'on ne connaît pas, on le cherche : しらべて.
+- えらんで = « Choisissez » : on ne choisit pas un mot que l'on ne connaît pas. On le cherche : しらべて.
+- つたえて = « Transmettez » : つたえる se dit d'un message. Avec じしょで, on cherche : しらべて.
 = Cherchez dans le dictionnaire les mots que vous ne connaissez pas.
 
 # e4-setsumei | contexte | 4 | 説明|せつめい
 ? 店の人が、このカメラの使い方を（　）してくれました。
 + 説明
-- 出席
-- 返事
-- 生産
+> « Explication » : le vendeur dit comment utiliser l'appareil, つかいかた.
+- 出席 = « Présence » : しゅっせき se dit d'un cours ou d'une réunion. Un mode d'emploi, on l'explique : せつめい.
+- 返事 = « Réponse » : へんじ répond à un appel ou à une lettre. Avec つかいかたを, on explique : せつめい.
+- 生産 = « Production » : せいさん se fait en usine. Avec つかいかたを, on explique : せつめい.
 = Le vendeur m'a expliqué comment utiliser cet appareil photo.
 
 # e4-p-saisho | paraphrase | 4 | 最初|さいしょ
 ? 【さいしょに名前を書いてください。】
 + はじめに名前を書いてください。
-- おわりに名前を書いてください。 = « à la fin », le contraire
-- 大きく名前を書いてください。 = « en grand »
-- もう一度名前を書いてください。 = « encore une fois »
+> « D'abord » : はじめに et さいしょに veulent dire la même chose.
+- おわりに名前を書いてください。 = « À la fin » : c'est le contraire. さいしょに veut dire « en premier » : はじめに.
+- 大きく名前を書いてください。 = « En grand » : 大きく parle de la taille des lettres. さいしょに veut dire « en premier » : はじめに.
+- もう一度名前を書いてください。 = « Encore une fois » : さいしょに ne demande pas de recommencer. Il veut dire « en premier » : はじめに.
 = 最初（さいしょ）に : d'abord. Écrivez d'abord votre nom.
 
 # e4-p-bikkuri | paraphrase | 4 | びっくりする|びっくりする
 ? 【そのニュースを聞いて、びっくりしました。】
 + そのニュースを聞いて、おどろきました。
-- そのニュースを聞いて、安心しました。 = « j'ai été soulagé »
-- そのニュースを聞いて、わらいました。 = « j'ai ri »
-- そのニュースを聞いて、なきました。 = « j'ai pleuré »
+> « J'ai été surpris » : おどろく et びっくりする veulent dire la même chose.
+- そのニュースを聞いて、安心しました。 = « J'ai été rassuré » : あんしんする, c'est ne plus avoir peur. びっくりする veut dire « être surpris » : おどろきました.
+- そのニュースを聞いて、わらいました。 = « J'ai ri » : on peut être surpris sans rire. Le mot de même sens est おどろきました.
+- そのニュースを聞いて、なきました。 = « J'ai pleuré » : on peut être surpris sans pleurer. Le mot de même sens est おどろきました.
 = びっくりする et 驚く（おどろく） : être surpris. La nouvelle m'a surpris.
 
 # e4-p-kayou | paraphrase | 4 | 通う|かよう
 ? 【妹はピアノの教室にかよっています。】
 + 妹はピアノの教室にいつも行っています。
-- 妹はピアノの教室で教えています。 = « Elle y enseigne. »
-- 妹はピアノの教室をさがしています。 = « Elle en cherche un. »
-- 妹はピアノの教室をやめました。 = « Elle a arrêté. »
+> « Y va toujours » : かよう veut dire « aller régulièrement » à une école ou un cours.
+- 妹はピアノの教室で教えています。 = « Y enseigne » : かよう dit que l'on y va souvent, ici comme élève. Il ne veut pas dire « enseigner ».
+- 妹はピアノの教室をさがしています。 = « En cherche un » : elle en a déjà un, et elle y va souvent : かよっています.
+- 妹はピアノの教室をやめました。 = « A arrêté » : c'est le contraire. Elle y va encore souvent : かよっています.
 = 通う（かよう） : aller régulièrement quelque part. Ma petite sœur suit des cours de piano.
 
 # e4-p-hotondo | paraphrase | 4 | ほとんど|ほとんど
 ? 【しごとは、ほとんどおわりました。】
 + しごとは、あと少しでおわります。
-- しごとは、まだ少しもしていません。 = « Je n'ai encore rien fait. »
-- しごとは、もう全部おわりました。 = 全部 : « tout », sans rien qui reste
-- しごとは、おそくまでかかりました。 = « Cela m'a pris jusque tard. »
+> « Encore un peu et c'est fini » : ほとんど veut dire « presque ».
+- しごとは、まだ少しもしていません。 = « Je n'ai encore rien fait » : c'est le contraire. ほとんど veut dire « presque » : le travail est presque fini.
+- しごとは、もう全部おわりました。 = « Tout est déjà fini » : ぜんぶ ne laisse rien. Avec ほとんど, « presque », il reste un peu de travail.
+- しごとは、おそくまでかかりました。 = « Cela a duré jusque tard » : ほとんど ne parle pas de l'heure. Il dit « presque fini ».
 = ほとんど : presque entièrement. Le travail est presque fini.
 
 # e4-u-wakasu | usage | 4 | 沸かす|わかす
 ? 【わかす】
 + おちゃを飲みたいので、おゆをわかしてください。
-- さむいので、へやをわかしましょう。 = Il faut あたためましょう, « chauffer la pièce »
-- フライパンで、にくをわかしました。 = Il faut やきました, « j'ai fait griller »
-- 天気がいいので、せんたくものをわかします。 = Il faut かわかします, « faire sécher »
+> « Faire bouillir » : わかす se dit de l'eau, ici pour le thé.
+- さむいので、へやをわかしましょう。 = Une pièce froide, on la chauffe : あたためましょう. わかす se dit de l'eau.
+- フライパンで、にくをわかしました。 = De la viande à la poêle, on la fait griller : やきました. わかす se dit de l'eau.
+- 天気がいいので、せんたくものをわかします。 = Du linge au soleil, on le fait sécher : かわかします. Attention, かわかす ressemble à わかす, qui se dit de l'eau.
 = 沸かす（わかす） : faire bouillir. Je voudrais du thé, fais chauffer de l'eau.
 
 # e4-u-enryo | usage | 4 | 遠慮|えんりょ
 ? 【えんりょ】
 + たくさんありますから、えんりょしないで食べてください。
-- あぶないですから、えんりょしてうんてんしてください。 = Il faut 注意して, « prudemment »
-- 明日のテストをえんりょしているので、ねむれません。 = Il faut 心配して, « s'inquiéter »
-- 会社に行けない日は、電話でえんりょしてください。 = Il faut れんらくして, « prévenir »
+> « Se retenir par politesse » : えんりょしないで veut dire « servez-vous, ne soyez pas gêné ».
+- あぶないですから、えんりょしてうんてんしてください。 = Quand c'est dangereux, on conduit en faisant attention : ちゅういして. えんりょ, c'est se retenir par politesse.
+- 明日のテストをえんりょしているので、ねむれません。 = Quand on ne dort pas à cause d'un test, on s'inquiète : しんぱいして. えんりょ, c'est se retenir par politesse.
+- 会社に行けない日は、電話でえんりょしてください。 = Quand on ne peut pas venir, on prévient par téléphone : れんらくして. えんりょ, c'est se retenir par politesse.
 = 遠慮（えんりょ）する : se gêner, se retenir. Il y en a beaucoup, servez-vous sans gêne.
 
 # e4-u-yogoreru | usage | 4 | 汚れる|よごれる
 ? 【よごれる】
 + 雨の中を歩いたので、くつがよごれてしまいました。
-- 長い間つかったので、時計がよごれてうごきません。 = Il faut こわれて, « en panne »
-- 台風で、大きな木がよごれました。 = Il faut たおれました, « est tombé »
-- 高いねつが出て、体がよごれています。 = Il faut つかれて, « fatigué »
+> « Se salir » : よごれる se dit de chaussures après une marche sous la pluie.
+- 長い間つかったので、時計がよごれてうごきません。 = Une montre qui ne marche plus est cassée : こわれて. よごれる veut dire « se salir ».
+- 台風で、大きな木がよごれました。 = Un grand arbre, pendant un typhon, tombe : たおれました. よごれる veut dire « se salir ».
+- 高いねつが出て、体がよごれています。 = Avec beaucoup de fièvre, le corps est fatigué : つかれて. よごれる veut dire « se salir ».
 = 汚れる（よごれる） : se salir. J'ai marché sous la pluie et mes chaussures sont sales.
 
 # e4-u-okosu | usage | 4 | 起こす|おこす
 ? 【おこす】
 + 明日の朝、六時におこしてください。
-- 本をよむので、電気をおこしてください。 = Il faut つけて, « allumez »
-- つぎの駅で、にもつをおこします。 = Il faut おろします, « descendre »
-- まどをおこして、へやをすずしくしましょう。 = Il faut あけて, « ouvrir »
+> « Réveiller » : おこす se dit d'une personne qui dort, ici à six heures.
+- 本をよむので、電気をおこしてください。 = Une lumière, on l'allume : つけて. おこす se dit d'une personne que l'on réveille.
+- つぎの駅で、にもつをおこします。 = Un bagage, on le descend du train : おろします. おこす se dit d'une personne que l'on réveille.
+- まどをおこして、へやをすずしくしましょう。 = Une fenêtre, on l'ouvre : あけて. おこす se dit d'une personne que l'on réveille.
 = 起こす（おこす） : réveiller quelqu'un. Réveillez-moi demain matin à six heures.
 
 # e4-o-mama | ordre | 4 | gram:mama
