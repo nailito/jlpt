@@ -10,6 +10,7 @@ import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
 import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
 import { useApplication, useVise } from './contexte'
+import { Ecouter } from './Ecouter'
 import { Ecriture } from './Ecriture'
 import { AutresChoix } from './Explication'
 import { useDelai, useSuiteTrace, useTouches } from './reponse'
@@ -17,18 +18,6 @@ import { useRetracer } from './Retracer'
 import { Signaler } from './Signaler'
 import { Exemple, MotEcrit, Texte } from './Texte'
 import type { ContenuLecons } from './useLecons'
-import { useVoixMot } from './voixMot'
-
-function Ecouter({ mot }: { mot: Mot }) {
-  const dire = useVoixMot(mot)
-  return (
-    <button type="button" className="ecouter-mot" onClick={dire} aria-label={`Écouter ${mot.lecture}`}>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="M4 10v4h4l5 4V6l-5 4Zm12.5-1a4 4 0 0 1 0 6m2.5-8.5a8 8 0 0 1 0 11" />
-      </svg>
-    </button>
-  )
-}
 
 export function Lectures({ fiche }: { fiche: KanjiLecon }) {
   return (

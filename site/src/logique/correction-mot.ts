@@ -1,0 +1,84 @@
+import { choixAvecKanji } from './ecriture'
+import { lireExplication } from './explication'
+import { avecLecture } from './niveaux'
+import type { Mot, Question } from './types'
+
+const NOMS_PROPRES = /^(Afrique|Amérique|Asie|Bouddha|Dieu|États-Unis|Europe|Japon|Noël|Nouvel An|Pôle|Tokyo|[A-Z]{2})/
+const minuscule = (t: string) => (NOMS_PROPRES.test(t) ? t : t[0].toLowerCase() + t.slice(1))
+
+/** « Étage » : un immeuble a des étages. Le sens, puis la raison. Sans sens au début, tout est la raison. */
+export function separerSens(raison: string): { sens?: string; suite: string } {
+  const [, sens, precision, suite] = /^« ([^»]+) »([^:.]*) : (.+)$/s.exec(raison) ?? []
+  return suite ? { sens: minuscule(sens + precision), suite: suite[0].toUpperCase() + suite.slice(1) } : { suite: raison }
+}
+
+type Ecrit = Pick<Mot, 'ecriture' | 'lecture'>
+
+/** Le mot demandé, avec son sens dans cette phrase et la façon de l'employer. Il se lit dans l'explication : « 鍵（かぎ） : clé. On dit かぎをかける. » */
+export function motAppris(q: Question, mot?: Mot): Ecrit & { sens: string; emploi?: string } {
+  const [ligne] = lireExplication(q).lignes
+  const [, tete, texte] = /^([^a-zà-ÿ]+?) : (.+)$/i.exec(ligne)!
+  const [, ecriture, lecture] = /^(.+?)（(.+?)）$/.exec(tete) ?? [, tete, tete]
+  const [, sens, emploi] = /^(.+?)\. ((?:On dit|[｛ぁ-ヿ㐀-鿿]).+)$/.exec(texte) ?? [, texte]
+  return { ecriture: mot?.ecriture ?? ecriture!, lecture: mot?.lecture ?? lecture!, sens: sens!.replace(/\.$/, ''), ...(emploi && { emploi }) }
+}
+
+const nu = (t: string) => t.replace(/｛(.+?)\|.+?｝/g, '$1')
+const KANJI = '㐀-鿿々'
+/** はく devient はいて, はきます, はかない. */
+const FINS: Record<string, string> = { く: 'いきかけこ', ぐ: 'いぎがげご', す: 'しさせそ', つ: 'っちたてと', ぶ: 'んびばべぼ', む: 'んみまめも', う: 'っいわえお', る: 'っりられろ' }
+
+/** Ce qui reste du mot quand il est conjugué : 写 pour 写る, ぬれ pour ぬれる. Un verbe très court garde une lettre de plus : はい, pas は. */
+function racines(ecriture: string): string[] {
+  const kanji = ecriture.match(new RegExp(`^.*[${KANJI}]`))?.[0].length
+  if (kanji) return Array.from({ length: ecriture.length - kanji + 1 }, (_, i) => ecriture.slice(0, ecriture.length - i))
+  const debut = ecriture.slice(0, -1)
+  return [ecriture, ...(debut.length > 1 ? [debut] : [...(FINS[ecriture.at(-1)!] ?? '')].map((f) => debut + f))]
+}
+
+/** Marque le mot dans une phrase, même conjugué : 写る est dans 写っている, pas dans 写真. Une lecture au-dessus n'est jamais coupée. */
+export function marquer(phrase: string, { ecriture, lecture }: Ecrit): string {
+  // 京都は昔、日本の都だった : le mot 都 est celui qui se lit みやこ.
+  const seul = `｛${ecriture}|${lecture}｝`
+  if (phrase.includes(seul)) return phrase.replace(seul, `【${seul}】`)
+  const texte = nu(phrase)
+  let debut = -1, fin = 0
+  for (const r of racines(ecriture)) {
+    // Dans 旅行のためにお金をためている, le verbe est le dernier ため.
+    if (r !== ecriture && !new RegExp(`[${KANJI}]`).test(r)) debut = texte.lastIndexOf(r)
+    else debut = texte.search(new RegExp(r.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + (r !== ecriture ? `(?![${KANJI}])` : '')))
+    fin = debut + r.length
+    if (debut >= 0) break
+  }
+  if (debut < 0) return phrase
+  let place = 0, res = '', dedans = false
+  for (const t of phrase.match(/｛.+?｝|[^｛]/gs) ?? []) {
+    const long = nu(t).length
+    const ici = place < fin && place + long > debut
+    if (ici !== dedans) res += ici ? '【' : '】'
+    dedans = ici
+    res += t
+    place += long
+  }
+  return dedans ? `${res}】` : res
+}
+
+/** Un choix avec la lecture du mot, même conjugué. 来る change de lecture : 来ます se lit きます. */
+function lireChoix(choix: string, mot: Ecrit): string {
+  if (!new RegExp(`[${KANJI}]`).test(choix.replace(/｛.+?｝/g, '')) || mot.ecriture.endsWith('来る')) return choix
+  const lu = avecLecture(mot), racine = lu.slice(0, lu.lastIndexOf('｝') + 1), sans = nu(choix).replaceAll('\u3000', '')
+  return racine && sans.startsWith(nu(racine)) ? racine + sans.slice(nu(racine).length) : choix
+}
+
+/** La phrase avec le bon mot à la place du trou, marqué et avec sa lecture. */
+export function phraseComplete(q: Question, mot: Ecrit): string {
+  const bon = choixAvecKanji(q, q.choix[0]).replace(/‹(.+?)\|(.+?)›/g, '｛$1|$2｝')
+  return (q.avecKanji?.phrase ?? q.phrase).replace('（　）', `【${lireChoix(bon, mot)}】`)
+}
+
+/** La phrase d'exemple du mot, où il est marqué. Absente si c'est celle de la question. */
+export function autreExemple(q: Question, mot?: Mot): { jp: string; fr: string } | null {
+  const p = mot?.phrase
+  if (!p || p.fr.replaceAll("'", '’') === lireExplication(q).traduction) return null
+  return { jp: marquer(p.lu ?? p.jp, mot), fr: p.fr }
+}

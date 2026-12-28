@@ -2576,18 +2576,18 @@
 ? 寒いですから、セーターを（　）ください。
 + きて
 > « Mettez » : きる se dit pour les vêtements du haut du corps, comme un pull.
-- はいて = はく veut aussi dire « mettre », mais pour les pieds et les jambes : くつをはきます. Pour un pull, il faut きる.
-- かぶって = かぶる veut aussi dire « mettre », mais sur la tête : ぼうしをかぶります. Pour un pull, il faut きる.
-- かけて = かける veut aussi dire « mettre », mais pour des lunettes : めがねをかけます. Pour un pull, il faut きる.
+- はいて = « Mettre » aux pieds ou aux jambes : はく va avec des chaussures ou un pantalon, くつをはきます. Pour un pull, il faut きる.
+- かぶって = « Mettre » sur la tête : かぶる va avec un chapeau, ぼうしをかぶります. Pour un pull, il faut きる.
+- かけて = « Mettre » des lunettes : かける va avec めがね, めがねをかけます. Pour un pull, il faut きる.
 = 着る（きる） : mettre un vêtement du haut du corps. Il fait froid, mettez un pull.
 
 # v5-haku | contexte | 5 | はく|はく
 ? 妹は、赤いスカートを（　）います。
 + はいて
 > « Porte » : はく se dit pour les pieds et les jambes. Une jupe se porte sur les jambes.
-- きて = きる veut aussi dire « mettre », mais pour le haut du corps : シャツをきます. Pour une jupe, il faut はく.
-- かぶって = かぶる veut aussi dire « mettre », mais sur la tête : ぼうしをかぶります. Pour une jupe, il faut はく.
-- かけて = かける veut aussi dire « mettre », mais pour des lunettes : めがねをかけます. Pour une jupe, il faut はく.
+- きて = « Mettre » un vêtement du haut du corps : きる va avec une chemise, シャツをきます. Pour une jupe, il faut はく.
+- かぶって = « Mettre » sur la tête : かぶる va avec un chapeau, ぼうしをかぶります. Pour une jupe, il faut はく.
+- かけて = « Mettre » des lunettes : かける va avec めがね, めがねをかけます. Pour une jupe, il faut はく.
 = はく : porter, aux pieds ou aux jambes. Ma petite sœur porte une jupe rouge.
 
 # v5-kakeru-accrocher | contexte | 5 | 掛ける|かける
@@ -2873,7 +2873,7 @@
 ? 父は、銀行に（　）います。
 + つとめて
 > « Travaille » : つとめる veut dire être employé quelque part. Le lieu prend に : ぎんこうにつとめています.
-- はたらいて = Presque le même sens, mais avec はたらく le lieu prend で : ぎんこうではたらいています. La phrase dit ぎんこうに : il faut つとめて.
+- はたらいて = « Travailler » : presque le même sens, mais avec はたらく le lieu prend で, ぎんこうではたらいています. La phrase dit ぎんこうに : il faut つとめて.
 - つくって = « Fabrique » : la phrase ne dit pas quoi. Le père a son travail à la banque : ぎんこうにつとめて.
 - ならって = « Apprend » : on n'apprend pas auprès d'une banque. Le père y a son travail : ぎんこうにつとめて.
 = 勤める（つとめる） : être employé quelque part. On dit ぎんこうにつとめる, avec に. Mon père travaille dans une banque.
@@ -2945,7 +2945,7 @@
 ? 家から学校まで、バスで３０分（　）。
 + かかります
 > « Il faut » trente minutes : pour la durée d'un trajet, on dit かかります.
-- かけます = かけます se dit pour téléphoner ou accrocher, quand quelqu'un agit. Une durée de trajet « prend » du temps : かかります.
+- かけます = « Accrocher, téléphoner » : かけます se dit quand quelqu'un fait l'action. Une durée de trajet « prend » du temps : かかります.
 - つきます = « Arrive » : on dirait que l'on arrive à une heure, avec に. Ici, 30ぷん est une durée : かかります.
 - のります = « Je monte » : on dirait バスに, avec に. Ici, バスで donne le moyen, et on dit combien de temps cela prend : かかります.
 = かかる : prendre du temps. Il faut trente minutes en bus de chez moi à l'école.
@@ -2954,8 +2954,8 @@
 ? 冷蔵庫に、（　）水があります。
 + つめたい
 > « Froid » au toucher : つめたい se dit d'une chose, ici l'eau du frigo.
-- さむい = « Froid » aussi, mais さむい se dit du temps qu'il fait. Pour de l'eau que l'on touche ou que l'on boit, il faut つめたい.
-- すずしい = « Frais », mais すずしい se dit du temps ou d'un endroit. Pour de l'eau que l'on boit, il faut つめたい.
+- さむい = « Froid », pour le temps qu'il fait : さむい se dit de l'air, de l'hiver. Pour de l'eau que l'on touche ou que l'on boit, il faut つめたい.
+- すずしい = « Frais », pour le temps qu'il fait : すずしい se dit de l'air ou d'un endroit. Pour de l'eau que l'on boit, il faut つめたい.
 - わかい = « Jeune » : わかい se dit d'une personne. L'eau du frigo est froide : つめたい.
 = 冷たい（つめたい） : froid au toucher. Il y a de l'eau fraîche au frigo.
 
@@ -2981,7 +2981,7 @@
 ? 今日は（　）ですから、ストーブをつけましょう。
 + さむい
 > « Froid » : さむい se dit du temps qu'il fait. On allume donc le poêle, ストーブ.
-- つめたい = « Froid » aussi, mais つめたい se dit d'une chose que l'on touche. Pour le temps d'aujourd'hui, il faut さむい.
+- つめたい = « Froid », au toucher : つめたい se dit d'une chose que l'on touche. Pour le temps d'aujourd'hui, il faut さむい.
 - あつい = « Chaud » : on n'allumerait pas le poêle, ストーブ. Il faut le contraire : さむい, « froid ».
 - からい = « Épicé » : からい se dit d'un plat. Si on allume le poêle, c'est qu'il fait froid : さむい.
 = 寒い（さむい） : froid, pour le temps qu'il fait. Il fait froid aujourd'hui, allumons le poêle.
@@ -3143,7 +3143,7 @@
 ? 私たちの先生は（　）です。まだ二十三歳です。
 + わかい
 > « Jeune » : le professeur a seulement vingt-trois ans. まだ, « encore », le montre aussi.
-- ふるい = « Vieux », mais ふるい se dit d'une chose, pas d'une personne. Et à vingt-trois ans, on est jeune : わかい.
+- ふるい = « Vieux », pour une chose : ふるい ne se dit pas d'une personne. Et à vingt-trois ans, on est jeune : わかい.
 - みじかい = « Court » : みじかい se dit d'une longueur ou d'une durée. À vingt-trois ans, on est jeune : わかい.
 - すくない = « Peu nombreux » : la phrase parle d'un seul professeur et de son âge. À vingt-trois ans, on est jeune : わかい.
 = 若い（わかい） : jeune. Notre professeur est jeune. Il n'a que 23 ans.
@@ -3377,54 +3377,54 @@
 ? 図書館で、本を５（　）借りました。
 + さつ
 > « Livres » : さつ compte les livres, les cahiers et les magazines.
-- まい = まい compte les choses plates, comme le papier ou les timbres. Un livre a des pages et de l'épaisseur : さつ.
-- ほん = Attention, ほん veut dire « livre », mais pour compter, il sert aux choses longues comme les crayons. Les livres se comptent avec さつ.
-- だい = だい compte les machines et les voitures. Les livres se comptent avec さつ.
+- まい = « Compteur de choses plates » : まい compte les choses plates, comme le papier ou les timbres. Un livre a des pages et de l'épaisseur : さつ.
+- ほん = « Compteur de choses longues » : attention, ほん veut dire « livre », mais il compte les choses longues, comme les crayons. Les livres se comptent avec さつ.
+- だい = « Compteur de véhicules et de machines » : だい compte les machines et les voitures. Les livres se comptent avec さつ.
 = 冊（さつ） : compte les livres. J'ai emprunté cinq livres à la bibliothèque.
 
 # v5-hiki | contexte | 5 | 匹|ひき
 ? 私の家には、猫が２（　）います。
 + ひき
 > « Petits animaux » : ひき compte les chats, les chiens et les poissons.
-- さつ = さつ compte les livres. Un chat est un petit animal : ひき.
-- だい = だい compte les machines et les voitures. Un chat est un petit animal : ひき.
-- にん = にん compte les personnes. Un chat est un petit animal : ひき.
+- さつ = « Compteur de livres » : さつ compte les livres. Un chat est un petit animal : ひき.
+- だい = « Compteur de véhicules et de machines » : だい compte les machines et les voitures. Un chat est un petit animal : ひき.
+- にん = « Compteur de personnes » : にん compte les personnes. Un chat est un petit animal : ひき.
 = 匹（ひき） : compte les petits animaux. Il y a deux chats chez moi.
 
 # v5-dai | contexte | 5 | 台|だい
 ? 家の前に、車が２（　）止まっています。
 + だい
 > « Voitures » : だい compte les voitures et les machines.
-- まい = まい compte les choses plates, comme le papier ou les assiettes. Une voiture se compte avec だい.
-- さつ = さつ compte les livres et les cahiers. Une voiture se compte avec だい.
-- ひき = ひき compte les petits animaux, comme les chats. Une voiture se compte avec だい.
+- まい = « Compteur de choses plates » : まい compte les choses plates, comme le papier ou les assiettes. Une voiture se compte avec だい.
+- さつ = « Compteur de livres » : さつ compte les livres et les cahiers. Une voiture se compte avec だい.
+- ひき = « Compteur de petits animaux » : ひき compte les petits animaux, comme les chats. Une voiture se compte avec だい.
 = 台（だい） : compte les voitures et les machines. Deux voitures sont garées devant la maison.
 
 # v5-kai-etage | contexte | 5 | 階|かい
 ? 「教室はどこですか。」「この建物の５（　）です。」
 + かい
 > « Étage » : かい compte les étages. On demande où est la salle dans le bâtiment.
-- さい = さい compte l'âge : 5さい veut dire « cinq ans ». Dans un bâtiment, on parle d'étage : かい.
-- だい = だい compte les voitures et les machines. Dans un bâtiment, on parle d'étage : かい.
-- まい = まい compte les choses plates, comme le papier. Dans un bâtiment, on parle d'étage : かい.
+- さい = « … ans » : さい compte l'âge, comme 5さい, « cinq ans ». Dans un bâtiment, on parle d'étage : かい.
+- だい = « Compteur de véhicules et de machines » : だい compte les voitures et les machines. Dans un bâtiment, on parle d'étage : かい.
+- まい = « Compteur de choses plates » : まい compte les choses plates, comme le papier. Dans un bâtiment, on parle d'étage : かい.
 = 階（かい） : étage. « Où est la salle de classe ? — Au 5 de ce bâtiment (au Japon, on compte le rez-de-chaussée). »
 
 # v5-sai | contexte | 5 | 歳|さい
 ? 「弟さんは何（　）ですか。」「七つです。」
 + さい
 > « Ans » : さい compte l'âge. なんさいですか veut dire « quel âge a-t-il ? », et la réponse est « sept ans ».
-- だい = だい compte les voitures et les machines. Pour l'âge du petit frère, il faut さい.
-- さつ = さつ compte les livres et les cahiers. Pour l'âge du petit frère, il faut さい.
-- まい = まい compte les choses plates, comme le papier. Pour l'âge du petit frère, il faut さい.
+- だい = « Compteur de véhicules et de machines » : だい compte les voitures et les machines. Pour l'âge du petit frère, il faut さい.
+- さつ = « Compteur de livres » : さつ compte les livres et les cahiers. Pour l'âge du petit frère, il faut さい.
+- まい = « Compteur de choses plates » : まい compte les choses plates, comme le papier. Pour l'âge du petit frère, il faut さい.
 = 歳（さい） : années d'âge. « Quel âge a votre petit frère ? — Sept ans. »
 
 # v5-kai-fois | contexte | 5 | 回|かい
 ? １週間に２（　）、プールへ行きます。
 + かい
 > « Fois » : かい compte combien de fois on fait quelque chose, ici deux fois par semaine.
-- さつ = さつ compte les livres et les cahiers. Pour dire combien de fois on va à la piscine, il faut かい.
-- まい = まい compte les choses plates, comme le papier. Pour dire combien de fois on va à la piscine, il faut かい.
-- だい = だい compte les voitures et les machines. Pour dire combien de fois on va à la piscine, il faut かい.
+- さつ = « Compteur de livres » : さつ compte les livres et les cahiers. Pour dire combien de fois on va à la piscine, il faut かい.
+- まい = « Compteur de choses plates » : まい compte les choses plates, comme le papier. Pour dire combien de fois on va à la piscine, il faut かい.
+- だい = « Compteur de véhicules et de machines » : だい compte les voitures et les machines. Pour dire combien de fois on va à la piscine, il faut かい.
 = 回（かい） : nombre de fois. Je vais à la piscine deux fois par semaine.
 
 # v5-doushite | contexte | 5 | どうして|どうして
@@ -3440,7 +3440,7 @@
 ? 「この時計は（　）ですか。」「三千円です。」
 + いくら
 > « Combien » ça coûte : l'autre répond par un prix, trois mille yens.
-- いくつ = « Combien » aussi, mais いくつ demande un nombre d'objets ou un âge. La réponse est un prix en yens : いくら.
+- いくつ = « Combien », pour un nombre d'objets : いくつ demande un nombre d'objets ou un âge. La réponse est un prix en yens : いくら.
 - いつ = « Quand » : l'autre répond par un prix, pas par une date. Il faut いくら, « combien ça coûte ».
 - どなた = « Qui » : l'autre répond par un prix, pas par un nom. Il faut いくら, « combien ça coûte ».
 = いくら : combien, pour un prix. « Combien coûte cette montre ? — Trois mille yens. »

@@ -101,12 +101,40 @@ def aider_francais(texte, lire):
     return "".join(lire(sans_lectures(t)) if a_lire else t for t, a_lire in morceaux_francais(texte))
 
 
+def places(texte):
+    """« ｛北|きた｝です » : chaque morceau, avec sa place dans la phrase sans lectures."""
+    res, i = [], 0
+    for t in re.findall("｛.+?｝|[^｛]+", texte):
+        nu = sans_lectures(t)
+        res.append((i, i + len(nu), t, nu))
+        i += len(nu)
+    return res
+
+
+def place_du_mot(jp, ecriture):
+    """Les kanji du mot dans sa phrase, même conjugué : 写る est dans 写っている, pas dans 写真."""
+    kanji = re.sub("[^㐀-鿿々]+$", "", ecriture)
+    for n in range(len(ecriture), len(kanji) - 1, -1):
+        m = kanji and re.search(re.escape(ecriture[:n]) + ("(?![㐀-鿿々])" if n < len(ecriture) else ""), jp)
+        if m:
+            return [(m.start(), m.start() + len(kanji))]
+    return []
+
+
 def aider_mots(mots, lire):
-    """La phrase d'exemple d'un mot N5 a la lecture au-dessus de tous ses kanji, comme les textes de l'examen N5.
-    Celle d'un mot trop dur du N4 ou du N3 est aidée comme un texte de son niveau."""
+    """La phrase d'exemple d'un mot est aidée comme un texte de son niveau : au N5, la lecture au-dessus de tous les kanji.
+    Le mot lui-même a toujours sa lecture : c'est lui qu'on apprend."""
     for m in mots:
-        if (m["niveau"] == 5 or m.get("lireDes") == 0) and KANJI.search(m["phrase"]["jp"]):
-            m["phrase"]["lu"] = lire(m["phrase"]["jp"], m["niveau"])
+        jp = m["phrase"]["jp"] if m.get("phrase") else ""
+        if not KANJI.search(jp):
+            continue
+        toutes = lire(jp, 5)
+        if m["niveau"] < 5:
+            aidees = [(a, b) for a, b, t, _ in places(lire(jp, m["niveau"])) if t[0] == "｛"]
+            aidees += place_du_mot(jp, m["ecriture"])
+            toutes = "".join(t if any(a < y and x < b for x, y in aidees) else nu for a, b, t, nu in places(toutes))
+        if toutes != jp:
+            m["phrase"]["lu"] = toutes
 
 
 def lire_dans(table):

@@ -1,0 +1,54 @@
+import { readFileSync } from 'node:fs'
+import { describe, expect, it } from 'vitest'
+import { autreExemple, marquer, motAppris, phraseComplete, separerSens } from '../src/logique/correction-mot'
+import type { Mot, Question } from '../src/logique/types'
+import { question } from './outils'
+
+const mot = (ecriture: string, lecture: string, phrase?: Mot['phrase']): Mot => ({ id: `${ecriture}|${lecture}`, ecriture, lecture, niveau: 4, sens: ['x'], kanji: [], phrase })
+const q = question('a', { type: 'contexte', phrase: '二十三の　（　）が　あります。', choix: ['く', 'かい'], explication: '区（く） : arrondissement\nVingt-trois.', avecKanji: { choix: ['‹区|く›', '‹階|かい›'] } })
+
+describe('correction d’un mot', () => {
+  it('sépare le sens de la raison', () => {
+    expect(separerSens('« Étage » : un immeuble en a.')).toEqual({ sens: 'étage', suite: 'Un immeuble en a.' })
+    expect(separerSens('« Enregistrer » un son : on réécoute.')).toEqual({ sens: 'enregistrer un son', suite: 'On réécoute.' })
+    expect(separerSens('« Noël » : en hiver.').sens).toBe('Noël')
+    expect(separerSens('だい compte les voitures. Ici : まい.')).toEqual({ suite: 'だい compte les voitures. Ici : まい.' })
+  })
+  it('donne le sens du mot dans cette phrase, et son emploi', () => {
+    expect(motAppris(q)).toEqual({ ecriture: '区', lecture: 'く', sens: 'arrondissement' })
+    expect(motAppris({ ...q, explication: '鍵（かぎ） : clé. On dit かぎをかける : fermer.\nF.' })).toEqual({ ecriture: '鍵', lecture: 'かぎ', sens: 'clé', emploi: 'On dit かぎをかける : fermer.' })
+    expect(motAppris({ ...q, explication: 'あいまい : vague, ambigu.\nF.' })).toEqual({ ecriture: 'あいまい', lecture: 'あいまい', sens: 'vague, ambigu' })
+  })
+  it('met le bon mot dans le trou, avec sa lecture', () => {
+    expect(phraseComplete(q, mot('区', 'く'))).toBe('二十三の　【｛区|く｝】が　あります。')
+    const p = (choix: string, m: Mot) => phraseComplete({ ...q, phrase: '（　）。', choix: [choix], avecKanji: undefined }, m)
+    expect(p('間に合いました', mot('間に合う', 'まにあう'))).toBe('【｛間|ま｝に｛合|あ｝いました】。')
+    expect(p('｛役|やく｝に　立ちます', mot('役に立つ', 'やくにたつ'))).toBe('【｛役|やく｝に｛立|た｝ちます】。')
+    expect(p('来ます', mot('来る', 'くる'))).toBe('【来ます】。')
+  })
+  it('marque le mot, même conjugué, sans couper une lecture', () => {
+    expect(marquer('お金を｛拾|ひろ｝いました。', mot('拾う', 'ひろう'))).toBe('お金を【｛拾|ひろ｝】いました。')
+    expect(marquer('写真に｛写|うつ｝っている', mot('写る', 'うつる'))).toBe('写真に【｛写|うつ｝】っている')
+    expect(marquer('の｛北区|きたく｝に', mot('区', 'く'))).toBe('の【｛北区|きたく｝】に')
+    expect(marquer('スーツを着る', mot('スーツ', 'スーツ'))).toBe('【スーツ】を着る')
+    expect(marquer('｛白|しろ｝いズボンをはいています。', mot('はく', 'はく'))).toBe('｛白|しろ｝いズボンを【はい】ています。')
+    expect(marquer('服がぬれました。', mot('ぬれる', 'ぬれる'))).toBe('服が【ぬれ】ました。')
+    expect(marquer('旅行のためにお金をためている。', mot('ためる', 'ためる'))).toBe('旅行のためにお金を【ため】ている。')
+    expect(marquer('｛京都|きょうと｝は日本の｛都|みやこ｝だった。', mot('都', 'みやこ'))).toBe('｛京都|きょうと｝は日本の【｛都|みやこ｝】だった。')
+    expect(marquer('何もない', mot('区', 'く'))).toBe('何もない')
+  })
+  it('ne répète pas la phrase de la question', () => {
+    expect(autreExemple(q, mot('区', 'く', { jp: '北区です。', fr: 'Kita.' }))).toEqual({ jp: '北【区】です。', fr: 'Kita.' })
+    expect(autreExemple(q, mot('区', 'く', { jp: '二十三の区があります。', fr: 'Vingt-trois.' }))).toBeNull()
+  })
+  it('trouve chaque partie dans toutes les questions du site', () => {
+    const lire = (nom: string) => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
+    const mots = new Map((lire('mots') as Mot[]).map((m) => [m.id, m]))
+    for (const x of (lire('questions') as Question[]).filter((x) => x.type === 'contexte')) {
+      const m = mots.get(x.lien?.slice(4) ?? '')
+      expect(motAppris(x, m).sens, x.id).toBeTruthy()
+      expect(phraseComplete(x, motAppris(x, m)), x.id).toContain('【')
+      for (const r of [x.pourquoi!, ...x.raisons]) expect(separerSens(r).sens, `${x.id} ${r}`).toBeTruthy()
+    }
+  })
+})

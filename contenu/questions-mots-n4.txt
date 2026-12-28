@@ -1697,7 +1697,7 @@
 - 発音 = « Prononciation » : c'est la façon de dire les sons. Quand employer は ou が, c'est ぶんぽう.
 - 会場 = « Salle d'un événement » : une langue n'en a pas. Quand employer は ou が, c'est ぶんぽう.
 - 天気 = « Temps qu'il fait » : une langue n'en a pas. Quand employer は ou が, c'est ぶんぽう.
-= La grammaire japonaise est difficile. Je ne comprends surtout pas l'emploi de は et が.
+= 文法（ぶんぽう） : grammaire. La grammaire japonaise est difficile, je ne comprends surtout pas l'emploi de は et が.
 
 # m4-owari | contexte | 4 | 終わり|おわり
 ? 夏休みの（　）に、急いで宿題をしました。
@@ -2845,7 +2845,7 @@
 # m4-tasu | contexte | 4 | 足す|たす
 ? 三に五を（　）と、八になります。
 + 足す
-> « Ajouter » : trois plus cinq font huit.
+> « Ajouter » : on met cinq avec trois, et on obtient huit. たす, c'est faire une addition.
 - 引く = « Enlever » : on dirait 八から五をひく. De trois à huit, on ajoute : たす.
 - 踏む = « Marcher sur » : ふむ se fait avec le pied. Pour un calcul, trois plus cinq, il faut たす.
 - 比べる = « Comparer » : comparer trois et cinq ne donne pas huit. On les ajoute : たす.
@@ -2954,9 +2954,9 @@
 ? 五さいの妹の名前は、ゆきです。みんな「ゆき（　）」と呼びます。
 + ちゃん
 > « Petite » : ちゃん suit le prénom d'un petit enfant, surtout d'une fille. Yuki a cinq ans.
-- くん = くん suit surtout le prénom d'un garçon. Yuki est une petite sœur, いもうと : on dit ちゃん.
-- 様 = さま est très respectueux, pour un client par exemple. Pour une petite fille de cinq ans, on dit ちゃん.
-- 員 = いん veut dire « employé, membre », comme えきいん. Après le prénom d'une petite fille, on dit ちゃん.
+- くん = « Après le prénom d'un garçon » : くん se dit surtout d'un garçon. Yuki est une petite sœur, いもうと : on dit ちゃん.
+- 様 = « Monsieur, madame », très poli : さま se dit d'un client, par exemple. Pour une petite fille de cinq ans, on dit ちゃん.
+- 員 = « Employé, membre » : いん suit un lieu ou un groupe, comme えきいん. Après le prénom d'une petite fille, on dit ちゃん.
 = Ma petite sœur de cinq ans s'appelle Yuki. Tout le monde l'appelle « petite Yuki ».
 
 # m4-utsu | contexte | 4 | 打つ|うつ
@@ -4133,9 +4133,9 @@
 ? お客（　）、こちらへどうぞ。
 + 様
 > « Cher » : おきゃくさま est la façon très polie de parler à un client.
-- くん = くん suit le prénom d'un garçon. Un client, おきゃく, s'appelle おきゃくさま.
+- くん = « Après le prénom d'un garçon » : くん est familier. Un client, おきゃく, s'appelle おきゃくさま.
 - 先生 = « Professeur » : 先生 suit le nom d'un professeur ou d'un médecin. À un client, on dit おきゃくさま.
-- ちゃん = ちゃん suit le prénom d'un petit enfant. À un client, il faut être très poli : おきゃくさま.
+- ちゃん = « Après le prénom d'un petit enfant » : ちゃん est tendre et familier. À un client, il faut être très poli : おきゃくさま.
 = Par ici, cher client.
 
 # m4-gozonji | paraphrase | 4 | ご存じ|ごぞんじ
@@ -4358,8 +4358,8 @@
 ? 「（　）両親はお元気ですか。」「はい、おかげさまで、二人とも元気です。」
 + 御
 > « Vos » : ごりょうしん est la façon polie de parler des parents d'un autre.
-- お = お est aussi poli, comme お名前, mais りょうしん prend toujours ご : ごりょうしん.
-- 様 = さま se met après un nom, comme おきゃくさま. Devant りょうしん, il faut ご.
+- お = « Mot de politesse » : お se met devant un nom, comme お名前, mais りょうしん prend toujours ご : ごりょうしん.
+- 様 = « Monsieur, madame », très poli : さま se met après un nom, comme おきゃくさま. Devant りょうしん, il faut ご.
 - 皆 = « Tous » : みな ne se colle pas à りょうしん. La forme polie est ごりょうしん.
 = « Vos parents vont bien ? — Oui, tous les deux vont bien, merci. »
 
@@ -4618,7 +4618,7 @@
 # m4-kun | contexte | 4 | 君|くん
 ? 弟の友だちのけんた（　）は、とても元気な男の子です。
 + くん
-> くん suit le prénom d'un garçon. Kenta est un garçon plein d'énergie, 男の子.
+> « Après le prénom d'un garçon » : くん suit le prénom. Kenta est un garçon plein d'énergie, 男の子.
 - 語 = « Langue » : 語 suit le nom d'un pays, comme 日本語. Après le prénom d'un garçon, il faut くん.
 - 製 = « Fabriqué en » : せい suit un pays, comme 日本せい. Après le prénom d'un garçon, il faut くん.
 - 員 = « Employé, membre » : いん suit un lieu, comme えきいん. Après le prénom d'un garçon, il faut くん.

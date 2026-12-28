@@ -2,6 +2,8 @@ import { choixAvecKanji } from '../logique/ecriture'
 import { preuves, surligner, traductionDe, type Traduction } from '../logique/explication'
 import { causeDe } from '../logique/questions'
 import type { Question } from '../logique/types'
+import { useApplication } from './contexte'
+import { CorrectionMot } from './CorrectionMot'
 import { Ecriture } from './Ecriture'
 import { Details, Explication, MorceauxEnOrdre, PhrasesExpliquees } from './Explication'
 import { Japonais, Texte, TexteALire } from './Texte'
@@ -26,8 +28,10 @@ export function Correction(p: Proprietes) {
 
 function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Proprietes) {
   const { contenu } = useTextesFr()
+  const { motsParId } = useApplication()
   const fr = donnee ?? (contenu && traductionDe(q, contenu))
   if (q.pieges) return <CorrectionDictee question={q} choisi={choisi} seule={seule} />
+  if (q.type === 'contexte' && q.pourquoi) return <CorrectionMot question={q} mot={motsParId.get(q.lien?.slice(4) ?? '')} choisi={choisi} />
   const bon = q.choix[0]
   const juste = choisi === bon
   const passages = preuves(q)
