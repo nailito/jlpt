@@ -7,28 +7,32 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 それでも、毎日の買い物でここまでする必要はないと思います。特別な日と普段の日で、包み方を変えれば〔4〕。
 ? 1 | gram:connecteurs-n3
 + さらに
-- ただし = « toutefois » : la suite n'est pas une restriction
-- つまり = « c'est-à-dire » : la suite n'explique pas ce qui précède
-- それとも = « ou bien » : il n'y a pas de choix
-= さらに : en plus. L'employé emballe la boîte, puis la met encore dans un sac.
+> さらに veut dire « encore, en plus ». Il y avait déjà les sachets, la boîte et le papier. La vendeuse ajoute encore un sac.
+- ただし = « toutefois » : ただし annonce une limite ou une exception. Ici, rien n'est limité : on ajoute encore un emballage.
+- つまり = « autrement dit » : つまり redit la même idée avec d'autres mots. Le sac n'explique pas le papier, il vient en plus.
+- それとも = « ou bien » : それとも propose un choix. La vendeuse ne choisit pas entre le papier et le sac, elle utilise les deux.
+= Les gâteaux, dans leur boîte, étaient chacun dans un sachet ; la vendeuse a enveloppé la boîte dans un joli papier, et l'a encore mise dans un sac à poignées.
 ? 2 | gram:connecteurs-n3
 + ところが
-- したがって = « par conséquent » : son changement d'avis ne découle pas de sa première idée
-- たとえば = « par exemple » : la suite n'est pas un exemple
-- なぜなら = « car » : la suite ne donne pas la raison
-= ところが : or. Elle trouvait cela du gaspillage, mais elle a changé d'avis.
+> ところが annonce une suite que l'on n'attendait pas. D'abord, on trouve que c'est du gâchis, もったいない. Puis on change d'avis.
+- したがって = « par conséquent » : したがって annonce un résultat logique. Mais trouver cela inutile ne conduit pas à changer d'avis, c'est l'inverse.
+- たとえば = « par exemple » : たとえば donne un exemple. Changer d'avis n'est pas un exemple de gâchis : c'est le contraire de la première idée.
+- なぜなら = « car » : なぜなら donne la raison de ce qui précède. Changer d'avis n'explique pas pourquoi on trouvait cela inutile.
+= Pourtant, quand je l'ai donné à mon ami, mon sentiment a un peu changé.
 ? 3 | gram:dake-de-naku
 + だけでなく
-- ついでに = « en profitant de l'occasion » : l'emballage n'agit pas de lui-même
-- かわりに = « à la place de » : l'emballage protège bel et bien le contenu
-- たびに = « chaque fois que » : il ne s'agit pas d'une répétition
-= だけでなく : non seulement. L'emballage protège, et il transmet aussi une attention.
+> だけでなく veut dire « pas seulement ». L'emballage fait deux choses : il protège, et も, « aussi », il montre un sentiment.
+- ついでに = « en profitant de » : ついでに est pour une personne qui fait une chose en passant. Un emballage ne profite pas d'une occasion.
+- かわりに = « au lieu de » : かわりに dirait que l'emballage ne protège plus. Mais il protège, et il montre aussi un sentiment.
+- たびに = « chaque fois que » : たびに parle d'une chose qui se répète. Ici, on dit à quoi sert un emballage : deux rôles en même temps.
+= L'emballage ne protège pas seulement ce qu'il y a dedans, il montre sans doute aussi que l'autre compte pour nous.
 ? 4 | gram:ba-yokatta
 + いいのではないでしょうか
-- よかったかもしれません = Ce serait un regret sur le passé
-- いいとは限りません = « ce n'est pas forcément bien » : elle défend justement cette idée
-- いいことになっています = « c'est la règle » : c'est son avis, pas un règlement
-= いいのではないでしょうか : ne serait-ce pas bien ? Façon douce de donner son avis.
+> いいのではないでしょうか donne un avis avec douceur : « ne serait-ce pas bien ? ». Après 変えれば, « si on change », c'est une proposition.
+- よかったかもしれません = « cela aurait peut-être été bien » : よかった parle d'un regret sur le passé. Ici, on propose un changement pour les jours à venir.
+- いいとは限りません = « ce n'est pas forcément bien » : cela irait contre sa propre idée. Juste avant, le texte dit qu'il n'est pas nécessaire de tout emballer autant.
+- いいことになっています = « la règle est que c'est bien » : ことになっている parle d'une règle. Ici, il n'y a pas de règle, seulement un avis.
+= Ne serait-il pas bien de changer la façon d'emballer entre les jours spéciaux et les jours ordinaires ?
 
 # hayaoki | texte_trous
 学生時代の私は、朝がとても苦手だった。目覚まし時計を三つ使っても起きられず、授業に遅れる〔1〕、先生にしかられていた。
@@ -37,28 +41,32 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 人は、自分のためだけだと、なかなか生活を変えられない〔4〕。私の場合、変われたのは犬のおかげである。
 ? 1 | gram:tabi-ni
 + たびに
-- とおりに = « comme » : ne va pas avec être en retard
-- かわりに = « à la place de » : il était en retard et grondé
-- うちに = « pendant que » : il faudrait un état qui dure
-= たびに : chaque fois que. Chaque retard lui valait une remontrance.
+> たびに veut dire « chaque fois que ». Un retard, et le professeur gronde. しかられていた montre que cela arrivait souvent.
+- とおりに = « comme » : とおりに veut dire que l'on suit un modèle, comme 聞いたとおりに. Un retard n'est pas un modèle à suivre.
+- かわりに = « au lieu de » : かわりに dirait que l'on est grondé sans être en retard. Or, on est grondé parce que l'on est en retard.
+- うちに = « pendant que » : うちに demande un état qui dure, comme 若いうちに. Ici, la même chose se répète : un retard, une remarque.
+= Même avec trois réveils, je n'arrivais pas à me lever, et chaque fois que j'arrivais en retard en cours, le professeur me grondait.
 ? 2 | gram:ba-yokatta
 + なければよかった
-- ないほうがいい = Un conseil pour l'avenir, alors que le chien est déjà là
-- なくてもかまわない = « on peut ne pas en prendre » : ce n'est pas un regret
-- なければならない = « il faut en prendre un » : il en a déjà un
-= なければよかった : j'aurais mieux fait de ne pas. Il regrettait d'avoir pris un chien.
+> なければよかった dit un regret : « je n'aurais pas dû ». Le chien est déjà là, et le premier mois est très dur, つらくて.
+- ないほうがいい = « il vaut mieux ne pas » : c'est un conseil avant de faire une chose. Mais le chien est déjà à la maison : il est trop tard.
+- なくてもかまわない = « on peut ne pas » : なくてもかまわない dit que ce n'est pas obligé. Ici, le chien est déjà là, et on regrette : なければよかった.
+- なければならない = « il faut » : なければならない dirait que l'on doit prendre un chien. Il est déjà là, et c'est justement ce que l'on regrette.
+= Le premier mois a été vraiment dur, et j'ai souvent pensé : « Je n'aurais pas dû le prendre. »
 ? 3 | gram:you-ni-naru
 + ようになって
-- ばかりで = « ne faire que » : la suite serait un reproche, pas des bienfaits
-- つもりで = « avec l'intention de » : il se lève déjà tôt
-- ところで = « au moment où » : les bienfaits viennent avec le temps
-= ようになる : en venir à. Depuis qu'il se lève tôt, il y a eu beaucoup de bonnes choses.
+> ようになる dit que l'on a pris une habitude nouvelle. Avant, impossible de se lever. Maintenant, c'est tous les jours à cinq heures.
+- ばかりで = « ne faire que » : ばかりで annonce plutôt un reproche, « il ne fait que cela ». Mais la suite raconte de bonnes choses.
+- つもりで = « avec l'intention de » : つもり dit un projet. Ici, c'est déjà vrai : on se lève tôt, et il y a déjà eu de bonnes choses.
+- ところで = « au moment où » : ところで parle d'un moment précis. Les bonnes choses sont venues peu à peu, avec la nouvelle habitude.
+= Depuis que je me lève tôt, il y a eu beaucoup de bonnes choses.
 ? 4 | gram:you-da
 + のかもしれない
-- はずがない = « impossible que » : cela dirait le contraire de sa conclusion
-- ことにしている = « j'ai pour habitude de » : il parle des gens en général
-- ところだった = « j'ai failli » : rien n'a été évité ici
-= のかもしれない : peut-être que. Il tire une leçon prudente de son expérience.
+> のかもしれない veut dire « peut-être que ». Après son histoire avec le chien, le narrateur donne une idée, sans en être sûr.
+- はずがない = « impossible que » : はずがない dirait qu'il est impossible que ce soit difficile. Or le narrateur a changé seulement grâce au chien.
+- ことにしている = « j'ai pour habitude de » : ことにしている est une habitude que l'on choisit. Personne ne choisit d'avoir du mal à changer.
+- ところだった = « j'ai failli » : ところだった parle d'une chose évitée de justesse. Ici, le narrateur parle des gens en général.
+= Quand c'est seulement pour soi, on a peut-être du mal à changer de vie.
 
 # tegami | texte_trous
 祖母は八十歳になるが、最近スマートフォンを使い始めた。遠くに住む孫の私と、写真を送り合う〔1〕。
@@ -66,28 +74,32 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 先週、祖母から久しぶりに手紙が届いた。「機械は便利だけれど、字を書かないと忘れてしまうから」と書いてあった。きれいな字を見て、私は温かい気持ちになった。新しい物を使う〔4〕、古い物を捨てる必要はない。祖母はそのことを教えてくれたのだと思う。
 ? 1 | gram:tame-ni
 + ためである
-- せいである = « la faute de » : échanger des photos n'est pas un ennui
-- ばかりである = « ne faire que » : la phrase donne le but, pas une répétition
-- ところである = « être sur le point de » : elle a déjà commencé
-= ためである : c'est pour. Elle a appris à s'en servir pour échanger des photos.
+> ため dit ici le but. La phrase d'avant dit que la grand-mère s'est mise au smartphone : celle-ci explique pour quoi faire.
+- せいである = « c'est la faute de » : せい donne la cause d'un problème. Échanger des photos n'est pas un problème, c'est ce qu'elle veut.
+- ばかりである = « ne fait que » : ばかり dirait qu'elle passe son temps à cela. La phrase explique pourquoi elle a commencé : ため.
+- ところである = « est sur le point de » : ところ dirait que cela va commencer. Mais elle envoie déjà des photos, presque tous les jours.
+= C'est pour échanger des photos avec moi, sa petite-fille, qui habite loin.
 ? 2 | gram:tabi-ni
 + たびに
-- とおりに = « comme » : ne va pas avec « il y a quelque chose que je ne comprends pas »
-- わりに = « pour, compte tenu de » : il n'y a pas de contraste ici
-- かわりに = « à la place de » : elle ne remplace rien
-= たびに : chaque fois que. Dès qu'elle ne comprend pas quelque chose, elle demande à un lycéen du quartier.
+> たびに veut dire « chaque fois que ». Une question arrive, elle demande au lycéen. もらっている montre que cela se répète.
+- とおりに = « comme » : とおりに veut dire que l'on suit un modèle. Mais une chose que l'on ne comprend pas ne peut pas servir de modèle.
+- わりに = « pour, compte tenu de » : わりに annonce une surprise. Demander de l'aide quand on ne comprend pas n'a rien d'étonnant.
+- かわりに = « au lieu de » : かわりに dirait que le lycéen remplace les questions. Or elle a des questions, et c'est pour cela qu'elle va le voir.
+= Chaque fois qu'elle ne comprend pas quelque chose, elle demande à un lycéen du voisinage.
 ? 3 | gram:mitai-ni
 + のように
-- までに = « avant » : 毎日 n'est pas une limite
-- において = « à, dans » : pour un lieu ou un domaine
-- にとって = « du point de vue de » : 毎日 ne juge pas
-= 毎日のように : presque tous les jours. Elle envoie presque chaque jour une photo de fleurs.
+> 毎日のように veut dire « presque tous les jours », mot à mot « comme si c'était tous les jours ». Elle envoie donc souvent des photos.
+- までに = « avant, au plus tard » : までに suit une limite, comme 五時までに. 毎日, « tous les jours », n'est pas une limite.
+- において = « à, dans » : において suit un lieu ou un domaine, dans un style écrit. 毎日 dit combien de fois : 毎日のように.
+- にとって = « du point de vue de » : にとって suit celui qui juge, comme 私にとって. 毎日, « tous les jours », ne peut pas juger.
+= Maintenant, elle m'envoie presque tous les jours des photos des fleurs de son jardin.
 ? 4 | gram:wake-dewa-nai
 + からといって
-- からには = « puisque » : appellerait un devoir, pas « pas besoin de »
-- とたんに = « à peine » : suit la forme en た
-- おかげで = « grâce à » : la suite n'est pas un bienfait
-= からといって : ce n'est pas parce que. Utiliser du neuf n'oblige pas à jeter l'ancien.
+> からといって veut dire « ce n'est pas parce que ». Il annonce une négation, 必要はない : le smartphone n'empêche pas les lettres.
+- からには = « puisque » : からには annonce un devoir ou une décision, comme « il faut ». Ici, la suite dit au contraire « pas besoin de ».
+- とたんに = « à peine » : とたんに suit la forme en た et annonce une surprise. 使う n'est pas en た, et la suite donne une idée générale.
+- おかげで = « grâce à » : おかげで annonce un bon résultat. Ici, la suite n'est pas un résultat, elle corrige une idée fausse.
+= Ce n'est pas parce qu'on utilise des choses nouvelles qu'il faut jeter les anciennes.
 
 # baito | texte_trous
 私は大学の近くのレストランでアルバイトをしている。働き始めて三日目に、大きな失敗をした。お客様の注文を聞き間違えて、違う料理を〔1〕のだ。
@@ -95,28 +107,32 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 その日から、注文を聞いた後で、必ずもう一度くり返して確かめる〔3〕。時間は少しかかるが、間違いはほとんどなくなった。先週、あのお客様がまた来てくださった。注文をくり返す私を見て、「ずいぶん慣れましたね」と声をかけてくださり、とてもうれしかった。失敗は、しないほうがいい。けれども、失敗から学んだことは、なかなか忘れない〔4〕。
 ? 1 | gram:te-shimau
 + 出してしまった
-- 出しておいた = « servir à l'avance » : c'était une erreur, pas une préparation
-- 出してもらった = « on m'a servi » : c'est elle qui sert
-- 出してみた = « essayer de servir » : elle ne l'a pas fait exprès
-= てしまう : faire par erreur. Elle a servi un mauvais plat.
+> てしまう montre ici que l'on regrette une erreur. 大きな失敗, « une grosse erreur », le disait déjà : 違う料理を出してしまった.
+- 出しておいた = « a servi à l'avance » : ておく prépare la suite, exprès. Ici, c'est une erreur, 聞き間違えて : personne ne l'a voulu.
+- 出してもらった = « on m'a servi » : てもらう dirait que l'on reçoit le plat. Or c'est le narrateur qui travaille au restaurant et qui sert.
+- 出してみた = « a essayé de servir » : てみる dit que l'on essaie pour voir. Le narrateur n'a pas essayé, il s'est trompé.
+= J'avais mal entendu la commande d'un client et je lui ai servi un autre plat.
 ? 2 | gram:wake-dewa-nai
 + からといって
-- からには = « puisque » : appellerait un devoir, pas « cela ne permet pas »
-- ばかりか = « non seulement » : la suite n'ajoute rien
-- たびに = « chaque fois que » : cela n'est arrivé qu'une fois
-= からといって : ce n'est pas parce que le client a pardonné qu'on peut recommencer.
+> からといって veut dire « ce n'est pas parce que ». Il va avec わけではない : le pardon ne donne pas le droit de recommencer.
+- からには = « puisque » : からには annonce un devoir, comme « il faut ». Ici, la suite est « cela ne veut pas dire que tu peux ».
+- ばかりか = « non seulement » : ばかりか annonce une chose en plus. Mais « tu peux refaire la même erreur » ne s'ajoute pas au pardon.
+- たびに = « chaque fois que » : たびに parle d'une chose qui se répète. Le client a pardonné une fois, et le patron en parle ce jour-là.
+= J'étais soulagé, mais le patron m'a dit : « Ce n'est pas parce que le client t'a pardonné que tu peux refaire la même erreur. »
 ? 3 | gram:you-ni-naru
 + ようにしている
-- つもりだった = « j'avais l'intention de » : elle le fait vraiment
-- ところだった = « j'ai failli » : elle le fait vraiment
-- ことがある = « il m'arrive de » : ne va pas avec 必ず
-= ようにする : veiller à. Elle prend soin de toujours répéter la commande.
+> ようにしている : « je fais attention à toujours faire ». Après son erreur, le narrateur fait cet effort chaque fois, 必ず.
+- つもりだった = « j'avais l'intention de » : つもりだった laisse penser que l'on ne le fait pas. Mais la suite dit qu'il n'y a presque plus d'erreurs.
+- ところだった = « j'ai failli » : ところだった dirait que cela n'est pas arrivé. Or le client voit le narrateur répéter la commande.
+- ことがある = « il m'arrive de » : ことがある veut dire « de temps en temps ». Mais 必ず veut dire « toujours, sans faute ».
+= Depuis ce jour, après avoir pris une commande, je la répète toujours une fois pour vérifier.
 ? 4 | gram:mono-da
 + ものだ
-- ことにする = « je décide de » : on ne décide pas de ne pas oublier
-- ところだった = « j'ai failli » : elle parle d'une vérité générale
-- おそれがある = « il y a un risque que » : ne pas oublier est ici une bonne chose
-= ものだ : c'est dans la nature des choses. On n'oublie guère ce qu'une erreur nous a appris.
+> ものだ dit une vérité générale : « c'est ainsi ». Le narrateur finit par une leçon qui est vraie pour tout le monde.
+- ことにする = « je décide de » : ことにする est un choix. On ne décide pas de se souvenir d'une erreur, cela reste tout seul.
+- ところだった = « j'ai failli » : ところだった parle d'une chose évitée de justesse. Ici, c'est une vérité générale, pas un moment précis.
+- おそれがある = « il y a un risque que » : おそれがある annonce une chose mauvaise. Ne pas oublier ce que l'on a appris est une bonne chose.
+= Mais on n'oublie guère ce qu'une erreur nous a appris.
 
 # m-sofu | lecture_courte
 祖父は毎朝、庭の木に「おはよう」と声をかける。子供のころ、私はそれがおかしくて、「木は返事をしないよ」と言ったことがある。祖父は笑って、「返事はしないが、よく見れば元気かどうか分かる。声をかけると、よく見るようになるんだ」と答えた。大人になって部下を持った今、私は毎朝、一人一人の顔を見てあいさつをするようにしている。
@@ -1798,28 +1814,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 「あら、その話、電話で〔4〕」と祖母は笑った。私はノートの最後に、大きな字で「一日待つ」と書いた。
 ? 1 | gram:toori-ni
 + とおりに
-- かわりに = « à la place de » : les notes servent, rien ne les remplace
-- ついでに = « en profiter pour » : le cahier n'est pas une course qu'on fait en passant
-- おかげで = « grâce à » : ne va pas avec 作ってみた, un essai qu'on décide soi-même
-= とおりに : exactement comme. Tout était noté en détail, et la recette a été suivie à la lettre.
+> とおりに veut dire « exactement comme ». Tout est noté en détail, 細かく, et on fait le curry comme dans le cahier.
+- かわりに = « à la place de » : かわりに dirait que l'on fait quelque chose pour remplacer le cahier. Or, les notes servent justement de guide.
+- ついでに = « en profitant de » : ついでに suit une action, comme 買い物のついでに. Un cahier n'est pas une action que l'on fait en passant.
+- おかげで = « grâce à » : おかげで annonce un bon résultat déjà obtenu. Ici, on essaie seulement, 作ってみた, et le goût ne sera pas bon.
+= De la taille des légumes au moment d'éteindre le feu, j'ai tout noté en détail dans un cahier, et j'ai essayé en suivant exactement mes notes.
 ? 2 | gram:nimo-kakawarazu
 + にもかかわらず
-- そのため = « pour cette raison » : suivre la recette aurait dû donner le bon goût
-- それに = « en plus » : le résultat contredit ce qui précède, il ne s'y ajoute pas
-- そうすれば = « de cette façon » : annoncerait une réussite à venir
-= にもかかわらず : malgré cela. La recette a été suivie exactement, et pourtant le goût est 全く違う, complètement différent.
+> にもかかわらず veut dire « malgré cela ». Le cahier a été suivi exactement, et pourtant le goût est 全く違う, « complètement différent ».
+- そのため = « pour cette raison » : そのため annonce un résultat normal. Mais suivre la recette devrait donner le même goût, et c'est l'inverse.
+- それに = « en plus » : それに ajoute un fait du même genre. Un goût différent ne s'ajoute pas à une recette bien suivie : il surprend.
+- そうすれば = « de cette façon » : そうすれば annonce ce qui arrivera si on suit un conseil. Ici, c'est déjà arrivé, et c'est raté.
+= Malgré cela, mon curry n'avait pas du tout le goût de celui de ma grand-mère.
 ? 3 | gram:wake-ga-nai
 + なるわけがない
-- なるに違いない = « il devient sûrement » : le goût n'a jamais été le même
-- なるところだった = « il a failli devenir » : il en était toujours très loin
-- なることになっている = « il est prévu qu'il devienne » : aucune règle ici
-= わけがない : impossible que. 作ってすぐに食べていた : sans la nuit d'attente, le goût ne pouvait pas être le même.
+> わけがない veut dire « impossible que ». Le sien repose une nuit, 一晩置いてから. Mangé tout de suite, le goût ne peut pas être le même.
+- なるに違いない = « devient sûrement » : に違いない dirait que le goût est le même. Or, tout le texte raconte que le goût était différent.
+- なるところだった = « a failli devenir » : ところだった dirait que l'on y était presque. Mais le goût était 全く違う, « complètement différent ».
+- なることになっている = « doit devenir, c'est prévu » : ことになっている parle d'une règle ou d'un programme. Un goût ne dépend pas d'une règle.
+= Mon curry, que je mangeais aussitôt prêt, ne pouvait pas avoir le même goût que celui de ma grand-mère.
 ? 4 | gram:kke
 + 言わなかったっけ
-- 言わなければよかった = « je n'aurais pas dû le dire » : elle n'en avait justement pas parlé
-- 言わないほうがいいよ = « mieux vaut ne pas le dire » : ce n'est pas un secret
-- 言うつもりはないよ = « je n'ai pas l'intention de le dire » : elle vient d'en parler
-= っけ : on cherche dans ses souvenirs. La grand-mère croyait avoir donné ce détail : « Je ne te l'avais pas dit ? »
+> っけ : on cherche dans ses souvenirs. La grand-mère croyait avoir donné ce détail au téléphone, et elle demande si elle l'a oublié.
+- 言わなければよかった = « je n'aurais pas dû le dire » : elle regretterait d'en avoir parlé. Or le problème, c'est qu'elle n'en avait pas parlé.
+- 言わないほうがいいよ = « il vaut mieux ne pas le dire » : ce serait un secret. Mais elle vient de l'expliquer, et elle en rit.
+- 言うつもりはないよ = « je n'ai pas l'intention de le dire » : elle vient justement de parler du lendemain. Elle ne cache rien, elle avait oublié.
+= « Tiens, je ne te l'avais pas dit au téléphone ? » a dit ma grand-mère en riant.
 
 # tb-namae | texte_trous
 新しい会社に入った日、部長は私を「山中さん」と呼びました。私の名前は中山です。でも、緊張していて、何も言えませんでした。
@@ -1828,28 +1848,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 部長は顔を真っ赤にして、何度も謝ってくれました。それから、少し迷って、小さい声で言いました。「〔4〕。でも、私も同じです。実は、川口ではなくて、川内なんですよ。」
 ? 1 | gram:uchi-ni
 + うちに
-- おかげで = « grâce à » : laisser passer un mois n'est pas un bienfait
-- かわりに = « au lieu de » : il y a bien eu l'intention, tous les jours
-- わりに = « pour, compte tenu de » : aucune surprise n'est notée ici
-= うちに : pendant que. À force de se dire « demain », un mois est passé.
+> うちに veut dire « pendant que ». On pense chaque jour à le dire, 思っている, et pendant ce temps, un mois passe.
+- おかげで = « grâce à » : おかげで annonce un bon résultat. Laisser passer un mois sans rien dire n'est pas une bonne chose.
+- かわりに = « au lieu de » : かわりに dirait que l'on n'y a pas pensé. Or on y pensait chaque jour : 明日は言おう.
+- わりに = « pour, compte tenu de » : わりに compare deux choses et annonce une surprise. Ici, le temps passe pendant que l'on hésite.
+= Je me disais « demain, je lui dis », « demain, c'est sûr », et pendant ce temps, un mois est passé.
 ? 2 | gram:dokoro-dewa-nai
 + それどころか
-- それで = « c'est pourquoi » : ne pas faire peur ne rend pas gentil
-- ただし = « toutefois » : la suite n'est pas une restriction
-- ところが = « or » : la suite va dans le même sens, elle ne s'oppose pas
-= それどころか : bien au contraire. Le chef ne faisait pas peur, il était même très gentil.
+> それどころか veut dire « bien au contraire ». On vient de dire que le chef ne fait pas peur. La suite va plus loin : il est très gentil.
+- それで = « c'est pourquoi » : それで annonce un résultat. Ne pas faire peur n'est pas la raison pour laquelle on est gentil.
+- ただし = « toutefois » : ただし ajoute une limite. Mais « il est très gentil » ne limite pas « il ne fait pas peur » : cela va plus loin.
+- ところが = « or, pourtant » : ところが annonce une suite contraire. « Il ne fait pas peur » et « il est gentil » vont dans le même sens.
+= Bien au contraire, c'est quelqu'un de très gentil.
 ? 3 | gram:wake-ni-wa-ikanai
 + わけにはいきません
-- ほうがいいです = « il vaut mieux » : personne ne préfère un faux nom
-- はずがありません = « impossible que » : c'est au contraire ce qui risque d'arriver
-- つもりです = « j'ai l'intention de » : personne ne souhaite un faux nom, et la suite le corrige
-= わけにはいかない : on ne peut pas se permettre de. La réunion est importante, alors il faut enfin parler.
+> わけにはいかない : « je ne peux pas me permettre de ». La réunion est importante, 大切な会議 : il faut parler avant.
+- ほうがいいです = « il vaut mieux » : ほうがいい dirait que le faux nom est une bonne idée. Or le narrateur va justement donner le vrai.
+- はずがありません = « impossible que » : はずがない dirait que cela ne peut pas arriver. Mais le chef se trompe depuis un mois : cela va arriver.
+- つもりです = « j'ai l'intention de » : つもり dirait que le narrateur veut un faux nom. Mais juste après, il dit au chef comment il s'appelle.
+= Je ne peux donc pas me permettre d'y être présenté sous un faux nom.
 ? 4 | gram:ba-yokatta
 + もっと早く言ってくれればよかったのに
-- そんなはずはないと思うのですが = Le chef s'excuse, sans mettre ce nom en doute
-- これからも山中さんと呼ばせてください = Le chef s'excuse de l'erreur, ce n'est pas pour la continuer
-- 早く会議の準備をしたほうがいいですよ = La suite, 私も同じです, parle des noms, pas de la réunion
-= ばよかったのに : tu aurais dû. « Il fallait me le dire plus tôt », et でも、私も同じです : lui non plus n'a rien dit quand on se trompait sur son nom.
+> ばよかったのに : « tu aurais dû ». Le chef s'est trompé pendant un mois : il aurait aimé l'apprendre avant, もっと早く.
+- そんなはずはないと思うのですが = « pourtant, je pense que c'est impossible » : le chef ne croirait pas ce nom. Mais il devient tout rouge et s'excuse : il le croit.
+- これからも山中さんと呼ばせてください = « laissez-moi continuer à vous appeler Yamanaka » : le chef vient de s'excuser de cette erreur. Il ne va pas demander à la continuer.
+- 早く会議の準備をしたほうがいいですよ = « vous devriez vite préparer la réunion » : la suite dit « moi aussi, c'est pareil », et parle de son nom. La réunion n'a rien à voir.
+= « Il fallait me le dire plus tôt. »
 
 # tb-pazuru | texte_trous
 父と二人で千個のパズルを始めたのは、雨の続く六月だった。夕食の後に少しずつ進めたが、空の部分はどれも同じ青で、なかなか合わない。「これじゃ、一年かかっても〔1〕よ」と私は言った。父は「あわてる〔2〕。ゆっくりやろう」と笑った。
@@ -1859,28 +1883,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 来月、二千個のパズルが届く。今度は、最後の一つを、私がポケットに〔4〕。父には、まだ秘密だ。
 ? 1 | gram:kiru
 + 作りきれない
-- 作りすぎる = « on en fait trop » : le problème, c'est que ça n'avance pas
-- 作りかける = « on commence sans finir » : ne va pas avec 一年かかっても
-- 作りやすい = « facile à faire » : les pièces ne vont justement pas ensemble
-= きれない : ne pas arriver au bout. Même en un an, on ne finira pas.
+> きれない veut dire « ne pas arriver au bout ». Le puzzle a mille pièces, et elles vont mal ensemble : même un an ne suffira pas.
+- 作りすぎる = « en faire trop » : すぎる dit que l'on dépasse la bonne quantité. Ici, c'est l'inverse, le puzzle n'avance pas.
+- 作りかける = « commencer sans finir » : かける dit que l'on s'arrête en route. Avec 一年かかっても, « même en un an », on attend « on ne finira pas ».
+- 作りやすい = « facile à faire » : やすい va contre le texte. Les pièces du ciel sont toutes du même bleu, et rien ne va ensemble.
+= « À ce rythme, même en un an, on n'arrivera pas au bout », ai-je dit.
 ? 2 | gram:koto-da
 + ことはない
-- しかない = « il n'y a plus qu'à » se presser : il propose le contraire, ゆっくりやろう
-- べきだ = « on doit » se presser : il propose le contraire
-- ところだった = « on a failli » se paniquer : il parle de la suite, pas du passé
-= ことはない : pas la peine de. « Pas la peine de se presser. Allons-y doucement. »
+> ことはない veut dire « ce n'est pas la peine de ». La suite le confirme : ゆっくりやろう, « allons-y doucement ».
+- しかない = « il n'y a plus qu'à » : しかない dirait qu'il faut se presser. Mais juste après, le père propose d'aller doucement.
+- べきだ = « on doit » : べきだ dirait que l'on doit se presser. Le père dit le contraire : ゆっくりやろう, « allons-y doucement ».
+- ところだった = « on a failli » : ところだった parle d'une chose évitée de justesse. Le père parle de la suite : comment continuer le puzzle.
+= Mon père a dit : « Pas la peine de se presser. »
 ? 3 | gram:noni
 + それなのに
-- だから = « donc » : poser les autres pièces ne fait pas disparaître la dernière
-- それとも = « ou bien » : il n'y a pas de choix
-- たとえば = « par exemple » : la suite n'est pas un exemple
-= それなのに : et pourtant. Le puzzle était presque fini, mais la dernière pièce manquait.
+> それなのに veut dire « et pourtant ». 999 pièces sont en place, on croit avoir fini. Mais la dernière manque, et c'est une surprise.
+- だから = « donc » : だから annonce un résultat. Poser 999 pièces n'est pas la raison pour laquelle la dernière a disparu.
+- それとも = « ou bien » : それとも propose un choix dans une question. Ici, on raconte une surprise : il manque une pièce.
+- たとえば = « par exemple » : たとえば donne un exemple. La pièce perdue n'est pas un exemple des pièces en place, c'est l'inverse.
+= Et pourtant, la dernière pièce n'était nulle part.
 ? 4 | gram:tsumori
 + 入れておくつもりだ
-- 入れておいたはずだ = « je l'y avais normalement mise » : 今度 parle du prochain puzzle
-- 入れておけばよかった = « j'aurais dû l'y mettre » : le puzzle n'est pas encore arrivé
-- 入れてもらうところだ = « je suis sur le point de me l'y faire mettre » : c'est un plan secret
-= つもりだ : avoir l'intention de. Cette fois, c'est l'enfant qui cachera la dernière pièce, et 父には、まだ秘密だ.
+> つもり dit un projet. 今度は, « cette fois », parle du prochain puzzle, et le père ne le sait pas encore : まだ秘密だ.
+- 入れておいたはずだ = « je l'y ai normalement mise » : はず avec 入れておいた parle du passé. Mais le nouveau puzzle arrive seulement le mois prochain.
+- 入れておけばよかった = « j'aurais dû l'y mettre » : ばよかった regrette le passé. Ici, le puzzle n'est pas encore arrivé, c'est un projet.
+- 入れてもらうところだ = « on va me l'y mettre » : てもらう dirait que quelqu'un aide. Mais c'est un secret : le narrateur le fera seul.
+= Cette fois, c'est moi qui ai l'intention de garder la dernière pièce dans ma poche.
 
 # tb-fumen | texte_trous
 私は、演奏会で楽譜をめくる仕事をしています。ピアノを弾く人の横に座り、ちょうどいいときに、次のページを開くのです。舞台には上がりますが、お客様〔1〕、私は見えないほうがいい人間です。〔2〕、いつも黒い服を着て、できるだけ静かに動きます。
@@ -1889,28 +1917,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 失礼な言葉だと思う人もいるでしょう。しかし、私には、〔4〕。
 ? 1 | gram:ni-totte
 + にとって
-- に対して = « envers » : il ne s'agit pas d'une attitude envers le public
-- によって = « selon, par » : ne donne pas un point de vue
-- について = « au sujet de » : le public n'est pas le sujet de la phrase
-= にとって : du point de vue de. Pour le public, mieux vaut ne pas remarquer cette personne.
+> にとって veut dire « pour, du point de vue de ». C'est le public qui vient écouter : pour lui, mieux vaut ne pas voir cette personne.
+- に対して = « envers » : に対して suit la personne à qui on fait quelque chose. Ici, on ne fait rien au public, on donne son point de vue.
+- によって = « selon, par » : によって dirait que cela change selon le public. Mais la phrase dit ce qui est bien pour tout le public.
+- について = « au sujet de » : について suit ce dont on parle. On ne parle pas du public, mais de la personne qui tourne les pages.
+= Je monte sur scène, mais pour le public, il vaut mieux que je sois invisible.
 ? 2 | gram:tame-cause
 + そのため
-- それなのに = « et pourtant » : le noir va dans le même sens que « ne pas être vu »
-- ところが = « or » : la suite ne surprend pas, elle découle de ce qui précède
-- それとも = « ou bien » : il n'y a pas de choix
-= そのため : pour cette raison. Il vaut mieux ne pas être vu, d'où les habits noirs et les gestes discrets.
+> そのため veut dire « pour cette raison ». Il vaut mieux ne pas être vu : voilà pourquoi les habits sont noirs et les gestes discrets.
+- それなのに = « et pourtant » : それなのに annonce une surprise. Mais porter du noir pour ne pas être vu est tout à fait logique.
+- ところが = « or » : ところが annonce une suite que l'on n'attend pas. Ici, les habits noirs sont le résultat normal de ce qui précède.
+- それとも = « ou bien » : それとも propose un choix dans une question. Ici, la phrase explique ce que l'on fait pour ne pas être vu.
+= C'est pourquoi je porte toujours des habits noirs, et je bouge avec le moins de bruit possible.
 ? 3 | gram:gachi-gimi
 + がちですが
-- きれませんが = « on ne peut pas le croire jusqu'au bout » : beaucoup le croient, au contraire
-- たがりますが = « on veut que ça paraisse facile » : personne n'essaie de le faire croire
-- にくいですが = « on a du mal à le croire facile » : 実は annonce alors une surprise qui n'existe pas
-= がち : avoir tendance à. On croit souvent, à tort, que ce travail est facile.
+> がち veut dire « avoir tendance à ». 思われがち : « on le croit souvent ». Puis 実は, « en réalité », dit la vérité.
+- きれませんが = « ne pas pouvoir jusqu'au bout » : きれない dirait que les gens n'arrivent pas à le croire. Or 実は corrige une idée que beaucoup ont.
+- たがりますが = « avoir envie de », pour les autres : たがる dirait que l'on veut paraître facile. Ici, ce sont les gens qui se trompent.
+- にくいですが = « difficile à » : にくい dirait que l'on a du mal à croire que c'est facile. Alors le trac n'étonnerait personne, et 実は ne servirait à rien.
+= On croit souvent que c'est un travail facile, mais en réalité, j'ai un trac énorme.
 ? 4 | gram:hodo-wa-nai
 + これほどうれしい言葉はありません
-- これほど悲しい言葉はありません = しかし s'oppose à 失礼 : pour cette personne, c'est un compliment
-- もう二度と聞きたくない言葉です = Être oublié est justement le but de ce travail
-- これくらいの言葉では、まだ足りません = On ne peut pas espérer mieux : être oublié est le but
-= ほど〜はない : rien n'est plus… que. Le but est de ne pas être vu : être oublié est la plus belle des récompenses.
+> これほど〜はない : « rien n'est aussi ». Dans ce travail, il ne faut pas être vu. Être oublié veut donc dire que l'on a bien travaillé.
+- これほど悲しい言葉はありません = « aucune parole n'est aussi triste » : しかし s'oppose à 失礼, « impoli ». La suite doit donc être positive, pas triste.
+- もう二度と聞きたくない言葉です = « une parole que je ne veux plus jamais entendre » : ce serait d'accord avec 失礼. Mais しかし annonce l'avis contraire.
+- これくらいの言葉では、まだ足りません = « une telle parole ne suffit pas encore » : le but est d'être oublié, et c'est réussi. On ne peut pas demander mieux.
+= Mais pour moi, aucune parole ne peut faire plus plaisir.
 
 # tb-mado | texte_trous
 高いビルの窓をふく仕事をしている。風が強いと危ないので、休みになるかどうかは、その日の天気〔1〕決まる。中で働いている人たちは、初めは驚くが、すぐに慣れて、こちらを見なくなる。
@@ -1919,28 +1951,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 外からいくらこすっても、落ちない〔4〕。私たちは、ガラスの両側で、同時に笑ってしまった。
 ? 1 | gram:ni-yotte
 + によって
-- にとって = « du point de vue de » : le temps qu'il fait n'a pas d'avis
-- に対して = « envers, face à » : rien n'est fait envers le temps
-- に比べて = « en comparaison de » : on ne compare pas deux choses
-= によって : selon. Travailler ou non dépend du temps qu'il fait.
+> によって veut dire « selon ». かどうか, « ou non », montre que la réponse change : vent fort, repos ; vent faible, travail.
+- にとって = « du point de vue de » : にとって suit une personne qui juge. La météo ne juge pas, elle décide si on travaille.
+- に対して = « envers » : に対して suit la personne ou la chose visée. On ne fait rien à la météo, c'est elle qui change le programme.
+- に比べて = « comparé à » : に比べて compare deux choses. Ici, on ne compare rien : le repos dépend du temps qu'il fait.
+= Quand le vent est fort, c'est dangereux : avoir congé ou non dépend donc du temps qu'il fait ce jour-là.
 ? 2 | gram:ni-chigainai
 + に違いない
-- べきだ = « il faut » qu'on se plaigne de moi : personne ne le souhaite
-- ところだった = « j'ai failli » : elle n'est pas encore arrivée à la vitre
-- ことになっている = « il est prévu que » : il n'y a pas de règle
-= に違いない : à coup sûr. Son visage est 怖い, sévère : des reproches semblent certains.
+> に違いない veut dire « c'est sûr ». La femme arrive avec un visage sévère, 怖い顔 : le narrateur devine des reproches.
+- べきだ = « il faut » : べきだ dirait que l'on doit recevoir des reproches. Mais le narrateur a peur, il baisse la tête.
+- ところだった = « j'ai failli » : ところだった parle d'une chose évitée de justesse. Mais elle s'approche encore : on imagine la suite.
+- ことになっている = « c'est prévu » : ことになっている parle d'une règle ou d'un programme. Ici, on devine seulement, en voyant son visage.
+= Elle allait sûrement me reprocher ma lenteur.
 ? 3 | gram:connecteurs-n3
 + ところが
-- だから = « donc » : son geste n'est pas la suite de cette crainte
-- つまり = « c'est-à-dire » : la suite n'explique pas ce qui précède
-- そのうえ = « en plus » : elle n'a fait aucun reproche
-= ところが : or. Au lieu de se plaindre, elle a nettoyé la vitre.
+> ところが annonce une surprise. On attend des reproches, et elle aide : c'est le contraire de ce que l'on croyait.
+- だから = « donc » : だから annonce un résultat. Mais avoir peur des reproches n'explique pas pourquoi elle essuie la vitre.
+- つまり = « autrement dit » : つまり redit la même idée. Mais essuyer la vitre n'est pas une autre façon de faire des reproches.
+- そのうえ = « en plus » : そのうえ dirait qu'elle a aussi fait des reproches. Or elle n'a rien dit, elle a seulement aidé.
+= Or, elle a sorti un mouchoir de sa poche et a doucement essuyé la vitre de l'intérieur.
 ? 4 | gram:wake-da
 + わけだ
-- はずがない = « impossible que » la tache ne parte pas : elle ne partait vraiment pas
-- おそれがある = « il y a un risque que » : le problème est déjà réglé
-- ことにしている = « j'ai pour habitude de » : personne ne l'a décidé
-= わけだ : pas étonnant que. La saleté était 内側, à l'intérieur : de dehors, elle ne pouvait pas partir.
+> わけだ : « voilà pourquoi ». La tache était à l'intérieur, 内側. On comprend enfin pourquoi elle ne partait pas de dehors.
+- はずがない = « impossible que » : はずがない dirait qu'il est impossible que la tache reste. Or elle restait, et on vient de comprendre pourquoi.
+- おそれがある = « il y a un risque que » : おそれがある parle d'un problème qui peut arriver. Ici, la tache est déjà partie.
+- ことにしている = « j'ai pour habitude de » : ことにしている est un choix. Personne n'a choisi que la tache reste sur la vitre.
+= Pas étonnant que la tache ne parte pas, j'avais beau frotter de dehors.
 
 # tb-teiden | texte_trous
 夜八時ごろ、強い風で、町の電気が全部消えました。息子はゲームの途中でしたが、画面が暗くなった〔1〕、「えっ！」と大きな声を出しました。娘のほうも、手元が見えなくて、宿題を続ける〔2〕。
@@ -1949,28 +1985,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 「お父さん、それで、話の続きは？」
 ? 1 | gram:totan
 + とたん
-- かわりに = « au lieu de, en échange » : l'écran noir ne remplace rien
-- ついでに = « en profiter pour » : il a crié de surprise, sans rien prévoir
-- おかげで = « grâce à » : perdre sa partie n'est pas un bienfait
-= たとたん : à l'instant même où. L'écran s'est éteint, et il a aussitôt crié.
+> たとたん : « à l'instant même où ». L'écran devient noir, et le cri part tout de suite : c'est la surprise.
+- かわりに = « au lieu de » : かわりに remplace une chose par une autre. Ici, l'écran est noir et le fils crie : les deux arrivent.
+- ついでに = « en profitant de » : ついでに est pour une chose que l'on fait exprès, en passant. Un cri de surprise n'est pas voulu.
+- おかげで = « grâce à » : おかげで annonce une bonne chose. Perdre sa partie n'en est pas une, et le fils crie de surprise.
+= Mon fils était en pleine partie de jeu vidéo : à l'instant où l'écran est devenu noir, il a poussé un grand « Hein ! ».
 ? 2 | gram:dokoro-dewa-nai
 + どころではありませんでした
-- しかありませんでした = « elle n'avait plus qu'à » continuer : elle ne voyait rien
-- に決まっていました = « elle allait continuer, c'est sûr » : impossible dans le noir
-- ことになっていました = « il était prévu qu'elle » continue : aucune règle n'en parle
-= どころではない : ce n'est plus la question. 手元が見えなくて : dans le noir, impossible de faire ses devoirs.
+> どころではない : « ce n'est pas du tout possible ». Dans le noir, on ne voit plus rien, 手元が見えなくて : impossible d'écrire.
+- しかありませんでした = « il n'y avait plus qu'à » : しかない dirait que l'on doit continuer. Mais sans lumière, elle ne peut pas écrire.
+- に決まっていました = « c'était sûr » : に決まっている dirait qu'elle continue ses devoirs, sans aucun doute. Dans le noir, c'est impossible.
+- ことになっていました = « c'était prévu » : ことになっている parle d'une règle ou d'un programme. Ici, la raison est simple : on ne voit rien.
+= Ma fille, elle, ne voyait plus ses mains : plus question de continuer ses devoirs.
 ? 3 | gram:wo-chuushin
 + 中心に
-- 通じて = を通じて : « par l'intermédiaire de » : la bougie ne transmet rien
-- はじめ = をはじめ : « à commencer par » : il faudrait une liste
-- きっかけに = をきっかけに : « à l'occasion de » : 丸くなって parle de leur place, pas d'une cause
-= を中心に : autour de. La bougie est au milieu, et la famille s'assoit en rond.
+> を中心に : « avec cela au centre ». La bougie est sur la table, et la famille s'assoit en rond autour, 丸くなって.
+- 通じて = « par l'intermédiaire de » : を通じて est pour une personne ou un moyen, comme « par un ami ». La flamme est au milieu, c'est tout.
+- はじめ = « à commencer par » : をはじめ donne le premier exemple d'une liste. Ici, il n'y a pas de liste, seulement une flamme au milieu.
+- きっかけに = « à l'occasion de » : をきっかけに dit ce qui fait commencer une chose. 丸くなって dit comment ils sont placés : autour de la flamme.
+= Tous les quatre, nous nous sommes assis en rond autour de la petite flamme.
 ? 4 | gram:connecteurs
 + すると
-- つまり = « c'est-à-dire » : la suite n'explique pas, elle raconte
-- それとも = « ou bien » : il n'y a pas de choix
-- なぜなら = « car » : la suite n'est pas la raison
-= すると : alors, sur ce. La lumière revient, on souffle la bougie, et voici ce qui se passe : le fils éteint la lumière pour continuer l'histoire.
+> すると : « et alors ». La lumière revient, on souffle la bougie, et voici ce qui arrive ensuite, sans que l'on s'y attende.
+- つまり = « autrement dit » : つまり explique ce que l'on vient de dire. Ici, on raconte ce qui se passe après.
+- それとも = « ou bien » : それとも propose un choix dans une question. Ici, on raconte une suite : la bougie, puis le geste du fils.
+- なぜなら = « car » : なぜなら donne une raison. Le geste du fils vient après la bougie, il n'explique pas pourquoi on l'a soufflée.
+= Sur ce, mon fils, l'air déçu, est allé éteindre la lumière de la pièce.
 
 # tb-norikoshi | texte_trous
 座る場所〔1〕あれば、私はどこでも眠れる。便利だと思っていたが、先週の金曜日は困った。「お客さん、終点ですよ」と起こされて外を見ると、知らない名前の駅だったのだ。
@@ -1980,28 +2020,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 月曜日、課長はいつもの怖い顔に戻っていた。二人の約束で、あの夜のことは、会社ではだれにも話さない〔4〕。
 ? 1 | gram:sae-ba
 + さえ
-- しか = « ne… que » : demande un verbe négatif, pas あれば
-- こそ = « justement » : ne marche pas avec あれば pour dire « il suffit »
-- ほど = « autant que » : on ne compare rien
-= さえ〜ば : il suffit que. Une place assise, et le sommeil vient n'importe où.
+> さえ〜ば : « il suffit que ». あれば est déjà là : il suffit d'une place pour s'asseoir, et on dort partout.
+- しか = « ne… que » : しか demande une négation, comme しかない. Mais ici, le verbe est あれば, « s'il y a ».
+- こそ = « justement » : こそ insiste sur une chose. Mais pour dire « il suffit de », avec あれば, c'est さえ qu'il faut.
+- ほど = « autant que » : ほど compare ou dit un degré. Ici, on ne compare rien : une place, et cela suffit.
+= Il me suffit d'une place assise pour dormir n'importe où.
 ? 2 | gram:shika-nai-v
 + 待つしかなかった
-- 待つわけがなかった = « impossible que j'attende » : la suite se passe dans ce café
-- 待つことはなかった = « ce n'était pas la peine d'attendre » : il n'y avait pas d'autre moyen
-- 待つところだった = « j'ai failli attendre » : la nuit s'y est vraiment passée
-= しかない : il n'y a plus qu'à. Plus de train, pas d'argent pour un taxi : une seule solution, attendre.
+> しかない : « il n'y a plus qu'à ». Plus de train, pas d'argent pour un taxi : attendre est la seule solution.
+- 待つわけがなかった = « impossible que j'attende » : わけがない dirait que l'on n'attend pas. Or la suite raconte la nuit passée dans ce café.
+- 待つことはなかった = « ce n'était pas la peine d'attendre » : ことはない dirait qu'il y a une autre solution. Mais il n'y a ni train ni taxi.
+- 待つところだった = « j'ai failli attendre » : ところだった dirait que ce n'est pas arrivé. Or la nuit s'est bien passée là, jusqu'au matin.
+= Je n'avais plus qu'à attendre le matin dans un café devant la gare.
 ? 3 | gram:uchi-ni
 + そのうちに
-- そのとおりに = « exactement ainsi » : le silence n'est pas un modèle à suivre
-- そのたびに = « à chaque fois » : la scène n'arrive qu'une fois
-- そのついでに = « en en profitant » : on ne profite pas d'un silence pour éclater de rire
-= そのうちに : au bout d'un moment. D'abord le silence, しばらく, puis le rire devient trop fort.
+> そのうちに : « au bout d'un moment ». D'abord le silence, しばらく黙っていた. Puis le temps passe, et le rire arrive.
+- そのとおりに = « exactement ainsi » : そのとおりに suit un modèle ou un ordre. Le silence n'est pas un modèle à suivre pour rire.
+- そのたびに = « à chaque fois » : そのたびに parle d'une chose qui se répète. Cette rencontre n'arrive qu'une fois, cette nuit-là.
+- そのついでに = « en profitant de cela » : そのついでに est pour une action faite en passant. On n'éclate pas de rire en profitant d'un silence.
+= Puis, au bout d'un moment, ni l'un ni l'autre n'a pu se retenir, et nous avons éclaté de rire.
 ? 4 | gram:koto-ni-natte-iru
 + ことになっている
-- わけがない = « impossible que » personne n'en entende parler : le contraire de la promesse
-- おそれがある = « il y a un risque que » : garder le secret est ce qu'ils veulent
-- ところだった = « on a failli » : l'accord dure encore
-= ことになっている : c'est convenu, c'est la règle. 二人の約束で : ils ont promis de garder le secret.
+> ことになっている : « c'est convenu ». 二人の約束で, « par une promesse entre nous deux », montre la règle qu'ils ont choisie.
+- わけがない = « impossible que » : わけがない donne un avis très sûr. Mais 約束で, « par une promesse », annonce une règle, pas un avis.
+- おそれがある = « il y a un risque que » : おそれがある annonce une chose mauvaise. Or garder le secret est justement ce qu'ils veulent.
+- ところだった = « nous avons failli » : ところだった dirait que la promesse n'a pas eu lieu. Or elle existe, et elle dure encore.
+= Nous nous sommes mis d'accord : de cette nuit-là, nous ne parlons à personne au bureau.
 
 # tb-supiichi | texte_trous
 友人の田中君に、結婚式で話をしてほしいと頼まれました。人前で話すのが苦手な私は、一週間かけて文章を書き、封筒に入れて持って行きました。
@@ -2010,28 +2054,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 後で田中君に、「あれは何日かけて考えたの」と聞かれました。私は「一週間」と答えました。家にある文章は本当に一週間かけて書いたのですから、全くのうそという〔4〕。
 ? 1 | gram:gachi-gimi
 + ぎみで
-- せずに = « sans avoir le trac » : le goût des plats serait alors bien là
-- しないように = « pour ne pas avoir le trac » : ne pas sentir le goût n'aide pas à se calmer
-- しきれず = « sans arriver à avoir vraiment le trac » : le contraire de ce qui se passe
-= ぎみ : un peu, plutôt. Le trac était là dès le matin, au point de ne plus sentir le goût des plats.
+> ぎみ veut dire « un peu, plutôt ». Il se colle à 緊張 : un peu de trac dès le matin, au point de mal sentir le goût des plats.
+- せずに = « sans » : せずに dirait que l'on n'a pas le trac. Mais alors, on sentirait bien le goût des plats.
+- しないように = « pour ne pas » : ないように dit un effort pour éviter le trac. Mais ne pas sentir le goût montre que le trac est bien là.
+- しきれず = « sans pouvoir complètement » : きれず dirait que l'on n'arrive pas à avoir le trac. C'est le contraire de ce que l'on raconte.
+= Le jour même, j'avais un peu le trac dès le matin, et je ne sentais même pas bien le goût des plats.
 ? 2 | gram:te-mo
 + それでも
-- そのため = « pour cette raison » : les invités n'attendent pas à cause du trou de mémoire
-- つまり = « c'est-à-dire » : la suite n'explique pas ce qui précède
-- それなら = « dans ce cas » : personne ne propose une solution
-= それでも : malgré tout. Plus rien en tête, mais deux cents personnes attendent quand même.
+> それでも : « malgré tout ». Il n'y a plus rien dans la tête, 真っ白. Mais les invités sont là et attendent quand même.
+- そのため = « pour cette raison » : そのため annonce un résultat. Les invités n'attendent pas à cause du trou de mémoire : ils attendaient déjà.
+- つまり = « autrement dit » : つまり redit la même idée. Mais des invités qui attendent n'expliquent pas une tête vide.
+- それなら = « dans ce cas » : それなら répond à une situation par une idée ou une proposition. Ici, personne ne propose rien.
+= Malgré tout, deux cents invités attendent que je parle.
 ? 3 | gram:tabi-ni
 + たびに
-- ついでに = « en profiter pour » : on n'est pas malade « en passant »
-- かわりに = « au lieu de » : les courses ne remplacent pas le rhume
-- くせに = « alors que » : serait un reproche, et c'est un merci
-= たびに : chaque fois que. À chaque rhume, Tanaka apportait ces courses.
+> たびに : « chaque fois que ». Un rhume, et Tanaka apporte du lait, des œufs et des sacs. C'est arrivé souvent, 学生のころ.
+- ついでに = « en profitant de » : ついでに est pour une action faite en passant. On n'attrape pas un rhume en passant, exprès.
+- かわりに = « au lieu de » : かわりに dirait que le rhume n'a pas eu lieu. Or c'est à cause du rhume que Tanaka faisait les courses.
+- くせに = « alors que » : くせに est un reproche. Or, à un mariage, on dit merci à un ami qui nous a aidé.
+= Quand nous étions étudiants, chaque fois que j'attrapais un rhume, voilà ce que Tanaka m'achetait.
 ? 4 | gram:wake-dewa-nai
 + わけではありません
-- おそれがあります = « il y a un risque que » ce soit un mensonge : on sait bien soi-même si l'on a menti
-- に違いありません = « c'est sûrement » un mensonge : le texte écrit a vraiment pris une semaine
-- ことになっています = « il est convenu que » c'est un mensonge : personne n'a rien convenu
-= わけではない : ce n'est pas vraiment que. Le texte resté à la maison a bien demandé une semaine : ce n'est pas tout à fait un mensonge.
+> というわけではない : « ce n'est pas vraiment ». Le texte à la maison a demandé une semaine : « une semaine » est donc un peu vrai.
+- おそれがあります = « il y a un risque que » : おそれがある parle d'une chose que l'on craint. Mais on sait soi-même si on a menti ou non.
+- に違いありません = « c'est sûrement » : に違いない dirait que c'est un vrai mensonge. Or ですから vient de donner une raison du contraire.
+- ことになっています = « c'est convenu » : ことになっている parle d'une règle ou d'un accord. Personne n'a décidé que c'était un mensonge.
+= Le texte resté à la maison m'a vraiment demandé une semaine : ce n'est donc pas tout à fait un mensonge.
 
 # tb-karasu | texte_trous
 ベランダのハンガーが、一本、また一本と消えていく。初めは、風の〔1〕だと思っていた。〔2〕、風の全くない日にも、二本なくなった。
@@ -2039,28 +2087,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 もちろん、これ以上なくなるのは困る。だから、今は、ハンガーを外に〔4〕。ただ、古い青いのを一本だけ、わざとベランダに残してある。次の春、あの家を直すときに使うかもしれないからだ。
 ? 1 | gram:okage-sei
 + せい
-- おかげ = « grâce à » : perdre ses cintres n'est pas une bonne chose
-- かわり = « à la place » : le vent n'est remplacé par personne
-- とおり = « comme » : le vent n'a rien dit ni montré
-= せい : la faute de. On accusait d'abord le vent.
+> せい : « la faute de ». Les cintres disparaissent, c'est un problème, et on croit d'abord que le vent en est la cause.
+- おかげ = « grâce à » : おかげ est pour une bonne chose. Perdre ses cintres un par un n'est pas une bonne chose.
+- かわり = « à la place de » : かわり dirait que quelque chose remplace le vent. Ici, on cherche qui fait disparaître les cintres.
+- とおり = « comme » : とおり veut dire que l'on suit un modèle, comme 言ったとおり. Le vent n'a rien dit ni montré.
+= Au début, je croyais que c'était la faute du vent.
 ? 2 | gram:connecteurs-n3
 + ところが
-- だから = « donc » : un jour sans vent contredit l'idée du vent
-- つまり = « c'est-à-dire » : la suite n'explique pas l'idée, elle la détruit
-- なぜなら = « car » : la suite n'est pas une raison de croire au vent
-= ところが : or. Des cintres ont disparu même sans vent : l'explication ne tient plus.
+> ところが annonce une surprise. On croyait que c'était le vent. Mais sans vent, 風の全くない日にも, deux cintres partent.
+- だから = « donc » : だから annonce un résultat. Mais si c'était le vent, rien ne devrait disparaître un jour sans vent.
+- つまり = « autrement dit » : つまり redit la même idée. Or un jour sans vent montre que la première idée était fausse.
+- なぜなら = « car » : なぜなら donne une raison. Des cintres perdus sans vent ne sont pas une raison d'accuser le vent.
+= Or, même un jour sans le moindre vent, deux cintres ont disparu.
 ? 3 | gram:to-iu-yori
 + というより
-- をはじめ = « à commencer par » : il faudrait une liste
-- のおかげで = « grâce à » : le nid est lui-même l'œuvre, pas sa cause
-- に対して = « envers, face à » : on ne parle que d'une seule chose
-= というより : plutôt que. Ce n'est plus un nid, c'est presque une œuvre de musée.
+> というより : « plutôt que ». « Nid » est un mot trop simple. La suite donne une meilleure image, まるで, une œuvre de musée.
+- をはじめ = « à commencer par » : をはじめ donne le premier exemple d'une liste. Il n'y a pas de liste ici, on parle d'un seul nid.
+- のおかげで = « grâce à » : のおかげで dirait que le nid permet l'œuvre. Mais le nid est lui-même comme une œuvre.
+- に対して = « envers, par opposition à » : に対して oppose deux choses. Ici, il n'y a qu'une chose, le nid, avec deux mots pour en parler.
+= Plutôt qu'un nid d'oiseau, on aurait dit une œuvre exposée dans un musée.
 ? 4 | gram:ppanashi
 + 出しっぱなしにしないようにしている
-- 出しておいてもかまわないと思う = « on peut les laisser dehors » : ne va pas avec 困る
-- 出すのを忘れないようにしている = « ne pas oublier de les sortir » : ce serait en offrir d'autres
-- 出しておかなければならない = « il faut les laisser dehors » : le contraire de ce qu'on veut
-= っぱなし : laisser tel quel. Pour ne plus en perdre, plus question de les laisser dehors ; un seul reste, exprès.
+> っぱなしにしない : « ne pas laisser comme ça ». On ne veut plus en perdre, これ以上なくなるのは困る, donc on les rentre.
+- 出しておいてもかまわないと思う = « je pense qu'on peut les laisser dehors » : on vient de dire qu'en perdre encore serait un problème. だから demande donc le contraire.
+- 出すのを忘れないようにしている = « je fais attention à ne pas oublier de les sortir » : dehors, le corbeau les prend. Et on ne veut plus en perdre.
+- 出しておかなければならない = « il faut les laisser dehors » : ce serait les donner au corbeau. Et la suite dit que l'on en laisse un seul, exprès.
+= Alors maintenant, je fais attention à ne pas laisser les cintres dehors.
 
 # tb-kigurumi | texte_trous
 夏休みに、遊園地でアルバイトをしました。大きなくまの中に入って、子どもたちと写真を撮る仕事です。「〔1〕」と自分から手を挙げたのですから、文句は言えません。
@@ -2069,28 +2121,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 私はびっくりして、「ありがとう」と声に出す〔4〕。あわてて口を閉じ、いつもより大きく手を振りました。
 ? 1 | gram:sasete-kudasai
 + ぜひ、私にやらせてください
-- ぜひ、私にやってください = « Faites-le-moi » : demanderait que quelqu'un d'autre agisse
-- だれか、代わりにやってくれませんか = « Quelqu'un peut-il le faire à ma place ? » : ne va pas avec 自分から手を挙げた
-- どうか、無理にやらせないでください = « Ne me forcez pas » : ne va pas avec 自分から手を挙げた
-= させてください : laissez-moi faire. 自分から手を挙げた : c'était volontaire, donc on ne se plaint pas.
+> やらせてください : « laissez-moi faire ». On a levé la main soi-même, 自分から手を挙げた : on voulait ce travail.
+- ぜひ、私にやってください = « faites-le pour moi, s'il vous plaît » : on demanderait à un autre de le faire. Or on lève la main pour le faire soi-même.
+- だれか、代わりにやってくれませんか = « quelqu'un peut-il le faire à ma place ? » : on ne voudrait pas de ce travail. Mais 自分から手を挙げた montre que l'on se propose.
+- どうか、無理にやらせないでください = « ne me forcez pas, s'il vous plaît » : on refuserait. Et si on avait été forcé, on pourrait se plaindre, ce qui n'est pas le cas.
+= J'avais moi-même levé la main en disant : « Laissez-moi le faire, s'il vous plaît ! » Je ne pouvais donc pas me plaindre.
 ? 2 | gram:ni-kurabete
 + に比べて
-- にとって = « du point de vue de » : le dehors n'a pas d'avis
-- によって = « selon » : il fait toujours plus chaud dedans
-- に関して = « au sujet de » : on ne parle pas du dehors, on compare
-= に比べて : en comparaison de. Il fait bien plus chaud dans l'ours que dehors.
+> に比べて : « comparé à ». On compare deux endroits, dehors et l'intérieur de l'ours. ずっと暑い : « bien plus chaud ».
+- にとって = « du point de vue de » : にとって suit une personne qui juge. « Dehors » n'est pas une personne, c'est l'endroit auquel on compare.
+- によって = « selon » : によって dirait que cela change selon le dehors. Mais ずっと暑い, « bien plus chaud », est une comparaison.
+- に関して = « au sujet de » : に関して suit ce dont on parle. On ne parle pas du dehors, on le compare à l'intérieur de l'ours.
+= Dans l'ours, il fait bien plus chaud que dehors.
 ? 3 | gram:te-mo
 + それでも
-- だから = « donc » : vouloir arrêter ne fait pas continuer
-- たとえば = « par exemple » : la suite n'est pas un exemple
-- そのうえ = « en plus » : la suite s'oppose à l'envie d'arrêter
-= それでも : malgré cela. Envie d'arrêter tous les soirs, et pourtant le travail a été fait jusqu'au bout.
+> それでも : « malgré cela ». Chaque soir, l'envie d'arrêter, もう辞めよう. Et malgré cela, on a continué jusqu'au bout.
+- だから = « donc » : だから annonce un résultat. Mais vouloir arrêter n'est pas une raison de continuer jusqu'au bout.
+- たとえば = « par exemple » : たとえば donne un exemple. Continuer jusqu'au bout n'est pas un exemple d'envie d'arrêter.
+- そのうえ = « en plus » : そのうえ ajoute un fait qui va dans le même sens. Vouloir arrêter et continuer sont deux choses contraires.
+= Si j'ai quand même pu continuer jusqu'au bout, c'est parce que les enfants couraient vers moi, tout contents.
 ? 4 | gram:tokoro-datta
 + ところでした
-- ことにしました = « j'ai décidé de » : la suite montre une bouche fermée à temps
-- ばかりでした = « je ne faisais que » : aucun mot n'est sorti
-- しかありませんでした = « je n'avais plus qu'à » : c'était interdit, et cela n'a pas été fait
-= ところだった : j'ai failli. あわてて口を閉じ : le merci a été retenu juste à temps.
+> ところだった : « j'ai failli ». Parler est interdit. La bouche se ferme juste à temps, あわてて口を閉じ : rien n'est sorti.
+- ことにしました = « j'ai décidé de » : ことにした dirait que l'on choisit de parler. Or c'est interdit, et on ferme vite la bouche.
+- ばかりでした = « je ne faisais que » : ばかり dirait que l'on répète « merci » sans arrêt. Mais aucun mot n'est sorti.
+- しかありませんでした = « je n'avais plus qu'à » : しかない dirait que parler est la seule solution. Or on ferme la bouche, et on agite la main.
+= J'étais si surpris que j'ai failli dire « merci » à voix haute.
 
 # tb-nikki | texte_trous
 小学生のころ、夏休みの宿題でいちばん嫌いだったのは日記だ。毎日少しずつ書けばいいのに、遊んで〔1〕、いつも八月三十一日に、一か月分をまとめて書いていた。
@@ -2099,28 +2155,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 私は顔が熱くなった。こんなことなら、毎日ちゃんと〔4〕と思った。次の年から、私は、天気だけは毎日書くようになった。
 ? 1 | gram:te-bakari-iru
 + ばかりいて
-- はじめて = « ce n'est qu'après avoir » joué que : ne va pas avec いつも et un reproche
-- 以来 = « depuis que » : ce n'est pas un moment précis du passé
-- もらって = « on a joué pour moi » : personne ne rend service
-= てばかりいる : ne faire que. Rien que du jeu, et tout le journal à écrire le dernier jour.
+> てばかりいる : « ne faire que ». Au lieu d'écrire un peu chaque jour, on joue. À la fin, il reste tout le mois à écrire.
+- はじめて = « seulement après avoir joué » : てはじめて dit ce que l'on découvre après une expérience. Ici, jouer a seulement pris tout le temps.
+- 以来 = « depuis que » : て以来 part d'un moment précis du passé. Ici, on parle d'une habitude de chaque été, いつも.
+- もらって = « on a joué pour moi » : てもらう dirait que quelqu'un rend service. Ici, c'est l'enfant lui-même qui joue tout le temps.
+= Il suffisait d'écrire un peu chaque jour, mais je ne faisais que jouer, et le 31 août, j'écrivais toujours tout le mois d'un seul coup.
 ? 2 | gram:wake-ga-nai
 + わけがない
-- に違いない = « il s'en souvient sûrement » : la sœur conseille alors l'inverse
-- かもしれない = « peut-être qu'il s'en souvient » : ce serait une raison de se méfier, pas de 好きに書く
-- ことになっている = « il est prévu qu'il s'en souvienne » : personne ne l'a demandé
-= わけがない : impossible que. D'après la sœur, le professeur ne peut pas se rappeler le temps d'il y a un mois.
+> わけがない : « impossible que ». La sœur dit 好きに書けば, « écris ce que tu veux », car le professeur a sûrement oublié.
+- に違いない = « s'en souvient sûrement » : に違いない rendrait le mensonge dangereux. La sœur ne dirait pas « écris ce que tu veux ».
+- かもしれない = « s'en souvient peut-être » : かもしれない demanderait de faire attention. Or la sœur dit de ne pas s'inquiéter.
+- ことになっている = « doit s'en souvenir, c'est la règle » : ことになっている parle d'une règle. Personne ne demande au professeur de retenir la météo.
+= J'en ai parlé à ma sœur, qui était au collège : « Écris ce que tu veux. Même le prof, il ne peut pas se souvenir du temps d'il y a un mois ! »
 ? 3 | gram:to-shitara
 + だとすれば
-- それなのに = « et pourtant » : la suite est la conclusion logique, pas un contraste
-- ただし = « toutefois » : la suite n'est pas une restriction
-- それとも = « ou bien » : il n'y a pas de choix
-= だとすれば : si c'est le cas. S'il ne se souvient de rien, un mensonge ne se verra pas.
+> だとすれば : « si c'est comme ça ». La sœur dit que le professeur a oublié. On en tire une idée : un mensonge ne se verra pas.
+- それなのに = « et pourtant » : それなのに annonce une surprise. Mais si le professeur a oublié, il est normal qu'il ne voie pas le mensonge.
+- ただし = « toutefois » : ただし ajoute une limite. Ici, la phrase est la suite logique de ce que dit la sœur.
+- それとも = « ou bien » : それとも propose un choix dans une question. Ici, on tire une idée de ce que dit la sœur.
+= Si c'était le cas, un mensonge ne se verrait sûrement pas.
 ? 4 | gram:ba-yokatta
 + 書いておけばよかった
-- 書いてもしかたがない = « ça ne sert à rien d'écrire » : la suite montre un effort nouveau
-- 書かなければよかった = « je n'aurais pas dû écrire » chaque jour : cela n'a justement pas été fait
-- 書いたことにしよう = « faisons comme si » : la honte vient justement d'avoir fait semblant
-= ばよかった : j'aurais dû. La honte donne ce regret, et 次の年から la leçon est retenue… pour la météo.
+> ばよかった : « j'aurais dû ». Le mensonge est découvert, on a honte, 顔が熱くなった, et on regrette de ne pas avoir écrit.
+- 書いてもしかたがない = « cela ne sert à rien d'écrire » : てもしかたがない dirait que l'on abandonne. Mais l'année suivante, on note la météo tous les jours.
+- 書かなければよかった = « je n'aurais pas dû écrire » : on regretterait d'avoir écrit chaque jour. Or c'est justement ce que l'on n'a pas fait.
+- 書いたことにしよう = « faisons comme si j'avais écrit » : ce serait encore mentir. Or la honte vient justement du mensonge, et on veut changer.
+= Je me suis dit que j'aurais dû écrire sérieusement chaque jour.
 
 # tb-hon | texte_trous
 実家を片付けていたら、市の図書館の本が一冊出てきました。返す日は、なんと二十年前の七月です。母は「今さら〔1〕、図書館も困るだけよ。捨てたら？」と言いました。でも、借りた物を捨てるのはいやなので、その日のうちに返しに行きました。〔2〕、受付の人に会うのが怖くて、入り口の前を三回も行ったり来たりしたのですが。
@@ -2129,28 +2189,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 その日、私は三冊借りました。手帳には、返す日を大きく書いておきました。
 ? 1 | gram:tatte
 + 返したって
-- 返すからには = « du moment qu'on le rend » : appellerait un devoir, pas un embarras
-- 返さないと = « si on ne le rend pas » : elle propose justement de le jeter
-- 返したおかげで = « grâce au retour » : être embarrassé n'est pas un bienfait, et rien n'est encore rendu
-= たって : même si, à l'oral. « Même si tu le rends maintenant, ça va juste les embêter. »
+> たって veut dire « même si », à l'oral. Le livre a vingt ans de retard : pour la mère, 今さら, il est trop tard pour le rendre.
+- 返すからには = « puisqu'on le rend » : からには annonce un devoir ou une décision. Mais la suite parle seulement de l'ennui de la bibliothèque.
+- 返さないと = « si on ne le rend pas » : la bibliothèque serait gênée sans le livre. Mais la mère propose de le jeter, donc de ne pas le rendre.
+- 返したおかげで = « grâce au retour » : おかげで annonce une bonne chose déjà arrivée. Mais le livre n'est pas rendu, et la suite parle d'un ennui.
+= Ma mère m'a dit : « Même si tu le rends maintenant, ça va juste embêter la bibliothèque. »
 ? 2 | gram:to-ittemo
 + といっても
-- そのため = « pour cette raison » : rendre un livre le jour même n'est pas la cause de la peur
-- それに = « en plus » : la peur corrige l'image d'un retour décidé, elle ne s'y ajoute pas
-- つまり = « c'est-à-dire » : la suite ne redit pas la même chose
-= といっても : cela dit. Le livre a été rendu le jour même, mais pas aussi courageusement qu'on pourrait le croire.
+> といっても corrige ce que l'on vient de dire. « Je l'ai rendu le jour même » semble courageux. Mais en vrai, on avait peur d'entrer.
+- そのため = « pour cette raison » : そのため annonce un résultat. Rendre le livre le jour même n'explique pas pourquoi on passe trois fois devant l'entrée.
+- それに = « en plus » : それに ajoute un fait du même genre. La peur ne s'ajoute pas au courage, elle le corrige.
+- つまり = « autrement dit » : つまり redit la même idée. Mais « y aller le jour même » et « avoir peur d'entrer » ne sont pas la même idée.
+= Cela dit, j'avais peur de me présenter à l'accueil, et je suis passé trois fois devant l'entrée avant d'entrer.
 ? 3 | gram:ni-taishite
 + に対して
-- にとって = « du point de vue de » : le livre ne juge pas
-- によって = « par, selon » : le livre ne fait pas l'action
-- に比べて = « en comparaison de » : on ne compare pas
-= に対して : envers. 私にではなく : ce n'est pas devant la personne, mais devant le livre qu'on s'incline.
+> に対して : « envers ». Il suit celui que l'on salue. 私にではなく, « pas devant moi », annonce l'autre : le livre.
+- にとって = « du point de vue de » : にとって suit une personne qui juge. Le livre ne juge pas, c'est lui que l'on salue.
+- によって = « selon, par » : によって dirait que le livre fait l'action. Mais c'est la personne de l'accueil qui s'incline.
+- に比べて = « comparé à » : に比べて compare deux choses. Ici, on ne compare pas : on dit devant qui elle s'incline.
+= Et ce n'est pas devant moi, mais devant ce vieux livre, qu'elle s'est inclinée profondément, en disant : « Bon retour à la maison. »
 ? 4 | gram:temo-kamawanai
 + 払わなくてもかまいません
-- 払っていただくことになっています = « c'est la règle de payer » : ne va pas avec 首を振りました
-- 払わないわけにはいきません = « on ne peut pas ne pas payer » : 首を振る et その代わり disent l'inverse
-- 払ってから帰ってください = « Payez avant de partir » : その代わり montre qu'on demande autre chose que de l'argent
-= なくてもかまわない : cela ne fait rien si on ne paie pas. その代わり : à la place, il suffit de revenir emprunter.
+> なくてもかまわない : « on peut ne pas ». Elle secoue la tête, 首を振りました, et demande autre chose à la place, その代わり.
+- 払っていただくことになっています = « la règle est que vous payiez » : elle prendrait l'argent. Or elle secoue la tête quand elle voit le portefeuille.
+- 払わないわけにはいきません = « vous êtes obligé de payer » : ないわけにはいかない dit une obligation. Or elle secoue la tête, et demande seulement de revenir.
+- 払ってから帰ってください = « payez avant de partir » : その代わり, « à la place », montre qu'elle ne veut pas d'argent. Elle demande de revenir emprunter.
+= « Vous n'avez pas besoin de payer. »
 
 # tb-hoshi | texte_trous
 星の研究をしている私に、本を書く話が来た。小学校の図書室に置く、子ども〔1〕本だという。出版社の人の注文は、一つだけだった。「でも、子ども〔2〕本にはしないでください。やさしい言葉を使っても、読む人をばかにしてはいけません。」
@@ -2158,28 +2222,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 書き上げるのに、二年かかった。先日、本屋をのぞくと、会社員らしい男性が、その本を立ったまま読んでいた。やがて「そうだったのか」とつぶやき、二冊も買っていった。大人も、本当は「どうして？」と聞きたい〔4〕。
 ? 1 | gram:muke-muki
 + 向けの
-- だらけの = « plein d'enfants » : on parle des lecteurs, pas des personnages
-- っぽい = « puéril » : c'est ce que l'éditeur ne veut pas
-- が書いた = « écrit par des enfants » : c'est un adulte, 星の研究をしている私, qui l'écrit
-= 向け : destiné à. Le livre ira dans les bibliothèques d'école, il est fait pour les enfants.
+> 向け : « destiné à ». Le livre ira dans les écoles primaires, 小学校の図書室 : ses lecteurs seront des enfants.
+- だらけの = « plein de » : だらけ est pour une chose que l'on voit partout, souvent gênante, comme la boue. Ici, on dit à qui est destiné le livre.
+- っぽい = « qui fait enfant, puéril » : っぽい est ici un défaut. C'est justement ce que l'éditeur refuse dans la phrase suivante.
+- が書いた = « écrit par » : 子どもが書いた dirait que des enfants l'écrivent. Mais c'est le narrateur, qui étudie les étoiles, qui va l'écrire.
+= Il s'agit d'un livre destiné aux enfants, pour les bibliothèques des écoles primaires.
 ? 2 | gram:ppoi
 + っぽい
-- が読める = « que les enfants peuvent lire » : c'est justement le but
-- のための = « pour les enfants » : c'est justement le but
-- に合った = « adapté aux enfants » : c'est justement le but
-= っぽい : qui fait… Pour les enfants, oui, mais pas puéril : 読む人をばかにしてはいけません.
+> っぽい : « qui fait, qui ressemble à ». Ici, c'est un défaut : trop simple, bête. L'éditeur veut que l'on respecte les lecteurs.
+- が読める = « que les enfants peuvent lire » : avec にはしないでください, on le refuserait. Or le livre est justement pour des enfants.
+- のための = « pour les enfants » : avec にはしないでください, on le refuserait. Mais l'éditeur demande un livre pour les écoles primaires.
+- に合った = « adapté aux enfants » : avec にはしないでください, on le refuserait. Or l'éditeur veut des mots simples, donc adaptés aux enfants.
+= « Mais n'en faites pas un livre puéril. »
 ? 3 | gram:connecteurs-n3
 + つまり
-- それでも = « malgré cela » : la suite explique le silence, elle ne s'y oppose pas
-- ただし = « toutefois » : la suite n'est pas une restriction
-- たとえば = « par exemple » : la suite n'est pas un exemple
-= つまり : autrement dit. Ne pas pouvoir répondre voulait dire ne pas avoir vraiment compris.
+> つまり : « autrement dit ». On ne peut pas répondre au troisième « pourquoi ». La suite explique ce que cela veut dire.
+- それでも = « malgré cela » : それでも annonce une suite contraire. Mais ne pas savoir répondre et ne pas comprendre vont ensemble.
+- ただし = « toutefois » : ただし ajoute une limite. La phrase ne limite rien, elle explique le silence.
+- たとえば = « par exemple » : たとえば donne un exemple. Ici, la suite explique ce que montre ce silence : on n'avait pas compris.
+= Autrement dit, je croyais comprendre, mais en réalité, je n'avais pas compris.
 ? 4 | gram:kamoshirenai
 + のかもしれない
-- はずがない = « impossible que » : le client montre le contraire
-- とは限らない = « pas forcément » : le client montre plutôt que oui
-- ことにしている = « ils ont pour règle de » : ce n'est pas une habitude qu'on décide
-= のかもしれない : peut-être que. Un adulte s'est arrêté, a compris et a acheté : les grands aussi ont leurs « pourquoi ».
+> のかもしれない : « peut-être que ». On a vu un homme lire le livre et en acheter deux. On en tire une idée, sans en être sûr.
+- はずがない = « impossible que » : はずがない dirait que les adultes ne se posent pas de questions. L'homme de la librairie montre le contraire.
+- とは限らない = « pas forcément » : とは限らない dirait que les adultes n'en ont pas toujours envie. Or l'exemple de cet homme montre plutôt que oui.
+- ことにしている = « ont pour habitude de » : ことにしている est une habitude que l'on choisit. Ici, on devine ce que les gens ont au fond d'eux.
+= Les adultes aussi, au fond, ont peut-être envie de demander « Pourquoi ? ».
 
 # tb-tamago | texte_trous
 結婚して最初の朝、私は張り切って卵焼きを作りました。一口食べた夫は、不思議そうな顔をしました。「甘いね。」私の家の卵焼きは甘い〔1〕、夫の家のは塩の味だったのです。
@@ -2188,28 +2256,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 〔3〕、五年も続いたけんかは、二人とも負けだったわけです。私たちは、顔を見合わせて笑いました。明日、娘を迎えに行ったら、保育園の先生に作り方を〔4〕。
 ? 1 | gram:ni-taishite
 + のに対して
-- だけでなく = « non seulement » : ce sont deux familles différentes, rien ne s'ajoute
-- からには = « puisque » : appellerait un devoir ou une décision
-- おかげで = « grâce au fait que » : l'un n'est pas la cause de l'autre
-= のに対して : alors que. Sucrée dans une famille, salée dans l'autre : on oppose les deux.
+> のに対して : « alors que ». On oppose deux familles : sucrée chez l'une, salée chez l'autre.
+- だけでなく = « non seulement » : だけでなく ajoute une chose à une autre. Mais ce sont deux familles différentes, que l'on oppose.
+- からには = « puisque » : からには annonce un devoir ou une décision. La suite dit seulement le goût dans l'autre famille.
+- おかげで = « grâce à » : おかげで dirait que l'une est salée grâce à l'autre. Or les deux familles n'ont aucun lien.
+= Dans ma famille, l'omelette est sucrée, alors que dans celle de mon mari, elle est salée.
 ? 2 | gram:koso
 + だからこそ
-- だからといって = « ce n'est pas parce que » : la suite serait une négation
-- なのに = « bien que » salée : le mari défend justement le sel
-- でなければ = « si elle n'est pas salée » : il dirait alors du bien de l'autre
-= だからこそ : c'est justement parce que. Pour le mari, elle va avec le riz précisément parce qu'elle est salée.
+> だからこそ : « justement parce que ». Le mari défend le sel : pour lui, c'est cela qui va bien avec le riz.
+- だからといって = « ce n'est pas parce que » : だからといって annonce une négation. Mais la suite est positive : « elle va avec le riz ».
+- なのに = « alors que » : なのに dirait qu'il est étonnant qu'une omelette salée aille avec le riz. Or le mari trouve cela normal.
+- でなければ = « si elle n'est pas » : でなければ dirait que l'omelette qui n'est pas salée va avec le riz. Le mari donnerait raison à sa femme.
+= Mon mari dit : « C'est justement parce qu'elle est salée qu'elle va avec le riz. » Et moi, je réponds : « Dans un bento, rien ne vaut la sucrée. »
 ? 3 | gram:to-iu-koto-da
 + ということは
-- それにしては = « pour cela, c'est surprenant » : la suite est une conclusion logique
-- そうはいっても = « cela dit » : la suite ne s'oppose pas à la réponse
-- それに比べて = « en comparaison » : on conclut, on ne compare pas
-= ということは : cela veut donc dire que. Si la meilleure est celle de la crèche, les deux parents ont perdu.
+> ということは : « cela veut donc dire que ». La fille préfère l'omelette de la crèche : ni le père ni la mère n'a gagné.
+- それにしては = « pour cela, c'est étonnant » : それにしては annonce une surprise. Mais perdre tous les deux est le résultat logique de sa réponse.
+- そうはいっても = « cela dit » : そうはいっても annonce une réserve. Ici, la phrase ne discute pas la réponse de la fille, elle en tire le résultat.
+- それに比べて = « comparé à cela » : それに比べて compare deux choses. Ici, on ne compare pas, on comprend ce que veut dire la réponse.
+= Cela veut donc dire que, dans cette dispute de cinq ans, nous avions perdu tous les deux.
 ? 4 | gram:you-to-omou
 + 教えてもらおうと思っています
-- 教えてあげることにしています = « j'ai pour habitude de lui apprendre » : c'est la crèche qui a la bonne recette
-- 教えてもらったばかりです = « on vient de me l'apprendre » : 明日 parle de l'avenir
-- 教えてもらうところでした = « on a failli me l'apprendre » : 明日 parle de l'avenir
-= （よ）うと思う : penser faire. L'idée est de demander la recette gagnante à la crèche.
+> てもらおうと思う : « je pense demander que l'on m'apprenne ». La crèche a la meilleure recette, et c'est pour demain, 明日.
+- 教えてあげることにしています = « j'ai pour habitude de lui apprendre » : てあげる dirait que l'on apprend la recette à la crèche. Or c'est elle qui a la meilleure.
+- 教えてもらったばかりです = « on vient de me l'apprendre » : たばかり parle d'une chose déjà faite. Mais la phrase commence par 明日, « demain ».
+- 教えてもらうところでした = « on allait me l'apprendre » : ところでした parle du passé. Mais la phrase commence par 明日, « demain » : c'est un projet.
+= Demain, en allant chercher ma fille, je pense demander la recette à la crèche.
 
 # tb-tsuna | texte_trous
 私の村では、毎年春に、神社の前の広場〔1〕、大きな綱引きが行われる。東と西に分かれて、太い綱を引き合うのだ。東が勝てば米が、西が勝てば魚が、たくさんとれる年になるという。どちらが勝っても、村に損はない。〔2〕、みんな本気で引く。負けた側は、次の年まで、道で会うたびに自慢される。それが悔しくて〔3〕。
@@ -2218,28 +2290,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 今年、若い人たちは村長に「切れた所を結びますから、もう一度、あの綱を〔4〕」と頼んだ。村長は、「わざと切る祭りではない」と笑って断ったそうだ。
 ? 1 | gram:ni-oite
 + において
-- にとって = « du point de vue de » : la place n'a pas d'avis
-- に対して = « envers » : rien n'est fait envers la place
-- にしたがって = « à mesure que, en suivant » : la place ne change pas
-= において : à, dans, dans un style écrit. Le tournoi a lieu sur la place devant le sanctuaire.
+> において : « à, sur », dans un style écrit. Il suit l'endroit où une fête ou une réunion a lieu, 行われる.
+- にとって = « du point de vue de » : にとって suit une personne qui juge. Une place ne juge pas, c'est l'endroit de la fête.
+- に対して = « envers » : に対して suit celui à qui on fait quelque chose. Ici, on ne fait rien à la place, on y organise la fête.
+- にしたがって = « à mesure que, en suivant » : にしたがって suit un changement ou un ordre. Une place ne change pas et ne donne pas d'ordre.
+= Dans mon village, chaque printemps, un grand tir à la corde a lieu sur la place devant le sanctuaire.
 ? 2 | gram:nimo-kakawarazu
 + にもかかわらず
-- それとも = « ou bien » : il n'y a pas de choix
-- たとえば = « par exemple » : tirer à fond n'est pas un exemple de « rien à perdre »
-- そうすれば = « de cette façon » : la suite n'est pas un résultat
-= にもかかわらず : malgré cela. Le village y gagne dans tous les cas, et pourtant chacun tire de toutes ses forces.
+> にもかかわらず : « malgré cela ». Le village ne perd rien, dans les deux cas. On pourrait tirer sans effort, et pourtant tous tirent très fort.
+- それとも = « ou bien » : それとも propose un choix dans une question. Ici, on raconte une chose étonnante : ils tirent très fort quand même.
+- たとえば = « par exemple » : たとえば donne un exemple. Tirer très fort n'est pas un exemple de « ne rien perdre ».
+- そうすれば = « de cette façon » : そうすれば annonce ce qui arrivera si on suit un conseil. Or la phrase d'avant ne donne pas de conseil.
+= Malgré cela, tout le monde tire pour de bon.
 ? 3 | gram:te-tamaranai
 + たまらないのだ
-- もかまわないのだ = « ça ne fait rien d'être vexé » : ils ne tireraient alors pas si fort
-- はいけないのだ = « il ne faut pas être vexé » : aucune règle ne l'interdit
-- ちょうどいいのだ = « c'est très bien d'être vexé » : personne ne veut perdre
-= てたまらない : à n'en plus pouvoir. Entendre l'autre camp se vanter toute l'année est insupportable, d'où leurs efforts.
+> てたまらない : « on ne peut pas le supporter ». Les autres se vantent toute l'année : c'est trop vexant, donc on tire très fort.
+- もかまわないのだ = « ça ne fait rien » : てもかまわない dirait qu'être vexé n'est pas grave. Alors personne ne tirerait aussi fort.
+- はいけないのだ = « il ne faut pas » : てはいけない dit une interdiction. Personne n'interdit d'être vexé, on parle de ce que l'on ressent.
+- ちょうどいいのだ = « c'est parfait » : てちょうどいい dirait que l'on est content d'être vexé. Mais la phrase explique pourquoi on veut gagner.
+= Et c'est terriblement vexant.
 ? 4 | gram:sasete-kudasai
 + 引かせてください
-- 引かないでください = « Ne tirez pas » : ils veulent que la corde casse encore
-- 引いたそうですね = « Il paraît que vous l'avez tirée » : ne va pas avec 頼んだ, une demande
-- 引くことはありません = « Pas la peine de tirer » : serait le contraire d'une demande
-= させてください : laissez-nous faire. La corde cassée avait porté chance : ils veulent tirer encore avec elle, et le maire refuse, わざと切る祭りではない.
+> させてください : « laissez-nous faire ». Les jeunes veulent tirer la vieille corde, qui a porté chance. Ils demandent la permission.
+- 引かないでください = « ne tirez pas, s'il vous plaît » : les jeunes veulent justement que l'on tire encore, もう一度, avec cette corde.
+- 引いたそうですね = « il paraît que vous l'avez tirée » : ce serait une nouvelle. Mais 頼んだ, « ils ont demandé », annonce une demande.
+- 引くことはありません = « ce n'est pas la peine de tirer » : ことはない dirait que c'est inutile. Or ils proposent de réparer la corde pour tirer encore.
+= Cette année, des jeunes ont demandé au maire du village : « Nous ferons un nœud là où elle a cassé, alors laissez-nous tirer cette corde encore une fois. »
 
 # tb-shinpan | texte_trous
 子どものサッカー大会で、審判を頼まれました。困ったことに、息子のチームの試合です。やめたほうがいいと妻は言いましたが、一度引き受けた〔1〕、最後まできちんとやろうと決めました。この日だけは、父親ではなく、審判〔2〕立つのです。
@@ -2248,28 +2324,32 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 息子は、やっと少し笑いました。
 ? 1 | gram:kara-ni-wa
 + からには
-- とたん = « à peine » : la suite serait un événement soudain, pas une décision
-- ついでに = « en profiter pour » : ce n'est pas une chose faite en passant
-- わりに = « pour, compte tenu de » : aucune surprise n'est notée ici
-= からには : du moment que. Une fois qu'on a accepté, il faut aller jusqu'au bout.
+> からには : « du moment que ». Il annonce un devoir ou une décision. On a accepté, donc on ira jusqu'au bout, 最後まで.
+- とたん = « à peine » : とたん annonce une chose soudaine et surprenante. La suite est une décision, après réflexion.
+- ついでに = « en profitant de » : ついでに est pour une chose faite en passant. Or être arbitre est la chose principale, pas un petit plus.
+- わりに = « pour, compte tenu de » : わりに annonce une surprise. Accepter, puis le faire jusqu'au bout, n'a rien d'étonnant.
+= Ma femme disait qu'il valait mieux refuser, mais j'ai décidé que, du moment que j'avais accepté, je le ferais bien jusqu'au bout.
 ? 2 | gram:toshite
 + として
-- にとって = « du point de vue de » : il s'agit de son rôle, pas de son avis
-- に対して = « envers, face à » : l'arbitre, c'est lui
-- について = « au sujet de » : il ne parle pas de l'arbitre, il l'est
-= として : en tant que. Ce jour-là, il est sur le terrain comme arbitre, pas comme père.
+> として : « en tant que ». Il suit le rôle que l'on joue. 父親ではなく, « pas comme père », annonce l'autre rôle : arbitre.
+- にとって = « du point de vue de » : にとって suit une personne qui juge. Ici, on dit quel est le rôle du père ce jour-là.
+- に対して = « envers » : に対して suit celui à qui on fait quelque chose. Or l'arbitre, c'est lui : il ne se met pas face à un arbitre.
+- について = « au sujet de » : について suit ce dont on parle. Le père ne parle pas d'un arbitre, il est l'arbitre.
+= Ce jour-là seulement, je suis là comme arbitre, et non comme père.
 ? 3 | gram:noni
 + それなのに
-- だから = « donc » : la joie des autres ne lui fait pas baisser la tête
-- そのうえ = « en plus » : son attitude s'oppose à celle des autres
-- たとえば = « par exemple » : son fils n'est pas un exemple de joie
-= それなのに : et pourtant. Tout le monde saute de joie, sauf celui qui a marqué.
+> それなのに : « et pourtant ». Les autres sautent de joie. Lui, il vient de marquer, mais il baisse la tête : c'est étonnant.
+- だから = « donc » : だから annonce un résultat. La joie des autres n'explique pas pourquoi le fils baisse la tête.
+- そのうえ = « en plus » : そのうえ ajoute un fait du même genre. Baisser la tête est le contraire de sauter de joie.
+- たとえば = « par exemple » : たとえば donne un exemple. Le fils n'est pas un exemple d'enfant content : il est le seul à ne pas l'être.
+= Et pourtant, seul mon fils regardait par terre.
 ? 4 | gram:te-ageru-kureru
 + 助けてもらった
-- がっかりさせられた = « tu m'as déçu » : il le dit gentiment, et le fils sourit enfin
-- 謝ってほしかった = « je voulais que tu t'excuses » : le fils l'a déjà fait, すみません
-- 教えてやった = « je t'ai appris quelque chose » : c'est le fils qui a signalé la main
-= てもらう : recevoir un service. L'arbitre n'avait pas vu la main : l'honnêteté du fils l'a aidé.
+> てもらう : on reçoit un service. Le père n'avait pas vu la main. Son fils l'a dit, et l'arbitre ne s'est pas trompé.
+- がっかりさせられた = « tu m'as déçu » : le père parle pour consoler, en touchant doucement son dos. Et le fils sourit enfin.
+- 謝ってほしかった = « je voulais que tu t'excuses » : le fils s'est déjà excusé, すみません, et il a dit la vérité tout seul.
+- 教えてやった = « je t'ai appris quelque chose » : てやる est pour ce que je fais pour l'autre. Or c'est le fils qui a parlé de la main à son père.
+= « Aujourd'hui, c'est toi qui m'as aidé. »
 
 # mb-sankan | lecture_courte
 保護者の皆様へ

@@ -411,6 +411,7 @@ def lire_lecture(chemin, niveau, examen=False):
                 signe, _, reste = l.strip().partition(" ")
                 if signe == "?": q["phrase"] = reste
                 elif signe == "+": q["choix"].insert(0, reste)
+                elif signe == ">": q["pourquoi"] = reste
                 elif signe == "-":
                     f, r = paire(reste, " = ")
                     q["choix"].append(f)
@@ -430,7 +431,9 @@ def lire_lecture(chemin, niveau, examen=False):
                 trou = q.pop("trou")
                 if texte.count(trou) != 1:
                     raise Erreur(f"{ident} : {trou} attendu une fois")
-                phrase = next(p for p in re.findall(r"[^。\n]+。?", texte) if trou in p).strip()
+                phrase = next(p for p in re.findall(r"[^。\n]+。?", texte) if trou in p).strip().lstrip("」")
+                # Une réplique coupée après sa première phrase garde ses deux guillemets.
+                phrase += "」" * (phrase.count("「") - phrase.count("」"))
                 q["phrase"], q["texte"] = phrase.replace(trou, "（　）"), q["texte"].replace(trou, "（　）")
                 for t, bon in bons.items():
                     phrase = phrase.replace(t, bon)

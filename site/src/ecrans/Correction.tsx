@@ -34,7 +34,7 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
   const fr = donnee ?? (contenu && traductionDe(q, contenu))
   if (q.pieges) return <CorrectionDictee question={q} choisi={choisi} seule={seule} />
   if (q.type === 'contexte' && q.pourquoi) return <CorrectionMot question={q} mot={motsParId.get(q.lien?.slice(4) ?? '')} choisi={choisi} />
-  if (q.type === 'forme' && q.pourquoi) return <CorrectionRegle question={q} choisi={choisi} versLecon={seule} />
+  if ((q.type === 'forme' || q.type === 'texte_trous') && q.pourquoi) return <><CorrectionRegle question={q} choisi={choisi} versLecon={seule} /><TexteEnFrancais fr={fr} /></>
   if (q.type === 'ordre' && q.sensMorceaux) return <CorrectionOrdre question={q} choisi={choisi} versLecon={seule} />
   const bon = q.choix[0]
   const juste = choisi === bon
@@ -56,12 +56,7 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
       <Explication question={q} />
       {q.texte && passages.length > 0 && <p className="traduction">Le passage qui le dit est surligné dans le texte.</p>}
       <Details question={q} choisi={choisi} replie={juste} sansAutres={!!q.ordre || (!!q.pourquoi && !juste)} versLecon={seule} />
-      {!q.script && !!fr?.lignes.length && (
-        <details data-role="texte-fr">
-          <summary>Lire le texte en français</summary>
-          <TexteALire langue="fr">{fr.lignes.join('\n')}</TexteALire>
-        </details>
-      )}
+      {!q.script && <TexteEnFrancais fr={fr} />}
       {q.script && (
         <details data-role="script">
           <summary>Lire le dialogue</summary>
@@ -78,6 +73,16 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
         </details>
       )}
     </>
+  )
+}
+
+function TexteEnFrancais({ fr }: { fr?: Traduction | null }) {
+  if (!fr?.lignes.length) return null
+  return (
+    <details data-role="texte-fr">
+      <summary>Lire le texte en français</summary>
+      <TexteALire langue="fr">{fr.lignes.join('\n')}</TexteALire>
+    </details>
   )
 }
 

@@ -6,28 +6,32 @@ Lecture des examens blancs N3 : textes jamais proposés à l'entraînement. Mêm
 〔4〕、最近は、少し違う見方をするようになりました。だれもいない道で、一晩中明るく光っている機械を見ると、電気がもったいないと思うのです。便利な生活は、たくさんのエネルギーに支えられています。これからは、本当に必要な数だけにしてもいいのではないでしょうか。
 ? 1 | gram:sae
 + にさえ
-- にだけ = « seulement » : il y en a partout, pas seulement là
-- にしか = « ne… que » : demanderait un verbe négatif
-- からも = « depuis… aussi » : on parle de l'endroit où se trouvent les machines
-= さえ : même. Il y en a jusqu'au sommet des montagnes.
+> さえ : « même ». Il suit l'exemple le plus étonnant. Une gare, c'est normal. Le haut d'une montagne, c'est une surprise.
+- にだけ = « seulement » : だけ dirait qu'il y en a seulement en montagne. Or on vient de citer les gares et les parcs.
+- にしか = « ne… que » : しか demande une négation, comme ありません. Mais la phrase finit par あります, « il y en a ».
+- からも = « depuis… aussi » : から donne un point de départ. Ici, on dit où se trouvent les machines, avec に et あります.
+= Il y en a dans les gares, devant les parcs, et même en haut des montagnes.
 ? 2 | gram:ni-chigainai
 + に違いありません
-- はずがありません = « impossible que » : dirait le contraire de sa crainte
-- ところでした = « a failli » : rien n'est arrivé ici
-- ことにしています = « j'ai pour habitude de » : ce n'est pas son choix
-= に違いない : à coup sûr. Dans son pays, la machine serait cassée dès le lendemain.
+> に違いない : « c'est sûr ». On imagine une machine dehors, dans son pays, et on est certain du résultat : cassée le lendemain.
+- はずがありません = « impossible que » : はずがない dirait qu'elle ne serait jamais cassée. Alors ses amis ne parleraient pas de vol.
+- ところでした = « avait failli » : ところでした parle d'une chose évitée de justesse, dans le passé. Ici, on imagine seulement ce qui arriverait.
+- ことにしています = « j'ai pour habitude de » : ことにしている est une habitude que l'on choisit. Personne ne choisit que la machine soit cassée.
+= Dans mon pays, si on laissait une machine dehors, elle serait sûrement cassée le lendemain.
 ? 3 | gram:wake-dewa-nai
 + わけではない
-- わけがない = « impossible que » : il existerait alors beaucoup de vols
-- どころではない = « ce n'est pas le moment de »
-- に決まっている = « c'est certain » : ne va pas avec la suite, « mais ce n'est pas si fréquent »
-= わけではない : ce n'est pas que. Des vols, il y en a, mais peu.
+> わけではない : « ce n'est pas que ». 全然ない, « il n'y en a pas du tout », n'est pas tout à fait vrai : il y en a un peu.
+- わけがない = « impossible que » : わけがない serait trop fort, « il y en a forcément ». La suite parle doucement : il n'y en a pas beaucoup.
+- どころではない = « ce n'est pas du tout le cas, bien au contraire » : どころではない dirait qu'il y a énormément de vols. Mais la suite dit qu'il y en a peu.
+- に決まっている = « c'est certain » : に決まっている dirait qu'il n'y a aucun vol, sans aucun doute. Mais la suite dit qu'il y en a, seulement pas beaucoup.
+= Au Japon aussi, il paraît qu'il y a parfois des vols, mais il ne semble pas y en avoir tant que ça.
 ? 4 | gram:connecteurs-n3
 + ところが
-- だから = « donc » : son nouveau regard n'est pas la conséquence de ce qui précède
-- たとえば = « par exemple » : la suite n'est pas un exemple
-- それとも = « ou bien » : il n'y a pas de choix
-= ところが : or. Il trouvait ces machines pratiques, puis il a changé de regard.
+> ところが annonce un changement inattendu. Avant, on trouvait ces machines très pratiques. Maintenant, on pense au gâchis.
+- だから = « donc » : だから annonce un résultat. Trouver peu de vols n'est pas une raison de voir les machines autrement.
+- たとえば = « par exemple » : たとえば donne un exemple. Un nouvel avis n'est pas un exemple de ce qui précède, il s'y oppose.
+- それとも = « ou bien » : それとも propose un choix dans une question. Ici, on raconte que l'on a changé d'avis.
+= Pourtant, ces derniers temps, je vois les choses un peu autrement.
 
 # e3-kagi | texte_trous
 先週、財布を落としてしまった。気が付いたのは、家に帰ってからだ。中には、お金〔1〕、カードや免許証も入っていた。すぐに駅や店に電話をしてみたが、どこにも届いていなかった。
@@ -35,28 +39,32 @@ Lecture des examens blancs N3 : textes jamais proposés à l'entraînement. Mêm
 電話を切ってから、私は少し恥ずかしくなった。実は、去年、私も駅で手袋を拾ったことがある。急いでいたので、「だれかが届ける〔3〕」と思って、そのまま通り過ぎてしまったのだ。小さなことでも、自分がやらなければ、だれもやらないかもしれない。今度何かを拾ったら、〔4〕、必ず届けようと思う。
 ? 1 | gram:dake-de-naku
 + だけでなく
-- のかわりに = « à la place de » : l'argent y était aussi
-- にかぎって = « justement ce jour-là, seulement » : ne va pas avec « aussi »
-- によって = « selon, au moyen de »
-= だけでなく : non seulement. Il y avait de l'argent, et aussi des cartes et le permis.
+> だけでなく : « pas seulement ». Il y a l'argent, et も, « aussi », les cartes et le permis.
+- のかわりに = « à la place de » : のかわりに dirait qu'il n'y avait pas d'argent. Mais も, « aussi », montre qu'il y avait les deux.
+- にかぎって = « justement, seulement » : にかぎって parle d'un cas particulier, comme « justement ce jour-là ». Ici, on fait la liste de ce qu'il y a dedans.
+- によって = « selon, au moyen de » : によって dit de quoi une chose dépend. Les cartes ne dépendent pas de l'argent, elles s'y ajoutent.
+= Dedans, il n'y avait pas que de l'argent, mais aussi mes cartes et mon permis de conduire.
 ? 2 | gram:tokoro-datta
 + だけ
-- まま = « en l'état » : ne va pas avec un geste qu'on explique
-- ころ = « à l'époque où »
-- ところ = « venir de » : il explique son geste, il ne le situe pas dans le temps
-= だけ : seulement. « Je n'ai fait que ce qui est normal. »
+> だけ : « seulement ». Pour le lycéen, rapporter le portefeuille est normal, 当たり前. Il ne veut donc pas de cadeau.
+- まま = « en gardant comme ça » : まま dit qu'un état ne change pas. Ici, le lycéen explique pourquoi il refuse le cadeau.
+- ころ = « à l'époque où » : ころ parle d'un moment de la vie. Le lycéen ne dit pas quand, il dit que son geste est normal.
+- ところ = « je viens de » : したところ dirait qu'il l'a fait à l'instant. Il explique plutôt que son geste n'a rien de spécial.
+= Mais il m'a dit : « Je n'ai fait que ce qui est normal », et il n'a pas voulu accepter de cadeau.
 ? 3 | gram:kamoshirenai
 + だろう
-- な = Interdirait de rapporter les gants
-- べきだった = « aurait dû » : il parlait de la suite, pas d'un regret
-- ことがある = « il arrive que » : il pensait à cette fois-là précisément
-= だろう : sans doute. Il s'est dit que quelqu'un d'autre s'en chargerait.
+> だろう : « sans doute ». On devine qu'un autre le fera, だれかが, et on continue son chemin sans rien faire.
+- な = « ne le fais pas » : après 届ける, な est une interdiction. On ne veut pas interdire à quelqu'un de rapporter les gants.
+- べきだった = « aurait dû » : べきだった regrette le passé. Or, à ce moment-là, on pense à ce qu'un autre va faire ensuite.
+- ことがある = « il arrive que » : ことがある dit que cela arrive parfois. Ici, on pense à ces gants-là, et on se rassure.
+= J'étais pressé, je me suis dit que quelqu'un les rapporterait bien, et je suis passé sans m'arrêter.
 ? 4 | gram:te-mo
 + どんなに急いでいても
-- 急いでいるなら = « si je suis pressé » : seulement dans ce cas ?
-- 急いでいるうちに = « pendant que je suis pressé »
-- 急いだおかげで = « grâce au fait que je me suis dépêché »
-= どんなに〜ても : même si… beaucoup. Même très pressé, il rapportera ce qu'il trouve.
+> どんなに〜ても : « même très ». L'an dernier, on était pressé et on n'a rien fait. Maintenant, on promet de le faire quand même, 必ず.
+- 急いでいるなら = « si je suis pressé » : なら dirait que l'on rapporte seulement quand on est pressé. Or on promet de le faire toujours, 必ず.
+- 急いでいるうちに = « pendant que je suis pressé » : うちに dirait qu'il faut profiter de ce moment. Mais être pressé est un obstacle, pas une chance.
+- 急いだおかげで = « grâce au fait de s'être dépêché » : おかげで parle d'un bon résultat déjà obtenu. Ici, on parle de la prochaine fois, 今度.
+= La prochaine fois que je trouverai quelque chose, même très pressé, je le rapporterai toujours.
 
 # e3-m-kaigi | lecture_courte
 営業部の皆様
@@ -360,28 +368,32 @@ D 皿洗い｜18:00〜22:00｜金・土・日｜1,200円
 それから、私は、雨の日〔3〕、毎朝公園へ行っている。体が軽くなる〔4〕、町に知り合いも増えていった。朝早く起きるのも、今では少しもつらくない。
 ? 1 | gram:tabi-ni
 + たびに
-- ついでに = « en profiter pour » : penser n'est pas une autre course à faire
-- かわりに = « au lieu de » : il regarde bel et bien
-- わりに = « pour… » : il faudrait une surprise
-= たびに : chaque fois que. À chaque fois qu'il les voyait, il se disait que ça avait l'air agréable.
+> たびに : « chaque fois que ». La gymnastique a lieu tous les matins, 毎朝, et la même pensée revient à chaque fois.
+- ついでに = « en profitant de » : ついでに ajoute une action faite en passant. Se dire que c'est amusant n'est pas une course de plus.
+- かわりに = « au lieu de » : かわりに dirait que l'on ne regarde pas. Or c'est en regardant par la fenêtre que l'on y pense.
+- わりに = « pour, compte tenu de » : わりに annonce une surprise. Trouver cela amusant en le voyant n'a rien d'étonnant.
+= Chaque fois que je les voyais de ma fenêtre, je me disais que ça avait l'air amusant.
 ? 2 | gram:okage-sei
 + せいで
-- おかげで = « grâce à » : ne parler à personne n'est pas une bonne chose
-- くせに = « alors que » : ici, c'est la cause, et le ton serait un reproche
-- ついでに = « en profiter pour »
-= せいで : à cause de. Comme il vit seul, il ne parlait à presque personne le matin.
+> せいで : « à cause de ». Vivre seul a un mauvais côté : le matin, il n'y a personne à qui parler.
+- おかげで = « grâce à » : おかげで est pour une bonne chose. Mais la suite montre que parler aux autres lui a fait très plaisir.
+- くせに = « alors que » : くせに est un reproche, et la suite serait étonnante. Ne parler à personne quand on vit seul est normal.
+- ついでに = « en profitant de » : ついでに est pour une action faite en passant. Vivre seul est une situation, pas une occasion.
+= Comme je vis seul, il ne m'arrivait presque jamais de parler à quelqu'un dès le matin.
 ? 3 | gram:kagiri
 + でないかぎり
-- にかぎって = « justement ces jours-là » : ne va pas avec 毎朝
-- のたびに = « à chaque jour de pluie » : ne va pas avec 毎朝
-- をはじめ = « à commencer par » : pour citer un exemple de choses ou de personnes
-= でないかぎり : sauf si. Il y va tous les matins, à moins qu'il ne pleuve.
+> でないかぎり : « sauf si ». 毎朝, « tous les matins », a une seule exception : la pluie.
+- にかぎって = « justement les jours de pluie » : にかぎって choisirait seulement ces jours-là. Mais on y va 毎朝, « tous les matins ».
+- のたびに = « à chaque jour de pluie » : のたびに dirait que l'on y va quand il pleut. Cela ne va pas avec 毎朝, ni avec une gymnastique dehors.
+- をはじめ = « à commencer par » : をはじめ donne le premier exemple d'une liste. Ici, on donne une exception à 毎朝.
+= Depuis, sauf les jours de pluie, je vais au parc tous les matins.
 ? 4 | gram:to-tomo-ni
 + とともに
-- かわりに = « en échange de » : il gagne des deux côtés, il ne perd rien
-- わりに = « pour… » : il faudrait une surprise
-- くせに = « alors que » : serait un reproche
-= とともに : en même temps que. Il s'est senti plus léger, et ses connaissances ont augmenté.
+> とともに : « en même temps que ». Deux changements avancent ensemble : le corps devient léger, et les amis sont plus nombreux.
+- かわりに = « en échange de » : かわりに dirait que l'on perd une chose pour en gagner une autre. Ici, les deux sont de bonnes choses.
+- わりに = « pour, compte tenu de » : わりに annonce une surprise. Rencontrer des gens au parc, en étant plus en forme, n'étonne pas.
+- くせに = « alors que » : くせに est un reproche. Or on est content des deux : la forme et les rencontres.
+= En même temps que mon corps devenait plus léger, j'ai connu de plus en plus de gens dans le quartier.
 
 # e3-michi | texte_trous
 日本に来て、二年になる。先週、駅の前で、お年寄りの女の人に道を聞かれた。外国人の私に〔1〕、と驚いたが、行きたいという病院は、私もよく知っている所だった。
@@ -389,28 +401,32 @@ D 皿洗い｜18:00〜22:00｜金・土・日｜1,200円
 歩きながら、いろいろな話をした。その人は、昔、学校で英語を教えていた〔4〕。「私も、外国で道が分からなくて、知らない人に助けてもらったのよ」と笑っていた。病院に着いて時計を見ると、もう授業が始まっている時間だった。それでも、私はとてもいい気分だった。
 ? 1 | gram:nanka-nante
 + 聞くなんて
-- 聞くうちに = « à force de demander »
-- 聞くかわりに = « au lieu de demander » : elle l'a bien fait
-- 聞くほど = « au point de demander »
-= なんて : montre la surprise. « Demander ça à un étranger comme moi ! »
+> なんて montre la surprise. La dame demande son chemin à un étranger, et と驚いた, « je me suis étonné », le confirme.
+- 聞くうちに = « pendant qu'elle demande » : うちに dit ce qui arrive pendant une action. Ici, on s'étonne du fait qu'elle demande.
+- 聞くかわりに = « au lieu de demander » : かわりに dirait qu'elle n'a rien demandé. Or elle vient de demander son chemin.
+- 聞くほど = « au point de demander » : ほど dit un degré. Ici, c'est un cri de surprise : « demander cela à un étranger ! ».
+= J'étais surpris qu'elle le demande à un étranger comme moi, mais l'hôpital où elle voulait aller était un endroit que je connaissais bien.
 ? 2 | gram:tokoro-datta
 + ところ
-- まま = « en restant dans cet état »
-- かぎり = « pour autant que »
-- かわりに = « au lieu de » : la réponse a bien été donnée
-= 〜たところ : quand j'ai fait cela, voici ce qui s'est passé. À sa réponse, la dame a eu l'air embarrassée.
+> たところ : « quand j'ai fait cela, voici ce qui est arrivé ». On répond, et on découvre la réaction de la dame.
+- まま = « en restant comme ça » : まま dit qu'un état continue. Répondre n'est pas un état, c'est une action, et la dame réagit.
+- かぎり = « pour autant que » : かぎり donne une limite, comme « pour autant que je sache ». Ici, on raconte ce qui se passe après la réponse.
+- かわりに = « au lieu de » : かわりに dirait que l'on n'a pas répondu. Or la réponse est écrite juste avant, entre 「 et 」.
+= Quand je lui ai répondu : « Tout droit, puis à droite au deuxième feu », elle a eu l'air un peu embarrassée.
 ? 3 | gram:wake-ni-wa-ikanai
 + わけにはいかない
-- に決まっている = « c'est certain » : il dirait qu'il va la laisser seule, et il fait le contraire
-- に違いない = « sûrement » : il ne devine pas, il décide
-- ことになっている = « il est prévu que » : aucune règle n'en parle
-= わけにはいかない : je ne peux pas me permettre de. La laisser partir seule n'était pas possible pour lui.
+> わけにはいかない : « je ne peux pas me permettre de ». La dame voit mal. La laisser seule ne serait pas bien, donc on y va avec elle.
+- に決まっている = « c'est certain » : に決まっている dirait que l'on va la laisser seule. Or on fait le contraire : on marche avec elle.
+- に違いない = « c'est sûr » : に違いない devine une chose. Ici, on ne devine pas, on décide de ne pas la laisser seule.
+- ことになっている = « c'est prévu » : ことになっている parle d'une règle ou d'un programme. Aucune règle ne dit de la laisser partir seule.
+= J'étais pressé, mais je me suis dit que je ne pouvais pas la laisser partir seule comme ça, et j'ai décidé de marcher avec elle jusqu'à l'hôpital.
 ? 4 | gram:to-iu-koto-da
 + ということだった
-- つもりだった = « croyait avoir » : elle a vraiment enseigné
-- ことにした = « a décidé de » : on ne décide pas de son passé
-- はずがなかった = « c'était impossible » : la suite montre qu'elle a vraiment enseigné
-= ということだった : d'après ce qu'elle m'a dit. Elle avait enseigné l'anglais à l'école.
+> ということだった rapporte ce que l'on a entendu. En marchant, la dame raconte sa vie, et le narrateur nous la répète.
+- つもりだった = « croyait » : つもりだった dirait que ce n'est pas vrai, qu'elle le croyait seulement. Or elle raconte vraiment son passé.
+- ことにした = « a décidé de » : ことにした avec 教えていた dirait « a fait comme si ». Or elle raconte sa vraie vie, elle n'invente rien.
+- はずがなかった = « c'était impossible que » : はずがなかった dirait qu'elle n'a pas pu enseigner. Mais c'est elle-même qui le raconte.
+= Elle m'a dit qu'autrefois, elle enseignait l'anglais dans une école.
 
 # e3-m-engeki | lecture_courte
 マリアさん

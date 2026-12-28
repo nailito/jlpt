@@ -95,8 +95,13 @@ export function regleApprise(q: Question, point?: PointGrammaire): { titre: stri
   return { titre, sens }
 }
 
-/** La phrase avec le bon choix à la place du trou, marqué. */
-export const phraseRemplie = (q: Question) => q.phrase.replace('（　）', `【${q.choix[0]}】`)
+/** La phrase avec le bon choix à la place du trou, marqué. Dans un texte à trous, une phrase peut avoir un autre trou, déjà rempli dans l'explication. */
+export function phraseRemplie(q: Question): string {
+  if (!/〔\d〕/.test(q.phrase)) return q.phrase.replace('（　）', `【${q.choix[0]}】`)
+  const pleine = lireExplication(q).lignes[0], [avant, apres] = nu(q.phrase).split('（　）'), long = nu(q.choix[0]).length
+  const debut = avant.includes('〔') ? nu(pleine).length - apres.length - long : avant.length
+  return entourer(pleine, debut, debut + long)
+}
 
 /** La phrase remise en ordre, avec le morceau de ★ marqué. */
 export function phraseEnOrdre(q: Question): string {
@@ -108,7 +113,8 @@ export function phraseEnOrdre(q: Question): string {
 /** Un exemple de la règle, autre que la phrase de la question. De préférence avec la même forme : じゃありません pour じゃありません. Une règle sans autre exemple prend celui de son dialogue. */
 export function exempleRegle(q: Question, id: string, { lecons, regles }: ContenuGrammaire): { jp: string; fr: string } | undefined {
   const { construire, repliques } = regles[id]
+  const dite = nu(q.phrase.replace('（　）', q.choix[0]))
   const dialogue = lecons.find((l) => l.regles.includes(id))?.dialogue ?? []
-  const autres = [...construire, ...repliques.map((i) => dialogue[i])].filter((c) => nu(c.jp) !== nu(q.phrase.replace('（　）', q.choix[0])))
+  const autres = [...construire, ...repliques.map((i) => dialogue[i])].filter((c) => !dite.includes(nu(c.jp).replace(/。$/, '')))
   return autres.find((c) => nu(c.jp).includes(nu(q.choix[0]))) ?? autres[0]
 }

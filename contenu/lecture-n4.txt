@@ -8,28 +8,32 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 来年の夏は、国の家族が日本へ来ます。家族にも、この花火を見て〔4〕と思っています。
 ? 1 | gram:connecteurs
 + だから
-- または = « ou bien » : il n'y a pas de choix ici
-- たとえば = « par exemple » : la suite n'est pas un exemple
-- それに = « en plus » : la suite n'ajoute pas un fait du même genre
-= だから : c'est pourquoi. Dans son pays, les feux d'artifice sont au Nouvel An, d'où sa surprise.
+> だから veut dire « c'est pourquoi ». Dans son pays, on regarde les feux d'artifice le 1er janvier : voilà pourquoi l'été l'a surpris.
+- または = « ou bien » : または propose un choix entre deux choses. Ici, la première phrase explique la surprise de la deuxième.
+- たとえば = « par exemple » : たとえば donne un exemple. Sa surprise n'est pas un exemple, c'est le résultat de l'habitude de son pays.
+- それに = « en plus » : それに ajoute un fait du même genre. Ici, la deuxième phrase est le résultat de la première : だから.
+= C'est pourquoi j'ai été surpris d'apprendre qu'au Japon beaucoup de gens les regardent en été.
 ? 2 | gram:te-ageru-kureru
 + さそってくれました
-- さそってあげました = « j'ai rendu service en invitant » : ici, c'est Nakayama qui invite
-- さそってもらいました = Avec が, cela voudrait dire que Nakayama a demandé à quelqu'un de m'inviter
-- さそってほしいです = « je voudrais qu'on m'invite » : c'est déjà arrivé
-= 〜てくれる : quelqu'un fait quelque chose pour moi. Nakayama m'a invité.
+> てくれる : quelqu'un fait une chose gentille pour moi. C'est Nakayama qui invite, 中山さんが, et c'est moi qui suis invité, 私を.
+- さそってあげました = « j'ai eu la gentillesse d'inviter » : てあげる est pour ce que je fais pour quelqu'un. Ici, c'est Nakayama qui m'invite : てくれる.
+- さそってもらいました = « a obtenu que l'on invite » : avec てもらう, celui qui reçoit le service prend は ou が. Ici, が suit Nakayama, qui fait l'action : てくれる.
+- さそってほしいです = « je voudrais que l'on m'invite » : てほしい dit un souhait. Mais l'invitation a déjà eu lieu, en août, et ils y sont allés.
+= En août, Nakayama, qui est dans ma classe, m'a invité à un feu d'artifice.
 ? 3 | gram:te-ageru-kureru
 + かしてもらって
-- かしてくれて = Le sujet est 私は : il faut もらう
-- かしてあげて = « en prêtant » : c'est 私 qui emprunte
-- かりてもらって = « en faisant emprunter par quelqu'un »
-= 〜てもらう : recevoir un service. On m'a prêté le yukata, un kimono d'été, de la grande sœur de Nakayama.
+> てもらう : on reçoit un service. La phrase commence par 私は : c'est moi à qui on a prêté le yukata, donc かしてもらって.
+- かしてくれて = « on a eu la gentillesse de me prêter » : avec てくれる, celui qui prête fait l'action. Mais la phrase commence par 私は, celui qui reçoit : もらう.
+- かしてあげて = « en ayant la gentillesse de prêter » : je prêterais le yukata à quelqu'un. Or il est à la sœur de Nakayama : c'est moi qui le reçois.
+- かりてもらって = « en obtenant que l'on emprunte pour moi » : かりる veut dire « emprunter ». La sœur, elle, prête son yukata : il faut かす, donc かしてもらって.
+= J'ai emprunté le yukata de la grande sœur de Nakayama, et nous sommes sortis tous les trois.
 ? 4 | gram:te-hoshii
 + ほしい
-- おきたい = 見ておきたい : « voir à l'avance », pour soi
-- あげたい = 見てあげたい : « regarder pour rendre service »
-- いたい = 見ていたい : « rester à regarder », pour soi
-= 〜てほしい : vouloir que quelqu'un fasse quelque chose. Je voudrais que ma famille voie ce feu d'artifice.
+> てほしい : vouloir que quelqu'un d'autre fasse quelque chose. C'est la famille qui verra le feu d'artifice, 家族に, donc 見てほしい.
+- おきたい = « je veux faire à l'avance » : 見ておきたい dit ce que je veux faire moi-même. Ici, c'est ma famille qui regardera : 見てほしい.
+- あげたい = « je veux avoir la gentillesse de » : 見てあげたい dirait que je regarde pour leur rendre service. Mais ce sont eux qui regarderont.
+- いたい = « je veux continuer à » : 見ていたい dit que je veux rester à regarder. Mais le souhait est pour la famille : 見てほしい.
+= J'aimerais que ma famille voie aussi ce feu d'artifice.
 
 # jitensha | texte_trous
 私は毎日、自転車で会社に通っています。前は電車でしたが、朝の電車はいつも人でいっぱいで、会社に着く〔1〕つかれてしまいました。それで、よく考えて、自転車を買う〔2〕。
@@ -37,28 +41,32 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 今では、雨の日に電車に乗ると、少しざんねんな気持ちになります。朝、川の近くを走っていると、花の色や風のにおいで、春や秋が来たことが分かるからです。
 ? 1 | gram:mae-ato
 + 前に
-- ために = « pour arriver » : on ne se fatigue pas dans ce but
-- あとに = Il faudrait 着いたあとに
-- 間に = « pendant » demande un état qui dure
-= 〜前に : avant de. J'étais fatigué avant même d'arriver au travail.
+> 前に après un verbe veut dire « avant de ». Les trains sont pleins : la fatigue arrive déjà dans le train, avant le bureau.
+- ために = « pour » : ために dit un but. On ne se fatigue pas dans le but d'arriver au bureau, c'est le train plein qui fatigue.
+- あとに = « après », mal construit : あとに suit la forme en た : 着いたあとに. Et la fatigue vient du train, donc avant l'arrivée.
+- 間に = « pendant que » : 間に demande une action qui dure. 着く, « arriver », se fait en un instant : on est arrivé ou non.
+= Avant, je prenais le train, mais le matin les trains sont toujours bondés, et j'étais fatigué avant d'arriver au bureau.
 ? 2 | gram:koto-ni-suru
 + ことにしました
-- ようになりました = « en être venu à », pour une habitude, pas pour un achat unique
-- はずでした = « j'étais censé acheter » : il l'a vraiment acheté
-- ことがありました = « il m'est arrivé d'acheter »
-= 〜ことにする : décider de. J'ai décidé d'acheter un vélo.
+> ことにする veut dire « décider de ». よく考えて, « après avoir bien réfléchi », annonce cette décision.
+- ようになりました = « j'en suis venu à » : ようになる montre un changement petit à petit, comme une habitude. Acheter un vélo se fait en une fois, après réflexion.
+- はずでした = « je devais normalement » : はずでした laisse penser que ce n'est pas arrivé. Mais la suite montre qu'il a bien un vélo.
+- ことがありました = « il m'est arrivé de » : ことがありました parle d'une chose arrivée de temps en temps. Ici, c'est une décision, après réflexion.
+= Alors, après avoir bien réfléchi, j'ai décidé d'acheter un vélo.
 ? 3 | gram:connecteurs
 + でも
-- だから = « donc » : la suite va dans l'autre sens
-- たとえば = « par exemple » : la suite n'est pas un exemple
-- または = « ou bien » : il n'y a pas de choix ici
-= でも : mais. C'était dur au début, puis c'est devenu facile.
+> でも veut dire « mais ». La première semaine était dure, avec l'envie d'arrêter. Un mois plus tard, c'est facile : le contraire.
+- だから = « donc » : だから annonce un résultat. Mais avoir mal aux jambes et vouloir arrêter n'explique pas que rouler devient facile.
+- たとえば = « par exemple » : たとえば donne un exemple. Rouler sans effort n'est pas un exemple d'une semaine difficile, c'est l'inverse.
+- または = « ou bien » : または propose un choix. Ici, on raconte la suite dans le temps : d'abord dur, puis facile.
+= Mais au bout d'un mois environ, j'ai peu à peu réussi à rouler sans effort.
 ? 4 | gram:you-ni-naru
 + ようになりました
-- ようにしました = « faire en sorte de » : c'est venu tout seul, petit à petit
-- つもりでした = « j'avais l'intention de »
-- ことにしました = « j'ai décidé de » : pouvoir ne se décide pas
-= 〜ようになる : changement progressif. J'ai fini par rouler sans peine.
+> ようになる montre un changement petit à petit. だんだん, « peu à peu », le dit : avant c'était dur, maintenant on y arrive.
+- ようにしました = « j'ai fait en sorte de » : ようにする demande un effort voulu. Mais 走れる, « pouvoir rouler », est venu tout seul, だんだん.
+- つもりでした = « j'avais l'intention de » : つもり dit un projet. Le texte raconte ce qui est vraiment arrivé après un mois.
+- ことにしました = « j'ai décidé de » : on ne décide pas de pouvoir faire une chose. 走れる est venu peu à peu, avec le temps.
+= Mais au bout d'un mois environ, j'ai peu à peu réussi à rouler sans effort.
 
 # sakubun | texte_trous
 川口先生
@@ -68,56 +76,64 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 ワン
 ? 1 | gram:noni
 + のに
-- ので = « parce que vous êtes occupé » : ce n'est pas la raison
-- なら = « si vous êtes occupé »
-- ほど = « au point que vous êtes occupé »
-= 〜のに : bien que. Merci d'avoir lu ma rédaction alors que vous étiez occupé.
+> のに veut dire « alors que, bien que ». Le professeur était occupé, et il a quand même lu la rédaction : c'est pour cela que Wang le remercie.
+- ので = « parce que » : être occupé n'est pas la raison de lire une rédaction. C'est plutôt une raison de ne pas la lire : il faut のに.
+- なら = « si » : なら parle d'une chose possible. Mais 先週 montre que c'est déjà fait : le professeur était occupé, et il a lu.
+- ほど = « au point de » : ほど dirait que le professeur était tellement occupé qu'il a lu. Cela n'a pas de sens : on attend « bien que ».
+= La semaine dernière, merci d'avoir regardé ma rédaction alors que vous étiez occupé.
 ? 2 | gram:passif
 + ちゅういされた
-- ちゅういさせた = « que j'ai fait signaler »
-- ちゅういした = « où j'ai fait attention, que j'ai signalé » : c'est le professeur qui a signalé
-- ちゅういできた = « où j'ai pu faire attention »
-= Passif : les passages que le professeur m'a signalés.
+> La forme en られる dit que l'on reçoit l'action. 先生に est celui qui fait la remarque, et Wang la reçoit : ちゅういされた.
+- ちゅういさせた = « que j'ai fait signaler » : させる veut dire « faire faire ». Wang n'a rien demandé au professeur : il a reçu ses remarques.
+- ちゅういした = « que j'ai signalé » : ce serait Wang qui fait les remarques. Mais に suit 先生 : c'est le professeur qui les fait, donc される.
+- ちゅういできた = « que j'ai pu signaler » : できる dit que l'on est capable. Ici, Wang reçoit les remarques du professeur : ちゅういされた.
+= J'ai corrigé tout ce que le professeur m'avait signalé, et hier je l'ai réécrite.
 ? 3 | gram:yasui-nikui
 + やすい
-- すぎる = « habiter trop » n'a pas de sens
-- ながら = « en habitant », ne va pas devant un nom
-- はじめ = Il faudrait 住みはじめた ou 住みはじめる
-= 〜やすい : facile à. Une ville où il est facile de vivre pour un étranger.
+> やすい après un verbe sans ます veut dire « facile à ». 住みやすい町 : une ville où il est facile de vivre.
+- すぎる = « trop » : すぎる dirait « habiter trop », ce qui n'a pas de sens. On cherche quelle sorte de ville : facile à vivre.
+- ながら = « tout en » : ながら relie deux actions, et ne va pas devant un nom. Ici, il faut décrire 町 : 住みやすい町.
+- はじめ = « commencer à », mal construit : はじめ seul ne va pas devant un nom. Il faudrait 住みはじめた町, « la ville où l'on a commencé à vivre ».
+= Dans ma rédaction, j'ai écrit : « À l'université, je voudrais étudier les villes où il est facile de vivre pour les étrangers. »
 ? 4 | gram:keigo-humble
 + うかがって
-- いらっしゃって = Respectueux : ne se dit pas de soi
-- なさって = Respectueux de する
-- めしあがって = « manger », respectueux
-= 伺う（うかがう） : aller chez quelqu'un, humble. Puis-je passer à votre bureau la semaine prochaine ?
+> うかがう est la façon modeste de dire « aller chez vous ». C'est Wang qui ira voir son professeur, donc il parle de lui avec modestie.
+- いらっしゃって = « venir, aller », avec respect : いらっしゃる est pour l'action de l'autre. Ici, c'est Wang qui se déplace : うかがう.
+- なさって = « faire », avec respect : なさる est pour ce que fait l'autre. Et Wang ne veut pas « faire » le bureau, il veut y aller.
+- めしあがって = « manger, boire », avec respect : めしあがる est pour l'autre, et parle de repas. Wang veut seulement passer au bureau.
+= Pourrais-je passer à votre bureau la semaine prochaine ?
 
 # kissaten | texte_trous
 駅から歩いて十分のところに、小さいきっさ店があります。この店は、八十年前に〔1〕家を使っています。もう住む人がいなくて、こわされる〔2〕のですが、今の店長の小川さんが「こんなにいい家がなくなるのはざんねんだ」と思って、かりたそうです。
 小川さんは、友だちに〔3〕、一年かけて家を直しました。古いドアやまどは、できるだけそのまま使いました。〔4〕、店に入ると、子どものころに行ったおばあさんの家を思い出すという人が多いです。
 ? 1 | gram:passif
 + たてられた
-- たてられる = « qui sera construite » : c'était il y a quatre-vingts ans
-- たてている = « en train de construire » : c'était il y a quatre-vingts ans
-- たてたい = « que l'on veut construire »
-= Passif : une maison construite il y a quatre-vingts ans.
+> たてられた veut dire « a été construite ». La maison ne construit rien : quelqu'un l'a construite, il y a quatre-vingts ans.
+- たてられる = « est construite, va être construite » : ce n'est pas du passé. Mais 八十年前に dit « il y a quatre-vingts ans » : たてられた.
+- たてている = « est en train de construire » : la maison ne construit rien, et c'était il y a quatre-vingts ans, 八十年前に.
+- たてたい = « veut construire » : たい dit une envie. Ici, la maison existe déjà depuis quatre-vingts ans, et le café est dedans.
+= Ce café occupe une maison construite il y a quatre-vingts ans.
 ? 2 | gram:tokoro
 + ところだった
-- ままだった = « restait dans cet état », suit une forme en た
-- つもりだった = « avait l'intention de » : une maison n'a pas d'intention
-- ことにした = « on a décidé de » : la maison n'a pas été détruite
-= 〜ところだった : être sur le point de. La maison allait être détruite.
+> ところだった : c'était sur le point d'arriver, mais ce n'est pas arrivé. La maison allait être détruite, et M. Ogawa l'a sauvée.
+- ままだった = « était restée comme ça » : まま suit la forme en た, pour un état qui ne change pas. こわされる est une chose qui allait arriver.
+- つもりだった = « avait l'intention de » : つもり est pour une personne. Une maison n'a pas l'intention d'être détruite.
+- ことにした = « a décidé de » : la maison serait détruite par choix. Mais elle est toujours là, et le café est dedans.
+= Plus personne n'y habitait et elle allait être détruite, mais le patron actuel, M. Ogawa, s'est dit : « Ce serait dommage qu'une si belle maison disparaisse », et il l'a louée.
 ? 3 | gram:nagara
 + 手つだってもらいながら
-- 手つだってあげながら = « en aidant ses amis » demanderait 友だちを
-- 手つだってくれながら = Le sujet serait l'ami, or ici c'est 小川さんは
-- 手つだいたいながら = ながら suit la base en ます, pas たい
-= 〜ながら : en même temps. Il a réparé la maison avec l'aide de ses amis.
+> てもらいながら : « en recevant de l'aide, en même temps ». 友だちに est celui qui aide, et M. Ogawa reçoit cette aide : もらう.
+- 手つだってあげながら = « en aidant » : てあげる dirait que M. Ogawa aide ses amis. Mais c'est lui qui répare la maison, et 友だちに l'aide.
+- 手つだってくれながら = « en m'aidant » : avec てくれる, ce sont les amis qui feraient l'action, 友だちが. Ici, on parle de M. Ogawa, qui reçoit : もらう.
+- 手つだいたいながら = « en voulant aider », mal construit : ながら suit un verbe sans ます, pas たい. Et M. Ogawa ne veut pas aider, on l'aide.
+= M. Ogawa a mis un an à réparer la maison, avec l'aide de ses amis.
 ? 4 | gram:connecteurs
 + だから
-- しかし = « mais » : la suite est une conséquence
-- または = « ou bien » : il n'y a pas de choix ici
-- たとえば = « par exemple » : la suite n'est pas un exemple
-= だから : c'est pourquoi. Beaucoup de clients repensent à la maison de leur grand-mère.
+> だから veut dire « c'est pourquoi ». Les vieilles portes et les vieilles fenêtres sont restées : voilà pourquoi on pense à la maison de sa grand-mère.
+- しかし = « mais » : しかし annonce le contraire. Or, une maison gardée comme avant et un souvenir d'enfance vont dans le même sens.
+- または = « ou bien » : または propose un choix. Ici, la deuxième phrase est le résultat de la première : だから.
+- たとえば = « par exemple » : たとえば donne un exemple. Le souvenir des clients n'est pas un exemple de porte, c'est ce que la maison leur fait.
+= C'est pourquoi, en entrant, beaucoup de gens repensent à la maison de leur grand-mère où ils allaient enfants.
 
 # memo-kaigi | lecture_courte
 山田さんへ

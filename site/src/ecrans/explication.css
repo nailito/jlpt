@@ -55,6 +55,10 @@ main > .details-correction, .lecon > .details-correction { width: 100%; text-ali
 .mot-appris > button { position: absolute; right: 0; top: .5rem }
 .correction-en-parties summary { display: flex; align-items: center; gap: .75rem; min-height: 44px; padding: .375rem 0; line-height: 1.4; color: inherit }
 .correction-en-parties summary > .choix-ja { flex: none; max-width: 60% }
+/* Un choix long prend toute la ligne, son sens va dessous. */
+.correction-en-parties summary[data-long] { display: grid; grid-template-columns: 1fr auto; gap: 0 .75rem }
+.correction-en-parties summary[data-long] > * { grid-column: 1; max-width: none }
+.correction-en-parties summary[data-long]::after { grid-area: 1 / 2 / span 2 }
 .correction-en-parties summary::after { content: ""; flex: none; width: .5rem; height: .5rem; margin: 0 .375rem 0 auto; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg) }
 .correction-en-parties [open] > summary::after { transform: rotate(225deg) }
 .correction-en-parties summary::-webkit-details-marker { display: none }

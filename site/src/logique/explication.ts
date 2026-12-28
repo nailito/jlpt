@@ -9,7 +9,9 @@ export function lireExplication(q: Question): { lignes: string[]; traduction?: s
   // « おかげで : grâce à. J’ai réussi… » : le sens de la règle, puis la traduction.
   const regle = q.type === 'ordre' && lignes.at(-1)!.match(/^([\u3000-\u30ff\u3400-\u9fff]+ : .+?[.…]) (?=\p{Lu})(.+)$/u)
   if (regle) return { lignes: [...lignes.slice(0, -1), regle[1]], traduction: regle[2] }
-  return AVEC_TRADUCTION.includes(q.type) && lignes.length > 1 ? { lignes: lignes.slice(0, -1), traduction: lignes.at(-1) } : { lignes }
+  // Les textes à trous des livrets officiels ont leur traduction à part.
+  const traduite = AVEC_TRADUCTION.includes(q.type) || (q.type === 'texte_trous' && !!q.pourquoi)
+  return traduite && lignes.length > 1 ? { lignes: lignes.slice(0, -1), traduction: lignes.at(-1) } : { lignes }
 }
 
 /** Les mauvais choix que l'élève n'a pas pris, avec leur raison. Une même raison n'est dite qu'une fois. */

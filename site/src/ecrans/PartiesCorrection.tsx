@@ -44,7 +44,7 @@ export const AutresReponses = ({ question: q, choisi }: Proprietes) => (
   <Partie titre="Les autres choix">
     {q.choix.slice(1).map((c, i) => {
       const { sens, suite } = separerSens(q.raisons[i])
-      return c !== choisi && <details key={c}><summary><Choix question={q}>{c}</Choix> <span><Texte>{sens ?? ''}</Texte></span></summary><p><Texte>{suite}</Texte></p></details>
+      return c !== choisi && <details key={c}><summary data-long={c.replace(/｛(.+?)\|.+?｝/g, '$1').length > 8 || undefined}><Choix question={q}>{c}</Choix> <span><Texte>{sens ?? ''}</Texte></span></summary><p><Texte>{suite}</Texte></p></details>
     })}
   </Partie>
 )

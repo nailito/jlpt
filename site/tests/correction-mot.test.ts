@@ -63,6 +63,11 @@ describe('correction d’une règle', () => {
     expect(regleApprise(trou, { titre: '〜は〜です', sens: 'être' } as PointGrammaire)).toEqual({ titre: '〜は〜です', sens: 'être' })
   })
   it('remplit le trou', () => expect(phraseRemplie(trou)).toBe('｛駅|えき｝【じゃありません】。'))
+  it('remplit aussi l’autre trou d’une phrase d’un texte à trous', () => {
+    const t = question('t', { type: 'texte_trous', phrase: '（　）、｛楽|らく｝に〔4〕。', choix: ['でも', 'だから'], pourquoi: 'x', explication: 'でも、｛楽|らく｝になりました。\nMais.' })
+    expect(phraseRemplie(t)).toBe('【でも】、｛楽|らく｝になりました。')
+    expect(phraseRemplie({ ...t, phrase: '〔3〕、｛楽|らく｝に（　）。', choix: ['なりました', 'なります'] })).toBe('でも、｛楽|らく｝に【なりました】。')
+  })
   it('choisit un autre exemple, si possible avec la même forme', () => {
     const contenu = (construire: { jp: string }[]) => ({ lecons: [{ regles: ['r'], dialogue: [exemple('母です。')] }], regles: { r: { construire, repliques: [0] } } }) as unknown as ContenuGrammaire
     const [memePhrase, autreForme, memeForme] = ['｛駅|えき｝じゃありません。', '本です。', '本じゃありません。'].map(exemple)
@@ -74,9 +79,11 @@ describe('correction d’une règle', () => {
     const lire = (nom: string) => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
     const points = new Map((lire('grammaire') as PointGrammaire[]).map((p) => [p.id, p]))
     const contenu = lire('lecons-grammaire') as ContenuGrammaire
-    for (const x of (lire('questions') as Question[]).filter((x) => x.type === 'forme')) {
+    for (const x of (lire('questions') as Question[]).filter((x) => x.type === 'forme' || x.type === 'texte_trous')) {
       const point = points.get(x.lien?.slice(5) ?? '')
       expect(regleApprise(x, point).sens, x.id).toBeTruthy()
+      if (x.type === 'texte_trous') expect(phraseRemplie(x).replace(/[【】]|｛(.+?)\|.+?｝/g, '$1'), x.id).toBe(lireExplication(x).lignes[0].replace(/｛(.+?)\|.+?｝/g, '$1'))
+      expect(lireExplication(x).traduction, x.id).toBeTruthy()
       if (point) expect(exempleRegle(x, point.id, contenu), x.id).toBeTruthy()
       for (const r of x.raisons) expect(separerSens(r).sens, `${x.id} ${r}`).toBeTruthy()
     }
