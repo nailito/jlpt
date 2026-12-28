@@ -69,13 +69,15 @@ def champs_aides(q):
                 yield "choix", i, c
     for i, l in enumerate(q["explication"].split("\n")):
         yield "explication", i, l
+    if "pourquoi" in q:
+        yield "pourquoi", None, q["pourquoi"]
     for i, r in enumerate(q["raisons"]):
         yield "raisons", i, r
 
 
 def cle_aide(q, champ, texte):
     """« k5: » pour écrire en kana avec des espaces, « r5: » pour mettre les lectures au-dessus. Une correction garde ses kanji."""
-    en_kana = q["type"] in TYPES_VOCABULAIRE and q["niveau"] > 3 and champ not in ("explication", "raisons")
+    en_kana = q["type"] in TYPES_VOCABULAIRE and q["niveau"] > 3 and champ not in ("explication", "pourquoi", "raisons")
     return f"{'k' if en_kana else 'r'}{q['niveau']}:{sans_lectures(texte)}"
 
 
@@ -126,7 +128,7 @@ def morceaux_aides(q, champ, rang, texte):
     exercice_kanji = q["type"] in ("lecture_kanji", "orthographe")
     # La correction d'une phrase à trou, d'un ordre ou d'un texte à trous commence par la phrase entière.
     phrase = champ == "explication" and rang == 0 and q["type"] in ("forme", "ordre", "texte_trous") and not q.get("test")
-    if q["type"].startswith("ecoute") or champ in ("explication", "raisons") and not phrase:
+    if q["type"].startswith("ecoute") or champ in ("explication", "pourquoi", "raisons") and not phrase:
         # « F: », le français et un mot déjà suivi de sa lecture entre parenthèses restent tels quels.
         # Un kanji seul aussi dans un exercice de kanji : la correction parle du signe, pas d'un mot.
         return [(t, a_lire and not (exercice_kanji and len(t) == 1)) for t, a_lire in morceaux_francais(texte)]
@@ -199,29 +201,21 @@ def espacer(questions):
 # --- Grammaire ---
 
 def lire_grammaire(chemin):
-    """Renvoie (points, questions). Une phrase : « - 文（bon） / faux / faux / faux / traduction »."""
-    points, questions, communes = [], [], {}
-    point = raisons = None
-    fiches = re.split(r"\n(?=# )", "\n" + chemin.read_text(encoding="utf-8"))
-    for l in fiches[0].splitlines():
-        if l.startswith("@ "):
-            k, v = paire(l[2:], " : ")
-            communes[k] = v
-    for fiche in fiches[1:]:
+    """Renvoie (points, questions). Une phrase : « - 文（bon） / faux / faux / faux / traduction »,
+    puis quatre lignes « > » : pourquoi le bon choix va dans cette phrase, et pourquoi chaque faux n'y va pas, dans le même ordre."""
+    points, questions = [], []
+    for fiche in re.split(r"\n(?=# )", "\n" + chemin.read_text(encoding="utf-8"))[1:]:
         lignes = [l for l in fiche.strip().splitlines() if l.strip()]
         ident, titre, niveau, sens = [x.strip() for x in lignes[0][2:].split(" | ")]
         point = dict(id=ident, titre=titre, niveau=int(niveau), sens=sens, formation=lignes[1][2:], explication=lignes[2])
-        raisons = dict(communes)
-        for l in lignes:
-            if l.startswith("! "):
-                for r in l[2:].split(" ; "):
-                    k, v = paire(r, " : ")
-                    raisons[k] = v
         points.append(point)
         n = 0
-        for l in lignes:
+        for i, l in enumerate(lignes):
             if not l.startswith("- "):
                 continue
+            pourquoi, *raisons = [x[2:] for x in lignes[i + 1:i + 5] if x.startswith("> ")] or [""]
+            if len(raisons) != 3:
+                raise Erreur(f"{ident} : 4 explications « > » attendues sous : {l}")
             morceaux = [x.strip() for x in l[2:].split(" / ")]
             if len(morceaux) != 5:
                 raise Erreur(f"{ident} : 5 parties attendues : {l}")
@@ -229,11 +223,8 @@ def lire_grammaire(chemin):
             m = re.fullmatch(r"(.*?)（(.+?)）(.*)", phrase)
             if not m:
                 raise Erreur(f"{ident} : trou absent : {l}")
-            for f in (f1, f2, f3):
-                if f not in raisons:
-                    raise Erreur(f"{ident} : pas de raison pour « {f} » : {l}")
             questions.append(dict(id=f"forme:{ident}:{n}", type="forme", niveau=int(niveau), lien=f"gram:{ident}",
-                                  phrase=f"{m[1]}（　）{m[3]}", choix=[m[2], f1, f2, f3], raisons=[raisons[f] for f in (f1, f2, f3)],
+                                  phrase=f"{m[1]}（　）{m[3]}", choix=[m[2], f1, f2, f3], raisons=raisons, pourquoi=pourquoi,
                                   explication=f"{m[1]}{m[2]}{m[3]}\n{traduction}"))
             n += 1
     return points, questions
@@ -268,6 +259,7 @@ def lire_questions(chemin, mots, test=False, examen=False):
             elif tete == "?": q["phrase"] = reste
             elif tete == "+": bon = reste
             elif tete == "=": q["explication"] = reste
+            elif tete == ">": q["pourquoi"] = reste
             elif tete == "-":
                 f, _, r = reste.partition(" = ")
                 if not r and f in par_forme:

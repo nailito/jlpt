@@ -33,17 +33,19 @@
 # n5-g1 | forme | 5 | gram:de
 ? ｛弟|おとうと｝は｛毎日|まいにち｝、｛公園|こうえん｝（　）サッカーをします。
 + で
-- に = marque l'endroit où l'on est, pas le lieu d'une action
-- を = marque l'objet, ou un lieu que l'on traverse
-- が = marque le sujet
+> « Au parc » : jouer au football est une action, et で marque le lieu où une action se passe.
+- に = に marque l'endroit où l'on est ou celui où l'on va. Ici, le petit frère fait une action dans le parc : il faut で.
+- を = を marque ce sur quoi porte l'action, et サッカーを prend déjà cette place. Le parc est seulement le lieu : il faut で.
+- が = が marque celui qui fait l'action. Cela voudrait dire que le parc joue au football ! C'est le petit frère qui joue : le parc prend で.
 = で marque le lieu de l'action. Mon petit frère joue au football au parc tous les jours.
 
 # n5-g2 | forme | 5 | gram:mou-mada
 ? 「｛昼|ひる｝ご｛飯|はん｝を｛食|た｝べましたか。」「いいえ、（　）。」
 + まだです
-- もうです = « déjà » irait avec はい
-- あまりです = « pas beaucoup » ne répond pas à la question
-- だけです = « seulement » suit un nom
+> « Pas encore » : la personne répond non, mais elle va sans doute manger plus tard. C'est la réponse habituelle à « tu as déjà mangé ? ».
+- もうです = もう veut dire « déjà ». On dirait はい、もう食べました. Après いいえ, il faut le contraire : « pas encore », まだです.
+- あまりです = あまり veut dire « pas beaucoup » et demande un verbe négatif après lui. Il ne dit pas si le repas est déjà pris : il faut まだです.
+- だけです = だけ veut dire « seulement » et se colle derrière un mot : パンだけです, « seulement du pain ». Ici, il n'y a aucun mot devant : il faut まだです.
 = まだです : pas encore. « As-tu déjeuné ? » « Non, pas encore. »
 
 # n5-g3 | ordre | 5 | gram:kara-cause
@@ -145,17 +147,19 @@ N: 男の人は、昨日、何をしましたか。
 # n4-g1 | forme | 4 | gram:te-oku
 ? 友だちが来るので、｛飲|の｝み｛物|もの｝を｛冷蔵庫|れいぞうこ｝に（　）。
 + 入れておきました
-- 入っておきました = 入る est intransitif, on ne « rentre » pas des boissons avec ce verbe
-- 入ってありました = 入る est intransitif, et てある demande un verbe transitif
-- 入りました = 入る est intransitif et ne prend pas を ici
+> « J'ai mis au frigo d'avance » : 入れる, c'est mettre quelque chose dedans, et 〜ておく dit qu'on le fait pour préparer la suite, ici l'arrivée des amis.
+- 入っておきました = 入る veut dire « entrer » soi-même. Avec 飲み物を, tu mets les boissons dans le frigo : il faut 入れる, « mettre dedans ».
+- 入ってありました = 入る veut dire « entrer », pas « mettre dedans », et il ne se dit pas avec てある. Avec 飲み物を, il faut 入れておきました.
+- 入りました = « Je suis entré » : 入る se dit de ce qui entre tout seul. Avec 飲み物を, c'est toi qui mets les boissons : il faut 入れる.
 = ておく : faire à l'avance. Des amis viennent, j'ai mis des boissons au frigo.
 
 # n4-g2 | forme | 4 | gram:passif
 ? ｛昨日|きのう｝、電車の中で、だれかに｛財布|さいふ｝を（　）。
 + ｛盗|ぬす｝まれました
-- ｛盗|ぬす｝みました = c'est moi qui aurais volé
-- ｛盗|ぬす｝めました = potentiel : « a pu voler »
-- ｛盗|ぬす｝ませました = causatif : « a fait voler »
+> « On m'a volé » : だれかに dit que quelqu'un d'autre a agi, et la forme 〜まれました dit que c'est toi qui l'as subi.
+- ｛盗|ぬす｝みました = « J'ai volé » : le voleur, ce serait toi ! Or だれかに montre que quelqu'un t'a pris ton portefeuille. Il faut 盗まれました, « on m'a volé ».
+- ｛盗|ぬす｝めました = « J'ai pu voler » : tu raconterais que tu as réussi un vol. Ici, tu es la victime de quelqu'un : il faut 盗まれました.
+- ｛盗|ぬす｝ませました = « J'ai fait voler » : tu aurais demandé à quelqu'un de voler ce portefeuille. Ici, tu n'as rien voulu, tu l'as subi : il faut 盗まれました.
 = Passif : ce que l'on subit. On m'a volé mon portefeuille dans le train hier.
 
 # n4-g3 | ordre | 4 | gram:you-ni-but
@@ -257,17 +261,19 @@ N: 大阪へ行く人は、どうしますか。
 # n3-g1 | forme | 3
 ? 雨が｛降|ふ｝っている（　）、｛試合|しあい｝は｛予定|よてい｝どおり行われた。
 + にもかかわらず
-- おかげで = « grâce à », pour une bonne cause
-- うちに = « pendant que », avant que cela change
-- ばかりに = « juste parce que », avec une mauvaise conséquence
+> « Malgré la pluie » : on s'attend à ce que la pluie annule le match, et il a lieu quand même. にもかかわらず relie deux faits qui s'opposent.
+- おかげで = « Grâce à la pluie » : la pluie aurait aidé le match à avoir lieu. Or elle le gêne plutôt : il faut « malgré », にもかかわらず.
+- うちに = « Pendant qu'il pleut encore » : on se dépêcherait de jouer avant la fin de la pluie. Ici, la pluie est un obstacle : il faut « malgré ».
+- ばかりに = « Juste parce qu'il pleut » : après ばかりに vient un résultat malheureux. Ici, le match a eu lieu comme prévu, malgré la pluie.
 = にもかかわらず : malgré. Le match a eu lieu comme prévu malgré la pluie.
 
 # n3-g2 | forme | 3
 ? ｛冷|さ｝めない（　）、どうぞ｛召|め｝し｛上|あ｝がってください。
 + うちに
-- ｛最中|さいちゅう｝に = « en plein milieu de », suit ている ou un nom
-- とたんに = « à l'instant où », suit la forme en た
-- かわりに = « à la place de »
+> « Avant que ça refroidisse » : ないうちに dit de faire une chose tant que la situation n'a pas changé. On invite à manger tant que c'est chaud.
+- ｛最中|さいちゅう｝に = « En plein milieu de » : 最中に suit une action en cours, comme 食べている最中に. « Ne pas refroidir » n'est pas une action en cours : il faut うちに.
+- とたんに = « Juste au moment où » : とたんに suit un verbe en た, comme 冷めたとたんに. Après 冷めない, et pour dire « tant que c'est chaud », il faut うちに.
+- かわりに = « Au lieu de ne pas refroidir » : cela n'a pas de sens. On dit de manger tant que c'est encore chaud : il faut うちに.
 = ないうちに : avant que. Mangez pendant que c'est chaud, je vous en prie.
 
 # n3-g3 | ordre | 3

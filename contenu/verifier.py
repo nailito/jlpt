@@ -105,6 +105,10 @@ for q in questions:
         if nus: erreurs.append(f"{i} : kanji sans lecture {nus}")
     elif len(q["choix"]) != nb or len(set(q["choix"])) != nb or not all(q["choix"]): erreurs.append(f"{i} : il faut {nb} choix différents")
     if q["type"] != "ecoute_dictee" and len(q["raisons"]) != nb - 1 or not all(q["raisons"]): erreurs.append(f"{i} : raison manquante")
+    # Une phrase à trou dit pour chaque choix ce qu'il veut dire et pourquoi il va ou non : trop court, on ne comprend pas.
+    if q["type"] == "forme":
+        for t in (q.get("pourquoi", ""), *q["raisons"]):
+            if len(sans_lectures(t)) < 40: erreurs.append(f"{i} : explication trop courte : {t}")
     if not q["phrase"] or not q["explication"]: erreurs.append(f"{i} : texte manquant")
     if q["type"] in VOCABULAIRE | {"forme", "ordre"} and "\n" not in q["explication"]: erreurs.append(f"{i} : le sens ou la règle, puis la traduction, sur deux lignes")
     if q.get("lien") and q["lien"] not in liens: erreurs.append(f"{i} : carte inconnue {q['lien']}")

@@ -8,7 +8,7 @@ import { questionsMot, type QuestionsMot } from '../logique/tri'
 import type { Mot, PointGrammaire, Question } from '../logique/types'
 import { FicheGrammaire } from './CarteGrammaire'
 import { useApplication, useVise } from './contexte'
-import { AutresChoix } from './Explication'
+import { AutresChoix, PhrasesExpliquees, type Choix } from './Explication'
 import { FicheMot } from './FicheMot'
 import { PasDEcoute } from './PauseEcoute'
 import { useDelai, useTouches } from './reponse'
@@ -23,8 +23,6 @@ interface Commandes {
   noter: (juste: boolean) => Promise<boolean>
   continuer: () => void
 }
-
-interface Choix { cle: string; vue: ReactNode }
 
 /** Une question d'une carte. Le premier choix est le bon. « raisons » : ce qu'était chaque mauvais choix, dans l'ordre. « pourquoi » : l'explication du bon ; chaque phrase a alors la sienne, écrite en entier. */
 export interface Etape { consigne: string; choix: Choix[]; raisons?: string[]; pourquoi?: string }
@@ -70,6 +68,7 @@ export const etapeTrou = (q: Question): Etape => ({
   consigne: 'Quelle forme complète la phrase ?',
   choix: q.choix.map((c) => ({ cle: c, vue: <span lang="ja"><Japonais>{c}</Japonais></span> })),
   raisons: q.raisons,
+  pourquoi: q.pourquoi,
 })
 
 /** Une phrase à trou sur une règle. */
@@ -160,31 +159,5 @@ export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, p
       {corrige && <Signaler cle={signale} choisi={choisi ?? ''} choix={choix.map((c) => c.cle)} />}
       {corrige && rappel}
     </>
-  )
-}
-
-/** Chaque phrase proposée, avec ce qu'elle veut dire et pourquoi elle va ou non. Après une bonne réponse, seulement la bonne. */
-function PhrasesExpliquees({ choix, pourquoi, choisi }: { choix: Choix[]; pourquoi: string[]; choisi: string | null }) {
-  const prise = choix.findIndex((c) => c.cle === choisi)
-  const autres = choix.map((_, i) => i).filter((i) => i > 0 && i !== prise)
-  const parties = [
-    ...(prise > 0 ? [{ titre: 'Ta réponse', rangs: [prise] }] : []),
-    { titre: 'La bonne réponse', rangs: [0] },
-    ...(prise === 0 ? [] : [{ titre: autres.length > 1 ? 'Les autres choix' : 'L’autre choix', rangs: autres }]),
-  ]
-  return (
-    <div className="details-correction phrases-expliquees">
-      {parties.map(({ titre, rangs }) => (
-        <section key={titre}>
-          <h2>{titre}</h2>
-          {rangs.map((i) => (
-            <div key={i}>
-              <p className="phrase-expliquee">{choix[i].vue}</p>
-              <p><Texte>{pourquoi[i]}</Texte></p>
-            </div>
-          ))}
-        </section>
-      ))}
-    </div>
   )
 }

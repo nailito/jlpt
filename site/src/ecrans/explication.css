@@ -42,3 +42,5 @@ main > .details-correction, .lecon > .details-correction { width: 100%; text-ali
 .phrases-expliquees .phrase-expliquee { margin: 0; font-size: 1.125rem; line-height: 1.8 }
 .phrases-expliquees p + p { margin-top: .125rem }
 .phrases-expliquees div + div { margin-top: .75rem }
+/* La phrase entière ne doit pas se lire comme la suite du dernier mauvais choix. */
+.phrases-expliquees + [data-role="explication"] { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--trait) }

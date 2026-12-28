@@ -289,145 +289,163 @@
 # n3-g4 | forme | 3 | gram:okage-sei
 ? 先生が｛丁寧|ていねい｝に教えてくださった（　）、試験に｛合格|ごうかく｝できました。
 + おかげで
-- せいで = Pour une mauvaise conséquence
-- くせに = « alors que », avec un reproche
-- わりに = « par rapport à ce que l'on attendait »
+> « Grâce au professeur » : おかげで donne la cause d'un bon résultat. Ici, tu as réussi l'examen.
+- せいで = « À cause du professeur » : せいで accuse, pour un mauvais résultat. Tu as réussi l'examen, donc tu remercies : おかげで.
+- くせに = « Alors qu'il a expliqué » : くせに fait un reproche à quelqu'un. Ici, tu remercies ton professeur de ta réussite : おかげで.
+- わりに = « Pour quelqu'un qui a si bien expliqué » : わりに annonce un résultat qui surprend. Ici, réussir est la suite normale : おかげで.
 = おかげで : grâce à. J'ai réussi l'examen grâce aux explications soignées du professeur.
 
 # n3-g5 | forme | 3 | gram:tabi-ni
 ? この歌を聞く（　）、子どものころを思い出す。
 + たびに
-- とたんに = « à l'instant où », suit la forme en た
-- ｛最中|さいちゅう｝に = « en plein milieu de », suit ている ou un nom
-- ついでに = « en profiter pour »
+> « Chaque fois que » : たびに dit que la même chose se répète. À chaque écoute, le souvenir d'enfance revient.
+- とたんに = « Juste au moment où » : とたんに suit un verbe en た et raconte une seule fois. Ici, cela arrive à chaque écoute : たびに.
+- ｛最中|さいちゅう｝に = « En plein milieu de » : 最中に suit 〜ている, comme 聞いている最中に, et parle d'une seule fois. Ici, cela se répète : たびに.
+- ついでに = « En profitant de » : ついでに ajoute une petite chose que l'on fait exprès. Un souvenir vient tout seul, à chaque écoute : たびに.
 = たびに : chaque fois que. Chaque fois que j'entends cette chanson, je repense à mon enfance.
 
 # n3-g6 | forme | 3 | gram:tsuide-ni
 ? 買い物に行く（　）、この手紙を出してきてくれる？
 + ついでに
-- とたんに = « à l'instant où », suit la forme en た
-- くせに = « alors que, bien que » : un reproche, pas une demande
-- おかげで = « grâce à »
+> « Tant que tu y es » : ついでに ajoute une petite chose à une sortie déjà prévue. Il va faire des courses, il peut poster la lettre.
+- とたんに = « Juste au moment où » : とたんに suit un verbe en た et raconte une surprise. Ici, tu demandes un petit service en plus : ついでに.
+- くせに = « Alors que tu vas faire des courses » : くせに est un reproche. Pour demander gentiment un service en passant, il faut ついでに.
+- おかげで = « Grâce à » : おかげで donne la cause d'un bon résultat déjà obtenu. Ici, tu demandes un service pour plus tard : ついでに.
 = ついでに : en profitant de. Puisque tu vas faire des courses, tu peux poster cette lettre ?
 
 # n3-g7 | forme | 3 | gram:zu-ni
 ? ｛昨日|きのう｝は｛疲|つか｝れていて、｛歯|は｝も（　）｛寝|ね｝てしまった。
 + みがかずに
-- みがきずに = ずに suit la même base que ない : みがか
-- みがくずに = ずに suit la même base que ない : みがか
-- みがいたまま = « en gardant les dents brossées » : le sens contraire
+> « Sans me brosser les dents » : ずに veut dire « sans faire ». On prend みがかない, on enlève ない et on ajoute ずに.
+- みがきずに = Cette forme n'existe pas : ずに prend la même base que ない. みがく donne みがかない, donc みがかずに.
+- みがくずに = Cette forme n'existe pas : ずに ne se colle pas à みがく. On part de みがかない, on enlève ない : みがかずに.
+- みがいたまま = « Avec les dents brossées » : tu les aurais donc brossées. Or tu étais trop fatigué pour le faire : みがかずに, « sans brosser ».
 = 〜ずに : sans faire, comme 〜ないで. Hier, j'étais si fatigué que je me suis couché sans me brosser les dents.
 
 # n3-g8 | forme | 3 | gram:sae
 ? ｛忙|いそが｝しくて、昼ご飯を食べる時間（　）ない。
 + さえ
-- こそ = « justement », insiste sur un élément positif
-- ばかり = « rien que » : ne va pas avec ない ici
-- ほど = « à ce point »
+> « Même pas le temps de déjeuner » : さえ avec la négation prend un exemple minimum. Si même cela manque, on est vraiment très occupé.
+- こそ = « C'est justement » : こそ met en avant une chose comme la plus importante. Ici, tu dis que même ce petit moment te manque : さえ.
+- ばかり = « Rien que » : ばかり dit qu'il n'y a que cela, en grande quantité. Ici, le temps manque au contraire : さえ〜ない, « même pas ».
+- ほど = « À ce point » : ほど compare ou mesure. Ici, tu donnes l'exemple d'une chose toute simple qui manque : さえ〜ない, « même pas ».
 = さえ〜ない : même pas. Je suis si occupé que je n'ai même pas le temps de déjeuner.
 
 # n3-g9 | forme | 3 | gram:to-shitara
 ? もし一年間休みが｛取|と｝れる（　）、何がしたいですか。
 + としたら
-- としても = « même si » : la question porte sur ce que l'on ferait
-- として = « en tant que », suit un nom
-- といっても = « bien que l'on dise »
+> « Si on pouvait » : avec もし, としたら imagine une situation, puis on demande ce que l'on ferait.
+- としても = « Même si on pouvait » : としても dit que la situation ne changerait rien. Or on demande justement ce que tu ferais dans ce cas : としたら.
+- として = « En tant que » : として suit un nom, comme 医者として. Ici, après 取れる, on imagine une situation : としたら.
+- といっても = « Même si on dit que » : といっても corrige ce que l'autre pourrait croire. Avec もし, on imagine une situation : としたら.
 = としたら : à supposer que. Si vous pouviez prendre un an de congé, que feriez-vous ?
 
 # n3-g10 | forme | 3 | gram:toshite
 ? ｛彼|かれ｝は、医者（　）アフリカで｛働|はたら｝いている。
 + として
-- にとって = « du point de vue de » ne convient pas à un métier que l'on exerce
-- に｛対|たい｝して = « envers »
-- によって = « selon, par »
+> « En tant que médecin » : として donne le métier ou le rôle de quelqu'un. Ici, il est médecin et travaille comme tel.
+- にとって = « Pour un médecin » : にとって donne l'avis ou le point de vue de quelqu'un. Ici, 医者 est le métier qu'il exerce : として.
+- に｛対|たい｝して = « Envers un médecin » : に対して dit vers qui va une attitude. Ici, le médecin, c'est lui, et c'est son rôle : として.
+- によって = « Selon le médecin » ou « par le médecin » : によって donnerait une cause ou un auteur. Ici, 医者 est son métier : として.
 = として : en tant que. Il travaille en Afrique comme médecin.
 
 # n3-g11 | forme | 3 | gram:ni-yotte
 ? 食べ物の｛好|この｝みは、人（　）｛違|ちが｝う。
 + によって
-- について = « au sujet de »
-- にとって = « pour, du point de vue de »
-- に｛対|たい｝して = « envers, par opposition à »
+> « Selon les gens » : によって avec 違う dit que cela change d'un cas à l'autre. Chaque personne a ses goûts.
+- について = « Au sujet des gens » : について donne le sujet dont on parle, comme 人について話す. Ici, les goûts changent d'une personne à l'autre : によって.
+- にとって = « Pour quelqu'un » : にとって donne le point de vue d'une personne. Ici, on compare les gens entre eux, et cela change : によって違う.
+- に｛対|たい｝して = « Envers les gens » : に対して dit vers qui va une attitude. Ici, les goûts changent d'une personne à l'autre : によって.
 = によって違う : varier selon. Les goûts alimentaires diffèrent selon les gens.
 
 # n3-g12 | forme | 3 | gram:ni-tsurete
 ? 日本での｛生活|せいかつ｝が長くなる（　）、友だちも｛増|ふ｝えてきた。
 + につれて
-- に｛比|くら｝べて = « en comparaison de »
-- に｛対|たい｝して = « envers, par opposition à »
-- において = « dans, à », suit un nom
+> « À mesure que » : につれて relie deux choses qui changent ensemble. Plus le séjour s'allonge, plus il y a d'amis.
+- に｛比|くら｝べて = « Comparé à » : に比べて met deux choses côte à côte pour voir la différence. Ici, elles augmentent ensemble : につれて.
+- に｛対|たい｝して = « Envers » ou « au contraire de » : に対して oppose deux choses. Ici, elles vont dans le même sens et augmentent ensemble : につれて.
+- において = « Dans » : において suit un nom de lieu ou de domaine, comme 日本において. Après 長くなる, deux changements avancent ensemble : につれて.
 = につれて : à mesure que. Plus ma vie au Japon dure, plus j'ai d'amis.
 
 # n3-g13 | forme | 3 | gram:beki-da
 ? 悪いことをしたのなら、すぐに（　）べきだ。
 + ｛謝|あやま｝る
-- ｛謝|あやま｝り = べき suit la forme du dictionnaire
-- ｛謝|あやま｝って = べき suit la forme du dictionnaire
-- ｛謝|あやま｝ろう = べき ne suit pas la forme en よう
+> « Tu dois t'excuser » : べきだ dit ce qui est juste de faire. Il suit la forme du dictionnaire, ici 謝る.
+- ｛謝|あやま｝り = 謝り est la forme que l'on a devant ます. べきだ suit la forme du dictionnaire, celle de base : 謝るべきだ.
+- ｛謝|あやま｝って = 謝って est la forme en て, comme dans 謝ってください. べきだ suit la forme du dictionnaire : 謝るべきだ.
+- ｛謝|あやま｝ろう = 謝ろう veut dire « excusons-nous ». C'est déjà une fin de phrase, et べきだ ne la suit pas : il faut 謝るべきだ.
 = 〜べきだ : on doit, c'est ce qui est bien. Si tu as mal agi, tu dois t'excuser tout de suite.
 
 # n3-g14 | forme | 3 | gram:wake-ni-wa-ikanai
 ? 明日は大事な｛会議|かいぎ｝があるから、休む（　）。
 + わけにはいかない
-- ようがない = « il n'y a aucun moyen de » : suit la forme en ます sans ます
-- ことはない = « ce n'est pas la peine » : le contraire de l'obligation
-- ばかりだ = « ne faire que » : contredit la raison
+> « Je ne peux pas me permettre de m'absenter » : わけにはいかない dit qu'une obligation t'en empêche, ici la réunion importante.
+- ようがない = « Il n'y a aucun moyen de » : ようがない suit 休み, sans ます, et dit que c'est impossible à faire. Ici, c'est ton devoir qui t'en empêche : わけにはいかない.
+- ことはない = « Ce n'est pas la peine de t'absenter » : ことはない rassure quelqu'un. Ici, la réunion t'oblige à venir : わけにはいかない.
+- ばかりだ = « Je ne fais que m'absenter de plus en plus » : ばかりだ parle d'une chose qui empire. Ici, la réunion t'interdit de t'absenter : わけにはいかない.
 = 〜わけにはいかない : ne pas pouvoir se permettre. J'ai une réunion importante demain, je ne peux pas m'absenter.
 
 # n3-g15 | forme | 3 | gram:ni-chigainai
 ? 電気がついているから、｛彼|かれ｝はもう帰っている（　）。
 + に｛違|ちが｝いない
-- はずがない = « c'est impossible » : contredit l'indice
-- わけにはいかない = « ne pas pouvoir se permettre de »
-- つもりだ = « avoir l'intention de », pas une déduction
+> « Il est sûrement rentré » : に違いない dit que l'on est presque sûr, grâce à un indice. Ici, la lumière est allumée.
+- はずがない = « C'est impossible qu'il soit rentré » : la lumière allumée montre le contraire. L'indice te rend presque sûr qu'il est là : に違いない.
+- わけにはいかない = « Il ne peut pas se permettre de » : わけにはいかない parle d'un devoir. Ici, tu devines quelque chose grâce à la lumière : に違いない.
+- つもりだ = « Il a l'intention de » : つもりだ parle d'un projet. Ici, tu ne parles pas de son projet, tu devines qu'il est déjà rentré : に違いない.
 = に違いない : sans aucun doute. La lumière est allumée, il est sûrement déjà rentré.
 
 # n3-g16 | forme | 3 | gram:tokoro-datta
 ? ｛君|きみ｝が電話をくれなかったら、大切な｛約束|やくそく｝を｛忘|わす｝れる（　）よ。
 + ところだった
-- ことだった = こと ne marque pas ce qui a failli arriver
-- はずだった = « c'était censé arriver » : on ne prévoit pas d'oublier
-- ばかりだった = « ne faire que » : ne marque pas ce qui a failli arriver
+> « J'ai failli oublier » : ところだった dit que c'était tout près d'arriver, mais que ce n'est pas arrivé. L'appel t'a sauvé.
+- ことだった = ことだった voudrait dire « c'était le fait d'oublier ». Pour une chose presque arrivée et évitée grâce à l'appel, il faut ところだった.
+- はずだった = « J'étais censé oublier » : はずだった parle d'une chose prévue. On ne prévoit pas d'oublier un rendez-vous : on a failli, ところだった.
+- ばかりだった = « Je ne faisais qu'oublier de plus en plus » : ばかりだった parle d'une chose qui empire. Ici, c'est presque arrivé une fois : ところだった.
 = 〜ところだった : avoir failli. Si tu ne m'avais pas appelé, j'allais oublier un rendez-vous important.
 
 # n3-g17 | forme | 3 | gram:te-tamaranai
 ? ｛昨日|きのう｝見たドラマの｛続|つづ｝きが、（　）たまらない。
 + 気になって
-- 気になり = たまらない suit la forme en て
-- 気になる = たまらない suit la forme en て
-- 気になった = たまらない suit la forme en て, pas en た
+> « Je meurs d'envie de savoir » : てたまらない dit qu'un sentiment est très fort. Il suit la forme en て : 気になって.
+- 気になり = L'idée est bonne, mais たまらない ne suit pas 気になり. Pour dire « tellement que je n'en peux plus », il faut la forme en て : 気になって.
+- 気になる = 気になる est la forme de base. Devant たまらない, le verbe doit passer à la forme en て : 気になってたまらない.
+- 気になった = 気になった est le passé, et たまらない ne le suit pas. Même pour une série vue hier, il faut la forme en て : 気になって.
 = 〜てたまらない : ne plus pouvoir se retenir de. Je meurs d'envie de connaître la suite de la série que j'ai vue hier.
 
 # n3-g18 | forme | 3 | gram:kiru
 ? この｛量|りょう｝は、一人では（　）よ。
 + 食べきれない
-- 食べかけない = かける : commencer sans finir
-- 食べ出せない = 出す : se mettre à
-- 食べ｛合|あ｝えない = 合う : faire l'un avec l'autre
+> « Impossible de tout manger » : きる veut dire « faire jusqu'au bout ». 食べきれない dit que tu ne peux pas finir.
+- 食べかけない = かける veut dire « commencer sans finir », comme 食べかけのパン. Ici, il y en a trop pour finir : 食べきれない.
+- 食べ出せない = 出す veut dire « se mettre à ». Le problème n'est pas de commencer à manger, mais de finir une si grande quantité : 食べきれない.
+- 食べ｛合|あ｝えない = 合う veut dire « faire l'un avec l'autre ». Or 一人では dit que tu es tout seul. Tu ne peux pas finir : 食べきれない.
 = 〜きれない : ne pas pouvoir finir. Une seule personne ne peut pas tout manger.
 
 # n3-g19 | forme | 3 | gram:gachi-gimi
 ? 冬は、運動不足になり（　）だ。
 + がち
-- っぽい = « qui fait penser à » : だ ne suit pas ainsi, et le sens ne va pas
-- だらけ = « couvert de », suit un nom
-- っぱなし = « laissé en l'état », pour une action laissée sans suite
+> « On a tendance à » : がち suit なり, de なります sans ます, et dit qu'une chose pas très bonne arrive souvent.
+- っぽい = « Qui fait un peu… » : っぽい suit surtout un nom, comme 子どもっぽい, et ne prend pas だ. Pour une chose qui arrive souvent en hiver, il faut がち.
+- だらけ = « Couvert de » : だらけ suit un nom, comme 泥だらけ, « couvert de boue ». Après なり, pour une tendance, il faut がち.
+- っぱなし = « Laissé tel quel » : っぱなし se dit d'une chose qu'on laisse, comme la télé allumée. Ici, on parle d'une chose qui arrive souvent : がち.
 = 〜がち : avoir tendance à. En hiver, on a tendance à manquer d'exercice.
 
 # n3-g20 | forme | 3 | gram:ppanashi
 ? ｛窓|まど｝を（　）っぱなしにして、出かけてしまった。
 + 開け
-- 開けて = っぱなし suit la base en 〜ます
-- 開ける = っぱなし suit la base en 〜ます
-- 開いた = っぱなし suit la base en 〜ます, et 窓を demande 開ける
+> « En laissant ouvert » : っぱなし suit le verbe sans ます. 開けます donne 開けっぱなし, une fenêtre que l'on a oublié de fermer.
+- 開けて = L'idée est bonne, mais っぱなし ne suit pas la forme en て. On part de 開けます, on enlève ます : 開けっぱなし.
+- 開ける = L'idée est bonne, mais っぱなし ne suit pas 開ける. On part de 開けます, on enlève ます : 開けっぱなし.
+- 開いた = 開いた vient de 開く, « s'ouvrir tout seul ». Avec 窓を, c'est toi qui ouvres : 開けます, sans ます, donne 開けっぱなし.
 = 〜っぱなし : laisser tel quel. Je suis sorti en laissant la fenêtre ouverte.
 
 # n3-g21 | forme | 3 | gram:sasete-kudasai
 ? ｛課長|かちょう｝、すみません。私は｛熱|ねつ｝があるので、今日は早く（　）。
 + 帰らせてください
-- 帰ってください = « rentrez chez vous » : c'est l'autre qui partirait
-- 帰られてください = Mélange de respect et de demande : c'est l'autre qui partirait
-- 帰らせてあげます = « je vais vous laisser partir »
+> « Laissez-moi rentrer » : させてください demande la permission de faire soi-même. Tu as de la fièvre, c'est toi qui veux partir.
+- 帰ってください = « Rentrez chez vous » : tu dirais à ton chef de partir ! C'est toi qui as de la fièvre et qui veux rentrer : 帰らせてください.
+- 帰られてください = Avec 帰られて, tu parlerais poliment du départ de ton chef. Or c'est toi qui veux rentrer, et tu demandes la permission : 帰らせてください.
+- 帰らせてあげます = « Je vous laisse rentrer » : c'est toi qui donnerais la permission à ton chef. Ici, c'est toi qui la demandes : 帰らせてください.
 = 〜させてください : laissez-moi faire. Excusez-moi, chef, j'ai de la fièvre, permettez-moi de rentrer plus tôt.
 
 # n3-g22 | ordre | 3 | gram:ni-totte

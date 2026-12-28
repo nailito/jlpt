@@ -1,4 +1,4 @@
-import { Fragment } from 'react'
+import { Fragment, type ReactNode } from 'react'
 import { autresChoix, kanjiExpliques, lireExplication, morceauxEnOrdre } from '../logique/explication'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
@@ -97,5 +97,34 @@ export function MorceauxEnOrdre({ question }: { question: Question }) {
         <li key={morceau} lang="ja" data-etoile={etoile || undefined}>{etoile && <span aria-hidden="true">★ </span>}<Japonais>{morceau}</Japonais></li>
       ))}
     </ol>
+  )
+}
+
+/** Un choix et ce qu'on en montre. */
+export interface Choix { cle: string; vue: ReactNode }
+
+/** Chaque choix proposé, avec ce qu'il veut dire et pourquoi il va ou non. Après une bonne réponse, seulement le bon. */
+export function PhrasesExpliquees({ choix, pourquoi, choisi }: { choix: Choix[]; pourquoi: string[]; choisi: string | null }) {
+  const prise = choix.findIndex((c) => c.cle === choisi)
+  const autres = choix.map((_, i) => i).filter((i) => i > 0 && i !== prise)
+  const parties = [
+    ...(prise > 0 ? [{ titre: 'Ta réponse', rangs: [prise] }] : []),
+    { titre: 'La bonne réponse', rangs: [0] },
+    ...(prise === 0 ? [] : [{ titre: autres.length > 1 ? 'Les autres choix' : 'L’autre choix', rangs: autres }]),
+  ]
+  return (
+    <div className="details-correction phrases-expliquees">
+      {parties.map(({ titre, rangs }) => (
+        <section key={titre}>
+          <h2>{titre}</h2>
+          {rangs.map((i) => (
+            <div key={i}>
+              <p className="phrase-expliquee">{choix[i].vue}</p>
+              <p><Texte>{pourquoi[i]}</Texte></p>
+            </div>
+          ))}
+        </section>
+      ))}
+    </div>
   )
 }

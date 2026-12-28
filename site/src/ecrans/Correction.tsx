@@ -1,6 +1,6 @@
 import { preuves, surligner, traductionDe, type Traduction } from '../logique/explication'
 import type { Question } from '../logique/types'
-import { Details, Explication, MorceauxEnOrdre } from './Explication'
+import { Details, Explication, MorceauxEnOrdre, PhrasesExpliquees } from './Explication'
 import { Japonais, Texte, TexteALire } from './Texte'
 import { useTextesFr } from './useLecons'
 
@@ -30,6 +30,7 @@ export function Correction({ question: q, choix, choisi, seule, fr: donnee }: Pr
       {fr?.question && !q.situation && (!juste || q.script) && <p className="traduction"><Texte>{fr.question}</Texte></p>}
       {q.ordre
         ? <ChoixEntendus question={q} choix={choix ?? q.ordre.map((i) => q.choix[i])} choisi={choisi} traductions={fr?.choix} />
+        : q.pourquoi ? <PhrasesExpliquees choix={q.choix.map((c) => ({ cle: c, vue: <Choix>{c}</Choix> }))} pourquoi={[q.pourquoi, ...q.raisons]} choisi={choisi} />
         : (
           <>
             {(!juste || seule) && <p data-role="bonne-reponse">Bonne réponse : <Choix>{bon}</Choix></p>}
@@ -40,7 +41,7 @@ export function Correction({ question: q, choix, choisi, seule, fr: donnee }: Pr
       {q.type === 'ordre' && <MorceauxEnOrdre question={q} />}
       <Explication question={q} />
       {q.texte && passages.length > 0 && <p className="traduction">Le passage qui le dit est surligné dans le texte.</p>}
-      <Details question={q} choisi={choisi} replie={juste} sansAutres={!!q.ordre} versLecon={seule} />
+      <Details question={q} choisi={choisi} replie={juste} sansAutres={!!q.ordre || (!!q.pourquoi && !juste)} versLecon={seule} />
       {!q.script && !!fr?.lignes.length && (
         <details data-role="texte-fr">
           <summary>Lire le texte en français</summary>

@@ -55,6 +55,8 @@ export interface Question {
   phrase: string
   /** Le premier choix est le bon : l'écran les mélange. */
   choix: string[]
+  /** Pourquoi le bon choix va ici. Présent, chaque choix a son explication écrite en entier. */
+  pourquoi?: string
   /** Pourquoi chaque mauvais choix est faux, dans l'ordre, à partir du deuxième. */
   raisons: string[]
   explication: string
