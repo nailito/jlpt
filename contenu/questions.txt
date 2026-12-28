@@ -1837,1617 +1837,1819 @@
 # v5-kagi | contexte | 5 | 鍵|かぎ
 ? 部屋を出るとき、ドアに（　）をかけます。
 + かぎ
-- きっぷ
-- さいふ
-- ちず
+> « Clé » : かぎをかけます veut dire « fermer à clé ». C'est ce que l'on fait à la porte en sortant.
+- きっぷ = « Billet » : on l'achète pour prendre le train, on ne s'en sert pas pour fermer une porte. Il faut かぎ, la clé.
+- さいふ = « Portefeuille » : on y met son argent. Pour fermer la porte, il faut かぎ, la clé.
+- ちず = « Plan » : on le regarde pour trouver son chemin. Pour fermer la porte, il faut かぎ, la clé.
 = 鍵（かぎ） : clé. On dit かぎをかける : fermer à clé. Je ferme la porte à clé quand je sors.
 
 # v5-kutsushita | contexte | 5 | 靴下|くつした
 ? 冬は寒いですから、（　）をはいて寝ます。
 + くつした
-- ぼうし = un chapeau, on dit かぶる
-- セーター = un pull, on dit きる
-- めがね = des lunettes, on dit かける
+> « Chaussettes » : はく se dit de ce que l'on met aux pieds ou aux jambes. L'hiver, des chaussettes tiennent chaud pour dormir.
+- ぼうし = « Chapeau » : pour la tête, on dit かぶる. La phrase dit はいて, donc c'est pour les pieds : くつした.
+- セーター = « Pull » : pour le haut du corps, on dit きる. La phrase dit はいて, donc c'est pour les pieds : くつした.
+- めがね = « Lunettes » : on dit かける, et on les enlève pour dormir. La phrase dit はいて, donc c'est pour les pieds : くつした.
 = 靴下（くつした） : chaussettes. はく se dit de ce que l'on met aux pieds ou aux jambes. L'hiver, je dors avec des chaussettes.
 
 # v5-megane | contexte | 5 | 眼鏡|めがね
 ? 父は目が悪いですから、（　）をかけています。
 + めがね
-- ぼうし = un chapeau, on dit かぶる
-- ネクタイ = une cravate, on dit しめる
-- くつ = des chaussures, on dit はく
+> « Lunettes » : quand on voit mal, on en porte, et on dit めがねをかけます.
+- ぼうし = « Chapeau » : il n'aide pas à voir, et on dit かぶる. Le père a de mauvais yeux, il porte めがね, des lunettes.
+- ネクタイ = « Cravate » : elle n'aide pas à voir, et on dit しめる. Le père a de mauvais yeux, il porte めがね, des lunettes.
+- くつ = « Chaussures » : elles n'aident pas à voir, et on dit はく. Le père a de mauvais yeux, il porte めがね, des lunettes.
 = めがね : lunettes. On dit めがねをかける. Mon père a de mauvais yeux, il porte des lunettes.
 
 # v5-reizouko | contexte | 5 | 冷蔵庫|れいぞうこ
 ? 肉と牛乳を（　）に入れてください。
 + れいぞうこ
-- ほんだな
-- ポスト
-- ふうとう
+> « Frigo » : la viande et le lait doivent rester au froid, on les y met.
+- ほんだな = « Bibliothèque », le meuble : on y range des livres. La viande et le lait vont au froid, dans le れいぞうこ.
+- ポスト = « Boîte aux lettres » : on y met des lettres. La viande et le lait vont au froid, dans le れいぞうこ.
+- ふうとう = « Enveloppe » : on y glisse une lettre. La viande et le lait vont au froid, dans le れいぞうこ.
 = 冷蔵庫（れいぞうこ） : réfrigérateur. Mettez la viande et le lait au frigo.
 
 # v5-fuutou | contexte | 5 | 封筒|ふうとう
 ? 手紙を書きましたから、（　）に入れて出します。
 + ふうとう
-- れいぞうこ
-- かびん
-- ちゃわん
+> « Enveloppe » : c'est là que l'on met une lettre avant de l'envoyer.
+- れいぞうこ = « Frigo » : on y met de la nourriture. Une lettre que l'on envoie va dans ふうとう, une enveloppe.
+- かびん = « Vase » : on y met des fleurs. Une lettre que l'on envoie va dans ふうとう, une enveloppe.
+- ちゃわん = « Bol » : on y met du riz. Une lettre que l'on envoie va dans ふうとう, une enveloppe.
 = 封筒（ふうとう） : enveloppe. J'ai écrit la lettre, je la mets dans une enveloppe et je l'envoie.
 
 # v5-haizara | contexte | 5 | 灰皿|はいざら
 ? たばこを吸いたいです。（　）はありますか。
 + はいざら
-- かびん
-- スプーン
-- せっけん
+> « Cendrier » : la personne veut fumer, elle cherche où mettre sa cendre.
+- かびん = « Vase » : il sert à mettre des fleurs. Une personne qui veut fumer demande はいざら, un cendrier.
+- スプーン = « Cuillère » : elle sert à manger. Une personne qui veut fumer demande はいざら, un cendrier.
+- せっけん = « Savon » : il sert à se laver. Une personne qui veut fumer demande はいざら, un cendrier.
 = 灰皿（はいざら） : cendrier. Je voudrais fumer. Y a-t-il un cendrier ?
 
 # v5-sekken | contexte | 5 | 石鹸|せっけん
 ? ご飯を食べる前に、（　）で手を洗います。
 + せっけん
-- さとう
-- しお
-- しょうゆ
+> « Savon » : c'est avec lui que l'on se lave les mains, et で marque ce que l'on utilise.
+- さとう = « Sucre » : on le met dans le café, il ne lave pas. Pour se laver les mains, il faut せっけん, du savon.
+- しお = « Sel » : on le met dans la cuisine, il ne lave pas. Pour se laver les mains, il faut せっけん, du savon.
+- しょうゆ = « Sauce soja » : on la met sur les plats, elle ne lave pas. Pour se laver les mains, il faut せっけん, du savon.
 = せっけん : savon. Je me lave les mains avec du savon avant de manger.
 
 # v5-kabin | contexte | 5 | 花瓶|かびん
 ? きれいな花ですね。（　）に入れましょう。
 + かびん
-- さいふ
-- ほんだな
-- はいざら
+> « Vase » : on parle de belles fleurs, et c'est dans un vase qu'on les met.
+- さいふ = « Portefeuille » : on y met de l'argent. Des fleurs vont dans かびん, un vase.
+- ほんだな = « Bibliothèque », le meuble : on y range des livres. Des fleurs vont dans かびん, un vase.
+- はいざら = « Cendrier » : on y met la cendre des cigarettes. Des fleurs vont dans かびん, un vase.
 = 花瓶（かびん） : vase. Quelles belles fleurs ! Mettons-les dans un vase.
 
 # v5-hashi-manger | contexte | 5 | 箸|はし
 ? 日本人は、ご飯を食べるとき、（　）を使います。
 + はし
-- かぎ
-- きって
-- せっけん
+> « Baguettes » : c'est ce que l'on utilise au Japon pour manger le riz.
+- かぎ = « Clé » : elle sert à ouvrir ou fermer une porte. Pour manger, on utilise はし, des baguettes.
+- きって = « Timbre » : on le colle sur une lettre. Pour manger, on utilise はし, des baguettes.
+- せっけん = « Savon » : il sert à se laver. Pour manger, on utilise はし, des baguettes.
 = 箸（はし） : baguettes. Les Japonais utilisent des baguettes pour manger.
 
 # v5-chizu | contexte | 5 | 地図|ちず
 ? 道が分かりませんから、（　）を見ましょう。
 + ちず
-- じしょ
-- カレンダー
-- てがみ
+> « Plan » : on ne connaît pas le chemin, et le plan le montre.
+- じしょ = « Dictionnaire » : il donne le sens des mots, pas le chemin. Pour trouver sa route, on regarde ちず, un plan.
+- カレンダー = « Calendrier » : il montre les jours, pas le chemin. Pour trouver sa route, on regarde ちず, un plan.
+- てがみ = « Lettre » : elle ne montre pas le chemin. Pour trouver sa route, on regarde ちず, un plan.
 = 地図（ちず） : carte, plan. Nous ne connaissons pas le chemin, regardons un plan.
 
 # v5-jisho | contexte | 5 | 辞書|じしょ
 ? 言葉の意味が分かりませんから、（　）を引きます。
 + じしょ
-- ちず
-- カレンダー
-- ノート
+> « Dictionnaire » : il donne le sens d'un mot. « Chercher dans le dictionnaire » se dit じしょをひきます.
+- ちず = « Plan » : il montre le chemin, pas le sens d'un mot. Et avec ひきます, « chercher un mot », il faut じしょ.
+- カレンダー = « Calendrier » : il montre les jours, pas le sens d'un mot. Et avec ひきます, « chercher un mot », il faut じしょ.
+- ノート = « Cahier » : on y écrit. Pour chercher le sens d'un mot, on ouvre じしょ, un dictionnaire.
 = 辞書（じしょ） : dictionnaire. On dit じしょをひく : chercher dans un dictionnaire. Je ne connais pas le sens du mot, je cherche dans le dictionnaire.
 
 # v5-karendaa | contexte | 5 | カレンダー|カレンダー
 ? 「来月の三日は何曜日ですか。」「（　）を見てください。」
 + カレンダー
-- ちず
-- じしょ
-- てがみ
+> « Calendrier » : il montre quel jour de la semaine tombe le 3 du mois prochain.
+- ちず = « Plan » : il montre les rues. Pour savoir quel jour tombe une date, on regarde カレンダー, le calendrier.
+- じしょ = « Dictionnaire » : il donne le sens des mots. Pour savoir quel jour tombe une date, on regarde カレンダー, le calendrier.
+- てがみ = « Lettre » : elle ne donne pas les jours du mois. Pour savoir quel jour tombe une date, on regarde カレンダー, le calendrier.
 = カレンダー : calendrier. « Quel jour de la semaine est le 3 du mois prochain ? — Regardez le calendrier. »
 
 # v5-tokei | contexte | 5 | 時計|とけい
 ? 「今、何時ですか。」「あそこの（　）を見てください。」
 + とけい
-- ちず
-- じしょ
-- はいざら
+> « Horloge » : on demande l'heure, et c'est l'horloge qui la donne.
+- ちず = « Plan » : il montre les rues, pas l'heure. Pour savoir l'heure, on regarde とけい, une horloge.
+- じしょ = « Dictionnaire » : il donne le sens des mots, pas l'heure. Pour savoir l'heure, on regarde とけい, une horloge.
+- はいざら = « Cendrier » : il ne donne pas l'heure ! Pour savoir l'heure, on regarde とけい, une horloge.
 = 時計（とけい） : horloge, montre. « Quelle heure est-il ? — Regardez l'horloge là-bas. »
 
 # v5-rouka | contexte | 5 | 廊下|ろうか
 ? 学校の（　）を走らないでください。
 + ろうか
-- まど
-- つくえ
-- いす
+> « Couloir » : c'est un endroit où l'on passe, et à l'école il est interdit d'y courir.
+- まど = « Fenêtre » : on l'ouvre ou on la ferme, on ne court pas dedans. L'endroit où l'on passe est ろうか, le couloir.
+- つくえ = « Bureau » : c'est un meuble pour écrire, on ne court pas dessus. L'endroit où l'on passe est ろうか, le couloir.
+- いす = « Chaise » : c'est un meuble pour s'asseoir, on ne court pas dessus. L'endroit où l'on passe est ろうか, le couloir.
 = 廊下（ろうか） : couloir. Ne courez pas dans les couloirs de l'école.
 
 # v5-genkan | contexte | 5 | 玄関|げんかん
 ? 友達が来ましたから、（　）のドアを開けました。
 + げんかん
-- ほんだな
-- テーブル
-- まど
+> « Entrée » d'une maison : quand un ami arrive, c'est la porte de l'entrée que l'on ouvre.
+- ほんだな = « Bibliothèque », le meuble : un ami n'entre pas par là. On lui ouvre la porte de げんかん, l'entrée.
+- テーブル = « Table » : une table n'a pas de porte. On ouvre à un ami la porte de げんかん, l'entrée.
+- まど = « Fenêtre » : un ami n'entre pas par la fenêtre. On lui ouvre la porte de げんかん, l'entrée.
 = 玄関（げんかん） : entrée d'une maison. Mon ami est arrivé, j'ai ouvert la porte d'entrée.
 
 # v5-niwa | contexte | 5 | 庭|にわ
 ? 私の家の（　）には、大きな木があります。
 + にわ
-- ろうか
-- おふろ
-- れいぞうこ
+> « Jardin » : c'est là que pousse un grand arbre, près de la maison.
+- ろうか = « Couloir » : il est dans la maison, un grand arbre n'y pousse pas. Il pousse dans にわ, le jardin.
+- おふろ = « Bain » : on s'y lave, un grand arbre n'y pousse pas. Il pousse dans にわ, le jardin.
+- れいぞうこ = « Frigo » : on y met la nourriture, pas un grand arbre. Il pousse dans にわ, le jardin.
 = 庭（にわ） : jardin. Il y a un grand arbre dans le jardin de ma maison.
 
 # v5-hashi-pont | contexte | 5 | 橋|はし
 ? この（　）を渡って、川の向こうへ行きます。
 + はし
-- もん
-- まど
-- でぐち
+> « Pont » : pour aller de l'autre côté d'une rivière, on traverse un pont, はしをわたります.
+- もん = « Portail » : on passe la porte, mais elle ne mène pas au-dessus de l'eau. Pour traverser une rivière, il faut はし, un pont.
+- まど = « Fenêtre » : on ne la traverse pas pour passer une rivière. Il faut はし, un pont.
+- でぐち = « Sortie » : on sort par là, mais on ne la traverse pas pour passer une rivière. Il faut はし, un pont.
 = 橋（はし） : pont. On traverse ce pont pour aller de l'autre côté de la rivière.
 
 # v5-eki | contexte | 5 | 駅|えき
 ? 電車に乗りますから、（　）へ行きます。
 + えき
-- びょういん
-- ゆうびんきょく
-- プール
+> « Gare » : c'est là que l'on prend le train.
+- びょういん = « Hôpital » : on y va quand on est malade. Pour prendre le train, on va à えき, la gare.
+- ゆうびんきょく = « Bureau de poste » : on y va pour une lettre. Pour prendre le train, on va à えき, la gare.
+- プール = « Piscine » : on y va pour nager. Pour prendre le train, on va à えき, la gare.
 = 駅（えき） : gare. Je vais à la gare pour prendre le train.
 
 # v5-yuubinkyoku | contexte | 5 | 郵便局|ゆうびんきょく
 ? 切手を買いたいですから、（　）へ行きます。
 + ゆうびんきょく
-- としょかん
-- びょういん
-- えいがかん
+> « Bureau de poste » : c'est là que l'on vend les timbres.
+- としょかん = « Bibliothèque » : on y emprunte des livres. Les timbres s'achètent à ゆうびんきょく, la poste.
+- びょういん = « Hôpital » : on y va quand on est malade. Les timbres s'achètent à ゆうびんきょく, la poste.
+- えいがかん = « Cinéma » : on y voit des films. Les timbres s'achètent à ゆうびんきょく, la poste.
 = 郵便局（ゆうびんきょく） : bureau de poste. Je veux acheter des timbres, je vais à la poste.
 
 # v5-byouin | contexte | 5 | 病院|びょういん
 ? 頭がとても痛いですから、（　）へ行きます。
 + びょういん
-- えいがかん
-- たいしかん
-- プール
+> « Hôpital » : quand on a très mal à la tête, on va voir un médecin.
+- えいがかん = « Cinéma » : on y voit des films, on n'y soigne personne. Avec un fort mal de tête, on va à びょういん, l'hôpital.
+- たいしかん = « Ambassade » : elle s'occupe des papiers d'un pays, elle ne soigne pas. Avec un fort mal de tête, on va à びょういん, l'hôpital.
+- プール = « Piscine » : on n'y va pas quand on a mal à la tête. Il faut voir un médecin, à びょういん, l'hôpital.
 = 病院（びょういん） : hôpital. J'ai très mal à la tête, je vais à l'hôpital.
 
 # v5-ginkou | contexte | 5 | 銀行|ぎんこう
 ? （　）でお金を出してから、買い物に行きます。
 + ぎんこう
-- プール
-- きょうしつ
-- こうえん
+> « Banque » : おかねをだします veut dire ici « retirer de l'argent », et cela se fait à la banque.
+- プール = « Piscine » : on y nage, on n'y retire pas d'argent. Avant les courses, on passe à ぎんこう, la banque.
+- きょうしつ = « Salle de classe » : on y étudie, on n'y retire pas d'argent. Avant les courses, on passe à ぎんこう, la banque.
+- こうえん = « Parc » : on s'y promène, on n'y retire pas d'argent. Avant les courses, on passe à ぎんこう, la banque.
 = 銀行（ぎんこう） : banque. Je retire de l'argent à la banque, puis je vais faire des courses.
 
 # v5-kissaten | contexte | 5 | 喫茶店|きっさてん
 ? 駅の前の（　）で、友達とコーヒーを飲みました。
 + きっさてん
-- ゆうびんきょく
-- おてあらい
-- ぎんこう
+> « Café », le lieu : c'est là que l'on boit un café avec un ami.
+- ゆうびんきょく = « Bureau de poste » : on y achète des timbres, on n'y sert pas de café. On le boit dans きっさてん, un café.
+- おてあらい = « Toilettes » : on n'y boit pas un café avec un ami ! On le boit dans きっさてん, un café.
+- ぎんこう = « Banque » : on y retire de l'argent, on n'y sert pas de café. On le boit dans きっさてん, un café.
 = 喫茶店（きっさてん） : café, salon de thé. J'ai bu un café avec un ami dans un café devant la gare.
 
 # v5-yaoya | contexte | 5 | 八百屋|やおや
 ? （　）で、野菜と果物を買いました。
 + やおや
-- きっさてん
-- ぎんこう
-- としょかん
+> « Marchand de légumes » : il vend des légumes et des fruits.
+- きっさてん = « Café », le lieu : on y boit un café. Les légumes et les fruits s'achètent chez やおや, le marchand de légumes.
+- ぎんこう = « Banque » : on n'y vend pas de légumes. Ils s'achètent chez やおや, le marchand de légumes.
+- としょかん = « Bibliothèque » : on y emprunte des livres. Les légumes s'achètent chez やおや, le marchand de légumes.
 = 八百屋（やおや） : marchand de légumes. J'ai acheté des légumes et des fruits chez le marchand de légumes.
 
 # v5-puuru | contexte | 5 | プール|プール
 ? 夏は、毎日（　）で泳ぎます。
 + プール
-- ろうか
-- にわ
-- きょうしつ
+> « Piscine » : およぎます veut dire « nager », et c'est là que l'on nage.
+- ろうか = « Couloir » : on y marche. Avec およぎます, « nager », il faut プール, la piscine.
+- にわ = « Jardin » : on y voit des fleurs et des arbres. Avec およぎます, « nager », il faut プール, la piscine.
+- きょうしつ = « Salle de classe » : on y étudie. Avec およぎます, « nager », il faut プール, la piscine.
 = プール : piscine. L'été, je nage tous les jours à la piscine.
 
 # v5-erebeetaa | contexte | 5 | エレベーター|エレベーター
 ? 十階まで歩くのは大変ですから、（　）に乗りましょう。
 + エレベーター
-- じてんしゃ
-- ひこうき
-- ちかてつ
+> « Ascenseur » : monter à pied jusqu'au dixième étage fatigue, alors on prend l'ascenseur.
+- じてんしゃ = « Vélo » : on roule dans la rue avec, on ne monte pas les étages. Il faut エレベーター, l'ascenseur.
+- ひこうき = « Avion » : il va d'une ville à l'autre, pas d'un étage à l'autre. Il faut エレベーター, l'ascenseur.
+- ちかてつ = « Métro » : il roule sous la ville, il ne monte pas les étages. Il faut エレベーター, l'ascenseur.
 = エレベーター : ascenseur. Monter dix étages à pied, c'est dur : prenons l'ascenseur.
 
 # v5-hikouki | contexte | 5 | 飛行機|ひこうき
 ? （　）に乗って、空から海を見ました。
 + ひこうき
-- ちかてつ
-- じてんしゃ
-- エレベーター
+> « Avion » : そらから veut dire « depuis le ciel ». Pour voir la mer de là-haut, on prend l'avion.
+- ちかてつ = « Métro » : il roule sous la terre, on n'y voit pas la mer. Depuis le ciel, そらから, on est dans ひこうき, un avion.
+- じてんしゃ = « Vélo » : il reste sur la route. Depuis le ciel, そらから, on est dans ひこうき, un avion.
+- エレベーター = « Ascenseur » : il reste dans un bâtiment. Depuis le ciel, そらから, on est dans ひこうき, un avion.
 = 飛行機（ひこうき） : avion. J'ai pris l'avion et j'ai vu la mer depuis le ciel.
 
 # v5-chikatetsu | contexte | 5 | 地下鉄|ちかてつ
 ? （　）は、町の下を走る電車です。
 + ちかてつ
-- ひこうき
-- タクシー
-- じてんしゃ
+> « Métro » : la phrase donne sa définition, un train qui roule sous la ville.
+- ひこうき = « Avion » : il vole dans le ciel. Le train qui roule sous la ville, c'est ちかてつ, le métro.
+- タクシー = « Taxi » : c'est une voiture, et elle roule dans la rue. Le train qui roule sous la ville, c'est ちかてつ, le métro.
+- じてんしゃ = « Vélo » : ce n'est pas un train. Le train qui roule sous la ville, c'est ちかてつ, le métro.
 = 地下鉄（ちかてつ） : métro. Le métro est un train qui roule sous la ville.
 
 # v5-shashin | contexte | 5 | 写真|しゃしん
 ? 海がとてもきれいでしたから、（　）を撮りました。
 + しゃしん
-- おんがく = la musique : ça s'écoute
-- てがみ = une lettre, on dit かく
-- うた = une chanson, on dit うたう
+> « Photo » : しゃしんをとります veut dire « prendre une photo ». La mer était belle, on la photographie.
+- おんがく = « Musique » : on l'écoute, おんがくをききます. Avec とりました, devant une belle mer, il faut しゃしん, une photo.
+- てがみ = « Lettre » : on l'écrit, てがみをかきます. Avec とりました, devant une belle mer, il faut しゃしん, une photo.
+- うた = « Chanson » : on la chante, うたをうたいます. Avec とりました, devant une belle mer, il faut しゃしん, une photo.
 = 写真（しゃしん） : photo. On dit しゃしんをとる. La mer était très belle, j'ai pris une photo.
 
 # v5-shukudai | contexte | 5 | 宿題|しゅくだい
 ? 今日は（　）がたくさんありますから、うちで勉強します。
 + しゅくだい
-- せんたく
-- そうじ
-- かいもの
+> « Devoirs » : on en a beaucoup, alors on reste étudier à la maison, べんきょうします.
+- せんたく = « Lessive » : elle n'oblige pas à étudier. Comme on dit べんきょうします, il s'agit de しゅくだい, des devoirs.
+- そうじ = « Ménage » : il n'oblige pas à étudier. Comme on dit べんきょうします, il s'agit de しゅくだい, des devoirs.
+- かいもの = « Achats » : on sort pour les faire. Comme on reste étudier à la maison, il s'agit de しゅくだい, des devoirs.
 = 宿題（しゅくだい） : devoirs. J'ai beaucoup de devoirs aujourd'hui, je travaille à la maison.
 
 # v5-shitsumon | contexte | 5 | 質問|しつもん
 ? 分からないことがありましたから、先生に（　）をしました。
 + しつもん
-- せんたく
-- さんぽ
-- りょうり
+> « Question » : quand on ne comprend pas quelque chose, on pose une question au professeur.
+- せんたく = « Lessive » : on ne fait pas de lessive à un professeur ! Quand on ne comprend pas, on pose しつもん, une question.
+- さんぽ = « Promenade » : elle n'aide pas à comprendre. On pose しつもん, une question, au professeur.
+- りょうり = « Cuisine » : elle n'aide pas à comprendre le cours. On pose しつもん, une question, au professeur.
 = 質問（しつもん） : question. Il y avait quelque chose que je ne comprenais pas, j'ai posé une question au professeur.
 
 # v5-denwa | contexte | 5 | 電話|でんわ
 ? 昨日の夜、友達に（　）をかけました。
 + でんわ
-- てがみ = une lettre, on dit だす
-- しゃしん = une photo, on dit とる
-- ラジオ = la radio, on dit つける ou きく
+> « Téléphone » : でんわをかけます veut dire « téléphoner » à quelqu'un.
+- てがみ = « Lettre » : on l'envoie, てがみをだします. Avec かけました, il faut でんわ, « téléphoner ».
+- しゃしん = « Photo » : on la prend, しゃしんをとります. Avec かけました, il faut でんわ, « téléphoner ».
+- ラジオ = « Radio » : on l'écoute, ラジオをききます, et pas « à un ami ». Avec ともだちに et かけました, il faut でんわ.
 = 電話（でんわ） : téléphone. On dit でんわをかける. Hier soir, j'ai téléphoné à un ami.
 
 # v5-sanpo | contexte | 5 | 散歩|さんぽ
 ? 毎朝、犬と公園を（　）します。
 + さんぽ
-- せんたく
-- けっこん
-- りょうり
+> « Promenade » : on va au parc tous les matins avec son chien.
+- せんたく = « Lessive » : on la fait à la maison, pas au parc. Avec un chien, au parc, on fait une promenade, さんぽ.
+- けっこん = « Mariage » : on ne se marie pas tous les matins au parc ! Avec un chien, on fait une promenade, さんぽ.
+- りょうり = « Cuisine » : on la fait à la maison. Au parc avec un chien, on fait une promenade, さんぽ.
 = 散歩（さんぽ） : promenade. Tous les matins, je me promène au parc avec mon chien.
 
 # v5-souji | contexte | 5 | 掃除|そうじ
 ? 部屋が汚いですから、（　）をしましょう。
 + そうじ
-- さんぽ
-- りょうり
-- かいもの
+> « Ménage » : la pièce est sale, きたない, donc on la nettoie.
+- さんぽ = « Promenade » : elle ne rend pas la pièce propre. Quand une pièce est sale, on fait そうじ, le ménage.
+- りょうり = « Cuisine » : elle ne rend pas la pièce propre. Quand une pièce est sale, on fait そうじ, le ménage.
+- かいもの = « Achats » : ils ne rendent pas la pièce propre. Quand une pièce est sale, on fait そうじ, le ménage.
 = 掃除（そうじ） : ménage. La pièce est sale, faisons le ménage.
 
 # v5-sentaku | contexte | 5 | 洗濯|せんたく
 ? シャツが汚いですから、（　）をします。
 + せんたく
-- さんぽ
-- べんきょう
-- りょうり
+> « Lessive » : la chemise est sale, きたない, donc on la lave.
+- さんぽ = « Promenade » : elle ne rend pas la chemise propre. Pour laver un vêtement, on fait せんたく, une lessive.
+- べんきょう = « Étude » : étudier ne rend pas la chemise propre. Pour laver un vêtement, on fait せんたく, une lessive.
+- りょうり = « Cuisine » : elle ne rend pas la chemise propre. Pour laver un vêtement, on fait せんたく, une lessive.
 = 洗濯（せんたく） : lessive. Ma chemise est sale, je fais une lessive.
 
 # v5-kaimono | contexte | 5 | 買い物|かいもの
 ? 昨日、デパートへ（　）に行きました。
 + かいもの
-- せんたく
-- しゅくだい
-- びょうき
+> « Achats » : on va dans un grand magasin, デパート, pour acheter des choses.
+- せんたく = « Lessive » : on la fait à la maison, pas au grand magasin. On y va pour かいもの, faire des achats.
+- しゅくだい = « Devoirs » : on les fait à la maison ou à l'école. Au grand magasin, on va faire かいもの, des achats.
+- びょうき = « Maladie » : on ne va pas « faire une maladie » quelque part. Au grand magasin, on va faire かいもの, des achats.
 = 買い物（かいもの） : achats, courses. Hier, je suis allé faire des achats au grand magasin.
 
 # v5-ryokou | contexte | 5 | 旅行|りょこう
 ? 夏休みに、家族と京都へ（　）に行きました。
 + りょこう
-- せんたく
-- りょうり
-- しつもん
+> « Voyage » : en vacances, on part avec sa famille dans une autre ville, ici Kyoto.
+- せんたく = « Lessive » : on la fait chez soi, on ne va pas à Kyoto pour cela. En vacances, on part en りょこう, en voyage.
+- りょうり = « Cuisine » : on ne va pas à Kyoto en famille juste pour cuisiner. En vacances, on part en りょこう, en voyage.
+- しつもん = « Question » : on la pose à quelqu'un, on ne part pas à Kyoto pour cela. En vacances, on part en りょこう, en voyage.
 = 旅行（りょこう） : voyage. Pendant les vacances d'été, je suis allé en voyage à Kyoto avec ma famille.
 
 # v5-renshuu | contexte | 5 | 練習|れんしゅう
 ? ピアノが上手になりたいですから、毎日（　）をします。
 + れんしゅう
-- さんぽ
-- せんたく
-- かいもの
+> « Entraînement » : pour devenir bon au piano, on s'entraîne tous les jours.
+- さんぽ = « Promenade » : marcher ne rend pas bon au piano. Il faut れんしゅう, de l'entraînement.
+- せんたく = « Lessive » : elle ne rend pas bon au piano. Il faut れんしゅう, de l'entraînement.
+- かいもの = « Achats » : ils ne rendent pas bon au piano. Il faut れんしゅう, de l'entraînement.
 = 練習（れんしゅう） : entraînement. Je veux devenir bon au piano, je m'entraîne tous les jours.
 
 # v5-kekkon | contexte | 5 | 結婚|けっこん
 ? 姉は去年（　）して、今は大阪に住んでいます。
 + けっこん
-- せんたく
-- コピー = la photocopie
-- そうじ
+> « Mariage » : けっこんして veut dire « s'est mariée ». C'est arrivé une fois, l'an dernier, et elle a changé de ville.
+- せんたく = « Lessive » : on ne dit pas « l'an dernier, elle a fait une lessive ». Un grand changement dans la vie, c'est けっこん, se marier.
+- コピー = « Photocopie » : cela n'explique pas pourquoi elle vit maintenant à Osaka. Un grand changement, c'est けっこん, se marier.
+- そうじ = « Ménage » : cela n'explique pas pourquoi elle vit maintenant à Osaka. Un grand changement, c'est けっこん, se marier.
 = 結婚（けっこん） : mariage. Ma grande sœur s'est mariée l'an dernier et vit maintenant à Osaka.
 
 # v5-byouki | contexte | 5 | 病気|びょうき
 ? 山田さんは（　）ですから、今日は学校を休みました。
 + びょうき
-- げんき
-- じょうず
-- べんり
+> « Malade » : c'est la raison, avec ですから, pour laquelle Yamada n'est pas venu à l'école.
+- げんき = « En forme » : quand on est en forme, on va à l'école. Pour être absent, やすみました, il faut être びょうき, malade.
+- じょうず = « Doué » : être doué n'empêche pas de venir. Pour être absent, やすみました, il faut être びょうき, malade.
+- べんり = « Pratique » : cela se dit d'une chose, pas d'une personne. Yamada est absent parce qu'il est びょうき, malade.
 = 病気（びょうき） : maladie. Yamada est malade et n'est pas venu à l'école aujourd'hui.
 
 # v5-kyoudai | contexte | 5 | 兄弟|きょうだい
 ? 「（　）は何人いますか。」「兄が一人と、妹が一人います。」
 + きょうだい
-- りょうしん
-- せんせい
-- りゅうがくせい
+> « Frères et sœurs » : la réponse parle d'un grand frère et d'une petite sœur.
+- りょうしん = « Les parents » : on n'en demande pas le nombre, et la réponse parle d'un frère et d'une sœur. Il faut きょうだい.
+- せんせい = « Professeur » : la réponse parle d'un frère et d'une sœur, pas de professeurs. Il faut きょうだい.
+- りゅうがくせい = « Étudiant étranger » : la réponse parle d'un frère et d'une sœur. Il faut きょうだい, « frères et sœurs ».
 = 兄弟（きょうだい） : frères et sœurs. « Combien as-tu de frères et sœurs ? — Un grand frère et une petite sœur. »
 
 # v5-namae | contexte | 5 | 名前|なまえ
 ? ここに（　）と電話番号を書いてください。
 + なまえ
-- てんき
-- こえ
-- おなか
+> « Nom » : sur une fiche, on écrit son nom et son numéro de téléphone.
+- てんき = « Temps qu'il fait » : on ne l'écrit pas à côté de son numéro de téléphone. Sur une fiche, on met なまえ, son nom.
+- こえ = « Voix » : on ne peut pas l'écrire. Sur une fiche, à côté du téléphone, on met なまえ, son nom.
+- おなか = « Ventre » : on ne peut pas l'écrire sur une fiche ! À côté du téléphone, on met なまえ, son nom.
 = 名前（なまえ） : nom. Écrivez ici votre nom et votre numéro de téléphone.
 
 # v5-bangou | contexte | 5 | 番号|ばんごう
 ? すみません、電話（　）を教えてください。
 + ばんごう
-- なまえ
-- ことば
-- きっぷ
+> « Numéro » : でんわばんごう est le numéro de téléphone.
+- なまえ = « Nom » : un téléphone n'a pas de nom. Ce que l'on demande à quelqu'un, c'est でんわばんごう, son numéro.
+- ことば = « Mot » : でんわことば n'existe pas. Ce que l'on demande à quelqu'un, c'est でんわばんごう, son numéro.
+- きっぷ = « Billet » : il n'y a pas de billet de téléphone. Ce que l'on demande à quelqu'un, c'est でんわばんごう, son numéro.
 = 番号（ばんごう） : numéro. Votre numéro de téléphone, s'il vous plaît.
 
 # v5-tanjoubi | contexte | 5 | 誕生日|たんじょうび
 ? 明日は母の（　）ですから、花をあげます。
 + たんじょうび
-- きょねん
-- てんき
-- しゅくだい
+> « Anniversaire » : c'est le jour où l'on offre des fleurs à sa mère.
+- きょねん = « L'année dernière » : demain ne peut pas être l'année dernière. On offre des fleurs pour たんじょうび, un anniversaire.
+- てんき = « Temps qu'il fait » : ce n'est pas une raison d'offrir des fleurs à sa mère. Il faut たんじょうび, un anniversaire.
+- しゅくだい = « Devoirs » : ce n'est pas une raison d'offrir des fleurs à sa mère. Il faut たんじょうび, un anniversaire.
 = 誕生日（たんじょうび） : anniversaire. Demain, c'est l'anniversaire de ma mère, je lui offre des fleurs.
 
 # v5-tenki | contexte | 5 | 天気|てんき
 ? 今日は（　）がいいですから、外で遊びましょう。
 + てんき
-- でんき
-- びょうき
-- じかん
+> « Temps qu'il fait » : てんきがいい veut dire « il fait beau ». On va donc jouer dehors.
+- でんき = « Électricité » : attention, でんき ressemble à てんき. Pour jouer dehors, c'est le temps qui doit être bon : てんき.
+- びょうき = « Maladie » : une maladie n'est pas « bonne », et on ne sort pas jouer malade. Il faut てんき, le temps qu'il fait.
+- じかん = « Temps », mais celui de la montre : じかん compte les heures. Le temps qu'il fait dehors, c'est てんき.
 = 天気（てんき） : temps qu'il fait. Il fait beau aujourd'hui, jouons dehors.
 
 # v5-kaze | contexte | 5 | 風|かぜ
 ? 強い（　）が吹いて、帽子が飛びました。
 + かぜ
-- ゆき = la neige, on dit ふる
-- あめ = la pluie, on dit ふる
-- そら
+> « Vent » : il souffle, ふきます, et il fait s'envoler un chapeau.
+- ゆき = « Neige » : elle tombe, on dit ふります. Avec ふいて, « souffler », et un chapeau qui s'envole, il faut かぜ, le vent.
+- あめ = « Pluie » : elle tombe, on dit ふります. Avec ふいて, « souffler », et un chapeau qui s'envole, il faut かぜ, le vent.
+- そら = « Ciel » : il ne souffle pas. Ce qui souffle et fait s'envoler un chapeau, c'est かぜ, le vent.
 = 風（かぜ） : vent. On dit かぜがふく. Un vent fort a soufflé et mon chapeau s'est envolé.
 
 # v5-yuki | contexte | 5 | 雪|ゆき
 ? 夜、（　）が降って、朝、庭が白くなりました。
 + ゆき
-- かぜ = le vent, on dit ふく
-- くもり
-- そら
+> « Neige » : elle tombe, ふります, et elle rend le jardin blanc.
+- かぜ = « Vent » : il souffle, on dit ふきます, et il ne rend pas le jardin blanc. Il faut ゆき, la neige.
+- くもり = « Temps nuageux » : les nuages ne tombent pas et ne rendent pas le jardin blanc. Il faut ゆき, la neige.
+- そら = « Ciel » : il ne tombe pas ! Ce qui tombe la nuit et rend le jardin blanc, c'est ゆき, la neige.
 = 雪（ゆき） : neige. On dit ゆきがふる. Il a neigé la nuit et, le matin, le jardin était blanc.
 
 # v5-koe | contexte | 5 | 声|こえ
 ? すみません、もう少し大きい（　）で話してください。
 + こえ
-- みみ
-- あたま
-- てがみ
+> « Voix » : おおきいこえで veut dire « à voix haute ». On n'entend pas bien la personne.
+- みみ = « Oreille » : on parle avec la voix, pas avec l'oreille. Pour mieux entendre, on demande おおきいこえ.
+- あたま = « Tête » : on parle avec la voix, pas avec la tête. Pour mieux entendre, on demande おおきいこえ.
+- てがみ = « Lettre » : elle s'écrit. Avec はなして, « parler », il faut おおきいこえ, une voix plus forte.
 = 声（こえ） : voix. Parlez un peu plus fort, s'il vous plaît.
 
 # v5-onaka | contexte | 5 | お腹|おなか
 ? 朝から何も食べていませんから、（　）がすきました。
 + おなか
-- あたま
-- からだ
-- みみ
+> « Ventre » : おなかがすきました veut dire « j'ai faim ». C'est normal, il n'a rien mangé depuis ce matin.
+- あたま = « Tête » : あたまがすく ne se dit pas. Quand on n'a rien mangé, c'est おなかがすきました, « j'ai faim ».
+- からだ = « Corps » : からだがすく ne se dit pas. Quand on n'a rien mangé, c'est おなかがすきました, « j'ai faim ».
+- みみ = « Oreille » : みみがすく ne se dit pas. Quand on n'a rien mangé, c'est おなかがすきました, « j'ai faim ».
 = お腹（おなか） : ventre. On dit おなかがすく : avoir faim. Je n'ai rien mangé depuis ce matin, j'ai faim.
 
 # v5-uwagi | contexte | 5 | 上着|うわぎ
 ? 暑いですから、（　）を脱ぎました。
 + うわぎ
-- めがね
-- さいふ
-- かさ
+> « Veste » : quand on a chaud, on enlève sa veste, et ぬぐ se dit des vêtements.
+- めがね = « Lunettes » : les enlever ne donne pas moins chaud, et on dit とる. Avec ぬぎました, il faut うわぎ, la veste.
+- さいふ = « Portefeuille » : on ne le porte pas sur soi comme un vêtement. Avec ぬぎました, il faut うわぎ, la veste.
+- かさ = « Parapluie » : on le ferme, on ne l'enlève pas. Avec ぬぎました, « enlever un vêtement », il faut うわぎ, la veste.
 = 上着（うわぎ） : veste. J'avais chaud, j'ai enlevé ma veste.
 
 # v5-poketto | contexte | 5 | ポケット|ポケット
 ? お金をズボンの（　）に入れました。
 + ポケット
-- かびん
-- ドア
-- ふうとう
+> « Poche » : un pantalon a des poches, et on peut y mettre de l'argent.
+- かびん = « Vase » : un pantalon n'a pas de vase. On met l'argent dans ポケット, la poche.
+- ドア = « Porte » : un pantalon n'a pas de porte. On met l'argent dans ポケット, la poche.
+- ふうとう = « Enveloppe » : on peut y mettre de l'argent, mais un pantalon n'en a pas. Il a une poche, ポケット.
 = ポケット : poche. J'ai mis l'argent dans la poche de mon pantalon.
 
 # v5-nimotsu | contexte | 5 | 荷物|にもつ
 ? 重い（　）ですね。私が持ちましょう。
 + にもつ
-- てんき
-- こえ
-- みち
+> « Bagage » : il est lourd, おもい, et on propose de le porter, もちましょう.
+- てんき = « Temps qu'il fait » : on ne peut pas le porter. Ce qui est lourd et que l'on porte, c'est にもつ, un bagage.
+- こえ = « Voix » : on ne peut pas la porter à la main. Ce qui est lourd et que l'on porte, c'est にもつ, un bagage.
+- みち = « Chemin » : on marche dessus, on ne le porte pas. Ce qui est lourd et que l'on porte, c'est にもつ, un bagage.
 = 荷物（にもつ） : bagages. C'est lourd, ce que vous portez ! Je vais le prendre.
 
 # v5-kippu | contexte | 5 | 切符|きっぷ
 ? 電車に乗る前に、（　）を買います。
 + きっぷ
-- きって = un timbre, pour une lettre
-- はがき
-- ふうとう
+> « Billet » : on l'achète avant de prendre le train.
+- きって = « Timbre » : attention, きって ressemble à きっぷ. Le timbre va sur une lettre, le train demande きっぷ, un billet.
+- はがき = « Carte postale » : on l'envoie à un ami. Pour prendre le train, il faut きっぷ, un billet.
+- ふうとう = « Enveloppe » : on y met une lettre. Pour prendre le train, il faut きっぷ, un billet.
 = 切符（きっぷ） : billet. J'achète un billet avant de prendre le train.
 
 # v5-hagaki | contexte | 5 | 葉書|はがき
 ? 旅行のとき、友達に（　）を出しました。
 + はがき
-- きっぷ
-- かぎ
-- ちず
+> « Carte postale » : pendant un voyage, on en envoie une à un ami. だします veut dire ici « envoyer ».
+- きっぷ = « Billet » : on l'achète pour prendre le train, on ne l'envoie pas à un ami. En voyage, on envoie はがき, une carte postale.
+- かぎ = « Clé » : elle sert à ouvrir une porte, on ne l'envoie pas à un ami. En voyage, on envoie はがき, une carte postale.
+- ちず = « Plan » : on le regarde pour trouver son chemin. En voyage, on envoie à un ami はがき, une carte postale.
 = はがき : carte postale. J'ai envoyé une carte postale à un ami pendant mon voyage.
 
 # v5-deguchi | contexte | 5 | 出口|でぐち
 ? 入口はこちらです。（　）はあちらですから、あちらから出てください。
 + でぐち
-- ろうか
-- きょうしつ
-- おてあらい
+> « Sortie » : c'est le contraire de いりぐち, l'entrée. La phrase dit でてください, « sortez par là ».
+- ろうか = « Couloir » : on y passe, mais ce n'est pas par là que l'on sort. Avec でてください, « sortez », il faut でぐち, la sortie.
+- きょうしつ = « Salle de classe » : on y étudie. Avec でてください, « sortez par là », il faut でぐち, la sortie.
+- おてあらい = « Toilettes » : on ne sort pas du bâtiment par là. Avec でてください, « sortez par là », il faut でぐち, la sortie.
 = 出口（でぐち） : sortie. L'entrée est ici. La sortie est là-bas, sortez par là.
 
 # v5-nomimono | contexte | 5 | 飲み物|のみもの
 ? 「（　）は何がいいですか。」「お茶をください。」
 + のみもの
-- たべもの
-- くだもの
-- かいもの
+> « Boisson » : la personne répond « du thé », donc on lui demande ce qu'elle veut boire.
+- たべもの = « Nourriture » : le thé ne se mange pas. La réponse おちゃ montre que l'on parle de のみもの, une boisson.
+- くだもの = « Fruit » : le thé n'est pas un fruit. La réponse おちゃ montre que l'on parle de のみもの, une boisson.
+- かいもの = « Achats » : on ne demande pas « quels achats voulez-vous ? » pour servir du thé. Il faut のみもの, une boisson.
 = 飲み物（のみもの） : boisson. « Que voulez-vous boire ? — Du thé, s'il vous plaît. »
 
 # v5-kudamono | contexte | 5 | 果物|くだもの
 ? 店で、りんごやバナナなどの（　）を買いました。
 + くだもの
-- やさい
-- のみもの
-- おかし
+> « Fruits » : les pommes et les bananes sont des fruits.
+- やさい = « Légumes » : les pommes et les bananes n'en sont pas. Ce sont くだもの, des fruits.
+- のみもの = « Boissons » : une pomme ou une banane ne se boit pas. Ce sont くだもの, des fruits.
+- おかし = « Gâteaux, bonbons » : une pomme ou une banane n'en est pas un. Ce sont くだもの, des fruits.
 = 果物（くだもの） : fruit. Au magasin, j'ai acheté des fruits, comme des pommes et des bananes.
 
 # v5-ojisan | contexte | 5 | 伯父さん|おじさん
 ? 母のお兄さんは、私の（　）です。
 + おじさん
-- おじいさん = le grand-père, avec un い long
-- おばさん = la tante
-- おとうと
+> « Oncle » : le grand frère de ta mère est ton oncle.
+- おじいさん = « Grand-père » : attention, おじいさん a un い long. Il serait le père de ta mère. Son frère, c'est おじさん.
+- おばさん = « Tante » : ce serait la sœur de ta mère. Ici on parle de son frère, おにいさん, donc de ton oncle : おじさん.
+- おとうと = « Petit frère » : ce serait ton propre petit frère. Le frère de ta mère est ton oncle : おじさん.
 = おじさん : oncle. Le grand frère de ma mère est mon oncle.
 
 # v5-asatte | contexte | 5 | 明後日|あさって
 ? 今日は月曜日ですから、（　）は水曜日です。
 + あさって
-- あした
-- おととい
-- きのう
+> « Après-demain » : de lundi à mercredi, il y a deux jours.
+- あした = « Demain » : si c'est lundi aujourd'hui, demain est mardi, かようび. Pour mercredi, il faut あさって.
+- おととい = « Avant-hier » : si c'est lundi aujourd'hui, avant-hier était samedi. Mercredi vient après : あさって.
+- きのう = « Hier » : si c'est lundi aujourd'hui, hier était dimanche. Mercredi vient après : あさって.
 = 明後日（あさって） : après-demain. Aujourd'hui, c'est lundi, donc après-demain, c'est mercredi.
 
 # v5-raigetsu | contexte | 5 | 来月|らいげつ
 ? 今は６月ですから、（　）は７月です。
 + らいげつ
-- せんげつ
-- らいしゅう
-- こんげつ
+> « Le mois prochain » : après juin, le sixième mois, vient juillet, le septième.
+- せんげつ = « Le mois dernier » : avant juin, c'était mai. Juillet vient après : らいげつ.
+- らいしゅう = « La semaine prochaine » : on parle de mois, pas de semaine. Après juin, le mois prochain est juillet : らいげつ.
+- こんげつ = « Ce mois-ci » : ce mois-ci, c'est juin, la phrase vient de le dire. Juillet est らいげつ, le mois prochain.
 = 来月（らいげつ） : le mois prochain. Nous sommes en juin, donc le mois prochain, c'est juillet.
 
 # v5-kiru-vetement | contexte | 5 | 着る|きる
 ? 寒いですから、セーターを（　）ください。
 + きて
-- はいて = はく se dit pour les pieds et les jambes
-- かぶって = かぶる se dit pour la tête
-- かけて = かける se dit pour les lunettes
+> « Mettez » : きる se dit pour les vêtements du haut du corps, comme un pull.
+- はいて = はく veut aussi dire « mettre », mais pour les pieds et les jambes : くつをはきます. Pour un pull, il faut きる.
+- かぶって = かぶる veut aussi dire « mettre », mais sur la tête : ぼうしをかぶります. Pour un pull, il faut きる.
+- かけて = かける veut aussi dire « mettre », mais pour des lunettes : めがねをかけます. Pour un pull, il faut きる.
 = 着る（きる） : mettre un vêtement du haut du corps. Il fait froid, mettez un pull.
 
 # v5-haku | contexte | 5 | はく|はく
 ? 妹は、赤いスカートを（　）います。
 + はいて
-- きて = きる se dit pour le haut du corps
-- かぶって = かぶる se dit pour la tête
-- かけて = かける se dit pour les lunettes
+> « Porte » : はく se dit pour les pieds et les jambes. Une jupe se porte sur les jambes.
+- きて = きる veut aussi dire « mettre », mais pour le haut du corps : シャツをきます. Pour une jupe, il faut はく.
+- かぶって = かぶる veut aussi dire « mettre », mais sur la tête : ぼうしをかぶります. Pour une jupe, il faut はく.
+- かけて = かける veut aussi dire « mettre », mais pour des lunettes : めがねをかけます. Pour une jupe, il faut はく.
 = はく : porter, aux pieds ou aux jambes. Ma petite sœur porte une jupe rouge.
 
 # v5-kakeru-accrocher | contexte | 5 | 掛ける|かける
 ? 上着は、ここに（　）ください。
 + かけて
-- はいて = はく : porter aux pieds ou aux jambes
-- あびて = あびる : prendre une douche
-- のんで = のむ : boire
+> « Accrochez » : かける veut dire ici suspendre quelque chose, comme une veste au mur.
+- はいて = « Mettez aux pieds ou aux jambes » : une veste ne se met pas aux pieds. Avec ここに, « ici », on l'accroche : かけて.
+- あびて = « Prenez une douche » : あびる se dit avec シャワーを. Une veste, avec ここに, « ici », on l'accroche : かけて.
+- のんで = « Buvez » : une veste ne se boit pas ! Avec ここに, « ici », on l'accroche : かけて.
 = かける : accrocher. Accrochez votre veste ici.
 
 # v5-abiru | contexte | 5 | 浴びる|あびる
 ? 朝起きて、シャワーを（　）。
 + あびます
-- はいります = はいる se dit pour le bain : おふろにはいる
-- みがきます = みがく : brosser les dents
-- のみます = のむ : boire
+> « Je prends » une douche : avec シャワー, on dit toujours あびます.
+- はいります = « J'entre » : はいります va avec le bain, おふろにはいります. Avec シャワーを, il faut あびます.
+- みがきます = « Je brosse » : みがきます va avec les dents, はをみがきます. Avec シャワーを, il faut あびます.
+- のみます = « Je bois » : on ne boit pas une douche ! Avec シャワーを, il faut あびます.
 = 浴びる（あびる） : prendre une douche. Le matin, je me lève et je prends une douche.
 
 # v5-kesu | contexte | 5 | 消す|けす
 ? 寝る前に、電気を（　）ください。
 + けして
-- しめて = しめる : fermer une porte ou une fenêtre
-- ぬいで = ぬぐ : enlever un vêtement
-- あけて = あける : ouvrir
+> « Éteignez » : avant de dormir, on éteint la lumière. でんきをけします.
+- しめて = « Fermez » : しめる se dit d'une porte ou d'une fenêtre. Pour la lumière, on dit けす, « éteindre ».
+- ぬいで = « Enlevez » : ぬぐ se dit d'un vêtement ou de chaussures. Pour la lumière, on dit けす, « éteindre ».
+- あけて = « Ouvrez » : あける se dit d'une porte ou d'une fenêtre. Pour la lumière avant de dormir, on dit けす, « éteindre ».
 = 消す（けす） : éteindre. Éteignez la lumière avant de dormir.
 
 # v5-tsukeru | contexte | 5 | つける|つける
 ? 暗いですね。電気を（　）。
 + つけましょう
-- あけましょう = あける : ouvrir une porte ou une fenêtre
-- けしましょう = けす : éteindre, le contraire
-- しめましょう = しめる : fermer une porte ou une fenêtre
+> « Allumons » : il fait sombre, くらい, donc on allume la lumière.
+- あけましょう = « Ouvrons » : あける se dit d'une porte ou d'une fenêtre. Pour la lumière, on dit つける, « allumer ».
+- けしましょう = « Éteignons » : il fait déjà sombre, ce serait pire ! Il faut le contraire : つけましょう, « allumons ».
+- しめましょう = « Fermons » : しめる se dit d'une porte ou d'une fenêtre. Pour la lumière, on dit つける, « allumer ».
 = つける : allumer. Il fait sombre. Allumons la lumière.
 
 # v5-akeru | contexte | 5 | 開ける|あける
 ? 暑いですから、窓を（　）ください。
 + あけて
-- しめて = しめる : fermer, le contraire
-- つけて = つける : allumer un appareil
-- けして = けす : éteindre un appareil
+> « Ouvrez » : il fait chaud, on ouvre la fenêtre pour avoir de l'air.
+- しめて = « Fermez » : il ferait encore plus chaud ! C'est le contraire qu'il faut : あけて, « ouvrez ».
+- つけて = « Allumez » : つける se dit de la lumière ou d'un appareil. Une fenêtre, on l'ouvre : あけて.
+- けして = « Éteignez » : けす se dit de la lumière ou d'un appareil. Une fenêtre, on l'ouvre : あけて.
 = 開ける（あける） : ouvrir. Il fait chaud, ouvrez la fenêtre.
 
 # v5-kieru | contexte | 5 | 消える|きえる
 ? 電気が（　）、部屋が暗くなりました。
 + きえて
-- あいて = あく : s'ouvrir
-- はじまって = はじまる : commencer
-- ないて = なく : crier, pour un animal
+> « S'est éteinte » : la pièce est devenue sombre, donc la lumière s'est éteinte.
+- あいて = « S'est ouvert » : あく se dit d'une porte ou d'un magasin. Une lumière s'éteint : きえて.
+- はじまって = « A commencé » : はじまる se dit d'un cours ou d'un film. Si la pièce devient sombre, la lumière s'éteint : きえて.
+- ないて = « A crié » : なく se dit d'un animal ou d'un enfant qui pleure. Si la pièce devient sombre, la lumière s'éteint : きえて.
 = 消える（きえる） : s'éteindre. La lumière s'est éteinte et la pièce est devenue sombre.
 
 # v5-tomaru | contexte | 5 | 止まる|とまる
 ? タクシーが、家の前に（　）。
 + とまりました
-- しまりました = しまる : se fermer
-- さきました = さく : fleurir
-- はれました = はれる : se dégager, pour le ciel
+> « S'est arrêté » : un taxi roule, puis il s'arrête devant la maison.
+- しまりました = « S'est fermé » : しまる se dit d'une porte ou d'un magasin. Un taxi qui roule s'arrête : とまりました.
+- さきました = « A fleuri » : さく se dit d'une fleur. Un taxi qui roule s'arrête : とまりました.
+- はれました = « S'est dégagé » : はれる se dit du ciel quand il fait beau. Un taxi qui roule s'arrête : とまりました.
 = 止まる（とまる） : s'arrêter. Un taxi s'est arrêté devant la maison.
 
 # v5-hajimaru | contexte | 5 | 始まる|はじまる
 ? 授業は九時に（　）、十時半に終わります。
 + はじまって
-- とまって = とまる : s'arrêter
-- うまれて = うまれる : naître
-- のぼって = のぼる : grimper
+> « Commence » : la phrase donne deux heures, neuf heures et la fin, おわります. À neuf heures, le cours commence.
+- とまって = « S'arrête » : とまる se dit d'une voiture ou d'un train. Devant おわります, « finit », il faut le contraire : はじまって.
+- うまれて = « Naît » : うまれる se dit d'un bébé. Un cours commence : はじまって.
+- のぼって = « Grimpe » : のぼる se dit de quelqu'un qui monte une montagne. Un cours commence : はじまって.
 = 始まる（はじまる） : commencer. Le cours commence à neuf heures et finit à dix heures et demie.
 
 # v5-saku | contexte | 5 | 咲く|さく
 ? 春ですね。公園の花が（　）。
 + さきました
-- ふきました = ふく : souffler, pour le vent
-- なきました = なく : crier, pour un animal
-- ふりました = ふる : tomber, pour la pluie ou la neige
+> « Ont fleuri » : さく se dit des fleurs. C'est le printemps, elles s'ouvrent.
+- ふきました = « A soufflé » : ふく se dit du vent. Pour des fleurs au printemps, il faut さきました.
+- なきました = « A crié » : なく se dit d'un animal. Pour des fleurs au printemps, il faut さきました.
+- ふりました = « Est tombé » : ふる se dit de la pluie ou de la neige. Pour des fleurs au printemps, il faut さきました.
 = 咲く（さく） : fleurir. C'est le printemps. Les fleurs du parc ont fleuri.
 
 # v5-fuku | contexte | 5 | 吹く|ふく
 ? 今日は、冷たい風が（　）います。
 + ふいて
-- ふって = ふる se dit de la pluie ou de la neige
-- さいて = さく se dit des fleurs
-- ないて = なく se dit des animaux
+> « Souffle » : le mot juste avant est かぜ, « le vent », et le vent souffle, ふく.
+- ふって = « Tombe » : attention, ふる ressemble à ふく, mais il se dit de la pluie ou de la neige. Le vent souffle : ふいて.
+- さいて = « Fleurit » : さく se dit des fleurs. Le vent souffle : ふいて.
+- ないて = « Crie » : なく se dit d'un animal. Le vent souffle : ふいて.
 = 吹く（ふく） : souffler. Un vent froid souffle aujourd'hui.
 
 # v5-naku | contexte | 5 | 鳴く|なく
 ? 庭で、鳥がきれいな声で（　）います。
 + ないて
-- さいて = さく : fleurir
-- ふいて = ふく : souffler, pour le vent
-- ふって = ふる : tomber, pour la pluie ou la neige
+> « Chante » : pour le cri ou le chant d'un oiseau, on dit なく. こえ, « la voix », le confirme.
+- さいて = « Fleurit » : さく se dit d'une fleur. Un oiseau, avec sa voix, こえで, chante : ないて.
+- ふいて = « Souffle » : ふく se dit du vent. Un oiseau, avec sa voix, こえで, chante : ないて.
+- ふって = « Tombe » : ふる se dit de la pluie ou de la neige. Un oiseau, avec sa voix, こえで, chante : ないて.
 = 鳴く（なく） : crier ou chanter, pour un animal. Un oiseau chante joliment dans le jardin.
 
 # v5-oriru | contexte | 5 | 降りる|おりる
 ? 病院へ行く人は、次の駅で電車を（　）ください。
 + おりて
-- のって = のる : monter, le contraire. On dit でんしゃにのる
-- わたって = わたる : traverser
-- はいって = はいる : entrer
+> « Descendez » : pour l'hôpital, il faut quitter le train à la prochaine gare. On dit でんしゃをおります.
+- のって = « Montez » : on dirait でんしゃに, avec に. Ici, on arrive à la gare de l'hôpital, donc on descend : おりて.
+- わたって = « Traversez » : わたる se dit d'un pont ou d'une rue. Un train, on en descend : おりて.
+- はいって = « Entrez » : on dirait へやにはいります, avec に. À la gare de l'hôpital, on descend du train : おりて.
 = 降りる（おりる） : descendre d'un véhicule. Pour l'hôpital, descendez du train à la prochaine gare.
 
 # v5-noru | contexte | 5 | 乗る|のる
 ? 駅の前で、三番のバスに（　）ください。
 + のって
-- おりて = おりる : descendre, le contraire. On dit バスをおりる
-- わたって = わたる : traverser
-- きて = きる : mettre un vêtement
+> « Montez » : pour prendre un bus, on dit バスにのります, avec に.
+- おりて = « Descendez » : on dirait バスを, avec を. Ici, avec バスに, on monte dedans : のって.
+- わたって = « Traversez » : わたる se dit d'un pont ou d'une rue. Un bus, avec に, on monte dedans : のって.
+- きて = « Mettez un vêtement » ou « venez » : ni l'un ni l'autre ne va avec バスに. Pour prendre un bus, on dit のって.
 = 乗る（のる） : monter dans un véhicule. Prenez le bus numéro 3 devant la gare.
 
 # v5-wataru | contexte | 5 | 渡る|わたる
 ? 橋を（　）、右に曲がってください。
 + わたって
-- のって = のる : monter dans un véhicule
-- とまって = とまる : s'arrêter
-- すわって = すわる : s'asseoir
+> « Traversez » : pour passer un pont, on dit はしをわたります.
+- のって = « Montez » : のる se dit d'un train ou d'un bus. Un pont, on le traverse : わたって.
+- とまって = « Arrêtez-vous » : on ne pourrait pas tourner à droite après. Un pont, on le traverse : わたって.
+- すわって = « Asseyez-vous » : ce n'est pas ce que l'on fait d'un pont ! On le traverse : わたって.
 = 渡る（わたる） : traverser. Traversez le pont, puis tournez à droite.
 
 # v5-osu | contexte | 5 | 押す|おす
 ? 切符を買うときは、このボタンを（　）ください。
 + おして
-- すって = すう : fumer
-- おりて = おりる : descendre d'un véhicule
-- のって = のる : monter dans un véhicule
+> « Appuyez » : pour un bouton, ボタン, on dit おす.
+- すって = « Fumez » : すう se dit d'une cigarette. Un bouton, on appuie dessus : おして.
+- おりて = « Descendez » : おりる se dit d'un train ou d'un bus. Un bouton, on appuie dessus : おして.
+- のって = « Montez » : のる se dit d'un train ou d'un bus. Un bouton, on appuie dessus : おして.
 = 押す（おす） : appuyer. Pour acheter un billet, appuyez sur ce bouton.
 
 # v5-hiku-tirer | contexte | 5 | 引く|ひく
 ? このドアは、押さないで、（　）ください。
 + ひいて
-- はいて = はく : mettre des chaussures ou un pantalon
-- のんで = のむ : boire
-- すって = すう : fumer
+> « Tirez » : la phrase dit « ne poussez pas », おさないで. Le contraire, c'est tirer.
+- はいて = « Mettez aux pieds » : はく se dit de chaussures ou d'un pantalon. Une porte que l'on ne pousse pas, on la tire : ひいて.
+- のんで = « Buvez » : on ne boit pas une porte ! Si on ne la pousse pas, on la tire : ひいて.
+- すって = « Fumez » : すう se dit d'une cigarette. Une porte que l'on ne pousse pas, on la tire : ひいて.
 = 引く（ひく） : tirer, le contraire de おす. Ne poussez pas cette porte, tirez-la.
 
 # v5-kaesu | contexte | 5 | 返す|かえす
 ? 図書館の本を全部読みましたから、（　）に行きます。
 + かえし
-- うり = うる : vendre. Ce livre n'est pas à moi
-- なくし = なくす : perdre
-- あび = あびる : prendre une douche
+> « Rendre » : les livres viennent de la bibliothèque. Une fois lus, on va les rendre.
+- うり = « Vendre » : ces livres ne sont pas à toi, ils sont à la bibliothèque. On va les rendre : かえし.
+- なくし = « Perdre » : on ne va pas quelque part exprès pour perdre un livre. Les livres de la bibliothèque, on les rend : かえし.
+- あび = « Prendre une douche » : あびる va avec シャワーを. Les livres de la bibliothèque, on les rend : かえし.
 = 返す（かえす） : rendre. J'ai lu tous les livres de la bibliothèque que j'avais, je vais les rendre.
 
 # v5-kasu | contexte | 5 | 貸す|かす
 ? 「すみません、ペンを（　）ください。」「はい、どうぞ。」
 + かして
-- かりて = かりる : emprunter, l'action inverse
-- ならって = ならう : apprendre
-- あびて = あびる : prendre une douche
+> « Prêtez » : la personne demande un stylo, et l'autre le lui donne, どうぞ.
+- かりて = « Empruntez » : c'est toi qui empruntes, pas l'autre. À celui qui a le stylo, on demande de prêter : かして.
+- ならって = « Apprenez » : ならう se dit d'une langue ou de la musique. Un stylo, on demande de le prêter : かして.
+- あびて = « Prenez une douche » : あびる va avec シャワーを. Un stylo, on demande de le prêter : かして.
 = 貸す（かす） : prêter. « Pardon, prêtez-moi un stylo, s'il vous plaît. — Oui, tenez. »
 
 # v5-oshieru | contexte | 5 | 教える|おしえる
 ? すみません、駅へ行く道を（　）ください。
 + おしえて
-- ならって = ならう : apprendre de quelqu'un
-- おぼえて = おぼえる : retenir
-- こたえて = こたえる : répondre à une question
+> « Indiquez-moi » : おしえる veut dire « apprendre quelque chose à quelqu'un ». Pour un chemin, c'est l'expliquer.
+- ならって = « Apprenez » d'un professeur : c'est toi qui veux savoir, pas l'autre. À l'autre, on demande d'expliquer : おしえて.
+- おぼえて = « Retenez » : c'est toi qui ne connais pas le chemin. À l'autre, on demande de l'expliquer : おしえて.
+- こたえて = « Répondez » : on dit しつもんにこたえます, avec に. Avec みちを, on demande d'indiquer : おしえて.
 = 教える（おしえる） : indiquer, enseigner. Pardon, indiquez-moi le chemin de la gare.
 
 # v5-narau | contexte | 5 | 習う|ならう
 ? 私は、日本人の先生に日本語を（　）います。
 + ならって
-- こたえて = こたえる : répondre à une question
-- はたらいて = はたらく : travailler
-- うまれて = うまれる : naître
+> « J'apprends » : ならう se dit quand quelqu'un nous enseigne, ici le professeur, marqué par に.
+- こたえて = « Je réponds » : on répond à une question, avec に. Avec にほんごを et un professeur, on apprend : ならって.
+- はたらいて = « Je travaille » : はたらく ne prend pas にほんごを. Avec un professeur, on apprend : ならって.
+- うまれて = « Je nais » : うまれる ne va pas avec un professeur ni avec にほんごを. On apprend une langue : ならって.
 = 習う（ならう） : apprendre avec quelqu'un. J'apprends le japonais avec un professeur japonais.
 
 # v5-oboeru | contexte | 5 | 覚える|おぼえる
 ? 新しい漢字を、毎日五つ（　）。
 + おぼえます
-- こたえます = こたえる : répondre à une question
-- はたらきます = はたらく : travailler
-- つかれます = つかれる : se fatiguer
+> « Je retiens » : おぼえる veut dire garder dans sa tête, ici cinq kanji nouveaux par jour.
+- こたえます = « Je réponds » : こたえる se dit d'une question. De nouveaux kanji, on les retient : おぼえます.
+- はたらきます = « Je travaille » : はたらく ne prend pas かんじを. De nouveaux kanji, on les retient : おぼえます.
+- つかれます = « Je me fatigue » : つかれる ne prend pas かんじを. De nouveaux kanji, on les retient : おぼえます.
 = 覚える（おぼえる） : retenir, apprendre par cœur. Je retiens cinq nouveaux kanji chaque jour.
 
 # v5-wasureru | contexte | 5 | 忘れる|わすれる
 ? かばんをタクシーの中に（　）から、今、お金がありません。
 + わすれました
-- おぼえました = おぼえる : retenir, le contraire
-- こたえました = こたえる : répondre
-- ならいました = ならう : apprendre
+> « J'ai oublié » : le sac est resté dans le taxi, donc la personne n'a plus son argent.
+- おぼえました = « J'ai retenu » : on retient un mot, pas un sac. Il est resté dans le taxi : わすれました.
+- こたえました = « J'ai répondu » : on répond à une question. Un sac resté dans le taxi, on l'a oublié : わすれました.
+- ならいました = « J'ai appris » : on apprend une langue. Un sac resté dans le taxi, on l'a oublié : わすれました.
 = 忘れる（わすれる） : oublier. J'ai oublié mon sac dans le taxi, je n'ai pas d'argent sur moi.
 
 # v5-nakusu | contexte | 5 | 無くす|なくす
 ? 鍵を（　）から、家に入ることができません。
 + なくしました
-- みがきました = みがく : brosser
-- ならいました = ならう : apprendre
-- あびました = あびる : prendre une douche
+> « J'ai perdu » : sans clé, on ne peut pas entrer chez soi.
+- みがきました = « J'ai brossé » : みがく se dit des dents. Si on ne peut pas entrer, c'est que la clé est perdue : なくしました.
+- ならいました = « J'ai appris » : ならう se dit d'une langue ou de la musique. Si on ne peut pas entrer, la clé est perdue : なくしました.
+- あびました = « J'ai pris une douche » : あびる va avec シャワーを. Si on ne peut pas entrer, la clé est perdue : なくしました.
 = なくす : perdre. J'ai perdu ma clé, je ne peux pas entrer chez moi.
 
 # v5-komaru | contexte | 5 | 困る|こまる
 ? 道が分からなくて、（　）います。
 + こまって
-- さいて = さく : fleurir
-- はれて = はれる : se dégager, pour le ciel
-- こたえて = こたえる : répondre à une question
+> « Je suis embêté » : こまる se dit quand on a un problème, ici on ne trouve pas son chemin.
+- さいて = « Je fleuris » : さく se dit d'une fleur. Quand on ne trouve pas son chemin, on est embêté : こまって.
+- はれて = « Je me dégage » : はれる se dit du ciel. Quand on ne trouve pas son chemin, on est embêté : こまって.
+- こたえて = « Je réponds » : on répond à une question. Quand on ne trouve pas son chemin, on est embêté : こまって.
 = 困る（こまる） : être embêté. Je ne trouve pas mon chemin, je suis embêté.
 
 # v5-matsu | contexte | 5 | 待つ|まつ
 ? 駅で一時間友達を（　）が、来ませんでした。
 + まちました
-- あいました = あう : rencontrer. On dit ともだちにあう
-- もちました = もつ : tenir, porter
-- すわりました = すわる : s'asseoir
+> « J'ai attendu » : une heure à la gare, mais l'ami n'est pas venu.
+- あいました = « J'ai rencontré » : on dit ともだちに, avec に, et l'ami n'est pas venu ! On l'a seulement attendu : まちました.
+- もちました = « J'ai porté » : もつ se dit d'un objet, pas d'un ami. Il n'est pas venu, on l'a attendu : まちました.
+- すわりました = « Je me suis assis » : すわる ne prend pas ともだちを. L'ami n'est pas venu, on l'a attendu : まちました.
 = 待つ（まつ） : attendre. J'ai attendu mon ami une heure à la gare, mais il n'est pas venu.
 
 # v5-yobu | contexte | 5 | 呼ぶ|よぶ
 ? 荷物が多いですから、タクシーを（　）。
 + よびましょう
-- よみましょう = よむ : lire
-- すわりましょう = すわる : s'asseoir
-- とびましょう = とぶ : voler, dans le ciel
+> « Appelons » : on a beaucoup de bagages, alors on fait venir un taxi. タクシーをよびます.
+- よみましょう = « Lisons » : attention, よむ ressemble à よぶ. On lit un livre, mais un taxi, on l'appelle : よびましょう.
+- すわりましょう = « Asseyons-nous » : すわる ne prend pas タクシーを. Pour faire venir un taxi, on l'appelle : よびましょう.
+- とびましょう = « Volons » : とぶ se dit d'un oiseau ou d'un avion. Pour faire venir un taxi, on l'appelle : よびましょう.
 = 呼ぶ（よぶ） : appeler. Nous avons beaucoup de bagages, appelons un taxi.
 
 # v5-tanomu | contexte | 5 | 頼む|たのむ
 ? レストランで、カレーを二つ（　）。
 + たのみました
-- すみました = すむ : habiter
-- すわりました = すわる : s'asseoir
-- やすみました = やすむ : se reposer
+> « J'ai commandé » : au restaurant, on demande un plat, ici deux currys.
+- すみました = « J'ai habité » : すむ se dit d'une ville ou d'une maison. Au restaurant, on commande un plat : たのみました.
+- すわりました = « Je me suis assis » : すわる ne prend pas カレーを. Au restaurant, on commande un plat : たのみました.
+- やすみました = « Je me suis reposé » : やすむ ne va pas avec deux currys. Au restaurant, on commande un plat : たのみました.
 = 頼む（たのむ） : commander, demander. Au restaurant, j'ai commandé deux currys.
 
 # v5-narabu | contexte | 5 | 並ぶ|ならぶ
 ? 映画館の前に、人がたくさん（　）います。
 + ならんで
-- ならべて = ならべる : mettre des choses en rang
-- のんで = のむ : boire
-- はれて = はれる : se dégager, pour le ciel
+> « Font la queue » : ならぶ se dit de gens qui se mettent en rang, ici devant le cinéma.
+- ならべて = « Mettent en rang » : ならべる demande を et une chose, comme さらをならべます. Les gens se rangent eux-mêmes : ならんで.
+- のんで = « Boivent » : la phrase ne dit pas quoi. Devant un cinéma, les gens font la queue : ならんで.
+- はれて = « Se dégage » : はれる se dit du ciel. Devant un cinéma, les gens font la queue : ならんで.
 = 並ぶ（ならぶ） : faire la queue. Beaucoup de gens font la queue devant le cinéma.
 
 # v5-naraberu | contexte | 5 | 並べる|ならべる
 ? テーブルの上に、お皿を四枚（　）ください。
 + ならべて
-- ならんで = ならぶ : se mettre soi-même en rang
-- すわって = すわる : s'asseoir
-- のって = のる : monter dans un véhicule
+> « Disposez » : ならべる veut dire mettre des choses en rang. Ici, on met quatre assiettes, avec を.
+- ならんで = « Mettez-vous en rang » : ならぶ se dit des gens qui se rangent eux-mêmes. Avec おさらを, il faut ならべて.
+- すわって = « Asseyez-vous » : すわる ne prend pas おさらを. Des assiettes sur une table, on les dispose : ならべて.
+- のって = « Montez » : のる se dit d'un train ou d'un bus. Des assiettes sur une table, on les dispose : ならべて.
 = 並べる（ならべる） : aligner, disposer. Disposez quatre assiettes sur la table.
 
 # v5-kiru-couper | contexte | 5 | 切る|きる
 ? ナイフで肉を（　）。
 + きりました
-- きました = きる, « mettre un vêtement », se dit きました ; « couper » se dit きりました
-- のみました = のむ : boire
-- すいました = すう : fumer
+> « J'ai coupé » : ナイフで veut dire « avec un couteau », et きる donne きりました.
+- きました = « J'ai mis » un vêtement : c'est un autre きる, qui donne きました. Avec un couteau, on coupe : きりました.
+- のみました = « J'ai bu » : la viande ne se boit pas. Avec un couteau, ナイフで, on coupe : きりました.
+- すいました = « J'ai fumé » : すう se dit d'une cigarette. Avec un couteau, ナイフで, on coupe la viande : きりました.
 = 切る（きる） : couper. J'ai coupé la viande avec un couteau.
 
 # v5-kotaeru | contexte | 5 | 答える|こたえる
 ? 先生の質問に（　）ください。
 + こたえて
-- おしえて = おしえる : enseigner
-- あけて = あける : ouvrir
-- おぼえて = おぼえる : retenir
+> « Répondez » : à une question, しつもんに, on répond.
+- おしえて = « Apprenez-moi » : on dirait しつもんを, et ce n'est pas ce que l'on fait d'une question. On y répond : こたえて.
+- あけて = « Ouvrez » : あける se dit d'une porte ou d'une fenêtre. À une question, on répond : こたえて.
+- おぼえて = « Retenez » : on dirait しつもんを, avec を. À la question du professeur, avec に, on répond : こたえて.
 = 答える（こたえる） : répondre. Répondez à la question du professeur.
 
 # v5-tsutomeru | contexte | 5 | 勤める|つとめる
 ? 父は、銀行に（　）います。
 + つとめて
-- はたらいて = Même sens, mais on dit ぎんこうではたらく, avec で
-- つくって = つくる : fabriquer
-- ならって = ならう : apprendre
+> « Travaille » : つとめる veut dire être employé quelque part. Le lieu prend に : ぎんこうにつとめています.
+- はたらいて = Presque le même sens, mais avec はたらく le lieu prend で : ぎんこうではたらいています. La phrase dit ぎんこうに : il faut つとめて.
+- つくって = « Fabrique » : la phrase ne dit pas quoi. Le père a son travail à la banque : ぎんこうにつとめて.
+- ならって = « Apprend » : on n'apprend pas auprès d'une banque. Le père y a son travail : ぎんこうにつとめて.
 = 勤める（つとめる） : être employé quelque part. On dit ぎんこうにつとめる, avec に. Mon père travaille dans une banque.
 
 # v5-sumu | contexte | 5 | 住む|すむ
 ? 私は、家族と東京に（　）います。
 + すんで
-- はたらいて = On dirait とうきょうではたらく, avec で
-- あそんで = On dirait とうきょうであそぶ, avec で
-- およいで = およぐ : nager
+> « J'habite » : avec すむ, la ville prend に : とうきょうにすんでいます.
+- はたらいて = « Je travaille » : le lieu prendrait で, とうきょうではたらきます. La phrase dit とうきょうに, avec la famille : on y habite, すんで.
+- あそんで = « Je joue » : le lieu prendrait で, とうきょうであそびます. La phrase dit とうきょうに : on y habite, すんで.
+- およいで = « Je nage » : on nage à la piscine, プールで. Avec とうきょうに et la famille, on y habite : すんで.
 = 住む（すむ） : habiter. J'habite à Tokyo avec ma famille.
 
 # v5-tobu | contexte | 5 | 飛ぶ|とぶ
 ? 白い鳥が、空を（　）います。
 + とんで
-- よんで = よむ : lire, ou よぶ : appeler
-- すんで = すむ : habiter
-- のんで = のむ : boire
+> « Vole » : un oiseau vole dans le ciel, そらをとびます.
+- よんで = « Lit » ou « appelle » : un oiseau ne fait ni l'un ni l'autre avec le ciel. Dans le ciel, il vole : とんで.
+- すんで = « Habite » : on dirait そらに, avec に. Avec そらを, l'oiseau traverse le ciel : とんで, « vole ».
+- のんで = « Boit » : on ne boit pas le ciel ! Un oiseau y vole : とんで.
 = 飛ぶ（とぶ） : voler. Un oiseau blanc vole dans le ciel.
 
 # v5-noboru | contexte | 5 | 登る|のぼる
 ? 日曜日に、高い山に（　）。
 + のぼりました
-- わたりました = わたる : traverser
-- とまりました = とまる : s'arrêter
-- しまりました = しまる : se fermer
+> « J'ai grimpé » : pour monter sur une montagne, on dit やまにのぼります.
+- わたりました = « J'ai traversé » : わたる se dit d'un pont ou d'une rue. Une montagne, on la monte : のぼりました.
+- とまりました = « Je me suis arrêté » : とまる se dit surtout d'une voiture ou d'un train. Une haute montagne, on la monte : のぼりました.
+- しまりました = « S'est fermé » : しまる se dit d'une porte. Une montagne, on la monte : のぼりました.
 = 登る（のぼる） : grimper. Dimanche, j'ai fait l'ascension d'une haute montagne.
 
 # v5-haru | contexte | 5 | 貼る|はる
 ? 封筒に切手を（　）ください。
 + はって
-- のって = のる : monter dans un véhicule
-- すって = すう : fumer
-- ふって = ふる : tomber, pour la pluie
+> « Collez » : on colle un timbre, きって, sur une enveloppe.
+- のって = « Montez » : のる se dit d'un train ou d'un bus. Un timbre sur une enveloppe, on le colle : はって.
+- すって = « Fumez » : すう se dit d'une cigarette. Un timbre sur une enveloppe, on le colle : はって.
+- ふって = « Tombe » : ふる se dit de la pluie ou de la neige. Un timbre sur une enveloppe, on le colle : はって.
 = 貼る（はる） : coller. Collez un timbre sur l'enveloppe.
 
 # v5-hareru | contexte | 5 | 晴れる|はれる
 ? 昨日は雨でしたが、今日は（　）います。
 + はれて
-- ふって = ふる : tomber, pour la pluie. Ce serait comme hier
-- さいて = さく : fleurir
-- あいて = あく : s'ouvrir
+> « Il fait beau » : が veut dire « mais ». Hier il pleuvait, aujourd'hui c'est le contraire.
+- ふって = « Il pleut » : ce serait pareil qu'hier. Or が, « mais », annonce un changement : はれて, « il fait beau ».
+- さいて = « Fleurit » : さく se dit d'une fleur. On compare le temps d'hier et d'aujourd'hui : はれて, « il fait beau ».
+- あいて = « S'ouvre » : あく se dit d'une porte ou d'un magasin. On parle du temps qu'il fait : はれて, « il fait beau ».
 = 晴れる（はれる） : se dégager, pour le ciel. Hier il a plu, mais aujourd'hui il fait beau.
 
 # v5-kumoru | contexte | 5 | 曇る|くもる
 ? 空が（　）いますね。雨が降るでしょう。
 + くもって
-- はれて = はれる : se dégager, le contraire
-- さいて = さく : fleurir
-- しまって = しまる : se fermer
+> « Se couvre » : le ciel est plein de nuages, donc il va sans doute pleuvoir.
+- はれて = « Se dégage » : ce serait du beau temps, et on ne penserait pas à la pluie. Il faut le contraire : くもって.
+- さいて = « Fleurit » : さく se dit d'une fleur. Le ciel, avant la pluie, se couvre : くもって.
+- しまって = « Se ferme » : しまる se dit d'une porte ou d'un magasin. Le ciel, avant la pluie, se couvre : くもって.
 = 曇る（くもる） : se couvrir de nuages. Le ciel est couvert. Il va sans doute pleuvoir.
 
 # v5-ireru | contexte | 5 | 入れる|いれる
 ? コーヒーに砂糖を（　）ください。
 + いれて
-- はいって = はいる : entrer soi-même
-- のって = のる : monter dans un véhicule
-- のんで = のむ : boire
+> « Mettez » : いれる veut dire mettre quelque chose dedans. C'est toi qui mets le sucre, avec を.
+- はいって = « Entrez » : はいる se dit de ce qui entre tout seul, avec が. Avec さとうを, c'est toi qui le mets : いれて.
+- のって = « Montez » : のる se dit d'un train ou d'un bus. Du sucre dans un café, on le met : いれて.
+- のんで = « Buvez » : on boit le café, mais pas さとうを. Du sucre dans un café, on le met : いれて.
 = 入れる（いれる） : mettre dans. Mettez du sucre dans le café.
 
 # v5-kakaru | contexte | 5 | かかる|かかる
 ? 家から学校まで、バスで３０分（　）。
 + かかります
-- かけます = かける : téléphoner, accrocher
-- つきます = つく : arriver
-- のります = のる : monter dans un véhicule
+> « Il faut » trente minutes : pour la durée d'un trajet, on dit かかります.
+- かけます = かけます se dit pour téléphoner ou accrocher, quand quelqu'un agit. Une durée de trajet « prend » du temps : かかります.
+- つきます = « Arrive » : on dirait que l'on arrive à une heure, avec に. Ici, 30ぷん est une durée : かかります.
+- のります = « Je monte » : on dirait バスに, avec に. Ici, バスで donne le moyen, et on dit combien de temps cela prend : かかります.
 = かかる : prendre du temps. Il faut trente minutes en bus de chez moi à l'école.
 
 # v5-tsumetai | contexte | 5 | 冷たい|つめたい
 ? 冷蔵庫に、（　）水があります。
 + つめたい
-- さむい = さむい se dit du temps qu'il fait, pas d'un objet
-- すずしい = すずしい se dit du temps qu'il fait
-- わかい
+> « Froid » au toucher : つめたい se dit d'une chose, ici l'eau du frigo.
+- さむい = « Froid » aussi, mais さむい se dit du temps qu'il fait. Pour de l'eau que l'on touche ou que l'on boit, il faut つめたい.
+- すずしい = « Frais », mais すずしい se dit du temps ou d'un endroit. Pour de l'eau que l'on boit, il faut つめたい.
+- わかい = « Jeune » : わかい se dit d'une personne. L'eau du frigo est froide : つめたい.
 = 冷たい（つめたい） : froid au toucher. Il y a de l'eau fraîche au frigo.
 
 # v5-atsui-chaud | contexte | 5 | 熱い|あつい
 ? このお茶は（　）ですから、すぐに飲むことができません。
 + あつい
-- さむい = さむい se dit du temps qu'il fait
-- すずしい = すずしい se dit du temps qu'il fait
-- ひくい
+> « Brûlant » : le thé est trop chaud, donc on ne peut pas le boire tout de suite.
+- さむい = « Froid » : さむい se dit du temps qu'il fait, pas d'un thé. Si on doit attendre pour boire, il est brûlant : あつい.
+- すずしい = « Frais » : すずしい se dit du temps qu'il fait, pas d'un thé. Si on doit attendre pour boire, il est brûlant : あつい.
+- ひくい = « Bas » : ひくい se dit d'une montagne ou d'un bâtiment. Si on doit attendre pour boire, le thé est brûlant : あつい.
 = 熱い（あつい） : chaud, brûlant. Ce thé est brûlant, on ne peut pas le boire tout de suite.
 
 # v5-atatakai | contexte | 5 | 暖かい|あたたかい
 ? 冬は寒いですが、春は（　）です。
 + あたたかい
-- つめたい = froid au toucher
-- からい
-- うすい
+> « Doux », un peu chaud : が, « mais », oppose l'hiver froid au printemps.
+- つめたい = « Froid au toucher » : つめたい se dit d'une chose. Et après が, « mais », il faut le contraire de さむい : あたたかい.
+- からい = « Épicé » : からい se dit d'un plat. Pour le temps au printemps, il faut あたたかい, « doux ».
+- うすい = « Fin » : うすい se dit d'un livre ou d'une couleur. Pour le temps au printemps, il faut あたたかい, « doux ».
 = 暖かい（あたたかい） : doux, tiède. L'hiver est froid, mais le printemps est doux.
 
 # v5-samui | contexte | 5 | 寒い|さむい
 ? 今日は（　）ですから、ストーブをつけましょう。
 + さむい
-- つめたい = つめたい se dit d'un objet froid, pas du temps qu'il fait
-- あつい = chaud : on n'allumerait pas le poêle
-- からい
+> « Froid » : さむい se dit du temps qu'il fait. On allume donc le poêle, ストーブ.
+- つめたい = « Froid » aussi, mais つめたい se dit d'une chose que l'on touche. Pour le temps d'aujourd'hui, il faut さむい.
+- あつい = « Chaud » : on n'allumerait pas le poêle, ストーブ. Il faut le contraire : さむい, « froid ».
+- からい = « Épicé » : からい se dit d'un plat. Si on allume le poêle, c'est qu'il fait froid : さむい.
 = 寒い（さむい） : froid, pour le temps qu'il fait. Il fait froid aujourd'hui, allumons le poêle.
 
 # v5-nurui | contexte | 5 | 温い|ぬるい
 ? このお風呂は（　）ですから、もう少し熱くしてください。
 + ぬるい
-- あつい = chaud : il l'est déjà
-- さむい = さむい se dit du temps qu'il fait
-- からい
+> « Tiède » : le bain n'est pas assez chaud, donc on demande de le chauffer un peu plus.
+- あつい = « Brûlant » : on ne demanderait pas de le chauffer encore. Un bain pas assez chaud est ぬるい, « tiède ».
+- さむい = « Froid » : さむい se dit du temps qu'il fait, pas de l'eau. Un bain pas assez chaud est ぬるい, « tiède ».
+- からい = « Épicé » : からい se dit d'un plat. Un bain pas assez chaud est ぬるい, « tiède ».
 = ぬるい : tiède, pas assez chaud. Ce bain est tiède, chauffez-le un peu plus.
 
 # v5-karai | contexte | 5 | 辛い|からい
 ? このカレーは（　）ですから、水をたくさん飲みました。
 + からい
-- かるい
-- あかるい
-- まるい
+> « Épicé » : un curry épicé brûle la bouche, donc on boit beaucoup d'eau.
+- かるい = « Léger » : attention, かるい ressemble à からい. Cela ne donne pas soif : le curry est épicé, からい.
+- あかるい = « Clair, lumineux » : あかるい se dit d'une pièce. Si on boit beaucoup d'eau, le curry est épicé : からい.
+- まるい = « Rond » : まるい se dit d'une forme. Si on boit beaucoup d'eau, le curry est épicé : からい.
 = 辛い（からい） : épicé. Ce curry est épicé, j'ai bu beaucoup d'eau.
 
 # v5-amai | contexte | 5 | 甘い|あまい
 ? 砂糖をたくさん入れましたから、このコーヒーは（　）です。
 + あまい
-- からい
-- わかい
-- くろい = noir : le sucre ne change pas la couleur
+> « Sucré » : on a mis beaucoup de sucre, さとう, dans le café.
+- からい = « Épicé » : le sucre ne rend pas un café piquant. Il le rend sucré : あまい.
+- わかい = « Jeune » : わかい se dit d'une personne. Le sucre rend le café sucré : あまい.
+- くろい = « Noir » : le café est peut-être noir, mais pas à cause du sucre. Avec ですから, « donc », il faut あまい, « sucré ».
 = 甘い（あまい） : sucré. J'ai mis beaucoup de sucre, ce café est sucré.
 
 # v5-akarui | contexte | 5 | 明るい|あかるい
 ? この部屋は、大きい窓がありますから、（　）です。
 + あかるい
-- くらい = sombre, le contraire
-- かるい
-- わかい
+> « Lumineux » : la grande fenêtre laisse entrer la lumière.
+- くらい = « Sombre » : une grande fenêtre donne de la lumière, c'est donc le contraire. Il faut あかるい.
+- かるい = « Léger » : attention, かるい ressemble à あかるい. Il se dit d'un sac, pas d'une pièce : il faut あかるい.
+- わかい = « Jeune » : わかい se dit d'une personne. Une pièce avec une grande fenêtre est lumineuse : あかるい.
 = 明るい（あかるい） : clair, lumineux. Cette pièce a une grande fenêtre, elle est lumineuse.
 
 # v5-kurai | contexte | 5 | 暗い|くらい
 ? 冬は、午後五時に外がもう（　）です。
 + くらい
-- あかるい
-- わかい
-- みじかい
+> « Sombre » : l'hiver, la nuit tombe tôt. À cinq heures, il fait déjà noir dehors.
+- あかるい = « Lumineux » : l'hiver à cinq heures, et avec もう, « déjà », la nuit est là. Il faut le contraire : くらい.
+- わかい = « Jeune » : わかい se dit d'une personne. Dehors, l'hiver à cinq heures, il fait sombre : くらい.
+- みじかい = « Court » : l'hiver, c'est la journée qui est courte, pas le dehors, そと. Dehors, il fait sombre : くらい.
 = 暗い（くらい） : sombre. L'hiver, à cinq heures de l'après-midi, il fait déjà sombre dehors.
 
 # v5-semai | contexte | 5 | 狭い|せまい
 ? この部屋は（　）ですから、大きいベッドを置くことができません。
 + せまい
-- ひろい
-- わかい
-- あかるい
+> « Petit, étroit » : il n'y a pas assez de place pour un grand lit.
+- ひろい = « Grand, spacieux » : on pourrait y mettre un grand lit ! C'est le contraire : せまい, « petit ».
+- わかい = « Jeune » : わかい se dit d'une personne. Une pièce où un grand lit n'entre pas est petite : せまい.
+- あかるい = « Lumineux » : la lumière n'empêche pas de mettre un lit. C'est la place qui manque : せまい.
 = 狭い（せまい） : étroit, petit pour une pièce. Cette chambre est petite, on ne peut pas y mettre un grand lit.
 
 # v5-hiroi | contexte | 5 | 広い|ひろい
 ? この教室は（　）ですから、百人入ることができます。
 + ひろい
-- せまい
-- うすい
-- ひくい
+> « Grand, spacieux » : cent personnes peuvent entrer dans cette salle.
+- せまい = « Petit, étroit » : cent personnes n'y entreraient pas. C'est le contraire : ひろい, « spacieux ».
+- うすい = « Fin » : うすい se dit d'un livre. Une salle pour cent personnes est grande : ひろい.
+- ひくい = « Bas » : ひくい se dit d'une montagne ou d'un bâtiment. Une salle pour cent personnes est grande : ひろい.
 = 広い（ひろい） : large, vaste. Cette salle est grande, cent personnes peuvent y entrer.
 
 # v5-mijikai | contexte | 5 | 短い|みじかい
 ? 夏は、昼が長くて、夜が（　）です。
 + みじかい
-- ひくい
-- せまい
-- ながい
+> « Court » : みじかい se dit aussi du temps. L'été, le jour est long, donc la nuit est courte.
+- ひくい = « Bas » : ひくい se dit d'une hauteur. Le contraire de ながい, « long », c'est みじかい, « court ».
+- せまい = « Étroit » : せまい se dit d'une pièce ou d'une rue. Le contraire de ながい, « long », c'est みじかい, « court ».
+- ながい = « Long » : le jour est déjà long, et が, « mais », annonce le contraire pour la nuit. Il faut みじかい.
 = 短い（みじかい） : court. L'été, les jours sont longs et les nuits sont courtes.
 
 # v5-hikui | contexte | 5 | 低い|ひくい
 ? 富士山は高い山ですが、この山は（　）です。
 + ひくい
-- みじかい = court : pour une hauteur, on dit ひくい
-- たかい
-- わかい
+> « Bas » : le mont Fuji est haut, mais cette montagne est basse. ひくい est le contraire de たかい.
+- みじかい = « Court » : みじかい se dit d'une longueur ou d'une durée. Pour la hauteur d'une montagne, il faut ひくい.
+- たかい = « Haut » : comme le mont Fuji. Mais が, « mais », annonce le contraire : ひくい, « bas ».
+- わかい = « Jeune » : わかい se dit d'une personne. Le contraire d'une montagne haute, c'est ひくい, « basse ».
 = 低い（ひくい） : bas. Le mont Fuji est haut, mais cette montagne est basse.
 
 # v5-hosoi | contexte | 5 | 細い|ほそい
 ? この道は（　）ですから、車が入ることができません。
 + ほそい
-- ふとい = gros, le contraire
-- ひろい
-- あかるい
+> « Étroit, fin » : la rue n'est pas assez large pour une voiture.
+- ふとい = « Gros, épais » : c'est le contraire de ほそい. Si une voiture ne passe pas, la rue est étroite : ほそい.
+- ひろい = « Large » : une voiture passerait sans problème. Si elle ne passe pas, la rue est étroite : ほそい.
+- あかるい = « Lumineux » : la lumière n'empêche pas une voiture de passer. C'est la place qui manque : ほそい.
 = 細い（ほそい） : fin, étroit. Cette rue est étroite, les voitures ne peuvent pas y entrer.
 
 # v5-atsui-epais | contexte | 5 | 厚い|あつい
 ? この本は（　）ですね。九百ページあります。
 + あつい
-- うすい
-- ひくい
-- みじかい
+> « Épais » : un livre de neuf cents pages est très épais.
+- うすい = « Fin » : avec neuf cents pages, c'est le contraire. Il faut あつい, « épais ».
+- ひくい = « Bas » : ひくい se dit d'une montagne ou d'un bâtiment. Un livre de neuf cents pages est épais : あつい.
+- みじかい = « Court » : avec neuf cents pages, il n'est pas court du tout. Il est épais : あつい.
 = 厚い（あつい） : épais. Ce livre est épais ! Il a neuf cents pages.
 
 # v5-usui | contexte | 5 | 薄い|うすい
 ? この雑誌は、二十ページです。とても（　）です。
 + うすい
-- あつい = épais, le contraire
-- ふとい
-- おもい
+> « Fin » : un magazine de vingt pages est très mince.
+- あつい = « Épais » : avec seulement vingt pages, c'est le contraire. Il faut うすい, « fin ».
+- ふとい = « Gros » : ふとい se dit d'un bras ou d'un crayon. Un magazine de vingt pages est fin : うすい.
+- おもい = « Lourd » : avec seulement vingt pages, il ne pèse presque rien. Il est fin : うすい.
 = 薄い（うすい） : fin, pas épais. Ce magazine a vingt pages. Il est très fin.
 
 # v5-omoi | contexte | 5 | 重い|おもい
 ? この荷物は（　）ですから、一人で持つことができません。
 + おもい
-- かるい
-- うすい
-- わかい
+> « Lourd » : le bagage pèse trop pour une personne seule.
+- かるい = « Léger » : on pourrait le porter tout seul. C'est le contraire : おもい, « lourd ».
+- うすい = « Fin » : cela n'empêche pas de porter un bagage. Si on ne peut pas tout seul, il est lourd : おもい.
+- わかい = « Jeune » : わかい se dit d'une personne. Un bagage que l'on ne peut pas porter seul est lourd : おもい.
 = 重い（おもい） : lourd. Ce bagage est lourd, je ne peux pas le porter tout seul.
 
 # v5-abunai | contexte | 5 | 危ない|あぶない
 ? ここは車が多くて（　）ですから、遊ばないでください。
 + あぶない
-- たのしい
-- おいしい
-- すずしい
+> « Dangereux » : il y a beaucoup de voitures, donc on dit aux enfants de ne pas jouer ici.
+- たのしい = « Amusant » : on ne dirait pas « ne jouez pas ici ». Avec beaucoup de voitures, c'est dangereux : あぶない.
+- おいしい = « Délicieux » : おいしい se dit d'un plat. Avec beaucoup de voitures, l'endroit est dangereux : あぶない.
+- すずしい = « Frais » : ce n'est pas une raison de ne pas jouer ici. Les voitures rendent l'endroit dangereux : あぶない.
 = 危ない（あぶない） : dangereux. Il y a beaucoup de voitures, c'est dangereux : ne jouez pas ici.
 
 # v5-urusai | contexte | 5 | うるさい|うるさい
 ? 隣の部屋が（　）ですから、寝ることができません。
 + うるさい
-- しずか
-- やさしい
-- わかい
+> « Bruyant » : le bruit de la pièce d'à côté empêche de dormir.
+- しずか = « Calme » : on dormirait bien ! C'est le contraire : うるさい, « bruyant ».
+- やさしい = « Facile » ou « gentil » : cela ne se dit pas d'une pièce et n'empêche pas de dormir. C'est le bruit : うるさい.
+- わかい = « Jeune » : わかい se dit d'une personne. Ce qui empêche de dormir, c'est le bruit : うるさい.
 = うるさい : bruyant. La pièce d'à côté est bruyante, je n'arrive pas à dormir.
 
 # v5-itai | contexte | 5 | 痛い|いたい
 ? 歯が（　）ですから、何も食べたくないです。
 + いたい
-- あまい
-- からい
-- やさしい
+> « Qui fait mal » : はがいたい veut dire « j'ai mal aux dents ». On n'a donc envie de rien manger.
+- あまい = « Sucré » : あまい se dit d'un gâteau, pas d'une dent. Si on ne veut rien manger, la dent fait mal : いたい.
+- からい = « Épicé » : からい se dit d'un plat, pas d'une dent. Si on ne veut rien manger, la dent fait mal : いたい.
+- やさしい = « Facile » : やさしい se dit d'un test, pas d'une dent. Si on ne veut rien manger, la dent fait mal : いたい.
 = 痛い（いたい） : qui fait mal. J'ai mal aux dents, je n'ai envie de rien manger.
 
 # v5-tsumaranai | contexte | 5 | つまらない|つまらない
 ? この映画は（　）ですね。みんな寝ています。
 + つまらない
-- おもしろい
-- たのしい
-- いそがしい
+> « Ennuyeux » : tout le monde dort devant ce film.
+- おもしろい = « Intéressant » : personne ne dormirait. C'est le contraire : つまらない, « ennuyeux ».
+- たのしい = « Amusant » : personne ne dormirait. C'est le contraire : つまらない, « ennuyeux ».
+- いそがしい = « Occupé » : いそがしい se dit d'une personne qui a beaucoup à faire. Un film qui fait dormir est ennuyeux : つまらない.
 = つまらない : ennuyeux. Ce film est ennuyeux. Tout le monde dort.
 
 # v5-wakai | contexte | 5 | 若い|わかい
 ? 私たちの先生は（　）です。まだ二十三歳です。
 + わかい
-- ふるい = vieux, pour un objet
-- みじかい
-- すくない
+> « Jeune » : le professeur a seulement vingt-trois ans. まだ, « encore », le montre aussi.
+- ふるい = « Vieux », mais ふるい se dit d'une chose, pas d'une personne. Et à vingt-trois ans, on est jeune : わかい.
+- みじかい = « Court » : みじかい se dit d'une longueur ou d'une durée. À vingt-trois ans, on est jeune : わかい.
+- すくない = « Peu nombreux » : la phrase parle d'un seul professeur et de son âge. À vingt-trois ans, on est jeune : わかい.
 = 若い（わかい） : jeune. Notre professeur est jeune. Il n'a que 23 ans.
 
 # v5-tooi | contexte | 5 | 遠い|とおい
 ? 駅はここから（　）ですから、バスで行きましょう。
 + とおい
-- ちかい
-- ながい
-- ひろい
+> « Loin » : la gare est loin d'ici, donc on propose de prendre le bus.
+- ちかい = « Près » : on irait à pied. Si on prend le bus, c'est que la gare est loin : とおい.
+- ながい = « Long » : ながい se dit d'une rue ou d'une durée. Pour la distance d'ici à la gare, il faut とおい, « loin ».
+- ひろい = « Large » : ひろい se dit d'une pièce ou d'un parc. Pour la distance d'ici à la gare, il faut とおい, « loin ».
 = 遠い（とおい） : loin. La gare est loin d'ici, allons-y en bus.
 
 # v5-sukunai | contexte | 5 | 少ない|すくない
 ? この町は車が（　）ですから、とても静かです。
 + すくない
-- おおい
-- ひくい
-- みじかい
+> « Peu nombreux » : il y a peu de voitures, donc la ville est calme.
+- おおい = « Nombreux » : avec beaucoup de voitures, il y aurait du bruit. La ville est calme, しずか : il faut すくない.
+- ひくい = « Bas » : ひくい se dit d'une hauteur, pas d'un nombre. Pour dire « peu de voitures », il faut すくない.
+- みじかい = « Court » : みじかい se dit d'une longueur, pas d'un nombre. Pour dire « peu de voitures », il faut すくない.
 = 少ない（すくない） : peu nombreux. Il y a peu de voitures dans cette ville, elle est très calme.
 
 # v5-joubu | contexte | 5 | 丈夫|じょうぶ
 ? このかばんは（　）ですから、もう十年使っています。
 + じょうぶ
-- じょうず
-- にぎやか
-- たいへん
+> « Solide » : on utilise ce sac depuis dix ans et il n'est pas cassé.
+- じょうず = « Doué » : attention, じょうず ressemble à じょうぶ. Il se dit d'une personne. Un sac qui dure dix ans est solide : じょうぶ.
+- にぎやか = « Animé » : にぎやか se dit d'une ville ou d'une fête. Un sac qui dure dix ans est solide : じょうぶ.
+- たいへん = « Difficile, dur » : たいへん se dit d'un travail. Un sac qui dure dix ans est solide : じょうぶ.
 = 丈夫（じょうぶ） : solide. Ce sac est solide, je l'utilise depuis dix ans.
 
 # v5-benri | contexte | 5 | 便利|べんり
 ? この家は駅も店も近いですから、とても（　）です。
 + べんり
-- じょうず
-- げんき
-- へた
+> « Pratique » : la gare et les magasins sont tout près de la maison.
+- じょうず = « Doué » : じょうず se dit d'une personne qui fait bien quelque chose. Une maison près de tout est pratique : べんり.
+- げんき = « En forme » : げんき se dit d'une personne. Une maison près de tout est pratique : べんり.
+- へた = « Pas doué » : へた se dit d'une personne qui fait mal quelque chose. Une maison près de tout est pratique : べんり.
 = 便利（べんり） : pratique. La gare et les magasins sont près de cette maison, c'est très pratique.
 
 # v5-jouzu | contexte | 5 | 上手|じょうず
 ? 姉は歌が（　）ですから、みんな姉の歌が好きです。
 + じょうず
-- へた
-- じょうぶ
-- べんり
+> « Doué » : la grande sœur chante bien, donc tout le monde aime ses chansons.
+- へた = « Pas doué » : si elle chantait mal, on n'aimerait pas ses chansons. C'est le contraire : じょうず.
+- じょうぶ = « Solide » : attention, じょうぶ ressemble à じょうず. Il se dit d'un sac. Pour quelqu'un qui chante bien, il faut じょうず.
+- べんり = « Pratique » : べんり se dit d'une chose utile. Pour quelqu'un qui chante bien, il faut じょうず.
 = 上手（じょうず） : doué. Ma grande sœur chante bien, tout le monde aime ses chansons.
 
 # v5-heta | contexte | 5 | 下手|へた
 ? 私は字が（　）ですから、手紙を書きたくないです。
 + へた
-- じょうず
-- じょうぶ
-- にぎやか
+> « Pas doué » : la personne écrit mal, donc elle n'a pas envie d'écrire de lettres.
+- じょうず = « Doué » : si elle écrivait bien, elle aurait envie d'écrire. C'est le contraire : へた.
+- じょうぶ = « Solide » : じょうぶ se dit d'un sac ou du corps. Pour quelqu'un qui écrit mal, il faut へた.
+- にぎやか = « Animé » : にぎやか se dit d'une ville. Pour quelqu'un qui écrit mal, il faut へた.
 = 下手（へた） : pas doué. J'écris mal, je n'aime pas écrire de lettres.
 
 # v5-nigiyaka | contexte | 5 | にぎやか|にぎやか
 ? この町は、店も人も多くて、（　）です。
 + にぎやか
-- しずか
-- ひま
-- じょうず
+> « Animé » : il y a beaucoup de magasins et de monde.
+- しずか = « Calme » : avec autant de monde, c'est le contraire. La ville est animée : にぎやか.
+- ひま = « Libre » : ひま se dit d'une personne qui n'a rien à faire. Une ville pleine de monde est animée : にぎやか.
+- じょうず = « Doué » : じょうず se dit d'une personne. Une ville pleine de monde est animée : にぎやか.
 = にぎやか : animé. Il y a beaucoup de magasins et de monde dans cette ville, elle est animée.
 
 # v5-shizuka | contexte | 5 | 静か|しずか
 ? みんな勉強していますから、（　）にしてください。
 + しずか
-- にぎやか
-- げんき
-- べんり
+> « Calme » : しずかにしてください veut dire « ne faites pas de bruit ». Les autres étudient.
+- にぎやか = « Animé » : cela ferait du bruit et gênerait ceux qui étudient. Il faut le contraire : しずか.
+- げんき = « En forme » : cela n'aide pas ceux qui étudient. On demande de ne pas faire de bruit : しずか.
+- べんり = « Pratique » : べんり se dit d'une chose utile. On demande de ne pas faire de bruit : しずか.
 = 静か（しずか） : calme. Tout le monde travaille, ne faites pas de bruit.
 
 # v5-genki | contexte | 5 | 元気|げんき
 ? おじいさんは九十歳ですが、毎日散歩をします。とても（　）です。
 + げんき
-- びょうき
-- べんり
-- にぎやか
+> « En forme » : à quatre-vingt-dix ans, il se promène encore tous les jours.
+- びょうき = « Malade » : il ne se promènerait pas tous les jours. C'est le contraire : げんき, « en forme ».
+- べんり = « Pratique » : べんり se dit d'une chose, pas d'un grand-père. Il marche tous les jours, il est en forme : げんき.
+- にぎやか = « Animé » : にぎやか se dit d'une ville ou d'une fête. Il marche tous les jours, il est en forme : げんき.
 = 元気（げんき） : en forme. Mon grand-père a 90 ans, mais il se promène tous les jours. Il est en pleine forme.
 
 # v5-taisetsu | contexte | 5 | 大切|たいせつ
 ? これは母の写真です。とても（　）ですから、なくさないでください。
 + たいせつ
-- じょうず
-- にぎやか
-- げんき
+> « Important, précieux » : c'est une photo de sa mère, donc on demande de ne pas la perdre.
+- じょうず = « Doué » : じょうず se dit d'une personne. Une photo que l'on ne veut pas perdre est précieuse : たいせつ.
+- にぎやか = « Animé » : にぎやか se dit d'une ville. Une photo que l'on ne veut pas perdre est précieuse : たいせつ.
+- げんき = « En forme » : げんき se dit d'une personne. Une photo que l'on ne veut pas perdre est précieuse : たいせつ.
 = 大切（たいせつ） : important, précieux. C'est une photo de ma mère. J'y tiens beaucoup, ne la perdez pas.
 
 # v5-kirai | contexte | 5 | 嫌い|きらい
 ? 弟は野菜が（　）ですから、食べません。
 + きらい
-- すき
-- じょうず
-- べんり
+> « Que l'on n'aime pas » : le petit frère n'aime pas les légumes, donc il n'en mange pas.
+- すき = « Que l'on aime » : il en mangerait ! Avec たべません, « il n'en mange pas », il faut le contraire : きらい.
+- じょうず = « Doué » : on n'est pas doué en légumes. S'il n'en mange pas, c'est qu'il ne les aime pas : きらい.
+- べんり = « Pratique » : ce n'est pas une raison de ne pas en manger. Il ne les aime pas : きらい.
 = 嫌い（きらい） : qu'on n'aime pas. Mon petit frère n'aime pas les légumes, il n'en mange pas.
 
 # v5-daijoubu | contexte | 5 | 大丈夫|だいじょうぶ
 ? 「まだ頭が痛いですか。」「いいえ、もう（　）です。」
 + だいじょうぶ
-- たいへん
-- じょうず
-- べんり
+> « Ça va » : la personne répond いいえ, « non », donc elle n'a plus mal à la tête.
+- たいへん = « Dur, pénible » : elle aurait encore mal. Or elle répond いいえ, « non » : elle va bien, だいじょうぶ.
+- じょうず = « Doué » : on parle d'un mal de tête, pas d'un talent. Il est passé : だいじょうぶ, « ça va ».
+- べんり = « Pratique » : on parle d'un mal de tête. Il est passé : だいじょうぶ, « ça va ».
 = 大丈夫（だいじょうぶ） : ça va. « Tu as encore mal à la tête ? — Non, ça va maintenant. »
 
 # v5-mada | contexte | 5 | まだ|まだ
 ? 「昼ご飯を食べましたか。」「いいえ、（　）です。」
 + まだ
-- もう
-- また = « de nouveau », avec un た
-- よく
+> « Pas encore » : à « tu as déjà mangé ? », on répond いいえ、まだです.
+- もう = « Déjà » : on dirait はい、もうたべました. Après いいえ, « non », il faut まだ, « pas encore ».
+- また = « De nouveau » : attention, また s'écrit avec た et まだ avec だ. Pour « pas encore », il faut まだ.
+- よく = « Souvent, bien » : cela ne répond pas à la question. Après いいえ, pour « pas encore », il faut まだ.
 = まだ : pas encore. « Avez-vous déjeuné ? — Non, pas encore. »
 
 # v5-mou | contexte | 5 | もう|もう
 ? 「映画は（　）始まりましたか。」「はい、１０分前に始まりました。」
 + もう
-- まだ
-- とても
-- もっと
+> « Déjà » : l'autre répond oui, le film a commencé il y a dix minutes.
+- まだ = « Pas encore » : まだ irait avec はじまっていません, « n'a pas commencé ». Ici, le verbe est positif : もう, « déjà ».
+- とても = « Très » : とても va devant un adjectif, comme とてもたかい. Pour demander si c'est fait, il faut もう, « déjà ».
+- もっと = « Encore plus » : もっと sert à comparer. Pour demander si le film a commencé, il faut もう, « déjà ».
 = もう : déjà. « Le film a déjà commencé ? — Oui, il y a dix minutes. »
 
 # v5-mata | contexte | 5 | また|また
 ? 「さようなら。」「さようなら。（　）明日。」
 + また
-- まだ = « pas encore », avec un だ
-- もう
-- でも
+> « De nouveau » : またあした veut dire « à demain ». On se dit au revoir et on va se revoir.
+- まだ = « Pas encore » : attention, まだ s'écrit avec だ. « À demain » se dit またあした, avec た.
+- もう = « Déjà » : on ne dit pas « déjà demain » pour se quitter. « À demain » se dit またあした.
+- でも = « Mais » : on ne dit pas « mais demain » pour se quitter. « À demain » se dit またあした.
 = また : de nouveau. « Au revoir. — Au revoir. À demain. »
 
 # v5-motto | contexte | 5 | もっと|もっと
 ? この靴は小さいです。（　）大きい靴はありませんか。
 + もっと
-- あまり
-- だんだん
-- ちょうど
+> « Plus » : もっとおおきい veut dire « plus grand ». Les chaussures sont trop petites, on en veut de plus grandes.
+- あまり = « Pas très » : あまり demande une négation avec l'adjectif : あまりおおきくない. Pour « plus grandes », il faut もっと.
+- だんだん = « Petit à petit » : だんだん va avec quelque chose qui change. Des chaussures ne grandissent pas : il faut もっと, « plus ».
+- ちょうど = « Juste » : on dirait ちょうどいい. Ici, on en veut de plus grandes que celles-ci : もっと.
 = もっと : plus, davantage. Ces chaussures sont petites. Vous n'en avez pas de plus grandes ?
 
 # v5-amari | contexte | 5 | 余り|あまり
 ? 兄は、テレビを（　）見ません。ニュースだけ見ます。
 + あまり
-- とても
-- ちょうど
-- もっと
+> « Pas beaucoup » : あまり va avec une négation, ici みません. Il regarde seulement les informations.
+- とても = « Très » : とても va avec un adjectif, pas avec みません. Pour « pas beaucoup », il faut あまり.
+- ちょうど = « Juste » : ちょうど se dit d'une heure ou d'un nombre exact. Pour « pas beaucoup », avec みません, il faut あまり.
+- もっと = « Plus » : もっと sert à en demander davantage. Pour « pas beaucoup », avec みません, il faut あまり.
 = あまり : pas beaucoup, avec un verbe à la forme négative. Mon grand frère ne regarde pas beaucoup la télé. Seulement les informations.
 
 # v5-dandan | contexte | 5 | 段々|だんだん
 ? 春ですね。これから（　）暖かくなります。
 + だんだん
-- まっすぐ
-- ちょうど
-- おおぜい
+> « Petit à petit » : au printemps, il fait un peu plus doux chaque jour. なります, « devenir », le montre.
+- まっすぐ = « Tout droit » : まっすぐ se dit d'un chemin. Le temps qui change peu à peu, c'est だんだん.
+- ちょうど = « Juste » : ちょうど se dit d'une heure ou d'un nombre exact. Le temps qui change peu à peu, c'est だんだん.
+- おおぜい = « Beaucoup de gens » : おおぜい se dit des personnes. Le temps qui change peu à peu, c'est だんだん.
 = だんだん : peu à peu. C'est le printemps. Il va faire de plus en plus doux.
 
 # v5-massugu | contexte | 5 | まっすぐ|まっすぐ
 ? この道を（　）行って、銀行の角を右に曲がってください。
 + まっすぐ
-- だんだん
-- ちょうど
-- たいへん
+> « Tout droit » : on explique le chemin. On va tout droit, puis on tourne à droite.
+- だんだん = « Petit à petit » : だんだん va avec quelque chose qui change. Pour un chemin, il faut まっすぐ, « tout droit ».
+- ちょうど = « Juste » : ちょうど se dit d'une heure ou d'un nombre exact. Pour un chemin, il faut まっすぐ, « tout droit ».
+- たいへん = « Dur, pénible » : cela ne dit pas où aller. Avant de tourner à droite, on va まっすぐ, « tout droit ».
 = まっすぐ : tout droit. Allez tout droit dans cette rue et tournez à droite au coin de la banque.
 
 # v5-choudo | contexte | 5 | 丁度|ちょうど
 ? 今、（　）三時です。
 + ちょうど
-- まっすぐ
-- だんだん
-- おおぜい
+> « Juste, pile » : ちょうどさんじ veut dire « trois heures pile ».
+- まっすぐ = « Tout droit » : まっすぐ se dit d'un chemin. Pour une heure pile, il faut ちょうど.
+- だんだん = « Petit à petit » : だんだん va avec quelque chose qui change. Pour une heure pile, il faut ちょうど.
+- おおぜい = « Beaucoup de gens » : おおぜい se dit des personnes. Pour une heure pile, il faut ちょうど.
 = ちょうど : juste, exactement. Il est exactement trois heures.
 
 # v5-tokidoki | contexte | 5 | 時々|ときどき
 ? 学校へはバスで行きますが、（　）歩いて行きます。
 + ときどき
-- はじめて
-- ちょうど
-- だんだん
+> « De temps en temps » : d'habitude je prends le bus, mais parfois je marche.
+- はじめて = « Pour la première fois » : cela n'arriverait qu'une fois. Ici, après « je prends le bus, mais », on dit ce que l'on fait parfois : ときどき.
+- ちょうど = « Juste » : ちょうど se dit d'une heure ou d'un nombre exact. Pour ce que l'on fait parfois, il faut ときどき.
+- だんだん = « Petit à petit » : だんだん va avec quelque chose qui change. Pour ce que l'on fait parfois, il faut ときどき.
 = 時々（ときどき） : de temps en temps. Je vais à l'école en bus, mais de temps en temps j'y vais à pied.
 
 # v5-hajimete | contexte | 5 | 初めて|はじめて
 ? 「日本は二回目ですか。」「いいえ、（　）です。」
 + はじめて
-- ときどき
-- ちょうど
-- まっすぐ
+> « La première fois » : la personne répond non à « c'est la deuxième fois ? ».
+- ときどき = « De temps en temps » : cela ne dit pas combien de fois. Après にかいめ, « deuxième fois », et « non », il faut はじめて.
+- ちょうど = « Juste » : ちょうど se dit d'une heure ou d'un nombre exact. Si ce n'est pas la deuxième fois, c'est la première : はじめて.
+- まっすぐ = « Tout droit » : まっすぐ se dit d'un chemin. Si ce n'est pas la deuxième fois, c'est la première : はじめて.
 = 初めて（はじめて） : pour la première fois. « C'est votre deuxième fois au Japon ? — Non, la première. »
 
 # v5-oozei | contexte | 5 | 大勢|おおぜい
 ? 日曜日の公園には、人が（　）います。
 + おおぜい
-- とても = « très » : va avec un adjectif, pas avec います
-- だんだん
-- ちょうど
+> « Beaucoup de gens » : おおぜい compte seulement les personnes. Le dimanche, le parc est plein.
+- とても = « Très » : とても va devant un adjectif, comme とてもおおい, pas devant います. Pour beaucoup de gens, il faut おおぜい.
+- だんだん = « Petit à petit » : だんだん va avec quelque chose qui change. Pour beaucoup de gens, il faut おおぜい.
+- ちょうど = « Juste » : ちょうど se dit d'une heure ou d'un nombre exact. Pour beaucoup de gens, il faut おおぜい.
 = 大勢（おおぜい） : nombreux, pour des personnes. Il y a beaucoup de monde au parc le dimanche.
 
 # v5-zenbu | contexte | 5 | 全部|ぜんぶ
 ? お菓子はもうありません。妹が（　）食べました。
 + ぜんぶ
-- あまり
-- だんだん
-- まっすぐ
+> « Tout » : il ne reste plus de gâteaux, donc elle a tout mangé.
+- あまり = « Pas beaucoup » : あまり demande une négation, et il resterait des gâteaux. Il n'y en a plus : ぜんぶ.
+- だんだん = « Petit à petit » : cela ne dit pas qu'il n'en reste plus. S'il n'y en a plus, elle a tout mangé : ぜんぶ.
+- まっすぐ = « Tout droit » : まっすぐ se dit d'un chemin. S'il n'y a plus de gâteaux, elle a tout mangé : ぜんぶ.
 = 全部（ぜんぶ） : tout. Il n'y a plus de gâteaux. Ma petite sœur a tout mangé.
 
 # v5-tabun | contexte | 5 | 多分|たぶん
 ? 空が暗いですね。（　）雨が降るでしょう。
 + たぶん
-- まっすぐ
-- はじめて
-- いかが
+> « Sans doute » : たぶん va avec でしょう. Le ciel est sombre, on pense qu'il va pleuvoir.
+- まっすぐ = « Tout droit » : まっすぐ se dit d'un chemin. Avec でしょう, quand on pense que c'est probable, il faut たぶん.
+- はじめて = « Pour la première fois » : ce n'est pas la première pluie ! Avec でしょう, quand c'est probable, il faut たぶん.
+- いかが = « Comment » : いかが sert à proposer, comme いかがですか. Avec でしょう, quand c'est probable, il faut たぶん.
 = 多分（たぶん） : probablement. Le ciel est sombre. Il va probablement pleuvoir.
 
 # v5-satsu | contexte | 5 | 冊|さつ
 ? 図書館で、本を５（　）借りました。
 + さつ
-- まい = 枚 compte les objets plats, comme le papier
-- ほん = 本 compte les objets longs, comme les crayons
-- だい = 台 compte les machines et les voitures
+> « Livres » : さつ compte les livres, les cahiers et les magazines.
+- まい = まい compte les choses plates, comme le papier ou les timbres. Un livre a des pages et de l'épaisseur : さつ.
+- ほん = Attention, ほん veut dire « livre », mais pour compter, il sert aux choses longues comme les crayons. Les livres se comptent avec さつ.
+- だい = だい compte les machines et les voitures. Les livres se comptent avec さつ.
 = 冊（さつ） : compte les livres. J'ai emprunté cinq livres à la bibliothèque.
 
 # v5-hiki | contexte | 5 | 匹|ひき
 ? 私の家には、猫が２（　）います。
 + ひき
-- さつ = 冊 compte les livres
-- だい = 台 compte les machines et les voitures
-- にん = 人 compte les personnes
+> « Petits animaux » : ひき compte les chats, les chiens et les poissons.
+- さつ = さつ compte les livres. Un chat est un petit animal : ひき.
+- だい = だい compte les machines et les voitures. Un chat est un petit animal : ひき.
+- にん = にん compte les personnes. Un chat est un petit animal : ひき.
 = 匹（ひき） : compte les petits animaux. Il y a deux chats chez moi.
 
 # v5-dai | contexte | 5 | 台|だい
 ? 家の前に、車が２（　）止まっています。
 + だい
-- まい = 枚 compte les objets plats, comme le papier
-- さつ = 冊 compte les livres
-- ひき = 匹 compte les petits animaux
+> « Voitures » : だい compte les voitures et les machines.
+- まい = まい compte les choses plates, comme le papier ou les assiettes. Une voiture se compte avec だい.
+- さつ = さつ compte les livres et les cahiers. Une voiture se compte avec だい.
+- ひき = ひき compte les petits animaux, comme les chats. Une voiture se compte avec だい.
 = 台（だい） : compte les voitures et les machines. Deux voitures sont garées devant la maison.
 
 # v5-kai-etage | contexte | 5 | 階|かい
 ? 「教室はどこですか。」「この建物の５（　）です。」
 + かい
-- さい = 歳 compte les années d'âge
-- だい = 台 compte les machines et les voitures
-- まい = 枚 compte les objets plats
+> « Étage » : かい compte les étages. On demande où est la salle dans le bâtiment.
+- さい = さい compte l'âge : 5さい veut dire « cinq ans ». Dans un bâtiment, on parle d'étage : かい.
+- だい = だい compte les voitures et les machines. Dans un bâtiment, on parle d'étage : かい.
+- まい = まい compte les choses plates, comme le papier. Dans un bâtiment, on parle d'étage : かい.
 = 階（かい） : étage. « Où est la salle de classe ? — Au 5 de ce bâtiment (au Japon, on compte le rez-de-chaussée). »
 
 # v5-sai | contexte | 5 | 歳|さい
 ? 「弟さんは何（　）ですか。」「七つです。」
 + さい
-- だい = 台 compte les machines et les voitures
-- さつ = 冊 compte les livres
-- まい = 枚 compte les objets plats
+> « Ans » : さい compte l'âge. なんさいですか veut dire « quel âge a-t-il ? », et la réponse est « sept ans ».
+- だい = だい compte les voitures et les machines. Pour l'âge du petit frère, il faut さい.
+- さつ = さつ compte les livres et les cahiers. Pour l'âge du petit frère, il faut さい.
+- まい = まい compte les choses plates, comme le papier. Pour l'âge du petit frère, il faut さい.
 = 歳（さい） : années d'âge. « Quel âge a votre petit frère ? — Sept ans. »
 
 # v5-kai-fois | contexte | 5 | 回|かい
 ? １週間に２（　）、プールへ行きます。
 + かい
-- さつ = 冊 compte les livres
-- まい = 枚 compte les objets plats
-- だい = 台 compte les machines et les voitures
+> « Fois » : かい compte combien de fois on fait quelque chose, ici deux fois par semaine.
+- さつ = さつ compte les livres et les cahiers. Pour dire combien de fois on va à la piscine, il faut かい.
+- まい = まい compte les choses plates, comme le papier. Pour dire combien de fois on va à la piscine, il faut かい.
+- だい = だい compte les voitures et les machines. Pour dire combien de fois on va à la piscine, il faut かい.
 = 回（かい） : nombre de fois. Je vais à la piscine deux fois par semaine.
 
 # v5-doushite | contexte | 5 | どうして|どうして
 ? 「（　）昨日学校を休みましたか。」「病気でしたから。」
 + どうして
-- どちら
-- いくら
-- いかが
+> « Pourquoi » : l'autre donne une raison avec から, « parce que j'étais malade ».
+- どちら = « Lequel des deux » ou « où » : l'autre ne choisit rien, il donne une raison avec から. Il faut どうして, « pourquoi ».
+- いくら = « Combien » ça coûte : l'autre ne donne pas un prix, mais une raison avec から. Il faut どうして, « pourquoi ».
+- いかが = « Comment », pour proposer : l'autre donne une raison avec から. Il faut どうして, « pourquoi ».
 = どうして : pourquoi. « Pourquoi n'es-tu pas venu à l'école hier ? — Parce que j'étais malade. »
 
 # v5-ikura | contexte | 5 | いくら|いくら
 ? 「この時計は（　）ですか。」「三千円です。」
 + いくら
-- いくつ = « combien » d'objets, pas le prix
-- いつ
-- どなた
+> « Combien » ça coûte : l'autre répond par un prix, trois mille yens.
+- いくつ = « Combien » aussi, mais いくつ demande un nombre d'objets ou un âge. La réponse est un prix en yens : いくら.
+- いつ = « Quand » : l'autre répond par un prix, pas par une date. Il faut いくら, « combien ça coûte ».
+- どなた = « Qui » : l'autre répond par un prix, pas par un nom. Il faut いくら, « combien ça coûte ».
 = いくら : combien, pour un prix. « Combien coûte cette montre ? — Trois mille yens. »
 
 # v5-ikaga | contexte | 5 | いかが|いかが
 ? 「コーヒーは（　）ですか。」「ありがとうございます。いただきます。」
 + いかが
-- いつ
-- どなた
-- どうして
+> « Voulez-vous… ? » : いかがですか sert à proposer poliment. L'autre accepte et remercie.
+- いつ = « Quand » : l'autre ne donne pas d'heure, il accepte le café. Pour proposer, il faut いかが.
+- どなた = « Qui » : un café n'est pas une personne, et l'autre l'accepte. Pour proposer, il faut いかが.
+- どうして = « Pourquoi » : l'autre ne donne pas de raison, il accepte le café. Pour proposer, il faut いかが.
 = いかが : que diriez-vous de. « Voulez-vous du café ? — Merci, avec plaisir. »
 
 # v5-p-heta | paraphrase | 5 | 下手|へた
 ? 【兄は、料理が下手です。】
 + 兄は、料理が上手ではありません。
-- 兄は、料理が好きではありません。 = « n'aime pas la cuisine »
-- 兄は、料理をしません。 = « ne cuisine pas »
-- 兄は、料理を習っています。 = « apprend à cuisiner »
+> « Il n'est pas doué en cuisine » : へた veut dire « pas doué ». C'est la même chose que じょうずではありません.
+- 兄は、料理が好きではありません。 = « Il n'aime pas la cuisine » : on peut mal cuisiner et aimer ça. へた dit seulement qu'il cuisine mal.
+- 兄は、料理をしません。 = « Il ne cuisine pas » : へた dit qu'il cuisine mal, donc il cuisine quand même.
+- 兄は、料理を習っています。 = « Il apprend à cuisiner » : la phrase ne le dit pas. へた dit seulement qu'il cuisine mal.
 = 下手（へた） : pas doué, le contraire de じょうず. Mon grand frère cuisine mal.
 
 # v5-p-kurai | paraphrase | 5 | 暗い|くらい
 ? 【この部屋は、暗いです。】
 + この部屋は、明るくないです。
-- この部屋は、広くないです。 = « n'est pas grande »
-- この部屋は、暑くないです。 = « n'est pas chaude »
-- この部屋は、新しくないです。 = « n'est pas récente »
+> « Cette pièce n'est pas lumineuse » : くらい veut dire « sombre », le contraire de あかるい.
+- この部屋は、広くないです。 = « Elle n'est pas grande » : une pièce sombre peut être grande. くらい parle de la lumière, pas de la taille.
+- この部屋は、暑くないです。 = « Elle n'est pas chaude » : くらい parle de la lumière, pas de la chaleur. Il faut あかるくない.
+- この部屋は、新しくないです。 = « Elle n'est pas récente » : une pièce neuve peut être sombre. くらい parle seulement de la lumière.
 = 暗い（くらい） : sombre, le contraire de あかるい. Cette pièce est sombre.
 
 # v5-p-tsumaranai | paraphrase | 5 | つまらない|つまらない
 ? 【この本は、つまらないです。】
 + この本は、おもしろくないです。
-- この本は、むずかしくないです。 = « n'est pas difficile »
-- この本は、高くないです。 = « n'est pas cher »
-- この本は、厚くないです。 = « n'est pas épais »
+> « Ce livre n'est pas intéressant » : つまらない veut dire « ennuyeux », le contraire de おもしろい.
+- この本は、むずかしくないです。 = « Il n'est pas difficile » : un livre facile peut être passionnant. つまらない dit qu'il ennuie.
+- この本は、高くないです。 = « Il n'est pas cher » : つまらない ne parle pas du prix, il dit que le livre ennuie.
+- この本は、厚くないです。 = « Il n'est pas épais » : つまらない ne parle pas du nombre de pages, il dit que le livre ennuie.
 = つまらない : ennuyeux, le contraire de おもしろい. Ce livre n'est pas intéressant.
 
 # v5-p-chikai | paraphrase | 5 | 近い|ちかい
 ? 【学校は、駅から近いです。】
 + 学校は、駅から遠くないです。
-- 学校は、駅より大きくないです。 = « n'est pas plus grande que la gare »
-- 学校は、駅より古くないです。 = « n'est pas plus vieille que la gare »
-- 学校は、駅から見ることができません。 = « on ne peut pas la voir de la gare »
+> « L'école n'est pas loin de la gare » : ちかい veut dire « près », le contraire de とおい.
+- 学校は、駅より大きくないです。 = « L'école n'est pas plus grande que la gare » : ちかい parle de la distance, pas de la taille.
+- 学校は、駅より古くないです。 = « L'école n'est pas plus vieille que la gare » : ちかい parle de la distance, pas de l'âge.
+- 学校は、駅から見ることができません。 = « On ne peut pas voir l'école de la gare » : ちかい dit seulement qu'elle est près. La phrase ne dit pas si on la voit.
 = 近い（ちかい） : proche, le contraire de とおい. L'école n'est pas loin de la gare.
 
 # v5-p-shizuka | paraphrase | 5 | 静か|しずか
 ? 【この町は、静かです。】
 + この町は、にぎやかではありません。
-- この町は、きれいではありません。 = « n'est pas belle »
-- この町は、有名ではありません。 = « n'est pas connue »
-- この町は、便利ではありません。 = « n'est pas pratique »
+> « Cette ville n'est pas animée » : しずか veut dire « calme », le contraire de にぎやか.
+- この町は、きれいではありません。 = « Elle n'est pas belle » : une ville calme peut être belle. しずか dit seulement qu'il y a peu de bruit.
+- この町は、有名ではありません。 = « Elle n'est pas connue » : une ville calme peut être célèbre. しずか dit seulement qu'il y a peu de bruit.
+- この町は、便利ではありません。 = « Elle n'est pas pratique » : une ville calme peut être pratique. しずか dit seulement qu'il y a peu de bruit.
 = 静か（しずか） : calme, le contraire de にぎやか. Cette ville n'est pas animée.
 
 # v5-p-karui | paraphrase | 5 | 軽い|かるい
 ? 【このかばんは、軽いです。】
 + このかばんは、重くないです。
-- このかばんは、大きくないです。 = « n'est pas grand »
-- このかばんは、高くないです。 = « n'est pas cher »
-- このかばんは、古くないです。 = « n'est pas vieux »
+> « Ce sac n'est pas lourd » : かるい veut dire « léger », le contraire de おもい.
+- このかばんは、大きくないです。 = « Il n'est pas grand » : un grand sac peut être léger. かるい parle du poids, pas de la taille.
+- このかばんは、高くないです。 = « Il n'est pas cher » : かるい parle du poids, pas du prix. Il faut おもくない, « pas lourd ».
+- このかばんは、古くないです。 = « Il n'est pas vieux » : かるい parle du poids, pas de l'âge. Il faut おもくない, « pas lourd ».
 = 軽い（かるい） : léger, le contraire de おもい. Ce sac n'est pas lourd.
 
 # v5-p-kariru | paraphrase | 5 | 借りる|かりる
 ? 【私は、田中さんに本を借りました。】
 + 田中さんは、私に本を貸しました。
-- 私は、田中さんに本を貸しました。 = Les rôles sont inversés : c'est Tanaka qui prête
-- 田中さんは、私に本を借りました。 = Les rôles sont inversés : c'est moi qui emprunte
-- 私は、田中さんに本を見せました。 = « J'ai montré un livre à Tanaka. »
+> « Tanaka m'a prêté un livre » : si j'emprunte à Tanaka, かりました, alors Tanaka me prête, かしました. Le livre va de Tanaka à moi.
+- 私は、田中さんに本を貸しました。 = « J'ai prêté un livre à Tanaka » : le livre irait de moi à Tanaka. Ici, c'est moi qui l'emprunte.
+- 田中さんは、私に本を借りました。 = « Tanaka m'a emprunté un livre » : le livre irait de moi à Tanaka. Ici, c'est moi qui l'emprunte.
+- 私は、田中さんに本を見せました。 = « J'ai montré un livre à Tanaka » : みせる veut dire « montrer ». Ici, je prends son livre pour un moment.
 = 借りる（かりる） : emprunter. かりる et かす, prêter, décrivent la même scène des deux côtés. Tanaka m'a prêté un livre.
 
 # v5-p-kasu | paraphrase | 5 | 貸す|かす
 ? 【兄は、友達に自転車を貸しました。】
 + 友達は、兄に自転車を借りました。
-- 友達は、兄に自転車を貸しました。 = Les rôles sont inversés : c'est mon frère qui prête
-- 兄は、友達に自転車を借りました。 = Les rôles sont inversés : c'est l'ami qui emprunte
-- 友達は、兄に自転車を売りました。 = « L'ami a vendu un vélo à mon frère. »
+> « L'ami a emprunté le vélo à mon frère » : si mon frère prête, かしました, alors l'ami emprunte, かりました.
+- 友達は、兄に自転車を貸しました。 = « L'ami a prêté un vélo à mon frère » : le vélo irait de l'ami à mon frère. Ici, c'est mon frère qui prête.
+- 兄は、友達に自転車を借りました。 = « Mon frère a emprunté un vélo à un ami » : le vélo irait de l'ami à mon frère. Ici, c'est mon frère qui prête.
+- 友達は、兄に自転車を売りました。 = « L'ami a vendu un vélo à mon frère » : personne ne vend rien. Mon frère prête son vélo, et l'ami le rendra.
 = 貸す（かす） : prêter. L'autre personne, elle, emprunte : かりる. Mon grand frère a prêté son vélo à un ami.
 
 # v5-p-narau | paraphrase | 5 | 習う|ならう
 ? 【私は、母に料理を習いました。】
 + 母は、私に料理を教えました。
-- 私は、母に料理を教えました。 = Les rôles sont inversés : c'est ma mère qui enseigne
-- 母は、私に料理を習いました。 = Les rôles sont inversés : c'est moi qui apprends
-- 母は、私と料理を食べました。 = « Ma mère a mangé avec moi. »
+> « Ma mère m'a appris à cuisiner » : si j'apprends avec ma mère, ならいました, alors c'est elle qui enseigne, おしえました.
+- 私は、母に料理を教えました。 = « J'ai appris à cuisiner à ma mère » : ce serait moi le professeur. Ici, c'est ma mère qui sait et moi qui apprends.
+- 母は、私に料理を習いました。 = « Ma mère a appris à cuisiner avec moi comme professeur » : ce serait moi qui enseigne. Ici, c'est moi qui apprends.
+- 母は、私と料理を食べました。 = « Ma mère a mangé avec moi » : たべる veut dire « manger ». La phrase parle d'apprendre à cuisiner.
 = 習う（ならう） : apprendre avec quelqu'un. L'autre personne enseigne : おしえる. Ma mère m'a appris à cuisiner.
 
 # v5-p-maiasa | paraphrase | 5 | 毎朝|まいあさ
 ? 【毎朝、牛乳を飲みます。】
 + 朝は、いつも牛乳を飲みます。
-- 朝は、ときどき牛乳を飲みます。 = « parfois » : ce n'est pas tous les matins
-- 夜は、いつも牛乳を飲みます。 = « le soir » : ce serait まいばん
-- 朝は、あまり牛乳を飲みません。 = « pas souvent »
+> « Le matin, je bois toujours du lait » : まいあさ veut dire « tous les matins ». C'est pareil que « toujours, le matin ».
+- 朝は、ときどき牛乳を飲みます。 = « Le matin, j'en bois parfois » : ときどき veut dire « de temps en temps ». まいあさ, c'est tous les matins sans exception.
+- 夜は、いつも牛乳を飲みます。 = « Le soir, j'en bois toujours » : よる est le soir. まいあさ parle du matin, あさ. Le soir, ce serait まいばん.
+- 朝は、あまり牛乳を飲みません。 = « Le matin, je n'en bois pas beaucoup » : c'est presque le contraire. まいあさ dit que j'en bois tous les matins.
 = 毎朝（まいあさ） : tous les matins. Je bois du lait tous les matins.
 
 # v5-p-ojisan | paraphrase | 5 | 伯父さん|おじさん
 ? 【あの人は、私のおじさんです。】
 + あの人は、父の弟です。
-- あの人は、父の妹です。 = Ce serait おばさん, ma tante
-- あの人は、父のお父さんです。 = Ce serait おじいさん, mon grand-père, avec un い long
-- あの人は、父の友達です。 = « un ami de mon père »
+> « C'est le petit frère de mon père » : おじさん veut dire « oncle », le frère du père ou de la mère.
+- あの人は、父の妹です。 = « C'est la petite sœur de mon père » : ce serait ma tante, おばさん. おじさん est un homme.
+- あの人は、父のお父さんです。 = « C'est le père de mon père » : ce serait mon grand-père, おじいさん, avec un い long. おじさん est mon oncle.
+- あの人は、父の友達です。 = « C'est un ami de mon père » : おじさん avec わたしの désigne quelqu'un de la famille, mon oncle.
 = おじさん : oncle, le frère du père ou de la mère. Cette personne est le petit frère de mon père.
 
 # v5-p-obaasan | paraphrase | 5 | おばあさん|おばあさん
 ? 【おばあさんは、京都に住んでいます。】
 + 父のお母さんは、京都に住んでいます。
-- 父のお姉さんは、京都に住んでいます。 = Ce serait おばさん, ma tante, sans あ long
-- 父のお父さんは、京都に住んでいます。 = Ce serait おじいさん, mon grand-père
-- 父のお兄さんは、京都に住んでいます。 = Ce serait おじさん, mon oncle
+> « La mère de mon père habite à Kyoto » : おばあさん veut dire « grand-mère », la mère du père ou de la mère.
+- 父のお姉さんは、京都に住んでいます。 = « La grande sœur de mon père » : ce serait ma tante, おばさん, sans あ long. おばあさん est ma grand-mère.
+- 父のお父さんは、京都に住んでいます。 = « Le père de mon père » : ce serait mon grand-père, おじいさん. おばあさん est une femme.
+- 父のお兄さんは、京都に住んでいます。 = « Le grand frère de mon père » : ce serait mon oncle, おじさん. おばあさん est ma grand-mère.
 = おばあさん : grand-mère, la mère du père ou de la mère. Ma grand-mère habite à Kyoto.
 
 # v5-p-yaoya | paraphrase | 5 | 八百屋|やおや
 ? 【あそこは、八百屋です。】
 + あそこで、野菜を売っています。
-- あそこで、薬を売っています。 = « On y vend des médicaments. »
-- あそこで、本を売っています。 = « On y vend des livres. »
-- あそこで、服を売っています。 = « On y vend des vêtements. »
+> « On vend des légumes là-bas » : やおや est le marchand de légumes, et やさい veut dire « légumes ».
+- あそこで、薬を売っています。 = « On y vend des médicaments » : ce serait une pharmacie. やおや vend des légumes et des fruits.
+- あそこで、本を売っています。 = « On y vend des livres » : ce serait une librairie, ほんや. やおや vend des légumes et des fruits.
+- あそこで、服を売っています。 = « On y vend des vêtements » : ce serait un magasin de vêtements. やおや vend des légumes et des fruits.
 = 八百屋（やおや） : marchand de légumes. On vend des légumes là-bas.
 
 # v5-p-yuubinkyoku | paraphrase | 5 | 郵便局|ゆうびんきょく
 ? 【ここは、郵便局です。】
 + ここで、切手やはがきを買います。
-- ここで、肉や魚を買います。 = « Ici, on achète de la viande et du poisson. »
-- ここで、電車やバスに乗ります。 = Ce serait えき, la gare
-- ここで、本や雑誌を借ります。 = Ce serait としょかん, la bibliothèque
+> « Ici, on achète des timbres et des cartes postales » : ゆうびんきょく est la poste, et c'est là que l'on en vend.
+- ここで、肉や魚を買います。 = « Ici, on achète de la viande et du poisson » : ce serait un magasin d'alimentation. ゆうびんきょく est la poste.
+- ここで、電車やバスに乗ります。 = « Ici, on prend le train et le bus » : ce serait la gare, えき. ゆうびんきょく est la poste.
+- ここで、本や雑誌を借ります。 = « Ici, on emprunte des livres » : ce serait la bibliothèque, としょかん. ゆうびんきょく est la poste.
 = 郵便局（ゆうびんきょく） : bureau de poste. On y achète des timbres et des cartes postales.
 
 # v5-p-kissaten | paraphrase | 5 | 喫茶店|きっさてん
 ? 【昨日、喫茶店へ行きました。】
 + 昨日、お茶やコーヒーを飲みに行きました。
-- 昨日、野菜や果物を買いに行きました。 = Ce serait やおや, le marchand de légumes
-- 昨日、本や雑誌を借りに行きました。 = Ce serait としょかん, la bibliothèque
-- 昨日、手紙やはがきを出しに行きました。 = Ce serait ゆうびんきょく, la poste
+> « Je suis allé boire un thé ou un café » : きっさてん est un café, un lieu où l'on boit quelque chose.
+- 昨日、野菜や果物を買いに行きました。 = « Je suis allé acheter des légumes et des fruits » : ce serait chez やおや, le marchand de légumes. きっさてん est un café.
+- 昨日、本や雑誌を借りに行きました。 = « Je suis allé emprunter des livres » : ce serait à la bibliothèque, としょかん. きっさてん est un café.
+- 昨日、手紙やはがきを出しに行きました。 = « Je suis allé envoyer une lettre » : ce serait à la poste, ゆうびんきょく. きっさてん est un café.
 = 喫茶店（きっさてん） : café, salon de thé. Hier, je suis allé boire un thé ou un café.
 
 # v5-p-genkan | paraphrase | 5 | 玄関|げんかん
 ? 【玄関は、あちらです。】
 + 家の入口は、あちらです。
-- 家の庭は、あちらです。 = « le jardin »
-- 家のお風呂は、あちらです。 = « la salle de bains »
-- 家の台所は、あちらです。 = « la cuisine »
+> « L'entrée de la maison est par là » : げんかん est l'endroit par où l'on entre dans une maison, comme いりぐち.
+- 家の庭は、あちらです。 = « Le jardin est par là » : にわ est dehors, avec des plantes. げんかん est l'entrée de la maison.
+- 家のお風呂は、あちらです。 = « La salle de bains est par là » : おふろ est l'endroit où l'on se lave. げんかん est l'entrée de la maison.
+- 家の台所は、あちらです。 = « La cuisine est par là » : だいどころ est l'endroit où l'on prépare les repas. げんかん est l'entrée de la maison.
 = 玄関（げんかん） : entrée d'une maison. L'entrée de la maison est par là.
 
 # v5-p-ototoshi | paraphrase | 5 | おととし|おととし
 ? 【おととし、日本へ来ました。】
 + ２年前に、日本へ来ました。
-- ２か月前に、日本へ来ました。 = « il y a deux mois »
-- ２週間前に、日本へ来ました。 = « il y a deux semaines »
-- １年前に、日本へ来ました。 = « il y a un an » : ce serait きょねん
+> « Il y a deux ans » : おととし veut dire « l'année d'avant l'année dernière », donc il y a deux ans.
+- ２か月前に、日本へ来ました。 = « Il y a deux mois » : かげつ compte les mois. おととし parle d'années : il y a deux ans.
+- ２週間前に、日本へ来ました。 = « Il y a deux semaines » : しゅうかん compte les semaines. おととし parle d'années : il y a deux ans.
+- １年前に、日本へ来ました。 = « Il y a un an » : ce serait きょねん, l'année dernière. おととし est encore un an plus tôt.
 = おととし : il y a deux ans. Je suis venu au Japon il y a deux ans.
 
 # v5-p-kyonen | paraphrase | 5 | 去年|きょねん
 ? 【去年、車を買いました。】
 + １年前に、車を買いました。
-- １か月前に、車を買いました。 = « il y a un mois » : ce serait せんげつ
-- １週間前に、車を買いました。 = « il y a une semaine » : ce serait せんしゅう
-- ３年前に、車を買いました。 = « il y a trois ans »
+> « Il y a un an » : きょねん veut dire « l'année dernière ».
+- １か月前に、車を買いました。 = « Il y a un mois » : ce serait せんげつ, le mois dernier. きょねん est l'année dernière.
+- １週間前に、車を買いました。 = « Il y a une semaine » : ce serait せんしゅう, la semaine dernière. きょねん est l'année dernière.
+- ３年前に、車を買いました。 = « Il y a trois ans » : c'est trop loin. きょねん est l'année dernière, donc il y a un an.
 = 去年（きょねん） : l'année dernière. J'ai acheté une voiture il y a un an.
 
 # v5-p-konban | paraphrase | 5 | 今晩|こんばん
 ? 【今晩、映画を見ます。】
 + 今日の夜、映画を見ます。
-- 明日の夜、映画を見ます。 = « demain soir »
-- 今日の午後、映画を見ます。 = « cet après-midi »
-- 明日の朝、映画を見ます。 = « demain matin »
+> « Ce soir » : こんばん et きょうのよる veulent dire la même chose, le soir d'aujourd'hui.
+- 明日の夜、映画を見ます。 = « Demain soir » : あした est demain. こんばん est le soir d'aujourd'hui.
+- 今日の午後、映画を見ます。 = « Cet après-midi » : ごご est l'après-midi. こんばん est le soir d'aujourd'hui.
+- 明日の朝、映画を見ます。 = « Demain matin » : ni le jour ni le moment ne vont. こんばん est le soir d'aujourd'hui.
 = 今晩（こんばん） : ce soir. Je regarde un film ce soir.
 
 # v5-p-kesa | paraphrase | 5 | 今朝|けさ
 ? 【今朝、雪が降りました。】
 + 今日の朝、雪が降りました。
-- 昨日の朝、雪が降りました。 = « hier matin »
-- 昨日の夜、雪が降りました。 = « hier soir » : ce serait ゆうべ
-- おとといの朝、雪が降りました。 = « avant-hier matin »
+> « Ce matin » : けさ et きょうのあさ veulent dire la même chose, le matin d'aujourd'hui.
+- 昨日の朝、雪が降りました。 = « Hier matin » : きのう est hier. けさ est le matin d'aujourd'hui.
+- 昨日の夜、雪が降りました。 = « Hier soir » : ce serait ゆうべ. けさ est le matin d'aujourd'hui.
+- おとといの朝、雪が降りました。 = « Avant-hier matin » : おととい est avant-hier. けさ est le matin d'aujourd'hui.
 = 今朝（けさ） : ce matin. Il a neigé ce matin.
 
 # v5-p-yuube | paraphrase | 5 | 昨夜|ゆうべ
 ? 【ゆうべ、早く寝ました。】
 + 昨日の夜、早く寝ました。
-- 昨日の昼、早く寝ました。 = « hier midi »
-- おとといの夜、早く寝ました。 = « avant-hier soir »
-- 昨日の夜、遅く寝ました。 = « tard » : le contraire
+> « Je me suis couché tôt hier soir » : ゆうべ et きのうのよる veulent dire la même chose, « hier soir ».
+- 昨日の昼、早く寝ました。 = « Hier midi » : ひる est le milieu de la journée. ゆうべ est hier soir.
+- おとといの夜、早く寝ました。 = « Avant-hier soir » : おととい est avant-hier. ゆうべ est hier soir.
+- 昨日の夜、遅く寝ました。 = « Hier soir, je me suis couché tard » : le moment est bon, mais おそく, « tard », est le contraire de はやく, « tôt ».
 = 昨夜（ゆうべ） : hier soir. Je me suis couché tôt hier soir.
 
 # v5-p-yuuhan | paraphrase | 5 | 夕飯|ゆうはん
 ? 【もう、夕飯を食べましたか。】
 + もう、晩ご飯を食べましたか。
-- もう、朝ご飯を食べましたか。 = « le petit déjeuner »
-- もう、昼ご飯を食べましたか。 = « le déjeuner »
-- もう、お菓子を食べましたか。 = « les gâteaux »
+> « As-tu déjà dîné ? » : ゆうはん et ばんごはん veulent dire la même chose, le repas du soir.
+- もう、朝ご飯を食べましたか。 = « As-tu pris ton petit déjeuner ? » : あさごはん est le repas du matin. ゆうはん est celui du soir.
+- もう、昼ご飯を食べましたか。 = « As-tu déjeuné ? » : ひるごはん est le repas de midi. ゆうはん est celui du soir.
+- もう、お菓子を食べましたか。 = « As-tu mangé des gâteaux ? » : おかし veut dire « gâteaux, bonbons ». ゆうはん est le repas du soir.
 = 夕飯（ゆうはん） : dîner, comme ばんごはん. Avez-vous déjà dîné ?
 
 # v5-p-kirai | paraphrase | 5 | 嫌い|きらい
 ? 【私は、お酒が嫌いです。】
 + 私は、お酒が好きではありません。
-- 私は、お酒が大好きです。 = « J'adore l'alcool. » : le contraire
-- 私は、お酒を飲みたいです。 = « J'ai envie d'en boire. »
-- 私は、お酒を買いませんでした。 = « Je n'en ai pas acheté. »
+> « Je n'aime pas l'alcool » : きらい veut dire « que l'on n'aime pas », comme すきではありません.
+- 私は、お酒が大好きです。 = « J'adore l'alcool » : だいすき est le contraire de きらい, « que l'on n'aime pas ».
+- 私は、お酒を飲みたいです。 = « J'ai envie d'en boire » : quand on n'aime pas l'alcool, きらい, on n'a pas envie d'en boire.
+- 私は、お酒を買いませんでした。 = « Je n'en ai pas acheté » : la phrase ne parle pas d'achat. きらい dit seulement que je n'aime pas ça.
 = 嫌い（きらい） : qu'on n'aime pas, le contraire de すき. Je n'aime pas l'alcool.
 
 # v5-p-daisuki | paraphrase | 5 | 大好き|だいすき
 ? 【妹は、犬が大好きです。】
 + 妹は、犬がとても好きです。
-- 妹は、犬があまり好きではありません。 = « n'aime pas beaucoup »
-- 妹は、犬が少し好きです。 = « aime un peu »
-- 妹は、犬がとてもほしいです。 = « a très envie d'un chien »
+> « Elle aime beaucoup les chiens » : だいすき veut dire « aimer beaucoup », comme とてもすき.
+- 妹は、犬があまり好きではありません。 = « Elle n'aime pas beaucoup les chiens » : c'est presque le contraire. だいすき veut dire « aimer beaucoup ».
+- 妹は、犬が少し好きです。 = « Elle aime un peu les chiens » : すこし est trop faible. だいすき veut dire « aimer beaucoup ».
+- 妹は、犬がとてもほしいです。 = « Elle a très envie d'un chien » : ほしい veut dire « vouloir avoir ». On peut aimer les chiens sans en vouloir un.
 = 大好き（だいすき） : qu'on adore. Ma petite sœur aime beaucoup les chiens.
 
 # v5-p-oozei | paraphrase | 5 | 大勢|おおぜい
 ? 【駅に、人が大勢います。】
 + 駅に、人がたくさんいます。
-- 駅に、人が少しいます。 = « quelques personnes »
-- 駅に、人が一人います。 = « une personne »
-- 駅に、人があまりいません。 = « pas beaucoup de monde »
+> « Il y a beaucoup de monde » : おおぜい veut dire « beaucoup de gens », comme ひとがたくさん.
+- 駅に、人が少しいます。 = « Il y a quelques personnes » : すこし veut dire « un peu ». おおぜい, c'est beaucoup de gens.
+- 駅に、人が一人います。 = « Il y a une personne » : ひとり est une seule personne. おおぜい, c'est beaucoup de gens.
+- 駅に、人があまりいません。 = « Il n'y a pas beaucoup de monde » : c'est le contraire de おおぜい, « beaucoup de gens ».
 = 大勢（おおぜい） : nombreux, pour des personnes. Il y a beaucoup de monde à la gare.
 
 # v5-p-sukunai | paraphrase | 5 | 少ない|すくない
 ? 【この町は、店が少ないです。】
 + この町には、店があまりありません。
-- この町には、店がたくさんあります。 = « beaucoup de magasins » : le contraire
-- この町には、大きい店があります。 = « un grand magasin »
-- この町には、古い店がありません。 = « pas de vieux magasin »
+> « Il n'y a pas beaucoup de magasins » : すくない veut dire « peu nombreux », comme あまりありません.
+- この町には、店がたくさんあります。 = « Il y a beaucoup de magasins » : c'est le contraire de すくない, « peu nombreux ».
+- この町には、大きい店があります。 = « Il y a un grand magasin » : すくない parle du nombre de magasins, pas de leur taille.
+- この町には、古い店がありません。 = « Il n'y a pas de vieux magasins » : すくない dit qu'il y a peu de magasins. Il ne parle pas de leur âge.
 = 少ない（すくない） : peu nombreux, le contraire de おおい. Il n'y a pas beaucoup de magasins dans cette ville.
 
 # v5-p-sanpo | paraphrase | 5 | 散歩|さんぽ
 ? 【父は、毎朝散歩をします。】
 + 父は、毎朝外を歩きます。
-- 父は、毎朝外で働きます。 = « travaille dehors »
-- 父は、毎朝海で泳ぎます。 = « nage à la mer »
-- 父は、毎朝車を洗います。 = « lave la voiture »
+> « Mon père marche dehors tous les matins » : さんぽ veut dire « promenade », donc marcher dehors.
+- 父は、毎朝外で働きます。 = « Il travaille dehors » : はたらく veut dire « travailler ». さんぽ est une promenade.
+- 父は、毎朝海で泳ぎます。 = « Il nage à la mer » : およぐ veut dire « nager ». さんぽ, c'est marcher.
+- 父は、毎朝車を洗います。 = « Il lave la voiture » : あらう veut dire « laver ». さんぽ est une promenade.
 = 散歩（さんぽ） : promenade à pied. Mon père marche dehors tous les matins.
 
 # v5-p-souji | paraphrase | 5 | 掃除|そうじ
 ? 【昨日、部屋を掃除しました。】
 + 昨日、部屋をきれいにしました。
-- 昨日、部屋を明るくしました。 = « J'ai rendu la pièce plus claire. »
-- 昨日、部屋を借りました。 = « J'ai loué une chambre. »
-- 昨日、部屋を暖かくしました。 = « J'ai chauffé la pièce. »
+> « J'ai rendu la pièce propre » : そうじする veut dire « faire le ménage ». Après, la pièce est propre, きれい.
+- 昨日、部屋を明るくしました。 = « J'ai rendu la pièce plus lumineuse » : あかるい parle de la lumière. そうじする, c'est nettoyer.
+- 昨日、部屋を借りました。 = « J'ai loué une chambre » : かりる veut dire « emprunter, louer ». そうじする, c'est nettoyer.
+- 昨日、部屋を暖かくしました。 = « J'ai chauffé la pièce » : あたたかい parle de la chaleur. そうじする, c'est nettoyer.
 = 掃除（そうじ） : ménage. Hier, j'ai nettoyé la pièce.
 
 # v5-p-tsutomeru | paraphrase | 5 | 勤める|つとめる
 ? 【姉は、デパートに勤めています。】
 + 姉は、デパートで働いています。
-- 姉は、デパートで買い物をしています。 = « y fait des achats »
-- 姉は、デパートの近くに住んでいます。 = « habite à côté »
-- 姉は、デパートで昼ご飯を食べています。 = « y déjeune »
+> « Ma sœur travaille dans un grand magasin » : つとめる et はたらく parlent tous les deux de son travail. Seul le petit mot change : に, puis で.
+- 姉は、デパートで買い物をしています。 = « Elle y fait des achats » : かいもの, ce sont les clients. つとめる dit qu'elle y a son travail.
+- 姉は、デパートの近くに住んでいます。 = « Elle habite à côté » : すむ veut dire « habiter ». つとめる dit qu'elle y a son travail.
+- 姉は、デパートで昼ご飯を食べています。 = « Elle y déjeune » : on peut y manger sans y travailler. つとめる dit qu'elle y a son travail.
 = 勤める（つとめる） : être employé quelque part. Ma grande sœur travaille dans un grand magasin.
 
 # v5-p-kekkon | paraphrase | 5 | 結婚|けっこん
 ? 【兄は、結婚しています。】
 + 兄には、奥さんがいます。
-- 兄には、弟がいます。 = « a un petit frère »
-- 兄には、友達がいます。 = « a des amis »
-- 兄には、犬がいます。 = « a un chien »
+> « Il a une épouse » : けっこんしています veut dire « il est marié ». おくさん est la femme de quelqu'un.
+- 兄には、弟がいます。 = « Il a un petit frère » : おとうと est un petit frère. Être marié, c'est avoir une épouse, おくさん.
+- 兄には、友達がいます。 = « Il a des amis » : on peut en avoir sans être marié. けっこんしています dit qu'il a une épouse, おくさん.
+- 兄には、犬がいます。 = « Il a un chien » : cela n'a rien à voir avec le mariage. けっこんしています dit qu'il a une épouse, おくさん.
 = 結婚（けっこん） : mariage. Mon grand frère est marié, il a une épouse.
 
 # v5-p-hareru | paraphrase | 5 | 晴れる|はれる
 ? 【明日は、晴れるでしょう。】
 + 明日は、いい天気でしょう。
-- 明日は、雪でしょう。 = « il neigera »
-- 明日は、寒いでしょう。 = « il fera froid »
-- 明日は、曇りでしょう。 = « le ciel sera couvert »
+> « Il fera beau » : はれる veut dire que le ciel est dégagé, donc いいてんき, « beau temps ».
+- 明日は、雪でしょう。 = « Il neigera » : ゆき est la neige. はれる dit que le ciel sera dégagé.
+- 明日は、寒いでしょう。 = « Il fera froid » : il peut faire beau et froid. はれる parle du ciel, pas de la température.
+- 明日は、曇りでしょう。 = « Le ciel sera couvert » : くもり est le temps nuageux, le contraire de はれる, « se dégager ».
 = 晴れる（はれる） : se dégager, pour le ciel. Il fera sans doute beau demain.
 
 # v5-p-nomimono | paraphrase | 5 | 飲み物|のみもの
 ? 【冷蔵庫に、飲み物があります。】
 + 冷蔵庫に、お茶や牛乳があります。
-- 冷蔵庫に、肉や魚があります。 = « de la viande et du poisson »
-- 冷蔵庫に、りんごやバナナがあります。 = Ce serait くだもの, des fruits
-- 冷蔵庫に、卵やバターがあります。 = « des œufs et du beurre »
+> « Il y a du thé et du lait » : のみもの veut dire « boisson », et le thé et le lait se boivent.
+- 冷蔵庫に、肉や魚があります。 = « Il y a de la viande et du poisson » : cela se mange. のみもの veut dire « boisson ».
+- 冷蔵庫に、りんごやバナナがあります。 = « Il y a des pommes et des bananes » : ce sont des fruits, くだもの. のみもの veut dire « boisson ».
+- 冷蔵庫に、卵やバターがあります。 = « Il y a des œufs et du beurre » : cela se mange. のみもの veut dire « boisson ».
 = 飲み物（のみもの） : boisson. Il y a du thé et du lait au frigo.
 
 # v5-p-kudamono | paraphrase | 5 | 果物|くだもの
 ? 【テーブルの上に、果物があります。】
 + テーブルの上に、りんごやバナナがあります。
-- テーブルの上に、パンや卵があります。 = « du pain et des œufs »
-- テーブルの上に、水やお茶があります。 = Ce serait のみもの, des boissons
-- テーブルの上に、お皿やコップがあります。 = « des assiettes et des verres »
+> « Il y a des pommes et des bananes » : くだもの veut dire « fruits », et ce sont des fruits.
+- テーブルの上に、パンや卵があります。 = « Il y a du pain et des œufs » : ce ne sont pas des fruits. くだもの veut dire « fruits ».
+- テーブルの上に、水やお茶があります。 = « Il y a de l'eau et du thé » : ce sont des boissons, のみもの. くだもの veut dire « fruits ».
+- テーブルの上に、お皿やコップがあります。 = « Il y a des assiettes et des verres » : cela ne se mange pas. くだもの veut dire « fruits ».
 = 果物（くだもの） : fruit. Il y a des pommes et des bananes sur la table.
 
 # v5-p-gaikokujin | paraphrase | 5 | 外国人|がいこくじん
 ? 【山田さんの奥さんは、外国人です。】
 + 山田さんの奥さんは、日本人ではありません。
-- 山田さんの奥さんは、日本にいません。 = « n'est pas au Japon »
-- 山田さんの奥さんは、日本が好きではありません。 = « n'aime pas le Japon »
-- 山田さんの奥さんは、外国へ行きました。 = « est partie à l'étranger »
+> « La femme de Yamada n'est pas japonaise » : がいこくじん veut dire « personne d'un autre pays ».
+- 山田さんの奥さんは、日本にいません。 = « Elle n'est pas au Japon » : une étrangère peut vivre au Japon. がいこくじん dit d'où elle vient, pas où elle est.
+- 山田さんの奥さんは、日本が好きではありません。 = « Elle n'aime pas le Japon » : une étrangère peut l'aimer. がいこくじん dit seulement d'où elle vient.
+- 山田さんの奥さんは、外国へ行きました。 = « Elle est partie à l'étranger » : une Japonaise aussi peut partir. がいこくじん dit d'où elle vient.
 = 外国人（がいこくじん） : personne d'un autre pays. La femme de Yamada n'est pas japonaise.
 
 # v5-p-iriguchi | paraphrase | 5 | 入口|いりぐち
 ? 【ここは、入口です。】
 + ここから、入ってください。
-- ここから、出てください。 = Ce serait でぐち, la sortie
-- ここに、座ってください。 = « Asseyez-vous ici. »
-- ここに、名前を書いてください。 = « Écrivez votre nom ici. »
+> « Entrez par ici » : いりぐち veut dire « entrée », et はいる veut dire « entrer ».
+- ここから、出てください。 = « Sortez par ici » : ce serait la sortie, でぐち. いりぐち est l'entrée.
+- ここに、座ってください。 = « Asseyez-vous ici » : すわる va avec une chaise. いりぐち est l'endroit par où l'on entre.
+- ここに、名前を書いてください。 = « Écrivez votre nom ici » : ce serait une fiche. いりぐち est l'endroit par où l'on entre.
 = 入口（いりぐち） : entrée. Entrez par ici.
 
 # v5-p-hatachi | paraphrase | 5 | 二十歳|はたち
 ? 【姉は、はたちです。】
 + 姉は、２０年前に生まれました。
-- 姉は、２年前に生まれました。 = « il y a deux ans »
-- 姉は、１２年前に生まれました。 = « il y a douze ans »
-- 姉は、２２年前に生まれました。 = « il y a vingt-deux ans »
+> « Elle est née il y a vingt ans » : はたち veut dire « vingt ans », pour l'âge. Elle est donc née il y a vingt ans.
+- 姉は、２年前に生まれました。 = « Elle est née il y a deux ans » : ce serait un bébé, ふたつ. はたち veut dire « vingt ans ».
+- 姉は、１２年前に生まれました。 = « Elle est née il y a douze ans » : ce serait じゅうにさい. はたち veut dire « vingt ans ».
+- 姉は、２２年前に生まれました。 = « Elle est née il y a vingt-deux ans » : ce serait にじゅうにさい. はたち veut dire « vingt ans » tout juste.
 = 二十歳（はたち） : vingt ans, l'âge. Ma grande sœur est née il y a vingt ans.
 
 # v5-p-isogashii | paraphrase | 5 | 忙しい|いそがしい
 ? 【今週は、忙しいです。】
 + 今週は、暇ではありません。
-- 今週は、元気ではありません。 = « Je ne suis pas en forme. »
-- 今週は、楽しくありません。 = « Ce n'est pas amusant. »
-- 今週は、仕事がありません。 = « Je n'ai pas de travail. » : le contraire
+> « Je n'ai pas de temps libre » : いそがしい veut dire « occupé », le contraire de ひま, « libre ».
+- 今週は、元気ではありません。 = « Je ne suis pas en forme » : on peut être occupé et en forme. いそがしい dit qu'on a beaucoup à faire.
+- 今週は、楽しくありません。 = « Ce n'est pas amusant » : une semaine occupée peut être amusante. いそがしい dit qu'on a beaucoup à faire.
+- 今週は、仕事がありません。 = « Je n'ai pas de travail » : c'est le contraire. いそがしい dit qu'on a beaucoup à faire.
 = 忙しい（いそがしい） : occupé, le contraire de ひま. Je n'ai pas de temps libre cette semaine.
 
 # v5-p-otearai | paraphrase | 5 | お手洗い|おてあらい
 ? 【お手洗いは、どこですか。】
 + トイレは、どこですか。
-- お風呂は、どこですか。 = « la salle de bains »
-- 階段は、どこですか。 = « l'escalier »
-- 出口は、どこですか。 = « la sortie »
+> « Où sont les toilettes ? » : おてあらい est la façon polie de dire トイレ.
+- お風呂は、どこですか。 = « Où est la salle de bains ? » : おふろ est l'endroit où l'on prend un bain. おてあらい, ce sont les toilettes.
+- 階段は、どこですか。 = « Où est l'escalier ? » : かいだん sert à changer d'étage. おてあらい, ce sont les toilettes.
+- 出口は、どこですか。 = « Où est la sortie ? » : でぐち est l'endroit par où l'on sort. おてあらい, ce sont les toilettes.
 = お手洗い（おてあらい） : toilettes, en plus poli que トイレ. Où sont les toilettes ?
 
 # v5-p-omawarisan | paraphrase | 5 | おまわりさん|おまわりさん
 ? 【おまわりさんに、道を聞きました。】
 + 警官に、道を聞きました。
-- 医者に、道を聞きました。 = « à un médecin »
-- 店の人に、道を聞きました。 = « à un vendeur »
-- 外国人に、道を聞きました。 = « à un étranger »
+> « J'ai demandé mon chemin à un policier » : おまわりさん et けいかん veulent dire tous les deux « policier ».
+- 医者に、道を聞きました。 = « À un médecin » : いしゃ travaille à l'hôpital. おまわりさん est un policier.
+- 店の人に、道を聞きました。 = « À une personne du magasin » : みせのひと est un vendeur. おまわりさん est un policier.
+- 外国人に、道を聞きました。 = « À un étranger » : がいこくじん vient d'un autre pays. おまわりさん est un policier.
 = おまわりさん : policier, le mot de tous les jours pour けいかん. J'ai demandé mon chemin à un policier.
 
 # v5-p-isha | paraphrase | 5 | 医者|いしゃ
 ? 【母は、医者です。】
 + 母は、病院で働いています。
-- 母は、学校で働いています。 = « travaille dans une école »
-- 母は、銀行で働いています。 = « travaille dans une banque »
-- 母は、郵便局で働いています。 = « travaille à la poste »
+> « Elle travaille à l'hôpital » : いしゃ veut dire « médecin », et びょういん est l'hôpital.
+- 母は、学校で働いています。 = « Elle travaille dans une école » : ce serait un professeur, せんせい. いしゃ est un médecin.
+- 母は、銀行で働いています。 = « Elle travaille dans une banque » : ぎんこう est une banque. いしゃ, un médecin, travaille à l'hôpital.
+- 母は、郵便局で働いています。 = « Elle travaille à la poste » : ゆうびんきょく est la poste. いしゃ, un médecin, travaille à l'hôpital.
 = 医者（いしゃ） : médecin. Ma mère travaille à l'hôpital.
 
 # v5-p-urusai | paraphrase | 5 | うるさい|うるさい
 ? 【隣の部屋は、うるさいです。】
 + 隣の部屋は、静かではありません。
-- 隣の部屋は、きれいではありません。 = « n'est pas propre »
-- 隣の部屋は、広くありません。 = « n'est pas grande »
-- 隣の部屋は、明るくありません。 = « n'est pas claire »
+> « La pièce d'à côté n'est pas calme » : うるさい veut dire « bruyant », le contraire de しずか.
+- 隣の部屋は、きれいではありません。 = « Elle n'est pas propre » : une pièce propre peut être bruyante. うるさい parle du bruit.
+- 隣の部屋は、広くありません。 = « Elle n'est pas grande » : うるさい parle du bruit, pas de la taille. Il faut しずかではありません.
+- 隣の部屋は、明るくありません。 = « Elle n'est pas lumineuse » : うるさい parle du bruit, pas de la lumière. Il faut しずかではありません.
 = うるさい : bruyant, le contraire de しずか. La pièce d'à côté n'est pas calme.
 
 # v5-p-hoshii | paraphrase | 5 | 欲しい|ほしい
 ? 【新しい靴が欲しいです。】
 + 新しい靴を買いたいです。
-- 新しい靴を買いました。 = « J'en ai acheté. »
-- 新しい靴を売りたいです。 = « J'ai envie d'en vendre. »
-- 新しい靴をはいています。 = « J'en porte. »
+> « J'ai envie d'en acheter » : ほしい veut dire « vouloir avoir ». Pour avoir des chaussures, on veut les acheter.
+- 新しい靴を買いました。 = « J'en ai acheté » : si on les a déjà, on ne dit plus ほしい, « je voudrais avoir ».
+- 新しい靴を売りたいです。 = « J'ai envie d'en vendre » : うる veut dire « vendre ». ほしい, c'est vouloir avoir, pas s'en séparer.
+- 新しい靴をはいています。 = « J'en porte » : si on les a déjà aux pieds, on ne dit plus ほしい, « je voudrais avoir ».
 = 欲しい（ほしい） : qu'on a envie d'avoir. J'ai envie d'acheter de nouvelles chaussures.
 
 # v5-p-hajimaru | paraphrase | 5 | 始まる|はじまる
 ? 【授業は、九時に始まります。】
 + 授業は、九時からです。
-- 授業は、九時までです。 = « jusqu'à neuf heures » : c'est la fin
-- 授業は、九時間です。 = « dure neuf heures »
-- 授業は、九時半からです。 = « à partir de neuf heures et demie »
+> « Le cours est à partir de neuf heures » : はじまる veut dire « commencer », et から donne le début.
+- 授業は、九時までです。 = « Le cours est jusqu'à neuf heures » : まで donne la fin. はじまる, « commencer », parle du début.
+- 授業は、九時間です。 = « Le cours dure neuf heures » : きゅうじかん est une durée. きゅうじ est l'heure où le cours commence.
+- 授業は、九時半からです。 = « Le cours est à partir de neuf heures et demie » : はん ajoute une demi-heure. Le cours commence à neuf heures pile.
 = 始まる（はじまる） : commencer. Le cours commence à neuf heures.
 
 # v5-p-owaru | paraphrase | 5 | 終わる|おわる
 ? 【仕事は、五時に終わります。】
 + 仕事は、五時までです。
-- 仕事は、五時からです。 = « à partir de cinq heures » : c'est le début
-- 仕事は、五時間です。 = « dure cinq heures »
-- 仕事は、五時半までです。 = « jusqu'à cinq heures et demie »
+> « Le travail est jusqu'à cinq heures » : おわる veut dire « finir », et まで donne la fin.
+- 仕事は、五時からです。 = « Le travail est à partir de cinq heures » : から donne le début. おわる, « finir », parle de la fin.
+- 仕事は、五時間です。 = « Le travail dure cinq heures » : ごじかん est une durée. ごじ est l'heure où le travail finit.
+- 仕事は、五時半までです。 = « Le travail est jusqu'à cinq heures et demie » : はん ajoute une demi-heure. Il finit à cinq heures pile.
 = 終わる（おわる） : finir. Le travail finit à cinq heures.
 
 # v5-p-yuumei | paraphrase | 5 | 有名|ゆうめい
 ? 【この歌は、とても有名です。】
 + みんな、この歌を知っています。
-- みんな、この歌を習っています。 = « Tout le monde l'apprend. »
-- みんな、この歌が嫌いです。 = « Tout le monde la déteste. »
-- だれも、この歌を知りません。 = « Personne ne la connaît. » : le contraire
+> « Tout le monde connaît cette chanson » : ゆうめい veut dire « célèbre », donc connu de tous.
+- みんな、この歌を習っています。 = « Tout le monde l'apprend » : on peut connaître une chanson sans l'apprendre. ゆうめい veut dire « célèbre ».
+- みんな、この歌が嫌いです。 = « Tout le monde la déteste » : ゆうめい dit que la chanson est connue, pas qu'on ne l'aime pas.
+- だれも、この歌を知りません。 = « Personne ne la connaît » : c'est le contraire de ゆうめい, « célèbre ».
 = 有名（ゆうめい） : célèbre. Tout le monde connaît cette chanson.
 
 # o5-wa-desu-1 | ordre | 5 | gram:wa-desu

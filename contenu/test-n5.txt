@@ -145,145 +145,163 @@
 # n5-v23 | contexte | 5 | かぶる|かぶる
 ? そとは　あついですから、（　）を　かぶって　ください。
 + ぼうし
-- くつ = 靴 : « chaussure »
-- めがね = « lunettes »
-- うわぎ = 上着 : « veste, manteau »
+> « Chapeau » : かぶる se dit de ce que l'on met sur la tête. Il protège du soleil.
+- くつ = « Chaussures » : pour les pieds, on dit はく. La phrase dit かぶって, donc c'est pour la tête : ぼうし.
+- めがね = « Lunettes » : on dit かける. La phrase dit かぶって, donc c'est pour la tête : ぼうし.
+- うわぎ = « Veste » : pour le haut du corps, on dit きる, et il fait chaud. La phrase dit かぶって : il faut ぼうし.
 = かぶる se dit d'une chose que l'on met sur la tête. Il fait chaud dehors, mettez un chapeau.
 
 # n5-v24 | contexte | 5 | 杯|はい
 ? のどが　かわきましたから、みずを　２（　）　のみました。
 + はい
-- まい = 枚 compte les objets plats, comme le papier
-- さつ = 冊 compte les livres
-- ひき = 匹 compte les petits animaux
+> « Verres » : はい compte ce que l'on boit dans un verre ou une tasse, ici de l'eau.
+- まい = まい compte les choses plates, comme le papier. L'eau se compte en verres : はい.
+- さつ = さつ compte les livres et les cahiers. L'eau se compte en verres : はい.
+- ひき = ひき compte les petits animaux, comme les chats. L'eau se compte en verres : はい.
 = 杯（はい） compte les verres et les tasses. J'avais soif, j'ai bu deux verres d'eau.
 
 # n5-v25 | contexte | 5 | 忙しい|いそがしい
 ? こんしゅうは　しごとが　たくさん　あって、とても　（　）です。
 + いそがしい
-- ひま = 暇 : « loisirs, temps libre »
-- やさしい = 易しい : « facile, simple »
-- しずか = 静か : « calme, silencieux »
+> « Occupé » : la personne a beaucoup de travail cette semaine.
+- ひま = « Libre » : avec beaucoup de travail, c'est le contraire. Il faut いそがしい, « occupé ».
+- やさしい = « Facile » : le travail est nombreux, la phrase ne dit pas qu'il est simple. Quand on en a beaucoup, on est いそがしい.
+- しずか = « Calme » : しずか se dit d'un endroit ou d'une personne sans bruit. Avec beaucoup de travail, on est いそがしい.
 = 忙しい（いそがしい） : occupé. J'ai beaucoup de travail cette semaine, je suis très occupé.
 
 # n5-v26 | contexte | 5 | 弾く|ひく
 ? あねは、ピアノを　（　）のが　じょうずです。
 + ひく
-- する = On ne dit pas ピアノをする : する va avec les sports
-- うたう = 歌う : « chanter »
-- つくる = 作る : « faire, fabriquer »
+> « Jouer » d'un instrument à cordes ou à touches : on dit ピアノをひく.
+- する = « Faire » : する va avec les sports, comme テニスをする. Avec le piano, le japonais dit ひく.
+- うたう = « Chanter » : on chante une chanson, うたをうたう. Le piano, on en joue : ひく.
+- つくる = « Fabriquer » : la sœur ne construit pas de pianos ! Elle en joue bien : ひく.
 = Pour un instrument à cordes ou à clavier, on dit 弾く（ひく）. Ma grande sœur joue bien du piano.
 
 # n5-v27 | contexte | 5 | 閉める|しめる
 ? さむいですね。まどを　（　）　ください。
 + しめて
-- あけて = 開ける, « ouvrir », le contraire de ce que l'on veut
-- けして = 消す, « éteindre »
-- きて = 着る, « porter un vêtement »
+> « Fermez » : il fait froid, donc on ferme la fenêtre.
+- あけて = « Ouvrez » : il ferait encore plus froid ! C'est le contraire : しめて, « fermez ».
+- けして = « Éteignez » : けす se dit de la lumière ou de la télé. Une fenêtre, on la ferme : しめて.
+- きて = « Mettez » un vêtement : きる ne va pas avec une fenêtre. Quand il fait froid, on la ferme : しめて.
 = 閉める（しめる） : fermer. Il fait froid. Fermez la fenêtre, s'il vous plaît.
 
 # n5-v28 | contexte | 5 | 図書館|としょかん
 ? ほんを　かりたいですから、（　）へ　いきます。
 + としょかん
-- ゆうびんきょく = 郵便局 : « bureau de poste »
-- びょういん = 病院 : « hôpital »
-- ぎんこう = 銀行 : « banque »
+> « Bibliothèque » : c'est là que l'on emprunte un livre, ほんをかります.
+- ゆうびんきょく = « Bureau de poste » : on y achète des timbres. Pour emprunter un livre, on va à としょかん, la bibliothèque.
+- びょういん = « Hôpital » : on y va quand on est malade. Pour emprunter un livre, on va à としょかん, la bibliothèque.
+- ぎんこう = « Banque » : on peut y emprunter de l'argent, mais pas un livre. Il faut としょかん, la bibliothèque.
 = 図書館（としょかん） : bibliothèque. Je veux emprunter un livre, je vais à la bibliothèque.
 
 # n5-v29 | contexte | 5 | ゆっくりと|ゆっくりと
 ? すみません、わかりません。もう　すこし　（　）　はなして　ください。
 + ゆっくり
-- はやく = « vite » : ce serait encore plus difficile
-- ちょうど = « exactement, juste »
-- だんだん = « peu à peu »
+> « Lentement » : la personne n'a pas compris, donc elle demande de parler plus lentement.
+- はやく = « Vite » : elle comprendrait encore moins ! C'est le contraire : ゆっくり, « lentement ».
+- ちょうど = « Juste » : ちょうど se dit d'une heure ou d'un nombre exact. Pour mieux comprendre, on demande ゆっくり, « lentement ».
+- だんだん = « Petit à petit » : だんだん va avec quelque chose qui change. Pour mieux comprendre, on demande ゆっくり, « lentement ».
 = ゆっくり : lentement. Je ne comprends pas, parlez un peu plus lentement.
 
 # n5-v30 | contexte | 5 | 疲れる|つかれる
 ? たくさん　あるきましたから、（　）。すこし　やすみましょう。
 + つかれました
-- はれました = 晴れる, « se dégager », pour le ciel
-- はじまりました = 始まる, « commencer »
-- わすれました = 忘れる, « oublier »
+> « Je suis fatigué » : on a beaucoup marché, donc on propose de se reposer.
+- はれました = « Il fait beau » : はれる se dit du ciel. Si on veut se reposer après une longue marche, c'est qu'on est fatigué : つかれました.
+- はじまりました = « Ça a commencé » : はじまる se dit d'un cours ou d'un film. Après une longue marche, on est fatigué : つかれました.
+- わすれました = « J'ai oublié » : marcher ne fait pas oublier. Si on veut se reposer, c'est qu'on est fatigué : つかれました.
 = 疲れる（つかれる） : se fatiguer. J'ai beaucoup marché, je suis fatigué. Reposons-nous un peu.
 
 # n5-v31 | contexte | 5 | 切手|きって
 ? てがみを　だしますから、（　）を　１まい　ください。
 + きって
-- きっぷ = 切符（きっぷ）, « ticket de transport »
-- ざっし = 雑誌 : « magazine, périodique »
-- さいふ = 財布 : « bourse, porte-monnaie »
+> « Timbre » : pour envoyer une lettre, on colle un timbre. まい compte les choses plates.
+- きっぷ = « Billet » : attention, きっぷ ressemble à きって. Le billet sert à prendre le train, la lettre demande きって, un timbre.
+- ざっし = « Magazine » : on le lit, et il se compte avec さつ. Pour envoyer une lettre, il faut きって, un timbre.
+- さいふ = « Portefeuille » : on y met son argent. Pour envoyer une lettre, il faut きって, un timbre.
 = 切手（きって） : timbre. J'envoie une lettre, donnez-moi un timbre.
 
 # n5-v32 | paraphrase | 5 | 誕生日|たんじょうび
 ? 【ちちの　たんじょうびは、６がつ　１５にちです。】
 + ちちは、６がつ　１５にちに　うまれました。
-- ちちは、６がつ　１５にちに　けっこんしました。 = « Mon père s'est marié le 15 juin. »
-- ちちは、６がつ　１５にちに　くにへ　かえりました。 = « Mon père est rentré au pays le 15 juin. »
-- ちちは、６がつ　１５にちに　しごとを　やすみました。 = « Mon père n'a pas travaillé le 15 juin. »
+> « Mon père est né le 15 juin » : たんじょうび veut dire « anniversaire », le jour où l'on est né.
+- ちちは、６がつ　１５にちに　けっこんしました。 = « Il s'est marié le 15 juin » : けっこんする veut dire « se marier ». たんじょうび est le jour de la naissance.
+- ちちは、６がつ　１５にちに　くにへ　かえりました。 = « Il est rentré au pays le 15 juin » : かえる veut dire « rentrer ». たんじょうび est le jour de la naissance.
+- ちちは、６がつ　１５にちに　しごとを　やすみました。 = « Il n'a pas travaillé le 15 juin » : on peut travailler le jour de son anniversaire. たんじょうび est le jour de la naissance.
 = 誕生日（たんじょうび） : jour de la naissance. L'anniversaire de mon père est le 15 juin.
 
 # n5-v33 | paraphrase | 5 | まずい|まずい
 ? 【この　りんごは、まずいです。】
 + この　りんごは、おいしくないです。
-- この　りんごは、たかくないです。 = « n'est pas chère »
-- この　りんごは、おおきくないです。 = « n'est pas grosse »
-- この　りんごは、あたらしくないです。 = « n'est pas fraîche »
+> « Cette pomme n'est pas bonne » : まずい veut dire « mauvais » au goût, le contraire de おいしい.
+- この　りんごは、たかくないです。 = « Elle n'est pas chère » : まずい parle du goût, pas du prix. Il faut おいしくない.
+- この　りんごは、おおきくないです。 = « Elle n'est pas grosse » : まずい parle du goût, pas de la taille. Il faut おいしくない.
+- この　りんごは、あたらしくないです。 = « Elle n'est pas fraîche » : une pomme fraîche peut aussi être mauvaise. まずい parle seulement du goût.
 = まずい : mauvais au goût, le contraire de おいしい. Cette pomme n'est pas bonne.
 
 # n5-v34 | paraphrase | 5 | 一昨日|おととい
 ? 【おととい、えいがを　みました。】
 + ふつかまえに、えいがを　みました。
-- ２ねんまえに、えいがを　みました。 = « Il y a deux ans » se dit おととし
-- きのう、えいがを　みました。 = « hier », un jour plus tard
-- せんしゅう、えいがを　みました。 = « la semaine dernière »
+> « Il y a deux jours » : おととい veut dire « avant-hier », et ふつかまえ veut dire « il y a deux jours ».
+- ２ねんまえに、えいがを　みました。 = « Il y a deux ans » : ce serait おととし, un mot qui ressemble. おととい compte des jours, pas des années.
+- きのう、えいがを　みました。 = « Hier » : きのう est un jour plus tard. おととい est avant-hier.
+- せんしゅう、えいがを　みました。 = « La semaine dernière » : ce n'est pas assez précis, et souvent plus ancien. おととい est avant-hier, il y a deux jours.
 = おととい : avant-hier. J'ai vu un film il y a deux jours.
 
 # n5-v35 | paraphrase | 5 | 両親|りょうしん
 ? 【りょうしんは　おおさかに　すんで　います。】
 + ちちと　ははは　おおさかに　すんで　います。
-- あにと　おとうとは　おおさかに　すんで　います。 = Ce sont les frères : 兄弟
-- そふと　そぼは　おおさかに　すんで　います。 = Ce sont les grands-parents
-- おじと　おばは　おおさかに　すんで　います。 = Ce sont l'oncle et la tante
+> « Mon père et ma mère habitent à Osaka » : りょうしん veut dire « les parents », donc le père et la mère.
+- あにと　おとうとは　おおさかに　すんで　います。 = « Mon grand frère et mon petit frère » : ce serait きょうだい. りょうしん, ce sont le père et la mère.
+- そふと　そぼは　おおさかに　すんで　います。 = « Mon grand-père et ma grand-mère » : そふ et そぼ sont les grands-parents. りょうしん, ce sont le père et la mère.
+- おじと　おばは　おおさかに　すんで　います。 = « Mon oncle et ma tante » : おじ et おば ne sont pas mes parents. りょうしん, ce sont le père et la mère.
 = 両親（りょうしん） : les deux parents. Mes parents habitent à Osaka.
 
 # n5-v36 | paraphrase | 5 | 暇|ひま
 ? 【あしたは、ひまです。】
 + あしたは、いそがしくないです。
-- あしたは、さむくないです。 = « Il ne fera pas froid. »
-- あしたは、たのしくないです。 = « Ce ne sera pas amusant. »
-- あしたは、やすみでは　ありません。 = « Je ne suis pas en congé. »
+> « Demain, je ne suis pas occupé » : ひま veut dire « libre », le contraire de いそがしい.
+- あしたは、さむくないです。 = « Demain, il ne fera pas froid » : ひま parle de mon temps libre, pas du temps qu'il fait.
+- あしたは、たのしくないです。 = « Demain, ce ne sera pas amusant » : une journée libre peut être amusante. ひま dit que je n'ai rien à faire.
+- あしたは、やすみでは　ありません。 = « Demain, je ne suis pas en congé » : quand on travaille, on n'est pas libre. ひま dit que je n'ai rien à faire.
 = 暇（ひま） : qui a du temps libre. Demain, je ne suis pas occupé.
 
 # n5-v37 | paraphrase | 5 | 教える|おしえる
 ? 【やまださんは、リーさんに　にほんごを　おしえました。】
 + リーさんは、やまださんに　にほんごを　ならいました。
-- やまださんは、リーさんに　にほんごを　ならいました。 = Les rôles sont inversés : c'est Yamada le professeur
-- リーさんは、やまださんに　にほんごで　はなしました。 = « Lee a parlé en japonais à Yamada. »
-- やまださんは、リーさんと　にほんごを　ならいました。 = « Yamada a appris le japonais avec Lee. »
+> « Lee a appris le japonais avec Yamada » : si Yamada enseigne, おしえました, alors Lee apprend, ならいました.
+- やまださんは、リーさんに　にほんごを　ならいました。 = « Yamada a appris le japonais avec Lee comme professeur » : les rôles sont inversés. C'est Yamada qui enseigne.
+- リーさんは、やまださんに　にほんごで　はなしました。 = « Lee a parlé en japonais à Yamada » : はなす veut dire « parler ». La phrase parle d'un cours de japonais.
+- やまださんは、リーさんと　にほんごを　ならいました。 = « Yamada a appris le japonais avec Lee » : ils seraient élèves tous les deux. Ici, Yamada est le professeur.
 = 教える, enseigner, et 習う, apprendre de quelqu'un, décrivent la même scène des deux côtés. Yamada a enseigné le japonais à Lee.
 
 # n5-v38 | paraphrase | 5 | 留学生|りゅうがくせい
 ? 【アンさんは、りゅうがくせいです。】
 + アンさんは、がいこくから　べんきょうに　きました。
-- アンさんは、がいこくから　あそびに　きました。 = Elle serait touriste
-- アンさんは、がいこくで　はたらいて　います。 = « Elle travaille à l'étranger. »
-- アンさんは、だいがくの　せんせいです。 = « Elle est professeur à l'université. »
+> « Anne est venue de l'étranger pour étudier » : りゅうがくせい veut dire « étudiant étranger ».
+- アンさんは、がいこくから　あそびに　きました。 = « Elle est venue de l'étranger pour s'amuser » : ce serait une touriste. りゅうがくせい vient pour étudier.
+- アンさんは、がいこくで　はたらいて　います。 = « Elle travaille à l'étranger » : りゅうがくせい est une étudiante, pas quelqu'un qui travaille.
+- アンさんは、だいがくの　せんせいです。 = « Elle est professeur à l'université » : りゅうがくせい est une étudiante. Le professeur, c'est せんせい.
 = 留学生（りゅうがくせい） : étudiant venu de l'étranger. Anne est venue de l'étranger pour étudier.
 
 # n5-v39 | paraphrase | 5 | 洗濯|せんたく
 ? 【きのう、せんたくを　しました。】
 + きのう、ふくを　あらいました。
-- きのう、へやを　きれいに　しました。 = C'est 掃除, le ménage
-- きのう、ふくを　かいました。 = « J'ai acheté des vêtements. »
-- きのう、からだを　あらいました。 = « Je me suis lavé. »
+> « J'ai lavé des vêtements » : せんたく veut dire « lessive », donc laver des vêtements, ふく.
+- きのう、へやを　きれいに　しました。 = « J'ai nettoyé la pièce » : ce serait le ménage, そうじ. せんたく se fait avec des vêtements.
+- きのう、ふくを　かいました。 = « J'ai acheté des vêtements » : かう veut dire « acheter ». せんたく, c'est les laver.
+- きのう、からだを　あらいました。 = « Je me suis lavé » : からだ est le corps. せんたく se fait avec des vêtements.
 = 洗濯（せんたく） : lessive. J'ai lavé des vêtements hier.
 
 # n5-v40 | paraphrase | 5 | 台所|だいどころ
 ? 【ここは　だいどころです。】
 + ここで　りょうりを　します。
-- ここで　ねます。 = On dort dans une chambre
-- ここで　ふくを　かいます。 = On achète des vêtements dans un magasin
-- ここで　てがみを　だします。 = On envoie une lettre à la poste
+> « Ici, on cuisine » : だいどころ est la cuisine, la pièce où l'on prépare les repas.
+- ここで　ねます。 = « Ici, on dort » : ce serait une chambre. だいどころ est la pièce où l'on prépare les repas.
+- ここで　ふくを　かいます。 = « Ici, on achète des vêtements » : ce serait un magasin. だいどころ est la pièce où l'on prépare les repas.
+- ここで　てがみを　だします。 = « Ici, on envoie des lettres » : ce serait la poste, ゆうびんきょく. だいどころ est la pièce où l'on prépare les repas.
 = 台所（だいどころ） : cuisine, la pièce. C'est ici que l'on cuisine.
 
 # n5-g4 | forme | 5 | gram:o

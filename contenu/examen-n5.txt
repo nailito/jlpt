@@ -3,145 +3,163 @@ Examen blanc N5 : questions jamais posées à l'entraînement. Même format que 
 # e5-kasa | contexte | 5 | 傘|かさ
 ? 雨が降っていますから、（　）を持って行きましょう。
 + かさ
-- かぎ
-- きっぷ
-- さいふ
+> « Parapluie » : il pleut, donc on en emporte un.
+- かぎ = « Clé » : elle ne protège pas de la pluie. Quand il pleut, on prend かさ, un parapluie.
+- きっぷ = « Billet » : il ne protège pas de la pluie. Quand il pleut, on prend かさ, un parapluie.
+- さいふ = « Portefeuille » : il ne protège pas de la pluie. Quand il pleut, on prend かさ, un parapluie.
 = Il pleut, prenons un parapluie.
 
 # e5-kusuri | contexte | 5 | 薬|くすり
 ? 風邪をひきましたから、（　）を飲んで、早く寝ます。
 + くすり
-- ごはん = 食べる, pas 飲む
-- たばこ = 吸う, pas 飲む
-- パン = 食べる, pas 飲む
+> « Médicament » : on a un rhume, et en japonais un médicament se « boit » : くすりをのみます.
+- ごはん = « Repas » : on dit ごはんをたべます. Avec のんで, et pour soigner un rhume, il faut くすり, un médicament.
+- たばこ = « Cigarette » : on dit たばこをすいます, et elle ne soigne pas un rhume. Avec のんで, il faut くすり, un médicament.
+- パン = « Pain » : on dit パンをたべます. Avec のんで, et pour soigner un rhume, il faut くすり, un médicament.
 = En japonais, on « boit » un médicament : 薬を飲む. J'ai un rhume, je prends un médicament et je me couche tôt.
 
 # e5-kaidan | contexte | 5 | 階段|かいだん
 ? エレベーターがありませんから、（　）で三階へ行きます。
 + かいだん
-- ろうか
-- げんかん
-- もん
+> « Escalier » : sans ascenseur, on monte au troisième étage par l'escalier.
+- ろうか = « Couloir » : il ne fait pas monter, il reste au même étage. Pour monter, il faut かいだん, l'escalier.
+- げんかん = « Entrée » de la maison : on y enlève ses chaussures. Pour monter au troisième étage, il faut かいだん, l'escalier.
+- もん = « Portail » : on passe par là pour entrer, pas pour monter. Il faut かいだん, l'escalier.
 = Il n'y a pas d'ascenseur, je monte au troisième étage par l'escalier.
 
 # e5-nugu | contexte | 5 | 脱ぐ|ぬぐ
 ? ここで靴を（　）、部屋に入ってください。
 + ぬいで
-- はいて = 履く : « mettre » des chaussures, le contraire
-- かぶって = かぶる : « mettre » un chapeau
-- きて = 着る : « mettre » un vêtement
+> « Enlevez » : au Japon, on enlève ses chaussures avant d'entrer.
+- はいて = « Mettez » aux pieds : c'est le contraire. Avant d'entrer dans la pièce, on enlève ses chaussures : ぬいで.
+- かぶって = « Mettez » sur la tête : かぶる se dit d'un chapeau. Des chaussures, avant d'entrer, on les enlève : ぬいで.
+- きて = « Mettez » un vêtement : きる se dit d'une chemise ou d'un pull. Des chaussures, avant d'entrer, on les enlève : ぬいで.
 = Enlevez vos chaussures ici avant d'entrer dans la pièce.
 
 # e5-migaku | contexte | 5 | 磨く|みがく
 ? 寝る前に、歯を（　）。
 + みがきます
-- せんたくします = 洗濯する : laver du linge
-- けします = 消す : éteindre
-- そうじします = 掃除する : nettoyer une pièce
+> « Je brosse » : se brosser les dents se dit はをみがきます.
+- せんたくします = « Je fais la lessive » : せんたくする se dit des vêtements. Les dents, on les brosse : みがきます.
+- けします = « J'éteins » : けす se dit de la lumière. Les dents, on les brosse : みがきます.
+- そうじします = « Je fais le ménage » : そうじする se dit d'une pièce. Les dents, on les brosse : みがきます.
 = Je me brosse les dents avant de me coucher.
 
 # e5-magaru | contexte | 5 | 曲がる|まがる
 ? 次の角を右に（　）ください。
 + まがって
-- のぼって = 登る : monter
-- おりて = 降りる : descendre d'un véhicule
-- はじめて = 始める : commencer
+> « Tournez » : au coin de la rue, on tourne à droite. みぎにまがります.
+- のぼって = « Montez » : のぼる se dit d'une montagne ou d'un escalier. Au coin d'une rue, on tourne : まがって.
+- おりて = « Descendez » : おりる se dit d'un train ou d'un bus. Au coin d'une rue, on tourne : まがって.
+- はじめて = « Commencez » : はじめる se dit d'un cours ou d'un travail. Au coin d'une rue, on tourne : まがって.
 = Tournez à droite au prochain coin de rue.
 
 # e5-mai | contexte | 5 | 枚|まい
 ? 八十円の切手を三（　）ください。
 + まい
-- さつ = 冊 compte les livres
-- だい = 台 compte les machines et les voitures
-- ほん = 本 compte les objets longs, comme les crayons
+> « Choses plates » : まい compte les timbres, le papier et les billets.
+- さつ = さつ compte les livres et les cahiers. Un timbre est plat : まい.
+- だい = だい compte les voitures et les machines. Un timbre est plat : まい.
+- ほん = ほん compte les choses longues, comme les crayons. Un timbre est plat : まい.
 = 枚（まい） compte les objets plats. Trois timbres à 80 yens, s'il vous plaît.
 
 # e5-yuumei | contexte | 5 | 有名|ゆうめい
 ? この歌は（　）ですから、みんな知っています。
 + ゆうめい
-- げんき
-- じょうず
-- しずか
+> « Célèbre » : tout le monde connaît cette chanson, しっています.
+- げんき = « En forme » : げんき se dit d'une personne. Une chanson que tout le monde connaît est célèbre : ゆうめい.
+- じょうず = « Doué » : じょうず se dit d'une personne. Une chanson que tout le monde connaît est célèbre : ゆうめい.
+- しずか = « Calme » : une chanson calme n'est pas connue pour autant. Si tout le monde la connaît, elle est ゆうめい, « célèbre ».
 = Cette chanson est célèbre, tout le monde la connaît.
 
 # e5-karui | contexte | 5 | 軽い|かるい
 ? このかばんは（　）ですから、子どもも持つことができます。
 + かるい
-- おもい
-- からい
-- ふとい
+> « Léger » : même un enfant peut porter ce sac.
+- おもい = « Lourd » : un enfant ne pourrait pas le porter. C'est le contraire : かるい, « léger ».
+- からい = « Épicé » : attention, からい ressemble à かるい. Il se dit d'un plat. Un sac facile à porter est かるい, « léger ».
+- ふとい = « Gros » : ふとい se dit d'un bras ou d'un crayon. Un sac facile à porter est léger : かるい.
 = Ce sac est léger, même un enfant peut le porter.
 
 # e5-kariru | contexte | 5 | 借りる|かりる
 ? ペンを忘れましたから、友達に（　）。
 + かりました
-- かしました = 貸す : prêter, l'action inverse
-- かえしました = 返す : rendre
-- うりました = 売る : vendre
+> « J'ai emprunté » : on a oublié son stylo, donc on en prend un à un ami pour un moment.
+- かしました = « J'ai prêté » : on ne peut pas prêter un stylo que l'on a oublié. C'est l'ami qui prête, et toi tu empruntes : かりました.
+- かえしました = « J'ai rendu » : on ne peut pas rendre un stylo que l'on n'a pas. On en emprunte un : かりました.
+- うりました = « J'ai vendu » : on ne peut pas vendre un stylo que l'on n'a pas. On en emprunte un : かりました.
 = J'ai oublié mon stylo, j'en ai emprunté un à un ami.
 
 # e5-suzushii | contexte | 5 | 涼しい|すずしい
 ? 夏ですが、山の上は（　）です。
 + すずしい
-- まるい
-- わかい
-- あまい
+> « Frais » : c'est l'été, mais en haut de la montagne il fait moins chaud. すずしい est une fraîcheur agréable.
+- まるい = « Rond » : まるい se dit d'une forme. Après « c'est l'été, mais », on parle du temps qu'il fait : すずしい.
+- わかい = « Jeune » : わかい se dit d'une personne. Après « c'est l'été, mais », on parle du temps qu'il fait : すずしい.
+- あまい = « Sucré » : あまい se dit d'un gâteau. Après « c'est l'été, mais », on parle du temps qu'il fait : すずしい.
 = C'est l'été, mais il fait frais en haut de la montagne.
 
 # e5-kouban | contexte | 5 | 交番|こうばん
 ? 道が分かりませんでしたから、（　）で聞きました。
 + こうばん
-- だいどころ
-- おふろ
-- ろうか
+> « Poste de police » : au Japon, c'est là que l'on demande son chemin.
+- だいどころ = « Cuisine » : on y prépare le repas. Quand on est perdu, on demande son chemin à こうばん, le poste de police.
+- おふろ = « Bain » : on s'y lave. Quand on est perdu, on demande son chemin à こうばん, le poste de police.
+- ろうか = « Couloir » : personne n'y donne le chemin. Quand on est perdu, on demande à こうばん, le poste de police.
 = Je ne trouvais pas mon chemin, j'ai demandé au poste de police.
 
 # e5-p-yasashii | paraphrase | 5 | 易しい|やさしい
 ? 【このテストは、やさしいです。】
 + このテストは、むずかしくないです。
-- このテストは、ながくないです。 = « n'est pas long »
-- このテストは、おもしろくないです。 = « n'est pas intéressant »
-- このテストは、みじかくないです。 = « n'est pas court »
+> « Ce test n'est pas difficile » : やさしい veut dire ici « facile », le contraire de むずかしい.
+- このテストは、ながくないです。 = « Il n'est pas long » : un test facile peut être long. やさしい ne parle pas de la durée.
+- このテストは、おもしろくないです。 = « Il n'est pas intéressant » : un test facile peut être intéressant. やさしい dit seulement qu'il est facile.
+- このテストは、みじかくないです。 = « Il n'est pas court » : un test facile peut être court ou long. やさしい ne parle pas de la durée.
 = 易しい（やさしい） : facile, le contraire de 難しい. Ce test n'est pas difficile.
 
 # e5-p-shokudou | paraphrase | 5 | 食堂|しょくどう
 ? 【ここは、しょくどうです。】
 + ここで、ごはんを食べます。
-- ここで、本を借ります。 = Ce serait 図書館, la bibliothèque
-- ここで、切手を買います。 = Ce serait 郵便局, la poste
-- ここで、服を洗います。 = « Ici, on lave des vêtements. »
+> « Ici, on mange » : しょくどう est la salle où l'on prend ses repas, comme une cantine.
+- ここで、本を借ります。 = « Ici, on emprunte des livres » : ce serait la bibliothèque, としょかん. しょくどう est la salle où l'on mange.
+- ここで、切手を買います。 = « Ici, on achète des timbres » : ce serait la poste, ゆうびんきょく. しょくどう est la salle où l'on mange.
+- ここで、服を洗います。 = « Ici, on lave des vêtements » : ce serait une laverie. しょくどう est la salle où l'on mange.
 = 食堂（しょくどう） : cantine, réfectoire. C'est l'endroit où l'on mange.
 
 # e5-p-maiban | paraphrase | 5 | 毎晩|まいばん
 ? 【まいばん、日本語を勉強します。】
 + 夜は、いつも日本語を勉強します。
-- 朝は、いつも日本語を勉強します。 = « le matin » : ce serait 毎朝
-- 夜は、ときどき日本語を勉強します。 = « parfois » : ce n'est pas tous les soirs
-- 朝は、ときどき日本語を勉強します。 = « parfois le matin »
+> « Le soir, j'étudie toujours le japonais » : まいばん veut dire « tous les soirs ». C'est pareil que « toujours, le soir ».
+- 朝は、いつも日本語を勉強します。 = « Le matin, j'étudie toujours » : あさ est le matin, et ce serait まいあさ. まいばん parle du soir.
+- 夜は、ときどき日本語を勉強します。 = « Le soir, j'étudie parfois » : ときどき veut dire « de temps en temps ». まいばん, c'est tous les soirs sans exception.
+- 朝は、ときどき日本語を勉強します。 = « Le matin, j'étudie parfois » : ni le moment ni la fréquence ne vont. まいばん veut dire « tous les soirs ».
 = 毎晩（まいばん） : tous les soirs. J'étudie le japonais tous les soirs.
 
 # e5-p-oba | paraphrase | 5 | 伯母さん|おばさん
 ? 【あの人は、わたしのおばさんです。】
 + あの人は、母のお姉さんです。
-- あの人は、母のお兄さんです。 = Ce serait おじさん, mon oncle
-- あの人は、母のお母さんです。 = Ce serait おばあさん, ma grand-mère, avec un あ long
-- あの人は、母のお父さんです。 = Ce serait おじいさん, mon grand-père
+> « C'est la grande sœur de ma mère » : おばさん veut dire « tante », la sœur du père ou de la mère.
+- あの人は、母のお兄さんです。 = « C'est le grand frère de ma mère » : ce serait mon oncle, おじさん. おばさん est une femme.
+- あの人は、母のお母さんです。 = « C'est la mère de ma mère » : ce serait ma grand-mère, おばあさん, avec un あ long. おばさん est ma tante.
+- あの人は、母のお父さんです。 = « C'est le père de ma mère » : ce serait mon grand-père, おじいさん. おばさん est ma tante.
 = おばさん : tante, la sœur du père ou de la mère. Cette personne est ma tante.
 
 # e5-p-kitanai | paraphrase | 5 | 汚い|きたない
 ? 【弟の部屋は、きたないです。】
 + 弟の部屋は、きれいではありません。
-- 弟の部屋は、ひろくありません。 = « n'est pas grande »
-- 弟の部屋は、しずかではありません。 = « n'est pas calme »
-- 弟の部屋は、あかるくありません。 = « n'est pas claire »
+> « Sa chambre n'est pas propre » : きたない veut dire « sale », le contraire de きれい.
+- 弟の部屋は、ひろくありません。 = « Elle n'est pas grande » : une grande chambre peut être sale. きたない ne parle pas de la taille.
+- 弟の部屋は、しずかではありません。 = « Elle n'est pas calme » : une chambre calme peut être sale. きたない ne parle pas du bruit.
+- 弟の部屋は、あかるくありません。 = « Elle n'est pas lumineuse » : une chambre lumineuse peut être sale. きたない ne parle pas de la lumière.
 = 汚い（きたない） : sale, le contraire de きれい. La chambre de mon petit frère n'est pas propre.
 
 # e5-p-hataraku | paraphrase | 5 | 働く|はたらく
 ? 【姉は、銀行で働いています。】
 + 姉は、銀行の仕事をしています。
-- 姉は、銀行の近くに住んでいます。 = « habite près de la banque »
-- 姉は、銀行でお金を借りました。 = « a emprunté de l'argent à la banque »
-- 姉は、銀行の前で待っています。 = « attend devant la banque »
+> « Elle fait un travail de banque » : はたらく veut dire « travailler », et しごとをする veut dire la même chose.
+- 姉は、銀行の近くに住んでいます。 = « Elle habite près de la banque » : すむ veut dire « habiter ». はたらく dit qu'elle y travaille.
+- 姉は、銀行でお金を借りました。 = « Elle a emprunté de l'argent à la banque » : ce serait une cliente. はたらく dit qu'elle y travaille.
+- 姉は、銀行の前で待っています。 = « Elle attend devant la banque » : まつ veut dire « attendre ». はたらく dit qu'elle y travaille.
 = 働く（はたらく） : travailler. Ma grande sœur travaille dans une banque.
 
 # e5-o-mashou | ordre | 5 | gram:masenka-mashou

@@ -17,17 +17,19 @@
 # n5-v3 | contexte | 5 | 冷たい|つめたい
 ? あついですね。（　）　ジュースを　のみませんか。
 + つめたい
-- さむい = 寒い : « froid (temps,...) »
-- すずしい = 涼しい : « frais, rafraîchissant »
-- ひくい = 低い : « bas, petit (taille) »
+> « Froid » au toucher : つめたい se dit d'une chose, ici un jus. Il fait chaud, une boisson bien froide fait envie.
+- さむい = « Froid » aussi, mais さむい se dit du temps qu'il fait. Pour une boisson, il faut つめたい.
+- すずしい = « Frais », mais すずしい se dit du temps ou d'un endroit. Pour une boisson, il faut つめたい.
+- ひくい = « Bas » : ひくい se dit d'une montagne ou d'une table. Une boisson que l'on sort du frigo est つめたい, « froide ».
 = 冷たい se dit d'une chose froide au toucher, 寒い du temps qu'il fait. Il fait chaud. Un jus de fruits bien frais ?
 
 # n5-v4 | paraphrase | 5 | 下手|へた
 ? 【わたしは　りょうりが　へたです。】
 + わたしは　りょうりが　じょうずでは　ありません。
-- わたしは　りょうりが　きらいです。 = « Je n'aime pas cuisiner. »
-- わたしは　りょうりが　だいすきです。 = « J'adore cuisiner. »
-- わたしは　りょうりを　しません。 = « Je ne cuisine pas. »
+> « Je ne suis pas doué en cuisine » : へた veut dire « pas doué ». C'est la même chose que じょうずではありません.
+- わたしは　りょうりが　きらいです。 = « Je n'aime pas cuisiner » : on peut mal cuisiner et aimer ça. へた dit seulement que je cuisine mal.
+- わたしは　りょうりが　だいすきです。 = « J'adore cuisiner » : la phrase ne dit pas si j'aime ça. へた dit seulement que je cuisine mal.
+- わたしは　りょうりを　しません。 = « Je ne cuisine pas » : へた dit que je cuisine mal, donc je cuisine quand même.
 = 下手（へた） est le contraire de 上手（じょうず）. Je ne cuisine pas bien.
 
 # n5-g1 | forme | 5 | gram:de

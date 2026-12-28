@@ -105,8 +105,9 @@ for q in questions:
         if nus: erreurs.append(f"{i} : kanji sans lecture {nus}")
     elif len(q["choix"]) != nb or len(set(q["choix"])) != nb or not all(q["choix"]): erreurs.append(f"{i} : il faut {nb} choix différents")
     if q["type"] != "ecoute_dictee" and len(q["raisons"]) != nb - 1 or not all(q["raisons"]): erreurs.append(f"{i} : raison manquante")
-    # Une phrase à trou dit pour chaque choix ce qu'il veut dire et pourquoi il va ou non : trop court, on ne comprend pas.
-    if q["type"] == "forme":
+    # Chaque choix dit ce qu'il veut dire et pourquoi il va ou non : trop court, on ne comprend pas.
+    # Reste à écrire pour le vocabulaire du N4 et du N3.
+    if q["type"] == "forme" or q["type"] in ("contexte", "paraphrase") and q["niveau"] == 5 or "pourquoi" in q:
         for t in (q.get("pourquoi", ""), *q["raisons"]):
             if len(sans_lectures(t)) < 40: erreurs.append(f"{i} : explication trop courte : {t}")
     if not q["phrase"] or not q["explication"]: erreurs.append(f"{i} : texte manquant")
