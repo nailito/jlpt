@@ -7,6 +7,7 @@ import type { Mot } from '../logique/types'
 import { CarteTest, etapeTrou, type Etape } from './CarteTri'
 import { Composer } from './Composer'
 import { useApplication } from './contexte'
+import { CorrectionDire } from './CorrectionDire'
 import { CorrectionRegle } from './CorrectionRegle'
 import { Dialogue } from './Dialogue'
 import { Avancement, Flashcards, MotsLecon, useFile, type Position, type Reprise } from './Etapes'
@@ -126,7 +127,7 @@ export function Exercices({ lecon, contenu, suite, noter, position, place, garde
 
 interface ProprietesExercice { exercice: Exercice; contenu: ContenuGrammaire; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }
 
-/** Après une erreur, la règle entière revient sous la correction. Celle d'une phrase à trou la contient déjà. */
+/** Après une phrase mal remise en ordre, la règle entière revient. Les autres corrections la contiennent déjà. */
 export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesExercice) {
   const { grammaireParId } = useApplication()
   const [rate, setRate] = useState(false)
@@ -150,15 +151,13 @@ export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesEx
       </CarteTest>
     )
   }
-  const { situation, choix, pourquoi, raisons } = regle.dire
+  const { situation, choix } = regle.dire
   const etape: Etape = {
     consigne: 'Que dis-tu ?',
     choix: choix.map((c) => ({ cle: c, vue: <span lang="ja"><Japonais>{c}</Japonais></span> })),
-    raisons,
-    pourquoi,
   }
   return (
-    <CarteTest etapes={[etape]} {...commandes} cle={`dire:${exercice.regle}`} rappel={rappel}>
+    <CarteTest etapes={[etape]} {...commandes} cle={`dire:${exercice.regle}`} correction={(choisi) => <CorrectionDire id={exercice.regle} dire={regle.dire} choisi={choisi} />}>
       {() => <><p className="consigne">{etape.consigne}</p><p className="demande-lecon"><Texte>{situation}</Texte></p></>}
     </CarteTest>
   )

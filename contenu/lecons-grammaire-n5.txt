@@ -279,7 +279,7 @@ mots: 辞書 食べる 書く 言う 難しい
 + À part, deux verbes | します → する、｛来|き｝ます → ｛来|く｝る | faire, venir
 quand: Dans le dictionnaire, entre amis, et dans beaucoup de règles à venir. Le son « e » devant ます : groupe 2. Le son « i » : souvent groupe 1, mais 見ます、起きます et います sont du groupe 2.
 faux: ｛飲|の｝みる > ｛飲|の｝む = 飲みます est du groupe 1 : « mi » devient « mu ».
-dire: Tu cherches 帰ります (rentrer) dans le dictionnaire. | ｛帰|かえ｝る = C'est la forme écrite dans le dictionnaire. 帰る est un う-verbe malgré sa fin en える : 帰ります perd ます, et り devient る. | ｛帰|かえ｝りる = Cette forme n'existe pas. On ne peut pas seulement remplacer ます par る, car 帰る est un う-verbe : c'est り qui devient る. | ｛帰|かえ｝ります = « Rentrer », à la forme polie. Elle est juste pour parler, mais les verbes ne sont jamais rangés sous cette forme dans un dictionnaire.
+dire: Tu cherches 帰ります (rentrer) dans le dictionnaire. | ｛帰|かえ｝る = C'est la forme écrite dans le dictionnaire. 帰る est un う-verbe malgré sa fin en える : 帰ります perd ます, et り devient る. | ｛帰|かえ｝りる = Cette forme n'existe pas. On ne peut pas seulement remplacer ます par る, car 帰る est un う-verbe : c'est り qui devient る. | ｛帰|かえ｝ります = « Rentrer. » C'est la forme polie. Elle est juste pour parler, mais les verbes ne sont jamais rangés sous cette forme dans un dictionnaire.
 ordre: ｛本|ほん｝を / ｛読|よ｝む / ｛時間|じかん｝が / ありません = Je n'ai pas le temps de lire.
 
 * forme-te | 4 5 6
@@ -394,7 +394,7 @@ ordre: ｛今日|きょう｝は / どこへ / も / ｛行|い｝かない = Au
 + Question entre amis | もう｛見|み｝た？ | Tu l'as déjà vu ?
 quand: Entre amis, à la place de ました. Elle sert aussi dans des règles comme たあとで et たり.
 faux: ｛飲|の｝んた > ｛飲|の｝んだ = 飲んで finit par で : il devient だ.
-dire: Tu dis à un ami que tu as lu ce livre. | この｛本|ほん｝、｛読|よ｝んだ。 = « Ce livre, je l'ai lu. » À un ami, on emploie la forme en た pour le passé, et 読む devient 読んだ. | この｛本|ほん｝、｛読|よ｝みた。 = Cette forme n'existe pas. On ne peut pas seulement remplacer ます par た : avec 読みます, み et た deviennent んだ. | この｛本|ほん｝、｛読|よ｝む。 = « Ce livre, je le lis » ou « je vais le lire ». 読む n'est pas au passé. Tu l'as déjà lu, donc il faut 読んだ.
+dire: Tu dis à un ami que tu as lu ce livre. | この｛本|ほん｝、｛読|よ｝んだ。 = « Ce livre, je l'ai lu. » À un ami, on emploie la forme en た pour le passé, et 読む devient 読んだ. | この｛本|ほん｝、｛読|よ｝みた。 = Cette forme n'existe pas. On ne peut pas seulement remplacer ます par た : avec 読みます, み et た deviennent んだ. | この｛本|ほん｝、｛読|よ｝む。 = « Ce livre, je vais le lire. » 読む n'est pas au passé. Tu l'as déjà lu, donc il faut 読んだ.
 ordre: ｛友|とも｝だち / と / ｛映画|えいが｝を / ｛見|み｝た = J'ai vu un film avec un ami.
 ou: ｛映画|えいが｝を / ｛友|とも｝だち / と / ｛見|み｝た
 

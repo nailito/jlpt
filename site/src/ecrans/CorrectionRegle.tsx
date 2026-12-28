@@ -9,14 +9,15 @@ import { Japonais, Texte } from './Texte'
 import { useGrammaire } from './useLecons'
 
 interface Proprietes { question: Question; versLecon?: boolean }
+interface ProprietesRegle { id?: string; /** Pour une question du test sans leçon. */ question?: Question; versLecon?: boolean }
 
 /** La règle demandée : son nom, son sens, quand l'employer et comment la construire. « versLecon » : hors d'un exercice en cours. */
-export function LaRegle({ question: q, versLecon }: Proprietes) {
+export function LaRegle({ id = '', question, versLecon }: ProprietesRegle) {
   const { grammaireParId } = useApplication()
   const { contenu, erreur } = useGrammaire()
-  const point = grammaireParId.get(q.lien?.slice(5) ?? '')
+  const point = grammaireParId.get(id)
   const regle = point && contenu?.regles[point.id]
-  const { titre, sens } = regleApprise(q, point)
+  const { titre, sens } = point ?? regleApprise(question!)
   const formes = regle ? formesExpliquees(regle) : []
   const lecon = versLecon && point && contenu?.lecons.find((l) => l.regles.includes(point.id))
   return (
@@ -49,7 +50,7 @@ export function CorrectionRegle({ question: q, choisi, versLecon }: Proprietes &
   return (
     <div className="details-correction correction-en-parties">
       <TaReponse question={q} choisi={choisi} />
-      <LaRegle question={q} versLecon={versLecon} />
+      <LaRegle id={id} question={q} versLecon={versLecon} />
       <DansLaPhrase jp={phraseRemplie(q)} fr={lireExplication(q).traduction!} pourquoi={q.pourquoi!} />
       {!juste && exemple && <AutreExemple {...exemple} />}
       {!juste && <AutresReponses question={q} choisi={choisi} />}

@@ -9,7 +9,7 @@ import type { Mot, PointGrammaire, Question } from '../logique/types'
 import { useApplication, useVise } from './contexte'
 import { CorrectionRegle } from './CorrectionRegle'
 import { Ecriture } from './Ecriture'
-import { AutresChoix, PhrasesExpliquees, type Choix } from './Explication'
+import { AutresChoix, type Choix } from './Explication'
 import { FicheMot } from './FicheMot'
 import { PasDEcoute } from './PauseEcoute'
 import { useDelai, useTouches } from './reponse'
@@ -25,8 +25,8 @@ interface Commandes {
   continuer: () => void
 }
 
-/** Une question d'une carte. Le premier choix est le bon. « raisons » : ce qu'était chaque mauvais choix, dans l'ordre. « pourquoi » : l'explication du bon ; chaque phrase a alors la sienne, écrite en entier. */
-export interface Etape { consigne: string; choix: Choix[]; raisons?: string[]; pourquoi?: string }
+/** Une question d'une carte. Le premier choix est le bon. « raisons » : ce qu'était chaque mauvais choix, dans l'ordre. */
+export interface Etape { consigne: string; choix: Choix[]; raisons?: string[] }
 
 const enChoix = (textes: string[], lang?: 'ja'): Choix[] => textes.map((t) => ({ cle: t, vue: <span lang={lang}>{t}</span> }))
 
@@ -91,8 +91,6 @@ interface Proprietes extends Commandes {
   etapes: Etape[]
   /** Sous le verdict. Une fonction reçoit la réponse donnée, null après « Je ne sais pas ». */
   correction?: ReactNode | ((choisi: string | null) => ReactNode)
-  /** Une règle entière, longue : sous le bouton pour signaler. */
-  rappel?: ReactNode
   /** Ce qui est posé, pour le signaler. */
   cle: string
   /** Ce qu'il faut retracer après une erreur. Absent si la carte ne montre pas de kanji à apprendre. */
@@ -104,13 +102,13 @@ interface Proprietes extends Commandes {
 }
 
 /** Quatre choix, « Je ne sais pas », puis la correction sous les boutons : rien ne bouge au-dessus. */
-export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, passerEcoute, children, noter, continuer }: Proprietes) {
+export function CarteTest({ etapes, cle: signale, correction, retrace, passerEcoute, children, noter, continuer }: Proprietes) {
   const [ordres] = useState(() => etapes.map((e) => melanger(e.choix.map((c) => c.cle))))
   const [rang, setRang] = useState(0)
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
   const pret = useDelai(corrige ? -1 : rang)
-  const { choix, raisons, pourquoi } = etapes[rang]
+  const { choix, raisons } = etapes[rang]
   const bon = choix[0].cle
   const juste = choisi === bon
   const repondre = async (cle: string | null) => {
@@ -151,13 +149,11 @@ export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, p
       <p className="verdict" role="status">
         {corrige && <span data-resultat={juste ? 'juste' : 'faux'}><strong>{juste ? 'Juste' : choisi === null ? 'À apprendre' : 'Faux'}</strong></span>}
       </p>
-      {corrige && pourquoi && <PhrasesExpliquees choix={choix} pourquoi={[pourquoi, ...(raisons ?? [])]} choisi={choisi} />}
-      {corrige && !pourquoi && raison && <p data-role="raison"><Texte>{choisi!}</Texte> : <Texte>{raison}</Texte></p>}
+      {corrige && raison && <p data-role="raison"><Texte>{choisi!}</Texte> : <Texte>{raison}</Texte></p>}
       {retracer}
-      {corrige && !pourquoi && !juste && raisons && <div className="details-correction"><AutresChoix choix={choix.map((c) => c.cle)} raisons={raisons} choisi={choisi} /></div>}
+      {corrige && !juste && raisons && <div className="details-correction"><AutresChoix choix={choix.map((c) => c.cle)} raisons={raisons} choisi={choisi} /></div>}
       {corrige && (typeof correction === 'function' ? correction(choisi) : correction)}
       {corrige && <Signaler cle={signale} choisi={choisi ?? ''} choix={choix.map((c) => c.cle)} />}
-      {corrige && rappel}
     </>
   )
 }

@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { autreExemple, exempleRegle, marquer, motAppris, phraseComplete, phraseEnOrdre, phraseRemplie, regleApprise, separerSens } from '../src/logique/correction-mot'
+import { autreExemple, exemplePhrase, exempleRegle, marquer, motAppris, phraseComplete, phraseEnOrdre, phraseRemplie, regleApprise, separerSens, separerTraduction } from '../src/logique/correction-mot'
 import { lireExplication } from '../src/logique/explication'
 import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
 import type { Mot, PointGrammaire, Question } from '../src/logique/types'
@@ -105,6 +105,24 @@ describe('correction d’une phrase à remettre en ordre', () => {
       expect(nu(phraseEnOrdre(x)).match(/【(.+)】/)?.[1], x.id).toBe(nu(x.choix[0]))
       expect(lireExplication(x).traduction, x.id).toBeTruthy()
       expect(regleApprise(x, points.get(x.lien?.slice(5) ?? '')).sens, x.id).toBeTruthy()
+    }
+  })
+})
+
+describe('correction de « Que dis-tu ? »', () => {
+  it('sépare la traduction de la raison', () => {
+    expect(separerTraduction('«\u00a0C’est tombé\u00a0!\u00a0» よ prévient.')).toEqual({ traduction: '«\u00a0C’est tombé\u00a0!\u00a0»', suite: 'よ prévient.' })
+    expect(separerTraduction('Cette phrase ne se dit pas. Il faut あの.')).toEqual({ traduction: 'Cette phrase ne se dit pas.', suite: 'Il faut あの.' })
+  })
+  it('choisit un exemple qui finit comme la phrase', () => {
+    const contenu = { lecons: [], regles: { r: { construire: [{ jp: '本です。' }, { jp: '本じゃありません。' }, { jp: '私は先生じゃありません。' }], repliques: [] } } } as unknown as ContenuGrammaire
+    expect(exemplePhrase('｛私|わたし｝は先生じゃありません。', 'r', contenu)?.jp).toBe('本じゃありません。')
+  })
+  it('trouve chaque partie pour toutes les règles du site', () => {
+    const contenu = JSON.parse(readFileSync('public/contenu/lecons-grammaire.json', 'utf8')) as ContenuGrammaire
+    for (const [id, { dire }] of Object.entries(contenu.regles)) {
+      for (const t of [dire.pourquoi, ...dire.raisons]) expect(separerTraduction(t).traduction, `${id} ${t}`).toBeTruthy()
+      expect(exemplePhrase(dire.choix[0], id, contenu), id).toBeTruthy()
     }
   })
 })

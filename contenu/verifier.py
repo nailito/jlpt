@@ -253,6 +253,8 @@ for l in g["lecons"]:
         if any(not x.get(c) for c in ("repliques", "construire", "quand", "piege", "dire", "ordre")): erreurs.append(f"{i} : {nom} incomplète"); continue
         if any(not 0 <= n < len(l["dialogue"]) for n in x["repliques"]): erreurs.append(f"{i} : {nom} renvoie à une réplique absente")
         for t in (x["dire"]["pourquoi"], *x["dire"]["raisons"]):
+            # La correction montre la traduction à part, puis la raison.
+            if not re.match(r"(«\s[^»]+[.!?…]\s»|[^«».]+(«\s[^»]+\s»)?\.) [^a-z,:]", t): erreurs.append(f"{i} : {nom} : commencer par « la traduction. », puis la raison, {t}")
             if len(re.sub(r"｛(.+?)\|.+?｝", r"\1", t)) < 60: erreurs.append(f"{i} : {nom} : explication trop courte : {t}")
         if len(set(x["dire"]["choix"])) != 3 or len(x["dire"]["raisons"]) != 2 or not all(x["dire"]["raisons"]): erreurs.append(f"{i} : {nom} : trois choix et deux raisons attendus")
         if x["piege"]["faux"] == x["piege"]["juste"]: erreurs.append(f"{i} : {nom} : piège identique à la phrase juste")

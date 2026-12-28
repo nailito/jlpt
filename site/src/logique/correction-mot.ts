@@ -13,6 +13,12 @@ export function separerSens(raison: string): { sens?: string; suite: string } {
   return suite ? { sens: minuscule(sens + precision), suite: suite[0].toUpperCase() + suite.slice(1) } : { suite: raison }
 }
 
+/** « Votre billet est tombé ! » よ sert à prévenir : la traduction d'une phrase entière, puis la raison. Sans traduction, la première phrase dit ce qui ne va pas : « Cette phrase ne se dit pas. » */
+export function separerTraduction(raison: string): { traduction?: string; suite: string } {
+  const [, traduction, suite] = /^(«\s[^»]+\s»|[^«».]+(?:«\s[^»]+\s»)?\.) (.+)$/s.exec(raison) ?? []
+  return suite ? { traduction, suite } : { suite: raison }
+}
+
 type Ecrit = Pick<Mot, 'ecriture' | 'lecture'>
 
 /** Le mot demandé, avec son sens dans cette phrase et la façon de l'employer. Il se lit dans l'explication : « 鍵（かぎ） : clé. On dit かぎをかける. » */
@@ -111,10 +117,20 @@ export function phraseEnOrdre(q: Question): string {
 }
 
 /** Un exemple de la règle, autre que la phrase de la question. De préférence avec la même forme : じゃありません pour じゃありません. Une règle sans autre exemple prend celui de son dialogue. */
-export function exempleRegle(q: Question, id: string, { lecons, regles }: ContenuGrammaire): { jp: string; fr: string } | undefined {
-  const { construire, repliques } = regles[id]
-  const dite = nu(q.phrase.replace('（　）', q.choix[0]))
-  const dialogue = lecons.find((l) => l.regles.includes(id))?.dialogue ?? []
-  const autres = [...construire, ...repliques.map((i) => dialogue[i])].filter((c) => !dite.includes(nu(c.jp).replace(/。$/, '')))
+export function exempleRegle(q: Question, id: string, contenu: ContenuGrammaire): { jp: string; fr: string } | undefined {
+  const autres = autresExemples(q.phrase.replace('（　）', q.choix[0]), id, contenu)
   return autres.find((c) => nu(c.jp).includes(nu(q.choix[0]))) ?? autres[0]
+}
+
+/** Un exemple qui finit le plus possible comme la phrase dite. */
+export function exemplePhrase(phrase: string, id: string, contenu: ContenuGrammaire): { jp: string; fr: string } | undefined {
+  const signes = (t: string) => [...nu(t).replace(/[。？！]$/, '')].reverse(), dite = signes(phrase)
+  const memeFin = (jp: string) => signes(jp).concat('').findIndex((s, i) => s !== dite[i])
+  return autresExemples(phrase, id, contenu).reduce<{ jp: string; fr: string } | undefined>((a, b) => (a && memeFin(a.jp) >= memeFin(b.jp) ? a : b), undefined)
+}
+
+function autresExemples(phrase: string, id: string, { lecons, regles }: ContenuGrammaire): { jp: string; fr: string }[] {
+  const { construire, repliques } = regles[id], dite = nu(phrase)
+  const dialogue = lecons.find((l) => l.regles.includes(id))?.dialogue ?? []
+  return [...construire, ...repliques.map((i) => dialogue[i])].filter((c) => !dite.includes(nu(c.jp).replace(/。$/, '')))
 }

@@ -35,7 +35,7 @@ export function CorrectionOrdre({ question: q, choisi, versLecon }: { question: 
         </ol>
         <p><Texte>{q.pourquoi!}</Texte></p>
       </Partie>
-      <LaRegle question={q} versLecon={versLecon} />
+      <LaRegle id={q.lien?.slice(5)} question={q} versLecon={versLecon} />
     </div>
   )
 }
