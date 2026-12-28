@@ -36,18 +36,18 @@
 ? ｛弟|おとうと｝は｛毎日|まいにち｝、｛公園|こうえん｝（　）サッカーをします。
 + で
 > « Au parc » : jouer au football est une action, et で marque le lieu où une action se passe.
-- に = に marque l'endroit où l'on est ou celui où l'on va. Ici, le petit frère fait une action dans le parc : il faut で.
-- を = を marque ce sur quoi porte l'action, et サッカーを prend déjà cette place. Le parc est seulement le lieu : il faut で.
-- が = が marque celui qui fait l'action. Cela voudrait dire que le parc joue au football ! C'est le petit frère qui joue : le parc prend で.
+- に = « à, vers » : に marque l'endroit où l'on est ou celui où l'on va. Ici, le petit frère fait une action dans le parc : il faut で.
+- を = « ce que l'on mange, lit, fait… » : を marque ce sur quoi porte l'action, et サッカーを prend déjà cette place. Le parc est seulement le lieu : il faut で.
+- が = « sujet : qui fait l'action » : が marque celui qui fait l'action. Cela voudrait dire que le parc joue au football ! C'est le petit frère qui joue : le parc prend で.
 = で marque le lieu de l'action. Mon petit frère joue au football au parc tous les jours.
 
 # n5-g2 | forme | 5 | gram:mou-mada
 ? 「｛昼|ひる｝ご｛飯|はん｝を｛食|た｝べましたか。」「いいえ、（　）。」
 + まだです
 > « Pas encore » : la personne répond non, mais elle va sans doute manger plus tard. C'est la réponse habituelle à « tu as déjà mangé ? ».
-- もうです = もう veut dire « déjà ». On dirait はい、もう食べました. Après いいえ, il faut le contraire : « pas encore », まだです.
-- あまりです = あまり veut dire « pas beaucoup » et demande un verbe négatif après lui. Il ne dit pas si le repas est déjà pris : il faut まだです.
-- だけです = だけ veut dire « seulement » et se colle derrière un mot : パンだけです, « seulement du pain ». Ici, il n'y a aucun mot devant : il faut まだです.
+- もうです = « déjà » : On dirait はい、もう食べました. Après いいえ, il faut le contraire : « pas encore », まだです.
+- あまりです = « pas beaucoup » : あまり demande un verbe négatif après lui. Il ne dit pas si le repas est déjà pris : il faut まだです.
+- だけです = « seulement » : だけ se colle derrière un mot : パンだけです, « seulement du pain ». Ici, il n'y a aucun mot devant : il faut まだです.
 = まだです : pas encore. « As-tu déjeuné ? » « Non, pas encore. »
 
 # n5-g3 | ordre | 5 | gram:kara-cause
@@ -152,8 +152,8 @@ N: 男の人は、昨日、何をしましたか。
 ? 友だちが来るので、｛飲|の｝み｛物|もの｝を｛冷蔵庫|れいぞうこ｝に（　）。
 + 入れておきました
 > « J'ai mis au frigo d'avance » : 入れる, c'est mettre quelque chose dedans, et 〜ておく dit qu'on le fait pour préparer la suite, ici l'arrivée des amis.
-- 入っておきました = 入る veut dire « entrer » soi-même. Avec 飲み物を, tu mets les boissons dans le frigo : il faut 入れる, « mettre dedans ».
-- 入ってありました = 入る veut dire « entrer », pas « mettre dedans », et il ne se dit pas avec てある. Avec 飲み物を, il faut 入れておきました.
+- 入っておきました = « entrer soi-même » : avec 飲み物を, tu mets les boissons dans le frigo. Il faut donc 入れる, « mettre dedans ».
+- 入ってありました = « entrer soi-même » : 入る ne veut pas dire « mettre dedans », et il ne se dit pas avec てある. Avec 飲み物を, il faut 入れておきました.
 - 入りました = « Je suis entré » : 入る se dit de ce qui entre tout seul. Avec 飲み物を, c'est toi qui mets les boissons : il faut 入れる.
 = ておく : faire à l'avance. Des amis viennent, j'ai mis des boissons au frigo.
 

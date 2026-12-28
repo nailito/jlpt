@@ -335,8 +335,8 @@
 ? ｛昨日|きのう｝は｛疲|つか｝れていて、｛歯|は｝も（　）｛寝|ね｝てしまった。
 + みがかずに
 > « Sans me brosser les dents » : ずに veut dire « sans faire ». On prend みがかない, on enlève ない et on ajoute ずに.
-- みがきずに = Cette forme n'existe pas : ずに prend la même base que ない. みがく donne みがかない, donc みがかずに.
-- みがくずに = Cette forme n'existe pas : ずに ne se colle pas à みがく. On part de みがかない, on enlève ない : みがかずに.
+- みがきずに = « forme qui n'existe pas » : ずに prend la même base que ない. みがく donne みがかない, donc みがかずに.
+- みがくずに = « forme qui n'existe pas » : ずに ne se colle pas à みがく. On part de みがかない, on enlève ない : みがかずに.
 - みがいたまま = « Avec les dents brossées » : tu les aurais donc brossées. Or tu étais trop fatigué pour le faire : みがかずに, « sans brosser ».
 = 〜ずに : sans faire, comme 〜ないで. Hier, j'étais si fatigué que je me suis couché sans me brosser les dents.
 
@@ -389,9 +389,9 @@
 ? 悪いことをしたのなら、すぐに（　）べきだ。
 + ｛謝|あやま｝る
 > « Tu dois t'excuser » : べきだ dit ce qui est juste de faire. Il suit la forme du dictionnaire, ici 謝る.
-- ｛謝|あやま｝り = 謝り est la forme que l'on a devant ます. べきだ suit la forme du dictionnaire, celle de base : 謝るべきだ.
-- ｛謝|あやま｝って = 謝って est la forme en て, comme dans 謝ってください. べきだ suit la forme du dictionnaire : 謝るべきだ.
-- ｛謝|あやま｝ろう = 謝ろう veut dire « excusons-nous ». C'est déjà une fin de phrase, et べきだ ne la suit pas : il faut 謝るべきだ.
+- ｛謝|あやま｝り = « début de “s'excuser” » : 謝り est la forme que l'on a devant ます. べきだ suit la forme du dictionnaire, celle de base : 謝るべきだ.
+- ｛謝|あやま｝って = « en s'excusant » : 謝って est la forme en て, comme dans 謝ってください. べきだ suit la forme du dictionnaire : 謝るべきだ.
+- ｛謝|あやま｝ろう = « excusons-nous » : C'est déjà une fin de phrase, et べきだ ne la suit pas : il faut 謝るべきだ.
 = 〜べきだ : on doit, c'est ce qui est bien. Si tu as mal agi, tu dois t'excuser tout de suite.
 
 # n3-g14 | forme | 3 | gram:wake-ni-wa-ikanai
@@ -416,7 +416,7 @@
 ? ｛君|きみ｝が電話をくれなかったら、大切な｛約束|やくそく｝を｛忘|わす｝れる（　）よ。
 + ところだった
 > « J'ai failli oublier » : ところだった dit que c'était tout près d'arriver, mais que ce n'est pas arrivé. L'appel t'a sauvé.
-- ことだった = ことだった voudrait dire « c'était le fait d'oublier ». Pour une chose presque arrivée et évitée grâce à l'appel, il faut ところだった.
+- ことだった = « c'était le fait d'oublier » : Pour une chose presque arrivée et évitée grâce à l'appel, il faut ところだった.
 - はずだった = « J'étais censé oublier » : はずだった parle d'une chose prévue. On ne prévoit pas d'oublier un rendez-vous : on a failli, ところだった.
 - ばかりだった = « Je ne faisais qu'oublier de plus en plus » : ばかりだった parle d'une chose qui empire. Ici, c'est presque arrivé une fois : ところだった.
 = 〜ところだった : avoir failli. Si tu ne m'avais pas appelé, j'allais oublier un rendez-vous important.
@@ -425,18 +425,18 @@
 ? ｛昨日|きのう｝見たドラマの｛続|つづ｝きが、（　）たまらない。
 + 気になって
 > « Je meurs d'envie de savoir » : てたまらない dit qu'un sentiment est très fort. Il suit la forme en て : 気になって.
-- 気になり = L'idée est bonne, mais たまらない ne suit pas 気になり. Pour dire « tellement que je n'en peux plus », il faut la forme en て : 気になって.
-- 気になる = 気になる est la forme de base. Devant たまらない, le verbe doit passer à la forme en て : 気になってたまらない.
-- 気になった = 気になった est le passé, et たまらない ne le suit pas. Même pour une série vue hier, il faut la forme en て : 気になって.
+- 気になり = « début de “intriguer” » : L'idée est bonne, mais たまらない ne suit pas 気になり. Pour dire « tellement que je n'en peux plus », il faut la forme en て : 気になって.
+- 気になる = « intriguer » : 気になる est la forme de base. Devant たまらない, le verbe doit passer à la forme en て : 気になってたまらない.
+- 気になった = « a intrigué » : 気になった est le passé, et たまらない ne le suit pas. Même pour une série vue hier, il faut la forme en て : 気になって.
 = 〜てたまらない : ne plus pouvoir se retenir de. Je meurs d'envie de connaître la suite de la série que j'ai vue hier.
 
 # n3-g18 | forme | 3 | gram:kiru
 ? この｛量|りょう｝は、一人では（　）よ。
 + 食べきれない
 > « Impossible de tout manger » : きる veut dire « faire jusqu'au bout ». 食べきれない dit que tu ne peux pas finir.
-- 食べかけない = かける veut dire « commencer sans finir », comme 食べかけのパン. Ici, il y en a trop pour finir : 食べきれない.
-- 食べ出せない = 出す veut dire « se mettre à ». Le problème n'est pas de commencer à manger, mais de finir une si grande quantité : 食べきれない.
-- 食べ｛合|あ｝えない = 合う veut dire « faire l'un avec l'autre ». Or 一人では dit que tu es tout seul. Tu ne peux pas finir : 食べきれない.
+- 食べかけない = « commencer sans finir » : かける s'emploie comme dans 食べかけのパン. Ici, il y en a trop pour finir : 食べきれない.
+- 食べ出せない = « se mettre à » : Le problème n'est pas de commencer à manger, mais de finir une si grande quantité : 食べきれない.
+- 食べ｛合|あ｝えない = « faire l'un avec l'autre » : Or 一人では dit que tu es tout seul. Tu ne peux pas finir : 食べきれない.
 = 〜きれない : ne pas pouvoir finir. Une seule personne ne peut pas tout manger.
 
 # n3-g19 | forme | 3 | gram:gachi-gimi
@@ -452,9 +452,9 @@
 ? ｛窓|まど｝を（　）っぱなしにして、出かけてしまった。
 + 開け
 > « En laissant ouvert » : っぱなし suit le verbe sans ます. 開けます donne 開けっぱなし, une fenêtre que l'on a oublié de fermer.
-- 開けて = L'idée est bonne, mais っぱなし ne suit pas la forme en て. On part de 開けます, on enlève ます : 開けっぱなし.
-- 開ける = L'idée est bonne, mais っぱなし ne suit pas 開ける. On part de 開けます, on enlève ます : 開けっぱなし.
-- 開いた = 開いた vient de 開く, « s'ouvrir tout seul ». Avec 窓を, c'est toi qui ouvres : 開けます, sans ます, donne 開けっぱなし.
+- 開けて = « forme en て » : L'idée est bonne, mais っぱなし ne suit pas la forme en て. On part de 開けます, on enlève ます : 開けっぱなし.
+- 開ける = « ouvrir » : L'idée est bonne, mais っぱなし ne suit pas 開ける. On part de 開けます, on enlève ます : 開けっぱなし.
+- 開いた = « s'est ouvert » : 開いた vient de 開く, « s'ouvrir tout seul ». Avec 窓を, c'est toi qui ouvres : 開けます, sans ます, donne 開けっぱなし.
 = 〜っぱなし : laisser tel quel. Je suis sorti en laissant la fenêtre ouverte.
 
 # n3-g21 | forme | 3 | gram:sasete-kudasai
@@ -462,7 +462,7 @@
 + 帰らせてください
 > « Laissez-moi rentrer » : させてください demande la permission de faire soi-même. Tu as de la fièvre, c'est toi qui veux partir.
 - 帰ってください = « Rentrez chez vous » : tu dirais à ton chef de partir ! C'est toi qui as de la fièvre et qui veux rentrer : 帰らせてください.
-- 帰られてください = Avec 帰られて, tu parlerais poliment du départ de ton chef. Or c'est toi qui veux rentrer, et tu demandes la permission : 帰らせてください.
+- 帰られてください = « rentrez, avec respect » : Avec 帰られて, tu parlerais poliment du départ de ton chef. Or c'est toi qui veux rentrer, et tu demandes la permission : 帰らせてください.
 - 帰らせてあげます = « Je vous laisse rentrer » : c'est toi qui donnerais la permission à ton chef. Ici, c'est toi qui la demandes : 帰らせてください.
 = 〜させてください : laissez-moi faire. Excusez-moi, chef, j'ai de la fièvre, permettez-moi de rentrer plus tôt.
 

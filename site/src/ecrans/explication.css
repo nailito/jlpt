@@ -44,21 +44,25 @@ main > .details-correction, .lecon > .details-correction { width: 100%; text-ali
 .phrases-expliquees div + div { margin-top: .75rem }
 /* La phrase entière ne doit pas se lire comme la suite du dernier mauvais choix. */
 .phrases-expliquees + [data-role="explication"] { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--trait) }
-/* La correction d'un mot : chaque partie a son titre, toujours à la même place. */
-.correction-mot { gap: 1rem }
-.correction-mot section + section { padding-top: 1rem; border-top: 1px solid var(--trait) }
-.correction-mot h2 { font-size: .8125rem; font-weight: 600; color: var(--secondaire) }
-.correction-mot p { margin: 0 }
-.correction-mot .phrase-expliquee { font-size: 1.125rem; line-height: 1.8 }
-.correction-mot .choix-ja { font-size: 1.125rem }
+/* La correction d’un mot ou d’une règle : chaque partie a son titre, toujours à la même place. */
+.correction-en-parties { gap: 1rem }
+.correction-en-parties section + section { padding-top: 1rem; border-top: 1px solid var(--trait) }
+.correction-en-parties h2 { font-size: .8125rem; font-weight: 600; color: var(--secondaire) }
+.correction-en-parties p { margin: 0 }
+.correction-en-parties .phrase-expliquee { font-size: 1.125rem; line-height: 1.8 }
+.correction-en-parties .choix-ja { font-size: 1.125rem }
 .mot-appris { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .875rem; padding-right: 52px; position: relative }
 .mot-appris > [lang="ja"] { font-size: 2rem; line-height: 1.6 }
 .mot-appris > [data-long] { font-size: 1.5rem }
 .mot-appris > p + p { font-size: 1.125rem; font-weight: 600 }
 .mot-appris > button { position: absolute; right: 0; top: .5rem }
-.correction-mot summary { display: flex; align-items: center; gap: .75rem; min-height: 44px; padding: 0; color: inherit }
-.correction-mot summary > .choix-ja { flex: none; max-width: 60% }
-.correction-mot summary::after { content: ""; flex: none; width: .5rem; height: .5rem; margin: 0 .375rem 0 auto; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg) }
-.correction-mot [open] > summary::after { transform: rotate(225deg) }
-.correction-mot summary::-webkit-details-marker { display: none }
-.correction-mot details > p { padding-bottom: .625rem }
+.correction-en-parties summary { display: flex; align-items: center; gap: .75rem; min-height: 44px; padding: .375rem 0; line-height: 1.4; color: inherit }
+.correction-en-parties summary > .choix-ja { flex: none; max-width: 60% }
+.correction-en-parties summary::after { content: ""; flex: none; width: .5rem; height: .5rem; margin: 0 .375rem 0 auto; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg) }
+.correction-en-parties [open] > summary::after { transform: rotate(225deg) }
+.correction-en-parties summary::-webkit-details-marker { display: none }
+.correction-en-parties details > p { padding-bottom: .625rem }
+.regle-apprise > [lang="ja"] { font-size: 1.375rem; line-height: 1.8 }
+/* Un titre avec plusieurs formes tient sur une ligne. */
+.regle-apprise > [data-long] { font-size: 1.125rem }
+.regle-apprise > p + p { font-size: 1.125rem; font-weight: 600; margin-bottom: .25rem }

@@ -106,11 +106,11 @@ for q in questions:
     elif len(q["choix"]) != nb or len(set(q["choix"])) != nb or not all(q["choix"]): erreurs.append(f"{i} : il faut {nb} choix différents")
     if q["type"] != "ecoute_dictee" and len(q["raisons"]) != nb - 1 or not all(q["raisons"]): erreurs.append(f"{i} : raison manquante")
     # Chaque choix dit ce qu'il veut dire et pourquoi il va ou non : trop court, on ne comprend pas.
-    # La correction d'un mot montre le sens de chaque choix à part, puis la raison : elle les sépare au « : ».
-    if q["type"] == "contexte":
-        for t in (q["pourquoi"], *q["raisons"]):
+    # La correction d'un mot ou d'une règle montre le sens de chaque choix à part, puis la raison : elle les sépare au « : ».
+    if q["type"] in ("contexte", "forme"):
+        for t in (*([q["pourquoi"]] if q["type"] == "contexte" else []), *q["raisons"]):
             if not re.match(r"« [^»]+ »[^:.]* : .", t): erreurs.append(f"{q['id']} : commencer par « le sens » : puis la raison, {t}")
-        if not re.match(r"[^A-Za-zÀ-ÿ]+ : .+\n.", q["explication"]): erreurs.append(f"{q['id']} : la dernière ligne commence par mot（lecture） : sens, puis la traduction")
+        if (q["type"] == "contexte" or not q.get("lien")) and not re.match(r"[^A-Za-zÀ-ÿ]+ : .+\n.", q["explication"]): erreurs.append(f"{q['id']} : la dernière ligne commence par mot（lecture） : sens, puis la traduction")
     if q["type"] in ("forme", "contexte", "paraphrase", "usage") or "pourquoi" in q:
         for t in (q.get("pourquoi", ""), *q["raisons"]):
             if len(sans_lectures(t)) < 40: erreurs.append(f"{i} : explication trop courte : {t}")

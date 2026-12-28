@@ -308,53 +308,53 @@
 ? ｛毎朝|まいあさ｝、この｛橋|はし｝（　）｛渡|わた｝って、｛学校|がっこう｝へ｛行|い｝きます。
 + を
 > « Traverser ce pont » : avec 渡る, « traverser », l'endroit que l'on traverse prend を.
-- が = が marque celui qui fait l'action : ce serait le pont qui traverse ! Celui qui traverse, c'est toi, et le pont prend を.
-- や = や relie deux noms, comme パンや牛乳, « du pain, du lait… ». Ici, après 橋 vient tout de suite le verbe 渡って : il faut を.
-- か = か sert à poser une question ou à dire « ou ». Ici, tu dis simplement ce que tu traverses : 橋 prend を.
+- が = « sujet : qui fait l'action » : が marque celui qui fait l'action : ce serait le pont qui traverse ! Celui qui traverse, c'est toi, et le pont prend を.
+- や = « et, dans une liste de noms » : や relie deux noms, comme パンや牛乳, « du pain, du lait… ». Ici, après 橋 vient tout de suite le verbe 渡って : il faut を.
+- か = « question » : か sert à poser une question ou à dire « ou ». Ici, tu dis simplement ce que tu traverses : 橋 prend を.
 = を marque le lieu que l'on traverse. Je passe ce pont tous les matins pour aller à l'école.
 
 # n5-g5 | forme | 5 | gram:ni
 ? ｛私|わたし｝は｛毎朝|まいあさ｝｛六時|ろくじ｝（　）｛起|お｝きます。
 + に
 > « À six heures » : c'est le moment où tu te lèves, et une heure précise prend に.
-- を = を marque ce sur quoi porte l'action, comme パンを食べます. Six heures n'est pas une chose que l'on lève : c'est le moment, avec に.
-- で = で marque le lieu ou le moyen, comme 駅で ou バスで. Ici, 六時 est le moment où tu te lèves : il faut に.
-- へ = へ marque la direction d'un déplacement, comme 学校へ. Ici, 六時 est une heure, pas un endroit où tu vas : il faut に.
+- を = « ce que l'on mange, lit, fait… » : を marque ce sur quoi porte l'action, comme パンを食べます. Six heures n'est pas une chose que l'on lève : c'est le moment, avec に.
+- で = « à, dans, avec » : で marque le lieu ou le moyen, comme 駅で ou バスで. Ici, 六時 est le moment où tu te lèves : il faut に.
+- へ = « vers » : へ marque la direction d'un déplacement, comme 学校へ. Ici, 六時 est une heure, pas un endroit où tu vas : il faut に.
 = に suit une heure précise. Je me lève à six heures tous les matins.
 
 # n5-g6 | forme | 5 | gram:de
 ? ｛駅|えき｝まで｛自転車|じてんしゃ｝（　）｛行|い｝きます。
 + で
 > « À vélo » : で marque ce que l'on utilise pour faire quelque chose. Ici, le vélo sert à aller à la gare.
-- に = に marquerait l'endroit où tu vas : « je vais au vélo ». Or tu vas à la gare, et le vélo est ton moyen de transport : il faut で.
-- を = を marque ce sur quoi porte l'action. Avec 行きます, « aller », le vélo est seulement ce que tu utilises : il faut で.
-- が = が marque celui qui fait l'action : ce serait le vélo qui va à la gare tout seul. Tu l'utilises pour y aller : il faut で.
+- に = « à, vers » : に marquerait l'endroit où tu vas : « je vais au vélo ». Or tu vas à la gare, et le vélo est ton moyen de transport : il faut で.
+- を = « ce que l'on mange, lit, fait… » : を marque ce sur quoi porte l'action. Avec 行きます, « aller », le vélo est seulement ce que tu utilises : il faut で.
+- が = « sujet : qui fait l'action » : が marque celui qui fait l'action : ce serait le vélo qui va à la gare tout seul. Tu l'utilises pour y aller : il faut で.
 = で marque le moyen. Je vais à la gare à vélo.
 
 # n5-g7 | forme | 5 | gram:kara-made
 ? ｛銀行|ぎんこう｝は、｛九時|くじ｝から｛三時|さんじ｝（　）です。
 + まで
 > « De neuf heures à trois heures » : から donne le début, まで donne la fin.
-- に = に donne un seul moment : « à trois heures ». Ici, 九時から donne le début, il faut donc la fin de la durée : まで.
-- へ = へ marque la direction vers un lieu, comme 銀行へ. Trois heures est la fin d'une durée, pas un lieu : il faut まで.
-- を = を marque ce sur quoi porte l'action, et il n'y a pas d'action ici. Après 九時から, « à partir de neuf heures », il faut まで, « jusqu'à ».
+- に = « à, vers » : に donne un seul moment : « à trois heures ». Ici, 九時から donne le début, il faut donc la fin de la durée : まで.
+- へ = « vers » : へ marque la direction vers un lieu, comme 銀行へ. Trois heures est la fin d'une durée, pas un lieu : il faut まで.
+- を = « ce que l'on mange, lit, fait… » : を marque ce sur quoi porte l'action, et il n'y a pas d'action ici. Après 九時から, « à partir de neuf heures », il faut まで, « jusqu'à ».
 = 〜から〜まで : de… à… La banque est ouverte de neuf heures à trois heures.
 
 # n5-g8 | forme | 5 | gram:ga-suki
 ? ｛弟|おとうと｝は、サッカー（　）とても｛上手|じょうず｝です。
 + が
 > « Bon au football » : avec 上手, « doué », ce que l'on sait bien faire prend が.
-- を = On pense à を à cause de « jouer au football », mais il n'y a pas de verbe ici. 上手 est un adjectif, et il demande が.
-- に = On pense à « bon à… » en français, mais 上手 ne se dit pas comme en français : ce que l'on sait bien faire prend が, サッカーが上手です.
-- へ = へ marque une direction, comme 公園へ. Le football n'est pas un endroit où l'on va : avec 上手, il faut が.
+- を = « ce que l'on mange, lit, fait… » : On pense à を à cause de « jouer au football », mais il n'y a pas de verbe ici. 上手 est un adjectif, et il demande が.
+- に = « à, vers » : On pense à « bon à… » en français, mais 上手 ne se dit pas comme en français : ce que l'on sait bien faire prend が, サッカーが上手です.
+- へ = « vers » : へ marque une direction, comme 公園へ. Le football n'est pas un endroit où l'on va : avec 上手, il faut が.
 = 上手 et 好き demandent が. Mon petit frère est très bon au football.
 
 # n5-g9 | forme | 5 | gram:aru-iru
 ? あそこに｛白|しろ｝い｛犬|いぬ｝が（　）。
 + います
 > « Il y a un chien » : pour dire qu'une personne ou un animal est quelque part, on utilise います.
-- あります = « Il y a » aussi, mais あります sert pour les choses et les plantes. Un chien est un animal : il faut います.
-- です = です veut dire « être » : « le chien est… », et on attend la suite. Pour dire qu'un chien se trouve là-bas, il faut います.
+- あります = « il y a, pour une chose » : « Il y a » aussi, mais あります sert pour les choses et les plantes. Un chien est un animal : il faut います.
+- です = « être » : on dirait « le chien est… », et on attendrait la suite. Pour dire qu'un chien se trouve là-bas, il faut います.
 - します = « Fait » : la phrase dirait « le chien fait », sans dire quoi. Pour dire qu'un chien se trouve là-bas, il faut います.
 = います pour les personnes et les animaux. Il y a un chien blanc là-bas.
 
@@ -362,7 +362,7 @@
 ? ｛昨日|きのう｝は、あまり（　）。
 + ｛寒|さむ｝くなかったです
 > « Il ne faisait pas froid » : 昨日 demande le passé, et あまり, « pas très », demande la négation. 寒くなかったです a les deux.
-- ｛寒|さむ｝いでした = Cette forme n'existe pas : le passé de 寒い se fait sur l'adjectif, 寒かったです. Et avec あまり, il faut en plus la négation : 寒くなかったです.
+- ｛寒|さむ｝いでした = « forme qui n'existe pas » : Le passé de 寒い se fait sur l'adjectif, 寒かったです. Et avec あまり, il faut en plus la négation : 寒くなかったです.
 - ｛寒|さむ｝かったです = « Il faisait froid » : c'est bien le passé, mais あまり, « pas très », demande la négation. Il faut 寒くなかったです.
 - ｛寒|さむ｝くないです = « Il ne fait pas froid » : la négation est là, mais au présent. Avec 昨日, « hier », il faut le passé : 寒くなかったです.
 = 寒い → 寒くなかったです. Il ne faisait pas très froid hier.
@@ -371,36 +371,36 @@
 ? ここは、とても（　）｛町|まち｝ですね。
 + ｛静|しず｝かな
 > « Une ville calme » : 静か est un な-adjectif. Devant un nom, ici 町, il garde な.
-- ｛静|しず｝か = 静か tout seul ne peut pas se coller à un nom. Devant 町, il faut ajouter な : 静かな町.
-- ｛静|しず｝かに = 静かに veut dire « calmement » et va avec un verbe, comme 静かに話す. Ici, il décrit 町, un nom : il faut 静かな.
-- ｛静|しず｝かの = の relie deux noms, comme 日本の町. 静か est un な-adjectif : devant 町, il prend な, pas の.
+- ｛静|しず｝か = « calme » : 静か tout seul ne peut pas se coller à un nom. Devant 町, il faut ajouter な : 静かな町.
+- ｛静|しず｝かに = « calmement » : 静かに va avec un verbe, comme 静かに話す. Ici, il décrit 町, un nom : il faut 静かな.
+- ｛静|しず｝かの = « forme mal construite » : の relie deux noms, comme 日本の町. 静か est un な-adjectif : devant 町, il prend な, pas の.
 = Un な-adjectif garde な devant un nom. C'est une ville très calme.
 
 # n5-g12 | forme | 5 | gram:te-lien
 ? この｛部屋|へや｝は、（　）｛明|あか｝るいです。
 + ｛広|ひろ｝くて
 > « Grande et lumineuse » : pour relier deux qualités, le premier い-adjectif passe à la forme 〜くて.
-- ｛広|ひろ｝いで = で relie après un な-adjectif ou un nom, comme 静かで. 広い finit par い : い devient くて, donc 広くて.
-- ｛広|ひろ｝く = 広く va devant un verbe, comme 広くなる, « devenir grand ». Pour relier deux qualités, « grande et lumineuse », il faut 広くて.
-- ｛広|ひろ｝いと = と veut dire « et » entre deux noms, comme パンと水. Entre deux adjectifs, il ne va pas : il faut 広くて.
+- ｛広|ひろ｝いで = « forme mal construite » : で relie après un な-adjectif ou un nom, comme 静かで. 広い finit par い : い devient くて, donc 広くて.
+- ｛広|ひろ｝く = « grand, devant un verbe » : 広く va devant un verbe, comme 広くなる, « devenir grand ». Pour relier deux qualités, « grande et lumineuse », il faut 広くて.
+- ｛広|ひろ｝いと = « et » : と relie deux noms, comme パンと水. Entre deux adjectifs, il ne va pas : il faut 広くて.
 = 広い → 広くて, pour relier deux qualités. Cette pièce est grande et lumineuse.
 
 # n5-g13 | forme | 5 | gram:naru
 ? ｛四月|しがつ｝になって、（　）なりました。
 + ｛暖|あたた｝かく
 > « Il s'est mis à faire doux » : devant なる, « devenir », un い-adjectif change son い en く.
-- ｛暖|あたた｝かい = 暖かい est la forme de base : elle ne se met pas juste devant なりました. Pour dire « devenir doux », い devient く.
-- ｛暖|あたた｝かいに = On met に devant なる après un nom ou un な-adjectif, comme 静かになる. 暖かい finit par い : il devient 暖かく.
-- ｛暖|あたた｝かくて = 暖かくて veut dire « il fait doux, et… » : cela relie deux idées. Ici, on dit seulement que le temps devient doux : il faut 暖かく.
+- ｛暖|あたた｝かい = « chaud, pour le temps » : 暖かい est la forme de base : elle ne se met pas juste devant なりました. Pour dire « devenir doux », い devient く.
+- ｛暖|あたた｝かいに = « forme mal construite » : On met に devant なる après un nom ou un な-adjectif, comme 静かになる. 暖かい finit par い : il devient 暖かく.
+- ｛暖|あたた｝かくて = « il fait doux, et » : cela relie deux idées. Ici, on dit seulement que le temps devient doux : il faut 暖かく.
 = 暖かい → 暖かくなる. Avec avril, le temps s'est réchauffé.
 
 # n5-g14 | forme | 5 | gram:tai
 ? ｛今度|こんど｝の｛休|やす｝みは、｛海|うみ｝へ（　）です。
 + ｛行|い｝きたい
 > « Je veux aller » : on prend 行きます, on enlève ます et on ajoute たい.
-- ｛行|い｝くたい = Cette forme n'existe pas : たい ne se colle pas à 行く. On part de 行きます, on enlève ます : 行きたい.
-- ｛行|い｝ってたい = Cette forme n'existe pas : たい ne se met pas après 行って. On part de 行きます, on enlève ます : 行きたい.
-- ｛行|い｝きたく = 行きたく est un morceau de 行きたくない, « ne pas vouloir aller ». Tout seul devant です, il ne va pas : il faut 行きたい.
+- ｛行|い｝くたい = « forme qui n'existe pas » : たい ne se colle pas à 行く. On part de 行きます, on enlève ます : 行きたい.
+- ｛行|い｝ってたい = « forme qui n'existe pas » : たい ne se met pas après 行って. On part de 行きます, on enlève ます : 行きたい.
+- ｛行|い｝きたく = « vouloir aller, forme coupée » : 行きたく est un morceau de 行きたくない, « ne pas vouloir aller ». Tout seul devant です, il ne va pas : il faut 行きたい.
 = 行きます → 行きたいです. J'aimerais aller à la mer aux prochaines vacances.
 
 # n5-g15 | forme | 5 | gram:ni-iku
@@ -408,26 +408,26 @@
 + ｛見|み｝に
 > « Aller pour voir » : le but d'un déplacement se dit avec le verbe sans ます + に. 見ます donne 見に行きました.
 - ｛見|み｝て = « J'ai vu les fleurs, puis je suis allé » : on ne dit pas où, et le but disparaît. Pour dire « aller voir », il faut 見に.
-- ｛見|み｝るに = L'idée est bonne, mais に ne se colle pas à 見る. On part de 見ます, on enlève ます : 見に行きました.
-- ｛見|み｝を = を suit un nom, et 桜を est déjà là. 見 est ici un verbe : pour dire « aller voir », il faut 見に.
+- ｛見|み｝るに = « forme mal construite » : L'idée est bonne, mais に ne se colle pas à 見る. On part de 見ます, on enlève ます : 見に行きました.
+- ｛見|み｝を = « la vue, objet » : を suit un nom, et 桜を est déjà là. 見 est ici un verbe : pour dire « aller voir », il faut 見に.
 = Base en 〜ます + に + 行く : aller faire. Je suis allé voir les cerisiers avec un ami.
 
 # n5-g16 | forme | 5 | gram:te-kudasai
 ? ｛図書館|としょかん｝の｛中|なか｝では、｛大|おお｝きい｛声|こえ｝で（　）ください。
 + ｛話|はな｝さないで
 > « Ne parlez pas » : pour demander de ne pas faire quelque chose, on dit 〜ないでください. 話す donne 話さない, puis 話さないで.
-- ｛話|はな｝しないで = Cette forme n'existe pas : le ない de 話す se fait avec さ, pas avec し. On dit 話さない, donc 話さないでください.
-- ｛話|はな｝さなくて = 話さなくて veut dire « je ne parle pas, et… » : cela donne une raison. Devant ください, pour demander, il faut 話さないで.
-- ｛話|はな｝すないで = Cette forme n'existe pas : ない ne se colle pas à 話す. す devient さ : 話さない, donc 話さないでください.
+- ｛話|はな｝しないで = « forme qui n'existe pas » : Le ない de 話す se fait avec さ, pas avec し. On dit 話さない, donc 話さないでください.
+- ｛話|はな｝さなくて = « je ne parle pas, et » : cela donne une raison. Devant ください, pour demander, il faut 話さないで.
+- ｛話|はな｝すないで = « forme qui n'existe pas » : ない ne se colle pas à 話す. す devient さ : 話さない, donc 話さないでください.
 = 〜ないでください : ne faites pas. Ne parlez pas fort dans la bibliothèque.
 
 # n5-g17 | forme | 5 | gram:te-iru
 ? ｛私|わたし｝の｛兄|あに｝は、｛東京|とうきょう｝に（　）。
 + ｛住|す｝んでいます
 > « Il habite » : habiter est un état qui dure, on le dit avec 〜ています. 住む donne 住んで, donc 住んでいます.
-- ｛住|す｝みています = Cette forme n'existe pas : un verbe en む change む en んで, comme 読む → 読んで. 住む donne 住んでいます.
-- ｛住|す｝んであります = 〜てあります décrit une chose préparée par quelqu'un, comme une fenêtre laissée ouverte. Pour ton frère qui habite quelque part, il faut 住んでいます.
-- ｛住|す｝むています = Cette forme n'existe pas : ています ne se colle pas à 住む. Il faut d'abord la forme en て : 住んで, puis います.
+- ｛住|す｝みています = « forme qui n'existe pas » : Un verbe en む change む en んで, comme 読む → 読んで. 住む donne 住んでいます.
+- ｛住|す｝んであります = « ne se dit pas ainsi » : 〜てあります décrit une chose préparée par quelqu'un, comme une fenêtre laissée ouverte. Pour ton frère qui habite quelque part, il faut 住んでいます.
+- ｛住|す｝むています = « forme qui n'existe pas » : ています ne se colle pas à 住む. Il faut d'abord la forme en て : 住んで, puis います.
 = 住んでいます : habiter, état qui dure. Mon grand frère habite à Tokyo.
 
 # n5-g18 | forme | 5 | gram:toki
@@ -435,7 +435,7 @@
 + とき
 > « Quand j'étais enfant » : とき après un nom avec の veut dire « à l'époque où ».
 - まえ = « Avant l'enfant » : cela ne dit pas de quelle époque on parle. Tu racontes ce que tu faisais quand tu étais enfant : il faut とき.
-- から = から ne se met pas après の. Et « parce que j'étais enfant » se dirait 子どもだったから. Ici, on donne l'époque : il faut とき.
+- から = « depuis, à partir de » : から ne se met pas après の. Et « parce que j'étais enfant » se dirait 子どもだったから. Ici, on donne l'époque : il faut とき.
 - あとで = « Après l'enfant » : cela n'a pas de sens. Tu jouais dans la rivière pendant ton enfance, pas après : il faut とき.
 = Nom + の + とき : à l'époque où. Quand j'étais enfant, je jouais souvent dans la rivière.
 
@@ -452,9 +452,9 @@
 ? ｛私|わたし｝は｛誕生日|たんじょうび｝に、｛友|とも｝だち（　）｛花|はな｝をもらいました。
 + に
 > « Recevoir d'un ami » : avec もらいます, la personne qui donne prend に.
-- が = が marque celui qui fait l'action : ce serait l'ami qui reçoit. Or c'est toi, 私は, qui as reçu les fleurs : l'ami prend に.
-- を = を marque ce que l'on reçoit, et c'est déjà 花を. L'ami est la personne qui donne : il prend に.
-- で = で marque le lieu ou le moyen, comme 店で. Un ami n'est ni l'un ni l'autre : c'est lui qui donne, il prend に.
+- が = « sujet : qui fait l'action » : が marque celui qui fait l'action : ce serait l'ami qui reçoit. Or c'est toi, 私は, qui as reçu les fleurs : l'ami prend に.
+- を = « ce que l'on mange, lit, fait… » : を marque ce que l'on reçoit, et c'est déjà 花を. L'ami est la personne qui donne : il prend に.
+- で = « à, dans, avec » : で marque le lieu ou le moyen, comme 店で. Un ami n'est ni l'un ni l'autre : c'est lui qui donne, il prend に.
 = 人に物をもらう : recevoir de quelqu'un. J'ai reçu des fleurs d'un ami pour mon anniversaire.
 
 # n5-g21 | forme | 5 | gram:nanika-nanimo

@@ -4,6 +4,7 @@ import { causeDe } from '../logique/questions'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
 import { CorrectionMot } from './CorrectionMot'
+import { CorrectionRegle } from './CorrectionRegle'
 import { Ecriture } from './Ecriture'
 import { Details, Explication, MorceauxEnOrdre, PhrasesExpliquees } from './Explication'
 import { Japonais, Texte, TexteALire } from './Texte'
@@ -32,6 +33,7 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
   const fr = donnee ?? (contenu && traductionDe(q, contenu))
   if (q.pieges) return <CorrectionDictee question={q} choisi={choisi} seule={seule} />
   if (q.type === 'contexte' && q.pourquoi) return <CorrectionMot question={q} mot={motsParId.get(q.lien?.slice(4) ?? '')} choisi={choisi} />
+  if (q.type === 'forme' && q.pourquoi) return <CorrectionRegle question={q} choisi={choisi} versLecon={seule} />
   const bon = q.choix[0]
   const juste = choisi === bon
   const passages = preuves(q)

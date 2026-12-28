@@ -1,7 +1,8 @@
 import { choixAvecKanji } from './ecriture'
 import { lireExplication } from './explication'
 import { avecLecture } from './niveaux'
-import type { Mot, Question } from './types'
+import type { ContenuGrammaire } from './lecons-grammaire'
+import type { Mot, PointGrammaire, Question } from './types'
 
 const NOMS_PROPRES = /^(Afrique|Amérique|Asie|Bouddha|Dieu|États-Unis|Europe|Japon|Noël|Nouvel An|Pôle|Tokyo|[A-Z]{2})/
 const minuscule = (t: string) => (NOMS_PROPRES.test(t) ? t : t[0].toLowerCase() + t.slice(1))
@@ -81,4 +82,22 @@ export function autreExemple(q: Question, mot?: Mot): { jp: string; fr: string }
   const p = mot?.phrase
   if (!p || p.fr.replaceAll("'", '’') === lireExplication(q).traduction) return null
   return { jp: marquer(p.lu ?? p.jp, mot), fr: p.fr }
+}
+
+/** La règle demandée. Une question du test sans leçon la donne dans son explication : « ないうちに : avant que. » */
+export function regleApprise(q: Question, point?: PointGrammaire): { titre: string; sens: string } {
+  if (point) return { titre: point.titre, sens: point.sens }
+  const [, titre, sens] = /^(.+?) : (.+?)\.?$/.exec(lireExplication(q).lignes[0])!
+  return { titre, sens }
+}
+
+/** La phrase avec le bon choix à la place du trou, marqué. */
+export const phraseRemplie = (q: Question) => q.phrase.replace('（　）', `【${q.choix[0]}】`)
+
+/** Un exemple de la règle, autre que la phrase de la question. De préférence avec la même forme : じゃありません pour じゃありません. Une règle sans autre exemple prend celui de son dialogue. */
+export function exempleRegle(q: Question, id: string, { lecons, regles }: ContenuGrammaire): { jp: string; fr: string } | undefined {
+  const { construire, repliques } = regles[id]
+  const dialogue = lecons.find((l) => l.regles.includes(id))?.dialogue ?? []
+  const autres = [...construire, ...repliques.map((i) => dialogue[i])].filter((c) => nu(c.jp) !== nu(q.phrase.replace('（　）', q.choix[0])))
+  return autres.find((c) => nu(c.jp).includes(nu(q.choix[0]))) ?? autres[0]
 }

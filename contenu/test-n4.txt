@@ -308,9 +308,9 @@
 ? ｛美術館|びじゅつかん｝の中では、｛写真|しゃしん｝を（　）。
 + ｛撮|と｝ってはいけません
 > « Il ne faut pas prendre de photos » : 〜てはいけません interdit. On part de la forme en て : 撮って, puis はいけません.
-- ｛撮|と｝るはいけません = L'idée est bonne, mais はいけません ne se colle pas à 撮る. Il faut la forme en て : 撮ってはいけません.
+- ｛撮|と｝るはいけません = « forme mal construite » : L'idée est bonne, mais はいけません ne se colle pas à 撮る. Il faut la forme en て : 撮ってはいけません.
 - ｛撮|と｝らなくてはいけません = « Il faut prendre des photos » : 〜なくてはいけません oblige. Dans un musée, on l'interdit plutôt : 撮ってはいけません.
-- ｛撮|と｝ったほうがいけません = Cette forme n'existe pas : 〜たほうが va avec いい, pour conseiller, « il vaut mieux ». Ici, c'est une interdiction : 撮ってはいけません.
+- ｛撮|と｝ったほうがいけません = « forme qui n'existe pas » : 〜たほうが va avec いい, pour conseiller, « il vaut mieux ». Ici, c'est une interdiction : 撮ってはいけません.
 = 〜てはいけない : il est interdit de. On ne prend pas de photos dans le musée.
 
 # n4-g5 | forme | 4 | gram:nakereba-naranai
@@ -319,16 +319,16 @@
 > « Tu n'es pas obligé de te lever » : 〜なくてもいい dit que ce n'est pas nécessaire. Le dimanche, on peut dormir.
 - ｛起|お｝きなければなりません = « Il faut se lever » : ce serait logique un jour de travail. Ici, ので donne le dimanche comme raison de rester au lit : 起きなくてもいいです.
 - ｛起|お｝きてはいけません = « Il est interdit de se lever » : personne ne l'interdit. Le dimanche, ce n'est simplement pas nécessaire : 起きなくてもいいです.
-- ｛起|お｝きないてもいいです = L'idée est bonne, mais cette forme n'existe pas. ない devient なくて devant もいい : 起きなくてもいいです.
+- ｛起|お｝きないてもいいです = « forme qui n'existe pas » : L'idée est bonne, mais cette forme n'existe pas. ない devient なくて devant もいい : 起きなくてもいいです.
 = 〜なくてもいい : ne pas être obligé. Demain c'est dimanche, je n'ai pas besoin de me lever tôt.
 
 # n4-g6 | forme | 4 | gram:hou-ga-ii
 ? ｛熱|ねつ｝があるなら、今日は出かけない（　）ですよ。
 + ほうがいい
 > « Il vaut mieux ne pas sortir » : après 〜ない, ほうがいい donne un conseil. La personne a de la fièvre.
-- ことがいい = こと veut dire « le fait de ». Pour conseiller, « il vaut mieux », l'expression est toujours 〜ほうがいい.
-- ようがいい = よう parle de ressemblance ou de but. Pour conseiller, « il vaut mieux », l'expression est toujours 〜ほうがいい.
-- ほどがいい = ほど dit à quel point, comme 死ぬほど, « à en mourir ». Ici, on donne un conseil à un malade : il faut ほうがいい.
+- ことがいい = « le fait de » : Pour conseiller, « il vaut mieux », l'expression est toujours 〜ほうがいい.
+- ようがいい = « ne se dit pas ainsi » : よう parle de ressemblance ou de but. Pour conseiller, « il vaut mieux », l'expression est toujours 〜ほうがいい.
+- ほどがいい = « ne se dit pas ainsi » : ほど dit à quel point, comme 死ぬほど, « à en mourir ». Ici, on donne un conseil à un malade : il faut ほうがいい.
 = 〜ないほうがいい : il vaut mieux ne pas. Si tu as de la fièvre, mieux vaut ne pas sortir.
 
 # n4-g7 | forme | 4 | gram:koto-ni-suru
@@ -337,7 +337,7 @@
 > « Il a été décidé que j'habiterai à Osaka » : ことになりました annonce une décision, ici prise par l'entreprise.
 - ｛住|す｝むようになりました = « J'en suis venu à habiter » : ようになる parle d'une habitude ou d'une capacité qui arrive peu à peu. Ici, l'entreprise a décidé d'un coup : ことになりました.
 - ｛住|す｝むことがありました = « Il m'arrivait d'habiter » : cela parle du passé. Avec 来月から, « à partir du mois prochain », on annonce une décision : ことになりました.
-- ｛住|す｝んだことになりました = Avec 住んだ, on parlerait d'une chose déjà faite. Le départ est le mois prochain, donc le verbe reste 住む : 住むことになりました.
+- ｛住|す｝んだことになりました = « il a été décidé que j'ai habité » : Avec 住んだ, on parlerait d'une chose déjà faite. Le départ est le mois prochain, donc le verbe reste 住む : 住むことになりました.
 = 〜ことになる : la décision vient d'ailleurs. À partir du mois prochain, je vais vivre à Osaka pour le travail.
 
 # n4-g8 | forme | 4 | gram:you-ni-naru
@@ -371,7 +371,7 @@
 ? 「カメラを買いたいんですが。」「カメラ（　）、｛駅前|えきまえ｝の店が｛安|やす｝いですよ。」
 + なら
 > « Si c'est un appareil photo que tu veux… » : なら reprend ce que l'autre vient de dire pour lui donner un conseil.
-- たら = たら ne se colle pas à un nom : on dirait カメラだったら. Juste après カメラ, pour reprendre son sujet et conseiller, il faut なら.
+- たら = « si, quand » : たら ne se colle pas à un nom : on dirait カメラだったら. Juste après カメラ, pour reprendre son sujet et conseiller, il faut なら.
 - でも = « Même un appareil photo » : on ajouterait un cas surprenant. Ici, tu réponds simplement à son envie par un conseil : なら.
 - ので = « Parce que » : après un nom, ce serait カメラなので, « parce que c'est un appareil photo ». Ici, tu donnes un conseil sur ce sujet : なら.
 = Nom + なら : reprend le sujet pour conseiller. « Pour un appareil photo, le magasin devant la gare n'est pas cher. »
@@ -380,7 +380,7 @@
 ? ｛昨日|きのう｝は｛疲|つか｝れて、電気を（　）｛寝|ね｝てしまいました。
 + つけたまま
 > « En laissant allumé » : まま dit qu'un état reste pareil. La lumière était allumée, et elle l'est restée pendant le sommeil.
-- つけるまま = L'idée est bonne, mais まま suit un verbe en た : la lumière a d'abord été allumée, puis elle est restée ainsi. Il faut つけたまま.
+- つけるまま = « forme mal construite » : L'idée est bonne, mais まま suit un verbe en た : la lumière a d'abord été allumée, puis elle est restée ainsi. Il faut つけたまま.
 - つけながら = « Tout en allumant » : tu aurais appuyé sur le bouton pendant tout ton sommeil. En fait, la lumière est restée allumée : つけたまま.
 - つけるまで = « Jusqu'à ce que j'allume » : tu aurais dormi, puis allumé. Ici, la lumière était déjà allumée quand tu t'es endormi : つけたまま.
 = 〜たまま : en laissant dans cet état. J'étais fatigué hier, je me suis endormi en laissant la lumière allumée.
@@ -391,7 +391,7 @@
 > « J'ai oublié, hélas » : 〜てしまう montre qu'on regrette ce qui est arrivé. Perdre une lettre importante, c'est bien un regret.
 - ｛忘|わす｝れておきました = « J'ai oublié exprès, pour préparer la suite » : ておく se dit d'une chose voulue. On n'oublie pas une lettre importante exprès : 忘れてしまいました.
 - ｛忘|わす｝れてみました = « J'ai essayé d'oublier, pour voir » : てみる se dit d'un essai. Ici, c'est un accident que tu regrettes : 忘れてしまいました.
-- ｛忘|わす｝れてありました = てある décrit le résultat d'une action faite exprès, comme une affiche collée au mur. Oublier n'est pas voulu : il faut 忘れてしまいました.
+- ｛忘|わす｝れてありました = « résultat laissé exprès » : てある décrit le résultat d'une action faite exprès, comme une affiche collée au mur. Oublier n'est pas voulu : il faut 忘れてしまいました.
 = 〜てしまう : un regret. J'ai oublié une lettre importante dans le train.
 
 # n4-g14 | forme | 4 | gram:tokoro
@@ -399,8 +399,8 @@
 + している
 > « Je suis en train de les faire » : しているところ dit que l'action est en cours. Cela va avec いいえ et 今.
 - した = « Je viens de les finir » : したところ dit que c'est terminé. Or la personne a répondu いいえ, « non » : elle est encore dessus, しているところ.
-- して = ところ ne se met pas après la forme en て seule. Pour dire « en train de », il faut ajouter いる : しているところ.
-- しよう = しよう veut dire « faisons » ou « je vais faire », et ところ ne le suit pas directement. Pour « en train de », il faut しているところ.
+- して = « faire, et » : ところ ne se met pas après la forme en て seule. Pour dire « en train de », il faut ajouter いる : しているところ.
+- しよう = « faisons, je vais faire » : ところ ne suit pas directement しよう. Pour « en train de », il faut しているところ.
 = 〜ているところ : être en train de. « As-tu fini tes devoirs ? » « Non, je suis en train de les faire. »
 
 # n4-g15 | forme | 4 | gram:sou-da-apparence
@@ -418,7 +418,7 @@
 > « Il ne devrait pas venir » : はず dit ce que l'on conclut d'une raison sûre. Il est parti hier en Amérique, donc il ne viendra pas.
 - 来るはずです = « Il devrait venir » : c'est le contraire de ce que dit la raison. S'il est parti hier en Amérique, il ne peut pas venir : 来ないはずです.
 - 来たばかりです = « Il vient juste d'arriver » : il serait donc ici. Or il est parti hier en Amérique : tu conclus qu'il ne viendra pas, 来ないはずです.
-- 来ないところです = ところ dit à quel moment d'une action on en est, et 来ない n'est pas une action en cours. Pour ce que l'on conclut, il faut はず.
+- 来ないところです = « le moment où il ne vient pas » : ところ dit à quel moment d'une action on en est, et 来ない n'est pas une action en cours. Pour ce que l'on conclut, il faut はず.
 = 〜ないはずだ : normalement, ne devrait pas. Tanaka est parti hier aux États-Unis, il ne devrait pas venir aujourd'hui.
 
 # n4-g17 | forme | 4 | gram:causatif
@@ -434,7 +434,7 @@
 ? ｛道|みち｝が｛分|わ｝からなかったので、私はおまわりさんに｛地図|ちず｝をかいて（　）。
 + もらいました
 > « Je me suis fait dessiner un plan » : avec 私は et おまわりさんに, tu es celui qui reçoit le service. On dit 〜てもらいました.
-- くれました = くれました veut dire que l'autre fait quelque chose pour toi, mais il doit alors prendre が : おまわりさんが. Avec 私は et おまわりさんに, il faut もらいました.
+- くれました = « quelqu'un me donne » : くれました veut dire que l'autre fait quelque chose pour toi, mais il doit alors prendre が : おまわりさんが. Avec 私は et おまわりさんに, il faut もらいました.
 - あげました = « J'ai dessiné pour le policier » : c'est toi qui l'aurais aidé. Or c'est toi qui étais perdu : tu as reçu l'aide, もらいました.
 - やりました = « J'ai dessiné pour lui » : やる se dit pour un animal ou un plus petit que soi. C'est toi qui étais perdu et qui as reçu l'aide : もらいました.
 = 〜てもらう : se faire rendre un service. Je ne connaissais pas le chemin, je me suis fait dessiner un plan par un policier.
@@ -443,9 +443,9 @@
 ? お｛菓子|かし｝を（　）、おなかが｛痛|いた｝くなりました。
 + 食べすぎて
 > « J'ai trop mangé » : 食べます sans ます + すぎる veut dire « manger trop ». C'est pour cela que tu as mal au ventre.
-- 食べてすぎて = L'idée est bonne, mais すぎる ne se met pas après 食べて. On part de 食べます, on enlève ます : 食べすぎて.
+- 食べてすぎて = « forme mal construite » : L'idée est bonne, mais すぎる ne se met pas après 食べて. On part de 食べます, on enlève ます : 食べすぎて.
 - 食べやすくて = « Facile à manger » : cela n'explique pas le mal de ventre, et on dirait お菓子が. La cause est d'avoir trop mangé : 食べすぎて.
-- 食べるすぎて = L'idée est bonne, mais すぎる ne se met pas après 食べる. On part de 食べます, on enlève ます : 食べすぎて.
+- 食べるすぎて = « forme mal construite » : L'idée est bonne, mais すぎる ne se met pas après 食べる. On part de 食べます, on enlève ます : 食べすぎて.
 = 〜すぎる : faire trop. J'ai trop mangé de gâteaux et j'ai eu mal au ventre.
 
 # n4-g20 | forme | 4 | gram:made-ni
@@ -454,7 +454,7 @@
 > « Avant vendredi au plus tard » : までに donne une limite. Tu rends le livre une fois, n'importe quand avant.
 - まで = « Jusqu'à vendredi » : まで se dit d'une action qui dure tout ce temps, comme dormir. Rendre un livre se fait en une fois : までに.
 - あいだに = « Pendant » : あいだに demande une durée, avec の, comme 休みのあいだに. Vendredi est ici la limite pour rendre le livre : までに.
-- ごろに = ごろ veut dire « vers », pour un moment à peu près. Avec 返さなければなりません, « il faut rendre », on donne une date limite : までに.
+- ごろに = « vers » : ごろ s'emploie pour un moment à peu près. Avec 返さなければなりません, « il faut rendre », on donne une date limite : までに.
 = 〜までに : avant une limite. Je dois rendre ce livre avant vendredi.
 
 # n4-g21 | forme | 4 | gram:shika-nai

@@ -6,8 +6,8 @@ import type { KanjiLecon, Lecon } from '../logique/lecons'
 import { lectureDonnee } from '../logique/niveaux'
 import { questionsMot, type QuestionsMot } from '../logique/tri'
 import type { Mot, PointGrammaire, Question } from '../logique/types'
-import { FicheGrammaire } from './CarteGrammaire'
 import { useApplication, useVise } from './contexte'
+import { CorrectionRegle } from './CorrectionRegle'
 import { Ecriture } from './Ecriture'
 import { AutresChoix, PhrasesExpliquees, type Choix } from './Explication'
 import { FicheMot } from './FicheMot'
@@ -64,12 +64,10 @@ export function TestMot({ mot, oreille, indice, passerEcoute, ...commandes }: Co
   )
 }
 
-/** Compléter une phrase : chaque mauvais choix a sa raison. */
+/** Compléter une phrase. Sa correction est CorrectionRegle. */
 export const etapeTrou = (q: Question): Etape => ({
   consigne: 'Quelle forme complète la phrase ?',
   choix: q.choix.map((c) => ({ cle: c, vue: <span lang="ja"><Japonais>{c}</Japonais></span> })),
-  raisons: q.raisons,
-  pourquoi: q.pourquoi,
 })
 
 /** Une phrase à trou sur une règle. */
@@ -77,7 +75,7 @@ export function TestGrammaire({ point, ...commandes }: Commandes & { point: Poin
   const { questions } = useApplication()
   const [q] = useState<Question>(() => melanger(phrasesDe(cleGrammaire(point.id), questions))[0])
   return (
-    <CarteTest {...commandes} etapes={[etapeTrou(q)]} cle={q.id} correction={<FicheGrammaire point={point} exemples={[q.explication]} />}>
+    <CarteTest {...commandes} etapes={[etapeTrou(q)]} cle={q.id} correction={(choisi) => <CorrectionRegle question={q} choisi={choisi} />}>
       {() => (
         <div data-role="question" data-question="test">
           <p data-role="consigne">Quelle forme complète la phrase ?</p>
@@ -91,7 +89,8 @@ export function TestGrammaire({ point, ...commandes }: Commandes & { point: Poin
 interface Proprietes extends Commandes {
   /** Posées l'une après l'autre. Une erreur arrête la carte. */
   etapes: Etape[]
-  correction?: ReactNode
+  /** Sous le verdict. Une fonction reçoit la réponse donnée, null après « Je ne sais pas ». */
+  correction?: ReactNode | ((choisi: string | null) => ReactNode)
   /** Une règle entière, longue : sous le bouton pour signaler. */
   rappel?: ReactNode
   /** Ce qui est posé, pour le signaler. */
@@ -156,7 +155,7 @@ export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, p
       {corrige && !pourquoi && raison && <p data-role="raison"><Texte>{choisi!}</Texte> : <Texte>{raison}</Texte></p>}
       {retracer}
       {corrige && !pourquoi && !juste && raisons && <div className="details-correction"><AutresChoix choix={choix.map((c) => c.cle)} raisons={raisons} choisi={choisi} /></div>}
-      {corrige && correction}
+      {corrige && (typeof correction === 'function' ? correction(choisi) : correction)}
       {corrige && <Signaler cle={signale} choisi={choisi ?? ''} choix={choix.map((c) => c.cle)} />}
       {corrige && rappel}
     </>

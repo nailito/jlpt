@@ -1,7 +1,8 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { autreExemple, marquer, motAppris, phraseComplete, separerSens } from '../src/logique/correction-mot'
-import type { Mot, Question } from '../src/logique/types'
+import { autreExemple, exempleRegle, marquer, motAppris, phraseComplete, phraseRemplie, regleApprise, separerSens } from '../src/logique/correction-mot'
+import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
+import type { Mot, PointGrammaire, Question } from '../src/logique/types'
 import { question } from './outils'
 
 const mot = (ecriture: string, lecture: string, phrase?: Mot['phrase']): Mot => ({ id: `${ecriture}|${lecture}`, ecriture, lecture, niveau: 4, sens: ['x'], kanji: [], phrase })
@@ -49,6 +50,34 @@ describe('correction d’un mot', () => {
       expect(motAppris(x, m).sens, x.id).toBeTruthy()
       expect(phraseComplete(x, motAppris(x, m)), x.id).toContain('【')
       for (const r of [x.pourquoi!, ...x.raisons]) expect(separerSens(r).sens, `${x.id} ${r}`).toBeTruthy()
+    }
+  })
+})
+
+describe('correction d’une règle', () => {
+  const trou = question('b', { type: 'forme', phrase: '｛駅|えき｝（　）。', choix: ['じゃありません', 'ません'], explication: 'じゃありません : ce n’est pas.\nCe n’est pas la gare.' })
+  const exemple = (jp: string) => ({ schema: 'x', jp, fr: 'x' })
+  it('donne la règle, et la lit dans l’explication sans leçon', () => {
+    expect(regleApprise(trou)).toEqual({ titre: 'じゃありません', sens: 'ce n’est pas' })
+    expect(regleApprise(trou, { titre: '〜は〜です', sens: 'être' } as PointGrammaire)).toEqual({ titre: '〜は〜です', sens: 'être' })
+  })
+  it('remplit le trou', () => expect(phraseRemplie(trou)).toBe('｛駅|えき｝【じゃありません】。'))
+  it('choisit un autre exemple, si possible avec la même forme', () => {
+    const contenu = (construire: { jp: string }[]) => ({ lecons: [{ regles: ['r'], dialogue: [exemple('母です。')] }], regles: { r: { construire, repliques: [0] } } }) as unknown as ContenuGrammaire
+    const [memePhrase, autreForme, memeForme] = ['｛駅|えき｝じゃありません。', '本です。', '本じゃありません。'].map(exemple)
+    expect(exempleRegle(trou, 'r', contenu([memePhrase, autreForme, memeForme]))).toBe(memeForme)
+    expect(exempleRegle(trou, 'r', contenu([memePhrase, autreForme]))).toBe(autreForme)
+    expect(exempleRegle(trou, 'r', contenu([memePhrase]))?.jp).toBe('母です。')
+  })
+  it('trouve chaque partie dans toutes les questions du site', () => {
+    const lire = (nom: string) => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
+    const points = new Map((lire('grammaire') as PointGrammaire[]).map((p) => [p.id, p]))
+    const contenu = lire('lecons-grammaire') as ContenuGrammaire
+    for (const x of (lire('questions') as Question[]).filter((x) => x.type === 'forme')) {
+      const point = points.get(x.lien?.slice(5) ?? '')
+      expect(regleApprise(x, point).sens, x.id).toBeTruthy()
+      if (point) expect(exempleRegle(x, point.id, contenu), x.id).toBeTruthy()
+      for (const r of x.raisons) expect(separerSens(r).sens, `${x.id} ${r}`).toBeTruthy()
     }
   })
 })

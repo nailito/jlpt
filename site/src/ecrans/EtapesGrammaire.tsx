@@ -4,10 +4,10 @@ import { cleGrammaire } from '../logique/cartes'
 import { composerExercices, melangerMorceaux, ordreJuste, type ContenuGrammaire, type Exercice, type LeconGrammaire, type Regle as TRegle } from '../logique/lecons-grammaire'
 import { lirePlaceFile, lireRang } from '../logique/reprise'
 import type { Mot } from '../logique/types'
-import { Exemple } from './CarteGrammaire'
 import { CarteTest, etapeTrou, type Etape } from './CarteTri'
 import { Composer } from './Composer'
 import { useApplication } from './contexte'
+import { CorrectionRegle } from './CorrectionRegle'
 import { Dialogue } from './Dialogue'
 import { Avancement, Flashcards, MotsLecon, useFile, type Position, type Reprise } from './Etapes'
 import { Regle, Repliques } from './Regle'
@@ -126,7 +126,7 @@ export function Exercices({ lecon, contenu, suite, noter, position, place, garde
 
 interface ProprietesExercice { exercice: Exercice; contenu: ContenuGrammaire; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }
 
-/** Après une erreur, la règle entière revient sous la correction. */
+/** Après une erreur, la règle entière revient sous la correction. Celle d'une phrase à trou la contient déjà. */
 export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesExercice) {
   const { grammaireParId } = useApplication()
   const [rate, setRate] = useState(false)
@@ -145,7 +145,7 @@ export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesEx
   if (exercice.type === 'trou') {
     const etape = etapeTrou(exercice.question)
     return (
-      <CarteTest etapes={[etape]} {...commandes} cle={exercice.question.id} correction={<Exemple explication={exercice.question.explication} />} rappel={rappel}>
+      <CarteTest etapes={[etape]} {...commandes} cle={exercice.question.id} correction={(choisi) => <CorrectionRegle question={exercice.question} choisi={choisi} />}>
         {() => <><p className="consigne">{etape.consigne}</p><Phrase>{exercice.question.phrase}</Phrase></>}
       </CarteTest>
     )

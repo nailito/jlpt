@@ -50,7 +50,7 @@ function CorpsRegle({ id, contenu, contexte }: { id: string; contenu: ContenuGra
   )
 }
 
-function Construire({ regle }: { regle: TRegle }) {
+export function Construire({ regle }: { regle: TRegle }) {
   return (
     <ul className="construire">
       {regle.construire.map((c) => (
