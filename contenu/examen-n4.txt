@@ -147,18 +147,26 @@ Examen blanc N4 : questions jamais posées à l'entraînement. Même format que 
 # e4-o-mama | ordre | 4 | gram:mama
 ? 昨日の夜は、{電気を/つけた/まま/寝て}しまいました。 | 3
 = Hier soir, je me suis endormi en laissant la lumière allumée.
+* la lumière, avec を / a allumé / en laissant comme ça / dormir, forme en て
+> まま suit la forme en た : 電気をつけたまま, « en laissant allumé ». しまいました demande la forme en て : 寝て.
 
 # e4-o-youniiu | ordre | 4 | gram:you-ni-iu
 ? 先生は、学生に{教室の/窓を/閉める/ように}言いました。 | 2
 = Le professeur a dit aux élèves de fermer la fenêtre de la classe.
+* de la classe / la fenêtre, avec を / fermer / de, pour rapporter un ordre
+> « Dire de faire » se dit ように言う : ように va juste avant 言いました, après 閉める. Ce que l'on ferme vient avant : 教室の窓を.
 
 # e4-o-tameni | ordre | 4 | gram:tame-ni
 ? 弟は、{新しい/車を/買う/ために}お金をためています。 | 3
 = Mon petit frère économise pour acheter une nouvelle voiture.
+* neuf / une voiture, avec を / acheter / pour
+> ために, « pour », suit la forme du dictionnaire : 買うために. Ce que l'on achète vient avant : 新しい車を.
 
 # e4-o-saseru | ordre | 4 | gram:causatif
 ? 母は弟に{部屋/の/そうじを/させて}から、出かけました。 | 3
 = Ma mère est sortie après avoir fait ranger sa chambre à mon petit frère.
+* chambre / de / le ménage, avec を / faire faire, forme en て
+> から après la forme en て veut dire « après » : させてから, « après avoir fait faire ». « Le ménage de la chambre » se dit 部屋のそうじを.
 
 # e4-t-ensoku | ecoute_tache | 4
 N: 学校で、先生が学生に話しています。

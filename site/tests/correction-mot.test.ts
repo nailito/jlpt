@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { autreExemple, exempleRegle, marquer, motAppris, phraseComplete, phraseRemplie, regleApprise, separerSens } from '../src/logique/correction-mot'
+import { autreExemple, exempleRegle, marquer, motAppris, phraseComplete, phraseEnOrdre, phraseRemplie, regleApprise, separerSens } from '../src/logique/correction-mot'
+import { lireExplication } from '../src/logique/explication'
 import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
 import type { Mot, PointGrammaire, Question } from '../src/logique/types'
 import { question } from './outils'
@@ -78,6 +79,25 @@ describe('correction d’une règle', () => {
       expect(regleApprise(x, point).sens, x.id).toBeTruthy()
       if (point) expect(exempleRegle(x, point.id, contenu), x.id).toBeTruthy()
       for (const r of x.raisons) expect(separerSens(r).sens, `${x.id} ${r}`).toBeTruthy()
+    }
+  })
+})
+
+describe('correction d’une phrase à remettre en ordre', () => {
+  const o = question('o', { type: 'ordre', phrase: '｛今日|きょう｝、＿＿ ＿＿ ★ ＿＿か。', choix: ['｛見|み｝', '｛何|なに｝', 'を', 'ます'], raisons: ['En première place', 'En deuxième place', 'En quatrième place'], explication: '｛今日|きょう｝、｛何|なに｝を｛見|み｝ますか。\nTu regardes quoi ?' })
+  it('marque le morceau de ★ dans la phrase entière', () => expect(phraseEnOrdre(o)).toBe('｛今日|きょう｝、｛何|なに｝を【｛見|み｝】ますか。'))
+  it('lit la règle après la phrase, sans leçon', () => {
+    expect(regleApprise({ ...o, explication: '見る。\n〜ば〜ほど : plus… plus… Plus on lit.' })).toEqual({ titre: '〜ば〜ほど', sens: 'plus… plus…' })
+  })
+  it('trouve chaque partie dans toutes les questions du site', () => {
+    const lire = (nom: string) => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
+    const points = new Map((lire('grammaire') as PointGrammaire[]).map((p) => [p.id, p]))
+    const nu = (t: string) => t.replace(/｛(.+?)\|.+?｝/g, '$1')
+    for (const x of (lire('questions') as Question[]).filter((x) => x.type === 'ordre')) {
+      expect(x.sensMorceaux, x.id).toHaveLength(4)
+      expect(nu(phraseEnOrdre(x)).match(/【(.+)】/)?.[1], x.id).toBe(nu(x.choix[0]))
+      expect(lireExplication(x).traduction, x.id).toBeTruthy()
+      expect(regleApprise(x, points.get(x.lien?.slice(5) ?? '')).sens, x.id).toBeTruthy()
     }
   })
 })

@@ -112,8 +112,10 @@ for q in questions:
             if not re.match(r"« [^»]+ »[^:.]* : .", t): erreurs.append(f"{q['id']} : commencer par « le sens » : puis la raison, {t}")
         if (q["type"] == "contexte" or not q.get("lien")) and not re.match(r"[^A-Za-zÀ-ÿ]+ : .+\n.", q["explication"]): erreurs.append(f"{q['id']} : la dernière ligne commence par mot（lecture） : sens, puis la traduction")
     if q["type"] in ("forme", "contexte", "paraphrase", "usage") or "pourquoi" in q:
-        for t in (q.get("pourquoi", ""), *q["raisons"]):
+        # Les « raisons » d'une phrase à remettre en ordre disent seulement la place de chaque morceau.
+        for t in (q.get("pourquoi", ""), *(q["raisons"] if q["type"] != "ordre" else [])):
             if len(sans_lectures(t)) < 40: erreurs.append(f"{i} : explication trop courte : {t}")
+    if q["type"] == "ordre" and (not q.get("pourquoi") or len(q.get("sensMorceaux", [])) != 4 or not all(q["sensMorceaux"])): erreurs.append(f"{i} : écrire le sens des 4 morceaux (« * ») et comment trouver l'ordre (« > »)")
     if not q["phrase"] or not q["explication"]: erreurs.append(f"{i} : texte manquant")
     if q["type"] in VOCABULAIRE | {"forme", "ordre"} and "\n" not in q["explication"]: erreurs.append(f"{i} : le sens ou la règle, puis la traduction, sur deux lignes")
     if q.get("lien") and q["lien"] not in liens: erreurs.append(f"{i} : carte inconnue {q['lien']}")

@@ -4,9 +4,10 @@ import { causeDe } from '../logique/questions'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
 import { CorrectionMot } from './CorrectionMot'
+import { CorrectionOrdre } from './CorrectionOrdre'
 import { CorrectionRegle } from './CorrectionRegle'
 import { Ecriture } from './Ecriture'
-import { Details, Explication, MorceauxEnOrdre, PhrasesExpliquees } from './Explication'
+import { Details, Explication, PhrasesExpliquees } from './Explication'
 import { Japonais, Texte, TexteALire } from './Texte'
 import { useTextesFr } from './useLecons'
 
@@ -34,6 +35,7 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
   if (q.pieges) return <CorrectionDictee question={q} choisi={choisi} seule={seule} />
   if (q.type === 'contexte' && q.pourquoi) return <CorrectionMot question={q} mot={motsParId.get(q.lien?.slice(4) ?? '')} choisi={choisi} />
   if (q.type === 'forme' && q.pourquoi) return <CorrectionRegle question={q} choisi={choisi} versLecon={seule} />
+  if (q.type === 'ordre' && q.sensMorceaux) return <CorrectionOrdre question={q} choisi={choisi} versLecon={seule} />
   const bon = q.choix[0]
   const juste = choisi === bon
   const passages = preuves(q)
@@ -51,7 +53,6 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
             {!juste && choisi && <p data-role="raison">{seule && 'Ta réponse : '}<Choix>{choixAvecKanji(q, choisi)}</Choix> : <Texte>{q.raisons[q.choix.indexOf(choisi) - 1]}</Texte></p>}
           </>
         )}
-      {q.type === 'ordre' && <MorceauxEnOrdre question={q} />}
       <Explication question={q} />
       {q.texte && passages.length > 0 && <p className="traduction">Le passage qui le dit est surligné dans le texte.</p>}
       <Details question={q} choisi={choisi} replie={juste} sansAutres={!!q.ordre || (!!q.pourquoi && !juste)} versLecon={seule} />

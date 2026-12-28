@@ -325,118 +325,176 @@
 # o-yori | ordre | 5 | gram:yori-hou
 ? 駅へ行くなら、バス{より/電車/の/ほう}が速いです。 | 3
 = Pour aller à la gare, le train est plus rapide que le bus.
+* que, pour comparer / le train / de / le côté
+> より se colle à バス : « que le bus ». の relie 電車 et ほう : 電車のほう, « le côté du train ». Et が速い vient juste après ほう.
 
 # o-mae | ordre | 5 | gram:mae-ato
 ? 日本へ{来る/前に/少し/日本語を}勉強しました。 | 2
 = J'ai étudié un peu le japonais avant de venir au Japon.
+* venir / avant de / un peu / le japonais, avec を
+> 前に suit la forme du dictionnaire : 来る前に, « avant de venir ». 日本へ va avec 来る. Le reste va avec 勉強しました : un peu, puis la matière.
 
 # o-noga | ordre | 5 | gram:no-ga
 ? 私は{一人で/旅行する/の/が}好きです。 | 2
 = J'aime voyager seul.
+* seul / voyager / transforme le verbe en nom / ce que l'on aime
+> 好きです demande が juste avant. Un verbe ne touche pas が directement : il faut の entre les deux, 旅行するのが. 一人で dit comment on voyage, donc il vient avant.
 
 # o-dekiru | ordre | 5 | gram:koto-ga-dekiru
 ? 美術館の中では{写真/を/撮る/ことが}できません。 | 3
 = On ne peut pas prendre de photos dans le musée.
+* photo / marque ce que l'on prend / prendre / le fait de
+> ことが se met juste avant できません. Devant こと, il faut un verbe : 撮る. Et on prend « des photos » : 写真を.
 
 # o-te-iru | ordre | 5 | gram:te-iru
 ? 姉は{東京の/銀行/で/働いて}います。 | 3
 = Ma grande sœur travaille dans une banque à Tokyo.
+* de Tokyo / banque / à, dans / travailler, forme en て
+> います à la fin demande une forme en て : 働いて. L'endroit où l'on travaille prend で : 銀行で. 東京の précise quelle banque, donc il vient avant.
 
 # o-koto-ga-aru | ordre | 4 | gram:ta-koto-ga-aru
 ? 私は一度も{日本の/映画を/見た/ことが}ありません。 | 3
 = Je n'ai jamais vu de film japonais.
+* japonais / film, avec を / j'ai vu / le fait de, avec が
+> « Avoir déjà fait » se dit た + ことがある : 見たことが, juste avant ありません. Ce que l'on a vu vient avant le verbe : 日本の映画を.
 
 # o-tsumori | ordre | 4 | gram:tsumori
 ? 今年の夏は{国へ/帰らない/つもり/です}から、旅行に行きませんか。 | 3
 = Je ne compte pas rentrer au pays cet été, alors si on partait en voyage ?
+* vers mon pays / ne pas rentrer / intention / c'est, poli
+> つもり suit la forme simple du verbe : 帰らないつもり, « l'intention de ne pas rentrer ». 国へ va avec 帰る. です vient avant から.
 
 # o-nakereba | ordre | 4 | gram:nakereba-naranai
 ? 明日は{朝/六時に/起き/なければ}なりません。 | 3
 = Demain, je dois me lever à six heures du matin.
+* matin / à six heures / se lever, sans ます / si on ne fait pas
+> なければなりません veut dire « il faut » : なければ va juste avant なりません, et se colle à 起き. Le moment vient d'abord : 朝六時に.
 
 # o-koto-ni | ordre | 4 | gram:koto-ni-suru
 ? 健康のために、{エレベーターに/乗らない/こと/に}しました。 | 2
 = Pour ma santé, j'ai décidé de ne plus prendre l'ascenseur.
+* dans l'ascenseur / ne pas monter / le fait de / le choix fait
+> « Décider de » se dit ことにする : ことに va juste avant しました. こと suit la forme simple : 乗らない. On monte « dans » : エレベーターに.
 
 # o-you-ni | ordre | 4 | gram:you-ni-naru
 ? 妹はやっと{自転車に/乗れる/よう/に}なりました。 | 3
 = Ma petite sœur sait enfin faire du vélo.
+* sur un vélo / pouvoir monter / façon, état / vers ce que l'on devient
+> « Arriver enfin à » se dit ようになる : ように va juste avant なりました. Il suit le verbe : 自転車に乗れる.
 
 # o-node | ordre | 4 | gram:node
 ? 今日は{仕事が/休み/な/ので}、家でゆっくりします。 | 3
 = Je ne travaille pas aujourd'hui, alors je me repose à la maison.
+* le travail, avec が / congé / colle le nom à ので / parce que
+> 仕事が休み, « je ne travaille pas ». Un nom prend な devant ので : 休みなので. ので ferme la raison, juste avant la virgule.
 
 # o-noni | ordre | 4 | gram:noni
 ? 毎日漢字を{勉強した/のに/テストでは/一つも}読めませんでした。 | 2
 = J'avais étudié les kanji chaque jour, et pourtant je n'ai pas pu en lire un seul au contrôle.
+* j'ai étudié / et pourtant / au contrôle / même pas un
+> 漢字を attend 勉強した. のに suit cette idée complète. Le résultat étonnant vient après : 一つも, « même pas un », annonce la négation.
 
 # o-temo | ordre | 4 | gram:te-mo
 ? いくら{薬を/飲んで/も/熱が}下がりません。 | 3
 = J'ai beau prendre des médicaments, la fièvre ne baisse pas.
+* le médicament, avec を / boire, forme en て / même si / la fièvre, avec が
+> いくら annonce ても, « on a beau » : 薬を飲んでも. Ensuite vient ce qui ne change pas : 熱が下がりません.
 
 # o-tara | ordre | 4 | gram:tara
 ? 駅に{着い/たら/私に/電話}してください。 | 2
 = Appelez-moi quand vous arriverez à la gare.
+* arriver / quand, une fois que / à moi / téléphone
+> たら se colle à 着い : 着いたら, « quand vous arriverez ». Ensuite vient la demande : 私に電話してください.
 
 # o-nagara | ordre | 4 | gram:nagara
 ? 兄はいつも{音楽を/聞き/ながら/車を}運転します。 | 3
 = Mon grand frère conduit toujours en écoutant de la musique.
+* la musique, avec を / écouter, sans ます / en même temps / la voiture, avec を
+> ながら suit un verbe sans ます : 聞きながら. L'action principale vient à la fin : 車を運転します.
 
 # o-shimau | ordre | 4 | gram:te-shimau
 ? 電車の中に、{母に/もらった/かさを/忘れて}しまいました。 | 2
 = J'ai oublié dans le train le parapluie que ma mère m'avait donné.
+* de ma mère / j'ai reçu / le parapluie, avec を / oublier, forme en て
+> しまいました demande la forme en て : 忘れて. 母にもらった décrit かさ, donc il vient avant : « le parapluie reçu de ma mère ».
 
 # o-oku | ordre | 4 | gram:te-oku
 ? 旅行に行く前に、{ホテル/を/予約/して}おきます。 | 3
 = Je réserve l'hôtel avant de partir en voyage.
+* hôtel / ce que l'on réserve / réservation / faire, forme en て
+> おきます demande la forme en て : して. « Réserver » se dit 予約する : 予約して. Ce que l'on réserve vient avant : ホテルを.
 
 # o-sou | ordre | 4 | gram:sou-da-ouidire
 ? ニュースに{よる/と/大きい/地震が}あったそうです。 | 2
 = D'après les informations, il y a eu un gros séisme.
+* venir de, s'appuyer sur / d'après / grand / un séisme, avec が
+> « D'après » se dit によると : ニュースによると. Ensuite vient la nouvelle : 大きい地震があった.
 
 # o-hazu | ordre | 4 | gram:hazu
 ? かぎは、{机の/上に/ある/はず}です。 | 3
 = La clé devrait être sur le bureau.
+* du bureau / sur / se trouver / cela devrait
+> はず suit la forme simple du verbe : あるはず, juste avant です. L'endroit vient avant le verbe : 机の上に.
 
 # o-kadouka | ordre | 4 | gram:ka-dou-ka
 ? 田中さんが{パーティーに/来る/かどうか/聞いて}みます。 | 3
 = Je vais demander si Tanaka vient à la fête.
+* à la fête / venir / si oui ou non / demander, forme en て
+> かどうか suit le verbe : 来るかどうか, « s'il vient ou non ». みます demande la forme en て : 聞いて.
 
 # o-toiu | ordre | 4 | gram:to-iu
 ? 昨日、「さくら」{と/いう/名前の/店で}食べました。 | 2
 = Hier, j'ai mangé dans un restaurant appelé « Sakura ».
+* marque le nom cité / appelé / du nom de / dans un restaurant
+> « Appelé » se dit という : il suit le nom 「さくら」. Puis 名前の décrit 店 : « un restaurant qui porte ce nom ».
 
 # o-passif | ordre | 4 | gram:passif
 ? この歌は、{世界中の/人/に/歌われ}ています。 | 3
 = Cette chanson est chantée par des gens du monde entier.
+* du monde entier / les gens / par / être chanté, forme en て
+> ています demande la forme en て : 歌われて. Celui qui fait l'action prend に : 人に. 世界中の précise quelles personnes.
 
 # o-morau | ordre | 4 | gram:te-ageru-kureru
 ? 私は友だちに{引っ越し/を/手伝って/もらい}ました。 | 3
 = Un ami m'a aidé à déménager.
+* déménagement / ce que l'on aide à faire / aider, forme en て / recevoir, sans ます
+> « Recevoir de l'aide » se dit 手伝ってもらう : ました se colle à もらい. Ce pour quoi on m'aide prend を : 引っ越しを.
 
 # o-sugiru | ordre | 4 | gram:sugiru
 ? 昨日は{お酒/を/飲み/すぎ}ました。 | 3
 = Hier, j'ai trop bu.
+* alcool / ce que l'on boit / boire, sans ます / trop faire, sans ます
+> すぎる se colle à un verbe sans ます : 飲みすぎ. ました termine. Ce que l'on boit vient avant : お酒を.
 
 # o-aida | ordre | 4 | gram:aida-ni
 ? 子どもが{寝て/いる/間/に}、部屋を掃除しました。 | 3
 = J'ai nettoyé la pièce pendant que l'enfant dormait.
+* dormir, forme en て / être en train de / pendant / au moment
+> « Pendant que » se dit 間に, après ている : 寝ている間に. に ferme ce groupe, juste avant la virgule.
 
 # o-madeni | ordre | 4 | gram:made-ni
 ? レポートは{来週の/月曜日/まで/に}出してください。 | 3
 = Rendez le rapport pour lundi prochain.
+* de la semaine prochaine / lundi / jusqu'à / au plus tard
+> « Au plus tard » se dit までに, après le jour : 月曜日までに. 来週の précise quel lundi, donc il vient avant.
 
 # o-shika | ordre | 4 | gram:shika-nai
 ? 弟はまだ{ひらがな/しか/読む/ことが}できません。 | 2
 = Mon petit frère ne sait encore lire que les hiragana.
+* hiragana / seulement, avec une négation / lire / le fait de, avec が
+> « Savoir » se dit ことができる : ことが va juste avant できません, après le verbe 読む. しか se colle à ひらがな et demande la négation.
 
 # o-hodo | ordre | 4 | gram:hodo-nai
 ? 今年の夏は{去年/ほど/暑く/ない}です。 | 2
 = Cet été est moins chaud que celui de l'an dernier.
+* l'an dernier / autant que / chaud, avec く / ne pas
+> ほど suit ce à quoi on compare : 去年ほど, « autant que l'an dernier ». La négation de 暑い est 暑くない, juste avant です.
 
 # o-hoshii | ordre | 4 | gram:te-hoshii
 ? 私は父に{たばこ/を/やめて/ほしい}です。 | 3
 = Je voudrais que mon père arrête de fumer.
+* cigarette, tabac / ce que l'on arrête / arrêter, forme en て / vouloir que l'autre fasse
+> « Je veux que l'autre fasse » se dit てほしい : やめてほしい, juste avant です. Ce que l'on arrête prend を : たばこを.
 
 # u-kawaku | usage | 4 | 乾く|かわく
 ? 【かわく】
@@ -1980,66 +2038,98 @@
 # n3-o-1 | ordre | 3 | gram:okage-sei
 ? 先生が{ていねいに/教えて/くださった/おかげで}、試験に合格できました。 | 3
 = おかげで : grâce à. J'ai réussi l'examen grâce au professeur, qui m'a expliqué avec soin.
+* avec soin / enseigner, forme en て / a fait pour moi, avec respect / grâce à
+> おかげで suit une forme simple : くださったおかげで. くださった suit la forme en て : 教えて. ていねいに dit comment il a expliqué.
 
 # n3-o-2 | ordre | 3 | gram:uchi-ni
 ? 日本に{いる/うちに/一度/富士山に}登ってみたい。 | 2
 = うちに : pendant que. J'aimerais gravir le mont Fuji une fois pendant que je suis au Japon.
+* être, se trouver / pendant que / une fois / sur le mont Fuji
+> 日本に attend いる. うちに suit : « pendant que je suis au Japon ». Ensuite vient l'envie : 一度, puis 富士山に, juste avant 登ってみたい.
 
 # n3-o-3 | ordre | 3 | gram:totan
 ? 家を{出た/とたんに/雨が/降り出して}、服がぬれてしまった。 | 4
 = たとたんに : à peine. À peine sorti de chez moi, il s'est mis à pleuvoir et j'ai été trempé.
+* je suis sorti / à l'instant où / la pluie, avec が / se mettre à tomber, et
+> 家を attend 出た. とたんに suit la forme en た : « à peine sorti ». Ensuite vient la surprise : 雨が降り出して.
 
 # n3-o-4 | ordre | 3 | gram:dake-de-naku
 ? 彼は{英語/だけでなく/中国語まで/話せる}そうだ。 | 3
 = だけでなく : pas seulement. Il paraît qu'il parle non seulement anglais, mais même chinois.
+* anglais / pas seulement / même le chinois / pouvoir parler
+> だけでなく suit la première langue : 英語だけでなく. La deuxième, plus étonnante, prend まで, « même ». そうだ suit la forme simple : 話せる.
 
 # n3-o-5 | ordre | 3 | gram:wake-ni-wa-ikanai
 ? 明日は大切な会議が{ある/から/休む/わけには}いかない。 | 4
 = わけにはいかない : ne pas pouvoir se permettre. Demain il y a une réunion importante, je ne peux pas m'absenter.
+* avoir lieu / parce que / s'absenter / il n'est pas possible de
+> わけにはいかない, « je ne peux pas me permettre », suit le verbe : 休むわけには. 会議が attend ある, et から suit cette raison.
 
 # n3-o-6 | ordre | 3 | gram:ni-totte
 ? これは{私/にとって/忘れられない/旅行の}写真です。 | 3
 = にとって : pour, du point de vue de. C'est la photo d'un voyage que je n'oublierai pas.
+* moi / pour, du point de vue de / que l'on ne peut pas oublier / du voyage
+> にとって suit la personne : 私にとって. 忘れられない décrit 旅行 : « un voyage inoubliable ». 旅行の touche 写真.
 
 # n3-o-7 | ordre | 3 | gram:ba-hodo
 ? この本は、{読めば/読む/ほど/おもしろく}なる。 | 2
 = ば〜ほど : plus… plus. Plus on lit ce livre, plus il devient intéressant.
+* si on lit / lire / plus / intéressant, avec く
+> « Plus on lit » se dit 読めば読むほど : la forme en ば, puis le même verbe, puis ほど. Le résultat va juste avant なる.
 
 # n3-o-8 | ordre | 3 | gram:you-to-suru
 ? お風呂に{入ろう/と/した/とき}、電話が鳴った。 | 2
 = ようとする : être sur le point de. Au moment où j'allais prendre mon bain, le téléphone a sonné.
+* je vais entrer / marque ce que l'on essaie / a fait / quand
+> « Être sur le point de » se dit ようとする : 入ろうとした. とき suit et ferme le groupe, juste avant la virgule.
 
 # n3-o-9 | ordre | 3 | gram:beki-da
 ? 約束したことは、{どんなに/忙しくても/守る/べき}だと思います。 | 3
 = べきだ : on doit. Je pense qu'il faut tenir ses promesses, même très occupé.
+* aussi… que ce soit / même occupé / tenir, respecter / on doit
+> どんなに annonce ても : « même très occupé », どんなに忙しくても. べき suit la forme du dictionnaire : 守るべき, juste avant だ.
 
 # n3-o-10 | ordre | 3 | gram:ni-yotte
 ? 食事の{習慣/は/国/によって}違います。 | 3
 = によって : selon. Les habitudes de repas changent selon les pays.
+* habitude / ce dont on parle / pays / selon
+> 食事の attend un nom : 習慣, puis は. によって suit ce qui fait changer : 国によって, juste avant 違います.
 
 # n3-o-11 | ordre | 3 | gram:tabi-ni
 ? この写真を{見る/たびに/子供の/ころの}ことを思い出す。 | 2
 = たびに : chaque fois que. Chaque fois que je vois cette photo, je repense à mon enfance.
+* voir / chaque fois que / de l'enfance / de l'époque
+> この写真を attend 見る. たびに suit la forme du dictionnaire. Ensuite, 子供のころのこと : « les choses du temps où j'étais enfant ».
 
 # n3-o-12 | ordre | 3 | gram:hodo-wa-nai
 ? 父が作る{カレー/ほど/おいしい/ものは}ないと思う。 | 3
 = ほど〜はない : rien n'est aussi. Je trouve que rien n'est aussi bon que le curry de mon père.
+* curry / autant que / bon / rien, avec une négation
+> ほど suit la chose la meilleure : カレーほど. « Rien n'est aussi bon » se dit ほどおいしいものはない : ものは va juste avant ない.
 
 # n3-o-13 | ordre | 3 | gram:sasete-kudasai
 ? 熱があるので、今日は{早く/帰らせて/いただけ/ません}か。 | 2
 = させていただけませんか : pourriez-vous me laisser. J'ai de la fièvre, pourrais-je rentrer plus tôt aujourd'hui ?
+* tôt / laisser rentrer, forme en て / pouvoir recevoir / négation, demande polie
+> « Pourriez-vous me laisser » se dit させていただけませんか : 帰らせて, いただけ, ません, puis か. 早く dit quand on veut rentrer.
 
 # n3-o-14 | ordre | 3 | gram:kiru
 ? こんなに{たくさんの/本は/一週間では/読みきれない}よ。 | 3
 = きれない : trop pour tout faire. Je ne peux pas lire autant de livres en une semaine.
+* beaucoup de / les livres, avec は / en une semaine / ne pas pouvoir lire en entier
+> こんなに se met devant たくさんの, qui décrit 本. Le temps que l'on a vient ensuite : 一週間では. 読みきれない termine, juste avant よ.
 
 # n3-o-15 | ordre | 3 | gram:wo-tsuujite
 ? スポーツ{を/通じて/いろいろな国の/人と}友達になった。 | 4
 = を通じて : par l'intermédiaire de. Je me suis fait des amis de divers pays grâce au sport.
+* marque le moyen / par, grâce à / de divers pays / avec des gens
+> を通じて suit le moyen : スポーツを通じて. いろいろな国の décrit 人. « Devenir ami avec » se dit と友達になる.
 
 # n3-o-16 | ordre | 3 | gram:zu-ni
 ? 弟は{朝ご飯/も/食べ/ずに}学校へ行った。 | 3
 = ずに : sans. Mon petit frère est parti à l'école sans même prendre son petit déjeuner.
+* petit déjeuner / même / manger, sans ない / sans faire
+> « Sans faire » se dit ずに : 食べずに, comme 食べない. も, « même », se colle à ce que l'on n'a pas pris : 朝ご飯も.
 
 # v5-kagi | contexte | 5 | 鍵|かぎ
 ? 部屋を出るとき、ドアに（　）をかけます。
@@ -3862,1410 +3952,2114 @@
 # o5-wa-desu-1 | ordre | 5 | gram:wa-desu
 ? 兄{は/大学/の/三年生}です。 | 3
 = Mon grand frère est en troisième année d'université.
+* ce dont on parle / université / de / troisième année
+> On parle de 兄, donc は se met juste après. « Troisième année d'université » commence par le plus grand : 大学の, puis 三年生, juste avant です.
 
 # o5-wa-desu-2 | ordre | 5 | gram:wa-desu
 ? 山田さんのお父さん{は/高校/の/先生}です。 | 2
 = Le père de Yamada est professeur de lycée.
+* ce dont on parle / lycée / de / professeur
+> お父さん est la personne dont on parle : は suit. « Professeur de lycée » se dit à l'envers du français : 高校の先生, et です termine.
 
 # o5-no-1 | ordre | 5 | gram:no
 ? 机{の/上に/私の/辞書が}あります。 | 3
 = Mon dictionnaire est sur le bureau.
+* de / sur / mon, ma / dictionnaire, avec が
+> « Sur le bureau » se dit 机の上に, avec に pour l'endroit. Ce qui s'y trouve vient ensuite : 私の辞書が, juste avant あります.
 
 # o5-no-2 | ordre | 5 | gram:no
 ? 学校{の/隣に/きれいな/公園が}あります。 | 2
 = Il y a un joli parc à côté de l'école.
+* de / à côté / joli / parc, avec が
+> « À côté de l'école » se dit 学校の隣に. きれいな se met devant le nom qu'il décrit : きれいな公園が, juste avant あります.
 
 # o5-ka-ne-yo-1 | ordre | 5 | gram:ka-ne-yo
 ? あの{赤い/花/は/きれい}ですね。 | 3
 = Cette fleur rouge, là-bas, est belle, n'est-ce pas ?
+* rouge / fleur / ce dont on parle / joli
+> あの a besoin d'un nom : あの赤い花, la couleur devant la fleur. は suit ce dont on parle. きれい, ce que l'on en dit, va juste avant です.
 
 # o5-ka-ne-yo-2 | ordre | 5 | gram:ka-ne-yo
 ? それは{私/の/かばん/です}よ。 | 2
 = C'est mon sac, ça !
+* moi / de / sac / c'est, poli
+> « Mon sac » se dit 私のかばん : の est entre les deux. です suit le nom, et よ termine la phrase.
 
 # o5-kore-kono-1 | ordre | 5 | gram:kore-kono
 ? {その/黒い/靴/は}いくらですか。 | 3
 = Combien coûtent ces chaussures noires ?
+* ce, près de toi / noir / chaussures / ce dont on parle
+> その ouvre le groupe et 靴 le ferme : その黒い靴. La couleur est entre les deux. は suit le groupe entier, puis on demande le prix.
 
 # o5-kore-kono-2 | ordre | 5 | gram:kore-kono
 ? これ{は/どこ/の/国の}お金ですか。 | 4
 = De quel pays est cet argent ?
+* ce dont on parle / où / de / du pays
+> は suit これ. « De quel pays » se dit どこの国 : の relie どこ et 国. Puis 国の touche お金, le nom qu'il précise.
 
 # o5-wa-ga-1 | ordre | 5 | gram:wa-ga
 ? どの人{が/田中さん/の/お兄さん}ですか。 | 2
 = Laquelle de ces personnes est le grand frère de Tanaka ?
+* la personne que l'on cherche / Tanaka / de / grand frère
+> どの人 est un mot de question, donc が suit, et pas は. « Le grand frère de Tanaka » se dit 田中さんのお兄さん, juste avant です.
 
 # o5-wa-ga-2 | ordre | 5 | gram:wa-ga
 ? 教室に{は/だれ/が/いました}か。 | 3
 = Qui y avait-il dans la salle de classe ?
+* ce dont on parle / qui / celui que l'on cherche / il y avait
+> は se colle à 教室に. だれ est un mot de question : il prend が. Le verbe いました vient à la fin, juste avant か.
 
 # o5-masu-1 | ordre | 5 | gram:masu
 ? 昨日の夜{は/何/を/食べ}ましたか。 | 2
 = Qu'avez-vous mangé hier soir ?
+* ce dont on parle / quoi / ce que l'on mange / manger, sans ます
+> は suit le moment, 昨日の夜. ました se colle à un verbe : 食べ. « Manger quoi » donne 何を, juste avant le verbe.
 
 # o5-masu-2 | ordre | 5 | gram:masu
 ? 日曜日{は/どこ/へ/行き}ましたか。 | 1
 = Où êtes-vous allé dimanche ?
+* ce dont on parle / où / vers / aller, sans ます
+> は suit le moment, 日曜日. ました se colle à 行き. L'endroit où l'on va prend へ : どこへ, juste avant le verbe.
 
 # o5-to-e-1 | ordre | 5 | gram:to-e
 ? 昨日、友達{と/デパート/へ/行き}ました。 | 2
 = Hier, je suis allé au grand magasin avec un ami.
+* avec / grand magasin / vers / aller, sans ます
+> と suit la personne qui vient avec moi : 友達と. ました se colle à 行き, et へ suit l'endroit : デパートへ行き.
 
 # o5-to-e-2 | ordre | 5 | gram:to-e
 ? 来週、姉{と/京都/へ/行き}ます。 | 2
 = La semaine prochaine, je vais à Kyoto avec ma grande sœur.
+* avec / Kyoto / vers / aller, sans ます
+> と suit la personne qui vient avec moi : 姉と. ます se colle à 行き, et へ suit l'endroit : 京都へ行き.
 
 # o5-o-1 | ordre | 5 | gram:o
 ? 昨日買った{雑誌/を/弟/に}あげました。 | 4
 = J'ai donné à mon petit frère le magazine acheté hier.
+* magazine / ce que l'on donne / petit frère / à
+> 昨日買った décrit le magazine, donc 雑誌 suit. On donne « le magazine » : を. On le donne « à » mon frère : 弟に, juste avant あげました.
 
 # o5-o-2 | ordre | 5 | gram:o
 ? この{道/を/まっすぐ/行って}ください。 | 2
 = Allez tout droit dans cette rue.
+* rue / l'endroit que l'on traverse / tout droit / aller, forme en て
+> この a besoin d'un nom : 道. La rue que l'on suit prend を. ください demande la forme en て : 行って. まっすぐ dit comment on y va.
 
 # o5-ni-1 | ordre | 5 | gram:ni
 ? 駅の前{に/ある/喫茶店/で}会いましょう。 | 2
 = Retrouvons-nous au café qui est devant la gare.
+* là où / se trouver / café / à, pour une action
+> に va avec ある : « qui se trouve devant la gare ». Ce groupe décrit 喫茶店, donc il vient avant. L'endroit où l'on se retrouve prend で.
 
 # o5-ni-2 | ordre | 5 | gram:ni
 ? 私は{去年/の/十月/に}日本へ来ました。 | 4
 = Je suis venu au Japon en octobre de l'année dernière.
+* l'an dernier / de / octobre / en, pour un moment
+> Le plus grand vient d'abord : 去年の十月, « octobre de l'an dernier ». に suit la date entière, juste avant ce que l'on fait.
 
 # o5-de-1 | ordre | 5 | gram:de
 ? 夏は学校{の/プール/で/泳ぎ}ます。 | 1
 = L'été, je nage à la piscine de l'école.
+* de / piscine / à, pour une action / nager, sans ます
+> « La piscine de l'école » : 学校のプール. L'endroit où l'on nage prend で. ます se colle à 泳ぎ.
 
 # o5-de-2 | ordre | 5 | gram:de
 ? ここから駅{まで/自転車/で/行き}ます。 | 3
 = D'ici, je vais jusqu'à la gare à vélo.
+* jusqu'à / vélo / avec, par / aller, sans ます
+> から est déjà là : まで donne l'arrivée, 駅まで. Le moyen de transport prend で : 自転車で. ます se colle à 行き.
 
 # o5-ya-nado-1 | ordre | 5 | gram:ya-nado
 ? スーパーで、肉{や/魚/など/を}買いました。 | 3
 = Au supermarché, j'ai acheté de la viande, du poisson et d'autres choses.
+* et, dans une liste / poisson / et d'autres choses / ce que l'on achète
+> や relie deux noms : 肉や魚. など ferme la liste. を suit la liste entière, juste avant 買いました.
 
 # o5-ya-nado-2 | ordre | 5 | gram:ya-nado
 ? かばんの中には、財布{や/鍵/など/が}あります。 | 3
 = Dans mon sac, il y a mon portefeuille, mes clés et d'autres choses.
+* et, dans une liste / clé / et d'autres choses / ce qui se trouve là
+> や relie deux noms : 財布や鍵. など ferme la liste. が suit la liste entière, juste avant あります.
 
 # o5-kara-made-1 | ordre | 5 | gram:kara-made
 ? この店は、朝九時から{夜/八時/まで/開いて}います。 | 1
 = Ce magasin est ouvert de neuf heures du matin à huit heures du soir.
+* soir / huit heures / jusqu'à / être ouvert, forme en て
+> から donne le début, まで la fin : 夜八時まで. Comme pour 朝九時, le moment de la journée vient avant l'heure. います demande la forme en て : 開いて.
 
 # o5-kara-made-2 | ordre | 5 | gram:kara-made
 ? すみません、ここから{駅/まで/何分/かかり}ますか。 | 3
 = Pardon, combien de minutes faut-il d'ici à la gare ?
+* gare / jusqu'à / combien de minutes / prendre du temps, sans ます
+> から est déjà là : la suite est l'arrivée, 駅まで. 何分 demande la durée, juste avant かかり, et ます se colle à かかり.
 
 # o5-mo-1 | ordre | 5 | gram:mo
 ? 私{も/その/映画/を}見ました。 | 1
 = Moi aussi, j'ai vu ce film.
+* aussi / ce / film / ce que l'on voit
+> « Moi aussi » : も se colle à 私. その a besoin d'un nom : その映画. を suit ce que l'on voit, juste avant 見ました.
 
 # o5-mo-2 | ordre | 5 | gram:mo
 ? 妹{も/ピアノ/が/上手}です。 | 3
 = Ma petite sœur aussi joue bien du piano.
+* aussi / piano / ce que l'on sait faire / doué
+> « Ma sœur aussi » : も se colle à 妹. 上手 demande が, pas を : ピアノが上手, juste avant です.
 
 # o5-ga-suki-1 | ordre | 5 | gram:ga-suki
 ? 弟は{野菜/が/好き/では}ありません。 | 1
 = Mon petit frère n'aime pas les légumes.
+* légumes / ce que l'on aime / aimé / début de la négation
+> 好き demande が : 野菜が好き. La négation d'un nom ou de 好き est ではありません, donc では va juste avant ありません.
 
 # o5-ga-suki-2 | ordre | 5 | gram:ga-suki
 ? あなたは{どんな/スポーツ/が/好き}ですか。 | 2
 = Quel genre de sport aimez-vous ?
+* quel genre de / sport / ce que l'on aime / aimé
+> どんな a besoin d'un nom juste après : どんなスポーツ. 好き demande が, et il va juste avant です.
 
 # o5-aru-iru-1 | ordre | 5 | gram:aru-iru
 ? 公園{に/白い/犬/が}います。 | 2
 = Il y a un chien blanc dans le parc.
+* là où / blanc / chien / celui qui est là
+> L'endroit prend に : 公園に. 白い se met devant le nom qu'il décrit : 白い犬. が suit, juste avant います.
 
 # o5-aru-iru-2 | ordre | 5 | gram:aru-iru
 ? 駅の近く{に/有名な/レストラン/が}あります。 | 1
 = Il y a un restaurant connu près de la gare.
+* là où / connu / restaurant / ce qui est là
+> L'endroit prend に : 近くに. 有名な se met devant le nom qu'il décrit : 有名なレストラン. が suit, juste avant あります.
 
 # o5-i-adj-1 | ordre | 5 | gram:i-adj
 ? 昨日の{テスト/は/難しく/なかった}です。 | 3
 = Le test d'hier n'était pas difficile.
+* test / ce dont on parle / difficile, avec く / ne pas, au passé
+> の demande un nom : 昨日のテスト. は suit ce dont on parle. Pour nier 難しい, い devient く, puis なかった : 難しくなかった.
 
 # o5-i-adj-2 | ordre | 5 | gram:i-adj
 ? 先週{は/あまり/寒く/ありません}でした。 | 2
 = Il ne faisait pas très froid la semaine dernière.
+* ce dont on parle / pas très / froid, avec く / ne pas
+> は suit le moment, 先週. あまり annonce une négation : il vient avant 寒くありません. でした met le tout au passé.
 
 # o5-na-adj-1 | ordre | 5 | gram:na-adj
 ? ここは{とても/静か/な/町}です。 | 1
 = Ici, c'est une ville très calme.
+* très / calme / colle l'adjectif au nom / ville
+> とても se met devant l'adjectif. 静か prend な pour toucher un nom : 静かな町, juste avant です.
 
 # o5-na-adj-2 | ordre | 5 | gram:na-adj
 ? 十年前、この店{は/あまり/有名/では}ありませんでした。 | 1
 = Il y a dix ans, ce magasin n'était pas très connu.
+* ce dont on parle / pas très / connu / début de la négation
+> は suit 店. あまり annonce une négation : il vient avant 有名. La négation est ではありませんでした, donc では est à la fin.
 
 # o5-forme-dico-1 | ordre | 5 | gram:forme-dico
 ? 私は、本を{読む/時間/が/ほしい}です。 | 1
 = Je voudrais avoir du temps pour lire.
+* lire / temps / ce que l'on veut / vouloir une chose
+> 本を attend un verbe : 読む. Ce groupe décrit 時間 : « du temps pour lire ». ほしい demande が, et il va juste avant です.
 
 # o5-forme-dico-2 | ordre | 5 | gram:forme-dico
 ? これは、漢字{を/書く/とき/に}使うペンです。 | 3
 = C'est le stylo que j'utilise quand j'écris des kanji.
+* ce que l'on écrit / écrire / quand / au moment
+> 漢字を attend un verbe : 書く. とき suit la forme du dictionnaire : 書くとき. に marque le moment, juste avant 使う.
 
 # o5-forme-te-1 | ordre | 5 | gram:forme-te
 ? すみません、もう少し{大きい/声/で/話して}ください。 | 3
 = Pardon, parlez un peu plus fort, s'il vous plaît.
+* grand, fort / voix / avec / parler, forme en て
+> もう少し précise 大きい, qui décrit 声 : « une voix plus forte ». で dit avec quoi on parle. ください demande la forme en て : 話して.
 
 # o5-forme-te-2 | ordre | 5 | gram:forme-te
 ? 母は今、台所{で/料理/を/作って}います。 | 3
 = Ma mère est en train de cuisiner dans la cuisine.
+* à, pour une action / cuisine, plat / ce que l'on fait / faire, forme en て
+> 台所 est l'endroit de l'action : で. います demande la forme en て : 作って. « Faire la cuisine » donne 料理を作って.
 
 # o5-te-lien-1 | ordre | 5 | gram:te-lien
 ? デパートへ{行って/新しい/靴/を}買いました。 | 4
 = Je suis allé au grand magasin et j'ai acheté de nouvelles chaussures.
+* aller, et / neuf / chaussures / ce que l'on achète
+> デパートへ attend 行って, qui relie les deux actions. Ensuite, 新しい décrit 靴, et を suit ce que l'on achète, juste avant 買いました.
 
 # o5-te-lien-2 | ordre | 5 | gram:te-lien
 ? あの店は、{安くて/おいしい/から/人が}多いです。 | 4
 = Ce restaurant est bon et pas cher, alors il y a du monde.
+* pas cher, et / bon / parce que / les gens, avec が
+> 安くて relie deux qualités : il vient avant おいしい. から suit la raison entière. Le résultat vient après : 人が多い.
 
 # o5-ku-ni-verbe-1 | ordre | 5 | gram:ku-ni-verbe
 ? 名前は、{もっと/きれい/に/書いて}ください。 | 1
 = Écrivez votre nom plus proprement.
+* plus / propre, joli / transforme en « proprement » / écrire, forme en て
+> もっと se met devant きれい. に le transforme pour aller avec un verbe : きれいに書いて. ください demande la forme en て.
 
 # o5-ku-ni-verbe-2 | ordre | 5 | gram:ku-ni-verbe
 ? 今日は、{いつも/より/早く/起き}ました。 | 4
 = Aujourd'hui, je me suis levé plus tôt que d'habitude.
+* d'habitude / que, pour comparer / tôt / se lever, sans ます
+> より suit ce à quoi on compare : いつもより. 早く va devant un verbe : 早く起き. ました se colle à 起き.
 
 # o5-naru-1 | ordre | 5 | gram:naru
 ? 日本語が{とても/上手/に/なり}ましたね。 | 4
 = Vous avez fait beaucoup de progrès en japonais !
+* très / doué / vers ce que l'on devient / devenir, sans ます
+> とても se met devant 上手. « Devenir doué » se dit 上手になる : に est entre les deux. ました se colle à なり.
 
 # o5-naru-2 | ordre | 5 | gram:naru
 ? 妹は、{来月/八歳/に/なり}ます。 | 4
 = Ma petite sœur aura huit ans le mois prochain.
+* le mois prochain / huit ans / vers ce que l'on devient / devenir, sans ます
+> Le moment vient d'abord : 来月. « Avoir huit ans » se dit 八歳になる, « devenir huit ans ». ます se colle à なり.
 
 # o5-yori-hou-1 | ordre | 5 | gram:yori-hou
 ? 私はコーヒー{より/紅茶/の/ほう}が好きです。 | 1
 = Je préfère le thé noir au café.
+* que, pour comparer / thé noir / de / le côté
+> より suit ce que j'aime moins : コーヒーより. Ce que je préfère prend のほう : 紅茶のほう, juste avant が好き.
 
 # o5-yori-hou-2 | ordre | 5 | gram:yori-hou
 ? この本は{その/本/より/厚い}です。 | 4
 = Ce livre-ci est plus épais que celui-là.
+* ce, près de toi / livre / que, pour comparer / épais
+> その a besoin d'un nom : その本. より suit ce à quoi on compare : その本より. 厚い, la qualité, va juste avant です.
 
 # o5-ichiban-1 | ordre | 5 | gram:ichiban
 ? 一年{の/中/で/夏が}いちばん好きです。 | 3
 = De toute l'année, c'est l'été que je préfère.
+* de / l'intérieur / parmi / l'été, avec が
+> « Dans l'année » se dit 一年の中で : ce groupe donne le choix. Ce que l'on préfère vient après : 夏が, juste avant いちばん好き.
 
 # o5-ichiban-2 | ordre | 5 | gram:ichiban
 ? この中で、{だれ/が/いちばん/若い}ですか。 | 1
 = Qui est le plus jeune parmi vous ?
+* qui / celui que l'on cherche / le plus / jeune
+> だれ est un mot de question : il prend が. いちばん se met devant l'adjectif : いちばん若い, juste avant です.
 
 # o5-tai-1 | ordre | 5 | gram:tai
 ? 夏休みに、{国/へ/帰り/たい}です。 | 2
 = Je voudrais rentrer dans mon pays pendant les vacances d'été.
+* pays / vers / rentrer, sans ます / avoir envie de
+> たい se colle à un verbe sans ます : 帰りたい. L'endroit où l'on rentre prend へ : 国へ, avant le verbe.
 
 # o5-tai-2 | ordre | 5 | gram:tai
 ? 今日は、何{も/食べ/たく/ない}です。 | 3
 = Aujourd'hui, je n'ai envie de rien manger.
+* rien, avec une négation / manger, sans ます / envie, avec く / ne pas
+> « Rien » se dit 何も. たい se colle à 食べ, et sa négation est たくない : 食べたくない.
 
 # o5-ni-iku-1 | ordre | 5 | gram:ni-iku
 ? 昨日は、友達の{家/へ/遊び/に}行きました。 | 4
 = Hier, je suis allé m'amuser chez un ami.
+* maison / vers / s'amuser, sans ます / le but
+> 友達の attend un nom : 家. L'endroit prend へ. Le but se dit avec un verbe sans ます et に : 遊びに, juste avant 行きました.
 
 # o5-ni-iku-2 | ordre | 5 | gram:ni-iku
 ? 図書館へ{借りた/本/を/返しに}行きます。 | 3
 = Je vais à la bibliothèque rendre le livre que j'ai emprunté.
+* emprunté / livre / ce que l'on rend / pour rendre
+> 借りた décrit 本 : il vient avant. を suit ce que l'on rend, puis 返しに donne le but, juste avant 行きます.
 
 # o5-masenka-mashou-1 | ordre | 5 | gram:masenka-mashou
 ? 日曜日に、{山/へ/行き/ません}か。 | 3
 = Et si on allait à la montagne dimanche ?
+* montagne / vers / aller, sans ます / ne pas, pour inviter
+> ませんか sert à inviter : ません va juste avant か, et se colle à 行き. L'endroit prend へ : 山へ.
 
 # o5-masenka-mashou-2 | ordre | 5 | gram:masenka-mashou
 ? 重い荷物ですね。{私/が/持ち/ましょう}か。 | 3
 = C'est lourd, ce que vous portez. Voulez-vous que je le prenne ?
+* moi / celui qui agit / porter, sans ます / je propose de
+> ましょうか propose son aide : ましょう va juste avant か, et se colle à 持ち. C'est moi qui agis : 私が.
 
 # o5-forme-nai-1 | ordre | 5 | gram:forme-nai
 ? これは、{肉/を/食べない/人}の料理です。 | 3
 = C'est un plat pour les gens qui ne mangent pas de viande.
+* viande / ce que l'on mange / ne pas manger / personne
+> を suit ce que l'on ne mange pas : 肉を食べない. Tout ce groupe décrit 人, donc il vient avant. Puis 人の料理.
 
 # o5-forme-nai-2 | ordre | 5 | gram:forme-nai
 ? 言葉の意味{が/分からない/とき/は}、辞書を使います。 | 2
 = Quand je ne comprends pas le sens d'un mot, j'utilise un dictionnaire.
+* ce que l'on comprend / ne pas comprendre / quand / ce dont on parle
+> 分かる demande が : 意味が分からない. とき suit le verbe : « quand je ne comprends pas ». は ferme ce groupe, avant la virgule.
 
 # o5-forme-ta-1 | ordre | 5 | gram:forme-ta
 ? これは、{母/が/作った/お菓子}です。 | 4
 = C'est un gâteau que ma mère a fait.
+* mère / celle qui agit / a fait / gâteau
+> 母が est la personne qui agit, puis vient l'action, 作った. Ce groupe décrit お菓子, donc il vient avant, et です termine.
 
 # o5-forme-ta-2 | ordre | 5 | gram:forme-ta
 ? 昨日{見た/映画/は/とても}おもしろかったです。 | 1
 = Le film que j'ai vu hier était très intéressant.
+* j'ai vu / film / ce dont on parle / très
+> 昨日見た décrit 映画, donc il vient avant : « le film que j'ai vu hier ». は suit. とても se met devant おもしろかった.
 
 # o5-te-kudasai-1 | ordre | 5 | gram:te-kudasai
 ? 危ないですから、{この/川で/泳がない/で}ください。 | 1
 = C'est dangereux, ne nagez pas dans cette rivière.
+* ce, ici / dans la rivière / ne pas nager / fin de la demande
+> この a besoin d'un nom : この川で. « Ne nagez pas » se dit 泳がないでください : で est entre ない et ください.
 
 # o5-te-kudasai-2 | ordre | 5 | gram:te-kudasai
 ? すみません、駅へ{行く/道/を/教えて}ください。 | 1
 = Pardon, indiquez-moi le chemin de la gare.
+* aller / chemin / ce que l'on montre / indiquer, forme en て
+> 駅へ attend 行く, et ce groupe décrit 道 : « le chemin pour aller à la gare ». を suit, puis 教えて, car ください demande la forme en て.
 
 # o5-te-iru-1 | ordre | 5 | gram:te-iru
 ? あそこで{電話/を/かけて/いる}人は、山田さんです。 | 1
 = La personne qui téléphone là-bas, c'est Yamada.
+* téléphone / ce que l'on fait / passer, forme en て / être en train de
+> « Téléphoner » se dit 電話をかける. いる demande la forme en て : かけている. Tout ce groupe décrit 人, juste après.
 
 # o5-te-iru-2 | ordre | 5 | gram:te-iru
 ? 父は、{黒い/帽子/を/かぶって}います。 | 3
 = Mon père porte un chapeau noir.
+* noir / chapeau / ce que l'on porte / porter sur la tête, forme en て
+> 黒い se met devant 帽子. を suit ce que l'on porte. います demande la forme en て : かぶって.
 
 # o5-te-kara-1 | ordre | 5 | gram:te-kara
 ? 手{を/洗って/から/ご飯}を食べます。 | 4
 = Je mange après m'être lavé les mains.
+* ce que l'on lave / laver, forme en て / après / repas
+> « Après m'être lavé les mains » : 手を洗ってから, car から suit la forme en て. Ce que l'on fait ensuite vient après : ご飯を食べます.
 
 # o5-te-kara-2 | ordre | 5 | gram:te-kara
 ? 仕事{が/終わって/から/買い物}に行きました。 | 2
 = Je suis allé faire des courses après le travail.
+* ce qui finit / finir, forme en て / après / courses
+> から suit la forme en て : 仕事が終わってから, « après le travail ». Ce que l'on fait ensuite vient après : 買い物に行きました.
 
 # o5-mae-ato-1 | ordre | 5 | gram:mae-ato
 ? 食事{の/前/に/手}を洗います。 | 2
 = Je me lave les mains avant le repas.
+* de / avant / au moment / mains
+> Un nom prend の devant 前 : 食事の前に, « avant le repas ». Ensuite vient l'action : 手を洗います.
 
 # o5-mae-ato-2 | ordre | 5 | gram:mae-ato
 ? 映画を{見た/あと/で/コーヒー}を飲みました。 | 2
 = Nous avons bu un café après avoir vu le film.
+* avoir vu / après / au moment / café
+> あとで suit la forme en た : 映画を見たあとで, « après avoir vu le film ». Ensuite vient l'action : コーヒーを飲みました.
 
 # o5-toki-1 | ordre | 5 | gram:toki
 ? 私{が/子ども/の/とき}、ここは小さい村でした。 | 2
 = Quand j'étais enfant, c'était un petit village ici.
+* celui dont on parle / enfant / colle le nom à とき / quand
+> が suit 私. Un nom prend の devant とき : 子どものとき. とき ferme ce groupe, juste avant la virgule.
 
 # o5-toki-2 | ordre | 5 | gram:toki
 ? 道が{分からない/とき/は/おまわりさん}に聞きます。 | 4
 = Quand je ne connais pas le chemin, je demande à un policier.
+* ne pas connaître / quand / ce dont on parle / policier
+> 道が attend un verbe : 分からない. とき le suit, puis は. La personne à qui l'on demande va juste avant に聞きます.
 
 # o5-tari-1 | ordre | 5 | gram:tari
 ? 休みの日は、本を{読んだり/音楽/を/聞いたり}します。 | 4
 = Les jours de congé, je lis, j'écoute de la musique…
+* lire, entre autres / musique / ce que l'on écoute / écouter, entre autres
+> 本を attend 読んだり. La deuxième action a la même forme : 音楽を聞いたり. します ferme toujours la liste des たり.
 
 # o5-tari-2 | ordre | 5 | gram:tari
 ? 昨日は、部屋の掃除{を/したり/買い物/に}行ったりしました。 | 1
 = Hier, j'ai fait le ménage, je suis allé faire des courses…
+* ce que l'on fait / faire, entre autres / courses / le but
+> « Faire le ménage » se dit 掃除をする : 掃除をしたり. La deuxième action est « aller faire des courses » : 買い物に行ったり.
 
 # o5-kara-cause-1 | ordre | 5 | gram:kara-cause
 ? 頭{が/痛い/から/今日}は学校を休みます。 | 4
 = J'ai mal à la tête, alors je ne vais pas à l'école aujourd'hui.
+* ce qui a mal / douloureux / parce que / aujourd'hui
+> « J'ai mal à la tête » : 頭が痛い. から suit la raison entière. Le résultat vient après : 今日は学校を休みます.
 
 # o5-kara-cause-2 | ordre | 5 | gram:kara-cause
 ? もう{遅い/です/から/帰り}ましょう。 | 2
 = Il est déjà tard, rentrons.
+* tard / c'est, poli / parce que / rentrer, sans ます
+> もう遅いです est la raison, et から la suit. Le résultat vient après : ましょう se colle à 帰り.
 
 # o5-kedo-1 | ordre | 5 | gram:kedo
 ? 昨日は雨{でした/が/今日/は}いい天気です。 | 2
 = Hier il pleuvait, mais aujourd'hui il fait beau.
+* c'était / mais / aujourd'hui / ce dont on parle
+> 昨日は雨でした est une idée complète. が, « mais », la relie à l'idée contraire : 今日は, puis いい天気.
 
 # o5-kedo-2 | ordre | 5 | gram:kedo
 ? この家は{古い/けど/駅/から}近いです。 | 2
 = Cette maison est vieille, mais elle est près de la gare.
+* vieux / mais / gare / depuis
+> 古い est le défaut, et けど, « mais », le suit. La qualité vient après : 駅から近い, « près de la gare ».
 
 # o5-mou-mada-1 | ordre | 5 | gram:mou-mada
 ? 宿題が{まだ/終わって/いません/から}、遊びに行きません。 | 2
 = Je n'ai pas encore fini mes devoirs, alors je ne sors pas m'amuser.
+* pas encore / finir, forme en て / ne pas être / parce que
+> まだ annonce « pas encore » : まだ終わっていません. いません suit la forme en て. から ferme la raison, juste avant la virgule.
 
 # o5-mou-mada-2 | ordre | 5 | gram:mou-mada
 ? 早く来てください。映画は{もう/始まって/います/よ}。 | 2
 = Venez vite. Le film a déjà commencé !
+* déjà / commencer, forme en て / être / information nouvelle
+> もう, « déjà », vient avant le verbe : もう始まっています. います suit la forme en て, et よ termine la phrase.
 
 # o5-amari-zenzen-1 | ordre | 5 | gram:amari-zenzen
 ? この{カレー/は/あまり/辛く}ないです。 | 1
 = Ce curry n'est pas très épicé.
+* curry / ce dont on parle / pas très / épicé, avec く
+> この a besoin d'un nom : このカレー. は suit. あまり annonce une négation : あまり辛くない, avec く devant ない.
 
 # o5-amari-zenzen-2 | ordre | 5 | gram:amari-zenzen
 ? 昨日のテスト{は/ぜんぜん/分かり/ません}でした。 | 4
 = Je n'ai rien compris au test d'hier.
+* ce dont on parle / pas du tout / comprendre, sans ます / négation
+> は suit ce dont on parle. ぜんぜん annonce une négation, donc il vient avant 分かりません. でした la met au passé.
 
 # o5-dake-1 | ordre | 5 | gram:dake
 ? 今日は、私{だけ/が/宿題を/忘れ}ました。 | 1
 = Aujourd'hui, je suis la seule personne à avoir oublié ses devoirs.
+* seulement / celui qui agit / les devoirs, avec を / oublier, sans ます
+> だけ se colle à 私 : « moi seulement ». が suit 私だけ. Puis on dit quoi, 宿題を, et ました se colle à 忘れ.
 
 # o5-dake-2 | ordre | 5 | gram:dake
 ? 今朝は、牛乳{だけ/飲んで/学校/へ}行きました。 | 4
 = Ce matin, j'ai seulement bu du lait et je suis allé à l'école.
+* seulement / boire, et / école / vers
+> だけ se colle à 牛乳 : « seulement du lait ». 飲んで relie les deux actions. Puis 学校へ, juste avant 行きました.
 
 # o5-goro-gurai-1 | ordre | 5 | gram:goro-gurai
 ? 私は、毎晩{十一時/ごろ/に/寝}ます。 | 3
 = Je me couche tous les soirs vers onze heures.
+* onze heures / vers / au moment / se coucher, sans ます
+> ごろ suit l'heure : 十一時ごろ. に vient après les deux. ます se colle à 寝.
 
 # o5-goro-gurai-2 | ordre | 5 | gram:goro-gurai
 ? 父は、一年{に/三回/ぐらい/旅行}をします。 | 1
 = Mon père part en voyage environ trois fois par an.
+* par / trois fois / environ / voyage
+> « Par an » se dit 一年に. ぐらい suit le nombre : 三回ぐらい. Puis vient ce que l'on fait : 旅行をします.
 
 # o5-ageru-morau-1 | ordre | 5 | gram:ageru-morau
 ? これは、{友達/に/もらった/時計}です。 | 3
 = C'est une montre qu'un ami m'a offerte.
+* ami / de la part de / j'ai reçu / montre
+> に suit celui qui donne : 友達にもらった, « reçu d'un ami ». Ce groupe décrit 時計, donc il vient avant, et です termine.
 
 # o5-ageru-morau-2 | ordre | 5 | gram:ageru-morau
 ? 母の誕生日に、{きれいな/花/を/あげ}ました。 | 4
 = J'ai offert de belles fleurs à ma mère pour son anniversaire.
+* joli / fleur / ce que l'on offre / offrir, sans ます
+> きれいな se met devant 花. を suit ce que l'on offre. ました se colle à あげ.
 
 # o5-koto-ga-dekiru-1 | ordre | 5 | gram:koto-ga-dekiru
 ? この川{で/泳ぐ/ことが/でき}ません。 | 4
 = On ne peut pas nager dans cette rivière.
+* à, pour une action / nager / le fait de / pouvoir, sans ます
+> 川 est l'endroit où l'on nage : で. « Pouvoir nager » se dit 泳ぐことができる. ません se colle à でき.
 
 # o5-koto-ga-dekiru-2 | ordre | 5 | gram:koto-ga-dekiru
 ? 田中さんは、{ギター/を/弾く/ことが}できます。 | 4
 = Tanaka sait jouer de la guitare.
+* guitare / ce que l'on joue / jouer / le fait de
+> ことが va juste avant できます, et il suit un verbe : 弾くことが. を suit ce que l'on joue : ギターを.
 
 # o5-no-ga-1 | ordre | 5 | gram:no-ga
 ? 姉は、{歌/を/歌う/のが}とても上手です。 | 4
 = Ma grande sœur chante très bien.
+* chanson / ce que l'on chante / chanter / le fait de, avec が
+> 上手 demande が. Un verbe a besoin de の pour prendre が : 歌うのが. を suit ce que l'on chante : 歌を.
 
 # o5-no-ga-2 | ordre | 5 | gram:no-ga
 ? 漢字{を/覚える/の/は}大変です。 | 4
 = C'est dur de retenir les kanji.
+* ce que l'on retient / retenir / le fait de / ce dont on parle
+> を suit 漢字, puis vient le verbe : 漢字を覚える. の le transforme en nom, et は peut alors le suivre, avant 大変です.
 
 # o5-nanika-nanimo-1 | ordre | 5 | gram:nanika-nanimo
 ? お腹がすきましたね。{何/か/食べ/ましょう}。 | 1
 = On a faim, hein ? Mangeons quelque chose.
+* quoi / transforme « quoi » en « quelque chose » / manger, sans ます / faisons
+> 何 et か forment un seul mot : 何か, « quelque chose ». ましょう se colle à 食べ et termine la phrase.
 
 # o5-nanika-nanimo-2 | ordre | 5 | gram:nanika-nanimo
 ? 先週の日曜日は、{どこ/へも/行き/ません}でした。 | 2
 = Dimanche dernier, je ne suis allé nulle part.
+* où / même pas vers / aller, sans ます / négation
+> « Nulle part » se dit どこへも, avec une négation : 行きません. でした la met au passé.
 
 # o5-interrogatifs-1 | ordre | 5 | gram:interrogatifs
 ? りんごとみかんと、{どちら/の/ほう/が}好きですか。 | 1
 = Que préférez-vous, les pommes ou les mandarines ?
+* lequel des deux / de / le côté / ce que l'on aime
+> On choisit entre deux choses : どちら. のほう le suit, comme dans toute comparaison. が va juste avant 好き.
 
 # o5-interrogatifs-2 | ordre | 5 | gram:interrogatifs
 ? ここから駅へは、{どう/やって/行き/ます}か。 | 4
 = Comment va-t-on à la gare d'ici ?
+* comment / en faisant / aller, sans ます / fin polie du verbe
+> « Comment » se dit ici どうやって, « en faisant comment ». Puis vient le verbe : 行き, ます, et か pour la question.
 
 # o4-te-mo-ii-1 | ordre | 4 | gram:te-mo-ii
 ? ここで{写真/を/撮って/も}いいですか。 | 2
 = Est-ce que je peux prendre des photos ici ?
+* photo / ce que l'on prend / prendre, forme en て / même si
+> La permission se demande avec てもいいですか : も va juste avant いい, après 撮って. Ce que l'on prend vient avant : 写真を.
 
 # o4-te-mo-ii-2 | ordre | 4 | gram:te-mo-ii
 ? 熱が下がる{まで/お風呂/に/入って}はいけません。 | 2
 = Il ne faut pas prendre de bain avant que la fièvre baisse.
+* jusqu'à / bain / dans / entrer, forme en て
+> 熱が下がるまで, « jusqu'à ce que la fièvre baisse ». はいけません demande la forme en て : 入って. On entre « dans » le bain : お風呂に.
 
 # o4-nakereba-naranai-1 | ordre | 4 | gram:nakereba-naranai
 ? この本は明日{まで/に/図書館/へ}返さなければなりません。 | 1
 = Je dois rendre ce livre à la bibliothèque avant demain.
+* jusqu'à / au plus tard / bibliothèque / vers
+> « Avant demain » se dit 明日までに : に suit まで. L'endroit où l'on rend le livre prend へ : 図書館へ, juste avant 返さ.
 
 # o4-nakereba-naranai-2 | ordre | 4 | gram:nakereba-naranai
 ? 土曜日は{早く/起き/なくて/も}いいです。 | 3
 = Le samedi, je n'ai pas besoin de me lever tôt.
+* tôt / se lever, sans ます / sans devoir / même
+> « Pas besoin de » se dit なくてもいい : なくても va juste avant いいです, collé à 起き. 早く dit comment on se lève.
 
 # o4-hou-ga-ii-1 | ordre | 4 | gram:hou-ga-ii
 ? 熱があるなら、今日は{会社/を/休んだ/ほう}がいいですよ。 | 4
 = Si vous avez de la fièvre, vous feriez mieux de ne pas aller au travail aujourd'hui.
+* entreprise, travail / ce que l'on ne fait pas / s'absenter, forme en た / le côté, le mieux
+> Un conseil se dit たほうがいい : 休んだほう, juste avant がいい. « S'absenter du travail » se dit 会社を休む.
 
 # o4-hou-ga-ii-2 | ordre | 4 | gram:hou-ga-ii
 ? 体に悪いから、{たばこ/は/吸わない/ほう}がいいです。 | 3
 = C'est mauvais pour la santé, il vaut mieux ne pas fumer.
+* cigarette, tabac / ce dont on parle / ne pas fumer / le côté, le mieux
+> Un conseil négatif se dit ないほうがいい : 吸わないほう, juste avant がいい. たばこは dit de quoi on parle, donc il vient en premier.
 
 # o4-ta-koto-ga-aru-1 | ordre | 4 | gram:ta-koto-ga-aru
 ? 一度だけ{富士山/に/登った/こと}があります。 | 3
 = Je suis monté une seule fois sur le mont Fuji.
+* mont Fuji / l'endroit où l'on monte / je suis monté / le fait de
+> « Avoir déjà fait » se dit たことがある : 登ったこと, juste avant があります. On monte « sur » : 富士山に.
 
 # o4-ta-koto-ga-aru-2 | ordre | 4 | gram:ta-koto-ga-aru
 ? こんなに{おいしい/ケーキ/は/食べた}ことがありません。 | 3
 = Je n'ai jamais mangé un gâteau aussi bon.
+* bon / gâteau / ce dont on parle / j'ai mangé
+> こんなに se met devant l'adjectif : こんなにおいしいケーキ. は suit. 食べた va juste avant ことがありません, « je n'ai jamais mangé ».
 
 # o4-tsumori-1 | ordre | 4 | gram:tsumori
 ? 大学を{出たら/父の/会社で/働く}つもりです。 | 4
 = Après l'université, j'ai l'intention de travailler dans l'entreprise de mon père.
+* une fois sorti / de mon père / dans l'entreprise / travailler
+> 大学を attend 出たら : « une fois sorti de l'université ». つもり suit le verbe 働く. L'endroit du travail vient avant : 父の会社で.
 
 # o4-tsumori-2 | ordre | 4 | gram:tsumori
 ? もう二度と{あの/店/へは/行かない}つもりです。 | 4
 = J'ai l'intention de ne plus jamais aller dans ce magasin.
+* ce, là-bas / magasin / vers, avec は / ne pas aller
+> つもり suit la forme simple : 行かない. あの a besoin d'un nom : あの店. へは suit l'endroit où l'on ne va plus.
 
 # o4-you-to-omou-1 | ordre | 4 | gram:you-to-omou
 ? 来年は{外国/を/旅行し/よう}と思っています。 | 3
 = L'année prochaine, je pense voyager à l'étranger.
+* l'étranger / les pays que l'on parcourt / voyager, sans ます / je vais, projet
+> « Je pense faire » se dit しようと思う : よう va juste avant と, collé à 旅行し. Les pays que l'on parcourt prennent を.
 
 # o4-you-to-omou-2 | ordre | 4 | gram:you-to-omou
 ? 雨がやんだら、{買い物/に/出かけ/よう}と思います。 | 2
 = Quand la pluie s'arrêtera, je pense sortir faire des courses.
+* courses / le but / sortir, sans ます / je vais, projet
+> « Je pense sortir » se dit 出かけようと思う : よう va juste avant と. Le but de la sortie prend に : 買い物に.
 
 # o4-koto-ni-suru-1 | ordre | 4 | gram:koto-ni-suru
 ? 来月から{大阪/の/支店/で}働くことになりました。 | 2
 = Il a été décidé que je travaillerai à l'agence d'Osaka à partir du mois prochain.
+* Osaka / de / agence / à, pour une action
+> « L'agence d'Osaka » se dit 大阪の支店. L'endroit où l'on travaille prend で, juste avant 働く.
 
 # o4-koto-ni-suru-2 | ordre | 4 | gram:koto-ni-suru
 ? お金がないので、{新しい/車は/買わない/こと}にしました。 | 1
 = Je n'ai pas d'argent, donc j'ai décidé de ne pas acheter de nouvelle voiture.
+* neuf / la voiture, avec は / ne pas acheter / le fait de
+> « Décider de » se dit ことにする : こと va juste avant にしました. こと suit la forme simple : 買わない. 新しい décrit 車.
 
 # o4-you-ni-naru-1 | ordre | 4 | gram:you-ni-naru
 ? 日本へ来て、{さしみ/が/食べられる/ように}なりました。 | 4
 = Depuis que je suis au Japon, j'arrive à manger du poisson cru.
+* poisson cru / ce que l'on peut manger / pouvoir manger / à l'état de
+> « Arriver à » se dit ようになる : ように va juste avant なりました, après 食べられる. « Pouvoir » demande が : さしみが.
 
 # o4-you-ni-naru-2 | ordre | 4 | gram:you-ni-naru
 ? 忘れないように、{大切な/こと/は/メモする}ようにしています。 | 3
 = Pour ne pas oublier, j'essaie de noter les choses importantes.
+* important / chose / ce dont on parle / noter
+> « Faire l'effort de » se dit ようにする : メモする va juste avant ようにしています. 大切な décrit こと, et は suit.
 
 # o4-tame-ni-1 | ordre | 4 | gram:tame-ni
 ? 医者に{なる/ために/毎日/勉強して}います。 | 4
 = J'étudie tous les jours pour devenir médecin.
+* devenir / pour / tous les jours / étudier, forme en て
+> 医者に attend なる : « devenir médecin ». ために suit ce but. Ensuite vient l'action : 毎日勉強して, car います demande la forme en て.
 
 # o4-tame-ni-2 | ordre | 4 | gram:tame-ni
 ? 大雪の{ために/飛行機/が/遅れて}います。 | 1
 = L'avion est en retard à cause de la neige.
+* à cause de / avion / ce qui est en retard / être en retard, forme en て
+> 大雪の se colle à ために : « à cause de la neige ». Ensuite vient le résultat : 飛行機が遅れて, car います demande la forme en て.
 
 # o4-you-ni-but-1 | ordre | 4 | gram:you-ni-but
 ? 風邪を{ひかない/ように/暖かい/服を}着ています。 | 1
 = Je porte des vêtements chauds pour ne pas m'enrhumer.
+* ne pas attraper / pour que / chaud / des vêtements, avec を
+> 風邪を attend ひかない : « ne pas s'enrhumer ». ように donne le but. Ensuite, 暖かい décrit 服, juste avant 着ています.
 
 # o4-you-ni-but-2 | ordre | 4 | gram:you-ni-but
 ? 赤ちゃんが{起きない/ように/テレビ/を}消しました。 | 2
 = J'ai éteint la télévision pour que le bébé ne se réveille pas.
+* ne pas se réveiller / pour que / télévision / ce que l'on éteint
+> 赤ちゃんが attend 起きない. ように donne le but : « pour qu'il ne se réveille pas ». Ensuite vient l'action : テレビを消しました.
 
 # o4-you-ni-iu-1 | ordre | 4 | gram:you-ni-iu
 ? 医者は父に{お酒/を/やめる/ように}言いました。 | 1
 = Le médecin a dit à mon père d'arrêter l'alcool.
+* alcool / ce que l'on arrête / arrêter / de, pour rapporter un ordre
+> « Dire de faire » se dit ように言う : ように va juste avant 言いました, après le verbe やめる. Ce que l'on arrête prend を.
 
 # o4-you-ni-iu-2 | ordre | 4 | gram:you-ni-iu
 ? 田中さんに{五時/に/来る/ように}伝えてください。 | 2
 = Dites à Tanaka de venir à cinq heures.
+* cinq heures / à / venir / de, pour rapporter un ordre
+> « Dire de faire » se dit ように伝える : ように va juste avant 伝えて, après le verbe 来る. L'heure prend に : 五時に.
 
 # o4-node-1 | ordre | 4 | gram:node
 ? 昨日は{仕事/で/疲れた/ので}早く寝ました。 | 3
 = Hier, j'étais fatigué par le travail, donc je me suis couché tôt.
+* travail / à cause de / j'étais fatigué / parce que
+> ので ferme la raison : 疲れたので. Ce qui fatigue prend で : 仕事で. Le résultat, « je me suis couché tôt », suit.
 
 # o4-node-2 | ordre | 4 | gram:node
 ? この町は{交通/が/便利な/ので}住みやすいです。 | 3
 = Cette ville est agréable à vivre, parce que les transports sont pratiques.
+* transports / ce qui est pratique / pratique / parce que
+> ので suit な pour un adjectif comme 便利 : 便利なので. が montre ce qui est pratique : 交通が, juste avant.
 
 # o4-noni-1 | ordre | 4 | gram:noni
 ? 薬を{飲んだ/のに/頭/が}まだ痛いです。 | 3
 = J'ai pris un médicament, et pourtant j'ai encore mal à la tête.
+* j'ai bu / et pourtant / tête / ce qui a mal
+> 薬を attend 飲んだ. のに suit cette idée : « j'ai pris un médicament, et pourtant ». Le résultat vient après : 頭がまだ痛い.
 
 # o4-noni-2 | ordre | 4 | gram:noni
 ? 兄は{お金が/ない/のに/高い}時計を買いました。 | 1
 = Mon grand frère a acheté une montre chère, alors qu'il n'a pas d'argent.
+* l'argent, avec が / il n'y a pas / et pourtant / cher
+> お金がない est une idée complète, et のに la suit. Ce qui étonne vient après : 高い décrit 時計, juste avant.
 
 # o4-shi-1 | ordre | 4 | gram:shi
 ? このアパートは{広い/し/駅/にも}近いです。 | 1
 = Cet appartement est grand, et en plus il est près de la gare.
+* grand / et en plus / gare / aussi près de
+> し suit la première qualité : 広いし. La deuxième vient après, avec にも pour dire « aussi » : 駅にも近い.
 
 # o4-shi-2 | ordre | 4 | gram:shi
 ? 今日は{雨/だ/し/寒い}ので、家にいます。 | 1
 = Aujourd'hui, il pleut et il fait froid, donc je reste à la maison.
+* pluie / c'est / et en plus / froid
+> Un nom prend だ devant し : 雨だし. La deuxième raison vient après : 寒い, juste avant ので.
 
 # o4-te-mo-1 | ordre | 4 | gram:te-mo
 ? 何回{電話/を/かけて/も}田中さんは出ません。 | 4
 = J'ai beau téléphoner plusieurs fois, Tanaka ne répond pas.
+* téléphone / ce que l'on fait / passer, forme en て / même si
+> « Téléphoner » se dit 電話をかける. ても, « même si », suit la forme en て : 何回かけても, « on a beau appeler ».
 
 # o4-te-mo-2 | ordre | 4 | gram:te-mo
 ? たとえ{雨/でも/サッカー/の}試合はあります。 | 4
 = Même s'il pleut, le match de football aura lieu.
+* pluie / même si / football / de
+> たとえ annonce « même si » : un nom prend でも, 雨でも. Ensuite, « le match de football » se dit サッカーの試合.
 
 # o4-tara-1 | ordre | 4 | gram:tara
 ? 仕事が{終わったら/ビール/でも/飲みに}行きませんか。 | 2
 = Et si on allait boire une bière après le travail ?
+* une fois fini / bière / ou autre chose / pour boire
+> 仕事が attend 終わったら. でも suit la bière pour proposer sans insister : ビールでも. Le but va juste avant 行きませんか : 飲みに.
 
 # o4-tara-2 | ordre | 4 | gram:tara
 ? もし{百万円/あったら/世界/を}旅行したいです。 | 1
 = Si j'avais un million de yens, j'aimerais voyager dans le monde.
+* un million de yens / si j'avais / monde / l'endroit que l'on parcourt
+> もし annonce « si » : 百万円あったら. Ensuite vient le rêve : 世界を, car 旅行する prend を pour les pays parcourus.
 
 # o4-to-condition-1 | ordre | 4 | gram:to-condition
 ? この道をまっすぐ{行く/と/大きな/病院}があります。 | 2
 = Si vous allez tout droit dans cette rue, il y a un grand hôpital.
+* aller / si, à chaque fois / grand / hôpital
+> まっすぐ attend 行く. と suit : « si on va tout droit ». Ce que l'on trouve vient après, 大きな病院, juste avant があります.
 
 # o4-to-condition-2 | ordre | 4 | gram:to-condition
 ? 春に{なる/と/桜/の}花が咲きます。 | 2
 = Quand vient le printemps, les cerisiers fleurissent.
+* devenir / quand, à chaque fois / cerisier / de
+> 春に attend なる : « devenir le printemps ». と suit, car cela arrive chaque année. « Les fleurs de cerisier » se dit 桜の花.
 
 # o4-ba-1 | ordre | 4 | gram:ba
 ? 薬を{飲め/ば/熱/は}下がります。 | 2
 = Si vous prenez un médicament, la fièvre baissera.
+* boire, avec le son « e » / si / fièvre / ce dont on parle
+> « Si on boit » se dit 飲めば : ば se colle à 飲め. Le résultat vient après : 熱は下がります.
 
 # o4-ba-2 | ordre | 4 | gram:ba
 ? 時間が{あれ/ば/美術館/へも}行きたいです。 | 3
 = Si j'ai le temps, j'aimerais aussi aller au musée.
+* avoir, avec le son « e » / si / musée / vers, aussi
+> « Si j'ai » se dit あれば : 時間があれば. Ensuite vient l'envie : 美術館へも, juste avant 行きたい.
 
 # o4-nara-1 | ordre | 4 | gram:nara
 ? 京都へ{行く/なら/秋/が}いいですよ。 | 3
 = Si vous allez à Kyoto, l'automne est la bonne saison.
+* aller / si c'est le cas / automne / ce qui est bien
+> 京都へ attend 行く. なら reprend ce projet : « si vous y allez ». Le conseil vient après : 秋がいい.
 
 # o4-nara-2 | ordre | 4 | gram:nara
 ? 日本語の{辞書/なら/この/小さい}のがいいです。 | 1
 = Si c'est un dictionnaire de japonais que vous cherchez, ce petit-là est bien.
+* dictionnaire / si c'est de cela que l'on parle / ce, ici / petit
+> 日本語の attend 辞書. なら reprend ce sujet. Le conseil vient après : この小さいの, « ce petit-là ».
 
 # o4-tara-ii-1 | ordre | 4 | gram:tara-ii
 ? 漢字は{どう/やって/覚え/たら}いいですか。 | 1
 = Comment faut-il faire pour retenir les kanji ?
+* comment / en faisant / retenir, sans ます / si on fait
+> « Comment faire » se dit どうやって. Le conseil se demande avec たらいいですか : たら va juste avant いい, collé à 覚え.
 
 # o4-tara-ii-2 | ordre | 4 | gram:tara-ii
 ? 早く{病気/が/よく/なる}といいですね。 | 2
 = J'espère que vous guérirez vite.
+* maladie / ce qui change / mieux / devenir
+> « Guérir » se dit よくなる, « devenir mieux » : なる va juste avant といいですね. Ce qui change prend が : 病気が.
 
 # o4-nagara-1 | ordre | 4 | gram:nagara
 ? 歩き{ながら/スマホ/を/見て}はいけません。 | 2
 = Il ne faut pas regarder son téléphone en marchant.
+* en même temps / smartphone / ce que l'on regarde / regarder, forme en て
+> ながら se colle à 歩き : « en marchant ». はいけません demande la forme en て : 見て. Ce que l'on regarde prend を.
 
 # o4-nagara-2 | ordre | 4 | gram:nagara
 ? 姉は{働き/ながら/大学/に}通っています。 | 2
 = Ma grande sœur va à l'université tout en travaillant.
+* travailler, sans ます / tout en / université / l'endroit où l'on va
+> ながら suit un verbe sans ます : 働きながら. Ensuite vient l'action principale : 大学に通っています.
 
 # o4-mama-1 | ordre | 4 | gram:mama
 ? 窓を{開けた/まま/出かけて/しまい}ました。 | 2
 = Je suis sorti en laissant la fenêtre ouverte.
+* a ouvert / en laissant comme ça / sortir, forme en て / regret, sans ます
+> まま suit la forme en た : 窓を開けたまま, « en laissant ouverte ». しまい suit la forme en て : 出かけてしまいました.
 
 # o4-mama-2 | ordre | 4 | gram:mama
 ? 日本では{靴/を/はいた/まま}家に入ってはいけません。 | 4
 = Au Japon, il ne faut pas entrer dans une maison avec ses chaussures.
+* chaussures / ce que l'on porte / avoir mis aux pieds / en gardant comme ça
+> まま suit la forme en た : 靴をはいたまま, « en gardant ses chaussures ». Ce groupe vient avant l'action, 家に入って.
 
 # o4-te-oku-1 | ordre | 4 | gram:te-oku
 ? パーティーの前に{飲み物/を/冷やして/おき}ましょう。 | 1
 = Mettons les boissons au frais avant la fête.
+* boisson / ce que l'on refroidit / refroidir, forme en て / à l'avance, sans ます
+> « Faire à l'avance » se dit ておく : 冷やしておき, et ましょう s'y colle. Ce que l'on refroidit prend を.
 
 # o4-te-oku-2 | ordre | 4 | gram:te-oku
 ? 友達が{来る/から/部屋/を}片付けておきます。 | 2
 = Un ami vient, donc je range la chambre à l'avance.
+* venir / parce que / chambre / ce que l'on range
+> 友達が attend 来る. から suit cette raison. L'action vient après : 部屋を片付けて.
 
 # o4-te-shimau-1 | ordre | 4 | gram:te-shimau
 ? 昨日買った{カメラ/を/弟に/壊されて}しまいました。 | 1
 = Mon petit frère a cassé l'appareil photo que j'avais acheté hier.
+* appareil photo / ce qui a été cassé / par mon petit frère / être cassé, forme en て
+> 昨日買った décrit カメラ. しまいました demande la forme en て : 壊されて. Celui qui l'a cassé prend に : 弟に.
 
 # o4-te-shimau-2 | ordre | 4 | gram:te-shimau
 ? 電車を{待って/いる/間に/寝て}しまいました。 | 2
 = Je me suis endormi en attendant le train.
+* attendre, forme en て / être en train de / pendant que / dormir, forme en て
+> 電車を attend 待っている. 間に, « pendant que », le suit. しまいました demande la forme en て : 寝て.
 
 # o4-te-miru-1 | ordre | 4 | gram:te-miru
 ? 駅前に{できた/店/に/行って}みました。 | 2
 = Je suis allé voir le magasin qui a ouvert devant la gare.
+* qui s'est ouvert / magasin / l'endroit où l'on va / aller, forme en て
+> 駅前にできた décrit 店, donc il vient avant. みました demande la forme en て : 行って. On va « à » : 店に.
 
 # o4-te-miru-2 | ordre | 4 | gram:te-miru
 ? 一度、日本の{着物/を/着て/みて}ください。 | 2
 = Essayez une fois de porter un kimono japonais.
+* kimono / ce que l'on porte / porter, forme en て / essayer, forme en て
+> « Essayer de porter » se dit 着てみる. ください demande la forme en て : 着てみて. Ce que l'on porte prend を.
 
 # o4-te-aru-1 | ordre | 4 | gram:te-aru
 ? 机の上に{花/が/飾って/あり}ます。 | 1
 = Des fleurs sont posées sur le bureau pour décorer.
+* fleurs / ce qui est là / décorer, forme en て / rester ainsi, sans ます
+> てある montre le résultat d'une action : 飾ってあり, et ます s'y colle. Ce que l'on voit prend が : 花が.
 
 # o4-te-aru-2 | ordre | 4 | gram:te-aru
 ? 冷蔵庫に{ジュース/が/入れて/あり}ますから、飲んでください。 | 4
 = Il y a du jus de fruits au frigo, servez-vous.
+* jus / ce qui est là / mettre dedans, forme en て / rester ainsi, sans ます
+> てある montre ce que quelqu'un a préparé : 入れてあり, et ます s'y colle. Ce que l'on trouve prend が : ジュースが.
 
 # o4-te-iku-kuru-1 | ordre | 4 | gram:te-iku-kuru
 ? 雨が{降って/きた/ので/急いで}帰りました。 | 1
 = Il s'est mis à pleuvoir, donc je suis vite rentré.
+* tomber, pour la pluie, forme en て / s'est mis à / donc / en se dépêchant
+> 雨が attend 降ってきた, « s'est mise à tomber ». ので suit cette raison. 急いで dit comment je suis rentré.
 
 # o4-te-iku-kuru-2 | ordre | 4 | gram:te-iku-kuru
 ? パーティーに{ワイン/を/持って/いき}ます。 | 1
 = J'apporte du vin à la fête.
+* vin / ce que l'on apporte / tenir, forme en て / aller, sans ます
+> « Apporter » en partant se dit 持っていく : いき suit 持って, et ます s'y colle. Ce que l'on apporte prend を.
 
 # o4-tokoro-1 | ordre | 4 | gram:tokoro
 ? 今から{駅/へ/行く/ところ}です。 | 4
 = Je suis sur le point de partir à la gare.
+* gare / vers / aller / sur le point de
+> ところ suit la forme du dictionnaire : 行くところ, « sur le point d'aller », juste avant です. L'endroit prend へ.
 
 # o4-tokoro-2 | ordre | 4 | gram:tokoro
 ? 今、{晩ご飯/を/作って/いる}ところです。 | 3
 = Je suis en train de préparer le dîner.
+* dîner / ce que l'on prépare / fabriquer, forme en て / être en train de
+> ているところ veut dire « être en plein dedans » : 作っている va juste avant ところ. Ce que l'on prépare prend を.
 
 # o4-ta-bakari-1 | ordre | 4 | gram:ta-bakari
 ? 日本に{来た/ばかり/の/とき}は、何も分かりませんでした。 | 3
 = Quand je venais d'arriver au Japon, je ne comprenais rien.
+* est venu / tout juste / colle ばかり au nom / quand
+> ばかり suit la forme en た : 来たばかり. Devant とき, un nom, il prend の. は suit とき.
 
 # o4-ta-bakari-2 | ordre | 4 | gram:ta-bakari
 ? さっき{昼ご飯を/食べた/ばかり/な}ので、おなかがいっぱいです。 | 4
 = Je viens de déjeuner, donc je n'ai plus faim.
+* le déjeuner, avec を / j'ai mangé / tout juste / colle ばかり à ので
+> ばかり suit la forme en た : 食べたばかり. Devant ので, il prend な. Ce que l'on a mangé vient au début.
 
 # o4-sou-da-apparence-1 | ordre | 4 | gram:sou-da-apparence
 ? この{ケーキ/は/とても/おいし}そうです。 | 1
 = Ce gâteau a l'air très bon.
+* gâteau / ce dont on parle / très / bon, sans い
+> « Avoir l'air bon » se dit おいしそう : おいし perd son い et touche そう. とても le précède. この demande un nom : ケーキ.
 
 # o4-sou-da-apparence-2 | ordre | 4 | gram:sou-da-apparence
 ? 空が暗くて、{今/に/も/雨}が降りそうです。 | 3
 = Le ciel est sombre, on dirait qu'il va pleuvoir d'un instant à l'autre.
+* maintenant / à / même / pluie
+> 今にも est une expression toute faite : « d'un instant à l'autre ». Ensuite vient ce qui va arriver : 雨が降りそう.
 
 # o4-sou-da-ouidire-1 | ordre | 4 | gram:sou-da-ouidire
 ? 天気予報によると、{明日/は/雪/が}降るそうです。 | 4
 = D'après la météo, il va neiger demain.
+* demain / ce dont on parle / neige / ce qui tombe
+> Le moment vient d'abord, avec は : 明日は. La neige est ce qui tombe : 雪が, juste avant 降る.
 
 # o4-sou-da-ouidire-2 | ordre | 4 | gram:sou-da-ouidire
 ? 田中さんは{来月/会社/を/やめる}そうです。 | 4
 = Il paraît que Tanaka quitte son entreprise le mois prochain.
+* le mois prochain / entreprise / ce que l'on quitte / arrêter, quitter
+> « Il paraît que » se dit そうです, après la forme simple : やめるそうです. Ce que l'on quitte prend を : 会社を.
 
 # o4-you-da-1 | ordre | 4 | gram:you-da
 ? 電気が消えているから、{だれ/も/いない/よう}です。 | 3
 = La lumière est éteinte, on dirait qu'il n'y a personne.
+* qui / même pas / il n'y a pas / on dirait
+> だれ et も donnent « personne », avec une négation : いない. よう suit la forme simple, juste avant です.
 
 # o4-you-da-2 | ordre | 4 | gram:you-da
 ? 彼の日本語は{まるで/日本人/の/よう}です。 | 2
 = Son japonais est comme celui d'un Japonais.
+* tout à fait comme / un Japonais / colle le nom à よう / comme
+> まるで annonce よう : « tout à fait comme ». Un nom prend の devant よう : 日本人のよう, juste avant です.
 
 # o4-hazu-1 | ordre | 4 | gram:hazu
 ? 荷物は{今日/の/午後/届く}はずです。 | 1
 = Le paquet devrait arriver cet après-midi.
+* aujourd'hui / de / après-midi / arriver, pour un colis
+> はず suit la forme simple du verbe : 届くはず. Le moment vient avant, du plus grand au plus petit : 今日の午後.
 
 # o4-hazu-2 | ordre | 4 | gram:hazu
 ? 毎日練習したのだから、{今度/の/試合/には}勝てるはずです。 | 4
 = Nous nous sommes entraînés tous les jours, nous devrions gagner le prochain match.
+* la prochaine fois / de / match / à, avec insistance
+> « Le prochain match » se dit 今度の試合. « Gagner un match » se dit 試合に勝つ : には va juste avant 勝てる.
 
 # o4-kamoshirenai-1 | ordre | 4 | gram:kamoshirenai
 ? 急がないと、{電車/に/遅れる/かも}しれません。 | 1
 = Si on ne se dépêche pas, on va peut-être rater le train.
+* train / ce que l'on rate / être en retard / peut-être
+> « Peut-être » se dit かもしれません : かも va juste avant しれません, après la forme simple 遅れる. On est en retard « pour » le train : に.
 
 # o4-kamoshirenai-2 | ordre | 4 | gram:kamoshirenai
 ? 道が込んでいるので、{少し/遅く/なる/かも}しれません。 | 1
 = Il y a des embouteillages, je serai peut-être un peu en retard.
+* un peu / tard, avec く / devenir / peut-être
+> « Peut-être » se dit かもしれません : かも va juste avant しれません. « Se mettre en retard » se dit 遅くなる, et 少し le précise.
 
 # o4-ka-dou-ka-1 | ordre | 4 | gram:ka-dou-ka
 ? 彼が{どこに/住んで/いる/か}知っていますか。 | 2
 = Savez-vous où il habite ?
+* où / habiter, forme en て / être / question placée dans la phrase
+> か ferme la question placée dans la phrase : どこに住んでいるか, juste avant 知っていますか. いる suit la forme en て.
 
 # o4-ka-dou-ka-2 | ordre | 4 | gram:ka-dou-ka
 ? 明日{晴れる/かどうか/天気予報/を}見てみましょう。 | 4
 = Regardons la météo pour savoir s'il fera beau demain.
+* faire beau / si oui ou non / la météo / ce que l'on regarde
+> 明日 attend 晴れる. かどうか le suit : « s'il fera beau ou non ». Ce que l'on regarde vient après : 天気予報を.
 
 # o4-to-iu-1 | ordre | 4 | gram:to-iu
 ? 「すし」{という/食べ物/を/知って}いますか。 | 1
 = Connaissez-vous un plat appelé « sushi » ?
+* appelé / nourriture, plat / ce que l'on connaît / connaître, forme en て
+> という suit le nom 「すし」 et le relie à 食べ物 : « un plat appelé sushi ». いますか demande la forme en て : 知って.
 
 # o4-to-iu-2 | ordre | 4 | gram:to-iu
 ? この映画は{とても/おもしろい/と/思い}ます。 | 2
 = Je trouve ce film très intéressant.
+* très / intéressant / que, pour un avis / penser, sans ます
+> と suit ce que l'on pense : おもしろいと思い. とても se met devant l'adjectif, et ます se colle à 思い.
 
 # o4-potentiel-1 | ordre | 4 | gram:potentiel
 ? 弟は{三つ/の/外国語/が}話せます。 | 3
 = Mon petit frère sait parler trois langues étrangères.
+* trois / de / langue étrangère / ce que l'on sait parler
+> « Trois langues » se dit 三つの外国語 : の relie le nombre au nom. « Pouvoir parler » demande が, juste avant 話せます.
 
 # o4-potentiel-2 | ordre | 4 | gram:potentiel
 ? 早く日本の{新聞/が/読める/ように}なりたいです。 | 4
 = J'aimerais vite savoir lire les journaux japonais.
+* journal / ce que l'on peut lire / pouvoir lire / à l'état de
+> « Arriver à » se dit ようになる : ように va juste avant なりたい, après 読める. « Pouvoir » demande が : 新聞が.
 
 # o4-passif-1 | ordre | 4 | gram:passif
 ? 電車の中で{となり/の/人/に}足を踏まれました。 | 1
 = Dans le train, mon voisin m'a marché sur le pied.
+* à côté / de / personne / par
+> « La personne d'à côté » se dit となりの人. Celui qui fait l'action prend に : 人に, juste avant 足を踏まれました.
 
 # o4-passif-2 | ordre | 4 | gram:passif
 ? この寺は{四百年/前/に/建て}られました。 | 2
 = Ce temple a été construit il y a quatre cents ans.
+* quatre cents ans / il y a / au moment / construire, sans ます
+> « Il y a quatre cents ans » se dit 四百年前に. られました se colle à 建て : « a été construit ».
 
 # o4-causatif-1 | ordre | 4 | gram:causatif
 ? 両親は私{を/日本/へ/留学}させてくれました。 | 4
 = Mes parents m'ont laissé partir étudier au Japon.
+* celui qui fera l'action / Japon / vers / études à l'étranger
+> Celui que l'on laisse partir prend を : 私を. させてくれました se colle à 留学. L'endroit prend へ : 日本へ.
 
 # o4-causatif-2 | ordre | 4 | gram:causatif
 ? おもしろい話をして{友達/を/笑わせる/の}が好きです。 | 3
 = J'aime faire rire mes amis en racontant des histoires drôles.
+* amis / ceux qui rient / faire rire / le fait de
+> 好き demande が, et un verbe a besoin de の avant : 笑わせるのが. Ceux que l'on fait rire prennent を : 友達を.
 
 # o4-causatif-passif-1 | ordre | 4 | gram:causatif-passif
 ? 私は{嫌いな/野菜/を/食べ}させられました。 | 4
 = On m'a obligé à manger des légumes que je n'aime pas.
+* que l'on n'aime pas / légumes / ce que l'on mange / manger, sans ます
+> させられました, « on m'a obligé », se colle à 食べ. 嫌いな décrit 野菜. Ce que l'on mange prend を.
 
 # o4-causatif-passif-2 | ordre | 4 | gram:causatif-passif
 ? 社長に{行き/たくない/会/に}出席させられました。 | 2
 = Le directeur m'a obligé à assister à une réunion où je ne voulais pas aller.
+* aller, sans ます / ne pas avoir envie / réunion / l'endroit où l'on assiste
+> 行きたくない, « ne pas vouloir aller », décrit 会, donc il vient avant. 出席する prend に : 会に出席.
 
 # o4-te-ageru-kureru-1 | ordre | 4 | gram:te-ageru-kureru
 ? 道が分からなかったので、{駅員/さん/に/教えて}もらいました。 | 4
 = Je ne connaissais pas le chemin, alors un employé de la gare me l'a expliqué.
+* employé de gare / monsieur, madame / de la part de / expliquer, forme en て
+> Avec てもらう, celui qui aide prend に : 駅員さんに. もらいました suit la forme en て : 教えて.
 
 # o4-te-ageru-kureru-2 | ordre | 4 | gram:te-ageru-kureru
 ? 母が{誕生日/に/送って/くれた}セーターを着ています。 | 2
 = Je porte le pull que ma mère m'a envoyé pour mon anniversaire.
+* anniversaire / à, pour / envoyer, forme en て / a fait pour moi
+> 誕生日に donne le moment. くれた suit la forme en て : 送ってくれた. Tout ce groupe décrit セーター, juste après.
 
 # o4-te-itadakemasen-ka-1 | ordre | 4 | gram:te-itadakemasen-ka
 ? すみませんが、{もう少し/ゆっくり/話して/いただけ}ませんか。 | 1
 = Excusez-moi, pourriez-vous parler un peu plus lentement ?
+* un peu plus / lentement / parler, forme en て / pouvoir recevoir, demande polie
+> La demande polie est ていただけませんか : いただけ va juste avant ませんか, après 話して. もう少し précise ゆっくり.
 
 # o4-te-itadakemasen-ka-2 | ordre | 4 | gram:te-itadakemasen-ka
 ? この漢字の{読み方/を/教えて/ください}ませんか。 | 3
 = Pourriez-vous m'apprendre la lecture de ce kanji ?
+* façon de lire / ce que l'on enseigne / enseigner, forme en て / demande polie
+> La demande est てくださいませんか : ください va juste avant ませんか, après 教えて. Ce que l'on enseigne prend を : 読み方を.
 
 # o4-yasui-nikui-1 | ordre | 4 | gram:yasui-nikui
 ? この{町/は/とても/住み}やすいです。 | 1
 = Cette ville est très agréable à vivre.
+* ville / ce dont on parle / très / habiter, sans ます
+> この a besoin d'un nom : 町. やすい, « facile à », se colle à un verbe sans ます : 住みやすい. とても se met devant.
 
 # o4-yasui-nikui-2 | ordre | 4 | gram:yasui-nikui
 ? 新しい{機械/の/使い方/が}分かりません。 | 3
 = Je ne sais pas comment utiliser la nouvelle machine.
+* machine / de / façon d'utiliser / ce que l'on ne sait pas
+> 新しい décrit 機械. « La façon d'utiliser la machine » se dit 機械の使い方. 分かりません demande が, juste avant.
 
 # o4-sugiru-1 | ordre | 4 | gram:sugiru
 ? この問題は{私/に/は/難し}すぎます。 | 4
 = Ce problème est trop difficile pour moi.
+* moi / pour / ce dont on parle / difficile, sans い
+> « Pour moi » se dit 私には : に puis は. すぎます, « trop », se colle à 難し, qui perd son い.
 
 # o4-sugiru-2 | ordre | 4 | gram:sugiru
 ? ゆうべ{テレビ/を/見/すぎて}目が痛いです。 | 4
 = J'ai trop regardé la télévision hier soir et j'ai mal aux yeux.
+* télévision / ce que l'on regarde / regarder, sans ます / trop faire, et
+> すぎて se colle à un verbe sans ます : 見すぎて. Ce que l'on regarde prend を. Le résultat suit : 目が痛い.
 
 # o4-hajimeru-owaru-1 | ordre | 4 | gram:hajimeru-owaru
 ? 先月から{ピアノ/を/習い/始め}ました。 | 2
 = J'ai commencé à apprendre le piano le mois dernier.
+* piano / ce que l'on apprend / apprendre, sans ます / commencer, sans ます
+> « Commencer à » se colle à un verbe sans ます : 習い始め, et ました termine. Ce que l'on apprend prend を.
 
 # o4-hajimeru-owaru-2 | ordre | 4 | gram:hajimeru-owaru
 ? 宿題を{やり/終わった/人/は}帰ってもいいです。 | 4
 = Ceux qui ont fini leurs devoirs peuvent rentrer.
+* faire, sans ます / a fini de / personne / ce dont on parle
+> « Finir de » se colle à un verbe sans ます : やり終わった. Ce groupe décrit 人, donc il vient avant. は suit.
 
 # o4-aida-ni-1 | ordre | 4 | gram:aida-ni
 ? 母が{買い物/に/行って/いる}間に、ケーキを作りました。 | 3
 = J'ai fait un gâteau pendant que ma mère était partie faire les courses.
+* courses / le but / aller, forme en て / être
+> « Pendant que » se dit ている間に : 行っている va juste avant 間に. Le but prend に : 買い物に.
 
 # o4-aida-ni-2 | ordre | 4 | gram:aida-ni
 ? 夏休みの{間/ずっと/祖父/の}家にいました。 | 4
 = Je suis resté chez mon grand-père pendant toutes les vacances d'été.
+* pendant / tout le temps / grand-père / de
+> 夏休みの se colle à 間 : « pendant les vacances ». ずっと, « tout le temps », le précise. « La maison de mon grand-père » se dit 祖父の家.
 
 # o4-made-ni-1 | ordre | 4 | gram:made-ni
 ? 雨が{やむ/まで/この/店で}待ちましょう。 | 3
 = Attendons dans ce magasin jusqu'à ce que la pluie s'arrête.
+* s'arrêter / jusqu'à / ce, ici / dans le magasin
+> 雨が attend やむ. まで suit : « jusqu'à ce qu'elle s'arrête ». この a besoin d'un nom : この店で, juste avant 待ちましょう.
 
 # o4-made-ni-2 | ordre | 4 | gram:made-ni
 ? 宿題は{寝る/まで/に/終わらせ}ます。 | 1
 = Je finirai mes devoirs avant de me coucher.
+* se coucher / jusqu'à / au plus tard / finir, sans ます
+> « Avant de me coucher », comme limite, se dit 寝るまでに. に suit まで. ます se colle à 終わらせ.
 
 # o4-shika-nai-1 | ordre | 4 | gram:shika-nai
 ? 財布の中に{百円/しか/入って/い}ません。 | 3
 = Il n'y a que cent yens dans mon portefeuille.
+* cent yens / seulement, avec une négation / être dedans, forme en て / être
+> しか se colle à la somme : 百円しか. Il demande une négation : 入っていません, où い vient de いる.
 
 # o4-shika-nai-2 | ordre | 4 | gram:shika-nai
 ? この仕事は{田中さん/に/しか/でき}ません。 | 1
 = Seul Tanaka peut faire ce travail.
+* Tanaka / pour / seulement, avec une négation / pouvoir, sans ます
+> Celui qui sait faire prend に : 田中さんに. しか suit, « lui seulement », et demande une négation : できません.
 
 # o4-hodo-nai-1 | ordre | 4 | gram:hodo-nai
 ? 日本語は{思って/いた/ほど/難しく}ないです。 | 4
 = Le japonais n'est pas aussi difficile que je le pensais.
+* penser, forme en て / c'était / autant que / difficile, avec く
+> ほど suit ce à quoi on compare : 思っていたほど, « autant que je le pensais ». Il demande une négation : 難しくない.
 
 # o4-hodo-nai-2 | ordre | 4 | gram:hodo-nai
 ? 私は{兄/ほど/背/が}高くありません。 | 2
 = Je ne suis pas aussi grand que mon frère.
+* grand frère / autant que / taille / ce qui est grand
+> ほど suit ce à quoi on compare : 兄ほど. « Être grand » se dit 背が高い : 背が va juste avant 高く.
 
 # o4-te-hoshii-1 | ordre | 4 | gram:te-hoshii
 ? 病気の母には、{早く/元気に/なって/ほしい}です。 | 3
 = Ma mère est malade, j'aimerais qu'elle se remette vite.
+* vite / en forme / devenir, forme en て / vouloir que l'autre fasse
+> てほしい dit ce que l'on souhaite pour un autre : なってほしい, juste avant です. « Se remettre » se dit 元気になる.
 
 # o4-te-hoshii-2 | ordre | 4 | gram:te-hoshii
 ? 弟は{新しい/ゲーム/を/ほし}がっています。 | 4
 = Mon petit frère a envie d'un nouveau jeu.
+* nouveau / jeu / ce qu'il veut / vouloir, sans い
+> L'envie d'un autre se dit ほしがっています : ほし perd son い. がる prend を : ゲームを. 新しい décrit ゲーム.
 
 # o4-nasai-1 | ordre | 4 | gram:nasai
 ? もう十時だから、{テレビ/を/消して/寝}なさい。 | 3
 = Il est déjà dix heures, éteins la télévision et va te coucher.
+* télévision / ce que l'on éteint / éteindre, et / dormir, sans ます
+> なさい, un ordre de parent, se colle à un verbe sans ます : 寝なさい. 消して relie les deux ordres. Ce que l'on éteint prend を.
 
 # o4-nasai-2 | ordre | 4 | gram:nasai
 ? 危ないから、{この/川/で/泳ぐ}な。 | 1
 = C'est dangereux, ne nage pas dans cette rivière !
+* ce, ici / rivière / dans, pour une action / nager
+> な après la forme du dictionnaire interdit : 泳ぐな. この a besoin d'un nom : この川. L'endroit où l'on nage prend で.
 
 # o4-keigo-respect-1 | ordre | 4 | gram:keigo-respect
 ? 先生は五時に{お/帰り/に/なる}そうです。 | 4
 = Il paraît que le professeur rentre à cinq heures.
+* marque de respect / rentrer, sans ます / vers / devenir
+> Le respect se dit お…になる : お帰りになる, « le professeur rentre ». そうです suit la forme simple.
 
 # o4-keigo-respect-2 | ordre | 4 | gram:keigo-respect
 ? 田中先生は{どちら/に/住んで/いらっしゃい}ますか。 | 4
 = Où habite le professeur Tanaka ?
+* où, poli / l'endroit où l'on habite / habiter, forme en て / être, avec respect
+> いらっしゃる remplace いる par respect : 住んでいらっしゃいます. L'endroit où l'on habite prend に : どちらに.
 
 # o4-keigo-humble-1 | ordre | 4 | gram:keigo-humble
 ? 重そうですね。{その/荷物/を/お持ち}しましょうか。 | 2
 = Ça a l'air lourd. Voulez-vous que je porte ce bagage ?
+* ce, près de toi / bagage / ce que l'on porte / porter, avec modestie
+> « Je porte », avec modestie, se dit お持ちします. その a besoin d'un nom : その荷物. Ce que l'on porte prend を.
 
 # o4-keigo-humble-2 | ordre | 4 | gram:keigo-humble
 ? 駅に着いたら、{こちら/から/ご連絡/いたし}ます。 | 3
 = Je vous contacterai en arrivant à la gare.
+* nous, de ce côté / depuis / message, contact / faire, avec modestie
+> こちらから veut dire « c'est moi qui ». ご連絡いたします est la façon modeste de dire « je contacte » : ます se colle à いたし.
 
 # o4-n-desu-1 | ordre | 4 | gram:n-desu
 ? 昨日から{おなか/の/調子/が}悪いんです。 | 1
 = C'est que j'ai mal au ventre depuis hier.
+* ventre / de / état / ce qui est mauvais
+> « Avoir mal au ventre » se dit おなかの調子が悪い, « l'état du ventre est mauvais ». が va juste avant 悪い.
 
 # o4-n-desu-2 | ordre | 4 | gram:n-desu
 ? どうして{もっと/早く/言って/くれなかった}んですか。 | 2
 = Pourquoi ne me l'avez-vous pas dit plus tôt ?
+* plus / tôt / dire, forme en て / n'as pas fait pour moi
+> もっと précise 早く. くれなかった suit la forme en て : 言ってくれなかった, « tu ne me l'as pas dit », juste avant んですか.
 
 # o4-connecteurs-1 | ordre | 4 | gram:connecteurs
 ? この店は安いです。それに、{料理/の/味/も}いいです。 | 3
 = Ce restaurant n'est pas cher. En plus, les plats sont bons.
+* plat, cuisine / de / goût / aussi
+> それに ajoute une deuxième qualité, donc も, « aussi ». « Le goût des plats » se dit 料理の味, juste avant もいい.
 
 # o4-connecteurs-2 | ordre | 4 | gram:connecteurs
 ? ボタンを押しました。すると、{きれいな/音楽/が/聞こえ}てきました。 | 3
 = J'ai appuyé sur le bouton. Alors, on a entendu une belle musique.
+* joli / musique / ce que l'on entend / s'entendre, forme en て
+> きれいな décrit 音楽. 聞こえる demande が. てきました suit : 聞こえてきました, « on s'est mis à entendre ».
 
 # o3-uchi-ni-1 | ordre | 3 | gram:uchi-ni
 ? 若い{うちに/いろいろな/国/を}旅行したい。 | 3
 = Je veux voyager dans divers pays tant que je suis jeune.
+* pendant que, tant que / divers / pays / les pays que l'on parcourt
+> うちに se colle à 若い : « tant que je suis jeune ». いろいろな décrit 国. 旅行する prend を pour les pays parcourus.
 
 # o3-uchi-ni-2 | ordre | 3 | gram:uchi-ni
 ? スープは{温かい/うち/に/飲んだ}ほうがおいしい。 | 3
 = La soupe est meilleure quand on la boit pendant qu'elle est chaude.
+* chaud / pendant que / au moment / avoir bu
+> うちに suit l'adjectif : 温かいうちに, « pendant qu'elle est chaude ». ほうが suit la forme en た : 飲んだほうが.
 
 # o3-okage-sei-1 | ordre | 3 | gram:okage-sei
 ? 友達が{手伝って/くれた/おかげ/で}仕事が早く終わった。 | 2
 = Grâce à l'aide de mon ami, le travail a été vite fini.
+* aider, forme en て / a fait pour moi / grâce / à
+> くれた suit la forme en て : 手伝ってくれた. おかげで suit cette bonne cause. Le bon résultat vient après.
 
 # o3-okage-sei-2 | ordre | 3 | gram:okage-sei
 ? 電車が{遅れた/せい/で/会議}に間に合わなかった。 | 2
 = À cause du retard du train, je ne suis pas arrivé à temps à la réunion.
+* a été en retard / faute / à cause de / réunion
+> 電車が attend 遅れた. せいで suit la cause d'un problème. Le mauvais résultat vient après : 会議に間に合わなかった.
 
 # o3-tame-cause-1 | ordre | 3 | gram:tame-cause
 ? 大雨の{ため/試合/は/来週}に延期された。 | 2
 = À cause de la forte pluie, le match a été reporté à la semaine prochaine.
+* à cause de / match / ce dont on parle / la semaine prochaine
+> 大雨の se colle à ため : « à cause de la forte pluie ». Ensuite, 試合は, et le nouveau jour juste avant に延期された.
 
 # o3-tame-cause-2 | ordre | 3 | gram:tame-cause
 ? 事故が{あった/ために/道路/が}込んでいる。 | 3
 = Il y a des embouteillages à cause d'un accident.
+* il y a eu / à cause de / route / ce qui est bouché
+> 事故が attend あった. ために suit cette cause. Le résultat vient après : 道路が込んでいる.
 
 # o3-kawari-ni-1 | ordre | 3 | gram:kawari-ni
 ? 風邪の{母/の/かわり/に}夕食を作った。 | 1
 = J'ai préparé le dîner à la place de ma mère, qui est enrhumée.
+* mère / de / place / à
+> 風邪の décrit 母 : « ma mère enrhumée ». « À la place de » se dit のかわりに après un nom : 母のかわりに.
 
 # o3-kawari-ni-2 | ordre | 3 | gram:kawari-ni
 ? 映画館に{行く/かわりに/家/で}映画を見た。 | 4
 = Au lieu d'aller au cinéma, j'ai regardé un film à la maison.
+* aller / au lieu de / maison / à, pour une action
+> 映画館に attend 行く. かわりに suit : « au lieu d'aller ». L'endroit où l'on regarde prend で : 家で.
 
 # o3-saichuu-1 | ordre | 3 | gram:saichuu
 ? シャワーを{浴びて/いる/最中/に}電話が鳴った。 | 4
 = Le téléphone a sonné pendant que je prenais ma douche.
+* prendre une douche, forme en て / être en train de / en plein milieu / au moment
+> 最中に suit ている : 浴びている最中に, « en plein milieu de ma douche ». に ferme ce groupe, avant ce qui arrive.
 
 # o3-saichuu-2 | ordre | 3 | gram:saichuu
 ? 会議の{最中/に/隣の人/が}眠ってしまった。 | 3
 = Mon voisin s'est endormi en pleine réunion.
+* en plein milieu / au moment / voisin / celui qui agit
+> 会議の se colle à 最中 : 会議の最中に. Ensuite vient ce qui est arrivé : 隣の人が, juste avant 眠ってしまった.
 
 # o3-tabi-ni-1 | ordre | 3 | gram:tabi-ni
 ? 彼に{会う/たび/に/元気}をもらう。 | 3
 = Chaque fois que je le vois, il me donne de l'énergie.
+* rencontrer / chaque fois / au moment / énergie
+> 彼に attend 会う. たびに suit la forme du dictionnaire : « chaque fois que je le vois ». Ensuite, 元気をもらう.
 
 # o3-tabi-ni-2 | ordre | 3 | gram:tabi-ni
 ? 祖母は{旅行/の/たび/に}お土産を買ってくる。 | 2
 = Ma grand-mère rapporte un souvenir à chaque voyage.
+* voyage / de / chaque fois / au moment
+> Un nom prend の devant たびに : 旅行のたびに, « à chaque voyage ». に ferme ce groupe, avant お土産を.
 
 # o3-totan-1 | ordre | 3 | gram:totan
 ? 窓を{開けた/とたん/冷たい/風が}入ってきた。 | 2
 = À l'instant où j'ai ouvert la fenêtre, un vent froid est entré.
+* j'ai ouvert / à l'instant où / froid / le vent, avec が
+> 窓を attend 開けた. とたん suit la forme en た. Ensuite vient la surprise : 冷たい décrit 風, juste avant 入ってきた.
 
 # o3-totan-2 | ordre | 3 | gram:totan
 ? 立ち上がった{とたん/に/目の前/が}暗くなった。 | 3
 = Au moment où je me suis levé, tout est devenu noir devant mes yeux.
+* l'instant / au moment / devant les yeux / ce qui change
+> とたんに suit la forme en た : 立ち上がったとたんに. Ensuite vient la surprise : 目の前が, juste avant 暗くなった.
 
 # o3-tsuide-ni-1 | ordre | 3 | gram:tsuide-ni
 ? 散歩の{ついで/に/牛乳/を}買ってきた。 | 2
 = J'ai profité de ma promenade pour acheter du lait.
+* occasion / en profitant de / lait / ce que l'on achète
+> 散歩の se colle à ついでに : « en profitant de ma promenade ». Ensuite vient l'action en plus : 牛乳を買ってきた.
 
 # o3-tsuide-ni-2 | ordre | 3 | gram:tsuide-ni
 ? 京都へ{行った/ついで/に/大阪}の友人を訪ねた。 | 2
 = J'ai profité de mon voyage à Kyoto pour rendre visite à un ami d'Osaka.
+* je suis allé / occasion / en profitant de / Osaka
+> 京都へ attend 行った. ついでに suit. L'action en plus vient après : 大阪 touche の友人, « un ami d'Osaka ».
 
 # o3-toori-ni-1 | ordre | 3 | gram:toori-ni
 ? 説明書に{書いて/ある/とおり/に}組み立てた。 | 2
 = Je l'ai monté exactement comme c'est écrit dans la notice.
+* écrire, forme en て / être déjà fait / de la même façon / comme
+> « C'est écrit » se dit 書いてある. とおりに suit : « comme c'est écrit », juste avant 組み立てた.
 
 # o3-toori-ni-2 | ordre | 3 | gram:toori-ni
 ? 結果は{私/が/思った/とおり}だった。 | 1
 = Le résultat a été exactement comme je le pensais.
+* moi / celui qui agit / j'ai pensé / exactement comme
+> とおり suit la forme en た : 思ったとおり, « comme je pensais », juste avant だった. C'est moi qui pense : 私が.
 
 # o3-zu-ni-1 | ordre | 3 | gram:zu-ni
 ? 辞書を{使わ/ず/に/この}本を読んだ。 | 3
 = J'ai lu ce livre sans utiliser de dictionnaire.
+* utiliser, sans ない / sans / marque la façon de faire / ce, ici
+> « Sans utiliser » se dit 使わずに, comme 使わない. Ce groupe vient avant l'action. この a besoin d'un nom : この本.
 
 # o3-zu-ni-2 | ordre | 3 | gram:zu-ni
 ? 昨日は{電気/を/消さ/ずに}寝てしまった。 | 3
 = Hier, je me suis endormi sans éteindre la lumière.
+* lumière / ce que l'on éteint / éteindre, sans ない / sans faire
+> « Sans éteindre » se dit 消さずに, comme 消さない. Ce que l'on éteint prend を : 電気を. Le tout va juste avant 寝て.
 
 # o3-dake-de-naku-1 | ordre | 3 | gram:dake-de-naku
 ? 彼は{歌/が/上手な/だけ}でなく、作曲もする。 | 2
 = Non seulement il chante bien, mais il compose aussi.
+* chanson / ce que l'on sait faire / doué / seulement
+> 上手 demande が : 歌が上手. « Pas seulement » se dit だけでなく : だけ va juste avant でなく, et 上手 prend な devant lui.
 
 # o3-dake-de-naku-2 | ordre | 3 | gram:dake-de-naku
 ? この歌は{若い人/ばかり/で/なく}お年寄りにも人気がある。 | 3
 = Cette chanson plaît non seulement aux jeunes, mais aussi aux personnes âgées.
+* jeunes gens / seulement / début de la négation / pas, mais aussi
+> « Pas seulement » se dit ばかりでなく : il suit le premier groupe, 若い人. Le deuxième vient après, avec にも.
 
 # o3-sae-1 | ordre | 3 | gram:sae
 ? 忙しくて、{昼ご飯/を/食べる/時間}さえない。 | 4
 = Je suis si occupé que je n'ai même pas le temps de déjeuner.
+* déjeuner / ce que l'on mange / manger / temps
+> さえ, « même », se colle à 時間 : « même pas le temps ». 昼ご飯を食べる décrit ce temps, donc il vient avant.
 
 # o3-sae-2 | ordre | 3 | gram:sae
 ? そんなことは{小さい/子ども/で/さえ}知っている。 | 3
 = Même un petit enfant sait ça.
+* petit / enfant / marque l'insistance / même
+> « Même un enfant » se dit 子どもでさえ. 小さい décrit 子ども, donc il vient avant. さえ va juste avant 知っている.
 
 # o3-sae-ba-1 | ordre | 3 | gram:sae-ba
 ? あなたさえ{よければ/うちに/泊まって/も}いいですよ。 | 4
 = Si cela vous va, vous pouvez dormir chez moi.
+* si c'est bien / chez moi / dormir, forme en て / même si
+> さえ annonce une forme en ば : あなたさえよければ, « si cela te va ». La permission est てもいい : 泊まっても. うちに dit où.
 
 # o3-sae-ba-2 | ordre | 3 | gram:sae-ba
 ? これは{お湯/を/入れ/さえ}すればすぐに食べられる。 | 4
 = Il suffit d'ajouter de l'eau chaude et on peut le manger tout de suite.
+* eau chaude / ce que l'on verse / mettre dedans, sans ます / seulement
+> « Il suffit de » se dit さえすれば : 入れさえ va juste avant すれば. Ce que l'on verse prend を : お湯を.
 
 # o3-koso-1 | ordre | 3 | gram:koso
 ? 今年{こそ/日本語/の/試験}に合格したい。 | 1
 = Cette année, c'est décidé, je veux réussir l'examen de japonais.
+* justement, cette fois / japonais / de / examen
+> こそ se colle à 今年 : « cette année, c'est la bonne ». « L'examen de japonais » se dit 日本語の試験, juste avant に合格.
 
 # o3-koso-2 | ordre | 3 | gram:koso
 ? 好きだ{から/こそ/厳しい/こと}を言うのだ。 | 1
 = C'est justement parce que je t'aime que je te dis des choses dures.
+* parce que / justement / dur, sévère / chose
+> « Justement parce que » se dit からこそ, après 好きだ. 厳しい décrit こと, juste avant を言う.
 
 # o3-hodo-degre-1 | ordre | 3 | gram:hodo-degre
 ? 昨日は{立って/いられない/ほど/疲れて}いた。 | 2
 = Hier, j'étais fatigué au point de ne plus tenir debout.
+* être debout, forme en て / ne pas pouvoir rester / au point de / fatigué, forme en て
+> « Ne plus pouvoir rester debout » se dit 立っていられない. ほど suit : « au point de ». いた demande la forme en て : 疲れて.
 
 # o3-hodo-degre-2 | ordre | 3 | gram:hodo-degre
 ? 涙が{出る/ほど/うれしい/手紙}をもらった。 | 3
 = J'ai reçu une lettre qui m'a rendu heureux à en pleurer.
+* sortir, couler / au point de / heureux / lettre
+> 涙が attend 出る. ほど suit : « à en pleurer ». うれしい décrit 手紙, juste avant をもらった.
 
 # o3-hodo-wa-nai-1 | ordre | 3 | gram:hodo-wa-nai
 ? 一人で{食べる/食事/ほど/さびしい}ものはない。 | 3
 = Rien n'est plus triste qu'un repas pris tout seul.
+* manger / repas / autant que / triste, seul
+> 一人で食べる décrit 食事. ほど suit la chose à laquelle rien ne ressemble. さびしい va juste avant ものはない, « rien n'est aussi triste ».
 
 # o3-hodo-wa-nai-2 | ordre | 3 | gram:hodo-wa-nai
 ? 今年{ほど/雪/が/多い}年はない。 | 2
 = Aucune année n'a été aussi neigeuse que celle-ci.
+* autant que / neige / ce qui est nombreux / nombreux
+> ほど se colle à 今年. 雪が多い, « neigeux », décrit 年, juste après. 年はない : « aucune année ».
 
 # o3-ba-hodo-1 | ordre | 3 | gram:ba-hodo
 ? 駅に{近けれ/ば/近い/ほど}家賃は高い。 | 3
 = Plus c'est près de la gare, plus le loyer est cher.
+* proche, début de la condition / si / proche / plus
+> « Plus c'est près » se dit 近ければ近いほど : la forme en ば, le même adjectif, puis ほど. Le résultat suit : 家賃は高い.
 
 # o3-ba-hodo-2 | ordre | 3 | gram:ba-hodo
 ? 考えれ{ば/考える/ほど/分から}なくなった。 | 3
 = Plus j'y réfléchissais, moins je comprenais.
+* si / réfléchir / plus / comprendre, sans ない
+> « Plus on réfléchit » se dit 考えれば考えるほど. Le résultat vient après : 分からなくなった, « je ne comprenais plus ».
 
 # o3-ba-yokatta-1 | ordre | 3 | gram:ba-yokatta
 ? 電車が止まるなら、{車/で/来れば/よかった}と思った。 | 3
 = Quand j'ai vu que les trains s'arrêtaient, j'ai regretté de ne pas être venu en voiture.
+* voiture / avec, par / si j'étais venu / cela aurait été bien
+> « J'aurais dû » se dit ばよかった : 来ればよかった, juste avant と思った. Le moyen de transport prend で : 車で.
 
 # o3-ba-yokatta-2 | ordre | 3 | gram:ba-yokatta
 ? こんなことになるなら、{彼/に/相談/しなければ}よかった。 | 1
 = Si j'avais su que ça finirait ainsi, je ne lui en aurais pas parlé.
+* lui / à / conseil / si je n'avais pas fait
+> « Je n'aurais pas dû » se dit なければよかった : しなければ va juste avant よかった. « Demander conseil à » se dit に相談する.
 
 # o3-to-shitara-1 | ordre | 3 | gram:to-shitara
 ? もし{宝くじ/が/当たった/と}したら、何を買いますか。 | 3
 = Si vous gagniez au loto, qu'achèteriez-vous ?
+* loterie / ce qui gagne / a gagné / marque l'idée imaginée
+> « Si on imagine que » se dit としたら : と va juste avant したら. Il suit la forme simple 当たった. 宝くじ prend が.
 
 # o3-to-shitara-2 | ordre | 3 | gram:to-shitara
 ? 彼の話が{本当/だ/と/すれば}大変なことだ。 | 4
 = Si ce qu'il dit est vrai, c'est grave.
+* vérité / c'est / marque l'idée imaginée / si on suppose
+> « Si on suppose que » se dit とすれば. Un nom prend だ devant と : 本当だとすれば. Le résultat vient après.
 
 # o3-toshite-1 | ordre | 3 | gram:toshite
 ? この町は{お茶/の/町/として}知られている。 | 3
 = Cette ville est connue comme la ville du thé.
+* thé / de / ville / en tant que
+> « La ville du thé » se dit お茶の町. として suit : « connue comme », juste avant 知られている.
 
 # o3-toshite-2 | ordre | 3 | gram:toshite
 ? 留学生の{代表/として/スピーチ/を}した。 | 1
 = J'ai fait un discours en tant que représentant des étudiants étrangers.
+* représentant / en tant que / discours / ce que l'on fait
+> 留学生の se colle à 代表. として suit ce rôle. Ensuite vient l'action : スピーチをした.
 
 # o3-ni-totte-1 | ordre | 3 | gram:ni-totte
 ? 子ども{に/とって/遊び/は}大切な勉強だ。 | 1
 = Pour un enfant, le jeu est une façon importante d'apprendre.
+* pour / du point de vue de / jeu / ce dont on parle
+> « Pour un enfant » se dit 子どもにとって. は suit ce dont on parle : 遊びは. Puis on dit ce que c'est : 大切な勉強.
 
 # o3-ni-totte-2 | ordre | 3 | gram:ni-totte
 ? 彼女は{私/に/とって/大切な}人だ。 | 4
 = Elle est quelqu'un d'important pour moi.
+* moi / pour / du point de vue de / important
+> « Pour moi » se dit 私にとって. 大切な prend な pour décrire 人, donc il va juste avant.
 
 # o3-ni-taishite-1 | ordre | 3 | gram:ni-taishite
 ? お客様{に/対して/そんな/言い方}をしてはいけない。 | 4
 = Il ne faut pas parler ainsi à un client.
+* envers / face à / tel, pareil / façon de parler
+> に対して suit la personne qui reçoit ces paroles : お客様に対して. そんな a besoin d'un nom : そんな言い方, juste avant をして.
 
 # o3-ni-taishite-2 | ordre | 3 | gram:ni-taishite
 ? 明るい兄に{対して/弟/は/とても}おとなしい。 | 4
 = Contrairement à son grand frère si joyeux, le petit frère est très calme.
+* par opposition à / petit frère / ce dont on parle / très
+> 兄に対して : « contrairement au grand frère ». Ensuite, l'autre personne, 弟は. とても se met devant おとなしい.
 
 # o3-ni-yotte-1 | ordre | 3 | gram:ni-yotte
 ? この小説は{有名な/作家/に/よって}書かれた。 | 1
 = Ce roman a été écrit par un écrivain célèbre.
+* célèbre / écrivain / par / selon, par
+> 有名な décrit 作家. Avec 書かれた, « a été écrit », l'auteur prend によって : 作家によって.
 
 # o3-ni-yotte-2 | ordre | 3 | gram:ni-yotte
 ? ニュース{に/よると/来週/から}電気代が上がるそうだ。 | 4
 = D'après les informations, le prix de l'électricité va augmenter à partir de la semaine prochaine.
+* d'après / si on s'appuie sur / la semaine prochaine / à partir de
+> « D'après » se dit によると, après la source : ニュースによると. Ensuite vient la nouvelle : 来週から, puis ce qui augmente.
 
 # o3-ni-kanshite-1 | ordre | 3 | gram:ni-kanshite
 ? 警察が事故の{原因/に/ついて/調べて}いる。 | 4
 = La police enquête sur la cause de l'accident.
+* cause / marque le sujet / au sujet de / enquêter, forme en て
+> 事故の se colle à 原因. について suit le sujet de l'enquête. いる demande la forme en て : 調べて.
 
 # o3-ni-kanshite-2 | ordre | 3 | gram:ni-kanshite
 ? この件{に/関して/質問/が}ある方は、どうぞ。 | 2
 = Si vous avez des questions à ce sujet, allez-y.
+* marque le sujet / au sujet de / question / ce que l'on a
+> に関して suit le sujet : この件に関して. « Avoir une question » se dit 質問がある, juste avant 方, « personne ».
 
 # o3-ni-kurabete-1 | ordre | 3 | gram:ni-kurabete
 ? 去年{に/比べて/野菜/の}値段が上がった。 | 2
 = Le prix des légumes a augmenté par rapport à l'année dernière.
+* marque la comparaison / comparé à / légume / de
+> に比べて suit ce à quoi on compare : 去年に比べて. « Le prix des légumes » se dit 野菜の値段.
 
 # o3-ni-kurabete-2 | ordre | 3 | gram:ni-kurabete
 ? 弟は{兄/に/比べる/と}背が低い。 | 2
 = Le petit frère est petit en comparaison de son grand frère.
+* grand frère / marque la comparaison / comparer / quand
+> « Comparé à » se dit aussi に比べると : 兄に比べると. Ensuite vient la différence : 背が低い.
 
 # o3-ni-tsurete-1 | ordre | 3 | gram:ni-tsurete
 ? 暗く{なる/に/つれて/気温}が下がってきた。 | 1
 = À mesure que la nuit tombait, la température a baissé.
+* devenir / marque ce qui change / à mesure que / température
+> 暗く attend なる. につれて suit le premier changement. Le deuxième vient après : 気温が下がってきた.
 
 # o3-ni-tsurete-2 | ordre | 3 | gram:ni-tsurete
 ? 町が{発展/する/に/したがって}緑が減った。 | 2
 = À mesure que la ville s'est développée, la verdure a diminué.
+* développement / faire / marque ce qui change / à mesure que
+> « Se développer » se dit 発展する. にしたがって suit ce premier changement. Le deuxième vient après : 緑が減った.
 
 # o3-ni-shite-wa-1 | ordre | 3 | gram:ni-shite-wa
 ? 彼は{外国人/に/して/は}漢字をよく知っている。 | 1
 = Pour un étranger, il connaît bien les kanji.
+* étranger / pour / étant / marque la surprise
+> « Pour un étranger », avec surprise, se dit 外国人にしては. Ce qui étonne vient après : il connaît bien les kanji.
 
 # o3-ni-shite-wa-2 | ordre | 3 | gram:ni-shite-wa
 ? この料理は{値段/が/安い/わり}においしい。 | 4
 = Ce plat est bon pour son petit prix.
+* prix / ce qui est bas / pas cher / pour, avec surprise
+> わりに suit la forme simple : 値段が安いわりに, « pour ce petit prix ». わり va juste avant に. Ce qui étonne vient après.
 
 # o3-ni-oite-1 | ordre | 3 | gram:ni-oite
 ? 式は{市/の/図書館/に}おいて行われます。 | 1
 = La cérémonie aura lieu à la bibliothèque de la ville.
+* ville / de / bibliothèque / marque l'endroit
+> において, « à », très poli, suit l'endroit : に va juste avant おいて. « La bibliothèque de la ville » se dit 市の図書館.
 
 # o3-ni-oite-2 | ordre | 3 | gram:ni-oite
 ? 現代{に/おける/最も/大きな}問題は環境だ。 | 3
 = Le plus grand problème de notre époque est l'environnement.
+* marque l'époque / de, dans / le plus / grand
+> における suit l'époque : 現代における. 最も se met devant l'adjectif : 最も大きな, qui décrit 問題.
 
 # o3-ni-motozuite-1 | ordre | 3 | gram:ni-motozuite
 ? この映画は{本当/の/話/に}基づいている。 | 4
 = Ce film est basé sur une histoire vraie.
+* vérité / de / histoire / marque la base
+> « Une histoire vraie » se dit 本当の話. に基づく, « être basé sur », suit : に va juste avant 基づいている.
 
 # o3-ni-motozuite-2 | ordre | 3 | gram:ni-motozuite
 ? みんなの{予想/に/反して/白い}チームが勝った。 | 3
 = Contrairement à ce que tout le monde pensait, l'équipe blanche a gagné.
+* prévision / marque l'idée / contrairement à / blanc
+> みんなの se colle à 予想. に反して suit : « contrairement à ce que l'on pensait ». 白い décrit チーム.
 
 # o3-nimo-kakawarazu-1 | ordre | 3 | gram:nimo-kakawarazu
 ? 雨{にも/かかわらず/大勢の/人が}集まった。 | 3
 = Malgré la pluie, beaucoup de gens sont venus.
+* malgré / sans que cela compte / en grand nombre / les gens, avec が
+> にもかかわらず suit l'obstacle : 雨にもかかわらず, « malgré la pluie ». 大勢の décrit 人, juste avant 集まった.
 
 # o3-nimo-kakawarazu-2 | ordre | 3 | gram:nimo-kakawarazu
 ? 弟は{何も/知らない/くせに/偉そうな}ことを言う。 | 4
 = Mon petit frère prend de grands airs, alors qu'il ne sait rien.
+* rien, avec une négation / ne pas savoir / alors que, avec un reproche / prétentieux
+> 何も annonce une négation : 何も知らない. くせに suit et fait le reproche. 偉そうな décrit こと, juste après.
 
 # o3-kara-ni-wa-1 | ordre | 3 | gram:kara-ni-wa
 ? やると{決めた/から/には/最後}までがんばる。 | 4
 = Puisque j'ai décidé de le faire, je ferai de mon mieux jusqu'au bout.
+* j'ai décidé / puisque / marque l'engagement / la fin
+> やると attend 決めた. からには suit : « puisque j'ai décidé ». « Jusqu'au bout » se dit 最後まで.
 
 # o3-kara-ni-wa-2 | ordre | 3 | gram:kara-ni-wa
 ? 学生{である/以上/は/勉強}をするべきだ。 | 3
 = Du moment qu'on est étudiant, on doit étudier.
+* être / du moment que / marque l'engagement / étude
+> « Du moment qu'on est étudiant » se dit 学生である以上は. Le devoir vient après : 勉強をするべき.
 
 # o3-shika-nai-v-1 | ordre | 3 | gram:shika-nai-v
 ? 終電が{行って/しまった/から/タクシー}で帰るしかない。 | 2
 = Le dernier train est parti, il n'y a plus qu'à rentrer en taxi.
+* partir, forme en て / malheureusement / parce que / taxi
+> 終電が attend 行ってしまった. から suit cette raison. La seule solution vient après : タクシーで帰るしかない.
 
 # o3-shika-nai-v-2 | ordre | 3 | gram:shika-nai-v
 ? 住所が{分からない/ので/手紙/の}出しようがない。 | 4
 = Je ne connais pas l'adresse, donc je n'ai aucun moyen d'envoyer la lettre.
+* ne pas savoir / donc / lettre / colle le nom à l'action
+> 住所が attend 分からない. ので suit cette raison. Ensuite, 手紙の出しようがない : « aucun moyen d'envoyer la lettre ».
 
 # o3-koto-da-1 | ordre | 3 | gram:koto-da
 ? 日本語が{上手に/なりたければ/毎日/話す}ことだ。 | 1
 = Si tu veux devenir bon en japonais, il faut parler tous les jours.
+* bien, avec un verbe / si tu veux devenir / tous les jours / parler
+> « Devenir bon » se dit 上手になる : 上手になりたければ. Le conseil suit, avec ことだ après le verbe : 毎日話すことだ.
 
 # o3-koto-da-2 | ordre | 3 | gram:koto-da
 ? まだ時間が{ある/から/そんなに/急ぐ}ことはない。 | 3
 = Il reste du temps, ce n'est pas la peine de tant se presser.
+* il y a / parce que / autant, à ce point / se dépêcher
+> 時間が attend ある, et から suit cette raison. « Pas la peine de » se dit ことはない, après le verbe : そんなに急ぐ.
 
 # o3-koto-ni-natte-iru-1 | ordre | 3 | gram:koto-ni-natte-iru
 ? この部屋では{食べ物/を/食べない/こと}になっている。 | 4
 = La règle est de ne pas manger dans cette pièce.
+* nourriture / ce que l'on ne mange pas / ne pas manger / le fait de
+> « La règle est de » se dit ことになっている : こと va juste avant になっている, après 食べない. Ce que l'on ne mange pas prend を.
 
 # o3-koto-ni-natte-iru-2 | ordre | 3 | gram:koto-ni-natte-iru
 ? 来週{の/会議/で/発表する}ことになっている。 | 4
 = Il est prévu que je fasse une présentation à la réunion de la semaine prochaine.
+* de / réunion / à, pour une action / présenter
+> « La réunion de la semaine prochaine » se dit 来週の会議. L'endroit de l'action prend で. 発表する va juste avant ことになっている.
 
 # o3-beki-da-1 | ordre | 3 | gram:beki-da
 ? 人の{手紙/を/勝手に/読む}べきではない。 | 4
 = On ne doit pas lire les lettres des autres sans permission.
+* lettre / ce que l'on lit / sans permission / lire
+> べき suit la forme du dictionnaire : 読むべきではない. 勝手に dit comment on lit, donc il vient avant le verbe. 手紙 prend を.
 
 # o3-beki-da-2 | ordre | 3 | gram:beki-da
 ? 悪いと{思った/ら/すぐに/謝る}べきだ。 | 2
 = Quand on pense avoir mal agi, on doit s'excuser tout de suite.
+* on a pensé / si, quand / tout de suite / s'excuser
+> « Si on pense » se dit 思ったら. Ensuite vient le devoir : べき suit la forme du dictionnaire, すぐに謝る.
 
 # o3-wake-da-1 | ordre | 3 | gram:wake-da
 ? 暖房が{ついて/いない/から/寒い}わけだ。 | 1
 = Le chauffage n'est pas allumé, pas étonnant qu'il fasse froid.
+* allumé, forme en て / ne pas être / parce que / froid
+> « Ne pas être allumé » se dit ついていない. から suit cette raison. わけだ, « voilà pourquoi », suit le résultat : 寒い.
 
 # o3-wake-da-2 | ordre | 3 | gram:wake-da
 ? 日本に{十年/も/住んで/いれば}日本語が上手なわけだ。 | 4
 = S'il a vécu dix ans au Japon, pas étonnant qu'il parle bien japonais.
+* dix ans / aussi longtemps que / habiter, forme en て / si on est
+> も se colle à la durée pour dire que c'est long : 十年も. 住んでいれば : « s'il habite ». Le résultat vient après.
 
 # o3-wake-ga-nai-1 | ordre | 3 | gram:wake-ga-nai
 ? こんな{難しい/漢字/が/読める}わけがない。 | 1
 = Impossible que je sache lire un kanji aussi difficile.
+* difficile / kanji / ce que l'on peut lire / pouvoir lire
+> わけがない, « impossible que », suit la forme simple : 読める. « Pouvoir » demande が : 漢字が. こんな難しい décrit 漢字.
 
 # o3-wake-ga-nai-2 | ordre | 3 | gram:wake-ga-nai
 ? まじめな彼が{約束/を/忘れる/はず}がない。 | 3
 = Il est sérieux, impossible qu'il oublie un rendez-vous.
+* promesse, rendez-vous / ce que l'on oublie / oublier / possibilité
+> はずがない, « impossible que », suit la forme simple : 忘れるはず, juste avant がない. Ce que l'on oublie prend を.
 
 # o3-wake-dewa-nai-1 | ordre | 3 | gram:wake-dewa-nai
 ? 料理が{嫌いな/わけ/では/ない}が、時間がない。 | 3
 = Ce n'est pas que je n'aime pas cuisiner, mais je n'ai pas le temps.
+* que l'on n'aime pas / raison / début de la négation / ne pas
+> わけではない, « ce n'est pas que », suit な : 嫌いなわけではない. Le が qui suit veut dire « mais ».
 
 # o3-wake-dewa-nai-2 | ordre | 3 | gram:wake-dewa-nai
 ? 高い{もの/が/いい/とは}限らない。 | 1
 = Ce qui est cher n'est pas forcément bon.
+* chose / ce qui est bien / bon, bien / que, avant « pas forcément »
+> 高いもの, « une chose chère ». とは限らない, « pas forcément », suit la forme simple : いいとは限らない.
 
 # o3-wake-ni-wa-ikanai-1 | ordre | 3 | gram:wake-ni-wa-ikanai
 ? 明日は試験{だから/遊んで/いる/わけ}にはいかない。 | 2
 = J'ai un examen demain, je ne peux pas me permettre de m'amuser.
+* parce que c'est / s'amuser, forme en て / être en train de / raison, possibilité
+> 試験だから est la raison. わけにはいかない, « je ne peux pas me permettre », suit le verbe : 遊んでいるわけ.
 
 # o3-wake-ni-wa-ikanai-2 | ordre | 3 | gram:wake-ni-wa-ikanai
 ? 仕事なので、{行か/ない/わけ/には}いかない。 | 1
 = C'est pour le travail, je ne peux pas ne pas y aller.
+* aller, sans ない / ne pas / raison, possibilité / marque la négation qui suit
+> ないわけにはいかない veut dire « je suis obligé de » : 行かない, puis わけには, juste avant いかない.
 
 # o3-ni-chigainai-1 | ordre | 3 | gram:ni-chigainai
 ? 彼は{何か/を/隠して/いる}に違いない。 | 4
 = Il cache sûrement quelque chose.
+* quelque chose / ce que l'on cache / cacher, forme en て / être en train de
+> に違いない, « c'est sûr », suit la forme simple : 隠している. Ce que l'on cache prend を : 何かを.
 
 # o3-ni-chigainai-2 | ordre | 3 | gram:ni-chigainai
 ? そんな{うまい/話/は/うそ}に決まっている。 | 2
 = Une si belle proposition, c'est forcément un mensonge.
+* bon, tentant / histoire, proposition / ce dont on parle / mensonge
+> そんなうまい décrit 話 : « une si belle proposition ». は suit. に決まっている, « c'est forcément », suit un nom : うそ.
 
 # o3-to-iu-koto-da-1 | ordre | 3 | gram:to-iu-koto-da
 ? 新聞に{よると/来年/から/税金}が上がるということだ。 | 2
 = D'après le journal, les impôts vont augmenter à partir de l'année prochaine.
+* d'après / l'année prochaine / à partir de / impôts
+> « D'après » se dit によると : 新聞によると. Ensuite vient la nouvelle : 来年から, puis 税金が上がる.
 
 # o3-to-iu-koto-da-2 | ordre | 3 | gram:to-iu-koto-da
 ? 部長は{少し/遅れて/来る/との}ことです。 | 1
 = Le chef de département fait dire qu'il arrivera un peu en retard.
+* un peu / être en retard, forme en て / venir / il fait dire que
+> « Arriver en retard » se dit 遅れて来る, et 少し le précise. とのことです rapporte le message : との va juste avant ことです.
 
 # o3-to-iu-yori-1 | ordre | 3 | gram:to-iu-yori
 ? 彼は{先生/と/いう/より}友達のような人だ。 | 4
 = Il est plutôt comme un ami que comme un professeur.
+* professeur / marque le mot cité / dire / plutôt que
+> « Plutôt que » se dit というより : 先生というより. Le mot plus juste vient après : 友達のような人.
 
 # o3-to-iu-yori-2 | ordre | 3 | gram:to-iu-yori
 ? 今日は{涼しい/と/いう/より}寒いくらいだ。 | 4
 = Aujourd'hui, il fait plutôt froid que frais.
+* frais / marque le mot cité / dire / plutôt que
+> « Plutôt que » se dit というより : 涼しいというより. Le mot plus juste vient après : 寒い.
 
 # o3-mono-da-1 | ordre | 3 | gram:mono-da
 ? 学生の{ころ/は/朝まで/話した}ものだ。 | 2
 = Quand j'étais étudiant, on parlait souvent jusqu'au matin.
+* époque / ce dont on parle / jusqu'au matin / on parlait
+> 学生の se colle à ころ, puis は. ものだ après la forme en た raconte un souvenir : 話したものだ. 朝まで dit combien de temps.
 
 # o3-mono-da-2 | ordre | 3 | gram:mono-da
 ? 人は{だれでも/間違える/こと/が}あるものだ。 | 4
 = Tout le monde se trompe un jour ou l'autre, c'est humain.
+* tout le monde / se tromper / fait, occasion / marque ce qui arrive
+> « Il arrive de » se dit ことがある : 間違えることが, juste avant ある. だれでも, « tout le monde », vient avant le verbe.
 
 # o3-mono-mon-1 | ordre | 3 | gram:mono-mon
 ? 「どうして食べないの。」「だって、{おなか/が/いっぱい/なんだ}もん。」 | 2
 = « Pourquoi tu ne manges pas ? » « Ben, parce que je n'ai plus faim. »
+* ventre / ce qui est plein / plein / c'est que
+> « Je n'ai plus faim » se dit おなかがいっぱい. もん, pour se justifier, suit なんだ après un nom ou un mot comme いっぱい.
 
 # o3-mono-mon-2 | ordre | 3 | gram:mono-mon
 ? 「また買ったの。」「だって、{とても/安かった/んだ/もの}。」 | 2
 = « Tu en as encore acheté ? » « Ben, c'était vraiment pas cher. »
+* très / c'était pas cher / c'est que / parce que, pour se justifier
+> とても se met devant l'adjectif : とても安かった. もの, pour se justifier, suit んだ et termine la phrase.
 
 # o3-you-to-suru-1 | ordre | 3 | gram:you-to-suru
 ? 電車に{乗ろう/と/した/とき}ドアが閉まった。 | 1
 = Les portes se sont fermées quand j'allais monter dans le train.
+* je vais monter / marque ce que l'on essaie / a fait / quand
+> « Être sur le point de monter » se dit 乗ろうとする. とき suit la forme en た : 乗ろうとしたとき.
 
 # o3-you-to-suru-2 | ordre | 3 | gram:you-to-suru
 ? 子どもは{野菜/を/食べよう/と}しない。 | 3
 = L'enfant ne veut pas manger de légumes.
+* légumes / ce que l'on mange / je vais manger / marque ce que l'on essaie
+> « Refuser de » se dit ようとしない : 食べようと va juste avant しない. Ce que l'on refuse prend を : 野菜を.
 
 # o3-tokoro-datta-1 | ordre | 3 | gram:tokoro-datta
 ? もう少しで{電車/に/乗り遅れる/ところ}だった。 | 1
 = J'ai failli rater le train.
+* train / ce que l'on rate / rater, arriver trop tard / sur le point de
+> « Avoir failli » se dit ところだった, après la forme du dictionnaire : 乗り遅れるところ. 乗り遅れる prend に : 電車に.
 
 # o3-tokoro-datta-2 | ordre | 3 | gram:tokoro-datta
 ? 店に{電話/した/ところ/休み}だと言われた。 | 1
 = Quand j'ai téléphoné au magasin, on m'a dit que c'était fermé.
+* téléphone / a fait / quand, et alors / congé, fermé
+> たところ, « quand j'ai fait », suit la forme en た : 電話したところ. Ce que l'on apprend vient après : 休みだ.
 
 # o3-te-tamaranai-1 | ordre | 3 | gram:te-tamaranai
 ? 一人で{暮らす/の/が/さびしくて}たまらない。 | 2
 = Vivre seul me pèse terriblement.
+* vivre / transforme le verbe en nom / ce qui pèse / triste d'être seul, et
+> てたまらない, « insupportable », suit la forme en て : さびしくて. Un verbe a besoin de の devant が : 暮らすのが.
 
 # o3-te-tamaranai-2 | ordre | 3 | gram:te-tamaranai
 ? 試験の{結果/が/気/に}なってしかたがない。 | 1
 = Je n'arrête pas de penser au résultat de l'examen.
+* résultat / ce qui inquiète / esprit, attention / marque l'état
+> « S'inquiéter de » se dit 気になる : 気に va juste avant なって. Ce qui inquiète prend が : 結果が.
 
 # o3-te-hajimete-1 | ordre | 3 | gram:te-hajimete
 ? 国を{離れて/はじめて/家族/の}ありがたさが分かった。 | 1
 = Ce n'est qu'en quittant mon pays que j'ai compris combien ma famille est précieuse.
+* quitter, forme en て / seulement après / famille / de
+> てはじめて, « ce n'est qu'après », suit la forme en て : 離れてはじめて. Ce que l'on découvre vient après : 家族のありがたさ.
 
 # o3-te-hajimete-2 | ordre | 3 | gram:te-hajimete
 ? 日本に{来て/以来/一度/も}国へ帰っていない。 | 2
 = Depuis que je suis venu au Japon, je ne suis pas rentré une seule fois dans mon pays.
+* venir, forme en て / depuis / une fois / même
+> 以来, « depuis », suit la forme en て : 来て以来. 一度も, « même pas une fois », annonce la négation 帰っていない.
 
 # o3-temo-kamawanai-1 | ordre | 3 | gram:temo-kamawanai
 ? ここでは{靴/を/はいた/まま}でもかまわない。 | 2
 = Ici, on peut garder ses chaussures.
+* chaussures / ce que l'on porte / avoir mis aux pieds / en gardant comme ça
+> まま suit la forme en た : 靴をはいたまま. Comme まま est un nom, « ça ne dérange pas » devient でもかまわない.
 
 # o3-temo-kamawanai-2 | ordre | 3 | gram:temo-kamawanai
 ? 名前は{ひらがな/で/書いて/も}かまいません。 | 1
 = Vous pouvez écrire votre nom en hiragana.
+* hiragana / avec, en / écrire, forme en て / même si
+> « Ça ne dérange pas » se dit てもかまいません : 書いても. L'écriture employée prend で : ひらがなで.
 
 # o3-tatte-1 | ordre | 3 | gram:tatte
 ? 今から{急い/だって/もう/間に合わない}よ。 | 4
 = Même en se dépêchant maintenant, on n'arrivera plus à temps.
+* se dépêcher, début / même si / déjà, plus / ne pas arriver à temps
+> « Même en se dépêchant » se dit 急いだって, comme 急いだ. もう annonce « ne plus » : もう間に合わない.
 
 # o3-tatte-2 | ordre | 3 | gram:tatte
 ? いくら{高く/たって/必要な/もの}は買う。 | 3
 = Même si c'est cher, j'achète ce dont j'ai besoin.
+* cher, avec く / même si / nécessaire / chose
+> いくら annonce « même si » : いくら高くたって. 必要な prend な pour décrire もの, juste avant は買う.
 
 # o3-tara-dou-1 | ordre | 3 | gram:tara-dou
 ? 疲れているなら、{少し/休ん/だら/どう}ですか。 | 4
 = Si vous êtes fatigué, pourquoi ne pas vous reposer un peu ?
+* un peu / se reposer, début / si on fait / comment
+> Un conseil se dit たらどうですか : 休んだらどう, juste avant ですか. 少し dit combien.
 
 # o3-tara-dou-2 | ordre | 3 | gram:tara-dou
 ? 一度{専門家/に/相談/されたら}いかがですか。 | 4
 = Et si vous consultiez une fois un spécialiste ?
+* spécialiste / à / conseil / si vous faisiez, avec respect
+> « Demander conseil à » se dit に相談する : 専門家に相談. Un conseil poli se dit たらいかがですか : されたら va à la fin.
 
 # o3-wo-chuushin-1 | ordre | 3 | gram:wo-chuushin
 ? この店は{若い/女性/を/中心}に人気がある。 | 4
 = Ce magasin plaît surtout aux jeunes femmes.
+* jeune / femme / marque le centre / centre
+> « Surtout auprès de » se dit を中心に, après le public principal : 若い女性を中心に. 中心 va juste avant に.
 
 # o3-wo-chuushin-2 | ordre | 3 | gram:wo-chuushin
 ? 京都{を/はじめ/多くの/町}で祭りが行われる。 | 4
 = Des fêtes ont lieu dans beaucoup de villes, à commencer par Kyoto.
+* marque le premier exemple / à commencer par / beaucoup de / ville
+> をはじめ suit le premier exemple : 京都をはじめ. Ensuite vient le groupe entier : 多くの町, juste avant で.
 
 # o3-wo-tsuujite-1 | ordre | 3 | gram:wo-tsuujite
 ? この国は{一年/を/通して/とても}暖かい。 | 1
 = Dans ce pays, il fait très doux toute l'année.
+* un an / marque la durée / pendant toute / très
+> を通して après une durée veut dire « pendant toute » : 一年を通して. とても se met devant 暖かい.
 
 # o3-wo-tsuujite-2 | ordre | 3 | gram:wo-tsuujite
 ? 友人{を/通じて/今の/妻}と知り合った。 | 1
 = J'ai rencontré ma femme par l'intermédiaire d'un ami.
+* marque le moyen / par l'intermédiaire de / de maintenant / ma femme
+> を通じて suit la personne qui a aidé : 友人を通じて. 今の décrit 妻, « ma femme actuelle », juste avant と知り合った.
 
 # o3-kake-1 | ordre | 3 | gram:kake
 ? テーブルの上に{飲み/かけ/の/コーヒー}がある。 | 3
 = Il y a un café à moitié bu sur la table.
+* boire, sans ます / pas fini / colle かけ au nom / café
+> かけ, « pas fini », se colle à un verbe sans ます : 飲みかけ. Devant un nom, il prend の : 飲みかけのコーヒー.
 
 # o3-kake-2 | ordre | 3 | gram:kake
 ? 彼は{何か/を/言い/かけて}やめた。 | 2
 = Il a commencé à dire quelque chose, puis il s'est arrêté.
+* quelque chose / ce que l'on dit / dire, sans ます / commencer sans finir, et
+> かけて se colle à un verbe sans ます : 言いかけて, « il a commencé à dire ». Ce qu'il disait prend を : 何かを.
 
 # o3-kiru-1 | ordre | 3 | gram:kiru
 ? 四十二キロを{最後/まで/走り/きった}。 | 1
 = J'ai couru les quarante-deux kilomètres jusqu'au bout.
+* la fin / jusqu'à / courir, sans ます / a fait jusqu'au bout
+> « Jusqu'au bout » se dit 最後まで. きった se colle à un verbe sans ます : 走りきった, et termine la phrase.
 
 # o3-kiru-2 | ordre | 3 | gram:kiru
 ? こんなにたくさんの料理は{一人/で/は/食べ}きれない。 | 2
 = Je ne peux pas finir tout seul autant de nourriture.
+* une personne / à, avec / marque l'opposition / manger, sans ます
+> « Tout seul » se dit 一人で, et は insiste : « tout seul, impossible ». きれない se colle à 食べ : 食べきれない.
 
 # o3-gachi-gimi-1 | ordre | 3 | gram:gachi-gimi
 ? 冬は{野菜/が/不足し/がち}だ。 | 3
 = En hiver, on a tendance à manquer de légumes.
+* légumes / ce qui manque / manquer, sans ます / avoir tendance à
+> がち, « avoir tendance à », se colle à un verbe sans ます : 不足しがち, juste avant だ. Ce qui manque prend が.
 
 # o3-gachi-gimi-2 | ordre | 3 | gram:gachi-gimi
 ? 最近{少し/太り/ぎみ/な}ので、運動を始めた。 | 2
 = J'ai un peu grossi ces temps-ci, alors je me suis mis au sport.
+* un peu / grossir, sans ます / un peu trop / colle le nom à ので
+> ぎみ, « un peu », se colle à un verbe sans ます : 太りぎみ. Devant ので, il prend な. 少し vient avant.
 
 # o3-ppoi-1 | ordre | 3 | gram:ppoi
 ? この牛乳は{水/っぽくて/あまり/おいしく}ない。 | 3
 = Ce lait a un goût d'eau, il n'est pas très bon.
+* eau / qui fait penser à, et / pas très / bon, avec く
+> っぽくて se colle au nom : 水っぽくて, « qui a un goût d'eau ». あまり annonce une négation : あまりおいしくない.
 
 # o3-ppoi-2 | ordre | 3 | gram:ppoi
 ? 弟は{泥/だらけ/の/靴}で入ってきた。 | 3
 = Mon petit frère est entré avec des chaussures pleines de boue.
+* boue / plein de / colle だらけ au nom / chaussures
+> だらけ se colle au nom : 泥だらけ, « plein de boue ». Devant un nom, il prend の : 泥だらけの靴, juste avant で.
 
 # o3-ppanashi-1 | ordre | 3 | gram:ppanashi
 ? 水を{出し/っぱなし/に/しない}でください。 | 1
 = Ne laissez pas couler l'eau.
+* faire sortir, sans ます / en laissant comme ça / marque l'état / ne pas faire
+> っぱなし se colle à un verbe sans ます : 出しっぱなし. « Ne laissez pas » se dit っぱなしにしないでください.
 
 # o3-ppanashi-2 | ordre | 3 | gram:ppanashi
 ? 昨日は{窓/を/開け/っぱなし}で寝てしまった。 | 4
 = Hier, je me suis endormi en laissant la fenêtre ouverte.
+* fenêtre / ce que l'on ouvre / ouvrir, sans ます / en laissant comme ça
+> っぱなし se colle à un verbe sans ます : 開けっぱなし, juste avant で寝て. Ce que l'on a ouvert prend を.
 
 # o3-muke-muki-1 | ordre | 3 | gram:muke-muki
 ? これは{子ども/向け/に/書かれた}本だ。 | 1
 = C'est un livre écrit pour les enfants.
+* enfant / fait pour / marque le public / écrit
+> 向け se colle au public : 子ども向けに, « pour les enfants ». 書かれた va juste avant 本, le nom qu'il décrit.
 
 # o3-muke-muki-2 | ordre | 3 | gram:muke-muki
 ? この山は{初めて/登る/人/向き}だ。 | 1
 = Cette montagne convient aux débutants.
+* pour la première fois / grimper / personne / qui convient à
+> 初めて登る décrit 人 : « une personne qui grimpe pour la première fois ». 向き se colle à 人, juste avant だ.
 
 # o3-mitai-ni-1 | ordre | 3 | gram:mitai-ni
 ? 父は{子ども/みたい/に/喜んだ}。 | 2
 = Mon père s'est réjoui comme un enfant.
+* enfant / comme / marque la façon / s'est réjoui
+> みたいに se colle au nom, sans rien entre les deux : 子どもみたいに. Il va devant le verbe 喜んだ.
 
 # o3-mitai-ni-2 | ordre | 3 | gram:mitai-ni
 ? 雪の{ように/白い/花/が}咲いている。 | 1
 = Il y a des fleurs blanches comme la neige.
+* comme / blanc / fleur / ce qui est là
+> 雪の se colle à ように : « comme la neige ». 白い suit, et tout ce groupe décrit 花. が va juste avant 咲いている.
 
 # o3-nanka-nante-1 | ordre | 3 | gram:nanka-nante
 ? あんな{つまらない/映画/なんか/二度と}見ない。 | 1
 = Je ne regarderai plus jamais un film aussi ennuyeux.
+* ennuyeux / film / une chose pareille / plus jamais
+> あんなつまらない décrit 映画. なんか suit et montre le mépris. 二度と, « plus jamais », annonce la négation 見ない.
 
 # o3-nanka-nante-2 | ordre | 3 | gram:nanka-nante
 ? 彼が{うそ/を/つく/なんて}信じられない。 | 2
 = Lui, mentir ? Je n'arrive pas à y croire.
+* mensonge / ce que l'on dit / dire un mensonge / quelle surprise
+> « Mentir » se dit うそをつく. なんて suit ce qui étonne, juste avant 信じられない.
 
 # o3-osore-ippou-1 | ordre | 3 | gram:osore-ippou
 ? 大雨で{川/の/水/が}あふれるおそれがある。 | 3
 = Avec cette forte pluie, la rivière risque de déborder.
+* rivière / de / eau / ce qui déborde
+> « L'eau de la rivière » se dit 川の水. が va juste avant あふれる, « déborder ». おそれがある dit le risque.
 
 # o3-osore-ippou-2 | ordre | 3 | gram:osore-ippou
 ? 最近、仕事{が/忙しく/なる/一方}だ。 | 3
 = Ces derniers temps, j'ai de plus en plus de travail.
+* ce qui change / occupé, avec く / devenir / ne faire que
+> 一方だ, « ne faire que », suit la forme du dictionnaire : 忙しくなる一方, juste avant だ. 仕事 prend が.
 
 # o3-to-tomo-ni-1 | ordre | 3 | gram:to-tomo-ni
 ? 年を{取る/と/ともに/体力}が落ちてきた。 | 2
 = Avec l'âge, mes forces ont baissé.
+* prendre / marque ce qui va avec / en même temps que / force du corps
+> « Vieillir » se dit 年を取る. とともに suit ce premier changement. Le deuxième vient après : 体力が落ちてきた.
 
 # o3-to-tomo-ni-2 | ordre | 3 | gram:to-tomo-ni
 ? ベルが{鳴る/と/同時に/学生たち}が教室を出た。 | 4
 = Les étudiants sont sortis de la classe au moment même où la sonnerie a retenti.
+* sonner / marque ce qui va avec / au même moment / les étudiants
+> ベルが attend 鳴る. と同時に suit : « au moment même où ». Ensuite, 学生たち, juste avant が教室を出た.
 
 # o3-kagiri-1 | ordre | 3 | gram:kagiri
 ? 私が{知って/いる/限り/彼}はまだ独身だ。 | 1
 = Autant que je sache, il est encore célibataire.
+* savoir, forme en て / être / dans la limite de / lui
+> 限り suit la forme simple : 知っている限り, « autant que je sache ». Ce dont on parle vient après : 彼は.
 
 # o3-kagiri-2 | ordre | 3 | gram:kagiri
 ? 雨が{降らない/限り/試合/は}行われる。 | 2
 = Tant qu'il ne pleut pas, le match aura lieu.
+* ne pas tomber, pour la pluie / tant que / match / ce dont on parle
+> 雨が attend 降らない. 限り suit : « tant qu'il ne pleut pas ». Le résultat vient après : 試合は行われる.
 
 # o3-kke-1 | ordre | 3 | gram:kke
 ? 会議は{何時/から/だった/っけ}。 | 3
 = C'était à quelle heure, déjà, la réunion ?
+* quelle heure / à partir de / c'était / déjà, pour se rappeler
+> « À partir de quelle heure » se dit 何時から. っけ suit だった et termine la phrase : « c'était quand, déjà ? ».
 
 # o3-kke-2 | ordre | 3 | gram:kke
 ? 宿題の{締め切り/は/いつ/だった}っけ。 | 1
 = C'était pour quand, déjà, les devoirs ?
+* date limite / ce dont on parle / quand / c'était
+> 宿題の se colle à 締め切り, puis は. La question vient après : いつだった, car っけ suit だった.
 
 # o3-formes-orales-1 | ordre | 3 | gram:formes-orales
 ? 早く{行か/なきゃ/電車/に}遅れちゃうよ。 | 1
 = Il faut vite y aller, sinon on va rater le train.
+* aller, sans ない / il faut, sinon / train / pour, avec un retard
+> 行かなきゃ est la forme courte de 行かなければ : « si on n'y va pas ». « Être en retard pour » se dit に遅れる : 電車に.
 
 # o3-formes-orales-2 | ordre | 3 | gram:formes-orales
 ? ジュースは{冷蔵庫/に/入れ/とく}ね。 | 4
 = Je mets le jus de fruits au frigo, d'accord ?
+* frigo / dans / mettre dedans / faire à l'avance
+> 入れとく est la forme courte de 入れておく, « mettre à l'avance », juste avant ね. L'endroit prend に : 冷蔵庫に.
 
 # o3-connecteurs-n3-1 | ordre | 3 | gram:connecteurs-n3
 ? コーヒーにしますか。それとも、{温かい/お茶/の/ほう}がいいですか。 | 4
 = Vous prenez un café ? Ou bien préférez-vous un thé chaud ?
+* chaud / thé / de / le côté
+> 温かい décrit お茶. Pour un choix, on dit のほうがいい : お茶のほう, juste avant がいいですか.
 
 # o3-connecteurs-n3-2 | ordre | 3 | gram:connecteurs-n3
 ? この店は毎日やっています。ただし、{月曜日/だけ/は/休み}です。 | 4
 = Ce magasin est ouvert tous les jours. Toutefois, il est fermé le lundi.
+* lundi / seulement / ce dont on parle / congé, fermé
+> ただし annonce une exception : 月曜日だけ, « seulement le lundi ». は suit, puis ce que l'on en dit : 休みです.
 
 # o3-sasete-kudasai-1 | ordre | 3 | gram:sasete-kudasai
 ? もう少し{考え/させて/いただけ/ません}か。 | 1
 = Pourriez-vous me laisser réfléchir encore un peu ?
+* réfléchir, début / laisser faire, forme en て / pouvoir recevoir / négation, demande polie
+> « Laissez-moi réfléchir » se dit 考えさせて. La demande polie suit : いただけ, puis ません, juste avant か.
 
 # o3-sasete-kudasai-2 | ordre | 3 | gram:sasete-kudasai
 ? では、{私/から/説明/させて}いただきます。 | 3
 = Bien, permettez-moi de vous expliquer.
+* moi / de ma part / explication / laisser faire, forme en て
+> 私から : « c'est moi qui ». させていただきます suit l'action : 説明させて, juste avant いただきます.
 
 # o3-keigo-n3-1 | ordre | 3 | gram:keigo-n3
 ? 明日の午後、{そちら/に/伺って/も}よろしいですか。 | 2
 = Puis-je passer vous voir demain après-midi ?
+* là où vous êtes / vers / rendre visite, forme en て / même si
+> 伺う est la façon modeste de dire « aller chez vous ». La permission polie est てもよろしいですか : 伺っても. L'endroit prend に.
 
 # o3-keigo-n3-2 | ordre | 3 | gram:keigo-n3
 ? 先生は{この/絵/を/ご覧に}なりましたか。 | 2
 = Avez-vous vu ce tableau, Professeur ?
+* ce, ici / tableau / ce que l'on regarde / regarder, avec respect
+> この a besoin d'un nom : この絵. ご覧になる est « regarder » avec respect : ご覧に va juste avant なりました.
 
 # o3-toka-1 | ordre | 3 | gram:toka
 ? 子どもが泣く{やら/怒る/やらで/大変}だった。 | 3
 = L'enfant pleurait, se fâchait... c'était pénible.
+* et, entre autres / se fâcher / et, avec un résultat / pénible
+> やら suit chaque exemple : 泣くやら, 怒るやら. で après le dernier annonce le résultat : 大変だった.
 
 # o3-toka-2 | ordre | 3 | gram:toka
 ? 京都とか{奈良/とか/古い/町}が好きだ。 | 2
 = J'aime les vieilles villes comme Kyoto ou Nara.
+* Nara / ou, par exemple / vieux / ville
+> とか suit chaque exemple : 京都とか奈良とか. Ensuite vient ce qu'elles ont en commun : 古い町, juste avant が好き.
 
 # o3-to-ittemo-1 | ordre | 3 | gram:to-ittemo
 ? 日本に{住んで/いた/と/いっても}一年だけだ。 | 4
 = J'ai vécu au Japon, mais seulement un an.
+* habiter, forme en て / être, au passé / marque ce qui est dit / même si l'on dit
+> « J'ai vécu » se dit 住んでいた. といっても corrige cette idée : と, puis いっても. La correction suit : 一年だけ.
 
 # o3-to-ittemo-2 | ordre | 3 | gram:to-ittemo
 ? アルバイトと{いっても/社員/と/同じ}仕事をしている。 | 3
 = C'est un petit boulot, mais je fais le même travail que les employés.
+* même si l'on dit / employé / comme, avec 同じ / pareil
+> アルバイトといっても : « même si c'est un petit boulot ». « Le même que » se dit と同じ : 社員と同じ仕事.
 
 # o3-ni-kakete-1 | ordre | 3 | gram:ni-kakete
 ? 今夜から明日の{朝/に/かけて/雪}が降るでしょう。 | 1
 = Il va neiger de ce soir à demain matin.
+* matin / jusqu'à / en passant par / neige
+> から… にかけて veut dire « de… à » : 明日の朝にかけて. Ensuite vient ce qui arrive : 雪が降る.
 
 # o3-ni-kakete-2 | ordre | 3 | gram:ni-kakete
 ? この薬は{四時間/ごと/に/飲んで}ください。 | 4
 = Prenez ce médicament toutes les quatre heures.
+* quatre heures / tous les, chaque / marque le rythme / boire, forme en て
+> ごとに suit la durée : 四時間ごとに, « toutes les quatre heures ». ください demande la forme en て : 飲んで.
 
 # o3-te-bakari-iru-1 | ordre | 3 | gram:te-bakari-iru
 ? 弟は{勉強/しないで/遊んで/ばかり}いる。 | 1
 = Mon petit frère ne fait que s'amuser, sans travailler.
+* étude / sans faire / s'amuser, forme en て / ne faire que
+> « Ne faire que s'amuser » se dit 遊んでばかりいる : ばかり est entre 遊んで et いる. 勉強しないで, « sans étudier », vient avant.
 
 # o3-te-bakari-iru-2 | ordre | 3 | gram:te-bakari-iru
 ? 試験に落ちてから、{彼女/は/泣いて/ばかり}いる。 | 2
 = Depuis qu'elle a raté l'examen, elle n'arrête pas de pleurer.
+* elle / ce dont on parle / pleurer, forme en て / ne faire que
+> は suit 彼女. « Ne faire que pleurer » se dit 泣いてばかりいる : ばかり est entre 泣いて et いる.
 
 # o3-you-ni-negai-1 | ordre | 3 | gram:you-ni-negai
 ? 早く{けが/が/治り/ます}ように。 | 3
 = Pourvu que ta blessure guérisse vite.
+* blessure / ce qui guérit / guérir, sans ます / fin polie du verbe
+> Un vœu se dit ますように : 治り, puis ます, juste avant ように. Ce qui guérit prend が : けがが.
 
 # o3-you-ni-negai-2 | ordre | 3 | gram:you-ni-negai
 ? 明日の{試験/に/合格/でき}ますように。 | 2
 = Pourvu que je réussisse l'examen de demain.
+* examen / marque ce que l'on réussit / réussite / pouvoir, sans ます
+> « Réussir un examen » se dit に合格する : 試験に合格. Un vœu se dit ますように : でき va juste avant ますように.
 
 # o3-dokoro-dewa-nai-1 | ordre | 3 | gram:dokoro-dewa-nai
 ? 仕事が{残って/いて/旅行/どころ}ではない。 | 4
 = Il me reste du travail, ce n'est pas le moment de voyager.
+* rester, forme en て / être, et / voyage / ce n'est pas le moment
+> 仕事が attend 残っていて, qui donne la raison. どころではない se colle à ce qui est impossible : 旅行どころ.
 
 # o3-dokoro-dewa-nai-2 | ordre | 3 | gram:dokoro-dewa-nai
 ? 漢字{どころか/ひらがな/さえ/読め}ない。 | 1
 = Loin de lire les kanji, je ne sais même pas lire les hiragana.
+* loin de / hiragana / même / pouvoir lire, sans ない
+> どころか se colle à 漢字 : « loin de lire les kanji ». Le plus facile vient après, avec さえ : ひらがなさえ読めない.
 
 # ub-eikyou | usage | 3 | 影響|えいきょう
 ? 【影響】

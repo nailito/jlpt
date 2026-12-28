@@ -165,15 +165,23 @@ Examen blanc N5 : questions jamais posées à l'entraînement. Même format que 
 # e5-o-mashou | ordre | 5 | gram:masenka-mashou
 ? 暑いですから、{窓/を/開け/ましょう}か。 | 3
 = Il fait chaud, et si on ouvrait la fenêtre ?
+* fenêtre / ce que l'on ouvre / ouvrir, sans ます / je propose de
+> を suit ce que l'on ouvre : 窓を. ましょう se colle à 開け, et va juste avant か : « et si on ouvrait ? ».
 
 # e5-o-toki | ordre | 5 | gram:toki
 ? {友達/が/来た/とき}、いっしょに料理を作りました。 | 3
 = Quand mon ami est venu, nous avons cuisiné ensemble.
+* ami / celui qui agit / est venu / quand
+> が suit 友達, puis vient l'action : 来た. とき suit le verbe et ferme le groupe, juste avant la virgule.
 
 # e5-o-nanimo | ordre | 5 | gram:nanika-nanimo
 ? 今朝は、{何/も/食べ/ません}でした。 | 2
 = Ce matin, je n'ai rien mangé.
+* quoi / même pas / manger, sans ます / négation
+> 何 et も donnent « rien », avec une négation : 食べません. でした la met au passé.
 
 # e5-o-naru | ordre | 5 | gram:naru
 ? 薬を飲みましたから、{頭が/痛く/なく/なり}ました。 | 3
 = J'ai pris un médicament, je n'ai plus mal à la tête.
+* la tête, avec が / douloureux, avec く / ne plus, avec く / devenir, sans ます
+> 頭が痛い, « avoir mal à la tête », devient 痛くない à la négation. Devant なる, ない devient なく : 痛くなくなりました.

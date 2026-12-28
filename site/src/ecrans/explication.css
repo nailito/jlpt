@@ -16,9 +16,6 @@ mark[data-role="preuve"] { background: var(--fond-juste); color: inherit; border
 .choix-entendus strong { white-space: nowrap; font-size: .8125rem; margin-left: .375rem }
 .choix-entendus [data-etat="juste"] strong { color: var(--juste) }
 .choix-entendus [data-etat="faux"] strong { color: var(--danger) }
-[data-role] .morceaux-en-ordre { display: flex; flex-wrap: wrap; gap: .375rem; padding: 0; list-style: none }
-.morceaux-en-ordre > li { padding: .125rem .625rem; border-radius: var(--rayon); box-shadow: inset 0 0 0 1px var(--trait); background: var(--pastille) }
-.morceaux-en-ordre > [data-etoile] { box-shadow: inset 0 0 0 2px var(--juste); font-weight: 600 }
 main > .details-correction, .lecon > .details-correction { width: 100%; text-align: left }
 [data-role="correction"] > :is([data-role="bonne-reponse"], [data-role="raison"], [data-role="explication"], ol) { margin-top: .75rem }
 [data-role="correction"] > :first-child { margin-top: 0 }
@@ -66,3 +63,10 @@ main > .details-correction, .lecon > .details-correction { width: 100%; text-ali
 /* Un titre avec plusieurs formes tient sur une ligne. */
 .regle-apprise > [data-long] { font-size: 1.125rem }
 .regle-apprise > p + p { font-size: 1.125rem; font-weight: 600; margin-bottom: .25rem }
+/* Les quatre morceaux dans l’ordre, chacun avec son sens. ★ est celui qu’il fallait trouver. */
+.details-correction ol.morceaux-expliques { display: grid; grid-template-columns: auto auto 1fr auto; column-gap: .75rem; margin: .25rem 0 .625rem; padding: 0; list-style: none; counter-reset: place }
+.details-correction .morceaux-expliques > li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; margin: 0; padding: .25rem .625rem; border-radius: var(--rayon); line-height: 1.4; counter-increment: place }
+.morceaux-expliques > li::before { content: counter(place); font-size: .875rem; color: var(--secondaire) }
+.morceaux-expliques .choix-ja { line-height: 1.8 }
+.morceaux-expliques > [data-etoile] { background: var(--fond-juste) }
+.morceaux-expliques [role="img"] { color: var(--juste) }

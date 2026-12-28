@@ -469,38 +469,56 @@
 # n4-g22 | ordre | 4 | gram:ta-koto-ga-aru
 ? 私は、{日本の/お｛酒|さけ｝を/飲んだ/ことが}ありません。 | 3
 = Je n'ai jamais bu d'alcool japonais.
+* japonais / de l'alcool, avec を / j'ai bu / le fait de, avec が
+> « N'avoir jamais fait » se dit たことがありません : 飲んだことが. Ce que l'on a bu vient avant : 日本のお酒を.
 
 # n4-g23 | ordre | 4 | gram:tsumori
 ? 今年は{国へ/｛帰|かえ｝らない/つもり/な}ので、｛両親|りょうしん｝が日本に来ます。 | 3
 = Je ne compte pas rentrer au pays cette année, alors mes parents viennent au Japon.
+* vers mon pays / ne pas rentrer / intention / colle le nom à ので
+> つもり suit la forme simple : 帰らないつもり. Devant ので, un nom prend な. 国へ va avec 帰る.
 
 # n4-g24 | ordre | 4 | gram:you-to-omou
 ? ｛週末|しゅうまつ｝は、{車を/｛洗|あら｝おう/と/｛思|おも｝って}います。 | 2
 = Je pense laver la voiture ce week-end.
+* la voiture, avec を / je vais laver / que, pour une pensée / penser, forme en て
+> « Je pense faire » se dit ようと思っています : 洗おうと思って. Ce que l'on lave vient avant : 車を.
 
 # n4-g25 | ordre | 4 | gram:nagara
 ? ｛兄|あに｝はいつも、{ラジオを/聞き/ながら/｛運転|うんてん｝}しています。 | 3
 = Mon grand frère conduit toujours en écoutant la radio.
+* la radio, avec を / écouter, sans ます / en même temps / conduite
+> ながら suit un verbe sans ます : 聞きながら. L'action principale vient à la fin : 運転しています.
 
 # n4-g26 | ordre | 4 | gram:te-miru
 ? すみません、この{｛靴|くつ｝を/はいて/みて/も}いいですか。 | 3
 = Excusez-moi, puis-je essayer ces chaussures ?
+* les chaussures, avec を / mettre aux pieds, forme en て / essayer, forme en て / même si
+> « Essayer de mettre » se dit はいてみる. La permission se demande avec てもいいですか : みても, juste avant いい.
 
 # n4-g27 | ordre | 4 | gram:ta-bakari
 ? この店は、{先月/できた/ばかり/な}のに、もうとても｛有名|ゆうめい｝です。 | 3
 = Ce magasin vient d'ouvrir le mois dernier, et il est déjà très connu.
+* le mois dernier / s'est ouvert / tout juste / colle le nom à のに
+> ばかり suit la forme en た : できたばかり, « vient d'ouvrir ». Devant のに, il prend な. Le moment vient d'abord.
 
 # n4-g28 | ordre | 4 | gram:yasui-nikui
 ? {｛漢字|かんじ｝が/多い/本/は}、子どもには読みにくいです。 | 3
 = Les livres avec beaucoup de kanji sont difficiles à lire pour les enfants.
+* les kanji, avec が / nombreux / livre / ce dont on parle
+> 漢字が多い décrit 本, donc il vient avant : « un livre où les kanji sont nombreux ». は suit, juste avant la virgule.
 
 # n4-g29 | ordre | 4 | gram:hodo-nai
 ? 今年の｛冬|ふゆ｝は、{｛去年|きょねん｝の/｛冬|ふゆ｝/ほど/｛寒|さむ｝く}ありません。 | 3
 = Cet hiver n'est pas aussi froid que celui de l'an dernier.
+* de l'an dernier / hiver / autant que / froid, avec く
+> ほど suit ce à quoi on compare : 去年の冬ほど. Il demande une négation : 寒くありません.
 
 # n4-g30 | ordre | 4 | gram:ka-dou-ka
 ? 先生に、{｛書|か｝き｛方|かた｝/が/｛正|ただ｝しい/かどうか}聞いてみました。 | 3
 = J'ai demandé au professeur si la façon d'écrire était correcte.
+* façon d'écrire / ce qui est juste / juste, correct / si oui ou non
+> かどうか ferme la question placée dans la phrase : 正しいかどうか, juste avant 聞いて. が montre ce qui est juste : 書き方が.
 
 # n4-l3 | lecture | 4
 texte: アルバイトの｛皆|みな｝さんへ　来週の｛月曜日|げつようび｝は、店の｛工事|こうじ｝のため、休みになります。｛月曜日|げつようび｝に｛働|はたら｝く｛予定|よてい｝だった人は、かわりに｛火曜日|かようび｝か｛木曜日|もくようび｝に来てください。どちらの日がいいか、今週の｛金曜日|きんようび｝までに店長にメールで｛知|し｝らせてください。｛水曜日|すいようび｝は、いつもと｛同|おな｝じです。

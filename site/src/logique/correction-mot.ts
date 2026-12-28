@@ -1,5 +1,5 @@
 import { choixAvecKanji } from './ecriture'
-import { lireExplication } from './explication'
+import { lireExplication, morceauxEnOrdre } from './explication'
 import { avecLecture } from './niveaux'
 import type { ContenuGrammaire } from './lecons-grammaire'
 import type { Mot, PointGrammaire, Question } from './types'
@@ -51,7 +51,11 @@ export function marquer(phrase: string, { ecriture, lecture }: Ecrit): string {
     fin = debut + r.length
     if (debut >= 0) break
   }
-  if (debut < 0) return phrase
+  return debut < 0 ? phrase : entourer(phrase, debut, fin)
+}
+
+/** Met 【 】 autour des signes de debut à fin, comptés sans les lectures. */
+function entourer(phrase: string, debut: number, fin: number): string {
   let place = 0, res = '', dedans = false
   for (const t of phrase.match(/｛.+?｝|[^｛]/gs) ?? []) {
     const long = nu(t).length
@@ -84,15 +88,22 @@ export function autreExemple(q: Question, mot?: Mot): { jp: string; fr: string }
   return { jp: marquer(p.lu ?? p.jp, mot), fr: p.fr }
 }
 
-/** La règle demandée. Une question du test sans leçon la donne dans son explication : « ないうちに : avant que. » */
+/** La règle demandée. Une question du test sans leçon la donne à la fin de son explication : « ないうちに : avant que. » */
 export function regleApprise(q: Question, point?: PointGrammaire): { titre: string; sens: string } {
   if (point) return { titre: point.titre, sens: point.sens }
-  const [, titre, sens] = /^(.+?) : (.+?)\.?$/.exec(lireExplication(q).lignes[0])!
+  const [, titre, sens] = /^(.+?) : (.+?)\.?$/.exec(lireExplication(q).lignes.at(-1)!)!
   return { titre, sens }
 }
 
 /** La phrase avec le bon choix à la place du trou, marqué. */
 export const phraseRemplie = (q: Question) => q.phrase.replace('（　）', `【${q.choix[0]}】`)
+
+/** La phrase remise en ordre, avec le morceau de ★ marqué. */
+export function phraseEnOrdre(q: Question): string {
+  const morceaux = morceauxEnOrdre(q), rang = morceaux.findIndex((m) => m.etoile)
+  const avant = nu(q.phrase.split(/＿＿|★/)[0] + morceaux.slice(0, rang).map((m) => m.morceau).join(''))
+  return entourer(lireExplication(q).lignes[0], avant.length, avant.length + nu(q.choix[0]).length)
+}
 
 /** Un exemple de la règle, autre que la phrase de la question. De préférence avec la même forme : じゃありません pour じゃありません. Une règle sans autre exemple prend celui de son dialogue. */
 export function exempleRegle(q: Question, id: string, { lecons, regles }: ContenuGrammaire): { jp: string; fr: string } | undefined {

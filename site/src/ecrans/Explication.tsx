@@ -1,5 +1,5 @@
 import { Fragment, type ReactNode } from 'react'
-import { autresChoix, kanjiExpliques, lireExplication, morceauxEnOrdre } from '../logique/explication'
+import { autresChoix, kanjiExpliques, lireExplication } from '../logique/explication'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
 import { RegleSimple } from './Regle'
@@ -93,17 +93,6 @@ export function AutresChoix({ choix, raisons, choisi }: Pick<Question, 'choix' |
         ))}
       </ul>
     </section>
-  )
-}
-
-/** Les morceaux d'une phrase remis dans l'ordre, avec la place de ★. */
-export function MorceauxEnOrdre({ question }: { question: Question }) {
-  return (
-    <ol className="morceaux-en-ordre">
-      {morceauxEnOrdre(question).map(({ morceau, etoile }) => (
-        <li key={morceau} lang="ja" data-etoile={etoile || undefined}>{etoile && <span aria-hidden="true">★ </span>}<Japonais>{morceau}</Japonais></li>
-      ))}
-    </ol>
   )
 }
 

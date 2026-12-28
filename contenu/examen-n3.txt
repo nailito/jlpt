@@ -381,42 +381,62 @@ Examen blanc N3 : questions jamais posées à l'entraînement. Même format que 
 # e3-o-hodo | ordre | 3 | gram:hodo-degre
 ? {泣きたく/なる/ほど/難しい}試験だった。 | 3
 = C'était un examen difficile à en pleurer.
+* envie de pleurer, avec く / devenir / au point de / difficile
+> 泣きたくなる, « avoir envie de pleurer ». ほど suit : « au point de ». 難しい décrit 試験, juste après.
 
 # e3-o-karaniwa | ordre | 3 | gram:kara-ni-wa
 ? {日本に/住む/からには/日本の}習慣を知っておきたい。 | 3
 = Puisque je vais vivre au Japon, je veux en connaître les usages.
+* au Japon / habiter / puisque / du Japon
+> からには suit la forme simple : 日本に住むからには, « puisque je vais y vivre ». 日本の décrit 習慣, juste après.
 
 # e3-o-kotoninatte | ordre | 3 | gram:koto-ni-natte-iru
 ? この寮では、{夜/十一時までに/帰る/ことに}なっている。 | 3
 = Dans ce foyer, il faut rentrer avant onze heures du soir.
+* soir / avant onze heures / rentrer / le fait de, avec に
+> « La règle est de » se dit ことになっている, après le verbe : 帰ることに. La limite vient avant : 夜十一時までに.
 
 # e3-o-hajimete | ordre | 3 | gram:te-hajimete
 ? {病気に/なって/はじめて/健康の}大切さが分かった。 | 3
 = C'est en tombant malade que j'ai compris l'importance de la santé.
+* malade, avec に / devenir, forme en て / seulement après / de la santé
+> « Tomber malade » se dit 病気になる. てはじめて suit : « ce n'est qu'après ». Ce que l'on comprend vient après : 健康の大切さ.
 
 # e3-o-toittemo | ordre | 3 | gram:to-ittemo
 ? {料理が/できる/といっても/卵を}焼くぐらいです。 | 3
 = Je sais cuisiner, enfin, tout juste faire cuire des œufs.
+* la cuisine, avec が / savoir faire / même si l'on dit / des œufs, avec を
+> できる demande が : 料理が. といっても corrige cette idée : « enfin, c'est vite dit ». Le peu que l'on sait faire suit : 卵を焼く.
 
 # e3-o-kawari | ordre | 3 | gram:kawari-ni
 ? 入院した{課長の/かわりに/会議に/出る}ことになった。 | 2
 = On m'a chargé d'aller à la réunion à la place du chef de section, qui est à l'hôpital.
+* du chef de section / à la place / à la réunion / participer
+> 入院した décrit 課長. « À la place de » se dit のかわりに. Ensuite, 会議に出る, juste avant ことになった.
 
 # e3-o-warini | ordre | 3 | gram:ni-shite-wa
 ? このレストランは、{値段の/わりに/料理の/量が}多い。 | 3
 = Pour le prix, ce restaurant sert de grosses portions.
+* du prix / pour, avec surprise / de la nourriture / la quantité, avec が
+> Un nom prend の devant わりに : 値段のわりに, « pour ce prix ». Ce qui étonne vient après : 料理の量が多い.
 
 # e3-o-kansuru | ordre | 3 | gram:ni-kanshite
 ? 図書館で、{日本の/祭りに/関する/本を}三冊借りた。 | 3
 = J'ai emprunté trois livres sur les fêtes japonaises à la bibliothèque.
+* du Japon / sur les fêtes / au sujet de / des livres, avec を
+> に関する suit le sujet : 日本の祭りに関する. Il décrit 本, donc il va juste avant. Puis 三冊借りた.
 
 # e3-o-totan | ordre | 3 | gram:totan
 ? 電車の{ドアが/開いた/とたんに/大勢の}人が降りてきた。 | 3
 = Dès que les portes du train se sont ouvertes, une foule de gens est descendue.
+* la porte, avec が / s'est ouvert / à l'instant où / en grand nombre
+> とたんに suit la forme en た : ドアが開いたとたんに. Ce qui arrive vient après : 大勢の décrit 人.
 
 # e3-o-ippou | ordre | 3 | gram:osore-ippou
 ? この町では、{子供の/数が/減る/一方}で、小学校も二つなくなった。 | 3
 = Dans cette ville, le nombre d'enfants ne cesse de baisser, et deux écoles ont disparu.
+* d'enfants / le nombre, avec が / diminuer / ne faire que
+> 一方 suit la forme du dictionnaire : 減る一方, « ne cesse de baisser », juste avant で. « Le nombre d'enfants » se dit 子供の数.
 
 
 # e3-t-shokuji | ecoute_tache | 3
@@ -1403,42 +1423,62 @@ M: このレポート、一度見ていただけるとありがたいんです�
 # e3-o-uchini | ordre | 3 | gram:uchi-ni
 ? 忘れない{うちに/会議の/日にちを/書いて}おいた。 | 2
 = J'ai noté la date de la réunion avant de l'oublier.
+* avant de, pendant que / de la réunion / la date, avec を / écrire, forme en て
+> 忘れないうちに : « avant d'oublier ». Ensuite vient l'action, et おいた demande la forme en て : 会議の日にちを書いて.
 
 # e3-o-tsuideni | ordre | 3 | gram:tsuide-ni
 ? 駅へ{友達を/迎えに/行く/ついでに}、手紙を出してきた。 | 3
 = En allant chercher un ami à la gare, j'en ai profité pour poster une lettre.
+* un ami, avec を / pour aller chercher / aller / en profitant de
+> « Aller chercher » se dit 迎えに行く. ついでに suit : « j'en ai profité ». Il ferme le groupe, juste avant la virgule.
 
 # e3-o-bahodo | ordre | 3 | gram:ba-hodo
 ? 外国語は、間違えることを{気にしないで/使えば/使うほど/上手に}なる。 | 3
 = Plus on utilise une langue étrangère sans se soucier des fautes, plus on progresse.
+* sans se soucier / si on utilise / plus on utilise / bien, avec un verbe
+> ことを attend 気にしないで. « Plus on utilise » se dit 使えば使うほど. « Progresser » se dit 上手になる, donc 上手に va à la fin.
 
 # e3-o-beki | ordre | 3 | gram:beki-da
 ? 分からない{ことは/人に/聞く/前に}、自分で調べるべきだ。 | 3
 = Ce qu'on ne sait pas, on devrait le chercher soi-même avant de demander aux autres.
+* les choses, avec は / à quelqu'un / demander / avant de
+> 分からない décrit こと. 前に suit la forme du dictionnaire : 人に聞く前に, « avant de demander », juste avant la virgule.
 
 # e3-o-youto | ordre | 3 | gram:you-to-suru
 ? ちょうど{家を/出よう/とした/ときに}、電話が鳴った。 | 3
 = Le téléphone a sonné juste au moment où j'allais sortir de chez moi.
+* la maison, avec を / je vais sortir / être sur le point de / au moment où
+> « Être sur le point de sortir » se dit 出ようとする : 出ようとした. ときに suit et ferme le groupe, juste avant la virgule.
 
 # e3-o-kurabete | ordre | 3 | gram:ni-kurabete
 ? 去年に{比べて/日本語を/話す/機会が}増えた。 | 3
 = Par rapport à l'an dernier, j'ai plus d'occasions de parler japonais.
+* comparé à / le japonais, avec を / parler / l'occasion, avec が
+> に比べて suit ce à quoi on compare : 去年に比べて. 日本語を話す décrit 機会, juste avant 増えた.
 
 # e3-o-hodonai | ordre | 3 | gram:hodo-wa-nai
 ? 私に{とって/家族と/過ごす時間/ほど}大切なものはない。 | 3
 = Pour moi, rien n'est plus précieux que le temps passé en famille.
+* du point de vue de / avec ma famille / le temps passé / autant que
+> にとって suit la personne : 私にとって. ほど suit la chose la plus précieuse : 家族と過ごす時間ほど, avant 大切なものはない.
 
 # e3-o-tsurete | ordre | 3 | gram:ni-tsurete
 ? 町が{大きく/なる/につれて/昔からの}店が減っていった。 | 3
 = À mesure que la ville grandissait, les vieux magasins ont disparu peu à peu.
+* grand, avec un verbe / devenir / à mesure que / d'autrefois
+> 町が大きくなる est le premier changement, et につれて le suit. Le deuxième vient après : 昔からの décrit 店.
 
 # e3-o-toshitara | ordre | 3 | gram:to-shitara
 ? もし一年{休みが/取れる/としたら/何を}したいですか。 | 3
 = Si vous pouviez prendre un an de congé, que voudriez-vous faire ?
+* un congé, avec が / pouvoir prendre / si on imagine que / quoi, avec を
+> もし annonce としたら, « si on imagine que », après la forme simple : 休みが取れる. La question vient après : 何をしたい.
 
 # e3-o-tamaranai | ordre | 3 | gram:te-tamaranai
 ? 一人で暮らし始めた{ころは/家族に/会いたくて/たまらなかった}。 | 3
 = Au début, quand je vivais seul, ma famille me manquait terriblement.
+* à l'époque, avec は / ma famille, avec に / avoir envie de voir, et / c'était insupportable
+> てたまらない dit une envie très forte : 会いたくてたまらなかった. « Voir quelqu'un » se dit に会う : 家族に. ころは suit 始めた.
 
 # e3-t-uketsuke | ecoute_tache | 3
 N: 市民ホールで、女の人がボランティアの男の人に話しています。

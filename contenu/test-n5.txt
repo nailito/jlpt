@@ -469,38 +469,56 @@
 # n5-g22 | ordre | 5 | gram:interrogatifs
 ? あの{｛赤|あか｝い/かさ/は/だれの}ですか。 | 2
 = À qui est ce parapluie rouge, là-bas ?
+* rouge / parapluie / ce dont on parle / à qui
+> あの a besoin d'un nom : あの赤いかさ, la couleur devant. は suit ce dont on parle. La question vient à la fin : だれのですか.
 
 # n5-g23 | ordre | 5 | gram:te-kara
 ? ｛私|わたし｝はいつも{｛朝|あさ｝ご｛飯|はん｝/を/｛食|た｝べて/から}｛学校|がっこう｝へ｛行|い｝きます。 | 3
 = Je vais toujours à l'école après avoir pris mon petit déjeuner.
+* petit déjeuner / ce que l'on mange / manger, forme en て / après
+> を suit ce que l'on mange : 朝ご飯を食べて. から suit la forme en て : « après avoir mangé ». Ensuite, on va à l'école.
 
 # n5-g24 | ordre | 5 | gram:o
 ? ｛田中|たなか｝さんは{｛日本語|にほんご｝/を/｛教|おし｝える/｛先生|せんせい｝}です。 | 3
 = M. Tanaka est un professeur qui enseigne le japonais.
+* japonais / ce que l'on enseigne / enseigner / professeur
+> を suit la matière : 日本語を教える. Tout ce groupe décrit 先生, donc il vient avant, et です termine.
 
 # n5-g25 | ordre | 5 | gram:no-ga
 ? ｛母|はは｝は{｛料理|りょうり｝/を/する/のが}｛好|す｝きです。 | 3
 = Ma mère aime faire la cuisine.
+* cuisine, plat / ce que l'on fait / faire / le fait de, avec が
+> 好き demande が, et un verbe a besoin de の avant : するのが. « Faire la cuisine » se dit 料理をする.
 
 # n5-g26 | ordre | 5 | gram:ichiban
 ? {｛日本|にほん｝の/｛食|た｝べ｛物|もの｝の/｛中|なか｝で/｛何|なに｝が}いちばん｛好|す｝きですか。 | 3
 = Quel est le plat japonais que vous préférez ?
+* du Japon / de la nourriture / parmi / quoi, avec が
+> Le groupe où l'on choisit vient d'abord : 日本の食べ物の中で. Ce que l'on cherche vient après : 何が, juste avant いちばん.
 
 # n5-g27 | ordre | 5 | gram:kara-cause
 ? ｛昨日|きのう｝は{｛疲|つか｝れて/いました/から/｛早|はや｝く}｛寝|ね｝ました。 | 2
 = J'étais fatigué hier, alors je me suis couché tôt.
+* être fatigué, forme en て / j'étais / parce que / tôt
+> います suit la forme en て : 疲れていました. から suit cette raison. Le résultat vient après : 早く寝ました.
 
 # n5-g28 | ordre | 5 | gram:te-kudasai
 ? ここで{｛写真|しゃしん｝/を/｛撮|と｝らない/で}ください。 | 3
 = Ne prenez pas de photos ici, s'il vous plaît.
+* photo / ce que l'on prend / ne pas prendre / fin de la demande
+> を suit ce que l'on prend : 写真を. « Ne prenez pas » se dit 撮らないでください : で est juste avant ください.
 
 # n5-g29 | ordre | 5 | gram:yori-hou
 ? このりんごは{あの/りんご/より/｛甘|あま｝い}です。 | 3
 = Cette pomme est plus sucrée que celle-là.
+* ce, là-bas / pomme / que, pour comparer / sucré
+> あの a besoin d'un nom : あのりんご. より suit ce à quoi on compare. 甘い, la qualité, va juste avant です.
 
 # n5-g30 | ordre | 5 | gram:mae-ato
 ? いつも、｛寝|ね｝る{｛前|まえ｝に/｛歯|は｝/を/みがき}ます。 | 2
 = Je me brosse toujours les dents avant de dormir.
+* avant de / dent / ce que l'on brosse / brosser, sans ます
+> 前に suit la forme du dictionnaire : 寝る前に. Ensuite vient l'action : 歯をみがき, et ます s'y colle.
 
 # n5-l3 | lecture | 5
 texte: ｛私|わたし｝の｛部屋|へや｝には、｛机|つくえ｝とベッドがあります。｛机|つくえ｝の｛上|うえ｝には、｛時計|とけい｝と｛花|はな｝があります。｛本|ほん｝は、｛机|つくえ｝の｛上|うえ｝ではなくて、ベッドの｛横|よこ｝の｛本棚|ほんだな｝にあります。テレビは、ありません。｛見|み｝たいときは、｛父|ちち｝と｛母|はは｝の｛部屋|へや｝で｛見|み｝ます。

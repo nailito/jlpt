@@ -319,6 +319,8 @@ def lire_questions(chemin, mots, test=False, examen=False):
             elif tete == "+": bon = reste
             elif tete == "=": q["explication"] = reste
             elif tete == ">": q["pourquoi"] = reste
+            # Phrase à remettre en ordre : le sens de chaque morceau, dans l'ordre de la phrase.
+            elif tete == "*": q["sensMorceaux"] = [s.strip() for s in reste.split(" / ")]
             elif tete == "-":
                 f, _, r = reste.partition(" = ")
                 if not r and f in par_forme:

@@ -469,38 +469,56 @@
 # n3-g22 | ordre | 3 | gram:ni-totte
 ? これは、{｛専門家|せんもんか｝/に/とっても/｛難|むずか｝しい}問題だ。 | 3
 = C'est un problème difficile même pour un spécialiste.
+* spécialiste / pour / même du point de vue de / difficile
+> « Même pour un spécialiste » se dit 専門家にとっても, avec も pour « même ». 難しい décrit 問題, juste après.
 
 # n3-g23 | ordre | 3 | gram:totan
 ? 駅に{着いた/とたん/雨が/｛降|ふ｝り}出した。 | 2
 = À peine arrivé à la gare, il s'est mis à pleuvoir.
+* je suis arrivé / à l'instant où / la pluie, avec が / tomber, sans ます
+> 駅に attend 着いた. とたん suit la forme en た. Ensuite vient la surprise : 出した, « se mettre à », se colle à 降り.
 
 # n3-g24 | ordre | 3 | gram:toori-ni
 ? 母に{言われた/とおりに/作って/みた}が、同じ味にならない。 | 3
 = J'ai essayé de cuisiner comme ma mère me l'avait dit, mais je n'obtiens pas le même goût.
+* on m'a dit / comme / fabriquer, forme en て / j'ai essayé
+> 母に言われた : « ce que ma mère m'a dit ». とおりに suit : « comme ». « Essayer de faire » se dit 作ってみた, juste avant が, « mais ».
 
 # n3-g25 | ordre | 3 | gram:kara-ni-wa
 ? 一度{｛約束|やくそく｝した/以上/｛守|まも｝る/べき}だ。 | 3
 = Dès lors que l'on a promis, il faut tenir parole.
+* on a promis / du moment que / tenir, respecter / on doit
+> 以上 suit la forme simple : 約束した以上, « du moment que l'on a promis ». べき suit la forme du dictionnaire : 守るべき.
 
 # n3-g26 | ordre | 3 | gram:uchi-ni
 ? {何度も/読んで/いる/うちに}、意味が｛分|わ｝かってきた。 | 3
 = À force de relire, j'ai fini par comprendre le sens.
+* plusieurs fois / lire, forme en て / être en train de / pendant que
+> うちに suit ている : 読んでいるうちに, « à force de lire ». 何度も dit combien de fois, donc il vient avant le verbe.
 
 # n3-g27 | ordre | 3 | gram:dokoro-dewa-nai
 ? 今は{｛忙|いそが｝しくて/旅行/どころ/では}ない。 | 3
 = Je suis trop occupé en ce moment, ce n'est vraiment pas l'heure de voyager.
+* occupé, et / voyage / ce n'est pas le moment / début de la négation
+> 忙しくて donne la raison. どころではない se colle à ce qui est impossible : 旅行どころでは, juste avant ない.
 
 # n3-g28 | ordre | 3 | gram:wake-ga-nai
 ? ｛正直|しょうじき｝な｛彼|かれ｝が{そんな/うそを/つく/わけが}ない。 | 3
 = Il est honnête, il est impossible qu'il raconte un mensonge pareil.
+* tel, pareil / un mensonge, avec を / dire un mensonge / possibilité, avec が
+> そんな a besoin d'un nom : そんなうそ. « Mentir » se dit うそをつく. わけがない, « impossible que », suit la forme simple.
 
 # n3-g29 | ordre | 3 | gram:wake-dewa-nai
 ? 日本語が{話せる/から/といって/｛教師|きょうし｝に}なれるわけではない。 | 3
 = Ce n'est pas parce que l'on parle japonais que l'on peut devenir professeur.
+* pouvoir parler / parce que / même si l'on dit / professeur, avec に
+> からといって veut dire « ce n'est pas parce que », et わけではない le complète. Il suit 話せる. « Devenir professeur » se dit 教師になる.
 
 # n3-g30 | ordre | 3 | gram:sae-ba
 ? この｛薬|くすり｝を{飲み/さえ/すれば/すぐに}｛治|なお｝りますよ。 | 2
 = Il suffit de prendre ce médicament, et vous guérirez vite.
+* boire, sans ます / seulement / si on fait / tout de suite
+> « Il suffit de » se dit さえすれば, collé à un verbe sans ます : 飲みさえすれば. Le résultat vient après : すぐに治ります.
 
 # n3-l3 | lecture | 3
 texte: 子どものころ、｛祖父|そふ｝はよく「急ぐときほど、ゆっくりやれ」と言っていた。｛当時|とうじ｝の私には、その意味が｛分|わ｝からなかった。急いでいるなら、早くやるべきだと思ったからだ。しかし、社会人になって、急いで作った｛書類|しょるい｝に｛間違|まちが｝いが見つかり、｛結局|けっきょく｝、｛最初|さいしょ｝からやり｛直|なお｝すという｛失敗|しっぱい｝を何度もした。そのたびに、｛祖父|そふ｝の｛言葉|ことば｝を思い出す。
