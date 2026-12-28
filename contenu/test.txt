@@ -249,17 +249,19 @@ N: 大阪へ行く人は、どうしますか。
 # n3-v3 | contexte | 3
 ? ｛彼|かれ｝は｛約束|やくそく｝を｛必|かなら｝ず｛守|まも｝るので、みんなに（　）されている。
 + ｛信頼|しんらい｝
-- ｛感動|かんどう｝ = « être ému »
-- ｛緊張|きんちょう｝ = « être tendu »
-- ｛想像|そうぞう｝ = « imaginer »
+> « Faire confiance » : 信頼 se dit de quelqu'un de sérieux. Il tient toujours ses promesses, 約束.
+- ｛感動|かんどう｝ = « Être ému » : 感動 se dit d'un film ou d'une musique. À quelqu'un de sérieux, on fait confiance : 信頼.
+- ｛緊張|きんちょう｝ = « Être nerveux » : 緊張 se dit avant un examen. À quelqu'un de sérieux, on fait confiance : 信頼.
+- ｛想像|そうぞう｝ = « Imaginer » : 想像 se fait dans la tête. À quelqu'un de sérieux, on fait confiance : 信頼.
 = 信頼（しんらい） : confiance. Il tient toujours ses promesses, tout le monde lui fait confiance.
 
 # n3-v4 | paraphrase | 3
 ? 【｛彼|かれ｝は｛突然|とつぜん｝、会社をやめてしまった。】
 + ｛彼|かれ｝は急に会社をやめてしまった。
-- ｛彼|かれ｝はとうとう会社をやめてしまった。 = とうとう : « finalement », après un long moment
-- ｛彼|かれ｝は｛勝手|かって｝に会社をやめてしまった。 = 勝手に : « sans demander l'avis de personne »
-- ｛彼|かれ｝はすぐに会社をやめてしまった。 = すぐに : « tout de suite », peu après un autre fait
+> « Tout d'un coup » : 突然 et 急に veulent dire la même chose. Personne ne s'y attendait.
+- ｛彼|かれ｝はとうとう会社をやめてしまった。 = « Finalement » : とうとう dit qu'on a attendu longtemps. 突然 dit que c'est soudain : 急に.
+- ｛彼|かれ｝は｛勝手|かって｝に会社をやめてしまった。 = « Sans demander » : 勝手に dit qu'il n'a rien dit avant. 突然 dit que c'est soudain : 急に.
+- ｛彼|かれ｝はすぐに会社をやめてしまった。 = « Tout de suite » : すぐに dit « peu après autre chose ». 突然 dit que c'est soudain : 急に.
 = 突然（とつぜん） et 急に : soudainement. Il a soudain quitté son entreprise.
 
 # n3-g1 | forme | 3

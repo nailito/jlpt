@@ -729,241 +729,271 @@
 # n3-p-jojoni | paraphrase | 3 | 徐々に|じょじょに
 ? 【病気は徐々によくなっている。】
 + 病気は少しずつよくなっている。
-- 病気は急によくなっている。 = 急に : « soudain », le contraire
-- 病気はもうすっかりよくなった。 = « Il est déjà tout à fait guéri. »
-- 病気はなかなかよくならない。 = « Il a du mal à guérir. »
+> « Petit à petit » : 徐々に et 少しずつ veulent dire la même chose. La maladie s'en va lentement.
+- 病気は急によくなっている。 = « D'un coup » : 急に est le contraire. 徐々に dit que cela va lentement : 少しずつ.
+- 病気はもうすっかりよくなった。 = « Tout à fait guéri » : すっかり dit que c'est fini. 徐々に dit que cela continue, 少しずつ.
+- 病気はなかなかよくならない。 = « N'arrive pas à guérir » : なかなか〜ない dit que rien ne change. Avec 徐々に, cela va mieux, 少しずつ.
 = 徐々に et 少しずつ : peu à peu. La maladie s'améliore petit à petit.
 
 # n3-p-kashikoi | paraphrase | 3 | 賢い|かしこい
 ? 【この犬はとても賢い。】
 + この犬はとても頭がいい。
-- この犬はとても体が大きい。 = « Ce chien est très grand. »
-- この犬はとても足が速い。 = « Ce chien court très vite. »
-- この犬はとても元気がいい。 = « Ce chien est plein d'énergie. »
+> « Intelligent » : 賢い et 頭がいい veulent dire la même chose. Ce chien comprend vite.
+- この犬はとても体が大きい。 = « Grand » : 賢い ne parle pas de la taille, mais de l'intelligence : 頭がいい.
+- この犬はとても足が速い。 = « Qui court vite » : 賢い ne parle pas de la course, mais de l'intelligence : 頭がいい.
+- この犬はとても元気がいい。 = « Plein d'énergie » : 賢い ne dit pas si le chien bouge beaucoup, mais s'il comprend vite : 頭がいい.
 = 賢い（かしこい） et 頭がいい : intelligent. Ce chien est très intelligent.
 
 # n3-p-konzatsu | paraphrase | 3 | 混雑|こんざつ
 ? 【朝の駅は混雑している。】
 + 朝の駅は人がたくさんいて、込んでいる。
-- 朝の駅は人が少なくて、静かだ。 = « peu de monde, calme », le contraire
-- 朝の駅は掃除したばかりで、きれいだ。 = « propre, on vient de la nettoyer »
-- 朝の駅は暖房がなくて、寒い。 = « froide, sans chauffage »
+> « Il y a beaucoup de monde » : 混雑する et 込んでいる disent tous les deux que c'est plein.
+- 朝の駅は人が少なくて、静かだ。 = « Peu de monde, calme » : c'est le contraire. 混雑 veut dire « plein de monde » : 込んでいる.
+- 朝の駅は掃除したばかりで、きれいだ。 = « Propre » : 混雑 ne parle pas du ménage. Il dit qu'il y a trop de monde : 込んでいる.
+- 朝の駅は暖房がなくて、寒い。 = « Froid » : 混雑 ne parle pas de la température. Il dit qu'il y a trop de monde : 込んでいる.
 = 混雑（こんざつ）する : être bondé. La gare est bondée le matin.
 
 # n3-p-osoroshii | paraphrase | 3 | 恐ろしい|おそろしい
 ? 【昨日、恐ろしい夢を見た。】
 + 昨日、とてもこわい夢を見た。
-- 昨日、とても楽しい夢を見た。 = « un rêve très amusant »
-- 昨日、とても長い夢を見た。 = « un rêve très long »
-- 昨日、とても悲しい夢を見た。 = « un rêve très triste »
+> « Qui fait très peur » : 恐ろしい et こわい veulent dire la même chose. C'était un cauchemar.
+- 昨日、とても楽しい夢を見た。 = « Amusant » : 楽しい est presque le contraire. 恐ろしい dit que cela fait peur : こわい.
+- 昨日、とても長い夢を見た。 = « Long » : 恐ろしい ne dit pas combien de temps dure le rêve, mais qu'il fait peur : こわい.
+- 昨日、とても悲しい夢を見た。 = « Triste » : 悲しい fait pleurer. 恐ろしい fait peur, ce n'est pas pareil : こわい.
 = 恐ろしい（おそろしい） et こわい : effrayant. J'ai fait un cauchemar hier.
 
 # n3-p-guzen | paraphrase | 3 | 偶然|ぐうぜん
 ? 【駅で偶然、昔の友人に会った。】
 + 駅でたまたま、昔の友人に会った。
-- 駅でときどき、昔の友人に会った。 = ときどき : « parfois »
-- 駅で久しぶりに、昔の友人に会った。 = 久しぶりに : « après longtemps »
-- 駅で約束して、昔の友人に会った。 = « en ayant pris rendez-vous », le contraire
+> « Par hasard » : 偶然 et たまたま veulent dire la même chose. Personne ne l'avait prévu.
+- 駅でときどき、昔の友人に会った。 = « Parfois » : ときどき se dit de ce qui arrive plusieurs fois. 偶然 dit que ce n'était pas prévu : たまたま.
+- 駅で久しぶりに、昔の友人に会った。 = « Après longtemps » : 久しぶりに parle du temps passé. 偶然 dit que ce n'était pas prévu : たまたま.
+- 駅で約束して、昔の友人に会った。 = « En ayant rendez-vous » : 約束して est le contraire. 偶然 dit que ce n'était pas prévu : たまたま.
 = 偶然（ぐうぜん） et たまたま : par hasard. J'ai croisé un vieil ami à la gare par hasard.
 
 # n3-p-sukunakutomo | paraphrase | 3 | すくなくとも|すくなくとも
 ? 【駅まで少なくとも二十分かかる。】
 + 駅まで二十分か、それ以上かかる。
-- 駅まで二十分もかからない。 = « Il ne faut même pas vingt minutes. »
-- 駅までちょうど二十分かかる。 = ちょうど : « exactement »
-- 駅まで長くても二十分で着く。 = 長くても : « au plus », le contraire
+> « Vingt minutes ou plus » : 少なくとも veut dire « au moins ». Cela peut être plus long.
+- 駅まで二十分もかからない。 = « Même pas vingt minutes » : ce serait moins. 少なくとも veut dire « au moins », donc vingt ou plus : それ以上.
+- 駅までちょうど二十分かかる。 = « Exactement vingt minutes » : ちょうど ne laisse pas de choix. Avec 少なくとも, cela peut être plus : それ以上.
+- 駅まで長くても二十分で着く。 = « Vingt minutes au plus » : 長くても est le contraire. 少なくとも veut dire « au moins » : それ以上.
 = 少なくとも : au moins. Il faut au moins vingt minutes jusqu'à la gare.
 
 # n3-p-jimi | paraphrase | 3 | 地味|じみ
 ? 【彼女はいつも地味な服を着ている。】
 + 彼女はいつも目立たない服を着ている。
-- 彼女はいつも高そうな服を着ている。 = « des vêtements qui ont l'air chers »
-- 彼女はいつも派手な服を着ている。 = 派手 : « voyant », le contraire
-- 彼女はいつも同じ服を着ている。 = « les mêmes vêtements »
+> « Qu'on ne remarque pas » : 地味 et 目立たない disent que les couleurs sont calmes.
+- 彼女はいつも高そうな服を着ている。 = « Qui ont l'air chers » : 地味 ne parle pas du prix. Il dit qu'on ne les remarque pas : 目立たない.
+- 彼女はいつも派手な服を着ている。 = « Voyants » : 派手 est le contraire. 地味 dit qu'on ne les remarque pas : 目立たない.
+- 彼女はいつも同じ服を着ている。 = « Toujours les mêmes » : elle peut en changer. 地味 dit seulement qu'on ne les remarque pas : 目立たない.
 = 地味（じみ） : sobre, qui ne se remarque pas. Elle porte toujours des vêtements discrets.
 
 # n3-p-shikyu | paraphrase | 3 | 至急|しきゅう
 ? 【至急、会社に電話してください。】
 + できるだけ早く、会社に電話してください。
-- 時間があるときに、会社に電話してください。 = « quand vous aurez le temps »
-- あとでもう一度、会社に電話してください。 = « encore une fois plus tard »
-- 朝になってから、会社に電話してください。 = « une fois le matin venu »
+> « Le plus vite possible » : 至急 et できるだけ早く veulent dire la même chose. C'est urgent.
+- 時間があるときに、会社に電話してください。 = « Quand vous aurez le temps » : ce ne serait pas urgent. 至急 dit d'appeler tout de suite : できるだけ早く.
+- あとでもう一度、会社に電話してください。 = « Encore une fois plus tard » : あとで est le contraire. 至急 dit d'appeler tout de suite : できるだけ早く.
+- 朝になってから、会社に電話してください。 = « Une fois le matin venu » : il faudrait attendre. 至急 dit d'appeler tout de suite : できるだけ早く.
 = 至急（しきゅう） : de toute urgence. Appelez l'entreprise au plus vite.
 
 # n3-p-sansei | paraphrase | 3 | 賛成|さんせい
 ? 【私はその意見に賛成だ。】
 + 私もその意見がいいと思う。
-- 私はその意見がよく分からない。 = « Je ne comprends pas bien cet avis. »
-- 私はその意見に反対だ。 = 反対 : « contre », le contraire
-- 私はその意見を初めて聞いた。 = « J'entends cet avis pour la première fois. »
+> « Je trouve cet avis bon » : 賛成 veut dire « être d'accord », donc いいと思う.
+- 私はその意見がよく分からない。 = « Je ne comprends pas bien » : pour être 賛成, « d'accord », il faut avoir compris. Il faut いいと思う.
+- 私はその意見に反対だ。 = « Je suis contre » : 反対 est le contraire. 賛成 veut dire « être d'accord » : いいと思う.
+- 私はその意見を初めて聞いた。 = « Je l'entends pour la première fois » : 賛成 ne dit pas cela. Il veut dire « être d'accord » : いいと思う.
 = 賛成（さんせい） : être d'accord. Je suis d'accord avec cet avis.
 
 # n3-p-kyoryoku | paraphrase | 3 | 協力|きょうりょく
 ? 【みんなで協力して、部屋を片付けた。】
 + みんなで力を合わせて、部屋を片付けた。
-- みんなで順番に、部屋を片付けた。 = 順番に : « chacun son tour »
-- みんなで競争して、部屋を片付けた。 = 競争して : « en faisant la course »
-- みんなで相談して、部屋を片付けた。 = 相談して : « en se consultant »
+> « En unissant nos forces » : 協力する et 力を合わせる veulent dire la même chose. On s'aide.
+- みんなで順番に、部屋を片付けた。 = « Chacun son tour » : 順番に, on ne travaille pas en même temps. 協力, c'est s'aider : 力を合わせて.
+- みんなで競争して、部屋を片付けた。 = « En faisant la course » : 競争 est contre les autres. 協力, c'est avec eux : 力を合わせて.
+- みんなで相談して、部屋を片付けた。 = « En se consultant » : 相談, c'est parler. 協力, c'est travailler ensemble : 力を合わせて.
 = 協力する : coopérer. Nous avons rangé la pièce tous ensemble.
 
 # n3-p-ketten | paraphrase | 3 | 欠点|けってん
 ? 【この車には、欠点がある。】
 + この車には、悪いところがある。
-- この車には、いいところがある。 = « des qualités », le contraire
-- この車には、新しいところがある。 = « des nouveautés »
-- この車には、珍しいところがある。 = « des particularités rares »
+> « Un mauvais côté » : 欠点 et 悪いところ veulent dire la même chose. La voiture n'est pas parfaite.
+- この車には、いいところがある。 = « Un bon côté » : いいところ est le contraire. 欠点 est ce qui ne va pas : 悪いところ.
+- この車には、新しいところがある。 = « Une nouveauté » : 新しいところ peut être bien. 欠点 est ce qui ne va pas : 悪いところ.
+- この車には、珍しいところがある。 = « Une chose rare » : 珍しいところ peut être bien. 欠点 est ce qui ne va pas : 悪いところ.
 = 欠点（けってん） : défaut. Cette voiture a un défaut.
 
 # n3-p-aikawarazu | paraphrase | 3 | 相変わらず|あいかわらず
 ? 【彼は相変わらず忙しそうだ。】
 + 彼は前と同じように忙しそうだ。
-- 彼は前より忙しそうだ。 = « plus occupé qu'avant »
-- 彼は前ほど忙しくなさそうだ。 = « moins occupé qu'avant »
-- 彼は急に忙しくなったようだ。 = « soudain devenu occupé »
+> « Comme avant » : 相変わらず dit que rien n'a changé. Il est occupé, 前と同じように.
+- 彼は前より忙しそうだ。 = « Plus qu'avant » : 前より dit que cela a changé. 相変わらず dit que non : 前と同じように.
+- 彼は前ほど忙しくなさそうだ。 = « Moins qu'avant » : 前ほど〜ない dit que cela a changé. 相変わらず dit que non : 前と同じように.
+- 彼は急に忙しくなったようだ。 = « Occupé tout d'un coup » : 急に dit que c'est nouveau. 相変わらず dit que rien n'a changé : 前と同じように.
 = 相変わらず : comme toujours, sans changement. Il a l'air toujours aussi occupé.
 
 # n3-p-kasegu | paraphrase | 3 | 稼ぐ|かせぐ
 ? 【彼は一人で生活費を稼いでいる。】
 + 彼は一人で働いて、生活のためのお金を得ている。
-- 彼は一人で生活のためのお金を借りている。 = 借りる : « emprunter »
-- 彼は一人で生活のためのお金を貯めている。 = 貯める : « économiser »
-- 彼は一人で生活のためのお金を計算している。 = 計算する : « calculer »
+> « Avoir de l'argent en travaillant » : 稼ぐ, c'est 働いてお金を得る. Il paie sa vie seul.
+- 彼は一人で生活のためのお金を借りている。 = « Emprunter » : l'argent qu'on 借りる, il faut le rendre. 稼ぐ, c'est l'avoir en travaillant : 働いて.
+- 彼は一人で生活のためのお金を貯めている。 = « Économiser » : 貯める, c'est garder l'argent. 稼ぐ, c'est l'avoir en travaillant : 働いて.
+- 彼は一人で生活のためのお金を計算している。 = « Calculer » : 計算する se fait avec des nombres. 稼ぐ, c'est avoir de l'argent en travaillant : 働いて.
 = 稼ぐ（かせぐ） : gagner de l'argent en travaillant. Il gagne seul de quoi vivre.
 
 # n3-p-tozen | paraphrase | 3 | 当然|とうぜん
 ? 【彼が怒るのは当然だ。】
 + 彼が怒るのは当たり前だ。
-- 彼が怒るのは珍しい。 = « Il est rare qu'il se fâche. »
-- 彼が怒るのはおかしい。 = « C'est bizarre qu'il se fâche. »
-- 彼が怒るのは初めてだ。 = « C'est la première fois qu'il se fâche. »
+> « C'est normal » : 当然 et 当たり前 veulent dire la même chose. Il a une bonne raison.
+- 彼が怒るのは珍しい。 = « C'est rare » : 珍しい dit que cela n'arrive pas souvent. 当然 dit que c'est normal : 当たり前.
+- 彼が怒るのはおかしい。 = « C'est bizarre » : おかしい est le contraire. 当然 dit que c'est normal : 当たり前.
+- 彼が怒るのは初めてだ。 = « C'est la première fois » : 当然 ne dit pas combien de fois. Il dit que c'est normal : 当たり前.
 = 当然（とうぜん） et 当たり前 : normal, évident. C'est normal qu'il se fâche.
 
 # n3-p-akirameru | paraphrase | 3 | 諦める|あきらめる
 ? 【彼は留学をあきらめた。】
 + 彼は留学したかったが、やめることにした。
-- 彼は留学を来年に延ばした。 = 延ばす : « repousser »
-- 彼は留学がとても楽しかった。 = « Il a adoré son séjour. »
-- 彼は留学を終えて、帰ってきた。 = « Il est rentré après son séjour. »
+> « Il voulait, mais il a arrêté » : あきらめる, c'est ne plus essayer, やめることにした.
+- 彼は留学を来年に延ばした。 = « Repoussé à l'an prochain » : 延ばす, c'est partir plus tard. あきらめる, c'est ne plus partir : やめる.
+- 彼は留学がとても楽しかった。 = « C'était très agréable » : pour cela, il faut être parti. あきらめる, c'est ne pas partir : やめる.
+- 彼は留学を終えて、帰ってきた。 = « Revenu après la fin » : pour cela, il faut être parti. あきらめる, c'est ne pas partir : やめる.
 = あきらめる : renoncer. Il a renoncé à partir étudier à l'étranger.
 
 # n3-u-sodateru | usage | 3 | 育てる|そだてる
 ? 【育てる】
 + 庭で花を育てるのが、祖母の楽しみです。
-- 新しい建物を育てる計画があります。 = Un bâtiment se construit : 建てる
-- 毎日運動して、体重を育てています。 = Le poids augmente : 増やす
-- 寒いので、部屋の温度を育ててください。 = La température se monte : 上げる
+> « Faire pousser » : 花を育てる, c'est s'occuper d'une fleur pour qu'elle grandisse. On le dit aussi d'un enfant.
+- 新しい建物を育てる計画があります。 = Un bâtiment se construit : 建てる. 育てる se dit de ce qui vit, comme une fleur ou un enfant.
+- 毎日運動して、体重を育てています。 = Un poids augmente : 増やす. 育てる se dit de ce qui vit, comme une fleur ou un enfant.
+- 寒いので、部屋の温度を育ててください。 = Une température se monte : 上げる. 育てる se dit de ce qui vit, comme une fleur ou un enfant.
 = 育てる（そだてる） : élever, faire pousser. Ma grand-mère prend plaisir à cultiver des fleurs dans le jardin.
 
 # n3-u-kaiketsu | usage | 3 | 解決|かいけつ
 ? 【解決】
 + 話し合って、二人の間の問題を解決した。
-- 雨がやんで、天気が解決した。 = Le temps s'améliore : 回復する
-- 薬を飲んで、病気を解決した。 = Une maladie se soigne : 治す
-- 三年間いっしょうけんめい勉強して、学校を解決した。 = L'école se termine : 卒業する
+> « Régler » : 問題を解決する, c'est trouver la solution. Ils ont parlé, et le problème n'existe plus.
+- 雨がやんで、天気が解決した。 = Le temps redevient beau : 回復する. 解決 se dit d'un problème ou d'une affaire.
+- 薬を飲んで、病気を解決した。 = Une maladie se soigne : 治す. 解決 se dit d'un problème ou d'une affaire.
+- 三年間いっしょうけんめい勉強して、学校を解決した。 = L'école se termine : 卒業する. 解決 se dit d'un problème ou d'une affaire.
 = 解決（かいけつ） : résoudre un problème. Ils ont réglé leur problème en discutant.
 
 # n3-u-sokkuri | usage | 3 | そっくり|そっくり
 ? 【そっくり】
 + 彼女は、声もしゃべり方も母親にそっくりだ。
-- 時計を見たら、三時そっくりだった。 = Pour une heure exacte : ちょうど
-- 今日は疲れたので、そっくり眠れそうだ。 = Pour bien dormir : ぐっすり
-- 知らない人に、急にそっくり話しかけられた。 = Le mot n'a pas de sens ici : すっと、突然
+> « Tout pareil » : 母親にそっくり veut dire « ressembler beaucoup à sa mère ». Ici, la voix.
+- 時計を見たら、三時そっくりだった。 = Trois heures exactement se dit ちょうど三時. そっくり dit que deux choses se ressemblent.
+- 今日は疲れたので、そっくり眠れそうだ。 = Bien dormir se dit ぐっすり眠る. そっくり dit que deux choses se ressemblent.
+- 知らない人に、急にそっくり話しかけられた。 = Quelqu'un parle tout à coup : 突然. そっくり dit que deux choses se ressemblent.
 = そっくり : tout à fait semblable. Sa voix et sa façon de parler sont celles de sa mère.
 
 # n3-u-kibishii | usage | 3 | 厳しい|きびしい
 ? 【厳しい】
 + この学校は規則がとても厳しい。
-- このかばんは厳しくて、一人では持てない。 = Un sac est lourd : 重い
-- このケーキは厳しくて、とてもおいしい。 = Un gâteau est sucré : 甘い
-- 駅前の道は厳しくて、車が通れない。 = Une rue est étroite : 狭い
+> « Strict » : 規則が厳しい veut dire « on n'a pas le droit de faire beaucoup de choses ».
+- このかばんは厳しくて、一人では持てない。 = Un sac qu'on ne peut pas porter est lourd : 重い. 厳しい se dit d'une règle ou d'un professeur.
+- このケーキは厳しくて、とてもおいしい。 = Un bon gâteau est sucré : 甘い. 厳しい se dit d'une règle ou d'un professeur.
+- 駅前の道は厳しくて、車が通れない。 = Une rue où une voiture ne passe pas est étroite : 狭い. 厳しい se dit d'une règle ou d'un professeur.
 = 厳しい（きびしい） : strict, sévère. Le règlement de cette école est très strict.
 
 # n3-u-chokin | usage | 3 | 貯金|ちょきん
 ? 【貯金】
 + 車を買うために、毎月三万円ずつ貯金している。
-- 安い日に買った野菜を、冷蔵庫にたくさん貯金している。 = Des légumes se conservent : 保存する
-- 昔の切手を貯金するのが、父の趣味だ。 = Des timbres se collectionnent : 集める
-- 試験のために、漢字を百字貯金した。 = Des kanji s'apprennent : 覚える
+> « Mettre de l'argent de côté » : 貯金 se dit seulement de l'argent. Ici, pour une voiture.
+- 安い日に買った野菜を、冷蔵庫にたくさん貯金している。 = Des légumes au frais se conservent : 保存する. 貯金 se dit seulement de l'argent.
+- 昔の切手を貯金するのが、父の趣味だ。 = Des timbres se collectionnent : 集める. 貯金 se dit seulement de l'argent.
+- 試験のために、漢字を百字貯金した。 = Des kanji s'apprennent : 覚える. 貯金 se dit seulement de l'argent.
 = 貯金（ちょきん） : mettre de l'argent de côté. J'économise trente mille yens par mois pour une voiture.
 
 # n3-u-nigate | usage | 3 | 苦手|にがて
 ? 【苦手】
 + 私は人前で話すのが苦手です。
-- この薬は苦手くて、飲みにくい。 = Un médicament est amer : 苦い
-- 昨日から頭が苦手なので、病院へ行く。 = On a mal à la tête : 痛い
-- 今年の夏は、去年より苦手だった。 = Un été est chaud, pénible : 暑い、つらい
+> « Ne pas être à l'aise » : 話すのが苦手 veut dire « parler n'est pas facile pour moi ».
+- この薬は苦手くて、飲みにくい。 = Un médicament est amer : 苦い, écrit avec le même kanji. 苦手 se dit de ce qu'on fait mal.
+- 昨日から頭が苦手なので、病院へ行く。 = On a mal à la tête : 痛い. 苦手 se dit de ce qu'on fait mal ou qu'on n'aime pas.
+- 今年の夏は、去年より苦手だった。 = Un été est chaud : 暑い. 苦手 dit ce qu'une personne n'aime pas, pas comment est l'été.
 = 苦手（にがて） : ce qu'on fait mal ou qu'on n'aime pas. Je ne suis pas à l'aise pour parler en public.
 
 # n3-u-atsukau | usage | 3 | 扱う|あつかう
 ? 【扱う】
 + このグラスは割れやすいので、ていねいに扱ってください。
-- 荷物が重いので、手で扱ってもらえますか。 = Pour porter ensemble : 持つ、手伝う
-- 朝ご飯にパンと卵を扱いました。 = On mange : 食べる
-- 会議に遅れないように、時間を扱ってください。 = On respecte l'heure : 守る
+> « Manipuler » : グラスを扱う, c'est le prendre et s'en servir. Il est fragile, on fait attention.
+- 荷物が重いので、手で扱ってもらえますか。 = Un sac lourd se porte : 持つ. 扱う dit de quelle façon on traite une chose.
+- 朝ご飯にパンと卵を扱いました。 = Du pain se mange : 食べる. 扱う dit de quelle façon on traite une chose.
+- 会議に遅れないように、時間を扱ってください。 = L'heure se respecte : 守る. 扱う dit de quelle façon on traite une chose.
 = 扱う（あつかう） : manier, traiter. Ce verre est fragile, manipulez-le avec soin.
 
 # n3-u-enki | usage | 3 | 延期|えんき
 ? 【延期】
 + 大雨のため、運動会は来週に延期された。
-- 電車が三十分延期して、会社に遅刻した。 = Un train a du retard : 遅れる
-- ズボンが短いので、五センチ延期した。 = Un vêtement se rallonge : 伸ばす、長くする
-- 来月から、店の営業時間が一時間延期される。 = Une durée se prolonge : 延長する
+> « Reporter » : 延期 se dit d'un événement qu'on fera un autre jour. Ici, à cause de la pluie.
+- 電車が三十分延期して、会社に遅刻した。 = Un train a du retard : 遅れる. 延期 se dit d'un événement qu'on fera un autre jour.
+- ズボンが短いので、五センチ延期した。 = Un pantalon se rallonge : 長くする. 延期 se dit d'un événement qu'on fera un autre jour.
+- 来月から、店の営業時間が一時間延期される。 = Un magasin ouvre une heure de plus : 延長する. 延期, c'est changer de jour, pas durer plus longtemps.
 = 延期（えんき） : repousser à une autre date. La fête sportive est reportée à la semaine prochaine à cause de la pluie.
 
 # n3-u-awateru | usage | 3 | 慌てる|あわてる
 ? 【慌てる】
 + 目が覚めたら九時だったので、慌てて家を出た。
-- この道は危ないから、慌てて歩いてください。 = Il faut faire attention : 気をつけて
-- 休みの日は、一日中慌ててテレビを見る。 = On prend son temps : のんびり
-- 明日は大事な試験だから、慌てて寝よう。 = On se couche tôt : 早く
+> « Se dépêcher sans réfléchir » : 慌てて出る se dit quand on est en retard. Il était déjà neuf heures.
+- この道は危ないから、慌てて歩いてください。 = Sur une route dangereuse, on fait attention : 気をつけて. 慌てる, c'est se presser, ce serait pire !
+- 休みの日は、一日中慌ててテレビを見る。 = Un jour de repos, on prend son temps : のんびり. 慌てる, c'est se presser.
+- 明日は大事な試験だから、慌てて寝よう。 = Avant un examen, on dort tôt : 早く寝る. 慌てる, c'est se presser sans réfléchir.
 = 慌てる（あわてる） : se précipiter, paniquer. Je me suis réveillé à neuf heures et je suis parti en catastrophe.
 
 # n3-u-manzoku | usage | 3 | 満足|まんぞく
 ? 【満足】
 + サービスがよくて、このホテルには満足している。
-- 朝の電車はいつも人で満足していて、なかなか乗れない。 = Un train est plein : 満員
-- 今夜はきれいな満足が見える。 = La pleine lune : 満月
-- コップに水を満足に入れてください。 = Remplir : いっぱいに
+> « Être content » : ホテルに満足する veut dire « ne rien vouloir de plus ». Le service est bon.
+- 朝の電車はいつも人で満足していて、なかなか乗れない。 = Un train plein de monde est 満員. 満足 est ce que sent une personne contente.
+- 今夜はきれいな満足が見える。 = La pleine lune se dit 満月. 満足 est ce que sent une personne contente.
+- コップに水を満足に入れてください。 = Un verre se remplit : いっぱいに. 満足 est ce que sent une personne contente.
 = 満足（まんぞく） : être satisfait. Le service est bon, je suis content de cet hôtel.
 
 # n3-u-seikyu | usage | 3 | 請求|せいきゅう
 ? 【請求】
 + 修理のあとで、二万円を請求された。
-- 先生に、もっと勉強するように請求された。 = Un professeur conseille : 注意する、勧める
-- 友達に、結婚式に来てほしいと請求された。 = On est invité : 招待する
-- 店で水を請求したら、すぐ持ってきてくれた。 = On demande de l'eau : 頼む
+> « Demander de payer » : 二万円を請求する se dit d'une facture. Ici, après une réparation.
+- 先生に、もっと勉強するように請求された。 = Un professeur donne un conseil : 注意する. 請求, c'est demander de l'argent qu'on doit.
+- 友達に、結婚式に来てほしいと請求された。 = À un mariage, on est invité : 招待する. 請求, c'est demander de l'argent qu'on doit.
+- 店で水を請求したら、すぐ持ってきてくれた。 = De l'eau au restaurant se demande : 頼む. 請求, c'est demander de l'argent qu'on doit.
 = 請求（せいきゅう） : réclamer un paiement. On m'a facturé vingt mille yens après la réparation.
 
 # n3-u-mukaeru | usage | 3 | 迎える|むかえる
 ? 【迎える】
 + 空港まで、国から来る両親を迎えに行った。
-- 国へ帰る友達を、空港で手を振って迎えた。 = Quand quelqu'un part : 見送る
-- 道で、偶然先生を迎えた。 = On croise quelqu'un : 会う
-- 風邪を引いたので、薬を迎えに行った。 = On va chercher un médicament : 取りに行く
+> « Aller chercher » : 迎えに行く se dit d'une personne qui arrive. Ici, les parents.
+- 国へ帰る友達を、空港で手を振って迎えた。 = Quelqu'un qui part, on l'accompagne : 見送る. 迎える se dit de quelqu'un qui arrive.
+- 道で、偶然先生を迎えた。 = Quelqu'un vu par hasard, on le croise : 会う. 迎える, c'est attendre quelqu'un qui arrive.
+- 風邪を引いたので、薬を迎えに行った。 = Un médicament, on va le prendre : 取りに行く. 迎える se dit d'une personne qui arrive.
 = 迎える（むかえる） : accueillir, aller chercher. Je suis allé chercher à l'aéroport mes parents qui arrivaient du pays.
 
 # n3-u-hakken | usage | 3 | 発見|はっけん
 ? 【発見】
 + その科学者は、新しい星を発見した。
-- 初めて飛行機を発見したのは、アメリカ人だ。 = Une machine s'invente : 発明する
-- 毎朝、新聞を発見してから出かける。 = Un journal se lit : 読む
-- 会議で、自分の意見を発見した。 = Un avis se présente : 発表する
+> « Découvrir » : 発見, c'est trouver une chose que personne ne connaissait. Ici, une étoile.
+- 初めて飛行機を発見したのは、アメリカ人だ。 = Un avion s'invente : 発明する. 発見 se dit d'une chose qui existait déjà.
+- 毎朝、新聞を発見してから出かける。 = Un journal se lit : 読む. 発見, c'est trouver une chose que personne ne connaissait.
+- 会議で、自分の意見を発見した。 = Un avis se présente : 発表する. 発見, c'est trouver une chose que personne ne connaissait.
 = 発見（はっけん） : découvrir. Ce savant a découvert une nouvelle étoile.
 
 # n3-u-yabureru | usage | 3 | 破れる|やぶれる
 ? 【破れる】
 + ズボンがくぎに引っかかって、破れてしまった。
-- いすが古くて、足が一本破れてしまった。 = Un pied de chaise casse : 折れる
-- 落としたせいで、皿が破れてしまった。 = Une assiette se brise : 割れる
-- 会社のエレベーターが破れたので、階段を使った。 = Une machine tombe en panne : 故障する
+> « Se déchirer » : 破れる se dit d'un vêtement ou d'un papier. Ici, un pantalon.
+- いすが古くて、足が一本破れてしまった。 = Un pied de chaise se casse : 折れる. 破れる se dit de tissu ou de papier.
+- 落としたせいで、皿が破れてしまった。 = Une assiette se casse : 割れる. 破れる se dit de tissu ou de papier.
+- 会社のエレベーターが破れたので、階段を使った。 = Un ascenseur tombe en panne : 故障する. 破れる se dit de tissu ou de papier.
 = 破れる（やぶれる） : se déchirer. Mon pantalon s'est accroché à un clou et s'est déchiré.
 
 # n3-u-hikaku | usage | 3 | 比較|ひかく
 ? 【比較】
 + 二つの商品の値段を比較してから、安いほうを買った。
-- 赤と青を比較したら、紫になった。 = Des couleurs se mélangent : 混ぜる
-- 二つの駅を比較する新しい道ができた。 = Une route relie : 結ぶ
-- 明日の午後三時に、駅の前で友達と比較する約束をした。 = On se retrouve : 会う
+> « Comparer » : 値段を比較する, c'est regarder lequel est le moins cher. Il y a deux articles.
+- 赤と青を比較したら、紫になった。 = Du rouge et du bleu se mélangent : 混ぜる. 比較, c'est chercher les différences.
+- 二つの駅を比較する新しい道ができた。 = Une route relie deux gares : 結ぶ. 比較, c'est chercher les différences.
+- 明日の午後三時に、駅の前で友達と比較する約束をした。 = On retrouve un ami : 会う. 比較, c'est chercher les différences entre deux choses.
 = 比較（ひかく） : comparer. J'ai comparé les prix des deux articles, puis pris le moins cher.
 
 # n3-setsuyaku | contexte | 3 | 節約|せつやく
@@ -1419,473 +1449,532 @@
 # n3-p-sumaseru | paraphrase | 3 | 済ませる|すませる
 ? 【宿題は夕飯の前にすませた。】
 + 宿題は夕飯の前に終わらせた。
-- 宿題は夕飯の前に始めた。 = « J'ai commencé mes devoirs avant le dîner. »
-- 宿題は夕飯のあとでした。 = « J'ai fait mes devoirs après le dîner. »
-- 宿題は夕飯のせいでできなかった。 = « Je n'ai pas pu les faire à cause du dîner. »
+> « Finir » : すませる et 終わらせる veulent dire la même chose. Après, il pouvait manger tranquille.
+- 宿題は夕飯の前に始めた。 = « Commencer » : 始める est le contraire. すませる dit que c'est fini : 終わらせた.
+- 宿題は夕飯のあとでした。 = « Faire après le dîner » : la phrase dit 前に, « avant ». すませる veut dire « finir » : 終わらせた.
+- 宿題は夕飯のせいでできなかった。 = « Ne pas pouvoir faire » : できなかった dit que ce n'est pas fait. すませる dit que c'est fini : 終わらせた.
 = すませる et 終わらせる : terminer. J'ai fini mes devoirs avant le dîner.
 
 # n3-p-kutabireru | paraphrase | 3 | くたびれる|くたびれる
 ? 【一日中歩いて、くたびれた。】
 + 一日中歩いて、とても疲れた。
-- 一日中歩いて、道に迷った。 = « Je me suis perdu. »
-- 一日中歩いて、のどがかわいた。 = « J'ai eu soif. »
-- 一日中歩いて、とても楽しかった。 = « C'était très amusant. »
+> « Être très fatigué » : くたびれる et 疲れる veulent dire la même chose. Il a marché toute la journée.
+- 一日中歩いて、道に迷った。 = « Se perdre » : 道に迷う ne parle pas de fatigue. くたびれる veut dire « être fatigué » : 疲れた.
+- 一日中歩いて、のどがかわいた。 = « Avoir soif » : のどがかわく ne parle pas de fatigue. くたびれる veut dire « être fatigué » : 疲れた.
+- 一日中歩いて、とても楽しかった。 = « C'était agréable » : 楽しい ne parle pas de fatigue. くたびれる veut dire « être fatigué » : 疲れた.
 = くたびれる et 疲れる : être fatigué. J'ai marché toute la journée, je suis épuisé.
 
 # n3-p-nenju | paraphrase | 3 | 年中|ねんじゅう
 ? 【この店は年中開いている。】
 + この店はいつも開いている。
-- この店は夜だけ開いている。 = « Ce magasin n'est ouvert que la nuit. »
-- この店は朝早くから開いている。 = « Ce magasin ouvre tôt le matin. »
-- この店は年に一度だけ開いている。 = « Ce magasin n'ouvre qu'une fois par an. »
+> « Toujours » : 年中 et いつも disent ici « tous les jours de l'année ».
+- この店は夜だけ開いている。 = « Seulement la nuit » : 夜だけ dit que c'est fermé le jour. 年中 dit « toute l'année » : いつも.
+- この店は朝早くから開いている。 = « Tôt le matin » : 朝早くから parle de l'heure. 年中 dit « toute l'année » : いつも.
+- この店は年に一度だけ開いている。 = « Une fois par an » : c'est presque le contraire ! 年中 dit « toute l'année » : いつも.
 = 年中（ねんじゅう） : toute l'année, tout le temps. Ce magasin est toujours ouvert.
 
 # n3-p-urikire | paraphrase | 3 | 売り切れ|うりきれ
 ? 【チケットはもう売り切れだった。】
 + チケットは全部売れてしまっていた。
-- チケットはまだたくさん残っていた。 = « Il restait encore beaucoup de billets. »
-- チケットは高くて、買えなかった。 = « Les billets étaient trop chers. »
-- チケットは来週から売られる予定だった。 = « Ils devaient être vendus à partir de la semaine prochaine. »
+> « Tout était vendu » : 売り切れ et 全部売れた disent la même chose. Il n'y a plus de billets.
+- チケットはまだたくさん残っていた。 = « Il en restait beaucoup » : c'est le contraire. 売り切れ dit qu'il n'y en a plus : 全部売れた.
+- チケットは高くて、買えなかった。 = « Trop chers » : 売り切れ ne parle pas du prix. Il dit qu'il n'y en a plus : 全部売れた.
+- チケットは来週から売られる予定だった。 = « En vente la semaine prochaine » : 売り切れ dit que la vente est déjà finie : 全部売れた.
 = 売り切れ（うりきれ） : épuisé, tout vendu. Il n'y avait déjà plus de billets.
 
 # n3-p-riko | paraphrase | 3 | 利口|りこう
 ? 【田中さんの息子さんは、とても利口だ。】
 + 田中さんの息子さんは、とても頭がいい。
-- 田中さんの息子さんは、とても体が弱い。 = « Il a une santé très fragile. »
-- 田中さんの息子さんは、とても背が高い。 = « Il est très grand. »
-- 田中さんの息子さんは、とても声が大きい。 = « Il a une voix très forte. »
+> « Intelligent » : 利口 et 頭がいい veulent dire la même chose. C'est un compliment.
+- 田中さんの息子さんは、とても体が弱い。 = « De santé fragile » : 利口 ne parle pas de la santé, mais de l'intelligence : 頭がいい.
+- 田中さんの息子さんは、とても背が高い。 = « Grand » : 利口 ne parle pas de la taille, mais de l'intelligence : 頭がいい.
+- 田中さんの息子さんは、とても声が大きい。 = « Qui parle fort » : 利口 ne parle pas de la voix, mais de l'intelligence : 頭がいい.
 = 利口（りこう） et 頭がいい : intelligent. Le fils de M. Tanaka est très intelligent.
 
 # n3-p-naisho | paraphrase | 3 | 内緒|ないしょ
 ? 【このことは、母に内緒にしている。】
 + このことは、母に話していない。
-- このことは、母から聞いた。 = « Je l'ai appris de ma mère. »
-- このことは、母にもう話した。 = « J'en ai déjà parlé à ma mère. »
-- このことは、母と相談して決めた。 = « J'en ai décidé avec ma mère. »
+> « Je ne lui ai pas dit » : 内緒にする, c'est garder un secret, donc 話していない.
+- このことは、母から聞いた。 = « Je l'ai appris d'elle » : elle le saurait déjà. 内緒 veut dire « secret » : 話していない.
+- このことは、母にもう話した。 = « Je lui ai déjà dit » : c'est le contraire. 内緒 veut dire « secret » : 話していない.
+- このことは、母と相談して決めた。 = « Décidé avec elle » : elle serait au courant. 内緒 veut dire « secret » : 話していない.
 = 内緒（ないしょ） : en secret. Je cache cela à ma mère.
 
 # n3-p-sakihodo | paraphrase | 3 | 先ほど|さきほど
 ? 【先ほど、田中さんから電話があった。】
 + 少し前に、田中さんから電話があった。
-- 昨日の夜、田中さんから電話があった。 = « hier soir »
-- 久しぶりに、田中さんから電話があった。 = « pour la première fois depuis longtemps »
-- 何度も、田中さんから電話があった。 = « plusieurs fois »
+> « Il y a un instant » : 先ほど est la façon polie de dire さっき, donc 少し前に.
+- 昨日の夜、田中さんから電話があった。 = « Hier soir » : 昨日の夜 est trop loin. 先ほど veut dire « il y a un instant » : 少し前に.
+- 久しぶりに、田中さんから電話があった。 = « Après longtemps » : 久しぶりに dit qu'il n'appelait plus. 先ほど dit quand : 少し前に.
+- 何度も、田中さんから電話があった。 = « Plusieurs fois » : 何度も compte les appels. 先ほど dit quand : 少し前に.
 = 先ほど（さきほど） : tout à l'heure, en langage poli. M. Tanaka a appelé il y a un instant.
 
 # n3-p-yoyaku | paraphrase | 3 | ようやく|ようやく
 ? 【ようやく仕事が終わった。】
 + やっと仕事が終わった。
-- 急に仕事が終わった。 = 急に : « soudain »
-- 全部の仕事が終わった。 = « Tout le travail est fini. »
-- いつもより早く仕事が終わった。 = « plus tôt que d'habitude »
+> « Enfin » : ようやく et やっと veulent dire la même chose. On a attendu longtemps.
+- 急に仕事が終わった。 = « Tout d'un coup » : 急に dit qu'on n'attendait pas. ようやく dit que c'était long : やっと.
+- 全部の仕事が終わった。 = « Tout le travail » : 全部 dit combien. ようやく dit qu'on a attendu longtemps : やっと.
+- いつもより早く仕事が終わった。 = « Plus tôt que d'habitude » : c'est presque le contraire. ようやく dit que c'était long : やっと.
 = ようやく et やっと : enfin, après une longue attente. Le travail est enfin terminé.
 
 # n3-p-toshiyori | paraphrase | 3 | 年寄り|としより
 ? 【この町には、年寄りが多い。】
 + この町には、年を取った人が多い。
-- この町には、一人で暮らす人が多い。 = « beaucoup de gens qui vivent seuls »
-- この町には、小さい子供が多い。 = « beaucoup de petits enfants »
-- この町には、外国から来た人が多い。 = « beaucoup de gens venus de l'étranger »
+> « Personne âgée » : 年寄り et 年を取った人 veulent dire la même chose.
+- この町には、一人で暮らす人が多い。 = « Qui vit seul » : 年寄り ne dit pas avec qui on vit. Il parle de l'âge : 年を取った人.
+- この町には、小さい子供が多い。 = « Petit enfant » : 小さい子供 est le contraire. 年寄り est une personne âgée : 年を取った人.
+- この町には、外国から来た人が多い。 = « Venu de l'étranger » : 年寄り ne dit pas d'où l'on vient. Il parle de l'âge : 年を取った人.
 = 年寄り（としより） : personne âgée. Il y a beaucoup de personnes âgées dans cette ville.
 
 # n3-p-arayuru | paraphrase | 3 | あらゆる|あらゆる
 ? 【病気を治すために、あらゆる方法をためした。】
 + 病気を治すために、すべての方法をためした。
-- 病気を治すために、新しい方法をためした。 = « une nouvelle méthode »
-- 病気を治すために、簡単な方法をためした。 = « une méthode simple »
-- 病気を治すために、二つの方法をためした。 = « deux méthodes »
+> « Toutes » : あらゆる et すべての veulent dire la même chose. Il n'a rien oublié.
+- 病気を治すために、新しい方法をためした。 = « Nouvelle » : 新しい parle de l'âge de la méthode. あらゆる dit « toutes » : すべての.
+- 病気を治すために、簡単な方法をためした。 = « Simple » : 簡単な dit que c'est facile. あらゆる dit « toutes » : すべての.
+- 病気を治すために、二つの方法をためした。 = « Deux » : 二つ est très peu. あらゆる dit « toutes » : すべての.
 = あらゆる et すべての : tous les. J'ai essayé toutes les méthodes possibles pour guérir.
 
 # n3-p-oyoso | paraphrase | 3 | およそ|およそ
 ? 【駅から学校まで、およそ一キロある。】
 + 駅から学校まで、だいたい一キロある。
-- 駅から学校まで、ちょうど一キロある。 = ちょうど : « exactement »
-- 駅から学校まで、一キロ以上ある。 = 以上 : « plus de »
-- 駅から学校まで、たった一キロしかない。 = たった…しか : « seulement »
+> « À peu près » : およそ et だいたい veulent dire la même chose. Un peu plus, ou un peu moins.
+- 駅から学校まで、ちょうど一キロある。 = « Exactement » : ちょうど est le contraire. およそ veut dire « à peu près » : だいたい.
+- 駅から学校まで、一キロ以上ある。 = « Plus de » : 以上 dit que c'est plus long. およそ veut dire « à peu près » : だいたい.
+- 駅から学校まで、たった一キロしかない。 = « Seulement » : たった dit que c'est très peu. およそ veut dire « à peu près » : だいたい.
 = およそ et だいたい : environ. Il y a à peu près un kilomètre de la gare à l'école.
 
 # n3-p-amaru | paraphrase | 3 | 余る|あまる
 ? 【パーティーの料理が余った。】
 + パーティーの料理が残った。
-- パーティーの料理が足りなかった。 = « Il n'y avait pas assez à manger », le contraire
-- パーティーの料理が冷めてしまった。 = « Les plats ont refroidi. »
-- パーティーの料理がとてもおいしかった。 = « Les plats étaient très bons. »
+> « Rester » : 余る et 残る disent qu'il y en avait trop. Tout n'a pas été mangé.
+- パーティーの料理が足りなかった。 = « Manquer » : 足りない est le contraire. 余る dit qu'il y en avait trop : 残った.
+- パーティーの料理が冷めてしまった。 = « Refroidir » : 冷める parle de la chaleur. 余る dit qu'il y en avait trop : 残った.
+- パーティーの料理がとてもおいしかった。 = « Très bon » : おいしい parle du goût. 余る dit qu'il y en avait trop : 残った.
 = 余る（あまる） : être en trop, rester. Il est resté de la nourriture après la fête.
 
 # n3-p-donaru | paraphrase | 3 | 怒鳴る|どなる
 ? 【隣の部屋で、男の人が怒鳴っている。】
 + 隣の部屋で、男の人が怒って大声を出している。
-- 隣の部屋で、男の人が楽しそうに歌を歌っている。 = « Il chante joyeusement. »
-- 隣の部屋で、男の人が泣きながら電話をしている。 = « Il téléphone en pleurant. »
-- 隣の部屋で、男の人が大きな音で音楽を聞いている。 = « Il écoute de la musique très fort. »
+> « Crier de colère » : 怒鳴る, c'est 怒って大声を出す. L'homme n'est pas content.
+- 隣の部屋で、男の人が楽しそうに歌を歌っている。 = « Chanter joyeusement » : 楽しそうに est presque le contraire. 怒鳴る se fait en colère : 怒って.
+- 隣の部屋で、男の人が泣きながら電話をしている。 = « Pleurer au téléphone » : 泣く montre qu'on est triste. 怒鳴る se fait en colère : 怒って.
+- 隣の部屋で、男の人が大きな音で音楽を聞いている。 = « Écouter de la musique fort » : 怒鳴る se dit de la voix, quand on est en colère : 怒って大声を出す.
 = 怒鳴る（どなる） : crier de colère. Dans la pièce d'à côté, un homme est en train de hurler.
 
 # n3-p-damaru | paraphrase | 3 | 黙る|だまる
 ? 【会議の間、彼はずっと黙っていた。】
 + 会議の間、彼は何も言わなかった。
-- 会議の間、彼はずっと寝ていた。 = « Il a dormi tout le temps. »
-- 会議の間、彼は何も食べなかった。 = « Il n'a rien mangé. »
-- 会議の間、彼は何度も質問していた。 = « Il a posé plusieurs questions. »
+> « Ne rien dire » : 黙る, c'est ne pas parler, donc 何も言わない. Il était là, mais sans un mot.
+- 会議の間、彼はずっと寝ていた。 = « Dormir » : on peut se taire sans dormir. 黙る dit seulement qu'on ne parle pas : 何も言わなかった.
+- 会議の間、彼は何も食べなかった。 = « Ne rien manger » : 黙る ne parle pas de repas. Il dit qu'on ne parle pas : 何も言わなかった.
+- 会議の間、彼は何度も質問していた。 = « Poser des questions » : 質問する est le contraire. 黙る dit qu'on ne parle pas : 何も言わなかった.
 = 黙る（だまる） : se taire. Il n'a pas dit un mot pendant toute la réunion.
 
 # n3-p-kotonaru | paraphrase | 3 | 異なる|ことなる
 ? 【二人の意見は異なっている。】
 + 二人の意見は違っている。
-- 二人の意見は似ている。 = 似ている : « se ressembler », le contraire
-- 二人の意見は間違っている。 = 間違っている : « être faux »
-- 二人の意見はもう決まっている。 = 決まっている : « être décidé »
+> « Être différent » : 異なる et 違う veulent dire la même chose. Ils ne pensent pas pareil.
+- 二人の意見は似ている。 = « Se ressembler » : 似ている est le contraire. 異なる veut dire « être différent » : 違っている.
+- 二人の意見は間違っている。 = « Être faux » : 間違っている ressemble à 違っている, mais dit que c'est une erreur. 異なる, c'est 違っている.
+- 二人の意見はもう決まっている。 = « Être décidé » : 決まっている ne compare pas. 異なる veut dire « être différent » : 違っている.
 = 異なる（ことなる） et 違う : être différent. Ils n'ont pas le même avis.
 
 # n3-p-gensho | paraphrase | 3 | 減少|げんしょう
 ? 【この村の人口は減少している。】
 + この村の人口は少なくなっている。
-- この村の人口は多くなっている。 = « augmente », le contraire
-- この村の人口はずっと変わっていない。 = « ne change pas »
-- この村の人口はだれにも知られていない。 = « n'est connue de personne »
+> « Devenir moins nombreux » : 減少する et 少なくなる veulent dire la même chose.
+- この村の人口は多くなっている。 = « Devenir plus nombreux » : 多くなる est le contraire. 減少 veut dire « diminuer » : 少なくなっている.
+- この村の人口はずっと変わっていない。 = « Ne pas changer » : 変わらない dit que le nombre reste pareil. 減少 veut dire « diminuer » : 少なくなっている.
+- この村の人口はだれにも知られていない。 = « N'être connu de personne » : 減少 parle du nombre, qui diminue : 少なくなっている.
 = 減少（げんしょう） : diminution. La population de ce village diminue.
 
 # n3-p-kitaku | paraphrase | 3 | 帰宅|きたく
 ? 【父は毎晩十時ごろ帰宅する。】
 + 父は毎晩十時ごろ家に帰る。
-- 父は毎晩十時ごろ家を出る。 = 家を出る : « partir de la maison »
-- 父は毎晩十時ごろ布団に入る。 = 布団に入る : « se coucher »
-- 父は毎晩十時ごろ仕事を始める。 = 仕事を始める : « commencer le travail »
+> « Rentrer à la maison » : 帰宅する et 家に帰る veulent dire la même chose.
+- 父は毎晩十時ごろ家を出る。 = « Partir de la maison » : 家を出る est le contraire. 帰宅, c'est revenir : 家に帰る.
+- 父は毎晩十時ごろ布団に入る。 = « Se coucher » : 布団に入る vient plus tard. 帰宅, c'est seulement revenir : 家に帰る.
+- 父は毎晩十時ごろ仕事を始める。 = « Commencer le travail » : 帰宅 se fait après le travail, pas avant : 家に帰る.
 = 帰宅（きたく） : rentrer chez soi. Mon père rentre tous les soirs vers dix heures.
 
 # n3-p-yokujitsu | paraphrase | 3 | 翌日|よくじつ
 ? 【試験の翌日、友達と出かけた。】
 + 試験の次の日、友達と出かけた。
-- 試験の前の日、友達と出かけた。 = « la veille de l'examen »
-- 試験が終わってすぐ、友達と出かけた。 = « juste après l'examen »
-- 試験の一週間後、友達と出かけた。 = « une semaine après l'examen »
+> « Le jour d'après » : 翌日 et 次の日 veulent dire la même chose. L'examen est fini.
+- 試験の前の日、友達と出かけた。 = « La veille » : 前の日 est le contraire. 翌日 vient après : 次の日.
+- 試験が終わってすぐ、友達と出かけた。 = « Juste après » : 終わってすぐ serait le même jour. 翌日 est un jour plus tard : 次の日.
+- 試験の一週間後、友達と出かけた。 = « Une semaine après » : 一週間後 est trop loin. 翌日 est un seul jour plus tard : 次の日.
 = 翌日（よくじつ） et 次の日 : le lendemain. Le lendemain de l'examen, je suis sorti avec un ami.
 
 # n3-p-kansei | paraphrase | 3 | 完成|かんせい
 ? 【新しい駅が完成した。】
 + 新しい駅ができあがった。
-- 新しい駅の場所が決まった。 = « L'emplacement a été choisi. »
-- 新しい駅の工事が始まった。 = « Les travaux ont commencé. »
-- 新しい駅の名前が発表された。 = « Le nom a été annoncé. »
+> « Être terminé » : 完成する et できあがる veulent dire la même chose. La gare est prête.
+- 新しい駅の場所が決まった。 = « Le lieu est choisi » : cela vient au début. 完成 vient à la fin des travaux : できあがった.
+- 新しい駅の工事が始まった。 = « Les travaux ont commencé » : 始まる est le contraire. 完成 dit que c'est fini : できあがった.
+- 新しい駅の名前が発表された。 = « Le nom est annoncé » : 完成 ne parle pas du nom. Il dit que c'est fini : できあがった.
 = 完成（かんせい） et できあがる : être achevé. La nouvelle gare est terminée.
 
 # n3-p-teisei | paraphrase | 3 | 訂正|ていせい
 ? 【書類の間違いを訂正した。】
 + 書類の間違いを直した。
-- 書類の間違いを見つけた。 = 見つける : « trouver »
-- 書類の間違いを探した。 = 探す : « chercher »
-- 書類の間違いを部長に知らせた。 = 知らせる : « signaler »
+> « Corriger » : 訂正する et 直す veulent dire la même chose. Les erreurs ont disparu.
+- 書類の間違いを見つけた。 = « Trouver » : 見つける vient avant. 訂正, c'est changer ce qui est faux : 直した.
+- 書類の間違いを探した。 = « Chercher » : 探す vient avant. 訂正, c'est changer ce qui est faux : 直した.
+- 書類の間違いを部長に知らせた。 = « Signaler » : 知らせる, c'est le dire à quelqu'un. 訂正, c'est changer ce qui est faux : 直した.
 = 訂正（ていせい） et 直す : corriger. J'ai corrigé les erreurs du document.
 
 # n3-p-ainiku | paraphrase | 3 | あいにく|あいにく
 ? 【あいにく、明日は都合が悪いです。】
 + 残念ですが、明日は都合が悪いです。
-- たぶん、明日は都合が悪いです。 = たぶん : « sans doute »
-- いつものように、明日は都合が悪いです。 = いつものように : « comme toujours »
-- 前にも言いましたが、明日は都合が悪いです。 = « Je l'ai déjà dit. »
+> « C'est dommage, mais… » : あいにく et 残念ですが s'excusent tous les deux avant de dire non.
+- たぶん、明日は都合が悪いです。 = « Sans doute » : たぶん dit qu'on n'est pas sûr. あいにく dit qu'on regrette : 残念ですが.
+- いつものように、明日は都合が悪いです。 = « Comme toujours » : いつものように parle d'une habitude. あいにく dit qu'on regrette : 残念ですが.
+- 前にも言いましたが、明日は都合が悪いです。 = « Je l'ai déjà dit » : cela montre qu'on s'énerve. あいにく est poli et regrette : 残念ですが.
 = あいにく et 残念ですが : malheureusement. Je regrette, demain ne me convient pas.
 
 # n3-p-ikinari | paraphrase | 3 | いきなり|いきなり
 ? 【犬がいきなり走り出した。】
 + 犬が急に走り出した。
-- 犬がゆっくり走り出した。 = ゆっくり : « lentement »
-- 犬がまた走り出した。 = また : « de nouveau »
-- 犬がうれしそうに走り出した。 = うれしそうに : « d'un air content »
+> « Tout d'un coup » : いきなり et 急に veulent dire la même chose. Personne ne s'y attendait.
+- 犬がゆっくり走り出した。 = « Lentement » : ゆっくり est presque le contraire. いきなり veut dire « tout d'un coup » : 急に.
+- 犬がまた走り出した。 = « De nouveau » : また dit qu'il l'a déjà fait. いきなり veut dire « tout d'un coup » : 急に.
+- 犬がうれしそうに走り出した。 = « D'un air content » : うれしそうに parle de son humeur. いきなり dit que c'est soudain : 急に.
 = いきなり et 急に : tout à coup. Le chien s'est mis à courir d'un coup.
 
 # n3-p-hofu | paraphrase | 3 | 豊富|ほうふ
 ? 【この国は石油が豊富だ。】
 + この国には石油がたくさんある。
-- この国には石油が全然ない。 = « Il n'y a pas du tout de pétrole », le contraire
-- この国では石油の値段が高い。 = « Le pétrole y est cher. »
-- この国は石油を外国から買っている。 = « Ce pays achète son pétrole à l'étranger. »
+> « Il y en a beaucoup » : 豊富 et たくさんある veulent dire la même chose.
+- この国には石油が全然ない。 = « Il n'y en a pas du tout » : 全然ない est le contraire. 豊富 veut dire « en grande quantité » : たくさんある.
+- この国では石油の値段が高い。 = « Il est cher » : 豊富 ne parle pas du prix, mais de la quantité : たくさんある.
+- この国は石油を外国から買っている。 = « Il est acheté à l'étranger » : ce serait un pays sans pétrole. 豊富 dit qu'il en a : たくさんある.
 = 豊富（ほうふ） : abondant. Ce pays est riche en pétrole.
 
 # n3-p-sassoku | paraphrase | 3 | さっそく|さっそく
 ? 【買ってきた本をさっそく読んだ。】
 + 買ってきた本をすぐに読んだ。
-- 買ってきた本を途中まで読んだ。 = 途中まで : « jusqu'au milieu »
-- 買ってきた本をゆっくり読んだ。 = ゆっくり : « tranquillement »
-- 買ってきた本をもう一度読んだ。 = もう一度 : « encore une fois »
+> « Tout de suite » : さっそく et すぐに veulent dire la même chose. Il était pressé de lire.
+- 買ってきた本を途中まで読んだ。 = « Jusqu'au milieu » : 途中まで dit combien il a lu. さっそく dit quand : すぐに.
+- 買ってきた本をゆっくり読んだ。 = « Tranquillement » : ゆっくり dit comment il a lu. さっそく dit qu'il n'a pas attendu : すぐに.
+- 買ってきた本をもう一度読んだ。 = « Encore une fois » : もう一度 dit qu'il l'avait déjà lu. さっそく dit qu'il n'a pas attendu : すぐに.
 = さっそく et すぐに : tout de suite. J'ai lu sans attendre le livre que je venais d'acheter.
 
 # n3-p-fuan | paraphrase | 3 | 不安|ふあん
 ? 【一人で外国へ行くのは不安だ。】
 + 一人で外国へ行くのは心配だ。
-- 一人で外国へ行くのは楽しみだ。 = 楽しみ : « dont on se réjouit »
-- 一人で外国へ行くのは無理だ。 = 無理 : « impossible »
-- 一人で外国へ行くのは初めてだ。 = 初めて : « pour la première fois »
+> « Cela m'inquiète » : 不安 et 心配 veulent dire la même chose. On a un peu peur.
+- 一人で外国へ行くのは楽しみだ。 = « Je m'en réjouis » : 楽しみ est le contraire. 不安 dit qu'on a un peu peur : 心配.
+- 一人で外国へ行くのは無理だ。 = « C'est impossible » : 無理 dit qu'on ne peut pas. 不安 dit seulement qu'on a un peu peur : 心配.
+- 一人で外国へ行くのは初めてだ。 = « C'est la première fois » : 初めて ne dit pas ce qu'on ressent. 不安 dit qu'on a un peu peur : 心配.
 = 不安（ふあん） et 心配 : inquiet. Partir seul à l'étranger m'inquiète.
 
 # n3-p-manin | paraphrase | 3 | 満員|まんいん
 ? 【電車は満員だった。】
 + 電車は人でいっぱいだった。
-- 電車は席がたくさん空いていた。 = « Il y avait beaucoup de places libres », le contraire
-- 電車はずいぶん遅れていた。 = « Il avait beaucoup de retard. »
-- 電車はもう駅を出てしまっていた。 = « Il avait déjà quitté la gare. »
+> « Plein de monde » : 満員 et 人でいっぱい veulent dire la même chose. Il n'y a plus de place.
+- 電車は席がたくさん空いていた。 = « Beaucoup de places libres » : c'est le contraire. 満員 dit que tout est pris : 人でいっぱい.
+- 電車はずいぶん遅れていた。 = « En retard » : 満員 ne parle pas de l'heure. Il dit qu'il y a trop de monde : 人でいっぱい.
+- 電車はもう駅を出てしまっていた。 = « Déjà parti » : 満員 ne dit pas où est le train. Il dit qu'il y a trop de monde : 人でいっぱい.
 = 満員（まんいん） : bondé, complet. Le train était plein à craquer.
 
 # n3-p-sotto | paraphrase | 3 | そっと|そっと
 ? 【赤ちゃんが寝ているので、ドアをそっと閉めた。】
 + 赤ちゃんが寝ているので、ドアを静かに閉めた。
-- 赤ちゃんが寝ているので、ドアを急いで閉めた。 = 急いで : « en vitesse »
-- 赤ちゃんが寝ているので、ドアを半分だけ閉めた。 = 半分だけ : « seulement à moitié »
-- 赤ちゃんが寝ているので、ドアをしっかり閉めた。 = しっかり : « bien, solidement »
+> « Sans bruit » : そっと et 静かに disent la même chose ici. Le bébé dort.
+- 赤ちゃんが寝ているので、ドアを急いで閉めた。 = « Vite » : 急いで ferait du bruit. そっと veut dire « doucement » : 静かに.
+- 赤ちゃんが寝ているので、ドアを半分だけ閉めた。 = « À moitié » : 半分だけ dit que la porte reste ouverte. そっと dit de quelle façon : 静かに.
+- 赤ちゃんが寝ているので、ドアをしっかり閉めた。 = « Bien fort » : しっかり pourrait réveiller le bébé. そっと veut dire « doucement » : 静かに.
 = そっと et 静かに : doucement. Le bébé dort, j'ai fermé la porte sans bruit.
 
 # n3-p-tabitabi | paraphrase | 3 | たびたび|たびたび
 ? 【彼はたびたび会社に遅刻する。】
 + 彼は何度も会社に遅刻する。
-- 彼はたまに会社に遅刻する。 = たまに : « de temps en temps, rarement »
-- 彼は今日初めて会社に遅刻した。 = 初めて : « pour la première fois »
-- 彼はもう少しで会社に遅刻するところだった。 = « Il a failli être en retard. »
+> « Souvent » : たびたび et 何度も disent que cela arrive beaucoup de fois.
+- 彼はたまに会社に遅刻する。 = « De temps en temps » : たまに est presque le contraire. たびたび dit que cela arrive souvent : 何度も.
+- 彼は今日初めて会社に遅刻した。 = « Pour la première fois » : 初めて dit une seule fois. たびたび dit que cela arrive souvent : 何度も.
+- 彼はもう少しで会社に遅刻するところだった。 = « Presque en retard » : il serait donc à l'heure. たびたび dit que cela arrive souvent : 何度も.
 = たびたび et 何度も : souvent. Il arrive souvent en retard au travail.
 
 # n3-p-kyotsu | paraphrase | 3 | 共通|きょうつう
 ? 【二人には共通の趣味がある。】
 + 二人には同じ趣味がある。
-- 二人には違う趣味がある。 = 違う : « différent », le contraire
-- 二人には珍しい趣味がある。 = 珍しい : « rare, original »
-- 二人にはお金のかかる趣味がある。 = お金のかかる : « qui coûte cher »
+> « Le même » : 共通の et 同じ veulent dire la même chose. Ils aiment tous les deux cela.
+- 二人には違う趣味がある。 = « Différent » : 違う est le contraire. 共通の veut dire « que les deux ont » : 同じ.
+- 二人には珍しい趣味がある。 = « Rare » : 珍しい dit que peu de gens l'ont. 共通の veut dire « que les deux ont » : 同じ.
+- 二人にはお金のかかる趣味がある。 = « Qui coûte cher » : 共通の ne parle pas d'argent. Il veut dire « que les deux ont » : 同じ.
 = 共通（きょうつう） : commun. Ils ont un loisir en commun.
 
 # n3-u-chumon | usage | 3 | 注文|ちゅうもん
 ? 【注文】
 + レストランで、カレーを二つ注文した。
-- 駅で、知らない人に道を注文した。 = On demande son chemin : 尋ねる、聞く
-- 友達に、引っ越しの手伝いを注文した。 = On demande un service : 頼む
-- 熱があったので、会社に休みを注文した。 = On demande un congé : 休みを取る
+> « Commander » : 注文 se fait au restaurant ou dans un magasin. Ici, deux currys.
+- 駅で、知らない人に道を注文した。 = On demande son chemin : 尋ねる. 注文 se dit de ce qu'on achète.
+- 友達に、引っ越しの手伝いを注文した。 = On demande de l'aide à un ami : 頼む. 注文 se dit de ce qu'on achète.
+- 熱があったので、会社に休みを注文した。 = On prend un congé : 休みを取る. 注文 se dit de ce qu'on achète.
 = 注文（ちゅうもん） : commander. Au restaurant, j'ai commandé deux currys.
 
 # n3-u-nuku | usage | 3 | 抜く|ぬく
 ? 【抜く】
 + 歯医者で、虫歯を一本抜いてもらった。
-- 部屋に入る前に、靴を抜いてください。 = On enlève ses chaussures : 脱ぐ
-- 古い新聞を、ごみの日に抜いた。 = On jette : 捨てる
-- 暑いので、窓を抜いて寝た。 = On ouvre la fenêtre : 開ける
+> « Arracher » : 歯を抜く, c'est retirer ce qui est bien enfoncé. Ici, chez le dentiste.
+- 部屋に入る前に、靴を抜いてください。 = Des chaussures s'enlèvent : 脱ぐ. 抜く se dit de ce qui est enfoncé, comme une dent.
+- 古い新聞を、ごみの日に抜いた。 = De vieux journaux se jettent : 捨てる. 抜く se dit de ce qui est enfoncé, comme une dent.
+- 暑いので、窓を抜いて寝た。 = Une fenêtre s'ouvre : 開ける. 抜く se dit de ce qui est enfoncé, comme une dent.
 = 抜く（ぬく） : arracher, extraire. Je me suis fait arracher une dent cariée chez le dentiste.
 
 # n3-u-aizu | usage | 3 | 合図|あいず
 ? 【合図】
 + 私が手をあげて合図をしたら、歌い始めてください。
-- 道が分からないので、駅で合図をもらった。 = On prend un plan : 地図
-- 友達の誕生日に、合図のカードを送った。 = On envoie une carte de vœux : お祝い
-- 大学へ行くかどうか迷ったので、先生に合図をしてもらった。 = On demande conseil : 相談
+> « Signe » : 手をあげて合図する, c'est dire quelque chose sans parler. Les autres commencent à chanter.
+- 道が分からないので、駅で合図をもらった。 = Quand on est perdu, on prend un plan : 地図. 合図 est un signe fait avec la main ou un bruit.
+- 友達の誕生日に、合図のカードを送った。 = Une carte d'anniversaire se dit お祝いのカード. 合図 est un signe fait avec la main ou un bruit.
+- 大学へ行くかどうか迷ったので、先生に合図をしてもらった。 = On demande conseil : 相談する. 合図 est un signe fait avec la main ou un bruit.
 = 合図（あいず） : signal, signe. Quand je lèverai la main pour faire signe, commencez à chanter.
 
 # n3-u-muchu | usage | 3 | 夢中|むちゅう
 ? 【夢中】
 + 弟は、新しいゲームに夢中になっている。
-- 昨日の夜、怖い夢中を見た。 = Un rêve : 夢
-- 授業の夢中に、電話が鳴った。 = Au milieu d'une activité : 途中、最中
-- 今、出かける夢中なので、あとで電話します。 = Être sur le point de : 出かけるところ
+> « Passionné » : ゲームに夢中 veut dire « ne plus penser qu'au jeu ».
+- 昨日の夜、怖い夢中を見た。 = Ce qu'on voit en dormant est un rêve : 夢. 夢中 a le même kanji, mais dit qu'on est passionné.
+- 授業の夢中に、電話が鳴った。 = « Pendant le cours » se dit 授業の最中に. 夢中 dit qu'on est passionné par quelque chose.
+- 今、出かける夢中なので、あとで電話します。 = « Sur le point de sortir » se dit 出かけるところ. 夢中 dit qu'on est passionné par quelque chose.
 = 夢中（むちゅう） : absorbé, passionné. Mon petit frère est absorbé par son nouveau jeu.
 
 # n3-u-tsujiru | usage | 3 | 通じる|つうじる
 ? 【通じる】
 + 旅行に行った国で、英語が通じなくて困った。
-- 父は会社に、毎日電車で通じている。 = On fait le trajet tous les jours : 通う
-- 昨日、駅の前で、小学校のときの友達に偶然通じた。 = On rencontre quelqu'un : 会う
-- 特急電車は、この小さな駅を通じる。 = Un train passe sans s'arrêter : 通過する
+> « Être compris » : 英語が通じる veut dire « on me comprend en anglais ». Ici, ce n'était pas le cas.
+- 父は会社に、毎日電車で通じている。 = On va au travail chaque jour : 通う. 通じる se dit d'une langue ou d'un téléphone.
+- 昨日、駅の前で、小学校のときの友達に偶然通じた。 = On rencontre un ami : 会う. 通じる se dit d'une langue ou d'un téléphone.
+- 特急電車は、この小さな駅を通じる。 = Un train passe sans s'arrêter : 通過する. 通じる se dit d'une langue ou d'un téléphone.
 = 通じる（つうじる） : être compris, communiquer. Dans le pays où je suis allé, on ne comprenait pas l'anglais et j'ai été bien embêté.
 
 # n3-u-sugosu | usage | 3 | 過ごす|すごす
 ? 【過ごす】
 + 夏休みは、田舎の祖父の家で過ごした。
-- 約束の時間を二十分も過ごしてしまった。 = L'heure est dépassée : 過ぎる
-- 信号を右に過ごすと、銀行があります。 = On tourne : 曲がる
-- 新しい生活に、やっと過ごしてきた。 = On s'habitue : 慣れる
+> « Passer du temps » : 夏休みを過ごす dit où ou comment on vit ce temps. Ici, à la campagne.
+- 約束の時間を二十分も過ごしてしまった。 = L'heure est dépassée : 過ぎる. 過ごす, c'est vivre un moment quelque part.
+- 信号を右に過ごすと、銀行があります。 = Au feu, on tourne : 曲がる. 過ごす se dit du temps, pas d'une rue.
+- 新しい生活に、やっと過ごしてきた。 = À une nouvelle vie, on s'habitue : 慣れる. 過ごす, c'est vivre un moment quelque part.
 = 過ごす（すごす） : passer du temps. J'ai passé les vacances d'été chez mon grand-père à la campagne.
 
 # n3-u-shinkoku | usage | 3 | 深刻|しんこく
 ? 【深刻】
 + 水不足は、この国の深刻な問題だ。
-- この川は深刻なので、泳ぐと危ない。 = Une rivière est profonde : 深い
-- 疲れていたので、昨日は深刻に眠った。 = On dort profondément : ぐっすり
-- 父は、深刻な辞書を何冊も持っている。 = Un dictionnaire est épais : 厚い
+> « Grave » : 深刻な問題 est un problème très sérieux. Ici, l'eau manque.
+- この川は深刻なので、泳ぐと危ない。 = Une rivière dangereuse est profonde : 深い. 深刻 a le même kanji, mais se dit d'un problème.
+- 疲れていたので、昨日は深刻に眠った。 = On dort profondément : ぐっすり. 深刻 se dit d'un problème très sérieux.
+- 父は、深刻な辞書を何冊も持っている。 = Un gros dictionnaire est épais : 厚い. 深刻 se dit d'un problème très sérieux.
 = 深刻（しんこく） : grave, sérieux. Le manque d'eau est un problème grave dans ce pays.
 
 # n3-u-hassei | usage | 3 | 発生|はっせい
 ? 【発生】
 + 昨日の夜、駅の近くで火事が発生した。
-- 先月、姉に女の子が発生した。 = Un bébé naît : 生まれる
-- 春になって、桜の花が発生した。 = Une fleur s'ouvre : 咲く
-- 来週、駅前に新しいパンの店が発生するそうだ。 = Un magasin ouvre : 開店する
+> « Se produire » : 火事が発生する se dit d'un accident ou d'un problème. Ici, un incendie.
+- 先月、姉に女の子が発生した。 = Un bébé naît : 生まれる. 発生 se dit d'un accident ou d'un problème.
+- 春になって、桜の花が発生した。 = Une fleur s'ouvre : 咲く. 発生 se dit d'un accident ou d'un problème.
+- 来週、駅前に新しいパンの店が発生するそうだ。 = Un magasin ouvre : 開店する. 発生 se dit d'un accident ou d'un problème.
 = 発生（はっせい） : se produire, se déclarer. Un incendie s'est déclaré hier soir près de la gare.
 
 # n3-u-jitsugen | usage | 3 | 実現|じつげん
 ? 【実現】
 + 自分の店を持つという夢が、やっと実現した。
-- 昨日の天気予報が実現して、朝から強い雨が降った。 = Une prévision est juste : 当たる
-- 彼は去年、大学を実現した。 = On finit ses études : 卒業する
-- テーブルの上に、料理を実現した。 = On dispose des plats : 並べる
+> « Se réaliser » : 夢が実現する veut dire « le rêve est devenu vrai ». Il a son magasin.
+- 昨日の天気予報が実現して、朝から強い雨が降った。 = Une prévision est juste : 当たる. 実現 se dit d'un rêve ou d'un projet.
+- 彼は去年、大学を実現した。 = On finit l'université : 卒業する. 実現 se dit d'un rêve ou d'un projet.
+- テーブルの上に、料理を実現した。 = Des plats se mettent sur la table : 並べる. 実現 se dit d'un rêve ou d'un projet.
 = 実現（じつげん） : se réaliser. Mon rêve d'avoir ma propre boutique s'est enfin réalisé.
 
 # n3-u-chijimu | usage | 3 | 縮む|ちぢむ
 ? 【縮む】
 + お湯で洗ったら、セーターが縮んでしまった。
-- 夜になって、気温が縮んだ。 = La température baisse : 下がる
-- 野菜ばかり食べていたら、体重が三キロ縮んだ。 = Le poids diminue : 減る
-- 薬を飲んだら、頭の痛みが縮んだ。 = Une douleur se calme : 治まる
+> « Rétrécir » : セーターが縮む se dit d'un vêtement devenu trop petit. L'eau était trop chaude.
+- 夜になって、気温が縮んだ。 = Une température baisse : 下がる. 縮む se dit de la taille d'une chose.
+- 野菜ばかり食べていたら、体重が三キロ縮んだ。 = Un poids diminue : 減る. 縮む se dit de la taille d'une chose, pas des kilos.
+- 薬を飲んだら、頭の痛みが縮んだ。 = Une douleur se calme : 治まる. 縮む se dit de la taille d'une chose.
 = 縮む（ちぢむ） : rétrécir. J'ai lavé mon pull à l'eau chaude et il a rétréci.
 
 # n3-u-chirakaru | usage | 3 | 散らかる|ちらかる
 ? 【散らかる】
 + 弟の部屋は、本や服でいつも散らかっている。
-- 今夜は、空に星がたくさん散らかっている。 = Des étoiles brillent : 出ている
-- コップが倒れて、水が散らかった。 = Un liquide se renverse : こぼれる
-- 卒業して、クラスの友達が散らかった。 = On se sépare : 別れる
+> « Être en désordre » : 部屋が散らかる se dit quand tout est par terre. Ici, livres et vêtements.
+- 今夜は、空に星がたくさん散らかっている。 = Des étoiles sont dans le ciel : 出ている. 散らかる se dit d'une pièce mal rangée.
+- コップが倒れて、水が散らかった。 = De l'eau se renverse : こぼれる. 散らかる se dit d'une pièce mal rangée.
+- 卒業して、クラスの友達が散らかった。 = Des amis se séparent : 別れる. 散らかる se dit d'une pièce mal rangée.
 = 散らかる（ちらかる） : être en désordre. La chambre de mon petit frère est toujours encombrée de livres et de vêtements.
 
 # n3-u-kanshin | usage | 3 | 感心|かんしん
 ? 【感心】
 + 毎日家の手伝いをする子供を見て、感心した。
-- 私は、日本の歴史に感心がある。 = L'intérêt pour un sujet s'écrit 関心, avec la même lecture
-- 大切な財布を電車の中でなくして、とても感心した。 = On est embêté : 困る
-- 急に犬が出てきて、とても感心した。 = On est surpris : びっくりする
+> « Trouver admirable » : 感心 se dit de ce que fait quelqu'un de bien. Ici, un enfant qui aide.
+- 私は、日本の歴史に感心がある。 = L'intérêt s'écrit 関心, lu aussi かんしん. 感心, c'est trouver quelqu'un admirable.
+- 大切な財布を電車の中でなくして、とても感心した。 = Perdre son portefeuille, c'est être ennuyé : 困る. 感心, c'est trouver quelqu'un admirable.
+- 急に犬が出てきて、とても感心した。 = Un chien qui surgit fait peur : びっくりする. 感心, c'est trouver quelqu'un admirable.
 = 感心（かんしん） : être admiratif. J'ai été admiratif devant cet enfant qui aide tous les jours à la maison.
 
 # n3-u-hazusu | usage | 3 | 外す|はずす
 ? 【外す】
 + 暑かったので、ネクタイを外した。
-- 玄関で靴を外して、部屋に入った。 = On enlève ses chaussures : 脱ぐ
-- 雨が降ってきたので、かさを外した。 = On ouvre son parapluie : 差す
-- シャツの汚れを、せっけんで外した。 = On fait partir une tache : 落とす
+> « Enlever, détacher » : ネクタイを外す se dit de ce qui est attaché. Il avait chaud.
+- 玄関で靴を外して、部屋に入った。 = Des chaussures s'enlèvent : 脱ぐ. 外す se dit d'une cravate, de lunettes ou d'un bouton.
+- 雨が降ってきたので、かさを外した。 = Un parapluie s'ouvre : 差す. 外す, c'est détacher une chose.
+- シャツの汚れを、せっけんで外した。 = Une tache s'enlève : 落とす. 外す, c'est détacher une chose.
 = 外す（はずす） : retirer, détacher. Il faisait chaud, j'ai enlevé ma cravate.
 
 # n3-u-yurui | usage | 3 | 緩い|ゆるい
 ? 【緩い】
 + やせたので、ズボンが緩くなった。
-- このお茶は緩くて、おいしくない。 = Une boisson est tiède : ぬるい
-- 今日の試験は緩くて、すぐに終わった。 = Un examen est facile : 易しい
-- このカレーは緩いので、子供でも食べられる。 = Un plat n'est pas piquant : 辛くない
+> « Trop large » : ズボンが緩い se dit d'un vêtement trop grand. Il a maigri.
+- このお茶は緩くて、おいしくない。 = Un thé pas assez chaud est tiède : ぬるい, un mot qui ressemble. 緩い se dit de ce qui n'est pas serré.
+- 今日の試験は緩くて、すぐに終わった。 = Un examen simple est facile : 易しい. 緩い se dit de ce qui n'est pas serré.
+- このカレーは緩いので、子供でも食べられる。 = Un curry pour les enfants n'est pas piquant : 辛くない. 緩い se dit de ce qui n'est pas serré.
 = 緩い（ゆるい） : lâche, trop large. J'ai maigri et mon pantalon est devenu trop large.
 
 # n3-u-koi | usage | 3 | 濃い|こい
 ? 【濃い】
 + このコーヒーは濃くて、とても苦い。
-- 冬になって、風が濃くなった。 = Le vent est fort : 強い
-- この本は濃くて、かばんに入らない。 = Un livre est épais : 厚い
-- 彼は力が濃いので、重い荷物も持てる。 = On a de la force : 強い
+> « Fort » : コーヒーが濃い se dit quand on a mis beaucoup de café. Il est donc amer.
+- 冬になって、風が濃くなった。 = Un vent est fort : 強い. 濃い se dit d'une boisson, d'un goût ou d'une couleur.
+- この本は濃くて、かばんに入らない。 = Un gros livre est épais : 厚い. 濃い se dit d'une boisson, d'un goût ou d'une couleur.
+- 彼は力が濃いので、重い荷物も持てる。 = La force d'une personne se dit 力が強い. 濃い se dit d'une boisson, d'un goût ou d'une couleur.
 = 濃い（こい） : fort, concentré, foncé. Ce café est fort et très amer.
 
 # n3-u-surudoi | usage | 3 | 鋭い|するどい
 ? 【鋭い】
 + その動物は、鋭い歯で肉を食べる。
-- 彼は足が鋭くて、だれも追いつけない。 = On court vite : 速い
-- ここは鋭い坂なので、ゆっくり下りてください。 = Une pente est raide : 急な
-- 昨日は鋭い雨が降って、川の水が増えた。 = Une pluie est violente : 激しい
+> « Pointu, qui coupe bien » : 鋭い歯 sont des dents faites pour la viande.
+- 彼は足が鋭くて、だれも追いつけない。 = Quelqu'un court vite : 足が速い. 鋭い se dit d'une dent, d'un couteau ou d'un regard.
+- ここは鋭い坂なので、ゆっくり下りてください。 = Une pente est raide : 急な坂. 鋭い se dit d'une dent, d'un couteau ou d'un regard.
+- 昨日は鋭い雨が降って、川の水が増えた。 = Une pluie est violente : 激しい雨. 鋭い se dit d'une dent, d'un couteau ou d'un regard.
 = 鋭い（するどい） : pointu, tranchant. Cet animal mange de la viande avec ses dents pointues.
 
 # n3-u-kumitateru | usage | 3 | 組み立てる|くみたてる
 ? 【組み立てる】
 + 説明書を見ながら、本棚を組み立てた。
-- 庭に、小さな木を組み立てた。 = On plante un arbre : 植える
-- 朝ご飯に、卵を二つ組み立てた。 = On fait cuire des œufs : 焼く
-- 引っ越したので、友達に手紙を組み立てた。 = On écrit une lettre : 書く
+> « Monter » : 本棚を組み立てる, c'est mettre les pièces ensemble. On suit la notice.
+- 庭に、小さな木を組み立てた。 = Un arbre se plante : 植える. 組み立てる se dit d'un objet en plusieurs pièces.
+- 朝ご飯に、卵を二つ組み立てた。 = Des œufs se font cuire : 焼く. 組み立てる se dit d'un objet en plusieurs pièces.
+- 引っ越したので、友達に手紙を組み立てた。 = Une lettre s'écrit : 書く. 組み立てる se dit d'un objet en plusieurs pièces.
 = 組み立てる（くみたてる） : assembler, monter. J'ai monté l'étagère en suivant la notice.
 
 # n3-u-ochitsuku | usage | 3 | 落ち着く|おちつく
 ? 【落ち着く】
 + 地震のときは、慌てないで、落ち着いてください。
-- 友達が乗った飛行機は、三時に東京の空港に落ち着いた。 = Un avion arrive : 到着する
-- 走ったので、授業の時間に落ち着いた。 = On arrive à temps : 間に合う
-- 秋になると、木の葉が道に落ち着く。 = Les feuilles tombent : 落ちる
+> « Rester calme » : 落ち着く est le contraire de 慌てる, « paniquer ». Ici, pendant un séisme.
+- 友達が乗った飛行機は、三時に東京の空港に落ち着いた。 = Un avion arrive : 到着する. 落ち着く, c'est devenir calme.
+- 走ったので、授業の時間に落ち着いた。 = Il a couru et il est à l'heure : 間に合う. 落ち着く, c'est devenir calme.
+- 秋になると、木の葉が道に落ち着く。 = Des feuilles tombent : 落ちる, écrit avec le même kanji. 落ち着く, c'est devenir calme.
 = 落ち着く（おちつく） : se calmer, garder son calme. En cas de séisme, ne paniquez pas et restez calmes.
 
 # n3-u-torikesu | usage | 3 | 取り消す|とりけす
 ? 【取り消す】
 + 急に用事ができたので、ホテルの予約を取り消した。
-- 寝る前に、使っていない部屋の電気をすべて取り消した。 = On éteint la lumière : 消す
-- 駅のトイレで、財布を取り消した。 = On perd un objet : なくす、落とす
-- 洗濯をして、シャツの汚れを取り消した。 = On fait partir une tache : 落とす
+> « Annuler » : 予約を取り消す, c'est dire qu'on ne vient plus. Il a eu un empêchement.
+- 寝る前に、使っていない部屋の電気をすべて取り消した。 = Une lumière s'éteint : 消す. 取り消す se dit d'une réservation ou d'une parole.
+- 駅のトイレで、財布を取り消した。 = Un portefeuille se perd : なくす. 取り消す se dit d'une réservation ou d'une parole.
+- 洗濯をして、シャツの汚れを取り消した。 = Une tache s'enlève : 落とす. 取り消す se dit d'une réservation ou d'une parole.
 = 取り消す（とりけす） : annuler. J'ai eu un empêchement et j'ai annulé la réservation de l'hôtel.
 
 # n3-u-iiwake | usage | 3 | 言い訳|いいわけ
 ? 【言い訳】
 + 彼は遅刻するたびに、言い訳をする。
-- 日本語の歌詞を、英語に言い訳した。 = On traduit : 訳す、翻訳する
-- 先生が、漢字の意味を丁寧に言い訳した。 = On explique : 説明する
-- 結婚する友達に、言い訳の言葉を送った。 = On félicite : お祝い
+> « Excuse » : 言い訳をする, c'est chercher une raison pour ne pas être grondé. Il est encore en retard.
+- 日本語の歌詞を、英語に言い訳した。 = Des paroles de chanson se traduisent : 訳す. 言い訳 est une excuse après une faute.
+- 先生が、漢字の意味を丁寧に言い訳した。 = Le sens d'un kanji s'explique : 説明する. 言い訳 est une excuse après une faute.
+- 結婚する友達に、言い訳の言葉を送った。 = À des mariés, on dit des mots de félicitations : お祝い. 言い訳 est une excuse après une faute.
 = 言い訳（いいわけ） : excuse, prétexte. À chaque retard, il trouve une excuse.
 
 # n3-u-zeitaku | usage | 3 | 贅沢|ぜいたく
 ? 【ぜいたく】
 + 誕生日ぐらいは、高いレストランでぜいたくをしたい。
-- 彼は毎日遅くまでぜいたくに勉強して、試験に合格した。 = On étudie avec ardeur : 熱心に、一生懸命
-- 昨日はぜいたくな雨が降って、電車が止まった。 = Une forte pluie : 激しい雨、大雨
-- この荷物はぜいたくで、一人では持てない。 = Un bagage est lourd : 重い
+> « Se faire plaisir » : ぜいたくをする, c'est dépenser beaucoup pour une belle chose. Ici, un bon restaurant.
+- 彼は毎日遅くまでぜいたくに勉強して、試験に合格した。 = On travaille dur : 一生懸命. ぜいたく se dit de ce qui coûte cher.
+- 昨日はぜいたくな雨が降って、電車が止まった。 = Une pluie est violente : 激しい. ぜいたく se dit de ce qui coûte cher.
+- この荷物はぜいたくで、一人では持てない。 = Un bagage est lourd : 重い. ぜいたく se dit de ce qui coûte cher.
 = ぜいたく : luxe. Au moins pour mon anniversaire, je veux m'offrir un restaurant cher.
 
 # n3-u-nobiru | usage | 3 | 伸びる|のびる
 ? 【伸びる】
 + この一年で、息子は背が五センチ伸びた。
-- 去年より、野菜の値段が伸びた。 = Un prix monte : 上がる
-- 風が強くて、帽子が遠くへ伸びていった。 = Un chapeau s'envole : 飛んでいく
-- 暑い所に置いたので、アイスクリームが伸びた。 = Une glace fond : 溶ける
+> « Grandir » : 背が伸びる se dit d'un enfant. On le dit aussi des cheveux.
+- 去年より、野菜の値段が伸びた。 = Un prix monte : 上がる. 伸びる se dit de ce qui devient plus long.
+- 風が強くて、帽子が遠くへ伸びていった。 = Un chapeau s'envole : 飛んでいく. 伸びる se dit de ce qui devient plus long.
+- 暑い所に置いたので、アイスクリームが伸びた。 = Une glace fond : 溶ける. 伸びる se dit de ce qui devient plus long.
 = 伸びる（のびる） : s'allonger, grandir. En un an, mon fils a pris cinq centimètres.
 
 # n3-u-nigiru | usage | 3 | 握る|にぎる
 ? 【握る】
 + 道を渡るとき、子供は母の手をしっかり握った。
-- 帽子を頭に握って、出かけた。 = On met un chapeau : かぶる
-- 山に登る人たちは、重いかばんを背中に握っている。 = On porte sur le dos : 背負う
-- 壁に、大きな絵が握ってある。 = Un tableau est accroché : かける
+> « Serrer » : 手を握る, c'est tenir dans sa main fermée. L'enfant ne lâche pas sa mère.
+- 帽子を頭に握って、出かけた。 = Un chapeau se met sur la tête : かぶる. 握る se fait avec la main.
+- 山に登る人たちは、重いかばんを背中に握っている。 = Un sac se porte sur le dos : 背負う. 握る se fait avec la main.
+- 壁に、大きな絵が握ってある。 = Un tableau est accroché au mur : かける. 握る se fait avec la main.
 = 握る（にぎる） : serrer dans la main. En traversant, l'enfant a serré fort la main de sa mère.
 
 # n3-u-jodan | usage | 3 | 冗談|じょうだん
 ? 【冗談】
 + 彼はいつも冗談を言って、みんなを笑わせる。
-- 分からないことがあったら、先生に冗談してください。 = On demande conseil : 相談する
-- 今日の授業で、新しい冗談を三十覚えた。 = On apprend des mots : 単語
-- 昨日の台風は、テレビの冗談で知った。 = On l'apprend aux informations : ニュース
+> « Blague » : 冗談を言う, c'est dire une chose pour faire rire. Tout le monde s'amuse.
+- 分からないことがあったら、先生に冗談してください。 = Quand on ne comprend pas, on demande conseil : 相談する. 冗談 sert à faire rire.
+- 今日の授業で、新しい冗談を三十覚えた。 = En classe, on apprend des mots : 単語. 冗談 sert à faire rire.
+- 昨日の台風は、テレビの冗談で知った。 = Un typhon s'apprend aux informations : ニュース. 冗談 sert à faire rire.
 = 冗談（じょうだん） : plaisanterie. Il fait toujours des blagues et amuse tout le monde.
 
 # n3-u-tsumeru | usage | 3 | 詰める|つめる
 ? 【詰める】
 + 旅行の前の日、かばんに着替えを詰めた。
-- 部屋の壁に、カレンダーを詰めた。 = On accroche au mur : かける、貼る
-- 外の風が冷たくて寒いので、窓を詰めて寝た。 = On ferme la fenêtre : 閉める
-- 友達を、車で駅まで詰めた。 = On accompagne quelqu'un : 送る
+> « Remplir » : かばんに服を詰める, c'est mettre dans le sac jusqu'à ce qu'il soit plein.
+- 部屋の壁に、カレンダーを詰めた。 = Un calendrier s'accroche au mur : かける. 詰める, c'est mettre dans un sac ou une boîte.
+- 外の風が冷たくて寒いので、窓を詰めて寝た。 = Une fenêtre se ferme : 閉める. 詰める, c'est mettre dans un sac ou une boîte.
+- 友達を、車で駅まで詰めた。 = Un ami, on l'accompagne à la gare : 送る. 詰める, c'est mettre dans un sac ou une boîte.
 = 詰める（つめる） : bourrer, remplir. La veille du voyage, j'ai mis des vêtements de rechange dans mon sac.
 
 # n3-u-kubetsu | usage | 3 | 区別|くべつ
 ? 【区別】
 + この二つの漢字は似ていて、区別が難しい。
-- 駅で友達と区別して、一人で帰った。 = On se quitte : 別れる
-- ケーキを六つに区別して、みんなで食べた。 = On partage un gâteau : 分ける、切る
-- 兄は東京で、家族と区別に暮らしている。 = On vit séparément : 別々に
+> « Faire la différence » : 区別, c'est voir que deux choses ne sont pas pareilles. Ici, deux kanji.
+- 駅で友達と区別して、一人で帰った。 = On quitte un ami à la gare : 別れる. 区別, c'est voir la différence entre deux choses.
+- ケーキを六つに区別して、みんなで食べた。 = Un gâteau se partage : 分ける. 区別, c'est voir la différence entre deux choses.
+- 兄は東京で、家族と区別に暮らしている。 = On vit chacun de son côté : 別々に. 区別, c'est voir la différence entre deux choses.
 = 区別（くべつ） : distinction. Ces deux kanji se ressemblent, il est difficile de les distinguer.
 
 # n3-u-kansatsu | usage | 3 | 観察|かんさつ
 ? 【観察】
 + 毎日、虫の動きを観察して、ノートに書いた。
-- 入院している友達を、病院へ観察に行った。 = On rend visite à un malade : お見舞い
-- 電車の中で、いつも好きな音楽を観察している。 = On écoute de la musique : 聞く
-- 旅行の前に、ホテルの部屋を電話で観察した。 = On réserve : 予約する
+> « Observer » : 観察, c'est regarder longtemps pour comprendre. Ici, un insecte, et il note tout.
+- 入院している友達を、病院へ観察に行った。 = Un ami malade, on va le voir : お見舞い. 観察, c'est regarder longtemps pour comprendre.
+- 電車の中で、いつも好きな音楽を観察している。 = De la musique s'écoute : 聞く. 観察 se fait avec les yeux, pour comprendre.
+- 旅行の前に、ホテルの部屋を電話で観察した。 = Une chambre d'hôtel se réserve : 予約する. 観察, c'est regarder longtemps pour comprendre.
 = 観察（かんさつ） : observer. Chaque jour, j'ai observé les mouvements de l'insecte et je les ai notés dans un cahier.
 
 # n3-u-seiketsu | usage | 3 | 清潔|せいけつ
 ? 【清潔】
 + 病院の部屋は、いつも清潔にしておかなければならない。
-- 新しい英語の先生の説明は、いつも清潔で、とても分かりやすい。 = Une explication est claire : はっきりしている
-- 部屋に大きな窓があるので、昼間は清潔だ。 = Une pièce est lumineuse : 明るい
-- 山の上から、清潔な景色が見えた。 = Un paysage est beau : 美しい、きれいな
+> « Propre » : 清潔 se dit d'un lieu sans saleté ni microbes. C'est important à l'hôpital.
+- 新しい英語の先生の説明は、いつも清潔で、とても分かりやすい。 = Une explication facile à comprendre est claire : はっきりしている. 清潔 dit qu'il n'y a pas de saleté.
+- 部屋に大きな窓があるので、昼間は清潔だ。 = Une pièce avec une grande fenêtre est claire : 明るい. 清潔 dit qu'il n'y a pas de saleté.
+- 山の上から、清潔な景色が見えた。 = Un paysage est beau : 美しい. 清潔 dit qu'il n'y a pas de saleté.
 = 清潔（せいけつ） : propre. Les chambres d'un hôpital doivent toujours rester propres.
 
 # n3-u-kogeru | usage | 3 | 焦げる|こげる
 ? 【焦げる】
 + 火が強すぎて、魚が真っ黒に焦げてしまった。
-- 台風で、庭の木が焦げてしまった。 = Un arbre est renversé : 倒れる
-- 冷凍庫に入れておいた水が、朝には焦げていた。 = L'eau gèle : 凍る
-- 雨の中を歩いて、靴が焦げてしまった。 = Des chaussures sont mouillées : ぬれる
+> « Brûler » : 魚が焦げる se dit d'un plat resté trop longtemps sur le feu. Il est tout noir.
+- 台風で、庭の木が焦げてしまった。 = Un arbre dans un typhon tombe : 倒れる. 焦げる arrive à cause du feu.
+- 冷凍庫に入れておいた水が、朝には焦げていた。 = De l'eau au congélateur gèle : 凍る. 焦げる arrive à cause du feu.
+- 雨の中を歩いて、靴が焦げてしまった。 = Des chaussures sous la pluie sont mouillées : ぬれる. 焦げる arrive à cause du feu.
 = 焦げる（こげる） : brûler, en parlant d'un aliment. Le feu était trop fort et le poisson a complètement brûlé.
 
 # n3-u-hikiukeru | usage | 3 | 引き受ける|ひきうける
 ? 【引き受ける】
 + 友達に頼まれた仕事を、喜んで引き受けた。
-- 来月、大学の入学試験を引き受ける。 = On passe un examen : 受ける
-- 風邪を引き受けて、学校を三日休んだ。 = On attrape un rhume : 引く
-- 母から届いた荷物を、郵便局で引き受けた。 = On récupère un colis : 受け取る
+> « Accepter » : 仕事を引き受ける, c'est dire « d'accord, je le fais ». Un ami l'a demandé.
+- 来月、大学の入学試験を引き受ける。 = Un examen se passe : 受ける. 引き受ける se dit d'un travail qu'on accepte.
+- 風邪を引き受けて、学校を三日休んだ。 = Un rhume s'attrape : 引く. 引き受ける se dit d'un travail qu'on accepte.
+- 母から届いた荷物を、郵便局で引き受けた。 = Un colis se reçoit : 受け取る. 引き受ける se dit d'un travail qu'on accepte.
 = 引き受ける（ひきうける） : accepter, se charger de. J'ai volontiers accepté le travail que mon ami me demandait.
 
 # n3-o-1 | ordre | 3 | gram:okage-sei
@@ -5181,839 +5270,944 @@
 # ub-eikyou | usage | 3 | 影響|えいきょう
 ? 【影響】
 + 台風の影響で、朝から電車が止まっている。
-- サッカーの試合は、三対一という影響で終わった。 = Le score final : 結果
-- 寝坊した影響は、夜遅くまで起きていたことだ。 = On dit d'où vient le problème : 原因
-- 友達の影響を聞いて、旅行の計画を変えた。 = On écoute l'avis de quelqu'un : 意見
+> « Effet » : 台風の影響で veut dire « à cause du typhon ». Les trains ne roulent plus.
+- サッカーの試合は、三対一という影響で終わった。 = Trois à un est le score final : 結果. 影響, c'est ce qu'une chose change dans une autre.
+- 寝坊した影響は、夜遅くまで起きていたことだ。 = Se coucher tard explique le réveil raté, c'est la cause : 原因. 影響, c'est l'effet.
+- 友達の影響を聞いて、旅行の計画を変えた。 = D'un ami, on écoute l'avis : 意見. 影響, c'est ce qu'une chose change dans une autre.
 = 影響（えいきょう） : influence, effet subi. À cause du typhon, les trains sont arrêtés depuis ce matin.
 
 # ub-henkou | usage | 3 | 変更|へんこう
 ? 【変更】
 + 会議の時間は、三時から四時に変更された。
-- 秋になると、山の木の葉が赤く変更する。 = Une couleur change d'elle-même : 変わる
-- 雨でぬれたので、家に帰って服を変更した。 = On change de vêtements : 着替える
-- この千円札を、百円玉十枚に変更してください。 = On fait de la monnaie : 両替する
+> « Changer » : 時間を変更する se dit d'un plan qu'on modifie. Ici, l'heure de la réunion.
+- 秋になると、山の木の葉が赤く変更する。 = Des feuilles deviennent rouges toutes seules : 変わる. 変更 est décidé par quelqu'un.
+- 雨でぬれたので、家に帰って服を変更した。 = On met d'autres vêtements : 着替える. 変更 se dit d'une heure, d'un lieu ou d'un plan.
+- この千円札を、百円玉十枚に変更してください。 = Un billet se change en pièces : 両替する. 変更 se dit d'une heure, d'un lieu ou d'un plan.
 = 変更（へんこう） : modifier ce qui était décidé. La réunion est passée de trois heures à quatre heures.
 
 # ub-koukan | usage | 3 | 交換|こうかん
 ? 【交換】
 + 電池が切れたので、新しいものと交換した。
-- 空港へ行く人は、次の駅で急行に交換してください。 = On change de train : 乗り換える
-- 姉は、髪の色を黒から茶色に交換した。 = On change une couleur, rien n'est échangé : 変える
-- 事故のあとで、彼の考え方はすっかり交換した。 = Une façon de penser change : 変わる
+> « Remplacer » : 新しいものと交換する, c'est donner l'un et prendre l'autre. La pile était vide.
+- 空港へ行く人は、次の駅で急行に交換してください。 = On change de train : 乗り換える. 交換, c'est mettre une chose à la place d'une autre.
+- 姉は、髪の色を黒から茶色に交換した。 = Une couleur de cheveux se change : 変える. 交換, c'est mettre une chose à la place d'une autre.
+- 事故のあとで、彼の考え方はすっかり交換した。 = Une façon de penser change toute seule : 変わる. 交換, c'est mettre une chose à la place d'une autre.
 = 交換（こうかん） : échanger, remplacer. La pile était vide, je l'ai remplacée par une neuve.
 
 # ub-seigen | usage | 3 | 制限|せいげん
 ? 【制限】
 + この駐車場は、止められる時間が二時間に制限されている。
-- 今度のレポートの制限は、来週の月曜日の朝九時です。 = La date limite d'un devoir : 締め切り
-- この川が、私の町と隣の町の制限になっている。 = La limite entre deux villes : 境
-- 彼は怒りを制限できなくて、店員に大きな声を出した。 = On ne retient pas sa colère : 我慢する、抑える
+> « Limiter » : 時間を制限する veut dire « on ne peut pas dépasser ». Ici, deux heures.
+- 今度のレポートの制限は、来週の月曜日の朝九時です。 = Le jour où il faut rendre un devoir est la date limite : 締め切り. 制限 fixe un maximum.
+- この川が、私の町と隣の町の制限になっている。 = La ligne entre deux villes est la frontière : 境. 制限 fixe un maximum.
+- 彼は怒りを制限できなくて、店員に大きな声を出した。 = Sa colère, on n'arrive pas à la retenir : 抑える. 制限 fixe un maximum par une règle.
 = 制限（せいげん） : fixer une limite par une règle. Dans ce parking, on ne peut rester que deux heures.
 
 # ub-setsuyaku | usage | 3 | 節約|せつやく
 ? 【節約】
 + 電気代を節約するために、使わない部屋の電気を消している。
-- 卒業式の写真は、箱に入れて大切に節約してある。 = On garde des photos : 保存する
-- この島の自然を節約するために、毎年木を植えている。 = On protège la nature : 守る
-- 最近太ってきたので、毎朝五キロ走って体重を節約している。 = On perd du poids : 減らす
+> « Économiser » : 電気代を節約する, c'est dépenser moins. On éteint la lumière.
+- 卒業式の写真は、箱に入れて大切に節約してある。 = Des photos se gardent : 保存する. 節約, c'est utiliser moins d'argent, d'eau ou de temps.
+- この島の自然を節約するために、毎年木を植えている。 = La nature se protège : 守る. 節約, c'est utiliser moins d'argent, d'eau ou de temps.
+- 最近太ってきたので、毎朝五キロ走って体重を節約している。 = Un poids se diminue : 減らす. 節約, c'est utiliser moins d'argent, d'eau ou de temps.
 = 節約（せつやく） : économiser, éviter de gaspiller. J'éteins les pièces vides pour réduire la facture d'électricité.
 
 # ub-yobou | usage | 3 | 予防|よぼう
 ? 【予防】
 + 毎日手を洗うことは、かぜの予防になる。
-- 雨を予防して、大きいかさを持って出かけた。 = On pense qu'il va pleuvoir : 予想する
-- 次の授業で習うところを、家で予防しておいた。 = On prépare la leçon : 予習する
-- この帽子は、強い日差しから頭を予防してくれる。 = On protège la tête : 守る
+> « Prévention » : かぜの予防, c'est faire attention pour ne pas être malade. On se lave les mains.
+- 雨を予防して、大きいかさを持って出かけた。 = On pense qu'il va pleuvoir : 予想する. 予防, c'est empêcher une maladie ou un accident.
+- 次の授業で習うところを、家で予防しておいた。 = Une leçon se prépare : 予習する. 予防, c'est empêcher une maladie ou un accident.
+- この帽子は、強い日差しから頭を予防してくれる。 = Un chapeau protège la tête : 守る. 予防, c'est agir avant pour empêcher une maladie.
 = 予防（よぼう） : prévention d'une maladie, d'un accident. Se laver les mains chaque jour évite les rhumes.
 
 # ub-boshuu | usage | 3 | 募集|ぼしゅう
 ? 【募集】
 + 駅前の喫茶店が、アルバイトを募集している。
-- 兄は三つの会社に募集したが、まだ返事が来ない。 = C'est lui le candidat : 応募する
-- 父の趣味は、外国の古いお金を募集することだ。 = On collectionne : 集める
-- 田中さんに用があるので、ここに募集してください。 = On fait venir quelqu'un : 呼ぶ
+> « Recruter » : アルバイトを募集する est ce que fait le magasin. Il cherche quelqu'un.
+- 兄は三つの会社に募集したが、まだ返事が来ない。 = Le frère veut entrer dans une entreprise, il se présente : 応募する. 募集 se dit de celui qui cherche des gens.
+- 父の趣味は、外国の古いお金を募集することだ。 = Des pièces anciennes se collectionnent : 集める. 募集, c'est chercher des gens.
+- 田中さんに用があるので、ここに募集してください。 = Tanaka, on le fait venir : 呼ぶ. 募集, c'est chercher des gens qu'on ne connaît pas encore.
 = 募集（ぼしゅう） : recruter, chercher des candidats. Le café devant la gare cherche quelqu'un pour un petit boulot.
 
 # ub-oubo | usage | 3 | 応募|おうぼ
 ? 【応募】
 + 新聞で見た写真のコンクールに、応募してみた。
-- この会社では、経験のある人を応募している。 = L'entreprise cherche des candidats : 募集する
-- 友達の招待に応募して、誕生日のパーティーに行った。 = On accepte une invitation : 応じる
-- 分からないことがあったら、受付の人に応募してください。 = On pose une question : 聞く
+> « Se présenter » : コンクールに応募する, c'est envoyer son travail. Ici, une photo.
+- この会社では、経験のある人を応募している。 = L'entreprise cherche des gens : 募集する. 応募 se dit de celui qui envoie sa candidature.
+- 友達の招待に応募して、誕生日のパーティーに行った。 = Une invitation s'accepte : 応じる. 応募 se dit pour un concours ou un emploi.
+- 分からないことがあったら、受付の人に応募してください。 = À l'accueil, on pose une question : 聞く. 応募 se dit pour un concours ou un emploi.
 = 応募（おうぼ） : se porter candidat, participer. J'ai envoyé une photo au concours que j'avais vu dans le journal.
 
 # ub-teishutsu | usage | 3 | 提出|ていしゅつ
 ? 【提出】
 + 作文は、金曜日までに先生に提出しなければならない。
-- 母の誕生日に、大きな花束を提出するつもりだ。 = On offre un cadeau : 贈る、あげる
-- 喫茶店に入ると、すぐに店員が水を提出してくれた。 = On apporte un verre d'eau : 持ってくる
-- 燃えるごみは、朝八時までにここに提出してください。 = On sort les poubelles : 出す
+> « Remettre » : 先生に提出する se dit d'un devoir ou d'un papier. Ici, une rédaction.
+- 母の誕生日に、大きな花束を提出するつもりだ。 = Des fleurs s'offrent : 贈る. 提出 se dit d'un devoir ou d'un papier officiel.
+- 喫茶店に入ると、すぐに店員が水を提出してくれた。 = Un serveur apporte de l'eau : 持ってくる. 提出 se dit d'un devoir ou d'un papier officiel.
+- 燃えるごみは、朝八時までにここに提出してください。 = Les ordures se sortent : 出す. 提出 se dit d'un devoir ou d'un papier officiel.
 = 提出（ていしゅつ） : remettre un devoir, un document. Il faut rendre la rédaction au professeur avant vendredi.
 
 # ub-kyoutsuu | usage | 3 | 共通|きょうつう
 ? 【共通】
 + 私たち三人の共通の趣味は、山に登ることです。
-- 兄と私は、二階の部屋を共通しています。 = On partage une pièce : 一緒に使う
-- 駅から大学まで、友達と共通に歩いて行きました。 = On marche ensemble : 一緒に
-- その子は、笑ったときの顔が父親によく共通しています。 = Un visage ressemble à un autre : 似ている
+> « Commun » : 共通の趣味 est un loisir que tous aiment. Ici, la montagne.
+- 兄と私は、二階の部屋を共通しています。 = Une chambre s'utilise à deux : 一緒に使う. 共通 se dit d'un point pareil chez plusieurs personnes.
+- 駅から大学まで、友達と共通に歩いて行きました。 = On marche avec un ami : 一緒に. 共通 se dit d'un point pareil chez plusieurs personnes.
+- その子は、笑ったときの顔が父親によく共通しています。 = Un enfant ressemble à son père : 似ている. 共通 ne se dit pas d'un visage.
 = 共通（きょうつう） : commun à plusieurs. Notre passion commune, à tous les trois, c'est la randonnée en montagne.
 
 # ub-yosou | usage | 3 | 予想|よそう
 ? 【予想】
 + 昨日の試験は、予想していたよりずっと簡単だった。
-- 母は、帰りの遅い妹のことをとても予想している。 = On s'inquiète : 心配する
-- 金曜日のために、レストランの席を予想しておいた。 = On réserve une table : 予約する
-- 試験の前に、先週習ったことをもう一度予想した。 = On revoit une leçon : 復習する
+> « Prévoir » : 予想より簡単 veut dire « plus facile qu'on ne pensait ». C'est une bonne surprise.
+- 母は、帰りの遅い妹のことをとても予想している。 = Pour une sœur qui rentre tard, on s'inquiète : 心配する. 予想, c'est penser à ce qui va arriver.
+- 金曜日のために、レストランの席を予想しておいた。 = Une table se réserve : 予約する. 予想, c'est penser à ce qui va arriver.
+- 試験の前に、先週習ったことをもう一度予想した。 = Une leçon se revoit : 復習する. 予想, c'est penser à ce qui va arriver.
 = 予想（よそう） : prévoir, s'attendre à. L'examen d'hier était bien plus facile que je ne le pensais.
 
 # ub-kouka | usage | 3 | 効果|こうか
 ? 【効果】
 + このお茶には、体を温める効果があるそうだ。
-- 二人でよく話し合った効果、結婚することにした。 = Ce qui sort de la discussion : 結果
-- 大雨の効果で、山の道が通れなくなっている。 = Une chose subie, pas voulue : 影響
-- 警察は、事故が起きた効果を調べているところだ。 = On cherche pourquoi : 原因
+> « Effet » : 体を温める効果 est ce que ce thé fait de bien. On le veut.
+- 二人でよく話し合った効果、結婚することにした。 = Après une discussion, ce qui en sort est le résultat : 結果. 効果 est l'effet qu'on attend.
+- 大雨の効果で、山の道が通れなくなっている。 = Une route fermée par la pluie, personne ne le voulait : 影響. 効果 est l'effet qu'on attend.
+- 警察は、事故が起きた効果を調べているところだ。 = La police cherche pourquoi : 原因. 効果 est l'effet qu'on attend.
 = 効果（こうか） : effet recherché, efficacité. Il paraît que ce thé réchauffe le corps.
 
 # ub-inshou | usage | 3 | 印象|いんしょう
 ? 【印象】
 + 初めて会ったとき、彼女は少し冷たい印象の人だった。
-- この漢字の印象が分からないので、辞書で調べてみた。 = Ce que veut dire un kanji : 意味
-- 旅行の印象に、お寺の前でみんなの写真を撮った。 = On marque l'occasion : 記念
-- 祖母の家で過ごした夏には、楽しい印象がたくさんある。 = Des souvenirs : 思い出
+> « Impression » : 冷たい印象の人 est quelqu'un qui paraît froid. Il venait de la rencontrer.
+- この漢字の印象が分からないので、辞書で調べてみた。 = Dans le dictionnaire, on cherche le sens d'un kanji : 意味. 印象 est ce qu'on ressent.
+- 旅行の印象に、お寺の前でみんなの写真を撮った。 = Une photo de voyage est un souvenir à garder : 記念. 印象 est ce qu'on ressent.
+- 祖母の家で過ごした夏には、楽しい印象がたくさんある。 = D'un été passé, on a des souvenirs : 思い出. 印象 est ce qu'on ressent en voyant quelqu'un.
 = 印象（いんしょう） : impression que donne une personne ou une chose. À notre première rencontre, elle m'a paru un peu froide.
 
 # ub-hyouban | usage | 3 | 評判|ひょうばん
 ? 【評判】
 + あの店のラーメンは、安くておいしいと評判だ。
-- 会議では、自分の評判をはっきり言ってください。 = On donne son avis : 意見
-- 先生は、私の作文に九十点という評判をつけた。 = Une note : 点
-- 朝のテレビの評判で、昨日の事故のことを知った。 = Les informations à la télé : ニュース
+> « Réputation » : おいしいと評判だ veut dire « tout le monde le dit bon ». Ici, un restaurant.
+- 会議では、自分の評判をはっきり言ってください。 = En réunion, on donne son avis : 意見. 評判 est ce que disent beaucoup de gens.
+- 先生は、私の作文に九十点という評判をつけた。 = Quatre-vingt-dix est une note : 点. 評判 est ce que disent beaucoup de gens.
+- 朝のテレビの評判で、昨日の事故のことを知った。 = Un accident s'apprend aux informations : ニュース. 評判 est ce que disent beaucoup de gens.
 = 評判（ひょうばん） : réputation. Les ramen de ce restaurant sont connus pour être bons et pas chers.
 
 # ub-ryuukou | usage | 3 | 流行|りゅうこう
 ? 【流行】
 + 今年の冬は、短いコートが流行している。
-- 大雨のあとで、川の水が速く流行している。 = L'eau coule : 流れる
-- 学校の前の道は、朝になると車の流行が多い。 = Il passe beaucoup de voitures : 通り
-- 時間が流行するのは早くて、もう十二月だ。 = Le temps passe : 過ぎる、たつ
+> « Être à la mode » : コートが流行する veut dire « tout le monde en porte ». Ici, les manteaux courts.
+- 大雨のあとで、川の水が速く流行している。 = L'eau d'une rivière coule : 流れる. 流行 a le même kanji, mais se dit de la mode.
+- 学校の前の道は、朝になると車の流行が多い。 = Beaucoup de voitures passent : 通りが多い. 流行 se dit de la mode ou d'une maladie.
+- 時間が流行するのは早くて、もう十二月だ。 = Le temps passe : 過ぎる. 流行 se dit de la mode ou d'une maladie.
 = 流行（りゅうこう） : être à la mode, se répandre. Cet hiver, les manteaux courts sont à la mode.
 
 # ub-konzatsu | usage | 3 | 混雑|こんざつ
 ? 【混雑】
 + 連休の初めの日は、駅も空港も大変混雑する。
-- 急に英語で話しかけられて、混雑して何も言えなかった。 = On perd ses moyens : 混乱する
-- このゲームはルールが混雑で、何度聞いても覚えられない。 = Des règles compliquées : 複雑
-- 卵と砂糖をよく混雑してから、牛乳を入れます。 = On mélange des ingrédients : 混ぜる
+> « Être plein de monde » : 駅が混雑する se dit d'un lieu. Ici, un premier jour de vacances.
+- 急に英語で話しかけられて、混雑して何も言えなかった。 = Quelqu'un perd ses moyens : 混乱する. 混雑 se dit d'un lieu, pas d'une personne.
+- このゲームはルールが混雑で、何度聞いても覚えられない。 = Des règles difficiles sont compliquées : 複雑. 混雑 se dit d'un lieu plein de monde.
+- 卵と砂糖をよく混雑してから、牛乳を入れます。 = Des œufs se mélangent : 混ぜる. 混雑 se dit d'un lieu plein de monde.
 = 混雑（こんざつ） : être bondé. Le premier jour du long week-end, les gares et les aéroports sont pleins de monde.
 
 # ub-dengon | usage | 3 | 伝言|でんごん
 ? 【伝言】
 + 田中さんは留守だったので、家の人に伝言を頼んだ。
-- 授業で、自分の国のお祭りについて五分間伝言した。 = On fait un exposé : 発表する
-- この村には、昔、悪い鬼が住んでいたという伝言がある。 = Une histoire transmise depuis longtemps : 伝説
-- 今朝の新聞で、昨日の地震についての伝言を読んだ。 = Un article de journal : 記事
+> « Message » : 伝言を頼む, c'est demander de dire quelque chose à quelqu'un. Tanaka n'était pas là.
+- 授業で、自分の国のお祭りについて五分間伝言した。 = En classe, on fait un exposé : 発表する. 伝言 est un message pour un absent.
+- この村には、昔、悪い鬼が住んでいたという伝言がある。 = Un démon d'autrefois est dans une légende : 伝説. 伝言 est un message pour un absent.
+- 今朝の新聞で、昨日の地震についての伝言を読んだ。 = Dans le journal, on lit un article : 記事. 伝言 est un message pour un absent.
 = 伝言（でんごん） : message transmis par quelqu'un d'autre. Tanaka n'était pas là, j'ai laissé un message à sa famille.
 
 # ub-kinshi | usage | 3 | 禁止|きんし
 ? 【禁止】
 + 図書館の中で電話をすることは、禁止されている。
-- 雨が強くなったので、今日の試合は途中で禁止になった。 = On arrête un match à cause du temps : 中止
-- 熱が三十九度もあったので、昨日は学校を禁止した。 = On n'y va pas : 休む
-- 彼女を食事に誘ったが、「忙しい」と禁止されてしまった。 = Quelqu'un dit non : 断る
+> « Interdire » : 禁止されている veut dire « on n'a pas le droit ». Ici, téléphoner.
+- 雨が強くなったので、今日の試合は途中で禁止になった。 = Un match s'arrête à cause de la pluie : 中止. 禁止 est une règle.
+- 熱が三十九度もあったので、昨日は学校を禁止した。 = Malade, on ne va pas à l'école : 休む. 禁止 est une règle.
+- 彼女を食事に誘ったが、「忙しい」と禁止されてしまった。 = Une invitation, on la refuse : 断る. 禁止 est une règle.
 = 禁止（きんし） : interdire par une règle. Il est interdit de téléphoner dans la bibliothèque.
 
 # ub-shikyuu | usage | 3 | 支給|しきゅう
 ? 【支給】
 + この会社では、交通費が全部支給される。
-- 店の入り口で、先に食事の料金を支給した。 = Le client règle : 払う、支払う
-- 電車の中で、おばあさんに席を支給した。 = On cède sa place : 譲る
-- 友達の結婚のお祝いに、きれいな時計を支給した。 = On fait un cadeau : 贈る
+> « Verser » : 会社が支給する se dit de l'argent donné aux employés. Ici, le transport.
+- 店の入り口で、先に食事の料金を支給した。 = Le client paie son repas : 払う. 支給 se dit de l'entreprise qui donne à ses employés.
+- 電車の中で、おばあさんに席を支給した。 = Une place se laisse à quelqu'un : 譲る. 支給 se dit de l'entreprise qui donne à ses employés.
+- 友達の結婚のお祝いに、きれいな時計を支給した。 = Un cadeau s'offre : 贈る. 支給 se dit de l'entreprise qui donne à ses employés.
 = 支給（しきゅう） : versement par une entreprise ou l'État. Dans cette entreprise, tous les frais de transport sont payés.
 
 # ub-hozon | usage | 3 | 保存|ほぞん
 ? 【保存】
 + 残った料理は、冷蔵庫に入れて保存してください。
-- 旅行の間、隣の人がうちの猫を保存してくれた。 = On garde un animal : 預かる
-- 大人なのだから、約束の時間はちゃんと保存しなさい。 = On tient parole : 守る
-- 結婚するときのために、毎月五万円ずつ保存している。 = On met de l'argent de côté : 貯金する
+> « Conserver » : 冷蔵庫で保存する se dit de la nourriture. Ainsi, elle reste bonne.
+- 旅行の間、隣の人がうちの猫を保存してくれた。 = Un chat se garde pour un voisin : 預かる. 保存 se dit d'un aliment, d'une photo ou d'un fichier.
+- 大人なのだから、約束の時間はちゃんと保存しなさい。 = Une heure se respecte : 守る. 保存 se dit d'un aliment, d'une photo ou d'un fichier.
+- 結婚するときのために、毎月五万円ずつ保存している。 = De l'argent se met de côté : 貯金する. 保存 se dit d'un aliment, d'une photo ou d'un fichier.
 = 保存（ほぞん） : conserver en bon état. Mettez les restes au réfrigérateur pour les conserver.
 
 # ub-nattoku | usage | 3 | 納得|なっとく
 ? 【納得】
 + 店員の説明を聞いて、値段が高い理由に納得した。
-- 電話の声が小さくて、よく納得できなかった。 = On n'entend pas bien les mots : 聞き取る
-- 試験のために、漢字を毎日五つずつ納得している。 = On apprend par cœur : 覚える
-- 彼は、悲しんでいる人の気持ちがよく納得できる人だ。 = On comprend ce que l'autre ressent : 理解する
+> « Comprendre et accepter » : 理由に納得する veut dire « trouver que la raison est bonne ».
+- 電話の声が小さくて、よく納得できなかった。 = Une voix trop basse, on ne l'entend pas bien : 聞き取る. 納得, c'est accepter une raison.
+- 試験のために、漢字を毎日五つずつ納得している。 = Des kanji s'apprennent : 覚える. 納得, c'est accepter une raison.
+- 彼は、悲しんでいる人の気持ちがよく納得できる人だ。 = Ce que ressent quelqu'un, on le comprend : 理解する. 納得, c'est accepter une raison.
 = 納得（なっとく） : être convaincu, accepter une explication. Après les explications reçues au magasin, j'ai compris pourquoi c'était si cher.
 
 # ub-kitai | usage | 3 | 期待|きたい
 ? 【期待】
 + 両親の期待が大きすぎて、つらくなることがある。
-- 来月の旅行のために、ホテルの部屋を電話で期待しておいた。 = On réserve une chambre : 予約する
-- 台風で、明日は大きな被害が出ると期待されている。 = On prévoit un malheur : 予想する
-- ここは車が多いから、渡るときはよく期待してください。 = On fait attention : 注意する
+> « Attente » : 両親の期待 est ce que les parents espèrent de leur enfant. C'est parfois trop.
+- 来月の旅行のために、ホテルの部屋を電話で期待しておいた。 = Une chambre se réserve : 予約する. 期待, c'est espérer une bonne chose.
+- 台風で、明日は大きな被害が出ると期待されている。 = De gros dégâts, on les prévoit : 予想する. 期待 se dit seulement d'une bonne chose.
+- ここは車が多いから、渡るときはよく期待してください。 = En traversant, on fait attention : 注意する. 期待, c'est espérer une bonne chose.
 = 期待（きたい） : attente, espoir de quelque chose de bon. Mes parents attendent tant de moi que c'est parfois dur.
 
 # ub-kandou | usage | 3 | 感動|かんどう
 ? 【感動】
 + 映画の最後の場面に感動して、泣いてしまった。
-- 面接の前は、感動して手が冷たくなっていた。 = Le trac : 緊張する
-- 夜中に外で大きな音がして、とても感動した。 = Un bruit fait sursauter : 驚く、びっくりする
-- 弟に大切なカメラを壊されて、すっかり感動した。 = On est en colère : 怒る
+> « Être ému » : 感動 se dit devant une belle chose. Ici, un film qui fait pleurer.
+- 面接の前は、感動して手が冷たくなっていた。 = Avant un entretien, on est nerveux : 緊張する. 感動 vient d'une belle chose.
+- 夜中に外で大きな音がして、とても感動した。 = Un grand bruit la nuit surprend : 驚く. 感動 vient d'une belle chose.
+- 弟に大切なカメラを壊されて、すっかり感動した。 = Un appareil cassé met en colère : 怒る. 感動 vient d'une belle chose.
 = 感動（かんどう） : être touché par quelque chose de beau. La dernière scène du film m'a ému aux larmes.
 
 # ub-anki | usage | 3 | 暗記|あんき
 ? 【暗記】
 + 単語を五十個暗記したのに、試験には一つも出なかった。
-- 三十年前に別れた友達の顔が、まだ暗記に残っている。 = Ce qui reste en mémoire : 記憶
-- 会議で決まったことを、忘れないようにノートに暗記した。 = On note sur du papier : 書く
-- かぎをどこに置いたのか、いくら考えても暗記できない。 = On essaie de se rappeler : 思い出す
+> « Apprendre par cœur » : 単語を暗記する se fait avant un examen. Ici, pour rien !
+- 三十年前に別れた友達の顔が、まだ暗記に残っている。 = Un visage reste dans la mémoire : 記憶. 暗記, c'est apprendre exprès.
+- 会議で決まったことを、忘れないようにノートに暗記した。 = Sur un cahier, on écrit : 書く. 暗記 se fait dans la tête, sans papier.
+- かぎをどこに置いたのか、いくら考えても暗記できない。 = Où sont les clés ? On essaie de s'en souvenir : 思い出す. 暗記, c'est apprendre exprès.
 = 暗記（あんき） : apprendre par cœur. J'avais appris cinquante mots, et aucun n'est tombé à l'examen.
 
 # ub-jiman | usage | 3 | 自慢|じまん
 ? 【自慢】
 + 隣の人は、息子が有名な大学に入ったことを自慢している。
-- コンサートが終わると、客はみんな立って大きな自慢をした。 = On applaudit : 拍手
-- 初めての仕事だが、一人でもうまくできる自慢がある。 = On se sent capable : 自信
-- 友達が結婚したので、みんなで集まって自慢した。 = On fête un événement : 祝う
+> « Se vanter » : 息子を自慢する, c'est dire à tous qu'il est très bon. Ici, il a une bonne université.
+- コンサートが終わると、客はみんな立って大きな自慢をした。 = Après un concert, on applaudit : 拍手. 自慢, c'est parler de ce dont on est fier.
+- 初めての仕事だが、一人でもうまくできる自慢がある。 = Quand on se sent capable, on a confiance en soi : 自信. 自慢, c'est le dire aux autres.
+- 友達が結婚したので、みんなで集まって自慢した。 = Un mariage se fête : 祝う. 自慢, c'est parler de ce dont on est fier.
 = 自慢（じまん） : se vanter, être fier. La personne d'à côté se vante que son fils soit entré dans une université connue.
 
 # ub-kanbyou | usage | 3 | 看病|かんびょう
 ? 【看病】
 + 熱を出した弟を、一晩中寝ないで看病した。
-- 医者は、父の足の骨を手術で看病してくれた。 = Un médecin soigne : 治療する
-- 母が会社にいる間、祖母が元気な妹を看病している。 = On s'occupe d'un enfant en bonne santé : 世話をする
-- この病院では、看病の予約をインターネットで取れる。 = Une consultation : 診察
+> « Veiller un malade » : 看病, c'est rester près de lui et l'aider. Ici, toute la nuit.
+- 医者は、父の足の骨を手術で看病してくれた。 = Un médecin opère, il soigne : 治療する. 看病 est fait par la famille.
+- 母が会社にいる間、祖母が元気な妹を看病している。 = La petite sœur va bien, 元気 : on s'occupe d'elle, 世話をする. 看病 se dit d'un malade.
+- この病院では、看病の予約をインターネットで取れる。 = Chez le médecin, on prend rendez-vous pour une consultation : 診察. 看病, c'est rester près d'un malade.
 = 看病（かんびょう） : veiller sur un malade. Mon petit frère avait de la fièvre, je l'ai veillé toute la nuit.
 
 # ub-tantou | usage | 3 | 担当|たんとう
 ? 【担当】
 + 私はこの会社で、新しい社員の教育を担当している。
-- 兄は大きな荷物を両手に担当して、駅の階段を上った。 = On porte un bagage : 持つ
-- 忙しい母に担当して、今日は姉が晩ご飯を作ってくれた。 = On fait la cuisine à la place de quelqu'un : 代わる
-- 事故の担当は、前をよく見ていなかった運転手にある。 = On dit qui est en faute : 責任
+> « Être chargé de » : 教育を担当する veut dire « c'est mon travail ». Ici, former les nouveaux.
+- 兄は大きな荷物を両手に担当して、駅の階段を上った。 = Un gros bagage se porte : 持つ. 担当 se dit d'un travail qu'on a reçu.
+- 忙しい母に担当して、今日は姉が晩ご飯を作ってくれた。 = La sœur cuisine à la place de la mère : 代わる. 担当 se dit d'un travail qu'on a reçu.
+- 事故の担当は、前をよく見ていなかった運転手にある。 = Le conducteur est en faute, c'est sa responsabilité : 責任. 担当 se dit d'un travail.
 = 担当（たんとう） : être chargé d'un travail. Dans cette entreprise, je m'occupe de former les nouveaux.
 
 # ub-kengaku | usage | 3 | 見学|けんがく
 ? 【見学】
 + 小学生たちが、チョコレートを作る工場を見学した。
-- 夏休みに、田舎に住んでいる祖母を見学するつもりだ。 = On va voir quelqu'un : 訪ねる
-- 昨日の夜は、家族そろってテレビでドラマを見学した。 = On regarde la télé : 見る
-- 姉は東京の大学で、フランスの歴史を見学している。 = On étudie une matière : 勉強する
+> « Visiter pour apprendre » : 工場を見学する se fait souvent avec l'école. Ici, une usine de chocolat.
+- 夏休みに、田舎に住んでいる祖母を見学するつもりだ。 = Une grand-mère, on va la voir : 訪ねる. 見学 se dit d'un lieu, pas d'une personne.
+- 昨日の夜は、家族そろってテレビでドラマを見学した。 = Une série se regarde à la télé : 見る. 見学, c'est aller sur place pour apprendre.
+- 姉は東京の大学で、フランスの歴史を見学している。 = L'histoire s'étudie : 勉強する. 見学, c'est aller sur place pour apprendre.
 = 見学（けんがく） : visiter un lieu pour apprendre. Des écoliers ont visité une usine de chocolat.
 
 # ub-shouryaku | usage | 3 | 省略|しょうりゃく
 ? 【省略】
 + 住所を書くとき、県の名前は省略してもかまいません。
-- スカートが長いので、店で五センチ省略してもらった。 = On raccourcit un vêtement : 短くする
-- 着なくなった古い服を、まとめて省略した。 = On jette : 捨てる
-- 健康のために、毎日飲む酒の量を省略している。 = On diminue une quantité : 減らす
+> « Ne pas écrire » : 名前を省略する, c'est laisser une partie de côté. Ici, dans une adresse.
+- スカートが長いので、店で五センチ省略してもらった。 = Une jupe se raccourcit : 短くする. 省略 se dit d'un texte ou d'une explication.
+- 着なくなった古い服を、まとめて省略した。 = De vieux vêtements se jettent : 捨てる. 省略 se dit d'un texte ou d'une explication.
+- 健康のために、毎日飲む酒の量を省略している。 = Une quantité d'alcool se diminue : 減らす. 省略 se dit d'un texte ou d'une explication.
 = 省略（しょうりゃく） : omettre une partie d'un texte, d'un discours. Quand vous écrivez l'adresse, vous pouvez omettre le nom de la préfecture.
 
 # ub-oufuku | usage | 3 | 往復|おうふく
 ? 【往復】
 + 家から会社まで、往復で二時間もかかる。
-- 友達から手紙が来たのに、まだ往復していない。 = On répond à une lettre : 返事をする
-- 旅行が終わって、昨日の夜遅く家に往復した。 = On rentre, c'est un seul trajet : 帰る、戻る
-- 試験の問題は、紙の往復に印刷してあります。 = Les deux faces d'une feuille : 両面
+> « Aller-retour » : 往復で二時間 compte les deux trajets. Ici, entre la maison et le bureau.
+- 友達から手紙が来たのに、まだ往復していない。 = À une lettre, on répond : 返事をする. 往復 se dit d'un trajet, aller et retour.
+- 旅行が終わって、昨日の夜遅く家に往復した。 = Après un voyage, on rentre, un seul trajet : 帰る. 往復 compte l'aller et le retour.
+- 試験の問題は、紙の往復に印刷してあります。 = Les deux côtés d'une feuille se disent 両面. 往復 se dit d'un trajet.
 = 往復（おうふく） : aller-retour. De chez moi au bureau, il faut bien deux heures aller-retour.
 
 # ub-koukai | usage | 3 | 後悔|こうかい
 ? 【後悔】
 + 若いときにもっと本を読めばよかったと、後悔している。
-- 遅れて来た彼は、「本当にすみません」と私に後悔した。 = On demande pardon : 謝る
-- 国を離れて十年、母が作るスープの味を後悔している。 = Quelque chose nous manque : 懐かしく思う
-- 楽しみにしていた花火が雨で中止になって、後悔だった。 = On n'y est pour rien, c'est dommage : 残念
+> « Regretter » : 後悔 se dit de ce qu'on a mal fait ou pas fait. Il aurait dû lire plus.
+- 遅れて来た彼は、「本当にすみません」と私に後悔した。 = En retard, on demande pardon : 謝る. 後悔 se sent dans son cœur.
+- 国を離れて十年、母が作るスープの味を後悔している。 = La soupe de sa mère lui manque : 懐かしい. 後悔 se dit de ce qu'on a mal fait.
+- 楽しみにしていた花火が雨で中止になって、後悔だった。 = Un feu d'artifice annulé, c'est dommage : 残念. 後悔 se dit de sa propre faute, pas de la pluie.
 = 後悔（こうかい） : regretter ce qu'on a fait ou pas fait. Je regrette de ne pas avoir lu davantage quand j'étais jeune.
 
 # ub-kesseki | usage | 3 | 欠席|けっせき
 ? 【欠席】
 + 用事があって、昨日のクラス会は欠席した。
-- 朝ご飯を欠席すると、昼まで力が出ない。 = On saute un repas : 抜く
-- 会議室に行ったら、いすが二つ欠席していた。 = Il manque des chaises : 足りない
-- 彼は去年会社を欠席して、今は自分の店を持っている。 = On quitte son emploi : 辞める
+> « Être absent » : クラス会を欠席する, c'est ne pas venir à une réunion ou à un cours.
+- 朝ご飯を欠席すると、昼まで力が出ない。 = Un petit déjeuner se saute : 抜く. 欠席 se dit d'une personne absente.
+- 会議室に行ったら、いすが二つ欠席していた。 = Deux chaises manquent : 足りない. 欠席 se dit d'une personne absente.
+- 彼は去年会社を欠席して、今は自分の店を持っている。 = Son entreprise, il l'a quittée pour toujours : 辞める. 欠席 se dit d'une réunion ou d'un cours.
 = 欠席（けっせき） : ne pas assister à un cours, une réunion. J'avais à faire, je ne suis pas allé hier à la réunion d'anciens élèves.
 
 # ub-hansei | usage | 3 | 反省|はんせい
 ? 【反省】
 + 友達にひどいことを言ってしまって、反省している。
-- 将来どんな仕事がしたいか、よく反省してください。 = On réfléchit à l'avenir, sans faute commise : 考える
-- 鏡に反省した光が目に入って、まぶしかった。 = La lumière se reflète : 反射する
-- 約束の時間に三十分も遅れて、友達に反省した。 = On s'excuse auprès de quelqu'un : 謝る
+> « Regretter sa faute » : 反省, c'est voir qu'on a mal agi. Il a été méchant avec un ami.
+- 将来どんな仕事がしたいか、よく反省してください。 = À son futur métier, on réfléchit : 考える. 反省 se fait après une faute.
+- 鏡に反省した光が目に入って、まぶしかった。 = Un miroir renvoie la lumière : 反射する. 反省 se fait après une faute.
+- 約束の時間に三十分も遅れて、友達に反省した。 = À un ami, on demande pardon : 謝る. 反省 se fait dans sa tête, sans rien dire à personne.
 = 反省（はんせい） : reconnaître ses torts en y repensant. J'ai dit des choses dures à un ami, et je m'en veux.
 
 # ub-enchou | usage | 3 | 延長|えんちょう
 ? 【延長】
 + 客が多いので、店を開けておく時間を一時間延長した。
-- 雨のため、運動会は来週の日曜日に延長された。 = On reporte à un autre jour : 延期する
-- しばらく切らなかったので、髪が五センチも延長した。 = Les cheveux poussent : 伸びる
-- 道が混んで、バスが三十分延長したので遅刻した。 = Un bus a du retard : 遅れる
+> « Prolonger » : 一時間延長する veut dire « rester ouvert une heure de plus ». Il y a trop de clients.
+- 雨のため、運動会は来週の日曜日に延長された。 = Une fête faite un autre jour est reportée : 延期する. 延長, c'est durer plus longtemps.
+- しばらく切らなかったので、髪が五センチも延長した。 = Des cheveux poussent : 伸びる. 延長 se dit du temps, et quelqu'un le décide.
+- 道が混んで、バスが三十分延長したので遅刻した。 = Un bus a du retard : 遅れる. 延長 se dit d'une durée qu'on allonge exprès.
 = 延長（えんちょう） : prolonger une durée. Il y a tellement de clients que le magasin ferme une heure plus tard.
 
 # ub-gokai | usage | 3 | 誤解|ごかい
 ? 【誤解】
 + 言い方が悪かったので、彼女に誤解されてしまった。
-- 居間の時計は、五分ぐらい誤解しているようだ。 = Une montre n'est pas à l'heure : 遅れる
-- 急いでいたので、友達のくつを誤解してはいてしまった。 = On prend une chose pour une autre : まちがえる
-- 兄の話は本当なのかと、家族みんなが誤解している。 = On a des doutes : 疑う
+> « Mal comprendre » : 誤解される veut dire « elle a compris autre chose ». Il s'est mal exprimé.
+- 居間の時計は、五分ぐらい誤解しているようだ。 = Une horloge a cinq minutes de retard : 遅れる. 誤解 se dit d'une personne.
+- 急いでいたので、友達のくつを誤解してはいてしまった。 = Les chaussures d'un autre, on les prend par erreur : まちがえる. 誤解, c'est mal comprendre quelqu'un.
+- 兄の話は本当なのかと、家族みんなが誤解している。 = La famille n'y croit pas trop, elle a des doutes : 疑う. 誤解, c'est mal comprendre quelqu'un.
 = 誤解（ごかい） : mal comprendre ce que l'autre voulait dire. Je me suis mal exprimé, et elle a mal compris.
 
 # ub-meiwaku | usage | 3 | 迷惑|めいわく
 ? 【迷惑】
 + 夜遅くピアノを弾くと、近所の人の迷惑になる。
-- 試験に落ちるのではないかと迷惑で、よく眠れない。 = On est inquiet : 心配
-- この機械は使い方が迷惑で、説明書を読んでも分からない。 = Un mode d'emploi compliqué : 複雑
-- 長い間母に会えなくて、とても迷惑な気持ちだ。 = Quelqu'un nous manque : 寂しい
+> « Gêne » : 近所の迷惑になる veut dire « déranger les voisins ». Ici, avec le piano.
+- 試験に落ちるのではないかと迷惑で、よく眠れない。 = Quand on a peur de rater, on est inquiet : 心配. 迷惑 est ce qui dérange les autres.
+- この機械は使い方が迷惑で、説明書を読んでも分からない。 = Une machine difficile est compliquée : 複雑. 迷惑 est ce qui dérange les autres.
+- 長い間母に会えなくて、とても迷惑な気持ちだ。 = Sans sa mère, on se sent seul : 寂しい. 迷惑 est ce qui dérange les autres.
 = 迷惑（めいわく） : gêne causée aux autres. Jouer du piano tard le soir dérange les voisins.
 
 # ub-tsuuyaku | usage | 3 | 通訳|つうやく
 ? 【通訳】
 + 社長が外国の客と話すときは、いつも私が通訳をしている。
-- この小説は人気があって、三十か国語に通訳されている。 = On traduit un livre, à l'écrit : 翻訳する
-- 分からない言葉があったら、辞書で通訳してください。 = On cherche un mot : 調べる
-- 先生は、算数の問題の考え方をゆっくり通訳してくれた。 = On explique : 説明する
+> « Interpréter » : 通訳, c'est traduire en parlant. Ici, entre le directeur et ses clients.
+- この小説は人気があって、三十か国語に通訳されている。 = Un roman se traduit par écrit : 翻訳する. 通訳 se fait en parlant.
+- 分からない言葉があったら、辞書で通訳してください。 = Un mot se cherche dans le dictionnaire : 調べる. 通訳, c'est traduire ce que quelqu'un dit.
+- 先生は、算数の問題の考え方をゆっくり通訳してくれた。 = Un problème de calcul s'explique : 説明する. 通訳, c'est traduire ce que quelqu'un dit.
 = 通訳（つうやく） : traduire à l'oral entre deux personnes. Quand le directeur parle avec des clients étrangers, c'est moi qui interprète.
 
 # ub-chuumoku | usage | 3 | 注目|ちゅうもく
 ? 【注目】
 + この若い作家は、今、世界中から注目されている。
-- かぜをひかないように、体に注目してください。 = On prend soin de soi : 気をつける
-- 大切なことなので、忘れないように手帳に注目した。 = On prend des notes : 書く、メモする
-- 駅前で、いなくなった犬を一日中注目した。 = On cherche : 探す
+> « Regarder avec intérêt » : 世界中から注目される veut dire « tout le monde s'intéresse à lui ».
+- かぜをひかないように、体に注目してください。 = De sa santé, on prend soin : 気をつける. 注目 se dit de ce qui attire les regards.
+- 大切なことなので、忘れないように手帳に注目した。 = Dans un carnet, on écrit : 書く. 注目 se dit de ce qui attire les regards.
+- 駅前で、いなくなった犬を一日中注目した。 = Un chien perdu se cherche : 探す. 注目 se dit de ce qui attire les regards.
 = 注目（ちゅうもく） : porter son attention sur ce qui intéresse. Ce jeune écrivain attire en ce moment les regards du monde entier.
 
 # ub-kyoka | usage | 3 | 許可|きょか
 ? 【許可】
 + 先生の許可をもらって、教室の写真を撮った。
-- 兄は、車の許可を取るために学校に通っている。 = Le permis de conduire : 免許
-- 何度も謝ったら、友達はやっと私を許可してくれた。 = On pardonne : 許す
-- 会議では、彼の意見に許可する人が多かった。 = On est d'accord : 賛成する
+> « Autorisation » : 許可をもらう veut dire « avoir le droit ». Il pouvait donc prendre des photos.
+- 兄は、車の許可を取るために学校に通っている。 = Pour conduire, il faut un permis : 免許. 許可 est l'accord donné par quelqu'un.
+- 何度も謝ったら、友達はやっと私を許可してくれた。 = Après des excuses, on pardonne : 許す. 許可, c'est donner le droit de faire.
+- 会議では、彼の意見に許可する人が多かった。 = Une opinion, on est d'accord avec elle : 賛成する. 許可, c'est donner le droit de faire.
 = 許可（きょか） : autorisation. Avec l'accord du professeur, j'ai pris des photos de la salle de classe.
 
 # ub-fusoku | usage | 3 | 不足|ふそく
 ? 【不足】
 + 最近仕事が忙しくて、寝る時間が不足している。
-- 昨日の授業を不足したので、友達にノートを借りた。 = On manque un cours : 欠席する
-- 駅まで走ったのに、いつもの電車を不足してしまった。 = On manque son train : 逃す
-- 国の家族に会えなくて、一人の夜はとても不足だ。 = La famille nous manque : 寂しい
+> « Manquer » : 時間が不足する veut dire « il n'y en a pas assez ». Ici, le sommeil.
+- 昨日の授業を不足したので、友達にノートを借りた。 = Un cours où l'on n'est pas allé : 欠席する. 不足 dit qu'une quantité est trop petite.
+- 駅まで走ったのに、いつもの電車を不足してしまった。 = Un train, on l'a raté : 逃す. 不足 dit qu'une quantité est trop petite.
+- 国の家族に会えなくて、一人の夜はとても不足だ。 = Loin de sa famille, on se sent seul : 寂しい. 不足 dit qu'une quantité est trop petite.
 = 不足（ふそく） : manquer, ne pas être en quantité suffisante. J'ai tant de travail que je manque de sommeil.
 
 # ub-yatou | usage | 3 | 雇う|やとう
 ? 【雇う】
 + 店が忙しくなったので、新しい店員を二人雇った。
-- 大学に入って、駅の近くに安いアパートを雇った。 = On loue un logement : 借りる
-- 姉は、来月から銀行に雇うことになっている。 = On travaille dans une banque : 勤める
-- 寒い日が続くので、朝からストーブを雇っている。 = On se sert d'un appareil : 使う
+> « Embaucher » : 店員を雇う se dit d'un magasin qui prend un employé et le paie.
+- 大学に入って、駅の近くに安いアパートを雇った。 = Un appartement se loue : 借りる. 雇う se dit d'une personne qu'on paie.
+- 姉は、来月から銀行に雇うことになっている。 = Dans une banque, on travaille : 勤める. 雇う, c'est l'inverse, prendre un employé.
+- 寒い日が続くので、朝からストーブを雇っている。 = Un poêle s'utilise : 使う. 雇う se dit d'une personne qu'on paie.
 = 雇う（やとう） : embaucher. Il y avait plus de travail au magasin, nous avons embauché deux vendeurs.
 
 # ub-fukumu | usage | 3 | 含む|ふくむ
 ? 【含む】
 + この旅行の料金には、朝食代も含まれている。
-- 何度も説明を聞いて、やっと使い方を含んだ。 = On comprend : 理解する
-- かばんに、財布と携帯電話を含んで出かけた。 = On met dans un sac : 入れる
-- 冬は、赤ちゃんの体を毛布で含んで寝かせる。 = On enveloppe : 包む
+> « Comprendre » (dans un prix) : 朝食代も含まれている veut dire « le petit déjeuner est déjà payé ».
+- 何度も説明を聞いて、やっと使い方を含んだ。 = Un mode d'emploi se comprend : 理解する. 含む se dit de ce qui fait partie d'un tout.
+- かばんに、財布と携帯電話を含んで出かけた。 = Dans un sac, on met des affaires : 入れる. 含む se dit de ce qui fait partie d'un tout.
+- 冬は、赤ちゃんの体を毛布で含んで寝かせる。 = Un bébé s'enveloppe dans une couverture : 包む. 含む se dit de ce qui fait partie d'un tout.
 = 含む（ふくむ） : comprendre, inclure. Le petit déjeuner est compris dans le prix de ce voyage.
 
 # ub-herasu | usage | 3 | 減らす|へらす
 ? 【減らす】
 + 医者に言われて、料理に使う塩の量を減らした。
-- エレベーターが来ないので、階段を減らして一階へ行った。 = On descend un escalier : 降りる
-- 髪が長くなったので、肩まで短く減らしてもらった。 = On coupe les cheveux : 切る
-- 答えがまちがっていたので、消しゴムで減らした。 = On efface : 消す
+> « Diminuer » : 塩の量を減らす veut dire « en mettre moins ». Le médecin l'a demandé.
+- エレベーターが来ないので、階段を減らして一階へ行った。 = Un escalier se descend : 降りる. 減らす se dit d'une quantité ou d'un nombre.
+- 髪が長くなったので、肩まで短く減らしてもらった。 = Des cheveux se coupent : 切る. 減らす se dit d'une quantité ou d'un nombre.
+- 答えがまちがっていたので、消しゴムで減らした。 = Une réponse fausse s'efface : 消す. 減らす se dit d'une quantité ou d'un nombre.
 = 減らす（へらす） : réduire une quantité. Sur le conseil du médecin, je mets moins de sel dans mes plats.
 
 # ub-kakusu | usage | 3 | 隠す|かくす
 ? 【隠す】
 + 母に見つからないように、悪い点のテストを隠した。
-- どこかで財布を隠してしまったので、交番に行った。 = On perd quelque chose : なくす、落とす
-- 部屋を出るときは、忘れずに電気を隠してください。 = On éteint la lumière : 消す
-- 子供が寒くないように、上から毛布を隠した。 = On met une couverture sur quelqu'un : かける
+> « Cacher » : 隠す, c'est mettre une chose là où personne ne la voit. Ici, une mauvaise note.
+- どこかで財布を隠してしまったので、交番に行った。 = Un portefeuille qu'on ne trouve plus est perdu : なくす. 隠す se fait exprès.
+- 部屋を出るときは、忘れずに電気を隠してください。 = Une lumière s'éteint : 消す. 隠す, c'est mettre une chose là où personne ne la voit.
+- 子供が寒くないように、上から毛布を隠した。 = Une couverture se met sur un enfant : かける. 隠す, c'est mettre une chose là où personne ne la voit.
 = 隠す（かくす） : cacher. J'ai caché mon mauvais contrôle pour que ma mère ne le trouve pas.
 
 # ub-yaburu | usage | 3 | 破る|やぶる
 ? 【破る】
 + 弟は約束を破って、一日中ゲームをしていた。
-- 階段で転んで、足の骨を破ってしまった。 = Un os se casse : 折る
-- 皿を洗っているとき、コップを落として破った。 = Un verre se brise : 割る
-- 父のカメラを勝手に使って、破ってしまった。 = Un appareil ne marche plus : 壊す
+> « Ne pas tenir » : 約束を破る veut dire « ne pas faire ce qu'on a promis ». Il a joué.
+- 階段で転んで、足の骨を破ってしまった。 = Un os se casse : 折る. 破る se dit d'une promesse, d'une règle ou de papier.
+- 皿を洗っているとき、コップを落として破った。 = Un verre se casse : 割る. 破る se dit d'une promesse, d'une règle ou de papier.
+- 父のカメラを勝手に使って、破ってしまった。 = Un appareil photo se casse : 壊す. 破る se dit d'une promesse, d'une règle ou de papier.
 = 破る（やぶる） : déchirer, ne pas tenir une promesse. Mon petit frère a manqué à sa parole et a joué toute la journée.
 
 # ub-tameru | usage | 3 | 溜める|ためる
 ? 【ためる】
 + ストレスをためないように、週末は体を動かしている。
-- 信号が赤になったら、必ず車をためてください。 = On arrête sa voiture : 止める
-- 先生は、学生を体育館にためて話をした。 = On rassemble des gens : 集める
-- 寒い日は、シャツを二枚ためて着ている。 = On met l'un sur l'autre : 重ねる
+> « Laisser s'accumuler » : ストレスをためない, c'est ne pas garder sa fatigue en soi. Il fait du sport.
+- 信号が赤になったら、必ず車をためてください。 = Au feu rouge, on arrête la voiture : 止める. ためる se dit de ce qui augmente peu à peu.
+- 先生は、学生を体育館にためて話をした。 = Des élèves se rassemblent : 集める. ためる se dit d'argent, d'eau ou de fatigue.
+- 寒い日は、シャツを二枚ためて着ている。 = Deux chemises se mettent l'une sur l'autre : 重ねる. ためる se dit de ce qui augmente peu à peu.
 = ためる : accumuler. Pour ne pas accumuler de stress, je bouge le week-end.
 
 # ub-niau | usage | 3 | 似合う|にあう
 ? 【似合う】
 + その青いネクタイは、あなたによく似合いますね。
-- この薬は、頭の痛みによく似合います。 = Un médicament est efficace : 効く
-- 私の考えは、彼の考えとよく似合っています。 = Deux idées se ressemblent : 似る
-- このかぎはドアに似合わなくて、開けられません。 = Une clé ne correspond pas : 合う
+> « Aller bien » : ネクタイが似合う veut dire « elle vous rend beau ». Ici, une cravate bleue.
+- この薬は、頭の痛みによく似合います。 = Un médicament agit : 効く. 似合う se dit d'un vêtement ou d'une couleur.
+- 私の考えは、彼の考えとよく似合っています。 = Deux idées se ressemblent : 似る, écrit avec le même kanji. 似合う se dit d'un vêtement ou d'une couleur.
+- このかぎはドアに似合わなくて、開けられません。 = Une clé ne va pas dans la porte : 合わない. 似合う se dit d'un vêtement ou d'une couleur.
 = 似合う（にあう） : aller bien à quelqu'un. Cette cravate bleue vous va très bien.
 
 # ub-azukeru | usage | 3 | 預ける|あずける
 ? 【預ける】
 + 出かける間、大きな荷物をホテルに預けた。
-- 財布を忘れた友達に、千円預けてあげた。 = On prête de l'argent : 貸す
-- 図書館で借りた本は、金曜日までに預けてください。 = On rend un livre : 返す
-- 先生に、旅行で買ったお土産を預けて喜ばれた。 = On donne, on ne reprendra pas : あげる
+> « Laisser, confier » : 荷物を預ける, c'est le donner à garder, puis le reprendre. Ici, à l'hôtel.
+- 財布を忘れた友達に、千円預けてあげた。 = De l'argent à un ami se prête : 貸す. 預ける, c'est donner une chose à garder.
+- 図書館で借りた本は、金曜日までに預けてください。 = Un livre emprunté se rend : 返す. 預ける, c'est donner une chose à garder.
+- 先生に、旅行で買ったお土産を預けて喜ばれた。 = Un cadeau de voyage se donne : あげる. 預ける, c'est donner à garder, on reprend après.
 = 預ける（あずける） : confier, laisser en garde. J'ai laissé ma grosse valise à l'hôtel pendant ma sortie.
 
 # ub-fuku | usage | 3 | 拭く|ふく
 ? 【拭く】
 + ぬれたテーブルを、きれいなタオルで拭いた。
-- 汚れたシャツを、洗濯機に入れて拭いた。 = On lave du linge : 洗う
-- 庭に落ちた葉を、ほうきで拭いて集めた。 = On balaie : 掃く
-- 寝る前に、歯ブラシでていねいに歯を拭いた。 = On se brosse les dents : 磨く
+> « Essuyer » : テーブルを拭く se fait avec une serviette. L'eau est partie.
+- 汚れたシャツを、洗濯機に入れて拭いた。 = Dans la machine, le linge se lave : 洗う. 拭く se fait en passant un tissu dessus.
+- 庭に落ちた葉を、ほうきで拭いて集めた。 = Des feuilles se balaient : 掃く. 拭く se fait en passant un tissu dessus.
+- 寝る前に、歯ブラシでていねいに歯を拭いた。 = Des dents se brossent : 磨く. 拭く se fait en passant un tissu dessus.
 = 拭く（ふく） : essuyer. J'ai essuyé la table mouillée avec une serviette propre.
 
 # ub-uketoru | usage | 3 | 受け取る|うけとる
 ? 【受け取る】
 + 留守の間に届いた荷物を、隣の人が受け取ってくれた。
-- 弟は来週の土曜日に、大学の試験を受け取る。 = On passe un examen : 受ける
-- 週末に友達を家に五人受け取って、食事をした。 = On reçoit des invités : 招待する
-- 自転車で転んで、足に大きなけがを受け取った。 = On se blesse : する
+> « Recevoir » : 荷物を受け取る se dit d'une chose qu'on nous donne. Ici, le colis du voisin.
+- 弟は来週の土曜日に、大学の試験を受け取る。 = Un examen se passe : 受ける. 受け取る se dit d'une chose qu'on prend dans ses mains.
+- 週末に友達を家に五人受け取って、食事をした。 = Des amis s'invitent : 招待する. 受け取る se dit d'une chose, pas de personnes.
+- 自転車で転んで、足に大きなけがを受け取った。 = Une blessure se dit けがをする. 受け取る se dit d'une chose qu'on prend dans ses mains.
 = 受け取る（うけとる） : recevoir en main propre. La personne d'à côté a pris le colis arrivé en mon absence.
 
 # ub-utagau | usage | 3 | 疑う|うたがう
 ? 【疑う】
 + あまりに安いので、本物かどうか疑ってしまった。
-- 将来どんな仕事をするか、時間をかけて疑ってから決めたい。 = On réfléchit : 考える
-- 分からないことは、いつでも先生に疑ってください。 = On pose une question : 聞く、質問する
-- 赤い服と青い服のどちらを買うか、一時間も疑った。 = On hésite : 迷う
+> « Douter » : 本物かどうか疑う veut dire « penser que c'est peut-être faux ». Le prix était trop bas.
+- 将来どんな仕事をするか、時間をかけて疑ってから決めたい。 = À son futur métier, on réfléchit : 考える. 疑う, c'est ne pas croire.
+- 分からないことは、いつでも先生に疑ってください。 = À un professeur, on pose une question : 聞く. 疑う, c'est ne pas croire.
+- 赤い服と青い服のどちらを買うか、一時間も疑った。 = Entre deux vêtements, on hésite : 迷う. 疑う, c'est ne pas croire.
 = 疑う（うたがう） : douter, soupçonner. C'était si bon marché que je me suis demandé si c'était un vrai.
 
 # ub-shinjiru | usage | 3 | 信じる|しんじる
 ? 【信じる】
 + だれが何と言っても、私は兄の話を信じる。
-- 田中さんは、たぶん今日は来ないと信じます。 = Une simple supposition : 思う
-- 神社へ行って、家族みんなの健康を信じた。 = On prie pour quelque chose : 祈る
-- 仕事に行く間、子供の世話を母に信じている。 = On confie une tâche : 頼む、任せる
+> « Croire » : 兄の話を信じる veut dire « penser qu'il dit vrai ». Même si les autres disent non.
+- 田中さんは、たぶん今日は来ないと信じます。 = « Il ne viendra sans doute pas » est une simple idée : 思う. 信じる, c'est être sûr.
+- 神社へ行って、家族みんなの健康を信じた。 = Au sanctuaire, on prie : 祈る. 信じる, c'est penser qu'une chose est vraie.
+- 仕事に行く間、子供の世話を母に信じている。 = Un enfant se confie à sa grand-mère : 頼む. 信じる, c'est penser qu'une chose est vraie.
 = 信じる（しんじる） : croire, avoir confiance. Quoi qu'on dise, je crois ce que raconte mon frère.
 
 # ub-sasou | usage | 3 | 誘う|さそう
 ? 【誘う】
 + 新しく入った人を誘って、昼ご飯を食べに行った。
-- 道に迷ったので、交番で駅までの行き方を誘った。 = On demande son chemin : 聞く、尋ねる
-- 手をあげて店員を誘って、カレーとサラダを注文した。 = On appelle le serveur : 呼ぶ
-- 手が離せなかったので、妹に皿を洗うように誘った。 = On demande un service : 頼む
+> « Proposer de venir » : 人を誘う, c'est l'inviter à faire quelque chose ensemble. Ici, déjeuner.
+- 道に迷ったので、交番で駅までの行き方を誘った。 = Son chemin se demande : 聞く. 誘う, c'est proposer de faire quelque chose ensemble.
+- 手をあげて店員を誘って、カレーとサラダを注文した。 = Un serveur s'appelle : 呼ぶ. 誘う, c'est proposer de faire quelque chose ensemble.
+- 手が離せなかったので、妹に皿を洗うように誘った。 = Une aide se demande : 頼む. 誘う, c'est faire ensemble, or la sœur lave seule.
 = 誘う（さそう） : proposer de faire quelque chose ensemble. J'ai proposé à la personne qui vient d'arriver d'aller déjeuner.
 
 # ub-tayoru | usage | 3 | 頼る|たよる
 ? 【頼る】
 + 困ったときに頼ることができる友達が、一人いる。
-- 喫茶店に入って、紅茶とケーキを頼った。 = On passe commande : 頼む
-- 明日出かけるかどうかは、天気に頼ります。 = Ça dépend du temps : よる
-- 彼女なら必ず来ると頼って、二時間も待った。 = On en est sûr : 信じる
+> « Compter sur » : 友達に頼る, c'est lui demander de l'aide quand ça va mal.
+- 喫茶店に入って、紅茶とケーキを頼った。 = Un gâteau se commande : 頼む, écrit avec le même kanji. 頼る, c'est compter sur quelqu'un.
+- 明日出かけるかどうかは、天気に頼ります。 = « Cela dépend du temps » se dit 天気による. 頼る, c'est compter sur quelqu'un pour être aidé.
+- 彼女なら必ず来ると頼って、二時間も待った。 = Être sûr qu'elle viendra, c'est y croire : 信じる. 頼る, c'est compter sur quelqu'un pour être aidé.
 = 頼る（たよる） : compter sur l'aide de quelqu'un. J'ai un ami sur qui je peux compter en cas de problème.
 
 # ub-shitagau | usage | 3 | 従う|したがう
 ? 【従う】
 + 火事のときは、係の人の指示に従ってください。
-- 妹は、毎週日曜の夜にこのドラマに従っている。 = On suit une série : 見る
-- 今年は大学で、週に五つの授業に従っている。 = On suit des cours : 出る
-- 先生の話が速くて、途中から従えなくなった。 = On n'arrive plus à suivre : ついていく
+> « Obéir, suivre » : 指示に従う, c'est faire ce qu'on nous dit. Ici, pendant un incendie.
+- 妹は、毎週日曜の夜にこのドラマに従っている。 = Une série se regarde : 見る. 従う se dit d'un ordre ou d'une règle.
+- 今年は大学で、週に五つの授業に従っている。 = À un cours, on assiste : 出る. 従う se dit d'un ordre ou d'une règle.
+- 先生の話が速くて、途中から従えなくなった。 = Quand un professeur parle trop vite, on n'arrive plus à suivre : ついていけない. 従う se dit d'un ordre.
 = 従う（したがう） : obéir, se conformer à. En cas d'incendie, suivez les instructions du personnel.
 
 # ub-fusegu | usage | 3 | 防ぐ|ふせぐ
 ? 【防ぐ】
 + 事故を防ぐために、ここに信号が作られた。
-- 壁に開いた小さな穴を、紙で防いだ。 = On bouche un trou : ふさぐ
-- 隣の部屋の音楽が、弟の勉強を防いでいる。 = On dérange : じゃまする
-- 雨が部屋に入ってきたので、急いで窓を防いだ。 = On ferme une fenêtre : 閉める
+> « Empêcher » : 事故を防ぐ, c'est agir pour qu'il n'arrive pas. Ici, grâce à un feu.
+- 壁に開いた小さな穴を、紙で防いだ。 = Un trou se bouche : ふさぐ, un mot qui ressemble. 防ぐ se dit d'un accident ou d'une maladie.
+- 隣の部屋の音楽が、弟の勉強を防いでいる。 = La musique dérange le frère : じゃまする. 防ぐ se dit d'une chose mauvaise, comme un accident.
+- 雨が部屋に入ってきたので、急いで窓を防いだ。 = Une fenêtre se ferme : 閉める. 防ぐ se dit d'un accident ou d'une maladie.
 = 防ぐ（ふせぐ） : empêcher un malheur d'arriver. On a installé un feu ici pour éviter les accidents.
 
 # ub-sukuu | usage | 3 | 救う|すくう
 ? 【救う】
 + 川に落ちた子供を、近くにいた男の人が救った。
-- 書いたレポートを、パソコンに救っておいた。 = On enregistre un fichier : 保存する
-- 妹は毎晩、母が夕食を作るのを救っている。 = On donne un coup de main : 手伝う
-- 旅行に行くために、毎月一万円ずつ救っている。 = On met de l'argent de côté : 貯金する
+> « Sauver » : 子供を救う, c'est aider quelqu'un en danger. Il était tombé dans la rivière.
+- 書いたレポートを、パソコンに救っておいた。 = Un fichier s'enregistre : 保存する. 救う se dit d'une personne en danger.
+- 妹は毎晩、母が夕食を作るのを救っている。 = À la cuisine, on donne un coup de main : 手伝う. 救う se dit d'une personne en danger.
+- 旅行に行くために、毎月一万円ずつ救っている。 = De l'argent se met de côté : 貯金する. 救う se dit d'une personne en danger.
 = 救う（すくう） : sauver d'un danger. Un homme qui était tout près a sauvé un enfant tombé dans la rivière.
 
 # ub-akiru | usage | 3 | 飽きる|あきる
 ? 【飽きる】
 + 弟は、買ったばかりのゲームにもう飽きてしまった。
-- 朝から晩まで歩いて、足がすっかり飽きてしまった。 = Les jambes sont fatiguées : 疲れる
-- 大好きな歌手に会えると聞いて、うれしくて飽きた。 = On est tout excité : 興奮する
-- 楽しみにしていた試合が中止になって、みんな飽きた。 = On est déçu : がっかりする
+> « Se lasser » : ゲームに飽きる veut dire « ne plus s'y intéresser ». Il vient pourtant de l'acheter.
+- 朝から晩まで歩いて、足がすっかり飽きてしまった。 = Après une longue marche, on est fatigué : 疲れる. 飽きる, c'est ne plus aimer comme avant.
+- 大好きな歌手に会えると聞いて、うれしくて飽きた。 = Avant de voir son chanteur préféré, on est tout excité : 興奮する. 飽きる est le contraire.
+- 楽しみにしていた試合が中止になって、みんな飽きた。 = Un match annulé, on est déçu : がっかりする. 飽きる, c'est ne plus aimer comme avant.
 = 飽きる（あきる） : se lasser. Mon petit frère s'est déjà lassé du jeu qu'il vient d'acheter.
 
 # ub-miokuru | usage | 3 | 見送る|みおくる
 ? 【見送る】
 + 電車が見えなくなるまで、ホームで友達を見送った。
-- 国から来る両親を、空港の出口で見送った。 = On accueille à l'arrivée : 迎える
-- 国の祖父母に、毎月手紙を見送っている。 = On envoie du courrier : 送る、出す
-- 机の下を探して、やっとかぎを見送った。 = On trouve ce qu'on cherchait : 見つける
+> « Accompagner au départ » : 友達を見送る, c'est rester jusqu'à ce qu'il parte. Ici, sur le quai.
+- 国から来る両親を、空港の出口で見送った。 = Des parents qui arrivent, on va les chercher : 迎える. 見送る se dit de quelqu'un qui part.
+- 国の祖父母に、毎月手紙を見送っている。 = Une lettre s'envoie : 送る. 見送る se dit de quelqu'un qui part.
+- 机の下を探して、やっとかぎを見送った。 = Des clés perdues se retrouvent : 見つける. 見送る se dit de quelqu'un qui part.
 = 見送る（みおくる） : accompagner quelqu'un qui part. Je suis resté sur le quai jusqu'à ce que le train de mon ami disparaisse.
 
 # ub-medatsu | usage | 3 | 目立つ|めだつ
 ? 【目立つ】
 + 兄は背が高いので、人の多い所でも目立つ。
-- 今朝は五時に目立って、犬と散歩に出かけた。 = On se réveille : 目が覚める
-- 家の中を全部探したのに、かぎが目立たない。 = On ne trouve pas un objet : 見つかる
-- 目が悪いので、遠くの字がよく目立たない。 = On ne voit pas bien : 見える
+> « Se remarquer » : 目立つ se dit de ce qu'on voit tout de suite. Le frère est très grand.
+- 今朝は五時に目立って、犬と散歩に出かけた。 = Le matin, on se réveille : 目が覚める. 目立つ se dit de ce qu'on voit tout de suite.
+- 家の中を全部探したのに、かぎが目立たない。 = Des clés ne se trouvent pas : 見つからない. 目立つ se dit de ce qu'on voit tout de suite.
+- 目が悪いので、遠くの字がよく目立たない。 = De loin, on ne voit pas bien les lettres : 見えない. 目立つ, c'est attirer l'œil.
 = 目立つ（めだつ） : se remarquer, attirer l'œil. Mon frère est grand, on le repère même dans la foule.
 
 # ub-oikosu | usage | 3 | 追い越す|おいこす
 ? 【追い越す】
 + 後ろから来た自転車が、私を追い越して行った。
-- 寝ていて、降りる駅を二つも追い越してしまった。 = On rate son arrêt : 乗り過ごす
-- この橋を追い越すと、右に大きな病院があります。 = On traverse un pont : 渡る
-- 約束の三時を追い越したのに、友達はまだ来ない。 = L'heure est passée : 過ぎる
+> « Doubler » : 自転車が私を追い越す veut dire « il passe devant moi ». Il venait de derrière.
+- 寝ていて、降りる駅を二つも追い越してしまった。 = Endormi dans le train, on rate son arrêt : 乗り過ごす. 追い越す, c'est passer devant quelqu'un.
+- この橋を追い越すと、右に大きな病院があります。 = Un pont se traverse : 渡る. 追い越す, c'est passer devant quelqu'un.
+- 約束の三時を追い越したのに、友達はまだ来ない。 = Trois heures sont passées : 過ぎる. 追い越す, c'est passer devant quelqu'un.
 = 追い越す（おいこす） : dépasser, doubler. Un vélo arrivé derrière moi m'a doublé.
 
 # ub-kasegu | usage | 3 | 稼ぐ|かせぐ
 ? 【稼ぐ】
 + 姉は、夜も働いて留学のためのお金を稼いだ。
-- 昨日の試合は、三対一で私たちのチームが稼いだ。 = On gagne un match : 勝つ
-- 商店街のくじで、大きなテレビを稼いだ。 = On gagne un lot : 当てる
-- 急いで歩いて、約束の時間より早く駅に稼いだ。 = On arrive à la gare : 着く
+> « Gagner » (de l'argent) : お金を稼ぐ, c'est l'avoir en travaillant. Ici, pour ses études.
+- 昨日の試合は、三対一で私たちのチームが稼いだ。 = Un match se gagne : 勝つ. 稼ぐ se dit de l'argent du travail.
+- 商店街のくじで、大きなテレビを稼いだ。 = Une télé à la loterie se gagne : 当てる. 稼ぐ se dit de l'argent du travail.
+- 急いで歩いて、約束の時間より早く駅に稼いだ。 = À la gare, on arrive : 着く. 稼ぐ se dit de l'argent du travail.
 = 稼ぐ（かせぐ） : gagner de l'argent en travaillant. Ma sœur travaillait même la nuit pour payer ses études à l'étranger.
 
 # ub-tatamu | usage | 3 | 畳む|たたむ
 ? 【たたむ】
 + 乾いたシャツをたたんで、引き出しに入れた。
-- 強い風で、庭の木の枝をたたまれてしまった。 = Une branche se casse : 折る
-- 次の角を右にたたむと、銀行があります。 = On tourne à droite : 曲がる
-- 寒くなってきたので、部屋の窓をたたんだ。 = On ferme une fenêtre : 閉める
+> « Plier » : シャツをたたむ se fait avant de le ranger. Ici, dans un tiroir.
+- 強い風で、庭の木の枝をたたまれてしまった。 = Une branche se casse : 折る. たたむ se dit d'un vêtement, d'une couverture ou d'un parapluie.
+- 次の角を右にたたむと、銀行があります。 = À droite, on tourne : 曲がる. たたむ se dit d'un vêtement, d'une couverture ou d'un parapluie.
+- 寒くなってきたので、部屋の窓をたたんだ。 = Une fenêtre se ferme : 閉める. たたむ se dit d'un vêtement, d'une couverture ou d'un parapluie.
 = たたむ : plier. J'ai plié la chemise sèche et je l'ai mise dans le tiroir.
 
 # ub-korobu | usage | 3 | 転ぶ|ころぶ
 ? 【転ぶ】
 + 雪の日に急いで歩いて、転んでしまった。
-- 兄は去年、大学の試験に転んでしまった。 = On rate un examen : 落ちる
-- 昨日の夜から、気温が五度も転んだ。 = La température tombe : 下がる
-- 今年の私の誕生日は、日曜日に転びます。 = Une date tombe un dimanche : 当たる
+> « Tomber » : 転ぶ se dit d'une personne qui marche ou court. Il y avait de la neige.
+- 兄は去年、大学の試験に転んでしまった。 = Un examen se rate : 落ちる. 転ぶ se dit d'une personne qui tombe par terre.
+- 昨日の夜から、気温が五度も転んだ。 = Une température baisse : 下がる. 転ぶ se dit d'une personne qui tombe par terre.
+- 今年の私の誕生日は、日曜日に転びます。 = Un anniversaire tombe un dimanche : 当たる. 転ぶ se dit d'une personne qui tombe par terre.
 = 転ぶ（ころぶ） : tomber en marchant ou en courant. J'ai marché trop vite un jour de neige et je suis tombé.
 
 # ub-moushikomu | usage | 3 | 申し込む|もうしこむ
 ? 【申し込む】
 + 来月の料理教室に、友達と二人で申し込んだ。
-- レストランで、魚の料理とスープを申し込んだ。 = On commande un plat : 注文する、頼む
-- お世話になった先生に、心からお礼を申し込んだ。 = On présente ses remerciements : 言う
-- 隣の人に、この漢字の読み方を申し込んだ。 = On demande un renseignement : 聞く
+> « S'inscrire » : 教室に申し込む, c'est donner son nom pour participer. Ici, à un cours de cuisine.
+- レストランで、魚の料理とスープを申し込んだ。 = Un plat se commande : 注文する. 申し込む se dit d'un cours, d'un examen ou d'un voyage.
+- お世話になった先生に、心からお礼を申し込んだ。 = Un merci se dit : お礼を言う. 申し込む se dit d'un cours, d'un examen ou d'un voyage.
+- 隣の人に、この漢字の読み方を申し込んだ。 = Une lecture de kanji se demande : 聞く. 申し込む se dit d'un cours, d'un examen ou d'un voyage.
 = 申し込む（もうしこむ） : s'inscrire. Un ami et moi nous sommes inscrits au cours de cuisine du mois prochain.
 
 # ub-tsumu | usage | 3 | 積む|つむ
 ? 【積む】
 + 引っ越しの荷物を、朝早くトラックに積んだ。
-- 駅前の銀行で、一万円札を千円札に積んでもらった。 = On fait de la monnaie : 両替する
-- 居間の壁に、家族の写真がたくさん積んである。 = Des photos sont au mur : 飾る
-- 寒かったので、セーターの上にコートを積んだ。 = On met un manteau : 着る
+> « Charger » : トラックに荷物を積む, c'est mettre les choses les unes sur les autres. Ils déménagent.
+- 駅前の銀行で、一万円札を千円札に積んでもらった。 = Un gros billet se change en petits : 両替する. 積む, c'est mettre des choses les unes sur les autres.
+- 居間の壁に、家族の写真がたくさん積んである。 = Des photos décorent un mur : 飾る. 積む, c'est mettre des choses les unes sur les autres.
+- 寒かったので、セーターの上にコートを積んだ。 = Un manteau se porte : 着る. 積む se dit de boîtes ou de livres.
 = 積む（つむ） : empiler, charger. Tôt le matin, nous avons chargé les cartons dans le camion.
 
 # ub-susumeru | usage | 3 | 勧める|すすめる
 ? 【勧める】
 + 先生に勧められて、この本を読み始めた。
-- 新しいパソコンがほしいと、父に勧めた。 = On demande une faveur : 頼む
-- 部屋が暑かったので、窓を少し勧めた。 = On ouvre la fenêtre : 開ける
-- 結婚式に、昔の友達を十人勧めた。 = On invite : 招待する
+> « Conseiller » : 本を勧める, c'est dire « lis-le, il est bien ». Ici, le professeur l'a fait.
+- 新しいパソコンがほしいと、父に勧めた。 = À son père, on demande un ordinateur : 頼む. 勧める, c'est conseiller une chose à l'autre.
+- 部屋が暑かったので、窓を少し勧めた。 = Une fenêtre s'ouvre : 開ける. 勧める, c'est conseiller une chose à l'autre.
+- 結婚式に、昔の友達を十人勧めた。 = À un mariage, on invite des amis : 招待する. 勧める, c'est conseiller une chose à l'autre.
 = 勧める（すすめる） : conseiller, recommander. Je me suis mis à lire ce livre sur le conseil de mon professeur.
 
 # ub-sasaeru | usage | 3 | 支える|ささえる
 ? 【支える】
 + 足の悪い祖父の体を、横から支えて歩いた。
-- 隣の部屋がうるさくて、もう支えることができない。 = On ne supporte plus un bruit : 我慢する
-- バスの中で、立っていたお年寄りに席を支えた。 = On cède sa place : 譲る
-- 駅まで来た友達を、家まで車で支えてあげた。 = On conduit quelqu'un : 送る
+> « Soutenir » : 体を支える, c'est tenir quelqu'un pour qu'il ne tombe pas. Le grand-père marche mal.
+- 隣の部屋がうるさくて、もう支えることができない。 = Un bruit, on n'arrive plus à le supporter : 我慢する. 支える, c'est empêcher de tomber.
+- バスの中で、立っていたお年寄りに席を支えた。 = Une place se laisse à une personne âgée : 譲る. 支える, c'est empêcher de tomber.
+- 駅まで来た友達を、家まで車で支えてあげた。 = Un ami se raccompagne en voiture : 送る. 支える, c'est empêcher de tomber.
 = 支える（ささえる） : soutenir. Mon grand-père marche mal, je l'ai soutenu par le côté.
 
 # ub-kiniiru | usage | 3 | 気に入る|きにいる
 ? 【気に入る】
 + 店で見たかばんが気に入って、すぐに買った。
-- 道が滑りやすいので、気に入って歩いてください。 = On fait attention : 気をつける
-- 入院した母のことが気に入って、仕事ができない。 = On est préoccupé : 気になる
-- 駅に着いてから、かさを忘れたことに気に入った。 = On s'aperçoit d'un oubli : 気がつく
+> « Plaire » : かばんが気に入る veut dire « je l'aime bien ». Il l'a acheté aussitôt.
+- 道が滑りやすいので、気に入って歩いてください。 = Sur une route qui glisse, on fait attention : 気をつける. 気に入る veut dire « plaire ».
+- 入院した母のことが気に入って、仕事ができない。 = Une mère à l'hôpital, on y pense sans arrêt : 気になる. 気に入る veut dire « plaire ».
+- 駅に着いてから、かさを忘れたことに気に入った。 = Un parapluie oublié, on s'en aperçoit : 気がつく. 気に入る veut dire « plaire ».
 = 気に入る（きにいる） : plaire. Le sac que j'ai vu au magasin m'a plu, je l'ai acheté tout de suite.
 
 # ub-ataeru | usage | 3 | 与える|あたえる
 ? 【与える】
 + その映画は、若い人たちに大きな影響を与えた。
-- 夜遅く友達に電話を与えて、怒られてしまった。 = On passe un coup de fil : かける
-- 来月、駅前のホールでコンサートを与えるそうだ。 = On donne un concert : 開く
-- 図書館に、先週借りた本を三冊与えてきた。 = On rend des livres : 返す
+> « Donner » : 影響を与える veut dire « changer les gens ». Ici, un film l'a fait.
+- 夜遅く友達に電話を与えて、怒られてしまった。 = Un coup de fil se dit 電話をかける. 与える se dit d'un effet, d'une chance ou d'une impression.
+- 来月、駅前のホールでコンサートを与えるそうだ。 = Un concert s'organise : ｛開|ひら｝く. 与える se dit d'un effet, d'une chance ou d'une impression.
+- 図書館に、先週借りた本を三冊与えてきた。 = Des livres empruntés se rendent : 返す. 与える, c'est donner pour de bon.
 = 与える（あたえる） : donner, accorder. Ce film a eu une grande influence sur les jeunes.
 
 # ub-kazoeru | usage | 3 | 数える|かぞえる
 ? 【数える】
 + バスに乗る前に、先生が学生の人数を数えた。
-- 困ったことがあると、いつも兄を数えてしまう。 = On compte sur quelqu'un : 頼る
-- 来年の春には国へ帰ろうと数えている。 = On compte faire quelque chose : 考える
-- ホテルの部屋が空いているかどうか、電話をかけて数えた。 = On vérifie : 確かめる
+> « Compter » : 人数を数える, c'est dire un, deux, trois… Ici, avant de partir en car.
+- 困ったことがあると、いつも兄を数えてしまう。 = Compter sur son frère se dit 頼る. 数える se fait seulement avec des nombres.
+- 来年の春には国へ帰ろうと数えている。 = Compter rentrer au pays se dit 考える. 数える se fait seulement avec des nombres.
+- ホテルの部屋が空いているかどうか、電話をかけて数えた。 = Une chambre libre se vérifie par téléphone : 確かめる. 数える se fait avec des nombres.
 = 数える（かぞえる） : compter un par un. Avant de monter dans le car, le professeur a compté les élèves.
 
 # ub-hakaru | usage | 3 | 測る|はかる
 ? 【測る】
 + カーテンを買う前に、窓の高さを測った。
-- この机は、長さが二メートル測ります。 = La table fait deux mètres : ある
-- 教室に学生が何人いるか、測ってください。 = On compte des personnes : 数える
-- 二つの店の値段を測って、安いほうで買った。 = On compare : 比べる
+> « Mesurer » : 高さを測る se fait avec un mètre. Ici, avant d'acheter des rideaux.
+- この机は、長さが二メートル測ります。 = Une table a deux mètres de long : 二メートルある. 測る se dit de la personne qui mesure.
+- 教室に学生が何人いるか、測ってください。 = Des élèves se comptent : 数える. 測る se dit d'une longueur ou d'une hauteur.
+- 二つの店の値段を測って、安いほうで買った。 = Des prix se comparent : 比べる. 測る se dit d'une longueur ou d'une hauteur.
 = 測る（はかる） : mesurer. Avant d'acheter les rideaux, j'ai mesuré la hauteur de la fenêtre.
 
 # ub-musubu | usage | 3 | 結ぶ|むすぶ
 ? 【結ぶ】
 + 走る前に、くつのひもをしっかり結んだ。
-- 寒いので、コートのボタンを全部結んだ。 = On ferme des boutons : かける
-- 車に乗ったら、シートベルトを結んでください。 = On attache sa ceinture : 締める
-- 台所の壁に、カレンダーをテープで結んだ。 = On fixe au mur avec du scotch : 貼る
+> « Nouer » : ひもを結ぶ se dit de lacets ou d'une ficelle. Il va courir.
+- 寒いので、コートのボタンを全部結んだ。 = Un bouton se ferme : かける. 結ぶ se dit de ce qu'on noue.
+- 車に乗ったら、シートベルトを結んでください。 = Une ceinture de voiture s'attache : 締める. 結ぶ se dit de ce qu'on noue.
+- 台所の壁に、カレンダーをテープで結んだ。 = Un calendrier se colle : 貼る. 結ぶ se dit de ce qu'on noue.
 = 結ぶ（むすぶ） : nouer. Avant de courir, j'ai bien noué mes lacets.
 
 # ub-hosu | usage | 3 | 干す|ほす
 ? 【干す】
 + 天気がよかったので、布団を外に干した。
-- 手を洗ったら、このタオルで干してください。 = On essuie ses mains : 拭く
-- シャワーのあと、ドライヤーで髪を干した。 = On sèche ses cheveux : 乾かす
-- 暑い中を一時間走ったら、のどが干した。 = On a soif : 渇く
+> « Mettre à sécher » : 布団を外に干す se fait au soleil. Il faisait beau.
+- 手を洗ったら、このタオルで干してください。 = Des mains s'essuient avec une serviette : 拭く. 干す, c'est mettre au soleil ou à l'air.
+- シャワーのあと、ドライヤーで髪を干した。 = Des cheveux se sèchent au sèche-cheveux : 乾かす. 干す, c'est mettre au soleil ou à l'air.
+- 暑い中を一時間走ったら、のどが干した。 = Quand on a couru, on a soif : のどが渇く. 干す se dit du linge.
 = 干す（ほす） : mettre à sécher au soleil, étendre. Il faisait beau, j'ai mis les futons à l'air.
 
 # ub-tachidomaru | usage | 3 | 立ち止まる|たちどまる
 ? 【立ち止まる】
 + 有名な絵の前で、多くの人が立ち止まった。
-- このバスは、大学の前でも立ち止まります。 = Un bus s'arrête : 止まる
-- 父は去年から、たばこを立ち止まっている。 = On arrête de fumer : やめる
-- 雪が立ち止まったら、買い物に行きましょう。 = La neige cesse : やむ
+> « S'arrêter de marcher » : 立ち止まる se dit d'une personne. Ici, devant un tableau.
+- このバスは、大学の前でも立ち止まります。 = Un bus s'arrête : 止まる. 立ち止まる se dit seulement de quelqu'un qui marche.
+- 父は去年から、たばこを立ち止まっている。 = Le tabac, on arrête : やめる. 立ち止まる se dit seulement de quelqu'un qui marche.
+- 雪が立ち止まったら、買い物に行きましょう。 = La neige cesse : やむ. 立ち止まる se dit seulement de quelqu'un qui marche.
 = 立ち止まる（たちどまる） : s'arrêter de marcher. Beaucoup de gens se sont arrêtés devant le tableau célèbre.
 
 # ub-yutaka | usage | 3 | 豊か|ゆたか
 ? 【豊か】
 + この地方は、海や山などの自然が豊かだ。
-- 今日は車が豊かで、道を渡るのが大変だ。 = Il y a beaucoup de voitures : 多い
-- 兄は力が豊かで、重い机も一人で運べる。 = On a de la force : 強い
-- 食べすぎたので、もうおなかが豊かだ。 = On n'a plus faim : いっぱい
+> « Riche » : 自然が豊か veut dire « il y a beaucoup de nature ». Ici, la mer et la montagne.
+- 今日は車が豊かで、道を渡るのが大変だ。 = Il y a beaucoup de voitures : 多い. 豊か est un compliment, et ces voitures gênent !
+- 兄は力が豊かで、重い机も一人で運べる。 = Quelqu'un a de la force : 力が強い. 豊か se dit de la nature ou de la vie.
+- 食べすぎたので、もうおなかが豊かだ。 = Après un gros repas, le ventre est plein : いっぱい. 豊か se dit de la nature ou de la vie.
 = 豊か（ゆたか） : riche, abondant. Cette région est riche en nature, entre mer et montagne.
 
 # ub-taikutsu | usage | 3 | 退屈|たいくつ
 ? 【退屈】
 + 話が長くて退屈だったので、途中で眠くなった。
-- 大切な試合に一点差で負けて、退屈で泣いてしまった。 = On enrage d'avoir perdu : 悔しい
-- 隣の犬の声が退屈で、夜中に何度も目が覚める。 = Un bruit dérange : うるさい
-- この荷物はとても退屈で、一人では二階まで運べない。 = Un bagage pèse lourd : 重い
+> « Ennuyeux » : 退屈 se dit d'une chose sans intérêt. L'histoire était longue, il a eu sommeil.
+- 大切な試合に一点差で負けて、退屈で泣いてしまった。 = Perdre d'un point est rageant : 悔しい. 退屈 se dit de ce qui n'est pas intéressant.
+- 隣の犬の声が退屈で、夜中に何度も目が覚める。 = Un chien la nuit est bruyant : うるさい. 退屈 se dit de ce qui n'est pas intéressant.
+- この荷物はとても退屈で、一人では二階まで運べない。 = Un bagage est lourd : 重い. 退屈 se dit de ce qui n'est pas intéressant.
 = 退屈（たいくつ） : ennuyeux, qui ne présente aucun intérêt. Le discours était long et ennuyeux, j'ai fini par avoir sommeil.
 
 # ub-shoujiki | usage | 3 | 正直|しょうじき
 ? 【正直】
 + 怒らないから、何をしたのか正直に話しなさい。
-- この道を正直に行くと、五分で駅に着きます。 = On va tout droit : まっすぐ
-- 今日のテストは、答えが全部正直で百点だった。 = Une réponse est juste : 正しい
-- 天気がいいので、遠くの山が正直に見える。 = On voit nettement : はっきり
+> « Franchement » : 正直に話す, c'est dire la vérité. On ne va pas le gronder.
+- この道を正直に行くと、五分で駅に着きます。 = Tout droit se dit まっすぐ. 正直 se dit d'une personne qui dit la vérité.
+- 今日のテストは、答えが全部正直で百点だった。 = Une réponse est juste : 正しい, écrit avec le même kanji. 正直 se dit d'une personne qui dit la vérité.
+- 天気がいいので、遠くの山が正直に見える。 = Une montagne se voit bien : はっきり. 正直 se dit d'une personne qui dit la vérité.
 = 正直（しょうじき） : honnête, franc. Je ne me fâcherai pas, alors dis-moi franchement ce que tu as fait.
 
 # ub-sekkyokuteki | usage | 3 | 積極的|せっきょくてき
 ? 【積極的】
 + 彼女は会議で、いつも積極的に意見を言う。
-- 試験の結果は積極的で、無事に合格していた。 = Un résultat positif : いい、よい
-- 駅前は、夜遅くまで店が開いていて積極的だ。 = Un quartier animé : にぎやか
-- この薬は積極的で、飲むとすぐに熱が下がる。 = Un remède efficace : 強い
+> « Avec énergie, sans attendre » : 積極的に意見を言う, c'est parler sans qu'on le demande.
+- 試験の結果は積極的で、無事に合格していた。 = Un résultat est bon : いい. 積極的 se dit d'une personne qui agit d'elle-même.
+- 駅前は、夜遅くまで店が開いていて積極的だ。 = Un quartier est animé : にぎやか. 積極的 se dit d'une personne qui agit d'elle-même.
+- この薬は積極的で、飲むとすぐに熱が下がる。 = Un médicament est fort : 強い. 積極的 se dit d'une personne qui agit d'elle-même.
 = 積極的（せっきょくてき） : qui prend les devants. En réunion, elle donne toujours son avis sans attendre qu'on le lui demande.
 
 # ub-natsukashii | usage | 3 | 懐かしい|なつかしい
 ? 【懐かしい】
 + 小学校の写真を見て、懐かしい気持ちになった。
-- 来月のコンサートが懐かしくて、早く行きたい。 = On se réjouit d'avance : 楽しみ
-- 冷蔵庫の中の牛乳は懐かしいので、飲まないでください。 = Le lait n'est plus frais : 古い
-- 初めて一人で外国へ行くので、少し懐かしい。 = On est inquiet : 不安、心配
+> « Qui rappelle le passé » : 懐かしい se dit d'un bon souvenir. Ici, une photo d'enfance.
+- 来月のコンサートが懐かしくて、早く行きたい。 = Un concert le mois prochain, on s'en réjouit : 楽しみ. 懐かしい se dit du passé.
+- 冷蔵庫の中の牛乳は懐かしいので、飲まないでください。 = Un lait à ne plus boire est vieux : 古い. 懐かしい se dit d'un bon souvenir.
+- 初めて一人で外国へ行くので、少し懐かしい。 = Un premier voyage seul inquiète : 不安. 懐かしい se dit de ce qu'on a déjà vécu.
 = 懐かしい（なつかしい） : qui rappelle de bons souvenirs. En voyant les photos de l'école primaire, j'ai ressenti de la nostalgie.
 
 # ub-shitashii | usage | 3 | 親しい|したしい
 ? 【親しい】
 + 結婚式には、親しい友達だけを呼んだ。
-- 駅に親しいアパートは、家賃が高い。 = Un logement proche de la gare : 近い
-- 店の人はとても親しくて、かさを貸してくれた。 = Quelqu'un de serviable : 親切
-- 母と妹は、電話の声がとても親しい。 = Deux voix se ressemblent : 似ている
+> « Proche » : 親しい友達 est un ami qu'on connaît bien. Eux seuls sont au mariage.
+- 駅に親しいアパートは、家賃が高い。 = Un appartement près de la gare est 近い. 親しい se dit des gens, pas des lieux.
+- 店の人はとても親しくて、かさを貸してくれた。 = Un vendeur qui prête un parapluie est gentil : 親切. 親しい se dit de gens qui se connaissent bien.
+- 母と妹は、電話の声がとても親しい。 = Deux voix se ressemblent : 似ている. 親しい se dit de gens qui se connaissent bien.
 = 親しい（したしい） : proche, intime. Je n'ai invité que mes amis proches au mariage.
 
 # ub-ayashii | usage | 3 | 怪しい|あやしい
 ? 【怪しい】
 + 夜、家の前に怪しい男がいたので、警察を呼んだ。
-- 大勢の人の前で転んで、怪しくて顔が赤くなった。 = On a honte : 恥ずかしい
-- 明日の面接のことを考えると、怪しくて眠れない。 = On s'inquiète : 心配
-- 高い所が怪しくて、窓から下を見ることができない。 = On a peur : 怖い
+> « Louche » : 怪しい男 est un homme qui fait peur, on ne sait pas ce qu'il veut. On appelle la police.
+- 大勢の人の前で転んで、怪しくて顔が赤くなった。 = Tomber devant tout le monde fait honte : 恥ずかしい. 怪しい se dit de ce qui paraît louche.
+- 明日の面接のことを考えると、怪しくて眠れない。 = Un entretien demain inquiète : 心配. 怪しい se dit de ce qui paraît louche.
+- 高い所が怪しくて、窓から下を見ることができない。 = Un endroit haut fait peur : 怖い. 怪しい se dit de ce qui paraît louche.
 = 怪しい（あやしい） : louche, suspect. Il y avait un homme suspect devant la maison la nuit, j'ai appelé la police.
 
 # ub-hageshii | usage | 3 | 激しい|はげしい
 ? 【激しい】
 + 雨が激しくなってきたので、車を止めて待った。
-- この学校は規則が激しくて、髪も染められない。 = Un règlement strict : 厳しい
-- 駅前の店は値段が激しくて、学生には買えない。 = Un prix élevé : 高い
-- 今朝のコーヒーは激しくて、砂糖を三つも入れた。 = Un café amer : 苦い
+> « Violent » : 雨が激しい se dit d'une très forte pluie. Il a arrêté la voiture.
+- この学校は規則が激しくて、髪も染められない。 = Un règlement est strict : 厳しい. 激しい se dit de la pluie, du vent ou d'un sport.
+- 駅前の店は値段が激しくて、学生には買えない。 = Un prix est élevé : 高い. 激しい se dit de la pluie, du vent ou d'un sport.
+- 今朝のコーヒーは激しくて、砂糖を三つも入れた。 = Un café est amer : 苦い. 激しい se dit de la pluie, du vent ou d'un sport.
 = 激しい（はげしい） : violent, intense. La pluie devenait violente, j'ai arrêté la voiture pour attendre.
 
 # ub-mazushii | usage | 3 | 貧しい|まずしい
 ? 【貧しい】
 + 家が貧しかったので、父は十五歳から働いていた。
-- 足をけがした犬が貧しくて、家に連れて帰った。 = On a pitié : かわいそう
-- 英語の点が貧しかったので、母に怒られた。 = Une mauvaise note : 悪い
-- 今日は雨のせいで、店に来る客の数が貧しい。 = Peu de clients : 少ない
+> « Pauvre » : 家が貧しい veut dire « la famille n'a pas d'argent ». Le père a travaillé tôt.
+- 足をけがした犬が貧しくて、家に連れて帰った。 = Un chien blessé fait pitié : かわいそう. 貧しい dit qu'on n'a pas d'argent.
+- 英語の点が貧しかったので、母に怒られた。 = Une note est mauvaise : 悪い. 貧しい dit qu'on n'a pas d'argent.
+- 今日は雨のせいで、店に来る客の数が貧しい。 = Peu de clients se dit 少ない. 貧しい dit qu'on n'a pas d'argent.
 = 貧しい（まずしい） : pauvre, sans argent. Ma famille était pauvre, mon père travaillait dès quinze ans.
 
 # ub-kuwashii | usage | 3 | 詳しい|くわしい
 ? 【詳しい】
 + この地図は詳しくて、小さい店の名前も書いてある。
-- 野菜は、小さい子供でも食べられるように詳しく切った。 = On coupe en petits morceaux : 細かく
-- 山田さんとは、毎日電話で話すほど詳しい。 = On est très amis : 親しい
-- 弟は手がとても詳しくて、何でも自分で作れる。 = Quelqu'un d'habile : 器用
+> « Détaillé » : 地図が詳しい veut dire « tout y est écrit ». Même les petits magasins.
+- 野菜は、小さい子供でも食べられるように詳しく切った。 = Des légumes se coupent en petits morceaux : 細かく. 詳しい se dit d'une carte ou d'une explication.
+- 山田さんとは、毎日電話で話すほど詳しい。 = Deux personnes qui se parlent chaque jour sont proches : 親しい. 詳しい se dit d'une explication.
+- 弟は手がとても詳しくて、何でも自分で作れる。 = Quelqu'un d'adroit est 器用. 詳しい se dit de ce qu'on sait, pas de ses mains.
 = 詳しい（くわしい） : détaillé, bien renseigné. Ce plan est détaillé, on y lit même le nom des petits magasins.
 
 # ub-reisei | usage | 3 | 冷静|れいせい
 ? 【冷静】
 + 地震のときも、彼女は冷静にみんなを外へ案内した。
-- もう夜遅いので、テレビの音を冷静にしてください。 = On baisse le son : 小さくする
-- 山の上は夏でも冷静で、とても気持ちがいい。 = Il fait frais : 涼しい
-- 今日は風がないので、海がとても冷静だ。 = Une mer calme : 穏やか
+> « Avec calme » : 冷静 se dit de quelqu'un qui réfléchit sans paniquer. Ici, pendant un séisme.
+- もう夜遅いので、テレビの音を冷静にしてください。 = Le son de la télé se baisse : 小さくする. 冷静 se dit d'une personne qui ne panique pas.
+- 山の上は夏でも冷静で、とても気持ちがいい。 = En montagne, l'été, il fait frais : 涼しい. 冷静 a le kanji du froid, mais se dit d'une personne.
+- 今日は風がないので、海がとても冷静だ。 = Une mer sans vent est calme : 穏やか. 冷静 se dit d'une personne qui ne panique pas.
 = 冷静（れいせい） : qui garde son sang-froid. Même pendant le tremblement de terre, elle a fait sortir tout le monde avec calme.
 
 # ub-shinchou | usage | 3 | 慎重|しんちょう
 ? 【慎重】
 + 大切なことなので、慎重に考えてから返事をします。
-- 父の病気は慎重で、すぐに入院することになった。 = Une maladie grave : 重い
-- 最後の問題は慎重で、だれも答えられなかった。 = Une question difficile : 難しい
-- 今日は母の慎重な誕生日なので、早く帰ります。 = Un jour qui compte : 大切な
+> « Avec prudence » : 慎重に考える, c'est réfléchir longtemps pour ne pas se tromper.
+- 父の病気は慎重で、すぐに入院することになった。 = Une maladie est grave : 重い, écrit avec le même kanji. 慎重 dit de quelle façon on agit.
+- 最後の問題は慎重で、だれも答えられなかった。 = Une question est difficile : 難しい. 慎重 dit de quelle façon on agit.
+- 今日は母の慎重な誕生日なので、早く帰ります。 = Un anniversaire est important : 大切な. 慎重 dit de quelle façon on agit.
 = 慎重（しんちょう） : prudent, qui prend le temps de réfléchir. C'est important, je répondrai après y avoir bien réfléchi.
 
 # ub-odayaka | usage | 3 | 穏やか|おだやか
 ? 【穏やか】
 + 祖父は穏やかな人で、怒ったところを見たことがない。
-- この荷物は穏やかなので、子供でも一人で持てる。 = Un paquet léger : 軽い
-- 熱いお茶なので、やけどをしないように穏やかに飲んだ。 = On prend son temps : ゆっくり
-- 試験は思ったより穏やかで、全部答えられた。 = Un examen facile : 易しい、簡単
+> « Doux, calme » : 穏やかな人 ne se fâche jamais. Ici, le grand-père.
+- この荷物は穏やかなので、子供でも一人で持てる。 = Un bagage d'enfant est léger : 軽い. 穏やか se dit d'une personne, de la mer ou du temps.
+- 熱いお茶なので、やけどをしないように穏やかに飲んだ。 = Un thé brûlant se boit lentement : ゆっくり. 穏やか se dit d'une personne, de la mer ou du temps.
+- 試験は思ったより穏やかで、全部答えられた。 = Un examen est facile : 易しい. 穏やか se dit d'une personne, de la mer ou du temps.
 = 穏やか（おだやか） : calme, doux. Mon grand-père est quelqu'un de doux, je ne l'ai jamais vu en colère.
 
 # ub-kaiteki | usage | 3 | 快適|かいてき
 ? 【快適】
 + 新しい家は駅から遠いが、広くて快適だ。
-- 昨日食べたカレーは、とても快適だった。 = Un plat est bon : おいしい
-- 兄は快適な人で、だれとでもすぐに友達になる。 = Quelqu'un de gai, d'agréable : 明るい
-- 十年ぶりに友達から電話があって、快適だった。 = On est content : うれしい
+> « Confortable » : 家が快適 veut dire « on y vit bien ». Elle est grande.
+- 昨日食べたカレーは、とても快適だった。 = Un curry est bon : おいしい. 快適 se dit d'un lieu où l'on est bien.
+- 兄は快適な人で、だれとでもすぐに友達になる。 = Quelqu'un qui se fait vite des amis est gai : 明るい. 快適 se dit d'un lieu où l'on est bien.
+- 十年ぶりに友達から電話があって、快適だった。 = L'appel d'un vieil ami rend content : うれしい. 快適 se dit d'un lieu où l'on est bien.
 = 快適（かいてき） : confortable, où l'on se sent bien. La nouvelle maison est loin de la gare, mais grande et confortable.
 
 # ub-muda | usage | 3 | 無駄|むだ
 ? 【無駄】
 + すぐに着なくなる服を買うのは、お金の無駄だ。
-- 午後は無駄だから、いっしょに映画でも見ませんか。 = On est libre : 暇
-- このホテルに泊まれば、朝ご飯は無駄で食べられる。 = On ne paie pas : 無料
-- 電車の中で無駄な席を探したが、一つもなかった。 = Une place libre : 空いている
+> « Gaspillage » : お金の無駄 veut dire « de l'argent jeté ». Ce vêtement ne servira pas longtemps.
+- 午後は無駄だから、いっしょに映画でも見ませんか。 = Quand on n'a rien à faire, on est libre : 暇. 無駄 se dit de ce qui ne sert à rien.
+- このホテルに泊まれば、朝ご飯は無駄で食べられる。 = Un petit déjeuner sans payer est gratuit : 無料. 無駄 se dit de ce qui ne sert à rien.
+- 電車の中で無駄な席を探したが、一つもなかった。 = Une place où personne n'est assis est libre : 空いている. 無駄 se dit de ce qui ne sert à rien.
 = 無駄（むだ） : gaspillage, inutile. Acheter des vêtements qu'on ne mettra bientôt plus, c'est de l'argent gaspillé.
 
 # ub-guuzen | usage | 3 | 偶然|ぐうぜん
 ? 【偶然】
 + 旅行に行った町で、偶然昔の先生に会った。
-- 急いでいたので、偶然宿題を家に忘れてきた。 = Une étourderie : うっかり
-- 偶然雨が降るかもしれないから、かさを持って行こう。 = Une simple possibilité : もしかしたら
-- 時間があるときは、偶然遊びに来てくださいね。 = On invite quelqu'un avec insistance : ぜひ
+> « Par hasard » : 偶然会う, c'est rencontrer quelqu'un sans l'avoir prévu. Ici, en voyage.
+- 急いでいたので、偶然宿題を家に忘れてきた。 = Un devoir oublié, c'est de l'étourderie : うっかり. 偶然 se dit de ce que personne n'a prévu.
+- 偶然雨が降るかもしれないから、かさを持って行こう。 = « Il pleuvra peut-être » se dit もしかしたら. 偶然 se dit de ce qui est déjà arrivé.
+- 時間があるときは、偶然遊びに来てくださいね。 = Pour inviter quelqu'un, on dit ぜひ. 偶然 se dit de ce que personne n'a prévu.
 = 偶然（ぐうぜん） : par hasard. Dans la ville où j'étais en voyage, je suis tombé par hasard sur un ancien professeur.
 
 # ub-jojoni | usage | 3 | 徐々に|じょじょに
 ? 【徐々に】
 + 薬を飲んでから、熱が徐々に下がってきた。
-- よく聞こえないので、もっと徐々に話してください。 = On parle moins vite : ゆっくり
-- 忙しいが、国の友達とは徐々に電話で話している。 = De temps en temps : 時々
-- まだ徐々に時間があるから、お茶でも飲もう。 = Un peu de temps : 少し
+> « Petit à petit » : 熱が徐々に下がる veut dire « elle baisse un peu à la fois ».
+- よく聞こえないので、もっと徐々に話してください。 = Pour quelqu'un qui parle trop vite, on dit もっとゆっくり. 徐々に va avec un changement.
+- 忙しいが、国の友達とは徐々に電話で話している。 = Un ami appelé de temps en temps se dit 時々. 徐々に va avec un changement.
+- まだ徐々に時間があるから、お茶でも飲もう。 = « Il reste un peu de temps » se dit 少し. 徐々に va avec un changement.
 = 徐々に（じょじょに） : peu à peu. Depuis que j'ai pris le médicament, la fièvre baisse petit à petit.
 
 # ub-totsuzen | usage | 3 | 突然|とつぜん
 ? 【突然】
 + 歩いていたら、突然後ろから名前を呼ばれた。
-- もう時間がないので、突然出かける準備をしなさい。 = On se dépêche : すぐに、急いで
-- この道を突然五分ほど歩くと、右に郵便局があります。 = On va tout droit : まっすぐ
-- 三十分も待っているのに、バスが突然来ない。 = Le bus tarde : なかなか
+> « Soudain » : 突然 se dit de ce qu'on n'attendait pas. Quelqu'un l'a appelé dans la rue.
+- もう時間がないので、突然出かける準備をしなさい。 = Quand on est en retard, on se prépare vite : 急いで. 突然 se dit de ce qu'on n'attendait pas.
+- この道を突然五分ほど歩くと、右に郵便局があります。 = Marcher cinq minutes se fait tout droit : まっすぐ. 突然 se dit de ce qu'on n'attendait pas.
+- 三十分も待っているのに、バスが突然来ない。 = Un bus qui tarde se dit なかなか来ない. 突然 se dit de ce qui arrive, pas de ce qu'on attend.
 = 突然（とつぜん） : soudain, sans prévenir. Je marchais quand soudain on m'a appelé par mon nom, dans mon dos.
 
 # ub-ukkari | usage | 3 | うっかり|うっかり
 ? 【うっかり】
 + 考え事をしていて、うっかり電車に荷物を忘れた。
-- 今度の休みは、温泉にでも行ってうっかり過ごしたい。 = On se détend : のんびり
-- 昨日はよく運動したので、朝までうっかり眠れた。 = On dort profondément : ぐっすり
-- 弟は私を困らせようとして、うっかりかぎを隠した。 = C'est voulu : わざと
+> « Sans faire attention » : うっかり忘れる se dit d'un oubli. Il pensait à autre chose.
+- 今度の休みは、温泉にでも行ってうっかり過ごしたい。 = Des vacances tranquilles se passent のんびり. うっかり se dit d'une erreur.
+- 昨日はよく運動したので、朝までうっかり眠れた。 = On dort bien ぐっすり. うっかり se dit d'une erreur.
+- 弟は私を困らせようとして、うっかりかぎを隠した。 = Pour embêter quelqu'un, on le fait exprès : わざと. うっかり est le contraire.
 = うっかり : par étourderie. J'avais la tête ailleurs et j'ai oublié mes affaires dans le train.
 
 # ub-nonbiri | usage | 3 | のんびり|のんびり
 ? 【のんびり】
 + 何も予定がない日は、家で音楽を聞いてのんびりする。
-- 急いでいるのに、エレベーターがのんびり来ない。 = L'ascenseur tarde : なかなか
-- 赤ちゃんが寝ているので、のんびりドアを閉めた。 = Sans faire de bruit : そっと
-- 名前を呼ばれたら、のんびり大きい声で返事をしなさい。 = On articule bien : はっきり
+> « Tranquillement » : のんびりする, c'est se reposer sans se presser. Il n'a rien de prévu.
+- 急いでいるのに、エレベーターがのんびり来ない。 = Un ascenseur qui tarde se dit なかなか来ない. のんびり se dit d'une personne qui se repose.
+- 赤ちゃんが寝ているので、のんびりドアを閉めた。 = Pour ne pas réveiller un bébé, on ferme そっと. のんびり se dit d'une personne qui se repose.
+- 名前を呼ばれたら、のんびり大きい声で返事をしなさい。 = On répond d'une voix claire : はっきり. のんびり se dit d'une personne qui se repose.
 = のんびり : tranquillement, sans se presser. Les jours où je n'ai rien de prévu, je me détends chez moi en musique.
 
 # ub-pittari | usage | 3 | ぴったり|ぴったり
 ? 【ぴったり】
 + 祖母にもらった指輪は、私の指にぴったりだった。
-- とても疲れていたので、昨日の夜はぴったり眠れた。 = On dort profondément : ぐっすり
-- 昔のことなので、相手の名前はもうぴったり忘れた。 = On a tout oublié : すっかり
-- 冷たい水で顔を洗ったら、気分がぴったりした。 = On se sent mieux, l'esprit clair : すっきり
+> « Juste à la bonne taille » : 指にぴったり veut dire « ni trop grand ni trop petit ». Ici, une bague.
+- とても疲れていたので、昨日の夜はぴったり眠れた。 = On dort bien ぐっすり. ぴったり se dit de ce qui a la bonne taille ou l'heure exacte.
+- 昔のことなので、相手の名前はもうぴったり忘れた。 = Un nom oublié complètement se dit すっかり. ぴったり se dit de ce qui a la bonne taille.
+- 冷たい水で顔を洗ったら、気分がぴったりした。 = Après de l'eau froide, on se sent すっきり. ぴったり se dit de ce qui a la bonne taille.
 = ぴったり : pile, parfaitement ajusté. La bague que m'a donnée ma grand-mère était juste à ma taille.
 
 # ub-girigiri | usage | 3 | ぎりぎり|ぎりぎり
 ? 【ぎりぎり】
 + 駅まで走って、九時の電車にぎりぎり間に合った。
-- 時間は十分あるから、駅までぎりぎり歩いて行こう。 = Sans se presser : ゆっくり
-- 休みの日は、ぎりぎり家で本を読んでいます。 = Ce qu'on fait d'habitude : たいてい
-- 今日は朝から客が多くて、ぎりぎり忙しかった。 = Très occupé : とても
+> « De justesse » : ぎりぎり間に合う, c'est arriver juste à temps. Il a couru.
+- 時間は十分あるから、駅までぎりぎり歩いて行こう。 = Quand on a le temps, on marche ゆっくり. ぎりぎり dit qu'il ne reste presque plus de temps.
+- 休みの日は、ぎりぎり家で本を読んでいます。 = Ce qu'on fait souvent le dimanche se dit たいてい. ぎりぎり dit qu'il ne reste presque plus de temps.
+- 今日は朝から客が多くて、ぎりぎり忙しかった。 = « Très occupé » se dit とても忙しい. ぎりぎり dit qu'il ne reste presque plus de temps.
 = ぎりぎり : tout juste, à la dernière limite. J'ai couru jusqu'à la gare et j'ai eu le train de neuf heures de justesse.
 
 # ub-wazato | usage | 3 | わざと|わざと
 ? 【わざと】
 + 小さい子が相手だったので、わざとゲームに負けてあげた。
-- 遠い所からわざと来てくださって、ありがとうございます。 = On remercie de la peine prise : わざわざ
-- 約束したのだから、明日はわざと来てくださいね。 = Sans faute : 必ず
-- 日本語がわざと上手になるように、毎日練習している。 = Encore meilleur : もっと
+> « Exprès » : わざと負ける, c'est perdre parce qu'on le veut. Il jouait avec un petit.
+- 遠い所からわざと来てくださって、ありがとうございます。 = Pour remercier quelqu'un venu de loin, on dit わざわざ. わざと se dit souvent d'une mauvaise chose.
+- 約束したのだから、明日はわざと来てくださいね。 = « Venez sans faute » se dit 必ず. わざと, c'est faire exprès ce qu'on ne devrait pas.
+- 日本語がわざと上手になるように、毎日練習している。 = « Encore meilleur » se dit もっと上手に. わざと, c'est faire exprès ce qu'on ne devrait pas.
 = わざと : exprès. Je jouais contre un petit, alors j'ai fait exprès de perdre.
 
 # ub-sekkaku | usage | 3 | せっかく|せっかく
 ? 【せっかく】
 + せっかく京都まで行ったのに、お寺は休みで入れなかった。
-- 五時間歩いて、せっかく山の上のホテルに着いた。 = Enfin, après des efforts : やっと
-- せっかく明日雨が降ったら、試合は中止になります。 = Une supposition : もし
-- 部屋に入るときは、せっかくドアをノックしてください。 = À chaque fois, sans faute : 必ず
+> « Après tout cet effort » : せっかく va avec 〜のに. Il est allé loin, et c'était fermé.
+- 五時間歩いて、せっかく山の上のホテルに着いた。 = Après cinq heures de marche, on arrive enfin : やっと. せっかく dit que l'effort risque d'être perdu.
+- せっかく明日雨が降ったら、試合は中止になります。 = « S'il pleut demain » commence par もし. せっかく parle d'un effort ou d'une occasion.
+- 部屋に入るときは、せっかくドアをノックしてください。 = Il faut toujours frapper à la porte : 必ず. せっかく parle d'un effort ou d'une occasion.
 = せっかく : en s'étant donné du mal (souvent pour rien). J'étais allé exprès jusqu'à Kyoto, mais le temple était fermé.
 
 # ub-aikawarazu | usage | 3 | 相変わらず|あいかわらず
 ? 【相変わらず】
 + 十年ぶりに会った先生は、相変わらず元気だった。
-- 妹と相変わらずのかばんを買ったので、よくまちがえる。 = Deux sacs pareils : 同じ
-- 初めて食べた料理だが、相変わらずおいしかった。 = Meilleur qu'on ne pensait : 意外に
-- 今日はパーティーがあるので、相変わらずちがう服を着た。 = Des habits différents de d'habitude : いつもと
+> « Comme toujours » : 相変わらず元気 veut dire « toujours aussi en forme ». Même dix ans après.
+- 妹と相変わらずのかばんを買ったので、よくまちがえる。 = Deux sacs pareils se disent 同じ. 相変わらず dit que rien n'a changé avec le temps.
+- 初めて食べた料理だが、相変わらずおいしかった。 = Un plat goûté pour la première fois, 初めて, surprend : 意外に. 相変わらず dit que rien n'a changé.
+- 今日はパーティーがあるので、相変わらずちがう服を着た。 = Des habits différents de d'habitude se disent いつもと違う. 相変わらず dit que rien n'a changé.
 = 相変わらず（あいかわらず） : comme toujours, sans avoir changé. Dix ans après, mon professeur était toujours aussi en forme.
 
 # ub-kichinto | usage | 3 | きちんと|きちんと
 ? 【きちんと】
 + 使った道具は、きちんと元の場所に戻してください。
-- 駅前を歩いていたら、きちんと昔の友達に会った。 = Une rencontre par hasard : 偶然
-- 空が暗くて、きちんと雨が降りそうだから、早く帰ろう。 = La pluie va tomber d'un instant à l'autre : 今にも
-- 朝から何も食べていないので、きちんとおなかがすいた。 = Une grande faim : とても
+> « Comme il faut » : きちんと戻す, c'est remettre une chose exactement à sa place.
+- 駅前を歩いていたら、きちんと昔の友達に会った。 = Un ami croisé dans la rue, c'est par hasard : 偶然. きちんと dit qu'une chose est bien faite.
+- 空が暗くて、きちんと雨が降りそうだから、早く帰ろう。 = « Il va pleuvoir d'un instant à l'autre » se dit 今にも. きちんと dit qu'une chose est bien faite.
+- 朝から何も食べていないので、きちんとおなかがすいた。 = « Avoir très faim » se dit とても. きちんと dit qu'une chose est bien faite.
 = きちんと : correctement, comme il faut. Remettez bien les outils à leur place après usage.
 
 # ub-jitto | usage | 3 | じっと|じっと
 ? 【じっと】
 + 髪を切る間は、動かないでじっとしていてください。
-- この道は工事中なので、駅までじっと時間がかかる。 = Beaucoup de temps : ずいぶん
-- みんなが寝ていたので、音を立てずにじっと部屋を出た。 = Sans bruit : そっと
-- 宿題が全部終わって、気分がじっとした。 = L'esprit clair : すっきり
+> « Sans bouger » : じっとしている se dit chez le coiffeur. La phrase dit 動かないで.
+- この道は工事中なので、駅までじっと時間がかかる。 = « Prendre beaucoup de temps » se dit ずいぶん. じっと veut dire « sans bouger ».
+- みんなが寝ていたので、音を立てずにじっと部屋を出た。 = Sortir sans bruit se dit そっと. じっと veut dire « sans bouger », or on sort.
+- 宿題が全部終わって、気分がじっとした。 = Quand les devoirs sont finis, on se sent すっきり. じっと veut dire « sans bouger ».
 = じっと : sans bouger. Pendant que je vous coupe les cheveux, restez bien immobile.
 
 # ub-tappuri | usage | 3 | たっぷり|たっぷり
 ? 【たっぷり】
 + 時間はたっぷりあるから、ゆっくり選んでください。
-- 今年の冬は、去年よりたっぷり寒い。 = Bien plus froid : ずっと
-- 名前を呼ばれたら、たっぷり「はい」と返事をしてください。 = On répond d'une voix nette : はっきり
-- 京都へは、今までにたっぷり行ったことがある。 = Plusieurs fois : 何度も
+> « Largement » : 時間はたっぷりある veut dire « il y en a plus qu'il n'en faut ».
+- 今年の冬は、去年よりたっぷり寒い。 = « Bien plus froid » se dit ずっと寒い. たっぷり se dit d'une quantité, comme du temps ou de l'eau.
+- 名前を呼ばれたら、たっぷり「はい」と返事をしてください。 = On répond d'une voix claire : はっきり. たっぷり se dit d'une quantité, comme du temps ou de l'eau.
+- 京都へは、今までにたっぷり行ったことがある。 = « Plusieurs fois » se dit 何度も. たっぷり se dit d'une quantité, comme du temps ou de l'eau.
 = たっぷり : largement, en quantité. Nous avons tout notre temps, choisissez tranquillement.
 
 # ub-omowazu | usage | 3 | 思わず|おもわず
 ? 【思わず】
 + 彼の話がおかしくて、思わず笑ってしまった。
-- 難しいと聞いていたが、試験は思わず簡単だった。 = Plus facile que prévu : 意外に
-- 駅のホームで、思わず高校の友達に会った。 = Une rencontre par hasard : 偶然
-- 先生の説明を聞いても、思わず分からなかった。 = Rien compris : 全然
+> « Sans le vouloir » : 思わず笑う, c'est rire sans pouvoir s'arrêter. L'histoire était drôle.
+- 難しいと聞いていたが、試験は思わず簡単だった。 = « Plus facile que prévu » se dit 意外に. 思わず va avec un geste qu'on fait sans y penser.
+- 駅のホームで、思わず高校の友達に会った。 = Un ami vu sur un quai, c'est par hasard : 偶然. 思わず va avec un geste qu'on fait sans y penser.
+- 先生の説明を聞いても、思わず分からなかった。 = « Ne rien comprendre » se dit 全然分からない. 思わず va avec un geste qu'on fait sans y penser.
 = 思わず（おもわず） : malgré soi, sans pouvoir se retenir. Son histoire était si drôle que je n'ai pas pu m'empêcher de rire.
 
 # ub-mettani | usage | 3 | 滅多に|めったに
 ? 【めったに】
 + この町は暖かくて、冬でもめったに雪が降らない。
-- 昨日習ったばかりなのに、漢字をめったに覚えていない。 = Presque aucun : ほとんど
-- 映画は高いけれど、めったに見に行くこともあります。 = De temps en temps : たまに
-- 二十歳になったので、昨日めったに酒を飲んでみた。 = La première fois : 初めて
+> « Rarement » : めったに va toujours avec une négation, ici 降らない. Il fait doux là-bas.
+- 昨日習ったばかりなのに、漢字をめったに覚えていない。 = Presque aucun kanji se dit ほとんど覚えていない. めったに se dit d'une chose qui arrive peu souvent.
+- 映画は高いけれど、めったに見に行くこともあります。 = « Parfois » se dit たまに. めったに va avec une négation, et ici on a 見に行く.
+- 二十歳になったので、昨日めったに酒を飲んでみた。 = La première fois se dit 初めて. めったに va avec une négation, et ici on a 飲んでみた.
 = めったに〜ない : rarement. Il fait doux dans cette ville, il neige rarement, même en hiver.

@@ -145,145 +145,163 @@
 # n3-v23 | contexte | 3 | 渋滞|じゅうたい
 ? ｛道路|どうろ｝が（　）していて、｛空港|くうこう｝に着くのが｛遅|おく｝れた。
 + ｛渋滞|じゅうたい｝
-- ｛故障|こしょう｝ = « panne », pour une machine
-- ｛停止|ていし｝ = « s'arrêter » : une machine ou un véhicule, pas la route
-- ｛満員|まんいん｝ = « complet », pour un train ou une salle
+> « Embouteillage » : 道路が渋滞する veut dire « la route est pleine de voitures ». On arrive en retard.
+- ｛故障|こしょう｝ = « Tomber en panne » : 故障 se dit d'une machine ou d'une voiture, pas d'une route. Il faut 渋滞.
+- ｛停止|ていし｝ = « S'arrêter » : 停止 se dit d'un véhicule. Une route pleine de voitures, c'est une 渋滞.
+- ｛満員|まんいん｝ = « Complet » : 満員 se dit d'un train ou d'une salle. Une route pleine, c'est une 渋滞.
 = 渋滞（じゅうたい） : embouteillage. À cause des bouchons, je suis arrivé en retard à l'aéroport.
 
 # n3-v24 | contexte | 3 | 我慢|がまん
 ? ｛歯|は｝が｛痛|いた｝くて（　）できなかったので、すぐ｛歯医者|はいしゃ｝に行った。
 + ｛我慢|がまん｝
-- ｛遠慮|えんりょ｝ = « se retenir par politesse »
-- ｛反省|はんせい｝ = « regretter ses actes »
-- ｛苦労|くろう｝ = « peine, difficultés » : on dit 苦労する
+> « Supporter » : 我慢できない veut dire « ne plus pouvoir supporter ». La dent fait trop mal.
+- ｛遠慮|えんりょ｝ = « Se retenir » : 遠慮 se fait par politesse. Une douleur, on la supporte ou non : 我慢.
+- ｛反省|はんせい｝ = « Regretter sa faute » : 反省 se fait après une erreur. Une douleur, on la supporte ou non : 我慢.
+- ｛苦労|くろう｝ = « Avoir du mal » : 苦労 se dit d'une vie difficile. Une douleur, on la supporte ou non : 我慢.
 = 我慢（がまん） : supporter. J'avais si mal aux dents que je suis allé tout de suite chez le dentiste.
 
 # n3-v25 | contexte | 3 | 偶然|ぐうぜん
 ? 旅行先で、（　）高校の先生に会って、びっくりした。
 + ｛偶然|ぐうぜん｝
-- ｛当然|とうぜん｝ = « naturellement » : une rencontre attendue ne surprend pas
-- ｛結局|けっきょく｝ = « finalement »
-- ｛相変|あいか｝わらず = « comme toujours »
+> « Par hasard » : 偶然 se dit de ce qu'on n'attendait pas. Il est surpris, びっくりした.
+- ｛当然|とうぜん｝ = « Naturellement » : 当然 a aussi le kanji ｛然|ぜん｝, mais on ne serait pas surpris. Avec びっくりした, il faut 偶然.
+- ｛結局|けっきょく｝ = « Finalement » : 結局 annonce une fin. Une rencontre qu'on n'attendait pas, c'est 偶然.
+- ｛相変|あいか｝わらず = « Comme toujours » : 相変わらず dit que rien ne change. Une rencontre qu'on n'attendait pas, c'est 偶然.
 = 偶然（ぐうぜん） : par hasard. En voyage, je suis tombé par hasard sur mon professeur de lycée.
 
 # n3-v26 | contexte | 3 | 影響|えいきょう
 ? 台風の（　）で、電車が止まっている。
 + ｛影響|えいきょう｝
-- ｛結論|けつろん｝ = « conclusion d'un raisonnement »
-- ｛印象|いんしょう｝ = « impression que l'on garde »
-- ｛目的|もくてき｝ = « but »
+> « Effet » : 台風の影響で veut dire « à cause du typhon ». Les trains ne roulent pas.
+- ｛結論|けつろん｝ = « Conclusion » : 結論 vient après une discussion. Un typhon a un effet sur les trains : 影響.
+- ｛印象|いんしょう｝ = « Impression » : 印象 est ce qu'on garde d'une personne. Un typhon a un effet sur les trains : 影響.
+- ｛目的|もくてき｝ = « But » : un typhon n'a pas de 目的 ! Il a un effet sur les trains : 影響.
 = 影響（えいきょう） : influence, effet. Les trains sont arrêtés à cause du typhon.
 
 # n3-v27 | contexte | 3
 ? レポートの（　）は明日なのに、まだ一行も書いていない。
 + ｛締|し｝め｛切|き｝り
-- 出来事 = « événement »
-- 行き止まり = « impasse »
-- 仕上がり = « finition, résultat »
+> « Date limite » : レポートの締め切り est le jour où il faut le rendre. C'est demain !
+- 出来事 = « Événement » : 出来事 est une chose qui arrive. Le jour où l'on rend un devoir, c'est la 締め切り.
+- 行き止まり = « Impasse » : 行き止まり se dit d'une rue. Le jour où l'on rend un devoir, c'est la 締め切り.
+- 仕上がり = « Résultat final » : 仕上がり dit si le travail est bien fait. Or rien n'est écrit ! Demain, c'est la 締め切り.
 = 締め切り（しめきり） : date limite. Le rapport est à rendre demain, et je n'ai pas écrit une ligne.
 
 # n3-v28 | contexte | 3 | うっかり|うっかり
 ? （　）して、かぎを家に｛忘|わす｝れてきてしまった。
 + うっかり
-- すっきり = « se sentir léger, net »
-- がっかり = « être déçu »
-- ぐっすり = « dormir profondément »
+> « Sans faire attention » : うっかり se dit d'un oubli. Ici, les clés sont restées à la maison.
+- すっきり = « Se sentir léger » : すっきり se dit après une bonne nuit. Un oubli, 忘れて, se fait うっかり.
+- がっかり = « Être déçu » : がっかり ressemble à うっかり, mais vient d'une mauvaise nouvelle. Un oubli se fait うっかり.
+- ぐっすり = « Profondément » : ぐっすり se dit du sommeil. Un oubli, 忘れて, se fait うっかり.
 = うっかりする : être distrait. Par distraction, j'ai oublié mes clés à la maison.
 
 # n3-v29 | contexte | 3 | 解決|かいけつ
 ? みんなで｛話|はな｝し｛合|あ｝って、やっと問題が（　）した。
 + ｛解決|かいけつ｝
-- ｛完成|かんせい｝ = « être achevé », pour une œuvre ou un bâtiment
-- ｛成長|せいちょう｝ = « grandir »
-- ｛回復|かいふく｝ = « se rétablir », pour la santé ou le temps
+> « Se régler » : 問題が解決する veut dire « il n'y a plus de problème ». Ils ont parlé ensemble.
+- ｛完成|かんせい｝ = « Être achevé » : 完成 se dit d'un pont ou d'un tableau. Un problème, 問題が, se règle : 解決.
+- ｛成長|せいちょう｝ = « Grandir » : 成長 se dit d'un enfant. Un problème, 問題が, se règle : 解決.
+- ｛回復|かいふく｝ = « Se remettre » : 回復 se dit de la santé. Un problème, 問題が, se règle : 解決.
 = 解決（かいけつ） : résolution. Après en avoir discuté tous ensemble, nous avons enfin réglé le problème.
 
 # n3-v30 | contexte | 3
 ? ｛彼|かれ｝の答えは（　）で、｛賛成|さんせい｝なのか｛反対|はんたい｝なのか、よく｛分|わ｝からない。
 + あいまい
-- ｛正直|しょうじき｝ = « honnête » : on comprendrait mieux son avis
-- ｛具体的|ぐたいてき｝ = « concret » : le contraire de ce que l'on décrit
-- ｛立派|りっぱ｝ = « remarquable »
+> « Vague » : あいまい se dit d'une réponse pas claire. On ne sait pas s'il est pour ou contre.
+- ｛正直|しょうじき｝ = « Honnête » : 正直 ferait comprendre son avis. Or on ne comprend pas, 分からない : あいまい.
+- ｛具体的|ぐたいてき｝ = « Concret » : 具体的 est le contraire, ce serait clair. Or on ne comprend pas : あいまい.
+- ｛立派|りっぱ｝ = « Remarquable » : 立派 est un compliment. Une réponse qu'on ne comprend pas est あいまい.
 = あいまい : vague, ambigu. Sa réponse est vague, on ne sait pas s'il est pour ou contre.
 
 # n3-v31 | contexte | 3 | 活躍|かつやく
 ? 妹は、サッカーの｛選手|せんしゅ｝として海外で（　）している。
 + ｛活躍|かつやく｝
-- ｛流行|りゅうこう｝ = « être à la mode »
-- ｛発展|はってん｝ = « se développer », pour une ville ou un pays
-- ｛出張|しゅっちょう｝ = « déplacement professionnel », pour un employé
+> « Briller, réussir » : 活躍 se dit d'un sportif ou d'un artiste. Elle joue à l'étranger.
+- ｛流行|りゅうこう｝ = « Être à la mode » : 流行 se dit d'un vêtement. Une joueuse qui réussit, 選手として, c'est 活躍.
+- ｛発展|はってん｝ = « Se développer » : 発展 se dit d'une ville. Une joueuse qui réussit, 選手として, c'est 活躍.
+- ｛出張|しゅっちょう｝ = « Voyager pour le travail » : 出張 dure quelques jours et se dit d'un employé. Pour une joueuse qui réussit, c'est 活躍.
 = 活躍（かつやく） : se distinguer, réussir. Ma petite sœur brille à l'étranger comme joueuse de football.
 
 # n3-v32 | paraphrase | 3
 ? 【一日中歩いて、くたくただ。】
 + 一日中歩いて、とても｛疲|つか｝れた。
-- 一日中歩いて、とてもおなかがすいた。 = Ce serait ぺこぺこ
-- 一日中歩いて、とてものどがかわいた。 = Ce serait からから
-- 一日中歩いて、とても気持ちがいい。 = « Je me sens très bien. »
+> « Être très fatigué » : くたくた et とても疲れた veulent dire la même chose. Il a marché toute la journée.
+- 一日中歩いて、とてもおなかがすいた。 = « Avoir faim » : ce serait ぺこぺこ. くたくた dit qu'on n'a plus de force : 疲れた.
+- 一日中歩いて、とてものどがかわいた。 = « Avoir soif » : ce serait からから. くたくた dit qu'on n'a plus de force : 疲れた.
+- 一日中歩いて、とても気持ちがいい。 = « Se sentir bien » : c'est presque le contraire. くたくた dit qu'on n'a plus de force : 疲れた.
 = くたくた : épuisé. J'ai marché toute la journée, je suis mort de fatigue.
 
 # n3-v33 | paraphrase | 3 | 延期|えんき
 ? 【｛会議|かいぎ｝は｛延期|えんき｝になった。】
 + ｛会議|かいぎ｝は別の日に行われることになった。
-- ｛会議|かいぎ｝は行われないことになった。 = Ce serait 中止, annulation
-- ｛会議|かいぎ｝は｛予定|よてい｝より長くなった。 = Ce serait 延長, prolongation
-- ｛会議|かいぎ｝は別の｛部屋|へや｝で行われることになった。 = Le lieu ne change pas, c'est la date
+> « Avoir lieu un autre jour » : 延期, c'est changer la date, donc 別の日に.
+- ｛会議|かいぎ｝は行われないことになった。 = « Ne pas avoir lieu » : ce serait 中止. Avec 延期, la réunion se fera, mais plus tard : 別の日に.
+- ｛会議|かいぎ｝は｛予定|よてい｝より長くなった。 = « Durer plus longtemps » : ce serait 延長. Avec 延期, c'est la date qui change : 別の日に.
+- ｛会議|かいぎ｝は別の｛部屋|へや｝で行われることになった。 = « Dans une autre salle » : 別の部屋 change le lieu. Avec 延期, c'est la date qui change : 別の日に.
 = 延期（えんき） : report. La réunion a été repoussée à un autre jour.
 
 # n3-v34 | paraphrase | 3 | 案外|あんがい
 ? 【試験は、｛案外|あんがい｝やさしかった。】
 + 試験は、思っていたよりやさしかった。
-- 試験は、思っていたとおりやさしかった。 = 案外 marque un écart avec ce que l'on attendait
-- 試験は、去年よりやさしかった。 = La comparaison porte sur l'attente, pas sur l'an dernier
-- 試験は、だれにとってもやさしかった。 = « facile pour tout le monde »
+> « Plus que je ne pensais » : 案外 dit qu'on est surpris, donc 思っていたより.
+- 試験は、思っていたとおりやさしかった。 = « Comme je le pensais » : 思っていたとおり, on n'est pas surpris. 案外 dit le contraire : 思っていたより.
+- 試験は、去年よりやさしかった。 = « Plus que l'an dernier » : 案外 ne compare pas avec 去年, mais avec ce qu'on pensait : 思っていたより.
+- 試験は、だれにとってもやさしかった。 = « Pour tout le monde » : 案外 dit seulement que celui qui parle est surpris : 思っていたより.
 = 案外（あんがい） : contre toute attente. L'examen était plus facile que je ne le pensais.
 
 # n3-v35 | paraphrase | 3 | 欠席|けっせき
 ? 【明日の｛授業|じゅぎょう｝は｛欠席|けっせき｝します。】
 + 明日の｛授業|じゅぎょう｝には出ません。
-- 明日の｛授業|じゅぎょう｝には｛遅|おく｝れます。 = Ce serait 遅刻, retard
-- 明日の｛授業|じゅぎょう｝は早く帰ります。 = Ce serait 早退, départ anticipé
-- 明日の｛授業|じゅぎょう｝は｛準備|じゅんび｝しません。 = « Je ne prépare pas le cours. »
+> « Ne pas y aller » : 欠席する et 出ない veulent dire la même chose. Il ne sera pas en classe.
+- 明日の｛授業|じゅぎょう｝には｛遅|おく｝れます。 = « Être en retard » : ce serait 遅刻. Avec 欠席, on ne vient pas du tout : 出ません.
+- 明日の｛授業|じゅぎょう｝は早く帰ります。 = « Partir plus tôt » : ce serait 早退. Avec 欠席, on ne vient pas du tout : 出ません.
+- 明日の｛授業|じゅぎょう｝は｛準備|じゅんび｝しません。 = « Ne pas préparer » : 準備 se fait avant. 欠席 dit qu'on ne vient pas : 出ません.
 = 欠席（けっせき） : absence, le contraire de 出席. Je n'assisterai pas au cours de demain.
 
 # n3-v36 | paraphrase | 3 | 慌てる|あわてる
 ? 【｛彼|かれ｝は、｛慌|あわ｝てて｛部屋|へや｝を出ていった。】
 + ｛彼|かれ｝は、急いで｛部屋|へや｝を出ていった。
-- ｛彼|かれ｝は、｛怒|おこ｝って｛部屋|へや｝を出ていった。 = « en colère »
-- ｛彼|かれ｝は、｛黙|だま｝って｛部屋|へや｝を出ていった。 = « sans rien dire »
-- ｛彼|かれ｝は、一人で｛部屋|へや｝を出ていった。 = « seul »
+> « En vitesse » : 慌てて et 急いで disent ici qu'il s'est dépêché de sortir.
+- ｛彼|かれ｝は、｛怒|おこ｝って｛部屋|へや｝を出ていった。 = « En colère » : 怒って parle de son humeur. 慌てて dit qu'il s'est dépêché : 急いで.
+- ｛彼|かれ｝は、｛黙|だま｝って｛部屋|へや｝を出ていった。 = « Sans rien dire » : 黙って parle de sa voix. 慌てて dit qu'il s'est dépêché : 急いで.
+- ｛彼|かれ｝は、一人で｛部屋|へや｝を出ていった。 = « Seul » : 一人で dit avec qui. 慌てて dit qu'il s'est dépêché : 急いで.
 = 慌てる（あわてる） : se précipiter, s'affoler. Il est sorti de la pièce en toute hâte.
 
 # n3-v37 | paraphrase | 3 | 当たり前|あたりまえ
 ? 【｛彼|かれ｝が｛怒|おこ｝るのは、｛当|あ｝たり｛前|まえ｝だ。】
 + ｛彼|かれ｝が｛怒|おこ｝るのは、｛当然|とうぜん｝だ。
-- ｛彼|かれ｝が｛怒|おこ｝るのは、｛珍|めずら｝しい。 = « C'est rare qu'il se fâche. »
-- ｛彼|かれ｝が｛怒|おこ｝るのは、おかしい。 = « C'est bizarre », presque le contraire
-- ｛彼|かれ｝が｛怒|おこ｝るのは、毎度のことだ。 = « C'est toujours comme ça. »
+> « C'est normal » : 当たり前 et 当然 veulent dire la même chose. Il a une bonne raison.
+- ｛彼|かれ｝が｛怒|おこ｝るのは、｛珍|めずら｝しい。 = « C'est rare » : 珍しい dit que cela arrive peu. 当たり前 dit que c'est normal : 当然.
+- ｛彼|かれ｝が｛怒|おこ｝るのは、おかしい。 = « C'est bizarre » : おかしい est presque le contraire. 当たり前 dit que c'est normal : 当然.
+- ｛彼|かれ｝が｛怒|おこ｝るのは、毎度のことだ。 = « C'est toujours comme ça » : 毎度のこと dit que cela arrive souvent. 当たり前 dit que c'est normal : 当然.
 = 当たり前（あたりまえ） et 当然（とうぜん） : normal, évident. C'est normal qu'il se fâche.
 
 # n3-v38 | paraphrase | 3 | 退屈|たいくつ
 ? 【校長先生の話は、｛退屈|たいくつ｝だった。】
 + 校長先生の話は、つまらなかった。
-- 校長先生の話は、｛分|わ｝かりにくかった。 = « difficile à comprendre »
-- 校長先生の話は、｛短|みじか｝かった。 = « court »
-- 校長先生の話は、｛役|やく｝に立った。 = « utile »
+> « Pas intéressant » : 退屈 et つまらない veulent dire la même chose. On a envie de dormir.
+- 校長先生の話は、｛分|わ｝かりにくかった。 = « Difficile à comprendre » : 分かりにくい peut être intéressant. 退屈 dit que non : つまらなかった.
+- 校長先生の話は、｛短|みじか｝かった。 = « Court » : 短い parle du temps. 退屈 dit que ce n'est pas intéressant : つまらなかった.
+- 校長先生の話は、｛役|やく｝に立った。 = « Utile » : 役に立つ est un compliment. 退屈 dit que ce n'est pas intéressant : つまらなかった.
 = 退屈（たいくつ） : ennuyeux. Le discours du directeur était ennuyeux.
 
 # n3-v39 | paraphrase | 3 | 徐々に|じょじょに
 ? 【町の人口は、｛徐々|じょじょ｝に｛増|ふ｝えている。】
 + 町の人口は、少しずつ｛増|ふ｝えている。
-- 町の人口は、急に｛増|ふ｝えている。 = « brusquement », le contraire
-- 町の人口は、また｛増|ふ｝えている。 = « de nouveau »
-- 町の人口は、｛確|たし｝かに｛増|ふ｝えている。 = « certainement »
+> « Petit à petit » : 徐々に et 少しずつ veulent dire la même chose. La ville grandit lentement.
+- 町の人口は、急に｛増|ふ｝えている。 = « D'un coup » : 急に est le contraire. 徐々に dit que cela va lentement : 少しずつ.
+- 町の人口は、また｛増|ふ｝えている。 = « De nouveau » : また dit que c'est déjà arrivé. 徐々に dit que cela va lentement : 少しずつ.
+- 町の人口は、｛確|たし｝かに｛増|ふ｝えている。 = « C'est certain » : 確かに dit qu'on est sûr. 徐々に dit que cela va lentement : 少しずつ.
 = 徐々に（じょじょに） : peu à peu. La population de la ville augmente petit à petit.
 
 # n3-v40 | paraphrase | 3 | 得意|とくい
 ? 【妹は、人前で話すのが｛苦手|にがて｝だ。】
 + 妹は、人前でうまく話せない。
-- 妹は、人前で話すのが｛得意|とくい｝だ。 = 得意 est le contraire de 苦手
-- 妹は、人前で話したことがない。 = La phrase ne dit pas que c'est nouveau pour elle
-- 妹は、人前で話してはいけない。 = « Elle n'a pas le droit de parler. »
+> « Ne pas bien savoir » : 苦手 dit qu'on n'est pas bon, donc うまく話せない.
+- 妹は、人前で話すのが｛得意|とくい｝だ。 = « Être doué » : 得意 est le contraire. 苦手 dit qu'on n'est pas bon : うまく話せない.
+- 妹は、人前で話したことがない。 = « Ne l'avoir jamais fait » : on peut l'avoir fait, mais mal. 苦手 dit cela : うまく話せない.
+- 妹は、人前で話してはいけない。 = « Ne pas avoir le droit » : 〜てはいけない interdit. 苦手 dit qu'on n'est pas bon : うまく話せない.
 = 苦手（にがて） : ne pas être à l'aise avec. Ma petite sœur a du mal à parler en public.
 
 # n3-g4 | forme | 3 | gram:okage-sei

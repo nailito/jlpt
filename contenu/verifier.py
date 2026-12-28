@@ -106,8 +106,7 @@ for q in questions:
     elif len(q["choix"]) != nb or len(set(q["choix"])) != nb or not all(q["choix"]): erreurs.append(f"{i} : il faut {nb} choix différents")
     if q["type"] != "ecoute_dictee" and len(q["raisons"]) != nb - 1 or not all(q["raisons"]): erreurs.append(f"{i} : raison manquante")
     # Chaque choix dit ce qu'il veut dire et pourquoi il va ou non : trop court, on ne comprend pas.
-    # Reste à écrire pour le vocabulaire du N3.
-    if q["type"] == "forme" or q["type"] in ("contexte", "paraphrase", "usage") and q["niveau"] >= 4 or "pourquoi" in q:
+    if q["type"] in ("forme", "contexte", "paraphrase", "usage") or "pourquoi" in q:
         for t in (q.get("pourquoi", ""), *q["raisons"]):
             if len(sans_lectures(t)) < 40: erreurs.append(f"{i} : explication trop courte : {t}")
     if not q["phrase"] or not q["explication"]: erreurs.append(f"{i} : texte manquant")
