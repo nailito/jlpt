@@ -585,129 +585,145 @@
 # n3-jutai | contexte | 3 | 渋滞|じゅうたい
 ? 道が（　）していて、約束の時間に三十分も遅れてしまった。
 + 渋滞
-- 満員 = 満員 : « complet, bondé », pour un train ou une salle
-- 衝突
-- 停止 = 停止 : « arrêt » d'une machine ou d'un véhicule, pas d'une route
+> « Embouteillage » : 道が渋滞する se dit d'une route pleine de voitures. C'est pour cela que l'on est en retard.
+- 満員 = « Complet, bondé » : 満員 se dit d'un train ou d'une salle, pas d'une route. Pour 道が, il faut 渋滞.
+- 衝突 = « Collision » : ce sont deux voitures qui se cognent, pas une route. Pour 道が, il faut 渋滞.
+- 停止 = « Arrêt » : 停止 se dit d'une machine ou d'un véhicule. Une route pleine de voitures est en 渋滞.
 = Il y avait des embouteillages, je suis arrivé avec trente minutes de retard.
 
 # n3-kincho | contexte | 3 | 緊張|きんちょう
 ? 大勢の前で話すときは、いつも（　）して声が小さくなる。
 + 緊張
-- 感動
-- 満足
-- 集中
+> « Être tendu, avoir le trac » : on parle devant beaucoup de monde, donc la voix devient petite.
+- 感動 = « Être ému » : 感動 se dit devant un beau film ou un beau geste. Ici, on a le trac : 緊張.
+- 満足 = « Être satisfait » : on parlerait sans problème. La voix qui baisse montre le trac : 緊張.
+- 集中 = « Se concentrer » : cela aide, cela ne fait pas baisser la voix. Ici, on a le trac : 緊張.
 = Quand je parle devant beaucoup de monde, je suis toujours tendu et ma voix baisse.
 
 # n3-shuchu | contexte | 3 | 集中|しゅうちゅう
 ? 隣の部屋がうるさくて、勉強に（　）できない。
 + 集中
-- 成功
-- 参加
-- 反対
+> « Se concentrer » : à cause du bruit d'à côté, on ne peut pas rester à son travail.
+- 成功 = « Réussir » : 成功 se dit d'un projet, comme 実験に成功する. Le bruit empêche surtout de se concentrer : 集中.
+- 参加 = « Participer » : on participe à une fête, pas à ses devoirs. Le bruit empêche de se concentrer : 集中.
+- 反対 = « S'opposer » : 反対 se dit d'un avis ou d'un projet. Le bruit empêche de se concentrer : 集中.
 = La pièce d'à côté est bruyante, je n'arrive pas à me concentrer sur mon travail.
 
 # n3-jiman | contexte | 3 | 自慢|じまん
 ? 彼は新しい車を買って、会う人みんなに（　）している。
 + 自慢
-- 我慢
-- 反省
-- 想像
+> « Se vanter » : il parle de sa nouvelle voiture à tous ceux qu'il rencontre.
+- 我慢 = « Supporter » : attention, 我慢（がまん） ressemble à 自慢（じまん）. Avec une belle voiture neuve, on se vante : 自慢.
+- 反省 = « Réfléchir à ses erreurs » : acheter une voiture n'est pas une faute. Il en est fier : 自慢.
+- 想像 = « Imaginer » : il n'imagine pas, il a vraiment la voiture. Il la montre à tous : 自慢.
 = Il a acheté une nouvelle voiture et s'en vante à tous ceux qu'il croise.
 
 # n3-gaman | contexte | 3 | 我慢|がまん
 ? 歯が痛かったが、仕事が終わるまで（　）した。
 + 我慢
-- 自慢
-- 解決
-- 感謝
+> « Supporter » : il avait mal aux dents, mais il a tenu jusqu'à la fin du travail.
+- 自慢 = « Se vanter » : attention, 自慢（じまん） ressemble à 我慢（がまん）. On ne se vante pas d'avoir mal, on supporte : 我慢.
+- 解決 = « Résoudre » : si c'était résolu, il n'aurait plus mal. Il a tenu jusqu'à la fin : 我慢.
+- 感謝 = « Remercier » : on ne remercie pas un mal de dents ! On le supporte : 我慢.
 = J'avais mal aux dents, mais j'ai tenu bon jusqu'à la fin du travail.
 
 # n3-fudan | contexte | 3 | 普段|ふだん
 ? （　）は電車で通っているが、今日は雨なので父に車で送ってもらった。
 + 普段
-- 最初
-- 突然
-- 将来
+> « D'habitude » : la suite dit 今日は, « mais aujourd'hui ». On compare avec les autres jours.
+- 最初 = « Au début » : 最初 parle du premier moment. Pour s'opposer à 今日は, il faut 普段, « d'habitude ».
+- 突然 = « Soudain » : on ne va pas travailler tous les jours « tout à coup ». Il faut 普段, « d'habitude ».
+- 将来 = « Plus tard » : 将来 parle de l'avenir. Avec 通っている, une habitude, il faut 普段.
 = D'habitude je prends le train, mais comme il pleuvait, mon père m'a conduit.
 
 # n3-shinsen | contexte | 3 | 新鮮|しんせん
 ? この店の魚は、今朝とれたばかりで、とても（　）だ。
 + 新鮮
-- 正確
-- 清潔
-- 重要
+> « Frais » : le poisson a été pêché ce matin, 今朝とれたばかり.
+- 正確 = « Exact » : 正確 se dit d'une montre ou d'un calcul. Un poisson pêché ce matin est 新鮮.
+- 清潔 = « Propre » : 清潔 se dit d'une pièce ou de vêtements. Un poisson pêché ce matin est 新鮮.
+- 重要 = « Important » : 重要 se dit d'un problème ou d'une réunion. Un poisson pêché ce matin est 新鮮.
 = Le poisson de ce magasin, pêché ce matin, est très frais.
 
 # n3-mottainai | contexte | 3 | もったいない|もったいない
 ? まだ使えるのに捨てるなんて、（　）ですよ。
 + もったいない
-- くだらない = « sans intérêt »
-- うらやましい
-- おとなしい
+> « Quel gaspillage » : l'objet marche encore, まだ使える, et on le jette.
+- くだらない = « Sans intérêt » : くだらない se dit d'une histoire ou d'une émission. Jeter ce qui marche, c'est もったいない.
+- うらやましい = « Qui fait envie » : personne n'envie quelqu'un qui jette. Jeter ce qui marche, c'est もったいない.
+- おとなしい = « Sage, calme » : おとなしい se dit d'un enfant ou d'un animal. Jeter ce qui marche, c'est もったいない.
 = Jeter ça alors que ça marche encore, quel gaspillage.
 
 # n3-urayamashii | contexte | 3 | 羨ましい|うらやましい
 ? 毎年海外旅行に行けるなんて、本当に（　）。私も行きたいなあ。
 + うらやましい
-- 恐ろしい = « effrayant »
-- もったいない = « quel gaspillage »
-- 恥ずかしい = « avoir honte »
+> « Qui fait envie » : la suite dit « j'aimerais bien aussi », 私も行きたい.
+- 恐ろしい = « Effrayant » : on n'aurait pas envie d'y aller. Avec 私も行きたい, il faut うらやましい.
+- もったいない = « Quel gaspillage » : on critiquerait. Ici, on veut faire pareil, 私も行きたい : うらやましい.
+- 恥ずかしい = « Honteux » : voyager n'est pas une honte. On veut faire pareil, 私も行きたい : うらやましい.
 = Partir à l'étranger tous les ans, je t'envie vraiment. J'aimerais bien aussi.
 
 # n3-sukkari | contexte | 3 | すっかり|すっかり
 ? 友達との約束を（　）忘れて、家で寝ていた。
 + すっかり
-- はっきり
-- ぴったり
-- しっかり
+> « Complètement » : すっかり忘れる veut dire « oublier tout à fait ». Il dormait chez lui.
+- はっきり = « Nettement » : はっきり va avec voir, dire ou se souvenir. Pour oublier, on dit すっかり忘れる.
+- ぴったり = « Pile, parfaitement » : ぴったり se dit d'une taille ou d'une heure. Pour oublier, on dit すっかり忘れる.
+- しっかり = « Fermement » : しっかり va avec tenir ou étudier. Pour oublier, on dit すっかり忘れる.
 = J'avais complètement oublié mon rendez-vous avec un ami, et je dormais chez moi.
 
 # n3-pittari | contexte | 3 | ぴったり|ぴったり
 ? このくつは、私の足に（　）で、とても歩きやすい。
 + ぴったり
-- うっかり
-- がっかり
-- ぐっすり
+> « Parfaitement ajusté » : les chaussures ont juste la bonne taille, donc on marche bien.
+- うっかり = « Par étourderie » : うっかり se dit d'un oubli. Des chaussures à la bonne taille vont ぴったり.
+- がっかり = « Déçu » : がっかり se dit d'une personne. Des chaussures à la bonne taille vont ぴったり.
+- ぐっすり = « Profondément » : ぐっすり va avec dormir. Des chaussures à la bonne taille vont ぴったり.
 = Ces chaussures vont parfaitement à mes pieds, on y marche très bien.
 
 # n3-ukkari | contexte | 3 | うっかり|うっかり
 ? （　）して、財布を家に忘れてきてしまった。
 + うっかり
-- すっきり = « l'esprit léger », « bien net »
-- のんびり
-- ゆっくり = « lentement », « tranquillement »
+> « Par étourderie » : うっかりする veut dire « ne pas faire attention ». Il a oublié son portefeuille.
+- すっきり = « Se sentir léger » : すっきり se dit après avoir bien dormi ou rangé. Un oubli, c'est うっかり.
+- のんびり = « Se détendre » : のんびり n'explique pas un oubli regretté, しまった. C'est l'étourderie : うっかり.
+- ゆっくり = « Prendre son temps » : ゆっくり se dit d'un repos. Un oubli par manque d'attention, c'est うっかり.
 = Par étourderie, j'ai oublié mon portefeuille à la maison.
 
 # n3-kotowaru | contexte | 3 | 断る|ことわる
 ? 飲み会に誘われたが、翌日早いので（　）ことにした。
 + 断る
-- 疑う
-- 信じる
-- 頼る
+> « Refuser » : on l'a invité, mais il se lève tôt le lendemain. Il dit donc non.
+- 疑う = « Soupçonner » : on ne soupçonne pas une invitation. Il se lève tôt, donc il dit non : 断る.
+- 信じる = « Croire » : le problème n'est pas d'y croire. Il se lève tôt, donc il dit non : 断る.
+- 頼る = « Compter sur » : 頼る se dit d'une personne qui aide. À une invitation, on dit non : 断る.
 = On m'a invité à boire un verre, mais je me lève tôt le lendemain, j'ai décidé de refuser.
 
 # n3-tashikameru | contexte | 3 | 確かめる|たしかめる
 ? 出かける前に、窓が閉まっているかどうか、もう一度（　）ください。
 + 確かめて
-- 認めて = « reconnaître », « admettre »
-- 求めて = « demander », « rechercher »
-- 勧めて = « conseiller »
+> « Vérifiez » : 〜かどうか確かめる veut dire « vérifier si… ». On regarde les fenêtres avant de sortir.
+- 認めて = « Reconnaissez » : 認める se dit d'une faute ou d'un fait. Pour savoir si c'est fermé, on vérifie : 確かめて.
+- 求めて = « Demandez » : 求める, c'est vouloir obtenir. Pour savoir si c'est fermé, on vérifie : 確かめて.
+- 勧めて = « Conseillez » : 勧める se dit d'un livre ou d'un plat. Pour savoir si c'est fermé, on vérifie : 確かめて.
 = Avant de sortir, vérifiez encore une fois que les fenêtres sont fermées.
 
 # n3-taikutsu | contexte | 3 | 退屈|たいくつ
 ? 映画の話が（　）で、途中で寝てしまった。
 + 退屈
-- 愉快
-- 新鮮
-- 確実
+> « Ennuyeux » : l'histoire n'intéressait pas, donc on s'est endormi au milieu.
+- 愉快 = « Amusant » : on ne s'endort pas quand on s'amuse. C'est le contraire : 退屈.
+- 新鮮 = « Frais, nouveau » : une histoire nouvelle garde éveillé. Celle-ci endort : 退屈.
+- 確実 = « Certain » : 確実 se dit d'une victoire ou d'une méthode. Une histoire qui endort est 退屈.
 = L'histoire du film était ennuyeuse, je me suis endormi au milieu.
 
 # n3-kigen | contexte | 3 | 期限|きげん
 ? このレポートの提出（　）は金曜日だから、あと二日しかない。
 + 期限
-- 見本 = « échantillon », « modèle »
-- 目的
-- 広告
+> « Date limite » : 提出期限 est le dernier jour pour rendre un travail. Il reste deux jours.
+- 見本 = « Échantillon » : un modèle n'est pas un jour. 金曜日, « vendredi », est la date limite : 期限.
+- 目的 = « But » : un but n'est pas un jour. 金曜日, « vendredi », est la date limite : 期限.
+- 広告 = « Publicité » : une publicité n'est pas un jour. 金曜日, « vendredi », est la date limite : 期限.
 = Le rapport est à rendre vendredi au plus tard, il ne reste que deux jours.
 
 # n3-p-jojoni | paraphrase | 3 | 徐々に|じょじょに
@@ -953,401 +969,451 @@
 # n3-setsuyaku | contexte | 3 | 節約|せつやく
 ? 電気代が高いので、使わない部屋の電気を消して（　）している。
 + 節約
-- 消費
-- 整理
-- 修理
+> « Économiser » : on éteint les lumières inutiles, car l'électricité coûte cher.
+- 消費 = « Consommer » : c'est le contraire, on dépenserait plus. Quand on éteint, on fait des 節約.
+- 整理 = « Ranger » : 整理 se dit d'un bureau ou de papiers. Éteindre pour payer moins, c'est 節約.
+- 修理 = « Réparer » : rien n'est cassé. Éteindre pour payer moins, c'est 節約.
 = L'électricité coûte cher, alors j'économise en éteignant les pièces inutilisées.
 
 # n3-boshu | contexte | 3 | 募集|ぼしゅう
 ? このレストランでは、週末に働けるアルバイトを（　）している。
 + 募集
-- 配達
-- 輸出
-- 発明
+> « Recruter » : le restaurant cherche des gens pour travailler le week-end.
+- 配達 = « Livrer » : 配達 se dit d'un colis ou d'une pizza, pas de personnes. Pour les chercher, il faut 募集.
+- 輸出 = « Exporter » : on exporte des voitures, pas des employés ! Pour les chercher, il faut 募集.
+- 発明 = « Inventer » : on invente une machine, pas des employés. Pour les chercher, il faut 募集.
 = Ce restaurant recrute des employés à temps partiel pour le week-end.
 
 # n3-homon | contexte | 3 | 訪問|ほうもん
 ? 先週、先生のお宅を（　）して、いろいろな話をした。
 + 訪問
-- 出席 = 出席 : « assister » à un cours, une réunion ; on dit に出席する
-- 到着 = 到着 : « arriver » ; on dit に到着する
-- 参加 = 参加 : « participer » ; on dit に参加する
+> « Rendre visite » : お宅を訪問する veut dire « aller chez quelqu'un ». 訪問 prend を.
+- 出席 = « Assister » : on dit 会議に出席する, avec に. Avec お宅を, il faut 訪問.
+- 到着 = « Arriver » : on dit 駅に到着する, avec に. Avec お宅を, il faut 訪問.
+- 参加 = « Participer » : on dit 大会に参加する, avec に. Avec お宅を, il faut 訪問.
 = La semaine dernière, je suis allé voir mon professeur chez lui et nous avons parlé de beaucoup de choses.
 
 # n3-haitatsu | contexte | 3 | 配達|はいたつ
 ? 注文した荷物は、明日の午前中に（　）されるそうだ。
 + 配達
-- 招待
-- 発見
-- 募集
+> « Livrer » : 荷物が配達される veut dire « le colis est livré ». On l'a commandé, 注文した.
+- 招待 = « Inviter » : on invite une personne, pas un colis. Une commande est livrée : 配達.
+- 発見 = « Découvrir » : le colis n'est pas perdu ni inconnu. Une commande est livrée : 配達.
+- 募集 = « Recruter » : on recrute des personnes, pas un colis. Une commande est livrée : 配達.
 = Il paraît que le colis commandé sera livré demain matin.
 
 # n3-kansha | contexte | 3 | 感謝|かんしゃ
 ? 困っていたときに助けてくれた友達に、心から（　）している。
 + 感謝
-- 反対
-- 命令
-- 質問
+> « Être reconnaissant » : 心から感謝する veut dire « remercier de tout son cœur ». L'ami m'a aidé.
+- 反対 = « S'opposer » : on ne s'oppose pas à un ami qui aide. On le remercie : 感謝.
+- 命令 = « Ordonner » : on ne donne pas d'ordre « de tout son cœur ». L'ami m'a aidé, je le remercie : 感謝.
+- 質問 = « Poser une question » : on n'en pose pas « de tout son cœur ». L'ami m'a aidé, je le remercie : 感謝.
 = Je remercie de tout cœur l'ami qui m'a aidé quand j'avais des ennuis.
 
 # n3-sozo | contexte | 3 | 想像|そうぞう
 ? 百年後の世界がどうなっているか、（　）もできない。
 + 想像
-- 参加
-- 感謝
-- 命令
+> « Imaginer » : 想像もできない veut dire « je n'arrive même pas à imaginer ». Cent ans, c'est loin.
+- 参加 = « Participer » : on ne participe pas à « comment sera le monde ». On essaie de l'imaginer : 想像.
+- 感謝 = « Remercier » : on n'a rien reçu. Le monde dans cent ans, on essaie de l'imaginer : 想像.
+- 命令 = « Ordonner » : on ne commande pas l'avenir. Le monde dans cent ans, on essaie de l'imaginer : 想像.
 = Je n'arrive même pas à imaginer comment sera le monde dans cent ans.
 
 # n3-doryoku | contexte | 3 | 努力|どりょく
 ? 夢を実現するためには、毎日の（　）が必要だ。
 + 努力
-- 失望
-- 自慢
-- 偶然
+> « Efforts » : pour réaliser un rêve, il faut travailler tous les jours.
+- 失望 = « Déception » : être déçu n'aide pas à réaliser un rêve. Il faut des 努力, des efforts.
+- 自慢 = « Vantardise » : se vanter n'aide pas à réaliser un rêve. Il faut des 努力, des efforts.
+- 偶然 = « Hasard » : il n'arrive pas « tous les jours » et on ne le décide pas. Il faut des 努力.
 = Pour réaliser son rêve, il faut des efforts tous les jours.
 
 # n3-genryo | contexte | 3 | 原料|げんりょう
 ? 日本のお酒の（　）は、米と水だ。
 + 原料
-- 燃料
-- 道具
-- 製品
+> « Matière première » : on fabrique le saké avec du riz et de l'eau.
+- 燃料 = « Carburant » : 燃料 se brûle, comme l'essence. Le riz et l'eau servent à fabriquer le saké : 原料.
+- 道具 = « Outil » : 道具 sert à travailler, comme un couteau. Le riz et l'eau entrent dans le saké : 原料.
+- 製品 = « Produit fini » : le produit, c'est le saké lui-même. Ce avec quoi on le fait, c'est 原料.
 = Le saké est fait à partir de riz et d'eau.
 
 # n3-hiyo | contexte | 3 | 費用|ひよう
 ? 外国に留学するには、かなりの（　）がかかる。
 + 費用
-- 借金
-- 給料
-- 収入
+> « Frais » : 費用がかかる veut dire « coûter de l'argent ». Étudier à l'étranger est cher.
+- 借金 = « Dette » : on dit 借金をする, pas 借金がかかる. Avec かかる, il faut 費用.
+- 給料 = « Salaire » : on le reçoit, on ne le dépense pas. Avec かかる, « coûter », il faut 費用.
+- 収入 = « Revenus » : c'est l'argent qui entre. Avec かかる, « coûter », il faut 費用.
 = Étudier à l'étranger coûte assez cher.
 
 # n3-junban | contexte | 3 | 順番|じゅんばん
 ? お名前を呼びますので、（　）が来るまで、ここでお待ちください。
 + 順番
-- 種類
-- 番号
-- 場面
+> « Tour » : 順番が来る veut dire « c'est ton tour ». On attend que son nom soit appelé.
+- 種類 = « Sorte » : une sorte n'arrive pas. En attendant d'être appelé, on attend son tour : 順番.
+- 番号 = « Numéro » : attention, on appelle ici les noms, お名前. Ce que l'on attend, c'est son tour : 順番.
+- 場面 = « Scène » : 場面 se dit d'un film. En attendant d'être appelé, on attend son tour : 順番.
 = Nous vous appellerons : attendez ici que votre tour arrive.
 
 # n3-gyoretsu | contexte | 3 | 行列|ぎょうれつ
 ? 人気のラーメン屋の前に、長い（　）ができている。
 + 行列
-- 順番
-- 集団
-- 会員
+> « File d'attente » : 行列ができる veut dire « une queue se forme ». Le restaurant est très aimé.
+- 順番 = « Tour » : 順番 est la place dans la file, il n'est pas « long ». La file elle-même est 行列.
+- 集団 = « Groupe » : 長い集団 ne se dit pas. Des gens l'un derrière l'autre, c'est une 行列.
+- 会員 = « Membre » : 会員 est une personne inscrite à un club. Des gens l'un derrière l'autre, c'est une 行列.
 = Une longue file d'attente s'est formée devant le restaurant de ramen à la mode.
 
 # n3-insho | contexte | 3 | 印象|いんしょう
 ? 初めて会ったとき、彼から少し怖い（　）を受けた。
 + 印象
-- 表情
-- 性格
-- 想像
+> « Impression » : 印象を受ける veut dire « avoir une impression » de quelqu'un, ici au premier regard.
+- 表情 = « Expression du visage » : elle est sur son visage, on ne la « reçoit » pas. Avec を受けた, il faut 印象.
+- 性格 = « Caractère » : c'est ce qu'il est. Ce que l'on ressent au premier regard, 受けた, c'est 印象.
+- 想像 = « Imagination » : 想像 se fait dans sa tête, avec する. Avec を受けた, il faut 印象.
 = La première fois que je l'ai rencontré, il m'a fait l'impression d'être un peu effrayant.
 
 # n3-hyojo | contexte | 3 | 表情|ひょうじょう
 ? 試験の結果を聞いて、彼女は急に明るい（　）になった。
 + 表情
-- 印象
-- 性質
-- 景色
+> « Expression du visage » : 明るい表情になる veut dire « avoir un visage joyeux ».
+- 印象 = « Impression » : c'est ce que les autres pensent. Un visage qui change tout à coup, c'est 表情.
+- 性質 = « Propriété » : 性質 ne change pas d'un coup. Un visage qui change tout à coup, c'est 表情.
+- 景色 = « Paysage » : une personne ne devient pas un paysage ! Un visage qui change, c'est 表情.
 = En apprenant le résultat de l'examen, son visage s'est soudain éclairé.
 
 # n3-mokuhyo | contexte | 3 | 目標|もくひょう
 ? 今年の（　）は、十二月の試験に合格することだ。
 + 目標
-- 結果
-- 方法
-- 意味
+> « Objectif » : cette année, elle veut réussir l'examen. C'est ce qu'elle vise.
+- 結果 = « Résultat » : on ne l'a pas encore, l'examen est en décembre. Ce que l'on vise, c'est 目標.
+- 方法 = « Méthode » : 方法 dit comment faire. Réussir l'examen est ce que l'on vise : 目標.
+- 意味 = « Sens » : 意味 se dit d'un mot. Réussir l'examen est ce que l'on vise : 目標.
 = Mon objectif de l'année est de réussir l'examen de décembre.
 
 # n3-shurui | contexte | 3 | 種類|しゅるい
 ? この公園には、いろいろな（　）の花が植えられている。
 + 種類
-- 内容
-- 程度
-- 順番
+> « Sorte » : いろいろな種類の花 veut dire « des fleurs de toutes sortes ».
+- 内容 = « Contenu » : 内容 se dit d'un livre ou d'un cours. Des fleurs différentes, ce sont des 種類.
+- 程度 = « Degré » : 程度 dit combien ou jusqu'où. Des fleurs différentes, ce sont des 種類.
+- 順番 = « Ordre, tour » : 順番 dit qui passe avant. Des fleurs différentes, ce sont des 種類.
 = Des fleurs de toutes sortes sont plantées dans ce parc.
 
 # n3-sekinin | contexte | 3 | 責任|せきにん
 ? 安全を確かめなかった会社には、今度の事故の（　）がある。
 + 責任
-- 信用
-- 条件
-- 資格
+> « Responsabilité » : l'entreprise n'a rien vérifié, donc l'accident est de sa faute.
+- 信用 = « Confiance » : après un accident, elle la perd ! Celui dont c'est la faute a la 責任.
+- 条件 = « Condition » : 事故の条件 ne se dit pas. Celui dont c'est la faute a la 責任.
+- 資格 = « Diplôme » : il permet d'exercer un métier. Celui dont c'est la faute a la 責任.
 = L'entreprise n'a pas vérifié la sécurité : elle est responsable de cet accident.
 
 # n3-shikaku | contexte | 3 | 資格|しかく
 ? 看護師として働くには、（　）を取らなければならない。
 + 資格
-- 常識
-- 職業
-- 性格
+> « Diplôme, qualification » : 資格を取る est nécessaire pour être infirmier.
+- 常識 = « Bon sens » : on dit 常識がある, pas 常識を取る. Pour travailler comme infirmier, on obtient un 資格.
+- 職業 = « Profession » : infirmier est déjà la profession. Ce qu'il faut obtenir avant, c'est le 資格.
+- 性格 = « Caractère » : on ne l'obtient pas, on l'a. Pour être infirmier, on obtient un 資格.
 = Pour travailler comme infirmier, il faut obtenir un diplôme.
 
 # n3-shimekiri | contexte | 3 | 締め切り|しめきり
 ? 申し込みの（　）は今月の終わりなので、まだ間に合います。
 + 締め切り
-- 見出し = « titre d'un article »
-- 売り切れ
-- 行き先
+> « Date limite » : c'est la fin du mois. On a encore le temps, まだ間に合います.
+- 見出し = « Titre » : 見出し est dans un journal. La fin du mois est la date limite : 締め切り.
+- 売り切れ = « Épuisé » : 売り切れ se dit d'un article. La fin du mois est la date limite : 締め切り.
+- 行き先 = « Destination » : 行き先 est un lieu, pas un jour. La fin du mois est la date limite : 締め切り.
 = La date limite d'inscription est à la fin du mois, vous avez encore le temps.
 
 # n3-waribiki | contexte | 3 | 割引|わりびき
 ? 学生証を見せると、料金が二割（　）になる。
 + 割引
-- 割合
-- 両替
-- 税金
+> « Réduction » : 二割引 veut dire « 20 % de moins ». La carte d'étudiant fait payer moins.
+- 割合 = « Proportion » : 割合 compare une part au tout. Payer 20 % de moins, c'est 割引.
+- 両替 = « Change » : 両替, c'est échanger des yens contre des euros. Payer 20 % de moins, c'est 割引.
+- 税金 = « Taxe » : elle fait payer plus, pas moins. Payer 20 % de moins, c'est 割引.
 = Sur présentation de la carte d'étudiant, on a vingt pour cent de réduction.
 
 # n3-otsuri | contexte | 3 | おつり|おつり
 ? 千円札で払ったら、（　）が三百円返ってきた。
 + おつり
-- 給料
-- 家賃
-- 値段
+> « Monnaie rendue » : on a payé avec mille yens et trois cents sont revenus, 返ってきた.
+- 給料 = « Salaire » : on le reçoit de son entreprise. À la caisse, on te rend おつり.
+- 家賃 = « Loyer » : on le paie chaque mois pour son logement. À la caisse, on te rend おつり.
+- 値段 = « Prix » : il ne « revient » pas. Ce que la caisse te rend, c'est おつり.
 = J'ai payé avec un billet de mille yens et on m'a rendu trois cents yens de monnaie.
 
 # n3-ryogae | contexte | 3 | 両替|りょうがえ
 ? 旅行の前に、銀行で円をドルに（　）した。
 + 両替
-- 貯金
-- 輸入
-- 配達
+> « Change » : 円をドルに両替する, c'est échanger des yens contre des dollars.
+- 貯金 = « Mettre de côté » : 貯金 ne change pas les yens en dollars. Avec 円をドルに, il faut 両替.
+- 輸入 = « Importer » : 輸入 se dit d'un produit acheté à l'étranger. Avec 円をドルに, il faut 両替.
+- 配達 = « Livrer » : 配達 se dit d'un colis. Avec 円をドルに, il faut 両替.
 = Avant le voyage, j'ai changé des yens en dollars à la banque.
 
 # n3-dengon | contexte | 3 | 伝言|でんごん
 ? 田中は今出かけておりますが、何か（　）がございますか。
 + 伝言
-- 発音
-- 会話
-- 放送
+> « Message » : Tanaka est sorti, donc on propose de lui transmettre quelque chose.
+- 発音 = « Prononciation » : on la travaille en cours. Pour quelqu'un d'absent, on laisse un 伝言.
+- 会話 = « Conversation » : on ne peut pas parler avec un absent. On lui laisse un 伝言.
+- 放送 = « Diffusion » : 放送 passe à la télé. Pour quelqu'un d'absent, on laisse un 伝言.
 = M. Tanaka est sorti pour le moment, avez-vous un message à lui laisser ?
 
 # n3-shinsatsu | contexte | 3 | 診察|しんさつ
 ? 熱が高かったので、病院で医者に（　）してもらった。
 + 診察
-- 見物
-- 審判
-- 応援
+> « Examen médical » : on a de la fièvre, donc un médecin, 医者, nous examine.
+- 見物 = « Visite » : 見物 se dit d'un lieu que l'on va voir. Ce que fait un médecin, c'est 診察.
+- 審判 = « Arbitre » : 審判 est dans un match. Ce que fait un médecin, c'est 診察.
+- 応援 = « Encourager » : 応援 se fait pour une équipe. Ce que fait un médecin, c'est 診察.
 = J'avais beaucoup de fièvre, alors je me suis fait examiner par un médecin à l'hôpital.
 
 # n3-kokan | contexte | 3 | 交換|こうかん
 ? 時計が止まったので、古い電池を新しいのと（　）した。
 + 交換
-- 交流
-- 往復
-- 合計
+> « Échanger, remplacer » : 新しいのと交換する, c'est mettre une pile neuve à la place de la vieille.
+- 交流 = « Échanges » entre personnes : attention, 交流 ressemble à 交換. Pour une pile, il faut 交換.
+- 往復 = « Aller-retour » : 往復 se dit d'un trajet. Une vieille pile contre une neuve, c'est 交換.
+- 合計 = « Total » : 合計 se dit d'une somme. Une vieille pile contre une neuve, c'est 交換.
 = Ma montre s'est arrêtée, j'ai remplacé la vieille pile par une neuve.
 
 # n3-honyaku | contexte | 3 | 翻訳|ほんやく
 ? この日本の小説は、二十か国語に（　）されて、世界中で読まれている。
 + 翻訳
-- 通訳 = 通訳 : traduire à l'oral ce que dit quelqu'un, pas un livre
-- 発音
-- 録音
+> « Traduction écrite » : 二十か国語に翻訳される, c'est exister en vingt langues. C'est un roman.
+- 通訳 = « Interprète » : 通訳 traduit à l'oral ce que dit quelqu'un. Un roman est écrit : 翻訳.
+- 発音 = « Prononciation » : elle n'existe pas « en vingt langues » pour un roman. Il est traduit : 翻訳.
+- 録音 = « Enregistrement » : 録音 se dit d'un son. Un roman que l'on lit en vingt langues est traduit : 翻訳.
 = Ce roman japonais a été traduit en vingt langues, et on le lit dans le monde entier.
 
 # n3-rokuon | contexte | 3 | 録音|ろくおん
 ? 先生の話を（　）して、家でもう一度聞いた。
 + 録音
-- 印刷
-- 演奏
-- 翻訳
+> « Enregistrer » un son : on a ensuite réécouté le professeur, もう一度聞いた.
+- 印刷 = « Imprimer » : ce serait pour lire. Ici, on réécoute, 聞いた : 録音.
+- 演奏 = « Jouer » de la musique : le professeur parle, il ne joue pas. Pour réécouter, il faut 録音.
+- 翻訳 = « Traduire » : cela ne permet pas de réécouter. Avec もう一度聞いた, il faut 録音.
 = J'ai enregistré ce que disait le professeur et je l'ai réécouté chez moi.
 
 # n3-seicho | contexte | 3 | 成長|せいちょう
 ? 子供の（　）は早い。息子は一年で十センチも背が高くなった。
 + 成長
-- 進歩 = 進歩 : « progrès » d'une technique ou d'un savoir, pas de la taille
-- 発展 = 発展 : « développement » d'une ville, d'un pays
-- 上達 = 上達 : « progrès » dans une activité, comme le piano
+> « Croissance » : 成長 se dit d'un enfant qui grandit, ici de dix centimètres.
+- 進歩 = « Progrès » : 進歩 se dit d'une technique ou d'un savoir. Une taille qui augmente, c'est 成長.
+- 発展 = « Développement » : 発展 se dit d'une ville ou d'un pays. Un enfant qui grandit, c'est 成長.
+- 上達 = « Progrès » dans une activité : 上達 se dit du piano ou d'une langue. Un enfant qui grandit, c'est 成長.
 = Les enfants grandissent vite. Mon fils a pris dix centimètres en un an.
 
 # n3-hatten | contexte | 3 | 発展|はってん
 ? 工場や会社が増えて、この町は大きく（　）した。
 + 発展
-- 発明
-- 発見
-- 発表
+> « Se développer » : 発展 se dit d'une ville qui a plus d'usines et d'entreprises.
+- 発明 = « Inventer » : 発明 se dit d'une machine. Une ville qui grandit se développe : 発展.
+- 発見 = « Découvrir » : 発見 se dit de ce que l'on trouve. Une ville qui grandit se développe : 発展.
+- 発表 = « Annoncer, exposer » : 発表 se dit d'un résultat. Une ville qui grandit se développe : 発展.
 = Les usines et les entreprises se sont multipliées, et cette ville s'est beaucoup développée.
 
 # n3-hatsumei | contexte | 3 | 発明|はつめい
 ? 電話は、十九世紀に（　）された機械だ。
 + 発明
-- 発見 = 発見 : « découvrir » ce qui existait déjà
-- 発展 = 発展 : « développement » d'une ville, d'un pays
-- 発音
+> « Inventer » : 発明 se dit d'une machine qui n'existait pas avant, comme le téléphone.
+- 発見 = « Découvrir » : 発見 se dit de ce qui existait déjà, comme une étoile. Une machine est inventée : 発明.
+- 発展 = « Se développer » : 発展 se dit d'une ville ou d'un pays. Une machine est inventée : 発明.
+- 発音 = « Prononcer » : 発音 se dit d'un mot. Une machine est inventée : 発明.
 = Le téléphone est une machine inventée au XIXe siècle.
 
 # n3-shojiki | contexte | 3 | 正直|しょうじき
 ? 怒らないから、（　）に話してください。
 + 正直
-- 重大
-- 上等
-- 盛ん
+> « Honnêtement » : 正直に話す veut dire « dire la vérité ». On promet de ne pas se fâcher.
+- 重大 = « Grave » : 重大 se dit d'une erreur ou d'un problème. Pour dire la vérité, il faut 正直に.
+- 上等 = « De très bonne qualité » : 上等 se dit d'un tissu ou d'un vin. Pour dire la vérité, il faut 正直に.
+- 盛ん = « Actif, très pratiqué » : 盛ん se dit d'un sport. Pour dire la vérité, il faut 正直に.
 = Je ne me fâcherai pas, alors dites-moi honnêtement ce qu'il en est.
 
 # n3-sekkyokuteki | contexte | 3 | 積極的|せっきょくてき
 ? 彼は授業中、（　）に手をあげて、よく質問する。
 + 積極的
-- 消極的
-- 平均的 = « moyen », « dans la moyenne »
-- 経済的 = « économique »
+> « Actif, qui participe » : il lève la main et pose beaucoup de questions.
+- 消極的 = « Passif » : il ne lèverait pas la main. C'est le contraire : 積極的.
+- 平均的 = « Moyen » : 平均的 se dit d'une taille ou d'une note. Un élève qui lève souvent la main est 積極的.
+- 経済的 = « Économique » : 経済的 parle d'argent. Un élève qui lève souvent la main est 積極的.
 = En cours, il lève volontiers la main et pose beaucoup de questions.
 
 # n3-tanjun | contexte | 3 | 単純|たんじゅん
 ? この機械の使い方は（　）で、子供でもすぐに覚えられる。
 + 単純
-- 複雑
-- 重大
-- 貧乏
+> « Simple » : même un enfant apprend vite à se servir de la machine.
+- 複雑 = « Compliqué » : un enfant n'y arriverait pas vite. C'est le contraire : 単純.
+- 重大 = « Grave » : 重大 se dit d'une erreur ou d'un problème. Un mode d'emploi facile est 単純.
+- 貧乏 = « Pauvre » : 貧乏 se dit d'une personne sans argent. Un mode d'emploi facile est 単純.
 = Cette machine est simple à utiliser, même un enfant apprend vite à s'en servir.
 
 # n3-mendo | contexte | 3 | 面倒|めんどう
 ? 一人分だけ料理を作るのは（　）なので、外で食べることが多い。
 + 面倒
-- 愉快
-- 平和
-- 盛ん
+> « Pénible » : cuisiner pour soi seul demande trop d'effort, donc on mange dehors.
+- 愉快 = « Amusant » : on cuisinerait donc chez soi. S'il mange dehors, c'est que c'est 面倒.
+- 平和 = « Paix » : 平和 se dit d'un pays ou d'une vie calme. Ce que l'on n'a pas envie de faire est 面倒.
+- 盛ん = « Actif, très pratiqué » : 盛ん se dit d'un sport. Ce que l'on n'a pas envie de faire est 面倒.
 = Cuisiner pour une seule personne est pénible, alors je mange souvent dehors.
 
 # n3-ayashii | contexte | 3 | 怪しい|あやしい
 ? 家の前を何度も行ったり来たりしている（　）男がいる。
 + 怪しい
-- 等しい
-- まぶしい
-- 涼しい
+> « Louche » : un homme qui passe sans arrêt devant la maison fait peur.
+- 等しい = « Égal » : 等しい se dit de deux longueurs ou de deux poids. Un homme bizarre est 怪しい.
+- まぶしい = « Éblouissant » : まぶしい se dit du soleil. Un homme bizarre est 怪しい.
+- 涼しい = « Frais » : 涼しい se dit du temps. Un homme bizarre est 怪しい.
 = Il y a un homme louche qui n'arrête pas de passer et repasser devant la maison.
 
 # n3-kuwashii | contexte | 3 | 詳しい|くわしい
 ? この地図ではよく分からないので、もっと（　）地図を見せてください。
 + 詳しい
-- 親しい
-- 激しい
-- 苦しい
+> « Détaillé » : la première carte n'est pas assez claire, donc on en veut une plus précise.
+- 親しい = « Proche, intime » : attention, 親しい（したしい） ressemble à 詳しい（くわしい）. Une carte précise est 詳しい.
+- 激しい = « Violent » : 激しい se dit d'une pluie ou d'un combat. Une carte précise est 詳しい.
+- 苦しい = « Pénible » : 苦しい se dit quand on respire mal. Une carte précise est 詳しい.
 = Je ne comprends pas bien avec ce plan, montrez-m'en un plus détaillé.
 
 # n3-natsukashii | contexte | 3 | 懐かしい|なつかしい
 ? 子供のころの写真を見て、とても（　）なった。
 + 懐かしく
-- 激しく = 激しい : « violent, intense »
-- 等しく = 等しい : « égal »
-- 鋭く = 鋭い : « pointu, tranchant »
+> « Nostalgique » : une vieille photo rappelle de bons souvenirs d'enfance.
+- 激しく = « Violent » : 激しい se dit d'une pluie ou d'une douleur. De vieux souvenirs rendent 懐かしい.
+- 等しく = « Égal » : 等しい se dit de deux longueurs. De vieux souvenirs rendent 懐かしい.
+- 鋭く = « Tranchant » : 鋭い se dit d'un couteau. De vieux souvenirs rendent 懐かしい.
 = En regardant des photos de mon enfance, j'ai été pris de nostalgie.
 
 # n3-mabushii | contexte | 3 | まぶしい|まぶしい
 ? 太陽が（　）、目を開けていられない。
 + まぶしくて
-- 怪しくて = 怪しい : « suspect, louche »
-- 貧しくて = 貧しい : « pauvre »
-- 親しくて = 親しい : « proche, intime »
+> « Éblouissant » : la lumière est si forte que l'on ferme les yeux.
+- 怪しくて = « Louche » : 怪しい se dit d'une personne bizarre. Une lumière trop forte est まぶしい.
+- 貧しくて = « Pauvre » : 貧しい se dit d'une personne ou d'un pays. Une lumière trop forte est まぶしい.
+- 親しくて = « Proche, intime » : 親しい se dit d'un ami. Une lumière trop forte est まぶしい.
 = Le soleil est si éblouissant que je n'arrive pas à garder les yeux ouverts.
 
 # n3-gussuri | contexte | 3 | ぐっすり|ぐっすり
 ? とても疲れていたので、朝まで（　）眠った。
 + ぐっすり
-- がっかり = « déçu »
-- うっかり = « par étourderie »
-- にっこり = « avec un grand sourire »
+> « Profondément » : ぐっすり眠る veut dire « dormir d'un sommeil profond ». Il était très fatigué.
+- がっかり = « Déçu » : がっかり se dit après une mauvaise nouvelle. Avec 眠る, « dormir », il faut ぐっすり.
+- うっかり = « Par étourderie » : うっかり se dit d'un oubli. Dormir jusqu'au matin, c'est ぐっすり眠る.
+- にっこり = « Avec un grand sourire » : にっこり va avec 笑う. Avec 眠る, « dormir », il faut ぐっすり.
 = J'étais très fatigué, j'ai dormi profondément jusqu'au matin.
 
 # n3-gakkari | contexte | 3 | がっかり|がっかり
 ? 楽しみにしていた旅行が中止になって、（　）した。
 + がっかり
-- すっきり = « l'esprit léger », « bien net »
-- にっこり = « avec un grand sourire »
-- そっくり = « tout à fait semblable »
+> « Être déçu » : on attendait ce voyage avec joie et il est annulé.
+- すっきり = « Se sentir léger » : on se sentirait bien. Un voyage annulé déçoit : がっかり.
+- にっこり = « Faire un grand sourire » : un voyage annulé ne fait pas sourire. Il déçoit : がっかり.
+- そっくり = « Tout à fait semblable » : そっくり se dit de deux personnes. Un voyage annulé déçoit : がっかり.
 = Le voyage que j'attendais avec impatience a été annulé, j'ai été déçu.
 
 # n3-nonbiri | contexte | 3 | のんびり|のんびり
 ? 休みの日は、どこにも行かずに、家で（　）過ごしたい。
 + のんびり
-- うっかり = « par étourderie »
-- がっかり = « déçu »
-- ぴったり = « exactement, parfaitement ajusté »
+> « Tranquillement » : on reste à la maison, sans rien faire de spécial.
+- うっかり = « Par étourderie » : うっかり se dit d'un oubli. Un jour de repos se passe のんびり.
+- がっかり = « Déçu » : on a envie de cette journée, 過ごしたい. Elle se passe のんびり, tranquillement.
+- ぴったり = « Pile, parfaitement » : ぴったり se dit d'une taille ou d'une heure. Un jour de repos se passe のんびり.
 = Les jours de repos, je veux rester tranquillement à la maison sans aller nulle part.
 
 # n3-iraira | contexte | 3 | いらいら|いらいら
 ? 急いでいるのにバスがなかなか来なくて、（　）した。
 + いらいら
-- にこにこ = « tout souriant »
-- ぴかぴか = « brillant »
-- ぺらぺら = « couramment », en parlant d'une langue
+> « S'énerver » : on est pressé et le bus ne vient pas.
+- にこにこ = « Être tout souriant » : on ne sourit pas quand on est pressé et que le bus tarde. On s'énerve : いらいら.
+- ぴかぴか = « Brillant » : ぴかぴか se dit de chaussures bien cirées. Attendre quand on est pressé énerve : いらいら.
+- ぺらぺら = « Couramment » : ぺらぺら se dit d'une langue bien parlée. Attendre quand on est pressé énerve : いらいら.
 = J'étais pressé et le bus n'arrivait pas : ça m'a énervé.
 
 # n3-iyoiyo | contexte | 3 | いよいよ|いよいよ
 ? （　）明日は入学試験だ。今日は早く寝よう。
 + いよいよ
-- たびたび = « souvent »
-- めったに = « rarement », avec une négation
-- いちいち = « un par un », « à chaque fois »
+> « Ça y est, enfin » : いよいよ annonce un grand moment tout proche, ici l'examen de demain.
+- たびたび = « Souvent » : l'examen d'entrée n'a lieu qu'une fois, demain. Il faut いよいよ.
+- めったに = « Rarement » : めったに demande une négation. Pour un grand moment tout proche, il faut いよいよ.
+- いちいち = « À chaque fois, une par une » : いちいち se dit d'une chose pénible qui se répète. L'examen est demain : いよいよ.
 = Ça y est, l'examen d'entrée est demain. Couchons-nous tôt ce soir.
 
 # n3-mettani | contexte | 3 | 滅多に|めったに
 ? 父は（　）怒らないが、怒ると本当に怖い。
 + めったに
-- しばしば = « souvent »
-- たびたび = « souvent »
-- 必ず = « sans faute, toujours »
+> « Rarement » : めったに va avec une négation, ici 怒らない. Mais quand il se fâche, il fait peur.
+- しばしば = « Souvent » : しばしば怒らない ne se dit pas. Avec 怒らない et 怒ると本当に怖い, il faut めったに.
+- たびたび = « Souvent » : たびたび va avec un verbe sans négation. Avec 怒らない, il faut めったに.
+- 必ず = « Toujours, sans faute » : la suite dit que cela lui arrive, 怒ると. Avec 怒らない, il faut めったに.
 = Mon père se met rarement en colère, mais quand ça arrive il fait vraiment peur.
 
 # n3-sekkaku | contexte | 3 | せっかく|せっかく
 ? （　）ケーキを作ったのに、だれも食べてくれなかった。
 + せっかく
-- たとえ = « même si », suivi de ても
-- まもなく = « bientôt »
-- めったに = « rarement », avec une négation
+> « En s'en donnant la peine » : せっかく〜のに dit le regret d'un effort pour rien. Personne n'a mangé le gâteau.
+- たとえ = « Même si » : たとえ va avec 〜ても. Ici, on a のに et un effort pour rien : せっかく.
+- まもなく = « Bientôt » : まもなく parle d'une chose qui va arriver. Le gâteau est déjà fait : せっかく.
+- めったに = « Rarement » : めったに demande une négation juste après. Pour un effort fait pour rien, il faut せっかく.
 = Je m'étais donné la peine de faire un gâteau, et personne n'en a mangé.
 
 # n3-tamaru | contexte | 3 | 溜まる|たまる
 ? 忙しくて一週間も洗濯していないので、洗濯物が（　）しまった。
 + たまって
-- 詰まって = 詰まる : « être bouché, bourré »
-- 固まって = 固まる : « durcir »
-- 沈んで = 沈む : « couler, se coucher » pour le soleil
+> « S'accumuler » : on n'a pas lavé le linge depuis une semaine, donc il y en a beaucoup.
+- 詰まって = « Être bouché » : 詰まる se dit d'un tuyau ou du nez. Du linge non lavé s'accumule : たまって.
+- 固まって = « Durcir » : 固まる se dit du ciment ou de la colle. Du linge non lavé s'accumule : たまって.
+- 沈んで = « Couler » : 沈む se dit d'un bateau ou du soleil. Du linge non lavé s'accumule : たまって.
 = Trop occupé, je n'ai pas fait de lessive depuis une semaine et le linge s'est accumulé.
 
 # n3-nagusameru | contexte | 3 | 慰める|なぐさめる
 ? 試合に負けて泣いている弟を、みんなで（　）。
 + 慰めた
-- 諦めた = 諦める : « renoncer »
-- 温めた = 温める : « réchauffer »
-- 確かめた = 確かめる : « vérifier »
+> « Avons consolé » : il pleurait d'avoir perdu, donc on a essayé de lui remonter le moral.
+- 諦めた = « Avons renoncé » : 諦める se dit d'un projet, pas d'un petit frère ! Quelqu'un qui pleure, on le console : 慰めた.
+- 温めた = « Avons réchauffé » : 温める se dit d'un plat. Quelqu'un qui pleure, on le console : 慰めた.
+- 確かめた = « Avons vérifié » : 確かめる se dit d'une information. Quelqu'un qui pleure, on le console : 慰めた.
 = Nous avons tous consolé mon petit frère qui pleurait d'avoir perdu le match.
 
 # n3-kurasu | contexte | 3 | 暮らす|くらす
 ? 祖父母は、海の近くの小さな村で静かに（　）いる。
 + 暮らして
-- 含んで = 含む : « contenir »
-- 加えて = 加える : « ajouter »
-- 配って = 配る : « distribuer »
+> « Vivre » : 静かに暮らす veut dire « mener une vie calme », ici dans un petit village.
+- 含んで = « Contenir » : 含む se dit d'un prix ou d'un aliment. Dans un village, on vit : 暮らして.
+- 加えて = « Ajouter » : 加える demande を, comme 塩を加える. Dans un village, on vit : 暮らして.
+- 配って = « Distribuer » : 配る demande を, comme 紙を配る. Dans un village, on vit : 暮らして.
 = Mes grands-parents vivent tranquillement dans un petit village près de la mer.
 
 # n3-tokeru | contexte | 3 | 溶ける|とける
 ? 暑い部屋に置いておいたら、チョコレートが（　）しまった。
 + 溶けて
-- 凍って = 凍る : « geler »
-- 枯れて = 枯れる : « se faner »
-- 破れて = 破れる : « se déchirer »
+> « Fondre » : la pièce était chaude, donc le chocolat est devenu liquide.
+- 凍って = « Geler » : il faudrait qu'il fasse très froid. C'est le contraire : 溶けて.
+- 枯れて = « Se faner » : 枯れる se dit d'une fleur. À la chaleur, le chocolat fond : 溶けて.
+- 破れて = « Se déchirer » : 破れる se dit d'un papier. À la chaleur, le chocolat fond : 溶けて.
 = J'ai laissé le chocolat dans une pièce chaude et il a fondu.
 
 # n3-oitsuku | contexte | 3 | 追い付く|おいつく
 ? 先に出た友達に、走ってやっと（　）。
 + 追いついた
-- 落ち着いた = 落ち着く : « se calmer »
-- 引き受けた = 引き受ける : « accepter une tâche »
-- 取り替えた = 取り替える : « remplacer »
+> « Ai rattrapé » : l'ami était parti avant, et j'ai couru pour arriver à sa hauteur.
+- 落ち着いた = « Me suis calmé » : 落ち着く ne prend pas 友達に. En courant derrière lui, je l'ai rattrapé : 追いついた.
+- 引き受けた = « Ai accepté » : 引き受ける se dit d'un travail. En courant derrière un ami, on le rattrape : 追いついた.
+- 取り替えた = « Ai remplacé » : 取り替える se dit d'une pile. En courant derrière un ami, on le rattrape : 追いついた.
 = En courant, j'ai enfin rattrapé mon ami parti avant moi.
 
 # n3-niau | contexte | 3 | 似合う|にあう
 ? その赤いセーター、あなたによく（　）いますね。
 + 似合って
-- 合わせて = 合わせる : « ajuster, réunir »
-- 向かって = 向かう : « se diriger vers »
-- 付き合って = 付き合う : « fréquenter, sortir avec »
+> « Va bien » : よく似合う se dit d'un vêtement joli sur quelqu'un, ici le pull rouge.
+- 合わせて = « Ajuster » : 合わせる demande を. Un pull joli sur toi « te va bien » : 似合って.
+- 向かって = « Se diriger vers » : 向かう se dit d'une personne en route. Un pull joli sur toi « te va bien » : 似合って.
+- 付き合って = « Fréquenter » : 付き合う se dit de deux personnes. Un pull joli sur toi « te va bien » : 似合って.
 = Ce pull rouge vous va très bien.
 
 # n3-p-sumaseru | paraphrase | 3 | 済ませる|すませる

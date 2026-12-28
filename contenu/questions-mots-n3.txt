@@ -1,2153 +1,2422 @@
 # m3-to | contexte | 3 | と|と
 ? 春になる（　）、この公園には花見の人が大勢来る。
 + と
-- のに = « alors que » : il faudrait un contraste
-- ても = « même si » : なる donnerait なっても
-- けれど = « mais » : rien ne s'oppose ici
+> « Quand, dès que » : 春になると dit ce qui arrive à chaque fois. Tous les ans, les gens viennent.
+- のに = « Alors que » : のに demande une surprise. Il est normal de venir voir les cerisiers au printemps : と.
+- ても = « Même si » : なる donnerait なっても, pas なるても. Pour « à chaque printemps », il faut と.
+- けれど = « Mais » : けれど oppose deux idées. Le printemps et les cerisiers vont ensemble : と.
 = Quand vient le printemps, beaucoup de gens viennent voir les cerisiers dans ce parc.
 
 # m3-aru | contexte | 3 | ある|ある
 ? 去年の夏の（　）日、知らない人から電話がかかってきた。
 + ある
-- あの = « ce… là-bas, dont on parle » : ne suit pas の
-- どの = « lequel ? » : la phrase n'est pas une question
-- この = « ce… ci » : ne suit pas の
+> « Un certain » : ある日 veut dire « un jour », sans dire lequel.
+- あの = « Ce jour-là » : あの ne suit pas 夏の. Pour « un jour de l'été dernier », il faut ある.
+- どの = « Quel » : どの pose une question. Ici, on raconte ce qui est arrivé « un jour » : ある.
+- この = « Ce » : この ne suit pas 夏の. Pour « un jour de l'été dernier », il faut ある.
 = Un jour de l'été dernier, j'ai reçu un appel d'un inconnu.
 
 # m3-bun | contexte | 3 | 分|ぶん
 ? 妹の（　）のケーキも残しておいてください。
 + 分
-- 組 = « groupe, classe »
-- 度 = « chaque fois que »
-- 半分 = « moitié »
+> « Part » : 妹の分 veut dire « la part de ma sœur ». On lui garde du gâteau.
+- 組 = « Groupe, classe » : 組 se dit de personnes ou d'une classe. Ce qui est pour quelqu'un, c'est sa 分.
+- 度 = « Fois » : 度 compte les fois. Le gâteau gardé pour ma sœur, c'est sa part : 分.
+- 半分 = « Moitié » : 妹の半分 voudrait dire « la moitié de ma sœur » ! Il faut 分, sa part.
 = Garde aussi une part de gâteau pour ma sœur.
 
 # m3-de | contexte | 3 | 出|で
 ? 今日は雨のせいか、町は人の（　）が少ない。
 + 出
-- 乗り = « le fait de monter dans un véhicule »
-- 帰り = « le retour »
-- 行き = « l'aller »
+> « Sortie, présence dehors » : 人の出 veut dire « le nombre de gens dehors ». Il pleut, donc il y en a peu.
+- 乗り = « Montée dans un véhicule » : on parle des gens dans la ville, 町は. Il faut 人の出.
+- 帰り = « Retour » : la pluie fait qu'on sort moins, pas qu'on rentre moins. Il faut 人の出.
+- 行き = « Aller » : 行き se dit d'un trajet. Pour les gens dehors, on dit 人の出.
 = Est-ce à cause de la pluie ? Il y a peu de monde dehors aujourd'hui.
 
 # m3-dai | contexte | 3 | 大|だい
 ? 兄はサッカーが（　）好きで、毎日練習している。
 + 大
-- 高 = « haut » : ne se met pas devant 好き
-- 長 = « long » : ne se met pas devant 好き
-- 重 = « lourd » : ne se met pas devant 好き
+> « Énormément » : 大好き veut dire « adorer ». Il joue au foot tous les jours.
+- 高 = « Haut » : 高 se colle à un nom, comme 高気圧, pas à 好き. Pour « adorer », on dit 大好き.
+- 長 = « Long » : 長 se colle à un nom, comme 長時間. Pour « adorer », on dit 大好き.
+- 重 = « Lourd » : 重 se colle à un nom, comme 重労働. Pour « adorer », on dit 大好き.
 = Mon frère adore le foot, il s'entraîne tous les jours.
 
 # m3-ma | contexte | 3 | 間|ま
 ? この家は部屋が三つある。寝る部屋のほかに、六畳の（　）が二つだ。
 + 間
-- 階 = « étage »
-- 庭 = « jardin »
-- 台 = « compteur de véhicules et machines »
+> « Pièce » : 六｛畳|じょう｝の間 est une pièce de six tatamis. La maison a trois pièces en tout.
+- 階 = « Étage » : ｛畳|じょう｝ mesure une pièce, pas un étage. Pour compléter les trois pièces, il faut 間.
+- 庭 = « Jardin » : on compte ici les trois pièces, 部屋が三つ. Une pièce de six tatamis est une 間.
+- 台 = « Compteur de machines » : 台 compte les voitures. Une pièce de six tatamis est une 間.
 = Cette maison a trois pièces : la chambre, et deux pièces de six tatamis.
 
 # m3-sei | contexte | 3 | 生|せい
 ? 医者は、毎日、人の（　）と死を見ている。
 + 生
-- 性 = « sexe, genre »
-- 正 = « correct, régulier »
-- 姓 = « nom de famille »
+> « Vie » : 生と死 veut dire « la vie et la mort ». Un médecin voit les deux.
+- 性 = « Sexe » : 性 se lit aussi せい, mais le contraire de 死, « la mort », est 生, « la vie ».
+- 正 = « Correct » : 正 se lit aussi せい, mais le contraire de 死, « la mort », est 生, « la vie ».
+- 姓 = « Nom de famille » : 姓 se lit aussi せい, mais le contraire de 死, « la mort », est 生, « la vie ».
 = Chaque jour, un médecin voit la vie et la mort.
 
 # m3-nama | contexte | 3 | 生|なま
 ? この魚は新しいから、（　）で食べられますよ。
 + 生
-- 空 = « vide »
-- 裸 = « nu »
-- ただ = « gratuit, simplement »
+> « Cru » : 生で食べる veut dire « manger sans cuire ». Le poisson est frais.
+- 空 = « Vide » : 空 se dit d'une boîte. Un poisson frais se mange sans le cuire : 生で.
+- 裸 = « Nu » : 裸 se dit d'une personne sans vêtements ! Un poisson frais se mange sans le cuire : 生で.
+- ただ = « Gratuit » : la fraîcheur ne rend pas le poisson gratuit ! On peut le manger sans le cuire : 生で.
 = Ce poisson est frais, on peut le manger cru.
 
 # m3-kataru | contexte | 3 | 語る|かたる
 ? 祖父は、若いころの思い出を静かに（　）始めた。
 + 語り
-- 招き = 招く, « inviter, provoquer »
-- 描き = 描く, « dépeindre, dessiner »
-- 飾り = 飾る, « décorer, orner »
+> « Raconter » : 思い出を語る veut dire « raconter ses souvenirs ».
+- 招き = « Inviter » : 招く se dit d'une personne. Des souvenirs, on les raconte : 語り.
+- 描き = « Dessiner » : 描く se dit d'une image. Un grand-père qui parle doucement, 静かに, raconte : 語り.
+- 飾り = « Décorer » : 飾る se dit de fleurs ou d'une pièce. Des souvenirs, on les raconte : 語り.
 = Mon grand-père s'est mis à raconter doucement ses souvenirs de jeunesse.
 
 # m3-gaku | contexte | 3 | 学|がく
 ? あの先生は、（　）はあるが、教えるのは上手ではない。
 + 学
-- 席 = « place, siège »
-- 汗 = « la sueur »
-- 傷 = « blessure, rayure »
+> « Savoir » : 学がある veut dire « être très instruit ». Pourtant, il n'enseigne pas bien.
+- 席 = « Place » : 席がある veut dire « il y a une place ». Ce qui s'oppose à « enseigne mal », c'est le savoir : 学.
+- 汗 = « Sueur » : elle n'a rien à voir avec enseigner. Un professeur a du savoir : 学.
+- 傷 = « Blessure » : elle n'a rien à voir avec enseigner. Un professeur a du savoir : 学.
 = Ce professeur a beaucoup de savoir, mais il n'enseigne pas bien.
 
 # m3-manabu | contexte | 3 | 学ぶ|まなぶ
 ? 大学で経済を（　）、銀行に入った。
 + 学んで
-- 訪ねて = 訪ねる, « rendre visite à »
-- 育てて = 育てる, « élever, faire pousser »
-- 勤めて = 勤める, « travailler (dans une entreprise) »
+> « Ai étudié » : 大学で経済を学ぶ veut dire « étudier l'économie à l'université ».
+- 訪ねて = « Ai rendu visite » : 訪ねる se dit d'une personne ou d'un lieu. Une matière, on l'étudie : 学んで.
+- 育てて = « Ai élevé » : 育てる se dit d'un enfant ou d'une plante. Une matière, on l'étudie : 学んで.
+- 勤めて = « Ai travaillé » : on dit 銀行に勤める, avec に. Avec 経済を, il faut 学んで.
 = J'ai étudié l'économie à l'université, puis je suis entré dans une banque.
 
 # m3-rai | contexte | 3 | 来|らい
 ? （　）年度の予算は、三月に決まる。
 + 来
-- 昨 = « dernier » : il est déjà voté
-- 先 = « dernier » : on dit 先月, 先週
-- 前 = « précédent » : il est déjà voté
+> « Prochain » : 来年度 est l'année budgétaire qui vient. On décide de son budget en mars.
+- 昨 = « Dernier » : 昨年度 est déjà fini, donc son budget est déjà décidé. Il faut 来.
+- 先 = « Dernier » : on dit 先月 ou 先週, mais pas 先年度. Un budget se décide à l'avance : 来.
+- 前 = « Précédent » : 前年度 est déjà fini, donc son budget est déjà décidé. Il faut 来.
 = Le budget de l'année prochaine sera décidé en mars.
 
 # m3-kuu | contexte | 3 | 食う|くう
 ? 「おい、飯を（　）に行こうぜ。」
 + 食い
-- 飲み = 飲む, « boire »
-- 着 = 着る, « porter, mettre (un vêtement) »
-- 吸い = 吸う, « fumer, aspirer »
+> « Bouffer » : 飯を食う est une façon familière, entre hommes surtout, de dire ごはんを食べる.
+- 飲み = « Boire » : 飲む se dit d'une boisson. Avec 飯を, « un repas », il faut 食い.
+- 着 = « Porter » un vêtement : 着る se dit d'un pull. Avec 飯を, « un repas », il faut 食い.
+- 吸い = « Fumer » : 吸う se dit d'une cigarette. Avec 飯を, « un repas », il faut 食い.
 = « Hé, on va bouffer ? »
 
 # m3-jou | contexte | 3 | 上|じょう
 ? この小説は（　）と下の二冊に分かれている。
 + 上
-- 前 = « avant, devant »
-- 初 = « premier » : ne s'oppose pas à 下
-- ｛表|おもて｝ = « l’endroit » : s'oppose à 裏
+> « Premier volume » : 上と下 se dit d'un roman en deux livres.
+- 前 = « Avant » : 前 a pour contraire 後. Avec 下, « second volume », il faut 上.
+- 初 = « Début » : ｛初|しょ｝ ne va pas avec 下. Pour un roman en deux livres, on dit 上と下.
+- ｛表|おもて｝ = « Endroit, devant » : ｛表|おもて｝ a pour contraire 裏. Avec 下, « second volume », il faut 上.
 = Ce roman est en deux volumes.
 
 # m3-kami | contexte | 3 | 上|かみ
 ? この川の（　）の方は、水がもっときれいだ。
 + 上
-- ｛表|おもて｝ = « face, devant »
-- 頂上 = « sommet »
-- ｛角|かど｝ = « le coin, l'angle »
+> « Amont » : 上（かみ） est la partie d'une rivière proche de sa source. L'eau y est propre.
+- ｛表|おもて｝ = « Face, devant » : ｛表|おもて｝ se dit d'une feuille ou d'une maison. Une rivière a un amont : 上（かみ）.
+- 頂上 = « Sommet » : 頂上 se dit d'une montagne. Une rivière a un amont : 上（かみ）.
+- ｛角|かど｝ = « Coin » : ｛角|かど｝ se dit d'une rue ou d'une table. Une rivière a un amont : 上（かみ）.
 = Plus haut dans cette rivière, l'eau est encore plus propre.
 
 # m3-noboru | contexte | 3 | 上る|のぼる
 ? 日が（　）前に山を出て、昼には家に着いた。
 + 上る
-- 進む = « avancer, progresser »
-- 上げる = « lever, monter »
-- 飛ぶ = « voler, sauter »
+> « Se lever » : 日が上る se dit du soleil le matin. Ils sont partis avant.
+- 進む = « Avancer » : 日が進む ne se dit pas du soleil. Quand il se lève, on dit 日が上る.
+- 上げる = « Lever quelque chose » : 上げる demande を. Ici, on a 日が, donc 上る.
+- 飛ぶ = « Voler » : 飛ぶ se dit d'un oiseau ou d'un avion. Le soleil se lève : 日が上る.
 = Nous avons quitté la montagne avant le lever du soleil et nous étions à la maison à midi.
 
 # m3-hou | contexte | 3 | 方|ほう
 ? 駅の（　）から、大きな音が聞こえた。
 + 方
-- 部 = « partie, service »
-- 度 = « degré, fois »
-- 点 = « point, note »
+> « Côté, direction » : 駅の方から veut dire « du côté de la gare ».
+- 部 = « Partie, service » : 部 se dit d'un club ou d'un service. Pour dire d'où vient un bruit, il faut 方.
+- 度 = « Degré, fois » : 度 suit un nombre, comme 三度. Pour dire d'où vient un bruit, il faut 方.
+- 点 = « Point » : 点 se dit d'une note. Pour dire d'où vient un bruit, il faut 方.
 = J'ai entendu un grand bruit du côté de la gare.
 
 # m3-mono | contexte | 3 | 者|もの
 ? 若い（　）には、まだ負けないぞ。
 + 者
-- 物 = « chose, objet »
-- 事 = « chose, fait »
-- 所 = « endroit, lieu »
+> « Personne » : 若い者 veut dire « les jeunes ». Il ne veut pas perdre contre eux.
+- 物 = « Objet » : 物 se dit aussi もの, mais on ne perd pas contre un objet. Pour une personne, il faut 者.
+- 事 = « Fait, chose » : 事 se dit de ce qui se passe. Ici, on parle de jeunes gens : 若い者.
+- 所 = « Endroit » : 所 est un lieu. Ici, on parle de jeunes gens : 若い者.
 = Je ne me laisse pas encore battre par les jeunes !
 
 # m3-kane | contexte | 3 | 金|かね
 ? 時は（　）なり、というように、時間は大切だ。
 + 金
-- 命 = « vie » : le proverbe parle d'argent
-- 花 = « fleur »
-- 薬 = « médicament »
+> « Argent » : 時は金なり est un proverbe, « le temps, c'est de l'argent ».
+- 命 = « Vie » : l'idée est belle, mais le proverbe est fixe. On dit 時は金なり.
+- 花 = « Fleur » : ce n'est pas le proverbe. Pour « le temps, c'est de l'argent », on dit 時は金なり.
+- 薬 = « Médicament » : ce n'est pas le proverbe. Pour « le temps, c'est de l'argent », on dit 時は金なり.
 = Comme on dit, le temps, c'est de l'argent.
 
 # m3-kin | contexte | 3 | 金|きん
 ? オリンピックで一番になった選手は、（　）のメダルをもらう。
 + 金
-- 鉄 = « fer »
-- 銀 = « argent » : pour le deuxième
-- 石 = « pierre »
+> « Or » : 金のメダル est pour le premier, 一番になった選手.
+- 鉄 = « Fer » : on ne donne pas de médaille de fer. Le premier reçoit l'or : 金.
+- 銀 = « Argent », le métal : 銀のメダル est pour le deuxième. Le premier reçoit l'or : 金.
+- 石 = « Pierre » : on ne donne pas de médaille en pierre ! Le premier reçoit l'or : 金.
 = Aux Jeux olympiques, le premier reçoit la médaille d'or.
 
 # m3-haa | contexte | 3 | はあ|はあ
 ? 「もう帰ってもいいよ。」「（　）、では、お先に失礼します。」
 + はあ
-- ねえ = Pour appeler quelqu'un
-- やあ = Pour saluer un ami
-- いいえ = « non » : cela refuserait la proposition
+> « Ah, bon » : はあ montre que l'on a entendu, sans être très sûr. Puis on s'en va.
+- ねえ = « Dis » : ねえ sert à appeler un ami. Ici, on répond à son chef : はあ.
+- やあ = « Salut » : やあ sert à saluer un ami. Ici, on répond à son chef : はあ.
+- いいえ = « Non » : on refuserait de partir. Or il dit お先に失礼します, « je m'en vais » : はあ.
 = « Tu peux rentrer. — Ah bon… Alors, je vous laisse. »
 
 # m3-zen | contexte | 3 | 全|ぜん
 ? この本は（　）十巻で、わたしは三巻まで読んだ。
 + 全
-- 各 = « chaque »
-- 約 = « environ » : le nombre de volumes est connu
-- 毎 = « chaque » : on dit 毎日, 毎回
+> « En tout » : 全十巻 veut dire « dix volumes en tout ». J'en ai lu trois.
+- 各 = « Chaque » : 各十巻 voudrait dire « dix de chaque ». Pour le total, il faut 全.
+- 約 = « Environ » : on sait combien de volumes il y a, on ne dit pas « à peu près ». Il faut 全.
+- 毎 = « Chaque » : 毎 va avec un temps, comme 毎日. Pour le total, il faut 全.
 = Cette série compte dix volumes en tout, j'en ai lu trois.
 
 # m3-mattaku | contexte | 3 | 全く|まったく
 ? そんな話は（　）知りませんでした。
 + 全く
-- 必ず = « certainement, invariablement »
-- たぶん = « peut-être » : va avec でしょう
-- ぜひ = « absolument », pour un souhait ou une invitation
+> « Pas du tout » : 全く avec une négation, 知りませんでした, veut dire « absolument pas ».
+- 必ず = « Sans faute » : 必ず dit que quelque chose arrive toujours. Avec 知りませんでした, il faut 全く.
+- たぶん = « Peut-être » : たぶん va avec でしょう. On sait bien si l'on savait ou non : 全く.
+- ぜひ = « Absolument » : ぜひ sert à inviter ou à souhaiter. Avec 知りませんでした, il faut 全く.
 = Je n'étais absolument pas au courant.
 
 # m3-yori | contexte | 3 | より|より
 ? 会議は午後二時（　）始めます。
 + より
-- まで = « jusqu'à » : 始める est un début
-- だけ = « seulement »
-- ほど = « environ, autant que »
+> « À partir de » : より est la façon polie et écrite de dire から. La réunion commence à deux heures.
+- まで = « Jusqu'à » : まで dit la fin, et 始めます est un début. Il faut より.
+- だけ = « Seulement » : だけ dit une limite. Pour l'heure du début, il faut より.
+- ほど = « Environ » : ほど suit une durée, pas une heure de début. Il faut より.
 = La réunion commencera à partir de quatorze heures.
 
 # m3-shimo | contexte | 3 | 下|しも
 ? 電話番号の（　）四けたを、ここに書いてください。
 + 下
-- 奥 = « le fond »
-- 裏 = « arrière, côté opposé »
-- 底 = « fond »
+> « Les derniers chiffres » : 下四けた veut dire « les quatre chiffres de la fin ».
+- 奥 = « Le fond » : 奥 se dit d'une pièce ou d'une forêt. La fin d'un numéro est 下（しも）.
+- 裏 = « L'arrière » : 裏 se dit d'une feuille ou d'une maison. La fin d'un numéro est 下（しも）.
+- 底 = « Le fond » : 底 se dit de la mer ou d'une boîte. La fin d'un numéro est 下（しも）.
 = Écrivez ici les quatre derniers chiffres de votre numéro de téléphone.
 
 # m3-orosu | contexte | 3 | 下す|おろす
 ? 銀行で、旅行に使うお金を十万円（　）。
 + 下ろした
-- 上げた = 上げる, « lever, monter »
-- 降りた = 降りる, « descendre (d'un véhicule) »
-- 下げた = 下げる, « baisser, abaisser »
+> « Ai retiré » : お金を下ろす veut dire « prendre de l'argent à la banque ».
+- 上げた = « Ai levé » : 上げる se dit de la main ou d'un prix. À la banque, on retire : お金を下ろす.
+- 降りた = « Suis descendu » : attention, 降りる ressemble à 下ろす. Il se dit d'un train. Pour l'argent, il faut 下ろした.
+- 下げた = « Ai baissé » : 下げる se dit d'un prix ou d'une température. À la banque, on retire : お金を下ろす.
 = J'ai retiré cent mille yens à la banque pour le voyage.
 
 # m3-ge | contexte | 3 | 下|げ
 ? この辞書は上と（　）に分かれていて、「ま」の言葉は後のほうにある。
 + 下
-- 裏 = « arrière, côté opposé »
-- 奥 = « le fond, l'intérieur »
-- 左 = « gauche »
+> « Second volume » : 上と下 se dit d'un livre en deux parties. 「ま」 est vers la fin.
+- 裏 = « Arrière » : 裏 a pour contraire ｛表|おもて｝. Avec 上, « premier volume », il faut 下.
+- 奥 = « Fond » : 奥 a pour contraire 手前. Avec 上, « premier volume », il faut 下.
+- 左 = « Gauche » : 左 a pour contraire 右. Avec 上, « premier volume », il faut 下.
 = Ce dictionnaire est en deux volumes ; les mots en « ma » sont dans le second.
 
 # m3-go | contexte | 3 | 後|ご
 ? 食事の（　）で、薬を飲んでください。
 + 後
-- 中 = « dedans »
-- 前後 = « avant et après »
-- 先 = « d'abord, le bout »
+> « Après » : 食事の後で veut dire « après le repas ». C'est là qu'on prend le médicament.
+- 中 = « Dans » : 食事の中で voudrait dire « à l'intérieur du repas ». Pour le moment, il faut 後.
+- 前後 = « Avant et après » : 前後で veut dire « autour de ». Pour un moment précis avec で, il faut 後.
+- 先 = « Avant, d'abord » : 先 ne se dit pas 食事の先で. Pour « après le repas », il faut 後.
 = Prenez ce médicament après le repas.
 
 # m3-nochi | contexte | 3 | 後|のち
 ? 晴れ（　）雨の予報だから、傘を持って出かけよう。
 + のち
-- ただし = « toutefois » : relie deux phrases
-- そして = « et » : relie deux phrases
-- ところ = « endroit, moment »
+> « Puis » : 晴れのち雨 est la formule de la météo, « soleil puis pluie ».
+- ただし = « Toutefois » : ただし commence une nouvelle phrase. À la météo, on dit 晴れのち雨.
+- そして = « Et » : そして relie deux phrases. À la météo, on dit 晴れのち雨.
+- ところ = « Endroit, moment » : 晴れところ雨 ne se dit pas. À la météo, on dit 晴れのち雨.
 = La météo annonce du soleil puis de la pluie, prenons un parapluie.
 
 # m3-taku | contexte | 3 | 焚く|たく
 ? 寒い日に、庭で火を（　）、みんなで温まった。
 + たいて
-- わかして = Pour de l'eau : 沸かす, « faire bouillir »
-- ひいて = 引く, « tirer », ou 弾く, « jouer »
-- ふいて = « souffler, essuyer » : le feu s'éteindrait
+> « Faire du feu » : 火をたく, c'est brûler du bois, ici pour se réchauffer.
+- わかして = « Faire bouillir » : わかす se dit de l'eau. Avec 火を, il faut たいて.
+- ひいて = « Tirer » ou « jouer du piano » : ni l'un ni l'autre ne se dit d'un feu. Avec 火を, il faut たいて.
+- ふいて = « Souffler » : le feu s'éteindrait ! On veut se réchauffer : 火をたいて.
 = Un jour de froid, nous avons fait un feu dans le jardin pour nous réchauffer.
 
 # m3-tou | contexte | 3 | 問う|とう
 ? この仕事は、経験を（　）。だれでもできます。
 + 問いません
-- 答えません = 答える, « répondre »
-- 誘いません = 誘う, « inviter, proposer de venir »
-- 迎えません = 迎える, « accueillir, aller chercher (quelqu'un) »
+> « Ne demandons pas » : 経験を問わない veut dire « l'expérience n'est pas nécessaire ». Tout le monde peut venir.
+- 答えません = « Ne répondons pas » : 答える va avec に. Pour « peu importe l'expérience », il faut 問いません.
+- 誘いません = « N'invitons pas » : 誘う se dit d'une personne. Pour « peu importe l'expérience », il faut 問いません.
+- 迎えません = « N'accueillons pas » : 迎える se dit d'une personne. Pour « peu importe l'expérience », il faut 問いません.
 = Aucune expérience n'est demandée pour ce travail. Tout le monde peut le faire.
 
 # m3-toosu | contexte | 3 | 通す|とおす
 ? すみません、ちょっと（　）ください。次の駅で降ります。
 + 通して
-- 送って = 送る, « envoyer »
-- 戻して = 戻す, « remettre à sa place, rendre »
-- 過ごして = 過ごす, « passer (le temps) »
+> « Laissez-moi passer » : 通してください se dit dans un train plein quand on veut descendre.
+- 送って = « Envoyez » : 送る se dit d'un colis. Pour sortir du train, on demande à passer : 通して.
+- 戻して = « Remettez » : 戻す se dit d'un objet que l'on range. Pour sortir du train, on demande à passer : 通して.
+- 過ごして = « Passez » du temps : attention, 過ごす se dit du temps, pas d'un passage. Pour sortir du train, il faut 通して.
 = Pardon, laissez-moi passer. Je descends à la prochaine.
 
 # m3-tabi | contexte | 3 | 度|たび
 ? この歌を聞く（　）に、高校のころを思い出す。
 + 度
-- 間 = « pendant »
-- 際 = « lors de » : une seule occasion
-- 番 = « numéro, tour »
+> « Chaque fois » : 聞く度に veut dire « à chaque fois que j'entends ». Le souvenir revient toujours.
+- 間 = « Pendant » : 聞く間に dit une durée. Pour un souvenir qui revient à chaque écoute, il faut 度.
+- 際 = « À l'occasion de » : 際 se dit d'une occasion officielle. Pour « à chaque fois », il faut 度.
+- 番 = « Numéro, tour » : 番 ne suit pas 聞く ici. Pour « à chaque fois », il faut 度.
 = Chaque fois que j'entends cette chanson, je repense au lycée.
 
 # m3-mi | contexte | 3 | 実|み
 ? 秋になると、この木には赤い（　）がなる。
 + ｛実|み｝
-- 根 = « racine »
-- 芽 = « bourgeon, pousse »
-- 枝 = « branche, rameau »
+> « Fruit » : ｛実|み｝がなる se dit d'un arbre qui donne des fruits, ici rouges, en automne.
+- 根 = « Racine » : elle est sous la terre et ne « naît » pas en automne. Avec なる, il faut ｛実|み｝.
+- 芽 = « Bourgeon » : il sort au printemps, avec 出る. Avec なる, en automne, il faut ｛実|み｝.
+- 枝 = « Branche » : elle ne pousse pas chaque automne. Avec なる, il faut ｛実|み｝.
 = En automne, cet arbre donne des fruits rouges.
 
 # m3-dai-2 | contexte | 3 | 題|だい
 ? この作文には、まだ（　）がついていない。
 + 題
-- ｛札|ふだ｝ = « étiquette »
-- 句 = « expression, groupe de mots »
-- 章 = « chapitre »
+> « Titre » : 題をつける veut dire « donner un titre » à un texte.
+- ｛札|ふだ｝ = « Étiquette » : ｛札|ふだ｝ se met sur un objet à vendre. Une rédaction a un titre : 題.
+- 句 = « Groupe de mots » : une rédaction en est déjà pleine ! Ce qui lui manque, c'est un titre : 題.
+- 章 = « Chapitre » : 章 se dit d'un livre, avec 分ける. Ce que l'on « met » à une rédaction, c'est un 題.
 = Cette rédaction n'a pas encore de titre.
 
 # m3-chi | contexte | 3 | 地|ち
 ? 飛行機が無事に（　）に着いて、ほっとした。
 + 地
-- 空 = « ciel »
-- 海 = « mer »
-- 庭 = « jardin »
+> « Sol » : 地に着く veut dire « toucher terre ». L'avion s'est posé.
+- 空 = « Ciel » : l'avion en vient. Quand il se pose, il touche le sol : 地.
+- 海 = « Mer » : on ne serait pas soulagé ! L'avion s'est bien posé, 無事に, sur le sol : 地.
+- 庭 = « Jardin » : un avion ne s'y pose pas. Il touche le sol : 地.
 = L'avion s'est posé sans problème, j'étais soulagé.
 
 # m3-raku | contexte | 3 | 楽|らく
 ? 新しい洗濯機を買ったので、家事が（　）になった。
 + 楽
-- 急 = « soudain, urgent »
-- 複雑 = « compliqué, complexe »
-- 無理 = « impossible, déraisonnable »
+> « Facile, sans fatigue » : 楽になる, c'est demander moins d'effort. La machine lave à ta place.
+- 急 = « Urgent » : 急 se dit d'une affaire pressée. Une nouvelle machine rend le ménage plus facile : 楽.
+- 複雑 = « Compliqué » : une nouvelle machine fait le contraire. Le ménage devient facile : 楽.
+- 無理 = « Impossible » : une nouvelle machine aide. Le ménage devient facile : 楽.
 = J'ai acheté une nouvelle machine à laver, le ménage est devenu plus facile.
 
 # m3-na | contexte | 3 | 名|な
 ? この町は、お茶の町として（　）が知られている。
 + 名
-- 声 = « voix »
-- 形 = « forme »
-- 足 = « le pied, la jambe »
+> « Nom » : 名が知られている veut dire « être célèbre ». La ville l'est pour son thé.
+- 声 = « Voix » : une ville n'en a pas. Pour « être célèbre », on dit 名が知られている.
+- 形 = « Forme » : ce n'est pas elle que l'on connaît ici, mais le thé. Pour « être célèbre », il faut 名.
+- 足 = « Pied » : une ville n'en a pas ! Pour « être célèbre », on dit 名が知られている.
 = Cette ville est connue pour son thé.
 
 # m3-tomo | contexte | 3 | 供|とも
 ? 昔、王は大勢の（　）を連れて旅をした。
 + 供
-- 敵 = « ennemi, adversaire »
-- 宝 = « un trésor »
-- 神 = « dieu »
+> « Suite » : 供を連れる, c'est voyager avec des gens qui te servent, comme un roi.
+- 敵 = « Ennemi » : un roi ne voyage pas avec ses ennemis. Ceux qui le servent sont ses 供.
+- 宝 = « Trésor » : 大勢の, « nombreux », se dit de personnes. Ceux qui le suivent sont ses 供.
+- 神 = « Dieu » : un roi n'emmène pas des dieux. Ceux qui le suivent sont ses 供.
 = Autrefois, le roi voyageait avec une grande suite.
 
 # m3-musubu | contexte | 3 | 結ぶ|むすぶ
 ? 靴のひもをしっかり（　）から、走り始めた。
 + 結んで
-- 組んで = 組む, « assembler, s'associer »
-- 編んで = 編む, « tricoter, tresser »
-- 包んで = 包む, « envelopper, emballer »
+> « Nouer » : ひもを結ぶ veut dire « faire ses lacets ». Puis on court.
+- 組んで = « Assembler, croiser » : 組む se dit des bras ou d'une équipe. Des lacets, on les noue : 結んで.
+- 編んで = « Tricoter » : 編む se dit d'un pull. Des lacets, on les noue : 結んで.
+- 包んで = « Emballer » : 包む se dit d'un cadeau. Des lacets, on les noue : 結んで.
 = J'ai bien noué mes lacets avant de me mettre à courir.
 
 # m3-fu | contexte | 3 | 不|ふ
 ? 外食ばかりしていると、野菜が（　）足する。
 + 不
-- 無 = On dit 不足
-- 非 = « non- » : 非常
-- ｛未|み｝ = « pas encore » : 未来
+> « Pas assez » : 不足する veut dire « manquer ». Au restaurant, on mange peu de légumes.
+- 無 = « Sans » : 無 donne 無理 ou 無料, mais ne va pas devant 足. Il faut 不足.
+- 非 = « Non » : 非 donne 非常 ou 非常識, mais ne va pas devant 足. Il faut 不足.
+- ｛未|み｝ = « Pas encore » : ｛未|み｝ donne 未来 ou 未定, mais ne va pas devant 足. Il faut 不足.
 = À force de manger dehors, on manque de légumes.
 
 # m3-saku | contexte | 3 | 作|さく
 ? この絵は、有名な画家の（　）だ。
 + 作
-- 客 = « un client, un invité »
-- 術 = « technique, art »
-- 案 = « idée, projet »
+> « Œuvre » : 画家の作 veut dire « fait par un peintre ». On parle d'un tableau.
+- 客 = « Client » : un tableau n'en est pas un. Ce que fait un peintre, c'est son œuvre : 作.
+- 術 = « Technique » : 術 est un savoir-faire. Le tableau lui-même est une œuvre : 作.
+- 案 = « Idée, projet » : 案 n'est pas encore réalisé. Le tableau est terminé, c'est une œuvre : 作.
 = Ce tableau est l'œuvre d'un peintre célèbre.
 
 # m3-saku-2 | contexte | 3 | 昨|さく
 ? （　）年度は雨が多かったが、今年度は少ない。
 + 昨
-- 来 = « prochain » : le verbe est au passé
-- 翌 = « suivant »
-- 毎 = « chaque »
+> « Dernier » : 昨年度 est l'année d'avant. On la compare à 今年度, cette année.
+- 来 = « Prochain » : 来年度 n'est pas encore arrivé, et 多かった est au passé. Il faut 昨.
+- 翌 = « Suivant » : 翌年度 est l'année d'après une autre. Avant 今年度, il faut 昨.
+- 毎 = « Chaque » : 毎年度 ne s'oppose pas à 今年度. Pour « l'année dernière », il faut 昨.
 = L'année dernière il a beaucoup plu, mais peu cette année.
 
 # m3-ba | contexte | 3 | 場|ば
 ? この公園は、子どもたちの遊びの（　）になっている。
 + 場
-- 点 = « point, note »
-- 面 = « face, masque »
-- 線 = « ligne »
+> « Lieu » : 遊びの場 veut dire « un endroit pour jouer ». C'est un parc.
+- 点 = « Point » : 点 se dit d'une note ou d'un petit rond. Un parc est un lieu : 場.
+- 面 = « Face » : 面 se dit d'un côté des choses. Un parc est un lieu : 場.
+- 線 = « Ligne » : 線 est un trait. Un parc est un lieu : 場.
 = Ce parc est un lieu de jeu pour les enfants.
 
 # m3-mu | contexte | 3 | 無|む
 ? 友人を失って、心が（　）になってしまったようだった。
 + 無
-- 夢 = « rêve »
-- 害 = « tort, nuisible (〜がある) »
-- 罪 = « crime, faute »
+> « Rien, vide » : 心が無になる, c'est ne plus rien ressentir. Il a perdu un ami.
+- 夢 = « Rêve » : 夢 se lit aussi む, mais la mort d'un ami ne fait pas rêver. Le cœur est vide : 無.
+- 害 = « Mal, dommage » : 害 se dit de ce qui nuit, comme le tabac. Le cœur est vide : 無.
+- 罪 = « Faute, crime » : perdre un ami n'est pas un crime. Le cœur est vide : 無.
 = J'avais perdu un ami, c'était comme si mon cœur était vide.
 
 # m3-tomo-2 | contexte | 3 | 友|とも
 ? 本を（　）として、一人で静かに暮らしている。
 + 友
-- 敵 = « ennemi, adversaire »
-- 客 = « client, invité »
-- 王 = « roi »
+> « Ami » : 本を友として veut dire « avec les livres comme amis ». Il vit seul.
+- 敵 = « Ennemi » : on ne vit pas tranquille avec un ennemi. Les livres sont ses amis : 友.
+- 客 = « Client » : un livre n'achète rien ! Les livres sont ses amis : 友.
+- 王 = « Roi » : les livres ne le dirigent pas. Ce sont ses amis : 友.
 = Je vis seul, tranquillement, avec les livres pour amis.
 
 # m3-shou | contexte | 3 | 小|しょう
 ? コーヒーは、大と（　）、どちらになさいますか。
 + 小
-- 少 = « peu » : ce n'est pas une taille
-- 短 = « court »
-- 弱 = « faible »
+> « Petit » : 大と小 sont les deux tailles, « grand » et « petit ».
+- 少 = « Peu » : attention, 少 ressemble à 小, mais dit une quantité. Le contraire de 大 est 小.
+- 短 = « Court » : 短 a pour contraire 長. Le contraire de 大 est 小.
+- 弱 = « Faible » : 弱 a pour contraire 強. Le contraire de 大 est 小.
 = Le café, vous le prenez grand ou petit ?
 
 # m3-aku | contexte | 3 | 悪|あく
 ? この映画では、最後に善が（　）に勝つ。
 + 悪
-- 性 = « sexe, genre »
-- 損 = « perte, désavantage »
-- 罰 = « punition »
+> « Mal » : 善と悪 veut dire « le bien et le mal ». À la fin, le bien gagne.
+- 性 = « Sexe » : ce n'est pas le contraire de 善, « le bien ». Il faut 悪, « le mal ».
+- 損 = « Perte » : 損 a pour contraire 得. Le contraire de 善, « le bien », est 悪.
+- 罰 = « Punition » : le bien ne se bat pas contre elle. Le contraire de 善 est 悪.
 = Dans ce film, le bien finit par vaincre le mal.
 
 # m3-tada | contexte | 3 | ただ|ただ
 ? この本は（　）でもらったので、お金はかかっていない。
 + ただ
-- いま = « maintenant »
-- まれ = « rare »
-- なし = « sans »
+> « Gratuit » : ただでもらう, c'est recevoir sans payer. Le livre n'a rien coûté.
+- いま = « Maintenant » : いまで ne se dit pas ici. Ce qui n'a rien coûté est ただ.
+- まれ = « Rare » : まれ dit que l'on voit peu une chose. Ce qui n'a rien coûté est ただ.
+- なし = « Sans » : il faudrait お金なしで. Tout seul, pour « gratuitement », on dit ただで.
 = On m'a donné ce livre gratuitement, il ne m'a rien coûté.
 
 # m3-hakaru | contexte | 3 | 計る|はかる
 ? 百メートルを走る時間を（　）もらった。
 + 計って
-- 加えて = « ajouter »
-- 届けて = « livrer, apporter »
-- 量って = Même son はかる, mais 量る sert pour un poids
+> « Mesurer » un temps : 時間を計る se fait avec une montre, ici pour cent mètres.
+- 加えて = « Ajouter » : on ne veut pas plus de temps ! On le mesure : 計って.
+- 届けて = « Livrer » : 届ける se dit d'un colis. Un temps, on le mesure : 計って.
+- 量って = « Peser » : 量る se dit aussi はかる, mais c'est pour un poids. Pour le temps, on écrit 計る.
 = On m'a chronométré sur cent mètres.
 
 # m3-yo | contexte | 3 | 夜|よ
 ? （　）が明けて、空が明るくなった。
 + 夜
-- 星 = « une étoile »
-- 雲 = « un nuage »
-- 春 = « printemps »
+> « Nuit » : 夜（よ）が明ける veut dire « le jour se lève ». Le ciel devient clair.
+- 星 = « Étoile » : 星が明ける ne se dit pas. Quand le ciel devient clair, c'est la nuit qui finit : 夜.
+- 雲 = « Nuage » : 雲が明ける ne se dit pas. Quand le ciel devient clair, c'est la nuit qui finit : 夜.
+- 春 = « Printemps » : 春が明ける ne se dit pas. Avec 明ける, il faut 夜.
 = La nuit s'est achevée et le ciel s'est éclairci.
 
 # m3-bun-2 | contexte | 3 | 文|ぶん
 ? この（　）は長くて、どれが主語なのか分かりにくい。
 + 文
-- 絵 = « dessin, tableau »
-- 線 = « ligne »
-- 音 = « bruit, son »
+> « Phrase » : elle a un sujet, 主語. Celle-ci est trop longue.
+- 絵 = « Dessin » : il n'a pas de sujet de grammaire, 主語. Il faut 文.
+- 線 = « Ligne » : une ligne peut être longue, mais elle n'a pas de 主語. Il faut 文.
+- 音 = « Son » : il peut être long, mais il n'a pas de 主語. Il faut 文.
 = Cette phrase est longue, on voit mal quel est le sujet.
 
 # m3-sei-2 | contexte | 3 | 性|せい
 ? この仕事は、年齢や（　）に関係なく応募できます。
 + 性
-- 生 = « la vie »
-- 正 = « correct, régulier »
-- 世 = « le monde, époque »
+> « Sexe » : 年齢や性に関係なく veut dire « quel que soit l'âge ou le sexe ».
+- 生 = « Vie » : 生 se lit aussi せい, mais on ne demande pas à un candidat s'il vit ! Il faut 性.
+- 正 = « Correct » : 正 se lit aussi せい, mais ne va pas avec l'âge, 年齢. Il faut 性.
+- 世 = « Époque » : 世 se lit aussi せい, mais ne va pas avec l'âge, 年齢. Il faut 性.
 = On peut postuler à ce travail quel que soit son âge ou son sexe.
 
 # m3-yo-2 | contexte | 3 | 世|よ
 ? 医者になって、（　）のため、人のために働きたい。
 + 世
-- 地 = « sol, terre »
-- 代 = « génération, époque »
-- 界 = « monde » : seulement dans des mots comme 世界
+> « Monde, société » : 世のため人のため est une expression fixe, « pour le bien de tous ».
+- 地 = « Sol » : un médecin ne soigne pas la terre ! L'expression est 世のため人のため.
+- 代 = « Génération » : 代 suit un nombre, comme 三代. L'expression est 世のため人のため.
+- 界 = « Monde » : 界 ne s'emploie pas seul, on dit 世界. L'expression est 世のため人のため.
 = Je veux devenir médecin et travailler pour les autres.
 
 # m3-yoi | contexte | 3 | 良い|よい
 ? 体のために、もっと野菜を食べたほうが（　）と医者に言われた。
 + よい
-- ひどい = « terrible »
-- ずるい = « malhonnête, tricheur »
-- うるさい = « bruyant »
+> « Bien » : 食べたほうがよい veut dire « il vaut mieux manger ». C'est un conseil.
+- ひどい = « Terrible » : le médecin donne un conseil pour la santé, pas une critique. Il faut よい.
+- ずるい = « Tricheur » : ずるい se dit d'une personne. Pour un conseil, on dit ほうがよい.
+- うるさい = « Bruyant » : manger des légumes ne fait pas de bruit. Pour un conseil, on dit ほうがよい.
 = Le médecin m'a dit que je ferais mieux de manger plus de légumes.
 
 # m3-un | contexte | 3 | 運|うん
 ? 宝くじが当たるなんて、君は（　）がいいね。
 + 運
-- 命 = « vie »
-- 夢 = « rêve »
-- 気 = 気がいい : « avoir bon caractère »
+> « Chance » : 運がいい veut dire « avoir de la chance ». Il a gagné à la loterie.
+- 命 = « Vie » : 命がいい ne se dit pas. Gagner à la loterie, c'est de la chance : 運.
+- 夢 = « Rêve » : 夢がいい ne veut pas dire « avoir de la chance ». Il faut 運がいい.
+- 気 = « Caractère » : 気がいい veut dire « être gentil ». Gagner à la loterie, c'est de la chance : 運.
 = Gagner à la loterie ! Tu as de la chance.
 
 # m3-tai | contexte | 3 | 対|たい
 ? 昨日の試合は、三（　）一で勝った。
 + 対
-- 組 = « groupe, classe »
-- 倍 = « deux fois, double »
-- 番 = « numéro, tour »
+> « Contre » : 三対一 est un score, « trois à un ».
+- 組 = « Groupe » : 組 se dit de personnes ou d'une classe. Entre les deux chiffres d'un score, on dit 対.
+- 倍 = « Fois plus » : 三倍 veut dire « le triple ». Pour un score, on dit 三対一.
+- 番 = « Numéro » : 三番 veut dire « le numéro trois ». Pour un score, on dit 三対一.
 = Hier, nous avons gagné le match trois à un.
 
 # m3-tsui | contexte | 3 | 対|つい
 ? この二つの茶わんは（　）になっている。大きいほうが夫、小さいほうが妻のだ。
 + ｛対|つい｝
-- 列 = « file, rangée »
-- 丸 = « cercle, rond »
-- 倍 = « deux fois, double »
+> « Paire » : 対（つい）になる, c'est aller ensemble, ici un grand bol et un petit.
+- 列 = « Rangée » : deux bols ne font pas une file. Ils vont ensemble : 対（つい）.
+- 丸 = « Rond » : 丸になる veut dire « former un cercle ». Deux bols qui vont ensemble sont une 対（つい）.
+- 倍 = « Double » : ils ne sont pas deux fois plus nombreux. Ils vont ensemble : 対（つい）.
 = Ces deux bols forment une paire : le grand pour le mari, le petit pour la femme.
 
 # m3-shuu | contexte | 3 | 週|しゅう
 ? 今度の（　）は、月曜日が祝日だ。
 + 週
-- 日 = « jour » : c'est lundi qui est un jour
-- 時間 = « temps, heures (durée) »
-- 月 = « mois » : il a plusieurs lundis
+> « Semaine » : 今度の週 est la semaine qui vient. Son lundi est férié.
+- 日 = « Jour » : un jour n'a pas de lundi ! C'est une semaine qui en a un : 週.
+- 時間 = « Heure » : une heure n'a pas de lundi ! C'est une semaine qui en a un : 週.
+- 月 = « Mois » : un mois a quatre ou cinq lundis. Avec un seul lundi, il faut 週.
 = La semaine prochaine, le lundi est férié.
 
 # m3-kaesu | contexte | 3 | 帰す|かえす
 ? 熱がある生徒を、早く家に（　）。
 + 帰した
-- 返した = Même son かえした, mais 返す se dit d'un objet
-- 戻った = 戻る, « revenir, retourner »
-- 着いた = 着く, « arriver »
+> « Ai laissé rentrer » : 帰す se dit d'une personne que l'on renvoie chez elle, ici un élève malade.
+- 返した = « Ai rendu » : 返す se dit aussi かえす, mais c'est pour un objet. Pour un élève, on écrit 帰す.
+- 戻った = « Suis revenu » : 戻る ne prend pas 生徒を. Pour un élève que l'on renvoie chez lui, il faut 帰した.
+- 着いた = « Suis arrivé » : 着く ne prend pas 生徒を. Pour un élève que l'on renvoie chez lui, il faut 帰した.
 = J'ai laissé rentrer plus tôt un élève qui avait de la fièvre.
 
 # m3-ne | contexte | 3 | 音|ね
 ? 秋の夜、庭から虫の（　）が聞こえてくる。
 + 音
-- 息 = « souffle, respiration »
-- 根 = Même son ね, mais 根 veut dire « racine »
-- 絵 = « dessin, tableau »
+> « Chant, son » : 音（ね） est ici le chant des insectes, les soirs d'automne.
+- 息 = « Souffle » : on n'entend pas respirer un insecte ! On entend son chant : 音（ね）.
+- 根 = « Racine » : 根 se lit aussi ね, mais on ne l'entend pas. Il faut 音（ね）.
+- 絵 = « Dessin » : il se regarde. Avec 聞こえてくる, il faut 音（ね）.
 = Les soirs d'automne, on entend le chant des insectes dans le jardin.
 
 # m3-kara | contexte | 3 | 空|から
 ? 箱を開けてみたら、中は（　）だった。
 + 空
-- 穴 = « trou »
-- 裏 = « arrière, côté opposé »
-- 底 = « fond »
+> « Vide » : 空（から） se dit d'une boîte où il n'y a rien.
+- 穴 = « Trou » : il peut être dans une boîte, mais l'intérieur n'est pas « un trou ». Il est 空（から）.
+- 裏 = « Arrière » : 裏 est l'autre côté. L'intérieur, 中, d'une boîte sans rien est 空（から）.
+- 底 = « Fond » : 底 est une partie de la boîte. L'intérieur, 中, sans rien, est 空（から）.
 = J'ai ouvert la boîte : elle était vide.
 
 # m3-men | contexte | 3 | 面|めん
 ? この仕事は大変だが、いい（　）もたくさんある。
 + 面
-- 線 = « ligne »
-- 席 = « place, siège »
-- 道 = « chemin, route »
+> « Côté » : いい面 veut dire « un bon côté ». Le travail est dur, mais il a aussi du bon.
+- 線 = « Ligne » : un travail n'en a pas. Ses avantages sont ses bons côtés : 面.
+- 席 = « Place » : が, « mais », oppose le bon et le mauvais. Il faut 面, « côté ».
+- 道 = « Chemin » : un travail n'a pas « beaucoup de bons chemins ». Il a de bons côtés : 面.
 = Ce travail est dur, mais il a aussi beaucoup de bons côtés.
 
 # m3-suu | contexte | 3 | 数|すう
 ? 昨日の地震で、（　）か所の建物が壊れた。
 + 数
-- 多 = « beaucoup » : ne se met pas devant か所
-- 量 = « quantité » : ne se met pas devant か所
-- 少 = « peu » : ne se met pas devant か所
+> « Plusieurs » : 数か所 veut dire « quelques endroits ». Le séisme y a cassé des bâtiments.
+- 多 = « Beaucoup » : 多 ne se met pas devant か所. Pour « plusieurs endroits », on dit 数か所.
+- 量 = « Quantité » : 量 ne se met pas devant か所. Pour « plusieurs endroits », on dit 数か所.
+- 少 = « Peu » : 少 ne se met pas devant か所. Pour « plusieurs endroits », on dit 数か所.
 = Le séisme d'hier a détruit des bâtiments à plusieurs endroits.
 
 # m3-kazu | contexte | 3 | 数|かず
 ? 参加者の（　）を数えたら、三十人だった。
 + ｛数|かず｝
-- 量 = « quantité » : pour ce qu'on ne compte pas une par une
-- 番 = « numéro, tour »
-- 計 = « total, plan »
+> « Nombre » : on compte les participants, 数える, et on en trouve trente.
+- 量 = « Quantité » : 量 se dit de l'eau ou du riz, que l'on ne compte pas un par un. Des gens ont un ｛数|かず｝.
+- 番 = « Numéro, tour » : 番 dit une place dans un ordre. Trente personnes, c'est un nombre : ｛数|かず｝.
+- 計 = « Total, plan » : 計を数える ne se dit pas. Avec 数える, il faut ｛数|かず｝.
 = J'ai compté les participants : ils étaient trente.
 
 # m3-wareware | contexte | 3 | 我々|われわれ
 ? （　）は、最後まであきらめずに戦います。
 + 我々
-- だれか = « quelqu'un » : だれかは ne se dit pas ici
-- 各々 = « chacun » : ne désigne pas « nous »
-- あちこち = « çà et là, ici et là »
+> « Nous » : 我々 est une façon forte et sérieuse de dire 私たち. Ils ne renoncent pas.
+- だれか = « Quelqu'un » : celui qui parle promet de se battre lui-même. Il faut 我々.
+- 各々 = « Chacun » : 各々 ne dit pas que celui qui parle en fait partie. Il faut 我々.
+- あちこち = « Çà et là » : あちこち est un lieu. Ceux qui se battent, c'est nous : 我々.
 = Nous nous battrons jusqu'au bout sans renoncer.
 
 # m3-sei-3 | contexte | 3 | 正|せい
-? 数学で、ゼロより大きい数を（　）の数という。
+? 数学で、ゼロより大きい数を（　）の｛数|すう｝という。
 + 正
-- 負 = « négatif » : pour les nombres plus petits que zéro
-- 性 = « sexe, genre »
-- 生 = « la vie »
+> « Positif » : 正の｛数|すう｝ est un nombre plus grand que zéro.
+- 負 = « Négatif » : 負の｛数|すう｝ est plus petit que zéro. C'est le contraire : 正.
+- 性 = « Sexe » : 性 se lit aussi せい, mais un nombre n'en a pas ! Il faut 正.
+- 生 = « Vie » : 生 se lit aussi せい, mais un nombre ne vit pas ! Il faut 正.
 = En mathématiques, un nombre plus grand que zéro est dit positif.
 
 # m3-korobu | contexte | 3 | 転ぶ|ころぶ
 ? 雪の日に道で（　）、足の骨を折ってしまった。
 + 転んで
-- 落ちて = 落ちる, « tomber, échouer (à un examen) »
-- 倒して = 倒す, « renverser, vaincre »
-- 流れて = 流れる, « couler, s'écouler »
+> « Tomber » en marchant : 道で転ぶ. La neige glisse et il s'est cassé la jambe.
+- 落ちて = « Tomber » de haut : 落ちる se dit d'un arbre ou d'un escalier. En marchant dans la rue, on 転ぶ.
+- 倒して = « Renverser » : 倒す demande を. C'est lui qui tombe : 転んで.
+- 流れて = « Couler » : 流れる se dit d'une rivière. Dans la rue, sur la neige, on 転ぶ.
 = Un jour de neige, je suis tombé dans la rue et je me suis cassé la jambe.
 
 # m3-mawasu | contexte | 3 | 回す|まわす
 ? ハンドルを右に（　）と、車は右へ曲がる。
 + 回す
-- 倒す = « renverser, vaincre »
-- 返す = « rendre »
-- 渡す = « remettre, donner »
+> « Tourner » : ハンドルを回す, c'est ce que fait un conducteur pour aller à droite.
+- 倒す = « Renverser » : 倒す se dit d'un verre ou d'un arbre. Un volant, on le tourne : 回す.
+- 返す = « Rendre » : 返す se dit d'un livre. Un volant, on le tourne : 回す.
+- 渡す = « Donner » : 渡す se dit d'un objet que l'on tend. Un volant, on le tourne : 回す.
 = Quand on tourne le volant à droite, la voiture va à droite.
 
 # m3-setsu | contexte | 3 | 説|せつ
 ? この言葉がどこから来たのか、いくつかの（　）がある。
 + 説
-- ｛節|せつ｝ = « paragraphe, occasion »
-- 法 = « loi, méthode »
-- 線 = « ligne »
+> « Théorie » : いくつかの説がある veut dire qu'il y a plusieurs explications possibles.
+- ｛節|せつ｝ = « Occasion, paragraphe » : ｛節|せつ｝ se lit aussi せつ, mais n'explique pas une origine. Il faut 説.
+- 法 = « Loi » : elle dit ce qui est permis. Pour expliquer d'où vient un mot, il faut une 説.
+- 線 = « Ligne » : 線 est un trait. Pour expliquer d'où vient un mot, il faut une 説.
 = Il existe plusieurs théories sur l'origine de ce mot.
 
 # m3-toku | contexte | 3 | 説く|とく
 ? 僧は人々に、争いをやめるように（　）。
 + 説いた
-- 解いた = Même son といた, mais 解く veut dire « résoudre »
-- 除いた = 除く, « enlever, sauf (〜を除いて) »
-- 描いた = 描く, « dépeindre, dessiner »
+> « A prêché » : 説く, c'est expliquer avec force ce qu'il faut faire. Un moine parle aux gens.
+- 解いた = « A résolu » : 解く se lit aussi とく, mais se dit d'un problème. Avec 〜ように, il faut 説いた.
+- 除いた = « A enlevé » : 除く demande を. Un moine qui parle aux gens leur explique : 説いた.
+- 描いた = « A dessiné » : 描く demande を. Un moine qui parle aux gens leur explique : 説いた.
 = Le moine exhortait les gens à cesser leurs querelles.
 
 # m3-shi | contexte | 3 | 死|し
 ? 祖父の（　）を聞いて、家族はみんな泣いた。
 + 死
-- 皿 = « une assiette »
-- 傷 = « blessure, rayure »
-- 毒 = « poison »
+> « Mort » : la famille pleure en apprenant la mort du grand-père.
+- 皿 = « Assiette » : personne ne pleure pour cela ! Toute la famille pleure pour une 死.
+- 傷 = « Blessure » : on ne dit pas 傷を聞く. Toute la famille pleure pour une 死.
+- 毒 = « Poison » : le grand-père n'en a pas. Toute la famille pleure pour une 死.
 = En apprenant la mort de grand-père, toute la famille a pleuré.
 
 # m3-shimatta | contexte | 3 | しまった|しまった
 ? （　）！教科書を電車に忘れてきた。
 + しまった
-- なるほど = « je vois, en effet »
-- おめでとう = « félicitations ! »
-- お大事に = « soignez-vous bien »
+> « Zut ! » : しまった se dit quand on remarque sa propre erreur, ici un oubli.
+- なるほど = « Je vois » : なるほど se dit quand on comprend. Pour une erreur que l'on remarque, on dit しまった.
+- おめでとう = « Félicitations » : oublier son manuel n'est pas une bonne nouvelle. On dit しまった.
+- お大事に = « Soigne-toi bien » : on le dit à un malade. Pour une erreur que l'on remarque, on dit しまった.
 = Zut ! J'ai oublié mon manuel dans le train.
 
 # m3-tsuku | contexte | 3 | 付く|つく
 ? シャツにインクが（　）、洗っても取れない。
 + 付いて
-- 当たって = 当たる, « toucher, heurter, tomber juste »
-- 着いて = Même son ついて, mais 着く veut dire « arriver »
-- 載って = 載る, « être posé dessus, être publié »
+> « Se coller » : インクが付く veut dire « avoir une tache d'encre ». Elle ne part pas.
+- 当たって = « Toucher, heurter » : 当たる se dit d'une balle. Une tache reste collée : 付いて.
+- 着いて = « Arriver » : 着く se lit aussi つく, mais se dit d'un train. Pour une tache, on écrit 付く.
+- 載って = « Être posé dessus, publié » : 載る se dit d'un article dans un journal. Une tache reste collée : 付いて.
 = Il y a de l'encre sur ma chemise, elle ne part pas au lavage.
 
 # m3-ushinau | contexte | 3 | 失う|うしなう
 ? 火事で家を（　）人たちを、みんなで助けた。
 + 失った
-- 断った = 断る, « refuser, prévenir »
-- 迷った = 迷う, « se perdre, hésiter »
-- 奪った = 奪う, « voler, priver de »
+> « Ont perdu » : 家を失う veut dire « ne plus avoir de maison », ici à cause du feu.
+- 断った = « Ont refusé » : 断る se dit d'une invitation. Après un incendie, on a perdu sa maison : 失った.
+- 迷った = « Ont hésité, se sont perdus » : attention, 迷う veut dire « perdre son chemin », pas sa maison. Il faut 失った.
+- 奪った = « Ont pris de force » : 奪う se dit de celui qui vole. Ces gens ont besoin d'aide : 失った.
 = Nous avons tous aidé ceux qui avaient perdu leur maison dans l'incendie.
 
 # m3-nan | contexte | 3 | 難|なん
 ? この新製品は便利だが、値段が高いのが（　）だ。
 + 難
-- 害 = « tort, nuisible (〜がある) »
-- 罪 = « crime, faute »
-- 差 = « une différence »
+> « Défaut » : 〜のが難だ veut dire « le seul problème est que… ». Ici, c'est le prix.
+- 害 = « Mal, dommage » : 害 se dit du tabac, par exemple. Un prix trop haut est un défaut : 難.
+- 罪 = « Crime » : être cher n'est pas un crime ! C'est un défaut : 難.
+- 差 = « Différence » : 差 compare deux choses. Un prix trop haut est un défaut : 難.
 = Ce nouveau produit est pratique, son seul défaut est son prix.
 
 # m3-muku | contexte | 3 | 向く|むく
 ? この靴は軽くて、旅行に（　）いる。
 + 向いて
-- 付いて = 付く, « se coller, être fixé »
-- 開いて = 開く, « s'ouvrir, être ouvert »
-- 動いて = 動く, « bouger, fonctionner »
+> « Convenir » : 旅行に向いている veut dire « être bien pour les voyages ». Les chaussures sont légères.
+- 付いて = « Être fixé » : 付く se dit d'un bouton. Des chaussures légères conviennent aux voyages : 向いて.
+- 開いて = « S'ouvrir » : 開く se dit d'une porte. Des chaussures légères conviennent aux voyages : 向いて.
+- 動いて = « Bouger » : 動く se dit d'une machine. Des chaussures légères conviennent aux voyages : 向いて.
 = Ces chaussures légères conviennent bien aux voyages.
 
 # m3-mi-2 | contexte | 3 | 身|み
 ? 地震のときは、まず自分の（　）を守りなさい。
 + 身
-- ｛実|み｝ = Même son み, mais ｛実|み｝ veut dire « fruit, contenu »
-- 姿 = « silhouette, allure »
-- 影 = « une ombre »
+> « Son corps, soi-même » : 身を守る veut dire « se protéger ». C'est la première chose à faire.
+- ｛実|み｝ = « Fruit » : ｛実|み｝ se lit aussi み, mais un séisme ne menace pas tes fruits ! Il faut 身.
+- 姿 = « Silhouette » : 姿 est ce que l'on voit de quelqu'un. Pour « se protéger », on dit 身を守る.
+- 影 = « Ombre » : on ne protège pas son ombre. Pour « se protéger », on dit 身を守る.
 = En cas de séisme, protège-toi d'abord toi-même.
 
 # m3-yaku | contexte | 3 | 約|やく
 ? 駅まで歩いて（　）｛十分|じゅっぷん｝です。
 + 約
-- 各 = « chaque »
-- 全 = « tout, en tout »
-- 毎 = « chaque »
+> « Environ » : 約十分 veut dire « à peu près dix minutes ».
+- 各 = « Chaque » : 各 se met devant un nom, comme 各国. Pour « à peu près », il faut 約.
+- 全 = « En tout » : 全 se dit d'un total, comme 全十巻. Pour « à peu près », il faut 約.
+- 毎 = « Chaque » : 毎 va avec un temps, comme 毎日. Pour « à peu près », il faut 約.
 = Il faut environ dix minutes à pied jusqu'à la gare.
 
 # m3-eru | contexte | 3 | 得る|える
 ? 留学して、多くの経験を（　）。
 + 得た
-- 似た = 似る, « ressembler »
-- 経た = 経る, « passer par, s'écouler »
-- 着た = 着る, « porter, mettre (un vêtement) »
+> « Ai obtenu » : 経験を｛得|え｝る veut dire « gagner de l'expérience », ici à l'étranger.
+- 似た = « Ai ressemblé » : attention, 似た ressemble à ｛得|え｝た à l'oreille. Avec 経験を, il faut ｛得|え｝た.
+- 経た = « Ai traversé » : 経る se dit du temps ou d'un lieu. Une expérience, on la gagne : ｛得|え｝た.
+- 着た = « Ai porté » : 着る se dit d'un vêtement. Une expérience, on la gagne : ｛得|え｝た.
 = Mes études à l'étranger m'ont apporté beaucoup d'expérience.
 
 # m3-arawasu | contexte | 3 | 現す|あらわす
 ? 雲が切れて、富士山が姿を（　）。
 + 現した
-- 表した = Même son あらわした, mais 表す se dit d'un sentiment, d'un sens
-- 倒した = 倒す, « renverser, vaincre »
-- 汚した = 汚す, « salir »
+> « A montré » : 姿を現す veut dire « apparaître ». Le mont Fuji sort des nuages.
+- 表した = « A exprimé » : 表す se lit aussi あらわす, mais se dit d'un sentiment ou d'un sens. Il faut 現した.
+- 倒した = « A renversé » : 倒す se dit d'un arbre. Avec 姿を, « apparaître », il faut 現した.
+- 汚した = « A sali » : 汚す se dit d'un vêtement. Avec 姿を, « apparaître », il faut 現した.
 = Les nuages se sont ouverts et le mont Fuji est apparu.
 
 # m3-ikenai | contexte | 3 | いけない|いけない
 ? ここでたばこを吸っては（　）。
 + いけない
-- つまらない = « ennuyeux, sans intérêt »
-- かまわない = « ça ne fait rien » : on dirait 吸っても
-- もったいない = « c'est du gâchis, trop bien pour moi »
+> « Il ne faut pas » : 吸ってはいけない interdit. On ne fume pas ici.
+- つまらない = « Ennuyeux » : つまらない se dit d'un film. Après 〜ては, pour interdire, il faut いけない.
+- かまわない = « Cela ne fait rien » : on dirait 吸ってもかまわない, avec も. Après 〜ては, il faut いけない.
+- もったいない = « Quel gaspillage » : もったいない ne suit pas 〜ては ici. Pour interdire, il faut いけない.
 = Il ne faut pas fumer ici.
 
 # m3-ai | contexte | 3 | 愛|あい
 ? 親の（　）を受けて、子どもは元気に育つ。
 + 愛
-- 害 = « tort, nuisible (〜がある) »
-- 敵 = « ennemi, adversaire »
-- 罰 = « punition »
+> « Amour » : 親の愛を受けて育つ veut dire « grandir avec l'amour de ses parents ».
+- 害 = « Mal, dommage » : l'enfant n'irait pas bien. Il grandit bien, 元気に, grâce à l'amour : 愛.
+- 敵 = « Ennemi » : on ne « reçoit » pas un ennemi. Il grandit bien grâce à l'amour : 愛.
+- 罰 = « Punition » : elle ne fait pas grandir 元気に. Il faut l'amour : 愛.
 = Un enfant grandit bien quand il reçoit l'amour de ses parents.
 
 # m3-hou-2 | contexte | 3 | 法|ほう
 ? 学生の時、大学で（　）を学んで、弁護士になった。
 + 法
-- 鉄 = « le fer »
-- 罪 = « crime, faute »
-- 宝 = « trésor »
+> « Droit » : 法を学ぶ, c'est étudier les lois. Il est devenu avocat, 弁護士.
+- 鉄 = « Fer » : ce n'est pas ce qu'étudie un avocat, 弁護士. Il étudie les lois : 法.
+- 罪 = « Crime » : 罪を学ぶ ne se dit pas. Un avocat étudie les lois : 法.
+- 宝 = « Trésor » : ce n'est pas ce qu'étudie un avocat, 弁護士. Il étudie les lois : 法.
 = J'ai étudié le droit à l'université et je suis devenu avocat.
 
 # m3-inochi | contexte | 3 | 命|いのち
 ? 医者のおかげで、子どもの（　）が助かった。
 + 命
-- 息 = « souffle » : on ne dit pas 息が助かる
-- 心 = « âme, cœur »
-- 恩 = « dette de reconnaissance, bienfait »
+> « Vie » : 命が助かる veut dire « avoir la vie sauve ». Le médecin l'a soigné.
+- 息 = « Souffle » : 息が助かる ne se dit pas. Avec 助かる, il faut 命.
+- 心 = « Cœur, âme » : 心が助かる ne se dit pas. Avec 助かる, il faut 命.
+- 恩 = « Bienfait » : 恩 est ce que l'on doit à quelqu'un. Avec 助かる, il faut 命.
 = Grâce au médecin, l'enfant a eu la vie sauve.
 
 # m3-tabi-2 | contexte | 3 | 旅|たび
 ? 退職したら、妻と二人で世界を回る（　）に出たい。
 + 旅
-- 港 = « port »
-- 庭 = « jardin »
-- 宿 = « auberge »
+> « Voyage » : 旅に出る veut dire « partir en voyage », ici autour du monde.
+- 港 = « Port » : on dirait 港に着く. Pour faire le tour du monde, on part en voyage : 旅.
+- 庭 = « Jardin » : on y va en une minute ! Pour faire le tour du monde, on part en voyage : 旅.
+- 宿 = « Auberge » : on y dort, 宿に泊まる. Pour faire le tour du monde, on part en voyage : 旅.
 = À la retraite, j'aimerais partir faire le tour du monde avec ma femme.
 
 # m3-yosu | contexte | 3 | 止す|よす
 ? 雨が降りそうだから、山へ行くのは（　）。
 + よそう
-- 出かけよう = 出かける, « sortir, partir »
-- 急ごう = 急ぐ, « se dépêcher, se précipiter »
-- 続けよう = 続ける, « continuer »
+> « Renonçons » : よす veut dire « ne pas faire, arrêter ». Il va pleuvoir.
+- 出かけよう = « Sortons » : 行くのは出かけよう ne se dit pas, et il va pleuvoir. On y renonce : よそう.
+- 急ごう = « Dépêchons-nous » : la pluie à la montagne est dangereuse. On n'y va pas : よそう.
+- 続けよう = « Continuons » : on n'est pas encore parti. Il va pleuvoir, donc on renonce : よそう.
 = On dirait qu'il va pleuvoir, renonçons à aller à la montagne.
 
 # m3-tsugu | contexte | 3 | 次ぐ|つぐ
 ? 東京に（　）、二番目に人が多いのは横浜だ。
 + 次いで
-- つれて = « à mesure que » : suit un changement
-- 対して = « envers, face à »
-- 比べて = « comparé à » : ne va pas avec un rang comme 二番目
+> « Après » : 東京に次いで veut dire « juste après Tokyo ». Yokohama est deuxième.
+- つれて = « À mesure que » : につれて suit un changement. Pour un rang, 二番目, il faut 次いで.
+- 対して = « Envers » : に対して oppose ou vise quelqu'un. Pour un rang, 二番目, il faut 次いで.
+- 比べて = « Comparé à » : に比べて compare, mais ne donne pas un rang. Avec 二番目, il faut 次いで.
 = Après Tokyo, la deuxième ville la plus peuplée est Yokohama.
 
 # m3-ta | contexte | 3 | 他|た
 ? 田中さん、山本さん、（　）三名が会に参加した。
 + ｛他|た｝
-- 又 = « de plus » : relie deux phrases
-- 別 = « autre, différent »
-- 各 = « chaque », placé avant un nom
+> « Et d'autres » : 他（た）三名 veut dire « et trois autres personnes ».
+- 又 = « De plus » : 又 relie deux phrases. Après une liste de noms, il faut 他（た）.
+- 別 = « Différent » : 別 ne se met pas devant 三名. Après une liste de noms, il faut 他（た）.
+- 各 = « Chaque » : 各三名 voudrait dire « trois de chaque ». Après une liste de noms, il faut 他（た）.
 = M. Tanaka, Mme Yamamoto et trois autres personnes ont participé.
 
 # m3-hoka | contexte | 3 | 他|ほか
 ? この店は高いから、（　）の店で買おう。
 + 他
-- 同じ = « même » : s'emploie sans の
-- 倍 = « le double »
-- 逆 = « contraire, inverse »
+> « Autre » : 他（ほか）の店 veut dire « un autre magasin ». Celui-ci est cher.
+- 同じ = « Même » : on dit 同じ店, sans の, et ce magasin est cher ! On en veut un autre : 他（ほか）.
+- 倍 = « Double » : 倍の店 n'a pas de sens. On veut un autre magasin : 他（ほか）.
+- 逆 = « Contraire » : 逆 se dit d'un sens ou d'une direction. On veut un autre magasin : 他（ほか）.
 = Ce magasin est cher, achetons ailleurs.
 
 # m3-sosogu | contexte | 3 | 注ぐ|そそぐ
 ? この川は、山から流れて日本海に（　）いる。
 + 注いで
-- 泳いで = 泳ぐ, « nager »
-- 沈んで = 沈む, « couler, se coucher (soleil) »
-- 溶けて = 溶ける, « fondre, se dissoudre »
+> « Se jeter dans » : 海に注ぐ se dit d'une rivière qui arrive à la mer.
+- 泳いで = « Nager » : une rivière ne nage pas ! Elle se jette dans la mer : 注いで.
+- 沈んで = « Couler » au fond : 沈む se dit d'un bateau. Une rivière se jette dans la mer : 注いで.
+- 溶けて = « Fondre » : 溶ける se dit de la glace. Une rivière se jette dans la mer : 注いで.
 = Cette rivière descend de la montagne et se jette dans la mer du Japon.
 
 # m3-chuu | contexte | 3 | 注|ちゅう
 ? 難しい言葉には、ページの下に（　）がある。
 + 注
-- 券 = « billet, ticket »
-- 罰 = « une punition »
-- 題 = « titre, sujet »
+> « Note » : 注 explique un mot difficile, en bas de la page.
+- 券 = « Ticket » : 券 sert à entrer quelque part. En bas d'une page, un mot est expliqué par une 注.
+- 罰 = « Punition » : elle n'est pas dans un livre. En bas d'une page, un mot est expliqué par une 注.
+- 題 = « Titre » : 題 est en haut du texte. En bas de la page, pour un mot difficile, c'est une 注.
 = Les mots difficiles sont expliqués par une note en bas de page.
 
 # m3-tsugu-2 | contexte | 3 | 注ぐ|つぐ
 ? お客さんのグラスにビールを（　）。
 + ついだ
-- 飲んだ = 飲む, « boire »
-- 沸かした = 沸かす, « amener à ébullition, chauffer »
-- 割った = 割る, « casser, diviser »
+> « Ai versé » : ビールをつぐ, c'est remplir le verre de quelqu'un.
+- 飲んだ = « Ai bu » : on ne dit pas グラスに飲む. Dans le verre d'un invité, on verse : ついだ.
+- 沸かした = « Ai fait bouillir » : 沸かす se dit de l'eau. Dans le verre d'un invité, on verse : ついだ.
+- 割った = « Ai cassé » : 割る se dirait du verre, pas de la bière. Dans un verre, on verse : ついだ.
 = J'ai versé de la bière dans le verre de l'invité.
 
 # m3-nou | contexte | 3 | 能|のう
 ? 日本の古い劇、（　）を見に行った。
 + 能
-- 詩 = « poème, poésie »
-- 句 = « expression, groupe de mots »
-- 塔 = « tour, pagode »
+> « Nô » : 能 est un théâtre japonais très ancien, 古い劇.
+- 詩 = « Poème » : on le lit. Un vieux théâtre, 古い劇, c'est le 能.
+- 句 = « Groupe de mots » : 句 est une partie de phrase. Un vieux théâtre, 古い劇, c'est le 能.
+- 塔 = « Tour » : 塔 est un bâtiment. Un vieux théâtre, 古い劇, c'est le 能.
 = Je suis allé voir du nô, le vieux théâtre japonais.
 
 # m3-iki | contexte | 3 | 息|いき
 ? 階段を走って上がったら、（　）が苦しくなった。
 + 息
-- 汗 = « sueur, transpiration »
-- 声 = « voix »
-- 腕 = « bras »
+> « Souffle » : 息が苦しい veut dire « respirer avec peine ». Il a monté l'escalier en courant.
+- 汗 = « Sueur » : on dit 汗が出る. Avec 苦しくなった, il faut 息.
+- 声 = « Voix » : 声が苦しい ne se dit pas. Avec 苦しくなった, il faut 息.
+- 腕 = « Bras » : après l'escalier, ce sont plutôt les jambes qui font mal ! Avec 苦しくなった, il faut 息.
 = J'ai monté l'escalier en courant et je n'arrivais plus à respirer.
 
 # m3-kirau | contexte | 3 | 嫌う|きらう
 ? 弟はにんじんを（　）、いつも残す。
 + 嫌って
-- 好んで = 好む, « aimer, préférer »
-- 失って = 失う, « perdre »
-- 運んで = « transporter »
+> « Détester » : にんじんを嫌う. C'est pour cela qu'il en laisse toujours.
+- 好んで = « Aimer » : il les mangerait. C'est le contraire : 嫌って.
+- 失って = « Perdre » : il ne perd pas ses carottes, il les laisse, 残す. C'est qu'il ne les aime pas : 嫌って.
+- 運んで = « Transporter » : on ne laisse pas un plat parce qu'on l'a porté. Il ne les aime pas : 嫌って.
 = Mon petit frère déteste les carottes, il les laisse toujours.
 
 # m3-okoru | contexte | 3 | 起こる|おこる
 ? 駅前で大きな事故が（　）。
 + 起こった
-- 行われた = 行う, « organiser, avoir lieu » : pour une fête, une réunion
-- 起こした = « causer » : il faudrait を
-- 始まった = 始まる, « commencer »
+> « S'est produit » : 事故が起こる se dit d'un accident qui arrive sans qu'on le veuille.
+- 行われた = « A eu lieu » : 行われる se dit d'une fête ou d'une réunion que l'on prépare. Un accident 起こる.
+- 起こした = « A causé » : 起こす demande 事故を. Ici, on a 事故が, donc 起こった.
+- 始まった = « A commencé » : 始まる se dit d'un film ou d'un cours. Un accident 起こる.
 = Un grave accident s'est produit devant la gare.
 
 # m3-dakedo | contexte | 3 | だけど|だけど
 ? 本当は行きたい。（　）、今日は時間がないんだ。
 + だけど
-- だから = « donc » : l'envie d'y aller n'explique pas le manque de temps
-- それに = « en plus » : les deux idées s'opposent
-- たとえば = « par exemple »
+> « Mais » : だけど oppose deux idées. J'ai envie d'y aller, mais je n'ai pas le temps.
+- だから = « Donc » : l'envie d'y aller n'est pas la cause du manque de temps. Les idées s'opposent : だけど.
+- それに = « En plus » : それに ajoute une idée de même sens. Ici, les idées s'opposent : だけど.
+- たとえば = « Par exemple » : manquer de temps n'est pas un exemple. Les idées s'opposent : だけど.
 = J'aimerais bien y aller. Mais je n'ai pas le temps aujourd'hui.
 
 # m3-machigau | contexte | 3 | 間違う|まちがう
 ? この答えは（　）いるから、もう一度考えなさい。
 + 間違って
-- 似合って = 似合う, « aller bien (à quelqu'un) »
-- 迷って = 迷う, « se perdre, hésiter »
-- 終わって = 終わる, « finir, se terminer »
+> « Être faux » : 答えが間違っている, donc il faut réfléchir encore.
+- 似合って = « Aller bien » : 似合う se dit d'un vêtement. Si l'on doit réfléchir encore, c'est faux : 間違って.
+- 迷って = « Hésiter » : 迷う se dit d'une personne. Si l'on doit réfléchir encore, la réponse est fausse : 間違って.
+- 終わって = « Être fini » : on n'aurait plus à réfléchir. La réponse est fausse : 間違って.
 = Cette réponse est fausse, réfléchis encore.
 
 # m3-ka | contexte | 3 | カー|カー
 ? 夏休みに、家族でレンタ（　）を借りて海へ行った。
 + カー
-- ホーム = « quai (de gare) »
-- バス = « bus »
-- カード = « carte »
+> « Voiture » : レンタカー est une voiture de location. La famille va à la mer avec.
+- ホーム = « Quai » ou « foyer » : レンタホーム ne se dit pas. La voiture que l'on loue est une レンタカー.
+- バス = « Bus » : レンタバス existe pour un grand groupe, pas pour une famille. On dit レンタカー.
+- カード = « Carte » : レンタカード ne se dit pas. La voiture que l'on loue est une レンタカー.
 = Pendant les vacances d'été, nous avons loué une voiture pour aller à la mer en famille.
 
 # m3-shitsu | contexte | 3 | 質|しつ
 ? 値段は安いが、（　）が悪いので、すぐに壊れる。
 + 質
-- 量 = « quantité » : elle n'explique pas la casse
-- 味 = « goût »
-- 柄 = « motif (tissu), carrure »
+> « Qualité » : 質が悪い veut dire « de mauvaise qualité ». L'objet casse donc vite.
+- 量 = « Quantité » : elle n'explique pas pourquoi il casse. C'est la qualité : 質.
+- 味 = « Goût » : il n'explique pas pourquoi un objet casse. C'est la qualité : 質.
+- 柄 = « Motif » : un dessin laid ne fait pas casser l'objet. C'est la qualité : 質.
 = C'est bon marché, mais de mauvaise qualité, ça casse vite.
 
 # m3-tatsu | contexte | 3 | 経つ|たつ
 ? 日本へ来てから、もう三年が（　）。
 + 経った
-- 立った = Même son たった, mais 立つ veut dire « se lever, être debout »
-- 通った = 通る, « passer (par) »
-- 走った = 走る, « courir »
+> « Ont passé » : 三年が経つ se dit du temps qui passe depuis l'arrivée au Japon.
+- 立った = « Se sont levés » : 立つ se lit aussi たつ, mais se dit d'une personne. Pour le temps, on écrit 経つ.
+- 通った = « Sont passés par » : 通る se dit d'une route. Pour le temps, on dit 三年が経つ.
+- 走った = « Ont couru » : 走る se dit d'une personne ou d'un train. Pour le temps, on dit 三年が経つ.
 = Trois ans ont déjà passé depuis mon arrivée au Japon.
 
 # m3-heru | contexte | 3 | 経る|へる
 ? 長い年月を（　）、その橋はやっと完成した。
 + 経て
-- 得て = 得る, « acquérir, gagner »
-- 減って = 減る, « diminuer »
-- 植えて = « planter »
+> « Après, en passant par » : 長い年月を経て veut dire « après de longues années ».
+- 得て = « En obtenant » : 得る se dit d'une expérience ou d'un droit. Des années, on les traverse : 経て.
+- 減って = « En diminuant » : 減る ne prend pas を. Des années, on les traverse : 経て.
+- 植えて = « En plantant » : 植える se dit d'un arbre. Des années, on les traverse : 経て.
 = Après de longues années, ce pont a enfin été achevé.
 
 # m3-shina | contexte | 3 | 品|しな
 ? 店の人は、並んでいる（　）を一つ一つていねいに説明した。
 + 品
-- 客 = « client, invité »
-- 雲 = « un nuage »
-- 列 = « file, rangée »
+> « Article » : 並んでいる品, ce sont les objets exposés dans le magasin.
+- 客 = « Client » : le vendeur parle au client, il ne l'explique pas ! Il présente les articles : 品.
+- 雲 = « Nuage » : il n'y en a pas dans un magasin. Le vendeur présente les articles : 品.
+- 列 = « Rangée » : ce sont les objets que l'on explique un par un, 一つ一つ. Il faut 品.
 = Le vendeur a présenté avec soin chaque article exposé.
 
 # m3-tatakau | contexte | 3 | 戦う|たたかう
 ? 二つの国は、長い間、土地をめぐって（　）いた。
 + 戦って
-- 助けて = 助ける, « aider, sauver »
-- 流行って = 流行る, « être à la mode, se répandre »
-- 似て = 似る, « ressembler »
+> « Se battre » : les deux pays veulent la même terre, 土地をめぐって.
+- 助けて = « Aider » : 助ける demande を. Deux pays qui veulent la même terre se battent : 戦って.
+- 流行って = « Être à la mode » : 流行る se dit d'une chanson ou d'un rhume. Deux pays se battent : 戦って.
+- 似て = « Se ressembler » : on ne se ressemble pas « au sujet d'une terre ». On se bat : 戦って.
 = Les deux pays se sont longtemps battus pour des terres.
 
 # m3-hin | contexte | 3 | 品|ひん
 ? あの女の人は、話し方も服も（　）があって、美しい。
 + 品
-- 害 = « tort, nuisible (〜がある) »
-- 差 = « différence, écart »
-- 罪 = « crime, faute »
+> « Élégance » : 品がある veut dire « être distingué ». On le voit à sa façon de parler et de s'habiller.
+- 害 = « Mal, dommage » : 害がある veut dire « être nuisible ». Or, elle est belle : 品.
+- 差 = « Différence » : 差がある compare deux personnes. Ici, on parle d'une seule : 品.
+- 罪 = « Crime » : 罪がある veut dire « être coupable ». Or, elle est belle : 品.
 = Cette femme est élégante, dans sa façon de parler comme dans ses vêtements.
 
 # m3-ton | contexte | 3 | トン|トン
 ? 一台のトラックで、十（　）の荷物を運べる。
 + トン
-- ページ = « page »
-- リットル = « litre » : un liquide
-- 度 = « degré »
+> « Tonne » : elle mesure un poids lourd, ici dix tonnes dans un camion.
+- ページ = « Page » : elle se dit d'un livre. Ce que porte un camion se mesure en トン.
+- リットル = « Litre » : il se dit d'un liquide. Des paquets, 荷物, se pèsent en トン.
+- 度 = « Degré » : il se dit d'une température ou d'un angle. Des paquets se pèsent en トン.
 = Un camion peut transporter dix tonnes de marchandises.
 
 # m3-utsusu | contexte | 3 | 映す|うつす
 ? 白い壁に、旅行の写真を（　）みんなで見た。
 + 映して
-- 写して = Même son うつして, mais 写す veut dire « photographier, recopier »
-- 移して = Même son うつして, mais 移す veut dire « déplacer »
-- 回して = 回す, « faire tourner, faire passer »
+> « Projeter » : 壁に映す, c'est montrer une image sur un mur. Tout le monde a regardé.
+- 写して = « Photographier, recopier » : 写す se lit aussi うつす, mais la photo est déjà faite. Sur un mur : 映して.
+- 移して = « Déplacer » : 移す se lit aussi うつす, mais on ne déménage pas les photos. Sur un mur : 映して.
+- 回して = « Faire tourner » : on se passerait les photos de main en main. Sur un mur, on les projette : 映して.
 = Nous avons projeté les photos du voyage sur un mur blanc.
 
 # m3-utsuru | contexte | 3 | 映る|うつる
 ? 静かな湖に、山がきれいに（　）いる。
 + 映って
-- 移って = Même son うつって, mais 移る veut dire « changer de place »
-- 泳いで = « nager »
-- 沈んで = 沈む, « couler, se coucher (soleil) »
+> « Se refléter » : 湖に映る se dit de l'image d'une montagne sur l'eau.
+- 移って = « Changer de place » : 移る se lit aussi うつる, mais une montagne ne bouge pas ! Il faut 映って.
+- 泳いで = « Nager » : une montagne ne nage pas ! On voit son image sur l'eau : 映って.
+- 沈んで = « Couler » : une montagne ne coule pas ! On voit son image sur l'eau : 映って.
 = La montagne se reflète joliment dans le lac calme.
 
 # m3-nokosu | contexte | 3 | 残す|のこす
 ? お父さんの分のおかずを（　）おいてね。
 + 残して
-- 余って = 余る, « être en trop, rester »
-- 戻って = 戻る, « revenir, retourner »
-- 倒して = 倒す, « renverser, vaincre »
+> « Laisser, garder » : おかずを残しておく, c'est ne pas tout manger. Il en reste pour le père.
+- 余って = « Être en trop » : 余る ne prend pas を. Pour garder exprès une part, il faut 残して.
+- 戻って = « Revenir » : 戻る ne prend pas おかずを. Pour garder exprès une part, il faut 残して.
+- 倒して = « Renverser » : le père n'aurait rien à manger ! On lui garde une part : 残して.
 = Laisse de quoi manger pour ton père.
 
 # m3-sou | contexte | 3 | 相|そう
 ? その事件で、社会の暗い一（　）が見えた。
 + 相
-- ｛杯|はい｝ = Pour compter des verres pleins
-- 台 = Pour compter des machines
-- 匹 = Pour compter de petits animaux
+> « Aspect » : 一相（いっそう） est ici un visage, un côté de la société. L'affaire l'a montré.
+- ｛杯|はい｝ = « Verre » : 一｛杯|ぱい｝ compte des boissons. Un côté sombre de la société est une 相.
+- 台 = « Machine » : 一台 compte des voitures ou des machines. Un côté sombre de la société est une 相.
+- 匹 = « Petit animal » : 一｛匹|ぴき｝ compte des chats ou des chiens. Un côté sombre de la société est une 相.
 = Cette affaire a montré un aspect sombre de la société.
 
 # m3-jou-2 | contexte | 3 | 情|じょう
 ? あの人は（　）が深く、困っている人を見ると助けずにいられない。
 + 情
-- 頭 = « tête »
-- 声 = « voix »
-- 底 = « fond » : 底が｛深|ふか｝い se dit d'une marmite, d'un lac
+> « Bonté, sentiments » : 情が｛深|ふか｝い veut dire « avoir grand cœur ». Il aide toujours les autres.
+- 頭 = « Tête » : 頭が｛深|ふか｝い ne se dit pas. Quelqu'un qui aide toujours a grand cœur : 情が｛深|ふか｝い.
+- 声 = « Voix » : 声が｛深|ふか｝い ne dit pas que l'on aide. Quelqu'un qui aide toujours a grand cœur : 情が｛深|ふか｝い.
+- 底 = « Fond » : 底が｛深|ふか｝い se dit d'un lac ou d'une marmite. Quelqu'un qui aide toujours : 情が｛深|ふか｝い.
 = C'est quelqu'un de très bon : il ne peut pas voir une personne en difficulté sans l'aider.
 
 # m3-no | contexte | 3 | 野|の
 ? 春の（　）に、黄色い花が一面に咲いている。
 + 野
-- 港 = « port »
-- 床 = « sol, plancher »
-- 屋根 = « toit »
+> « Plaine, champ sauvage » : 春の野 est couverte de fleurs jaunes, 一面に.
+- 港 = « Port » : c'est de l'eau et des bateaux. Des fleurs partout, 一面に, poussent dans la 野.
+- 床 = « Plancher » : des fleurs ne poussent pas dans la maison ! Elles poussent dans la 野.
+- 屋根 = « Toit » : ce n'est pas là que poussent des fleurs partout. Elles poussent dans la 野.
 = Au printemps, des fleurs jaunes couvrent la plaine.
 
 # m3-seikou | contexte | 3 | 成功|せいこう
 ? 三回目の実験で、やっと（　）した。
 + 成功
-- 失敗 = « échec » : ne va pas avec やっと, « enfin »
-- 故障 = « dérèglement, dérangement »
-- 反対 = « contraire, opposition »
+> « Réussir » : après deux essais, le troisième marche enfin, やっと.
+- 失敗 = « Échouer » : やっと, « enfin », annonce une bonne nouvelle. C'est le contraire : 成功.
+- 故障 = « Tomber en panne » : 故障 se dit d'une machine. Avec やっと, « enfin », l'expérience marche : 成功.
+- 反対 = « S'opposer » : 反対 se dit d'un avis. Avec やっと, « enfin », l'expérience marche : 成功.
 = L'expérience a enfin réussi au troisième essai.
 
 # m3-negau | contexte | 3 | 願う|ねがう
 ? 世界が平和になることを、心から（　）いる。
 + 願って
-- 疑って = 疑う, « douter de, soupçonner »
-- 嫌って = 嫌う, « détester »
-- 断って = 断る, « refuser, prévenir »
+> « Souhaiter » : 心から願う veut dire « espérer de tout son cœur », ici la paix.
+- 疑って = « Douter » : on ne doute pas « de tout son cœur » de la paix. On l'espère : 願って.
+- 嫌って = « Détester » : personne ne déteste la paix ! On l'espère : 願って.
+- 断って = « Refuser » : 断る se dit d'une invitation. La paix, on l'espère : 願って.
 = Je souhaite de tout cœur que le monde soit en paix.
 
 # m3-arawasu-2 | contexte | 3 | 表す|あらわす
 ? このグラフは、人口の変化を（　）いる。
 + 表して
-- 現れて = 現れる, « apparaître »
-- 増やして = 増やす, « augmenter »
-- 比べて = « comparer » : c'est nous qui comparons, pas le graphique
+> « Représenter » : グラフが変化を表す, c'est montrer les changements avec des lignes et des chiffres.
+- 現れて = « Apparaître » : 現れる ne prend pas を. Un graphique « montre » quelque chose : 表して.
+- 増やして = « Augmenter » : un graphique ne fait pas naître des gens ! Il montre les changements : 表して.
+- 比べて = « Comparer » : c'est celui qui lit qui compare. Le graphique, lui, montre : 表して.
 = Ce graphique montre l'évolution de la population.
 
 # m3-hyou | contexte | 3 | 表|ひょう
 ? 調査の結果を、見やすいように（　）にまとめた。
 + 表
-- 糸 = « corde, fil »
-- 棚 = « étagère, rayon »
-- 票 = « vote, bulletin » : même son ひょう
+> « Tableau » : 表にまとめる, c'est ranger des résultats dans des cases, faciles à lire.
+- 糸 = « Fil » : 糸 sert à coudre. Pour rendre des résultats faciles à lire, on fait un 表.
+- 棚 = « Étagère » : 棚 sert à ranger des livres. Pour rendre des résultats faciles à lire, on fait un 表.
+- 票 = « Vote » : 票 se lit aussi ひょう, mais c'est une voix à une élection. Il faut 表.
 = J'ai rassemblé les résultats de l'enquête dans un tableau facile à lire.
 
 # m3-baka | contexte | 3 | 馬鹿|ばか
 ? こんな簡単なことを間違えるなんて、わたしは（　）だ。
 + ばか
-- 立派 = « remarquable »
-- 丁寧 = « poli, soigné »
-- 正直 = « honnête, franchement »
+> « Bête » : il se critique lui-même, car il s'est trompé sur une chose facile.
+- 立派 = « Remarquable » : on ne se félicite pas d'une erreur facile. On se trouve bête : ばか.
+- 丁寧 = « Poli, soigné » : se tromper ne montre pas du soin. On se trouve bête : ばか.
+- 正直 = « Honnête » : se tromper n'a rien à voir avec l'honnêteté. On se trouve bête : ばか.
 = Se tromper sur une chose aussi simple, je suis bête.
 
 # m3-shinjiru | contexte | 3 | 信じる|しんじる
 ? 「私は何もしていません。どうか（　）ください。」
 + 信じて
-- 疑って = 疑う, « douter de, soupçonner »
-- 忘れて = 忘れる, « oublier »
-- 慌てて = 慌てる, « paniquer, se précipiter »
+> « Croyez-moi » : il dit n'avoir rien fait et demande qu'on le croie, どうか.
+- 疑って = « Doutez » : il demande le contraire ! Il n'a rien fait : 信じて.
+- 忘れて = « Oubliez » : ce n'est pas ce que demande un innocent. Il veut qu'on le croie : 信じて.
+- 慌てて = « Paniquez » : on ne demande pas cela à quelqu'un ! Il veut qu'on le croie : 信じて.
 = « Je n'ai rien fait. Je vous en prie, croyez-moi. »
 
 # m3-modosu | contexte | 3 | 戻す|もどす
 ? 使ったはさみは、元の場所に（　）ください。
 + 戻して
-- 直って = 直る, « être réparé »
-- 倒して = « faire tomber »
-- 戻って = 戻る, « revenir, retourner »
+> « Remettez » : 元の場所に戻す veut dire « remettre à sa place ». 戻す prend を.
+- 直って = « Être réparé » : 直る se dit d'un objet cassé. Avec 元の場所に, il faut 戻して.
+- 倒して = « Renversez » : on ne renverse pas des ciseaux. Avec 元の場所に, on les range : 戻して.
+- 戻って = « Revenir » soi-même : 戻る se dit d'une personne. Des ciseaux, on les remet à leur place : 戻して.
 = Remettez les ciseaux à leur place après usage.
 
 # m3-kaku | contexte | 3 | 格|かく
 ? あのチームは強くて、わたしたちとは（　）が違う。
 + 格
-- 角 = Même son かく, mais 角 veut dire « angle »
-- 確 = « sûr » : seulement dans des mots comme 正確
-- 各 = « chaque » : même son かく
+> « Niveau, rang » : 格が違う veut dire « ne pas jouer dans la même catégorie ». L'équipe est très forte.
+- 角 = « Angle » : 角 se lit aussi かく, mais une équipe n'a pas d'angle ! Il faut 格.
+- 確 = « Sûr » : 確 ne s'emploie pas seul, on dit 正確. Pour un niveau, il faut 格.
+- 各 = « Chaque » : 各 se met devant un nom, comme 各国. Pour un niveau, il faut 格.
 = Cette équipe est forte, elle n'est pas du même niveau que nous.
 
 # m3-ichi | contexte | 3 | 市|いち
 ? 毎週日曜日の朝、神社の前に（　）が立ち、野菜や花を売っている。
 + ｛市|いち｝
-- 旗 = « drapeau »
-- 塔 = « tour, pagode »
-- 列 = « file » : elle ne vend rien
+> « Marché » : 市（いち）が立つ veut dire « un marché s'installe ». On y vend des légumes.
+- 旗 = « Drapeau » : il ne vend rien. Là où l'on vend des légumes, c'est un 市（いち）.
+- 塔 = « Tour » : on ne la monte pas chaque dimanche. Là où l'on vend des légumes, c'est un 市（いち）.
+- 列 = « File » : elle achète, elle ne vend pas. Là où l'on vend des légumes, c'est un 市（いち）.
 = Chaque dimanche matin, un marché s'installe devant le sanctuaire ; on y vend des légumes et des fleurs.
 
 # m3-miyako | contexte | 3 | 都|みやこ
 ? 京都は、千年以上も日本の（　）だった。
 + ｛都|みやこ｝
-- 県 = « préfecture » : 京都 est aujourd'hui une 府
-- 島 = « île »
-- 港 = « port »
+> « Capitale » : Kyoto l'a été pendant plus de mille ans, avant Tokyo.
+- 県 = « Département » : 日本の県 serait un département parmi d'autres. L'ancienne capitale est la 都（みやこ）.
+- 島 = « Île » : Kyoto n'est pas une île. C'est l'ancienne capitale : 都（みやこ）.
+- 港 = « Port » : Kyoto n'est pas au bord de la mer. C'est l'ancienne capitale : 都（みやこ）.
 = Kyoto a été la capitale du Japon pendant plus de mille ans.
 
 # m3-zutto | contexte | 3 | ずっと|ずっと
 ? 子どものころから、（　）同じ町に住んでいる。
 + ずっと
-- じっと = « sans bouger, fixement »
-- そっと = « doucement »
-- さっと = « vite, en un geste »
+> « Toujours, sans arrêt » : ずっと住んでいる dit que cela dure depuis l'enfance.
+- じっと = « Sans bouger » : attention, じっと ressemble à ずっと. Il se dit de quelqu'un d'immobile. Il faut ずっと.
+- そっと = « Doucement » : そっと se dit d'un geste léger. Ce qui dure depuis l'enfance, c'est ずっと.
+- さっと = « Vite, d'un geste » : さっと est très court. Ce qui dure depuis l'enfance, c'est ずっと.
 = J'habite la même ville depuis mon enfance.
 
 # m3-ne-2 | contexte | 3 | 値|ね
 ? 雨が少なかったので、野菜の（　）が上がった。
 + ｛値|ね｝
-- 根 = Même son ね, mais 根 veut dire « racine »
-- 量 = « quantité » : on dirait 増えた ou 減った
-- 味 = « goût »
+> « Prix » : ｛値|ね｝が上がる veut dire « devenir plus cher ». Les légumes manquent à cause du temps.
+- 根 = « Racine » : 根 se lit aussi ね, mais une racine ne « monte » pas. Il faut ｛値|ね｝.
+- 量 = « Quantité » : on dirait 量が減った, « a diminué ». Avec 上がった, c'est le prix : ｛値|ね｝.
+- 味 = « Goût » : 味が上がる ne se dit pas des légumes. Avec 上がった, c'est le prix : ｛値|ね｝.
 = Il a peu plu, le prix des légumes a augmenté.
 
 # m3-nande | contexte | 3 | 何で|なんで
 ? 「（　）もっと早く言ってくれなかったの？」
 + 何で
-- 何も = « rien » : ne pose pas de question
-- 何か = « quelque chose »
-- 何とか = « d'une façon ou d'une autre »
+> « Pourquoi » : 何で est la façon familière de dire どうして. On fait un reproche.
+- 何も = « Rien » : 何も ne pose pas de question. On demande la raison : 何で.
+- 何か = « Quelque chose » : 何か ne demande pas la raison. Pour « pourquoi », il faut 何で.
+- 何とか = « D'une façon ou d'une autre » : 何とか se dit d'un problème que l'on règle. Pour « pourquoi », il faut 何で.
 = « Pourquoi tu ne me l'as pas dit plus tôt ? »
 
 # m3-yaku-2 | contexte | 3 | 訳|やく
 ? この小説は、（　）がとても自然で読みやすい。
 + ｛訳|やく｝
-- 役 = Même son やく, mais 役 veut dire « rôle »
-- 約 = Même son やく, mais 約 veut dire « environ »
-- 紙 = « papier »
+> « Traduction » : ｛訳|やく｝が自然 veut dire que le texte traduit se lit bien.
+- 役 = « Rôle » : 役 se lit aussi やく, mais il est dans un film ou au théâtre. Pour un texte traduit, il faut ｛訳|やく｝.
+- 約 = « Environ » : 約 se lit aussi やく, mais se met devant un nombre. Il faut ｛訳|やく｝.
+- 紙 = « Papier » : un papier n'est pas « naturel à lire ». C'est la traduction : ｛訳|やく｝.
 = La traduction de ce roman est très naturelle, agréable à lire.
 
 # m3-yakusu | contexte | 3 | 訳す|やくす
 ? 日本の昔話を、フランス語に（　）。
 + 訳した
-- 役立てた = « mettre à profit »
-- 写した = « recopier, photographier » : la langue ne change pas
-- 直った = 直る, « être réparé »
+> « Ai traduit » : フランス語に訳す veut dire « mettre en français ».
+- 役立てた = « Ai mis à profit » : 役立てる se dit d'un savoir. Avec フランス語に, il faut 訳した.
+- 写した = « Ai recopié » : la langue ne changerait pas. Avec フランス語に, il faut 訳した.
+- 直った = « A été réparé » : 直る ne prend pas を. Avec フランス語に, il faut 訳した.
 = J'ai traduit de vieux contes japonais en français.
 
 # m3-an | contexte | 3 | 案|あん
 ? 来週の旅行について、何かいい（　）はありませんか。
 + 案
-- 暗 = « sombre » : seulement dans des mots comme 暗記
-- 安 = « bon marché, tranquille » : seulement dans des mots comme 安全
-- 差 = « différence, écart »
+> « Idée » : いい案 veut dire « une bonne proposition », ici pour un voyage.
+- 暗 = « Sombre » : 暗 se lit aussi あん, mais seulement dans un mot, comme 暗記. Il faut 案.
+- 安 = « Tranquille, bon marché » : 安 se lit aussi あん, mais seulement dans un mot, comme 安全. Il faut 案.
+- 差 = « Différence » : elle n'aide pas à préparer un voyage. On demande une idée : 案.
 = Avez-vous une bonne idée pour le voyage de la semaine prochaine ?
 
 # m3-tatsu-2 | contexte | 3 | 断つ|たつ
 ? 健康のために、酒もたばこも（　）。
 + ｛断|た｝った
-- 経った = Même son たった, mais 経つ se dit du temps qui passe
-- 飲んだ = 飲む, « boire »
-- 立った = Même son たった, mais 立つ veut dire « être debout »
+> « Ai arrêté » : 酒を｛断|た｝つ veut dire « ne plus boire ». C'est pour la santé.
+- 経った = « A passé » : 経つ se lit aussi たつ, mais se dit du temps. Pour une habitude que l'on arrête, il faut ｛断|た｝った.
+- 飲んだ = « Ai bu » : ce n'est pas bon pour la santé, et le tabac ne se boit pas ! On arrête : ｛断|た｝った.
+- 立った = « Me suis levé » : 立つ se lit aussi たつ, mais ne prend pas 酒を. Il faut ｛断|た｝った.
 = Pour ma santé, j'ai arrêté l'alcool et le tabac.
 
 # m3-nozomu | contexte | 3 | 望む|のぞむ
 ? 市民は、もっと安全な町を（　）いる。
 + 望んで
-- 除いて = 除く, « enlever, sauf (〜を除いて) »
-- 拝んで = « prier (un dieu) »
-- 運んで = 運ぶ, « transporter, porter »
+> « Souhaiter » : 安全な町を望む veut dire « vouloir une ville sûre ».
+- 除いて = « Enlever » : les habitants ne veulent pas enlever une ville sûre ! Ils la souhaitent : 望んで.
+- 拝んで = « Prier » un dieu : 拝む se fait devant un temple. Une ville sûre, on la souhaite : 望んで.
+- 運んで = « Transporter » : on ne porte pas une ville ! On la souhaite sûre : 望んで.
 = Les habitants souhaitent une ville plus sûre.
 
 # m3-nagasu | contexte | 3 | 流す|ながす
 ? トイレを使ったら、水を（　）ください。
 + 流して
-- 溶かして = 溶かす, « faire fondre, dissoudre »
-- 流れて = 流れる, « couler, s'écouler »
-- 汚して = 汚す, « salir »
+> « Faire couler » : 水を流す, c'est tirer la chasse. 流す prend を.
+- 溶かして = « Faire fondre » : 溶かす se dit du sucre ou de la glace. Aux toilettes, on fait couler l'eau : 流して.
+- 流れて = « Couler » tout seul : 流れる ne prend pas を. Ici, on a 水を, donc 流して.
+- 汚して = « Salir » : on ne demande pas cela ! Aux toilettes, on fait couler l'eau : 流して.
 = Tirez la chasse après avoir utilisé les toilettes.
 
 # m3-kyuu | contexte | 3 | 球|きゅう
 ? 地球は、だいたい（　）の形をしている。
 + ｛球|きゅう｝
-- 角 = « angle »
-- 輪 = « anneau, cercle »
-- 板 = « planche »
+> « Sphère » : la Terre est ronde comme un ballon, 球の形.
+- 角 = « Angle » : la Terre n'en a pas ! Elle est ronde comme un ballon : 球.
+- 輪 = « Anneau » : 輪 est vide au milieu. La Terre est ronde comme un ballon : 球.
+- 板 = « Planche » : 板 est plate. La Terre est ronde comme un ballon : 球.
 = La Terre a à peu près la forme d'une sphère.
 
 # m3-tama | contexte | 3 | 球|たま
 ? 部屋の電気の（　）が切れたので、新しいのに替えた。
 + 球
-- 玉 = Même son たま, mais 玉 se dit d'une bille, d'une pièce
-- 糸 = « corde, fil »
-- 券 = « un billet »
+> « Ampoule » : 電気の球が切れる veut dire « l'ampoule est grillée ». On en met une neuve.
+- 玉 = « Bille, pièce ronde » : 玉 se lit aussi たま, mais pour une ampoule, on écrit 球.
+- 糸 = « Fil » : 糸が切れる se dit d'un fil à coudre. Pour la lumière d'une pièce, c'est 球.
+- 券 = « Ticket » : il n'y en a pas dans une lampe. Pour la lumière d'une pièce, c'est 球.
 = L'ampoule de la chambre a grillé, je l'ai changée.
 
 # m3-umu | contexte | 3 | 産む|うむ
 ? うちの猫が、ゆうべ子猫を五匹（　）。
 + 産んだ
-- 飼った = 飼う, « avoir, élever (un animal) »
-- 飛んだ = 飛ぶ, « voler, sauter »
-- 育った = 育つ, « grandir, pousser »
+> « A mis au monde » : la chatte a eu cinq petits, 子猫を産む.
+- 飼った = « A élevé » un animal : c'est une personne qui le fait. Une chatte met au monde ses petits : 産んだ.
+- 飛んだ = « A volé » : un chat ne vole pas ! Une chatte met au monde ses petits : 産んだ.
+- 育った = « A grandi » : 育つ ne prend pas を. Une chatte met au monde ses petits : 産んだ.
 = Notre chatte a eu cinq petits hier soir.
 
 # m3-tasukeru | contexte | 3 | 助ける|たすける
 ? 川に落ちた子どもを、通りかかった人が（　）。
 + 助けた
-- 助かった = « être sauvé » : il faudrait が
-- 勤めた = 勤める, « travailler (dans une entreprise) »
-- 届けた = 届ける, « livrer, remettre »
+> « A sauvé » : 子どもを助ける prend を. Un passant l'a sorti de la rivière.
+- 助かった = « A été sauvé » : 助かる se dit de l'enfant, avec が. Ici, c'est le passant qui agit : 助けた.
+- 勤めた = « A travaillé » : 勤める se dit d'une entreprise, avec に. Le passant a sauvé l'enfant : 助けた.
+- 届けた = « A livré » : 届ける se dit d'un colis. Le passant a sauvé l'enfant : 助けた.
 = Un passant a sauvé l'enfant tombé dans la rivière.
 
 # m3-dan | contexte | 3 | 段|だん
 ? 暗いので、階段の（　）に気をつけてください。
 + 段
-- 側 = « côté »
-- 床 = « sol, plancher »
-- 屋根 = « toit »
+> « Marche » : 階段の段 est ce sur quoi on pose le pied. Il fait sombre, on peut tomber.
+- 側 = « Côté » : 側 ne dit pas où l'on risque de tomber. Dans un escalier, ce sont les marches : 段.
+- 床 = « Plancher » : 床 est dans une pièce. Dans un escalier, ce sont les marches : 段.
+- 屋根 = « Toit » : un escalier n'en a pas. On fait attention aux marches : 段.
 = Il fait sombre, faites attention aux marches.
 
 # m3-daga | contexte | 3 | だが|だが
 ? 計画は失敗した。（　）、彼はあきらめなかった。
 + だが
-- だから = « donc » : l'échec n'explique pas qu'il continue
-- つまり = « c'est-à-dire »
-- なぜなら = « car » : annonce une raison
+> « Mais » : だが oppose deux idées. Le projet a raté, et pourtant il continue.
+- だから = « Donc » : un échec pousse plutôt à renoncer. Les deux idées s'opposent : だが.
+- つまり = « C'est-à-dire » : つまり redit la même chose autrement. Ici, les idées s'opposent : だが.
+- なぜなら = « Car » : なぜなら annonce une raison. Ici, les idées s'opposent : だが.
 = Le projet a échoué. Mais il n'a pas renoncé.
 
 # m3-moto | contexte | 3 | 元|もと
 ? この建物は、（　）は学校だったが、今は美術館だ。
 + 元
-- 次 = « suivant »
-- 奥 = « le fond, l'intérieur »
-- 末 = « fin, à la fin de »
+> « À l'origine » : 元は学校だった veut dire « c'était une école avant ». C'est maintenant un musée, 今は.
+- 次 = « Suivant » : 次 parle de ce qui vient après. Ici, on parle du passé : 元.
+- 奥 = « Fond » : 奥 est un lieu. Avec だった et 今は, on parle du passé : 元.
+- 末 = « Fin » : 末 se dit d'un mois ou d'une année. Avec だった et 今は, on parle du passé : 元.
 = Ce bâtiment, autrefois une école, est aujourd'hui un musée.
 
 # m3-kanjiru | contexte | 3 | 感じる|かんじる
 ? 十二月に入って、急に寒さを（　）ようになった。
 + 感じる
-- 伝える = « transmettre, communiquer »
-- 考える = « réfléchir, penser »
-- 信じる = « croire, avoir confiance en »
+> « Ressentir » : 寒さを感じる veut dire « avoir la sensation du froid ». Nous sommes en décembre.
+- 伝える = « Transmettre » : 伝える se dit d'un message. Le froid, on le ressent : 感じる.
+- 考える = « Réfléchir » : on ne réfléchit pas au froid, on le ressent sur sa peau : 感じる.
+- 信じる = « Croire » : on ne croit pas au froid, on le ressent sur sa peau : 感じる.
 = Depuis début décembre, on sent tout à coup le froid.
 
 # m3-sasu | contexte | 3 | 指す|さす
 ? 方向が分からない人に、彼は北のほうを（　）。
 + 指した
-- 刺した = Même son さした, mais 刺す veut dire « piquer »
-- 押した = 押す, « appuyer, pousser »
-- 消した = 消す, « éteindre (appareil), effacer »
+> « A montré du doigt » : 北を指す, c'est indiquer une direction à quelqu'un de perdu.
+- 刺した = « A piqué » : 刺す se lit aussi さす, mais se dit d'un insecte ou d'une aiguille. Il faut 指した.
+- 押した = « A poussé » : 押す se dit d'un bouton. Une direction, on la montre : 指した.
+- 消した = « A éteint » : 消す se dit d'une lampe. Une direction, on la montre : 指した.
 = À une personne perdue, il a montré le nord du doigt.
 
 # m3-retsu | contexte | 3 | 列|れつ
 ? 人気の店の前に、長い（　）ができている。
 + 列
-- 線 = « ligne »
-- 棒 = « bâton »
-- 橋 = « pont »
+> « File » : 長い列ができる veut dire « une queue se forme », ici devant un magasin très aimé.
+- 線 = « Ligne » : 線 est un trait sur du papier. Des gens qui attendent font une 列.
+- 棒 = « Bâton » : 棒 est un objet. Des gens qui attendent font une 列.
+- 橋 = « Pont » : 橋 passe sur une rivière. Des gens qui attendent font une 列.
 = Une longue file s'est formée devant le magasin à la mode.
 
 # m3-kami-2 | contexte | 3 | 神|かみ
 ? この山には、（　）がいると、昔の人は信じていた。
 + 神
-- 紙 = Même son かみ, mais 紙 veut dire « papier »
-- 髪 = Même son かみ, mais 髪 veut dire « cheveux »
-- 上 = Même son かみ, mais 上 veut dire « le haut »
+> « Dieu » : autrefois, on croyait qu'un dieu vivait dans la montagne, 信じていた.
+- 紙 = « Papier » : 紙 se lit aussi かみ, mais いる se dit d'un être vivant. Il faut 神.
+- 髪 = « Cheveux » : 髪 se lit aussi かみ, mais personne ne croit à des cheveux dans la montagne ! Il faut 神.
+- 上 = « Haut » : 上 se lit aussi かみ, mais いる se dit d'un être vivant. Il faut 神.
 = Les gens d'autrefois croyaient qu'un dieu vivait dans cette montagne.
 
 # m3-yaku-3 | contexte | 3 | 役|やく
 ? この地図は、旅行の時にとても（　）に立った。
 + 役
-- 気 = « esprit, humeur »
-- 手 = « main »
-- 腹 = 腹が立つ : « se mettre en colère »
+> « Utilité » : 役に立つ veut dire « être utile ». La carte a bien servi en voyage.
+- 気 = « Humeur » : 気に立つ ne se dit pas. Pour « être utile », on dit 役に立つ.
+- 手 = « Main » : 手に立つ ne se dit pas. Pour « être utile », on dit 役に立つ.
+- 腹 = « Ventre » : 腹が立つ, avec が, veut dire « se fâcher ». Pour « être utile », on dit 役に立つ.
 = Cette carte m'a été très utile en voyage.
 
 # m3-mamoru | contexte | 3 | 守る|まもる
 ? 約束の時間は、必ず（　）ください。
 + 守って
-- 破って = 破る, « déchirer, enfreindre »
-- 残って = 残る, « demeurer, rester »
-- 遅れて = 遅れる, « être en retard »
+> « Respectez » : 時間を守る veut dire « arriver à l'heure dite ».
+- 破って = « Ne tenez pas » : 約束を破る, c'est manquer à sa parole. On demande le contraire : 守って.
+- 残って = « Restez » : 残る ne prend pas を. Une heure de rendez-vous, on la respecte : 守って.
+- 遅れて = « Soyez en retard » : on ne demande pas cela ! On demande d'être à l'heure : 守って.
 = Respectez toujours l'heure du rendez-vous.
 
 # m3-saru | contexte | 3 | 去る|さる
 ? 台風が（　）、青い空が広がった。
 + 去って
-- 近づいて = 近づく, « s'approcher »
-- 触って = 触る, « toucher »
-- 降って = 降る, « tomber (pluie, neige) »
+> « Partir » : 台風が去る veut dire « le typhon s'en va ». Le ciel redevient bleu.
+- 近づいて = « S'approcher » : le ciel serait gris. C'est le contraire : 去って.
+- 触って = « Toucher » : 触る se fait avec la main. Un typhon qui laisse un ciel bleu est parti : 去って.
+- 降って = « Tomber » : 降る se dit de la pluie. Un typhon qui laisse un ciel bleu est parti : 去って.
 = Le typhon est parti et le ciel bleu s'est étendu.
 
 # m3-sodatsu | contexte | 3 | 育つ|そだつ
 ? わたしは、海の近くの小さな町で（　）。
 + 育った
-- 育てた = « élever » : il faudrait を
-- 建った = 建つ, « être construit »
-- 焼けた = 焼ける, « être grillé, brûler »
+> « Ai grandi » : 町で育つ veut dire « passer son enfance dans une ville ».
+- 育てた = « Ai élevé » : 育てる demande を, comme 子どもを育てる. Ici, on parle de sa propre enfance : 育った.
+- 建った = « A été construit » : 建つ se dit d'un bâtiment. Une personne grandit : 育った.
+- 焼けた = « A brûlé, grillé » : 焼ける se dit d'une maison ou du pain. Une personne grandit : 育った.
 = J'ai grandi dans une petite ville près de la mer.
 
 # m3-hanasu | contexte | 3 | 離す|はなす
 ? 危ないから、ストーブとカーテンを（　）ください。
 + 離して
-- 話して = Même son はなして, mais 話す veut dire « parler »
-- 許して = 許す, « pardonner, permettre »
-- 混ぜて = 混ぜる, « mélanger »
+> « Éloignez » : ストーブとカーテンを離す, c'est laisser de la place entre les deux. Sinon, ça brûle.
+- 話して = « Parlez » : 話す se lit aussi はなす, mais on ne parle pas à un poêle ! Il faut 離して.
+- 許して = « Pardonnez » : 許す se dit d'une faute. Contre le feu, on éloigne les deux : 離して.
+- 混ぜて = « Mélangez » : ce serait encore plus dangereux ! On les éloigne : 離して.
 = C'est dangereux : éloignez le poêle du rideau.
 
 # m3-utsuru-2 | contexte | 3 | 写る|うつる
 ? この写真には、祖父の若いころの姿が（　）いる。
 + 写って
-- 移って = Même son うつって, mais 移る veut dire « changer de place »
-- 映して = « projeter » : il faudrait を
-- 撮って = « photographier » : il faudrait を
+> « Être sur la photo » : 写真に写る se dit de ce que l'on voit sur une photo, avec が.
+- 移って = « Changer de place » : 移る se lit aussi うつる, mais rien ne bouge sur une photo. Il faut 写って.
+- 映して = « Projeter » : 映す demande を. Ici, on a 姿が, donc 写って.
+- 撮って = « Photographier » : 撮る demande を. Ici, on a 姿が, donc 写って.
 = Sur cette photo, on voit mon grand-père jeune.
 
 # m3-kamoshirenai | contexte | 3 | かもしれない|かもしれない
 ? 空が暗くなってきたから、雨が降る（　）。
 + かもしれない
-- はずがない = « ce n'est pas possible que » : le ciel dit le contraire
-- ことがない = « n'arrive jamais »
-- つもりだ = « avoir l'intention de » : la pluie n'a pas d'intention
+> « Peut-être » : le ciel devient sombre, donc la pluie est possible.
+- はずがない = « C'est impossible » : はずがない dit le contraire. Un ciel sombre annonce la pluie : かもしれない.
+- ことがない = « Il n'arrive jamais » : ことがない parle d'une habitude ou d'une expérience. Ici, c'est maintenant : かもしれない.
+- つもりだ = « Avoir l'intention » : la pluie n'a pas d'intention ! Elle est seulement possible : かもしれない.
 = Le ciel s'assombrit, il va peut-être pleuvoir.
 
 # m3-zu | contexte | 3 | 図|ず
 ? 言葉だけでは分かりにくいので、（　）をかいて説明した。
 + 図
-- 声 = « voix »
-- 汗 = 汗をかく : « transpirer »
-- 恥 = 恥をかく : « avoir honte »
+> « Schéma » : 図をかく veut dire « faire un dessin » pour mieux expliquer.
+- 声 = « Voix » : on dit 声を出す. Quand les mots ne suffisent pas, on fait un dessin : 図.
+- 汗 = « Sueur » : 汗をかく veut dire « transpirer ». Cela n'explique rien ! Il faut 図.
+- 恥 = « Honte » : 恥をかく veut dire « avoir honte ». Cela n'explique rien ! Il faut 図.
 = Les mots ne suffisaient pas, j'ai expliqué avec un schéma.
 
 # m3-hakaru-2 | contexte | 3 | 図る|はかる
 ? 会社は、残業を減らして、仕事の改善を（　）いる。
 + 図って
-- 測って = Même son はかって, mais 測る veut dire « mesurer »
-- 祈って = 祈る, « prier, souhaiter »
-- 避けて = 避ける, « éviter »
+> « Chercher à obtenir » : 改善を図る veut dire « essayer d'améliorer ». L'entreprise réduit les heures.
+- 測って = « Mesurer » : 測る se lit aussi はかる, mais se dit d'une taille. Pour « essayer d'améliorer », il faut 図って.
+- 祈って = « Prier » : l'entreprise agit, elle ne fait pas que prier. Elle essaie d'améliorer : 図って.
+- 避けて = « Éviter » : elle ne fuit pas ce qui est mieux ! Elle essaie d'améliorer : 図って.
 = L'entreprise cherche à améliorer le travail en réduisant les heures supplémentaires.
 
 # m3-hara | contexte | 3 | 腹|はら
 ? 朝から何も食べていないので、（　）が減った。
 + 腹
-- 胸 = « poitrine »
-- 肩 = « épaule »
-- 腰 = « reins, hanches »
+> « Ventre » : 腹が減る veut dire « avoir faim ». Il n'a rien mangé depuis le matin.
+- 胸 = « Poitrine » : 胸が減る ne se dit pas. Pour « avoir faim », on dit 腹が減る.
+- 肩 = « Épaule » : 肩が減る ne se dit pas. Pour « avoir faim », on dit 腹が減る.
+- 腰 = « Hanches » : 腰が減る ne se dit pas. Pour « avoir faim », on dit 腹が減る.
 = Je n'ai rien mangé depuis ce matin, j'ai faim.
 
 # m3-moto-2 | contexte | 3 | 素|もと
 ? このスープの（　）を湯に入れれば、すぐスープができる。
 + 素
-- 元 = Même son もと, mais 元 veut dire « origine, autrefois »
-- 皿 = « assiette, plat »
-- 味 = « goût » : il ne se verse pas
+> « Base » : スープの素 est la poudre ou le cube que l'on met dans l'eau chaude.
+- 元 = « Origine » : 元 se lit aussi もと, mais on ne le verse pas dans l'eau. Pour la base d'un plat, on écrit 素.
+- 皿 = « Assiette » : on y met la soupe, on ne la met pas dans l'eau ! Il faut 素.
+- 味 = « Goût » : on ne le verse pas dans l'eau chaude. Il faut la base : 素.
 = Il suffit de verser cette base de soupe dans l'eau chaude.
 
 # m3-shoku | contexte | 3 | 職|しょく
 ? 会社がつぶれて、父は（　）を失った。
 + 職
-- 熱 = « la fièvre, la chaleur »
-- 罪 = « crime, faute »
-- 塾 = « cours du soir »
+> « Emploi » : 職を失う veut dire « perdre son travail ». L'entreprise a fermé.
+- 熱 = « Fièvre » : on dit 熱が下がる, et la fermeture d'une entreprise n'y change rien. Il perd son travail : 職.
+- 罪 = « Crime » : on ne « perd » pas un crime. Quand l'entreprise ferme, on perd son travail : 職.
+- 塾 = « Cours du soir » : 塾 est pour les élèves. Quand l'entreprise ferme, on perd son travail : 職.
 = L'entreprise a fait faillite et mon père a perdu son emploi.
 
 # m3-kenkou | contexte | 3 | 健康|けんこう
 ? たばこは（　）に悪いから、やめたほうがいい。
 + 健康
-- 病気 = « maladie, malade »
-- 天気 = « le temps qu'il fait »
-- 規則 = « règles, règlements »
+> « Santé » : 健康に悪い veut dire « mauvais pour la santé ». C'est le cas du tabac.
+- 病気 = « Maladie » : 病気に悪い ne se dit pas pour cela. Le tabac abîme la santé : 健康.
+- 天気 = « Temps qu'il fait » : le tabac ne change pas la météo ! Il abîme la santé : 健康.
+- 規則 = « Règlement » : le conseil est d'arrêter pour son corps. Le tabac abîme la santé : 健康.
 = Fumer est mauvais pour la santé, tu ferais mieux d'arrêter.
 
 # m3-sai | contexte | 3 | 際|さい
 ? お｛降|お｝りの（　）は、忘れ物にご注意ください。
 + 際
-- 度 = « degré, fois »
-- 件 = « affaire, sujet »
-- 末 = « fin, à la fin de »
+> « Au moment de » : お降りの際は est la formule polie du train, « quand vous descendez ».
+- 度 = « Fois » : 度 se dit d'une action qui se répète, comme 聞く度に. Dans le train, on dit お降りの際は.
+- 件 = « Affaire » : 件 est un sujet dont on parle. Pour « au moment de », il faut 際.
+- 末 = « Fin » : 末 se dit d'un mois. Pour « au moment de », il faut 際.
 = En descendant, veillez à ne rien oublier.
 
 # m3-ken | contexte | 3 | 件|けん
 ? 先日お話しした（　）で、お電話しました。
 + 件
-- 県 = Même son けん, mais 県 veut dire « préfecture »
-- 券 = Même son けん, mais 券 veut dire « billet »
-- ｛軒|けん｝ = « compteur des maisons » : même son けん
+> « Affaire, sujet » : お話しした件で veut dire « à propos de ce dont nous avons parlé ».
+- 県 = « Département » : 県 se lit aussi けん, mais ce n'est pas la raison d'un appel. Il faut 件.
+- 券 = « Ticket » : 券 se lit aussi けん, mais on ne l'a pas « dit » à quelqu'un. Il faut 件.
+- ｛軒|けん｝ = « Compteur de maisons » : ｛軒|けん｝ se lit aussi けん, mais suit un nombre, comme ｛三軒|さんげん｝. Il faut 件.
 = Je vous appelle au sujet de l'affaire dont nous avons parlé l'autre jour.
 
 # m3-taba | contexte | 3 | 束|たば
 ? 誕生日に、赤いバラの花（　）をもらった。
 + 束
-- 袋 = « sac »
-- 枝 = « branche, rameau »
-- 箱 = « boîte »
+> « Bouquet » : 花束（はなたば）, ce sont des fleurs attachées ensemble. C'est un cadeau.
+- 袋 = « Sac » : 袋 ne se colle pas à 花. Des fleurs attachées ensemble, c'est un 花束.
+- 枝 = « Branche » : 枝 ne se colle pas à 花. Des roses attachées ensemble, c'est un 花束.
+- 箱 = « Boîte » : 箱 ne se colle pas à 花. Des roses attachées ensemble, c'est un 花束.
 = Pour mon anniversaire, j'ai reçu un bouquet de roses rouges.
 
 # m3-uma | contexte | 3 | 馬|うま
 ? 草原を、人を乗せた（　）が走っていった。
 + 馬
-- 鳥 = « oiseau, volaille »
-- 魚 = « poisson »
-- 虫 = « insecte »
+> « Cheval » : il porte une personne, 人を乗せた, et court dans la plaine.
+- 鳥 = « Oiseau » : il vole et ne porte personne. Avec 人を乗せた et 走る, il faut 馬.
+- 魚 = « Poisson » : il ne court pas ! Avec 人を乗せた et 走る, il faut 馬.
+- 虫 = « Insecte » : il est trop petit pour porter quelqu'un ! Avec 人を乗せた, il faut 馬.
 = Un cheval monté par un cavalier a traversé la plaine au galop.
 
 # m3-yado | contexte | 3 | 宿|やど
 ? 旅の途中、古い（　）に一晩泊まった。
 + 宿
-- 橋 = « pont »
-- 畑 = « champ (cultivé) »
-- 道 = « chemin, route »
+> « Auberge » : 宿に泊まる veut dire « y passer la nuit », ici pendant un voyage.
+- 橋 = « Pont » : on passe dessus, on n'y dort pas. Avec 泊まった, il faut 宿.
+- 畑 = « Champ » : on y cultive des légumes. Avec 泊まった, il faut 宿.
+- 道 = « Chemin » : on y marche. Avec 泊まった, il faut 宿.
 = En voyage, j'ai passé une nuit dans une vieille auberge.
 
 # m3-datte | contexte | 3 | だって|だって
 ? 「どうして食べないの？」「（　）、お腹がすいてないんだもん。」
 + だって
-- けれども = « cependant » : ne répond pas à « pourquoi »
-- それから = « ensuite »
-- すると = « alors, là-dessus »
+> « Ben, parce que » : だって répond à « pourquoi ? » de façon familière. もん va souvent avec.
+- けれども = « Cependant » : けれども oppose deux idées. Pour répondre à どうして, il faut だって.
+- それから = « Ensuite » : それから dit ce qui vient après. Pour répondre à どうして, il faut だって.
+- すると = « Alors » : すると raconte la suite. Pour répondre à どうして, il faut だって.
 = « Pourquoi tu ne manges pas ? — Ben, parce que je n'ai pas faim. »
 
 # m3-hikou | contexte | 3 | 飛行|ひこう
 ? 飛行機は、高度一万メートルを（　）している。
 + 飛行
-- 運転 = « conduire » : c'est le conducteur qui le fait
-- 通行 = « circulation, passer (〜する) »
-- 旅行 = « voyage »
+> « Vol » : 飛行する se dit d'un avion dans le ciel, ici à dix mille mètres.
+- 運転 = « Conduite » : c'est le pilote qui conduit. L'avion, lui, vole : 飛行.
+- 通行 = « Passage » : 通行 se dit d'une route. Dans le ciel, un avion vole : 飛行.
+- 旅行 = « Voyage » : ce sont les gens qui voyagent. L'avion, lui, vole : 飛行.
 = L'avion vole à dix mille mètres d'altitude.
 
 # m3-bin | contexte | 3 | 便|びん
 ? 台風のため、午後の（　）は全部中止になった。
 + 便
-- 瓶 = Même son びん, mais 瓶 veut dire « bouteille »
-- 港 = « port »
-- 席 = « place, siège »
+> « Vol » : 午後の便, ce sont les avions de l'après-midi. Le typhon les a tous annulés.
+- 瓶 = « Bouteille » : 瓶 se lit aussi びん, mais on n'annule pas une bouteille ! Il faut 便.
+- 港 = « Port » : on n'annule pas un port. Ce qui est annulé, ce sont les vols : 便.
+- 席 = « Place » : ce ne sont pas les places qui sont annulées, 中止, mais les vols : 便.
 = À cause du typhon, tous les vols de l'après-midi sont annulés.
 
 # m3-arasou | contexte | 3 | 争う|あらそう
 ? 二人の選手が、一位を（　）いる。
 + 争って
-- 洗って = 洗う, « laver »
-- 疑って = 疑う, « douter de, soupçonner »
-- 従って = 従う, « obéir, suivre »
+> « Se disputer » une place : 一位を争う veut dire que chacun veut être premier.
+- 洗って = « Laver » : attention, 洗って（あらって） ressemble à 争って（あらそって）. Avec 一位を, il faut 争って.
+- 疑って = « Douter » : on ne doute pas de la première place. Chacun la veut : 争って.
+- 従って = « Obéir » : 従う va avec に. Avec 一位を, il faut 争って.
 = Deux athlètes se disputent la première place.
 
 # m3-tsukeru | contexte | 3 | 付ける|つける
 ? 荷物に、名前を書いた｛札|ふだ｝を（　）。
 + 付けた
-- 着けた = Même son つけた, mais 着ける se dit d'un vêtement, d'un bijou
-- 漬けた = 漬ける, « faire mariner, tremper »
-- 続けた = 続ける, « continuer »
+> « Ai attaché » : ｛札|ふだ｝を付ける, c'est mettre une étiquette sur un bagage.
+- 着けた = « Ai mis » sur soi : 着ける se lit aussi つける, mais se dit d'un bijou. Pour une étiquette, on écrit 付ける.
+- 漬けた = « Ai fait mariner » : 漬ける se lit aussi つける, mais se dit d'un légume. Il faut 付けた.
+- 続けた = « Ai continué » : 続ける se dit d'une activité. Une étiquette, on l'attache : 付けた.
 = J'ai attaché à mon bagage une étiquette avec mon nom.
 
 # m3-nashi | contexte | 3 | 無し|なし
 ? コーヒーは、砂糖（　）でお願いします。
 + なし
-- ない = « il n'y a pas » : ne suit pas directement 砂糖 devant で
-- まで = « jusqu'à »
-- ただ = « gratuit, simplement »
+> « Sans » : 砂糖なし veut dire « sans sucre ». なし se colle au nom.
+- ない = « Il n'y a pas » : ない ne se met pas devant で. Après un nom, pour « sans », il faut なし.
+- まで = « Jusqu'à » : 砂糖まで veut dire « même le sucre ». Pour « sans », il faut なし.
+- ただ = « Gratuit » : on ne parle pas du prix. Pour « sans », il faut なし.
 = Un café sans sucre, s'il vous plaît.
 
 # m3-kakari | contexte | 3 | 係|かかり
 ? 入り口で、（　）の人に切符を見せた。
 + 係
-- 箱 = « une boîte »
-- 客 = « client, invité »
-- 敵 = « ennemi, adversaire »
+> « Employé » chargé d'une tâche : 係の人 contrôle les billets à l'entrée.
+- 箱 = « Boîte » : 箱の人 n'a pas de sens. Celui qui contrôle les billets est 係の人.
+- 客 = « Client » : c'est lui qui montre son billet ! Celui qui le contrôle est 係の人.
+- 敵 = « Ennemi » : on ne lui montre pas son billet ! Celui qui le contrôle est 係の人.
 = À l'entrée, j'ai montré mon billet à l'employé.
 
 # m3-tsuku-2 | contexte | 3 | 突く|つく
 ? 祖母は、つえを（　）ゆっくり歩いている。
 + 突いて
-- 着いて = Même son ついて, mais 着く veut dire « arriver »
-- 履いて = « porter (aux pieds) »
-- 引いて = 引く, « tirer, soustraire »
+> « S'appuyer » : つえを突く veut dire « marcher avec une canne ».
+- 着いて = « Arriver » : 着く se lit aussi つく, mais ne prend pas を. Pour une canne, on écrit 突く.
+- 履いて = « Porter » aux pieds : 履く se dit de chaussures. Une canne, on s'appuie dessus : 突いて.
+- 引いて = « Tirer » : on ne tire pas une canne, on s'appuie dessus : 突いて.
 = Ma grand-mère marche lentement en s'appuyant sur sa canne.
 
 # m3-chiru | contexte | 3 | 散る|ちる
 ? 強い風で、桜の花が（　）しまった。
 + 散って
-- 沈んで = 沈む, « couler, se coucher (soleil) »
-- 降って = 降る, « tomber (pluie, neige) »
-- 転んで = 転ぶ, « tomber (par terre) »
+> « Tomber » en se dispersant : 花が散る se dit des fleurs de cerisier dans le vent.
+- 沈んで = « Couler » : 沈む se dit d'un bateau. Des fleurs qui tombent au vent : 散って.
+- 降って = « Tomber » du ciel : 降る se dit de la pluie ou de la neige. Pour des fleurs, il faut 散って.
+- 転んで = « Tomber » en marchant : 転ぶ se dit d'une personne. Pour des fleurs, il faut 散って.
 = Le vent fort a fait tomber les fleurs de cerisier.
 
 # m3-cha | contexte | 3 | 茶|ちゃ
 ? 客に、熱いお（　）とお菓子を出した。
 + 茶
-- 米 = « riz (cru) »
-- 塩 = « sel »
-- 皿 = « assiette, plat »
+> « Thé » : お茶 se sert chaud, avec des gâteaux, aux invités.
+- 米 = « Riz » : on le sert cuit, ご飯, pas avec des gâteaux. À un invité, on offre du thé : お茶.
+- 塩 = « Sel » : on n'en sert pas à un invité ! On lui offre du thé : お茶.
+- 皿 = « Assiette » : on la sert pleine ! Chaud, avec des gâteaux, c'est du thé : お茶.
 = J'ai servi du thé chaud et des gâteaux à mes invités.
 
 # m3-maku | contexte | 3 | 蒔く|まく
 ? 春に種を（　）と、秋には｛実|み｝がなる。
 + まく
-- 刈る = « tondre, couper (herbe, cheveux) »
-- 刷る = « imprimer »
-- 折る = « plier, casser »
+> « Semer » : 種をまく, c'est mettre des graines dans la terre. Il y aura des fruits en automne.
+- 刈る = « Couper » : 刈る se dit de l'herbe ou des cheveux. Des graines, on les sème : まく.
+- 刷る = « Imprimer » : 刷る se dit d'un journal. Des graines, on les sème : まく.
+- 折る = « Plier, casser » : 折る se dit d'un papier. Des graines, on les sème : まく.
 = Si on sème au printemps, on récolte des fruits en automne.
 
 # m3-maku-2 | contexte | 3 | 撒く|まく
 ? 暑い日には、庭に水を（　）と涼しくなる。
 + まく
-- 飲む = « boire »
-- 沸かす = « amener à ébullition, chauffer »
-- 溶ける = « fondre, se dissoudre »
+> « Arroser » : 水をまく, c'est jeter de l'eau sur le sol. Il fait plus frais après.
+- 飲む = « Boire » : 庭に飲む ne se dit pas. Avec 庭に, on arrose : まく.
+- 沸かす = « Faire bouillir » : l'eau chaude ne rafraîchit pas ! Avec 庭に, on arrose : まく.
+- 溶ける = « Fondre » : 溶ける ne prend pas を. Avec 水を, on arrose : まく.
 = Les jours de chaleur, arroser le jardin rafraîchit.
 
 # m3-korosu | contexte | 3 | 殺す|ころす
 ? 虫も（　）ような、やさしい人だ。
 + 殺せない
-- 生まれない = 生まれる, « naître »
-- 倒れない = 倒れる, « tomber, s'effondrer »
-- 逃げられない = 逃げる, « fuir, s'enfuir »
+> « Ne peut pas tuer » : 虫も殺せない veut dire « incapable de faire du mal à une mouche ».
+- 生まれない = « Ne naît pas » : 生まれる ne prend pas 虫も ici. Pour quelqu'un de très doux, on dit 虫も殺せない.
+- 倒れない = « Ne tombe pas » : cela ne montre pas que l'on est doux. L'expression est 虫も殺せない.
+- 逃げられない = « Ne peut pas fuir » : cela ne montre pas que l'on est doux. L'expression est 虫も殺せない.
 = C'est quelqu'un de si doux qu'il ne ferait pas de mal à une mouche.
 
 # m3-kan | contexte | 3 | 観|かん
 ? 留学して、わたしの人生（　）は大きく変わった。
 + ｛観|かん｝
-- 感 = « sentiment » : même son かん, mais on écrit 人生観
-- 館 = « bâtiment » : même son かん
-- 冊 = Pour compter des livres
+> « Vision » : 人生観 veut dire « façon de voir la vie ». Le séjour à l'étranger l'a changée.
+- 感 = « Sentiment » : 感 se lit aussi かん, mais « façon de voir la vie » s'écrit 人生観.
+- 館 = « Bâtiment » : 館 se lit aussi かん, mais on le trouve dans 図書館. Pour la vie, 人生, il faut ｛観|かん｝.
+- 冊 = « Compteur de livres » : 冊 suit un nombre, comme 三冊. Il faut 人生観.
 = Mes études à l'étranger ont beaucoup changé ma vision de la vie.
 
 # m3-han | contexte | 3 | 判|はん
 ? この書類に、名前を書いて（　）を押してください。
 + 判
-- 番 = « numéro, tour »
-- ｛版|はん｝ = « édition » : même son はん
-- 券 = « billet, ticket »
+> « Cachet » : 判を押す, c'est mettre son tampon sur un document, comme une signature.
+- 番 = « Numéro, tour » : 番を押す ne se dit pas. Avec 押す, sur un document, il faut 判.
+- ｛版|はん｝ = « Édition » : ｛版|はん｝ se lit aussi はん, mais se dit d'un livre. Avec 押す, il faut 判.
+- 券 = « Ticket » : on ne « presse » pas un ticket. Avec 押す, sur un document, il faut 判.
 = Écrivez votre nom sur ce document et apposez votre cachet.
 
 # m3-hara-2 | contexte | 3 | 原|はら
 ? 広い（　）で、子どもたちがたこを上げている。
 + 原
-- 腹 = Même son はら, mais 腹 veut dire « ventre »
-- 湖 = « lac »
-- 床 = « sol, plancher »
+> « Plaine » : 原（はら） est un grand terrain plat. On y fait voler des cerfs-volants.
+- 腹 = « Ventre » : 腹 se lit aussi はら, mais on n'y joue pas ! Il faut 原.
+- 湖 = « Lac » : c'est de l'eau. Pour faire voler un cerf-volant, il faut une plaine : 原.
+- 床 = « Plancher » : 床 est dans une maison. Pour faire voler un cerf-volant, il faut une plaine : 原.
 = Sur la vaste plaine, des enfants font voler des cerfs-volants.
 
 # m3-waru | contexte | 3 | 割る|わる
 ? 皿を落として（　）しまった。
 + 割って
-- 折って = « casser » pour quelque chose de long, une branche, un os
-- 破って = « déchirer » : pour du papier, du tissu
-- 切って = 切る, « couper »
+> « Casser » en morceaux : 皿を割る se dit d'une assiette ou d'un verre.
+- 折って = « Casser » en deux : 折る se dit d'une branche ou d'un os. Pour une assiette, il faut 割って.
+- 破って = « Déchirer » : 破る se dit du papier ou du tissu. Pour une assiette, il faut 割って.
+- 切って = « Couper » : 切る se fait avec un couteau. Une assiette qui tombe se casse : 割って.
 = J'ai fait tomber une assiette et je l'ai cassée.
 
 # m3-tane | contexte | 3 | 種|たね
 ? すいかを食べる時は、（　）に気をつけてね。
 + 種
-- 枝 = « branche, rameau »
-- 葉 = « feuille »
-- 根 = « racine »
+> « Pépin » : la pastèque en a beaucoup. On y fait attention en mangeant.
+- 枝 = « Branche » : il n'y en a pas dans une pastèque. Ce que l'on recrache, ce sont les pépins : 種.
+- 葉 = « Feuille » : on ne la mange pas avec le fruit. Dans une pastèque, il y a des pépins : 種.
+- 根 = « Racine » : elle est sous la terre. Dans une pastèque, il y a des pépins : 種.
 = Attention aux pépins quand tu manges de la pastèque.
 
 # m3-tsuchi | contexte | 3 | 土|つち
 ? 畑の（　）が、雨でやわらかくなった。
 + 土
-- 石 = « pierre »
-- 岩 = « rocher »
-- 板 = « planche »
+> « Terre » : celle du champ devient molle quand il pleut.
+- 石 = « Pierre » : elle reste dure sous la pluie. Ce qui devient mou, c'est la terre : 土.
+- 岩 = « Rocher » : il reste dur sous la pluie. Ce qui devient mou, c'est la terre : 土.
+- 板 = « Planche » : il n'y en a pas dans un champ. Ce qui devient mou, c'est la terre : 土.
 = La pluie a rendu la terre du champ plus meuble.
 
 # m3-kaku-2 | contexte | 3 | 欠く|かく
 ? 水は、わたしたちの生活に（　）ことができない。
 + 欠く
-- 書く = Même son かく, mais 書く veut dire « écrire »
-- 許す = « pardonner, permettre »
-- 加える = « ajouter »
+> « Manquer de » : 欠くことができない veut dire « dont on ne peut pas se passer ». C'est le cas de l'eau.
+- 書く = « Écrire » : 書く se lit aussi かく, mais on n'écrit pas l'eau. Pour « indispensable », il faut 欠く.
+- 許す = « Pardonner » : on n'a rien à pardonner à l'eau ! Pour « indispensable », il faut 欠く.
+- 加える = « Ajouter » : l'eau est déjà dans notre vie. Pour « indispensable », on dit 欠くことができない.
 = L'eau est indispensable à notre vie.
 
 # m3-yurusu | contexte | 3 | 許す|ゆるす
 ? 悪かったと言って、友達は謝った。わたしは彼を（　）。
 + 許した
-- 叱った = 叱る, « réprimander »
-- 嫌った = 嫌う, « détester »
-- 裏切った = 裏切る, « trahir »
+> « Ai pardonné » : mon ami s'est excusé, 謝った, donc je ne lui en veux plus.
+- 叱った = « Ai grondé » : il s'est déjà excusé. La réponse à des excuses, c'est le pardon : 許した.
+- 嫌った = « Ai détesté » : il s'est excusé, donc on se réconcilie. Je lui ai pardonné : 許した.
+- 裏切った = « Ai trahi » : je n'ai rien fait de mal, c'est lui qui s'excuse. Je lui ai pardonné : 許した.
 = Mon ami a reconnu ses torts et s'est excusé. Je lui ai pardonné.
 
 # m3-isshou | contexte | 3 | 一生|いっしょう
 ? この日のことは、（　）忘れません。
 + 一生
-- 一時 = « un moment, temporairement »
-- 一斉 = « tous ensemble » : on dit 一斉に
-- 一般 = « général, ordinaire »
+> « Toute la vie » : 一生忘れません veut dire « je n'oublierai jamais ».
+- 一時 = « Un moment » : ce serait très court. « Je n'oublierai jamais », c'est 一生忘れません.
+- 一斉 = « Tous ensemble » : on dit 一斉に, avec に. « Je n'oublierai jamais », c'est 一生忘れません.
+- 一般 = « En général » : on dit 一般に, avec に. « Je n'oublierai jamais », c'est 一生忘れません.
 = Je n'oublierai jamais ce jour, de toute ma vie.
 
 # m3-butsu | contexte | 3 | 打つ|ぶつ
 ? 「先生、山田くんがぼくの頭を（　）んです。」
 + ぶった
-- ほめた = ほめる, « féliciter »
-- かぶった = « mettre (un chapeau) »
-- しゃべった = しゃべる, « bavarder »
+> « A tapé » : 頭をぶつ se dit d'un enfant qui en frappe un autre. L'élève se plaint au maître.
+- ほめた = « A félicité » : on ne félicite pas une tête, et l'élève se plaint. On l'a tapé : ぶった.
+- かぶった = « A mis » sur sa tête : かぶる se dit d'un chapeau. L'élève se plaint qu'on l'a tapé : ぶった.
+- しゃべった = « A bavardé » : on ne bavarde pas une tête ! L'élève se plaint qu'on l'a tapé : ぶった.
 = « Maître, Yamada m'a tapé sur la tête ! »
 
 # m3-nozoku | contexte | 3 | 除く|のぞく
 ? この店は、月曜日を（　）毎日開いている。
 + 除いて
-- 数えて = 数える, « compter »
-- 覗いて = « jeter un œil » : même son のぞいて
-- 選んで = 選ぶ, « choisir, sélectionner »
+> « Sauf » : 月曜日を除いて veut dire « sauf le lundi ». Le magasin ouvre tous les autres jours.
+- 数えて = « Compter » : compter le lundi ne dit pas quand c'est fermé. Pour « sauf », il faut 除いて.
+- 覗いて = « Jeter un œil » : のぞく a aussi ce sens, avec un autre kanji, mais on ne regarde pas dans un lundi ! Il faut 除いて.
+- 選んで = « Choisir » : on ouvrirait le lundi seulement. Avec 毎日, « tous les jours », il faut 除いて.
 = Ce magasin est ouvert tous les jours sauf le lundi.
 
 # m3-ta-2 | contexte | 3 | 田|た
 ? 五月に、農家の人は（　）に水を入れて、米を植える。
 + 田
-- 庭 = « jardin »
-- 池 = « étang, bassin »
-- 倉庫 = « entrepôt »
+> « Rizière » : 田（た） est le champ plein d'eau où l'on plante le riz, 米.
+- 庭 = « Jardin » : on y plante des fleurs. Le riz, 米, se plante dans l'eau d'une 田（た）.
+- 池 = « Étang » : il est déjà plein d'eau, et trop profond. Le riz se plante dans une 田（た）.
+- 倉庫 = « Entrepôt » : on y range le riz après. On le plante dans une 田（た）.
 = En mai, les agriculteurs inondent les rizières et plantent le riz.
 
 # m3-goku | contexte | 3 | 極|ごく
 ? このことを知っているのは、（　）少ない人だけだ。
 + ごく
-- めったに = « rarement » : va avec une négation
-- だいぶ = « pas mal, beaucoup » : comparé à avant
-- 必ず = « certainement, invariablement »
+> « Extrêmement » : ごく少ない veut dire « vraiment très peu ». Presque personne ne le sait.
+- めったに = « Rarement » : めったに demande une négation. Devant 少ない, pour « très », il faut ごく.
+- だいぶ = « Nettement » : だいぶ compare avec avant. Ici, on dit juste « très peu » : ごく.
+- 必ず = « Sans faute » : 必ず se dit d'une chose sûre ou à faire. Devant 少ない, il faut ごく.
 = Seul un très petit nombre de personnes le sait.
 
 # m3-furu | contexte | 3 | 振る|ふる
 ? 電車の窓から、友達に手を（　）。
 + 振った
-- 降った = Même son ふった, mais 降る se dit de la pluie
-- 上がった = 上がる, « monter, s'élever »
-- 吹いた = 吹く, « souffler »
+> « Ai agité » : 手を振る veut dire « faire signe de la main », ici depuis le train.
+- 降った = « Est tombée » : 降る se lit aussi ふる, mais se dit de la pluie. Pour la main, on écrit 振る.
+- 上がった = « S'est levée » : 上がる ne prend pas を. Avec 手を, pour saluer, il faut 振った.
+- 吹いた = « A soufflé » : 吹く se dit du vent. Avec 手を, pour saluer, il faut 振った.
 = De la fenêtre du train, j'ai fait signe de la main à mon ami.
 
 # m3-kumi | contexte | 3 | 組|くみ
 ? 三人で一（　）になって、練習してください。
 + 組
-- 番 = « numéro, tour »
-- ｛軒|けん｝ = Pour compter des maisons
-- 側 = « côté »
+> « Groupe » : 三人で一組になる, c'est se mettre à trois pour s'entraîner.
+- 番 = « Numéro » : 一番 veut dire « le premier ». Trois personnes ensemble font une 組.
+- ｛軒|けん｝ = « Compteur de maisons » : 一軒 est une maison. Trois personnes ensemble font une 組.
+- 側 = « Côté » : 側 est une position. Trois personnes ensemble font une 組.
 = Mettez-vous par groupes de trois pour vous entraîner.
 
 # m3-kumu | contexte | 3 | 組む|くむ
 ? 父は腕を（　）、何か考えている。
 + 組んで
-- 汲んで = « puiser (de l'eau) » : même son くんで
-- 結んで = 結ぶ, « nouer, relier »
-- 編んで = 編む, « tricoter, tresser »
+> « Croiser » : 腕を組む veut dire « croiser les bras ». Le père réfléchit.
+- 汲んで = « Puiser » : くむ se dit aussi de l'eau d'un puits, mais avec un autre kanji. Pour les bras, on écrit 組む.
+- 結んで = « Nouer » : 結ぶ se dit de lacets. Les bras, on les croise : 組んで.
+- 編んで = « Tricoter » : 編む se dit d'un pull. Les bras, on les croise : 組んで.
 = Mon père réfléchit, les bras croisés.
 
 # m3-kizamu | contexte | 3 | 刻む|きざむ
 ? ねぎを細かく（　）、スープに入れます。
 + 刻んで
-- 編んで = 編む, « tricoter, tresser »
-- 畳んで = たたむ, « plier »
-- 囲んで = 囲む, « entourer »
+> « Hacher » : ねぎを細かく刻む, c'est le couper en tout petits morceaux.
+- 編んで = « Tricoter » : 編む se dit d'un pull ! Un légume, on le hache : 刻んで.
+- 畳んで = « Plier » : たたむ se dit de vêtements. Un légume, on le hache : 刻んで.
+- 囲んで = « Entourer » : 囲む se dit d'un mot ou d'une table. Un légume, on le hache : 刻んで.
 = On hache finement le poireau et on le met dans la soupe.
 
 # m3-gai | contexte | 3 | 害|がい
 ? たばこの煙は、周りの人にも（　）がある。
 + 害
-- 益 = « profit » : c'est le contraire
-- 品 = « distinction, élégance »
-- 味 = « goût »
+> « Mal, dommage » : 害がある veut dire « être mauvais pour ». C'est le cas de la fumée.
+- 益 = « Profit » : la fumée ne fait de bien à personne. C'est le contraire : 害.
+- 品 = « Élégance » : 品がある se dit d'une personne. La fumée fait du mal : 害.
+- 味 = « Goût » : il ne gêne pas les autres, 周りの人. La fumée leur fait du mal : 害.
 = La fumée du tabac est nocive aussi pour l'entourage.
 
 # m3-kekka | contexte | 3 | 結果|けっか
 ? 試験の（　）は、来週発表される。
 + 結果
-- 原因 = « cause, raison »
-- 経験 = « expérience »
-- 目的 = « but, objectif »
+> « Résultat » : celui de l'examen est annoncé, 発表される, la semaine prochaine.
+- 原因 = « Cause » : un examen n'a pas de cause. Ce que l'on annonce, c'est le résultat : 結果.
+- 経験 = « Expérience » : on l'a en soi. Ce que l'on annonce, c'est le résultat : 結果.
+- 目的 = « But » : on le connaît avant l'examen. Ce que l'on annonce après, c'est le résultat : 結果.
 = Les résultats de l'examen seront annoncés la semaine prochaine.
 
 # m3-kyoku | contexte | 3 | 局|きょく
 ? テレビ（　）で、番組を作る仕事をしている。
 + 局
-- 館 = « bâtiment (public) » : 図書館
-- 室 = « salle » : 教室
-- 屋 = « boutique » : 花屋
+> « Chaîne » : テレビ局 est l'entreprise qui fait des émissions, 番組.
+- 館 = « Bâtiment public » : on dit 図書館, mais pas avec テレビ. Il faut テレビ局.
+- 室 = « Salle » : テレビ室 serait une pièce avec une télé. Là où l'on fait des émissions, c'est une テレビ局.
+- 屋 = « Boutique » : on dit 花屋, mais テレビ屋 vendrait des télés. Pour des émissions, c'est une テレビ局.
 = Je travaille à faire des émissions dans une chaîne de télévision.
 
 # m3-sue | contexte | 3 | 末|すえ
 ? よく考えた（　）に、会社を辞めることにした。
 + 末
-- 際 = « lors de » : dirait « au moment où »
-- 奥 = « le fond, l'intérieur »
-- 先 = « avant, devant »
+> « Après, au bout de » : 考えた末に veut dire « après avoir longtemps réfléchi ». Il a décidé.
+- 際 = « Au moment de » : 際に dirait « au moment où j'ai réfléchi ». La décision vient au bout : 末.
+- 奥 = « Fond » : 奥 est un lieu. Une décision qui vient après une longue réflexion : 末に.
+- 先 = « Avant » : 先に veut dire « en premier », et ne suit pas よく考えた. Il faut 末に.
 = Après mûre réflexion, j'ai décidé de quitter mon entreprise.
 
 # m3-kanou | contexte | 3 | 可能|かのう
 ? 今から急げば、間に合う（　）性は高い。
 + 可能
-- 必要 = « indispensable, nécessaire »
-- 安全 = « sécurité »
-- 人間 = « être humain »
+> « Possible » : 可能性が高い veut dire « il y a de grandes chances ». On peut encore arriver à temps.
+- 必要 = « Nécessaire » : 必要性 est le besoin. Ici, on parle de chances d'arriver à temps : 可能性.
+- 安全 = « Sûr » : 安全性 est le fait de ne pas être dangereux. Ici, on parle de chances : 可能性.
+- 人間 = « Humain » : 人間性 est le caractère humain. Ici, on parle de chances : 可能性.
 = En se dépêchant maintenant, il y a de bonnes chances d'arriver à temps.
 
 # m3-matsu | contexte | 3 | 末|まつ
 ? 年（　）は、大掃除や買い物で忙しい。
 + ｛末|まつ｝
-- 先 = « devant »
-- 代 = « l'époque, le prix » : ne se place pas ainsi après 年
-- 度 = 年度 : « année scolaire »
+> « Fin » : 年末 est la fin de l'année. On fait le grand ménage.
+- 先 = « Devant » : 先 ne se colle pas à 年 ici. La fin de l'année, avec le grand ménage, est 年末.
+- 代 = « Époque » : 年代 est une époque, comme les années 80. La fin de l'année est 年末.
+- 度 = « Année scolaire » : 年度 commence en avril. Le grand ménage se fait à la fin de l'année : 年末.
 = En fin d'année, on est occupé par le grand ménage et les courses.
 
 # m3-meshi | contexte | 3 | 飯|めし
 ? 「腹が減ったな。（　）にしようか。」
 + 飯
-- 雨 = « pluie »
-- 夢 = « rêve »
-- 塩 = « sel »
+> « Repas » : 飯 est la façon familière de dire ご飯. Il a faim, 腹が減った.
+- 雨 = « Pluie » : elle ne nourrit pas ! Quand on a faim, on veut manger : 飯.
+- 夢 = « Rêve » : il ne nourrit pas ! Quand on a faim, on veut manger : 飯.
+- 塩 = « Sel » : on n'en fait pas un repas ! Quand on a faim, on veut manger : 飯.
 = « J'ai faim. On va manger ? »
 
 # m3-taosu | contexte | 3 | 倒す|たおす
 ? 柔道の試合で、自分より大きい相手を（　）。
 + 倒した
-- 倒れた = « tomber » : il faudrait が
-- 通した = 通す, « laisser passer, faire passer »
-- 流した = 流す, « faire couler, verser (larmes) »
+> « Ai battu » : 相手を倒す, c'est le faire tomber et gagner. C'est du judo.
+- 倒れた = « Suis tombé » : 倒れる ne prend pas を. Ici, on a 相手を, donc 倒した.
+- 通した = « Ai laissé passer » : 通す se dit d'une porte ou d'un couloir. Au judo, on fait tomber : 倒した.
+- 流した = « Ai fait couler » : 流す se dit de l'eau. Au judo, on fait tomber : 倒した.
 = J'ai battu au judo un adversaire plus grand que moi.
 
 # m3-tsumi | contexte | 3 | 罪|つみ
 ? どんな理由があっても、人を殺すのは重い（　）だ。
 + 罪
-- 荷物 = « bagages »
-- 病気 = « maladie, malade »
-- 税 = « impôt, taxe »
+> « Crime » : 重い罪 veut dire « un crime grave ». Tuer en est un.
+- 荷物 = « Bagage » : il peut être lourd, 重い, mais tuer n'est pas un bagage ! C'est un crime : 罪.
+- 病気 = « Maladie » : elle peut être grave, 重い, mais tuer n'en est pas une. C'est un crime : 罪.
+- 税 = « Impôt » : tuer n'est pas une taxe ! C'est un crime : 罪.
 = Quelle que soit la raison, tuer est un crime grave.
 
 # m3-sake | contexte | 3 | 酒|さけ
 ? 父は毎晩、（　）を飲んでから寝る。
 + 酒
-- 塩 = « sel »
-- 油 = « huile »
-- 泡 = « bulle, mousse »
+> « Alcool » : 酒を飲む, c'est boire de l'alcool, ici chaque soir avant de dormir.
+- 塩 = « Sel » : on ne le boit pas. Avec 飲んで, il faut 酒.
+- 油 = « Huile » : on cuisine avec, on ne la boit pas. Avec 飲んで, il faut 酒.
+- 泡 = « Mousse » : on ne la boit pas toute seule. Avec 飲んで, il faut 酒.
 = Mon père boit de l'alcool tous les soirs avant de se coucher.
 
 # m3-rei | contexte | 3 | 礼|れい
 ? 助けてくれた人に、（　）を言った。
 + 礼
-- 例 = Même son れい, mais 例 veut dire « exemple »
-- うそ = « mensonge » : on ne remercie pas ainsi
-- 文句 = « plainte, se plaindre (〜を言う) »
+> « Remerciement » : 礼を言う veut dire « remercier ». Cette personne l'a aidé.
+- 例 = « Exemple » : 例 se lit aussi れい, mais ne se dit pas à quelqu'un qui aide. Il faut 礼.
+- うそ = « Mensonge » : on ne ment pas à quelqu'un qui aide, on le remercie : 礼.
+- 文句 = « Plainte » : on ne se plaint pas de quelqu'un qui aide, on le remercie : 礼.
 = J'ai remercié la personne qui m'avait aidé.
 
 # m3-korera | contexte | 3 | これら|これら
 ? 机の上に本が三冊ある。（　）は、全部図書館の本だ。
 + これら
-- どれか = « l'un d'eux »
-- あれこれ = « ceci et cela »
-- どれも = « tous » : ne se met pas devant は
+> « Ceux-ci » : これら reprend les trois livres dont on vient de parler.
+- どれか = « L'un d'eux » : la suite dit 全部, « tous ». On parle des trois : これら.
+- あれこれ = « Ceci et cela » : あれこれ se dit de choses variées. On parle de trois livres précis : これら.
+- どれも = « Tous » : どれも ne se met pas devant は. Pour reprendre les trois livres, il faut これら.
 = Il y a trois livres sur le bureau. Ils viennent tous de la bibliothèque.
 
 # m3-taku-2 | contexte | 3 | 宅|たく
 ? 帰（　）したら、まず手を洗いましょう。
 + 宅
-- 家 = « maison » : on dit 帰宅
-- 庭 = « jardin »
-- 室 = « pièce »
+> « Maison » : 帰宅する veut dire « rentrer chez soi ».
+- 家 = « Maison » : 家 a le même sens, mais il ne suit pas 帰. Le mot tout fait est 帰宅.
+- 庭 = « Jardin » : 庭 ne suit pas 帰. « Rentrer chez soi » se dit 帰宅.
+- 室 = « Pièce » : 室 ne suit pas 帰. Pour « rentrer chez soi », le mot tout fait est 帰宅.
 = En rentrant chez soi, on se lave d'abord les mains.
 
 # m3-shitagau | contexte | 3 | 従う|したがう
 ? 地震の時は、係の人の指示に（　）ください。
 + 従って
-- 逆らって = « s'opposer »
-- 向かって = « se diriger vers »
-- 頼って = 頼る, « compter sur »
+> « Suivez » : 指示に従う veut dire « faire ce que l'on vous dit ». C'est pour votre sécurité.
+- 逆らって = « Opposez-vous » : ce serait dangereux pendant un séisme ! C'est le contraire : 従って.
+- 向かって = « Allez vers » : 向かう se dit d'un lieu. Des consignes, on les suit : 従って.
+- 頼って = « Comptez sur » : 頼る se dit d'une personne. Des consignes, on les suit : 従って.
 = En cas de séisme, suivez les instructions du personnel.
 
 # m3-motomeru | contexte | 3 | 求める|もとめる
 ? 市民は市に、もっと詳しい説明を（　）。
 + 求めた
-- 認めた = 認める, « reconnaître, admettre »
-- 占めた = 占める, « occuper (une place, une part) »
-- 勤めた = 勤める, « travailler (dans une entreprise) »
+> « Ont demandé » : 説明を求める veut dire « vouloir des explications », ici de la part de la ville.
+- 認めた = « Ont reconnu » : attention, 認める（みとめる） ressemble à 求める（もとめる）. Avec 説明を, il faut 求めた.
+- 占めた = « Ont occupé » : 占める se dit d'une place ou d'une part. Avec 説明を, il faut 求めた.
+- 勤めた = « Ont travaillé » : 勤める se dit d'une entreprise. Avec 説明を, il faut 求めた.
 = Les habitants ont demandé à la ville des explications plus détaillées.
 
 # m3-tokorode | contexte | 3 | ところで|ところで
 ? 「試験、大変だったね。（　）、夏休みは何をするの？」
 + ところで
-- それで = « et donc » : les vacances ne découlent pas de l'examen
-- だから = « donc »
-- ただし = « toutefois » : ajoute une condition
+> « Au fait » : ところで change de sujet. On passe de l'examen aux vacances.
+- それで = « C'est pourquoi » : l'examen n'est pas la raison des vacances. On change de sujet : ところで.
+- だから = « Donc » : l'examen n'est pas la raison des vacances. On change de sujet : ところで.
+- ただし = « Toutefois » : ただし ajoute une condition. Ici, on change de sujet : ところで.
 = « L'examen était dur, hein. Au fait, tu fais quoi cet été ? »
 
 # m3-kiri | contexte | 3 | 切り|きり
 ? 欲しい物を言い始めたら、（　）がない。
 + きり
-- 罰 = « une punition »
-- きっかけ = « occasion, déclic »
-- 目的 = « but, objectif »
+> « Limite, fin » : きりがない veut dire « cela ne finit jamais ». Il veut trop de choses.
+- 罰 = « Punition » : personne ne punit ses envies. Une liste sans fin : きりがない.
+- きっかけ = « Déclic » : きっかけ est ce qui fait commencer. Une liste sans fin : きりがない.
+- 目的 = « But » : la liste a un but, elle n'a pas de fin ! L'expression est きりがない.
 = Si je commence à dire tout ce que je veux, il n'y a plus de fin.
 
 # m3-kemuri | contexte | 3 | 煙|けむり
 ? 台所から黒い（　）が出ている。火事かもしれない。
 + 煙
-- 影 = « ombre (projetée), silhouette »
-- 汗 = « sueur, transpiration »
-- 泥 = « boue »
+> « Fumée » : elle sort de la cuisine, noire. On pense à un incendie, 火事.
+- 影 = « Ombre » : elle ne sort pas d'une cuisine. Avec 火事, « incendie », il faut 煙.
+- 汗 = « Sueur » : elle sort du corps. Avec 火事, « incendie », il faut 煙.
+- 泥 = « Boue » : elle ne fait pas penser au feu. Avec 火事, « incendie », il faut 煙.
 = Une fumée noire sort de la cuisine. C'est peut-être un incendie.
 
 # m3-teki | contexte | 3 | 敵|てき
 ? 昨日の友も、試合では（　）になる。
 + 敵
-- 罪 = « crime, faute »
-- 係 = « responsable de, chargé de »
-- 供 = « accompagnateur »
+> « Adversaire » : pendant un match, même un ami, 友, devient un adversaire.
+- 罪 = « Crime » : un ami ne devient pas un crime ! Pendant un match, il devient un 敵.
+- 係 = « Responsable » : un match ne change pas un ami en employé. Il devient un 敵.
+- 供 = « Accompagnateur » : pendant un match, on joue l'un contre l'autre. Un ami devient un 敵.
 = Même un ami d'hier devient un adversaire pendant le match.
 
 # m3-masu | contexte | 3 | 増す|ます
 ? 大雨で、川の水が（　）いる。
 + 増して
-- 覚まして = 覚ます, « réveiller, se réveiller (目を覚ます) »
-- 余って = 余る, « être en trop, rester »
-- 枯れて = « se dessécher »
+> « Augmenter » : 水が増す se dit d'une rivière qui monte après la pluie.
+- 覚まして = « Réveiller » : 目を覚ます se dit d'une personne. Une rivière sous la pluie monte : 増して.
+- 余って = « Être en trop » : 余る se dit de ce qui reste, comme de l'argent. Une rivière monte : 増して.
+- 枯れて = « Se dessécher » : la pluie fait le contraire. La rivière monte : 増して.
 = À cause des fortes pluies, l'eau de la rivière monte.
 
 # m3-fuku | contexte | 3 | 福|ふく
 ? 二月には、「鬼は外、（　）は内」と言って豆をまく。
 + 福
-- 服 = Même son ふく, mais 服 veut dire « vêtement »
-- 害 = « tort, nuisible (〜がある) »
-- 罪 = « crime, faute »
+> « Bonheur » : 鬼は外、福は内 se crie le 3 février. On chasse les démons, on fait entrer le bonheur.
+- 服 = « Vêtement » : 服 se lit aussi ふく, mais on n'appelle pas des vêtements ! Il faut 福, le bonheur.
+- 害 = « Mal » : on ne veut pas le faire entrer ! C'est le bonheur que l'on appelle : 福.
+- 罪 = « Crime » : on ne veut pas le faire entrer ! C'est le bonheur que l'on appelle : 福.
 = En février, on lance des haricots en disant « Dehors les démons, dedans le bonheur ».
 
 # m3-kizu | contexte | 3 | 傷|きず
 ? 転んで、ひざに小さな（　）ができた。
 + 傷
-- 穴 = « trou »
-- 汗 = « sueur, transpiration »
-- 影 = « ombre (projetée), silhouette »
+> « Blessure » : 傷ができる, ici au genou, parce qu'on est tombé.
+- 穴 = « Trou » : on aurait un trou dans le pantalon, pas dans le genou ! Il faut 傷.
+- 汗 = « Sueur » : on dit 汗が出る, et tomber ne fait pas transpirer. Il faut 傷.
+- 影 = « Ombre » : tomber ne fait pas une ombre au genou. On se blesse : 傷.
 = Je suis tombé et j'ai une petite blessure au genou.
 
 # m3-oeru | contexte | 3 | 終える|おえる
 ? 仕事を（　）、みんなで飲みに行った。
 + 終えて
-- 備えて = 備える, « se préparer à, équiper »
-- 覚えて = 覚える, « mémoriser, se rappeler »
-- 数えて = 数える, « compter »
+> « Ayant fini » : 仕事を終えて veut dire « une fois le travail fini ». On va boire un verre.
+- 備えて = « En se préparant » : 備える va avec に, comme 地震に備える. Avec 仕事を, il faut 終えて.
+- 覚えて = « En retenant » : 覚える se dit d'un mot ou d'un travail nouveau. On sort après le travail : 終えて.
+- 数えて = « En comptant » : on ne compte pas le travail. On sort après l'avoir fini : 終えて.
 = Le travail fini, nous sommes tous allés boire un verre.
 
 # m3-doku | contexte | 3 | 退く|どく
 ? 「ちょっと（　）。そこにいると、荷物が運べないよ。」
 + どいて
-- ふいて = « essuyer, souffler »
-- まいて = « enrouler, semer »
-- かいて = « écrire, gratter »
+> « Pousse-toi » : どく veut dire « quitter la place ». Il gêne le passage.
+- ふいて = « Essuie » : ふく se dit d'une table. Quelqu'un qui gêne doit se pousser : どいて.
+- まいて = « Enroule » ou « sème » : cela ne libère pas le passage. Il doit se pousser : どいて.
+- かいて = « Écris » : cela ne libère pas le passage. Il doit se pousser : どいて.
 = « Pousse-toi un peu. Si tu restes là, on ne peut pas passer les affaires. »
 
 # m3-kanari | contexte | 3 | かなり|かなり
 ? 昨日の試験は（　）難しくて、半分しかできなかった。
 + かなり
-- あまり = « pas tellement » : va avec une négation
-- 決して = « jamais » : va avec une négation
-- 少しも = « pas du tout (+ négation) »
+> « Assez, plutôt beaucoup » : かなり難しい. Il n'a réussi que la moitié, 半分しか.
+- あまり = « Pas tellement » : あまり demande une négation, comme 難しくない. Avec 難しくて, il faut かなり.
+- 決して = « Jamais » : 決して demande une négation. Avec 難しくて, il faut かなり.
+- 少しも = « Pas du tout » : 少しも demande une négation. Avec 難しくて, il faut かなり.
 = L'examen d'hier était assez difficile, je n'en ai réussi que la moitié.
 
 # m3-mitsu | contexte | 3 | 密|みつ
 ? 二つの国は、昔から（　）な関係にある。
 + 密
-- 急 = « soudain, pressé »
-- 派手 = « voyant, tape-à-l'œil »
-- 無駄 = « inutile, gaspillage »
+> « Étroit » : 密な関係 veut dire « une relation très proche », ici entre deux pays.
+- 急 = « Soudain » : cela dure depuis longtemps, 昔から. Une relation proche est 密.
+- 派手 = « Voyant » : 派手 se dit d'un vêtement. Une relation proche est 密.
+- 無駄 = « Inutile » : 無駄 se dit d'une dépense. Une relation proche est 密.
 = Les deux pays ont depuis longtemps des liens étroits.
 
 # m3-shi-2 | contexte | 3 | 氏|し
 ? 会議で、山田（　）が新しい計画を説明した。
 + 氏
-- 者 = « personne »
-- 士 = « spécialiste » : 弁護士
-- 市 = « ville » : même son し
+> « Monsieur, Madame » : 山田氏 est une façon écrite et sérieuse de dire 山田さん.
+- 者 = « Personne » : 者 suit un autre mot, comme 医者, pas un nom de famille. Il faut 山田氏.
+- 士 = « Spécialiste » : 士 se lit aussi し, mais se trouve dans 弁護士. Après un nom de famille, il faut 氏.
+- 市 = « Ville » : 市 se lit aussi し, mais Yamada est ici une personne, qui explique. Il faut 氏.
 = En réunion, M. Yamada a présenté le nouveau projet.
 
 # m3-awaseru | contexte | 3 | 合わせる|あわせる
 ? みんなで力を（　）、大きな木を運んだ。
 + 合わせて
-- 比べて = 力を比べる : « mesurer ses forces » l'un contre l'autre
-- 抜いて = 力を抜く : « se détendre »
-- 間に合って = « être à l'heure »
+> « Unir » : 力を合わせる veut dire « travailler ensemble ». L'arbre est très lourd.
+- 比べて = « Comparer » : 力を比べる, c'est voir qui est le plus fort. Ici, on s'aide : 合わせて.
+- 抜いて = « Relâcher » : 力を抜く, c'est se détendre. Pour porter un arbre, on s'aide : 合わせて.
+- 間に合って = « Arriver à temps » : 間に合う va avec に. Avec 力を, il faut 合わせて.
 = En unissant nos forces, nous avons transporté un gros arbre.
 
 # m3-kega | contexte | 3 | 怪我|けが
 ? サッカーの練習中に、足に（　）をした。
 + けが
-- あくび = « bâillement »
-- うがい = « se gargariser (〜する) »
-- めまい = « vertige »
+> « Blessure » : 足にけがをする veut dire « se blesser au pied ». C'est arrivé au foot.
+- あくび = « Bâillement » : on bâille avec la bouche, pas avec le pied ! Il faut けが.
+- うがい = « Gargarisme » : on le fait avec la gorge, pas avec le pied ! Il faut けが.
+- めまい = « Vertige » : on dit めまいがする, et c'est dans la tête. Au pied, il faut けが.
 = Je me suis blessé au pied pendant l'entraînement de foot.
 
 # m3-boru | contexte | 3 | ボール|ボール
 ? 子どもたちが公園で（　）を投げて遊んでいる。
 + ボール
-- プール = « piscine »
-- ホール = « salle, hall »
-- テーブル = « table »
+> « Balle » : ボールを投げる, c'est la lancer. Les enfants jouent au parc.
+- プール = « Piscine » : on n'en lance pas une ! Avec 投げて, il faut ボール.
+- ホール = « Salle » : attention, ホール ressemble à ボール. On n'en lance pas une ! Il faut ボール.
+- テーブル = « Table » : on ne joue pas à la lancer ! Avec 投げて, il faut ボール.
 = Des enfants jouent au ballon dans le parc.
 
 # m3-sei-4 | contexte | 3 | せい|せい
 ? 弟が大きな声で歌う（　）で、勉強できなかった。
 + せい
-- とおり = « comme, selon » : そのとおり
-- ため = ために veut dire « à cause de », mais ne se dit pas avec で seul
-- 代わり = « à la place »
+> « À cause de » : 〜せいで donne la raison d'une chose mauvaise. Le bruit empêche de travailler.
+- とおり = « Comme » : とおり veut dire « de la même façon ». Pour la raison d'un problème, il faut せいで.
+- ため = « À cause de » : ため veut aussi dire cela, mais on dit ために, pas ためで devant une virgule. Il faut せいで.
+- 代わり = « À la place » : 代わりに remplace une chose par une autre. Pour la raison d'un problème, il faut せいで.
 = Je n'ai pas pu travailler à cause de mon frère qui chantait à tue-tête.
 
 # m3-yoroshiku | contexte | 3 | よろしく|よろしく
 ? 「来週から働きます。どうぞ（　）お願いします。」
 + よろしく
-- おかげさまで = « grâce à vous, bien »
-- お大事に = « soignez-vous bien »
-- なるべく = « autant que possible »
+> « Je compte sur vous » : どうぞよろしくお願いします se dit quand on arrive dans un nouveau travail.
+- おかげさまで = « Grâce à vous » : おかげさまで répond à « comment allez-vous ? ». Avec お願いします, il faut よろしく.
+- お大事に = « Soignez-vous bien » : お大事に se dit à un malade. Avec お願いします, il faut よろしく.
+- なるべく = « Autant que possible » : なるべく n'est pas une formule de salut. Avec どうぞ〜お願いします, il faut よろしく.
 = « Je commence la semaine prochaine. Je compte sur vous. »
 
 # m3-yaburu | contexte | 3 | 破る|やぶる
 ? 怒った彼女は、手紙を（　）捨てた。
 + 破って
-- 割って = « casser » : pour du verre, une assiette
-- 編んで = 編む, « tricoter, tresser »
-- 沸かして = « faire bouillir »
+> « A déchiré » : 手紙を破る se dit du papier. Elle est en colère et le jette.
+- 割って = « A cassé » : 割る se dit d'un verre ou d'une assiette. Pour du papier, il faut 破って.
+- 編んで = « A tricoté » : 編む se dit d'un pull ! Une lettre, on la déchire : 破って.
+- 沸かして = « A fait bouillir » : 沸かす se dit de l'eau. Une lettre, on la déchire : 破って.
 = Furieuse, elle a déchiré la lettre et l'a jetée.
 
 # m3-chimu | contexte | 3 | チーム|チーム
 ? わたしの好きな（　）が、今年優勝した。
 + チーム
-- スープ = « une soupe »
-- コース = « parcours, cours »
-- ゲーム = « jeu »
+> « Équipe » : elle a gagné, 優勝した, cette année. C'est ma préférée.
+- スープ = « Soupe » : une soupe ne gagne pas de championnat ! Avec 優勝した, il faut チーム.
+- コース = « Parcours, cours » : il ne gagne rien. Avec 優勝した, il faut チーム.
+- ゲーム = « Jeu » : on gagne à un jeu, mais le jeu ne gagne pas. Avec 優勝した, il faut チーム.
 = Mon équipe préférée a gagné le championnat cette année.
 
 # m3-kiniiru | contexte | 3 | 気に入る|きにいる
 ? この色が（　）ので、同じシャツを二枚買った。
 + 気に入った
-- 気が付いた = « remarquer » : va avec に
-- 気がした = « avoir l'impression » : se dit avec ような
-- 気を付けた = « faire attention » : va avec に
+> « M'a plu » : 気に入る veut dire « aimer, trouver à son goût ». J'en ai donc acheté deux.
+- 気が付いた = « Ai remarqué » : on dit 色に気が付く, avec に. Si j'en achète deux, c'est que j'aime : 気に入った.
+- 気がした = « Ai eu l'impression » : on dit 〜ような気がする. Si j'en achète deux, c'est que j'aime : 気に入った.
+- 気を付けた = « Ai fait attention » : on dit 色に気を付ける, avec に. Si j'en achète deux, c'est que j'aime : 気に入った.
 = Cette couleur m'a plu, alors j'ai acheté deux chemises identiques.
 
 # m3-puro | contexte | 3 | プロ|プロ
 ? 彼は高校を出て、（　）の野球選手になった。
 + プロ
-- ボール = « balle, ballon »
-- ファン = « supporter »
-- コーチ = « entraîneur »
+> « Professionnel » : プロの野球選手 est un joueur payé pour jouer.
+- ボール = « Balle » : ボールの野球選手 n'a pas de sens. Un joueur payé pour jouer est un プロ.
+- ファン = « Fan » : un fan regarde le match. Lui, il est joueur, 選手 : プロ.
+- コーチ = « Entraîneur » : il entraîne les joueurs. Lui, il est joueur, 選手 : プロ.
 = Après le lycée, il est devenu joueur de baseball professionnel.
 
 # m3-ushi | contexte | 3 | 牛|うし
 ? この（　）からは、毎朝たくさんのミルクが取れる。
 + 牛
-- 魚 = « un poisson »
-- 鶏 = « poule »
-- 豚 = « cochon »
+> « Vache » : c'est elle qui donne du lait, ミルク, tous les matins.
+- 魚 = « Poisson » : il ne donne pas de lait ! Avec ミルク, il faut 牛.
+- 鶏 = « Poule » : elle donne des œufs. Avec ミルク, il faut 牛.
+- 豚 = « Cochon » : on l'élève pour sa viande. Avec ミルク, il faut 牛.
 = Cette vache donne beaucoup de lait chaque matin.
 
 # m3-tanjou | contexte | 3 | 誕生|たんじょう
 ? 二人の間に、元気な男の子が（　）した。
 + 誕生
-- 登場 = « entrer en scène »
-- 成長 = « grandir »
-- 発生 = « survenir » : pour un accident, un problème
+> « Naître » : 男の子が誕生する se dit de l'arrivée d'un bébé.
+- 登場 = « Entrer en scène » : 登場 se dit d'un personnage de film. Un bébé naît : 誕生.
+- 成長 = « Grandir » : 成長 vient plus tard. 二人の間に, un bébé naît : 誕生.
+- 発生 = « Survenir » : 発生 se dit d'un accident ou d'un incendie, pas d'un bébé ! Il faut 誕生.
 = Un petit garçon en pleine santé est né de leur union.
 
 # m3-gin | contexte | 3 | 銀|ぎん
 ? 二位の選手には、（　）のメダルが贈られた。
 + 銀
-- 金 = « or » : pour le premier
-- 銅 = « bronze » : pour le troisième
-- 鉄 = « fer »
+> « Argent », le métal : 銀のメダル est pour le deuxième, 二位.
+- 金 = « Or » : 金のメダル est pour le premier. Le deuxième, 二位, reçoit l'argent : 銀.
+- 銅 = « Bronze » : 銅のメダル est pour le troisième. Le deuxième, 二位, reçoit l'argent : 銀.
+- 鉄 = « Fer » : on ne donne pas de médaille de fer. Le deuxième, 二位, reçoit l'argent : 銀.
 = On a remis la médaille d'argent au deuxième.
 
 # m3-tama-2 | contexte | 3 | 弾|たま
 ? その銃には、（　）が入っていなかった。
 + 弾
-- 球 = Même son たま, mais 球 se dit d'une balle de sport, d'une ampoule
-- 油 = « huile »
-- 種 = « graine, cause »
+> « Balle » de fusil : 弾 se met dans une arme, 銃. Celle-ci était vide.
+- 球 = « Balle » de sport : 球 se lit aussi たま, mais se dit du baseball. Pour une arme, 銃, on écrit 弾.
+- 油 = « Huile » : ce n'est pas ce que tire une arme. Avec 銃, il faut 弾.
+- 種 = « Graine » : elle se met dans la terre. Avec 銃, il faut 弾.
 = Il n'y avait pas de balle dans ce fusil.
 
 # m3-shimesu | contexte | 3 | 示す|しめす
 ? 地図を広げて、駅の場所を（　）。
 + 示した
-- 冷ました = 冷ます, « laisser refroidir, refroidir »
-- 閉めた = 閉める, « fermer »
-- 試した = « essayer »
+> « Ai montré » : 場所を示す veut dire « indiquer où c'est », ici sur une carte.
+- 冷ました = « Ai laissé refroidir » : 冷ます se dit d'une soupe. Sur une carte, on indique un lieu : 示した.
+- 閉めた = « Ai fermé » : 閉める se dit d'une porte. Sur une carte, on indique un lieu : 示した.
+- 試した = « Ai essayé » : 試す se dit d'un produit ou d'une méthode. Sur une carte, on indique un lieu : 示した.
 = J'ai déplié le plan et montré où était la gare.
 
 # m3-kaku-3 | contexte | 3 | 掻く|かく
 ? 虫に刺された所を、（　）はいけません。
 + かいて
-- かんで = « mordre, mâcher »
-- しいて = « étendre (un tapis) »
-- ほして = « faire sécher »
+> « Se gratter » : une piqûre d'insecte démange, mais il ne faut pas y toucher.
+- かんで = « Mordre » : on ne se mord pas une piqûre ! Ce que l'on a envie de faire, c'est se gratter : かいて.
+- しいて = « Étendre » : しく se dit d'un tapis ou d'un futon. Une piqûre, on la gratte : かいて.
+- ほして = « Faire sécher » : ほす se dit du linge. Une piqûre, on la gratte : かいて.
 = Il ne faut pas se gratter là où un insecte a piqué.
 
 # m3-nuno | contexte | 3 | 布|ぬの
 ? この（　）で、かばんを作ろうと思っている。
 + 布
-- 布団 = « futon »
-- 塩 = « le sel »
-- 油 = « l'huile »
+> « Tissu » : on peut en faire un sac, かばん, en le cousant.
+- 布団 = « Futon » : on dort dessus. Pour coudre un sac, on prend du tissu : 布.
+- 塩 = « Sel » : on n'en fait pas un sac ! Pour coudre un sac, on prend du tissu : 布.
+- 油 = « Huile » : on n'en fait pas un sac ! Pour coudre un sac, on prend du tissu : 布.
 = Je pense faire un sac avec ce tissu.
 
 # m3-ne-3 | contexte | 3 | 根|ね
 ? この木は、地面の下に深く（　）を張っている。
 + 根
-- 枝 = « branche, rameau »
-- 葉 = « feuille »
-- ｛実|み｝ = « fruit, contenu »
+> « Racine » : 根を張る se dit d'un arbre qui s'accroche sous la terre, 地面の下に.
+- 枝 = « Branche » : elle est au-dessus du sol. Avec 地面の下に, « sous la terre », il faut 根.
+- 葉 = « Feuille » : elle est au-dessus du sol. Avec 地面の下に, « sous la terre », il faut 根.
+- ｛実|み｝ = « Fruit » : il pousse sur les branches. Avec 地面の下に, « sous la terre », il faut 根.
 = Cet arbre étend ses racines profondément sous terre.
 
 # m3-mayou | contexte | 3 | 迷う|まよう
 ? どちらの服にしようか、一時間も（　）。
 + 迷った
-- 誘った = 誘う, « inviter, proposer de venir »
-- 払った = « payer »
-- 通った = 通う, « fréquenter, faire la navette »
+> « Ai hésité » : どちらにしようか迷う, c'est ne pas savoir quoi choisir entre deux vêtements.
+- 誘った = « Ai invité » : 誘う se dit d'une personne. Entre deux vêtements, on hésite : 迷った.
+- 払った = « Ai payé » : on n'a pas encore choisi, どちらにしようか. On hésite : 迷った.
+- 通った = « Ai fréquenté » : 通う se dit d'une école. Entre deux vêtements, on hésite : 迷った.
 = J'ai hésité une heure entre les deux vêtements.
 
 # m3-shi-3 | contexte | 3 | 詩|し
 ? 春の海について、短い（　）を書いた。
 + 詩
-- 図 = « schéma, figure »
-- 線 = « ligne »
-- 絵 = « image, dessin » : 絵をかく, mais une image n'est pas 短い
+> « Poème » : 短い詩を書く, c'est écrire quelques lignes, ici sur la mer.
+- 図 = « Schéma » : on le dessine pour expliquer. Un texte court sur la mer, c'est un poème : 詩.
+- 線 = « Ligne » : 線 est un trait, il ne parle pas de la mer. Un texte court, c'est un poème : 詩.
+- 絵 = « Dessin » : un dessin n'est pas 短い, « court ». Un texte court sur la mer, c'est un poème : 詩.
 = J'ai écrit un court poème sur la mer au printemps.
 
 # m3-ou | contexte | 3 | 王|おう
 ? 昔、この国は一人の（　）によって治められていた。
 + 王
-- 客 = « client, invité »
-- 供 = « accompagnateur »
-- 坊さん = « moine »
+> « Roi » : il gouvernait le pays, 治める, à lui tout seul.
+- 客 = « Client » : il achète, il ne gouverne pas. Avec 治められて, il faut 王.
+- 供 = « Accompagnateur » : il suit le roi, il ne gouverne pas. Avec 治められて, il faut 王.
+- 坊さん = « Moine » : il vit dans un temple. Avec 治められて, « gouverné », il faut 王.
 = Autrefois, ce pays était gouverné par un roi.
 
 # m3-kachi | contexte | 3 | 価値|かち
 ? この古い絵には、一億円の（　）がある。
 + 価値
-- 価格 = « prix » : on dirait 価格は一億円だ
-- 物価 = « coût de la vie »
-- 費用 = « frais, coût »
+> « Valeur » : 一億円の価値がある veut dire « valoir cent millions de yens ».
+- 価格 = « Prix » : on dirait 価格は一億円だ. Avec 〜の〜がある, pour ce que cela vaut, il faut 価値.
+- 物価 = « Coût de la vie » : 物価 se dit d'un pays entier. Pour un seul tableau, il faut 価値.
+- 費用 = « Frais » : on dit 費用がかかる. Pour ce que vaut un tableau, il faut 価値.
 = Ce vieux tableau vaut cent millions de yens.
 
 # m3-sa | contexte | 3 | 差|さ
 ? この二つの店は、値段にあまり（　）がない。
 + 差
-- 量 = « quantité »
-- 品 = « article, marchandise »
-- 害 = « tort, nuisible (〜がある) »
+> « Différence » : 差がない veut dire « c'est presque pareil ». On compare deux magasins.
+- 量 = « Quantité » : un prix n'a pas de quantité. Quand on compare deux prix, on parle de 差.
+- 品 = « Article » : il manquerait dans le magasin, pas dans le prix, 値段に. Il faut 差.
+- 害 = « Mal » : un prix ne fait pas de mal. Quand on compare deux prix, on parle de 差.
 = Il n'y a pas beaucoup de différence de prix entre ces deux magasins.
 
 # m3-koi | contexte | 3 | 恋|こい
 ? 高校の時、同じクラスの人に（　）をした。
 + 恋
-- 愛 = « amour » profond et durable : 愛をする ne se dit pas
-- 縁 = « lien, destin »
-- 情 = « sentiment, compassion »
+> « Amour » : 恋をする veut dire « tomber amoureux ».
+- 愛 = « Amour profond » : 愛をする ne se dit pas, on dit 愛する. Avec をした, il faut 恋.
+- 縁 = « Lien, destin » : on dit 縁がある. Avec をした, pour « tomber amoureux », il faut 恋.
+- 情 = « Compassion » : on dit 情がある. Avec をした, pour « tomber amoureux », il faut 恋.
 = Au lycée, je suis tombé amoureux de quelqu'un de ma classe.
 
 # m3-naka | contexte | 3 | 仲|なか
 ? あの二人は（　）がよくて、いつもいっしょにいる。
 + 仲
-- 中 = Même son なか, mais 中 veut dire « dedans »
-- 情 = « sentiment, compassion »
-- 隣 = « à côté, voisin »
+> « Entente » : 仲がいい veut dire « bien s'entendre ». Ils sont toujours ensemble.
+- 中 = « Dedans » : 中 se lit aussi なか, mais deux amis n'ont pas de « dedans ». Il faut 仲.
+- 情 = « Compassion » : on dit 情が｛深|ふか｝い. Pour « bien s'entendre », on dit 仲がいい.
+- 隣 = « À côté » : 隣 est une place. Pour « bien s'entendre », on dit 仲がいい.
 = Ces deux-là s'entendent bien, ils sont toujours ensemble.
 
 # m3-kanashimu | contexte | 3 | 悲しむ|かなしむ
 ? 多くの人が、その歌手の死を（　）。
 + 悲しんだ
-- 楽しんだ = « prendre plaisir à »
-- 苦しんだ = 苦しむ, « souffrir »
-- 包んだ = 包む, « envelopper, emballer »
+> « Ont pleuré, ont été tristes » : 死を悲しむ, ici celle d'un chanteur aimé.
+- 楽しんだ = « Ont profité » : on ne se réjouit pas d'une mort ! C'est le contraire : 悲しんだ.
+- 苦しんだ = « Ont souffert » : 苦しむ va avec で ou に, comme 病気で苦しむ. Avec 死を, il faut 悲しんだ.
+- 包んだ = « Ont emballé » : 包む se dit d'un cadeau. La mort de quelqu'un rend triste : 悲しんだ.
 = Beaucoup de gens ont pleuré la mort de ce chanteur.
 
 # m3-dokoka | contexte | 3 | どこか|どこか
 ? （　）で会ったことがあるような気がする。
 + どこか
-- どこも = « partout, nulle part » : ne se met pas devant で
-- どこ = « où ? » : pose une question
-- そこ = « là » : un endroit déjà connu
+> « Quelque part » : どこかで会った dit que l'on ne sait plus où. On a juste une impression, 気がする.
+- どこも = « Partout, nulle part » : どこも ne se met pas devant で. Pour « quelque part », il faut どこか.
+- どこ = « Où » : どこ pose une question. Ici, on n'en pose pas : どこか.
+- そこ = « Là » : そこ est un endroit connu. Ici, on ne sait plus où : どこか.
 = J'ai l'impression de vous avoir déjà vu quelque part.
 
 # m3-kage | contexte | 3 | 影|かげ
 ? 夕方になると、人の（　）が長くなる。
 + 影
-- 音 = « bruit, son »
-- 顔 = « visage »
-- 声 = « voix »
+> « Ombre » : le soir, le soleil est bas, donc les ombres s'allongent.
+- 音 = « Bruit » : le soir ne le rend pas plus long. Avec 夕方 et 長くなる, il faut 影.
+- 顔 = « Visage » : il ne s'allonge pas le soir ! Avec 夕方 et 長くなる, il faut 影.
+- 声 = « Voix » : elle ne s'allonge pas le soir. Avec 夕方 et 長くなる, il faut 影.
 = En fin de journée, les ombres des gens s'allongent.
 
 # m3-kakusu | contexte | 3 | 隠す|かくす
 ? 母に見られないように、テストを机の中に（　）。
 + 隠した
-- 渡した = 渡す, « remettre, donner »
-- 表した = 表す, « exprimer, indiquer »
-- 覚ました = 覚ます, « réveiller, se réveiller (目を覚ます) »
+> « Ai caché » : 見られないように veut dire « pour qu'elle ne le voie pas ».
+- 渡した = « Ai donné » : la mère le verrait ! Avec 見られないように, il faut 隠した.
+- 表した = « Ai exprimé » : 表す se dit d'un sentiment. Avec 見られないように, on cache : 隠した.
+- 覚ました = « Ai réveillé » : 目を覚ます se dit d'une personne. Avec 見られないように, on cache : 隠した.
 = J'ai caché mon contrôle dans le bureau pour que ma mère ne le voie pas.
 
 # m3-rei-2 | contexte | 3 | 例|れい
 ? 先生は、分かりやすい（　）を挙げて説明した。
 + 例
-- 礼 = Même son れい, mais 礼 veut dire « remerciement »
-- 列 = « file, rangée »
-- 席 = « place, siège »
+> « Exemple » : 例を挙げる veut dire « donner un exemple ». On comprend mieux.
+- 礼 = « Remerciement » : 礼 se lit aussi れい, mais on dit 礼を言う. Avec 挙げて, il faut 例.
+- 列 = « File » : 列 est faite de gens qui attendent. Pour expliquer, on donne un exemple : 例.
+- 席 = « Place » : 席 sert à s'asseoir. Pour expliquer, on donne un exemple : 例.
 = Le professeur a expliqué en donnant un exemple clair.
 
 # m3-teian | contexte | 3 | 提案|ていあん
 ? 社員の（　）で、昼休みが長くなった。
 + 提案
-- 案内 = « visite guidée, information »
-- 故障 = « dérèglement, dérangement »
-- 質問 = « question »
+> « Proposition » : les employés ont proposé une pause plus longue, et on a accepté.
+- 案内 = « Guide » : 案内 montre un lieu. Ce qui a changé la pause, c'est une idée proposée : 提案.
+- 故障 = « Panne » : 故障 se dit d'une machine. Ce qui a changé la pause, c'est une idée proposée : 提案.
+- 質問 = « Question » : une question ne change pas la pause. C'est une idée proposée : 提案.
 = Sur proposition des employés, la pause de midi a été allongée.
 
 # m3-kiku | contexte | 3 | 効く|きく
 ? この薬は、頭が痛い時によく（　）。
 + 効く
-- 聞く = Même son きく, mais 聞く veut dire « écouter »
-- 助ける = « aider, sauver »
-- 治す = « guérir » : il faudrait を
+> « Être efficace » : 薬が効く veut dire que le médicament marche bien.
+- 聞く = « Écouter » : 聞く se lit aussi きく, mais un médicament n'écoute pas ! Il faut 効く.
+- 助ける = « Aider » : 助ける demande を. Un médicament qui marche 効く.
+- 治す = « Guérir quelque chose » : 治す demande を, comme 病気を治す. Avec よく, tout seul, il faut 効く.
 = Ce médicament est très efficace contre le mal de tête.
 
 # m3-zen-2 | contexte | 3 | 善|ぜん
 ? 子どもには、（　）と悪の違いを教えなければならない。
 + 善
-- 全 = Même son ぜん, mais 全 veut dire « tout »
-- 恩 = « dette de reconnaissance, bienfait »
-- 損 = « perte, désavantage »
+> « Bien » : 善と悪 veut dire « le bien et le mal ». On l'apprend aux enfants.
+- 全 = « Tout » : 全 se lit aussi ぜん, mais le contraire de 悪, « le mal », est 善.
+- 恩 = « Bienfait » : 恩 est ce que l'on doit à quelqu'un. Le contraire de 悪, « le mal », est 善.
+- 損 = « Perte » : 損 a pour contraire 得. Le contraire de 悪, « le mal », est 善.
 = Il faut apprendre aux enfants la différence entre le bien et le mal.
 
 # m3-itoko | contexte | 3 | 従兄弟|いとこ
 ? 父の弟の子どもは、わたしの（　）だ。
 + いとこ
-- おい = « neveu » : l'enfant de mon frère ou de ma sœur
-- めい = « nièce » : l'enfant de mon frère ou de ma sœur
-- おじ = « oncle »
+> « Cousin » : le frère de mon père est mon oncle, et son enfant est mon cousin.
+- おい = « Neveu » : c'est le fils de mon frère ou de ma sœur. L'enfant de mon oncle est mon いとこ.
+- めい = « Nièce » : c'est la fille de mon frère ou de ma sœur. L'enfant de mon oncle est mon いとこ.
+- おじ = « Oncle » : c'est le frère de mon père. Ici, on parle de son enfant : いとこ.
 = L'enfant du frère de mon père est mon cousin.
 
 # m3-gemu | contexte | 3 | ゲーム|ゲーム
 ? 弟は、宿題をしないで（　）ばかりしている。
 + ゲーム
-- ニュース = « informations »
-- チーム = « équipe »
-- レポート = « rapport, devoir » : c'est du travail
+> « Jeu » : ゲームばかりしている veut dire « ne faire que jouer », sans faire ses devoirs.
+- ニュース = « Informations » : on dit ニュースを見る, pas する. Avec している, il faut ゲーム.
+- チーム = « Équipe » : on dit チームに入る, pas する. Avec している, il faut ゲーム.
+- レポート = « Rapport » : ce serait du travail, comme les devoirs ! Il ne fait que jouer : ゲーム.
 = Mon petit frère ne fait que jouer au lieu de faire ses devoirs.
 
 # m3-misu | contexte | 3 | ミス|ミス
 ? 計算（　）をして、テストで十点も損をした。
 + ミス
-- パス = « laissez-passer, réussir (un examen) (〜する) »
-- ヒント = « indice »
-- ノック = « frapper à la porte »
+> « Erreur » : 計算ミス est une faute de calcul. Il a perdu dix points.
+- パス = « Réussite » : パスする, c'est réussir. Or il a perdu dix points : ミス.
+- ヒント = « Indice » : un indice aide à trouver. Il a perdu dix points, c'est une erreur : ミス.
+- ノック = « Coup à la porte » : ノック n'a rien à voir avec un calcul. Il a perdu dix points : ミス.
 = J'ai fait une erreur de calcul et j'ai perdu dix points au contrôle.
 
 # m3-ryou | contexte | 3 | 量|りょう
 ? 塩の（　）を減らしたら、料理が体によくなった。
 + 量
-- ｛数|かず｝ = « nombre » : le sel ne se compte pas
-- 質 = « qualité »
-- 長さ = « longueur »
+> « Quantité » : 塩の量を減らす veut dire « mettre moins de sel ».
+- ｛数|かず｝ = « Nombre » : on ne compte pas le sel un par un. Il faut la quantité : 量.
+- 質 = « Qualité » : on l'améliore, on ne la diminue pas pour sa santé. On met moins de sel : 量.
+- 長さ = « Longueur » : le sel n'en a pas. On met moins de sel : 量.
 = En réduisant la quantité de sel, le plat est devenu meilleur pour la santé.
 
 # m3-hakaru-3 | contexte | 3 | 量る|はかる
 ? 台所で、肉の重さを（　）。
 + 量った
-- 計った = Même son はかった, mais 計る se dit d'un temps
-- 図った = « viser à » : même son はかった
-- 数えた = 数える, « compter »
+> « Ai pesé » : 重さを量る se dit d'un poids, ici celui de la viande.
+- 計った = « Ai chronométré » : 計る se lit aussi はかる, mais surtout pour un temps. Pour un poids, on écrit 量る.
+- 図った = « Ai cherché à obtenir » : 図る se lit aussi はかる, comme dans 改善を図る. Pour un poids, il faut 量った.
+- 数えた = « Ai compté » : on compte des morceaux, pas un poids, 重さ. Il faut 量った.
 = J'ai pesé la viande dans la cuisine.
 
 # m3-utsu | contexte | 3 | 撃つ|うつ
 ? 警官が、空に向けて銃を（　）。
 + 撃った
-- 打った = Même son うった, mais 打つ veut dire « frapper »
-- 売った = « vendre » : même son うった
-- 飲んだ = « boire »
+> « A tiré » : 銃を撃つ veut dire « tirer avec une arme ».
+- 打った = « A frappé » : 打つ se lit aussi うつ, mais se dit d'une balle ou d'un clou. Avec 銃を, on écrit 撃った.
+- 売った = « A vendu » : 売った se lit aussi うった, mais on ne vend pas « vers le ciel » ! Il faut 撃った.
+- 飲んだ = « A bu » : on ne boit pas une arme ! Avec 銃を, il faut 撃った.
 = Un policier a tiré un coup de feu en l'air.
 
 # m3-ataru | contexte | 3 | 当たる|あたる
 ? 天気予報が（　）、午後から雨になった。
 + 当たって
-- 現れて = 現れる, « apparaître »
-- 当てて = 当てる, « toucher (une cible), deviner »
-- 届いて = 届く, « arriver (colis), atteindre »
+> « Avoir vu juste » : 天気予報が当たる. Elle annonçait la pluie, et il a plu.
+- 現れて = « Apparaître » : 現れる se dit d'une personne ou d'une étoile. Une prévision juste 当たる.
+- 当てて = « Deviner » : 当てる demande を. Ici, on a 天気予報が, donc 当たって.
+- 届いて = « Arriver » : 届く se dit d'un colis. Une prévision juste 当たる.
 = La météo avait vu juste : il a plu dans l'après-midi.
 
 # m3-obi | contexte | 3 | 帯|おび
 ? 着物に合う（　）を選ぶのは楽しい。
 + 帯
-- 腰 = « reins, hanches »
-- 天気 = « le temps qu'il fait »
-- 布団 = « futon »
+> « Ceinture de kimono » : 帯 se choisit pour aller avec le kimono, 着物に合う.
+- 腰 = « Hanches » : on ne les choisit pas ! Avec 着物に合う, il faut 帯.
+- 天気 = « Temps qu'il fait » : on ne le choisit pas ! Avec 着物に合う, il faut 帯.
+- 布団 = « Futon » : on dort dessus, il ne se porte pas avec un kimono. Il faut 帯.
 = C'est agréable de choisir une ceinture assortie au kimono.
 
 # m3-kire | contexte | 3 | 切れ|きれ
 ? おなかがすいていたので、パンを二（　）食べた。
 + 切れ
-- 冊 = Pour compter des livres
-- 匹 = Pour compter de petits animaux
-- ｛軒|けん｝ = Pour compter des maisons
+> « Tranche » : パンを二切れ veut dire « deux tranches de pain ».
+- 冊 = « Compteur de livres » : 二冊 se dit de deux livres. Pour des tranches, il faut 切れ.
+- 匹 = « Compteur de petits animaux » : 二匹 se dit de deux chats. Pour des tranches, il faut 切れ.
+- ｛軒|けん｝ = « Compteur de maisons » : 二軒 se dit de deux maisons. Pour des tranches, il faut 切れ.
 = J'avais faim, j'ai mangé deux tranches de pain.
 
 # m3-kireru | contexte | 3 | 切れる|きれる
 ? 電話中に電池が（　）、話せなくなった。
 + 切れて
-- 折れて = 折れる, « céder, se briser »
-- 切って = « couper » : il faudrait を
-- 割れて = 割れる, « se briser, se fendre »
+> « S'est vidée » : 電池が切れる veut dire « ne plus avoir de batterie ». On ne peut plus parler.
+- 折れて = « S'est cassée » : 折れる se dit d'une branche. Une batterie vide 切れる.
+- 切って = « A coupé » : 切る demande を. Ici, on a 電池が, donc 切れて.
+- 割れて = « S'est brisée » : 割れる se dit d'un verre. Une batterie vide 切れる.
 = La batterie s'est vidée pendant l'appel et je n'ai plus pu parler.
 
 # m3-muda | contexte | 3 | 無駄|むだ
 ? 使わない部屋の電気をつけておくのは、（　）だ。
 + 無駄
-- 無事 = « sain et sauf, sans problème »
-- 夢中 = « être absorbé par, passionné (〜になる) »
-- 有利 = « avantageux »
+> « Gaspillage » : allumer dans une pièce vide ne sert à rien.
+- 無事 = « Sain et sauf » : 無事 se dit d'une personne après un danger. Allumer pour rien, c'est 無駄.
+- 夢中 = « Passionné » : 夢中 se dit de quelqu'un qui adore un jeu. Allumer pour rien, c'est 無駄.
+- 有利 = « Avantageux » : cela fait perdre de l'argent ! C'est du gaspillage : 無駄.
 = Laisser allumé dans une pièce vide, c'est du gaspillage.
 
 # m3-idaku | contexte | 3 | 抱く|いだく
 ? 若い人たちは、将来に大きな希望を（　）いる。
-+ 抱いて
-- 抜いて = « retirer »
-- 招いて = « inviter »
-- 除いて = 除く, « enlever, sauf (〜を除いて) »
++ ｛抱|いだ｝いて
+> « Avoir en soi » : 抱く（いだく） se dit d'un espoir que l'on garde dans son cœur.
+- 抜いて = « Retirer » : 抜く se dit d'une dent. Un espoir, on le garde en soi : ｛抱|いだ｝いて.
+- 招いて = « Inviter » : 招く se dit d'une personne. Un espoir, on le garde en soi : ｛抱|いだ｝いて.
+- 除いて = « Enlever » : les jeunes n'enlèvent pas l'espoir, ils en ont, 大きな希望. Il faut ｛抱|いだ｝いて.
 = Les jeunes nourrissent de grands espoirs pour l'avenir.
 
 # m3-daku | contexte | 3 | 抱く|だく
 ? 母親が、泣いている赤ちゃんを（　）いる。
 + ｛抱|だ｝いて
-- 履いて = « porter (aux pieds) »
-- 磨いて = « brosser, polir »
-- 巻いて = 巻く, « enrouler »
+> « Tenir dans ses bras » : 抱く（だく） se dit ici d'un bébé. La mère calme son bébé qui pleure.
+- 履いて = « Porter » aux pieds : 履く se dit de chaussures ! Un bébé, on le prend dans ses bras : 抱いて.
+- 磨いて = « Brosser » : 磨く se dit des dents. Un bébé, on le prend dans ses bras : 抱いて.
+- 巻いて = « Enrouler » : 巻く se dit d'une écharpe. Un bébé, on le prend dans ses bras : 抱いて.
 = Une mère tient dans ses bras son bébé qui pleure.
 
 # m3-doresu | contexte | 3 | ドレス|ドレス
 ? 結婚式で、彼女は白い（　）を着ていた。
 + ドレス
-- ネクタイ = « cravate » : ne va pas avec 着る
-- スカート = « jupe » : on dit はく
-- スカーフ = « foulard » : ne va pas avec 着る
+> « Robe » : 白いドレスを着る, c'est la robe blanche de la mariée.
+- ネクタイ = « Cravate » : on dit ネクタイをする. Avec 着ていた, à un mariage, il faut ドレス.
+- スカート = « Jupe » : on dit スカートをはく. Avec 着ていた, il faut ドレス.
+- スカーフ = « Foulard » : on dit スカーフをする ou 巻く. Avec 着ていた, il faut ドレス.
 = Au mariage, elle portait une robe blanche.
 
 # m3-itsuka | contexte | 3 | いつか|いつか
 ? 今は無理だけど、（　）自分の店を持ちたい。
 + いつか
-- いつも = « toujours »
-- いつ = « quand ? » : pose une question
-- いつのまにか = « sans qu'on s'en aperçoive »
+> « Un jour » : いつか parle d'un moment à venir que l'on ne connaît pas. Maintenant, c'est impossible.
+- いつも = « Toujours » : いつも n'est pas possible, 今は無理. C'est pour plus tard : いつか.
+- いつ = « Quand » : いつ pose une question. Pour « un jour, plus tard », il faut いつか.
+- いつのまにか = « Sans s'en apercevoir » : on ne le veut pas sans s'en rendre compte. Pour « un jour », il faut いつか.
 = Pour l'instant c'est impossible, mais un jour j'aimerais avoir mon magasin.
 
 # m3-machi | contexte | 3 | 街|まち
 ? 夜の（　）は、店の明かりでとても明るい。
 + 街
-- 畑 = « champ (cultivé) »
-- 森 = « forêt »
-- 湖 = « lac »
+> « Ville » : le soir, les lumières des magasins l'éclairent.
+- 畑 = « Champ » : il n'y a pas de magasins dedans. Avec 店の明かり, il faut 街.
+- 森 = « Forêt » : il n'y a pas de magasins dedans. Avec 店の明かり, il faut 街.
+- 湖 = « Lac » : il n'y a pas de magasins dedans. Avec 店の明かり, il faut 街.
 = La nuit, la ville est très claire grâce aux lumières des magasins.
 
 # m3-mitomeru | contexte | 3 | 認める|みとめる
 ? 彼は、自分が悪かったことを（　）。
 + 認めた
-- 求めた = 求める, « demander, rechercher »
-- 集めた = « rassembler »
-- 勧めた = 勧める, « conseiller, recommander »
+> « A reconnu » : 自分が悪かったことを認める veut dire « admettre sa faute ».
+- 求めた = « A demandé » : attention, 求める（もとめる） ressemble à 認める（みとめる）. Sa faute, on la reconnaît : 認めた.
+- 集めた = « A rassemblé » : 集める se dit de timbres. Sa faute, on la reconnaît : 認めた.
+- 勧めた = « A conseillé » : 勧める se dit d'un livre. Sa faute, on la reconnaît : 認めた.
 = Il a reconnu qu'il avait eu tort.
 
 # m3-soshite | contexte | 3 | そして|そして
 ? 朝起きて顔を洗った。（　）、朝ご飯を食べた。
 + そして
-- しかし = « mais » : rien ne s'oppose
-- なぜなら = « car »
-- または = « ou bien »
+> « Puis » : そして ajoute l'action suivante. Il se lave, puis il mange.
+- しかし = « Mais » : rien ne s'oppose ici. Les actions se suivent : そして.
+- なぜなら = « Car » : manger n'est pas la raison de se laver. Les actions se suivent : そして.
+- または = « Ou bien » : il fait les deux, l'un après l'autre : そして.
 = Je me suis levé et lavé le visage. Puis j'ai pris le petit déjeuner.
 
 # m3-kakaru | contexte | 3 | 罹る|かかる
 ? 去年、重い病気に（　）、一か月入院した。
 + かかって
-- かけて = « accrocher, passer (du temps) »
-- ついて = « se coller, au sujet de »
-- よって = « selon, à cause de »
+> « Attraper » : 病気にかかる veut dire « tomber malade ». Il est resté un mois à l'hôpital.
+- かけて = « Accrocher » : かける demande を. Avec 病気に, il faut かかって.
+- ついて = « Au sujet de » : 病気について parlerait de la maladie. Il l'a eue : かかって.
+- よって = « À cause de » : によって s'écrit surtout dans un texte. Pour « tomber malade », on dit 病気にかかる.
 = L'an dernier, j'ai attrapé une grave maladie et j'ai passé un mois à l'hôpital.
 
 # m3-sugata | contexte | 3 | 姿|すがた
