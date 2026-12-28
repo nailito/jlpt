@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import type { Contexte } from '../logique/blocs'
+import { avancerAides } from '../logique/ecriture'
 import type { Niveau } from '../logique/niveaux'
 import { graineTest, niveauAcquis } from '../logique/questions'
 import type { FicheKanji, Mot, PointGrammaire, Question, Reglages } from '../logique/types'
@@ -104,7 +105,8 @@ export function useAcquis(): 5 | 4 | undefined {
 export function useContexteBloc(): Contexte {
   const { progression, mots, grammaire, questions, pauseEcoute } = useApplication()
   const ecoute = !pauseEcoute.fin
-  const { cartes, journal, reglages } = useProgression()
+  const { cartes: notees, aides, journal, reglages } = useProgression()
+  const cartes = useMemo(() => avancerAides(notees, aides), [notees, aides])
   const maintenant = useMaintenant()
   const niveauVise = niveauDe(reglages)
   const acquis = useAcquis()

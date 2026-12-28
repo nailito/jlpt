@@ -1,4 +1,4 @@
-import { baseDe, carteEcouteInitiale, cleEcoute, estGrammaire, motDe, type Carte, type Rejouer } from '../logique/cartes'
+import { baseDe, carteEcouteInitiale, cleEcoute, cleLire, estGrammaire, motDe, type Carte, type Rejouer } from '../logique/cartes'
 import { lireEntree, lireReglages, reunirReglages } from '../logique/entree'
 import type { ExamenEnCours } from '../logique/examen'
 import { estLecon } from '../logique/lecons'
@@ -20,6 +20,8 @@ export interface Etat {
   cartes: Map<string, Carte>
   reglages: Reglages
   aEnvoyer: number
+  /** Mots dont la lecture a été regardée depuis leur dernière réponse, avec la date. Reste sur cet appareil. */
+  aides: Map<string, string>
 }
 
 /** Tient la progression en mémoire, l'enregistre sur l'appareil et prévient les écrans. */
@@ -27,7 +29,7 @@ export class Progression {
   private parElement = new Map<string, Entree[]>()
   private ids = new Set<string>()
   private abonnes = new Set<() => void>()
-  etat: Etat = { journal: [], signalements: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0 }
+  etat: Etat = { journal: [], signalements: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0, aides: new Map() }
 
   private constructor(readonly base: Base, private rejouer: Rejouer, public appareil: string) {}
 
@@ -59,7 +61,7 @@ export class Progression {
     this.appareil = appareil
     this.parElement.clear()
     this.ids.clear()
-    this.etat = { journal: [], signalements: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0 }
+    this.etat = { journal: [], signalements: [], cartes: new Map(), reglages: REGLAGES_DEPART, aEnvoyer: 0, aides: new Map() }
   }
 
   /** Relit l'appareil : utile quand un autre onglet a ajouté des réponses, ou tout effacé. */
@@ -76,8 +78,9 @@ export class Progression {
       this.ids.clear()
       this.etat = { ...this.etat, journal: [], signalements: [], cartes: new Map(), reglages }
     }
+    this.publier({ reglages, aides: new Map(Object.entries(await this.base.lireMeta<Record<string, string>>('aides') ?? {}).filter(([, date]) => !reglages.repartirDe || date > reglages.repartirDe)) })
     this.integrer(lignes)
-    this.publier({ reglages })
+    this.oublierAides(this.etat.aides.keys())
     await this.recompter()
   }
 
@@ -105,11 +108,24 @@ export class Progression {
         ?? (lire?.ecouteDepuis != null ? carteEcouteInitiale(mot, lire.ecouteDepuis) : null)
       if (ecoute) cartes.set(ecoute.cle, ecoute)
     }
+    this.oublierAides([...touches].filter((b) => !estGrammaire(b)).map(motDe))
     this.publier({
       cartes,
       ...(neuves.length > 0 && { journal: [...this.etat.journal, ...neuves] }),
       ...(signalements.length > 0 && { signalements: [...this.etat.signalements, ...signalements] }),
     })
+  }
+
+  /** Une réponse donnée après l'appui efface l'aide. */
+  private oublierAides(mots: Iterable<string>) {
+    const finies = [...mots].filter((m) => this.parElement.get(cleLire(m))?.some((e) => e.date > (this.etat.aides.get(m) ?? '9')))
+    if (finies.length) this.publier({ aides: new Map([...this.etat.aides].filter(([m]) => !finies.includes(m))) })
+  }
+
+  /** La lecture d'un mot affiché en kanji seul a été regardée : il sera redemandé plus tôt. */
+  async regarder(mot: string): Promise<void> {
+    this.publier({ aides: new Map(this.etat.aides).set(mot, new Date().toISOString()) })
+    await this.base.ecrireMeta('aides', Object.fromEntries(this.etat.aides))
   }
 
   /** Enregistre une réponse et ses effets. Ils sont sur l'appareil quand la promesse se termine. */
@@ -230,7 +246,7 @@ export class Progression {
       await this.base.journal.clear()
       await this.base.livrets.clear()
       await this.base.ecrireMeta('appareil', appareil)
-      await this.base.meta.where('cle').anyOf('reglages', 'examen', 'proprietaire', 'autreCompte', 'curseur', 'versionJournal').delete()
+      await this.base.meta.where('cle').anyOf('reglages', 'aides', 'examen', 'proprietaire', 'autreCompte', 'curseur', 'versionJournal').delete()
       return true
     })
     if (fait) this.oublier(appareil)

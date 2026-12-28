@@ -7,6 +7,7 @@ import { repere } from '../logique/reprise'
 import { estLeconGrammaire, marquerSueGrammaire, type ContenuGrammaire, type LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Entree, Mot, PointGrammaire, TypeBloc } from '../logique/types'
 import { pluriel, useAcquis, useApplication, useProgression } from './contexte'
+import { Ecriture } from './Ecriture'
 import { Decouvrir, Ecrire, Flashcards, Lectures, MotsLecon, Quiz, type Position, type Reprise } from './Etapes'
 import { EtapeDialogue, EtapeMots, EtapeRegles, Exercices } from './EtapesGrammaire'
 import { Guide, GuideBravo } from './Guide'
@@ -113,7 +114,7 @@ function coursGrammaire(lecon: LeconGrammaire, contenu: ContenuGrammaire, gramma
 export function Lecon() {
   const [, id = ''] = useAdresse()
   if (id === 'placement') return <Placement />
-  return estLeconGrammaire(id) ? <LeconDeGrammaire id={id} /> : <LeconDeKanji id={id} />
+  return estLeconGrammaire(id) ? <LeconDeGrammaire id={id} /> : <Ecriture mode="lu"><LeconDeKanji id={id} /></Ecriture>
 }
 
 function LeconDeKanji({ id }: { id: string }) {

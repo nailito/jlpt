@@ -175,6 +175,37 @@ def aider(q, table):
         else: q[champ] = texte
 
 
+def morceaux_lus(mots):
+    """Les kanji des mots du site avec leur lecture, comme avecLecture dans niveaux.ts : 食べ物 donne (食, た) et (物, もの)."""
+    res = {("来", "き"), ("来", "こ")}
+    for m in mots:
+        parts = re.findall(r"[㐀-鿿々ヶ]+|[^㐀-鿿々ヶ]+", m["ecriture"])
+        lues = re.fullmatch("".join("(.+?)" if KANJI.match(p) else re.escape(p) for p in parts), m["lecture"])
+        res |= set(zip([p for p in parts if KANJI.match(p)], lues.groups())) if lues else {(m["ecriture"], m["lecture"])}
+    return res
+
+
+def garder_kanji(q, table, lus):
+    """« avecKanji » : la phrase et les choix en kana, avec les kanji des mots du site à côté. À appeler avant « aider »."""
+    if q["type"] not in TYPES_VOCABULAIRE or q["niveau"] == 3 or q.get("test") or q.get("examen"):
+        return
+    # 大学 à côté de 【がくせい】 donnerait un morceau de la réponse.
+    interdits = set(KANJI.findall(q["lien"].partition("|")[0])) if q["type"] in ("lecture_kanji", "orthographe") else set()
+    res = {}
+    for champ, rang, texte in champs_aides(q):
+        if champ not in ("phrase", "choix"):
+            continue
+        marque = table.get("m" + cle_aide(q, champ, texte)[1:], "")
+        marque = re.sub(r"‹(.+?)\|(.+?)›", lambda m: m[2] if interdits & set(m[1]) or m.groups() not in lus else m[0], marque)
+        if "‹" in marque:
+            if champ == "phrase": res["phrase"] = marque
+            else: res.setdefault("choix", {})[rang] = marque
+    if "choix" in res:
+        res["choix"] = [res["choix"].get(i) for i in range(len(q["choix"]))]
+    if res:
+        q["avecKanji"] = res
+
+
 def finir_dictee(q):
     """La phrase aidée devient la réponse, le texte entendu et les morceaux : 八日 a la même lecture partout."""
     signes, morceaux = re.findall(r"｛.+?｝|[^｛]", q["phrase"]), []
@@ -820,7 +851,9 @@ def main():
         table = json.loads((ICI / "lectures.json").read_text(encoding="utf-8"))
         mots = {m["id"]: m for m in json.loads((SORTIE / "mots.json").read_text(encoding="utf-8"))}
         aider_mots(mots.values(), lire_dans(table))
+        lus = morceaux_lus(mots.values())
         for q in questions:
+            garder_kanji(q, table, lus)
             aider(q, table)
             if q["type"] == "ecoute_dictee":
                 finir_dictee(q)

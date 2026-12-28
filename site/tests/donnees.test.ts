@@ -47,6 +47,22 @@ describe('sur l’appareil', () => {
     expect(q.etat.aEnvoyer).toBe(2)
     expect(q.appareil).toBe(p.appareil)
   })
+  it('retient un mot regardé jusqu’à sa prochaine réponse', async () => {
+    const p = await ouvrir('regarde'), mot = '犬|いぬ'
+    await rep(p, 'su')
+    await new Promise((r) => setTimeout(r, 5))
+    await p.regarder(mot)
+    const q = await ouvrir('regarde')
+    expect([...q.etat.aides.keys()]).toEqual([mot])
+    expect(q.etat.journal).toHaveLength(1)
+    await new Promise((r) => setTimeout(r, 5))
+    await rep(q, 'su')
+    expect(q.etat.aides.size).toBe(0)
+    expect((await ouvrir('regarde')).etat.aides.size).toBe(0)
+    await q.regarder(mot)
+    await q.remettreAZero()
+    expect((await ouvrir('regarde')).etat.aides.size).toBe(0)
+  })
   it('exporte puis importe à l’identique, sans doublon', async () => {
     const p = await ouvrir()
     await rep(p, 'su'); await rep(p, 'difficile', 'mot:猫|ねこ'); await p.changerReglages({ objectif: 3 })

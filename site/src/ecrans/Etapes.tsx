@@ -10,6 +10,7 @@ import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
 import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
 import { useApplication, useVise } from './contexte'
+import { Ecriture } from './Ecriture'
 import { AutresChoix } from './Explication'
 import { useDelai, useSuiteTrace, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
@@ -255,7 +256,7 @@ function Flashcard({ carte, lecons, niveau, noter, repondu, continuer }: Proprie
   const lecture = carte.genre === 'kanji' ? [...carte.kanji.on, ...carte.kanji.kun].join('、') : carte.mot.lecture === devant ? '' : carte.mot.lecture
   return (
     <>
-      <CarteTest etapes={etapes} cle={carte.genre === 'kanji' ? `kanji:${carte.kanji.kanji}` : cleLire(carte.mot.id)} retrace={{ bon: devant }} noter={repondre} continuer={continuer} correction={mot && (
+      <Ecriture mode="lu"><CarteTest etapes={etapes} cle={carte.genre === 'kanji' ? `kanji:${carte.kanji.kanji}` : cleLire(carte.mot.id)} retrace={{ bon: devant }} noter={repondre} continuer={continuer} correction={mot && (
         <>
           <Ecouter mot={mot} />
           {mot.pourquoi && <p className="pourquoi"><Texte>{mot.pourquoi}</Texte></p>}
@@ -275,7 +276,7 @@ function Flashcard({ carte, lecons, niveau, noter, repondu, continuer }: Proprie
             </div>
           </div>
         )}
-      </CarteTest>
+      </CarteTest></Ecriture>
       {erreur && <p role="alert">La réponse n’a pas été enregistrée. Réessaie.</p>}
     </>
   )

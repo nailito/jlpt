@@ -1,5 +1,8 @@
+import { choixAvecKanji } from '../logique/ecriture'
 import { preuves, surligner, traductionDe, type Traduction } from '../logique/explication'
+import { causeDe } from '../logique/questions'
 import type { Question } from '../logique/types'
+import { Ecriture } from './Ecriture'
 import { Details, Explication, MorceauxEnOrdre, PhrasesExpliquees } from './Explication'
 import { Japonais, Texte, TexteALire } from './Texte'
 import { useTextesFr } from './useLecons'
@@ -16,8 +19,12 @@ interface Proprietes {
   fr?: Traduction
 }
 
-/** Toute la correction d'une question : la réponse, sa raison, la traduction, puis les autres choix. */
-export function Correction({ question: q, choix, choisi, seule, fr: donnee }: Proprietes) {
+/** Toute la correction d'une question : la réponse, sa raison, la traduction, puis les autres choix. Celle d'un mot montre toujours les lectures. */
+export function Correction(p: Proprietes) {
+  return <Ecriture mode={['mot', 'kanji'].includes(causeDe(p.question)) ? 'lu' : undefined}><TouteLaCorrection {...p} /></Ecriture>
+}
+
+function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Proprietes) {
   const { contenu } = useTextesFr()
   const fr = donnee ?? (contenu && traductionDe(q, contenu))
   if (q.pieges) return <CorrectionDictee question={q} choisi={choisi} seule={seule} />
@@ -30,12 +37,12 @@ export function Correction({ question: q, choix, choisi, seule, fr: donnee }: Pr
       {fr?.question && !q.situation && (!juste || q.script) && <p className="traduction"><Texte>{fr.question}</Texte></p>}
       {q.ordre
         ? <ChoixEntendus question={q} choix={choix ?? q.ordre.map((i) => q.choix[i])} choisi={choisi} traductions={fr?.choix} />
-        : q.pourquoi ? <PhrasesExpliquees choix={q.choix.map((c) => ({ cle: c, vue: <Choix>{c}</Choix> }))} pourquoi={[q.pourquoi, ...q.raisons]} choisi={choisi} />
+        : q.pourquoi ? <PhrasesExpliquees choix={q.choix.map((c) => ({ cle: c, vue: <Choix>{choixAvecKanji(q, c)}</Choix> }))} pourquoi={[q.pourquoi, ...q.raisons]} choisi={choisi} />
         : (
           <>
-            {(!juste || seule) && <p data-role="bonne-reponse">Bonne réponse : <Choix>{bon}</Choix></p>}
+            {(!juste || seule) && <p data-role="bonne-reponse">Bonne réponse : <Choix>{choixAvecKanji(q, bon)}</Choix></p>}
             {!juste && fr?.reponse && /[ぁ-ヿ㐀-鿿]/.test(bon.replace('円', '')) && <p className="traduction"><Texte>{fr.reponse}</Texte></p>}
-            {!juste && choisi && <p data-role="raison">{seule && 'Ta réponse : '}<Choix>{choisi}</Choix> : <Texte>{q.raisons[q.choix.indexOf(choisi) - 1]}</Texte></p>}
+            {!juste && choisi && <p data-role="raison">{seule && 'Ta réponse : '}<Choix>{choixAvecKanji(q, choisi)}</Choix> : <Texte>{q.raisons[q.choix.indexOf(choisi) - 1]}</Texte></p>}
           </>
         )}
       {q.type === 'ordre' && <MorceauxEnOrdre question={q} />}

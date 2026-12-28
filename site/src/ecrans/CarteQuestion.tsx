@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { melanger } from '../logique/blocs'
+import { choixAvecKanji } from '../logique/ecriture'
 import { preuves } from '../logique/explication'
 import type { Question, TypeQuestion } from '../logique/types'
 import { aRetracer } from '../logique/trace'
@@ -7,6 +8,7 @@ import { useApplication } from './contexte'
 import { Dialogue } from './Dialogue'
 import { Correction } from './Correction'
 import { PasDEcoute } from './PauseEcoute'
+import { Ecriture, EcritureFigee } from './Ecriture'
 import { useDelai, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
 import { Signaler } from './Signaler'
@@ -47,7 +49,12 @@ interface Proprietes {
   passerEcoute: () => void
 }
 
-export function CarteQuestion({ question: q, test, valider, continuer, passer, passerEcoute }: Proprietes) {
+/** Le test de niveau s'écrit comme à l'examen. Ailleurs, chaque mot suit ce que la personne sait lire. */
+export function CarteQuestion(p: Proprietes) {
+  return <EcritureFigee><Ecriture mode={p.test ? 'examen' : undefined}><Carte {...p} /></Ecriture></EcritureFigee>
+}
+
+function Carte({ question: q, test, valider, continuer, passer, passerEcoute }: Proprietes) {
   const [choix] = useState(() => q.ordre?.map((i) => q.choix[i]) ?? melanger(q.choix))
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
@@ -83,16 +90,18 @@ export function CarteQuestion({ question: q, test, valider, continuer, passer, p
         {q.situation && <p data-role="situation">{q.situation}</p>}
         {q.texte && <TexteALire preuves={corrige ? preuves(q) : undefined}>{q.texte}</TexteALire>}
         {q.audio && <Dialogue key={String(corrige)} nom={q.audio} test={test} corrige={corrige} lancer={() => setLance(true)} passer={corrige ? continuer : passer} />}
-        {!phraseEntendue && <Phrase>{q.phrase}</Phrase>}
+        {!phraseEntendue && <Phrase>{q.avecKanji?.phrase ?? q.phrase}</Phrase>}
       </div>
       <fieldset data-role="choix" data-entendus={choixEntendus || undefined} data-attente={!lance || undefined} disabled={corrige || !lance}>
         <legend className="masque">Réponses</legend>
+        <Ecriture appui={false}>
         {choix.map((c, i) => (
           <button key={c} type="button" onClick={() => void repondre(c)} data-choisi={(corrige && c === choisi) || undefined}
             data-etat={corrige ? (c === bon ? 'juste' : c === choisi ? 'faux' : 'autre') : undefined}>
-            <span data-role="numero">{i + 1}</span>{!choixEntendus && <> <span lang="ja"><Japonais>{c}</Japonais></span></>}
+            <span data-role="numero">{i + 1}</span>{!choixEntendus && <> <span lang="ja"><Japonais>{choixAvecKanji(q, c)}</Japonais></span></>}
           </button>
         ))}
+        </Ecriture>
       </fieldset>
       <div data-role="reponses">
         <button type="button" data-role={corrige ? 'action-principale' : 'ne-sait-pas'} disabled={bloque}

@@ -125,6 +125,11 @@ for q in questions:
         nus = "".join(sorted(set(KANJI.findall(re.sub(r"｛.+?｝", "", ecrit(q)))) - SANS_AIDE[q["niveau"]](q["type"])))
         if nus: erreurs.append(f"{i} : kanji sans lecture {nus}")
         if q["niveau"] > 3 and q["type"] in VOCABULAIRE and "｛" in ecrit(q): erreurs.append(f"{i} : à écrire en kana, sans lecture au-dessus")
+    if a := q.get("avecKanji"):
+        en_kana_seul = lambda t: re.sub(r"‹.+?\|(.+?)›", r"\1", t)
+        paires = [(a.get("phrase"), q["phrase"]), *zip(a.get("choix", []), q["choix"])]
+        if any(x and (en_kana_seul(x) != y or "‹" not in x) for x, y in paires): erreurs.append(f"{i} : la phrase avec ses kanji ne correspond plus à la phrase en kana")
+        if q.get("test") or q.get("examen"): erreurs.append(f"{i} : un examen garde ses kana")
     # Le dialogue écrit, affiché après la réponse, porte les mêmes lectures qu'un texte à lire du même niveau.
     if q["type"] in ECOUTE:
         nus = "".join(sorted(set(KANJI.findall(re.sub(r"｛.+?｝", "", q["script"]))) - SANS_AIDE[q["niveau"]]("texte")))

@@ -16,6 +16,7 @@ import { CarteQuestion } from './CarteQuestion'
 import { TestGrammaire, TestMot } from './CarteTri'
 import { pluriel, useApplication, useContexteBloc, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
+import { Ecriture } from './Ecriture'
 import { FicheMot } from './FicheMot'
 import { Signaler } from './Signaler'
 import { Remplace, remplacer, sortir, Sortie, useTitre } from './navigation'
@@ -268,7 +269,7 @@ function LeconsUtiles({ bloc }: { bloc: string }) {
   return (
     <ul className="lecons-utiles" aria-label="Leçons à voir">
       {ratees.map(({ lecon, regle }) => (
-        <li key={regle}><Remplace vers={`#/lecon/${lecon.id}`}><span lang="ja"><Japonais>{grammaireParId.get(regle)!.titre}</Japonais></span><span>Voir la leçon <Fleche /></span></Remplace></li>
+        <li key={regle}><Remplace vers={`#/lecon/${lecon.id}`}><span lang="ja"><Ecriture appui={false}><Japonais>{grammaireParId.get(regle)!.titre}</Japonais></Ecriture></span><span>Voir la leçon <Fleche /></span></Remplace></li>
       ))}
     </ul>
   )

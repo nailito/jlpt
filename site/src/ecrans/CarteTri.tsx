@@ -8,6 +8,7 @@ import { questionsMot, type QuestionsMot } from '../logique/tri'
 import type { Mot, PointGrammaire, Question } from '../logique/types'
 import { FicheGrammaire } from './CarteGrammaire'
 import { useApplication, useVise } from './contexte'
+import { Ecriture } from './Ecriture'
 import { AutresChoix, PhrasesExpliquees, type Choix } from './Explication'
 import { FicheMot } from './FicheMot'
 import { PasDEcoute } from './PauseEcoute'
@@ -46,7 +47,7 @@ export function TestMot({ mot, oreille, indice, passerEcoute, ...commandes }: Co
   const [etapes] = useState(() => etapesMot(mot, questionsMot(mot, mots, vise, { oreille }), mots))
   useEffect(() => { if (oreille) dire() }, [])
   return (
-    <CarteTest {...commandes} etapes={etapes} passerEcoute={oreille ? passerEcoute : undefined} retrace={oreille ? undefined : { bon: mot.ecriture, mot }} cle={`${oreille ? 'ecoute' : 'mot'}:${mot.id}`} correction={<FicheMot mot={mot} />}>
+    <Ecriture mode="lu"><CarteTest {...commandes} etapes={etapes} passerEcoute={oreille ? passerEcoute : undefined} retrace={oreille ? undefined : { bon: mot.ecriture, mot }} cle={`${oreille ? 'ecoute' : 'mot'}:${mot.id}`} correction={<FicheMot mot={mot} />}>
       {({ rang }) => (
         <div data-role="question" data-question="test">
           <p data-role="consigne" aria-live="polite">{etapes[rang].consigne}</p>
@@ -59,7 +60,7 @@ export function TestMot({ mot, oreille, indice, passerEcoute, ...commandes }: Co
           {!oreille && indice && mot.phrase && <p data-role="indice" lang="ja">{lu ? <Exemple de={mot.phrase} /> : mot.phrase.jp}</p>}
         </div>
       )}
-    </CarteTest>
+    </CarteTest></Ecriture>
   )
 }
 
@@ -138,7 +139,7 @@ export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, p
         {ordres[rang].map((cle) => (
           <button key={`${rang}-${cle}`} type="button" aria-disabled={corrige} onClick={() => void repondre(cle)}
             data-etat={!corrige ? undefined : cle === bon ? 'juste' : cle === choisi ? 'faux' : 'autre'}>
-            {choix.find((c) => c.cle === cle)!.vue}
+            <Ecriture appui={false}>{choix.find((c) => c.cle === cle)!.vue}</Ecriture>
           </button>
         ))}
       </div>

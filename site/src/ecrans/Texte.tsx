@@ -1,6 +1,10 @@
+import { useState } from 'react'
+import { ecrire, motConnu } from '../logique/ecriture'
 import { surligner } from '../logique/explication'
 import { avecLecture } from '../logique/niveaux'
 import type { Mot, Phrase as PhraseMot } from '../logique/types'
+import { useApplication } from './contexte'
+import { Ecriture, useEcriture } from './Ecriture'
 
 const JAPONAIS = /((?:｛[^｝]+｝|[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef])+)/
 
@@ -15,7 +19,9 @@ export function Texte({ children }: { children: string }) {
 }
 
 /** Texte japonais d'une question : 【…】 devient le mot visé, （　） le trou, ｛全部|ぜんぶ｝ un mot avec sa lecture au-dessus. */
-export function Japonais({ children }: { children: string }) {
+export function Japonais({ children: brut }: { children: string }) {
+  const { ecritures, mode } = useEcriture()
+  const children = ecrire(brut, ecritures, mode)
   // Phrase en kana, avec des espaces entre les mots : un mot n'est jamais coupé en fin de ligne.
   if (/[^（]\u3000/.test(children) && children.split(/[\u3000、。「」（）【】？]/).every((m) => m.length < 15)) return <span className="mots-separes"><Morceaux>{children}</Morceaux></span>
   return <Morceaux>{children}</Morceaux>
@@ -29,7 +35,7 @@ function Morceaux({ children }: { children: string }) {
         if (t.startsWith('⟦')) return <mark key={i} data-role="preuve"><Morceaux>{t.slice(1, -1)}</Morceaux></mark>
         if (t.startsWith('｛')) {
           const [mot, lecture] = t.slice(1, -1).split('|')
-          return <ruby key={i}>{mot}<rp>（</rp><rt>{lecture}</rt><rp>）</rp></ruby>
+          return <MotLu key={i} kanji={mot} lecture={lecture} />
         }
         if (t.startsWith('〔')) return <span key={i} data-role="autre-trou">{t}</span>
         if (t === '（　）' || t === '＿＿') return <span key={i} data-role="trou" role="img" aria-label="trou">{t}</span>
@@ -40,9 +46,27 @@ function Morceaux({ children }: { children: string }) {
   )
 }
 
+/** ｛昨日|きのう｝ : la lecture au-dessus, sauf pour un mot connu. Un appui la montre. */
+function MotLu({ kanji, lecture }: { kanji: string; lecture: string }) {
+  const { ecritures, mode, appui } = useEcriture()
+  const { progression } = useApplication()
+  const [vue, setVue] = useState(false)
+  const connu = vue ? null : motConnu(kanji, lecture, ecritures, mode)
+  if (connu === null) return <ruby>{kanji}<rp>（</rp><rt>{lecture}</rt><rp>）</rp></ruby>
+  if (!appui) return kanji
+  const voir = () => {
+    setVue(true)
+    void progression.regarder(connu)
+  }
+  return (
+    <span role="button" tabIndex={0} className="mot-connu" title="Voir la lecture" onClick={voir}
+      onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); voir() } }}>{kanji}</span>
+  )
+}
+
 /** Un mot, avec sa lecture au-dessus quand elle est donnée. */
 export function MotEcrit({ mot, lu }: { mot: Mot; lu: boolean }) {
-  return lu ? <Morceaux>{avecLecture(mot)}</Morceaux> : <>{mot.ecriture}</>
+  return lu ? <Ecriture mode="lu"><Morceaux>{avecLecture(mot)}</Morceaux></Ecriture> : <>{mot.ecriture}</>
 }
 
 /** La phrase d'exemple d'un mot, avec ses lectures quand elle en a. */

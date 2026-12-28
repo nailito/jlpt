@@ -1,11 +1,14 @@
 """Prépare l'aide à la lecture des exercices d'entraînement, comme dans les sujets d'exemple officiels du JLPT.
 
+Les phrases de vocabulaire du N5 et du N4 sont en kana, comme à l'examen. Une seconde version, « m5: », garde les kanji à côté :
+‹昨日|きのう›. Le site montre l'une ou l'autre selon ce que la personne sait lire (site/src/logique/ecriture.ts).
+
 Usage : uv run --with sudachipy --with sudachidict_core python contenu/lectures.py
 Entrée : les exercices et les fiches, tels que questions.py les fabrique, et les leçons de grammaire. Sortie : lectures.json, que questions.py relit.
 À relancer quand questions.py dit qu'il manque des lectures. Relire ensuite les lignes nouvelles de lectures.json :
 l'outil se trompe parfois, et les corrections se mettent dans lectures-corrections.json.
 """
-import json, re, sys
+import difflib, json, re, sys
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
@@ -29,6 +32,10 @@ COMPTEURS = "十人|時半|時間|時|年間|年|か月|月|人|枚|階|分|十�
 # Mots mal coupés par l'outil dans les phrases écrites en kana.
 ESPACES = [("電話　ばんごう", "電話ばんごう"), ("ま　どの", "まどの"), ("なんよう　ひ", "なんようび"), ("このは　この", "この　はこの"), ("しゅ　くだい", "しゅくだい"), ("よくにて", "よく　にて"), ("のとにて", "のと　にて"), ("】　いのも", "】いのも"), ("】　こあり", "】こ　あり"), ("】のみました", "】　のみました"), ("】　ページ", "】ページ"), ("】　ばんの", "】ばんの"), ("】の　もとで　やすみ", "】の　したで　やすみ"),
            ("おあい　しま", "おあいしま"), ("おねがい　しま", "おねがいしま"), ("ひる　ごはん", "ひるごはん"), ("三　じゅっぷん", "三十ぷん"), ("三十ふん", "三十ぷん")]
+# (mot, lecture) écrits en kanji sur le site. Sans ceux qu'une phrase écrit souvent en kana, ou que l'outil confond : 〜とき, 〜という, 〜ほうがいい, あげる, はじめまして.
+MOTS = {(m["ecriture"], m["lecture"]) for m in json.loads((SORTIE / "mots.json").read_text(encoding="utf-8")) if KANJI.search(m["ecriture"])} - {
+    ("時", "とき"), ("所", "ところ"), ("言う", "いう"), ("行く", "いく"), ("来る", "くる"), ("上がる", "あがる"), ("見る", "みる"),
+    ("上げる", "あげる"), ("方", "ほう"), ("過ぎる", "すぎる"), ("後", "あと"), ("何", "なん"), ("始める", "はじめる"), ("下りる", "おりる")}
 decoupe = dictionary.Dictionary(dict="core").create()
 MODE = tokenizer.Tokenizer.SplitMode.C
 
@@ -118,6 +125,53 @@ def en_kana(texte, niveau):
     return res
 
 
+def morceaux_kana(m):
+    """Un mot écrit en kana dans la phrase d'origine, avec les kanji que le site lui donne : きのう, かい(ました)."""
+    s, base = m.surface(), hira(m.dictionary_form())
+    mot = m.normalized_form()
+    if (mot, base) not in MOTS or m.part_of_speech()[0] in {"助詞", "助動詞"} or m.surface() != hira(m.surface()):
+        return None
+    parts = SUITES.findall(mot)
+    if len(parts) == 1:
+        return [(mot, s)] if s == base else None
+    if len(parts) == 2 and KANJI.match(parts[0]):  # 買う : か reste devant toutes les formes
+        l = base[:len(base) - len(parts[1])]
+        return [(parts[0], l), (s[len(l):], None)] if base.endswith(parts[1]) and s.startswith(l) and l else None
+    return None
+
+
+def remettre_kanji(texte, kana, niveau):
+    """« きのう　がっこうへ　行きました » devient « ‹昨日|きのう›　‹学校|がっこう›へ　行きました » : le site montre l'une ou l'autre écriture.
+    On suit la phrase en kana telle qu'elle est, corrections comprises : un mot qu'on n'y retrouve pas reste en kana."""
+    lue, mots_lus, dans = "", [], False
+    mots = list(decoupe.tokenize(texte.replace("（　）", "◯"), MODE))
+    for i, m in enumerate(mots):
+        s = m.surface()
+        if s in "【】":
+            dans = s == "【"
+        kana_seul = None if dans or KANJI.search(s) else morceaux_kana(m)
+        if not kana_seul and (s == "◯" or dans or all(k in NUS[niveau] for k in KANJI.findall(s))):
+            lue += s
+            continue
+        for p, l in kana_seul or partager(mots, i):
+            if l and KANJI.match(p):
+                mots_lus.append((len(lue), len(lue) + len(l), p))
+            lue += l or p
+    k = kana.replace("（　）", "◯\0\0")
+    places = [i for i, c in enumerate(k) if c not in "\u3000\0"]
+    res = list(kana)
+    for a, b, n in difflib.SequenceMatcher(None, lue, "".join(k[i] for i in places), autojunk=False).get_matching_blocks():
+        for debut, fin, kanji in mots_lus:
+            x, y = (places[b + min(max(r - a, 0), n - 1)] if n else 0 for r in (debut, fin - 1))
+            if a <= debut and fin <= a + n and y - x == fin - debut - 1:
+                res[x] = f"‹{kanji}|{res[x]}"
+                res[y] += "›"
+    marque = "".join(res)
+    if re.sub(r"‹.+?\|(.+?)›", r"\1", marque) != kana:
+        sys.exit(f"Kanji mal remis : {marque} / {kana}")
+    return marque
+
+
 def main():
     table = {}
     points, questions = assembler()
@@ -133,6 +187,8 @@ def main():
                 table[cle] = m[1] + f(m[2], niveau) + m[3]
             else:
                 table[cle] = "\n".join("｜".join(f(c, niveau) for c in l.split("｜")) for l in texte.split("\n"))
+            if cle[0] == "k" and not q.get("examen") and "‹" in (marque := remettre_kanji(re.sub("[【】]", "", texte) if q["type"] in ("paraphrase", "usage") else texte, table[cle], niveau)):
+                table[f"m{cle[1:]}"] = marque
 
     def lire(t, niveau=5):
         cle = f"r{niveau}:{t}"

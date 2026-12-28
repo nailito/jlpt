@@ -12,6 +12,7 @@ import { Bloc } from './Bloc'
 import { Blocage } from './Blocage'
 import { Connexion } from './Connexion'
 import { ContexteApplication, useChargerVoix, useMedia, type EtatSynchro } from './contexte'
+import { Ecriture, EcritureDuSite } from './Ecriture'
 import { Erreurs } from './Erreurs'
 import { Examen } from './Examen'
 import { AttenteTest, useEtatGuide } from './Guide'
@@ -219,16 +220,16 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
         </main>
       )}
       {ouvert && page !== 'bloc' && guide.phase === 'test' && <AttenteTest />}
-      {ouvert && <main data-page={page}>
+      {ouvert && <EcritureDuSite><main data-page={page}>
         {page === 'aujourdhui' && <Aujourdhui />}
         {page === 'bloc' && <Bloc />}
         {page === 'progres' && <Progres />}
         {page === 'reglages' && <Reglages animationSouhaitee={animationSouhaitee} mouvementReduit={mouvementReduit} changerAnimations={changerAnimations} />}
         {page === 'erreurs' && <Erreurs />}
-        {page === 'lecons' && <Lecons />}
+        {page === 'lecons' && <Ecriture appui={false}><Lecons /></Ecriture>}
         {page === 'lecon' && <Lecon />}
-        {page === 'examen' && <Examen />}
-      </main>}
+        {page === 'examen' && <Ecriture mode="examen"><Examen /></Ecriture>}
+      </main></EcritureDuSite>}
     </ContexteApplication.Provider>
   )
 }

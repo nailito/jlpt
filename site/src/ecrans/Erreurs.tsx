@@ -7,6 +7,7 @@ import type { Question } from '../logique/types'
 import { pluriel, useApplication, useMaintenant, useProgression } from './contexte'
 import { Correction } from './Correction'
 import { Dialogue } from './Dialogue'
+import { Ecriture } from './Ecriture'
 import { Info } from './Info'
 import { Sortie } from './navigation'
 import { Japonais, Phrase, TexteALire } from './Texte'
@@ -81,7 +82,7 @@ function Faute({ question: q }: { question: Question }) {
   const [ouvert, setOuvert] = useState(false)
   return (
     <details onToggle={(e) => setOuvert(e.currentTarget.open)}>
-      <summary><Phrase>{q.phrase}</Phrase></summary>
+      <summary><Ecriture appui={false}><Phrase>{q.avecKanji?.phrase ?? q.phrase}</Phrase></Ecriture></summary>
       {ouvert && (
         <>
           {q.situation && <p>{q.situation}</p>}

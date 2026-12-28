@@ -72,6 +72,8 @@ export interface Question {
   pieges?: string[]
   /** Texte du dialogue, montré après la réponse. */
   script?: string
+  /** Vocabulaire N5 et N4 : la phrase et les choix en kana, avec les kanji à côté, ‹昨日|きのう›. Voir ecriture.ts. */
+  avecKanji?: { phrase?: string; choix?: (string | null)[] }
   /** Réservée au test de niveau. */
   test?: true
   /** Réservée aux examens blancs : jamais posée à l'entraînement avant. */

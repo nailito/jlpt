@@ -1,3 +1,4 @@
+import { Ecriture } from './Ecriture'
 import { Japonais } from './Texte'
 
 interface Proprietes {
@@ -17,7 +18,7 @@ interface Proprietes {
 /** Toucher un morceau le pose dans la phrase, le toucher encore l'enlève. */
 export function Composer({ morceaux, poses, poser, etat, fige, attente, place = morceaux }: Proprietes) {
   return (
-    <>
+    <Ecriture appui={false}>
       <div className="phrase-posee" data-etat={etat}>
         {/* Garde la place de la phrase entière : rien ne bouge pendant qu'on la compose. */}
         <div className="rangee reserve" aria-hidden="true">{place.map((m, i) => <span key={i} className="morceau" lang="ja"><span><Japonais>{m}</Japonais></span></span>)}</div>
@@ -32,6 +33,6 @@ export function Composer({ morceaux, poses, poser, etat, fige, attente, place = 
           <button key={i} type="button" className="morceau" lang="ja" disabled={fige || attente || poses.includes(i)} onClick={() => poser([...poses, i])}><span><Japonais>{m}</Japonais></span></button>
         ))}
       </div>
-    </>
+    </Ecriture>
   )
 }
