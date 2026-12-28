@@ -34,10 +34,11 @@ export function Details({ question: q, choisi, replie, sansAutres, versLecon }: 
   const { grammaireParId, motsParId, kanji: fiches } = useApplication()
   const { contenu: lecons } = useFichesKanji()
   const kanji = kanjiExpliques(q, lecons ?? [], motsParId, fiches)
+  const mot = q.lien?.startsWith('mot:') ? motsParId.get(q.lien.slice(4)) : undefined
   const point = q.lien?.startsWith('gram:') ? grammaireParId.get(q.lien.slice(5)) : undefined
   // Une phrase à remettre en ordre est montrée en entier.
   const autres = !sansAutres && q.type !== 'ordre' && autresChoix(q, choisi).length > 0
-  if (!kanji.length && !point && !autres) return null
+  if (!kanji.length && !mot?.pourquoi && !point && !autres) return null
   const contenu = (
     <div className="details-correction">
       {kanji.length > 0 && (
@@ -56,6 +57,12 @@ export function Details({ question: q, choisi, replie, sansAutres, versLecon }: 
               </li>
             ))}
           </ul>
+        </section>
+      )}
+      {mot?.pourquoi && (
+        <section>
+          <h2>Pourquoi ces kanji ?</h2>
+          <p><span lang="ja"><Japonais>{`｛${mot.ecriture}|${mot.lecture}｝`}</Japonais></span> : <Texte>{mot.pourquoi}</Texte></p>
         </section>
       )}
       {point && (

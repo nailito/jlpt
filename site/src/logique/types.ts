@@ -18,6 +18,8 @@ export interface Mot {
   enKanji?: string
   /** Mot avec un kanji plus difficile que son niveau : niveau visé à partir duquel sa lecture est demandée. 0 : jamais (挨拶). Voir lectureDonnee. */
   lireDes?: 4 | 3 | 0
+  /** Ce qui relie les kanji au sens, pour un mot qui en a au moins deux. Voir contenu/pourquoi-kanji.txt. */
+  pourquoi?: string
   affixe?: true
   traductionAjoutee?: true
   phrase?: Phrase

@@ -14,7 +14,7 @@ import { AutresChoix } from './Explication'
 import { useDelai, useSuiteTrace, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
 import { Signaler } from './Signaler'
-import { Exemple, MotEcrit } from './Texte'
+import { Exemple, MotEcrit, Texte } from './Texte'
 import type { ContenuLecons } from './useLecons'
 import { useVoixMot } from './voixMot'
 
@@ -258,6 +258,7 @@ function Flashcard({ carte, lecons, niveau, noter, repondu, continuer }: Proprie
       <CarteTest etapes={etapes} cle={carte.genre === 'kanji' ? `kanji:${carte.kanji.kanji}` : cleLire(carte.mot.id)} retrace={{ bon: devant }} noter={repondre} continuer={continuer} correction={mot && (
         <>
           <Ecouter mot={mot} />
+          {mot.pourquoi && <p className="pourquoi"><Texte>{mot.pourquoi}</Texte></p>}
           {mot.phrase && <p className="exemple"><Exemple de={mot.phrase} /><br />{mot.phrase.fr}</p>}
         </>
       )}>
@@ -346,7 +347,10 @@ export function QuestionQuiz({ question: q, niveau, rapide, repondu, continuer }
           ? <button key="suite" type="button" data-role="action-principale" autoFocus disabled={bloque} onClick={fin}>Continuer</button>
           : <button key="aide" type="button" className="secondaire" onClick={() => repondre(null)}>Je ne sais pas</button>}
       </div>
-      {corrige && !juste && <div className="details-correction"><AutresChoix choix={q.choix} raisons={raisonsMot(q.type, q.mot, q.choix, mots)} choisi={null} /></div>}
+      {corrige && !juste && <div className="details-correction">
+        {q.mot.pourquoi && <section><h2>Pourquoi ces kanji ?</h2><p><Texte>{q.mot.pourquoi}</Texte></p></section>}
+        <AutresChoix choix={q.choix} raisons={raisonsMot(q.type, q.mot, q.choix, mots)} choisi={null} />
+      </div>}
       {retracer}
       {corrige && <Signaler cle={`${q.type}:${q.mot.id}`} choisi={choisi ?? ''} choix={q.choix} />}
     </>

@@ -1,6 +1,6 @@
 import type { Mot } from '../logique/types'
 import { useApplication } from './contexte'
-import { Exemple } from './Texte'
+import { Exemple, Texte } from './Texte'
 import { useVoixMot } from './voixMot'
 
 /** Tout ce qu'on sait d'un mot : affiché en leçon et après une réponse. */
@@ -13,6 +13,7 @@ export function FicheMot({ mot }: { mot: Mot }) {
       {mot.lecture !== mot.ecriture && <p data-role="lecture" lang="ja">{mot.lecture}</p>}
       <p data-role="sens">{mot.sens.join(', ')}</p>
       {mot.enKanji && <p data-role="en-kanji">S’écrit parfois <span lang="ja">{mot.enKanji}</span></p>}
+      {mot.pourquoi && <p data-role="pourquoi"><Texte>{mot.pourquoi}</Texte></p>}
       <button type="button" data-role="ecouter" onClick={dire}>Écouter</button>
       {mot.phrase && (
         <figure data-role="phrase">

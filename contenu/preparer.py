@@ -290,6 +290,37 @@ def lire_phrases_ecrites(mots, connus):
     return res
 
 
+def lire_pourquoi(mots):
+    """identifiant -> ce qui relie les kanji au sens du mot. Obligatoire dès deux kanji."""
+    textes = {}
+    for ligne in (ICI / "pourquoi-kanji.txt").read_text(encoding="utf-8").splitlines():
+        if not ligne.strip() or ligne.startswith("#"):
+            continue
+        cle, _, texte = [x.strip() for x in ligne.partition(" = ")]
+        if not texte or cle in textes:
+            sys.exit(f"pourquoi-kanji.txt : ligne incomplète ou en double : {ligne}")
+        textes[cle] = texte
+    res, servis, erreurs = {}, set(), []
+    for m in mots:
+        signes = KANJI.findall(m["ecriture"])
+        if len(signes) < 2:
+            continue
+        cle = next((c for c in (f"{m['ecriture']}|{m['lecture']}", m["ecriture"]) if c in textes), None)
+        if not cle:
+            erreurs.append(f"{m['ecriture']} : pas d'explication")
+            continue
+        servis.add(cle)
+        res[m["id"]] = t = textes[cle]
+        oublis = [k for k in signes if f"({k})" not in t and f"Ici, {k}" not in t]
+        autres = set(KANJI.findall(t)) - set(signes)
+        if oublis or autres or len(t) > 130:
+            erreurs.append(f"{cle} : oubliés {oublis}, en trop {sorted(autres)}, {len(t)} caractères")
+    erreurs += [f"{c} : mot absent du site" for c in textes.keys() - servis]
+    if erreurs:
+        sys.exit("pourquoi-kanji.txt\n" + "\n".join(erreurs))
+    return res
+
+
 def trouver_phrase(mot, phrases, connus, ambigus):
     m = None if mot["affixe"] or (mot["niveau"] == 3 and mot["id"].partition("|")[0] in SANS_PHRASE_N3) or mot["ecriture"] in ambigus else motif(mot)
     if not m:
@@ -315,6 +346,7 @@ def main():
     connus = {n: {k for k, v in kanji.items() if v["niveau"] >= n and "ajoute" not in v} for n in NIVEAUX}
     ambigus = {n: {e for e, x in collections.Counter(m["ecriture"] for m in mots if m["niveau"] >= n).items() if x > 1} for n in NIVEAUX}
     ecrites = lire_phrases_ecrites(mots, connus)
+    pourquoi = lire_pourquoi(mots)
     sorties, manquants, doutes, revue = [], [], [], []
     for m in mots:
         sens, n = trouver_sens(m, index)
@@ -343,6 +375,8 @@ def main():
             d["affixe"] = True
         if autre := en_kanji(m["id"], m["ecriture"]):
             d["enKanji"] = autre
+        if m["id"] in pourquoi:
+            d["pourquoi"] = pourquoi[m["id"]]
         if a:
             d["traductionAjoutee"] = True
         p = ecrites.get(m["id"]) or trouver_phrase(m, phrases, connus[4 if m["niveau"] > 3 else 3], ambigus[4 if m["niveau"] > 3 else 3])

@@ -405,6 +405,7 @@ progress::-moz-progress-bar { background: var(--accent) }
 [data-role="lecture"] { font-size: 1.3125rem; color: var(--accent) }
 [data-role="sens"] { font: 1.5rem/1.35 var(--serif); margin-top: .375rem }
 [data-role="en-kanji"] { font-size: .9375rem; color: var(--secondaire); margin-top: .25rem }
+[data-role="fiche"] > [data-role="pourquoi"] { max-width: 34rem; margin: .625rem 0; text-align: center; text-wrap: pretty }
 [data-role="phrase"], [data-role="kanji"] { width: 100%; margin-top: 1rem; padding-top: .875rem; border-top: 1px solid var(--trait) }
 blockquote, [data-role="indice"] { font-size: 1.125rem }
 figcaption, [data-role="kanji"] { font-size: .875rem; color: var(--secondaire) }
