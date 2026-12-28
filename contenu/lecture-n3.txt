@@ -1790,3 +1790,1582 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - いちばん大きい荷物も、冷たいまま送れる。 = Impossible en taille L
 - 割れやすい物は、送ることができない。 = Il faut seulement le signaler
 = 着く時間は、午前、午後、夜から選べます : on choisit le moment de la journée.
+
+# tb-kare | texte_trous
+一人暮らしを始めた春、祖母に電話をして、カレーの作り方を教えてもらった。野菜の大きさから火を止める時間まで、細かくノートに書き、ノートの〔1〕作ってみた。
+〔2〕、できたカレーは、祖母のものとは全く違う味がした。材料が悪いのかと思って、高い肉も買ってみたが、何度作っても結果は同じだった。
+夏休みに帰ったとき、祖母に相談した。祖母は私のノートを読んで、「よく書けているじゃない。次の日に食べても、おいしくなかったの？」と聞いた。次の日、という言葉に、私は驚いた。祖母のカレーは、一晩置いてから食べるものだったのだ。作ってすぐに食べていた私のカレーが、祖母と同じ味に〔3〕。
+「あら、その話、電話で〔4〕」と祖母は笑った。私はノートの最後に、大きな字で「一日待つ」と書いた。
+? 1 | gram:toori-ni
++ とおりに
+- かわりに = « à la place de » : les notes servent, rien ne les remplace
+- ついでに = « en profiter pour » : le cahier n'est pas une course qu'on fait en passant
+- おかげで = « grâce à » : ne va pas avec 作ってみた, un essai qu'on décide soi-même
+= とおりに : exactement comme. Tout était noté en détail, et la recette a été suivie à la lettre.
+? 2 | gram:nimo-kakawarazu
++ にもかかわらず
+- そのため = « pour cette raison » : suivre la recette aurait dû donner le bon goût
+- それに = « en plus » : le résultat contredit ce qui précède, il ne s'y ajoute pas
+- そうすれば = « de cette façon » : annoncerait une réussite à venir
+= にもかかわらず : malgré cela. La recette a été suivie exactement, et pourtant le goût est 全く違う, complètement différent.
+? 3 | gram:wake-ga-nai
++ なるわけがない
+- なるに違いない = « il devient sûrement » : le goût n'a jamais été le même
+- なるところだった = « il a failli devenir » : il en était toujours très loin
+- なることになっている = « il est prévu qu'il devienne » : aucune règle ici
+= わけがない : impossible que. 作ってすぐに食べていた : sans la nuit d'attente, le goût ne pouvait pas être le même.
+? 4 | gram:kke
++ 言わなかったっけ
+- 言わなければよかった = « je n'aurais pas dû le dire » : elle n'en avait justement pas parlé
+- 言わないほうがいいよ = « mieux vaut ne pas le dire » : ce n'est pas un secret
+- 言うつもりはないよ = « je n'ai pas l'intention de le dire » : elle vient d'en parler
+= っけ : on cherche dans ses souvenirs. La grand-mère croyait avoir donné ce détail : « Je ne te l'avais pas dit ? »
+
+# tb-namae | texte_trous
+新しい会社に入った日、部長は私を「山中さん」と呼びました。私の名前は中山です。でも、緊張していて、何も言えませんでした。
+明日は言おう、明日こそ言おうと思っている〔1〕、一か月がたってしまいました。部長が怖かったのではありません。〔2〕、とても親切な人なのです。毎朝「山中さん、おはよう」と笑顔で声をかけてくれるので、ますます言いにくくなりました。
+しかし、来週は、ほかの会社の人も来る大切な会議があります。そこで、間違った名前で紹介される〔3〕。私は思い切って言いました。「川口部長、実は、私は中山と申します。」
+部長は顔を真っ赤にして、何度も謝ってくれました。それから、少し迷って、小さい声で言いました。「〔4〕。でも、私も同じです。実は、川口ではなくて、川内なんですよ。」
+? 1 | gram:uchi-ni
++ うちに
+- おかげで = « grâce à » : laisser passer un mois n'est pas un bienfait
+- かわりに = « au lieu de » : il y a bien eu l'intention, tous les jours
+- わりに = « pour, compte tenu de » : aucune surprise n'est notée ici
+= うちに : pendant que. À force de se dire « demain », un mois est passé.
+? 2 | gram:dokoro-dewa-nai
++ それどころか
+- それで = « c'est pourquoi » : ne pas faire peur ne rend pas gentil
+- ただし = « toutefois » : la suite n'est pas une restriction
+- ところが = « or » : la suite va dans le même sens, elle ne s'oppose pas
+= それどころか : bien au contraire. Le chef ne faisait pas peur, il était même très gentil.
+? 3 | gram:wake-ni-wa-ikanai
++ わけにはいきません
+- ほうがいいです = « il vaut mieux » : personne ne préfère un faux nom
+- はずがありません = « impossible que » : c'est au contraire ce qui risque d'arriver
+- つもりです = « j'ai l'intention de » : personne ne souhaite un faux nom, et la suite le corrige
+= わけにはいかない : on ne peut pas se permettre de. La réunion est importante, alors il faut enfin parler.
+? 4 | gram:ba-yokatta
++ もっと早く言ってくれればよかったのに
+- そんなはずはないと思うのですが = Le chef s'excuse, sans mettre ce nom en doute
+- これからも山中さんと呼ばせてください = Le chef s'excuse de l'erreur, ce n'est pas pour la continuer
+- 早く会議の準備をしたほうがいいですよ = La suite, 私も同じです, parle des noms, pas de la réunion
+= ばよかったのに : tu aurais dû. « Il fallait me le dire plus tôt », et でも、私も同じです : lui non plus n'a rien dit quand on se trompait sur son nom.
+
+# tb-pazuru | texte_trous
+父と二人で千個のパズルを始めたのは、雨の続く六月だった。夕食の後に少しずつ進めたが、空の部分はどれも同じ青で、なかなか合わない。「これじゃ、一年かかっても〔1〕よ」と私は言った。父は「あわてる〔2〕。ゆっくりやろう」と笑った。
+九月の終わり、とうとう九百九十九個が並んだ。〔3〕、最後の一つがどこにもない。ソファーの下も、ごみ箱の中も探したが、見つからなかった。あきらめて寝ようとしたとき、父がポケットから、小さな青い物を出した。
+「最後は、どうしても自分で入れたくてね。」
+怒る気にはならなかった。父と三か月も同じ机に向かったのは、初めてだったからだ。
+来月、二千個のパズルが届く。今度は、最後の一つを、私がポケットに〔4〕。父には、まだ秘密だ。
+? 1 | gram:kiru
++ 作りきれない
+- 作りすぎる = « on en fait trop » : le problème, c'est que ça n'avance pas
+- 作りかける = « on commence sans finir » : ne va pas avec 一年かかっても
+- 作りやすい = « facile à faire » : les pièces ne vont justement pas ensemble
+= きれない : ne pas arriver au bout. Même en un an, on ne finira pas.
+? 2 | gram:koto-da
++ ことはない
+- しかない = « il n'y a plus qu'à » se presser : il propose le contraire, ゆっくりやろう
+- べきだ = « on doit » se presser : il propose le contraire
+- ところだった = « on a failli » se paniquer : il parle de la suite, pas du passé
+= ことはない : pas la peine de. « Pas la peine de se presser. Allons-y doucement. »
+? 3 | gram:noni
++ それなのに
+- だから = « donc » : poser les autres pièces ne fait pas disparaître la dernière
+- それとも = « ou bien » : il n'y a pas de choix
+- たとえば = « par exemple » : la suite n'est pas un exemple
+= それなのに : et pourtant. Le puzzle était presque fini, mais la dernière pièce manquait.
+? 4 | gram:tsumori
++ 入れておくつもりだ
+- 入れておいたはずだ = « je l'y avais normalement mise » : 今度 parle du prochain puzzle
+- 入れておけばよかった = « j'aurais dû l'y mettre » : le puzzle n'est pas encore arrivé
+- 入れてもらうところだ = « je suis sur le point de me l'y faire mettre » : c'est un plan secret
+= つもりだ : avoir l'intention de. Cette fois, c'est l'enfant qui cachera la dernière pièce, et 父には、まだ秘密だ.
+
+# tb-fumen | texte_trous
+私は、演奏会で楽譜をめくる仕事をしています。ピアノを弾く人の横に座り、ちょうどいいときに、次のページを開くのです。舞台には上がりますが、お客様〔1〕、私は見えないほうがいい人間です。〔2〕、いつも黒い服を着て、できるだけ静かに動きます。
+簡単な仕事だと思われ〔3〕、実はとても緊張します。早すぎれば、弾いている所が見えなくなるし、遅ければ、音楽が止まってしまいます。その人の息の音まで、よく聞いていなければなりません。
+先日、有名なピアニストの隣に座りました。演奏が終わって舞台の裏に戻ると、その人は私を見て、驚いたように言いました。「ああ、あなたが隣にいることを、すっかり忘れていました。」
+失礼な言葉だと思う人もいるでしょう。しかし、私には、〔4〕。
+? 1 | gram:ni-totte
++ にとって
+- に対して = « envers » : il ne s'agit pas d'une attitude envers le public
+- によって = « selon, par » : ne donne pas un point de vue
+- について = « au sujet de » : le public n'est pas le sujet de la phrase
+= にとって : du point de vue de. Pour le public, mieux vaut ne pas remarquer cette personne.
+? 2 | gram:tame-cause
++ そのため
+- それなのに = « et pourtant » : le noir va dans le même sens que « ne pas être vu »
+- ところが = « or » : la suite ne surprend pas, elle découle de ce qui précède
+- それとも = « ou bien » : il n'y a pas de choix
+= そのため : pour cette raison. Il vaut mieux ne pas être vu, d'où les habits noirs et les gestes discrets.
+? 3 | gram:gachi-gimi
++ がちですが
+- きれませんが = « on ne peut pas le croire jusqu'au bout » : beaucoup le croient, au contraire
+- たがりますが = « on veut que ça paraisse facile » : personne n'essaie de le faire croire
+- にくいですが = « on a du mal à le croire facile » : 実は annonce alors une surprise qui n'existe pas
+= がち : avoir tendance à. On croit souvent, à tort, que ce travail est facile.
+? 4 | gram:hodo-wa-nai
++ これほどうれしい言葉はありません
+- これほど悲しい言葉はありません = しかし s'oppose à 失礼 : pour cette personne, c'est un compliment
+- もう二度と聞きたくない言葉です = Être oublié est justement le but de ce travail
+- これくらいの言葉では、まだ足りません = On ne peut pas espérer mieux : être oublié est le but
+= ほど〜はない : rien n'est plus… que. Le but est de ne pas être vu : être oublié est la plus belle des récompenses.
+
+# tb-mado | texte_trous
+高いビルの窓をふく仕事をしている。風が強いと危ないので、休みになるかどうかは、その日の天気〔1〕決まる。中で働いている人たちは、初めは驚くが、すぐに慣れて、こちらを見なくなる。
+先週、ある会社の窓に、どうしても落ちない汚れがあった。洗剤を変え、力を入れて何度もこすったが、全く消えない。五時までにこの階を終わらせなければならず、私はあせっていた。
+すると、中にいた女の人が立ち上がり、怖い顔でこちらへ歩いてきた。仕事が遅いと文句を言われる〔2〕。私はそう思って、下を向いた。〔3〕、その人はポケットからハンカチを出して、ガラスの内側をそっとふいた。汚れは、一度で消えた。
+外からいくらこすっても、落ちない〔4〕。私たちは、ガラスの両側で、同時に笑ってしまった。
+? 1 | gram:ni-yotte
++ によって
+- にとって = « du point de vue de » : le temps qu'il fait n'a pas d'avis
+- に対して = « envers, face à » : rien n'est fait envers le temps
+- に比べて = « en comparaison de » : on ne compare pas deux choses
+= によって : selon. Travailler ou non dépend du temps qu'il fait.
+? 2 | gram:ni-chigainai
++ に違いない
+- べきだ = « il faut » qu'on se plaigne de moi : personne ne le souhaite
+- ところだった = « j'ai failli » : elle n'est pas encore arrivée à la vitre
+- ことになっている = « il est prévu que » : il n'y a pas de règle
+= に違いない : à coup sûr. Son visage est 怖い, sévère : des reproches semblent certains.
+? 3 | gram:connecteurs-n3
++ ところが
+- だから = « donc » : son geste n'est pas la suite de cette crainte
+- つまり = « c'est-à-dire » : la suite n'explique pas ce qui précède
+- そのうえ = « en plus » : elle n'a fait aucun reproche
+= ところが : or. Au lieu de se plaindre, elle a nettoyé la vitre.
+? 4 | gram:wake-da
++ わけだ
+- はずがない = « impossible que » la tache ne parte pas : elle ne partait vraiment pas
+- おそれがある = « il y a un risque que » : le problème est déjà réglé
+- ことにしている = « j'ai pour habitude de » : personne ne l'a décidé
+= わけだ : pas étonnant que. La saleté était 内側, à l'intérieur : de dehors, elle ne pouvait pas partir.
+
+# tb-teiden | texte_trous
+夜八時ごろ、強い風で、町の電気が全部消えました。息子はゲームの途中でしたが、画面が暗くなった〔1〕、「えっ！」と大きな声を出しました。娘のほうも、手元が見えなくて、宿題を続ける〔2〕。
+私は古いろうそくを一本見つけて、テーブルに置きました。家族四人は、小さな火を〔3〕丸くなって座りました。テレビも見られないので、夫が子どものころの失敗を話し始めました。息子はおなかを抱えて笑い、娘は次々に質問しました。四人でこんなに長く話すのは、久しぶりでした。
+十時過ぎに、急に部屋が明るくなりました。ああ、助かったと、私は立ち上がって、ろうそくの火を消しました。〔4〕、息子が残念そうな顔をして、部屋の電気を消しに行きました。
+「お父さん、それで、話の続きは？」
+? 1 | gram:totan
++ とたん
+- かわりに = « au lieu de, en échange » : l'écran noir ne remplace rien
+- ついでに = « en profiter pour » : il a crié de surprise, sans rien prévoir
+- おかげで = « grâce à » : perdre sa partie n'est pas un bienfait
+= たとたん : à l'instant même où. L'écran s'est éteint, et il a aussitôt crié.
+? 2 | gram:dokoro-dewa-nai
++ どころではありませんでした
+- しかありませんでした = « elle n'avait plus qu'à » continuer : elle ne voyait rien
+- に決まっていました = « elle allait continuer, c'est sûr » : impossible dans le noir
+- ことになっていました = « il était prévu qu'elle » continue : aucune règle n'en parle
+= どころではない : ce n'est plus la question. 手元が見えなくて : dans le noir, impossible de faire ses devoirs.
+? 3 | gram:wo-chuushin
++ 中心に
+- 通じて = を通じて : « par l'intermédiaire de » : la bougie ne transmet rien
+- はじめ = をはじめ : « à commencer par » : il faudrait une liste
+- きっかけに = をきっかけに : « à l'occasion de » : 丸くなって parle de leur place, pas d'une cause
+= を中心に : autour de. La bougie est au milieu, et la famille s'assoit en rond.
+? 4 | gram:connecteurs
++ すると
+- つまり = « c'est-à-dire » : la suite n'explique pas, elle raconte
+- それとも = « ou bien » : il n'y a pas de choix
+- なぜなら = « car » : la suite n'est pas la raison
+= すると : alors, sur ce. La lumière revient, on souffle la bougie, et voici ce qui se passe : le fils éteint la lumière pour continuer l'histoire.
+
+# tb-norikoshi | texte_trous
+座る場所〔1〕あれば、私はどこでも眠れる。便利だと思っていたが、先週の金曜日は困った。「お客さん、終点ですよ」と起こされて外を見ると、知らない名前の駅だったのだ。
+帰りの電車はもうない。タクシーで帰るお金もない。朝まで、駅前の店で〔2〕。
+その店に入って、驚いた。奥の席に、うちの課長が座っていたのだ。「電車で寝る時間があったら、本を読め」が口ぐせの課長である。しかし、髪は変な形に立っていて、頬にはかばんの跡がついていた。
+二人とも、しばらく黙っていた。〔3〕、どちらもがまんできなくなって、笑い出した。そして、朝まで一緒にコーヒーを飲んだ。
+月曜日、課長はいつもの怖い顔に戻っていた。二人の約束で、あの夜のことは、会社ではだれにも話さない〔4〕。
+? 1 | gram:sae-ba
++ さえ
+- しか = « ne… que » : demande un verbe négatif, pas あれば
+- こそ = « justement » : ne marche pas avec あれば pour dire « il suffit »
+- ほど = « autant que » : on ne compare rien
+= さえ〜ば : il suffit que. Une place assise, et le sommeil vient n'importe où.
+? 2 | gram:shika-nai-v
++ 待つしかなかった
+- 待つわけがなかった = « impossible que j'attende » : la suite se passe dans ce café
+- 待つことはなかった = « ce n'était pas la peine d'attendre » : il n'y avait pas d'autre moyen
+- 待つところだった = « j'ai failli attendre » : la nuit s'y est vraiment passée
+= しかない : il n'y a plus qu'à. Plus de train, pas d'argent pour un taxi : une seule solution, attendre.
+? 3 | gram:uchi-ni
++ そのうちに
+- そのとおりに = « exactement ainsi » : le silence n'est pas un modèle à suivre
+- そのたびに = « à chaque fois » : la scène n'arrive qu'une fois
+- そのついでに = « en en profitant » : on ne profite pas d'un silence pour éclater de rire
+= そのうちに : au bout d'un moment. D'abord le silence, しばらく, puis le rire devient trop fort.
+? 4 | gram:koto-ni-natte-iru
++ ことになっている
+- わけがない = « impossible que » personne n'en entende parler : le contraire de la promesse
+- おそれがある = « il y a un risque que » : garder le secret est ce qu'ils veulent
+- ところだった = « on a failli » : l'accord dure encore
+= ことになっている : c'est convenu, c'est la règle. 二人の約束で : ils ont promis de garder le secret.
+
+# tb-supiichi | texte_trous
+友人の田中君に、結婚式で話をしてほしいと頼まれました。人前で話すのが苦手な私は、一週間かけて文章を書き、封筒に入れて持って行きました。
+当日は、朝から緊張〔1〕、料理の味もよく分かりませんでした。名前を呼ばれ、前に出て封筒を開けると、中には「牛乳、卵、ごみの袋」と書かれた紙がありました。買い物のメモと間違えたのです。
+頭の中が真っ白になりました。〔2〕、二百人の客が、私の言葉を待っています。私はメモを読み上げました。「牛乳、卵、ごみの袋。学生のころ、私が風邪を引く〔3〕、田中君が買ってきてくれた物です。」会場は、温かい笑い声でいっぱいになりました。
+後で田中君に、「あれは何日かけて考えたの」と聞かれました。私は「一週間」と答えました。家にある文章は本当に一週間かけて書いたのですから、全くのうそという〔4〕。
+? 1 | gram:gachi-gimi
++ ぎみで
+- せずに = « sans avoir le trac » : le goût des plats serait alors bien là
+- しないように = « pour ne pas avoir le trac » : ne pas sentir le goût n'aide pas à se calmer
+- しきれず = « sans arriver à avoir vraiment le trac » : le contraire de ce qui se passe
+= ぎみ : un peu, plutôt. Le trac était là dès le matin, au point de ne plus sentir le goût des plats.
+? 2 | gram:te-mo
++ それでも
+- そのため = « pour cette raison » : les invités n'attendent pas à cause du trou de mémoire
+- つまり = « c'est-à-dire » : la suite n'explique pas ce qui précède
+- それなら = « dans ce cas » : personne ne propose une solution
+= それでも : malgré tout. Plus rien en tête, mais deux cents personnes attendent quand même.
+? 3 | gram:tabi-ni
++ たびに
+- ついでに = « en profiter pour » : on n'est pas malade « en passant »
+- かわりに = « au lieu de » : les courses ne remplacent pas le rhume
+- くせに = « alors que » : serait un reproche, et c'est un merci
+= たびに : chaque fois que. À chaque rhume, Tanaka apportait ces courses.
+? 4 | gram:wake-dewa-nai
++ わけではありません
+- おそれがあります = « il y a un risque que » ce soit un mensonge : on sait bien soi-même si l'on a menti
+- に違いありません = « c'est sûrement » un mensonge : le texte écrit a vraiment pris une semaine
+- ことになっています = « il est convenu que » c'est un mensonge : personne n'a rien convenu
+= わけではない : ce n'est pas vraiment que. Le texte resté à la maison a bien demandé une semaine : ce n'est pas tout à fait un mensonge.
+
+# tb-karasu | texte_trous
+ベランダのハンガーが、一本、また一本と消えていく。初めは、風の〔1〕だと思っていた。〔2〕、風の全くない日にも、二本なくなった。
+ある朝、とうとう犯人を見つけた。大きなからすが、私の青いハンガーをくわえて飛んで行ったのだ。急いで外に出て、後を追った。公園の高い木の上に、青や白のハンガーを上手に組み合わせた巣があった。鳥の巣〔3〕、まるで美術館に置いてある作品だ。中から小さな鳴き声が聞こえてきて、怒る気持ちはどこかへ消えてしまった。
+もちろん、これ以上なくなるのは困る。だから、今は、ハンガーを外に〔4〕。ただ、古い青いのを一本だけ、わざとベランダに残してある。次の春、あの家を直すときに使うかもしれないからだ。
+? 1 | gram:okage-sei
++ せい
+- おかげ = « grâce à » : perdre ses cintres n'est pas une bonne chose
+- かわり = « à la place » : le vent n'est remplacé par personne
+- とおり = « comme » : le vent n'a rien dit ni montré
+= せい : la faute de. On accusait d'abord le vent.
+? 2 | gram:connecteurs-n3
++ ところが
+- だから = « donc » : un jour sans vent contredit l'idée du vent
+- つまり = « c'est-à-dire » : la suite n'explique pas l'idée, elle la détruit
+- なぜなら = « car » : la suite n'est pas une raison de croire au vent
+= ところが : or. Des cintres ont disparu même sans vent : l'explication ne tient plus.
+? 3 | gram:to-iu-yori
++ というより
+- をはじめ = « à commencer par » : il faudrait une liste
+- のおかげで = « grâce à » : le nid est lui-même l'œuvre, pas sa cause
+- に対して = « envers, face à » : on ne parle que d'une seule chose
+= というより : plutôt que. Ce n'est plus un nid, c'est presque une œuvre de musée.
+? 4 | gram:ppanashi
++ 出しっぱなしにしないようにしている
+- 出しておいてもかまわないと思う = « on peut les laisser dehors » : ne va pas avec 困る
+- 出すのを忘れないようにしている = « ne pas oublier de les sortir » : ce serait en offrir d'autres
+- 出しておかなければならない = « il faut les laisser dehors » : le contraire de ce qu'on veut
+= っぱなし : laisser tel quel. Pour ne plus en perdre, plus question de les laisser dehors ; un seul reste, exprès.
+
+# tb-kigurumi | texte_trous
+夏休みに、遊園地でアルバイトをしました。大きなくまの中に入って、子どもたちと写真を撮る仕事です。「〔1〕」と自分から手を挙げたのですから、文句は言えません。
+でも、それは想像以上に大変でした。くまの中は、外〔2〕、ずっと暑いのです。前もよく見えないし、声を出すことは固く禁止されています。初めの一週間は、毎晩、もう辞めようと思いました。〔3〕、最後まで続けられたのは、子どもたちがうれしそうに走ってきてくれたからです。
+最後の日、五歳くらいの女の子が、私の前に立ちました。じっと顔を見て、それから、くまの耳に口を近づけて、そっと言いました。「あと少しだよ。がんばってね、中の人。」
+私はびっくりして、「ありがとう」と声に出す〔4〕。あわてて口を閉じ、いつもより大きく手を振りました。
+? 1 | gram:sasete-kudasai
++ ぜひ、私にやらせてください
+- ぜひ、私にやってください = « Faites-le-moi » : demanderait que quelqu'un d'autre agisse
+- だれか、代わりにやってくれませんか = « Quelqu'un peut-il le faire à ma place ? » : ne va pas avec 自分から手を挙げた
+- どうか、無理にやらせないでください = « Ne me forcez pas » : ne va pas avec 自分から手を挙げた
+= させてください : laissez-moi faire. 自分から手を挙げた : c'était volontaire, donc on ne se plaint pas.
+? 2 | gram:ni-kurabete
++ に比べて
+- にとって = « du point de vue de » : le dehors n'a pas d'avis
+- によって = « selon » : il fait toujours plus chaud dedans
+- に関して = « au sujet de » : on ne parle pas du dehors, on compare
+= に比べて : en comparaison de. Il fait bien plus chaud dans l'ours que dehors.
+? 3 | gram:te-mo
++ それでも
+- だから = « donc » : vouloir arrêter ne fait pas continuer
+- たとえば = « par exemple » : la suite n'est pas un exemple
+- そのうえ = « en plus » : la suite s'oppose à l'envie d'arrêter
+= それでも : malgré cela. Envie d'arrêter tous les soirs, et pourtant le travail a été fait jusqu'au bout.
+? 4 | gram:tokoro-datta
++ ところでした
+- ことにしました = « j'ai décidé de » : la suite montre une bouche fermée à temps
+- ばかりでした = « je ne faisais que » : aucun mot n'est sorti
+- しかありませんでした = « je n'avais plus qu'à » : c'était interdit, et cela n'a pas été fait
+= ところだった : j'ai failli. あわてて口を閉じ : le merci a été retenu juste à temps.
+
+# tb-nikki | texte_trous
+小学生のころ、夏休みの宿題でいちばん嫌いだったのは日記だ。毎日少しずつ書けばいいのに、遊んで〔1〕、いつも八月三十一日に、一か月分をまとめて書いていた。
+出来事は、何とか思い出せる。困るのは天気だ。毎日の天気も書く決まりだったのである。中学生の姉に相談すると、「好きに書けば？先生だって、一か月も前の天気を覚えている〔2〕よ」と言う。〔3〕、うそを書いても分からないはずだ。私は安心して、晴れ、晴れ、曇り、晴れ、と並べていった。
+九月、日記が返ってきた。八月十日の「晴れ。プールで泳いだ」の横に、赤い字があった。「この日は台風で、先生の家の屋根が壊れました。」
+私は顔が熱くなった。こんなことなら、毎日ちゃんと〔4〕と思った。次の年から、私は、天気だけは毎日書くようになった。
+? 1 | gram:te-bakari-iru
++ ばかりいて
+- はじめて = « ce n'est qu'après avoir » joué que : ne va pas avec いつも et un reproche
+- 以来 = « depuis que » : ce n'est pas un moment précis du passé
+- もらって = « on a joué pour moi » : personne ne rend service
+= てばかりいる : ne faire que. Rien que du jeu, et tout le journal à écrire le dernier jour.
+? 2 | gram:wake-ga-nai
++ わけがない
+- に違いない = « il s'en souvient sûrement » : la sœur conseille alors l'inverse
+- かもしれない = « peut-être qu'il s'en souvient » : ce serait une raison de se méfier, pas de 好きに書く
+- ことになっている = « il est prévu qu'il s'en souvienne » : personne ne l'a demandé
+= わけがない : impossible que. D'après la sœur, le professeur ne peut pas se rappeler le temps d'il y a un mois.
+? 3 | gram:to-shitara
++ だとすれば
+- それなのに = « et pourtant » : la suite est la conclusion logique, pas un contraste
+- ただし = « toutefois » : la suite n'est pas une restriction
+- それとも = « ou bien » : il n'y a pas de choix
+= だとすれば : si c'est le cas. S'il ne se souvient de rien, un mensonge ne se verra pas.
+? 4 | gram:ba-yokatta
++ 書いておけばよかった
+- 書いてもしかたがない = « ça ne sert à rien d'écrire » : la suite montre un effort nouveau
+- 書かなければよかった = « je n'aurais pas dû écrire » chaque jour : cela n'a justement pas été fait
+- 書いたことにしよう = « faisons comme si » : la honte vient justement d'avoir fait semblant
+= ばよかった : j'aurais dû. La honte donne ce regret, et 次の年から la leçon est retenue… pour la météo.
+
+# tb-hon | texte_trous
+実家を片付けていたら、市の図書館の本が一冊出てきました。返す日は、なんと二十年前の七月です。母は「今さら〔1〕、図書館も困るだけよ。捨てたら？」と言いました。でも、借りた物を捨てるのはいやなので、その日のうちに返しに行きました。〔2〕、受付の人に会うのが怖くて、入り口の前を三回も行ったり来たりしたのですが。
+正直に話して謝ると、係の人は本を開いて、目を丸くしました。「これ、もう本屋では買えないんですよ。」そして、私にではなく、その古い本〔3〕深く頭を下げて、「お帰りなさい」と言ったのです。
+お金を払うつもりで財布を出すと、係の人は首を振りました。「〔4〕。その代わり、また借りに来てくださいね。」
+その日、私は三冊借りました。手帳には、返す日を大きく書いておきました。
+? 1 | gram:tatte
++ 返したって
+- 返すからには = « du moment qu'on le rend » : appellerait un devoir, pas un embarras
+- 返さないと = « si on ne le rend pas » : elle propose justement de le jeter
+- 返したおかげで = « grâce au retour » : être embarrassé n'est pas un bienfait, et rien n'est encore rendu
+= たって : même si, à l'oral. « Même si tu le rends maintenant, ça va juste les embêter. »
+? 2 | gram:to-ittemo
++ といっても
+- そのため = « pour cette raison » : rendre un livre le jour même n'est pas la cause de la peur
+- それに = « en plus » : la peur corrige l'image d'un retour décidé, elle ne s'y ajoute pas
+- つまり = « c'est-à-dire » : la suite ne redit pas la même chose
+= といっても : cela dit. Le livre a été rendu le jour même, mais pas aussi courageusement qu'on pourrait le croire.
+? 3 | gram:ni-taishite
++ に対して
+- にとって = « du point de vue de » : le livre ne juge pas
+- によって = « par, selon » : le livre ne fait pas l'action
+- に比べて = « en comparaison de » : on ne compare pas
+= に対して : envers. 私にではなく : ce n'est pas devant la personne, mais devant le livre qu'on s'incline.
+? 4 | gram:temo-kamawanai
++ 払わなくてもかまいません
+- 払っていただくことになっています = « c'est la règle de payer » : ne va pas avec 首を振りました
+- 払わないわけにはいきません = « on ne peut pas ne pas payer » : 首を振る et その代わり disent l'inverse
+- 払ってから帰ってください = « Payez avant de partir » : その代わり montre qu'on demande autre chose que de l'argent
+= なくてもかまわない : cela ne fait rien si on ne paie pas. その代わり : à la place, il suffit de revenir emprunter.
+
+# tb-hoshi | texte_trous
+星の研究をしている私に、本を書く話が来た。小学校の図書室に置く、子ども〔1〕本だという。出版社の人の注文は、一つだけだった。「でも、子ども〔2〕本にはしないでください。やさしい言葉を使っても、読む人をばかにしてはいけません。」
+一か月あれば書けると思っていた。最初のページを小学生の娘に読ませてみると、一行目で「どうして？」と聞かれた。説明すると、また「どうして？」と返ってくる。三回目の「どうして？」に、私は何も答えられなかった。〔3〕、分かっていると思っていただけで、本当は分かっていなかったのである。
+書き上げるのに、二年かかった。先日、本屋をのぞくと、会社員らしい男性が、その本を立ったまま読んでいた。やがて「そうだったのか」とつぶやき、二冊も買っていった。大人も、本当は「どうして？」と聞きたい〔4〕。
+? 1 | gram:muke-muki
++ 向けの
+- だらけの = « plein d'enfants » : on parle des lecteurs, pas des personnages
+- っぽい = « puéril » : c'est ce que l'éditeur ne veut pas
+- が書いた = « écrit par des enfants » : c'est un adulte, 星の研究をしている私, qui l'écrit
+= 向け : destiné à. Le livre ira dans les bibliothèques d'école, il est fait pour les enfants.
+? 2 | gram:ppoi
++ っぽい
+- が読める = « que les enfants peuvent lire » : c'est justement le but
+- のための = « pour les enfants » : c'est justement le but
+- に合った = « adapté aux enfants » : c'est justement le but
+= っぽい : qui fait… Pour les enfants, oui, mais pas puéril : 読む人をばかにしてはいけません.
+? 3 | gram:connecteurs-n3
++ つまり
+- それでも = « malgré cela » : la suite explique le silence, elle ne s'y oppose pas
+- ただし = « toutefois » : la suite n'est pas une restriction
+- たとえば = « par exemple » : la suite n'est pas un exemple
+= つまり : autrement dit. Ne pas pouvoir répondre voulait dire ne pas avoir vraiment compris.
+? 4 | gram:kamoshirenai
++ のかもしれない
+- はずがない = « impossible que » : le client montre le contraire
+- とは限らない = « pas forcément » : le client montre plutôt que oui
+- ことにしている = « ils ont pour règle de » : ce n'est pas une habitude qu'on décide
+= のかもしれない : peut-être que. Un adulte s'est arrêté, a compris et a acheté : les grands aussi ont leurs « pourquoi ».
+
+# tb-tamago | texte_trous
+結婚して最初の朝、私は張り切って卵焼きを作りました。一口食べた夫は、不思議そうな顔をしました。「甘いね。」私の家の卵焼きは甘い〔1〕、夫の家のは塩の味だったのです。
+それから、小さなけんかが始まりました。夫は「塩の味〔2〕、ご飯に合うんだよ」と言い、私は「お弁当には甘いのがいちばんよ」と言い返します。どちらも、自分の母の味を信じているので、決して負けません。
+そこで先週、四歳の娘に決めてもらうことにしました。甘いのと塩味のを並べて、どちらが好きか聞くと、娘は両方をきれいに食べて、答えました。「いちばんは、保育園の卵焼き！」
+〔3〕、五年も続いたけんかは、二人とも負けだったわけです。私たちは、顔を見合わせて笑いました。明日、娘を迎えに行ったら、保育園の先生に作り方を〔4〕。
+? 1 | gram:ni-taishite
++ のに対して
+- だけでなく = « non seulement » : ce sont deux familles différentes, rien ne s'ajoute
+- からには = « puisque » : appellerait un devoir ou une décision
+- おかげで = « grâce au fait que » : l'un n'est pas la cause de l'autre
+= のに対して : alors que. Sucrée dans une famille, salée dans l'autre : on oppose les deux.
+? 2 | gram:koso
++ だからこそ
+- だからといって = « ce n'est pas parce que » : la suite serait une négation
+- なのに = « bien que » salée : le mari défend justement le sel
+- でなければ = « si elle n'est pas salée » : il dirait alors du bien de l'autre
+= だからこそ : c'est justement parce que. Pour le mari, elle va avec le riz précisément parce qu'elle est salée.
+? 3 | gram:to-iu-koto-da
++ ということは
+- それにしては = « pour cela, c'est surprenant » : la suite est une conclusion logique
+- そうはいっても = « cela dit » : la suite ne s'oppose pas à la réponse
+- それに比べて = « en comparaison » : on conclut, on ne compare pas
+= ということは : cela veut donc dire que. Si la meilleure est celle de la crèche, les deux parents ont perdu.
+? 4 | gram:you-to-omou
++ 教えてもらおうと思っています
+- 教えてあげることにしています = « j'ai pour habitude de lui apprendre » : c'est la crèche qui a la bonne recette
+- 教えてもらったばかりです = « on vient de me l'apprendre » : 明日 parle de l'avenir
+- 教えてもらうところでした = « on a failli me l'apprendre » : 明日 parle de l'avenir
+= （よ）うと思う : penser faire. L'idée est de demander la recette gagnante à la crèche.
+
+# tb-tsuna | texte_trous
+私の村では、毎年春に、神社の前の広場〔1〕、大きな綱引きが行われる。東と西に分かれて、太い綱を引き合うのだ。東が勝てば米が、西が勝てば魚が、たくさんとれる年になるという。どちらが勝っても、村に損はない。〔2〕、みんな本気で引く。負けた側は、次の年まで、道で会うたびに自慢される。それが悔しくて〔3〕。
+去年、始まって十分ほどたったとき、大きな音がして、古い綱が真ん中で切れた。東も西も、全員が後ろに倒れて、空を見た。それから、広場中が笑い声でいっぱいになった。
+勝負は、引き分けになった。不思議なことに、その年は、米も魚も、驚くほどたくさんとれた。
+今年、若い人たちは村長に「切れた所を結びますから、もう一度、あの綱を〔4〕」と頼んだ。村長は、「わざと切る祭りではない」と笑って断ったそうだ。
+? 1 | gram:ni-oite
++ において
+- にとって = « du point de vue de » : la place n'a pas d'avis
+- に対して = « envers » : rien n'est fait envers la place
+- にしたがって = « à mesure que, en suivant » : la place ne change pas
+= において : à, dans, dans un style écrit. Le tournoi a lieu sur la place devant le sanctuaire.
+? 2 | gram:nimo-kakawarazu
++ にもかかわらず
+- それとも = « ou bien » : il n'y a pas de choix
+- たとえば = « par exemple » : tirer à fond n'est pas un exemple de « rien à perdre »
+- そうすれば = « de cette façon » : la suite n'est pas un résultat
+= にもかかわらず : malgré cela. Le village y gagne dans tous les cas, et pourtant chacun tire de toutes ses forces.
+? 3 | gram:te-tamaranai
++ たまらないのだ
+- もかまわないのだ = « ça ne fait rien d'être vexé » : ils ne tireraient alors pas si fort
+- はいけないのだ = « il ne faut pas être vexé » : aucune règle ne l'interdit
+- ちょうどいいのだ = « c'est très bien d'être vexé » : personne ne veut perdre
+= てたまらない : à n'en plus pouvoir. Entendre l'autre camp se vanter toute l'année est insupportable, d'où leurs efforts.
+? 4 | gram:sasete-kudasai
++ 引かせてください
+- 引かないでください = « Ne tirez pas » : ils veulent que la corde casse encore
+- 引いたそうですね = « Il paraît que vous l'avez tirée » : ne va pas avec 頼んだ, une demande
+- 引くことはありません = « Pas la peine de tirer » : serait le contraire d'une demande
+= させてください : laissez-nous faire. La corde cassée avait porté chance : ils veulent tirer encore avec elle, et le maire refuse, わざと切る祭りではない.
+
+# tb-shinpan | texte_trous
+子どものサッカー大会で、審判を頼まれました。困ったことに、息子のチームの試合です。やめたほうがいいと妻は言いましたが、一度引き受けた〔1〕、最後まできちんとやろうと決めました。この日だけは、父親ではなく、審判〔2〕立つのです。
+試合が終わる一分前、息子がゴールを決めました。私は笛を吹いて、点を認めました。チームの子どもたちは、飛び上がって喜んでいます。〔3〕、息子だけは、下を向いていました。そして、私の前に走ってくると、大きな声で言いました。「すみません、手に当たりました。」
+点は取り消しになり、試合は引き分けで終わりました。帰り道、息子はずっと黙っていました。私は、その背中を軽くたたいて言いました。「お父さんは、手に当たったことに気がつかなかった。今日は、お前に〔4〕よ。」
+息子は、やっと少し笑いました。
+? 1 | gram:kara-ni-wa
++ からには
+- とたん = « à peine » : la suite serait un événement soudain, pas une décision
+- ついでに = « en profiter pour » : ce n'est pas une chose faite en passant
+- わりに = « pour, compte tenu de » : aucune surprise n'est notée ici
+= からには : du moment que. Une fois qu'on a accepté, il faut aller jusqu'au bout.
+? 2 | gram:toshite
++ として
+- にとって = « du point de vue de » : il s'agit de son rôle, pas de son avis
+- に対して = « envers, face à » : l'arbitre, c'est lui
+- について = « au sujet de » : il ne parle pas de l'arbitre, il l'est
+= として : en tant que. Ce jour-là, il est sur le terrain comme arbitre, pas comme père.
+? 3 | gram:noni
++ それなのに
+- だから = « donc » : la joie des autres ne lui fait pas baisser la tête
+- そのうえ = « en plus » : son attitude s'oppose à celle des autres
+- たとえば = « par exemple » : son fils n'est pas un exemple de joie
+= それなのに : et pourtant. Tout le monde saute de joie, sauf celui qui a marqué.
+? 4 | gram:te-ageru-kureru
++ 助けてもらった
+- がっかりさせられた = « tu m'as déçu » : il le dit gentiment, et le fils sourit enfin
+- 謝ってほしかった = « je voulais que tu t'excuses » : le fils l'a déjà fait, すみません
+- 教えてやった = « je t'ai appris quelque chose » : c'est le fils qui a signalé la main
+= てもらう : recevoir un service. L'arbitre n'avait pas vu la main : l'honnêteté du fils l'a aidé.
+
+# mb-sankan | lecture_courte
+保護者の皆様へ
+六月十二日（金）の午後一時半から、授業参観を行います。上ばきをお持ちになって、教室の中ではそれをはいてください。
+駐車場が狭いため、お車でのご来校はご遠慮ください。ただし、お体の具合などで歩くのが難しい方は、前の日までに学校へお電話をいただければ、場所をご用意します。自転車は、体育館の横に止められます。
+なお、授業の後の話し合いに出られない方は、お子さんを通じて、黄色い紙を十日までに出してください。
+みなみ小学校
+? 足が悪くて、車で学校へ行きたい人は、どうすればいいか。
++ 十一日までに、学校に電話をかける。
+- 十日までに、黄色い紙を学校に出す。 = Cette feuille est pour ceux qui ne restent pas à la discussion : 話し合いに出られない方
+- 十二日に、体育館の横に車を止める。 = Cet endroit est réservé aux vélos
+- 自分の子供に、先生に伝えてもらう。 = L'enfant remet la feuille jaune, pas la demande de place
+= 歩くのが難しい方は、前の日までに… お電話を : la visite est le 12, il faut donc appeler le 11 au plus tard. ご遠慮ください est une façon polie de dire non.
+
+# mb-hinan | lecture_courte
+青葉マンションにお住まいの皆様へ
+九月六日（日）の午前十時から、火事のときの避難訓練を行います。ベルが鳴ったら、階段で一階に下り、駐車場に集まってください。エレベーターは動いていますが、訓練の間は使わないでください。
+参加できない方は、管理人室に連絡する必要はありません。その代わり、当日の朝、玄関のドアの外に白いタオルをかけておいてください。タオルのない部屋には、係の者が声をかけに行きます。
+管理人
+? 訓練に参加しない人は、どうすればいいか。
++ 部屋の外に、タオルを出しておく。
+- 前の日までに、管理人に知らせる。 = 連絡する必要はありません : pas besoin de prévenir
+- ベルが鳴ったら、駐車場に行く。 = C'est ce que font les participants
+- 係の人が来るまで、部屋で待つ。 = Il ne passe que chez ceux qui n'ont pas mis de serviette
+= その代わり… ドアの外に白いタオルを : la serviette remplace le message. その代わり = « à la place ».
+
+# mb-sutanpu | lecture_courte
+喫茶「こみち」からのお知らせ
+長い間お使いいただいた紙のスタンプカードは、三月末で終わりになります。四月からは、携帯電話のアプリに変わります。
+スタンプが十個たまったカードは、三月末まで、コーヒー一杯と交換できます。四月になると交換できませんので、ご注意ください。まだ十個になっていないカードは、四月三十日までにレジで見せていただければ、スタンプの数をアプリに移します。アプリの使い方が分からない方は、店員にお聞きください。
+? スタンプが六個のカードについて、正しいものはどれか。
++ 四月でも、スタンプは無駄にならない。
+- 三月が終わると、スタンプは全部消えてしまう。 = Seul l'échange contre un café s'arrête fin mars : en avril, on peut encore reporter les tampons
+- 六個のままでも、コーヒーがもらえる。 = Il en faut dix : 十個たまったカード
+- 四月に、新しい紙のカードに換えられる。 = Le papier disparaît, tout passe dans l'application
+= 四月三十日までに… スタンプの数をアプリに移します : les tampons sont reportés si on montre la carte en avril.
+
+# mb-ueki | lecture_courte
+（隣の部屋の人に渡したメモ）
+中山さん
+明日から五日間、留守にします。かぎをお預けしますので、植物の世話をお願いします。
+ベランダの花には、毎朝、水をやってください。屋根があって雨が当たらないので、天気に関係なくお願いします。居間の大きな木は、土が乾いているときだけで大丈夫です。窓のそばの小さいサボテンは、帰ってから私が水をやりますから、そのままにしておいてください。
+困ったことがあったら、いつでも電話をください。
+森
+? 雨の日、中山さんはどうすればいいか。
++ いつもの朝と同じように、花に水をやる。
+- 花が雨に当たらないように、中に入れる。 = Le toit les protège déjà : 雨が当たらない
+- 花の土が乾いているときだけ、水をやる。 = Cette règle est pour l'arbre du salon
+- 花にはやらないで、サボテンに水をやる。 = Mori s'occupera du cactus au retour
+= 天気に関係なく : quel que soit le temps. La pluie n'arrive pas jusqu'aux fleurs, il faut donc les arroser.
+
+# mb-yado | lecture_courte
+件名：ご予約の確認
+木村様
+この度は、山の宿「もみじ」をご予約いただき、ありがとうございます。十月四日、二名様のお越しをお待ちしております。
+夕食は、六時から八時まで、一階の食堂でご用意します。八時を過ぎますと、食堂は閉まりますが、当日の三時までにお電話をいただければ、お弁当をお部屋に置いておきます。お着きは、夜十時までにお願いいたします。食べられない物がある場合は、三日前までにご連絡ください。
+? 宿に着くのが夜九時になる場合、宿の夕食を食べるには、どうすればいいか。
++ 当日の三時までに、宿に電話をする。
+- 三日前までに、食べたい物を伝える。 = Ce délai concerne ce qu'on ne peut pas manger
+- 十時までに、一階の食堂へ行く。 = Dix heures est l'heure limite d'arrivée, la salle ferme à huit heures
+- 部屋に着いてから、弁当を頼む。 = Il faut le demander avant quinze heures
+= 三時までにお電話をいただければ、お弁当を… : après huit heures, le repas devient un panier dans la chambre, à condition d'appeler.
+
+# mb-sekigae | lecture_courte
+件名：事務所の引っ越しについて
+社員の皆様
+金曜日の夜、事務所を三階から五階へ移します。机といすは引っ越しの会社が運びますが、引き出しの中の物は、金曜日の五時までに、各自で箱に入れてください。箱は総務部にあります。箱には、名前ではなく、新しい席の番号を書いてください。番号は、今日の午後、メールでお知らせします。
+パソコンは、机の上に置いたままで結構です。ただし、帰る前に必ず電源を切ってください。
+総務部　高橋
+? 社員が、金曜日の五時までにすることは何か。
++ 自分の物を箱に入れて、席の番号を書く。
+- 机の中を空にして、机を五階まで運ぶ。 = Les déménageurs portent les bureaux
+- パソコンの電源を切って、箱に入れる。 = L'ordinateur reste sur le bureau : 置いたままで結構
+- 箱に名前を書いて、総務部に持って行く。 = On va y chercher les cartons, et on écrit un numéro, pas un nom
+= 各自で箱に入れてください… 新しい席の番号を : 各自で = « chacun pour soi ».
+
+# mb-ryukku | lecture_courte
+（インターネットの買い物のページで）
+★★★★☆　青い空さん
+通勤用に、このリュックを買いました。とにかく軽くて、一日使っても肩が疲れません。ポケットが多いので、携帯電話をすぐに出せるのも便利です。
+ただ、強い雨の日に使ったら、中の書類までぬれてしまいました。店に聞くと、雨用のカバーは別に売っているそうです。私は駅から会社まで地下を歩くので、買わずに使っています。でも、外を長く歩く方は、初めから一緒に買ったほうが安心だと思います。
+? この人の意見と合っているものはどれか。
++ 使う人によっては、カバーもあったほうがいい。
+- 会社に行くときに使うなら、カバーは必ず要る。 = Cette personne va au travail sans housse : 買わずに使っています
+- 大切な書類を入れる人は、買わないほうがいい。 = Le sac est conseillé, avec une housse si besoin
+- 雨にぬれなければ、もっと軽いほうが使いやすい。 = Le poids lui plaît déjà
+= 外を長く歩く方は… 一緒に買ったほうが安心 : la housse n'est utile qu'à ceux qui marchent longtemps dehors. 〜によっては = « selon ».
+
+# mb-teeburu | lecture_courte
+件名：ご注文のテーブルについて
+中川様
+ご注文のテーブルは、今週お届けする予定でしたが、工場の機械が故障したため、来月十日ごろになります。誠に申し訳ございません。
+お待ちいただける場合は、ご返事は必要ありません。お届けする日が決まりましたら、お電話いたします。注文の取り消しをご希望の場合は、今月二十日までに、このメールにご返信ください。代金は全部お返しします。二十日を過ぎますと、取り消しはできません。
+家具の店「木の音」
+? 中川さんがこのメールに返事をしなかったら、どうなるか。
++ 来月になって、テーブルが届く。
+- 今月二十日に、注文が取り消される。 = L'annulation demande une réponse avant le 20
+- 予定どおり、今週テーブルが届く。 = La machine de l'usine est en panne, la livraison est retardée
+- 取り消すかどうか、店が電話で聞く。 = L'appel servira à donner le jour de livraison
+= お待ちいただける場合は、ご返事は必要ありません : ne pas répondre veut dire qu'on accepte d'attendre.
+
+# mb-shinryou | lecture_courte
+川口医院からのお知らせ
+来月から、水曜日の午後は休みになります。その代わり、土曜日は午後三時まで開けています。
+また、いつもの薬だけが必要な方は、お電話で薬を頼めるようになります。次の日の午後から、受付でお渡しします。ただし、最後の診察から三か月以上たっている方や、体の調子が前と変わった方は、今までどおり、医者の診察を受けてください。なお、薬をお宅へお送りすることはできません。
+? 来月から、電話で薬を頼めるのはどの人か。
++ 先月診察を受けて、調子が変わらない人
+- 半年前に診察を受けて、同じ薬が要る人 = Plus de trois mois : il faut revoir le médecin
+- 先週診察を受けて、せきがひどくなった人 = 調子が前と変わった方 : il faut une nouvelle consultation
+- 仕事が忙しくて、家に薬を送ってほしい人 = Le cabinet n'envoie rien, on passe à l'accueil
+= ただし、三か月以上たっている方や、調子が変わった方は… : après ただし vient l'exception. Il faut une visite récente et un état stable.
+
+# mb-supiichi | lecture_courte
+学生の皆さんへ
+十一月二十日に、スピーチ大会を開きます。テーマは自由で、時間は一人五分です。
+出たい人は、十月三十一日までに、申し込みの紙と原稿を、一緒に事務室に出してください。ただし、同じ話が重ならないように、原稿を書く前に、担任の先生にテーマを伝えて、相談してください。
+去年話した人は、今年は出られません。その代わり、司会や会場の準備を手伝ってくれる人を探しています。手伝いの申し込みは、十一月に入ってからでもかまいません。
+さくら日本語学校
+? 今年初めて大会で話したい人は、まず何をしなければならないか。
++ 何について話すか、先生に知らせる。
+- 名前を書いた紙を、事務室に出す。 = L'inscription se rend avec le texte, donc après
+- 五分で話せる長さの原稿を書く。 = 原稿を書く前に : d'abord parler au professeur
+- 司会の人に会って、相談をする。 = C'est avec le professeur principal qu'on discute
+= 原稿を書く前に、担任の先生にテーマを伝えて : l'ordre est sujet, texte, puis inscription.
+
+# mb-ringo | lecture_courte
+健太へ
+りんごを送りました。箱の中に、袋が二つあります。赤いひもの袋は、もう甘くなっているので、今週中に食べなさい。青いひもの袋は、今食べてもすっぱいだけです。二週間ほど寒い所に置いておくと、おいしくなります。
+それから、箱の底に、袋に入れていないのが三つあります。少し傷があって、すぐに悪くなるから、何よりも先に食べてしまうこと。お隣の方にも分けてあげてね。あげるなら、赤いひものほうにしなさい。
+祖母より
+? 健太さんは、どのりんごを最初に食べたほうがいいか。
++ 傷がついている三つのりんご
+- 赤いひもの袋に入ったりんご = Cette semaine, mais après les trois du fond
+- 青いひもの袋に入ったりんご = Encore acides, à garder deux semaines
+- 隣の人からもらったりんご = C'est Kenta qui en donne au voisin
+= 何よりも先に食べてしまうこと : « avant tout le reste ». 〜こと en fin de phrase donne une consigne.
+
+# mb-chuurin | lecture_courte
+みどりハイツの皆様へ
+自転車置き場に、長い間使われていない自転車が増えています。お使いの自転車には、今月末までに、管理人室で配っているシールをはってください。シールは、一軒に二枚までです。三台以上お持ちの方は、管理人にご相談ください。
+来月一日に、シールのない自転車を裏の倉庫に移します。倉庫で一か月お預かりしますが、その間に連絡がなかったものは、処分いたします。
+管理人　森
+? このお知らせから分かることは何か。
++ シールのない自転車も、すぐには捨てられない。
+- シールは、一人に二枚ずつもらうことができる。 = 一軒に二枚まで : deux par logement
+- 三台以上持っている人は、一台捨てることになる。 = Il faut en parler au gardien, rien n'est décidé
+- 倉庫の自転車は、一か月後に元の場所に戻される。 = Après un mois sans nouvelles, elles sont jetées
+= 倉庫で一か月お預かりします : le vélo est gardé un mois avant d'être jeté. 処分する = « se débarrasser de ».
+
+# mb-seetaa | lecture_courte
+中学生のころ、気に入っていた黒いセーターのひじに穴が開いた。祖母に頼むと、次の日には直っていた。ただ、毛糸の色が違う。黒い服に、黄色い丸が一つ。友達に笑われそうで、私は学校で上着を脱がないようにしていた。
+何年もたってから、祖母がその毛糸を、わざわざ隣の町まで買いに行ったのだと母に聞いた。「あの子は暗い色ばかり着るから」と言っていたそうだ。もう小さくて着られないが、あのセーターだけは、今も捨てられない。
+? 祖母は、どうして黄色い毛糸を使ったのか。
++ 孫の服を、少し明るくしたかったから
+- 黒い毛糸が、家に残っていなかったから = Elle est allée en acheter exprès : わざわざ
+- 孫に、黄色が好きだと言われたから = L'enfant portait toujours des couleurs sombres
+- 直した所を、目立たなくしたかったから = Le jaune se voit beaucoup sur du noir
+= あの子は暗い色ばかり着るから : elle a choisi le jaune exprès, pour égayer. わざわざ = se donner la peine de.
+
+# mb-toriaezu | lecture_courte
+日本の会社で働き始めたころ、私は「とりあえず」という言葉が好きではありませんでした。上司に「とりあえず、できたところまで見せて」と言われるたびに、いいかげんな仕事でもかまわないと言われているように感じたのです。
+ところが、ある日、一週間かけて完成させた計画が、初めの数字から間違っていたことが分かりました。途中で見せていれば、二日目には直せたはずです。今では、私のほうから「とりあえず、ここまでですが」と言って、持っていくようにしています。
+? 今の「私」は、途中の仕事を見せることを、どう思っているか。
++ 間違いを早く直すために、いいことだ。
+- 完成した計画でなければ、見せる意味がない。 = Attendre la fin a fait perdre une semaine
+- いいかげんな人だと思われるので、したくない。 = C'était son impression du début
+- 上司に言われたときだけ、すればいい。 = Maintenant, l'idée vient de l'auteur : 私のほうから
+= 途中で見せていれば、二日目には直せたはず : 〜ていれば… はず exprime un regret, « si j'avais montré, j'aurais pu ».
+
+# mb-tsubame | lecture_courte
+駅の改札の上に、つばめという鳥が巣を作った。下を通ると、ふんが落ちてきて、服が汚れることがある。駅員は巣を取ってしまうのだろうと、私は思っていた。
+ところが、次の朝、巣の下に、かさが逆さまにつってあった。横には、「子供が飛べるようになるまで、あと二十日ほどです。ご協力ください」と書いた紙がある。それからは、立ち止まって上を見る人が増えた。急いで通り過ぎるだけだった場所で、知らない人どうしが「今日は三羽見えますね」と話している。
+? 本文の内容と合っているものはどれか。
++ 駅は、鳥の子供が育つまで巣を残すつもりだ。
+- 駅は、客の服が汚れるので、巣を片付けた。 = C'est ce que l'auteur imaginait
+- かさは、鳥を雨から守るために置かれた。 = À l'envers, il reçoit les saletés et protège les passants
+- 客は、巣の下で止まらないように頼まれた。 = On leur demande de la patience, et beaucoup s'arrêtent
+= 飛べるようになるまで、あと二十日ほど… ご協力ください : la gare demande de patienter jusqu'à l'envol.
+
+# mb-ishi | lecture_courte
+六歳のおいは、出かけるたびに石を拾ってくる。きれいな石なら分かるが、どれも、どこにでもある灰色の石だ。「少し捨てたら？」と私が言うと、おいは箱から一つずつ出して、説明を始めた。「これは、おじいちゃんと魚を釣った川の。これは、バスが来なくて、ママと歩いた道の。」
+私の部屋にも、旅行で買った高い人形が並んでいる。だが、どこの店で買ったのか、もう思い出せない。宝物を持っているのは、おいのほうかもしれない。
+? 「宝物を持っているのは、おいのほうかもしれない」とあるが、なぜか。
++ どの石にも、思い出があるから
+- 珍しい石を、たくさん集めているから = どこにでもある灰色の石 : elles sont banales
+- 川や道で、家族が拾ってくれたから = La famille était là, mais c'est l'enfant qui ramasse
+- 高い人形より、数がずっと多いから = Le texte ne compare pas les quantités
+= おじいちゃんと魚を釣った川の : l'enfant sait d'où vient chaque pierre, l'auteur a oublié pour ses poupées.
+
+# mb-yotei | lecture_courte
+私の手帳には、月に二回、「何もしない」と書いた日がある。以前は、空いている日があると、友人の誘いも仕事の頼みも、全部引き受けていた。断る理由がなかったからだ。その結果、休みの日のほうが疲れるようになってしまった。
+そこで、先に「何もしない」という予定を入れることにした。すると、「その日は予定があって」と、気持ちよく言えるようになった。実際には、本を読んだり散歩をしたりするので、何もしていないわけではないのだが。
+? 本文の内容と合っているものはどれか。
++ 「私」は、前より誘いを断りやすくなった。
+- 「私」は、前から理由を考えて断っていた。 = Avant, tout était accepté : 全部引き受けていた
+- 「私」は、その日は本も読まないようにしている。 = Ces jours-là servent aussi à lire
+- 「私」は、空いている日を全部休むことにした。 = Seulement deux jours par mois
+= 「その日は予定があって」と、気持ちよく言える : « ne rien faire » devient un rendez-vous, donc une raison de dire non.
+
+# mb-eiga | lecture_courte
+映画が終わって、作った人たちの名前が流れ始めると、私はすぐに席を立っていた。出口が込む前に帰りたかったからだ。最後まで座っているのは、音楽が好きな人なのだろうと思っていた。
+去年、映画の会社に入った友人と、一緒に見に行った。友人の仕事は、俳優が着る服を準備することだ。友人の名前は、終わり近くに、小さく二秒ほど出た。友人は黙っていたが、うれしそうだった。それ以来、だれと見に行っても、私は明るくなるまで席を立たない。
+? 「私」が最後まで席を立たなくなったのは、なぜか。
++ 映画を作った一人一人を、大切に思うようになったから
+- 終わりに流れる音楽の良さが、分かるようになったから = L'auteur prêtait cette raison aux autres spectateurs
+- 名前を全部見てほしいと、友人に頼まれたから = 友人は黙っていた : l'ami n'a rien demandé
+- 最後に出たほうが、出口が込んでいないから = Éviter la foule était la raison de partir tôt
+= 小さく二秒ほど出た… うれしそうだった : derrière chaque nom, il y a quelqu'un. それ以来 = « depuis ce jour ».
+
+# mb-tsumikata | lecture_courte
+引っ越しの会社で働き始めたとき、必要なのは力だと思っていた。体の大きい私は、自信があった。ところが、いちばん仕事が速いのは、五十歳を過ぎた、細い先輩だった。
+見ていると、先輩は荷物を運ぶ前に、必ず客に「新しい家で、すぐに使う物はどれですか」と聞く。トラックでは、奥の荷物ほど、下ろすのが後になるからだ。私が重い物を持ち上げることばかり考えていたとき、先輩は、着いた後のことまで考えていたのである。
+? 先輩が客に質問をするのは、何のためか。
++ すぐに使う物を、後からトラックに積むため
+- すぐに使う物を、トラックの奥に入れるため = Au fond, elles sortiraient en dernier
+- 重い物を、ほかの人より先に運ぶため = C'est l'auteur qui pensait aux charges lourdes
+- 新しい家のどこに置くか、決めておくため = La question porte sur l'ordre d'utilisation, pas sur la place
+= 奥の荷物ほど、下ろすのが後になる : ce qui entre en dernier sort en premier. 〜ほど = « plus c'est…, plus… ».
+
+# mb-seisou | lecture_courte
+ビルの掃除の仕事を始めて、半年になる。初めは、だれにも何も言われないのがつまらなかった。廊下をどんなにきれいにしても、みんな、前を向いたまま通り過ぎていく。
+そのことを先輩に話すと、「それでいいんだよ。みんなが床を見るのは、汚れているときだけだから」と言われた。なるほどと思った。今は、だれも下を見ないで歩いていく朝が、いちばん気持ちがいい。もちろん、たまに「いつもきれいですね」と言われれば、やはりうれしいのだが。
+? 「それでいいんだよ」とあるが、どういうことか。
++ だれも床を見ないのは、きれいだからだということ
+- 掃除をしても、床はすぐに汚れてしまうということ = Le collègue ne dit pas que l'effort est inutile
+- 長く続ければ、いつかほめてもらえるということ = Les compliments arrivent parfois, mais le collègue n'en parle pas
+- 人が通らない時間に、掃除をすればいいということ = Il n'est pas question d'horaire
+= 床を見るのは、汚れているときだけ : si personne ne regarde, c'est que le travail est bien fait.
+
+# mb-terebi | lecture_courte
+娘は三歳のころ、テレビのことを「テベリ」と言っていた。かわいかったので、私も妻も直さなかった。大人まで「テベリ、消して」と言っていたくらいだ。
+ある日、保育園から帰ってきた娘が、「テレビ、見てもいい？」と言った。正しく言えるようになったのだから、喜ぶところだろう。けれども、私と妻は、顔を見合わせて、少し黙ってしまった。今、娘は中学生だ。我が家で「テベリ」と言っているのは、もう私だけである。
+? 「少し黙ってしまった」とあるが、なぜか。
++ 娘の小さいころの言い方が消えて、寂しかったから
+- 娘に、言葉の間違いを直されて、恥ずかしかったから = L'enfant demande seulement à regarder la télé
+- 娘がまた言葉を間違えたので、直そうか迷ったから = Cette fois, le mot est juste : 正しく言える
+- 娘に、もうテレビを見せたくないと思っていたから = Le sujet est le mot, pas le temps d'écran
+= 喜ぶところだろう。けれども… : on devrait se réjouir, mais le petit mot d'enfant a disparu. L'auteur le dit encore aujourd'hui.
+
+# mb-kagi | lecture_courte
+小学生のとき、かぎを忘れて、家に入れないことがよくあった。両親は夜まで仕事だ。そんな日は、隣のおばあさんが「うちで待っていなさい」と言って、お茶とお菓子を出してくれた。二人でテレビを見ながら、母の帰りを待った。
+大人になって、母に「あのころは、よくかぎを忘れて、心配をかけたね」と言うと、母は笑った。「あら、かばんのポケットに、いつもちゃんと入っていたわよ。隣で待つのが、よほど楽しかったのね。」母は、全部知っていたのだ。
+? 「全部知っていた」とあるが、母は何を知っていたのか。
++ 子供が、忘れたふりをしていたこと
+- 子供が、かぎをなくして困っていたこと = La clé était toujours dans le cartable
+- おばあさんが、かぎを入れてくれたこと = Rien ne dit que la voisine y a touché
+- おばあさんが、子供を心配していたこと = Elle accueillait l'enfant, mais ce n'est pas le secret
+= かばんのポケットに、いつもちゃんと入っていた : la clé n'était pas oubliée, l'enfant aimait attendre chez la voisine : よほど楽しかったのね. 〜ふりをする = « faire semblant ».
+
+# mb-iketara | lecture_courte
+食事会に誘うと、「行けたら行く」と答える人がいる。私は初め、来るつもりなのだと思い、その人の分まで料理を用意していた。しかし、本当に来た人はほとんどいない。あれは断る言葉なのだと、私は覚えた。
+ところが先月、そう答えた同僚が、仕事の後、走って来てくれた。料理は、もう残っていなかった。「行けたら行くって言ったのに」と笑う同僚に、私は謝るしかなかった。それからは、「何時ごろ分かりそう？」と聞くことにしている。
+? 「私」が謝ったのは、なぜか。
++ 同僚は来ないだろうと、思い込んでいたから
+- 同僚を誘ったことを、忘れてしまっていたから = L'invitation et la réponse étaient bien là
+- 同僚が何時に来るか、聞き間違えていたから = Aucune heure n'avait été dite
+- 同僚の仕事を、手伝ってあげなかったから = Le travail explique seulement son arrivée tardive
+= 断る言葉なのだと、私は覚えた : l'auteur a pris la réponse pour un refus, et n'a rien gardé. 〜しかない = « ne pouvoir que ».
+
+# mb-reji | lecture_courte
+近所のスーパーに、「ゆっくりレジ」ができました。お金を出すのに時間がかかっても、後ろの人を気にしなくていいレジです。お年寄りのために始めたそうですが、赤ちゃんを抱いた人や、日本のお金に慣れていない留学生も並んでいます。
+先日、私も並んでみました。確かに、なかなか進みません。でも、前の人が十円玉を一枚ずつ数えていても、少しもいらいらしませんでした。ほかのレジだったら、きっと何度も時計を見ていたでしょう。店が変えたのは、レジの速さだけではないようです。
+? 「少しもいらいらしませんでした」とあるが、なぜか。
++ 遅くてもいい所だと思って並んだから
+- 思ったより早く、自分の番になったから = なかなか進みません : la file avançait mal
+- 前にいた人が、お年寄りだったから = Le texte ne dit pas qui était devant
+- 時計を持っていなくて、時間を忘れたから = La montre, c'est pour les autres caisses
+= 後ろの人を気にしなくていいレジ : tout le monde sait qu'ici on prend son temps, alors l'attente ne gêne plus.
+
+# mb-kaki | lecture_courte
+祖父の家には、大きな柿の木がある。秋の終わりに実を取るとき、祖父はいつも、上のほうの実を五つか六つ残す。子供のころは、手が届かないのだと思っていた。
+去年、「私が登って取ろうか」と言うと、祖父は首を振った。「あれは鳥の分だ。冬は食べる物が少ないからな。」鳥が来ると木にいいことでもあるのかと聞くと、祖父は「さあ、知らないな」と笑った。「毎年来るのに、何もなかったら、がっかりするだろう。」
+? 祖父が実を残すのは、なぜか。
++ 鳥に、冬の食べ物をあげたいから
+- 高い所に登るのは、危ないから = L'enfant croyait qu'il ne pouvait pas les atteindre, mais il refuse l'aide
+- 鳥が来ると、木が元気になるから = « さあ、知らないな » : il n'y pense pas
+- 冬になってから、自分で食べたいから = あれは鳥の分だ : c'est la part des oiseaux
+= あれは鳥の分だ。冬は食べる物が少ない : 〜の分 = « la part de ». Il ne veut pas décevoir ses visiteurs.
+
+# mb-henshin | lecture_courte
+新しい課長のメールは、いつも「返事は要りません」という一行で終わる。初めて見たとき、冷たい人だと思った。意見を言っても無駄だ、という意味に見えたのだ。
+ある日、思い切って理由を聞いてみた。すると、課長は、「『分かりました』と書くだけでも、手が止まるでしょう。みんな忙しいんだから。言いたいことがあるときは、いつでも私の席に来て」と言う。次の日から、同じ一行が、前とは違って見えるようになった。
+? 「前とは違って見えるようになった」とあるが、どう見えるようになったか。
++ 部下のことを考えた言葉に見えるようになった。
+- 意見を聞きたくないという言葉に見えるようになった。 = C'était la première impression
+- 課長が忙しいことを伝える言葉に見えるようになった。 = みんな忙しい : le chef pense au temps des autres
+- 返事をしてほしいという言葉に見えるようになった。 = Il ne veut vraiment pas de réponse, on peut venir le voir
+= 書くだけでも、手が止まるでしょう : le chef évite aux autres d'être interrompus. 手が止まる = s'arrêter dans son travail.
+
+# mb-omiyage | lecture_courte
+旅行のお土産には、いつも駅で売っている有名なお菓子を選んでいました。会社で配ると、みんな「おいしいね」と言ってくれて、それで終わりです。
+この間は、買う時間がなくなって、泊まった町のスーパーで、見たことのないスープを買って帰りました。安い物なので、少し恥ずかしく思いながら配りました。ところが次の日、「あれは何の味？」「家族で大笑いしたよ」と、何人も話しに来たのです。おいしかったと言う人は、一人もいませんでした。それでも、私は次もスーパーへ行くつもりです。
+? 筆者がいちばん言いたいことは何か。
++ 話が生まれるお土産は、楽しいものだ。
+- お土産は、おいしい物を選ぶのがいちばんだ。 = Personne n'a trouvé la soupe bonne, et l'auteur recommencera
+- 時間がないときは、スーパーで買うと便利だ。 = La prochaine fois, ce sera par choix
+- 安い物を配るのは、相手に失礼なことだ。 = De la gêne au début, mais les collègues ont ri
+= 何人も話しに来た… 次もスーパーへ : les gâteaux connus plaisent, mais la soupe étrange a fait parler tout le monde.
+
+# mb-baisoku | lecture_courte
+友人は、ドラマを一・五倍の速さで見る。同じ時間で、たくさん見られるからだそうだ。もったいない見方だと思ったが、私も試してみると、話はちゃんと分かるし、長い説明にも退屈しない。悪くないと思った。
+しかし、好きな映画を速くして見たとき、がっかりした。悲しい知らせを聞いた主人公が、何も言わずに立っている。その大切な時間が、あっという間に終わってしまったのだ。それからは、ニュースは速く、映画は普通の速さで見ている。
+? 筆者の今の考えと合っているものはどれか。
++ 何を見るかによって、速さを変えればいい。
+- どんなものでも、普通の速さで見たほうがいい。 = Les informations passent en accéléré : ニュースは速く
+- 話が分かるなら、何でも速く見たほうがいい。 = 悪くない, c'était l'avis d'avant le film
+- 長い説明があるものは、ゆっくり見たほうがいい。 = En accéléré, les explications ennuient moins
+= ニュースは速く、映画は普通の速さで : un silence compte dans un film, pas dans les informations. 〜によって = « selon ».
+
+# mb-kutsuhimo | lecture_courte
+五歳の息子は、保育園へ行く前に、自分で靴のひもを結びたがる。小さな手では、三分はかかる。私は時計を見て、「ママがやるから」と、つい手を出していた。すると息子は泣いて、もっと遅くなる。
+ある朝、電車が止まっていて、急いでもしかたがない日があった。黙って見ていると、息子は二回失敗して、三回目にきれいに結んだ。必要だったのは、私の手ではなく、たった三分だったのだ。今は、朝起きる時間を、少し早くしている。
+? 筆者が、起きる時間を早くしたのは、なぜか。
++ 息子が自分でするのを、待ってあげたいから
+- 息子の靴のひもを、結んであげたいから = 私の手ではなく : c'est ce qu'elle a cessé de faire
+- 息子に、結び方をゆっくり教えたいから = Il y arrive déjà seul au troisième essai
+- 電車が止まっても、遅れないようにしたいから = La panne n'a eu lieu qu'un matin
+= 必要だったのは、私の手ではなく、たった三分 : il fallait du temps, pas de l'aide. つい = « sans le vouloir ».
+
+# mb-itsumono | lecture_courte
+毎朝寄る喫茶店で、ある日、店の人が「いつものですね」と言って、頼む前にコーヒーを出してくれました。覚えていてくれたのだと、うれしくなりました。
+ところが、それから困ったことになりました。暑い日に冷たい紅茶が飲みたくても、店の人は私の顔を見ると、もうコーヒーを入れ始めているのです。三週間後、やっと「今日は紅茶を」と言うと、店の人はほっとした顔をしました。「よかった。いつも同じでいいのか、私も聞けなくて困っていたんです。」
+? 「困ったこと」とは、どんなことか。
++ ほかの物が飲みたいと、言いにくくなったこと
+- 頼んだ物と違う物が、出てくるようになったこと = Le café arrive avant même la commande
+- 店の人に、顔を覚えてもらえなくなったこと = Au contraire, on le reconnaît tout de suite
+- 冷たい紅茶が、その店からなくなってしまったこと = Il y en a, l'auteur finit par en demander
+= もうコーヒーを入れ始めている… やっと「今日は紅茶を」 : la gentillesse du café empêche de commander autre chose. やっと = « enfin, après du mal ».
+
+# cb-kanshiin | lecture_moyenne
+夏休みの間、私は市民プールで監視員のアルバイトをした。高いいすに座って、泳ぐ人を見る仕事だ。友人には「座っているだけでお金がもらえて、いいね」とうらやましがられた。
+実際にやってみると、これほど疲れる仕事はなかった。同じ所だけを見ていてはいけない。それに、水の中で苦しくなった人は、テレビのように大声を出したり、手を振ったりできないことが多いという。だから、静かすぎる人ほど注意して見るようにと、最初の日に教えられた。三十分で必ずほかの人と交代するのも、休むためというより、注意する力がそれ以上続かないからだそうだ。
+一日の最後に、その日のことをノートに書く。私が書いたのは、ほとんど毎日「特に何もありませんでした」という一行だった。つまらない記録だと思っていたら、十年以上働いている先輩が、それを読んで「今日もいい仕事をしたね」と言った。夏の最後の日、私はいつもより少し大きな字で、同じ一行を書いた。
+? 静かすぎる人に注意しなければならないのは、なぜか。
++ 助けが必要でも、声を出せないことが多いから
+- 泳がないで、水の中で休んでいることが多いから = Le texte ne parle pas de gens qui se reposent
+- 声が聞こえないと、どこにいるか分からないから = On surveille avec les yeux : 見る仕事
+- 泳ぎが苦手で、水を怖がっていることが多いから = Ce qui les rend silencieux, c'est le danger : 水の中で苦しくなった人, pas la peur de l'eau
+= 大声を出したり、手を振ったりできないことが多い : dans l'eau, une personne en danger se tait. 〜ほど veut dire ici « plus elle est silencieuse, plus il faut la regarder ».
+? 三十分で交代するのは、何のためか。
++ 見る人の集中が、切れないようにするため
+- 高いいすに長く座って、足が痛くならないようにするため = La chaise est haute, mais personne ne parle de douleur
+- どの監視員も、同じ長さだけ休めるようにするため = 休むためというより : le repos n'est pas la vraie raison
+- 一人の監視員が、同じ所ばかり見ないようにするため = C'est une autre consigne, sans lien avec les trente minutes
+= 注意する力がそれ以上続かないから : après trente minutes, on n'est plus assez attentif.
+? 先輩が「今日もいい仕事をしたね」と言ったのは、なぜか。
++ 何も起こらない一日にするのが、監視員の仕事だから
+- その日のことが、短く分かりやすく書いてあったから = L'éloge porte sur la journée, pas sur le style du cahier
+- 「私」の書いた字が、いつもより大きくて読みやすかったから = Les grandes lettres viennent après, le dernier jour
+- 疲れていても、「私」が最後まで休まず座っていたから = On est remplacé toutes les trente minutes
+= 「特に何もありませんでした」… 「いい仕事をしたね」 : s'il n'y a rien à signaler, c'est que la surveillance a réussi.
+
+# cb-kairanban | lecture_moyenne
+日本に来て三年目に、古い住宅地の家を借りた。ある日、隣の山田さんが、紙をはさんだ板を持ってきた。「回覧板」といって、町のお知らせを読んだら、名前の横に印をつけて、次の家に渡すのだという。
+こんなに時間のかかる方法がまだあるのか、と驚いた。十二軒を回るのに、一週間以上かかることもある。メールなら、一度に全員に送れるのに。
+去年の冬、その板が、一人暮らしの中村さんの所で三日も止まったことがあった。変だと思った山田さんが訪ねてみると、中村さんは熱を出して、起きられなくなっていたそうだ。急がない方法だからこそ、分かることもある。
+今年、町では回覧板をやめて、携帯電話で知らせるという案が出ている。私は仕事で家にいないことが多いから、そのほうが助かる。けれども、中村さんのことを考えると、簡単に賛成とは言えない。来月の集まりまでに答えを出さなければならないのだが、まだ迷っている。
+? 「私」は、回覧板のどんなところに驚いたか。
++ 全部の家に伝わるまで、何日もかかるところ
+- 読んだ後で、名前の横に印をつけるところ = C'est la règle qu'on lui explique, pas ce qui l'étonne
+- 隣の人が、わざわざ説明しに来てくれるところ = Son étonnement porte sur la lenteur
+- 一週間に何度も、町のお知らせが来るところ = 一週間 est la durée du tour, pas la fréquence
+= こんなに時間のかかる方法がまだあるのか : une semaine pour douze maisons.
+? 中村さんが病気だと分かったのは、なぜか。
++ 回覧板が、中村さんの家から先に進まなかったから
+- 熱があると、中村さんが回覧板に書いたから = Rien n'était écrit : la planche ne bougeait plus
+- 「私」が、回覧板を持って中村さんを訪ねたから = C'est Yamada-san qui y est allé
+- 中村さんが、隣の山田さんに電話をしたから = Yamada-san est venu sans avoir été appelé
+= 中村さんの所で三日も止まった… 変だと思った : l'arrêt de la planche a donné l'alerte.
+? 携帯電話で知らせる案について、「私」はどう思っているか。
++ 自分には便利だが、賛成するかどうか決められない。
+- 自分には便利なので、来月の集まりで賛成するつもりだ。 = 簡単に賛成とは言えない : rien n'est décidé
+- お年寄りには難しいので、やめたほうがいい。 = L'âge et la difficulté ne sont pas évoqués
+- 自分は家にいないので、ほかの人に決めてほしい。 = 答えを出さなければならない : il faut donner sa propre réponse
+= そのほうが助かる。けれども… まだ迷っている : c'est pratique, mais l'histoire de Nakamura-san fait hésiter.
+
+# cb-mayou | lecture_moyenne
+旅先で道に迷うと、夫と私のすることは全然違う。夫は立ち止まって、携帯電話の地図を大きくしたり小さくしたりする。私は、いちばん近くにいる人に声をかける。
+夫に言わせると、人の話は当てにならない。「すぐそこです」と言われて、三十分も歩かされたことがあるからだ。私に言わせると、地図はおもしろくない。正しい道は教えてくれるが、それ以外のことは何も教えてくれない。
+去年の秋、海の近くの町で、宿への道が分からなくなった。夫が地図を調べている間に、私は魚屋のおじさんと話していた。おじさんは、宿への近道だけでなく、「今すぐ裏の坂を上がると、夕日がきれいだよ」とも教えてくれた。急いで上がると、海が真っ赤だった。ところが、その後、教わった近道へ行ってみると、工事中で通れない。結局、宿に着けたのは、夫の地図のおかげだった。
+それ以来、我が家の旅では、仕事を分けている。着くための道は夫、寄り道は私の担当だ。
+? 夫は、どうして「人の話は当てにならない」と思っているのか。
++ 近いと言われたのに、実際は遠かったことがあるから
+- 人に教わった近道は、いつも工事中で通れないから = C'est arrivé une fois, l'automne dernier, pas toujours
+- 人に聞いても、道のほかには何も教えてくれないから = C'est ce que sa femme reproche à la carte
+- 知らない人に声をかけて、嫌な顔をされたことがあるから = Le texte ne parle pas d'un mauvais accueil
+= 「すぐそこです」と言われて、三十分も歩かされた : le passif 歩かされた montre qu'il a marché malgré lui. 当てにならない veut dire « on ne peut pas s'y fier ».
+? 海の近くの町で、二人はどうやって宿に着いたか。
++ 夫が調べた道を通って行った。
+- 魚屋のおじさんに教わった近道を通って行った。 = Ce raccourci était fermé : 工事中で通れない
+- 裏の坂を上がって、そのまま宿まで行った。 = La pente a servi à voir le coucher de soleil
+- 魚屋のおじさんに、宿の前まで案内してもらった。 = Il a donné des indications, sans les accompagner
+= 宿に着けたのは、夫の地図のおかげ : c'est la carte qui les a menés à bon port.
+? 「仕事を分けている」とは、どうすることか。
++ 夫が目的地までの道を調べ、妻が途中の楽しみを見つける。
+- 夫が近くの人に道を聞き、妻がそれを地図で確かめる。 = Les rôles sont inversés
+- 夫が旅行の計画を立て、妻が泊まる宿を探して決める。 = On parle du chemin, pas des préparatifs
+- 夫が行きの道を調べ、妻が帰りの道を人に聞く。 = Le partage n'est pas entre l'aller et le retour
+= 着くための道は夫、寄り道は私 : 寄り道, c'est le détour que l'on fait en route pour le plaisir.
+
+# cb-toranpetto | lecture_moyenne
+中学校の音楽部で、私に渡されたトランペットは、とても古かった。ケースを開けると、ふたの裏に紙がはってある。これまでにこの楽器を使った、十二人の名前だった。横には、一言ずつ書いてある。「三番のボタンが固い。特に冬」「落としました。ごめんなさい」「いい音が出るまで、二年かかった」。
+友達の新しい楽器がうらやましかった私も、つい笑ってしまった。確かに、三番のボタンは固かった。横のほうに、少しへこんだ所もある。犯人は、八人目の人らしい。そこに手が触れるたびに、会ったこともないその人の、あわてた顔が浮かんだ。うまく吹けない日は、「二年かかった」という字を見てから、もう一度練習した。
+卒業の日、私は十三人目の名前を書いた。
+あれから二十年。この春、同じ中学校に入っためいから、電話があった。「私のトランペット、すごく古いの。変な紙までついてるんだよ。」私は「へえ」とだけ答えた。その紙をよく見れば、いつか気がつくだろう。
+? 「犯人」とは、どんな人か。
++ 楽器を落として、傷をつけた人
+- 三番のボタンを、固くした人 = Le bouton est dur, mais personne ne s'en accuse
+- ふたの裏に、初めて紙をはった人 = Le texte ne dit pas qui a commencé la liste
+- いい音が、なかなか出せなかった人 = C'est un autre message de la liste
+= 少しへこんだ所… 「落としました。ごめんなさい」 : la bosse vient de cette chute. Le mot 犯人, « coupable », est employé pour rire.
+? 紙を読んでから、「私」はどうなったか。
++ 前に使った人たちを、身近に感じるようになった。
+- 友達のような新しい楽器が、もっと欲しくなった。 = L'envie passe quand le papier fait rire
+- 楽器を大切にしない人に、腹が立つようになった。 = La chute fait sourire, sans colère
+- 紙に書く言葉を考えて、練習に集中できなくなった。 = Au contraire, le papier donne envie de s'entraîner
+= 会ったこともないその人の、あわてた顔が浮かんだ : on imagine ces inconnus, et leurs mots encouragent.
+? 「いつか気がつくだろう」とあるが、めいは、何に気がつくのか。
++ 「私」が、昔、同じ楽器を使っていたこと
+- 自分の楽器が、友達のより古いこと = Elle le sait déjà : すごく古いの
+- ケースのふたに、紙がはってあること = Elle vient justement d'en parler
+- いい音が出るまでに、時間がかかること = Cela ne répond pas au « へえ » du téléphone
+= 私は十三人目の名前を書いた : le nom est sur la liste, il suffit de bien la lire.
+
+# cb-kyuushoku | lecture_moyenne
+私は小学校で、給食のメニューを考える仕事をしている。毎日、残った食べ物の重さを調べるのだが、去年の六月、気になることがあった。五年生だけ、木曜日に残る量がとても多いのだ。
+木曜日の料理が、五年生の口に合わないのだろうか。そう思って、人気のあるカレーやハンバーグを出してみたが、結果はほとんど同じだった。休んだ子が多いのかとも考えた。しかし、人数はほかの日と変わらない。
+ある木曜日、教室へ行ってみて、やっと分かった。給食の時間になっても、半分の子がまだ着がえている。すぐ前の授業が、プールだったのである。食べ始めるのが十五分も遅れ、片付けの時間が来ても、みんなまだ口を動かしていた。
+先生方にお願いして、授業の順番を変えてもらうと、次の週から、残る量はほかの日と同じになった。私は、数字と皿の上ばかり見ていた。それを食べる子供たちが、どんな一日を過ごしているのかを、考えていなかったのだ。
+? 木曜日にカレーやハンバーグを出したのは、なぜか。
++ 残す理由は、料理の好き嫌いだと思ったから
+- 子供たちに、もっと出してほしいと頼まれたから = Ce sont des plats aimés, mais personne n'a rien demandé
+- 泳いだ後は、おなかがすくだろうと思ったから = La piscine n'a été découverte que plus tard
+- 短い時間でも、食べやすい料理だと思ったから = Le manque de temps n'était pas encore connu
+= 口に合わないのだろうか : 口に合う veut dire « être à son goût ». La première idée était une question de goût.
+? 五年生が木曜日に給食をたくさん残したのは、なぜか。
++ 食べる時間が、足りなかったから
+- 休んだ子の分が、残っていたから = 人数はほかの日と変わらない : pas plus d'absents
+- 泳いで疲れて、食べたくなかったから = À la fin, ils mangeaient encore : まだ口を動かしていた
+- 早く片付けて、遊びに行きたかったから = Au contraire, ils n'avaient pas fini à l'heure de ranger
+= 食べ始めるのが十五分も遅れ : après la piscine, il fallait encore se changer.
+? 筆者は、どんなことを反省しているか。
++ 食べる子供たちの様子に、目を向けなかったこと
+- 残った食べ物の量を、正しく調べなかったこと = Les chiffres étaient justes, mais ne suffisaient pas
+- 先生に相談しないで、授業の順番を変えたこと = 先生方にお願いして : les professeurs ont été consultés
+- 子供の好きな料理を、あまり出さなかったこと = Les plats aimés n'ont rien changé
+= どんな一日を過ごしているのかを、考えていなかった : l'explication était dans la journée des enfants, pas dans l'assiette.
+
+# cb-gokai | lecture_moyenne
+私のアパートには、エレベーターがない。部屋は五階だ。家賃が安いのは、もちろんそのためである。
+部屋まで、階段は七十二段ある。ここに住み始めてから、生活が少し変わった。米は十キロではなく、二キロずつ買う。出かける前には、かばんの中を二回確かめる。財布を忘れたと道で気がついたら、もう一度七十二段だからだ。
+遊びに来た友人は、まず床に座り込む。そして、十分ほどすると、窓の外を見て、「ここ、いい所だね」と言う。だれが来ても同じなのが不思議だ。見えるのは、普通の町の屋根だけなのに。苦労して上がってきた後だと、景色まで違って見えるのかもしれない。
+先月、給料が上がって、もっと便利な部屋にも住めるようになった。いくつか見に行ったが、結局、どこにも申し込まなかった。同僚には「足が強くなるから」と説明している。本当は、七十二段を上がって、自分のドアを開けるときの、あの気分をなくしたくないのだ。
+? 筆者が、出かける前にかばんを二回確かめるのは、なぜか。
++ 忘れ物を取りに戻るのが、大変だから
+- 重いかばんを持って、階段を下りたくないから = Le poids concerne le riz, pas le sac
+- 道で財布を落としたことが、何度もあるから = Il s'agit d'un oubli à la maison, pas d'une perte
+- 買い物に行く回数を、少なくしたいから = Avec du riz acheté deux kilos à la fois, on y va plutôt plus souvent
+= もう一度七十二段だから : un oubli oblige à remonter tout l'escalier.
+? 友人たちが「ここ、いい所だね」と言うのを、筆者はどう考えているか。
++ 階段で疲れた後だから、そう見えるのだろう。
+- 景色が特別にきれいだから、そう思うのだろう。 = 普通の町の屋根だけ : la vue est ordinaire
+- 筆者に悪いと思って、ほめてくれるのだろう。 = Le texte ne parle pas de politesse
+- 家賃が安いと知って、うらやましいのだろう。 = Les amis parlent de l'endroit, pas du loyer
+= 苦労して上がってきた後だと、景色まで違って見える : l'effort change le regard.
+? 筆者が今の部屋に住み続ける本当の理由は、何か。
++ 上まで上がって部屋に着いたときの気持ちが、好きだから
+- 毎日階段を使って、足を強くしたいと思っているから = C'est la réponse donnée aux collègues, pas la vraie
+- 給料が上がっても、便利な部屋の家賃は払えないから = もっと便利な部屋にも住めるようになった
+- ほかの部屋を見に行く時間が、なかなか取れないから = Plusieurs logements ont été visités
+= 本当は… あの気分をなくしたくない : 本当は annonce la vraie raison, après celle qu'on donne aux autres.
+
+# cb-teinen | lecture_moyenne
+四十年勤めた会社を辞めて、いちばん困ったのは、自己紹介だった。それまでは、名刺を一枚渡せば済んだ。会社の名前と「部長」という字が、私の代わりに話してくれたのである。
+妻にすすめられて、料理教室に入った。最初の日、一人ずつ自己紹介をすることになり、私は会社の話を長々としてしまった。みんな静かに聞いてくれたが、質問は一つも出なかった。次の人は、こう言った。「小川です。卵焼きが、いつも真っ黒になります」。みんなが笑い、「火が強いんじゃないですか」「砂糖の入れすぎでは」と、すぐに声が上がった。
+半年たった今、教室で私の会社の名前を覚えている人は、たぶん一人もいない。私は「玉ねぎで必ず泣く木村さん」と呼ばれている。初めてそう呼ばれた日、家に帰って妻に話すと、「いい名刺ができたわね」と笑われた。確かに、これなら、なくす心配もない。
+? 「私の代わりに話してくれた」とは、どういうことか。
++ 名刺を見せれば、自分がどんな人か伝わった。
+- 会社の部下が、いつも自分を紹介してくれた。 = Ce n'est pas une personne qui parle, c'est la carte
+- 名刺を渡すと、相手が先に自己紹介をしてくれた。 = La carte parle de lui, pas de l'autre
+- 会社の名前を言えば、名刺を渡さなくても済んだ。 = Au contraire, il suffisait de donner la carte
+= 名刺を一枚渡せば済んだ : 〜ば済む veut dire « il suffit de ». La carte disait tout à sa place.
+? 小川さんが自己紹介をすると、教室はどうなったか。
++ うまくいかない原因について、みんなが話し始めた。
+- みんなが静かに聞いていて、質問は出なかった。 = C'est ce qui s'est passé après la présentation de Kimura-san
+- 先生が、卵焼きの上手な作り方を見せてくれた。 = Ce sont les élèves qui réagissent
+- みんなが、自分の料理の失敗を順番に話した。 = Ils donnent leur avis sur l'omelette d'Ogawa-san
+= 「火が強いんじゃないですか」「砂糖の入れすぎでは」 : chacun cherche pourquoi l'omelette brûle.
+? 妻は、何のことを「いい名刺」と言ったのか。
++ 教室の人たちがつけた、「私」の呼び方
+- 料理教室で新しく作った、「私」の名刺 = Aucune vraie carte n'a été faite
+- 会社で部長だったという、「私」の昔の仕事 = Au cours, personne ne s'en souvient
+- 半年で上手になった、「私」の料理の技術 = Le texte ne dit pas que sa cuisine est meilleure
+= 「玉ねぎで必ず泣く木村さん」 : ce surnom le présente mieux que son ancien titre.
+
+# cb-shoubousho | lecture_moyenne
+消防署で、一一九番の電話を受ける仕事をしている。電話が鳴ると、まず「火事ですか、救急ですか」と聞き、次に「場所はどこですか」と聞く。この順番は、いつも同じだ。
+かけてくる人の多くは、ひどくあわてている。「父が倒れたんです。頭を打って…」と、起きたことを先に話そうとする。それを止めて場所を聞くので、怒り出す人もいる。だが、電話が途中で切れても、場所さえ分かっていれば、車を出せる。くわしい話は、車が走り始めてからでも聞けるのだ。
+困るのは、自分がどこにいるか分からない人だ。旅行中なら、しかたがない。そんなとき、私は「近くに自動販売機はありませんか」と聞く。飲み物が欲しいわけではない。機械には、たいてい、その場所の住所を書いた紙がはってあるからだ。
+私は、できるだけゆっくり話すようにしている。不思議なもので、こちらがゆっくり話すと、相手の声も落ち着き、かえって早く伝わる。急いでいるときほど、急がないほうがいいこともある。
+? 電話で怒り出す人がいるのは、なぜか。
++ 何があったかを、すぐに聞いてもらえないから
+- 電話が、話の途中で切れてしまうから = 電話が途中で切れても : c'est seulement une possibilité
+- 車が出るまでに、長い時間がかかるから = Demander le lieu permet justement de partir vite
+- 近くの自動販売機を、探させられるから = Cette question ne sert que si l'on ne sait pas où l'on est
+= それを止めて場所を聞く : on interrompt leur récit. それ désigne ce qu'ils voulaient raconter.
+? 「近くに自動販売機はありませんか」と聞くのは、何のためか。
++ 電話をかけた人が今いる場所を、確かめるため
+- 電話をかけた人に、少し落ち着いてもらうため = Pour cela, on parle lentement
+- 倒れた人に、冷たい水を飲ませるため = 飲み物が欲しいわけではない : la boisson n'a rien à voir
+- 車を止める場所を、前もって決めておくため = Le texte ne parle pas de se garer
+= その場所の住所を書いた紙がはってある : 〜わけではない corrige ce que l'on pourrait croire.
+? 筆者は、急いでいる人と話すとき、どうするのがいいと考えているか。
++ ゆっくり話して、必要なことから順番に聞くのがいい。
+- 相手に合わせて、短い時間で速く話すのがいい。 = C'est l'inverse : できるだけゆっくり話す
+- 話を止めないで、起きたことを全部聞くのがいい。 = On demande d'abord le lieu, les détails après
+- 場所が分かったら電話を切って、車を出すのがいい。 = On continue à écouter pendant que le véhicule roule
+= できるだけゆっくり話す… 急いでいるときほど、急がないほうがいいこともある : on parle lentement, et on demande d'abord le lieu. 〜ほど veut dire ici « plus on est pressé, plus… ».
+
+# cb-omiyage | lecture_moyenne
+日本で働き始めてから、国に帰るたびに、お土産に悩む。初めの年は、デパートで、花の形の高いお菓子を買った。母は「きれいだね」と写真をとり、棚に飾った。もったいなくて、だれも手を出せなかったらしい。次に帰ったとき、お菓子はまだそこにあった。もちろん、もう食べられなかった。
+二年目は、姉の娘に、よく消える消しゴムを買った。こちらは大変喜ばれた。学校へ持っていくと、友達が次々に借りに来て、一週間で半分になってしまったそうだ。
+去年は忙しくて、何も買えなかった。代わりに、駅でとった短いビデオを見せた。係の人たちが、電車の中を、あっという間に掃除する様子だ。父は三回も見て、近所の人まで呼んできた。
+父が知りたかったのは、日本の珍しい物より、子供が毎日どんな町で暮らしているかだったのかもしれない。今年は、家から会社までの道をビデオにとって、持って帰るつもりだ。高いお菓子の売り場には、たぶん寄らない。
+? 初めの年のお土産は、どうなったか。
++ 大切にされすぎて、食べられないままだった。
+- 写真をとってから、家族みんなで分けて食べた。 = Photo oui, mais personne n'y a touché
+- 国の家族の口に合わなくて、残されてしまった。 = Personne ne l'a goûté
+- 高い物を買ったと、母にしかられてしまった。 = Sa mère l'a trouvé joli
+= もったいなくて、だれも手を出せなかった : trop beau pour être mangé. 手を出す veut dire ici « y toucher ».
+? 消しゴムが「一週間で半分になってしまった」のは、なぜか。
++ ほかの子供たちにも、使われたから
+- 友達に、半分切ってあげたから = Les amis l'empruntaient : 借りに来て
+- 毎日、家で熱心に勉強したから = Le texte ne parle que de l'école et des amis
+- 安い物で、すぐに壊れたから = Au contraire, la gomme marchait très bien
+= 友達が次々に借りに来て : tout le monde voulait l'essayer.
+? 筆者は、父がビデオを喜んだのはなぜだと考えているか。
++ 子供の普段の生活に、興味があったから
+- 日本の珍しい物を見るのが、好きだったから = 珍しい物より : ce n'est pas l'essentiel
+- 近所の人に、日本の電車を自慢したかったから = Il a appelé les voisins, mais la raison est ailleurs
+- 掃除の仕方を、自分の仕事に使いたかったから = Le texte ne parle pas du travail du père
+= 子供が毎日どんな町で暮らしているか : AよりB, c'est B qui compte.
+
+# cb-naze | lecture_moyenne
+三歳になったころ、娘は一日中「なんで？」と聞くようになった。なんで月はついてくるの。なんで魚は目を閉じないの。なんで大人は「いただきます」を小さい声で言うの。
+答えられないことばかりで、夕方には、私も妻もくたくたになった。そこで、台所にノートを置き、聞かれたことをそのまま書くことにした。「忘れないように書いておくね」と言うと、娘は満足して、また遊びに行く。ほしいのは答えではなく、だれかがちゃんと受け止めてくれることだったらしい。
+娘は八歳になり、このごろは、分からないことがあると、一人で本を調べている。先日、二人で古いノートを開いてみた。月のことも、魚のことも、もう知っていると言う。ところが、「いただきます」のところで、娘の手が止まった。「これ、まだ分からない。お父さんは？」
+私にも分からなかった。その日の夕飯から、うちでは三人とも、大きな声で言っている。ノートの答えのところは、まだ空いたままだ。
+? 「私」がノートを使い始めたのは、なぜか。
++ 質問が多すぎて、答えきれなかったから
+- 娘に、字を書く練習をさせたかったから = C'est le parent qui écrit
+- 娘が、同じことを何度も聞いてきたから = Les questions sont toutes différentes
+- 後で娘に、本で調べさせるつもりだったから = Elle le fait à huit ans, mais ce n'était pas prévu
+= 答えられないことばかりで… くたくたになった : くたくた, c'est être épuisé.
+? ノートに書くと、娘が満足したのは、なぜだと「私」は考えているか。
++ 自分の質問を、大事にしてもらえたから
+- 次の日に、答えを教えてもらえるから = ほしいのは答えではなく : elle n'attendait pas la réponse
+- 質問が終わって、やっと遊びに行けるから = Elle retourne jouer parce qu'elle est contente, pas l'inverse
+- 前に聞いたことを、読み返せるから = Ils ne le relisent que des années plus tard
+= だれかがちゃんと受け止めてくれること : 受け止める, c'est accueillir ce que dit l'autre.
+? 古いノートを見た後、家族はどうしたか。
++ 理由は分からないが、「いただきます」の言い方を変えた。
+- 「いただきます」の理由を調べて、ノートに答えを書いた。 = 空いたまま : la réponse n'est toujours pas écrite
+- 「いただきます」を、前より小さい声で言うようにした。 = C'est l'inverse : 大きな声で
+- 「なんで」と思ったことを、またノートに書き始めた。 = Le texte ne parle pas d'un nouveau cahier
+= 三人とも、大きな声で言っている : faute d'explication, ils ont changé leur habitude.
+
+# cb-nurikae | lecture_moyenne
+中山さんの仕事は、橋に色を塗ることだ。海の上にかかる、長さが一キロもある大きな橋である。海の風には塩が入っているので、何もしないでおくと、橋の鉄はすぐに弱くなってしまう。
+端から端まで塗るのに、四年かかる。ところが、やっと塗り終わるころには、最初に塗った所が、もう古くなっている。だから、休む間もなく、また初めに戻る。中山さんは、この橋を五回塗った。
+「終わりがなくて、いやになりませんか」と聞くと、中山さんは首を振った。「前に塗った所に、また会えるのがいいんです。ここは急いだな、ここは丁寧だな、と見れば分かります。四年前の自分に、しかられたり、ほめられたりしていますよ。」
+中山さんは、休みの日にも、家族を車に乗せて、この橋を渡る。真ん中まで来ると、必ず窓の外をちらっと見るそうだ。塗るたびに、小さく日にちを書いておく所があるのだ。車からは、もちろん見えない。「次に来る自分に、よろしくと言っているんです」と、中山さんは少し恥ずかしそうに笑った。
+? 橋に色を塗るのは、何のためか。
++ 海の風から、橋を守るため
+- 船から、橋がよく見えるようにするため = Aucun bateau dans le texte : la peinture protège, elle ne signale rien
+- 橋を渡る車が、すべらないようにするため = On peint contre le sel, qui abîme le fer, pas pour les voitures
+- 古くなった橋を、新しく見せるため = Ce n'est pas une question d'apparence : sans peinture, le fer devient fragile (弱くなってしまう)
+= 塩が入っているので… 橋の鉄はすぐに弱くなってしまう : la peinture protège le fer du sel.
+? 「また初めに戻る」とあるが、なぜか。
++ 全部塗るまでの間に、先に塗った所が古くなるから
+- 前に急いで塗った所を、丁寧に直すように言われるから = Personne ne le demande, c'est une remarque sur son propre travail
+- 四年ごとに、橋を違う色に変えることになっているから = Le texte ne parle pas de changer de couleur
+- 書いておいた日にちが、消えてしまうから = La date n'est pas la raison du travail
+= 最初に塗った所が、もう古くなっている : quand on arrive au bout, le début est à refaire.
+? 「四年前の自分に、しかられたり、ほめられたりしていますよ」とは、どういうことか。
++ 自分の昔の仕事を見て、よい所も悪い所も分かる。
+- 昔、先輩に注意されたことを、思い出しながら塗る。 = 自分に : le juge, c'est soi-même, pas quelqu'un d'autre
+- 前より上手になったことを、家族に見てもらう。 = La famille est dans la voiture, sans juger la peinture
+- 同じ仕事を続けるかどうか、四年ごとに迷っている。 = À la question sur la lassitude, la réponse est non
+= ここは急いだな、ここは丁寧だな : 〜たり〜たり énumère les deux réactions devant l'ancien travail.
+
+# cb-ryoushi | lecture_moyenne
+父の船で漁師の仕事を始めて、六年になる。海に出なければ、魚はとれず、お金にもならない。だから、若い私は、少しぐらい風が強くても、船を出したかった。
+毎朝四時、父は港の端に立つ。空と波を見て、「出る」か「出ない」かを決める。「出ない」と言った日に、海が一日中静かだったこともある。魚をたくさん積んで帰ってくるほかの船を見て、私は何度も悔しい思いをした。それでも、父は「今日は外れたな」と笑うだけだ。そして、道具を直し、エンジンを開けて、油で真っ黒になっている。
+去年の春、父が足をけがして、三か月、私が一人で決めることになった。港の端に立って、初めて分かった。「出る」と言うのは簡単だ。だが、周りの船が出ていく中で、「出ない」と言うには、勇気がいる。三か月の間に、私は十一回、「出ない」と言った。そのうち四回は、外れた。父にそう話すと、うれしそうに「まあまあだな」と言った。
+? 「悔しい思いをした」とあるが、なぜか。
++ 出てもよかった日に、海に出なかったから
+- 船を出したのに、魚が少ししかとれなかったから = Ces jours-là, leur bateau est resté au port
+- 風が強い日に、自分だけ港に残されたから = La mer était calme, et le père restait aussi
+- 父に、仕事が下手だと笑われたから = Le père rit de sa propre erreur
+= 「出ない」と言った日に、海が一日中静かだった : les autres sont revenus avec du poisson, pas eux.
+? 海に出ない日、父は何をしているか。
++ 道具や船の手入れをしている。
+- 港の端で、一日中、波を見ている。 = C'est à quatre heures du matin, pour décider
+- ほかの船に乗って、手伝っている。 = Les autres bateaux sortent sans lui
+- 家で、けがをした足を休めている。 = La blessure date du printemps dernier seulement
+= 道具を直し、エンジンを開けて : il prépare la prochaine sortie.
+? 一人で決めるようになって、「私」が分かったことは何か。
++ 海に出ないと決めるほうが、難しい。
+- 父の決め方は、外れることが多すぎる。 = Ce n'est pas une critique, on se trompe aussi en décidant seul
+- 周りの船と同じようにすれば、間違いない。 = Le courage, c'est justement de ne pas les suivre
+- 一人で海に出るのは、思ったより簡単だ。 = 簡単 parle de dire « on sort », pas de sortir seul
+= 「出ない」と言うには、勇気がいる : 勇気がいる veut dire « il faut du courage ».
+
+# lb-hougen | lecture_longue
+東京の大きな病院で五年働いた後、私は、山に囲まれた小さな町の病院に移った。看護師が足りないと聞き、役に立てるだろうと思ったのだ。技術には自信があった。
+最初の週のことである。八十二歳の森さんに「具合はいかがですか」と聞くと、「今日は、えらいわ」という答えが返ってきた。歩く練習を始めたばかりだったので、私は「ええ、本当にえらいですね。毎日頑張っていますからね」とほめた。森さんは何か言いたそうだったが、黙って横になった。しばらくして熱を測ると、三十八度もあった。この辺りでは、「えらい」は「体がつらい」という意味だったのである。
+私は青くなった。いくら技術があっても、これでは看護師とは言えない。その日から、ポケットに小さなノートを入れ、知らない言葉を聞くたびに書くことにした。先生は、入院しているお年寄りたちだ。
+おもしろいことに、教える側になると、みんなの声が大きくなった。いつも食事を残していた人が、昔の言葉を教えながら、全部食べるようになった。「孫はもう、こんな言葉を使わないからね」と、少し寂しそうに言いながら、次の日には、新しい言葉を三つも用意して待っている人もいた。
+やがて、森さんが退院する日が来た。荷物を持って玄関まで一緒に歩きながら、私は「えらくないですか」と聞いた。森さんは目を丸くして、それから大きな声で笑った。「もう、この町の人だねえ。」
+東京にいたころの私は、どうすれば患者に上手に説明できるか、そればかり考えていた。今は、口を開く前に、まず耳を使う。ノートは、もうすぐ三冊目になる。
+? 「私は青くなった」とあるが、なぜか。
++ 患者が苦しんでいるのに、気づかなかったから
+- 患者に、頑張っていないと言ってしまったから = Au contraire, c'était un compliment
+- 患者が、歩く練習をやめると言い出したから = Mori-san s'est recouché sans rien dire
+- 患者に、熱を測るのが遅いと怒られたから = Mori-san est resté silencieux
+= 「えらい」は「体がつらい」という意味だった : « je me sens mal », et la réponse a été un compliment.
+? 言葉を教えるようになって、お年寄りたちはどうなったか。
++ 前より元気になって、教えるのを楽しみにするようになった。
+- 昔の言葉を思い出して、食事が進まなくなった。 = C'est l'inverse : 全部食べるようになった
+- 家に来た孫たちにも、昔の言葉を教え始めた。 = Les petits-enfants ne les emploient plus, c'est tout
+- 「私」のために、東京の言葉で話すようになった。 = C'est l'inverse : ils enseignent les mots de la région
+= みんなの声が大きくなった… 用意して待っている : devenir professeur leur redonne de l'énergie.
+? 退院の日に、森さんが笑ったのは、なぜか。
++ 「私」が、この町の言葉を正しく使ったから
+- 「私」が、また言葉の意味を間違えたから = Cette fois, le mot est bien employé
+- 「私」に、よく頑張ったとほめられたから = C'est le sens de Tokyo, pas celui de cette question
+- 荷物を持ってもらえて、うれしかったから = La réponse de Mori-san parle de la ville, pas des bagages
+= 「もう、この町の人だねえ」 : « えらくないですか » veut dire ici « ce n'est pas trop dur ? », dans le parler local.
+? 今の「私」が、仕事でいちばん大切にしていることは何か。
++ 相手の言うことを、よく聞くこと
+- 病気について、上手に説明すること = C'était la priorité à Tokyo
+- 新しい技術を、早く身につけること = La technique ne suffisait pas
+- 町の言葉を、多くの人に広めること = Le carnet sert à comprendre les patients
+= 口を開く前に、まず耳を使う : écouter avant de parler.
+
+# lb-kapuseru | lecture_longue
+二十年前に埋めた箱を開けるから来ないか、と小学校の同級生から連絡があった。六年生のとき、三十二歳の自分に手紙を書いて、学校の庭に埋めたのだという。何を書いたのか、私は全く思い出せなかった。
+当日、集まったのは、三十人のうち十四人だった。土の中から箱が出てくると、みんな子供のように自分の封筒を探した。「『サッカー選手になっていますか』だって」「私のは『犬を十匹飼ってください』だよ」。あちこちで笑い声が上がった。
+私の封筒には、小さな紙が一枚入っているだけだった。「特に聞きたいことはありません。元気ならいいです。」友人たちは大笑いしたが、私は、少しがっかりした。夢のない子供だったのだな、と思ったのだ。
+すると、髪がすっかり白くなった先生が、隣に来て言った。「それは、時間がかかったんだよ。みんなが帰った後も、一人で教室に残っていてね。二時間考えて、やっとその二行を書いたんだ。」
+帰りの電車で、私はもう一度、紙を開いてみた。そういえば、あのころの私は、長い入院から学校に戻ったばかりだった。体育の時間は、いつも窓から友達を見ていた。だとすると、これは、夢のない言葉ではない。あの子が、何よりも強く願っていたことなのだ。
+今の私は、有名でも金持ちでもない。毎日同じ電車に乗って、これでいいのだろうかと思う夜もある。けれども、この二十年、大きな病気は一度もしていない。もし返事が書けるなら、二時間もかからないだろう。「はい、元気です。」それだけで、あの子は喜んでくれるはずだ。
+? 封筒の中の紙を見て、「私」ががっかりしたのは、なぜか。
++ 将来の希望が、何も書かれていないと思ったから
+- 子供のころの夢が、かなっていないと分かったから = Aucun rêve n'était écrit sur ce papier
+- 自分の封筒だけ、なかなか見つからなかったから = L'enveloppe était bien là, c'est son contenu qui déçoit
+- 自分の字が下手だと、友人たちに笑われたから = On rit du message, pas de l'écriture
+= 夢のない子供だったのだな : c'est la première impression, corrigée ensuite.
+? 先生の話から、どんなことが分かったか。
++ 「私」は、よく考えてから、短い文を書いた。
+- 「私」は、早く帰りたくて、短い文を書いた。 = 一人で教室に残っていて : c'était le dernier élève en classe
+- 「私」は、先生に言われて、文を短く直した。 = Le professeur n'a rien demandé de tel
+- 「私」は、書けなくて、先生に手伝ってもらった。 = Deux heures de réflexion, mais sans aide
+= 二時間考えて、やっとその二行を書いた : やっと montre l'effort derrière ces deux lignes.
+? 「あの子が、何よりも強く願っていたこと」とは何か。
++ 病気をしないで暮らすこと
+- サッカー選手になること = C'est la lettre de quelqu'un d'autre
+- 友達とまた会えること = La réunion n'est pas ce que demande le papier
+- 早く学校に戻れること = Le retour à l'école avait déjà eu lieu : 戻ったばかり
+= 「元気ならいいです」… 長い入院 : après l'hôpital, la santé était le plus grand souhait. あの子 désigne l'enfant d'autrefois.
+? 今の生活について、「私」はどう思っているか。
++ 特別なことはなくても、子供のころの願いはかなっている。
+- 有名にはなれなかったので、子供のころの自分に申し訳ない。 = あの子は喜んでくれるはず : l'enfant serait content
+- 毎日同じことばかりなので、新しい夢を探さなければならない。 = Le doute existe, mais la conclusion est paisible
+- 仕事が忙しすぎるので、いつか病気になるかもしれない。 = Aucune inquiétude de ce genre dans le texte
+= この二十年、大きな病気は一度もしていない… 「はい、元気です」 : la réponse est oui.
+
+# lb-chizu | lecture_longue
+私の高校では、毎年、二年生が町の安全地図を作る。危ない場所に赤い印をつけて、駅にはってもらうのだ。去年の地図を少し直せば終わる楽な宿題だ、と先輩から聞いていた。
+ところが、今年は先生が条件をつけた。「自分たちだけで歩かないこと。必ず、町のだれかと歩きなさい。」つえをついたおじいさん、日本語があまり読めない留学生、赤ちゃんを連れたお母さん。くじを引いた結果、私たちの相手は、五歳の健太君に決まった。
+正直に言うと、外れだと思った。五歳の子に、どこが危ないかなど、説明できるわけがない。思ったとおり、健太君は、虫を見つけると座り込み、水たまりがあれば必ず入る。三百メートル進むのに、四十分もかかった。
+ある角まで来たとき、健太君が急に私の手を強く握った。「ここ、嫌い。車、見えないもん。」変だな、と思った。私には、向こうから来る車がよく見えていたからだ。しゃがんでみて、驚いた。店の前に並んだ、私の胸ぐらいまでの植木がじゃまで、道が全く見えない。ということは、運転している人からも、この子は見えないのだ。「車に注意」という看板は、ずっと上のほうにあった。
+発表の日、六つの班の地図を並べてみた。同じ町を歩いたのに、赤い印の場所は、ばらばらだった。「それで、どれが正しいんですか」と一人が聞くと、先生は笑って、「どれだと思う？」と言っただけだった。
+私たちは話し合って、六枚を全部、駅にはってもらうことにした。一枚にまとめたほうが見やすい、という意見もあった。でも、それでは、だれにとって危ないのかが消えてしまう。私の班の地図には、大きく「五歳の町」と書いてある。
+? 今年の宿題は、去年までとどこが違うか。
++ 町の人と一緒に調べなければならない。
+- 去年の地図を直して作らなければならない。 = C'était justement la façon de faire d'avant
+- できた地図を駅にはってもらわなければならない。 = Cela se fait chaque année
+- くじで決めた場所だけを調べなければならない。 = Le tirage au sort désigne la personne, pas le lieu
+= 「必ず、町のだれかと歩きなさい」 : c'est la nouvelle condition du professeur.
+? 「外れだと思った」とあるが、なぜか。
++ 小さい子では、宿題の役に立たないと思ったから
+- 小さい子は、知らない人とは話さないと思ったから = Le doute porte sur ce qu'un enfant sait expliquer, pas sur sa timidité
+- 小さい子と歩くと、事故が起きると思ったから = Le doute porte sur ses explications, pas sur un accident
+- 小さい子は、自分たちを怖がると思ったから = Kenta serre au contraire la main
+= どこが危ないかなど、説明できるわけがない : 〜わけがない veut dire « c'est impossible que ». 外れ, c'est le mauvais numéro au tirage.
+? 角のところで、「私」はどんなことに気がついたか。
++ 子供の目の高さからは、車が見えないこと
+- 運転している人から、看板が見えないこと = La personne au volant ne voit pas l'enfant
+- 植木の前に、車がよく止まること = Les plantes cachent la route, aucune voiture n'est arrêtée là
+- 健太君が、車の音をとても怖がること = Kenta parle de voir, pas d'entendre
+= しゃがんでみて、驚いた… 道が全く見えない : en s'accroupissant, on voit comme un enfant de cinq ans.
+? 地図を一枚にまとめなかったのは、なぜか。
++ 危ない場所は人によって違うと、伝えたかったから
+- どの班の地図が正しいか、最後まで決まらなかったから = Le but n'est plus d'en choisir une seule
+- 一枚にまとめると、印が多くて見にくくなるから = Certains disaient qu'une seule carte serait plus lisible
+- 六つの班が、それぞれ別の町を調べてきたから = 同じ町を歩いたのに : c'était la même ville
+= だれにとって危ないのかが消えてしまう : 〜にとって veut dire « du point de vue de ».
+
+# lb-udon | lecture_longue
+うちは、祖父が始めたうどん屋である。三年前に父が病気をして、会社員だった私が店に入った。父は元気になったが、もう一日中立っていることはできない。
+父のノートには、スープの作り方が、何グラム、何分と、細かく書いてあった。私は、一グラムも違わないように作った。それなのに、昔からの客に「何か違うね」と言われる。はっきり文句を言ってくれる人は、まだいい。いちばんつらかったのは、黙って食べ、黙って帰り、二度と来ない人がいることだった。
+水が悪いのか、なべが古いのか。半年調べても分からず、とうとう父に、目の前で作ってもらうことにした。父は、ノートを開きもしない。スープに使う魚を少し口に入れて、「今年のは味が弱いな」と言うと、書いてある量よりずっと多く入れた。
+「ノートと違うじゃないか」と私が言うと、父は不思議そうな顔をした。「それは十年前の数字だよ。魚もしょうゆも、毎年変わる。客だって年を取る。じいさんが作ったとおりにしていたら、とっくに店はつぶれていたさ。」
+店の前の看板には、「昔から変わらない味」と書いてある。なんだ、うそだったのか、と私は笑ってしまった。だが、考えてみると、うそではない。客に「変わらない」と思ってもらうために、父は毎日、少しずつ変えていたのだ。
+私は今、自分のノートを作っている。数字の横には、日にちと天気、その日の魚の味も書く。いつか店に入るだれかに渡すとき、最初に言う言葉は、もう決めてある。「このとおりに作るなよ。」
+? 店に入ったばかりのころ、「私」がいちばんつらかったことは何か。
++ 何も言わないまま、客が来なくなること
+- 昔からの客に、大きな声で文句を言われること = はっきり文句を言ってくれる人は、まだいい
+- 父の体が弱くて、仕事を教えてもらえないこと = Le père va mieux et finit par montrer comment faire
+- 一日中立ったまま、働かなければならないこと = C'est le père qui ne peut plus rester debout
+= 黙って帰り、二度と来ない人がいる : sans reproche, impossible de comprendre l'erreur.
+? 父が、ノートの量より多く魚を入れたのは、なぜか。
++ その年の魚の味に、合わせたから
+- 自分で書いた数字を、忘れていたから = Il sait que ce sont des chiffres d'il y a dix ans
+- 客に、もっと濃い味を頼まれたから = Aucun client ne l'a demandé
+- 祖父が作った味に、戻したかったから = Il dit que cette recette aurait coulé la boutique
+= 「今年のは味が弱いな」 : il goûte d'abord, puis il corrige la quantité.
+? 「うそだったのか」とあるが、「私」は、何を「うそ」だと思ったのか。
++ 看板に、味は同じだと書いてあること
+- ノートに、細かい数字が書いてあること = Les chiffres étaient vrais, il y a dix ans
+- 父が、もう病気は治ったと言ったこと = La phrase suit l'enseigne, pas la santé du père
+- 客が、前と何か違うと言ったこと = Les clients avaient raison
+= 「昔から変わらない味」と書いてある : la recette, elle, changeait sans cesse.
+? 「このとおりに作るなよ」という言葉で、「私」が伝えたいことは何か。
++ 同じ味だと感じてもらうには、作り方を変え続ける必要がある。
+- 古い味はもう人気がないので、新しい味を考える必要がある。 = Le but reste que le client sente « le même goût »
+- 数字を書いたノートは役に立たないので、作る必要はない。 = Un nouveau carnet est justement en cours
+- 味を守るためには、一グラムも違わないように作る必要がある。 = C'est ce qui a échoué au début
+= 「変わらない」と思ってもらうために… 少しずつ変えていた : pour que rien ne semble changer, il faut s'adapter. 作るな est un ordre négatif.
+
+# lb-seki | lecture_longue
+去年、私の会社は、社員の決まった席をなくした。朝来たら、好きな席を選んで、パソコンを開く。いろいろな部の人が隣に座れば、新しい考えが生まれるだろう。それが社長のねらいだった。
+私は、席がどう使われているかを調べる係になった。一か月後、記録を見て、笑ってしまった。ほとんどの人が、毎日同じ席に座っていたのである。窓の近くには営業部、コピー機の横には経理部。自由になったはずなのに、前と何も変わっていない。
+そこで、朝、くじを引いて席を決めることにした。今度は、確かに話す相手が変わった。営業の若い社員が、隣になった経理の人に書類の書き方を教わって、間違いがずっと少なくなったという。一方で、困ったという声も届いた。「電話の多い人の隣では、数字の仕事ができない」「課長に相談したくても、どこにいるか分からない」。入ったばかりの社員は、「毎朝、転校生になったような気分です」と書いていた。
+その一行を読んで、私は考え込んだ。会社に長くいる人には、気分が変わって楽しいかもしれない。しかし、まだ知り合いのいない人にとっては、毎日が最初の日なのだ。
+今は、週に二日だけくじを引き、残りの三日は、部ごとに集まって座っている。新しく入った人の席は、半年間、同じ先輩の隣だ。これが正しい答えかどうかは、まだ分からない。来年には、また変えているかもしれない。
+ただ、一年間調べてきて、一つだけ言えることがある。机は一日で動かせるが、そこに座る人の気持ちは、そんなに速くは動かない。
+? 一か月後の記録を見て、「私」が笑ってしまったのは、なぜか。
++ 席が自由でも、みんなの座る場所が決まっていたから
+- 窓の近くの席だけに、大勢の人が集まっていたから = Près de la fenêtre, seulement les commerciaux
+- 社長が考えたとおりに、うまくいっていたから = Le but du patron n'était pas du tout atteint
+- 営業部と経理部の席が、逆になっていたから = Chaque service avait gardé son coin
+= 毎日同じ席に座っていた : 〜はずなのに marque l'écart entre l'attente et la réalité.
+? くじで席を決めて、よかったことは何か。
++ ほかの部の人から、仕事のことを教えてもらえた。
+- 課長が近くに座って、相談しやすくなった。 = Au contraire, on ne savait plus où le trouver
+- 周りが静かになり、数字の仕事が速くなった。 = Le voisin au téléphone gênait ce travail
+- 社員が書かなければならない書類の数が減った。 = Ce sont les erreurs qui ont diminué
+= 経理の人に書類の書き方を教わって、間違いがずっと少なくなった : l'effet que le patron espérait.
+? 「毎朝、転校生になったような気分です」とは、どういうことか。
++ 毎日、知らない人の中に入るようで、落ち着かない。
+- 毎日、新しい友達ができるので、会社に来るのが楽しい。 = C'est cité parmi les plaintes : 困ったという声
+- 毎日、覚える仕事が変わるので、ついていけない。 = La place change, pas le travail
+- 毎日、学校のように決まりが多いので、疲れてしまう。 = Aucune règle d'école dans le texte
+= まだ知り合いのいない人にとっては、毎日が最初の日 : 転校生, c'est l'élève qui arrive dans une nouvelle école.
+? 筆者がこの一年で考えたことは、どれか。
++ 決まりはすぐに変えられても、人が慣れるには時間がかかる。
+- 決まった席があるほうが、新しい考えは生まれやすい。 = Les places tirées au sort ont eu de bons effets
+- 週に二日だけくじを引くのが、どの会社にもいちばんいい。 = 正しい答えかどうかは、まだ分からない
+- 社員の声を聞きすぎると、会社は何も変えられなくなる。 = Les remarques ont aidé à améliorer le système
+= 机は一日で動かせるが… 気持ちは、そんなに速くは動かない : les meubles changent plus vite que les gens.
+
+# lb-jitensha | lecture_longue
+週末、川の近くの広場で、自転車の教室を開いている。生徒は全員、大人だ。二十代の学生もいれば、七十歳を過ぎた人もいる。
+自転車に乗れないことを、多くの人は、長い間隠している。友達に誘われるたびに、「足が痛いから」「歩くほうが好きだから」と断ってきたのだ。申し込みの電話でいちばんよく聞かれるのは、値段でも、何日で乗れるかでもない。「知っている人に見られませんか」である。
+教室では、まず、ペダルを外す。そして、足で地面をけって進む練習だけをする。ペダルを踏むのは、実は難しくない。難しいのは、倒れないように体を動かすことだ。だから、そちらを先に体に覚えさせる。早い人なら、二時間ほどで乗れるようになる。
+大人は、子供と違って、理由を知りたがる。「どうして止まると倒れるんですか」「曲がるとき、体はどう動いていますか」。昔は一生懸命説明したが、今は、「十メートル進めたら答えます」と言うことにしている。進めた後で、もう一度聞いてきた人は、まだ一人もいない。
+去年の秋、五十八歳の生徒が、初めて一人で広場を一周した。止まり方を忘れて、もう一周した。やっと降りてくると、赤い顔で、「風って、自分で作れるんですね」と言った。四十年以上自転車に乗っている私は、そんなことを考えたこともなかった。
+年を取るほど、できないことを人に見せるのは難しくなる。だから、私は、生徒が初めて広場に来たとき、必ず「もう半分終わりましたよ」と言う。たいていの人は、冗談だと思って笑う。でも、私は本気だ。残りの半分は、早い人なら、たった二時間で済むのだから。
+? 教室に申し込む人は、どんなことをいちばん気にしているか。
++ 練習しているところを、知り合いに見られること
+- 足が痛くても、自転車に乗れるかどうか = La douleur est une excuse donnée aux amis
+- 何日ぐらい通えば、乗れるようになるか = 何日で乗れるかでもない : ce n'est pas la question principale
+- 若い人と一緒に、練習しなければならないこと = Il y a des étudiants, mais personne ne s'en inquiète
+= 「知っている人に見られませんか」 : on a honte de ne pas savoir.
+? 初めにペダルを外すのは、なぜか。
++ 倒れないで進むことを、先に覚えるため
+- ペダルを踏むのが、いちばん難しいため = 実は難しくない : c'est la partie facile
+- 足で地面をけって、強い足を作るため = Pousser avec les pieds sert à trouver l'équilibre
+- 広場の中で、速く走りすぎないため = La vitesse n'est pas évoquée
+= 難しいのは、倒れないように体を動かすこと : on commence par le plus difficile, l'équilibre.
+? 「もう一度聞いてきた人は、まだ一人もいない」とあるが、なぜだと考えられるか。
++ 実際にやってみて、説明が必要なくなったから
+- 練習の前に、くわしい説明を聞いていたから = Avant, oui. Maintenant, la réponse attend les dix mètres
+- 十メートル進むだけで、疲れてしまったから = Le texte ne parle pas de fatigue
+- 教える人も、理由を知らないと分かったから = Avant, il y avait bien des explications
+= 十メートル進めたら答えます : une fois que le corps a compris, la question disparaît.
+? 「もう半分終わりましたよ」という言葉で、筆者が言いたいことは何か。
++ できないことを隠さずに、ここへ来ることが、いちばん大変なのだ。
+- 大人は考えてから動くので、子供の半分の時間で乗れるのだ。 = Le texte ne compare pas la durée avec celle des enfants
+- 緊張している生徒を笑わせるのが、教える人の仕事なのだ。 = 私は本気だ : ce n'est pas une plaisanterie
+- 広場まで歩いてくれば、足の練習は十分にできているのだ。 = L'effort dont on parle est moral
+= できないことを人に見せるのは難しくなる : oser venir, c'est déjà la moitié du chemin. 〜ほど veut dire ici « plus on vieillit, plus… ».
+
+# ib-fune | lecture_info
+白浜港〜月島　船のご案内
+船｜白浜港を出る時間｜月島を出る時間｜かかる時間｜片道の料金
+普通の船｜8:00、13:00｜10:30、15:30｜1時間30分｜2,000円
+速い船｜9:30、14:30｜11:30、17:00｜40分｜3,500円
+●小学生は、どちらの船も半額です。小学校に入る前のお子様は無料です。
+●行きと帰りの券を一緒に買うと、全員の合計から一割引きます。帰りの券は、買った日から一か月使えます。
+●自転車は、普通の船にだけ載せられます。料金は片道500円です。車を載せることはできません。
+●予約はできません。乗る方は、船が出る20分前までに、港の窓口で受付をしてください。もう券をお持ちの方も、受付が必要です。
+●風が強い日は、速い船は一日中出ません。普通の船は、いつもの時間に出ます。速い船の券をお持ちの方は、その券で普通の船に乗れます。
+●船の中に食堂はありませんが、飲み物は売っています。食べ物は、自由に持って入れます。
+●月島の港には、食堂とバスの乗り場があります。バスは、船が着いた10分後に出て、島を一時間で回ります。
+? 木村さんは、白浜港から自転車を持って月島へ渡りたい。12:00には島の友達と会う約束がある。何時の船に乗ればいいか。
++ 8:00
+- 9:30 = C'est un bateau rapide : il ne prend pas les vélos
+- 10:30 = C'est un départ de l'île, pas de 白浜港
+- 13:00 = Il prend les vélos, mais n'arrive qu'à 14 h 30
+= 自転車は、普通の船にだけ載せられます : il reste 8 h et 13 h. Celui de 8 h arrive à 9 h 30, à temps pour midi.
+? 林さんは、夫と、八歳と四歳の子供と四人で、普通の船で月島へ行き、普通の船で帰る。行きと帰りの券を一緒に買うと、全部でいくらか。
++ 9,000円
+- 10,000円 = Il manque la remise de 10 % sur l'aller-retour (一割引きます)
+- 10,800円 = L'enfant de quatre ans ne paie pas (小学校に入る前のお子様は無料)
+- 4,500円 = C'est le prix d'un seul trajet
+= Un aller : 2 000 × 2 + 1 000 = 5 000 yens. Aller-retour : 10 000 yens, moins 10 % : 9 000 yens. 一割 veut dire 10 %.
+? 高橋さんは今、月島にいる。17:00の船で白浜港へ帰るつもりだったが、今日は朝から風が強い。今日帰るには、遅くても何時までに受付をしなければならないか。
++ 15:10
+- 15:30 = C'est l'heure du départ : il faut être au guichet 20 minutes avant
+- 16:40 = Le bateau de 17 h est rapide : il ne part pas quand le vent est fort
+- 10:10 = C'est pour le départ de 10 h 30, mais il y en a un autre plus tard
+= 風が強い日は、速い船は一日中出ません : le dernier bateau est le normal de 15 h 30. 20分前までに : 15 h 10.
+
+# ib-denwa | lecture_info
+ひつじ電話　携帯電話の料金プラン
+プラン｜インターネット（一か月）｜自分からかける電話｜一か月の料金
+A｜3ギガまで｜1分20円｜1,200円
+B｜10ギガまで｜1分20円｜2,000円
+C｜20ギガまで｜1回5分まで無料｜3,000円
+D｜好きなだけ｜何分でも無料｜4,800円
+●Cで5分を過ぎた場合は、過ぎた分だけ、1分20円かかります。
+●決まった量を使い終わると、その月の終わりまで、インターネットは使えません。
+●初めて申し込む方は、最初の月に、一人3,300円の手数料がかかります。ホームページから申し込む場合は、手数料はいりません。最初の月も、一か月分の料金をいただきます。
+●家族二人以上で申し込むと、毎月、一人500円安くなります。ただし、Aは安くなりません。
+●プランは何度でも変えられます。25日までに申し込むと、次の月の1日から新しいプランになります。26日からの申し込みは、もう一か月後になります。
+●申し込みには、住所と名前が分かるものが必要です。
+●電話機は、今お使いのものをそのまま使えます。新しい電話機が必要な方は、店の者にご相談ください。
+? 石田さんは一人で申し込む。インターネットは一か月に8ギガぐらい使う。友達に電話をかけるのは一か月に20回で、いつも4分ぐらい話す。毎月の料金がいちばん安くなるのは、どのプランか。
++ C
+- A = 3 Go par mois ne suffisent pas : il en faut 8
+- B = 20 appels de 4 minutes, c'est 1 600 yens de plus : 3 600 yens en tout
+- D = Tout est compris, mais c'est 1 800 yens plus cher que C
+= 1回5分まで無料 : ses appels de 4 minutes sont tous gratuits avec C, donc 3 000 yens. Avec B : 2 000 + 80 × 20 = 3 600 yens.
+? 山田さん夫婦は、二人ともプランBに、店で初めて申し込む。電話はかけない。最初の月に、二人で全部でいくら払うか。
++ 9,600円
+- 3,000円 = Les frais de 3 300 yens ne sont offerts que sur le site
+- 6,300円 = Les frais sont comptés pour chaque personne (一人3,300円)
+- 10,600円 = Il manque la remise famille de 500 yens par personne
+= (2 000 − 500) × 2 = 3 000 yens, plus les frais : 3 300 × 2 = 6 600. En tout, 9 600 yens.
+? 森さんはプランDを使っているが、10月28日に、プランAに変える申し込みをした。新しいプランが始まるのは、いつか。
++ 12月1日
+- 11月1日 = Il fallait s'inscrire au plus tard le 25 octobre
+- 10月28日 = Le changement se fait toujours le premier d'un mois
+- 11月25日 = Le 25 est la date limite pour s'inscrire, pas celle du changement
+= 26日からの申し込みは、もう一か月後 : le 28 est après le 25, donc le changement passe du 1er novembre au 1er décembre.
+
+# ib-yoru | lecture_info
+中川動物園　「夜の動物園」
+八月の土曜日と日曜日は、17:00から21:00まで開けます。入れるのは20:30までです。
+イベント｜時間｜参加できる人｜お金（一人）
+ぞうの体を洗う｜17:30〜18:10｜小学生以上、20人まで｜500円
+ライオンの食事を見る｜18:00〜18:20｜だれでも｜無料
+係の者と夜の道を歩く｜19:00〜19:45｜だれでも、15人まで｜800円
+大きい鳥が飛ぶのを見る｜20:00〜20:20｜だれでも｜無料
+●このほかに、入園料が必要です。大人600円、中学生以下は無料です。
+●昼間の入園券は、17:00で終わりです。夜もいらっしゃる方は、もう一度入園券を買ってください。
+●お金のかかるイベントの券は、16:30から北門で売ります。電話での予約はできません。
+●雨の場合、「ぞう」と「夜の道」は中止です。イベントの券のお金は、その日の21:00までに、北門でお返しします。券は、別の日には使えません。入園料はお返しできません。
+●駐車場は18:00に閉まります。電車かバスでお越しください。
+●動物が驚きますので、フラッシュを使って写真を撮らないでください。
+? 中山さんは、五歳の娘と二人で、日曜日の18:30に動物園に着く。入園料のほかには、お金を払いたくない。二人で参加できるのは、どのイベントか。
++ 大きい鳥が飛ぶのを見る
+- ライオンの食事を見る = C'est gratuit, mais fini à 18 h 20
+- 係の者と夜の道を歩く = L'heure convient, mais il faut payer 800 yens chacun
+- ぞうの体を洗う = C'est payant, fini à 18 h 10, et réservé aux enfants dès l'école primaire
+= Après 18 h 30, il reste 19 h et 20 h. Seul celui de 20 h est gratuit (無料) et ouvert à tous (だれでも).
+? 八月の土曜日、森さんは、妻と、小学生の子供二人と、昼から動物園にいる。このまま夜も残って、四人でぞうの体を洗いたい。これから、全部でいくら払うか。
++ 3,200円
+- 2,000円 = Le billet de la journée ne vaut plus après 17 h : il faut repayer l'entrée des adultes
+- 4,400円 = L'entrée est gratuite jusqu'au collège : seuls les deux adultes la paient
+- 2,200円 = Les parents aussi lavent l'éléphant : il faut quatre billets à 500 yens
+= もう一度入園券を買ってください : 600 × 2 = 1 200 yens pour les adultes, plus 500 × 4 = 2 000 yens. En tout, 3 200 yens.
+? 土曜日の夕方、高橋さんは「夜の道」の券を買った。しかし、18:30に雨が降り出して、「夜の道」は中止になった。高橋さんは、券をどうすればいいか。
++ 帰る前に北門へ持って行って、券のお金を返してもらう。
+- 次の日にまた動物園に来て、同じ券で「夜の道」に参加する。 = 券は、別の日には使えません
+- 日曜日に北門へ持って行って、券のお金を返してもらう。 = Il faut le faire le jour même, avant 21 h
+- 北門へ持って行って、券のお金と入園料を返してもらう。 = 入園料はお返しできません : l'entrée n'est pas remboursée
+= その日の21:00までに、北門でお返しします : on est remboursé le soir même, à la porte nord, et seulement du billet de l'activité.
+
+# ib-azukari | lecture_info
+ひまわり保育園　短い時間だけお子様を預かります
+仕事、病院、買い物など、理由は何でもかまいません。
+年齢｜月曜〜金曜｜土曜｜一時間の料金
+0歳｜9:00〜15:00｜預かりません｜800円
+1歳・2歳｜8:00〜17:00｜9:00〜13:00｜600円
+3歳〜5歳｜8:00〜18:00｜9:00〜13:00｜400円
+●土曜日は、一時間の料金が100円高くなります。日曜日と祝日は休みです。
+●30分だけでも、一時間の料金をいただきます。例えば、2時間30分の場合は、3時間分の料金です。
+●1歳以上のお子様は、昼ご飯を頼むことができます。一回300円です。
+●初めての方は、先に登録をしてください。登録は、月曜日から金曜日の14:00〜16:00に、保育園でできます。お子様も一緒に来てください。
+●登録が終わった方は、電話で予約ができます。予約は、使う日の前の日の12:00までにお願いします。
+●当日は、着替えとタオルを持って来てください。1歳になっていないお子様は、ミルクも必要です。
+●熱があるお子様は、預かることができません。朝、家で熱を測って、保育園に伝えてください。
+? 田中さんは、水曜日の10:00から14:30まで、四歳の息子を預けたい。昼ご飯も頼むつもりだ。全部でいくらか。水曜日は祝日ではない。
++ 2,300円
+- 2,100円 = La demi-heure de la fin compte pour une heure entière
+- 2,000円 = Il manque le déjeuner, 300 yens
+- 2,800円 = Les 100 yens de plus par heure ne valent que le samedi
+= De 10 h à 14 h 30, il y a 4 h 30, donc on paie 5 heures : 400 × 5 = 2 000 yens, plus 300 yens de déjeuner : 2 300 yens.
+? 木村さんは、この保育園を使ったことがない。今週の金曜日に、二歳の娘を預けたい。遅くても何曜日に登録をしなければならないか。今週は祝日がない。
++ 水曜日
+- 火曜日 = Mercredi suffit encore : on peut réserver jeudi matin
+- 木曜日 = L'inscription commence à 14 h, mais la réservation pour vendredi s'arrête jeudi à midi
+- 金曜日 = Il faut s'inscrire, puis réserver la veille avant midi
+= Pour vendredi, il faut réserver avant jeudi midi, et être déjà inscrit (登録が終わった方). Or on s'inscrit entre 14 h et 16 h : jeudi, c'est trop tard, donc mercredi.
+? 次の人は、みんな登録が終わっている。子供を預けられるのは、どの人か。祝日はない。
++ 五歳の子供を、月曜日の17:30まで預けたい人
+- 二歳の子供を、木曜日の17:30まで預けたい人 = À un ou deux ans, c'est jusqu'à 17 h
+- 三歳の子供を、土曜日の15:00まで預けたい人 = Le samedi, tout s'arrête à 13 h
+- 十か月の子供を、火曜日の8:30から預けたい人 = Avant un an, c'est à partir de 9 h
+= 3歳〜5歳、8:00〜18:00 : en semaine, un enfant de cinq ans peut rester jusqu'à 18 h.
+
+# ib-hikkoshi | lecture_info
+つばめ引っ越しセンター　一人暮らしの方のプラン
+プラン｜荷物を箱に入れる人｜箱から出す人｜料金（市内）
+A｜お客様｜お客様｜35,000円
+B｜店の者｜お客様｜50,000円
+C｜店の者｜店の者｜65,000円
+●市の外へ引っ越す方は、10,000円高くなります。料金は、引っ越しの日に現金かカードで払ってください。
+●3月20日から4月5日までは、どのプランも15,000円高くなります。
+●引っ越しを始める時間を選ばないで、店に任せてくださる方は、5,000円引きます。
+●エアコンを外したり付けたりする場合は、一台につき12,000円かかります。
+●ピアノと車は運べません。
+●箱は店が用意します。Aの方には、引っ越しの一週間前にお届けします。使い終わった箱は、後で無料で取りに行きます。
+●どのプランの方も、冷蔵庫は、前の日までに中を空にしてください。お金や大切な書類は、店では運べません。当日、ご自分でお持ちください。
+●予約した日を変えたいときは、三日前までにお電話ください。二日前からは、料金の20%をいただきます。電話の受付は9:00から18:00までで、水曜日は休みです。
+? 中山さんは、3月25日に、同じ市の中で引っ越す。荷物を箱に入れるのは店に頼み、出すのは自分でする。始まる時間は、店に決めてもらうつもりだ。料金はいくらか。
++ 60,000円
+- 65,000円 = Laisser le magasin choisir l'heure fait gagner 5 000 yens
+- 45,000円 = Du 20 mars au 5 avril, c'est 15 000 yens de plus
+- 75,000円 = C'est le plan C, où l'équipe vide aussi les cartons
+= Plan B : 50 000 + 15 000 − 5 000 = 60 000 yens. 店に任せる : laisser le magasin décider.
+? 小林さんは、6月20日（土）に引っ越しの予約をした。しかし、仕事で都合が悪くなり、日を変えたい。お金を払わずに変えるには、遅くてもいつ電話をしなければならないか。
++ 6月16日（火）
+- 6月17日（水） = C'est bien trois jours avant, mais le téléphone est fermé le mercredi
+- 6月18日（木） = Deux jours avant, on paie déjà 20 % du prix
+- 6月13日（土） = Une semaine avant, c'est l'arrivée des cartons du plan A
+= 三日前までに : le 17 juin. Mais 水曜日は休み, donc il faut appeler au plus tard la veille, le mardi 16.
+? プランBを選んだ人が、引っ越しの前の日までに自分でしなければならないことは、何か。
++ 冷蔵庫の中の物を出しておくこと
+- 食器や服を箱に入れておくこと = Avec B, c'est l'équipe qui remplit les cartons
+- 店へ行って、箱をもらっておくこと = 箱は店が用意します : personne ne va les chercher
+- 大切な書類を店に預けておくこと = On garde ces papiers avec soi : 店では運べません
+= どのプランの方も、冷蔵庫は、前の日までに中を空にしてください : 空にする veut dire vider.
+
+# ib-shashin | lecture_info
+ひがし市　写真コンテスト「町の朝」
+グループ｜出せる人｜出せる数｜一位の方に
+子供｜中学生以下｜一人1枚｜図書カード5,000円
+学生｜高校生、大学生｜一人2枚まで｜30,000円
+一般｜18歳以上で、学生ではない方｜一人3枚まで｜50,000円
+スマートフォン｜だれでも｜一人1枚｜20,000円
+●今年の1月1日から9月30日までの間に、ひがし市の中で、朝5:00から10:00までに撮った写真を出してください。
+●「スマートフォン」は、ほかのグループと一緒に出すことができます。ほかの三つのグループは、一つしか選べません。
+●「スマートフォン」の写真は、市のホームページから送ってください。ほかのグループの写真は、紙に印刷して、郵便で送るか、市役所の窓口に出してください。
+●しめきりは、9月30日（水）の17:00です。郵便も、この時間までに着いたものだけを受け付けます。
+●人の顔が分かる写真は、その人に「出してもいい」と言ってもらってから、出してください。
+●結果は、10月20日に市のホームページで発表します。選ばれた写真は、11月の間、市民ホールで見ることができます。送ってくださった写真は、お返しできません。
+? 大学生のリンさんは、できるだけ多くの写真を出したい。一人で全部で何枚まで出せるか。
++ 3枚
+- 1枚 = C'est la limite du seul groupe « smartphone »
+- 2枚 = On peut y ajouter une photo dans le groupe « smartphone »
+- 4枚 = Il faudrait être dans 一般, qui n'accepte pas les étudiants
+= Deux photos dans 学生 et une dans スマートフォン, qui se cumule avec un autre groupe (ほかのグループと一緒に) : trois.
+? 会社員の石田さんは、「一般」に写真を出したい。出すことができるのは、どの写真か。
++ 8月の朝6:00に、ひがし市の駅の前で撮った空の写真
+- 5月の朝8:00に、隣の市の海で撮った船の写真 = Il faut une photo prise dans la ville
+- 去年の10月の朝7:00に、ひがし市の公園で撮った花の写真 = Il faut une photo prise cette année
+- 7月の昼12:00に、ひがし市の祭りで撮った町の写真 = Il faut une photo prise entre 5 h et 10 h
+= Il faut les trois à la fois : cette année avant le 30 septembre, dans la ville, entre 5 h et 10 h du matin.
+? 高校生の木村さんは、「学生」に出す写真を印刷した。今は9月29日の夜である。木村さんは、写真をどうすればいいか。
++ 次の日の夕方五時までに、市役所へ持って行く。
+- 次の日の夕方五時までに、郵便局で出す。 = Le courrier doit être arrivé à 17 h, pas seulement envoyé
+- 今夜のうちに、市のホームページから送る。 = Le site ne sert que pour le groupe « smartphone »
+- 10月20日までに、市役所の窓口に出す。 = Le 20 octobre est le jour des résultats
+= しめきりは、9月30日の17:00 : une lettre partie le 30 n'arriverait pas à temps. Il reste le guichet de la mairie.
+
+# ib-omocha | lecture_info
+つくし市　おもちゃ図書館
+本と同じように、おもちゃを借りられる図書館です。
+おもちゃ｜一回に借りられる数｜借りられる期間
+人形、車、積み木｜3つまで｜二週間
+パズル、ゲーム｜2つまで｜二週間
+大きいおもちゃ（すべり台など）｜1つだけ｜一週間
+●種類が違っても、一回に借りられるのは、全部で4つまでです。
+●借りるためには、カードが必要です。カードを作るお金は、市内の方は無料、市外の方は500円です。
+●待っている人がいなければ、一回だけ、あと一週間長く借りられます。返す日までにお電話ください。大きいおもちゃは、長く借りることはできません。
+●返すのが遅れた方は、返した日から二週間、新しいおもちゃを借りられません。
+●図書館の部屋で遊ぶだけなら、カードはいりません。お金もかかりません。小さい子供のための部屋もあります。
+●開いているのは、水曜日、土曜日、日曜日の10:00から16:00までです。
+●小学校に入る前のお子様は、大人と一緒に来てください。
+●返すときは、きれいにふいて、部品が全部あるかどうか確かめてください。電池は、ご家庭で用意してください。
+? 林さんは、カードを持っている。一回に全部借りることができるのは、どれか。
++ 人形2つ、ゲーム1つ、すべり台1つ
+- 人形3つ、ゲーム2つ = Cela fait cinq jouets : quatre au plus en tout
+- 人形1つ、パズル1つ、ゲーム2つ = Puzzles et jeux comptent ensemble : deux au plus
+- ゲーム1つ、すべり台2つ = Un seul grand jouet à la fois
+= 全部で4つまで, et chaque ligne du tableau a sa limite : 2 + 1 + 1 = 4 jouets, sans rien dépasser.
+? 高橋さんは、5月9日（土）にパズルを借りた。できるだけ長く借りたい。待っている人はいない。返すのは、遅くてもいつか。
++ 5月30日（土）
+- 5月16日（土） = Une semaine, c'est pour les grands jouets
+- 5月23日（土） = C'est sans la semaine de plus, possible si personne n'attend
+- 6月6日（土） = On ne peut prolonger qu'une fois, d'une semaine
+= 二週間 mène au 23 mai, et あと一週間 au 30 mai. あと, devant une durée, veut dire « encore ».
+? この図書館で、お金を払わなければならないのは、どの人か。
++ 市外に住んでいて、初めておもちゃを借りる人
+- 市内に住んでいて、初めておもちゃを借りる人 = La carte est gratuite pour les habitants
+- 市外に住んでいて、部屋で子供と遊ぶだけの人 = Jouer sur place est gratuit, sans carte
+- 市内に住んでいて、返すのが一週間遅れた人 = Un retard empêche d'emprunter deux semaines, mais ne coûte rien
+= 市外の方は500円 : il faut une carte pour emprunter, et elle est payante hors de la ville.
+
+# ib-pointo | lecture_info
+スーパーみなみ　ポイントカードのご案内
+買い物をする日｜200円買うと｜ポイントがつく物
+いつもの日｜1ポイント｜食品、服、本など
+毎週水曜日｜2ポイント｜食品、服、本など
+毎月20日｜3ポイント｜食品だけ
+誕生日の月｜5ポイント｜食品、服、本など（好きな日に一回だけ）
+●二つの日が重なったときは、ポイントが多いほうだけになります。例えば、誕生日の月に水曜日を選んだ場合は、7ポイントではなく、5ポイントです。
+●お酒と切手には、ポイントがつきません。
+●1ポイントは1円です。100ポイントたまったら、レジで使えます。使えるのは、100、200、300のように、100ポイントずつです。
+●カードを忘れた日は、レシートをもらってください。買い物をした日の七日後までに、レシートとカードを2階の受付へお持ちくだされば、ポイントをつけます。レジではできません。
+●一年間買い物をしないと、ポイントは全部消えます。ほかの人にあげることもできません。
+●カードは無料で、その日に作れます。2階の受付で、紙に名前と住所、誕生日を書いてください。カードは、すべての店で使えます。
+? 5月20日の水曜日に、森さんは食品を3,000円分と、お酒を1,000円分買った。森さんの誕生日は11月である。何ポイントもらえるか。
++ 45ポイント
+- 60ポイント = L'alcool ne donne pas de points
+- 30ポイント = C'est le taux du mercredi : on garde le plus élevé, celui du 20
+- 75ポイント = Les points du mercredi et du 20 ne s'ajoutent pas
+= 3 000 ÷ 200 = 15, et 15 × 3 = 45 points. ポイントが多いほうだけ : seulement le taux le plus élevé.
+? 中山さんは、340ポイント持っている。今日、1,200円の買い物をして、ポイントをできるだけ多く使いたい。レジでいくら払うか。
++ 900円
+- 860円 = On ne peut pas utiliser les 40 derniers points
+- 1,100円 = On peut utiliser 300 points d'un coup, pas seulement 100
+- 1,200円 = Dès 100 points, on peut s'en servir
+= 100ポイントずつ : par tranches de 100. Sur 340 points, 300 servent : 1 200 − 300 = 900 yens.
+? 山田さんは、6月3日に買い物をしたが、カードを家に忘れていて、レシートだけもらった。ポイントをつけてもらうには、どうすればいいか。
++ 6月10日までに、カードとレシートを受付に持って行く。
+- 6月10日までに、レシートだけを受付に持って行く。 = Il faut aussi la carte
+- 6月中に、カードとレシートを受付に持って行く。 = Le délai est de sept jours, pas la fin du mois
+- 次に買い物をするとき、レジでカードとレシートを見せる。 = レジではできません : c'est à l'accueil du premier étage (2階 en japonais)
+= 七日後までに、レシートとカードを2階の受付へ : 3 + 7 = 10, donc jusqu'au 10 juin.
+
+# ib-koujou | lecture_info
+あさひ製菓　お菓子工場の見学
+コース｜曜日｜時間｜内容｜お金（一人）
+A｜月曜〜金曜｜10:00〜11:00｜工場を見る｜無料
+B｜火曜、木曜｜13:30〜15:30｜工場を見て、クッキーを焼く｜800円
+C｜土曜｜10:00〜12:00｜ケーキを作る｜1,200円
+●土曜日は、工場の機械が止まっているので、工場の見学はできません。
+●小学生以下のお子様だけでは参加できません。大人1人が一緒に連れて来られるのは、お子様5人までです。お子様が6人なら、大人は2人必要です。
+●一回に参加できるのは、Aは40人、BとCは20人までです。
+●どのコースも、始まる15分前までに、受付に来てください。
+●工場の中は、床がすべりやすいので、サンダルやかかとの高いくつでは入れません。写真を撮ることもできません。入り口の横の店の中なら、かまいません。
+●車でいらっしゃる方は、予約のときに言ってください。言わなかった場合は、止められないことがあります。
+●予約は、一週間前までに、電話でお願いします。電話の受付は、月曜日から金曜日の9:00から17:00までです。
+●どのコースの方にも、お菓子のおみやげをさしあげます。
+? 石田さんは、機械が動いているところを見て、お菓子も自分で作りたい。火曜日は仕事があって行けない。何曜日に行けばいいか。
++ 木曜日
+- 月曜日 = Seul le parcours A a lieu : on ne fabrique rien
+- 火曜日 = Le parcours B a lieu, mais 火曜日は仕事 : la personne travaille
+- 土曜日 = On fait un gâteau, mais les machines sont arrêtées
+= Le parcours B réunit les deux : 工場を見て、クッキーを焼く. Il a lieu le mardi et le jeudi, et 石田さん n'est pas libre le mardi.
+? 小学生13人のグループが、Bコースに参加する。大人は、少なくとも何人必要か。
++ 3人
+- 1人 = Un adulte suffit seulement jusqu'à cinq enfants
+- 2人 = Deux adultes suffisent seulement jusqu'à dix enfants
+- 7人 = C'est le nombre de places qui restent sur vingt
+= 大人1人が…お子様5人まで : 5 + 5 + 3 enfants, donc trois adultes. Avec eux, le groupe compte 16 personnes, moins que la limite de 20.
+? 中山さんは、Aコースを予約した。見学の日、中山さんがしてもいいことは、どれか。
++ 9:40に受付に着いて、店の中で写真を撮る。
+- 9:55に受付に着いて、すぐ見学に参加する。 = Il faut être à l'accueil à 9 h 45 au plus tard
+- 工場の中で、動いている機械の写真を撮る。 = Dans l'usine, les photos sont interdites
+- サンダルをはいて、工場の中を見て歩く。 = サンダルやかかとの高いくつでは入れません : le sol glisse
+= 始まる15分前までに : 9 h 45. Et 店の中なら、かまいません : dans la boutique, les photos sont permises.

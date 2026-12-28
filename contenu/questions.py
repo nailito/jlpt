@@ -48,12 +48,12 @@ def champs_aides(q):
             yield "raisons", i, r
         return
     if q["type"].startswith("ecoute"):
-        # À l'écoute, seulement ce qui s'affiche après la réponse : le dialogue écrit et la correction.
+        # À l'écoute, ce qui s'affiche après la réponse (le dialogue écrit et la correction) et les choix écrits.
         for i, l in enumerate(q["script"].split("\n")):
             yield "script", i, l
         if q["type"] != "ecoute":
             yield "phrase", None, q["phrase"]
-        for i, c in enumerate(q["choix"] if "ordre" in q else []):
+        for i, c in enumerate(q["choix"] if "ordre" in q or q["type"] in TYPES_DIALOGUE else []):
             yield "choix", i, c
         yield "explication", None, q["explication"]
         for i, r in enumerate(q["raisons"]):
@@ -334,44 +334,6 @@ def lire_dictees(chemin):
 
 
 # Lecture des kanji hors de la liste du site. « a[b]c » : a avant, [kanji], c après, pour choisir la bonne lecture.
-LECTURES = """[全部]ぜんぶ [顔]かお [昨日]きのう [練習]れんしゅう [次]つぎ [地下鉄]ちかてつ [数学]すうがく [好]き:す 自[分]:ぶん 半[分]:ぶん
-十[分]:ぷん 五[分]:ふん [分]か:わ [雪]ゆき [頭]あたま [昔]むかし [声]こえ [大変]たいへん [乗]の [初]め:はじ [直]なお [願]ねが [場所]ばしょ [住所]じゅうしょ
-[近所]きんじょ [村]むら [受付]うけつけ [受]け:う [遠]とお [短]みじか [回]かい [返事]へんじ [返]し:かえ [返]せ:かえ [野菜]やさい [自由]じゆう [相手]あいて [便利]べんり
-[本当]ほんとう 物[園]:えん [市]し [暑]い:あつ [合]わ:あ [飛行機]ひこうき [牛乳]ぎゅうにゅう [最近]さいきん [寒]い:さむ [弱]い:よわ""".split()
-
-# En plus pour le N3. Les mots longs d'abord.
-LECTURES_N3 = """[国際交流奨学金]こくさいこうりゅうしょうがくきん [地域奨学金]ちいきしょうがくきん [奨学金]しょうがくきん [在学証明書]ざいがくしょうめいしょ [証明書]しょうめいしょ [学生証]がくせいしょう
-[学生課]がくせいか [運転免許証]うんてんめんきょしょう [営業時間]えいぎょうじかん [営業部]えいぎょうぶ [喫茶店]きっさてん [結婚式]けっこんしき [冷蔵庫]れいぞうこ [地下鉄]ちかてつ [商店街]しょうてんがい [誕生日]たんじょうび [具体的]ぐたいてき [比較的]ひかくてき [教科書]きょうかしょ
-[大丈夫]だいじょうぶ [十分]に:じゅうぶん [十分]です:じゅうぶん [分]け:わ [何分]なんぷん 人[分]:ぶん の[分]:ぶん [半額]はんがく 百[字]:じ [駐車場]ちゅうしゃじょう [祝日]しゅくじつ [普通]ふつう [普段]ふだん
-[慌]て:あわ [延期]えんき [修理]しゅうり [卵]たまご [厳]し:きび [扱]い:あつか [扱]っ:あつか [扱]う:あつか [振]っ:ふ [星]ほし [比較]ひかく [温度]おんど [温]か:あたた [温]ま:あたた [暖]ま:あたた [貯金]ちょきん [皿]さら [紫]むらさき [自分]じぶん [荷物]にもつ [規則]きそく [請求]せいきゅう
-[趣味]しゅみ [野菜]やさい [階段]かいだん [風邪]かぜ [久]し:ひさ [包装]ほうそう [包]み:つつ [孫]まご [届]い:とど [届]け:とど [捨]て:す [授業]じゅぎょう [機械]きかい [簡単]かんたん [菓子]かし [手袋]てぶくろ ごみ[袋]:ぶくろ [袋]ふくろ [謝]る:あやま [謝]ら:あやま [贈]り:おく [飼]い:か [飼]わ:か [驚]い:おどろ [驚]く:おどろ
-[一枚]いちまい [並]べ:なら [並]ん:なら [健康]けんこう [出張]しゅっちょう [周]り:まわ [延]び:の [撮]っ:と [撮]る:と [文句]もんく [文章]ぶんしょう [木村]きむら [林]さ:はやし [林]様:はやし [池]いけ [減]る:へ [減]っ:へ [減]ら:へ [無料]むりょう [燃]え:も [目標]もくひょう [眺]め:なが [第]だい [筆者]ひっしゃ [缶]かん [調査]ちょうさ [連絡]れんらく [量]りょう [雑誌]ざっし [黙]っ:だま
-[一階]いっかい [二階]にかい [毎回]まいかい [丸一日]まるいちにち [壊]れ:こわ [尋]ね:たず [涙]なみだ [節約]せつやく [紹介]しょうかい [結]ぶ:むす [薄]か:うす [薄]く:うす [計算]けいさん [避]け:さ [離]れ:はな
-[一冊]いっさつ [先輩]せんぱい [後輩]こうはい [囲]ま:かこ [嫌]い:きら [寮]りょう [床]ゆか [想像]そうぞう [掃除]そうじ [机]つくえ [準備]じゅんび [片付]け:かたづ [狭]い:せま [玄関]げんかん [田舎]いなか [目的]もくてき [祭]り:まつ [結局]けっきょく [結果]けっか [編]み:あ [編]ん:あ [義務]ぎむ [軽]く:かる [隣]となり [順番]じゅんばん [頑張]がんば [食器]しょっき
-[一日券]いちにちけん [券]けん [中央]ちゅうおう [東橋]ひがしばし [西橋]にしばし [低]い:ひく [募集]ぼしゅう [各自]かくじ [平均]へいきん [成績]せいせき [村上]むらかみ [条件]じょうけん [案内]あんない [森]さ:もり [楽器]がっき [汚]れ:よご [泊]ま:と [練習]れんしゅう [郵便]ゆうびん [金額]きんがく [面接]めんせつ
-[弁当]べんとう [換]え:か [歴史]れきし [湯]ゆ [塩]しお [短]く:みじか [詰]ま:つ [家賃]やちん [弾]く:ひ [俳優]はいゆう [演技]えんぎ [材料]ざいりょう [課長]かちょう [香]り:かお [二倍]にばい [就職]しゅうしょく [弱]く:よわ [植]え:う [緊張]きんちょう [誘]い:さそ [退屈]たいくつ
-[大阪]おおさか [飾]る:かざ [包]む:つつ [厚]い:あつ [布団]ふとん [二冊]にさつ [三十冊]さんじゅっさつ 下の[階]:かい [謝]り:あやま [測]る:はか [財布]さいふ [届]く:とど お[寺]:てら な[寺]:てら お[城]:しろ [門]もん
-[枝]えだ [競争]きょうそう [保育園]ほいくえん [文化祭]ぶんかさい [改札]かいさつ [預]け:あず [悔]し:くや [傷]きず [汚]し:よご [事故]じこ [無理]むり [軽]い:かる [乾]か:かわ [釣]り:つ [踊]る:おど
-[撮]り:と [手帳]てちょう [腕]うで [弾]き:ひ [嫌]だ:いや""".split()
-
-
-def regles_lectures(liste):
-    for l in liste:
-        avant, kanji, reste = re.fullmatch(r"(.*)\[(.+)\](.+)", l).groups()
-        apres, s, lecture = reste.partition(":")
-        yield re.compile(f"(?<={avant}){kanji}(?={apres if s else ''})(?![^｛]*｝)"), f"｛{kanji}|{lecture if s else reste}｝"
-
-
-REGLES = list(regles_lectures(LECTURES))
-
-
-def annoter(texte, regles):
-    """Ajoute les lectures : 全部 devient ｛全部|ぜんぶ｝, que le site affiche au-dessus du mot."""
-    for m, r in regles:
-        texte = m.sub(r, texte)
-    return texte
-
-
 def melange(ident, nombre=3):
     """Ordre des choix entendus, toujours le même pour une question."""
     if nombre > 3:
@@ -857,11 +819,6 @@ def assembler():
     questions += lire_questions(ICI / "examen-n5.txt", mots, examen=True)
     for n in (4, 3):
         questions += lire_questions(ICI / f"examen-n{n}.txt", mots, examen=True) + lire_lecture(ICI / f"examen-lecture-n{n}.txt", n, examen=True)
-    # Écoute : seuls les choix écrits ont une aide. Au N3, un mot dont tous les kanji sont dans le site n'en a pas besoin.
-    regles_n3 = list(regles_lectures([l for l in LECTURES_N3 + LECTURES if any(k not in anciennes for k in KANJI.findall(l))]))
-    for q in questions:
-        if q["type"] in TYPES_DIALOGUE:
-            q["choix"] = [annoter(c, regles_n3 if q["niveau"] == 3 else REGLES) for c in q["choix"]]
     return points, questions
 
 

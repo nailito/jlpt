@@ -21,7 +21,7 @@ export default defineConfig({
           options: { cacheName: 'voix-mots', cacheableResponse: { statuses: [200] }, expiration: { maxAgeSeconds: 60 * 24 * 3600 }, rangeRequests: true },
         }],
         // questions.json dépasse la limite par défaut de 2 Mo : sans cela, le site ne se fabrique plus.
-        maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
       manifest: {
         name: 'JLPT', short_name: 'JLPT', description: 'Entraînement au JLPT', lang: 'fr', display: 'standalone',
