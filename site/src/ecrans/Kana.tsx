@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
-import { composerSerie, ecritureDe, enKatakana, exemple, groupeMontre, lignes, noterKana, sansSon, sonDe, type ChoixKana, type Ecriture, type Partie, type QuestionKana, type Source, type TypeKana } from '../logique/kana'
+import { composerSerie, ecritureDe, enKatakana, exemple, groupeMontre, lettres, lignes, noterKana, sansSon, sonDe, type ChoixKana, type Ecriture, type Partie, type QuestionKana, type Source, type TypeKana } from '../logique/kana'
 import { Atelier, Trace } from './Atelier'
 import { useApplication } from './contexte'
 import { Avancement } from './Etapes'
@@ -136,7 +136,7 @@ function Fiche({ kana, traits, sons, fermer }: { kana: string; traits?: string[]
   )
 }
 
-const CONSIGNES: Record<Exclude<TypeKana, 'ecrire'>, string> = { lire: 'Quel son ?', entendre: 'Quel kana entends-tu ?', mot: 'Que veut dire ce mot ?' }
+const CONSIGNES: Record<Exclude<TypeKana, 'ecrire'>, string> = { lire: 'Quel son ?', entendre: 'Quel kana entends-tu ?', mot: 'Quel est ce mot ?' }
 
 /** `aide` : écrit jusqu'au bout, mais un trait a dû être montré. */
 interface Reponse { juste: boolean; choix: ChoixKana | null; aide: boolean }
@@ -227,7 +227,7 @@ function Serie({ questions: posees, traits, sons, noter, refaire, quitter, ouvri
         <div className="choix-lecon choix-kana">
           {q.choix.map((c) => (
             <button key={c.texte} type="button" lang={q.type === 'entendre' ? 'ja' : undefined} aria-disabled={reponse !== null} onClick={() => repondre(c.texte === q.bon, c)}
-              data-etat={!reponse ? undefined : c.texte === q.bon ? 'juste' : c === reponse.choix ? 'faux' : 'autre'}>{c.texte}</button>
+              data-etat={!reponse ? undefined : c.texte === q.bon ? 'juste' : c === reponse.choix ? 'faux' : 'autre'}>{c.texte}{c.lu && <small>{c.lu}</small>}</button>
           ))}
         </div>
       )}
@@ -247,6 +247,6 @@ function Verdict({ q, juste, choix, aide }: { q: QuestionKana } & Reponse) {
   if (juste) return <strong>Juste</strong>
   if (aide) return 'À revoir : un trait t’a été montré'
   const passe = !choix && <><strong>À apprendre</strong>{' '}</>
-  if (q.type === 'mot') return <>{passe}<span lang="ja">{q.mot}</span> : {q.bon}</>
+  if (q.type === 'mot') return <>{passe}<span lang="ja">{q.mot}</span> se lit <b>{lettres(q.mot!)}</b> : {q.bon}</>
   return <>{passe}<SeLit kana={q.kana} />{choix?.kana && <>, <SeLit kana={choix.kana} /></>}</>
 }

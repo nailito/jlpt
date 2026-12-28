@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { composerSerie, ecritureDe, enKatakana, estKana, exemple, lignes, noterKana, sansSon, sonDe, TAILLE, type Ecriture, type Source } from '../src/logique/kana'
+import { composerSerie, ecritureDe, enKatakana, estKana, exemple, lettres, lignes, noterKana, sansSon, sonDe, TAILLE, type Ecriture, type Source } from '../src/logique/kana'
 import { sensNus, sensCourt } from '../src/logique/lecons'
 import { juger, pointsDe } from '../src/logique/trace'
 import type { Mot } from '../src/logique/types'
@@ -64,6 +64,8 @@ describe('séries', () => {
       expect(q.choix.filter((c) => c.texte === q.bon)).toHaveLength(1)
       if (q.type === 'mot') {
         expect(q.mot).toContain(q.kana)
+        expect(new Set(q.choix.map((c) => c.lu)).size).toBe(4)
+        expect(q.choix.find((c) => c.texte === q.bon)!.lu).toBe(lettres(q.mot!))
         const l = q.choix.map((c) => mots.filter((m) => sensCourt(m) === c.texte).flatMap(sensNus))
         l.forEach((a, i) => l.slice(i + 1).forEach((b) => expect(a.filter((x) => b.includes(x)).length === a.length, `${q.mot} ${q.choix.map((c) => c.texte)}`).toBe(false)))
       } else expect(new Set(q.choix.map((c) => sonDe(c.kana!))).size).toBe(4)
@@ -81,6 +83,18 @@ describe('séries', () => {
       expect(serie).not.toContain('さ')
     }
     expect(composerSerie('erreurs', 'katakana', ['シ'], { mots, son: true }).filter((q) => 'ツソン'.includes(q.kana)).length).toBeGreaterThan(1)
+  })
+})
+
+describe('lecture des mots', () => {
+  it('s’écrit en lettres latines', () => {
+    for (const [mot, lu] of Object.entries({
+      アルバイト: 'arubaito', ギター: 'gitā', パーティー: 'pātī', コップ: 'koppu', マッチ: 'matchi', フォーク: 'fōku', シャワー: 'shawā', ニュース: 'nyūsu',
+      きって: 'kitte', こんや: "kon'ya", げんいん: "gen'in", おんな: 'onna', こんにちは: 'konnichiwa', はは: 'haha', つづく: 'tsuzuku',
+    })) expect(lettres(mot), mot).toBe(lu)
+  })
+  it('ne laisse aucun kana dans les mots du site', () => {
+    for (const m of mots) for (const t of [m.ecriture, m.lecture]) if (/^([ぁ-ゖ]+|[ァ-ヺー]+)$/.test(t)) expect(lettres(t), t).toMatch(/^[a-zāīūēō']+$/)
   })
 })
 

@@ -50,7 +50,8 @@
 .choix-kana button { min-height: 64px; padding: 0 .25rem; font-size: 1.25rem }
 .choix-kana [lang="ja"] { font-size: 2rem; white-space: nowrap }
 [data-type="mot"] .choix-kana { grid-template-columns: repeat(2, minmax(0, 1fr)) }
-[data-type="mot"] .choix-kana button { min-height: 60px; padding: 0 .5rem; font-size: 1rem }
+[data-type="mot"] .choix-kana button { flex-direction: column; gap: 0; min-height: 60px; padding: 0 .5rem; font-size: 1rem; line-height: 1.2 }
+[data-type="mot"] .choix-kana small { font-size: .8125rem; font-weight: 400; color: var(--secondaire) }
 /* Sans choix à montrer, la place sert à dessiner plus grand. */
 [data-type="ecrire"] .sujet-kana { height: 22rem }
 [data-type="ecrire"] :is(.trace, .atelier svg) { width: min(100%, 18rem) }

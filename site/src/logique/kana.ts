@@ -41,10 +41,38 @@ export const estKana = (k: unknown): k is string => typeof k === 'string' && TOU
 export const sonDe = (k: string) => TOUS.get(k)!.son
 export const ecritureDe = (k: string) => TOUS.get(k)!.ecriture
 
+/** Les sons des mots étrangers, absents des tableaux. */
+const ETRANGERS: Record<string, string> = {
+  ファ: 'fa', フィ: 'fi', フェ: 'fe', フォ: 'fo', ティ: 'ti', ディ: 'di', トゥ: 'tu', ドゥ: 'du', デュ: 'dyu', ウィ: 'wi', ウェ: 'we', ウォ: 'wo',
+  ヴァ: 'va', ヴィ: 'vi', ヴ: 'vu', ヴェ: 've', ヴォ: 'vo', シェ: 'she', ジェ: 'je', チェ: 'che', ツァ: 'tsa',
+}
+const LONGUES: Record<string, string> = { a: 'ā', i: 'ī', u: 'ū', e: 'ē', o: 'ō' }
+/** Le は final de ces mots se dit wa. */
+const FINALE_WA = /(こんにち|こんばん|で|また)は$/
+
+/** La lecture d'un mot en lettres latines : ギター donne gitā, きって donne kitte. */
+export function lettres(mot: string): string {
+  const sons = (mot.replace(FINALE_WA, '$1わ').match(/.[ゃゅょャュョァィゥェォ]?/g) ?? []).map((k) => TOUS.get(k)?.son ?? ETRANGERS[k] ?? k)
+  return sons.map((s, i) => (s === 'n' && /^[aiueoy]/.test(sons[i + 1] ?? '') ? "n'" : s)).join('')
+    .replace(/[っッ](.)/g, (_, c: string) => (c === 'c' ? 'tc' : c + c))
+    .replace(/([aiueo])ー/g, (_, v: string) => LONGUES[v])
+}
+
+/** Nombre de lettres à changer pour passer d'une lecture à l'autre. */
+function ecart(a: string, b: string): number {
+  let ligne = [...b, ''].map((_, j) => j)
+  for (let i = 1; i <= a.length; i++) {
+    const suite = [i]
+    for (let j = 1; j <= b.length; j++) suite.push(Math.min(ligne[j] + 1, suite[j - 1] + 1, ligne[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)))
+    ligne = suite
+  }
+  return ligne[b.length]
+}
+
 export type Source = 'erreurs' | 'ressemblants' | 'tous' | 'accents' | 'composes'
 export type TypeKana = 'lire' | 'entendre' | 'ecrire' | 'mot'
 /** `kana` : celui que désigne ce choix, pour comparer les deux kana confondus. */
-export interface ChoixKana { texte: string; kana?: string }
+export interface ChoixKana { texte: string; kana?: string; /** Question sur un mot : sa lecture, en petit sous le sens. */ lu?: string }
 export interface QuestionKana {
   type: TypeKana
   kana: string
@@ -107,20 +135,23 @@ function questionMot(k: string, { mots, hasard }: Contexte): QuestionKana | null
   const ecriture = ecritureDe(k)
   const reserve = mots.flatMap((m) => {
     const mot = m.niveau >= (ecriture === 'katakana' ? 4 : 5) ? enKana(m, ecriture) : null
-    return mot && mot.length > 1 && mot.length < 8 && sensCourt(m).length < 26 ? [{ m, mot }] : []
+    return mot && mot.length > 1 && mot.length < 8 && sensCourt(m).length < 26 ? [{ m, mot, lu: lettres(mot) }] : []
   })
   const cible = melanger(reserve.filter((x) => x.mot.includes(k)), hasard)[0]
   if (!cible) return null
-  const sens = new Set(sensNus(cible.m)), autres: typeof reserve = []
-  // Ni le même mot, ni deux choix de même sens, ni une longueur qui trahirait la réponse.
-  for (const x of melanger(reserve, hasard)) {
+  const sens = new Set(sensNus(cible.m)), lus = new Set([cible.lu]), autres: typeof reserve = []
+  // La lecture est sous chaque choix : des lectures proches obligent à lire tout le mot, pas seulement son premier kana.
+  const proches = melanger(reserve, hasard).slice(0, 60).map((x) => ({ x, e: ecart(x.lu, cible.lu) })).sort((a, b) => a.e - b.e)
+  // Ni la même lecture, ni deux choix de même sens, ni une longueur qui trahirait la réponse.
+  for (const { x } of proches) {
     if (autres.length === 3) break
-    if (x.mot === cible.mot || Math.abs(x.mot.length - cible.mot.length) > 2 || sensNus(x.m).some((s) => sens.has(s))) continue
+    if (lus.has(x.lu) || Math.abs(x.mot.length - cible.mot.length) > 2 || sensNus(x.m).some((s) => sens.has(s))) continue
     sensNus(x.m).forEach((s) => sens.add(s))
+    lus.add(x.lu)
     autres.push(x)
   }
   if (autres.length < 3) return null
-  return { type: 'mot', kana: k, mot: cible.mot, bon: sensCourt(cible.m), choix: melanger([cible, ...autres].map((x) => ({ texte: sensCourt(x.m) })), hasard) }
+  return { type: 'mot', kana: k, mot: cible.mot, bon: sensCourt(cible.m), choix: melanger([cible, ...autres].map((x) => ({ texte: sensCourt(x.m), lu: x.lu })), hasard) }
 }
 
 function composer(k: string, type: TypeKana, c: Contexte): QuestionKana {
