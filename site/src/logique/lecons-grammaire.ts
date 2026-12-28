@@ -26,8 +26,8 @@ export interface Regle {
   construire: { schema: string; jp: string; fr: string }[]
   quand: string
   piege: { faux: string; juste: string; pourquoi: string }
-  /** Une situation, et la bonne phrase en premier parmi trois. Une raison par mauvais choix. */
-  dire: { situation: string; choix: string[]; raisons: string[] }
+  /** Une situation, et la bonne phrase en premier parmi trois. « pourquoi » explique la bonne, « raisons » chaque mauvais choix. */
+  dire: { situation: string; choix: string[]; pourquoi: string; raisons: string[] }
   /** Morceaux dans le bon ordre, et les autres ordres justes. */
   ordre: { morceaux: string[]; autres: string[][]; fr: string }
 }

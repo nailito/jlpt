@@ -221,7 +221,7 @@ niveaux = {x["id"]: x["niveau"] for x in grammaire}
 # Le japonais cité en français a toutes ses lectures, sauf un mot déjà suivi de la sienne : 方（かた）.
 cites = [(x["id"], x[c]) for x in grammaire for c in ("titre", "formation", "explication")] + [(l["id"], x["fr"]) for l in g["lecons"] for x in l["dialogue"]]
 for nom, x in g["regles"].items():
-    cites += [(nom, t) for t in [*(c["schema"] for c in x["construire"]), x["quand"], x["piege"]["pourquoi"], x["dire"]["situation"], *x["dire"]["raisons"]]]
+    cites += [(nom, t) for t in [*(c["schema"] for c in x["construire"]), x["quand"], x["piege"]["pourquoi"], x["dire"]["situation"], x["dire"]["pourquoi"], *x["dire"]["raisons"]]]
 erreurs += [f"{nom} : kanji sans lecture : {t}" for nom, t in cites if re.search("[㐀-鿿]", re.sub("｛.+?｝|[㐀-鿿]（[ぁ-ゖ]{2,}）", "", t))]
 vues = collections.Counter(r for l in g["lecons"] for r in l["regles"])
 erreurs += [f"leçons de grammaire : {r} {vues[r]} fois" for r in niveaux if vues[r] != 1]
@@ -236,6 +236,8 @@ for l in g["lecons"]:
         if niveaux.get(nom) != l["niveau"]: erreurs.append(f"{i} : {nom} n'est pas une règle N{l['niveau']}")
         if any(not x.get(c) for c in ("repliques", "construire", "quand", "piege", "dire", "ordre")): erreurs.append(f"{i} : {nom} incomplète"); continue
         if any(not 0 <= n < len(l["dialogue"]) for n in x["repliques"]): erreurs.append(f"{i} : {nom} renvoie à une réplique absente")
+        for t in (x["dire"]["pourquoi"], *x["dire"]["raisons"]):
+            if len(re.sub(r"｛(.+?)\|.+?｝", r"\1", t)) < 60: erreurs.append(f"{i} : {nom} : explication trop courte : {t}")
         if len(set(x["dire"]["choix"])) != 3 or len(x["dire"]["raisons"]) != 2 or not all(x["dire"]["raisons"]): erreurs.append(f"{i} : {nom} : trois choix et deux raisons attendus")
         if x["piege"]["faux"] == x["piege"]["juste"]: erreurs.append(f"{i} : {nom} : piège identique à la phrase juste")
         m = x["ordre"]["morceaux"]

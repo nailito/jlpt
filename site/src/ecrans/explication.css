@@ -39,3 +39,6 @@ main > .details-correction, .lecon > .details-correction { width: 100%; text-ali
 .lecons-utiles [lang="ja"] { font-size: 1.125rem; color: var(--encre) }
 .lecons-utiles a > span:last-child { display: inline-flex; align-items: center; gap: .375rem; margin-left: auto; font-size: .875rem; font-weight: 600; white-space: nowrap }
 .lecons-utiles svg { width: 17px }
+.phrases-expliquees .phrase-expliquee { margin: 0; font-size: 1.125rem; line-height: 1.8 }
+.phrases-expliquees p + p { margin-top: .125rem }
+.phrases-expliquees div + div { margin-top: .75rem }

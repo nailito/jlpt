@@ -44,6 +44,12 @@ describe('exercices', () => {
     expect(ordreJuste(ordre, ['駅で', 'あした', '会います'])).toBe(true)
     expect(ordreJuste(ordre, ['会います', 'あした', '駅で'])).toBe(false)
   })
+  it('« Que dis-tu ? » explique en entier la bonne phrase et chaque mauvais choix', () => {
+    for (const [id, { dire }] of Object.entries(regles)) {
+      expect(dire.raisons.length, id).toBe(dire.choix.length - 1)
+      for (const t of [dire.pourquoi, ...dire.raisons]) expect(t.replace(/｛(.+?)\|.+?｝/g, '$1').length, `${id} : ${t}`).toBeGreaterThanOrEqual(60)
+    }
+  })
   it('ne propose jamais les morceaux déjà dans un bon ordre', () => {
     for (const r of Object.values(regles)) for (let i = 0; i < 20; i++) expect(ordreJuste(r.ordre, melangerMorceaux(r.ordre))).toBe(false)
   })

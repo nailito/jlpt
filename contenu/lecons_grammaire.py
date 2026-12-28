@@ -9,7 +9,7 @@ Une leçon : « # numéro | titre | situation », le dialogue « F: 文 = traduc
 + schéma | exemple | traduction
 quand: quand l'employer
 faux: phrase fausse > phrase juste = pourquoi
-dire: situation | bon | faux = raison | faux = raison
+dire: situation | bon = pourquoi | faux = raison | faux = raison, chacun avec « la traduction », puis ce qui va ou ne va pas dans cette situation
 ordre: morceau / morceau = traduction, et « ou: » pour un autre ordre juste
 Le numéro (g5-1) retient les leçons faites et nomme l'audio : ne jamais le changer. L'ordre des leçons est celui du fichier.
 Les lectures des phrases s'écrivent ｛漢字|かんじ｝. Celles du japonais cité en français (schéma, quand, pourquoi, raisons) viennent de lectures.py.
@@ -68,9 +68,9 @@ def lire(chemin, niveau, par_forme):
                 juste, pourquoi = couper(suite, " = ", 2)
                 r["piege"] = dict(faux=faux, juste=juste, pourquoi=pourquoi)
             elif tete == "dire:":
-                demande, bon, *faux = couper(reste, " | ", 4)
-                faux = [couper(f, " = ", 2) for f in faux]
-                r["dire"] = dict(situation=demande, choix=[bon, *(f for f, _ in faux)], raisons=[p for _, p in faux])
+                demande, *choix = couper(reste, " | ", 4)
+                choix = [couper(c, " = ", 2) for c in choix]
+                r["dire"] = dict(situation=demande, choix=[c for c, _ in choix], pourquoi=choix[0][1], raisons=[p for _, p in choix[1:]])
             elif tete == "ordre:":
                 jp, fr = couper(reste, " = ", 2)
                 r["ordre"] = dict(morceaux=jp.split(" / "), autres=[], fr=fr)
@@ -93,6 +93,7 @@ def aider_lecons(lecons, regles, lire):
         r["quand"] = aider_francais(r["quand"], lire)
         r["piege"]["pourquoi"] = aider_francais(r["piege"]["pourquoi"], lire)
         r["dire"]["situation"] = aider_francais(r["dire"]["situation"], lire)
+        r["dire"]["pourquoi"] = aider_francais(r["dire"]["pourquoi"], lire)
         r["dire"]["raisons"] = [aider_francais(x, lire) for x in r["dire"]["raisons"]]
 
 

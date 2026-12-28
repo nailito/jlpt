@@ -14,7 +14,7 @@ mots: 冷める 成長 涙 下りる 登る
 + Adjectif en な + な, nom + の + うちに | ｛朝|あさ｝のうちに｛出|で｝かけましょう。 | Partons tant que c'est encore le matin.
 quand: La situation va changer, et tu agis avant. Après, il sera trop tard.
 faux: ｛忘|わす｝れたうちに、｛書|か｝いておきます。 > ｛忘|わす｝れないうちに、｛書|か｝いておきます。 = « Avant d'oublier » : la forme en ない.
-dire: Le dîner est prêt. Tu veux que ton ami mange avant que ça refroidisse. | ｛冷|さ｝めないうちに｛食|た｝べて。 | ｛冷|さ｝めたうちに｛食|た｝べて。 = « Avant que ça refroidisse » demande la forme en ない. | ｛冷|さ｝めるたびに｛食|た｝べて。 = « Mange chaque fois que ça refroidit. »
+dire: Le dîner est prêt. Tu veux que ton ami mange avant que ça refroidisse. | ｛冷|さ｝めないうちに｛食|た｝べて。 = « Mange avant que ça refroidisse. » ないうちに veut dire « avant que ça arrive » : tu profites du moment où c'est encore chaud. | ｛冷|さ｝めたうちに｛食|た｝べて。 = Cette phrase ne se dit pas. 冷めた dit que c'est déjà froid. Pour « avant que ça refroidisse », il faut la forme en ない : 冷めない. | ｛冷|さ｝めるたびに｛食|た｝べて。 = « Mange chaque fois que ça refroidit. » たびに veut dire « chaque fois que ». Il mangerait froid, et plusieurs fois.
 ordre: ｛日本|にほん｝に / いる / うちに / ｛富士山|ふじさん｝に｛登|のぼ｝りたいです = Je veux gravir le mont Fuji pendant que je suis au Japon.
 
 * ni-tsurete | 1 6
@@ -23,7 +23,7 @@ ordre: ｛日本|にほん｝に / いる / うちに / ｛富士山|ふじさ�
 + Nom + につれて | ｛成長|せいちょう｝につれて、｛考|かんが｝えも｛変|か｝わります。 | Les idées changent en grandissant.
 quand: Deux choses changent ensemble, petit à petit.
 faux: ｛暗|くら｝くなるにつれて、｛電気|でんき｝をつけました。 > ｛暗|くら｝くなったので、｛電気|でんき｝をつけました。 = La suite change peu à peu : ce n'est pas une action faite une seule fois.
-dire: Tu dis que ton japonais progresse avec le temps. | ｛時間|じかん｝がたつにつれて、｛上手|じょうず｝になってきました。 | ｛時間|じかん｝がたつについて、｛上手|じょうず｝になってきました。 = について : « au sujet de ». | ｛時間|じかん｝がたつにとって、｛上手|じょうず｝になってきました。 = にとって : « du point de vue de ».
+dire: Tu dis que ton japonais progresse avec le temps. | ｛時間|じかん｝がたつにつれて、｛上手|じょうず｝になってきました。 = « Avec le temps, je suis devenu meilleur. » につれて dit que deux choses changent ensemble : le temps passe, et ton niveau monte. | ｛時間|じかん｝がたつについて、｛上手|じょうず｝になってきました。 = Cette phrase ne se dit pas. について veut dire « au sujet de », comme « un livre au sujet du Japon ». Ici, deux choses avancent ensemble, donc il faut につれて. | ｛時間|じかん｝がたつにとって、｛上手|じょうず｝になってきました。 = Cette phrase ne se dit pas. にとって veut dire « du point de vue de » et suit surtout une personne. Ici, deux choses avancent ensemble, donc il faut につれて.
 ordre: ｛年|とし｝を / ｛取|と｝る / につれて / ｛体|からだ｝が｛弱|よわ｝くなります = Le corps s'affaiblit avec l'âge.
 
 * hodo-degre | 2
@@ -32,7 +32,7 @@ ordre: ｛年|とし｝を / ｛取|と｝る / につれて / ｛体|からだ�
 + Nom + ほど、くらい | ｛山|やま｝ほど｛宿題|しゅくだい｝があります。 | J'ai une montagne de devoirs.
 quand: Tu montres à quel point c'est fort, avec une image.
 faux: ｛寒|さむ｝いほど｛手|て｝が｛痛|いた｝いです。 > ｛手|て｝が｛痛|いた｝いほど｛寒|さむ｝いです。 = L'image vient avant ほど. Ce que tu décris vient après.
-dire: Tu es fatigué au point de ne plus pouvoir marcher. | ｛歩|ある｝けないほど｛疲|つか｝れました。 | ｛歩|ある｝けないうちに｛疲|つか｝れました。 = うちに : « avant de pouvoir marcher ». | ｛疲|つか｝れたほど｛歩|ある｝けません。 = L'image vient avant ほど : 歩けないほど.
+dire: Tu es fatigué au point de ne plus pouvoir marcher. | ｛歩|ある｝けないほど｛疲|つか｝れました。 = « Je suis fatigué au point de ne plus pouvoir marcher. » ほど, « au point de », suit l'image qui montre à quel point c'est fort. | ｛歩|ある｝けないうちに｛疲|つか｝れました。 = « Je me suis fatigué avant de pouvoir marcher. » ないうちに veut dire « avant que ». Ça ne dit pas à quel point tu es fatigué. | ｛疲|つか｝れたほど｛歩|ある｝けません。 = « Je ne peux pas marcher au point d'être fatigué. » Les deux idées sont échangées. Ce qui montre la force de ta fatigue, 歩けない, doit être devant ほど.
 ordre: ｛涙|なみだ｝が / ｛出|で｝る / ほど / うれしかったです = J'étais heureux à en pleurer.
 
 # g3-2 | Reçu à l'examen | Tu annonces la nouvelle à ton professeur.
@@ -51,7 +51,7 @@ mots: 合格 痛み 受ける 祈る 頑張る
 + Nom + の + おかげで、せいで | ｛薬|くすり｝のおかげで、｛元気|げんき｝になりました。 | Je vais mieux grâce au médicament.
 quand: おかげで : le résultat est bon, tu remercies. せいで : le résultat est mauvais, tu accuses.
 faux: ｛雨|あめ｝のおかげで、｛試合|しあい｝に｛負|ま｝けました。 > ｛雨|あめ｝のせいで、｛試合|しあい｝に｛負|ま｝けました。 = Perdre est un mauvais résultat : せいで.
-dire: Un ami t'a aidé, et tu as fini tôt. Tu le remercies. | ｛手伝|てつだ｝ってくれたおかげで、｛早|はや｝く｛終|お｝わったよ。 | ｛手伝|てつだ｝ってくれたせいで、｛早|はや｝く｛終|お｝わったよ。 = せいで accuse : ton ami serait vexé. | ｛手伝|てつだ｝ってくれたくせに、｛早|はや｝く｛終|お｝わったよ。 = くせに reproche : « alors que tu m'as aidé ».
+dire: Un ami t'a aidé, et tu as fini tôt. Tu le remercies. | ｛手伝|てつだ｝ってくれたおかげで、｛早|はや｝く｛終|お｝わったよ。 = « Grâce à ton aide, j'ai fini tôt. » おかげで donne la cause d'un bon résultat, avec un merci. | ｛手伝|てつだ｝ってくれたせいで、｛早|はや｝く｛終|お｝わったよ。 = « À cause de ton aide, j'ai fini tôt. » せいで accuse quelqu'un d'un mauvais résultat. Tu veux le remercier, donc il faut おかげで. | ｛手伝|てつだ｝ってくれたくせに、｛早|はや｝く｛終|お｝わったよ。 = « Alors que tu m'as aidé, j'ai fini tôt ! » くせに fait un reproche. Ton ami n'a rien fait de mal, donc il faut おかげで.
 ordre: この｛薬|くすり｝の / おかげで / ｛頭|あたま｝の｛痛|いた｝みが / なくなりました = Je n'ai plus mal à la tête grâce à ce médicament.
 ou: ｛頭|あたま｝の｛痛|いた｝みが / この｛薬|くすり｝の / おかげで / なくなりました
 
@@ -61,7 +61,7 @@ ou: ｛頭|あたま｝の｛痛|いた｝みが / この｛薬|くすり｝の 
 + Réponse polie | こちらこそ、ありがとうございます。 | C'est moi qui vous remercie.
 quand: Tu insistes : c'est cela, et rien d'autre.
 faux: ｛難|むずか｝しいこそ、おもしろいです。 > ｛難|むずか｝しいからこそ、おもしろいです。 = Après un adjectif ou un verbe : からこそ.
-dire: Tu as raté l'examen deux fois. Cette fois, tu veux vraiment réussir. | ｛今度|こんど｝こそ｛合格|ごうかく｝したいです。 | ｛今度|こんど｝さえ｛合格|ごうかく｝したいです。 = さえ : « même ». | ｛今度|こんど｝しか｛合格|ごうかく｝したいです。 = しか demande une négation.
+dire: Tu as raté l'examen deux fois. Cette fois, tu veux vraiment réussir. | ｛今度|こんど｝こそ｛合格|ごうかく｝したいです。 = « Cette fois, je veux vraiment réussir ! » こそ insiste sur le mot juste avant : cette fois-ci, et pas comme les autres. | ｛今度|こんど｝さえ｛合格|ごうかく｝したいです。 = « Même cette fois, je veux réussir. » さえ veut dire « même » et montre un cas étonnant. Tu veux insister sur « cette fois », donc il faut こそ. | ｛今度|こんど｝しか｛合格|ごうかく｝したいです。 = Cette phrase ne se dit pas. しか veut dire « seulement » et a besoin d'un verbe négatif. Pour insister, il faut こそ.
 ordre: ｛家族|かぞく｝が / いる / からこそ / ｛頑張|がんば｝れます = Je tiens bon justement parce que j'ai ma famille.
 
 * you-ni-negai | 4 5
@@ -70,7 +70,7 @@ ordre: ｛家族|かぞく｝が / いる / からこそ / ｛頑張|がんば�
 + Avec どうか | どうか｛間|ま｝に｛合|あ｝いますように。 | Je vous en prie, faites que j'arrive à temps.
 quand: Tu fais un vœu, au temple ou dans une carte. Le résultat ne dépend pas de toi.
 faux: ｛日本|にほん｝へ｛行|い｝きたいように。 > ｛日本|にほん｝へ｛行|い｝けますように。 = On part de la forme en ます, souvent celle de « pouvoir » : 行けます.
-dire: Au temple, tu pries pour que ta famille reste en bonne santé. | ｛家族|かぞく｝が｛元気|げんき｝でいますように。 | ｛家族|かぞく｝が｛元気|げんき｝でいるようです。 = « On dirait que ma famille va bien. » | ｛家族|かぞく｝が｛元気|げんき｝でいるそうです。 = « Il paraît que ma famille va bien. »
+dire: Au temple, tu pries pour que ta famille reste en bonne santé. | ｛家族|かぞく｝が｛元気|げんき｝でいますように。 = « Que ma famille reste en bonne santé. » ますように, à la fin d'une phrase, exprime un vœu ou une prière. | ｛家族|かぞく｝が｛元気|げんき｝でいるようです。 = « On dirait que ma famille va bien. » ようです dit ce que tu devines. Tu ne devines rien, tu fais un vœu : ますように. | ｛家族|かぞく｝が｛元気|げんき｝でいるそうです。 = « Il paraît que ma famille va bien. » そうです rapporte ce qu'on t'a dit. Tu ne racontes pas une nouvelle, tu fais un vœu : ますように.
 ordre: ｛明日|あした｝の / ｛試験|しけん｝に / ｛合格|ごうかく｝ / できますように = Pourvu que je réussisse l'examen de demain.
 
 # g3-3 | Le train est arrêté | Vous êtes bloqués à la gare.
@@ -91,7 +91,7 @@ mots: 中止 事故 壊れる 連絡 動く
 + Adjectif en な + な + ため | ｛危険|きけん｝なため、｛中|なか｝に｛入|い｝れません。 | On ne peut pas entrer, car c'est dangereux.
 quand: Tu donnes une raison dans un style sérieux : une annonce, le journal, le travail.
 faux: ｛事故|じこ｝ため、｛電車|でんしゃ｝が｛遅|おく｝れています。 > ｛事故|じこ｝のため、｛電車|でんしゃ｝が｛遅|おく｝れています。 = Entre un nom et ため, il faut の.
-dire: À la gare, tu annonces que le vent a arrêté les trains. | ｛強|つよ｝い｛風|かぜ｝のため、｛電車|でんしゃ｝が｛止|と｝まっています。 | ｛強|つよ｝い｛風|かぜ｝のおかげで、｛電車|でんしゃ｝が｛止|と｝まっています。 = おかげで : pour un bon résultat. | ｛強|つよ｝い｛風|かぜ｝のように、｛電車|でんしゃ｝が｛止|と｝まっています。 = のように : « comme le vent ».
+dire: À la gare, tu annonces que le vent a arrêté les trains. | ｛強|つよ｝い｛風|かぜ｝のため、｛電車|でんしゃ｝が｛止|と｝まっています。 = « En raison du vent fort, les trains sont arrêtés. » のため donne une cause. On l'emploie beaucoup dans les annonces. | ｛強|つよ｝い｛風|かぜ｝のおかげで、｛電車|でんしゃ｝が｛止|と｝まっています。 = « Grâce au vent fort, les trains sont arrêtés. » おかげで s'emploie pour un bon résultat. Des trains arrêtés, c'est un problème, donc il faut のため. | ｛強|つよ｝い｛風|かぜ｝のように、｛電車|でんしゃ｝が｛止|と｝まっています。 = « Comme le vent fort, les trains sont arrêtés. » のように compare deux choses. Le vent est ici la cause, donc il faut のため.
 ordre: ｛台風|たいふう｝が / ｛近|ちか｝づいている / ため / ｛花火|はなび｝は｛中止|ちゅうし｝です = Le feu d'artifice est annulé, car un typhon approche.
 
 * shika-nai-v | 6 7
@@ -100,7 +100,7 @@ ordre: ｛台風|たいふう｝が / ｛近|ちか｝づいている / ため /
 + Verbe en する : しようがない | ｛住所|じゅうしょ｝が｛分|わ｝からないので、｛連絡|れんらく｝しようがない。 | Je n'ai pas son adresse, aucun moyen de le joindre.
 quand: しかない : il reste une seule solution. ようがない : il n'y en a aucune.
 faux: ｛名前|なまえ｝を｛知|し｝らないから、｛調|しら｝べるようがない。 > ｛名前|なまえ｝を｛知|し｝らないから、｛調|しら｝べようがない。 = 調べます sans ます, puis ようがない.
-dire: Le dernier train est parti. Il ne te reste que le taxi. | タクシーで｛帰|かえ｝るしかありません。 | タクシーで｛帰|かえ｝りようがありません。 = « Aucun moyen de rentrer en taxi. » | タクシーで｛帰|かえ｝ることはありません。 = « Pas la peine de rentrer en taxi. »
+dire: Le dernier train est parti. Il ne te reste que le taxi. | タクシーで｛帰|かえ｝るしかありません。 = « Je n'ai plus qu'à rentrer en taxi. » しかない, après un verbe, veut dire qu'il n'y a pas d'autre solution. | タクシーで｛帰|かえ｝りようがありません。 = « Il n'y a aucun moyen de rentrer en taxi. » ようがない veut dire que c'est impossible. Or le taxi est justement la seule solution qui reste. | タクシーで｛帰|かえ｝ることはありません。 = « Ce n'est pas la peine de rentrer en taxi. » ことはない veut dire que ce n'est pas nécessaire. Sans train, tu en as besoin.
 ordre: だれも / ｛来|こ｝ないなら / ｛自分|じぶん｝で / やるしかない = Si personne ne vient, il n'y a plus qu'à le faire soi-même.
 
 * to-iu-koto-da | 2 4
@@ -109,7 +109,7 @@ ordre: だれも / ｛来|こ｝ないなら / ｛自分|じぶん｝で / や�
 + Conclusion | つまり、だめだということですね。 | Donc, cela veut dire non.
 quand: Tu transmets une information, ou tu dis ce qu'elle signifie. とのことだ : pour un message, au travail.
 faux: ｛田中|たなか｝さんは｛遅|おく｝れることです。 > ｛田中|たなか｝さんは｛遅|おく｝れるとのことです。 = Pour rapporter les mots d'un autre, il faut と : とのこと, ということ.
-dire: Au bureau, tu transmets un message : Yamada ne peut pas venir. | ｛山田|やまだ｝さんは｛来|こ｝られないとのことです。 | ｛山田|やまだ｝さんは｛来|こ｝られないためです。 = ため donne une cause. | ｛山田|やまだ｝さんは｛来|こ｝られないしかないです。 = しかない : « il n'y a plus qu'à ».
+dire: Au bureau, tu transmets un message : Yamada ne peut pas venir. | ｛山田|やまだ｝さんは｛来|こ｝られないとのことです。 = « Yamada dit qu'il ne peut pas venir. » とのことです transmet un message, surtout au travail. | ｛山田|やまだ｝さんは｛来|こ｝られないためです。 = « C'est parce que Yamada ne peut pas venir. » ためです donne la cause de quelque chose. Tu ne donnes pas une cause, tu transmets un message. | ｛山田|やまだ｝さんは｛来|こ｝られないしかないです。 = Cette phrase ne se dit pas. しかない veut dire « il n'y a plus qu'à » et suit un verbe comme 行く. Pour transmettre un message, il faut とのことです.
 ordre: ニュースに / よると / ｛明日|あした｝は｛雪|ゆき｝だ / ということです = D'après les informations, il neigera demain.
 
 # g3-4 | Leçons d'anglais | Une amie parle de mieux en mieux anglais.
@@ -129,7 +129,7 @@ mots: 土産 用事 寄る 返す 図書館
 + Nom + にかわって | ｛社長|しゃちょう｝にかわって、ごあいさついたします。 | Je prends la parole à la place du président.
 quand: Une chose en remplace une autre, ou tu donnes en échange. にかわって : pour une personne, dans un style officiel.
 faux: バスにかわりに、｛自転車|じてんしゃ｝で｛行|い｝きます。 > バスのかわりに、｛自転車|じてんしゃ｝で｛行|い｝きます。 = Devant かわりに, la particule est の.
-dire: Tanaka est malade. Tu iras à la réunion à sa place. | ｛田中|たなか｝さんのかわりに、｛私|わたし｝が｛行|い｝きます。 | ｛田中|たなか｝さんのたびに、｛私|わたし｝が｛行|い｝きます。 = たびに : « chaque fois que ». | ｛田中|たなか｝さんのついでに、｛私|わたし｝が｛行|い｝きます。 = ついでに : « en profiter pour ».
+dire: Tanaka est malade. Tu iras à la réunion à sa place. | ｛田中|たなか｝さんのかわりに、｛私|わたし｝が｛行|い｝きます。 = « J'irai à la place de Tanaka. » のかわりに veut dire « à la place de ». | ｛田中|たなか｝さんのたびに、｛私|わたし｝が｛行|い｝きます。 = « J'irai à chaque Tanaka. » たびに veut dire « à chaque fois ». Tu prends la place de quelqu'un, donc il faut かわりに. | ｛田中|たなか｝さんのついでに、｛私|わたし｝が｛行|い｝きます。 = « Je profiterai de Tanaka pour y aller. » ついでに veut dire profiter d'une chose pour en faire une autre. Tu prends sa place, donc il faut かわりに.
 ordre: ｛砂糖|さとう｝の / かわりに / ｛塩|しお｝を / ｛使|つか｝ってしまいました = J'ai utilisé du sel à la place du sucre.
 ou: ｛塩|しお｝を / ｛砂糖|さとう｝の / かわりに / ｛使|つか｝ってしまいました
 
@@ -138,7 +138,7 @@ ou: ｛塩|しお｝を / ｛砂糖|さとう｝の / かわりに / ｛使|つ�
 + Nom + の + ついでに | ｛散歩|さんぽ｝のついでに、｛手紙|てがみ｝を｛出|だ｝しました。 | J'ai profité de ma promenade pour poster une lettre.
 quand: Tu fais déjà quelque chose, et tu ajoutes une petite action au passage.
 faux: ｛大学|だいがく｝に｛入|はい｝るついでに、｛日本|にほん｝へ｛来|き｝ました。 > ｛大学|だいがく｝に｛入|はい｝るために、｛日本|にほん｝へ｛来|き｝ました。 = Ton but principal : ために. ついでに ajoute une petite chose.
-dire: Ton frère va au supermarché. Tu veux qu'il en profite pour prendre du lait. | スーパーに｛行|い｝くついでに、｛牛乳|ぎゅうにゅう｝を｛買|か｝ってきて。 | スーパーに｛行|い｝くかわりに、｛牛乳|ぎゅうにゅう｝を｛買|か｝ってきて。 = « Au lieu d'aller au supermarché. » | スーパーに｛行|い｝くとたんに、｛牛乳|ぎゅうにゅう｝を｛買|か｝ってきて。 = とたんに : « à l'instant où », après la forme en た.
+dire: Ton frère va au supermarché. Tu veux qu'il en profite pour prendre du lait. | スーパーに｛行|い｝くついでに、｛牛乳|ぎゅうにゅう｝を｛買|か｝ってきて。 = « Puisque tu vas au supermarché, rapporte du lait. » ついでに veut dire profiter d'une action pour en faire une autre. | スーパーに｛行|い｝くかわりに、｛牛乳|ぎゅうにゅう｝を｛買|か｝ってきて。 = « Au lieu d'aller au supermarché, va acheter du lait. » かわりに remplace une action par l'autre. Ton frère fait les deux, donc il faut ついでに. | スーパーに｛行|い｝くとたんに、｛牛乳|ぎゅうにゅう｝を｛買|か｝ってきて。 = Cette phrase ne se dit pas. とたんに veut dire « à l'instant où » et suit la forme en た. Ici, il profite de sa sortie, donc il faut ついでに.
 ordre: ｛京都|きょうと｝へ / ｛出張|しゅっちょう｝した / ついでに / ｛友|とも｝だちに｛会|あ｝いました = J'ai profité d'un voyage de travail à Kyoto pour voir un ami.
 
 * tabi-ni | 5
@@ -146,7 +146,7 @@ ordre: ｛京都|きょうと｝へ / ｛出張|しゅっちょう｝した / �
 + Nom + の + たびに | ｛旅行|りょこう｝のたびに、お｛土産|みやげ｝を｛買|か｝います。 | J'achète des souvenirs à chaque voyage.
 quand: La même chose se répète à chaque fois.
 faux: ｛彼|かれ｝に｛会|あ｝ったたびに、｛元気|げんき｝になりました。 > ｛彼|かれ｝に｛会|あ｝うたびに、｛元気|げんき｝になりました。 = Toujours la forme du dictionnaire, même pour le passé.
-dire: Tu penses à ton grand-père chaque fois que tu vois cette photo. | この｛写真|しゃしん｝を｛見|み｝るたびに、｛祖父|そふ｝を｛思|おも｝い｛出|だ｝します。 | この｛写真|しゃしん｝を｛見|み｝るかわりに、｛祖父|そふ｝を｛思|おも｝い｛出|だ｝します。 = « Au lieu de regarder cette photo. » | この｛写真|しゃしん｝を｛見|み｝ないうちに、｛祖父|そふ｝を｛思|おも｝い｛出|だ｝します。 = « Avant de voir cette photo. »
+dire: Tu penses à ton grand-père chaque fois que tu vois cette photo. | この｛写真|しゃしん｝を｛見|み｝るたびに、｛祖父|そふ｝を｛思|おも｝い｛出|だ｝します。 = « Chaque fois que je vois cette photo, je pense à mon grand-père. » たびに veut dire « chaque fois que ». | この｛写真|しゃしん｝を｛見|み｝るかわりに、｛祖父|そふ｝を｛思|おも｝い｛出|だ｝します。 = « Au lieu de regarder cette photo, je pense à mon grand-père. » かわりに remplace une chose par l'autre. Or c'est en voyant la photo que tu penses à lui. | この｛写真|しゃしん｝を｛見|み｝ないうちに、｛祖父|そふ｝を｛思|おも｝い｛出|だ｝します。 = « Avant de voir cette photo, je pense à mon grand-père. » ないうちに veut dire « avant que ». Or c'est la photo qui te fait penser à lui.
 ordre: ｛会|あ｝う / たびに / この｛子|こ｝は / ｛大|おお｝きくなっています = Cet enfant a grandi chaque fois que je le vois.
 ou: この｛子|こ｝は / ｛会|あ｝う / たびに / ｛大|おお｝きくなっています
 
@@ -168,7 +168,7 @@ mots: 最中 立ち上がる 倒れる 鳴る 会議
 + 最中だ | ｛今|いま｝、｛考|かんが｝えている｛最中|さいちゅう｝です。 | Je suis en train d'y réfléchir.
 quand: Tu es au beau milieu d'une action, et quelque chose te dérange.
 faux: ｛寝|ね｝る｛最中|さいちゅう｝に、｛電話|でんわ｝が｛鳴|な｝りました。 > ｛寝|ね｝ている｛最中|さいちゅう｝に、｛電話|でんわ｝が｛鳴|な｝りました。 = L'action est en cours : forme en て + いる.
-dire: La lumière s'est éteinte au beau milieu de l'examen. | ｛試験|しけん｝の｛最中|さいちゅう｝に、｛電気|でんき｝が｛消|き｝えました。 | ｛試験|しけん｝のたびに、｛電気|でんき｝が｛消|き｝えました。 = « À chaque examen. » | ｛試験|しけん｝のかわりに、｛電気|でんき｝が｛消|き｝えました。 = « À la place de l'examen. »
+dire: La lumière s'est éteinte au beau milieu de l'examen. | ｛試験|しけん｝の｛最中|さいちゅう｝に、｛電気|でんき｝が｛消|き｝えました。 = « En plein examen, la lumière s'est éteinte. » の最中に veut dire « au beau milieu de ». | ｛試験|しけん｝のたびに、｛電気|でんき｝が｛消|き｝えました。 = « À chaque examen, la lumière s'est éteinte. » たびに veut dire « à chaque fois ». C'est arrivé une fois, pendant un examen. | ｛試験|しけん｝のかわりに、｛電気|でんき｝が｛消|き｝えました。 = « À la place de l'examen, la lumière s'est éteinte. » かわりに veut dire « à la place de ». L'examen avait bien lieu, donc il faut 最中に.
 ordre: シャワーを / ｛浴|あ｝びている / ｛最中|さいちゅう｝に / ｛電話|でんわ｝が｛鳴|な｝りました = Le téléphone a sonné pendant que je prenais ma douche.
 
 * totan | 4 6
@@ -176,7 +176,7 @@ ordre: シャワーを / ｛浴|あ｝びている / ｛最中|さいちゅう�
 + Souvent avec 〜出す | ｛赤|あか｝ちゃんは｛私|わたし｝の｛顔|かお｝を｛見|み｝たとたんに、｛泣|な｝き｛出|だ｝しました。 | Le bébé s'est mis à pleurer dès qu'il m'a vu.
 quand: La suite arrive au même instant, et elle surprend.
 faux: ｛家|いえ｝に｛帰|かえ｝ったとたん、｛手|て｝を｛洗|あら｝いました。 > ｛家|いえ｝に｛帰|かえ｝って、すぐ｛手|て｝を｛洗|あら｝いました。 = La suite doit te surprendre : ce n'est pas une action que tu décides.
-dire: Tu as ouvert la fenêtre, et un oiseau est entré aussitôt. | ｛窓|まど｝を｛開|あ｝けたとたん、｛鳥|とり｝が｛入|はい｝ってきました。 | ｛窓|まど｝を｛開|あ｝けるとたん、｛鳥|とり｝が｛入|はい｝ってきました。 = とたん suit la forme en た. | ｛窓|まど｝を｛開|あ｝けないうちに、｛鳥|とり｝が｛入|はい｝ってきました。 = « Avant que j'ouvre la fenêtre. »
+dire: Tu as ouvert la fenêtre, et un oiseau est entré aussitôt. | ｛窓|まど｝を｛開|あ｝けたとたん、｛鳥|とり｝が｛入|はい｝ってきました。 = « À l'instant où j'ai ouvert la fenêtre, un oiseau est entré. » たとたん dit que la suite arrive aussitôt, par surprise. | ｛窓|まど｝を｛開|あ｝けるとたん、｛鳥|とり｝が｛入|はい｝ってきました。 = Cette phrase ne se dit pas. Devant とたん, on met toujours la forme en た : 開けた. | ｛窓|まど｝を｛開|あ｝けないうちに、｛鳥|とり｝が｛入|はい｝ってきました。 = « Avant que j'ouvre la fenêtre, un oiseau est entré. » ないうちに veut dire « avant que ». L'oiseau est entré juste après, donc il faut 開けたとたん.
 ordre: ｛母|はは｝の / ｛声|こえ｝を / ｛聞|き｝いた / とたん / ｛涙|なみだ｝が｛出|で｝ました = J'ai eu les larmes aux yeux dès que j'ai entendu la voix de ma mère.
 
 # g3-6 | Une étagère bizarre | Ton ami vient de monter un meuble.
@@ -197,7 +197,7 @@ mots: 実は ちゃんと 教わる 棚 説明
 + Nom + どおりに | ｛予定|よてい｝どおりに｛始|はじ｝まりました。 | Ça a commencé comme prévu.
 quand: Tu fais exactement comme c'est dit, écrit ou prévu.
 faux: ｛予定|よてい｝とおりに｛始|はじ｝まりました。 > ｛予定|よてい｝どおりに｛始|はじ｝まりました。 = Collé au nom, とおり devient どおり.
-dire: Tu montres un geste à une amie. Elle doit faire exactement pareil. | ｛私|わたし｝がするとおりにしてください。 | ｛私|わたし｝がするかわりにしてください。 = « Au lieu que je le fasse. » | ｛私|わたし｝がするまでにしてください。 = « Avant que je le fasse. »
+dire: Tu montres un geste à une amie. Elle doit faire exactement pareil. | ｛私|わたし｝がするとおりにしてください。 = « Fais exactement comme moi. » とおりに veut dire « de la même façon que ». | ｛私|わたし｝がするかわりにしてください。 = « Fais-le au lieu que je le fasse. » かわりに veut dire « à la place de ». Tu ne veux pas qu'elle te remplace, tu veux qu'elle t'imite. | ｛私|わたし｝がするまでにしてください。 = « Fais-le avant que je le fasse. » までに donne une limite de temps. Tu parles de la façon de faire, donc il faut とおりに.
 ordre: ｛先生|せんせい｝に / ｛教|おそ｝わった / とおりに / ｛書|か｝いてみました = J'ai essayé d'écrire comme le professeur me l'a appris.
 
 * zu-ni | 4 8
@@ -205,7 +205,7 @@ ordre: ｛先生|せんせい｝に / ｛教|おそ｝わった / とおりに /
 + する : せずに | ｛連絡|れんらく｝せずに｛休|やす｝みました。 | Je me suis absenté sans prévenir.
 quand: Tu fais une chose sans en faire une autre. C'est 〜ないで, en plus écrit.
 faux: ｛予約|よやく｝しずに｛行|い｝きました。 > ｛予約|よやく｝せずに｛行|い｝きました。 = する devient せずに.
-dire: Tu es sorti sans parapluie. | かさを｛持|も｝たずに｛出|で｝かけました。 | かさを｛持|も｝ちずに｛出|で｝かけました。 = On part de 持たない : 持たずに. | かさを｛持|も｝たなくて｛出|で｝かけました。 = なくて donne une cause. « Sans » : ないで ou ずに.
+dire: Tu es sorti sans parapluie. | かさを｛持|も｝たずに｛出|で｝かけました。 = « Je suis sorti sans prendre de parapluie. » ずに veut dire « sans faire », comme ないで. | かさを｛持|も｝ちずに｛出|で｝かけました。 = Cette forme n'existe pas. On part de la forme en ない : 持たない devient 持たずに. | かさを｛持|も｝たなくて｛出|で｝かけました。 = Cette phrase ne va pas. なくて donne une cause : « comme je n'avais pas ça, alors… ». Pour « sans faire », il faut 持たずに ou 持たないで.
 ordre: ｛彼|かれ｝は / ｛何|なに｝も / ｛言|い｝わずに / ｛帰|かえ｝りました = Il est rentré sans rien dire.
 ou: ｛何|なに｝も / ｛言|い｝わずに / ｛彼|かれ｝は / ｛帰|かえ｝りました
 
@@ -216,7 +216,7 @@ ou: ｛何|なに｝も / ｛言|い｝わずに / ｛彼|かれ｝は / ｛帰|
 + 〜ばよかったのに | ｛言|い｝ってくれればよかったのに。 | Tu aurais dû me le dire !
 quand: Tu regrettes ce qui n'a pas été fait. Avec のに, tu le reproches souvent à quelqu'un.
 faux: もっと｛勉強|べんきょう｝してよかったです。｛試験|しけん｝に｛落|お｝ちました。 > もっと｛勉強|べんきょう｝すればよかったです。｛試験|しけん｝に｛落|お｝ちました。 = てよかった : « heureusement que je l'ai fait ». Un regret : ばよかった.
-dire: Tu as mal au ventre. Tu regrettes d'avoir mangé ce gâteau. | ｛食|た｝べなければよかった。 | ｛食|た｝べればよかった。 = Tu regrettes de ne pas avoir mangé. | ｛食|た｝べなくてよかった。 = « Heureusement que je n'ai pas mangé. »
+dire: Tu as mal au ventre. Tu regrettes d'avoir mangé ce gâteau. | ｛食|た｝べなければよかった。 = « Je n'aurais pas dû manger. » なければよかった exprime le regret d'avoir fait quelque chose. | ｛食|た｝べればよかった。 = « J'aurais dû manger. » ばよかった sans négation regrette de ne pas l'avoir fait. Toi, tu as mangé, donc il faut 食べなければ. | ｛食|た｝べなくてよかった。 = « Heureusement que je n'ai pas mangé. » なくてよかった dit que tu es content de ne pas l'avoir fait. Or tu as mangé, et tu le regrettes.
 ordre: ｛若|わか｝いときに / もっと / ｛本|ほん｝を / ｛読|よ｝めばよかったです = J'aurais dû lire plus de livres quand j'étais jeune.
 ou: ｛若|わか｝いときに / ｛本|ほん｝を / もっと / ｛読|よ｝めばよかったです
 
@@ -238,7 +238,7 @@ mots: 中心 人気 種類 参加 味
 + Forme simple, nom + ばかりでなく | ｛子|こ｝どもばかりでなく、｛大人|おとな｝も｛好|す｝きです。 | Les enfants aiment ça, et les adultes aussi.
 quand: Tu ajoutes une deuxième chose, souvent plus étonnante. ばかりでなく est plus écrit.
 faux: この｛町|まち｝は｛静|しず｝かだけでなく、きれいです。 > この｛町|まち｝は｛静|しず｝かなだけでなく、きれいです。 = Adjectif en な : な devant だけ.
-dire: Ce sac est joli, et en plus il est solide. | このかばんは、きれいなだけでなく、｛丈夫|じょうぶ｝です。 | このかばんは、きれいなだけで、｛丈夫|じょうぶ｝ではありません。 = « Il est juste joli, il n'est pas solide. » | このかばんは、きれいなせいで、｛丈夫|じょうぶ｝です。 = せいで accuse : « par la faute de ».
+dire: Ce sac est joli, et en plus il est solide. | このかばんは、きれいなだけでなく、｛丈夫|じょうぶ｝です。 = « Ce sac n'est pas seulement joli, il est aussi solide. » だけでなく veut dire « non seulement… mais aussi ». | このかばんは、きれいなだけで、｛丈夫|じょうぶ｝ではありません。 = « Ce sac est seulement joli, il n'est pas solide. » だけで veut dire « seulement ». Tu veux dire qu'il a les deux qualités, donc il faut だけでなく. | このかばんは、きれいなせいで、｛丈夫|じょうぶ｝です。 = « Ce sac est solide, et c'est la faute de sa beauté. » せいで donne la cause d'un mauvais résultat. Ici, tu ajoutes une qualité à une autre, donc il faut だけでなく.
 ordre: この｛店|みせ｝は / ｛安|やす｝い / だけでなく / ｛味|あじ｝もいいです = Ce restaurant n'est pas seulement bon marché, il est bon aussi.
 
 * hodo-wa-nai | 7
@@ -247,7 +247,7 @@ ordre: この｛店|みせ｝は / ｛安|やす｝い / だけでなく / ｛�
 + Forme du dictionnaire + ことほど | ｛友|とも｝だちと｛話|はな｝すことほど｛楽|たの｝しいことはない。 | Rien n'est plus agréable que de parler avec un ami.
 quand: Pour toi, c'est le numéro un : rien ne fait mieux, ou pire.
 faux: ｛母|はは｝の｛料理|りょうり｝ほどおいしいものです。 > ｛母|はは｝の｛料理|りょうり｝ほどおいしいものはありません。 = La phrase finit par はない.
-dire: Pour toi, le mont Fuji est la plus belle montagne. | ｛富士山|ふじさん｝ほどきれいな｛山|やま｝はありません。 | ｛富士山|ふじさん｝ほどきれいではありません。 = « Ce n'est pas aussi beau que le mont Fuji. » | ｛富士山|ふじさん｝だけきれいな｛山|やま｝はありません。 = だけ : « seulement ». Il faut ほど.
+dire: Pour toi, le mont Fuji est la plus belle montagne. | ｛富士山|ふじさん｝ほどきれいな｛山|やま｝はありません。 = « Aucune montagne n'est aussi belle que le mont Fuji. » ほど avec はありません veut dire que rien ne fait mieux. | ｛富士山|ふじさん｝ほどきれいではありません。 = « Ce n'est pas aussi beau que le mont Fuji. » Il manque 山は : tu parles d'une autre chose, sans dire laquelle. Ça ne dit pas que le mont Fuji est le plus beau de tous. | ｛富士山|ふじさん｝だけきれいな｛山|やま｝はありません。 = Cette phrase ne se dit pas. だけ veut dire « seulement » et ne compare pas. Pour « aussi beau que », il faut ほど.
 ordre: ｛健康|けんこう｝ / ほど / ｛大切|たいせつ｝な / ものはありません = Rien n'est plus important que la santé.
 
 * wo-chuushin | 3 7
@@ -255,7 +255,7 @@ ordre: ｛健康|けんこう｝ / ほど / ｛大切|たいせつ｝な / も�
 + Nom + をはじめ | ｛社長|しゃちょう｝をはじめ、｛全員|ぜんいん｝が｛参加|さんか｝しました。 | Tout le monde est venu, à commencer par le président.
 quand: を中心に : ce qui est au centre, le principal. をはじめ : le premier exemple d'une longue série.
 faux: ｛社長|しゃちょう｝にはじめ、｛全員|ぜんいん｝が｛参加|さんか｝しました。 > ｛社長|しゃちょう｝をはじめ、｛全員|ぜんいん｝が｛参加|さんか｝しました。 = La particule est を.
-dire: Ce chanteur plaît surtout aux jeunes. | この｛歌手|かしゅ｝は、｛若|わか｝い｛人|ひと｝を｛中心|ちゅうしん｝に｛人気|にんき｝があります。 | この｛歌手|かしゅ｝は、｛若|わか｝い｛人|ひと｝によると｛人気|にんき｝があります。 = « D'après les jeunes. » | この｛歌手|かしゅ｝は、｛若|わか｝い｛人|ひと｝のかわりに｛人気|にんき｝があります。 = « À la place des jeunes. »
+dire: Ce chanteur plaît surtout aux jeunes. | この｛歌手|かしゅ｝は、｛若|わか｝い｛人|ひと｝を｛中心|ちゅうしん｝に｛人気|にんき｝があります。 = « Ce chanteur plaît surtout aux jeunes. » を中心に veut dire « surtout », avec ce groupe au centre. | この｛歌手|かしゅ｝は、｛若|わか｝い｛人|ひと｝によると｛人気|にんき｝があります。 = « D'après les jeunes, ce chanteur plaît. » によると dit d'où vient une information. Les jeunes sont ici ceux qui l'aiment, donc il faut を中心に. | この｛歌手|かしゅ｝は、｛若|わか｝い｛人|ひと｝のかわりに｛人気|にんき｝があります。 = « À la place des jeunes, ce chanteur plaît. » かわりに veut dire « à la place de ». Personne ne remplace les jeunes : ils sont le public principal.
 ordre: この｛町|まち｝には / お｛寺|てら｝をはじめ / ｛古|ふる｝い｛建物|たてもの｝が / たくさんあります = Il y a beaucoup de vieux bâtiments dans cette ville, à commencer par les temples.
 ou: この｛町|まち｝には / ｛古|ふる｝い｛建物|たてもの｝が / お｛寺|てら｝をはじめ / たくさんあります
 ou: お｛寺|てら｝をはじめ / この｛町|まち｝には / ｛古|ふる｝い｛建物|たてもの｝が / たくさんあります
@@ -278,7 +278,7 @@ mots: 助かる 疲れ 手伝い 準備 寝る
 + Nom + particule + さえ | ｛親|おや｝にさえ｛言|い｝っていません。 | Je ne l'ai même pas dit à mes parents.
 quand: Tu cites le cas extrême. Le reste va de soi.
 faux: ｛水|みず｝がさえありません。 > ｛水|みず｝さえありません。 = さえ remplace が et を.
-dire: La question est si dure que même le professeur ne sait pas. | ｛先生|せんせい｝でさえ｛分|わ｝かりません。 | ｛先生|せんせい｝しか｛分|わ｝かりません。 = « Seul le professeur sait. » | ｛先生|せんせい｝だけ｛分|わ｝かりません。 = « Seul le professeur ne sait pas. »
+dire: La question est si dure que même le professeur ne sait pas. | ｛先生|せんせい｝でさえ｛分|わ｝かりません。 = « Même le professeur ne sait pas. » でさえ veut dire « même » et montre un cas étonnant : lui, on pensait qu'il saurait. | ｛先生|せんせい｝しか｛分|わ｝かりません。 = « Seul le professeur sait. » しか avec une négation veut dire « seulement ». Il serait le seul à savoir, alors qu'il ne sait pas. | ｛先生|せんせい｝だけ｛分|わ｝かりません。 = « Seul le professeur ne sait pas. » だけ veut dire « seulement ». Les élèves sauraient tous, alors que la question est dure pour tout le monde.
 ordre: ｛忙|いそが｝しくて / ｛食事|しょくじ｝をする / ｛時間|じかん｝ / さえありません = Je suis si occupé que je n'ai même pas le temps de manger.
 
 * sae-ba | 6 7
@@ -287,7 +287,7 @@ ordre: ｛忙|いそが｝しくて / ｛食事|しょくじ｝をする / ｛�
 + Adjectif en な, nom + でさえあれば | ｛静|しず｝かでさえあれば、どこでもいいです。 | N'importe où me va, du moment que c'est calme.
 quand: Une seule condition suffit. Le reste ne compte pas.
 faux: お｛金|かね｝しかあれば、｛行|い｝けます。 > お｛金|かね｝さえあれば、｛行|い｝けます。 = « Il suffit de » : さえ. しか demande une négation.
-dire: Il te faut juste l'adresse pour y aller seul. | ｛住所|じゅうしょ｝さえ｛分|わ｝かれば、｛一人|ひとり｝で｛行|い｝けます。 | ｛住所|じゅうしょ｝さえ｛分|わ｝からないので、｛行|い｝けません。 = « Je n'ai même pas l'adresse. » | ｛住所|じゅうしょ｝が｛分|わ｝かっても、｛行|い｝けません。 = « Même avec l'adresse, je ne peux pas. »
+dire: Il te faut juste l'adresse pour y aller seul. | ｛住所|じゅうしょ｝さえ｛分|わ｝かれば、｛一人|ひとり｝で｛行|い｝けます。 = « Il me suffit d'avoir l'adresse pour y aller seul. » さえ avec ば dit qu'une seule chose est nécessaire. | ｛住所|じゅうしょ｝さえ｛分|わ｝からないので、｛行|い｝けません。 = « Je n'ai même pas l'adresse, donc je ne peux pas y aller. » さえ avec une négation veut dire « même pas ». Tu veux dire ce qui suffirait, donc il faut 分かれば. | ｛住所|じゅうしょ｝が｛分|わ｝かっても、｛行|い｝けません。 = « Même avec l'adresse, je ne peux pas y aller. » ても veut dire « même si ». L'adresse ne servirait à rien, alors qu'elle te suffit.
 ordre: ｛練習|れんしゅう｝し / さえすれば / だれでも / できるようになります = Il suffit de s'entraîner pour que n'importe qui y arrive.
 ou: だれでも / ｛練習|れんしゅう｝し / さえすれば / できるようになります
 
@@ -297,7 +297,7 @@ ou: だれでも / ｛練習|れんしゅう｝し / さえすれば / できる
 + Forme simple + どころか | ｛治|なお｝るどころか、｛悪|わる｝くなりました。 | Loin de guérir, ça s'est aggravé.
 quand: どころではない : la situation ne le permet pas du tout. どころか : c'est bien pire, ou tout le contraire.
 faux: お｛金|かね｝がなくて、｛旅行|りょこう｝ところではありません。 > お｛金|かね｝がなくて、｛旅行|りょこう｝どころではありません。 = On dit どころ, avec ど.
-dire: On te propose un café, mais tu cours après ton train. | ｛今|いま｝、コーヒーどころではありません。 | ｛今|いま｝、コーヒーだけではありません。 = « Il n'y a pas que du café. » | ｛今|いま｝、コーヒーとは｛限|かぎ｝りません。 = « Ce n'est pas forcément du café. »
+dire: On te propose un café, mais tu cours après ton train. | ｛今|いま｝、コーヒーどころではありません。 = « Ce n'est vraiment pas le moment de prendre un café. » どころではない dit que la situation ne le permet pas du tout. | ｛今|いま｝、コーヒーだけではありません。 = « Il n'y a pas que du café, maintenant. » だけではない veut dire « pas seulement ». Tu parlerais du choix de boissons, pas de ton train. | ｛今|いま｝、コーヒーとは｛限|かぎ｝りません。 = « Maintenant, ce n'est pas forcément du café. » とは限らない veut dire « pas forcément ». Ça ne dit pas que tu n'as pas le temps.
 ordre: ｛風|かぜ｝は / ｛弱|よわ｝くなる / どころか / ｛強|つよ｝くなりました = Loin de faiblir, le vent est devenu plus fort.
 
 # g3-9 | Au piano | Ton amie joue depuis six mois.
@@ -318,7 +318,7 @@ mots: 以来 健康 暮らす 練習 始める
 + Adjectif en な + なら + adjectif + な + ほど | ｛静|しず｝かなら｛静|しず｝かなほどいいです。 | Plus c'est calme, mieux c'est.
 quand: Quand une chose augmente, l'autre aussi. Le mot est dit deux fois.
 faux: ｛考|かんが｝えれば｛考|かんが｝えたほど、｛分|わ｝からなくなります。 > ｛考|かんが｝えれば｛考|かんが｝えるほど、｛分|わ｝からなくなります。 = Devant ほど, la forme du dictionnaire.
-dire: Tu cherches le plus grand appartement possible. | ｛広|ひろ｝ければ｛広|ひろ｝いほどいいです。 | ｛広|ひろ｝くても｛広|ひろ｝くなくてもいいです。 = « Grand ou pas, ça m'est égal. » | ｛広|ひろ｝ければ｛広|ひろ｝いだけいいです。 = Il faut ほど : ば, puis ほど.
+dire: Tu cherches le plus grand appartement possible. | ｛広|ひろ｝ければ｛広|ひろ｝いほどいいです。 = « Plus c'est grand, mieux c'est. » On répète l'adjectif : d'abord avec ば, puis devant ほど. | ｛広|ひろ｝くても｛広|ひろ｝くなくてもいいです。 = « Grand ou pas, ça me va. » ても répété deux fois dit que ça t'est égal. Tu veux le plus grand possible, donc il faut ば et ほど. | ｛広|ひろ｝ければ｛広|ひろ｝いだけいいです。 = Cette phrase ne se dit pas. Pour « plus… plus… », la deuxième partie prend ほど, et jamais だけ : 広いほど.
 ordre: ｛日本語|にほんご｝は / ｛勉強|べんきょう｝すれば / するほど / おもしろくなります = Plus on étudie le japonais, plus il devient intéressant.
 ou: ｛勉強|べんきょう｝すれば / するほど / ｛日本語|にほんご｝は / おもしろくなります
 
@@ -328,7 +328,7 @@ ou: ｛勉強|べんきょう｝すれば / するほど / ｛日本語|にほ�
 + Nom + 以来 | ｛卒業|そつぎょう｝｛以来|いらい｝、｛彼|かれ｝に｛会|あ｝っていません。 | Je ne l'ai pas revu depuis la fin des études.
 quand: てはじめて : tu le comprends seulement après l'avoir vécu. て以来 : depuis ce moment, rien n'a changé.
 faux: ｛日本|にほん｝に｛来|き｝た｛以来|いらい｝、｛毎日|まいにち｝｛忙|いそが｝しいです。 > ｛日本|にほん｝に｛来|き｝て｛以来|いらい｝、｛毎日|まいにち｝｛忙|いそが｝しいです。 = 以来 suit la forme en て.
-dire: Tu as compris ce que faisait ta mère seulement en vivant seul. | ｛一人|ひとり｝で｛暮|く｝らしてはじめて、｛母|はは｝の｛大変|たいへん｝さが｛分|わ｝かりました。 | ｛一人|ひとり｝で｛暮|く｝らすかわりに、｛母|はは｝の｛大変|たいへん｝さが｛分|わ｝かりました。 = « Au lieu de vivre seul. » | ｛一人|ひとり｝で｛暮|く｝らさずに、｛母|はは｝の｛大変|たいへん｝さが｛分|わ｝かりました。 = « Sans vivre seul. »
+dire: Tu as compris ce que faisait ta mère seulement en vivant seul. | ｛一人|ひとり｝で｛暮|く｝らしてはじめて、｛母|はは｝の｛大変|たいへん｝さが｛分|わ｝かりました。 = « C'est seulement en vivant seul que j'ai compris le mal que se donnait ma mère. » てはじめて veut dire « seulement après avoir vécu ça ». | ｛一人|ひとり｝で｛暮|く｝らすかわりに、｛母|はは｝の｛大変|たいへん｝さが｛分|わ｝かりました。 = « Au lieu de vivre seul, j'ai compris ce que faisait ma mère. » かわりに remplace une chose par l'autre. Or c'est en vivant seul que tu as compris. | ｛一人|ひとり｝で｛暮|く｝らさずに、｛母|はは｝の｛大変|たいへん｝さが｛分|わ｝かりました。 = « Sans vivre seul, j'ai compris ce que faisait ma mère. » ずに veut dire « sans faire ». Tu dirais que tu n'as pas eu besoin de vivre seul pour comprendre.
 ordre: ｛大学|だいがく｝を / ｛卒業|そつぎょう｝して / ｛以来|いらい｝ / ｛彼|かれ｝に｛会|あ｝っていません = Je ne l'ai pas revu depuis que j'ai quitté l'université.
 
 # g3-10 | Un rêve à un milliard | Vous imaginez être riches.
@@ -348,7 +348,7 @@ mots: 幸せ 億 世界 夢 大切
 + Adjectif en な, nom + だ + としたら | ｛明日|あした｝が｛最後|さいご｝の｛日|ひ｝だとしたら、｛何|なに｝をしますか。 | Si demain était le dernier jour, tu ferais quoi ?
 quand: Tu imagines une situation, possible ou non, pour en parler.
 faux: もし｛病気|びょうき｝としたら、どうしますか。 > もし｛病気|びょうき｝だとしたら、どうしますか。 = Après un nom, il faut だ.
-dire: Tu imagines une autre vie, où tu serais un oiseau. | ｛生|う｝まれ｛変|か｝わるとしたら、｛鳥|とり｝になりたいです。 | ｛生|う｝まれ｛変|か｝わったとたん、｛鳥|とり｝になりたいです。 = « À l'instant où j'ai changé de vie. » | ｛生|う｝まれ｛変|か｝わるついでに、｛鳥|とり｝になりたいです。 = « En profiter pour. »
+dire: Tu imagines une autre vie, où tu serais un oiseau. | ｛生|う｝まれ｛変|か｝わるとしたら、｛鳥|とり｝になりたいです。 = « Si je pouvais renaître, je voudrais être un oiseau. » としたら imagine une situation : « supposons que ». | ｛生|う｝まれ｛変|か｝わったとたん、｛鳥|とり｝になりたいです。 = « À l'instant où je suis né de nouveau, je veux être un oiseau. » たとたん parle d'un fait réel, qui vient d'arriver. Toi, tu imagines, donc il faut としたら. | ｛生|う｝まれ｛変|か｝わるついでに、｛鳥|とり｝になりたいです。 = « J'en profite pour devenir un oiseau, puisque je renais. » ついでに parle de deux actions réelles, faites en une fois. Toi, tu imagines, donc il faut としたら.
 ordre: ｛彼|かれ｝の｛話|はなし｝が / ｛本当|ほんとう｝だ / としたら / ｛大変|たいへん｝なことです = Si ce qu'il dit est vrai, c'est grave.
 
 * ni-totte | 2 6
@@ -356,7 +356,7 @@ ordre: ｛彼|かれ｝の｛話|はなし｝が / ｛本当|ほんとう｝だ 
 + Nom + にとっての + nom | ｛私|わたし｝にとっての｛幸|しあわ｝せは、｛家族|かぞく｝です。 | Le bonheur, pour moi, c'est ma famille.
 quand: Tu donnes un jugement du point de vue de quelqu'un : important, difficile, utile…
 faux: ｛私|わたし｝にとって、この｛映画|えいが｝が｛好|す｝きです。 > ｛私|わたし｝は、この｛映画|えいが｝が｛好|す｝きです。 = にとって va avec un jugement, pas avec 好き.
-dire: Pour toi, les kanji sont difficiles. | ｛私|わたし｝にとって、｛漢字|かんじ｝は｛難|むずか｝しいです。 | ｛私|わたし｝に｛対|たい｝して、｛漢字|かんじ｝は｛難|むずか｝しいです。 = に対して : « envers moi ». | ｛私|わたし｝によると、｛漢字|かんじ｝は｛難|むずか｝しいです。 = によると : pour une source, comme un journal.
+dire: Pour toi, les kanji sont difficiles. | ｛私|わたし｝にとって、｛漢字|かんじ｝は｛難|むずか｝しいです。 = « Pour moi, les kanji sont difficiles. » にとって donne le point de vue de quelqu'un. | ｛私|わたし｝に｛対|たい｝して、｛漢字|かんじ｝は｛難|むずか｝しいです。 = « Envers moi, les kanji sont difficiles. » に対して dit vers qui va une attitude, comme « être poli envers un client ». Tu donnes ton point de vue, donc il faut にとって. | ｛私|わたし｝によると、｛漢字|かんじ｝は｛難|むずか｝しいです。 = « D'après moi » ne se dit pas comme ça. によると cite une source, comme un journal ou une autre personne, jamais toi-même. Il faut にとって.
 ordre: ｛子|こ｝どもに / とって / ｛遊|あそ｝ぶことは / ｛大切|たいせつ｝です = Pour un enfant, il est important de jouer.
 ou: ｛遊|あそ｝ぶことは / ｛子|こ｝どもに / とって / ｛大切|たいせつ｝です
 
@@ -377,7 +377,7 @@ mots: 海外 友人 責任 学ぶ 環境 紹介
 + Nom + としての + nom | ｛親|おや｝としての｛責任|せきにん｝があります。 | J'ai une responsabilité en tant que parent.
 quand: Tu donnes le rôle, le métier ou l'usage.
 faux: ｛私|わたし｝は｛医者|いしゃ｝にとって｛働|はたら｝いています。 > ｛私|わたし｝は｛医者|いしゃ｝として｛働|はたら｝いています。 = Un rôle : として. Un point de vue : にとって.
-dire: Cette petite pièce te sert de bureau. | この｛部屋|へや｝を｛事務所|じむしょ｝として｛使|つか｝っています。 | この｛部屋|へや｝を｛事務所|じむしょ｝にとって｛使|つか｝っています。 = にとって : « du point de vue de ». | この｛部屋|へや｝を｛事務所|じむしょ｝について｛使|つか｝っています。 = について : « au sujet de ».
+dire: Cette petite pièce te sert de bureau. | この｛部屋|へや｝を｛事務所|じむしょ｝として｛使|つか｝っています。 = « J'utilise cette pièce comme bureau. » として veut dire « comme », « en tant que » : c'est le rôle de la pièce. | この｛部屋|へや｝を｛事務所|じむしょ｝にとって｛使|つか｝っています。 = Cette phrase ne va pas. にとって veut dire « du point de vue de », et un bureau n'a pas d'avis. Pour dire à quoi sert la pièce, il faut として. | この｛部屋|へや｝を｛事務所|じむしょ｝について｛使|つか｝っています。 = Cette phrase ne va pas. について veut dire « au sujet de », comme « parler du bureau ». Pour dire à quoi sert la pièce, il faut として.
 ordre: ｛京都|きょうと｝は / ｛古|ふる｝い｛町|まち｝ / として / ｛有名|ゆうめい｝です = Kyoto est connue comme ville ancienne.
 
 * wo-tsuujite | 4 6
@@ -386,7 +386,7 @@ ordre: ｛京都|きょうと｝は / ｛古|ふる｝い｛町|まち｝ / と�
 + Période + を通じて | この｛島|しま｝は｛一年|いちねん｝を｛通|つう｝じて｛暖|あたた｝かいです。 | Il fait doux toute l'année sur cette île.
 quand: Une personne, une chose ou une expérience sert de lien. Avec une période : du début à la fin.
 faux: ｛友人|ゆうじん｝に｛通|つう｝じて、｛彼|かれ｝と｛知|し｝り｛合|あ｝いました。 > ｛友人|ゆうじん｝を｛通|つう｝じて、｛彼|かれ｝と｛知|し｝り｛合|あ｝いました。 = La particule est を.
-dire: Tu as appris la nouvelle par Internet. | インターネットを｛通|つう｝じて｛知|し｝りました。 | インターネットをはじめ｛知|し｝りました。 = をはじめ : le premier exemple d'une série. | インターネットに｛対|たい｝して｛知|し｝りました。 = に対して : « envers ».
+dire: Tu as appris la nouvelle par Internet. | インターネットを｛通|つう｝じて｛知|し｝りました。 = « Je l'ai appris par Internet. » を通じて veut dire « par », « au moyen de ». | インターネットをはじめ｛知|し｝りました。 = Cette phrase ne va pas. をはじめ veut dire « à commencer par » et ouvre une liste. Internet est ici le moyen, donc il faut を通じて. | インターネットに｛対|たい｝して｛知|し｝りました。 = Cette phrase ne va pas. に対して veut dire « envers ». Internet est le moyen qui t'a apporté la nouvelle, donc il faut を通じて.
 ordre: ｛仕事|しごと｝を / ｛通|とお｝して / いろいろな｛人|ひと｝と / ｛知|し｝り｛合|あ｝いました = J'ai rencontré toutes sortes de gens par mon travail.
 ou: いろいろな｛人|ひと｝と / ｛仕事|しごと｝を / ｛通|とお｝して / ｛知|し｝り｛合|あ｝いました
 
@@ -396,7 +396,7 @@ ou: いろいろな｛人|ひと｝と / ｛仕事|しごと｝を / ｛通|と�
 + Nom + に関する + nom | ｛環境|かんきょう｝に｛関|かん｝する｛本|ほん｝を｛読|よ｝みました。 | J'ai lu un livre sur l'environnement.
 quand: Tu donnes le sujet. に関して est plus sérieux : réunion, journal, annonce.
 faux: ｛歴史|れきし｝について｛本|ほん｝を｛買|か｝いました。 > ｛歴史|れきし｝についての｛本|ほん｝を｛買|か｝いました。 = Devant un nom : についての ou に関する.
-dire: En réunion, tu as une question sur le projet. | この｛計画|けいかく｝に｛関|かん｝して、｛質問|しつもん｝があります。 | この｛計画|けいかく｝として、｛質問|しつもん｝があります。 = として : « en tant que ». | この｛計画|けいかく｝によると、｛質問|しつもん｝があります。 = によると : « d'après ».
+dire: En réunion, tu as une question sur le projet. | この｛計画|けいかく｝に｛関|かん｝して、｛質問|しつもん｝があります。 = « J'ai une question concernant ce projet. » に関して veut dire « au sujet de ». C'est plus soigné que について. | この｛計画|けいかく｝として、｛質問|しつもん｝があります。 = « En tant que projet, j'ai une question. » として veut dire « en tant que ». Le projet est le sujet de ta question, donc il faut に関して. | この｛計画|けいかく｝によると、｛質問|しつもん｝があります。 = « D'après ce projet, j'ai une question. » によると dit d'où vient une information. Le projet est le sujet de ta question, donc il faut に関して.
 ordre: ｛日本|にほん｝の / ｛経済|けいざい｝に / ｛関|かん｝する / ｛本|ほん｝を｛読|よ｝んでいます = Je lis un livre sur l'économie japonaise.
 
 # g3-12 | Deux frères | Ton amie te montre une photo.
@@ -417,7 +417,7 @@ mots: 物価 愛 歌手 比べる 運動
 + Nom + に対する + nom | ｛子|こ｝どもに｛対|たい｝する｛愛|あい｝ | l'amour envers les enfants
 quand: Tu montres vers qui va une attitude, ou tu opposes deux choses.
 faux: ｛私|わたし｝に｛対|たい｝して、｛日本語|にほんご｝は｛難|むずか｝しいです。 > ｛私|わたし｝にとって、｛日本語|にほんご｝は｛難|むずか｝しいです。 = Un point de vue : にとって.
-dire: Un employé a été impoli envers un client. | ｛店員|てんいん｝は、お｛客|きゃく｝さんに｛対|たい｝して｛失礼|しつれい｝でした。 | ｛店員|てんいん｝は、お｛客|きゃく｝さんにとって｛失礼|しつれい｝でした。 = にとって donne un point de vue. « Envers » : に対して. | ｛店員|てんいん｝は、お｛客|きゃく｝さんに｛比|くら｝べて｛失礼|しつれい｝でした。 = « Plus impoli que les clients. »
+dire: Un employé a été impoli envers un client. | ｛店員|てんいん｝は、お｛客|きゃく｝さんに｛対|たい｝して｛失礼|しつれい｝でした。 = « L'employé a été impoli envers un client. » に対して veut dire « envers » : le client reçoit cette attitude. | ｛店員|てんいん｝は、お｛客|きゃく｝さんにとって｛失礼|しつれい｝でした。 = « L'employé a été impoli, du point de vue du client. » にとって donne l'avis de quelqu'un. Tu dis envers qui il a été impoli, donc il faut に対して. | ｛店員|てんいん｝は、お｛客|きゃく｝さんに｛比|くら｝べて｛失礼|しつれい｝でした。 = « L'employé a été impoli, comparé aux clients. » に比べて compare deux choses. Tu ne compares pas, tu dis envers qui : に対して.
 ordre: ｛兄|あに｝は / ｛背|せ｝が｛高|たか｝い / のに｛対|たい｝して / ｛弟|おとうと｝は｛低|ひく｝いです = Mon grand frère est grand, alors que mon petit frère est petit.
 
 * ni-kurabete | 4
@@ -426,7 +426,7 @@ ordre: ｛兄|あに｝は / ｛背|せ｝が｛高|たか｝い / のに｛対|
 + Forme simple + のに比べて | ｛車|くるま｝で｛行|い｝くのに｛比|くら｝べて、｛電車|でんしゃ｝は｛安|やす｝いです。 | Le train coûte moins cher que la voiture.
 quand: Tu compares deux choses, deux personnes ou deux moments.
 faux: ｛兄|あに｝を｛比|くら｝べて、｛弟|おとうと｝は｛背|せ｝が｛高|たか｝いです。 > ｛兄|あに｝に｛比|くら｝べて、｛弟|おとうと｝は｛背|せ｝が｛高|たか｝いです。 = La particule est に.
-dire: La vie coûte moins cher ici qu'à Tokyo. | ｛東京|とうきょう｝に｛比|くら｝べて、ここは｛物価|ぶっか｝が｛安|やす｝いです。 | ｛東京|とうきょう｝によると、ここは｛物価|ぶっか｝が｛安|やす｝いです。 = « D'après Tokyo. » | ｛東京|とうきょう｝をはじめ、ここは｛物価|ぶっか｝が｛安|やす｝いです。 = « À commencer par Tokyo. »
+dire: La vie coûte moins cher ici qu'à Tokyo. | ｛東京|とうきょう｝に｛比|くら｝べて、ここは｛物価|ぶっか｝が｛安|やす｝いです。 = « Comparé à Tokyo, la vie est moins chère ici. » に比べて veut dire « comparé à ». | ｛東京|とうきょう｝によると、ここは｛物価|ぶっか｝が｛安|やす｝いです。 = « D'après Tokyo, la vie n'est pas chère ici. » によると dit d'où vient une information. Tokyo est ce à quoi tu compares, donc il faut に比べて. | ｛東京|とうきょう｝をはじめ、ここは｛物価|ぶっか｝が｛安|やす｝いです。 = « À commencer par Tokyo, la vie n'est pas chère ici. » をはじめ donne le premier exemple d'une liste. Tokyo serait donc bon marché aussi, alors que c'est plus cher.
 ordre: バスに / ｛比|くら｝べて / ｛電車|でんしゃ｝のほうが / ｛早|はや｝く｛着|つ｝きます = Le train arrive plus vite que le bus.
 ou: ｛電車|でんしゃ｝のほうが / バスに / ｛比|くら｝べて / ｛早|はや｝く｛着|つ｝きます
 
@@ -436,7 +436,7 @@ ou: ｛電車|でんしゃ｝のほうが / バスに / ｛比|くら｝べて /
 + Forme simple, nom + の + わりに | ｛値段|ねだん｝のわりに、いい｛車|くるま｝です。 | C'est une bonne voiture pour son prix.
 quand: Le résultat surprend par rapport à ce qu'on attend.
 faux: ｛彼|かれ｝は｛歌手|かしゅ｝にしては、｛歌|うた｝が｛上手|じょうず｝です。 > ｛彼|かれ｝は｛歌手|かしゅ｝だから、｛歌|うた｝が｛上手|じょうず｝です。 = Un chanteur qui chante bien, ce n'est pas une surprise.
-dire: Ce restaurant n'est pas cher, et pourtant c'est bon. | この｛店|みせ｝は、｛安|やす｝いわりにおいしいです。 | この｛店|みせ｝は、｛安|やす｝いせいでおいしいです。 = せいで : la cause d'un mauvais résultat. | この｛店|みせ｝は、｛安|やす｝いほどおいしいです。 = « Moins c'est cher, meilleur c'est. »
+dire: Ce restaurant n'est pas cher, et pourtant c'est bon. | この｛店|みせ｝は、｛安|やす｝いわりにおいしいです。 = « Pour un prix si bas, c'est bon. » わりに dit que le résultat ne va pas avec ce que l'on attendait. | この｛店|みせ｝は、｛安|やす｝いせいでおいしいです。 = « C'est bon, et c'est la faute du prix bas. » せいで donne la cause d'un mauvais résultat. Tu es agréablement surpris, donc il faut わりに. | この｛店|みせ｝は、｛安|やす｝いほどおいしいです。 = « Moins c'est cher, meilleur c'est. » ほど dit que deux choses augmentent ensemble. Tu parles d'un seul restaurant, qui te surprend, donc il faut わりに.
 ordre: ｛祖母|そぼ｝は / ｛年|とし｝の / わりに / ｛元気|げんき｝です = Ma grand-mère est en forme pour son âge.
 ou: ｛年|とし｝の / わりに / ｛祖母|そぼ｝は / ｛元気|げんき｝です
 
@@ -458,7 +458,7 @@ mots: 違い 限る 好み 曜日 雑誌
 + Nom + によると 〜そうだ | ｛天気予報|てんきよほう｝によると、｛雨|あめ｝だそうです。 | D'après la météo, il va pleuvoir.
 quand: によって : ça change selon le cas, ou c'est fait par quelqu'un. によると : tu donnes ta source.
 faux: ｛天気予報|てんきよほう｝によって、｛明日|あした｝は｛雪|ゆき｝だそうです。 > ｛天気予報|てんきよほう｝によると、｛明日|あした｝は｛雪|ゆき｝だそうです。 = La source d'une information : によると.
-dire: Les horaires changent selon les jours. | ｛曜日|ようび｝によって、｛時間|じかん｝が｛違|ちが｝います。 | ｛曜日|ようび｝によると、｛時間|じかん｝が｛違|ちが｝います。 = によると : une source, comme un journal. | ｛曜日|ようび｝にとって、｛時間|じかん｝が｛違|ちが｝います。 = にとって : le point de vue de quelqu'un.
+dire: Les horaires changent selon les jours. | ｛曜日|ようび｝によって、｛時間|じかん｝が｛違|ちが｝います。 = « Les horaires changent selon les jours. » によって, avec 違う, veut dire « selon », « en fonction de ». | ｛曜日|ようび｝によると、｛時間|じかん｝が｛違|ちが｝います。 = « D'après les jours, les horaires sont différents. » によると dit d'où vient une information, comme un journal. Un jour ne t'apprend rien, donc il faut によって. | ｛曜日|ようび｝にとって、｛時間|じかん｝が｛違|ちが｝います。 = « Du point de vue des jours, les horaires sont différents. » にとって donne l'avis de quelqu'un. Un jour n'a pas d'avis, donc il faut によって.
 ordre: ｛食|た｝べ｛物|もの｝の / ｛好|この｝みは / ｛人|ひと｝に / よって｛違|ちが｝います = Les goûts en cuisine dépendent des gens.
 
 * wake-dewa-nai | 2 4 6
@@ -467,7 +467,7 @@ ordre: ｛食|た｝べ｛物|もの｝の / ｛好|この｝みは / ｛人|ひ
 + からといって 〜わけではない | ｛若|わか｝いからといって、｛元気|げんき｝なわけではありません。 | On n'est pas en forme juste parce qu'on est jeune.
 quand: Tu corriges une idée trop générale : c'est vrai en partie, pas toujours.
 faux: ｛全部|ぜんぶ｝｛分|わ｝かるわけがないけど、｛少|すこ｝し｛分|わ｝かります。 > ｛全部|ぜんぶ｝｛分|わ｝かるわけではないけど、｛少|すこ｝し｛分|わ｝かります。 = わけがない : « impossible ». Ici, une partie est vraie.
-dire: On croit que tu détestes le sport. Ce n'est pas vrai, tu manques juste de temps. | ｛運動|うんどう｝が｛嫌|きら｝いなわけではありません。 | ｛運動|うんどう｝が｛嫌|きら｝いなわけです。 = « C'est donc pour ça que je déteste le sport. » | ｛運動|うんどう｝が｛嫌|きら｝いなはずです。 = « Normalement, je déteste le sport. »
+dire: On croit que tu détestes le sport. Ce n'est pas vrai, tu manques juste de temps. | ｛運動|うんどう｝が｛嫌|きら｝いなわけではありません。 = « Ce n'est pas que je déteste le sport. » わけではない corrige ce que l'autre pourrait croire. | ｛運動|うんどう｝が｛嫌|きら｝いなわけです。 = « C'est donc pour ça que je déteste le sport. » わけです donne une conclusion logique. Tu dirais que tu le détestes, alors que tu veux dire que non. | ｛運動|うんどう｝が｛嫌|きら｝いなはずです。 = « Normalement, je déteste le sport. » はず dit ce que tu crois presque sûr. Tu dirais encore que tu le détestes, alors que c'est faux.
 ordre: お｛金|かね｝が / あれば / ｛幸|しあわ｝せだ / とは｛限|かぎ｝りません = On n'est pas forcément heureux parce qu'on a de l'argent.
 
 # g3-14 | Une enquête | Une collègue présente un projet.
@@ -487,7 +487,7 @@ mots: 調査 結果 予想 現代 期待 計画
 + Nom + における + nom | ｛日本|にほん｝における｛外国|がいこく｝｛人|ひと｝の｛数|かず｝ | le nombre d'étrangers au Japon
 quand: C'est で dans un style officiel : un lieu, une époque, un domaine.
 faux: ｛私|わたし｝は｛毎日|まいにち｝、｛家|いえ｝においてご｛飯|はん｝を｛食|た｝べます。 > ｛私|わたし｝は｛毎日|まいにち｝、｛家|いえ｝でご｛飯|はん｝を｛食|た｝べます。 = Pour la vie de tous les jours : で.
-dire: Dans un discours, tu annonces où aura lieu la cérémonie. | ｛式|しき｝は、｛大|だい｝ホールにおいて｛行|おこな｝われます。 | ｛式|しき｝は、｛大|だい｝ホールにとって｛行|おこな｝われます。 = にとって : « du point de vue de ». | ｛式|しき｝は、｛大|だい｝ホールによって｛行|おこな｝われます。 = によって : « par la salle », comme si elle l'organisait.
+dire: Dans un discours, tu annonces où aura lieu la cérémonie. | ｛式|しき｝は、｛大|だい｝ホールにおいて｛行|おこな｝われます。 = « La cérémonie aura lieu dans la grande salle. » において dit où se passe quelque chose, dans un discours ou un texte officiel. | ｛式|しき｝は、｛大|だい｝ホールにとって｛行|おこな｝われます。 = « La cérémonie a lieu, du point de vue de la grande salle. » にとって donne l'avis de quelqu'un. La salle est l'endroit, donc il faut において. | ｛式|しき｝は、｛大|だい｝ホールによって｛行|おこな｝われます。 = « La cérémonie est organisée par la grande salle. » によって, avec 行われる, dit qui fait l'action. La salle est seulement l'endroit, donc il faut において.
 ordre: ｛現代|げんだい｝に / おいて / ｛電話|でんわ｝は / なくてはならない｛物|もの｝です = À notre époque, le téléphone est indispensable.
 ou: ｛電話|でんわ｝は / ｛現代|げんだい｝に / おいて / なくてはならない｛物|もの｝です
 
@@ -497,7 +497,7 @@ ou: ｛電話|でんわ｝は / ｛現代|げんだい｝に / おいて / な�
 + Nom + に反して | ｛期待|きたい｝に｛反|はん｝して、｛負|ま｝けてしまいました。 | Contre toute attente, nous avons perdu.
 quand: に基づいて : on s'appuie sur des faits ou des règles. に反して : le contraire de ce qui était prévu.
 faux: ｛予想|よそう｝に｛対|たい｝して、｛弱|よわ｝いチームが｛勝|か｝ちました。 > ｛予想|よそう｝に｛反|はん｝して、｛弱|よわ｝いチームが｛勝|か｝ちました。 = « Contrairement à » : に反して.
-dire: Ce film s'appuie sur une histoire vraie. | この｛映画|えいが｝は、｛本当|ほんとう｝の｛話|はなし｝に｛基|もと｝づいています。 | この｛映画|えいが｝は、｛本当|ほんとう｝の｛話|はなし｝に｛反|はん｝しています。 = « Il va contre l'histoire vraie. » | この｛映画|えいが｝は、｛本当|ほんとう｝の｛話|はなし｝に｛比|くら｝べています。 = に比べて : « en comparaison de ».
+dire: Ce film s'appuie sur une histoire vraie. | この｛映画|えいが｝は、｛本当|ほんとう｝の｛話|はなし｝に｛基|もと｝づいています。 = « Ce film est basé sur une histoire vraie. » に基づいて veut dire « en s'appuyant sur ». | この｛映画|えいが｝は、｛本当|ほんとう｝の｛話|はなし｝に｛反|はん｝しています。 = « Ce film est contraire à l'histoire vraie. » に反して veut dire « contre ». Il s'appuie dessus, donc c'est l'inverse. | この｛映画|えいが｝は、｛本当|ほんとう｝の｛話|はなし｝に｛比|くら｝べています。 = Cette phrase ne va pas. に比べて veut dire « comparé à », et on attend la suite : comparé à elle, il est comment ? Pour « basé sur », il faut に基づいて.
 ordre: ｛親|おや｝の / ｛期待|きたい｝に / ｛反|はん｝して / ｛大学|だいがく｝をやめました = Contre l'attente de ses parents, il a quitté l'université.
 
 # g3-15 | Sous la pluie | Vous arrivez au stade.
@@ -517,7 +517,7 @@ mots: 応援 冗談 絶対 守る 熱心
 + Nom + の + くせに | ｛大人|おとな｝のくせに、すぐ｛泣|な｝きます。 | C'est un adulte, et il pleure pour un rien !
 quand: にもかかわらず : malgré un obstacle, style écrit. くせに : un reproche, entre proches.
 faux: お｛忙|いそが｝しいくせに、｛来|き｝てくださって、ありがとうございます。 > お｛忙|いそが｝しいにもかかわらず、｛来|き｝てくださって、ありがとうございます。 = くせに reproche : jamais pour remercier.
-dire: Ton frère sait la réponse, mais ne te dit rien. Tu lui en veux. | ｛知|し｝っているくせに、｛教|おし｝えてくれない。 | ｛知|し｝っているおかげで、｛教|おし｝えてくれない。 = « Grâce au fait qu'il sait. » | ｛知|し｝っているかわりに、｛教|おし｝えてくれない。 = « En échange du fait qu'il sait. »
+dire: Ton frère sait la réponse, mais ne te dit rien. Tu lui en veux. | ｛知|し｝っているくせに、｛教|おし｝えてくれない。 = « Il sait, et pourtant il ne me dit rien ! » くせに veut dire « alors que », avec un reproche. | ｛知|し｝っているおかげで、｛教|おし｝えてくれない。 = « Grâce au fait qu'il sait, il ne me dit rien. » おかげで remercie pour un bon résultat. Tu lui en veux, donc il faut くせに. | ｛知|し｝っているかわりに、｛教|おし｝えてくれない。 = « En échange de ce qu'il sait, il ne me dit rien. » かわりに échange une chose contre une autre. Tu lui fais un reproche, donc il faut くせに.
 ordre: ｛熱|ねつ｝がある / にも / かかわらず / ｛仕事|しごと｝に｛行|い｝きました = Il est allé travailler malgré sa fièvre.
 
 * kara-ni-wa | 4 5
@@ -526,7 +526,7 @@ ordre: ｛熱|ねつ｝がある / にも / かかわらず / ｛仕事|しご�
 + Nom + である + 以上 | ｛学生|がくせい｝である｛以上|いじょう｝、｛勉強|べんきょう｝しなければなりません。 | Un étudiant doit étudier.
 quand: Puisque c'est ainsi, il faut aller au bout : un devoir, une décision, une volonté.
 faux: ｛約束|やくそく｝したからには、｛忘|わす｝れてしまいました。 > ｛約束|やくそく｝したからには、｛忘|わす｝れてはいけません。 = La suite est un devoir ou une décision, pas un simple fait.
-dire: Tu as promis. Donc, tu iras jusqu'au bout. | ｛約束|やくそく｝したからには、｛最後|さいご｝までやります。 | ｛約束|やくそく｝したくせに、｛最後|さいご｝までやります。 = くせに reproche : « alors que j'ai promis ». | ｛約束|やくそく｝したとたん、｛最後|さいご｝までやります。 = « À l'instant où j'ai promis. »
+dire: Tu as promis. Donc, tu iras jusqu'au bout. | ｛約束|やくそく｝したからには、｛最後|さいご｝までやります。 = « Puisque j'ai promis, j'irai jusqu'au bout. » からには veut dire « puisque c'est comme ça », et la suite est ton devoir ou ta décision. | ｛約束|やくそく｝したくせに、｛最後|さいご｝までやります。 = « Alors que j'ai promis, j'irai jusqu'au bout ! » くせに fait un reproche, en général à un autre. Tenir sa promesse est normal, donc il faut からには. | ｛約束|やくそく｝したとたん、｛最後|さいご｝までやります。 = « À l'instant où j'ai promis, j'irai jusqu'au bout. » たとたん parle d'une chose qui arrive aussitôt, par surprise. La promesse est ta raison, donc il faut からには.
 ordre: ｛日本|にほん｝に / ｛来|き｝た / からには / ｛日本語|にほんご｝を｛話|はな｝したいです = Puisque je suis venu au Japon, je veux parler japonais.
 
 # g3-16 | Un peu fatigué | Tu demandes conseil à une amie infirmière.
@@ -547,7 +547,7 @@ mots: 不足 遅れ 最近 熱 薬
 + Forme du dictionnaire + ことはない | ｛心配|しんぱい｝することはありません。 | Ce n'est pas la peine de t'inquiéter.
 quand: Tu donnes un conseil, parce que tu sais. ことはない rassure : ce n'est pas nécessaire.
 faux: ｛私|わたし｝は｛明日|あした｝から｛毎日|まいにち｝｛走|はし｝ることです。 > ｛私|わたし｝は｛明日|あした｝から｛毎日|まいにち｝｛走|はし｝るつもりです。 = ことだ conseille quelqu'un. Pour tes projets : つもり.
-dire: Ton ami s'excuse pour rien. Tu le rassures. | ｛謝|あやま｝ることはないよ。 | ｛謝|あやま｝ることにするよ。 = « Je décide de m'excuser. » | ｛謝|あやま｝ることだよ。 = « Il faut t'excuser. »
+dire: Ton ami s'excuse pour rien. Tu le rassures. | ｛謝|あやま｝ることはないよ。 = « Tu n'as pas besoin de t'excuser. » ことはない, après un verbe, veut dire « ce n'est pas la peine de ». | ｛謝|あやま｝ることにするよ。 = « Je vais m'excuser, c'est décidé. » ことにする dit une décision que tu prends. Tu veux rassurer ton ami, donc il faut ことはない. | ｛謝|あやま｝ることだよ。 = « Tu dois t'excuser. » ことだ, après un verbe, donne un conseil ferme. C'est le contraire de ce que tu veux lui dire.
 ordre: ｛早|はや｝く / ｛治|なお｝したければ / ゆっくり / ｛休|やす｝むことです = Si tu veux guérir vite, il faut bien te reposer.
 
 * gachi-gimi | 1 3
@@ -556,7 +556,7 @@ ordre: ｛早|はや｝く / ｛治|なお｝したければ / ゆっくり / �
 + ます sans ます, nom + ぎみ | ｛今日|きょう｝はかぜぎみです。 | J'ai un petit rhume, aujourd'hui.
 quand: がち : ça arrive trop souvent. ぎみ : un peu, en ce moment.
 faux: ｛今日|きょう｝はちょっとかぜがちです。 > ｛今日|きょう｝はちょっとかぜぎみです。 = Un peu, en ce moment : ぎみ. Une habitude : がち.
-dire: Quand il neige, les trains sont souvent en retard. | ｛雪|ゆき｝の｛日|ひ｝は、｛電車|でんしゃ｝が｛遅|おく｝れがちです。 | ｛雪|ゆき｝の｛日|ひ｝は、｛電車|でんしゃ｝が｛遅|おく｝れたばかりです。 = « Le train vient d'être en retard. » | ｛雪|ゆき｝の｛日|ひ｝は、｛電車|でんしゃ｝が｛遅|おく｝れかけです。 = かけ : une action commencée et pas finie.
+dire: Quand il neige, les trains sont souvent en retard. | ｛雪|ゆき｝の｛日|ひ｝は、｛電車|でんしゃ｝が｛遅|おく｝れがちです。 = « Les jours de neige, les trains ont souvent du retard. » がち, après un verbe sans ます, veut dire « avoir tendance à ». | ｛雪|ゆき｝の｛日|ひ｝は、｛電車|でんしゃ｝が｛遅|おく｝れたばかりです。 = « Les jours de neige, le train vient d'être en retard. » たばかり veut dire « venir de ». Tu parles de ce qui arrive souvent, donc il faut がち. | ｛雪|ゆき｝の｛日|ひ｝は、｛電車|でんしゃ｝が｛遅|おく｝れかけです。 = Cette phrase ne va pas. かけ parle d'une chose commencée et pas finie, comme un livre à moitié lu. Tu parles de ce qui arrive souvent, donc il faut がち.
 ordre: ｛一人|ひとり｝で / ｛暮|く｝らすと / ｛野菜|やさい｝が / ｛不足|ふそく｝しがちです = Quand on vit seul, on a tendance à manquer de légumes.
 
 * tara-dou | 6 8
@@ -565,7 +565,7 @@ ordre: ｛一人|ひとり｝で / ｛暮|く｝らすと / ｛野菜|やさい�
 + Entre amis | ｛先生|せんせい｝に｛聞|き｝いてみたら？ | Et si tu demandais au prof ?
 quand: Tu proposes une idée. いかが est plus poli. Évite avec un supérieur : ça peut ressembler à un reproche.
 faux: ｛少|すこ｝し｛休|やす｝むとどうですか。 > ｛少|すこ｝し｛休|やす｝んだらどうですか。 = La forme en た + ら, pas と.
-dire: Ton amie a mal aux dents. Tu lui proposes d'aller chez le dentiste. | ｛歯医者|はいしゃ｝に｛行|い｝ったらどう？ | ｛歯医者|はいしゃ｝に｛行|い｝ったっけ？ = っけ : « j'y suis déjà allé ? » | ｛歯医者|はいしゃ｝に｛行|い｝ったら、どうだった？ = « C'était comment, chez le dentiste ? »
+dire: Ton amie a mal aux dents. Tu lui proposes d'aller chez le dentiste. | ｛歯医者|はいしゃ｝に｛行|い｝ったらどう？ = « Et si tu allais chez le dentiste ? » たらどう propose une idée à quelqu'un. | ｛歯医者|はいしゃ｝に｛行|い｝ったっけ？ = « J'y suis déjà allé, chez le dentiste ? » っけ s'emploie quand on essaie de se souvenir. Tu veux donner une idée à ton amie, donc il faut たらどう. | ｛歯医者|はいしゃ｝に｛行|い｝ったら、どうだった？ = « Quand tu es allée chez le dentiste, c'était comment ? » どうだった est au passé. Elle n'y est pas encore allée, donc il faut どう tout court.
 ordre: ｛分|わ｝からない / なら / ｛先生|せんせい｝に / ｛聞|き｝いてみたらどうですか = Si tu ne comprends pas, pourquoi ne pas demander au professeur ?
 
 # g3-17 | Premier jour au bureau | Une collègue t'explique les règles.
@@ -586,7 +586,7 @@ mots: 悪口 脱ぐ 遅れる 連絡 建物
 + À ne pas confondre : ことにしている | ｛毎朝|まいあさ｝｛走|はし｝ることにしています。 | J'ai pour habitude de courir chaque matin.
 quand: C'est une règle ou un programme, décidé par d'autres.
 faux: ｛健康|けんこう｝のために、｛毎朝|まいあさ｝｛走|はし｝ることになっています。 > ｛健康|けんこう｝のために、｛毎朝|まいあさ｝｛走|はし｝ることにしています。 = Une habitude que tu as choisie : ことにしている.
-dire: Dans cette école, la règle est de porter l'uniforme. | ｛学校|がっこう｝では、｛制服|せいふく｝を｛着|き｝ることになっています。 | ｛学校|がっこう｝では、｛制服|せいふく｝を｛着|き｝たことがあります。 = « J'ai déjà porté l'uniforme à l'école. » | ｛学校|がっこう｝では、｛制服|せいふく｝を｛着|き｝るところです。 = « Je suis sur le point de mettre l'uniforme. »
+dire: Dans cette école, la règle est de porter l'uniforme. | ｛学校|がっこう｝では、｛制服|せいふく｝を｛着|き｝ることになっています。 = « À l'école, on doit porter l'uniforme : c'est la règle. » ことになっている parle d'une règle fixée par d'autres. | ｛学校|がっこう｝では、｛制服|せいふく｝を｛着|き｝たことがあります。 = « J'ai déjà porté l'uniforme à l'école. » たことがある raconte une expérience passée. Ça ne dit pas que c'est obligatoire. | ｛学校|がっこう｝では、｛制服|せいふく｝を｛着|き｝るところです。 = « À l'école, je suis sur le point de mettre l'uniforme. » るところ parle de ce que tu vas faire tout de suite. Une règle vaut tous les jours, donc il faut ことになっています.
 ordre: ｛明日|あした｝ / ｛社長|しゃちょう｝と / ｛会|あ｝う / ことになっています = Il est prévu que je voie le président demain.
 ou: ｛社長|しゃちょう｝と / ｛明日|あした｝ / ｛会|あ｝う / ことになっています
 
@@ -596,7 +596,7 @@ ou: ｛社長|しゃちょう｝と / ｛明日|あした｝ / ｛会|あ｝う 
 + する : すべき ou するべき | もっと｛勉強|べんきょう｝すべきです。 | Tu devrais étudier plus.
 quand: Tu dis ce qui est bien ou normal, à ton avis. Pour une loi ou un règlement : なければならない.
 faux: ｛悪|わる｝いことをしたら、｛謝|あやま｝ったべきです。 > ｛悪|わる｝いことをしたら、｛謝|あやま｝るべきです。 = Devant べき, la forme du dictionnaire. Le passé vient après : べきでした.
-dire: À ton avis, lire le courrier des autres n'est pas correct. | ｛人|ひと｝の｛手紙|てがみ｝を｛読|よ｝むべきではありません。 | ｛人|ひと｝の｛手紙|てがみ｝を｛読|よ｝まないべきです。 = La négation vient après : べきではない. | ｛人|ひと｝の｛手紙|てがみ｝を｛読|よ｝むはずがありません。 = « C'est impossible qu'il lise le courrier des autres. »
+dire: À ton avis, lire le courrier des autres n'est pas correct. | ｛人|ひと｝の｛手紙|てがみ｝を｛読|よ｝むべきではありません。 = « On ne doit pas lire le courrier des autres. » べきではない dit que quelque chose n'est pas correct, à ton avis. | ｛人|ひと｝の｛手紙|てがみ｝を｛読|よ｝まないべきです。 = Cette phrase ne se dit pas. べき suit la forme du dictionnaire, et c'est lui qui prend la négation : 読むべきではない. | ｛人|ひと｝の｛手紙|てがみ｝を｛読|よ｝むはずがありません。 = « C'est impossible qu'il lise le courrier des autres. » はずがない dit que tu n'y crois pas. Tu dis ce qui est bien ou mal, donc il faut べきではない.
 ordre: ｛学生|がくせい｝は / もっと / ｛本|ほん｝を / ｛読|よ｝むべきです = Les étudiants devraient lire plus de livres.
 ou: ｛学生|がくせい｝は / ｛本|ほん｝を / もっと / ｛読|よ｝むべきです
 
@@ -606,7 +606,7 @@ ou: ｛学生|がくせい｝は / ｛本|ほん｝を / もっと / ｛読|よ�
 + Nom + でもかまわない | ｛明日|あした｝でもかまいません。 | Demain, ça ira aussi.
 quand: Ça ne dérange pas. Tu donnes ou tu demandes une permission.
 faux: ｛少|すこ｝し｛遅|おく｝れるもかまいません。 > ｛少|すこ｝し｛遅|おく｝れてもかまいません。 = La forme en て, puis も.
-dire: L'appartement est petit, mais ça t'est égal. | ｛狭|せま｝くてもかまいません。 | ｛狭|せま｝くてたまりません。 = てたまらない : « c'est insupportable ». | ｛狭|せま｝くてはいけません。 = « Il ne doit pas être petit. »
+dire: L'appartement est petit, mais ça t'est égal. | ｛狭|せま｝くてもかまいません。 = « Ça ne me dérange pas que ce soit petit. » てもかまわない veut dire « même si, ça ne fait rien ». | ｛狭|せま｝くてたまりません。 = « C'est insupportable tellement c'est petit. » てたまらない dit qu'une sensation est trop forte. Ça t'est égal, donc c'est le contraire. | ｛狭|せま｝くてはいけません。 = « Il ne faut pas que ce soit petit. » てはいけない interdit. Tu acceptes que ce soit petit, donc il faut てもかまいません.
 ordre: ｛返事|へんじ｝は / ｛明日|あした｝ / でも / かまいません = Vous pouvez me répondre demain.
 
 # g3-18 | Qui a ouvert la fenêtre ? | Vous rentrez dans une pièce glacée.
@@ -628,7 +628,7 @@ mots: 決まる 窓 電気 痛い 開ける
 + Conclusion logique | ｛一日|いちにち｝に｛十|じゅっ｝ページなら、｛三日|みっか｝で｛三十|さんじゅう｝ページ｛読|よ｝めるわけです。 | À dix pages par jour, on en lit donc trente en trois jours.
 quand: Tu viens de comprendre la raison : « c'est donc pour ça ».
 faux: ｛歌手|かしゅ｝だったんですか。｛歌|うた｝が｛上手|じょうず｝だわけですね。 > ｛歌手|かしゅ｝だったんですか。｛歌|うた｝が｛上手|じょうず｝なわけですね。 = Adjectif en な : な devant わけだ.
-dire: Tu apprends qu'elle a vécu dix ans à Paris. Tu comprends pourquoi elle parle si bien français. | フランス｛語|ご｝が｛上手|じょうず｝なわけですね。 | フランス｛語|ご｝が｛上手|じょうず｝なわけがありませんね。 = « C'est impossible qu'elle parle bien français. » | フランス｛語|ご｝が｛上手|じょうず｝なわけではありませんね。 = « Elle ne parle pas si bien français. »
+dire: Tu apprends qu'elle a vécu dix ans à Paris. Tu comprends pourquoi elle parle si bien français. | フランス｛語|ご｝が｛上手|じょうず｝なわけですね。 = « Ah, c'est donc pour ça que tu parles bien français ! » わけだ s'emploie quand tu viens de comprendre la raison. | フランス｛語|ご｝が｛上手|じょうず｝なわけがありませんね。 = « C'est impossible que tu parles bien français. » わけがない dit que tu n'y crois pas. Or elle parle très bien, et tu comprends pourquoi. | フランス｛語|ご｝が｛上手|じょうず｝なわけではありませんね。 = « Ce n'est pas que tu parles si bien français. » わけではない dit que ce n'est pas vraiment le cas. Or elle parle très bien, donc il faut わけです.
 ordre: ｛二人|ふたり｝は｛兄弟|きょうだい｝なのか。 / どうりで / ｛顔|かお｝が / ｛似|に｝ているわけだ = Ils sont frères ? Voilà pourquoi ils se ressemblent.
 
 * ppanashi | 2 4 5
@@ -637,7 +637,7 @@ ordre: ｛二人|ふたり｝は｛兄弟|きょうだい｝なのか。 / ど�
 + Une action sans pause | ｛三時間|さんじかん｝、｛立|た｝ちっぱなしでした。 | Je suis resté debout trois heures.
 quand: On a oublié de fermer, d'éteindre ou de ranger. Ou bien ça dure sans pause.
 faux: ｛電気|でんき｝をつけてっぱなしで｛寝|ね｝ました。 > ｛電気|でんき｝をつけっぱなしで｛寝|ね｝ました。 = Pas la forme en て : つけます sans ます.
-dire: Ton fils laisse couler l'eau. Tu le grondes. | ｛水|みず｝を｛出|だ｝しっぱなしにしないで。 | ｛水|みず｝を｛出|だ｝しがちにしないで。 = がち : « avoir tendance à ». | ｛水|みず｝を｛出|だ｝したばかりにしないで。 = たばかり : « venir de ».
+dire: Ton fils laisse couler l'eau. Tu le grondes. | ｛水|みず｝を｛出|だ｝しっぱなしにしないで。 = « Ne laisse pas l'eau couler. » っぱなし, après un verbe sans ます, veut dire que l'on laisse les choses comme ça, sans s'en occuper. | ｛水|みず｝を｛出|だ｝しがちにしないで。 = Cette phrase ne se dit pas. がち veut dire « avoir tendance à ». Tu parles de l'eau qu'il laisse couler, donc il faut っぱなし. | ｛水|みず｝を｛出|だ｝したばかりにしないで。 = Cette phrase ne se dit pas. たばかり veut dire « venir de ». Tu lui reproches de laisser couler l'eau, donc il faut っぱなし.
 ordre: ｛窓|まど｝を / ｛開|あ｝け / っぱなしで / ｛出|で｝かけてしまいました = Je suis sorti en laissant la fenêtre ouverte.
 
 * ni-chigainai | 4 6
@@ -645,7 +645,7 @@ ordre: ｛窓|まど｝を / ｛開|あ｝け / っぱなしで / ｛出|で｝�
 + Forme simple, nom + に決まっている | そんな｛話|はなし｝、うそに｛決|き｝まっているよ。 | Cette histoire est fausse, évidemment.
 quand: Tu en es sûr, même sans preuve. に決まっている est plus parlé, et plus fort.
 faux: ｛彼|かれ｝は｛学生|がくせい｝だに｛違|ちが｝いありません。 > ｛彼|かれ｝は｛学生|がくせい｝に｛違|ちが｝いありません。 = Pas de だ devant に違いない.
-dire: La lumière est allumée. Tu es sûr qu'elle est chez elle. | ｛家|いえ｝にいるに｛違|ちが｝いありません。 | ｛家|いえ｝にいるわけがありません。 = « Impossible qu'elle soit chez elle. » | ｛家|いえ｝にいるとは｛限|かぎ｝りません。 = « Elle n'est pas forcément chez elle. »
+dire: La lumière est allumée. Tu es sûr qu'elle est chez elle. | ｛家|いえ｝にいるに｛違|ちが｝いありません。 = « Elle est chez elle, c'est sûr. » に違いない dit que tu es certain, grâce à un indice : ici, la lumière. | ｛家|いえ｝にいるわけがありません。 = « C'est impossible qu'elle soit chez elle. » わけがない dit que tu es sûr du contraire. La lumière allumée montre qu'elle est là. | ｛家|いえ｝にいるとは｛限|かぎ｝りません。 = « Elle n'est pas forcément chez elle. » とは限らない laisse un doute. Tu es sûr de toi, donc il faut に違いありません.
 ordre: かぎは / ｛電車|でんしゃ｝の｛中|なか｝で / ｛落|お｝とした / に｛違|ちが｝いありません = J'ai dû perdre ma clé dans le train, c'est sûr.
 
 # g3-19 | Pas de bière ce soir | Une amie insiste un peu.
@@ -665,7 +665,7 @@ mots: 間に合う 試験 落ちる 大事 遅い
 + Forme en ない + わけにはいかない | ｛行|い｝かないわけにはいきません。 | Je suis obligé d'y aller.
 quand: Tu en serais capable, mais une raison morale ou sociale t'en empêche.
 faux: ｛習|なら｝ったことがないから、｛泳|およ｝ぐわけにはいきません。 > ｛習|なら｝ったことがないから、｛泳|およ｝げません。 = Tu ne sais pas le faire : la forme « pouvoir ».
-dire: Tu as promis de garder un secret. Tu ne peux donc rien dire. | ｛話|はな｝すわけにはいきません。 | ｛話|はな｝すわけではありません。 = « Ce n'est pas que je vais parler. » | ｛話|はな｝さないわけにはいきません。 = « Je suis obligé de parler. »
+dire: Tu as promis de garder un secret. Tu ne peux donc rien dire. | ｛話|はな｝すわけにはいきません。 = « Je ne peux pas en parler. » わけにはいかない dit que tu ne peux pas, parce que ce ne serait pas correct. Ici, tu as promis. | ｛話|はな｝すわけではありません。 = « Ce n'est pas que je vais en parler. » わけではない corrige une idée fausse. Tu dis que tu n'en as pas le droit, donc il faut わけにはいきません. | ｛話|はな｝さないわけにはいきません。 = « Je suis obligé d'en parler. » Avec 話さない, il y a deux négations, et elles s'annulent. Tu dirais le contraire de ce que demande ta promesse.
 ordre: ｛大事|だいじ｝な｛会議|かいぎ｝が / あるから / ｛休|やす｝む / わけにはいきません = J'ai une réunion importante, je ne peux pas m'absenter.
 
 * wake-ga-nai | 4 7
@@ -674,7 +674,7 @@ ordre: ｛大事|だいじ｝な｛会議|かいぎ｝が / あるから / ｛�
 + Adjectif en な + な | ｛簡単|かんたん｝なわけがありません。 | Ça ne peut pas être facile.
 quand: Pour toi, c'est impossible, et tu as une bonne raison de le croire.
 faux: ｛彼|かれ｝は｛学生|がくせい｝だはずがありません。 > ｛彼|かれ｝は｛学生|がくせい｝のはずがありません。 = Après un nom, の devant はず.
-dire: On accuse ton ami, qui est très honnête. Tu n'y crois pas. | ｛彼|かれ｝がそんなことをするわけがありません。 | ｛彼|かれ｝がそんなことをするわけです。 = « C'est donc pour ça qu'il le fait. » | ｛彼|かれ｝がそんなことをするとは｛限|かぎ｝りません。 = « Il ne le fait pas forcément » : tu doutes, sans plus.
+dire: On accuse ton ami, qui est très honnête. Tu n'y crois pas. | ｛彼|かれ｝がそんなことをするわけがありません。 = « C'est impossible qu'il fasse une chose pareille. » わけがない dit que tu n'y crois pas du tout. | ｛彼|かれ｝がそんなことをするわけです。 = « C'est donc pour ça qu'il fait une chose pareille. » わけです explique une raison. Tu accepterais que ce soit vrai, alors que tu n'y crois pas. | ｛彼|かれ｝がそんなことをするとは｛限|かぎ｝りません。 = « Il ne fait pas forcément une chose pareille. » とは限らない laisse un doute. Tu es sûr de lui, donc il faut わけがありません.
 ordre: こんなに / ｛難|むずか｝しい｛問題|もんだい｝が / ｛子|こ｝どもに / ｛分|わ｝かるわけがない = Un enfant ne peut pas comprendre un problème aussi difficile.
 ou: ｛子|こ｝どもに / こんなに / ｛難|むずか｝しい｛問題|もんだい｝が / ｛分|わ｝かるわけがない
 
@@ -684,7 +684,7 @@ ou: ｛子|こ｝どもに / こんなに / ｛難|むずか｝しい｛問題|�
 + Nom + だって | ｛子|こ｝どもだって｛知|し｝っているよ。 | Même un enfant le sait.
 quand: Même si tu le fais, le résultat ne change pas. C'est ても, à l'oral, entre amis.
 faux: いくら｛泣|な｝くって、だめだよ。 > いくら｛泣|な｝いたって、だめだよ。 = La forme en た, puis って.
-dire: Tu dis à un ami que pleurer ne changera rien. | ｛泣|な｝いたって、｛変|か｝わらないよ。 | ｛泣|な｝いたとたん、｛変|か｝わらないよ。 = とたん : « à l'instant où ». | ｛泣|な｝いたおかげで、｛変|か｝わらないよ。 = おかげで : « grâce à ».
+dire: Tu dis à un ami que pleurer ne changera rien. | ｛泣|な｝いたって、｛変|か｝わらないよ。 = « Même si tu pleures, ça ne changera rien. » たって est la façon parlée de dire ても, « même si ». | ｛泣|な｝いたとたん、｛変|か｝わらないよ。 = « À l'instant où tu as pleuré, ça ne change pas. » たとたん parle d'une chose qui arrive aussitôt. Tu dis que pleurer ne sert à rien, donc il faut 泣いたって. | ｛泣|な｝いたおかげで、｛変|か｝わらないよ。 = « Grâce à tes pleurs, ça ne change pas. » おかげで donne la cause d'un bon résultat. Pleurer n'apporte rien ici, donc il faut 泣いたって.
 ordre: いくら / ｛考|かんが｝えた / って / ｛答|こた｝えは｛出|で｝ないよ = Tu peux réfléchir autant que tu veux, tu ne trouveras pas.
 
 # g3-20 | Le parc de votre enfance | Vous y revenez vingt ans après.
@@ -704,7 +704,7 @@ mots: 桜 釣り まるで 景色 恥ずかしい
 + Forme simple + ものだ | ｛人|ひと｝の｛心|こころ｝は｛変|か｝わるものです。 | Le cœur des gens change, c'est ainsi.
 quand: Avec la forme en た : une habitude du passé, avec nostalgie. Au présent : une vérité que tout le monde connaît.
 faux: ｛昨日|きのう｝、｛友|とも｝だちと｛映画|えいが｝を｛見|み｝たものです。 > ｛昨日|きのう｝、｛友|とも｝だちと｛映画|えいが｝を｛見|み｝ました。 = ものだ : une habitude d'autrefois, pas une action d'hier.
-dire: Tu racontes avec nostalgie que tu allais souvent pêcher avec ton père. | ｛父|ちち｝とよく｛釣|つ｝りに｛行|い｝ったものです。 | ｛父|ちち｝とよく｛釣|つ｝りに｛行|い｝ったばかりです。 = たばかり : « je viens d'y aller ». | ｛父|ちち｝とよく｛釣|つ｝りに｛行|い｝くべきです。 = « Je devrais souvent aller pêcher avec lui. »
+dire: Tu racontes avec nostalgie que tu allais souvent pêcher avec ton père. | ｛父|ちち｝とよく｛釣|つ｝りに｛行|い｝ったものです。 = « Ah, j'allais souvent pêcher avec mon père. » たものだ raconte une habitude d'autrefois, avec nostalgie. | ｛父|ちち｝とよく｛釣|つ｝りに｛行|い｝ったばかりです。 = « Je viens d'aller souvent pêcher avec mon père. » たばかり veut dire « venir de ». Tu parles d'un temps lointain, donc il faut たものです. | ｛父|ちち｝とよく｛釣|つ｝りに｛行|い｝くべきです。 = « Je devrais souvent aller pêcher avec mon père. » べき dit ce qu'il faut faire. Tu racontes un souvenir, donc il faut たものです.
 ordre: ｛学生|がくせい｝の / ころは / ｛朝|あさ｝まで / ｛話|はな｝したものです = Quand j'étais étudiant, on parlait jusqu'au matin.
 
 * kke | 3 6
@@ -713,7 +713,7 @@ ordre: ｛学生|がくせい｝の / ころは / ｛朝|あさ｝まで / ｛�
 + Plus poli | ｛会議|かいぎ｝は｛何時|なんじ｝でしたっけ。 | La réunion était à quelle heure, déjà ?
 quand: Tu l'as su, et tu ne t'en souviens plus bien. Seulement à l'oral.
 faux: ｛会議|かいぎ｝は｛何時|なんじ｝っけ？ > ｛会議|かいぎ｝は｛何時|なんじ｝だっけ？ = Après un nom, il faut だ.
-dire: Le nom de cette personne t'échappe. | あの｛人|ひと｝、｛名前|なまえ｝は｛何|なん｝だっけ？ | あの｛人|ひと｝、｛名前|なまえ｝は｛何|なん｝だもん？ = もん : pour te justifier. | あの｛人|ひと｝、｛名前|なまえ｝は｛何|なん｝なんて？ = なんて : la surprise ou le mépris.
+dire: Le nom de cette personne t'échappe. | あの｛人|ひと｝、｛名前|なまえ｝は｛何|なん｝だっけ？ = « Cette personne, c'est quoi son nom, déjà ? » っけ s'emploie quand tu essaies de te rappeler quelque chose. | あの｛人|ひと｝、｛名前|なまえ｝は｛何|なん｝だもん？ = Cette phrase ne se dit pas. もん donne une excuse, comme un enfant qui dit « ben, parce que ! ». Tu cherches un souvenir, donc il faut っけ. | あの｛人|ひと｝、｛名前|なまえ｝は｛何|なん｝なんて？ = Cette phrase ne se dit pas. なんて montre la surprise ou le mépris. Tu cherches un souvenir, donc il faut っけ.
 ordre: ｛前|まえ｝に / ここへ / ｛来|き｝た / っけ = On est déjà venus ici, non ?
 ou: ここへ / ｛前|まえ｝に / ｛来|き｝た / っけ
 
@@ -723,7 +723,7 @@ ou: ここへ / ｛前|まえ｝に / ｛来|き｝た / っけ
 + Nom + の + ように、ような | ｛今日|きょう｝は｛夏|なつ｝のように｛暑|あつ｝いです。 | Il fait chaud comme en été, aujourd'hui.
 quand: Tu compares avec une image. みたい est plus parlé, よう plus neutre.
 faux: ｛彼|かれ｝は｛歌手|かしゅ｝のみたいに｛上手|じょうず｝です。 > ｛彼|かれ｝は｛歌手|かしゅ｝みたいに｛上手|じょうず｝です。 = みたい suit le nom directement, sans の.
-dire: Tu voudrais ressembler à ta mère. | ｛母|はは｝のような｛人|ひと｝になりたいです。 | ｛母|はは｝のように｛人|ひと｝になりたいです。 = Devant un nom : ような. | ｛母|はは｝そうな｛人|ひと｝になりたいです。 = そう ne suit pas un nom.
+dire: Tu voudrais ressembler à ta mère. | ｛母|はは｝のような｛人|ひと｝になりたいです。 = « Je veux devenir une personne comme ma mère. » ような veut dire « comme », et il se met devant un nom : ici, 人. | ｛母|はは｝のように｛人|ひと｝になりたいです。 = Cette phrase ne se dit pas. ように se met devant un verbe ou un adjectif. Devant le nom 人, il faut ような. | ｛母|はは｝そうな｛人|ひと｝になりたいです。 = Cette phrase ne se dit pas. そう veut dire « avoir l'air » et ne suit pas un nom comme 母. Pour « comme ma mère », il faut 母のような.
 ordre: ｛今日|きょう｝は / まるで / ｛冬|ふゆ｝の / ように｛寒|さむ｝いです = Il fait froid comme en hiver, aujourd'hui.
 
 # g3-21 | Fais tes devoirs ! | Une mère et son fils.
@@ -743,7 +743,7 @@ mots: 文句 理由 宿題 眠い 怒る
 + Forme simple + んだもの、んだもん | だって、｛知|し｝らなかったんだもん。 | Mais je ne savais pas !
 quand: Tu te justifies, comme un enfant, ou entre proches. Souvent après だって.
 faux: ｛部長|ぶちょう｝、すみません。｛電車|でんしゃ｝が｛遅|おく｝れたんだもん。 > ｛部長|ぶちょう｝、すみません。｛電車|でんしゃ｝が｛遅|おく｝れたんです。 = Trop familier au travail : んです.
-dire: On te demande pourquoi tu ne manges pas. Tu te justifies. | だって、おいしくないんだもん。 | だって、おいしくないんだっけ。 = っけ : tu essaies de te souvenir. | だって、おいしくないわけだ。 = わけだ : tu viens de comprendre pourquoi.
+dire: On te demande pourquoi tu ne manges pas. Tu te justifies. | だって、おいしくないんだもん。 = « Ben, parce que c'est pas bon ! » もん, souvent avec だって, sert à se justifier, un peu comme un enfant. | だって、おいしくないんだっけ。 = « Parce que… c'est pas bon, déjà ? » っけ s'emploie quand tu essaies de te souvenir. Tu connais ta raison, donc il faut もん. | だって、おいしくないわけだ。 = « Parce que… ah, c'est donc pour ça que ce n'est pas bon. » わけだ dit que tu viens de comprendre quelque chose. Tu te justifies, donc il faut もん.
 ordre: だって / だれも / ｛教|おし｝えて / くれないんだもん = Mais personne ne me l'a expliqué !
 
 * te-bakari-iru | 1 8
@@ -751,7 +751,7 @@ ordre: だって / だれも / ｛教|おし｝えて / くれないんだもん
 + 〜てばかりいないで | ｛話|はな｝してばかりいないで、｛手伝|てつだ｝って。 | Arrête de ne faire que parler, et aide-moi.
 quand: Quelqu'un fait toujours la même chose, et ça t'agace.
 faux: ｛弟|おとうと｝はゲームをするばかりいます。 > ｛弟|おとうと｝はゲームをしてばかりいます。 = La forme en て devant ばかりいる.
-dire: Ton collègue se plaint tout le temps. | ｛彼|かれ｝は｛文句|もんく｝を｛言|い｝ってばかりいます。 | ｛彼|かれ｝は｛文句|もんく｝を｛言|い｝ったばかりです。 = « Il vient de se plaindre. » | ｛彼|かれ｝は｛文句|もんく｝だけ｛言|い｝っていません。 = « Il n'y a que les plaintes qu'il ne dit pas. »
+dire: Ton collègue se plaint tout le temps. | ｛彼|かれ｝は｛文句|もんく｝を｛言|い｝ってばかりいます。 = « Il ne fait que se plaindre. » てばかりいる dit que quelqu'un fait toujours la même chose, et que ça t'agace. | ｛彼|かれ｝は｛文句|もんく｝を｛言|い｝ったばかりです。 = « Il vient de se plaindre. » たばかり veut dire « venir de ». Tu parles d'une habitude, donc il faut 言ってばかり. | ｛彼|かれ｝は｛文句|もんく｝だけ｛言|い｝っていません。 = « Les plaintes sont la seule chose qu'il ne dit pas. » 言っていません est à la négation. C'est le contraire : il se plaint sans arrêt.
 ordre: ｛泣|な｝いて / ばかり / いないで / ｛理由|りゆう｝を｛話|はな｝して = Arrête de pleurer, et dis-moi pourquoi.
 
 * formes-orales | 3 4 5 7
@@ -761,7 +761,7 @@ ordre: ｛泣|な｝いて / ばかり / いないで / ｛理由|りゆう｝�
 + ては : ちゃ | ここで｛写真|しゃしん｝を｛撮|と｝っちゃだめだよ。 | Il ne faut pas prendre de photos ici.
 quand: Entre amis et en famille. Tu les entendras partout, mais tu ne les écris pas dans un devoir.
 faux: ｛弟|おとうと｝のジュースを｛飲|の｝みちゃった。 > ｛弟|おとうと｝のジュースを｛飲|の｝んじゃった。 = 飲んでしまう devient 飲んじゃう : で donne じゃ.
-dire: Il est tard. Tu dis à un ami que tu dois partir. | もう｛帰|かえ｝らなきゃ。 | もう｛帰|かえ｝っちゃだめ。 = « Il ne faut pas encore rentrer. » | もう｛帰|かえ｝っちゃった。 = « Il est déjà rentré. »
+dire: Il est tard. Tu dis à un ami que tu dois partir. | もう｛帰|かえ｝らなきゃ。 = « Il faut que je rentre. » なきゃ est la forme courte de なければ, et la fin « ça ne va pas » n'est pas dite. Entre amis, elle suffit. | もう｛帰|かえ｝っちゃだめ。 = « Il ne faut pas déjà rentrer. » ちゃだめ interdit de le faire. Toi, tu dois partir, donc il faut 帰らなきゃ. | もう｛帰|かえ｝っちゃった。 = « Il est déjà rentré. » ちゃった est la forme courte de てしまった : c'est fait. Tu n'es pas encore parti, donc il faut 帰らなきゃ.
 ordre: ビールを / ｛冷蔵庫|れいぞうこ｝に / ｛入|い｝れ / とくね = Je mets la bière au frigo, d'accord ?
 ou: ｛冷蔵庫|れいぞうこ｝に / ビールを / ｛入|い｝れ / とくね
 
@@ -783,7 +783,7 @@ mots: 転ぶ 相談 財布 危ない 急ぐ
 + Forme en よう + としない | ｛彼|かれ｝は｛謝|あやま｝ろうとしません。 | Il refuse de s'excuser.
 quand: Tu essaies, souvent sans réussir. Ou tu es juste sur le point de le faire.
 faux: ｛起|お｝きるとしましたが、｛起|お｝きられませんでした。 > ｛起|お｝きようとしましたが、｛起|お｝きられませんでした。 = La forme en よう : 起きよう.
-dire: Le chat essaie de sortir par la fenêtre. | ｛猫|ねこ｝が｛窓|まど｝から｛出|で｝ようとしています。 | ｛猫|ねこ｝が｛窓|まど｝から｛出|で｝るそうです。 = « Il paraît que le chat sort par la fenêtre. » | ｛猫|ねこ｝が｛窓|まど｝から｛出|で｝たところです。 = « Le chat vient de sortir par la fenêtre. »
+dire: Le chat essaie de sortir par la fenêtre. | ｛猫|ねこ｝が｛窓|まど｝から｛出|で｝ようとしています。 = « Le chat essaie de sortir par la fenêtre. » La forme en よう suivie de とする veut dire « essayer de », « être en train de tenter ». | ｛猫|ねこ｝が｛窓|まど｝から｛出|で｝るそうです。 = « Il paraît que le chat sort par la fenêtre. » そうです rapporte ce qu'on t'a dit. Tu parles de ce que le chat tente, donc il faut 出ようとしています. | ｛猫|ねこ｝が｛窓|まど｝から｛出|で｝たところです。 = « Le chat vient de sortir par la fenêtre. » たところ dit que c'est fait. Il essaie encore, donc il faut 出ようとしています.
 ordre: ｛子|こ｝どもは / ｛薬|くすり｝を / ｛飲|の｝もうと / しません = L'enfant refuse de prendre son médicament.
 
 * tokoro-datta | 3 5 7
@@ -791,7 +791,7 @@ ordre: ｛子|こ｝どもは / ｛薬|くすり｝を / ｛飲|の｝もうと 
 + Forme en た + ところ | ｛店|みせ｝に｛電話|でんわ｝したところ、｛休|やす｝みでした。 | J'ai appelé le magasin : il était fermé.
 quand: ところだった : c'est presque arrivé, mais non. たところ : voilà ce que tu as découvert en le faisant.
 faux: もう｛少|すこ｝しで｛転|ころ｝んだところでした。 > もう｛少|すこ｝しで｛転|ころ｝ぶところでした。 = « J'ai failli » : la forme du dictionnaire.
-dire: Tu as failli oublier ton portefeuille. | ｛財布|さいふ｝を｛忘|わす｝れるところでした。 | ｛財布|さいふ｝を｛忘|わす｝れたばかりでした。 = « Je venais d'oublier mon portefeuille » : c'est fait. | ｛財布|さいふ｝を｛忘|わす｝れるはずでした。 = « Normalement, je devais oublier mon portefeuille. »
+dire: Tu as failli oublier ton portefeuille. | ｛財布|さいふ｝を｛忘|わす｝れるところでした。 = « J'ai failli oublier mon portefeuille. » るところでした dit que c'est presque arrivé, mais que ça ne s'est pas produit. | ｛財布|さいふ｝を｛忘|わす｝れたばかりでした。 = « Je venais d'oublier mon portefeuille. » たばかり veut dire « venir de ». Tu l'aurais vraiment oublié, alors que tu y as pensé à temps. | ｛財布|さいふ｝を｛忘|わす｝れるはずでした。 = « Normalement, je devais oublier mon portefeuille. » はずでした parle de ce qui était prévu. Personne ne prévoit d'oublier son portefeuille.
 ordre: ｛先生|せんせい｝に / ｛相談|そうだん｝した / ところ / ｛本|ほん｝を｛紹介|しょうかい｝してくれました = J'ai demandé conseil au professeur, et il m'a recommandé un livre.
 
 # g3-23 | Loin de chez soi | Une collègue prend de tes nouvelles.
@@ -812,7 +812,7 @@ mots: たまらない 生活 慣れる 寂しい 心配
 + Adjectif en な + で + ならない | ｛結果|けっか｝が｛心配|しんぱい｝でなりません。 | Je suis très inquiet pour le résultat.
 quand: Tu ressens quelque chose de si fort que tu n'y peux rien.
 faux: ｛弟|おとうと｝は｛眠|ねむ｝くてたまりません。 > ｛弟|おとうと｝は｛眠|ねむ｝くてたまらないようです。 = Pour quelqu'un d'autre, ajoute ようだ ou そうだ.
-dire: Tu as très sommeil. | ｛眠|ねむ｝くてたまりません。 | ｛眠|ねむ｝くてもかまいません。 = « Ça ne fait rien si j'ai sommeil. » | ｛眠|ねむ｝くてはいけません。 = « Il ne faut pas avoir sommeil. »
+dire: Tu as très sommeil. | ｛眠|ねむ｝くてたまりません。 = « J'ai terriblement sommeil. » てたまらない dit qu'une sensation est si forte qu'on la supporte mal. | ｛眠|ねむ｝くてもかまいません。 = « Ça ne fait rien si j'ai sommeil. » てもかまわない dit que ça ne dérange pas. Tu veux dire à quel point tu as sommeil, donc il faut てたまりません. | ｛眠|ねむ｝くてはいけません。 = « Il ne faut pas avoir sommeil. » てはいけない interdit. Tu ne donnes pas une règle, tu dis ce que tu ressens.
 ordre: ｛試験|しけん｝の / ｛結果|けっか｝が / ｛気|き｝になって / しかたがありません = Je n'arrête pas de penser aux résultats de l'examen.
 
 * to-iu-yori | 4
@@ -820,7 +820,7 @@ ordre: ｛試験|しけん｝の / ｛結果|けっか｝が / ｛気|き｝に�
 + Forme simple + というより | ｛今日|きょう｝は｛暖|あたた｝かいというより、｛暑|あつ｝いです。 | Aujourd'hui, il fait chaud plutôt que doux.
 quand: Le deuxième mot est plus juste que le premier.
 faux: ｛今日|きょう｝は｛暖|あたた｝かいより、｛暑|あつ｝いです。 > ｛今日|きょう｝は｛暖|あたた｝かいというより、｛暑|あつ｝いです。 = より compare deux choses. というより choisit le mot le plus juste.
-dire: Dans cette pièce, il ne fait pas frais : il fait froid. | ｛涼|すず｝しいというより、｛寒|さむ｝いです。 | ｛涼|すず｝しいからこそ、｛寒|さむ｝いです。 = からこそ : « justement parce que ». | ｛涼|すず｝しいうちに、｛寒|さむ｝いです。 = うちに : « pendant qu'il fait frais ».
+dire: Dans cette pièce, il ne fait pas frais : il fait froid. | ｛涼|すず｝しいというより、｛寒|さむ｝いです。 = « Il fait froid, plutôt que frais. » というより corrige un mot pour en choisir un plus juste. | ｛涼|すず｝しいからこそ、｛寒|さむ｝いです。 = « C'est justement parce qu'il fait frais qu'il fait froid. » からこそ insiste sur une raison. Tu veux remplacer un mot par un autre, donc il faut というより. | ｛涼|すず｝しいうちに、｛寒|さむ｝いです。 = « Il fait froid pendant qu'il fait frais. » うちに veut dire « pendant que ». Tu veux remplacer un mot par un autre, donc il faut というより.
 ordre: この｛絵|え｝は / ｛上手|じょうず｝だ / というより / おもしろいです = Ce dessin est amusant plutôt que réussi.
 
 # g3-24 | Une chambre en désordre | Une amie passe te voir.
@@ -840,7 +840,7 @@ mots: 泥 間違い 数える 無理 掃除
 + ます sans ます + かける | ｛彼|かれ｝は｛何|なに｝か｛言|い｝いかけて、やめました。 | Il a commencé à dire quelque chose, puis s'est arrêté.
 quand: L'action est commencée, mais pas finie.
 faux: ｛読|よ｝んだかけの｛本|ほん｝を｛忘|わす｝れました。 > ｛読|よ｝みかけの｛本|ほん｝を｛忘|わす｝れました。 = 読みます sans ます : 読みかけ.
-dire: Sur la table, il y a une lettre commencée, pas finie. | ｛書|か｝きかけの｛手紙|てがみ｝があります。 | ｛書|か｝いたばかりの｛手紙|てがみ｝があります。 = « Une lettre que je viens d'écrire. » | ｛書|か｝きやすい｛手紙|てがみ｝があります。 = « Une lettre facile à écrire. »
+dire: Sur la table, il y a une lettre commencée, pas finie. | ｛書|か｝きかけの｛手紙|てがみ｝があります。 = « Il y a une lettre à moitié écrite. » かけ, après un verbe sans ます, dit que c'est commencé, mais pas fini. | ｛書|か｝いたばかりの｛手紙|てがみ｝があります。 = « Il y a une lettre que je viens d'écrire. » たばかり veut dire « venir de » : la lettre serait finie. Elle ne l'est pas, donc il faut 書きかけ. | ｛書|か｝きやすい｛手紙|てがみ｝があります。 = « Il y a une lettre facile à écrire. » やすい veut dire « facile à ». Ça ne dit pas que la lettre est commencée, donc il faut 書きかけ.
 ordre: ｛飲|の｝み / かけの / コーヒーが / ｛残|のこ｝っています = Il reste un café à moitié bu.
 
 * ppoi | 1 6 7
@@ -849,7 +849,7 @@ ordre: ｛飲|の｝み / かけの / コーヒーが / ｛残|のこ｝って�
 + Nom + だらけ | ｛靴|くつ｝が｛泥|どろ｝だらけです。 | Mes chaussures sont pleines de boue.
 quand: っぽい : « ça fait… », ou un défaut qui revient souvent. だらけ : plein de choses désagréables.
 faux: この｛店|みせ｝はおいしい｛料理|りょうり｝だらけです。 > この｛店|みせ｝はおいしい｛料理|りょうり｝がたくさんあります。 = だらけ : pour ce qui gêne, pas pour ce qui plaît.
-dire: Ta rédaction est pleine de fautes. | この｛作文|さくぶん｝は｛間違|まちが｝いだらけです。 | この｛作文|さくぶん｝は｛間違|まちが｝いっぽいです。 = « On dirait une erreur. » | この｛作文|さくぶん｝は｛間違|まちが｝い｛向|む｝けです。 = 向け : « destiné à ».
+dire: Ta rédaction est pleine de fautes. | この｛作文|さくぶん｝は｛間違|まちが｝いだらけです。 = « Cette rédaction est pleine de fautes. » だらけ dit qu'il y en a partout, et que ce n'est pas bien. | この｛作文|さくぶん｝は｛間違|まちが｝いっぽいです。 = « Cette rédaction ressemble à une erreur. » っぽい veut dire « qui fait penser à ». Tu parles du nombre de fautes, donc il faut だらけ. | この｛作文|さくぶん｝は｛間違|まちが｝い｛向|む｝けです。 = Cette phrase ne va pas. 向け veut dire « fait pour », comme « un livre pour enfants ». Tu parles du nombre de fautes, donc il faut だらけ.
 ordre: ｛彼|かれ｝は / ｛大人|おとな｝なのに / ｛考|かんが｝え｛方|かた｝が / ｛子|こ｝どもっぽいです = C'est un adulte, mais il a des idées d'enfant.
 ou: ｛大人|おとな｝なのに / ｛彼|かれ｝は / ｛考|かんが｝え｛方|かた｝が / ｛子|こ｝どもっぽいです
 
@@ -859,7 +859,7 @@ ou: ｛大人|おとな｝なのに / ｛彼|かれ｝は / ｛考|かんが｝�
 + Un état complet | ｛今日|きょう｝は｛疲|つか｝れきっています。 | Aujourd'hui, je suis épuisé.
 quand: きる : jusqu'au bout, complètement. きれない : il y en a trop.
 faux: ｛多|おお｝すぎて、｛食|た｝べてきれません。 > ｛多|おお｝すぎて、｛食|た｝べきれません。 = 食べます sans ます, puis きれない.
-dire: Il y a trop d'étoiles pour les compter toutes. | ｛星|ほし｝が｛多|おお｝くて、｛数|かぞ｝えきれません。 | ｛星|ほし｝が｛多|おお｝くて、｛数|かぞ｝えてしかたがありません。 = てしかたがない : un sentiment très fort. | ｛星|ほし｝が｛多|おお｝くて、｛数|かぞ｝えかけません。 = かける : commencer sans finir.
+dire: Il y a trop d'étoiles pour les compter toutes. | ｛星|ほし｝が｛多|おお｝くて、｛数|かぞ｝えきれません。 = « Il y a trop d'étoiles, on ne peut pas toutes les compter. » きれない, après un verbe sans ます, veut dire « ne pas pouvoir aller jusqu'au bout ». | ｛星|ほし｝が｛多|おお｝くて、｛数|かぞ｝えてしかたがありません。 = Cette phrase ne va pas. てしかたがない dit qu'un sentiment est très fort, comme « j'ai tellement sommeil ». Compter n'est pas un sentiment, donc il faut 数えきれません. | ｛星|ほし｝が｛多|おお｝くて、｛数|かぞ｝えかけません。 = Cette phrase ne va pas. かける dit que l'on commence sans finir. Tu dis que c'est impossible de finir, donc il faut 数えきれません.
 ordre: ｛彼|かれ｝は / マラソンを / ｛最後|さいご｝まで / ｛走|はし｝りきりました = Il a couru le marathon jusqu'au bout.
 ou: ｛彼|かれ｝は / ｛最後|さいご｝まで / マラソンを / ｛走|はし｝りきりました
 
@@ -881,7 +881,7 @@ mots: 一生 信じる 番組 探す 絵
 + Direction | ｛南|みなみ｝｛向|む｝きの｛部屋|へや｝は｛明|あか｝るいです。 | Une pièce orientée au sud est claire.
 quand: 向け : c'est fait exprès pour eux. 向き : ça leur convient bien.
 faux: ｛南|みなみ｝｛向|む｝けの｛部屋|へや｝を｛探|さが｝しています。 > ｛南|みなみ｝｛向|む｝きの｛部屋|へや｝を｛探|さが｝しています。 = Pour une direction : 向き.
-dire: Cette émission est faite pour les enfants. | これは｛子|こ｝ども｛向|む｝けの｛番組|ばんぐみ｝です。 | これは｛子|こ｝どもっぽい｛番組|ばんぐみ｝です。 = « Une émission puérile » : une critique. | これは｛子|こ｝どもだらけの｛番組|ばんぐみ｝です。 = « Une émission pleine d'enfants. »
+dire: Cette émission est faite pour les enfants. | これは｛子|こ｝ども｛向|む｝けの｛番組|ばんぐみ｝です。 = « C'est une émission pour enfants. » 向け dit pour qui la chose a été faite. | これは｛子|こ｝どもっぽい｛番組|ばんぐみ｝です。 = « C'est une émission puérile. » っぽい, avec 子ども, critique : ça fait bébé. Tu dis seulement pour qui elle est faite, donc il faut 向け. | これは｛子|こ｝どもだらけの｛番組|ばんぐみ｝です。 = « C'est une émission pleine d'enfants. » だらけ dit qu'il y en a partout, et que ça te déplaît. Tu dis pour qui elle est faite, donc il faut 向け.
 ordre: これは / ｛外国|がいこく｝｛人|ひと｝ / ｛向|む｝けに / ｛書|か｝かれた｛本|ほん｝です = C'est un livre écrit pour les étrangers.
 
 * nanka-nante | 3 5 7
@@ -889,7 +889,7 @@ ordre: これは / ｛外国|がいこく｝｛人|ひと｝ / ｛向|む｝け�
 + Forme simple + なんて | ｛彼|かれ｝が｛結婚|けっこん｝するなんて、｛信|しん｝じられない。 | Il se marie ? Je n'y crois pas.
 quand: Tu rabaisses quelque chose, ou toi-même par modestie. Après une phrase, なんて montre ta surprise.
 faux: ここで｛会|あ｝うなんか、びっくりした。 > ここで｛会|あ｝うなんて、びっくりした。 = Après une phrase : なんて, pas なんか.
-dire: Il a tout mangé tout seul. Tu n'en reviens pas. | ｛一人|ひとり｝で｛全部|ぜんぶ｝｛食|た｝べるなんて！ | ｛一人|ひとり｝で｛全部|ぜんぶ｝｛食|た｝べるっけ？ = っけ : tu essaies de te souvenir. | ｛一人|ひとり｝で｛全部|ぜんぶ｝｛食|た｝べるべきだ！ = « Il doit tout manger tout seul ! »
+dire: Il a tout mangé tout seul. Tu n'en reviens pas. | ｛一人|ひとり｝で｛全部|ぜんぶ｝｛食|た｝べるなんて！ = « Il a tout mangé tout seul, incroyable ! » なんて, à la fin, montre que tu es très surpris. | ｛一人|ひとり｝で｛全部|ぜんぶ｝｛食|た｝べるっけ？ = « Il mange tout, tout seul, déjà ? » っけ s'emploie quand tu essaies de te souvenir. Tu montres ta surprise, donc il faut なんて. | ｛一人|ひとり｝で｛全部|ぜんぶ｝｛食|た｝べるべきだ！ = « Il doit tout manger tout seul ! » べきだ dit ce qu'il faut faire. Tu ne donnes pas de conseil, tu es surpris.
 ordre: こんな｛所|ところ｝で / ｛君|きみ｝に / ｛会|あ｝う / なんて = Te croiser ici, quelle surprise !
 ou: ｛君|きみ｝に / こんな｛所|ところ｝で / ｛会|あ｝う / なんて
 
@@ -911,7 +911,7 @@ mots: 肩 仲 台風 今夜 増える
 + Forme du dictionnaire + 一方だ | ｛物価|ぶっか｝は｛上|あ｝がる｛一方|いっぽう｝です。 | Les prix ne font qu'augmenter.
 quand: おそれがある : un danger possible, surtout dans les informations. 一方だ : ça continue dans le même sens, souvent en mal.
 faux: ｛明日|あした｝は｛晴|は｝れるおそれがあります。 > ｛明日|あした｝は｛晴|は｝れるかもしれません。 = おそれ : seulement pour quelque chose de mauvais.
-dire: Les prix montent, et ça ne s'arrête pas. | ｛物価|ぶっか｝は｛上|あ｝がる｛一方|いっぽう｝です。 | ｛物価|ぶっか｝は｛上|あ｝がるところです。 = « Les prix sont sur le point d'augmenter. » | ｛物価|ぶっか｝は｛上|あ｝がるべきです。 = « Les prix doivent augmenter. »
+dire: Les prix montent, et ça ne s'arrête pas. | ｛物価|ぶっか｝は｛上|あ｝がる｛一方|いっぽう｝です。 = « Les prix ne font que monter. » 一方だ, après la forme du dictionnaire, dit que ça va toujours dans le même sens. | ｛物価|ぶっか｝は｛上|あ｝がるところです。 = « Les prix sont sur le point de monter. » るところ parle de ce qui va commencer. Ils montent déjà, donc il faut 一方です. | ｛物価|ぶっか｝は｛上|あ｝がるべきです。 = « Les prix devraient monter. » べき dit ce qu'il serait bien de faire. Tu constates seulement qu'ils montent, donc il faut 一方です.
 ordre: この｛鳥|とり｝は / いなくなる / おそれが / あります = Cet oiseau risque de disparaître.
 
 * ni-kakete | 1 4 7
@@ -920,7 +920,7 @@ ordre: この｛鳥|とり｝は / いなくなる / おそれが / あります
 + Forme du dictionnaire + ごとに | ｛会|あ｝うごとに、｛仲|なか｝がよくなりました。 | Nous sommes devenus plus proches à chaque rencontre.
 quand: にかけて : une période ou une zone, sans limites précises. ごとに : à chaque fois, à intervalle régulier.
 faux: ｛会議|かいぎ｝は｛九時|くじ｝から｛十時|じゅうじ｝にかけてです。 > ｛会議|かいぎ｝は｛九時|くじ｝から｛十時|じゅうじ｝までです。 = Des limites précises : から…まで.
-dire: Il y a un bus toutes les dix minutes. | バスは｛十分|じゅっぷん｝ごとに｛来|き｝ます。 | バスは｛十分|じゅっぷん｝にかけて｛来|き｝ます。 = にかけて : une période, après から. | バスは｛十分|じゅっぷん｝だけ｛来|き｝ます。 = « Le bus ne vient que pendant dix minutes. »
+dire: Il y a un bus toutes les dix minutes. | バスは｛十分|じゅっぷん｝ごとに｛来|き｝ます。 = « Il y a un bus toutes les dix minutes. » ごとに, après une durée, veut dire « toutes les ». | バスは｛十分|じゅっぷん｝にかけて｛来|き｝ます。 = Cette phrase ne va pas. にかけて donne une période, avec から devant, comme « de lundi à mercredi ». Pour « toutes les », il faut ごとに. | バスは｛十分|じゅっぷん｝だけ｛来|き｝ます。 = « Le bus ne vient que pendant dix minutes. » だけ veut dire « seulement ». Il passe et repasse, donc il faut ごとに.
 ordre: ｛肩|かた｝から / ｛背中|せなか｝に / かけて / ｛痛|いた｝みがあります = J'ai mal des épaules jusqu'au dos.
 
 # g3-27 | Toujours au travail | Tu parles avec une voisine de soixante-dix ans.
@@ -941,7 +941,7 @@ mots: 過ごす 許す 進歩 技術 反対
 + Verbe + 限りでは | ｛私|わたし｝が｛見|み｝た｛限|かぎ｝りでは、｛問題|もんだい｝はありません。 | D'après ce que j'ai vu, il n'y a pas de problème.
 quand: Tant que la condition dure, la suite reste vraie. 限りでは : la limite de ce que tu sais.
 faux: ｛雨|あめ｝が｛降|ふ｝った｛限|かぎ｝り、｛試合|しあい｝はできません。 > ｛雨|あめ｝がやまない｛限|かぎ｝り、｛試合|しあい｝はできません。 = « Tant que » : un état qui dure, ici ない + 限り.
-dire: Tu lui pardonneras, mais seulement s'il s'excuse. | ｛謝|あやま｝らない｛限|かぎ｝り、｛許|ゆる｝しません。 | ｛謝|あやま｝る｛限|かぎ｝り、｛許|ゆる｝しません。 = « Tant qu'il s'excuse, je ne pardonne pas. » | ｛謝|あやま｝ったおかげで、｛許|ゆる｝しません。 = « Grâce à ses excuses, je ne pardonne pas. »
+dire: Tu lui pardonneras, mais seulement s'il s'excuse. | ｛謝|あやま｝らない｛限|かぎ｝り、｛許|ゆる｝しません。 = « Tant qu'il ne s'excuse pas, je ne lui pardonne pas. » ない限り veut dire « tant que ce n'est pas fait ». | ｛謝|あやま｝る｛限|かぎ｝り、｛許|ゆる｝しません。 = « Tant qu'il s'excuse, je ne lui pardonne pas. » Il manque la négation. Ses excuses t'empêcheraient de pardonner, alors que tu les attends. | ｛謝|あやま｝ったおかげで、｛許|ゆる｝しません。 = « Grâce à ses excuses, je ne lui pardonne pas. » おかげで donne la cause d'un bon résultat. En plus, 謝った dit qu'il s'est déjà excusé, alors que tu attends encore.
 ordre: できる / ｛限|かぎ｝り / ｛早|はや｝く / ｛返事|へんじ｝をください = Répondez-moi le plus vite possible.
 
 * to-tomo-ni | 4 8
@@ -950,7 +950,7 @@ ordre: できる / ｛限|かぎ｝り / ｛早|はや｝く / ｛返事|へん�
 + Forme du dictionnaire + と同時に | ｛家|いえ｝を｛出|で｝ると｛同時|どうじ｝に、｛雨|あめ｝が｛降|ふ｝り｛出|だ｝しました。 | Il s'est mis à pleuvoir au moment où je sortais.
 quand: Avec quelqu'un, ou deux choses qui avancent ensemble. と同時に : au même instant. Plutôt écrit.
 faux: ｛年|とし｝を｛取|と｝ったとともに、｛目|め｝が｛悪|わる｝くなりました。 > ｛年|とし｝を｛取|と｝るとともに、｛目|め｝が｛悪|わる｝くなりました。 = Devant とともに, la forme du dictionnaire.
-dire: La cloche sonne, et les élèves sortent au même instant. | ベルが｛鳴|な｝ると｛同時|どうじ｝に、｛学生|がくせい｝が｛出|で｝てきました。 | ベルが｛鳴|な｝らないうちに、｛学生|がくせい｝が｛出|で｝てきました。 = « Avant que la cloche sonne. » | ベルが｛鳴|な｝ったおかげで、｛学生|がくせい｝が｛出|で｝てきました。 = « Grâce à la cloche » : tu donnes la cause, pas le moment.
+dire: La cloche sonne, et les élèves sortent au même instant. | ベルが｛鳴|な｝ると｛同時|どうじ｝に、｛学生|がくせい｝が｛出|で｝てきました。 = « Au moment même où la cloche sonne, les élèves sortent. » と同時に veut dire « en même temps que ». | ベルが｛鳴|な｝らないうちに、｛学生|がくせい｝が｛出|で｝てきました。 = « Avant que la cloche sonne, les élèves sont sortis. » ないうちに veut dire « avant que ». Ils sortent quand elle sonne, donc il faut と同時に. | ベルが｛鳴|な｝ったおかげで、｛学生|がくせい｝が｛出|で｝てきました。 = « Grâce à la cloche, les élèves sont sortis. » おかげで donne une cause. Tu dis à quel moment ils sortent, donc il faut と同時に.
 ordre: ｛技術|ぎじゅつ｝の / ｛進歩|しんぽ｝と / ともに / ｛生活|せいかつ｝が｛便利|べんり｝になりました = La vie est devenue plus pratique avec les progrès techniques.
 
 # g3-28 | Au téléphone avec un client | Tu écoutes une collègue expérimentée.
@@ -971,7 +971,7 @@ mots: 商品 発表 伺う 値段 質問
 + Forme « faire faire » en て + いただきます | ｛発表|はっぴょう｝させていただきます。 | Je me permets de faire ma présentation.
 quand: C'est toi qui fais l'action, et tu demandes la permission avec politesse.
 faux: ｛熱|ねつ｝があるので、｛今日|きょう｝は｛休|やす｝んでください。 > ｛熱|ねつ｝があるので、｛今日|きょう｝は｛休|やす｝ませてください。 = 休んでください : c'est l'autre qui se repose.
-dire: Au restaurant, tu veux payer pour tout le monde. | ｛私|わたし｝に｛払|はら｝わせてください。 | ｛私|わたし｝に｛払|はら｝ってください。 = « Payez-moi. » | ｛私|わたし｝に｛払|はら｝われてください。 = 払われる : « être payé ». Il faut 払わせる, « laisser payer ».
+dire: Au restaurant, tu veux payer pour tout le monde. | ｛私|わたし｝に｛払|はら｝わせてください。 = « Laissez-moi payer. » させてください demande qu'on te laisse faire. 払わせる veut dire « laisser payer ». | ｛私|わたし｝に｛払|はら｝ってください。 = « Payez-moi. » 払ってください demande à l'autre de payer. C'est toi qui veux payer, donc il faut 払わせて. | ｛私|わたし｝に｛払|はら｝われてください。 = Cette phrase ne se dit pas. 払われる veut dire « être payé ». Tu demandes qu'on te laisse payer, donc il faut 払わせて.
 ordre: ｛写真|しゃしん｝を / ｛一枚|いちまい｝ / ｛撮|と｝らせて / いただけませんか = Puis-je prendre une photo ?
 ou: ｛一枚|いちまい｝ / ｛写真|しゃしん｝を / ｛撮|と｝らせて / いただけませんか
 
@@ -981,7 +981,7 @@ ou: ｛一枚|いちまい｝ / ｛写真|しゃしん｝を / ｛撮|と｝ら�
 + Modestie : 行く、知っている、見る | ｛伺|うかが｝う、｛存|ぞん｝じている、｛拝見|はいけん｝する | aller, savoir, regarder
 quand: Au travail, avec un client : respect pour ses actions, modestie pour les tiennes.
 faux: ｛先生|せんせい｝、この｛本|ほん｝を｛拝見|はいけん｝しましたか。 > ｛先生|せんせい｝、この｛本|ほん｝をご｛覧|らん｝になりましたか。 = 拝見する : pour toi. Pour le professeur : ご覧になる.
-dire: Tu dis à un client que tu passeras chez lui demain. | ｛明日|あした｝、｛私|わたし｝が｛伺|うかが｝います。 | ｛明日|あした｝、｛私|わたし｝がおいでになります。 = おいでになる : pour l'autre, jamais pour toi. | ｛明日|あした｝、｛私|わたし｝がご｛覧|らん｝になります。 = ご覧になる : « regarder », et jamais pour toi.
+dire: Tu dis à un client que tu passeras chez lui demain. | ｛明日|あした｝、｛私|わたし｝が｛伺|うかが｝います。 = « Demain, je passerai chez vous. » 伺う est la façon modeste de dire « aller chez quelqu'un », pour tes propres actions. | ｛明日|あした｝、｛私|わたし｝がおいでになります。 = Cette phrase ne va pas avec « je ». おいでになる veut dire « venir » ou « aller », avec respect pour l'autre. Pour toi, il faut 伺います. | ｛明日|あした｝、｛私|わたし｝がご｛覧|らん｝になります。 = Cette phrase ne va pas avec « je ». ご覧になる veut dire « regarder », avec respect pour l'autre. Tu parles d'aller chez lui, donc il faut 伺います.
 ordre: ｛社長|しゃちょう｝は / この｛本|ほん｝を / もう / ご｛覧|らん｝になりましたか = Monsieur le président, avez-vous déjà vu ce livre ?
 ou: ｛社長|しゃちょう｝は / もう / この｛本|ほん｝を / ご｛覧|らん｝になりましたか
 
@@ -1003,7 +1003,7 @@ mots: 家事 引っ越し 散歩 簡単 庭
 + 〜やら 〜やら | ｛仕事|しごと｝やら｛家事|かじ｝やらで｛忙|いそが｝しいです。 | Entre le travail et la maison, je suis débordé.
 quand: Tu donnes des exemples, à l'oral. やら : beaucoup de choses, un peu en désordre.
 faux: ｛本|ほん｝を｛読|よ｝んでとか、｛音楽|おんがく｝を｛聞|き｝いてとかします。 > ｛本|ほん｝を｛読|よ｝むとか、｛音楽|おんがく｝を｛聞|き｝くとかします。 = La forme simple devant とか.
-dire: On te demande quels fruits tu aimes. Tu donnes des exemples. | りんごとか、バナナとか。 | りんごこそ、バナナこそ。 = こそ : « c'est justement ça ». | りんごさえ、バナナさえ。 = さえ : « même ».
+dire: On te demande quels fruits tu aimes. Tu donnes des exemples. | りんごとか、バナナとか。 = « Les pommes, les bananes, par exemple. » とか donne des exemples, sans tout dire. On l'emploie surtout à l'oral. | りんごこそ、バナナこそ。 = « Justement les pommes, justement les bananes. » こそ insiste très fort sur un seul mot. Tu donnes de simples exemples, donc il faut とか. | りんごさえ、バナナさえ。 = « Même les pommes, même les bananes. » さえ montre un cas étonnant. Tu donnes de simples exemples, donc il faut とか.
 ordre: ｛宿題|しゅくだい｝ / やら / アルバイト / やらで｛忙|いそが｝しいです = Entre les devoirs et mon petit boulot, je suis débordé.
 ou: アルバイト / やら / ｛宿題|しゅくだい｝ / やらで｛忙|いそが｝しいです
 
@@ -1012,7 +1012,7 @@ ou: アルバイト / やら / ｛宿題|しゅくだい｝ / やらで｛忙|�
 + Forme simple + といっても | ｛泳|およ｝げるといっても、｛十|じゅう｝メートルだけです。 | Je sais nager, mais juste dix mètres.
 quand: Tu corriges ce que l'autre pourrait imaginer : souvent, c'est moins que ça.
 faux: ｛料理|りょうり｝ができるといって、｛簡単|かんたん｝な｛物|もの｝だけです。 > ｛料理|りょうり｝ができるといっても、｛簡単|かんたん｝な｛物|もの｝だけです。 = Il faut も : といっても.
-dire: Tu as fait un voyage, mais d'une seule nuit. | ｛旅行|りょこう｝といっても、｛一晩|ひとばん｝だけです。 | ｛旅行|りょこう｝のたびに、｛一晩|ひとばん｝だけです。 = « Une seule nuit, à chaque voyage. » | ｛旅行|りょこう｝はもちろん、｛一晩|ひとばん｝だけです。 = はもちろん : « le voyage, bien sûr ».
+dire: Tu as fait un voyage, mais d'une seule nuit. | ｛旅行|りょこう｝といっても、｛一晩|ひとばん｝だけです。 = « Un voyage, si on peut dire : juste une nuit. » といっても dit que c'est moins que ce que l'autre pourrait imaginer. | ｛旅行|りょこう｝のたびに、｛一晩|ひとばん｝だけです。 = « À chaque voyage, juste une nuit. » たびに veut dire « à chaque fois ». Tu parles d'un seul voyage, donc il faut といっても. | ｛旅行|りょこう｝はもちろん、｛一晩|ひとばん｝だけです。 = « Le voyage, bien sûr, et juste une nuit. » はもちろん veut dire « ça, bien sûr, et le reste aussi ». Tu veux dire que c'était court, donc il faut といっても.
 ordre: ｛日本語|にほんご｝が / できる / といっても / あいさつだけです = Je parle japonais, enfin, juste les salutations.
 
 # g3-30 | Réserver une salle | Une cliente organise une fête.
@@ -1034,5 +1034,5 @@ mots: 断る 無料 入場 それとも 予約
 + それとも : un choix, dans une question | お｛茶|ちゃ｝にしますか。それとも、｛水|みず｝にしますか。 | Vous prenez du thé ? Ou bien de l'eau ?
 quand: Entre deux phrases, pour montrer leur lien. ただし se lit surtout dans les règlements.
 faux: ｛雨|あめ｝が｛降|ふ｝っています。ところが、かさを｛持|も｝っていきます。 > ｛雨|あめ｝が｛降|ふ｝っています。だから、かさを｛持|も｝っていきます。 = ところが : une surprise. Ici, c'est une conséquence.
-dire: Tu demandes à un ami de choisir : café ou thé ? | コーヒーにする？ それとも、｛紅茶|こうちゃ｝にする？ | コーヒーにする？ つまり、｛紅茶|こうちゃ｝にする？ = つまり : « autrement dit ». | コーヒーにする？ ただし、｛紅茶|こうちゃ｝にする？ = ただし : une exception.
+dire: Tu demandes à un ami de choisir : café ou thé ? | コーヒーにする？ それとも、｛紅茶|こうちゃ｝にする？ = « Tu prends un café ? Ou bien un thé ? » それとも veut dire « ou bien » et relie deux questions. | コーヒーにする？ つまり、｛紅茶|こうちゃ｝にする？ = « Tu prends un café ? Autrement dit, un thé ? » つまり redit la même chose avec d'autres mots. Le café et le thé sont deux choix, donc il faut それとも. | コーヒーにする？ ただし、｛紅茶|こうちゃ｝にする？ = « Tu prends un café ? Attention toutefois, un thé ? » ただし ajoute une condition ou une exception. Tu proposes un choix, donc il faut それとも.
 ordre: ｛今日|きょう｝は｛休|やす｝みです。 / ただし / ｛食堂|しょくどう｝は / ｛使|つか｝えます = C'est fermé aujourd'hui. Vous pouvez toutefois utiliser la cafétéria.

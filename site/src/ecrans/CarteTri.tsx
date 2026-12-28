@@ -26,8 +26,8 @@ interface Commandes {
 
 interface Choix { cle: string; vue: ReactNode }
 
-/** Une question d'une carte. Le premier choix est le bon. « raisons » : ce qu'était chaque mauvais choix, dans l'ordre. */
-export interface Etape { consigne: string; choix: Choix[]; raisons?: string[] }
+/** Une question d'une carte. Le premier choix est le bon. « raisons » : ce qu'était chaque mauvais choix, dans l'ordre. « pourquoi » : l'explication du bon ; chaque phrase a alors la sienne, écrite en entier. */
+export interface Etape { consigne: string; choix: Choix[]; raisons?: string[]; pourquoi?: string }
 
 const enChoix = (textes: string[], lang?: 'ja'): Choix[] => textes.map((t) => ({ cle: t, vue: <span lang={lang}>{t}</span> }))
 
@@ -111,7 +111,7 @@ export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, p
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
   const pret = useDelai(corrige ? -1 : rang)
-  const { choix, raisons } = etapes[rang]
+  const { choix, raisons, pourquoi } = etapes[rang]
   const bon = choix[0].cle
   const juste = choisi === bon
   const repondre = async (cle: string | null) => {
@@ -152,12 +152,39 @@ export function CarteTest({ etapes, cle: signale, correction, rappel, retrace, p
       <p className="verdict" role="status">
         {corrige && <span data-resultat={juste ? 'juste' : 'faux'}><strong>{juste ? 'Juste' : choisi === null ? 'À apprendre' : 'Faux'}</strong></span>}
       </p>
-      {corrige && raison && <p data-role="raison"><Texte>{choisi!}</Texte> : <Texte>{raison}</Texte></p>}
+      {corrige && pourquoi && <PhrasesExpliquees choix={choix} pourquoi={[pourquoi, ...(raisons ?? [])]} choisi={choisi} />}
+      {corrige && !pourquoi && raison && <p data-role="raison"><Texte>{choisi!}</Texte> : <Texte>{raison}</Texte></p>}
       {retracer}
-      {corrige && !juste && raisons && <div className="details-correction"><AutresChoix choix={choix.map((c) => c.cle)} raisons={raisons} choisi={choisi} /></div>}
+      {corrige && !pourquoi && !juste && raisons && <div className="details-correction"><AutresChoix choix={choix.map((c) => c.cle)} raisons={raisons} choisi={choisi} /></div>}
       {corrige && correction}
       {corrige && <Signaler cle={signale} choisi={choisi ?? ''} choix={choix.map((c) => c.cle)} />}
       {corrige && rappel}
     </>
+  )
+}
+
+/** Chaque phrase proposée, avec ce qu'elle veut dire et pourquoi elle va ou non. Après une bonne réponse, seulement la bonne. */
+function PhrasesExpliquees({ choix, pourquoi, choisi }: { choix: Choix[]; pourquoi: string[]; choisi: string | null }) {
+  const prise = choix.findIndex((c) => c.cle === choisi)
+  const autres = choix.map((_, i) => i).filter((i) => i > 0 && i !== prise)
+  const parties = [
+    ...(prise > 0 ? [{ titre: 'Ta réponse', rangs: [prise] }] : []),
+    { titre: 'La bonne réponse', rangs: [0] },
+    ...(prise === 0 ? [] : [{ titre: autres.length > 1 ? 'Les autres choix' : 'L’autre choix', rangs: autres }]),
+  ]
+  return (
+    <div className="details-correction phrases-expliquees">
+      {parties.map(({ titre, rangs }) => (
+        <section key={titre}>
+          <h2>{titre}</h2>
+          {rangs.map((i) => (
+            <div key={i}>
+              <p className="phrase-expliquee">{choix[i].vue}</p>
+              <p><Texte>{pourquoi[i]}</Texte></p>
+            </div>
+          ))}
+        </section>
+      ))}
+    </div>
   )
 }

@@ -150,11 +150,12 @@ export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesEx
       </CarteTest>
     )
   }
-  const { situation, choix, raisons } = regle.dire
+  const { situation, choix, pourquoi, raisons } = regle.dire
   const etape: Etape = {
     consigne: 'Que dis-tu ?',
     choix: choix.map((c) => ({ cle: c, vue: <span lang="ja"><Japonais>{c}</Japonais></span> })),
     raisons,
+    pourquoi,
   }
   return (
     <CarteTest etapes={[etape]} {...commandes} cle={`dire:${exercice.regle}`} rappel={rappel}>
