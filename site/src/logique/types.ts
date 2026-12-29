@@ -23,6 +23,8 @@ export interface Mot {
   affixe?: true
   traductionAjoutee?: true
   phrase?: Phrase
+  /** Une autre phrase, pour la correction des exercices de kanji. */
+  exemple?: Phrase
 }
 
 export interface FicheKanji { sens: string[]; on: string[]; kun: string[]; niveau: 5 | 4 | 3; traits: number }

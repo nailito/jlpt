@@ -1,18 +1,18 @@
 # n5-v1 | lecture_kanji | 5 | 新しい|あたらしい
 ? 【新しい】　くつを　かいました。
 + あたらしい
-- いそがしい = 忙しい, « occupé »
-- むずかしい = 難しい, « difficile »
-- すずしい = 涼しい, « frais »
+- いそがしい
+- むずかしい
+- すずしい
 = 新しい（あたらしい） : nouveau. J'ai acheté de nouvelles chaussures.
 
 # n5-v2 | orthographe | 5 | 聞く|きく
 ? まいばん、ラジオを　【ききます】。
 + 聞きます
-- 問きます = 問 veut dire « question » : 問題
-- 間きます = 間 veut dire « intervalle » : 時間
-- 開きます = 開 veut dire « ouvrir » : 開ける
-= 聞く（きく） : écouter. 耳, l'oreille, est à l'intérieur de la porte. J'écoute la radio tous les soirs.
+- 問きます
+- 間きます
+- 開きます
+= 聞く（きく） : écouter. J'écoute la radio tous les soirs.
 
 # n5-v3 | contexte | 5 | 冷たい|つめたい
 ? あついですね。（　）　ジュースを　のみませんか。
@@ -119,18 +119,18 @@ N: 男の人は、昨日、何をしましたか。
 # n4-v1 | lecture_kanji | 4 | 運転|うんてん
 ? 父は　毎日、車を　【運転】します。
 + うんてん
-- うんどう = 運動, « sport »
-- じてん = じ est la lecture de 自 : 自転車
-- じどう = 自動, « automatique »
+- うんどう
+- じてん
+- じどう
 = 運転（うんてん） : conduire. Mon père conduit la voiture tous les jours.
 
 # n4-v2 | orthographe | 4 | 待つ|まつ
 ? ここで　少し　【まって】　ください。
 + 待って
-- 持って = 持つ（もつ）, « tenir, avoir »
-- 特って = 特 se lit とく : 特別
-- 時って = 時 veut dire « temps, heure »
-= 待つ（まつ） : attendre. La clé de gauche est 彳. Attendez un peu ici, s'il vous plaît.
+- 持って
+- 特って
+- 時って
+= 待つ（まつ） : attendre. Attendez un peu ici, s'il vous plaît.
 
 # n4-v3 | contexte | 4 | 準備|じゅんび
 ? あしたから　りょこうに　行くので、こんばん、（　）を　しなければ　なりません。
@@ -234,20 +234,20 @@ N: 大阪へ行く人は、どうしますか。
 - 新しい｛切符|きっぷ｝を買う = Le billet reste valable : そのままお使いになれます
 = 駅前から出るバスをご利用ください : on demande de prendre le bus devant la gare.
 
-# n3-v1 | lecture_kanji | 3
+# n3-v1 | lecture_kanji | 3 | 相談|そうだん
 ? この問題について、みんなで【相談】しました。
 + そうだん
-- しょうだん = 相 se lit ici そう
-- そうたん = 談 se lit だん
-- しょうたん = 相 se lit ici そう, et 談 se lit だん
+- しょうだん
+- そうたん
+- しょうたん
 = 相談（そうだん） : consulter, discuter. Nous avons discuté de ce problème ensemble.
 
-# n3-v2 | orthographe | 3
+# n3-v2 | orthographe | 3 | 慣れる|なれる
 ? 新しい仕事に、やっと【なれて】きました。
 + 慣れて
-- 情れて = 情 veut dire « sentiment » : 感情
-- 忘れて = 忘れる（わすれる）, « oublier »
-- 恐れて = 恐れる（おそれる）, « craindre »
+- 情れて
+- 忘れて
+- 恐れて
 = 慣れる（なれる） : s'habituer. Je commence enfin à m'habituer à mon nouveau travail.
 
 # n3-v3 | contexte | 3

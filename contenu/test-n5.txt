@@ -1,145 +1,145 @@
 # n5-v5 | lecture_kanji | 5 | 古い|ふるい
 ? この　【古い】　とけいは、ちちのです。
 + ふるい
-- くろい = 黒い, « noir »
-- ひろい = 広い, « large, spacieux »
-- わるい = 悪い, « mauvais »
+- くろい
+- ひろい
+- わるい
 = 古い（ふるい） : vieux, pour une chose. Cette vieille montre est à mon père.
 
 # n5-v6 | lecture_kanji | 5 | 先週|せんしゅう
 ? 【先週】、ともだちの　いえへ　いきました。
 + せんしゅう
-- せんしゅ = Il manque la voyelle longue : 週 se lit しゅう
-- こんしゅう = 今週, « cette semaine »
-- こんしゅ = こん est la lecture de 今, et 週 se lit しゅう
+- せんしゅ
+- こんしゅう
+- こんしゅ
 = 先週（せんしゅう） : la semaine dernière. Je suis allé chez un ami la semaine dernière.
 
 # n5-v7 | lecture_kanji | 5 | 外国|がいこく
 ? いもうとは　【外国】に　すんで　います。
 + がいこく
-- がいごく = 国 se lit ici こく, sans ご
-- かいこく = 外 se lit がい, avec が
-- かいごく = 外 se lit がい, et 国 se lit ici こく
+- がいごく
+- かいこく
+- かいごく
 = 外国（がいこく） : pays étranger. Ma petite sœur habite à l'étranger.
 
 # n5-v8 | lecture_kanji | 5 | 八日|ようか
 ? らいげつの　【八日】に、くにへ　かえります。
 + ようか
-- よっか = 四日, le 4 du mois
-- はちにち = Les jours du mois de 1 à 10 ont une lecture spéciale
-- ここのか = 九日, le 9 du mois
+- よっか
+- はちにち
+- ここのか
 = 八日（ようか） : le 8 du mois. Je rentre dans mon pays le 8 du mois prochain.
 
 # n5-v9 | lecture_kanji | 5 | 電話|でんわ
 ? あとで　【電話】を　かけて　ください。
 + でんわ
-- てんわ = 電 se lit でん, avec で
-- でんしゃ = 電車, « train »
-- てんしゃ = 電 se lit でん, et しゃ est la lecture de 車
+- てんわ
+- でんしゃ
+- てんしゃ
 = 電話（でんわ） : téléphone. Appelez-moi plus tard.
 
 # n5-v10 | lecture_kanji | 5 | 立つ|たつ
 ? ドアの　まえに　【立たないで】　ください。
 + たたないで
-- またないで = 待たないで, « n'attendez pas »
-- もたないで = 持たないで, « ne tenez pas »
-- うたないで = 打つ（うつ）, « frapper »
+- またないで
+- もたないで
+- うたないで
 = 立つ（たつ） : être debout. Ne restez pas debout devant la porte.
 
 # n5-v11 | lecture_kanji | 5 | 名前|なまえ
 ? ここに　【名前】を　かいて　ください。
 + なまえ
-- めいまえ = 名 se lit aussi めい, mais pas dans ce mot
-- なぜん = 前 se lit aussi ぜん, mais pas dans ce mot
-- めいぜん = めい et ぜん sont d'autres lectures de 名 et de 前
+- めいまえ
+- なぜん
+- めいぜん
 = 名前（なまえ） : nom. Écrivez votre nom ici.
 
 # n5-v12 | lecture_kanji | 5 | 少ない|すくない
 ? きょうは、ひとが　【少ない】ですね。
 + すくない
-- すこない = 少 se lit すこ dans 少し, mais すく dans 少ない
-- しょうない = 少 se lit aussi しょう, mais pas dans ce mot
-- あぶない = 危ない, « dangereux »
+- すこない
+- しょうない
+- あぶない
 = 少ない（すくない） : peu nombreux. Il n'y a pas grand monde aujourd'hui.
 
 # n5-v13 | lecture_kanji | 5 | 毎月|まいつき
 ? 【毎月】、ほんを　３さつ　よみます。
 + まいつき
-- まいがつ = 月 se lit がつ pour le nom des mois : 一月（いちがつ）
-- まいとし = 毎年, « tous les ans »
-- まいにち = 毎日, « tous les jours »
+- まいがつ
+- まいとし
+- まいにち
 = 毎月（まいつき） : tous les mois. Je lis trois livres par mois.
 
 # n5-v14 | orthographe | 5 | 飲む|のむ
 ? あさ、コーヒーを　【のみます】。
 + 飲みます
-- 飯みます = 飯 veut dire « riz cuit, repas » : ご飯
-- 館みます = 館 désigne un grand bâtiment : 図書館
-- 食みます = 食 veut dire « manger » : 食べる
+- 飯みます
+- 館みます
+- 食みます
 = 飲む（のむ） : boire. Je bois un café le matin.
 
 # n5-v15 | orthographe | 5 | 学校|がっこう
 ? 【がっこう】は、えきの　ちかくです。
 + 学校
-- 字校 = 字 veut dire « caractère écrit » : 漢字
-- 学交 = 交 veut dire « croiser, échanger »
-- 字交 = 字 veut dire « caractère écrit », et 交 « croiser »
+- 字校
+- 学交
+- 字交
 = 学校（がっこう） : école. L'école est près de la gare.
 
 # n5-v16 | orthographe | 5 | 休む|やすむ
 ? きのうは、かいしゃを　【やすみました】。
 + 休みました
-- 体みました = 体（からだ） veut dire « corps »
-- 住みました = 住む（すむ）, « habiter »
-- 作みました = 作 veut dire « fabriquer » : 作る
-= 休む（やすむ） : se reposer, être absent. Un homme 亻 près d'un arbre 木. Hier, je ne suis pas allé au travail.
+- 体みました
+- 住みました
+- 作みました
+= 休む（やすむ） : se reposer, être absent. Hier, je ne suis pas allé au travail.
 
 # n5-v17 | orthographe | 5 | 右|みぎ
 ? つぎの　かどを　【みぎ】に　まがって　ください。
 + 右
-- 左 = 左（ひだり）, « gauche »
-- 石 = 石（いし）, « pierre »
-- 古 = 古い（ふるい）, « vieux »
+- 左
+- 石
+- 古
 = 右（みぎ） : droite. Tournez à droite au prochain coin de rue.
 
 # n5-v18 | orthographe | 5 | 天気|てんき
 ? きょうは、【てんき】が　いいですね。
 + 天気
-- 元気 = 元気（げんき）, « en forme »
-- 大気 = 大気（たいき）, « atmosphère »
-- 電気 = 電気（でんき）, « électricité »
+- 元気
+- 大気
+- 電気
 = 天気（てんき） : temps qu'il fait. Il fait beau aujourd'hui.
 
 # n5-v19 | orthographe | 5 | 高い|たかい
 ? この　とけいは、とても　【たかい】です。
 + 高い
-- 安い = 安い（やすい）, « bon marché », le contraire
-- 長い = 長い（ながい）, « long »
-- 早い = 早い（はやい）, « tôt »
+- 安い
+- 長い
+- 早い
 = 高い（たかい） : cher, ou haut. Cette montre est très chère.
 
 # n5-v20 | orthographe | 5 | 買う|かう
 ? スーパーで　さかなを　【かいました】。
 + 買いました
-- 見いました = 見る（みる）, « voir »
-- 売いました = 売る（うる）, « vendre », le contraire
-- 員いました = 員 veut dire « membre » : 店員
+- 見いました
+- 売いました
+- 員いました
 = 買う（かう） : acheter. J'ai acheté du poisson au supermarché.
 
 # n5-v21 | orthographe | 5 | 母|はは
 ? 【はは】は、りょうりが　じょうずです。
 + 母
-- 毎 = 毎 veut dire « chaque » : 毎日
-- 父 = 父（ちち）, « mon père »
-- 海 = 海（うみ） veut dire « mer »
+- 毎
+- 父
+- 海
 = 母（はは） : ma mère. Ma mère cuisine bien.
 
 # n5-v22 | orthographe | 5 | テーブル|テーブル
 ? はなは、【てーぶる】の　うえに　あります。
 + テーブル
-- テーブレ = Le dernier caractère est レ (re), pas ル (ru)
-- ラーブル = Le premier caractère est ラ (ra), pas テ (te)
-- ラーブレ = Il commence par ラ (ra) et finit par レ (re)
+- テーブレ = Ce mot n'existe pas : Le dernier signe est レ (re), avec un seul trait. Il faut ル (ru), en deux traits.
+- ラーブル = Ce mot n'existe pas : Le premier signe est ラ (ra). Il faut テ (te), avec un trait qui descend au milieu.
+- ラーブレ = Ce mot n'existe pas : Il commence par ラ (ra) et finit par レ (re). Il faut テ (te) au début et ル (ru) à la fin.
 = テーブル : table. Les fleurs sont sur la table.
 
 # n5-v23 | contexte | 5 | かぶる|かぶる

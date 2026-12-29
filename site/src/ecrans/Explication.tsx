@@ -1,5 +1,5 @@
 import { Fragment, type ReactNode } from 'react'
-import { autresChoix, kanjiExpliques, lireExplication } from '../logique/explication'
+import { autresChoix, kanjiExpliques, lireExplication, type KanjiExplique } from '../logique/explication'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
 import { RegleSimple } from './Regle'
@@ -41,24 +41,7 @@ export function Details({ question: q, choisi, replie, sansAutres, versLecon }: 
   if (!kanji.length && !mot?.pourquoi && !point && !autres) return null
   const contenu = (
     <div className="details-correction">
-      {kanji.length > 0 && (
-        <section>
-          <h2>{kanji.length > 1 ? 'Les kanji' : 'Le kanji'}</h2>
-          <ul>
-            {kanji.map(({ fiche: f, autre, ici }) => (
-              <li key={f.kanji} className="kanji-explique">
-                <span lang="ja" className="signe">{f.kanji}</span>
-                <div>
-                  <p>{f.sens}</p>
-                  {ici && <p>Ici, se lit <strong lang="ja">{ici}</strong></p>}
-                  <p>{ici ? 'Se lit aussi' : 'Se lit'} <span lang="ja">{[...f.kun, ...f.on].join('、')}</span></p>
-                  {autre && <p>Aussi dans <span lang="ja"><Japonais>{`｛${autre.ecriture}|${autre.lecture}｝`}</Japonais></span> : {autre.sens[0]}</p>}
-                </div>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      <LesKanji kanji={kanji} />
       {mot?.pourquoi && (
         <section>
           <h2>Pourquoi ces kanji ?</h2>
@@ -76,6 +59,29 @@ export function Details({ question: q, choisi, replie, sansAutres, versLecon }: 
     </div>
   )
   return replie ? <details><summary>Voir l’explication</summary>{contenu}</details> : contenu
+}
+
+/** Le sens et les lectures de chaque kanji du mot, avec un autre mot où il sert. */
+export function LesKanji({ kanji }: { kanji: KanjiExplique[] }) {
+  if (!kanji.length) return null
+  return (
+    <section>
+      <h2>{kanji.length > 1 ? 'Les kanji' : 'Le kanji'}</h2>
+      <ul>
+        {kanji.map(({ fiche: f, autre, ici, lectures }) => (
+          <li key={f.kanji} className="kanji-explique">
+            <span lang="ja" className="signe">{f.kanji}</span>
+            <div>
+              <p>{f.sens}</p>
+              {ici && <p>Ici, se lit <strong lang="ja">{ici}</strong></p>}
+              {lectures.length > 0 && <p>{ici ? 'Se lit aussi' : 'Se lit'} <span lang="ja">{lectures.join('、')}</span></p>}
+              {autre && <p>Aussi dans <span lang="ja"><Japonais>{`｛${autre.ecriture}|${autre.lecture}｝`}</Japonais></span> : {autre.sens[0]}</p>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
 }
 
 /** Ce qui ne va pas dans les mauvais choix que l'élève n'a pas pris. */

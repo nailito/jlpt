@@ -111,6 +111,10 @@ for q in questions:
         for t in (*([q["pourquoi"]] if q["type"] in MOTS else []), *q["raisons"]):
             if not re.match(r"« [^»]+ »[^:.]* : .", t): erreurs.append(f"{q['id']} : commencer par « le sens » : puis la raison, {t}")
         if q["type"] != "texte_trous" and (q["type"] in MOTS or not q.get("lien")) and not re.match(r"[^A-Za-zÀ-ÿ]+ : .+\n.", q["explication"]): erreurs.append(f"{q['id']} : la dernière ligne commence par mot（lecture） : sens, puis la traduction")
+    if q["type"] in ("lecture_kanji", "orthographe"):
+        for t in q["raisons"]:
+            if not re.match(r"(« [^»]+ »|Ce mot n’existe pas|Ce n’est pas [^:«».]+) : .{15,}", t): erreurs.append(f"{i} : dire ce que veut dire ce choix, puis pourquoi il est faux, {t}")
+        if not q.get("lien") or not re.match(r"[^A-Za-zÀ-ÿ]+ : .+\n.", q["explication"]): erreurs.append(f"{i} : il faut la carte du mot, et l'explication mot（lecture） : sens, puis la traduction")
     if q["type"] in ("forme", "contexte", "paraphrase", "usage", "texte_trous") or "pourquoi" in q:
         # Les « raisons » d'une phrase à remettre en ordre disent seulement la place de chaque morceau.
         for t in (q.get("pourquoi", ""), *(q["raisons"] if q["type"] != "ordre" else [])):

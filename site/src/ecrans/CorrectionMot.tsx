@@ -1,12 +1,15 @@
-import { autreExemple, motAppris, phraseComplete, phraseDuMot, separerPhrase, separerSens } from '../logique/correction-mot'
+import { autreExemple, autreExempleKanji, motAppris, phraseComplete, phraseDuMot, phraseEnKanji, separerPhrase, separerSens } from '../logique/correction-mot'
 import { choixAvecKanji } from '../logique/ecriture'
-import { lireExplication } from '../logique/explication'
+import { kanjiExpliques, lireExplication } from '../logique/explication'
 import { avecLecture } from '../logique/niveaux'
 import type { Mot, Question } from '../logique/types'
+import { useApplication } from './contexte'
 import { Ecouter } from './Ecouter'
 import { Ecriture } from './Ecriture'
+import { LesKanji } from './Explication'
 import { AutreExemple, AutresPhrases, AutresReponses, DansLaPhrase, Partie, PhraseDite, TaReponse } from './PartiesCorrection'
 import { Japonais, Texte } from './Texte'
+import { useFichesKanji } from './useLecons'
 
 interface Proprietes { question: Question; mot?: Mot; choisi: string | null }
 
@@ -35,6 +38,24 @@ export function CorrectionMot({ question: q, mot, choisi }: Proprietes) {
       <TaReponse question={q} choisi={choisi} />
       <LeMot appris={appris} mot={mot} />
       <DansLaPhrase jp={phraseComplete(q, appris)} fr={lireExplication(q).traduction!} pourquoi={separerSens(q.pourquoi!).suite} />
+      {!juste && exemple && <AutreExemple {...exemple} />}
+      {!juste && <AutresReponses question={q} choisi={choisi} />}
+    </div>
+  )
+}
+
+/** Lire un mot, ou l'écrire en kanji : le même ordre, avec en plus chaque kanji du mot. */
+export function CorrectionKanji({ question: q, mot, choisi }: Proprietes) {
+  const { motsParId, kanji: fiches } = useApplication()
+  const { contenu: lecons } = useFichesKanji()
+  const juste = choisi === q.choix[0]
+  const exemple = autreExempleKanji(q, mot)
+  return (
+    <div className="details-correction correction-en-parties">
+      <TaReponse question={q} choisi={choisi} />
+      <LeMot appris={motAppris(q, mot)} mot={mot} />
+      {!juste && <LesKanji kanji={kanjiExpliques(q, lecons ?? [], motsParId, fiches)} />}
+      <DansLaPhrase jp={phraseEnKanji(q)} fr={lireExplication(q).traduction!} />
       {!juste && exemple && <AutreExemple {...exemple} />}
       {!juste && <AutresReponses question={q} choisi={choisi} />}
     </div>

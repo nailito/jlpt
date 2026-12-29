@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { autreExemple, exemplePhrase, exempleRegle, marquer, motAppris, phraseComplete, phraseDuMot, phraseEnOrdre, phraseRemplie, regleApprise, separerPhrase, separerSens, separerTraduction } from '../src/logique/correction-mot'
+import { autreExemple, autreExempleKanji, exemplePhrase, exempleRegle, marquer, motAppris, phraseComplete, phraseDuMot, phraseEnKanji, phraseEnOrdre, phraseRemplie, regleApprise, separerPhrase, separerSens, separerTraduction } from '../src/logique/correction-mot'
 import { lireExplication } from '../src/logique/explication'
 import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
 import type { Mot, PointGrammaire, Question } from '../src/logique/types'
@@ -52,6 +52,38 @@ describe('correction d’un mot', () => {
       expect(motAppris(x, m).sens, x.id).toBeTruthy()
       expect(phraseComplete(x, motAppris(x, m)), x.id).toContain('【')
       for (const r of [x.pourquoi!, ...x.raisons]) expect(separerSens(r).sens, `${x.id} ${r}`).toBeTruthy()
+    }
+  })
+})
+
+describe('correction des kanji', () => {
+  const k = question('k', { type: 'orthographe', phrase: 'きのう　【よほう】を　見ました。', choix: ['予報', '子報'], explication: '予報（よほう） : prévision\nJ’ai vu la météo.', avecKanji: { phrase: '‹昨日|きのう›　【よほう】を　見ました。' } })
+  it('dit qu’un choix n’est pas un mot', () => {
+    expect(separerSens('Ce mot n’existe pas : 子 veut dire « enfant ».')).toEqual({ sens: 'ce mot n’existe pas', suite: '子 veut dire « enfant ».' })
+    expect(separerSens('Ce n’est pas la lecture de ｛外国|がいこく｝ : 外 se lit « がい ».').sens).toBe('ce n’est pas la lecture de ｛外国|がいこく｝')
+  })
+  it('écrit le mot en kanji dans sa phrase, avec sa lecture', () => {
+    expect(phraseEnKanji(k)).toBe('｛昨日|きのう｝　【｛予報|よほう｝】を　見ました。')
+    expect(phraseEnKanji({ ...k, type: 'lecture_kanji', phrase: 'ほんを　【読みました】。', choix: ['よみました'], avecKanji: undefined })).toBe('ほんを　【｛読|よ｝みました】。')
+  })
+  it('montre une autre phrase que celle de la question', () => {
+    const m = { ...mot('予報', 'よほう', { jp: '昨日予報を見ました。', fr: 'J’ai vu la météo.' }), exemple: { jp: '｛予報|よほう｝は｛雨|あめ｝だ。', fr: 'Il va pleuvoir.' } }
+    expect(autreExempleKanji(k, m)).toEqual({ jp: '【｛予報|よほう｝】は｛雨|あめ｝だ。', fr: 'Il va pleuvoir.' })
+    expect(autreExempleKanji(k, mot('予報', 'よほう', m.phrase))).toBeNull()
+  })
+  it('trouve chaque partie dans toutes les questions du site', () => {
+    const lire = (nom: string) => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
+    const mots = new Map((lire('mots') as Mot[]).map((m) => [m.id, m]))
+    for (const x of (lire('questions') as Question[]).filter((x) => x.type === 'lecture_kanji' || x.type === 'orthographe')) {
+      const m = mots.get(x.lien?.slice(4) ?? '')
+      expect(m, x.id).toBeTruthy()
+      expect(motAppris(x, m).sens, x.id).toBeTruthy()
+      expect(lireExplication(x).traduction, x.id).toBeTruthy()
+      expect(phraseEnKanji(x), x.id).toContain('【')
+      const autre = autreExempleKanji(x, m)
+      if (autre) expect(autre.jp, x.id).toContain('【')
+      if (autre) expect(autre.fr.replaceAll("'", '’'), x.id).not.toBe(lireExplication(x).traduction)
+      for (const r of x.raisons) expect(separerSens(r).sens, `${x.id} ${r}`).toBeTruthy()
     }
   })
 })

@@ -1,145 +1,145 @@
 # n3-v5 | lecture_kanji | 3 | 努力|どりょく
 ? ｛彼女|かのじょ｝の【努力】は、みんなが知っている。
 + どりょく
-- どりき = 力 se lit りき dans certains mots, mais りょく ici
-- どうりょく = 努 se lit ど, sans voyelle longue
-- どうりき = 努 se lit ど, et 力 se lit ici りょく
+- どりき
+- どうりょく
+- どうりき
 = 努力（どりょく） : effort. Tout le monde connaît les efforts qu'elle a faits.
 
 # n3-v6 | lecture_kanji | 3 | 原因|げんいん
 ? ｛事故|じこ｝の【原因】を｛調|しら｝べている。
 + げんいん
-- げんにん = 因 se lit いん, sans に
-- がんいん = 原 se lit げん, avec げ
-- がんにん = 原 se lit げん, et 因 se lit いん
+- げんにん
+- がんいん
+- がんにん
 = 原因（げんいん） : cause. On recherche la cause de l'accident.
 
 # n3-v7 | lecture_kanji | 3 | 関係|かんけい
 ? この二つの｛事件|じけん｝には、何か【関係】があるらしい。
 + かんけい
-- かいけい = 会計, « comptabilité »
-- かんげい = 歓迎, « accueil » ; 係 se lit けい
-- かいげい = 関 se lit かん, et 係 se lit けい
+- かいけい
+- かんげい
+- かいげい
 = 関係（かんけい） : lien, relation. Il semble y avoir un lien entre ces deux affaires.
 
 # n3-v8 | lecture_kanji | 3 | 割合|わりあい
 ? 一人で｛暮|く｝らす人の【割合】が｛増|ふ｝えている。
 + わりあい
-- わりごう = 合 se lit ごう dans 都合, mais あい ici
-- かつあい = 割 se lit かつ dans d'autres mots, mais わり ici
-- かつごう = かつ et ごう sont d'autres lectures de 割 et de 合
+- わりごう
+- かつあい
+- かつごう
 = 割合（わりあい） : proportion. La proportion de personnes vivant seules augmente.
 
 # n3-v9 | lecture_kanji | 3 | 夫婦|ふうふ
 ? となりの【夫婦】は、とても｛仲|なか｝がいい。
 + ふうふ
-- ふふ = Il manque la voyelle longue : 夫 se lit ici ふう
-- ふうぶ = 婦 se lit ふ, sans voisement
-- ふぶ = 夫 se lit ici ふう, et 婦 se lit ふ
+- ふふ
+- ふうぶ
+- ふぶ
 = 夫婦（ふうふ） : couple marié. Le couple d'à côté s'entend très bien.
 
 # n3-v10 | lecture_kanji | 3 | 断る|ことわる
 ? 友人の｛頼|たの｝みを【断って】しまった。
 + ことわって
-- うたがって = 疑って, « douter »
-- さからって = 逆らって, « s'opposer »
-- うらぎって = 裏切って, « trahir »
+- うたがって
+- さからって
+- うらぎって
 = 断る（ことわる） : refuser. J'ai refusé le service que me demandait un ami.
 
 # n3-v11 | lecture_kanji | 3 | 逃げる|にげる
 ? 鳥が、｛窓|まど｝から【逃げて】しまった。
 + にげて
-- なげて = 投げて, « lancer »
-- さげて = 下げて, « baisser »
-- まげて = 曲げて, « plier »
+- なげて
+- さげて
+- まげて
 = 逃げる（にげる） : s'enfuir. L'oiseau s'est enfui par la fenêtre.
 
 # n3-v12 | lecture_kanji | 3 | 途中|とちゅう
 ? 会社へ行く【途中】で、田中さんに会った。
 + とちゅう
-- とうちゅう = 途 se lit と, sans voyelle longue
-- とじゅう = 中 se lit ちゅう dans ce mot
-- とうじゅう = 途 se lit と, et 中 se lit ici ちゅう
+- とうちゅう
+- とじゅう
+- とうじゅう
 = 途中（とちゅう） : en chemin. J'ai croisé Tanaka en allant au travail.
 
 # n3-v13 | lecture_kanji | 3 | 貧しい|まずしい
 ? ｛彼|かれ｝は【貧しい】家に生まれた。
 + まずしい
-- きびしい = 厳しい, « sévère »
-- さびしい = 寂しい, « seul, triste »
-- けわしい = 険しい, « escarpé »
+- きびしい
+- さびしい
+- けわしい
 = 貧しい（まずしい） : pauvre. Il est né dans une famille pauvre.
 
 # n3-v14 | orthographe | 3 | 比べる|くらべる
 ? 二つの｛商品|しょうひん｝の｛値段|ねだん｝を【くらべて】みた。
 + 比べて
-- 北べて = 北（きた） veut dire « nord »
-- 此べて = 此 est un ancien caractère pour « ceci »
-- 並べて = 並べる（ならべる）, « aligner »
+- 北べて
+- 此べて
+- 並べて
 = 比べる（くらべる） : comparer. J'ai comparé les prix de deux produits.
 
 # n3-v15 | orthographe | 3 | 観光|かんこう
 ? 夏は、【かんこう】に来る人が多い。
 + 観光
-- 観行 = 行 veut dire « aller »
-- 館光 = 館 désigne un grand bâtiment : 図書館
-- 館行 = 館 désigne un grand bâtiment, et 行 veut dire « aller »
-= 観光（かんこう） : tourisme. À droite, 見, « voir ». Il y a beaucoup de touristes en été.
+- 観行
+- 館光
+- 館行
+= 観光（かんこう） : tourisme. Il y a beaucoup de touristes en été.
 
 # n3-v16 | orthographe | 3 | 招待|しょうたい
 ? 友人の｛結婚式|けっこんしき｝に【しょうたい】された。
 + 招待
-- 消待 = 消 veut dire « effacer, éteindre » : 消す
-- 招持 = 持 veut dire « tenir » : 持つ
-- 消持 = 消 veut dire « effacer, éteindre », et 持 « tenir »
+- 消待
+- 招持
+- 消持
 = 招待（しょうたい） : invitation. J'ai été invité au mariage d'un ami.
 
 # n3-v17 | orthographe | 3 | 疑う|うたがう
 ? ｛警察|けいさつ｝は、その男を【うたがって】いる。
 + 疑って
-- 議って = 議 se lit aussi ぎ, mais veut dire « discussion » : 会議
-- 違って = 違う（ちがう）, « être différent »
-- 誤って = 誤る（あやまる）, « se tromper »
+- 議って
+- 違って
+- 誤って
 = 疑う（うたがう） : soupçonner, douter. La police soupçonne cet homme.
 
 # n3-v18 | orthographe | 3 | 性格|せいかく
 ? 兄と私は、【せいかく】が｛全然|ぜんぜん｝ちがう。
 + 性格
-- 正格 = 正 veut dire « correct »
-- 性確 = 確 veut dire « certain » : 確か
-- 正確 = 正確（せいかく） se lit pareil, mais veut dire « exact »
+- 正格
+- 性確
+- 正確
 = 性格（せいかく） : caractère. Mon grand frère et moi avons des caractères tout à fait différents.
 
 # n3-v19 | orthographe | 3 | 最初|さいしょ
 ? 【さいしょ】は、だれも｛信|しん｝じてくれなかった。
 + 最初
-- 最始 = 始 veut dire « commencer », mais se lit し
-- 際初 = 際 veut dire « occasion, bord » : 国際
-- 際始 = 際 veut dire « occasion, bord », et 始 se lit し
-= 最初（さいしょ） : au début. À gauche de 初, 衤, la clé du vêtement. Au début, personne ne m'a cru.
+- 最始
+- 際初
+- 際始
+= 最初（さいしょ） : au début. Au début, personne ne m'a cru.
 
 # n3-v20 | orthographe | 3 | 払う|はらう
 ? 電気代を、コンビニで【はらった】。
 + 払った
-- 打った = 打つ（うつ）, « frapper »
-- 持った = 持つ（もつ）, « tenir, avoir »
-- 投った = 投 veut dire « lancer » : 投げる
+- 打った
+- 持った
+- 投った
 = 払う（はらう） : payer. J'ai payé l'électricité à la supérette.
 
 # n3-v21 | orthographe | 3 | 深い|ふかい
 ? この｛湖|みずうみ｝は、とても【ふかい】。
 + 深い
-- 探い = 探す（さがす）, « chercher », avec la main 扌
-- 寒い = 寒い（さむい）, « froid »
-- 流い = 流 veut dire « couler » : 流れる
-= 深い（ふかい） : profond. À gauche, l'eau 氵. Ce lac est très profond.
+- 探い
+- 寒い
+- 流い
+= 深い（ふかい） : profond. Ce lac est très profond.
 
 # n3-v22 | orthographe | 3 | 商品|しょうひん
 ? 新しい【しょうひん】が、店に｛並|なら｝んでいる。
 + 商品
-- 適品 = 適 veut dire « approprié »
-- 商員 = 員 veut dire « membre » : 店員
-- 適員 = 適 veut dire « approprié », et 員 « membre »
+- 適品
+- 商員
+- 適員
 = 商品（しょうひん） : marchandise. De nouveaux produits sont présentés dans le magasin.
 
 # n3-v23 | contexte | 3 | 渋滞|じゅうたい

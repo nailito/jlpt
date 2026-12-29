@@ -25,9 +25,9 @@ describe('correction', () => {
     const fiche = { kanji: '正', sens: 'juste', on: ['ショウ'], kun: ['ただしい'], mots: ['正しい|ただしい', '正月|しょうがつ'] }
     const lecons: Lecon[] = [{ id: 'l', niveau: 4, titre: 't', kanji: [fiche] }]
     const mots = new Map([mot('正しい', 'ただしい'), mot('正月', 'しょうがつ')].map((m) => [m.id, m]))
-    expect(kanjiExpliques(q, lecons, mots, {})).toEqual([{ fiche, autre: mots.get('正月|しょうがつ') }])
+    expect(kanjiExpliques(q, lecons, mots, {})).toEqual([{ fiche, autre: mots.get('正月|しょうがつ'), lectures: ['ただしい', 'ショウ'] }])
     const kanji = { 正: { sens: [], on: ['セイ', 'ショウ'], kun: ['ただ.しい', 'まさ'], niveau: 4 as const, traits: 5 } }
-    expect(kanjiExpliques(q, lecons, mots, kanji)[0].ici).toBeUndefined()
+    expect(kanjiExpliques(q, lecons, mots, kanji)[0]).toMatchObject({ ici: 'ただ', lectures: ['ショウ'] })
     const correct = mot('正に', 'まさに')
     expect(kanjiExpliques({ ...q, lien: 'mot:正に|まさに' }, lecons, new Map([[correct.id, correct]]), kanji)[0].ici).toBe('まさ')
     expect(kanjiExpliques({ ...q, type: 'contexte' }, lecons, mots, {})).toEqual([])

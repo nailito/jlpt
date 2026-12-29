@@ -51,8 +51,8 @@ export function lecturesDansMot(mot: Pick<Mot, 'ecriture' | 'lecture'>, kanji: R
   return new Map(trouves.length === 1 ? signes.flatMap((c, i) => (kanji[c] ? [[c, trouves[0][i]] as const] : [])) : [])
 }
 
-/** « ici » : la lecture dans le mot demandé, quand la fiche de la leçon ne la montre pas. */
-export interface KanjiExplique { fiche: KanjiLecon; autre?: Mot; ici?: string }
+/** « ici » : la lecture dans le mot demandé, quand on en est sûr. « lectures » : les autres. */
+export interface KanjiExplique { fiche: KanjiLecon; autre?: Mot; ici?: string; lectures: string[] }
 
 /** Chaque kanji du mot demandé, avec un autre mot où il sert. */
 export function kanjiExpliques(q: Question, lecons: Lecon[], mots: Map<string, Mot>, kanji: Record<string, FicheKanji>): KanjiExplique[] {
@@ -65,9 +65,10 @@ export function kanjiExpliques(q: Question, lecons: Lecon[], mots: Map<string, M
     const fiche = fiches.get(c)
     if (!fiche) return []
     const ici = lues.get(c)
-    // 食べる : た est déjà dans たべる.
-    const montree = !ici || fiche.on.some((l) => enHiragana(l) === ici) || fiche.kun.some((l) => l.startsWith(ici))
-    return [{ fiche, autre: fiche.mots.map((id) => mots.get(id)).find((m) => m && m.id !== mot.id), ...(!montree && { ici }) }]
+    // 食べる : たべる ne dit rien de plus que た. 背中 : せい est une autre lecture que せ.
+    const dite = (l: string) => !!ici && (enHiragana(l) === ici || (l.startsWith(ici) && mot.lecture.includes(l)))
+    const lectures = [...fiche.kun, ...fiche.on].filter((l) => !dite(l))
+    return [{ fiche, autre: fiche.mots.map((id) => mots.get(id)).find((m) => m && m.id !== mot.id), ...(ici && { ici }), lectures }]
   })
 }
 

@@ -7,10 +7,10 @@ import type { Mot, PointGrammaire, Question } from './types'
 const NOMS_PROPRES = /^(Afrique|Amérique|Asie|Bouddha|Dieu|États-Unis|Europe|Japon|Noël|Nouvel An|Pôle|Tokyo|[A-Z]{2})/
 const minuscule = (t: string) => (NOMS_PROPRES.test(t) ? t : t[0].toLowerCase() + t.slice(1))
 
-/** « Étage » : un immeuble a des étages. Le sens, puis la raison. Sans sens au début, tout est la raison. */
+/** « Étage » : un immeuble a des étages. Le sens, puis la raison. Un choix de kanji peut ne rien vouloir dire : « Ce mot n’existe pas : … ». Sans sens au début, tout est la raison. */
 export function separerSens(raison: string): { sens?: string; suite: string } {
-  const [, sens, precision, suite] = /^« ([^»]+) »([^:.]*) : (.+)$/s.exec(raison) ?? []
-  return suite ? { sens: minuscule(sens + precision), suite: suite[0].toUpperCase() + suite.slice(1) } : { suite: raison }
+  const [, sens, precision, rien, suite] = /^(?:« ([^»]+) »([^:.]*)|(Ce (?:mot n’existe|n’est) [^:«».]+)) : (.+)$/s.exec(raison) ?? []
+  return suite ? { sens: minuscule(rien ?? sens + precision), suite: suite[0].toUpperCase() + suite.slice(1) } : { suite: raison }
 }
 
 /** « Votre billet est tombé ! » よ sert à prévenir : la traduction d'une phrase entière, puis la raison. Sans traduction, la première phrase dit ce qui ne va pas : « Cette phrase ne se dit pas. » */
@@ -109,6 +109,18 @@ const lu = (t: string) => t.replace(/‹(.+?)\|(.+?)›/g, '｛$1|$2｝')
 /** Le mot marqué dans une phrase entière : celle de la question « même sens », ou la bonne phrase où il est employé. */
 export const phraseDuMot = (q: Question, mot: Ecrit) =>
   marquer(lu(q.type === 'usage' ? choixAvecKanji(q, q.choix[0]) : q.avecKanji?.phrase ?? q.phrase).replace(/[【】]/g, ''), mot)
+
+/** La phrase d'un exercice de kanji, avec le mot marqué écrit en kanji et sa lecture au-dessus. */
+export function phraseEnKanji(q: Question): string {
+  const [, marque] = /【(.+?)】/.exec(q.phrase)!
+  const mot = q.type === 'orthographe' ? { ecriture: q.choix[0], lecture: marque } : { ecriture: marque, lecture: q.choix[0] }
+  return lu(q.avecKanji?.phrase ?? q.phrase).replace(/【.+?】/, `【${mot.ecriture === mot.lecture ? mot.ecriture : avecLecture(mot)}】`)
+}
+
+/** Une autre phrase pour un exercice de kanji, qui montre presque toujours celle du mot. */
+export function autreExempleKanji(q: Question, mot?: Mot): { jp: string; fr: string } | null {
+  return autreExemple(q, mot) ?? (mot?.exemple ? { jp: marquer(mot.exemple.jp, mot), fr: mot.exemple.fr } : null)
+}
 
 /** La phrase d'exemple du mot, où il est marqué. Absente si c'est celle de la question. */
 export function autreExemple(q: Question, mot?: Mot): { jp: string; fr: string } | null {
