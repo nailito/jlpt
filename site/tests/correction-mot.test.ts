@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { autreExemple, exemplePhrase, exempleRegle, marquer, motAppris, phraseComplete, phraseEnOrdre, phraseRemplie, regleApprise, separerSens, separerTraduction } from '../src/logique/correction-mot'
+import { autreExemple, exemplePhrase, exempleRegle, marquer, motAppris, phraseComplete, phraseDuMot, phraseEnOrdre, phraseRemplie, regleApprise, separerPhrase, separerSens, separerTraduction } from '../src/logique/correction-mot'
 import { lireExplication } from '../src/logique/explication'
 import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
 import type { Mot, PointGrammaire, Question } from '../src/logique/types'
@@ -42,6 +42,7 @@ describe('correction d’un mot', () => {
   it('ne répète pas la phrase de la question', () => {
     expect(autreExemple(q, mot('区', 'く', { jp: '北区です。', fr: 'Kita.' }))).toEqual({ jp: '北【区】です。', fr: 'Kita.' })
     expect(autreExemple(q, mot('区', 'く', { jp: '二十三の区があります。', fr: 'Vingt-trois.' }))).toBeNull()
+    expect(autreExemple({ ...q, type: 'paraphrase', phrase: '【日曜日は、たいてい　家に　います。】', avecKanji: undefined }, mot('たいてい', 'たいてい', { jp: '日曜日はたいてい、家にいます。', fr: 'Autre.' }))).toBeNull()
   })
   it('trouve chaque partie dans toutes les questions du site', () => {
     const lire = (nom: string) => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
@@ -52,6 +53,36 @@ describe('correction d’un mot', () => {
       expect(phraseComplete(x, motAppris(x, m)), x.id).toContain('【')
       for (const r of [x.pourquoi!, ...x.raisons]) expect(separerSens(r).sens, `${x.id} ${r}`).toBeTruthy()
     }
+  })
+})
+
+describe('correction de phrases entières', () => {
+  it('garde la traduction telle quelle, puis la raison', () => {
+    expect(separerPhrase('« Yamada dort » : il serait chez lui.')).toEqual({ traduction: '« Yamada dort »', suite: 'Il serait chez lui.' })
+    expect(separerPhrase('« Gagner » (de l’argent) : on travaille.')).toEqual({ traduction: '« Gagner » (de l’argent)', suite: 'On travaille.' })
+  })
+  it('garde la forme employée : 混雑する, pas seulement 混雑', () => {
+    expect(motAppris({ ...q, explication: '｛混雑|こんざつ｝（こんざつ）する : être bondé.\nF.'.replace(/｛(.+?)\|.+?｝/, '$1') }, mot('混雑', 'こんざつ'))).toEqual({ ecriture: '混雑する', lecture: 'こんざつする', sens: 'être bondé' })
+  })
+  it('marque un mot écrit en hiragana, et un verbe en する', () => {
+    expect(marquer('ふくが　かわきました。', mot('乾く', 'かわく'))).toBe('ふくが　【かわ】きました。')
+    expect(marquer('びっくりしました。', mot('びっくりする', 'びっくりする'))).toBe('【びっくり】しました。')
+  })
+  it('trouve chaque partie dans toutes les questions du site', () => {
+    const lire = (nom: string) => JSON.parse(readFileSync(`public/contenu/${nom}.json`, 'utf8'))
+    const mots = new Map((lire('mots') as Mot[]).map((m) => [m.id, m]))
+    const sans: string[] = []
+    for (const x of (lire('questions') as Question[]).filter((x) => x.type === 'paraphrase' || x.type === 'usage')) {
+      const appris = motAppris(x, mots.get(x.lien?.slice(4) ?? ''))
+      // Le mot montré est celui de l'explication, pas un autre mot de la question.
+      const tete = x.explication.split(' : ')[0].replace(/｛(.+?)\|.+?｝/g, '$1')
+      expect([appris.ecriture, appris.lecture].some((e) => tete.includes(e.replace(/(する|に)$/, ''))), `${x.id} ${tete}`).toBe(true)
+      if (!phraseDuMot(x, appris).includes('【')) sans.push(`${x.id} ${appris.ecriture} ${phraseDuMot(x, appris)}`)
+      expect(lireExplication(x).traduction, x.id).toBeTruthy()
+      for (const r of [x.pourquoi!, ...x.raisons]) expect(separerPhrase(r).traduction, `${x.id} ${r}`).toBeTruthy()
+    }
+    // Le mot du site est すくなくとも, écrit avec son kanji dans cette phrase.
+    expect(sans.map((s) => s.split(' ')[0])).toEqual(['paraphrase:n3-p-sukunakutomo'])
   })
 })
 

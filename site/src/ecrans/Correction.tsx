@@ -3,7 +3,7 @@ import { preuves, surligner, traductionDe, type Traduction } from '../logique/ex
 import { causeDe } from '../logique/questions'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
-import { CorrectionMot } from './CorrectionMot'
+import { CorrectionMot, CorrectionPhrases } from './CorrectionMot'
 import { CorrectionOrdre } from './CorrectionOrdre'
 import { CorrectionRegle } from './CorrectionRegle'
 import { Ecriture } from './Ecriture'
@@ -33,7 +33,9 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
   const { motsParId } = useApplication()
   const fr = donnee ?? (contenu && traductionDe(q, contenu))
   if (q.pieges) return <CorrectionDictee question={q} choisi={choisi} seule={seule} />
-  if (q.type === 'contexte' && q.pourquoi) return <CorrectionMot question={q} mot={motsParId.get(q.lien?.slice(4) ?? '')} choisi={choisi} />
+  const mot = motsParId.get(q.lien?.slice(4) ?? '')
+  if (q.type === 'contexte' && q.pourquoi) return <CorrectionMot question={q} mot={mot} choisi={choisi} />
+  if ((q.type === 'paraphrase' || q.type === 'usage') && q.pourquoi) return <CorrectionPhrases question={q} mot={mot} choisi={choisi} />
   if ((q.type === 'forme' || q.type === 'texte_trous') && q.pourquoi) return <><CorrectionRegle question={q} choisi={choisi} versLecon={seule} /><TexteEnFrancais fr={fr} /></>
   if (q.type === 'ordre' && q.sensMorceaux) return <CorrectionOrdre question={q} choisi={choisi} versLecon={seule} />
   const bon = q.choix[0]

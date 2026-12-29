@@ -617,7 +617,7 @@
 - 車に乗ってください。 = « Montez en voiture » : ちゅういする ne veut pas dire « monter ». Il dit de faire attention : 気をつけて.
 - 車を止めてください。 = « Arrêtez la voiture » : ちゅういする ne veut pas dire « arrêter ». Il dit de faire attention : 気をつけて.
 - 車を洗ってください。 = « Lavez la voiture » : ちゅういする ne veut pas dire « laver ». Il dit de faire attention : 気をつけて.
-= 注意する et 気をつける : faire attention. Faites attention aux voitures.
+= 注意する : faire attention. Faites attention aux voitures.
 
 # m4-taifuu | contexte | 4 | 台風|たいふう
 ? 大きい（　）が来て、電車が全部止まりました。
@@ -815,7 +815,7 @@
 - たまに早く来てください。 = « Tôt de temps en temps » : たまに veut dire « rarement ». できるだけ veut dire « autant que possible ».
 - もう少し遅く来てください。 = « Un peu plus tard » : c'est le contraire, on veut はやく. できるだけ veut dire « autant que possible ».
 - 明日の朝来てください。 = « Demain matin » : on n'a pas dit quand. できるだけはやく veut dire « le plus tôt possible ».
-= できるだけ et なるべく : autant que possible. Venez le plus tôt possible.
+= できるだけ : autant que possible. Venez le plus tôt possible.
 
 # m4-kanashii | contexte | 4 | 悲しい|かなしい
 ? 大切にしていた猫が死んで、とても（　）です。
@@ -995,7 +995,7 @@
 - 明日の会議を休みます。 = « Je n'irai pas » : c'est le contraire. しゅっせきする veut dire « être présent » : 出ます.
 - 明日の会議の準備をします。 = « Je la prépare » : préparer, ce n'est pas encore y être. しゅっせきする veut dire « être présent » : 出ます.
 - 明日の会議に遅れます。 = « J'arriverai en retard » : しゅっせきする ne parle pas de retard. Il dit que l'on sera là : 出ます.
-= 出席する et 出る : être présent, participer. Je serai à la réunion de demain.
+= 出席する : être présent, participer. Je serai à la réunion de demain.
 
 # m4-ka | contexte | 4 | 家|か
 ? 姉はピアノが上手で、有名な音楽（　）になりました。
@@ -1220,7 +1220,7 @@
 - 学生は、このコンピュータを安く買えます。 = « Peuvent l'acheter moins cher » : りようする, c'est « utiliser », pas « acheter ». Il faut つかえます.
 - 学生は、このコンピュータを直せます。 = « Peuvent le réparer » : りようする, c'est « utiliser », pas « réparer ». Il faut つかえます.
 - 学生は、このコンピュータを家へ持って帰れます。 = « Peuvent l'emporter » : りようする, c'est « utiliser », pas « emporter ». Il faut つかえます.
-= 利用する et 使う : utiliser. Les étudiants peuvent se servir librement de cet ordinateur.
+= 利用する : utiliser. Les étudiants peuvent se servir librement de cet ordinateur.
 
 # m4-kazaru | contexte | 4 | 飾る|かざる
 ? 玄関に、きれいな花を（　）ました。
@@ -1373,7 +1373,7 @@
 - 会議は二階で終わりました。 = « Elle s'est terminée » : 行います parle de l'avenir, おわりました du passé. Il faut します.
 - 会議は三階でします。 = « Au deuxième étage » : 三がい est l'étage au-dessus de 二かい. Ce n'est pas le même endroit.
 - 会議は二階ではできません。 = « On ne peut pas la faire là » : c'est le contraire. 行います dit qu'elle s'y fait : します.
-= 行う（おこなう） et する : faire, tenir. La réunion a lieu au premier étage.
+= 行う（おこなう） : faire, tenir. La réunion a lieu au premier étage.
 
 # m4-budou | contexte | 4 | ぶどう|ぶどう
 ? ワインは（　）から作られます。
@@ -1922,7 +1922,7 @@
 - その話を聞いて、みんな喜びました。 = « Se sont réjouis » : la surprise peut être mauvaise. おどろく veut dire « être surpris » : びっくりしました.
 - その話を聞いて、みんな怒りました。 = « Se sont fâchés » : on peut être surpris sans se fâcher. おどろく veut dire « être surpris » : びっくりしました.
 - その話を聞いて、みんな安心しました。 = « Ont été rassurés » : あんしんする, c'est ne plus avoir peur. おどろく veut dire « être surpris » : びっくりしました.
-= 驚く（おどろく） et びっくりする : être surpris. Tout le monde a été surpris par cette histoire.
+= 驚く（おどろく） : être surpris. Tout le monde a été surpris par cette histoire.
 
 # m4-itadaku | contexte | 4 | いただく|いただく
 ? 先生の奥様に、おいしいお茶を（　）。
@@ -1994,7 +1994,7 @@
 - 三人とも外国人です。 = « Tous les trois » : 三人とも veut dire « les trois ». Ici, il n'y en a qu'un : 一人.
 - 三人とも外国人ではありません。 = « Aucun des trois » : il y a bien un étranger, 一人は外国人です.
 - 外国人は三人います。 = « Il y a trois étrangers » : ils sont trois en tout, mais un seul, 一人, est étranger.
-= 〜の内（うち） et 〜の中 : parmi. Sur les trois, une personne est étrangère.
+= 内（うち） : parmi. On dit 三人の内, « parmi les trois ». Sur les trois, une personne est étrangère.
 
 # m4-sukuriin | contexte | 4 | スクリーン|スクリーン
 ? 映画が始まるので、みんな（　）のほうを見ました。
@@ -2660,7 +2660,7 @@
 - 家族の一人は、病気です。 = « L'un d'eux est malade » : みな veut dire « tous ». Personne n'est malade : ぜんいん.
 - 家族はあまり、元気ではありません。 = « Ne va pas très bien » : c'est le contraire, tous vont bien, げんきです.
 - 家族は五人です。 = « Nous sommes cinq » : みな ne dit pas combien ils sont. Il dit « tous » : ぜんいん.
-= 皆（みな） et 全員（ぜんいん） : tous. Toute ma famille va bien.
+= 皆（みな） : tous. Toute ma famille va bien.
 
 # m4-aji | contexte | 4 | 味|あじ
 ? このスープは（　）が薄いので、少し塩を入れてください。
@@ -3209,7 +3209,7 @@
 - 急に大きな音がして、起きました。 = « Je me suis réveillé » : on ne dit pas que l'on dormait. びっくりする veut dire « être surpris » : おどろきました.
 - 急に大きな音がして、泣きました。 = « J'ai pleuré » : on peut être surpris sans pleurer. Le mot de même sens est おどろきました.
 - 急に大きな音がして、逃げました。 = « Je me suis enfui » : on peut être surpris sans s'enfuir. Le mot de même sens est おどろきました.
-= びっくりする et 驚く（おどろく） : être surpris. Un grand bruit m'a surpris.
+= びっくりする : être surpris. Un grand bruit m'a surpris.
 
 # m4-umai | paraphrase | 4 | うまい|うまい
 ? 【兄は歌がうまいです。】
@@ -3218,7 +3218,7 @@
 - 兄は歌が好きです。 = « Aime chanter » : on peut aimer et chanter mal. うまい veut dire « doué » : じょうず.
 - 兄は歌が下手です。 = « Chante mal » : へた est le contraire de うまい. Il faut じょうず.
 - 兄は歌をたくさん知っています。 = « Connaît beaucoup de chansons » : on peut en connaître et chanter mal. うまい veut dire « doué » : じょうず.
-= うまい et 上手（じょうず） : doué. Mon grand frère chante bien.
+= うまい : doué. Mon grand frère chante bien.
 
 # m4-kaeru | contexte | 4 | 変える|かえる
 ? かみの形を（　）ら、友だちに「似合うね」と言われました。
@@ -3389,7 +3389,7 @@
 - 仕事はもう始まりました。 = « A commencé » : はじまる est le début, すむ est la fin. Il faut おわりました.
 - 仕事はまだ残っています。 = « Il en reste » : c'est le contraire. すむ veut dire « se terminer » : おわりました.
 - 仕事はもうやめました。 = « J'ai quitté mon travail » : やめる, c'est ne plus vouloir continuer. すむ veut dire « se terminer » : おわりました.
-= 済む（すむ） et 終わる : se terminer. Le travail est déjà fini.
+= 済む（すむ） : se terminer. Le travail est déjà fini.
 
 # m4-hanbaagu | contexte | 4 | ハンバーグ|ハンバーグ
 ? 今日の晩ご飯は、肉を小さくして焼いた（　）です。
@@ -3794,7 +3794,7 @@
 - 警官に道を教えました。 = « J'ai indiqué » : おしえる, c'est donner la réponse. Ici, on pose la question : 聞きました.
 - 警官と道を歩きました。 = « J'ai marché avec lui » : たずねる ne veut pas dire « marcher ». On pose une question : 聞きました.
 - 警官に道で会いました。 = « Je l'ai rencontré dans la rue » : on lui a surtout demandé le chemin, みちを : 聞きました.
-= 尋ねる（たずねる） et 聞く : demander. J'ai demandé mon chemin à un policier.
+= 尋ねる（たずねる） : demander. J'ai demandé mon chemin à un policier.
 
 # m4-housou | contexte | 4 | 放送|ほうそう
 ? このニュースは、夜九時からテレビで（　）されます。
@@ -4352,7 +4352,7 @@
 - おわりに、手を洗ってください。 = « À la fin » : c'est le contraire. さいしょに veut dire « en premier » : はじめに.
 - 時々、手を洗ってください。 = « De temps en temps » : さいしょに ne dit pas combien de fois. Il veut dire « en premier » : はじめに.
 - もう一度、手を洗ってください。 = « Encore une fois » : さいしょに ne demande pas de recommencer. Il veut dire « en premier » : はじめに.
-= 最初（さいしょ）に et はじめに : d'abord. Lavez-vous d'abord les mains.
+= 最初（さいしょ）に : d'abord. Lavez-vous d'abord les mains.
 
 # m4-go | contexte | 4 | 御|ご
 ? 「（　）両親はお元気ですか。」「はい、おかげさまで、二人とも元気です。」
@@ -4964,7 +4964,7 @@
 - 昨日の試験は難しかったです。 = « Était difficile » : c'est le contraire. かんたん veut dire « facile » : やさしい.
 - 昨日の試験は長かったです。 = « Était long » : un examen facile peut être court ou long. かんたん veut dire « facile » : やさしい.
 - 昨日の試験は大切でした。 = « Était important » : un examen facile peut être important ou non. かんたん veut dire « facile » : やさしい.
-= 簡単（かんたん） et 易しい（やさしい） : facile. L'examen d'hier était facile.
+= 簡単（かんたん） : facile. L'examen d'hier était facile.
 
 # m4-mairu | contexte | 4 | 参る|まいる
 ? 「何時にいらっしゃいますか。」「三時にそちらへ（　）。」
@@ -5189,7 +5189,7 @@
 - 赤ちゃんはよく泣いています。 = « Pleure beaucoup » : on ne pleure pas quand on dort bien. ねむる veut dire « dormir » : ねています.
 - 赤ちゃんはよく笑っています。 = « Rit beaucoup » : on ne rit pas en dormant bien. ねむる veut dire « dormir » : ねています.
 - 赤ちゃんはよく遊んでいます。 = « Joue beaucoup » : il serait réveillé. ねむる veut dire « dormir » : ねています.
-= 眠る（ねむる） et 寝る : dormir. Le bébé dort bien.
+= 眠る（ねむる） : dormir. Le bébé dort bien.
 
 # m4-agaru | contexte | 4 | 上がる|あがる
 ? 野菜の値段が（　）、買い物が大変です。
@@ -5333,7 +5333,7 @@
 - だんだん、雨が降ってきました。 = « Peu à peu » : c'est l'inverse. きゅうに veut dire « d'un seul coup » : とつぜん.
 - また、雨が降ってきました。 = « De nouveau » : きゅうに ne dit pas qu'il avait déjà plu. Il veut dire « tout à coup » : とつぜん.
 - やっと、雨が降ってきました。 = « Enfin » : やっと dit que l'on attendait la pluie. きゅうに veut dire « tout à coup » : とつぜん.
-= 急（きゅう）に et 突然（とつぜん） : tout à coup. Il s'est mis tout à coup à pleuvoir.
+= 急（きゅう）に : tout à coup. Il s'est mis tout à coup à pleuvoir.
 
 # m4-tana | contexte | 4 | 棚|たな
 ? 読んだ本は、（　）に戻してください。
@@ -5477,7 +5477,7 @@
 - 今、帰ってきました。 = « Je viens de rentrer » : c'est l'inverse. これから出かける veut dire que l'on va partir.
 - 後で出かけます。 = « Je sortirai plus tard » : 後で, c'est dans un moment. これから, c'est maintenant : 今から.
 - 昨日から出かけています。 = « Je suis parti depuis hier » : on n'est pas encore parti. これから veut dire « à partir de maintenant ».
-= これから et 今から : à partir de maintenant. Je vais sortir.
+= これから : à partir de maintenant. Je vais sortir.
 
 # m4-tamani | paraphrase | 4 | たまに|たまに
 ? 【たまに映画を見ます。】

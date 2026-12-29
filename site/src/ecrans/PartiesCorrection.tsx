@@ -24,11 +24,11 @@ export function TaReponse({ question: q, choisi }: Proprietes) {
   )
 }
 
-export const DansLaPhrase = ({ jp, fr, pourquoi }: { jp: string; fr: string; pourquoi: string }) => (
+export const DansLaPhrase = ({ jp, fr, pourquoi }: { jp: string; fr: string; pourquoi?: string }) => (
   <Partie titre="Dans la phrase">
     <p lang="ja" className="phrase-expliquee"><Japonais>{jp}</Japonais></p>
     <p><Texte>{fr}</Texte></p>
-    <p className="traduction"><Texte>{pourquoi}</Texte></p>
+    {pourquoi && <p className="traduction"><Texte>{pourquoi}</Texte></p>}
   </Partie>
 )
 
@@ -36,6 +36,29 @@ export const AutreExemple = ({ jp, fr }: { jp: string; fr: string }) => (
   <Partie titre="Un autre exemple">
     <p lang="ja" className="phrase-expliquee"><Japonais>{jp}</Japonais></p>
     <p>{fr}</p>
+  </Partie>
+)
+
+interface PhraseTraduite { jp: string; traduction?: string; suite: string }
+
+/** Une phrase entière : ce qu'elle veut dire, puis pourquoi elle va ou non. */
+export const PhraseDite = ({ titre, jp, traduction, suite }: PhraseTraduite & { titre: string }) => (
+  <Partie titre={titre}>
+    <p lang="ja" className="phrase-expliquee"><Japonais>{jp}</Japonais></p>
+    <p><Texte>{traduction ?? ''}</Texte></p>
+    <p className="traduction"><Texte>{suite}</Texte></p>
+  </Partie>
+)
+
+/** Les autres phrases : la traduction se voit, la raison s'ouvre en touchant la ligne. */
+export const AutresPhrases = ({ phrases }: { phrases: PhraseTraduite[] }) => (
+  <Partie titre={phrases.length > 1 ? 'Les autres choix' : 'L’autre choix'}>
+    {phrases.map((c) => (
+      <details key={c.jp}>
+        <summary data-long><span lang="ja" className="choix-ja"><Japonais>{c.jp}</Japonais></span> <span><Texte>{c.traduction ?? ''}</Texte></span></summary>
+        <p><Texte>{c.suite}</Texte></p>
+      </details>
+    ))}
   </Partie>
 )
 

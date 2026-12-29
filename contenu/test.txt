@@ -30,7 +30,7 @@
 - わたしは　りょうりが　きらいです。 = « Je n'aime pas cuisiner » : on peut mal cuisiner et aimer ça. へた dit seulement que je cuisine mal.
 - わたしは　りょうりが　だいすきです。 = « J'adore cuisiner » : la phrase ne dit pas si j'aime ça. へた dit seulement que je cuisine mal.
 - わたしは　りょうりを　しません。 = « Je ne cuisine pas » : へた dit que je cuisine mal, donc je cuisine quand même.
-= 下手（へた） est le contraire de 上手（じょうず）. Je ne cuisine pas bien.
+= 下手（へた） : pas doué. 上手（じょうず） est le contraire. Je ne cuisine pas bien.
 
 # n5-g1 | forme | 5 | gram:de
 ? ｛弟|おとうと｝は｛毎日|まいにち｝、｛公園|こうえん｝（　）サッカーをします。
@@ -259,14 +259,14 @@ N: 大阪へ行く人は、どうしますか。
 - ｛想像|そうぞう｝ = « Imaginer » : 想像 se fait dans la tête. À quelqu'un de sérieux, on fait confiance : 信頼.
 = 信頼（しんらい） : confiance. Il tient toujours ses promesses, tout le monde lui fait confiance.
 
-# n3-v4 | paraphrase | 3
+# n3-v4 | paraphrase | 3 | 突然|とつぜん
 ? 【｛彼|かれ｝は｛突然|とつぜん｝、会社をやめてしまった。】
 + ｛彼|かれ｝は急に会社をやめてしまった。
 > « Tout d'un coup » : 突然 et 急に veulent dire la même chose. Personne ne s'y attendait.
 - ｛彼|かれ｝はとうとう会社をやめてしまった。 = « Finalement » : とうとう dit qu'on a attendu longtemps. 突然 dit que c'est soudain : 急に.
 - ｛彼|かれ｝は｛勝手|かって｝に会社をやめてしまった。 = « Sans demander » : 勝手に dit qu'il n'a rien dit avant. 突然 dit que c'est soudain : 急に.
 - ｛彼|かれ｝はすぐに会社をやめてしまった。 = « Tout de suite » : すぐに dit « peu après autre chose ». 突然 dit que c'est soudain : 急に.
-= 突然（とつぜん） et 急に : soudainement. Il a soudain quitté son entreprise.
+= 突然（とつぜん） : soudainement. Il a soudain quitté son entreprise.
 
 # n3-g1 | forme | 3
 ? 雨が｛降|ふ｝っている（　）、｛試合|しあい｝は｛予定|よてい｝どおり行われた。
