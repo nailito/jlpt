@@ -1,0 +1,1574 @@
+# m5-ohayou | contexte | 5 | おはよう|おはよう
+? 朝、先生に会いました。「先生、（　）ございます。」
++ おはよう
+> « Bonjour », le matin : あさ dit que c'est le matin, et ございます s'ajoute à おはよう pour être poli.
+- こんばんは = « Bonsoir » : on le dit le soir, pas le matin, et ございます ne s'y ajoute pas. Le matin, on dit おはよう.
+- さようなら = « Au revoir » : on le dit en partant. Ici, on vient de rencontrer le professeur, le matin : おはよう.
+- おやすみなさい = « Bonne nuit » : on le dit avant de dormir. Ici, c'est le matin, on se salue : おはよう.
+= Le matin, j'ai rencontré mon professeur. « Bonjour, professeur. »
+
+# m5-konbanwa | contexte | 5 | こんばんは|こんばんは
+? 夜七時に、近くの人に会いました。「田中さん、（　）。」
++ こんばんは
+> « Bonsoir » : il est sept heures du soir, よる, et on salue une personne que l'on rencontre.
+- おはようございます = « Bonjour », le matin : ici, il est sept heures du soir, よる. On dit こんばんは.
+- おやすみなさい = « Bonne nuit » : on le dit en se quittant ou avant de dormir. Ici, on se rencontre : こんばんは.
+- いただきます = « Bon appétit », dit par celui qui mange : ici, personne ne mange, on se rencontre le soir. On dit こんばんは.
+= À sept heures du soir, j'ai rencontré un voisin. « Bonsoir, monsieur Tanaka. »
+
+# m5-sayounara | contexte | 5 | さようなら|さようなら
+? 学校が終わりました。「先生、（　）。また明日。」
++ さようなら
+> « Au revoir » : l'école est finie, et またあした veut dire « à demain ». On se quitte.
+- こんにちは = « Bonjour » : on le dit en se rencontrant. Ici, on se quitte, またあした le montre : さようなら.
+- もしもし = « Allô » : on le dit au téléphone. Ici, on quitte son professeur après l'école : さようなら.
+- いただきます = « Bon appétit », dit par celui qui mange : ici, on ne mange pas, on se quitte. Il faut さようなら.
+= L'école est finie. « Au revoir, professeur. À demain. »
+
+# m5-oyasumi | contexte | 5 | おやすみなさい|おやすみなさい
+? もう十一時ですから、寝ます。お母さん、（　）。
++ おやすみなさい
+> « Bonne nuit » : la personne va dormir, ねます. C'est ce que l'on dit juste avant.
+- おはようございます = « Bonjour », le matin : on le dit en se levant. Ici, on va dormir, ねます : おやすみなさい.
+- いただきます = « Bon appétit », dit par celui qui mange : ici, on va au lit, pas à table. Il faut おやすみなさい.
+- こんにちは = « Bonjour », dans la journée : ici, il est onze heures du soir et on va dormir. Il faut おやすみなさい.
+= Il est déjà onze heures, je vais dormir. Bonne nuit, maman.
+
+# m5-aa | contexte | 5 | ああ|ああ
+? 窓を開けました。「（　）、いい風ですね。」
++ ああ
+> « Ah ! » : on sent le vent en ouvrant la fenêtre, et ああ montre que cela fait du bien.
+- もしもし = « Allô » : on le dit au téléphone. Pour montrer ce que l'on ressent, on dit ああ.
+- さようなら = « Au revoir » : on le dit en partant. Pour montrer ce que l'on ressent, on dit ああ.
+- どうぞ = « Je vous en prie » : on le dit en offrant quelque chose. Pour montrer ce que l'on ressent, on dit ああ.
+= J'ai ouvert la fenêtre. « Ah, quel bon vent ! »
+
+# m5-asoko | contexte | 5 | あそこ|あそこ
+? 「郵便局はどこですか。」「（　）です。あの大きい木の前です。」
++ あそこ
+> « Là-bas » : あの montre que l'arbre est loin des deux personnes. La poste est donc là-bas.
+- ここ = « Ici » : c'est l'endroit où l'on est. Mais あの montre un arbre au loin, donc la poste est あそこ, là-bas.
+- どこ = « Où » : c'est le mot de la question. La réponse doit montrer un endroit : あそこ, là-bas.
+- いつ = « Quand » : ce mot demande un moment. Ici, on répond en montrant un endroit : あそこ, là-bas.
+= « Où est la poste ? — Là-bas. Elle est devant ce grand arbre. »
+
+# m5-achira | contexte | 5 | あちら|あちら
+? 「すみません、エレベーターはどちらですか。」「（　）です。あの階段の横です。」
++ あちら
+> « Par là-bas », en poli : あの montre un escalier au loin, et あちら répond poliment à どちら.
+- こちら = « Par ici », en poli : ce serait tout près. Mais あの montre un escalier au loin, donc c'est あちら.
+- どちら = « Où », en poli : c'est le mot de la question. Pour répondre en montrant un endroit au loin, il faut あちら.
+- どなた = « Qui », en poli : on parle d'un ascenseur, pas d'une personne. Pour montrer un endroit, il faut あちら.
+= « Excusez-moi, où est l'ascenseur ? — Par là-bas. À côté de cet escalier. »
+
+# m5-acchi | contexte | 5 | あっち|あっち
+? 「犬はどこ。」「（　）へ行ったよ。あの木の後ろにいるよ。」
++ あっち
+> « Par là-bas » : あの montre un arbre au loin. あっち est la façon familière de dire あちら.
+- こっち = « Par ici » : ce serait vers celui qui parle. Mais le chien est derrière un arbre au loin, あの : あっち.
+- どっち = « De quel côté » : ce mot pose une question. Ici, on répond en montrant où est parti le chien : あっち.
+- あれ = « Cela, là-bas » : あれ montre une chose, pas une direction. Avec へ, « vers », il faut あっち.
+= « Où est le chien ? — Il est parti par là-bas. Il est derrière cet arbre. »
+
+# m5-anata | contexte | 5 | あなた|あなた
+? 「これは（　）のかばんですか。」「はい、私のです。」
++ あなた
+> « Vous » : l'autre répond « oui, c'est le mien ». On lui a donc demandé si le sac est à lui.
+- わたし = « Moi » : on demanderait si le sac est à soi-même. L'autre répond « c'est le mien », donc on a dit あなた.
+- だれ = « Qui » : on ne répond pas « oui » à « à qui est ce sac ? ». Avec はい, il faut あなた.
+- どこ = « Où » : on ne répond pas « oui » à une question avec どこ. Avec はい, il faut あなた.
+= « Est-ce que c'est votre sac ? — Oui, c'est le mien. »
+
+# m5-apaato | contexte | 5 | アパート|アパート
+? 姉は、駅の近くの（　）に住んでいます。部屋は二つあります。
++ アパート
+> « Appartement » : on y habite, すんでいます, et il a deux pièces.
+- デパート = « Grand magasin » : on y fait ses courses, on n'y habite pas. Attention, il ressemble à アパート.
+- プール = « Piscine » : on y nage, on n'y habite pas. Un logement de deux pièces, c'est アパート.
+- エレベーター = « Ascenseur » : on le prend pour monter, on n'y habite pas. Un logement de deux pièces, c'est アパート.
+= Ma grande sœur habite un appartement près de la gare. Il a deux pièces.
+
+# m5-ano | contexte | 5 | あの|あの
+? 「（　）人はだれですか。」「どの人ですか。」「遠くにいる、赤い服の人です。」
++ あの
+> « Cette personne là-bas » : la personne est loin, とおく, et あの se met juste devant un nom.
+- あれ = « Cela, là-bas » : あれ s'emploie seul, jamais devant un nom. Devant ひと, il faut あの.
+- どの = « Quel » : どの pose déjà la question, on ne le met pas avec だれですか. Pour montrer quelqu'un au loin : あの.
+- あそこ = « Là-bas » : devant un nom, il faudrait あそこの. Juste devant ひと, on met あの.
+= « Qui est cette personne là-bas ? — Laquelle ? — Celle qui est loin, avec des vêtements rouges. »
+
+# m5-ame | contexte | 5 | 飴|あめ
+? 子どもが、甘い（　）を食べています。
++ あめ
+> « Bonbon » : l'enfant mange quelque chose de sucré, あまい.
+- しお = « Sel » : il est salé, et on n'en mange pas tout seul. Ce qui est あまい, sucré, c'est あめ.
+- しょうゆ = « Sauce soja » : elle est salée, et on la met sur les plats. Ce qui est あまい, sucré, c'est あめ.
+- たばこ = « Cigarette » : on la fume, on ne la mange pas. Ce qu'un enfant mange et qui est sucré, c'est あめ.
+= L'enfant mange un bonbon bien sucré.
+
+# m5-aru | contexte | 5 | 有る|ある
+? かばんの中に、さいふが（　）。
++ あります
+> « Il y a » : pour une chose, comme un portefeuille, on dit あります.
+- います = « Il y a », pour les personnes et les animaux : un portefeuille est une chose. Il faut あります.
+- すわります = « S'asseoir » : une personne s'assoit, pas un portefeuille. Pour dire où est une chose, il faut あります.
+- すみます = « Habiter » : une personne habite quelque part, pas un portefeuille. Pour dire où est une chose, il faut あります.
+= Il y a un portefeuille dans le sac.
+
+# m5-are | contexte | 5 | あれ|あれ
+? 「（　）は何ですか。」「あの山ですか。富士山です。」
++ あれ
+> « Cela, là-bas » : la réponse parle de あのやま, une montagne au loin. あれ montre une chose loin des deux.
+- あの = « Ce …-là » : あの se met devant un nom, comme あのやま. Seul devant は, il faut あれ.
+- どれ = « Lequel » : どれ demande de choisir, et on ne le met pas devant は. Pour montrer la montagne au loin : あれ.
+- だれ = « Qui » : だれ se dit d'une personne. On montre une montagne, donc une chose : あれ.
+= « Qu'est-ce que c'est, là-bas ? — Cette montagne ? C'est le mont Fuji. »
+
+# m5-ii | contexte | 5 | いい|いい
+? 昨日は雨でしたが、今日は（　）天気ですね。
++ いい
+> « Bon » : hier il pleuvait, mais aujourd'hui, c'est le contraire. いいてんき veut dire « beau temps ».
+- まずい = « Mauvais », pour le goût : まずい se dit de ce que l'on mange. Pour le beau temps, on dit いい.
+- たかい = « Haut, cher » : たかい se dit d'une montagne ou d'un prix. Pour le beau temps, on dit いい.
+- あまい = « Sucré » : あまい se dit d'un gâteau ou d'un fruit. Pour le beau temps, on dit いい.
+= Hier il pleuvait, mais aujourd'hui il fait beau.
+
+# m5-iie | contexte | 5 | いいえ|いいえ
+? 「日本人ですか。」「（　）、日本人ではありません。」
++ いいえ
+> « Non » : la suite dit ではありません, « je ne suis pas ». La réponse est donc non.
+- はい = « Oui » : la suite dit ではありません, « je ne suis pas ». La réponse est donc いいえ, non.
+- ええ = « Oui », comme はい : la suite dit ではありません, « je ne suis pas ». Il faut いいえ, non.
+- もしもし = « Allô » : on le dit au téléphone. Pour répondre non à une question, il faut いいえ.
+= « Êtes-vous japonais ? — Non, je ne suis pas japonais. »
+
+# m5-ikutsu | contexte | 5 | いくつ|いくつ
+? 「みかんを（　）買いますか。」「五つ買います。」
++ いくつ
+> « Combien » : on répond いつつ, « cinq ». いくつ demande un nombre de choses.
+- いくら = « Combien », pour un prix : la réponse serait en yens. Ici, on répond « cinq » mandarines : いくつ.
+- いつ = « Quand » : la réponse serait un jour ou une heure. いつ ressemble à いつつ, « cinq », mais ici on demande un nombre : いくつ.
+- だれ = « Qui » : la réponse serait une personne. Ici, on répond « cinq », un nombre : いくつ.
+= « Combien de mandarines achetez-vous ? — J'en achète cinq. »
+
+# m5-isu | contexte | 5 | 椅子|いす
+? 疲れましたね。あの（　）に座りましょう。
++ いす
+> « Chaise » : on est fatigué et on veut s'asseoir, すわりましょう.
+- れいぞうこ = « Frigo » : on y met la nourriture, on ne s'assoit pas dessus. Pour s'asseoir, il faut いす.
+- かさ = « Parapluie » : on l'ouvre quand il pleut, on ne s'assoit pas dessus. Pour s'asseoir, il faut いす.
+- かびん = « Vase » : on y met des fleurs, on ne s'assoit pas dessus. Pour s'asseoir, il faut いす.
+= On est fatigués. Asseyons-nous sur cette chaise là-bas.
+
+# m5-itsu | contexte | 5 | いつ|いつ
+? 「（　）国へ帰りますか。」「来週帰ります。」
++ いつ
+> « Quand » : on répond らいしゅう, « la semaine prochaine ». La question demande donc un moment.
+- どこ = « Où » : la réponse serait un endroit. Ici, on répond らいしゅう, un moment : いつ.
+- だれ = « Qui » : la réponse serait une personne. Ici, on répond らいしゅう, un moment : いつ.
+- なぜ = « Pourquoi » : la réponse serait une raison. Ici, on répond らいしゅう, un moment : いつ.
+= « Quand rentrez-vous dans votre pays ? — Je rentre la semaine prochaine. »
+
+# m5-itsumo | contexte | 5 | いつも|いつも
+? 弟は、（　）六時に起きます。毎日同じです。
++ いつも
+> « Toujours » : まいにちおなじです dit que c'est pareil chaque jour.
+- あまり = « Pas beaucoup » : あまり demande un verbe négatif, et おきます est positif. C'est pareil chaque jour : いつも.
+- とても = « Très » : とても se met devant un adjectif, comme とてもはやい. Pour ce qui est pareil chaque jour : いつも.
+- だんだん = « Petit à petit » : だんだん dit que cela change. Ici, c'est pareil chaque jour : いつも.
+= Mon petit frère se lève toujours à six heures. C'est pareil tous les jours.
+
+# m5-iya | contexte | 5 | 嫌|いや
+? この仕事は大変で、もう（　）です。やめたいです。
++ いや
+> « Je n'en veux plus » : いや se dit de ce qui est désagréable. La personne veut arrêter, やめたい.
+- すき = « Que l'on aime » : on ne veut pas arrêter un travail que l'on aime. Avec やめたい, il faut いや.
+- げんき = « En forme » : げんき se dit de la santé d'une personne, pas d'un travail. Avec やめたい, il faut いや.
+- きれい = « Beau, propre » : きれい parle de ce que l'on voit. On veut arrêter ce travail, il est いや.
+= Ce travail est dur, je n'en peux plus. Je veux arrêter.
+
+# m5-iru | contexte | 5 | 居る|いる
+? 公園に、子どもがたくさん（　）。
++ います
+> « Il y a » : pour des personnes, comme des enfants, on dit います.
+- あります = « Il y a », pour les choses : des enfants sont des personnes. Il faut います.
+- かぶります = « Mettre sur la tête » : かぶる se dit d'un chapeau. Pour dire qu'il y a des enfants : います.
+- しまります = « Se fermer » : しまる se dit d'une porte ou d'un magasin. Pour dire qu'il y a des enfants : います.
+= Il y a beaucoup d'enfants dans le parc.
+
+# m5-iroiro | contexte | 5 | 色々|いろいろ
+? あの店には、（　）な果物があります。りんごもバナナもみかんもあります。
++ いろいろ
+> « Varié, toutes sortes de » : des pommes, des bananes et des mandarines, cela fait plusieurs sortes de fruits.
+- にぎやか = « Animé » : にぎやか se dit d'une rue ou d'une fête, pas de fruits. Plusieurs sortes, c'est いろいろ.
+- じょうず = « Doué » : じょうず se dit d'une personne qui fait bien quelque chose. Plusieurs sortes de fruits : いろいろ.
+- げんき = « En forme » : げんき se dit d'une personne ou d'un animal. Plusieurs sortes de fruits : いろいろ.
+= Dans ce magasin, il y a toutes sortes de fruits : des pommes, des bananes et des mandarines.
+
+# m5-uchi | contexte | 5 | うち|うち
+? 雨ですから、今日は出かけません。（　）で本を読みます。
++ うち
+> « Chez moi » : でかけません veut dire « je ne sors pas ». On lit donc à la maison.
+- そと = « Dehors » : il pleut et la personne dit qu'elle ne sort pas, でかけません. Elle lit donc うち, chez elle.
+- こうえん = « Parc » : il faudrait sortir, et la personne dit でかけません. Elle lit donc うち, chez elle.
+- プール = « Piscine » : il faudrait sortir, et on n'y lit pas. La personne dit でかけません, elle reste うち.
+= Il pleut, alors je ne sors pas aujourd'hui. Je lis à la maison.
+
+# m5-ee | contexte | 5 | ええ|ええ
+? 「一緒に行きませんか。」「（　）、行きましょう。」
++ ええ
+> « Oui » : la suite dit いきましょう, « allons-y ». On accepte. ええ est plus doux que はい.
+- いいえ = « Non » : la suite dit いきましょう, « allons-y ». On accepte, donc on répond ええ.
+- もしもし = « Allô » : on le dit au téléphone. Pour accepter une invitation, on répond ええ.
+- さようなら = « Au revoir » : on le dit en se quittant. Ici, on part ensemble, on accepte : ええ.
+= « On y va ensemble ? — Oui, allons-y. »
+
+# m5-enpitsu | contexte | 5 | 鉛筆|えんぴつ
+? （　）で書きましたから、消すことができます。
++ えんぴつ
+> « Crayon » : ce que l'on écrit au crayon peut s'effacer, けすことができます.
+- ボールペン = « Stylo à bille » : on écrit avec, mais cela ne s'efface pas. Pour pouvoir effacer, il faut えんぴつ.
+- おさら = « Assiette » : on y met à manger, on n'écrit pas avec. Pour écrire et effacer, il faut えんぴつ.
+- せっけん = « Savon » : il sert à se laver, pas à écrire. Pour écrire et effacer, il faut えんぴつ.
+= Je l'ai écrit au crayon, alors on peut l'effacer.
+
+# m5-o | contexte | 5 | お|お
+? 先生、（　）茶を飲みますか。
++ お
+> « Préfixe de politesse » : おちゃ est la façon polie et habituelle de dire « thé ».
+- ご = « Préfixe de politesse », lui aussi : il va avec d'autres mots, comme ごはん ou ごかぞく. Avec ちゃ, on dit おちゃ.
+- さん = « Monsieur, madame » : さん se met après un nom de personne, comme たなかさん. Devant ちゃ, il faut お.
+- など = « Et cetera » : など se met après une liste, jamais devant un mot. Devant ちゃ, il faut お.
+= Professeur, voulez-vous du thé ?
+
+# m5-oishii | contexte | 5 | 美味しい|おいしい
+? 母の料理は（　）ですから、いつもたくさん食べます。
++ おいしい
+> « Bon », pour le goût : on en mange toujours beaucoup, donc c'est bon.
+- まずい = « Mauvais », pour le goût : on n'en mangerait pas beaucoup. On en mange たくさん, donc c'est おいしい.
+- うるさい = « Bruyant » : うるさい se dit d'un bruit, pas d'un plat. Ce que l'on mange avec plaisir est おいしい.
+- せまい = « Étroit » : せまい se dit d'une pièce ou d'une rue, pas d'un plat. Ce que l'on mange avec plaisir est おいしい.
+= La cuisine de ma mère est bonne, alors j'en mange toujours beaucoup.
+
+# m5-ojiisan | contexte | 5 | おじいさん|おじいさん
+? 母のお父さんは、私の（　）です。
++ おじいさん
+> « Grand-père » : le père de ma mère est mon grand-père.
+- おばあさん = « Grand-mère » : ce serait la mère de ma mère. Ici, on parle de son père, おとうさん : おじいさん.
+- おじさん = « Oncle » : ce serait le frère de ma mère. Attention, son い est court. Le père de ma mère, c'est おじいさん.
+- おにいさん = « Grand frère » : il a les mêmes parents que moi. Le père de ma mère, c'est おじいさん.
+= Le père de ma mère est mon grand-père.
+
+# m5-ofuro | contexte | 5 | お風呂|おふろ
+? 寒いですね。熱い（　）に入って、早く寝ましょう。
++ おふろ
+> « Bain » : おふろにはいる veut dire « prendre un bain ». Un bain chaud, あつい, réchauffe avant de dormir.
+- れいぞうこ = « Frigo » : il y fait froid, et on y met la nourriture. Ce qui est chaud et où l'on entre, c'est おふろ.
+- プール = « Piscine » : on y va pour nager, et l'eau n'est pas chaude. Avant de dormir, on prend おふろ, un bain.
+- かいだん = « Escalier » : on le monte ou on le descend. Avant de dormir, on prend おふろ, un bain.
+= Il fait froid. Prenons un bain chaud et couchons-nous tôt.
+
+# m5-obentou | contexte | 5 | お弁当|おべんとう
+? 今日は食堂へ行きません。家で作った（　）を食べます。
++ おべんとう
+> « Bento », le repas que l'on emporte : on l'a préparé à la maison, au lieu d'aller à la cantine.
+- ちゃわん = « Bol » : on mange dedans, on ne mange pas le bol. Le repas préparé à la maison, c'est おべんとう.
+- おさら = « Assiette » : on mange dedans, on ne la mange pas. Le repas préparé à la maison, c'est おべんとう.
+- おかね = « Argent » : il ne se mange pas. Le repas préparé à la maison, c'est おべんとう.
+= Aujourd'hui, je ne vais pas à la cantine. Je mange le bento que j'ai préparé à la maison.
+
+# m5-kakeru | contexte | 5 | かける|かける
+? 夜、国の母に電話を（　）。
++ かけます
+> « Téléphoner » : でんわをかけます est l'expression pour « passer un appel ».
+- あけます = « Ouvrir » : あける se dit d'une porte ou d'une fenêtre. Avec でんわ, on dit かけます.
+- ひきます = « Jouer », ou « tirer » : ひく se dit d'un piano ou d'une porte. Avec でんわ, on dit かけます.
+- かぶります = « Mettre sur la tête » : かぶる se dit d'un chapeau. Avec でんわ, on dit かけます.
+= Le soir, je téléphone à ma mère, qui est dans mon pays.
+
+# m5-kaze | contexte | 5 | 風邪|かぜ
+? （　）をひきましたから、学校を休みます。
++ かぜ
+> « Rhume » : かぜをひく veut dire « attraper un rhume ». C'est pour cela que l'on manque l'école.
+- びょうき = « Maladie » : le sens irait, mais on dit びょうきになる, jamais avec ひく. Avec ひきました, il faut かぜ.
+- ピアノ = « Piano » : ピアノをひく veut dire « jouer du piano ». Ce n'est pas une raison de manquer l'école : かぜ.
+- じしょ = « Dictionnaire » : じしょをひく veut dire « chercher un mot ». Ce n'est pas une raison de manquer l'école : かぜ.
+= J'ai attrapé un rhume, alors je ne vais pas à l'école.
+
+# m5-katakana | contexte | 5 | 片仮名|かたかな
+? 「コーヒー」や「テレビ」は、（　）で書きます。
++ かたかな
+> « Katakana » : ce sont les signes des mots venus d'autres langues, comme コーヒー et テレビ.
+- ひらがな = « Hiragana » : ce sont les signes ronds, comme あ ou い. コーヒー et テレビ s'écrivent en かたかな.
+- かんじ = « Kanji » : ce sont les signes venus de Chine, comme 山. コーヒー et テレビ s'écrivent en かたかな.
+- えいご = « Anglais » : ces mots en viennent, mais ils sont écrits ici avec des signes japonais, かたかな.
+= « Café » et « télé » s'écrivent en katakana.
+
+# m5-kappu | contexte | 5 | カップ|カップ
+? この白い（　）で、コーヒーを飲みます。
++ カップ
+> « Tasse » : c'est avec elle que l'on boit le café.
+- おさら = « Assiette » : on mange dedans, on n'y boit pas. Pour le café, il faut カップ, une tasse.
+- はし = « Baguettes » : elles servent à manger, pas à boire. Pour le café, il faut カップ, une tasse.
+- ナイフ = « Couteau » : il sert à couper, pas à boire. Pour le café, il faut カップ, une tasse.
+= Je bois mon café dans cette tasse blanche.
+
+# m5-kaban | contexte | 5 | かばん|かばん
+? （　）に本とノートを入れて、学校へ行きます。
++ かばん
+> « Sac » : on y met ses livres et ses cahiers pour aller à l'école.
+- かびん = « Vase » : on y met des fleurs. Attention, il ressemble à かばん, le sac où l'on met ses livres.
+- さいふ = « Portefeuille » : il est trop petit, on y met son argent. Pour des livres, il faut かばん, un sac.
+- ちゃわん = « Bol » : on y met du riz. Pour porter des livres à l'école, il faut かばん, un sac.
+= Je mets mes livres et mes cahiers dans mon sac et je vais à l'école.
+
+# m5-kaburu | contexte | 5 | かぶる|かぶる
+? 外は暑いですから、ぼうしを（　）ください。
++ かぶって
+> « Mettre », sur la tête : ぼうし est un chapeau, et on dit ぼうしをかぶる.
+- はいて = « Mettre », aux pieds ou aux jambes : はく se dit de chaussures ou d'un pantalon. Pour un chapeau : かぶって.
+- しめて = « Attacher » : しめる se dit d'une cravate. Pour un chapeau, sur la tête, on dit かぶって.
+- きて = « Mettre », sur le haut du corps : きる se dit d'une chemise ou d'un manteau. Pour un chapeau : かぶって.
+= Il fait chaud dehors, mettez un chapeau.
+
+# m5-kamera | contexte | 5 | カメラ|カメラ
+? この（　）で、花の写真を撮ります。
++ カメラ
+> « Appareil photo » : c'est avec lui que l'on prend des photos, しゃしんをとります.
+- ラジオ = « Radio » : on l'écoute, elle ne prend pas de photos. Pour しゃしん, il faut カメラ.
+- えんぴつ = « Crayon » : on écrit ou on dessine avec. Pour しゃしん, des photos, il faut カメラ.
+- カレンダー = « Calendrier » : on y regarde les jours. Pour しゃしん, des photos, il faut カメラ.
+= Je prends des photos de fleurs avec cet appareil.
+
+# m5-garu | contexte | 5 | がる|がる
+? 妹は、海で泳ぎた（　）います。
++ がって
+> « Montrer que l'on a envie » : pour l'envie d'une autre personne, on ne dit pas およぎたい mais およぎたがる.
+- なって = « Devenir » : on dirait およぎたくなって, avec く. Collé à およぎた, pour l'envie d'un autre, il faut がって.
+- くて = « Et », pour enchaîner : およぎたくて ne se met pas devant います. Pour l'envie d'un autre, on dit およぎたがっています.
+- ないで = « Sans faire » : ないで suit un verbe, comme たべないで. Collé à およぎた, il faut がって.
+= Ma petite sœur a envie de nager dans la mer.
+
+# m5-karee | contexte | 5 | カレー|カレー
+? この店の（　）は、辛いですがおいしいです。
++ カレー
+> « Curry » : c'est un plat épicé, からい, qui se mange avec du riz.
+- ケーキ = « Gâteau » : il est sucré, あまい, pas épicé. Un plat からい, c'est カレー.
+- ぎゅうにゅう = « Lait » : on le boit, et il n'est pas épicé. Un plat からい, c'est カレー.
+- くだもの = « Fruits » : ils sont sucrés, あまい, pas épicés. Un plat からい, c'est カレー.
+= Le curry de ce restaurant est épicé mais bon.
+
+# m5-kawaii | contexte | 5 | 可愛い|かわいい
+? 小さくて（　）犬ですね。名前は何ですか。
++ かわいい
+> « Mignon » : on fait un compliment sur un petit chien, puis on demande son nom.
+- まずい = « Mauvais », pour le goût : まずい se dit de ce que l'on mange. Un petit chien est かわいい.
+- うすい = « Fin, clair » : うすい se dit d'un papier ou d'une couleur. Un petit chien est かわいい.
+- ぬるい = « Tiède » : ぬるい se dit de l'eau ou du thé. Un petit chien est かわいい.
+= Quel petit chien mignon ! Comment s'appelle-t-il ?
+
+# m5-gitaa | contexte | 5 | ギター|ギター
+? 兄は、（　）をひきながら歌います。
++ ギター
+> « Guitare » : ひく veut dire « jouer » d'un instrument à cordes, et on peut chanter en même temps.
+- テニス = « Tennis » : pour un sport, on dit テニスをする, pas ひく. Avec ひきながら, il faut ギター.
+- じてんしゃ = « Vélo » : on dit じてんしゃにのる, « monter dessus ». Avec ひきながら, « en jouant », il faut ギター.
+- しゃしん = « Photo » : on dit しゃしんをとる. Avec ひきながら, « en jouant », il faut ギター.
+= Mon grand frère chante en jouant de la guitare.
+
+# m5-kirei | contexte | 5 | 綺麗|きれい
+? 部屋を掃除しましたから、とても（　）です。
++ きれい
+> « Propre » : on vient de faire le ménage, そうじ. きれい veut dire « beau », mais aussi « propre ».
+- きたない = « Sale » : c'est le contraire. Après le ménage, そうじ, la pièce est きれい, propre.
+- げんき = « En forme » : げんき se dit d'une personne, pas d'une pièce. Après le ménage, elle est きれい.
+- へた = « Pas doué » : へた se dit d'une personne qui fait mal quelque chose. Après le ménage, la pièce est きれい.
+= J'ai fait le ménage dans la pièce, elle est très propre.
+
+# m5-kiro | contexte | 5 | キロ|キロ
+? 駅から学校まで、二（　）歩きました。
++ キロ
+> « Kilomètre » : on a marché de la gare à l'école, donc on compte une distance.
+- さつ = « Compteur des livres » : さつ compte des livres ou des cahiers. Pour une distance, il faut キロ.
+- まい = « Compteur des objets plats » : まい compte des feuilles ou des chemises. Pour une distance, il faut キロ.
+- グラム = « Gramme » : グラム dit un poids, comme celui de la viande. Pour une distance, il faut キロ.
+= J'ai marché deux kilomètres de la gare à l'école.
+
+# m5-kudasai | contexte | 5 | 下さい|ください
+? すみません、水を一杯（　）。
++ ください
+> « Donnez-moi, s'il vous plaît » : on demande un verre d'eau. 〜をください sert à demander une chose.
+- ごめんなさい = « Pardon » : on le dit pour s'excuser. Pour demander de l'eau, on dit みずをください.
+- いらっしゃい = « Bienvenue » : on le dit à quelqu'un qui arrive. Pour demander de l'eau, on dit みずをください.
+- おやすみなさい = « Bonne nuit » : on le dit avant de dormir. Pour demander de l'eau, on dit みずをください.
+= Excusez-moi, un verre d'eau, s'il vous plaît.
+
+# m5-kurai | contexte | 5 | くらい|くらい
+? 家から駅まで、十五分（　）です。十七分のときもあります。
++ くらい
+> « Environ » : c'est parfois quinze minutes, parfois dix-sept. On donne donc un temps à peu près.
+- ずつ = « Chacun, à la fois » : ずつ partage, comme « un chacun ». Pour un temps à peu près, il faut くらい.
+- たち = « Marque du pluriel » : たち se met après des personnes, comme こどもたち. Pour un temps à peu près : くらい.
+- など = « Et cetera » : など finit une liste de choses. Pour un temps à peu près, il faut くらい.
+= De chez moi à la gare, il y a environ quinze minutes. Parfois dix-sept.
+
+# m5-kurasu | contexte | 5 | クラス|クラス
+? 私の（　）には、学生が十五人います。
++ クラス
+> « Classe » : quinze étudiants ensemble, c'est une classe.
+- テスト = « Examen » : on le passe, il n'y a pas quinze étudiants « dedans ». Un groupe d'étudiants, c'est クラス.
+- かばん = « Sac » : on y met des livres, pas quinze étudiants ! Un groupe d'étudiants, c'est クラス.
+- ページ = « Page » : elle est dans un livre. Un groupe d'étudiants, c'est クラス.
+= Il y a quinze étudiants dans ma classe.
+
+# m5-guramu | contexte | 5 | グラム|グラム
+? 牛肉を三百（　）ください。
++ グラム
+> « Gramme » : on achète de la viande au poids, ici trois cents grammes.
+- メートル = « Mètre » : メートル mesure une longueur. La viande s'achète au poids : グラム.
+- ページ = « Page » : ページ compte les pages d'un livre. La viande s'achète au poids : グラム.
+- さい = « An », pour l'âge : さい donne l'âge d'une personne. La viande s'achète au poids : グラム.
+= Trois cents grammes de bœuf, s'il vous plaît.
+
+# m5-kooto | contexte | 5 | コート|コート
+? 今日は寒いですから、厚い（　）を着て出かけます。
++ コート
+> « Manteau » : il fait froid et on sort. きる se dit de ce que l'on met sur le haut du corps.
+- くつした = « Chaussettes » : pour les pieds, on dit はく, pas きる. Avec きて, il faut コート.
+- スカート = « Jupe » : pour le bas du corps, on dit はく, pas きる. Attention, il ressemble à コート, le manteau.
+- ぼうし = « Chapeau » : pour la tête, on dit かぶる, pas きる. Avec きて, il faut コート.
+= Il fait froid aujourd'hui, je sors avec un gros manteau.
+
+# m5-koohii | contexte | 5 | コーヒー|コーヒー
+? 朝、（　）に砂糖と牛乳を入れて飲みます。
++ コーヒー
+> « Café » : on le boit le matin, et on peut y mettre du sucre et du lait.
+- しょうゆ = « Sauce soja » : on en met sur les plats, on ne la boit pas. Avec du sucre et du lait, on boit コーヒー.
+- パン = « Pain » : il se mange, il ne se boit pas. Avec のみます, « boire », il faut コーヒー.
+- せっけん = « Savon » : il sert à se laver ! Avec du sucre et du lait, on boit コーヒー.
+= Le matin, je bois un café avec du sucre et du lait.
+
+# m5-koko | contexte | 5 | ここ|ここ
+? 「どうぞ、（　）に座ってください。私の隣です。」
++ ここ
+> « Ici » : la place est à côté de celui qui parle, わたしのとなり. C'est donc tout près de lui.
+- あそこ = « Là-bas » : ce serait loin des deux personnes. La place est à côté de celui qui parle : ここ.
+- どこ = « Où » : ce mot pose une question. Ici, on montre une place à quelqu'un : ここ.
+- これ = « Ceci » : これ montre une chose, pas un endroit. Pour dire où s'asseoir, il faut ここ.
+= « Je vous en prie, asseyez-vous ici. C'est à côté de moi. »
+
+# m5-kochira | contexte | 5 | こちら|こちら
+? 「田中さん、（　）は私の先生です。」「はじめまして、田中です。」
++ こちら
+> « Cette personne », en poli : on présente quelqu'un à Tanaka. Pour présenter, on dit こちらは….
+- どちら = « Où, lequel », en poli : ce mot pose une question. Pour présenter quelqu'un, on dit こちらは.
+- ここ = « Ici » : ここ ne montre qu'un endroit, pas une personne. Pour présenter quelqu'un, on dit こちらは.
+- どなた = « Qui », en poli : ce mot pose une question. Pour présenter quelqu'un, on dit こちらは.
+= « Monsieur Tanaka, voici mon professeur. — Enchanté, je m'appelle Tanaka. »
+
+# m5-kocchi | contexte | 5 | こっち|こっち
+? 「早く（　）へ来て。」「うん、今行く。」
++ こっち
+> « Par ici » : くる veut dire « venir », vers celui qui parle. こっち est la façon familière de dire こちら.
+- そっち = « Par là, vers toi » : on ne peut pas dire « viens vers toi ». Avec きて, « viens », il faut こっち.
+- どっち = « De quel côté » : ce mot pose une question. Ici, on appelle quelqu'un vers soi : こっち.
+- それ = « Cela » : それ montre une chose, pas une direction. Avec へ, « vers », il faut こっち.
+= « Viens vite par ici ! — Oui, j'arrive. »
+
+# m5-koppu | contexte | 5 | コップ|コップ
+? 冷たい水を（　）に入れて、飲みました。
++ コップ
+> « Verre » : on y met de l'eau pour la boire.
+- おさら = « Assiette » : elle est plate, on y mange. Pour boire de l'eau, il faut コップ, un verre.
+- さいふ = « Portefeuille » : on y met de l'argent, pas de l'eau. Pour boire, il faut コップ, un verre.
+- ポスト = « Boîte aux lettres » : on y met des lettres, pas de l'eau. Pour boire, il faut コップ, un verre.
+= J'ai mis de l'eau froide dans un verre et je l'ai bue.
+
+# m5-kono | contexte | 5 | この|この
+? 「（　）かさは、だれのですか。」「それは私のです。」
++ この
+> « Ce …-ci » : この se met juste devant un nom, ici かさ, et montre ce qui est près de celui qui parle.
+- これ = « Ceci » : これ s'emploie seul, comme これはかさです. Juste devant le nom かさ, il faut この.
+- ここ = « Ici » : ここ montre un endroit. Juste devant le nom かさ, il faut この.
+- だれ = « Qui » : devant un nom, il faudrait だれの, et la question est déjà posée après. Devant かさ, il faut この.
+= « À qui est ce parapluie ? — Il est à moi. »
+
+# m5-kopiisuru | contexte | 5 | コピーする|コピーする
+? この紙を三枚（　）ください。
++ コピーして
+> « Photocopier » : on demande trois exemplaires, さんまい, d'une feuille.
+- さんぽして = « Se promener » : on se promène au parc, pas avec trois feuilles. Pour une feuille en trois exemplaires : コピーして.
+- およいで = « Nager » : on nage à la piscine. Pour une feuille en trois exemplaires, il faut コピーして.
+- けっこんして = « Se marier » : on se marie avec une personne, pas avec une feuille ! Pour trois exemplaires : コピーして.
+= Photocopiez cette feuille en trois exemplaires, s'il vous plaît.
+
+# m5-kore | contexte | 5 | これ|これ
+? 「（　）は何ですか。」「それはお茶です。」
++ これ
+> « Ceci » : l'autre répond それ, « cela ». La chose est donc près de celui qui demande, これ.
+- この = « Ce …-ci » : この se met devant un nom, comme このおちゃ. Seul devant は, il faut これ.
+- ここ = « Ici » : ここ montre un endroit. On répond « c'est du thé », donc on montre une chose : これ.
+- どれ = « Lequel » : どれ demande de choisir, et ne se met pas devant は. Pour montrer une chose : これ.
+= « Qu'est-ce que c'est ? — C'est du thé. »
+
+# m5-koro | contexte | 5 | ころ|ころ
+? 子どもの（　）、毎日この公園で遊びました。
++ ころ
+> « À l'époque où » : こどものころ veut dire « quand j'étais enfant ». On raconte un souvenir.
+- くらい = « Environ » : くらい suit un nombre, comme じゅっぷんくらい. Pour une époque de la vie : こどものころ.
+- だけ = « Seulement » : だけ dit qu'il n'y a rien d'autre. Pour une époque de la vie, on dit こどものころ.
+- となり = « À côté » : となり dit un endroit, et demanderait で ou に. Pour une époque de la vie : こどものころ.
+= Quand j'étais enfant, je jouais tous les jours dans ce parc.
+
+# m5-konna | contexte | 5 | こんな|こんな
+? 見てください。（　）大きい魚は、初めて見ました。
++ こんな
+> « Un … comme celui-ci » : on montre le poisson et on dit qu'on n'en a jamais vu de pareil.
+- これ = « Ceci » : これ s'emploie seul, pas devant おおきいさかな. Pour « un poisson comme celui-ci », il faut こんな.
+- どんな = « Quel genre de » : ce mot pose une question. Ici, on montre le poisson à quelqu'un : こんな.
+- こちら = « Par ici » : こちら montre un endroit ou présente une personne. Pour « un poisson comme celui-ci » : こんな.
+= Regardez. C'est la première fois que je vois un poisson aussi gros.
+
+# m5-saa | contexte | 5 | さあ|さあ
+? （　）、時間です。行きましょう。
++ さあ
+> « Allez ! » : さあ invite les autres à commencer. C'est l'heure, et on part, いきましょう.
+- もしもし = « Allô » : on le dit au téléphone. Pour inviter les autres à partir, on dit さあ.
+- こんばんは = « Bonsoir » : on le dit en se rencontrant. Pour inviter les autres à partir, on dit さあ.
+- さようなら = « Au revoir » : on le dit en se quittant. Ici, on part ensemble, いきましょう : さあ.
+= Allez, c'est l'heure. On y va !
+
+# m5-satou | contexte | 5 | 砂糖|さとう
+? 甘いコーヒーが好きですから、（　）をたくさん入れます。
++ さとう
+> « Sucre » : la personne aime le café sucré, あまい, donc elle met du sucre.
+- しお = « Sel » : le café serait salé. Pour un café あまい, sucré, il faut さとう.
+- しょうゆ = « Sauce soja » : elle est salée, on la met sur les plats. Pour un café あまい, il faut さとう.
+- みず = « Eau » : elle n'a pas de goût sucré. Pour un café あまい, il faut さとう.
+= J'aime le café sucré, alors je mets beaucoup de sucre.
+
+# m5-san | contexte | 5 | さん|さん
+? あの人は、友だちの山田（　）です。
++ さん
+> « Monsieur, madame » : さん se met après le nom d'une personne, même celui d'un ami.
+- たち = « Marque du pluriel » : たち parle de plusieurs personnes. Ici, あのひと montre une seule personne : さん.
+- など = « Et cetera » : など finit une liste de choses. Après le nom d'une personne, on met さん.
+- ずつ = « Chacun, à la fois » : ずつ suit un nombre, comme ひとりずつ. Après le nom d'une personne, on met さん.
+= Cette personne là-bas, c'est mon ami Yamada.
+
+# m5-shikashi | contexte | 5 | しかし|しかし
+? このレストランは高いです。（　）、おいしくないです。
++ しかし
+> « Cependant » : c'est cher, on s'attend donc à bien manger. しかし montre que c'est le contraire.
+- だから = « Donc » : ce n'est pas parce que c'est cher que c'est mauvais. Les deux idées s'opposent : しかし.
+- では = « Eh bien, alors » : では sert à commencer quelque chose, comme un cours. Pour deux idées qui s'opposent : しかし.
+- もしもし = « Allô » : on le dit au téléphone. Pour relier deux idées qui s'opposent, il faut しかし.
+= Ce restaurant est cher. Cependant, ce n'est pas bon.
+
+# m5-shimeru | contexte | 5 | 締める|しめる
+? この赤いネクタイを（　）、パーティーへ行きます。
++ しめて
+> « Attacher, serrer » : pour une cravate, on dit ネクタイをしめる.
+- はいて = « Mettre », aux pieds ou aux jambes : はく se dit de chaussures ou d'un pantalon. Pour une cravate : しめて.
+- かぶって = « Mettre », sur la tête : かぶる se dit d'un chapeau. Pour une cravate, on dit しめて.
+- かけて = « Mettre », sur le nez : かける se dit de lunettes. Pour une cravate, on dit しめて.
+= Je mets cette cravate rouge et je vais à la fête.
+
+# m5-ja | contexte | 5 | じゃ|じゃ
+? 「もう六時ですね。」「（　）、帰りましょう。」
++ じゃ
+> « Bon, alors » : il est déjà six heures, alors on décide de rentrer. じゃ est la forme courte de では.
+- もしもし = « Allô » : on le dit au téléphone. Pour décider après ce que l'autre a dit, on dit じゃ.
+- なぜ = « Pourquoi » : なぜ pose une question. かえりましょう propose de rentrer, on dit donc じゃ, « alors ».
+- いくら = « Combien », pour un prix : いくら pose une question. Pour proposer de rentrer, on dit じゃ, « alors ».
+= « Il est déjà six heures. — Bon, rentrons. »
+
+# m5-shatsu | contexte | 5 | シャツ|シャツ
+? この（　）は小さいですから、着ることができません。
++ シャツ
+> « Chemise » : elle est trop petite. きる se dit de ce que l'on met sur le haut du corps.
+- くつ = « Chaussures » : pour les pieds, on dit はく, pas きる. Avec きる, il faut シャツ.
+- ズボン = « Pantalon » : pour les jambes, on dit はく, pas きる. Avec きる, il faut シャツ.
+- ぼうし = « Chapeau » : pour la tête, on dit かぶる, pas きる. Avec きる, il faut シャツ.
+= Cette chemise est petite, je ne peux pas la mettre.
+
+# m5-shawaa | contexte | 5 | シャワー|シャワー
+? 朝起きて、熱い（　）を浴びます。
++ シャワー
+> « Douche » : シャワーをあびる veut dire « prendre une douche ».
+- おふろ = « Bain » : on dit おふろにはいる, « entrer dans le bain ». Avec あびます, il faut シャワー.
+- せっけん = « Savon » : on se lave avec, せっけんであらう. Avec あびます, il faut シャワー.
+- おちゃ = « Thé » : il est chaud, mais on le boit, のむ. Avec あびます, il faut シャワー.
+= Le matin, je me lève et je prends une douche chaude.
+
+# m5-shouyu | contexte | 5 | 醤油|しょうゆ
+? 日本では、よく魚に（　）をつけて食べます。
++ しょうゆ
+> « Sauce soja » : au Japon, on y trempe souvent le poisson.
+- さとう = « Sucre » : on le met dans le café ou les gâteaux. Avec le poisson, on prend しょうゆ.
+- ぎゅうにゅう = « Lait » : on le boit. Avec le poisson, on prend しょうゆ.
+- コーヒー = « Café » : on le boit. Avec le poisson, on prend しょうゆ.
+= Au Japon, on mange souvent le poisson avec de la sauce soja.
+
+# m5-sukaato | contexte | 5 | スカート|スカート
+? 妹は、赤い（　）をはいています。
++ スカート
+> « Jupe » : はく se dit de ce que l'on met aux jambes ou aux pieds.
+- セーター = « Pull » : pour le haut du corps, on dit きる, pas はく. Avec はいて, il faut スカート.
+- ぼうし = « Chapeau » : pour la tête, on dit かぶる, pas はく. Avec はいて, il faut スカート.
+- ネクタイ = « Cravate » : on dit しめる, pas はく. Avec はいて, il faut スカート.
+= Ma petite sœur porte une jupe rouge.
+
+# m5-sugi | contexte | 5 | すぎ|すぎ
+? もう十時（　）ですよ。早く寝てください。
++ すぎ
+> « Passé », pour l'heure : じゅうじすぎ veut dire « dix heures passées ». Il est tard, il faut dormir.
+- ずつ = « Chacun, à la fois » : ずつ partage, comme « un chacun ». Pour une heure dépassée, il faut すぎ.
+- など = « Et cetera » : など finit une liste de choses. Pour une heure dépassée, il faut すぎ.
+- たち = « Marque du pluriel » : たち se met après des personnes. Pour une heure dépassée, il faut すぎ.
+= Il est déjà dix heures passées. Va vite dormir.
+
+# m5-suguni | contexte | 5 | すぐに|すぐに
+? 「早く来てください。」「はい、（　）行きます。」
++ すぐに
+> « Tout de suite » : on nous dit de venir vite, はやく, et on répond qu'on arrive sans attendre.
+- あまり = « Pas beaucoup » : あまり demande un verbe négatif, et いきます est positif. Sans attendre, c'est すぐに.
+- だんだん = « Petit à petit » : だんだん se dit de ce qui change lentement. Sans attendre, c'est すぐに.
+- とても = « Très » : とても se met devant un adjectif, pas devant いきます. Sans attendre, c'est すぐに.
+= « Venez vite, s'il vous plaît. — Oui, j'arrive tout de suite. »
+
+# m5-zutsu | contexte | 5 | ずつ|ずつ
+? 三人の子どもに、りんごを一つ（　）あげました。
++ ずつ
+> « Chacun » : ひとつずつ veut dire « un chacun ». Chaque enfant a reçu une pomme.
+- すぎ = « Passé », pour l'heure : すぎ suit une heure, comme さんじすぎ. Pour « un chacun », il faut ずつ.
+- たち = « Marque du pluriel » : たち se met après des personnes, pas après ひとつ. Pour « un chacun », il faut ずつ.
+- ころ = « Vers », pour un moment : ころ suit une heure ou une époque. Pour « un chacun », il faut ずつ.
+= J'ai donné une pomme à chacun des trois enfants.
+
+# m5-sutoobu | contexte | 5 | ストーブ|ストーブ
+? 部屋が寒いですね。（　）をつけましょう。
++ ストーブ
+> « Poêle, chauffage » : il fait froid dans la pièce, et on l'allume, つける.
+- れいぞうこ = « Frigo » : il garde la nourriture au froid. Pour réchauffer la pièce, il faut ストーブ.
+- ラジオ = « Radio » : elle s'allume aussi, mais elle ne chauffe pas. Pour réchauffer la pièce, il faut ストーブ.
+- まど = « Fenêtre » : on l'ouvre ou on la ferme, on ne l'allume pas. Pour réchauffer la pièce, il faut ストーブ.
+= Il fait froid dans la pièce. Allumons le poêle.
+
+# m5-supuun | contexte | 5 | スプーン|スプーン
+? 日本では、カレーを（　）で食べます。
++ スプーン
+> « Cuillère » : le curry japonais a beaucoup de sauce, on le mange avec une cuillère.
+- はいざら = « Cendrier » : on y met la cendre des cigarettes. Pour manger du curry, il faut スプーン.
+- コップ = « Verre » : il sert à boire. Pour manger du curry, il faut スプーン.
+- えんぴつ = « Crayon » : il sert à écrire. Pour manger du curry, il faut スプーン.
+= Au Japon, on mange le curry avec une cuillère.
+
+# m5-supootsu | contexte | 5 | スポーツ|スポーツ
+? 「どんな（　）が好きですか。」「テニスが好きです。」
++ スポーツ
+> « Sport » : on répond テニス, et le tennis est un sport.
+- くだもの = « Fruit » : on répondrait « les pommes ». Ici, on répond テニス, donc on parle de スポーツ.
+- どうぶつ = « Animal » : on répondrait « les chiens ». Ici, on répond テニス, donc on parle de スポーツ.
+- りょうり = « Cuisine » : on répondrait « le curry ». Ici, on répond テニス, donc on parle de スポーツ.
+= « Quel sport aimez-vous ? — J'aime le tennis. »
+
+# m5-zubon | contexte | 5 | ズボン|ズボン
+? 兄は、黒い（　）をはいて出かけました。
++ ズボン
+> « Pantalon » : はく se dit de ce que l'on met aux jambes ou aux pieds.
+- シャツ = « Chemise » : pour le haut du corps, on dit きる, pas はく. Avec はいて, il faut ズボン.
+- ぼうし = « Chapeau » : pour la tête, on dit かぶる, pas はく. Avec はいて, il faut ズボン.
+- めがね = « Lunettes » : on dit かける, pas はく. Avec はいて, il faut ズボン.
+= Mon grand frère est sorti avec un pantalon noir.
+
+# m5-suru | contexte | 5 | する|する
+? 日曜日は、友だちとテニスを（　）。
++ します
+> « Faire » : pour un sport, on dit テニスをします, « jouer au tennis ».
+- ひきます = « Jouer », d'un instrument : ひく se dit d'une guitare ou d'un piano. Pour un sport, on dit します.
+- のります = « Monter », dans un véhicule : のる se dit d'un train ou d'un vélo. Pour un sport, on dit します.
+- のぼります = « Grimper » : のぼる se dit d'une montagne. Pour un sport, on dit します.
+= Le dimanche, je joue au tennis avec un ami.
+
+# m5-seetaa | contexte | 5 | セーター|セーター
+? 寒いですから、この（　）を着てください。
++ セーター
+> « Pull » : il tient chaud, et きる se dit de ce que l'on met sur le haut du corps.
+- ズボン = « Pantalon » : pour les jambes, on dit はく, pas きる. Avec きて, il faut セーター.
+- くつした = « Chaussettes » : pour les pieds, on dit はく, pas きる. Avec きて, il faut セーター.
+- めがね = « Lunettes » : on dit かける, et elles ne tiennent pas chaud. Avec きて, il faut セーター.
+= Il fait froid, mettez ce pull.
+
+# m5-zero | contexte | 5 | ゼロ|ゼロ
+? 「五ひく五は、いくつですか。」「（　）です。」
++ ゼロ
+> « Zéro » : ひく veut dire « moins ». Cinq moins cinq, il ne reste rien.
+- いち = « Un » : ce serait cinq moins quatre. Cinq moins cinq, il ne reste rien : ゼロ.
+- ご = « Cinq » : ce serait cinq moins zéro. Cinq moins cinq, il ne reste rien : ゼロ.
+- じゅう = « Dix » : ce serait cinq plus cinq. ひく veut dire « moins », il ne reste donc rien : ゼロ.
+= « Combien font cinq moins cinq ? — Zéro. »
+
+# m5-sou | contexte | 5 | そう|そう
+? 「これは山田さんのかさですか。」「ええ、（　）です。」
++ そう
+> « C'est ça » : ええ veut dire « oui », et そうです confirme ce que l'autre vient de dire.
+- どう = « Comment » : どうですか pose une question. Pour confirmer après ええ, on dit そうです.
+- だれ = « Qui » : だれですか pose une question. Pour confirmer après ええ, on dit そうです.
+- あの = « Ce …-là » : あの se met devant un nom, jamais devant です. Pour confirmer, on dit そうです.
+= « C'est le parapluie de Yamada ? — Oui, c'est ça. »
+
+# m5-soushite | contexte | 5 | そうして|そうして
+? 朝ご飯を食べました。（　）、学校へ行きました。
++ そうして
+> « Et puis » : on raconte deux actions dans l'ordre, d'abord manger, puis aller à l'école.
+- なぜ = « Pourquoi » : なぜ pose une question, et il faudrait か à la fin. Pour raconter la suite : そうして.
+- どうぞ = « Je vous en prie » : on le dit en offrant quelque chose. Pour raconter la suite, il faut そうして.
+- いくら = « Combien », pour un prix : いくら pose une question. Pour raconter la suite, il faut そうして.
+= J'ai pris mon petit déjeuner. Et puis je suis allé à l'école.
+
+# m5-soko | contexte | 5 | そこ|そこ
+? 「私のめがねはどこですか。」「（　）ですよ。あなたの前です。」
++ そこ
+> « Là, près de vous » : les lunettes sont devant celui qui les cherche, あなたのまえ.
+- あそこ = « Là-bas » : ce serait loin des deux personnes. Les lunettes sont devant celui qui les cherche : そこ.
+- どこ = « Où » : c'est le mot de la question. Pour répondre en montrant un endroit, il faut そこ.
+- だれ = « Qui » : だれ se dit d'une personne. On cherche des lunettes, et on répond par un endroit : そこ.
+= « Où sont mes lunettes ? — Là. Elles sont devant vous. »
+
+# m5-sochira | contexte | 5 | そちら|そちら
+? 「もしもし、（　）の天気はどうですか。」「こちらは雨です。」
++ そちら
+> « Chez vous », en poli : au téléphone, そちら est l'endroit où se trouve l'autre personne.
+- こちら = « Chez moi, ici » : on connaît déjà le temps qu'il fait chez soi. On demande celui de l'autre : そちら.
+- どちら = « Où, lequel » : la question est déjà posée par どうですか. Pour l'endroit où est l'autre, il faut そちら.
+- どなた = « Qui », en poli : on parle du temps d'un endroit, pas d'une personne. Il faut そちら.
+= « Allô, quel temps fait-il chez vous ? — Ici, il pleut. »
+
+# m5-socchi | contexte | 5 | そっち|そっち
+? 「今、駅にいるよ。」「じゃ、今から（　）へ行くね。」
++ そっち
+> « Vers toi » : l'autre est à la gare, et on va le rejoindre là où il est. Familier pour そちら.
+- こっち = « Par ici, vers moi » : on ne va pas vers soi-même. いく veut dire aller vers l'autre : そっち.
+- どっち = « De quel côté » : ce mot pose une question. L'autre a dit où il est, on y va : そっち.
+- だれ = « Qui » : on va vers un endroit, pas vers « qui ». L'endroit où est l'autre, c'est そっち.
+= « Je suis à la gare. — Alors je te rejoins là-bas. »
+
+# m5-sono | contexte | 5 | その|その
+? 「（　）時計、いいですね。」「ありがとう。父にもらいました。」
++ その
+> « Ce …-là, près de vous » : on parle de la montre que porte l'autre personne.
+- それ = « Cela » : それ s'emploie seul, comme それはとけいです. Juste devant le nom とけい, il faut その.
+- どの = « Quel » : どの pose une question. Ici, on fait un compliment sur la montre de l'autre : その.
+- そこ = « Là » : そこ montre un endroit. Juste devant le nom とけい, il faut その.
+= « Elle est belle, votre montre. — Merci. C'est mon père qui me l'a donnée. »
+
+# m5-soba | contexte | 5 | そば|そば
+? 学校の（　）に小さい店があります。近いですから、便利です。
++ そば
+> « À côté » : le magasin est tout près de l'école, ちかい.
+- ころ = « Vers, à l'époque » : ころ parle d'un moment. Pour un endroit tout près, il faut そば.
+- とき = « Moment » : とき dit quand, pas où. Pour un endroit tout près, il faut そば.
+- こえ = « Voix » : on l'entend, ce n'est pas un endroit. Pour un endroit tout près, il faut そば.
+= Il y a un petit magasin à côté de l'école. Comme c'est tout près, c'est pratique.
+
+# m5-sore | contexte | 5 | それ|それ
+? 「（　）は何ですか。」「これですか。辞書です。」
++ それ
+> « Cela » : l'autre répond これ, « ceci ». La chose est donc près de lui, et on la montre avec それ.
+- その = « Ce …-là » : その se met devant un nom, comme そのじしょ. Seul devant は, il faut それ.
+- そこ = « Là » : そこ montre un endroit. On répond « un dictionnaire », donc on montre une chose : それ.
+- だれ = « Qui » : だれ se dit d'une personne, et ne se met pas devant は. Pour montrer une chose : それ.
+= « Qu'est-ce que c'est ? — Ça ? C'est un dictionnaire. »
+
+# m5-sorekara | contexte | 5 | それから|それから
+? はじめに手を洗います。（　）、ご飯を食べます。
++ それから
+> « Ensuite » : はじめに veut dire « d'abord ». On dit donc ce que l'on fait après.
+- でも = « Mais » : でも oppose deux idées. Se laver les mains puis manger, c'est une suite : それから.
+- なぜ = « Pourquoi » : なぜ pose une question. Pour dire ce que l'on fait après, il faut それから.
+- もしもし = « Allô » : on le dit au téléphone. Pour dire ce que l'on fait après, il faut それから.
+= D'abord, je me lave les mains. Ensuite, je mange.
+
+# m5-soredeha | contexte | 5 | それでは|それでは
+? 先生は言いました。「（　）、授業を始めます。」
++ それでは
+> « Eh bien, alors » : それでは annonce que l'on commence quelque chose, ici le cours.
+- しかし = « Cependant » : しかし s'oppose à ce qui vient d'être dit, et rien n'a été dit avant. Pour commencer : それでは.
+- どうも = « Merci » : on le dit pour remercier. Pour annoncer que l'on commence, on dit それでは.
+- いくら = « Combien », pour un prix : いくら pose une question. Pour annoncer que l'on commence, on dit それでは.
+= Le professeur a dit : « Eh bien, commençons le cours. »
+
+# m5-dake | contexte | 5 | だけ|だけ
+? 来た人は、一人（　）でした。ほかの人は来ませんでした。
++ だけ
+> « Seulement » : une personne est venue, et aucune autre, ほかのひとはきませんでした.
+- ずつ = « Chacun, à la fois » : ひとりずつ veut dire « un par un ». Mais une seule personne est venue : だけ.
+- たち = « Marque du pluriel » : たち parle de plusieurs personnes. Une seule est venue : だけ.
+- など = « Et cetera » : など dit qu'il y en a d'autres. Ici, personne d'autre n'est venu : だけ.
+= Une seule personne est venue. Les autres ne sont pas venues.
+
+# m5-takusan | contexte | 5 | 沢山|たくさん
+? 今日は休みですから、公園に人が（　）います。
++ たくさん
+> « Beaucoup » : c'est un jour de congé, et les gens vont au parc. たくさん dit le nombre.
+- とても = « Très » : とても se met devant un adjectif, comme とてもおおい. Devant います, « il y a », il faut たくさん.
+- あまり = « Pas beaucoup » : あまり demande un verbe négatif, いません. Ici, le verbe est います : たくさん.
+- だんだん = « Petit à petit » : だんだん se dit de ce qui change. Pour dire qu'il y a du monde, il faut たくさん.
+= C'est un jour de congé aujourd'hui, il y a beaucoup de monde au parc.
+
+# m5-takushii | contexte | 5 | タクシー|タクシー
+? 電車がもうありませんから、（　）で帰りましょう。
++ タクシー
+> « Taxi » : il n'y a plus de train, on prend un taxi pour rentrer.
+- エレベーター = « Ascenseur » : il monte et descend dans un immeuble. Pour rentrer sans train, on prend タクシー.
+- プール = « Piscine » : on y nage, elle ne ramène pas chez soi. Pour rentrer sans train, on prend タクシー.
+- きっぷ = « Billet » : il sert à prendre le train, et il n'y en a plus. Pour rentrer, on prend タクシー.
+= Il n'y a plus de train, rentrons en taxi.
+
+# m5-tachi | contexte | 5 | たち|たち
+? 私（　）は、三人とも同じ学校の学生です。
++ たち
+> « Marque du pluriel » : さんにん montre qu'il y a trois personnes. わたしたち veut dire « nous ».
+- さん = « Monsieur, madame » : on ne le dit jamais de soi-même. Pour « nous », on dit わたしたち.
+- ずつ = « Chacun, à la fois » : ずつ suit un nombre, comme ひとりずつ. Pour « nous », on dit わたしたち.
+- ころ = « Vers, à l'époque » : ころ parle d'un moment. Pour « nous », on dit わたしたち.
+= Nous sommes tous les trois étudiants dans la même école.
+
+# m5-tate | contexte | 5 | たて|たて
+? 上から下へ、（　）に字を書いてください。
++ たて
+> « Sens vertical » : うえからしたへ veut dire « de haut en bas ». On écrit donc en colonne.
+- よこ = « Sens horizontal » : ce serait de gauche à droite. De haut en bas, うえからしたへ, c'est たて.
+- いろ = « Couleur » : elle ne dit pas dans quel sens écrire. De haut en bas, c'est たて.
+- こえ = « Voix » : on parle avec, elle ne dit pas dans quel sens écrire. De haut en bas, c'est たて.
+= Écrivez les lettres à la verticale, de haut en bas.
+
+# m5-tabako | contexte | 5 | たばこ|たばこ
+? ここで（　）を吸わないでください。
++ たばこ
+> « Cigarette » : すう veut dire « fumer ». On demande de ne pas fumer ici.
+- おちゃ = « Thé » : on dit おちゃをのむ, « boire ». Avec すう, « fumer », il faut たばこ.
+- パン = « Pain » : on dit パンをたべる, « manger ». Avec すう, « fumer », il faut たばこ.
+- しゃしん = « Photo » : on dit しゃしんをとる, « prendre ». Avec すう, « fumer », il faut たばこ.
+= Ne fumez pas ici, s'il vous plaît.
+
+# m5-dare | contexte | 5 | 誰|だれ
+? 「（　）がこのケーキを作りましたか。」「母が作りました。」
++ だれ
+> « Qui » : on répond はは, « ma mère ». La question demande donc une personne.
+- どこ = « Où » : la réponse serait un endroit. Ici, on répond はは, une personne : だれ.
+- いつ = « Quand » : la réponse serait un moment. Ici, on répond はは, une personne : だれ.
+- どれ = « Lequel » : la réponse serait une chose à choisir. Ici, on répond はは, une personne : だれ.
+= « Qui a fait ce gâteau ? — C'est ma mère. »
+
+# m5-dareka | contexte | 5 | 誰か|だれか
+? となりの部屋に（　）いますか。話している声が聞こえます。
++ だれか
+> « Quelqu'un » : on entend une voix qui parle, こえ, donc on se demande s'il y a une personne.
+- だれも = « Personne » : だれも demande un verbe négatif, いません. Avec いますか, il faut だれか.
+- どこか = « Quelque part » : on dit déjà où, となりのへや. On demande s'il y a une personne : だれか.
+- いつか = « Un jour » : いつか parle d'un moment. On demande s'il y a une personne : だれか.
+= Y a-t-il quelqu'un dans la pièce d'à côté ? J'entends une voix qui parle.
+
+# m5-chawan | contexte | 5 | 茶碗|ちゃわん
+? ご飯を（　）に入れて、はしで食べます。
++ ちゃわん
+> « Bol à riz » : au Japon, on sert le riz, ごはん, dans un bol, et on le mange avec des baguettes.
+- コップ = « Verre » : on y met de l'eau pour boire. Le riz se met dans ちゃわん, un bol.
+- はいざら = « Cendrier » : on y met la cendre des cigarettes. Le riz se met dans ちゃわん, un bol.
+- さいふ = « Portefeuille » : on y met son argent. Le riz se met dans ちゃわん, un bol.
+= Je mets le riz dans un bol et je le mange avec des baguettes.
+
+# m5-chotto | contexte | 5 | ちょっと|ちょっと
+? 「砂糖をたくさん入れますか。」「いいえ、（　）だけ入れます。」
++ ちょっと
+> « Un peu » : on répond いいえ, « non », pas beaucoup. ちょっとだけ veut dire « juste un peu ».
+- たくさん = « Beaucoup » : on vient de répondre いいえ, « non », à cette question. On en met donc ちょっと.
+- とても = « Très » : とても se met devant un adjectif, jamais devant だけ. Pour « juste un peu » : ちょっとだけ.
+- あまり = « Pas beaucoup » : あまり demande un verbe négatif, et いれます est positif. Il faut ちょっと.
+= « Vous mettez beaucoup de sucre ? — Non, juste un peu. »
+
+# m5-teepu | contexte | 5 | テープ|テープ
+? 父は、古い（　）で日本の歌を聞きます。
++ テープ
+> « Cassette » : avant, on écoutait la musique sur des cassettes.
+- きって = « Timbre » : on le colle sur une lettre. Pour écouter des chansons, il faut テープ.
+- おさら = « Assiette » : on y met à manger. Pour écouter des chansons, il faut テープ.
+- かびん = « Vase » : on y met des fleurs. Pour écouter des chansons, il faut テープ.
+= Mon père écoute des chansons japonaises sur de vieilles cassettes.
+
+# m5-teepurekoodaa | contexte | 5 | テープレコーダー|テープレコーダー
+? この（　）は古いですが、まだテープを聞くことができます。
++ テープレコーダー
+> « Magnétophone » : c'est l'appareil qui sert à écouter une cassette, テープ.
+- カレンダー = « Calendrier » : on y regarde les jours. Pour écouter テープ, une cassette, il faut テープレコーダー.
+- ストーブ = « Poêle » : il chauffe la pièce. Pour écouter テープ, une cassette, il faut テープレコーダー.
+- れいぞうこ = « Frigo » : il garde la nourriture au froid. Pour écouter テープ, il faut テープレコーダー.
+= Ce magnétophone est vieux, mais on peut encore écouter des cassettes avec.
+
+# m5-teeburu | contexte | 5 | テーブル|テーブル
+? 晩ご飯の時間です。お皿を（　）に並べてください。
++ テーブル
+> « Table » : on y pose les assiettes avant le dîner.
+- ポスト = « Boîte aux lettres » : on y met des lettres. Les assiettes se posent sur テーブル, la table.
+- ポケット = « Poche » : elle est trop petite pour des assiettes. On les pose sur テーブル, la table.
+- まど = « Fenêtre » : on l'ouvre ou on la ferme. Les assiettes se posent sur テーブル, la table.
+= C'est l'heure du dîner. Mettez les assiettes sur la table.
+
+# m5-dekiru | contexte | 5 | できる|できる
+? 妹はテニスが（　）。とても上手です。
++ できます
+> « Savoir faire » : テニスができます veut dire « savoir jouer au tennis ». Elle est même très forte.
+- かかります = « Prendre », pour le temps ou l'argent : かかる se dit d'une durée ou d'un prix. Pour savoir faire : できます.
+- しまります = « Se fermer » : しまる se dit d'une porte ou d'un magasin. Pour savoir faire, on dit できます.
+- すわります = « S'asseoir » : on s'assoit sur une chaise. Pour savoir jouer au tennis, on dit できます.
+= Ma petite sœur sait jouer au tennis. Elle est très forte.
+
+# m5-tesuto | contexte | 5 | テスト|テスト
+? 明日は漢字の（　）ですから、今晩勉強します。
++ テスト
+> « Examen » : on étudie le soir parce qu'il y a un contrôle de kanji le lendemain.
+- パーティー = « Fête » : on n'étudie pas pour une fête. Si on révise les kanji, c'est pour テスト.
+- りょこう = « Voyage » : on prépare ses bagages, on ne révise pas les kanji. Si on étudie, c'est pour テスト.
+- たんじょうび = « Anniversaire » : les kanji n'en ont pas ! Si on étudie le soir, c'est pour テスト.
+= Demain, il y a un contrôle de kanji, alors j'étudie ce soir.
+
+# m5-deha | contexte | 5 | では|では
+? みなさん、来ましたね。（　）、始めましょう。
++ では
+> « Bon, alors » : tout le monde est là, donc on peut commencer. では annonce la suite.
+- でも = « Mais » : でも oppose deux idées. Tout le monde est là, donc on commence : では.
+- なぜ = « Pourquoi » : なぜ pose une question. はじめましょう propose de commencer, il faut では.
+- どれ = « Lequel » : どれ demande de choisir. はじめましょう propose de commencer, il faut では.
+= Tout le monde est là. Bon, commençons.
+
+# m5-depaato | contexte | 5 | デパート|デパート
+? この（　）は大きくて、服も靴も食べ物も売っています。
++ デパート
+> « Grand magasin » : on y vend de tout, des vêtements, des chaussures et à manger.
+- びょういん = « Hôpital » : on y va quand on est malade. Là où l'on vend de tout, c'est デパート.
+- こうえん = « Parc » : on s'y promène. Là où l'on vend de tout, c'est デパート.
+- アパート = « Appartement » : on y habite. Attention, il ressemble à デパート, le grand magasin.
+= Ce grand magasin est immense, on y vend des vêtements, des chaussures et à manger.
+
+# m5-demo | contexte | 5 | でも|でも
+? 昨日はとても疲れていました。（　）、宿題をしました。
++ でも
+> « Mais » : on était très fatigué, et pourtant on a fait ses devoirs. Les deux idées s'opposent.
+- だから = « Donc » : on ne fait pas ses devoirs parce que l'on est fatigué. Les deux idées s'opposent : でも.
+- では = « Bon, alors » : では annonce ce que l'on va commencer. Pour deux idées qui s'opposent, il faut でも.
+- なぜ = « Pourquoi » : なぜ pose une question. Pour deux idées qui s'opposent, il faut でも.
+= Hier, j'étais très fatigué. Mais j'ai fait mes devoirs.
+
+# m5-terebi | contexte | 5 | テレビ|テレビ
+? 夕べ、（　）で外国の映画を見ました。
++ テレビ
+> « Télé » : on y regarde des films, みました.
+- ラジオ = « Radio » : on l'écoute, きく, on n'y regarde rien. Avec みました, « regarder », il faut テレビ.
+- じしょ = « Dictionnaire » : on y cherche des mots. Pour regarder un film, il faut テレビ.
+- ストーブ = « Poêle » : il chauffe la pièce. Pour regarder un film, il faut テレビ.
+= Hier soir, j'ai regardé un film étranger à la télé.
+
+# m5-doa | contexte | 5 | ドア|ドア
+? だれか来ましたよ。（　）を開けてください。
++ ドア
+> « Porte » : quelqu'un arrive, on lui ouvre, あける.
+- つくえ = « Bureau » : c'est un meuble pour écrire, on ne l'ouvre pas à quelqu'un. On ouvre ドア, la porte.
+- いす = « Chaise » : on s'assoit dessus, elle ne s'ouvre pas. Quand quelqu'un arrive, on ouvre ドア.
+- かいだん = « Escalier » : on le monte, il ne s'ouvre pas. Quand quelqu'un arrive, on ouvre ドア.
+= Quelqu'un est arrivé. Ouvrez la porte, s'il vous plaît.
+
+# m5-toire | contexte | 5 | トイレ|トイレ
+? 「（　）はどこですか。」「お手洗いは、階段の横です。」
++ トイレ
+> « Toilettes » : on répond おてあらい, le mot plus poli pour la même chose.
+- えき = « Gare » : on répond おてあらい, « les toilettes ». La question parlait donc de トイレ.
+- でぐち = « Sortie » : on répond おてあらい, « les toilettes ». La question parlait donc de トイレ.
+- しょくどう = « Cantine » : on répond おてあらい, « les toilettes ». La question parlait donc de トイレ.
+= « Où sont les toilettes ? — Elles sont à côté de l'escalier. »
+
+# m5-dou | contexte | 5 | どう|どう
+? 「新しい仕事は（　）ですか。」「おもしろいです。」
++ どう
+> « Comment » : on répond « c'est intéressant ». どうですか demande ce que l'on en pense.
+- だれ = « Qui » : la réponse serait une personne. Ici, on répond « intéressant », un avis : どう.
+- どこ = « Où » : la réponse serait un endroit. Ici, on répond « intéressant », un avis : どう.
+- いくら = « Combien », pour un prix : la réponse serait en yens. Ici, on répond par un avis : どう.
+= « Comment est votre nouveau travail ? — Il est intéressant. »
+
+# m5-douzo | contexte | 5 | どうぞ|どうぞ
+? 「ここに座ってもいいですか。」「はい、（　）。」
++ どうぞ
+> « Je vous en prie » : on demande la permission de s'asseoir, et どうぞ l'accorde poliment.
+- さようなら = « Au revoir » : on le dit en se quittant. Pour accorder une permission, on dit どうぞ.
+- もしもし = « Allô » : on le dit au téléphone. Pour accorder une permission, on dit どうぞ.
+- こんばんは = « Bonsoir » : on le dit en se rencontrant. Pour accorder une permission, on dit どうぞ.
+= « Je peux m'asseoir ici ? — Oui, je vous en prie. »
+
+# m5-doumo | contexte | 5 | どうも|どうも
+? 「このお茶、どうぞ。」「（　）ありがとうございます。」
++ どうも
+> « Vraiment » : どうも rend le merci plus fort. Tout seul, どうも veut dire « merci ».
+- どうぞ = « Je vous en prie » : le dit celui qui offre le thé. Celui qui remercie dit どうも.
+- もしもし = « Allô » : on le dit au téléphone. Devant ありがとう, on met どうも.
+- いくら = « Combien », pour un prix : on nous offre le thé. Devant ありがとう, on met どうも.
+= « Voici du thé, je vous en prie. — Merci beaucoup. »
+
+# m5-doko | contexte | 5 | どこ|どこ
+? 「日曜日、（　）へ行きますか。」「図書館へ行きます。」
++ どこ
+> « Où » : on répond としょかん, « la bibliothèque ». La question demande donc un endroit.
+- だれ = « Qui » : la réponse serait une personne. Ici, on répond としょかん, un endroit : どこ.
+- いつ = « Quand » : la réponse serait un moment. Ici, on répond としょかん, un endroit : どこ.
+- どう = « Comment » : la réponse serait un avis. Ici, on répond としょかん, un endroit : どこ.
+= « Où allez-vous dimanche ? — Je vais à la bibliothèque. »
+
+# m5-dochira | contexte | 5 | どちら|どちら
+? 「お茶とコーヒーと、（　）がいいですか。」「お茶がいいです。」
++ どちら
+> « Lequel des deux » : on fait choisir entre le thé et le café. C'est plus poli que どっち.
+- だれ = « Qui » : だれ se dit d'une personne. Pour choisir entre le thé et le café, il faut どちら.
+- いつ = « Quand » : いつ demande un moment. Pour choisir entre le thé et le café, il faut どちら.
+- どんな = « Quel genre de » : どんな se met devant un nom, jamais devant が. Pour choisir entre deux choses : どちら.
+= « Que préférez-vous, du thé ou du café ? — Je préfère du thé. »
+
+# m5-docchi | contexte | 5 | どっち|どっち
+? 「犬とねこと、（　）が好き。」「ねこが好き。」
++ どっち
+> « Lequel des deux » : on fait choisir entre les chiens et les chats. Familier pour どちら.
+- どう = « Comment » : どう ne se met pas devant が. Pour choisir entre deux choses, il faut どっち.
+- いつ = « Quand » : いつ demande un moment. Pour choisir entre deux choses, il faut どっち.
+- いくら = « Combien », pour un prix : いくら demande un prix. Pour choisir entre deux choses, il faut どっち.
+= « Tu préfères les chiens ou les chats ? — Les chats. »
+
+# m5-totemo | contexte | 5 | とても|とても
+? この問題は（　）難しいです。だれも分かりません。
++ とても
+> « Très » : personne ne comprend, donc la question est très difficile.
+- あまり = « Pas beaucoup » : あまり demande un négatif, むずかしくない. Personne ne comprend, donc とても.
+- ゆっくり = « Lentement » : ゆっくり dit comment on fait une action, comme marcher. Devant un adjectif, il faut とても.
+- まっすぐ = « Tout droit » : まっすぐ dit par où l'on va. Devant un adjectif, il faut とても.
+= Cette question est très difficile. Personne ne comprend.
+
+# m5-donata | contexte | 5 | どなた|どなた
+? 「失礼ですが、（　）ですか。」「田中です。」
++ どなた
+> « Qui », en poli : on répond par un nom, たなか. どなた est plus poli que だれ.
+- どれ = « Lequel » : la réponse serait une chose à choisir. Ici, on répond par un nom de personne : どなた.
+- いつ = « Quand » : la réponse serait un moment. Ici, on répond par un nom de personne : どなた.
+- いくら = « Combien », pour un prix : la réponse serait en yens. Ici, on répond par un nom de personne : どなた.
+= « Excusez-moi, qui êtes-vous ? — Je suis Tanaka. »
+
+# m5-tonari | contexte | 5 | 隣|となり
+? 「本屋はどこですか。」「銀行の（　）です。銀行のすぐ横にありますよ。」
++ となり
+> « Juste à côté » : la librairie est すぐよこ, « juste à côté », de la banque.
+- なか = « Dedans » : la librairie serait dans la banque. Elle est すぐよこ, juste à côté : となり.
+- うえ = « Au-dessus » : la librairie serait sur la banque. Elle est すぐよこ, juste à côté : となり.
+- した = « En dessous » : la librairie serait sous la banque. Elle est すぐよこ, juste à côté : となり.
+= « Où est la librairie ? — À côté de la banque. Elle est juste à côté. »
+
+# m5-dono | contexte | 5 | どの|どの
+? 「（　）かばんを買いますか。」「あの黒いかばんを買います。」
++ どの
+> « Quel » : on choisit un sac parmi plusieurs, et どの se met juste devant le nom.
+- どれ = « Lequel » : どれ s'emploie seul, comme どれをかいますか. Juste devant le nom かばん, il faut どの.
+- どこ = « Où » : devant un nom, il faudrait どこの. Et on répond « le noir », donc on choisit un sac : どの.
+- だれ = « Qui » : devant un nom, il faudrait だれの. Et on répond « le noir », donc on choisit un sac : どの.
+= « Quel sac achetez-vous ? — J'achète ce sac noir là-bas. »
+
+# m5-toriniku | contexte | 5 | 鶏肉|とりにく
+? 「これは牛の肉ですか。」「いいえ、にわとりの肉です。（　）ですよ。」
++ とりにく
+> « Viande de poulet » : にわとり est une poule. とり veut dire « oiseau », et にく « viande ».
+- ぎゅうにく = « Viande de bœuf » : on vient de répondre いいえ, « non ». C'est de la poule, donc とりにく.
+- ぶたにく = « Viande de porc » : ぶた est un cochon. Ici, c'est de la poule, donc とりにく.
+- さかな = « Poisson » : ce n'est pas de la viande. Ici, c'est de la poule, donc とりにく.
+= « C'est de la viande de bœuf ? — Non, de poule. C'est du poulet. »
+
+# m5-toru | contexte | 5 | 撮る|とる
+? きれいな花ですね。写真を（　）もいいですか。
++ とって
+> « Prendre », une photo : on dit しゃしんをとる. On demande si on a le droit.
+- のんで = « Boire » : のむ se dit de l'eau ou d'un médicament. Pour une photo, on dit とって.
+- うたって = « Chanter » : うたう se dit d'une chanson. Pour une photo, on dit とって.
+- およいで = « Nager » : on nage à la piscine. Pour une photo, on dit とって.
+= Quelles belles fleurs ! Je peux prendre une photo ?
+
+# m5-dore | contexte | 5 | どれ|どれ
+? 「この三つの中で、（　）が一番好きですか。」「この赤いのが好きです。」
++ どれ
+> « Lequel » : on choisit une chose parmi trois, みっつ. Entre deux choses, on dirait どちら.
+- どの = « Quel » : どの se met devant un nom, jamais devant が. Tout seul, il faut どれ.
+- だれ = « Qui » : だれ se dit d'une personne, et みっつ compte des choses. Il faut どれ.
+- いつ = « Quand » : la réponse serait un moment. On choisit une chose parmi trois : どれ.
+= « Parmi ces trois-là, lequel préférez-vous ? — J'aime le rouge. »
+
+# m5-donna | contexte | 5 | どんな|どんな
+? 「山田さんは（　）人ですか。」「おもしろくて、親切な人です。」
++ どんな
+> « Quel genre de » : on répond « drôle et gentil ». La question demande comment est la personne.
+- どれ = « Lequel » : どれ s'emploie seul, jamais devant un nom. Devant ひと, pour demander comment est la personne : どんな.
+- どう = « Comment » : どう se met devant ですか, pas devant un nom. Devant ひと, il faut どんな.
+- いつ = « Quand » : la réponse serait un moment. On répond « drôle et gentil » : どんな.
+= « Quel genre de personne est Yamada ? — C'est quelqu'un de drôle et gentil. »
+
+# m5-nai | contexte | 5 | ない|ない
+? 今日は時間が（　）から、明日行きます。
++ ない
+> « Ne pas avoir » : on n'a pas le temps aujourd'hui, donc on ira demain.
+- いない = « Ne pas être là », pour les personnes : じかん, le temps, est une chose. Il faut ない.
+- ある = « Avoir » : si on avait le temps, on irait aujourd'hui. On ira demain, donc ない.
+- あかるい = « Clair, lumineux » : あかるい se dit d'une pièce. On ira demain faute de temps : ない.
+= Je n'ai pas le temps aujourd'hui, alors j'irai demain.
+
+# m5-naifu | contexte | 5 | ナイフ|ナイフ
+? この（　）で、りんごを二つに切ってください。
++ ナイフ
+> « Couteau » : on demande de couper une pomme, きる, et c'est avec lui que l'on coupe.
+- コップ = « Verre » : on boit dedans, il ne coupe pas. Pour couper une pomme, il faut ナイフ.
+- おさら = « Assiette » : on y pose la pomme, elle ne coupe pas. Pour couper, il faut ナイフ.
+- えんぴつ = « Crayon » : on écrit avec, il ne coupe pas. Pour couper une pomme, il faut ナイフ.
+= Coupez la pomme en deux avec ce couteau.
+
+# m5-naze | contexte | 5 | なぜ|なぜ
+? 「（　）昨日来ませんでしたか。」「病気でしたから。」
++ なぜ
+> « Pourquoi » : on répond avec から, « parce que ». La question demande donc une raison.
+- だれ = « Qui » : la réponse serait une personne, et il faudrait だれが. On répond par une raison : なぜ.
+- どこ = « Où » : la réponse serait un endroit. On répond par une raison, avec から : なぜ.
+- いくつ = « Combien » : la réponse serait un nombre. On répond par une raison, avec から : なぜ.
+= « Pourquoi n'êtes-vous pas venu hier ? — Parce que j'étais malade. »
+
+# m5-nado | contexte | 5 | など|など
+? 机の上に、本やノート（　）があります。
++ など
+> « Et cetera » : avec や, on ne cite que quelques choses. など ajoute « et d'autres choses ».
+- たち = « Marque du pluriel » : たち se met après des personnes, comme がくせいたち. Après des choses et や, on met など.
+- さん = « Monsieur, madame » : さん se met après un nom de personne. Après des choses et や, on met など.
+- ずつ = « Chacun, à la fois » : ずつ suit un nombre, comme ひとつずつ. Après des choses et や, on met など.
+= Sur le bureau, il y a des livres, des cahiers, etc.
+
+# m5-naru | contexte | 5 | なる|なる
+? もう春ですね。天気が暖かく（　）。
++ なりました
+> « Devenir » : au printemps, il fait plus chaud qu'avant. あたたかくなる veut dire « se réchauffer ».
+- ふりました = « Tomber », pour la pluie ou la neige : il faudrait あめがふる. Après あたたかく, on met なりました.
+- のりました = « Monter », dans un véhicule : のる se dit d'un train ou d'un vélo. Après あたたかく, on met なりました.
+- おきました = « Se lever » : une personne se lève, pas le temps qu'il fait. Après あたたかく, on met なりました.
+= C'est déjà le printemps. Il fait plus doux.
+
+# m5-nyuusu | contexte | 5 | ニュース|ニュース
+? 毎朝、新聞で外国の（　）を読みます。
++ ニュース
+> « Informations » : on les lit dans le journal, しんぶん.
+- カレンダー = « Calendrier » : on y regarde les jours. Dans le journal, on lit ニュース.
+- きっぷ = « Billet » : on l'achète pour prendre le train. Dans le journal, on lit ニュース.
+- ラジオ = « Radio » : on l'écoute, on ne la lit pas. Dans le journal, on lit ニュース.
+= Chaque matin, je lis les nouvelles de l'étranger dans le journal.
+
+# m5-nekutai | contexte | 5 | ネクタイ|ネクタイ
+? 父に青い（　）をあげました。父は毎日締めています。
++ ネクタイ
+> « Cravate » : しめる se dit d'une cravate, et le père la porte tous les jours.
+- くつした = « Chaussettes » : pour les pieds, on dit はく. Avec しめています, il faut ネクタイ.
+- ぼうし = « Chapeau » : pour la tête, on dit かぶる. Avec しめています, il faut ネクタイ.
+- めがね = « Lunettes » : on dit かける. Avec しめています, il faut ネクタイ.
+= J'ai offert une cravate bleue à mon père. Il la porte tous les jours.
+
+# m5-nooto | contexte | 5 | ノート|ノート
+? 授業のとき、先生の話を（　）に書きます。
++ ノート
+> « Cahier » : en cours, on y écrit ce que dit le professeur.
+- コップ = « Verre » : on boit dedans, on n'y écrit pas. En cours, on écrit dans ノート.
+- ポスト = « Boîte aux lettres » : on y met des lettres, on n'y écrit pas. En cours, on écrit dans ノート.
+- とけい = « Montre, horloge » : on y lit l'heure, on n'y écrit pas. En cours, on écrit dans ノート.
+= En cours, j'écris dans mon cahier ce que dit le professeur.
+
+# m5-paatii | contexte | 5 | パーティー|パーティー
+? 明日は妹の誕生日ですから、うちで（　）をします。
++ パーティー
+> « Fête » : c'est l'anniversaire de la petite sœur, on le fête à la maison.
+- テーブル = « Table » : c'est un meuble, on ne « fait » pas une table pour un anniversaire. On fait パーティー.
+- てんき = « Temps qu'il fait » : personne ne le décide. Pour un anniversaire, on fait パーティー.
+- くだもの = « Fruit » : on le mange, on ne dit pas くだものをする. Pour un anniversaire, on fait パーティー.
+= Demain, c'est l'anniversaire de ma petite sœur, alors nous faisons une fête à la maison.
+
+# m5-hai | contexte | 5 | はい|はい
+? 「これはあなたの本ですか。」「（　）、私の本です。」
++ はい
+> « Oui » : la suite dit わたしのほんです, « c'est mon livre ». La réponse est donc oui.
+- いいえ = « Non » : la suite dit わたしのほんです, « c'est mon livre ». La réponse est donc はい.
+- もしもし = « Allô » : on le dit au téléphone. Pour répondre oui, on dit はい.
+- さようなら = « Au revoir » : on le dit en se quittant. Pour répondre oui, on dit はい.
+= « C'est votre livre ? — Oui, c'est mon livre. »
+
+# m5-basu | contexte | 5 | バス|バス
+? 次の（　）は何時に来ますか。もう一時間待っています。
++ バス
+> « Bus » : on l'attend depuis une heure, et on demande quand il arrive, きます.
+- えき = « Gare » : elle ne bouge pas, c'est nous qui y allons. Ce que l'on attend et qui arrive : バス.
+- みち = « Chemin » : il ne bouge pas, on le suit. Ce que l'on attend et qui arrive : バス.
+- まち = « Ville » : elle ne bouge pas, on y va. Ce que l'on attend et qui arrive : バス.
+= À quelle heure arrive le prochain bus ? J'attends depuis déjà une heure.
+
+# m5-bataa | contexte | 5 | バター|バター
+? 朝は、パンに（　）をつけて食べます。
++ バター
+> « Beurre » : on en met sur le pain, パン, le matin.
+- せっけん = « Savon » : il sert à se laver, il ne se mange pas ! Sur le pain, on met バター.
+- たばこ = « Cigarette » : on la fume, on ne la mange pas. Sur le pain, on met バター.
+- きって = « Timbre » : on le colle sur une lettre. Sur le pain, on met バター.
+= Le matin, je mange du pain avec du beurre.
+
+# m5-pan | contexte | 5 | パン|パン
+? 朝は、（　）にバターをつけて食べます。
++ パン
+> « Pain » : on y met du beurre, バター, et on le mange le matin.
+- おちゃ = « Thé » : il se boit, のむ, il ne se mange pas. On met du beurre sur パン.
+- しんぶん = « Journal » : on le lit le matin, on ne le mange pas. On met du beurre sur パン.
+- ちゃわん = « Bol » : on mange dedans, on ne le mange pas. On met du beurre sur パン.
+= Le matin, je mange du pain avec du beurre dessus.
+
+# m5-hankachi | contexte | 5 | ハンカチ|ハンカチ
+? 手を洗いましたか。じゃ、この（　）を使ってください。
++ ハンカチ
+> « Mouchoir » : au Japon, on a souvent un mouchoir en tissu sur soi pour s'essuyer les mains.
+- はがき = « Carte postale » : on écrit dessus et on l'envoie. Pour s'essuyer les mains, on utilise ハンカチ.
+- おさら = « Assiette » : on y met à manger. Pour s'essuyer les mains, on utilise ハンカチ.
+- はいざら = « Cendrier » : on y met la cendre des cigarettes. Pour s'essuyer les mains, on utilise ハンカチ.
+= Vous vous êtes lavé les mains ? Alors, prenez ce mouchoir.
+
+# m5-hiku | contexte | 5 | 弾く|ひく
+? 姉は、毎晩ピアノを（　）。とても上手です。
++ ひきます
+> « Jouer », du piano ou de la guitare : on dit ピアノをひく.
+- うたいます = « Chanter » : うたう se dit d'une chanson, pas d'un piano. On dit ピアノをひきます.
+- ふきます = « Souffler » : ふく se dit du vent. Un piano se joue avec les doigts : ひきます.
+- すいます = « Fumer » : すう se dit d'une cigarette, pas d'un piano. On dit ピアノをひきます.
+= Ma grande sœur joue du piano tous les soirs. Elle joue très bien.
+
+# m5-hima | contexte | 5 | 暇|ひま
+? 明日は仕事がありませんから、（　）です。どこかへ行きませんか。
++ ひま
+> « Libre » : on n'a pas de travail demain, donc on a du temps pour sortir.
+- いそがしい = « Occupé » : c'est le contraire. Sans travail, on a du temps, on est ひま.
+- びょうき = « Malade » : on n'inviterait pas quelqu'un à sortir. Sans travail, on a du temps, on est ひま.
+- たいへん = « Difficile, dur » : une journée sans travail n'est pas dure. On a du temps, on est ひま.
+= Je ne travaille pas demain, alors je suis libre. On va quelque part ?
+
+# m5-hiragana | contexte | 5 | 平仮名|ひらがな
+? 「あいうえお」は、（　）です。「アイウエオ」は、かたかなです。
++ ひらがな
+> « Hiragana » : ce sont les signes ronds, comme あいうえお. Les signes droits, アイウエオ, sont les katakana.
+- かんじ = « Kanji » : ce sont les signes venus de Chine, comme 山. あいうえお, ce sont des ひらがな.
+- えいご = « Anglais » : il s'écrit avec notre alphabet. あいうえお, ce sont des ひらがな.
+- ばんごう = « Numéro » : il s'écrit avec des chiffres. あいうえお, ce sont des ひらがな.
+= « A, i, u, e, o » en signes ronds, ce sont des hiragana. En signes droits, ce sont des katakana.
+
+# m5-firumu | contexte | 5 | フィルム|フィルム
+? このカメラは古いですから、（　）を入れて写真を撮ります。
++ フィルム
+> « Pellicule » : un vieil appareil photo ne marche pas sans elle.
+- きって = « Timbre » : on le colle sur une lettre. Dans un vieil appareil photo, on met フィルム.
+- さとう = « Sucre » : on le met dans le café. Dans un vieil appareil photo, on met フィルム.
+- テープ = « Cassette » : elle sert à écouter de la musique. Pour faire des photos, on met フィルム.
+= Cet appareil est vieux, on prend des photos en y mettant une pellicule.
+
+# m5-fooku | contexte | 5 | フォーク|フォーク
+? レストランで、ナイフと（　）で肉を食べました。
++ フォーク
+> « Fourchette » : on s'en sert avec un couteau, ナイフ, pour manger la viande.
+- コップ = « Verre » : il sert à boire. Avec ナイフ, le couteau, on prend フォーク.
+- はいざら = « Cendrier » : on y met la cendre des cigarettes. Avec ナイフ, le couteau, on prend フォーク.
+- ボタン = « Bouton » : il ferme une chemise. Avec ナイフ, le couteau, on prend フォーク.
+= Au restaurant, j'ai mangé de la viande avec un couteau et une fourchette.
+
+# m5-butaniku | contexte | 5 | 豚肉|ぶたにく
+? 「これは牛の肉ですか。」「いいえ、ぶたの肉です。（　）ですよ。」
++ ぶたにく
+> « Viande de porc » : ぶた est un cochon, et にく veut dire « viande ».
+- ぎゅうにく = « Viande de bœuf » : on vient de répondre いいえ, « non ». C'est du cochon, donc ぶたにく.
+- とりにく = « Viande de poulet » : とり veut dire « oiseau ». Ici, c'est du cochon, donc ぶたにく.
+- さかな = « Poisson » : ce n'est pas de la viande. Ici, c'est du cochon, donc ぶたにく.
+= « C'est de la viande de bœuf ? — Non, de cochon. C'est du porc. »
+
+# m5-peeji | contexte | 5 | ページ|ページ
+? みなさん、本の三十五（　）を見てください。
++ ページ
+> « Page » : on ouvre le livre à la page 35.
+- さつ = « Compteur des livres » : ce serait trente-cinq livres. Dans un livre, on regarde une page : ページ.
+- さい = « An », pour l'âge : un livre n'a pas un âge que l'on regarde. Il faut ページ, la page.
+- グラム = « Gramme » : グラム dit un poids. Dans un livre, on regarde une page : ページ.
+= Regardez tous la page 35 du livre.
+
+# m5-beddo | contexte | 5 | ベッド|ベッド
+? もう遅いですね。（　）に入って、寝ましょう。
++ ベッド
+> « Lit » : il est tard, et on va dormir, ねましょう.
+- プール = « Piscine » : on y entre pour nager, on n'y dort pas. Pour dormir, il faut ベッド.
+- れいぞうこ = « Frigo » : il y fait froid, on y met la nourriture. Pour dormir, il faut ベッド.
+- ペット = « Animal de compagnie » : il ressemble à ベッド, mais on n'entre pas dedans. Pour dormir : ベッド.
+= Il est déjà tard. Allons au lit et dormons.
+
+# m5-petto | contexte | 5 | ペット|ペット
+? 私の（　）は、白い犬です。名前はシロです。
++ ペット
+> « Animal de compagnie » : c'est un chien blanc qui s'appelle Shiro, « blanc ».
+- ベッド = « Lit » : il ressemble à ペット, mais un lit n'est pas un chien. Il faut ペット.
+- ポケット = « Poche » : on y met les mains, ce n'est pas un chien. Il faut ペット.
+- せんせい = « Professeur » : c'est une personne, pas un chien ! Il faut ペット.
+= Mon animal de compagnie est un chien blanc. Il s'appelle Shiro.
+
+# m5-pen | contexte | 5 | ペン|ペン
+? ここに名前を書きますから、（　）を貸してください。
++ ペン
+> « Stylo » : on en a besoin pour écrire son nom.
+- はいざら = « Cendrier » : on y met la cendre des cigarettes. Pour écrire, il faut ペン.
+- フォーク = « Fourchette » : elle sert à manger. Pour écrire, il faut ペン.
+- せっけん = « Savon » : il sert à se laver. Pour écrire, il faut ペン.
+= Je vais écrire mon nom ici, prêtez-moi un stylo.
+
+# m5-boorupen | contexte | 5 | ボールペン|ボールペン
+? （　）で書いた字は、消すことができません。
++ ボールペン
+> « Stylo à bille » : ce que l'on écrit avec ne s'efface pas.
+- えんぴつ = « Crayon » : ce que l'on écrit avec s'efface. Ici, on ne peut pas effacer, donc ボールペン.
+- せっけん = « Savon » : il sert à se laver, pas à écrire. Pour écrire sans pouvoir effacer : ボールペン.
+- はし = « Baguettes » : elles servent à manger, pas à écrire. Pour écrire sans pouvoir effacer : ボールペン.
+= Les lettres écrites au stylo à bille ne peuvent pas s'effacer.
+
+# m5-hoka | contexte | 5 | 外|ほか
+? この服は小さいです。（　）の服を見せてください。
++ ほか
+> « Autre » : ce vêtement est trop petit, on en demande un autre.
+- いつ = « Quand » : いつ pose une question, et みせてください est une demande. Pour un autre vêtement : ほかの.
+- だれ = « Qui » : だれ pose une question, et みせてください est une demande. Pour un autre vêtement : ほかの.
+- いくら = « Combien » : いくら pose une question, et みせてください est une demande. Pour un autre vêtement : ほかの.
+= Ce vêtement est petit. Montrez-m'en un autre, s'il vous plaît.
+
+# m5-posuto | contexte | 5 | ポスト|ポスト
+? この手紙を（　）に入れてください。
++ ポスト
+> « Boîte aux lettres » : on y met une lettre, てがみ, pour l'envoyer.
+- コップ = « Verre » : on y met de l'eau pour boire. Une lettre va dans ポスト.
+- れいぞうこ = « Frigo » : on y met de la nourriture. Une lettre va dans ポスト.
+- はいざら = « Cendrier » : on y met la cendre des cigarettes. Une lettre va dans ポスト.
+= Mettez cette lettre dans la boîte aux lettres, s'il vous plaît.
+
+# m5-botan | contexte | 5 | ボタン|ボタン
+? エレベーターに乗って、五階の（　）を押しました。
++ ボタン
+> « Bouton » : dans un ascenseur, on appuie dessus, おす, pour choisir l'étage.
+- きっぷ = « Billet » : on l'achète pour prendre le train. Dans l'ascenseur, on appuie sur ボタン.
+- かいだん = « Escalier » : on le monte à pied, on n'appuie pas dessus. Dans l'ascenseur, on appuie sur ボタン.
+- まど = « Fenêtre » : on l'ouvre, et elle ne fait pas monter. Dans l'ascenseur, on appuie sur ボタン.
+= J'ai pris l'ascenseur et j'ai appuyé sur le bouton du cinquième étage.
+
+# m5-hoteru | contexte | 5 | ホテル|ホテル
+? 旅行のとき、海の近くの（　）に泊まりました。
++ ホテル
+> « Hôtel » : とまる veut dire « passer la nuit », ici pendant un voyage.
+- ぎんこう = « Banque » : on y va pour son argent, on n'y dort pas. Avec とまる, il faut ホテル.
+- ゆうびんきょく = « Poste » : on y envoie des lettres, on n'y dort pas. Avec とまる, il faut ホテル.
+- デパート = « Grand magasin » : on y fait ses courses, on n'y dort pas. Avec とまる, il faut ホテル.
+= Pendant le voyage, j'ai dormi dans un hôtel près de la mer.
+
+# m5-hondana | contexte | 5 | 本棚|ほんだな
+? 読んだ本は、（　）に入れてください。
++ ほんだな
+> « Bibliothèque », le meuble : on y range les livres que l'on a lus.
+- れいぞうこ = « Frigo » : on y met la nourriture. Les livres se rangent dans ほんだな.
+- はいざら = « Cendrier » : on y met la cendre des cigarettes. Les livres se rangent dans ほんだな.
+- さいふ = « Portefeuille » : il est trop petit, on y met son argent. Les livres se rangent dans ほんだな.
+= Rangez les livres que vous avez lus dans la bibliothèque.
+
+# m5-mazui | contexte | 5 | まずい|まずい
+? この料理は（　）ですね。もう食べたくないです。
++ まずい
+> « Mauvais », pour le goût : on ne veut plus en manger, たべたくない.
+- おいしい = « Bon » : on voudrait en reprendre. Ici, on ne veut plus en manger, donc まずい.
+- わかい = « Jeune » : わかい se dit d'une personne, pas d'un plat. On ne veut plus en manger : まずい.
+- あかるい = « Clair, lumineux » : あかるい se dit d'une pièce, pas d'un plat. On ne veut plus en manger : まずい.
+= Ce plat n'est pas bon. Je n'ai plus envie d'en manger.
+
+# m5-macchi | contexte | 5 | マッチ|マッチ
+? （　）で火をつけます。
++ マッチ
+> « Allumette » : on allume le feu avec, ひをつける.
+- スプーン = « Cuillère » : elle sert à manger. Pour allumer un feu, il faut マッチ.
+- ハンカチ = « Mouchoir » : on s'essuie avec. Pour allumer un feu, il faut マッチ.
+- かぎ = « Clé » : elle ouvre et ferme une porte. Pour allumer un feu, il faut マッチ.
+= J'allume le feu avec une allumette.
+
+# m5-minna | contexte | 5 | みんな|みんな
+? 父も母も妹も元気です。家族は（　）元気です。
++ みんな
+> « Tout le monde » : le père, la mère et la petite sœur vont bien, donc toute la famille.
+- だれも = « Personne » : だれも demande un négatif. Ici, tous vont bien, げんきです : みんな.
+- だれ = « Qui » : だれ pose une question. Ici, on dit que tous vont bien : みんな.
+- どれ = « Lequel » : どれ fait choisir une chose. Ici, on parle de toute la famille : みんな.
+= Mon père, ma mère et ma petite sœur vont bien. Toute la famille va bien.
+
+# m5-meetoru | contexte | 5 | メートル|メートル
+? 駅はすぐそこです。ここから二百（　）ぐらいです。
++ メートル
+> « Mètre » : on dit à quelle distance est la gare. Elle est toute proche, すぐそこ.
+- グラム = « Gramme » : グラム dit un poids, comme celui de la viande. Pour une distance : メートル.
+- ページ = « Page » : ページ compte les pages d'un livre. Pour une distance : メートル.
+- さつ = « Compteur des livres » : さつ compte des livres ou des cahiers. Pour une distance : メートル.
+= La gare est tout près. C'est à environ deux cents mètres d'ici.
+
+# m5-moshimoshi | contexte | 5 | もしもし|もしもし
+? 電話で、「（　）、山田さんですか。」と言いました。
++ もしもし
+> « Allô » : on parle au téléphone, でんわ, et c'est le premier mot que l'on dit.
+- さようなら = « Au revoir » : on le dit pour finir. Pour commencer au téléphone, on dit もしもし.
+- おやすみなさい = « Bonne nuit » : on le dit avant de dormir. Pour commencer au téléphone, on dit もしもし.
+- いただきます = « Bon appétit », dit par celui qui mange : pour commencer au téléphone, on dit もしもし.
+= Au téléphone, j'ai dit : « Allô, monsieur Yamada ? »
+
+# m5-yaru | contexte | 5 | やる|やる
+? 弟は、晩ご飯の後で宿題を（　）。
++ やります
+> « Faire » : しゅくだいをやる veut dire « faire ses devoirs ». C'est plus familier que する.
+- かぶります = « Mettre sur la tête » : かぶる se dit d'un chapeau. Pour des devoirs, on dit やります.
+- のります = « Monter », dans un véhicule : のる se dit d'un train ou d'un vélo. Pour des devoirs, on dit やります.
+- あびます = « Prendre », une douche : あびる se dit d'une douche. Pour des devoirs, on dit やります.
+= Mon petit frère fait ses devoirs après le dîner.
+
+# m5-yukkurito | contexte | 5 | ゆっくりと|ゆっくりと
+? まだ時間がありますから、（　）歩きましょう。
++ ゆっくりと
+> « Lentement » : on a encore du temps, donc on n'a pas besoin de se dépêcher.
+- とても = « Très » : とても se met devant un adjectif, pas devant あるく. Pour dire comment marcher : ゆっくりと.
+- あまり = « Pas beaucoup » : あまり demande un verbe négatif, et あるきましょう est positif. Il faut ゆっくりと.
+- だれも = « Personne » : だれも demande un verbe négatif. Pour dire comment marcher, il faut ゆっくりと.
+= Nous avons encore du temps, marchons tranquillement.
+
+# m5-yoku | contexte | 5 | よく|よく
+? 兄は本が好きで、（　）図書館へ行きます。
++ よく
+> « Souvent » : il aime les livres, donc il va souvent à la bibliothèque.
+- あまり = « Pas beaucoup » : あまり demande un verbe négatif, いきません. Avec いきます, il faut よく.
+- ぜんぜん = « Pas du tout » : ぜんぜん demande un verbe négatif, いきません. Avec いきます, il faut よく.
+- とても = « Très » : とても se met devant un adjectif, pas devant いきます. Pour « souvent », on dit よく.
+= Mon grand frère aime les livres, il va souvent à la bibliothèque.
+
+# m5-rajio | contexte | 5 | ラジオ|ラジオ
+? 車の中で、（　）の音楽を聞きます。
++ ラジオ
+> « Radio » : on l'écoute en voiture, ききます.
+- しんぶん = « Journal » : on le lit, il ne joue pas de musique. Pour écouter en voiture, il faut ラジオ.
+- しゃしん = « Photo » : on la regarde, elle ne joue pas de musique. Pour écouter en voiture, il faut ラジオ.
+- カレンダー = « Calendrier » : on y regarde les jours. Pour écouter en voiture, il faut ラジオ.
+= Dans la voiture, j'écoute la musique à la radio.
+
+# m5-rajikase | contexte | 5 | ラジカセ|ラジカセ
+? この（　）で、ラジオもテープも聞くことができます。
++ ラジカセ
+> « Radio-cassette » : on écoute avec lui la radio, ラジオ, et les cassettes, テープ.
+- カメラ = « Appareil photo » : il prend des photos, il ne joue pas de musique. Il faut ラジカセ.
+- とけい = « Montre, horloge » : elle donne l'heure, elle ne joue pas de cassettes. Il faut ラジカセ.
+- ストーブ = « Poêle » : il chauffe la pièce, il ne joue pas de cassettes. Il faut ラジカセ.
+= Avec ce radio-cassette, on peut écouter la radio et aussi des cassettes.
+
+# m5-rippa | contexte | 5 | りっぱ|りっぱ
+? 大きくて（　）な建物ですね。有名な大学ですか。
++ りっぱ
+> « Splendide » : on admire un grand bâtiment, おおきい, qui fait penser à une université célèbre.
+- ひま = « Libre » : ひま se dit d'une personne qui a du temps. Un bâtiment que l'on admire est りっぱ.
+- じょうず = « Doué » : じょうず se dit d'une personne qui fait bien quelque chose. Un bâtiment est りっぱ.
+- げんき = « En forme » : げんき se dit d'une personne ou d'un animal. Un bâtiment est りっぱ.
+= Quel grand et splendide bâtiment ! C'est une université célèbre ?
+
+# m5-rekoodo | contexte | 5 | レコード|レコード
+? 父は、古い音楽の（　）をたくさん持っています。毎晩聞いています。
++ レコード
+> « Disque » : on y écoute de la musique ancienne. レコード est un grand disque noir.
+- きって = « Timbre » : on peut en avoir beaucoup, mais on ne les écoute pas. Pour la musique : レコード.
+- ネクタイ = « Cravate » : on la porte, on ne l'écoute pas. Pour la musique, il faut レコード.
+- おさら = « Assiette » : elle est ronde aussi, mais on ne l'écoute pas. Pour la musique : レコード.
+= Mon père a beaucoup de disques de musique ancienne. Il en écoute tous les soirs.
+
+# m5-resutoran | contexte | 5 | レストラン|レストラン
+? 昨日は、家族と駅前の（　）で晩ご飯を食べました。
++ レストラン
+> « Restaurant » : on y a dîné en famille.
+- ゆうびんきょく = « Poste » : on y envoie des lettres, on n'y dîne pas. Pour dîner dehors, on va au レストラン.
+- エレベーター = « Ascenseur » : on le prend pour monter, on n'y dîne pas. Pour dîner dehors, on va au レストラン.
+- びょういん = « Hôpital » : on y va quand on est malade. Pour dîner dehors, on va au レストラン.
+= Hier, j'ai dîné en famille dans un restaurant devant la gare.
+
+# m5-waishatsu | contexte | 5 | ワイシャツ|ワイシャツ
+? 父は、会社へ白い（　）を着て行きます。いつもネクタイもします。
++ ワイシャツ
+> « Chemise », pour le travail : elle se porte avec une cravate, ネクタイ, et on dit きる.
+- くつした = « Chaussettes » : pour les pieds, on dit はく, pas きる. Avec きて, il faut ワイシャツ.
+- ズボン = « Pantalon » : pour les jambes, on dit はく, pas きる. Avec きて, il faut ワイシャツ.
+- ぼうし = « Chapeau » : pour la tête, on dit かぶる, pas きる. Avec きて, il faut ワイシャツ.
+= Mon père va au bureau en chemise blanche. Il met aussi toujours une cravate.
+
+# m5-watakushi | contexte | 5 | 私|わたくし
+? はじめまして。（　）は、田中と申します。
++ わたくし
+> « Je », très poli : on se présente avec もうします, un verbe très poli aussi.
+- あなた = « Vous » : on ne donne pas le nom de l'autre à sa place. On se présente soi-même : わたくし.
+- だれ = « Qui » : だれ pose une question, et ne se met pas devant は. Pour se présenter : わたくし.
+- みなさん = « Vous tous » : もうします ne se dit que de soi. Pour se présenter, on dit わたくし.
+= Enchanté. Je m'appelle Tanaka.
+
+# m5-sumimasen | contexte | 5 | すみません|すみません
+? 道が分かりません。近くの人に「（　）、駅へ行きたいのですが。」と言いました。
++ すみません
+> « Excusez-moi » : on le dit pour parler à une personne que l'on ne connaît pas, ici pour demander son chemin.
+- さようなら = « Au revoir » : on le dit en partant. Pour demander son chemin, on commence par すみません.
+- おやすみなさい = « Bonne nuit » : on le dit avant de dormir. Pour demander son chemin, on commence par すみません.
+- いただきます = « Bon appétit », dit par celui qui mange : pour demander son chemin, on commence par すみません.
+= Je ne connaissais pas le chemin. J'ai dit à quelqu'un près de moi : « Excusez-moi, je voudrais aller à la gare. »
+
+# m5-arigatou | contexte | 5 | ありがとう|ありがとう
+? 誕生日に、友だちからプレゼントをもらいました。「わあ、（　）。」
++ ありがとう
+> « Merci » : on vient de recevoir un cadeau, プレゼント.
+- ごめんなさい = « Pardon » : on le dit pour s'excuser. Quand on reçoit un cadeau, on dit ありがとう.
+- さようなら = « Au revoir » : on le dit en partant. Quand on reçoit un cadeau, on dit ありがとう.
+- もしもし = « Allô » : on le dit au téléphone. Quand on reçoit un cadeau, on dit ありがとう.
+= Pour mon anniversaire, un ami m'a offert un cadeau. « Oh, merci ! »
+
+# m5-gomennasai | contexte | 5 | ごめんなさい|ごめんなさい
+? 友だちの本を無くしました。「（　）。」と言いました。
++ ごめんなさい
+> « Pardon » : on a perdu le livre d'un ami, donc on s'excuse.
+- ありがとう = « Merci » : on ne remercie pas après avoir perdu le livre d'un ami. On s'excuse : ごめんなさい.
+- いただきます = « Bon appétit », dit par celui qui mange : ici, on s'excuse d'avoir perdu un livre. Il faut ごめんなさい.
+- おはよう = « Bonjour », le matin : ici, on s'excuse d'avoir perdu un livre. Il faut ごめんなさい.
+= J'ai perdu le livre d'un ami. Je lui ai dit : « Pardon. »
+
+# m5-konnichiwa | contexte | 5 | こんにちは|こんにちは
+? 昼、道で先生に会いました。「先生、（　）。」
++ こんにちは
+> « Bonjour » : on rencontre son professeur dans la journée, ひる.
+- おやすみなさい = « Bonne nuit » : on le dit avant de dormir. Dans la journée, on salue avec こんにちは.
+- いただきます = « Bon appétit », dit par celui qui mange : ici, on rencontre son professeur dans la rue. On dit こんにちは.
+- もしもし = « Allô » : on le dit au téléphone. Ici, on rencontre son professeur dans la rue : こんにちは.
+= Dans la journée, j'ai rencontré mon professeur dans la rue. « Bonjour, professeur. »
+
+# m3-katsuyaku | contexte | 3 | 活躍|かつやく
+? 彼女は今、海外のチームで（　）している有名な選手だ。
++ 活躍
+> « Briller, se distinguer » : 活躍する se dit d'une personne qui obtient de très bons résultats, comme une joueuse célèbre.
+- 発明 = « Invention » : 発明する, c'est créer une machine qui n'existait pas. Une joueuse célèbre, elle, brille dans son équipe : 活躍.
+- 放送 = « Diffusion » : 放送する se dit d'une chaîne qui passe une émission. Une joueuse brille dans son équipe : 活躍.
+- 翻訳 = « Traduction » : 翻訳する, c'est passer un texte dans une autre langue. Une joueuse brille dans son équipe : 活躍.
+= C'est une joueuse célèbre qui brille en ce moment dans une équipe à l'étranger.
+
+# m3-heru-diminuer | contexte | 3 | 減る|へる
+? 子どもの数が（　）、この町の小学校は三校から一校になった。
++ 減って
+> « Diminuer » : il ne reste qu'une école sur trois, parce qu'il y a moins d'enfants.
+- 増えて = « Augmenter » : avec plus d'enfants, on ouvrirait des écoles. Ici, on passe de trois à une : 減って.
+- 慣れて = « S'habituer » : 慣れる se dit d'une personne, pas d'un nombre. Le nombre d'enfants a baissé : 減って.
+- 枯れて = « Faner » : 枯れる se dit d'une plante ou d'un arbre. Le nombre d'enfants a baissé : 減って.
+= Le nombre d'enfants a diminué, et la ville est passée de trois écoles primaires à une seule.
