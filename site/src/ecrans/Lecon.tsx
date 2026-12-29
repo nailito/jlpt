@@ -3,7 +3,7 @@ import { cleGrammaire, cleLire, type Carte } from '../logique/cartes'
 import { prochaineGrammaire } from '../logique/lecon-ratee'
 import { cleLecon, composerCartes, etatsLecons, marquerSues, prochaineLecon, type Lecon as TLecon } from '../logique/lecons'
 import { apresLecon } from '../logique/guide'
-import { repere } from '../logique/reprise'
+import { migrerPlaceGrammaire, PARCOURS_GRAMMAIRE, repere, type Place } from '../logique/reprise'
 import { estLeconGrammaire, marquerSueGrammaire, type ContenuGrammaire, type LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Entree, Mot, PointGrammaire, TypeBloc } from '../logique/types'
 import { pluriel, useAcquis, useApplication, useProgression } from './contexte'
@@ -44,6 +44,9 @@ interface Cours {
   etapes: { cle: string; nom: string }[]
   /** Étapes à refaire seules. */
   libres: string[]
+  /** Ordre actuel des étapes, et comment relire une place gardée avec l'ancien. */
+  parcours?: number
+  migrer?: (place: Place) => Place
   apercu: ReactNode
   appris: ReactNode
   etape: (cle: string, pas: Pas) => ReactNode
@@ -87,8 +90,10 @@ function coursGrammaire(lecon: LeconGrammaire, contenu: ContenuGrammaire, gramma
   return {
     sorte: 'grammaire', id: lecon.id, niveau: lecon.niveau, titre: lecon.titre, typeBloc: 'grammaire',
     compte: pluriel(points.length, 'règle', 'règles'),
-    etapes: [{ cle: 'dialogue', nom: 'Dialogue' }, { cle: 'regles', nom: 'Règles' }, { cle: 'mots', nom: 'Mots utiles' }, { cle: 'exercices', nom: 'Exercices' }],
-    libres: ['dialogue', 'mots', 'exercices'],
+    etapes: [{ cle: 'dialogue', nom: 'Dialogue' }, { cle: 'mots', nom: 'Mots utiles' }, { cle: 'regles', nom: 'Règles' }, { cle: 'exercices', nom: 'Exercices' }],
+    libres: ['dialogue', 'mots', 'regles', 'exercices'],
+    parcours: PARCOURS_GRAMMAIRE,
+    migrer: migrerPlaceGrammaire,
     apercu: (
       <>
         <p>{lecon.situation}</p>
@@ -100,10 +105,11 @@ function coursGrammaire(lecon: LeconGrammaire, contenu: ContenuGrammaire, gramma
     appris: <p className="regles-apprises" lang="ja">{points.map((p) => <span key={p.id}><Japonais>{p.titre}</Japonais></span>)}</p>,
     etape: (cle, pas) => {
       const { suite, position, place, garder, noter } = pas, p = { lecon, contenu, suite, position, place, garder }
+      const noterRegle = noter && ((regle: string, su: boolean, duree: number) => noter(cleGrammaire(regle), 'grammaire', su, duree))
       if (cle === 'dialogue') return <EtapeDialogue {...p} />
-      if (cle === 'regles') return <EtapeRegles {...p} />
+      if (cle === 'regles') return <EtapeRegles {...p} noter={noterRegle} />
       if (cle === 'mots') return <EtapeMots {...p} noter={noterMot(pas)} />
-      return <Exercices {...p} suite={pas.finir} noter={noter && ((regle, su, duree) => noter(cleGrammaire(regle), 'grammaire', su, duree))} />
+      return <Exercices {...p} suite={pas.finir} noter={noterRegle} />
     },
     sues: (cartes, bloc) => marquerSueGrammaire(lecon, cartes, bloc),
     prochaine: (journal, acquis) => prochaineGrammaire(contenu.lecons, journal, acquis),
@@ -143,13 +149,18 @@ function Page({ erreur, pret, reessayer, cours }: { erreur: boolean; pret: boole
   return <Presentation key={cours.id} cours={cours} />
 }
 
+function lirePlace(cours: Cours, repartirDe?: string): Place | undefined {
+  const place = lireToutesPlaces(repartirDe)[cours.id]
+  return place && (cours.migrer?.(place) ?? place)
+}
+
 const nomEtape = (cours: Cours, cle: string) => cours.etapes.find((e) => e.cle === cle)!.nom
 
 function Presentation({ cours }: { cours: Cours }) {
   const { progression, synchroniserMaintenant } = useApplication()
   const { journal, reglages } = useProgression()
   const etat = etatsLecons(journal).get(cours.id)
-  const place = lireToutesPlaces(reglages.repartirDe)[cours.id]
+  const place = lirePlace(cours, reglages.repartirDe)
   const reprise = place && cours.etapes[place.etape]
   const [erreur, setErreur] = useState(false)
   const reactiver = async () => {
@@ -273,7 +284,7 @@ function Suivre({ cours }: { cours: Cours }) {
   const { journal, reglages } = useProgression()
   const acquis = useAcquis()
   const [depart] = useState(() => {
-    const p = lireToutesPlaces(reglages.repartirDe)[cours.id]
+    const p = lirePlace(cours, reglages.repartirDe)
     return p && cours.etapes[p.etape] ? p : null
   })
   const [bloc] = useState(() => depart?.bloc ?? crypto.randomUUID())
@@ -282,7 +293,7 @@ function Suivre({ cours }: { cours: Cours }) {
   const [bravo, setBravo] = useState(false)
   const [bilan, setBilan] = useState<{ justes: number; total: number } | null>(null)
   const [erreur, setErreur] = useState(false)
-  const garder = (etape: number, detail?: unknown) => ecrirePlace(cours.id, { etape, date: new Date().toISOString(), bloc, detail })
+  const garder = (etape: number, detail?: unknown) => ecrirePlace(cours.id, { etape, date: new Date().toISOString(), bloc, detail, parcours: cours.parcours })
   // La liste propose la dernière leçon ouverte. Avant l'étape, qui garde ensuite sa propre place.
   useLayoutEffect(() => { if (depart) garder(depart.etape, depart.detail) }, [])
   // Une leçon finie ne se relance pas avec retour.

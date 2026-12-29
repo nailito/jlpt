@@ -176,6 +176,15 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .piege [data-etat="juste"]::before { content: "✓" / ""; color: var(--juste) }
 .toute-la-regle { width: 100% }
 .toute-la-regle summary { min-height: 44px }
+.observer { display: flex; flex-wrap: wrap; gap: .5rem }
+.observer li { display: grid; flex: 1 1 auto; align-content: start; justify-items: center; max-width: 100%; padding: .375rem .625rem .5rem; border-radius: var(--rayon); background: var(--clair); text-align: center }
+.observer [lang="ja"]:first-child { font-size: 1.375rem; line-height: 1.9 }
+.observer .role { font-size: .8125rem; line-height: 1.4; color: var(--secondaire) }
+.nuance { padding-left: .75rem; border-left: 3px solid var(--accent) }
+.expressions { display: grid; gap: .25rem; width: 100%; text-align: left }
+.expressions h2 { font-size: 1rem }
+.expressions li { display: grid; padding: .5rem 0; border-top: 1px solid var(--trait) }
+.expressions li > [lang="ja"] { font-size: 1.25rem; line-height: 1.9 }
 .fiches-regles > li { padding: .75rem 0; border-top: 1px solid var(--trait) }
 .fiches-regles .titre-regle { font-size: 1.375rem }
 .regles-apprises { font-size: 1.5rem; line-height: 1.5 }
@@ -190,9 +199,9 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .lecon rt { font-size: .625rem }
 
 /* La correction allonge la page vers le bas sans recentrer la question. */
-main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [data-etape="cartes"], [data-etape="exercices"], [data-etape="quiz"])) { margin-block: 0 auto }
+main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [data-etape="regles"], [data-etape="cartes"], [data-etape="exercices"], [data-etape="quiz"])) { margin-block: 0 auto }
 @media (min-width: 801px) {
-  main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [data-etape="cartes"], [data-etape="exercices"], [data-etape="quiz"])) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
+  main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [data-etape="regles"], [data-etape="cartes"], [data-etape="exercices"], [data-etape="quiz"])) { margin-top: clamp(0px, 50svh - 25rem, 12svh) }
 }
 
 /* Exercices */

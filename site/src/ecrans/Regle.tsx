@@ -28,6 +28,63 @@ export function Regle({ point, contenu }: { point: PointGrammaire; contenu: Cont
   )
 }
 
+/** La fiche d'une leçon, en deux écrans courts : la comprendre sur un exemple découpé, puis la construire. */
+export function FicheLecon({ point, regle, dialogue, partie }: { point: PointGrammaire; regle: TRegle; dialogue: Replique[]; partie: 'comprendre' | 'construire' }) {
+  return (
+    <section className="regle" aria-label={point.titre.replace(/｛(.+?)\|.+?｝/g, '$1')}>
+      <p className="titre-regle" lang="ja"><Japonais>{point.titre}</Japonais></p>
+      <p className="sens">{point.sens}</p>
+      {partie === 'comprendre'
+        ? (
+          <>
+            <Comprendre regle={regle} />
+            <details className="toute-la-regle"><summary>Dans le dialogue</summary><Repliques lignes={regle.repliques.map((i) => dialogue[i])} traduites /></details>
+          </>
+        )
+        : (
+          <>
+            <h3>Construire</h3>
+            <Construire regle={regle} />
+            <h3>Le piège</h3>
+            <Piege regle={regle} />
+          </>
+        )}
+    </section>
+  )
+}
+
+function Comprendre({ regle }: { regle: TRegle }) {
+  return (
+    <>
+      <h3>Décomposer</h3>
+      <ul className="observer">
+        {regle.observer.map((m, i) => (
+          <li key={i}>
+            <span lang="ja"><Japonais>{m.jp}</Japonais></span>
+            <span className="role"><Texte>{m.role}</Texte></span>
+          </li>
+        ))}
+      </ul>
+      <h3>Quand l’utiliser</h3>
+      <p><Texte>{regle.quand}</Texte></p>
+      <h3>La nuance</h3>
+      <p className="nuance"><Texte>{regle.nuance}</Texte></p>
+    </>
+  )
+}
+
+function Piege({ regle: { piege } }: { regle: TRegle }) {
+  return (
+    <>
+      <ul className="piege">
+        <li data-etat="faux"><span className="masque">Faux : </span><span lang="ja"><Japonais>{piege.faux}</Japonais></span></li>
+        <li data-etat="juste"><span className="masque">Juste : </span><span lang="ja"><Japonais>{piege.juste}</Japonais></span></li>
+      </ul>
+      <p><Texte>{piege.pourquoi}</Texte></p>
+    </>
+  )
+}
+
 /** « contexte » : hors de la leçon, chaque réplique vient avec celle d'avant, sinon une réponse arrive sans sa question. */
 function CorpsRegle({ id, contenu, contexte }: { id: string; contenu: ContenuGrammaire; contexte?: boolean }) {
   const r = contenu.regles[id]
@@ -36,16 +93,11 @@ function CorpsRegle({ id, contenu, contexte }: { id: string; contenu: ContenuGra
   return (
     <>
       {lecon && <Repliques lignes={rangs.map((i) => lecon.dialogue[i])} traduites />}
+      <Comprendre regle={r} />
       <h3>Construire</h3>
       <Construire regle={r} />
-      <h3>Quand l’utiliser</h3>
-      <p><Texte>{r.quand}</Texte></p>
       <h3>Le piège</h3>
-      <ul className="piege">
-        <li data-etat="faux"><span className="masque">Faux : </span><span lang="ja"><Japonais>{r.piege.faux}</Japonais></span></li>
-        <li data-etat="juste"><span className="masque">Juste : </span><span lang="ja"><Japonais>{r.piege.juste}</Japonais></span></li>
-      </ul>
-      <p><Texte>{r.piege.pourquoi}</Texte></p>
+      <Piege regle={r} />
     </>
   )
 }

@@ -11,7 +11,8 @@ import { CorrectionDire } from './CorrectionDire'
 import { CorrectionRegle } from './CorrectionRegle'
 import { Dialogue } from './Dialogue'
 import { Avancement, Flashcards, MotsLecon, useFile, type Position, type Reprise } from './Etapes'
-import { Regle, Repliques } from './Regle'
+import { Produire } from './Produire'
+import { FicheLecon, Regle, Repliques } from './Regle'
 import { useDelai, useTouches } from './reponse'
 import { Signaler } from './Signaler'
 import { Japonais, Phrase, Texte } from './Texte'
@@ -42,37 +43,126 @@ export function EtapeDialogue({ lecon, suite, position, place, garder }: Proprie
   )
 }
 
-export function EtapeRegles({ lecon, contenu, suite, position, place, garder }: Proprietes & { contenu: ContenuGrammaire }) {
+type Partie = 'comprendre' | 'construire' | 'pratique'
+const PARTIES: Partie[] = ['comprendre', 'construire', 'pratique']
+
+interface ProprietesRegles extends Proprietes {
+  contenu: ContenuGrammaire
+  /** Enregistre la première réponse à la pratique de chaque règle. */
+  noter?: (regle: string, su: boolean, duree: number) => Promise<void>
+}
+
+/** Une règle à la fois : la comprendre, la construire, puis s'en servir tout de suite. */
+export function EtapeRegles({ lecon, contenu, suite, noter, position, place, garder }: ProprietesRegles) {
   const { grammaireParId } = useApplication()
+  const garde = place as { partie?: unknown; notees?: unknown } | undefined
   const [rang, setRang] = useState(() => lireRang(place, lecon.regles.length))
-  const aller = (n: number) => { setRang(n); garder?.({ rang: n }); window.scrollTo(0, 0) }
+  const [partie, setPartie] = useState<Partie>(() => PARTIES.find((p) => p === garde?.partie) ?? 'comprendre')
+  const [erreur, setErreur] = useState(false)
+  /** Règles dont la première réponse est déjà enregistrée : la refaire après une reprise ne compte plus. */
+  const notees = useRef(new Set(Array.isArray(garde?.notees) ? (garde.notees as string[]) : []))
+  const debut = useRef(0)
+  const id = lecon.regles[rang]
+  const sauver = (n: number, p: Partie) => garder?.({ rang: n, partie: p, notees: [...notees.current] })
+  const aller = (n: number, p: Partie) => {
+    if (p === 'pratique') debut.current = Date.now()
+    setRang(n)
+    setPartie(p)
+    setErreur(false)
+    sauver(n, p)
+    window.scrollTo(0, 0)
+  }
+  // Reprise directement dans la pratique.
+  if (!debut.current) debut.current = Date.now()
+  const repondre = async (juste: boolean) => {
+    if (!noter || notees.current.has(id)) return true
+    try {
+      await noter(id, juste, Date.now() - debut.current)
+      notees.current.add(id)
+      sauver(rang, 'pratique')
+      setErreur(false)
+      return true
+    } catch {
+      setErreur(true)
+      return false
+    }
+  }
+  const avancement = <Avancement position={position} rang={rang} total={lecon.regles.length} nom="Règle" fait={rang + PARTIES.indexOf(partie) / PARTIES.length} />
+  if (partie === 'pratique') {
+    return (
+      <>
+        {avancement}
+        <Produire key={id} exercice={contenu.regles[id].produire} cle={`produire:${id}`} noter={repondre}
+          continuer={() => (rang + 1 < lecon.regles.length ? aller(rang + 1, 'comprendre') : suite())} />
+        {erreur && <p role="alert">La réponse n’a pas été enregistrée. Réessaie.</p>}
+      </>
+    )
+  }
+  const comprendre = partie === 'comprendre'
   return (
     <>
-      <Avancement position={position} rang={rang} total={lecon.regles.length} nom="Règle" />
-      <Regle key={rang} point={grammaireParId.get(lecon.regles[rang])!} contenu={contenu} />
+      {avancement}
+      <FicheLecon key={`${id}-${partie}`} point={grammaireParId.get(id)!} regle={contenu.regles[id]} dialogue={lecon.dialogue} partie={partie} />
       <div className="commandes">
-        {rang > 0 && <button type="button" className="secondaire" onClick={() => aller(rang - 1)}>Précédent</button>}
-        <button type="button" data-role="action-principale" onClick={() => (rang + 1 < lecon.regles.length ? aller(rang + 1) : suite())}>Suivant</button>
+        {(rang > 0 || !comprendre) && <button type="button" className="secondaire" onClick={() => (comprendre ? aller(rang - 1, 'construire') : aller(rang, 'comprendre'))}>Précédent</button>}
+        <button type="button" data-role="action-principale" onClick={() => aller(rang, comprendre ? 'construire' : 'pratique')}>{comprendre ? 'La construire' : 'À toi'}</button>
       </div>
     </>
   )
 }
 
-/** La liste, puis des questions sur chaque mot. */
+/** Après les cartes individuelles, retrouver le sens d'une expression de la leçon. */
+function Expression({ lecon, rang, suite, position }: Proprietes & { rang: number }) {
+  const cible = lecon.expressions[rang]
+  const [autres] = useState(() => melanger(lecon.expressions.filter((e) => e !== cible)).slice(0, 2))
+  const choix = [cible, ...autres].map((e) => ({ cle: e.fr, vue: <Texte>{e.fr}</Texte> }))
+  return (
+    <>
+      <Avancement position={position} rang={lecon.mots.length} total={lecon.mots.length + 1} nom="Carte" />
+      <CarteTest cle={`expression:${cible.jp.replace(/｛(.+?)\|.+?｝/g, '$1')}`} etapes={[{ consigne: 'Que signifie cette expression ?', choix }]}
+        noter={() => Promise.resolve(true)} continuer={suite}
+        correction={(choisi) => {
+          const autre = autres.find((e) => e.fr === choisi)
+          return autre && <p><span lang="ja"><Japonais>{autre.jp}</Japonais></span> signifie « <Texte>{autre.fr}</Texte> ».</p>
+        }}>
+        {() => <><p className="consigne">Que signifie cette expression ?</p><Phrase>{cible.jp}</Phrase></>}
+      </CarteTest>
+    </>
+  )
+}
+
 export function EtapeMots({ lecon, suite, position, noter, place, garder }: Proprietes & { noter?: (mot: Mot, su: boolean, duree: number) => Promise<void> }) {
   const { motsParId } = useApplication()
   const [liste, setListe] = useState(() => !lirePlaceFile(place))
+  const [expression, setExpression] = useState(() => (place as { expression?: number } | undefined)?.expression)
+  if (expression !== undefined && lecon.expressions[expression]) {
+    return <Expression lecon={lecon} rang={expression} suite={suite} position={position} />
+  }
+  const testerExpression = () => {
+    const rang = Math.floor(Math.random() * lecon.expressions.length)
+    garder?.({ expression: rang })
+    setExpression(rang)
+    window.scrollTo(0, 0)
+  }
   if (liste) {
     return (
       <>
         <Avancement position={position} rang={0} total={lecon.mots.length} nom="Mot" />
         <MotsLecon ids={lecon.mots} />
-        <div className="commandes"><button type="button" data-role="action-principale" onClick={() => setListe(false)}>Continuer</button></div>
+        {lecon.expressions.length > 0 && (
+          <section className="expressions">
+            <h2>Expressions utiles</h2>
+            <ul>
+              {lecon.expressions.map((e) => <li key={e.jp}><span lang="ja"><Japonais>{e.jp}</Japonais></span><span className="traduction"><Texte>{e.fr}</Texte></span></li>)}
+            </ul>
+          </section>
+        )}
+        <div className="commandes"><button type="button" data-role="action-principale" onClick={() => { setListe(false); window.scrollTo(0, 0) }}>Continuer</button></div>
       </>
     )
   }
   return (
-    <Flashcards niveau={lecon.niveau} lecons={[]} kanji={[]} suite={suite} noter={noter} position={position} place={place} garder={garder}
+    <Flashcards niveau={lecon.niveau} lecons={[]} kanji={[]} suite={testerExpression} noter={noter} position={position} place={place} garder={garder}
       composer={() => melanger(lecon.mots).map((id) => motsParId.get(id)).filter((m) => m !== undefined).map((mot) => ({ genre: 'mot', mot }))} />
   )
 }

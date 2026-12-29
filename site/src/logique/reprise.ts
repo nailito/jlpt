@@ -6,6 +6,8 @@ export interface Place {
   bloc: string
   /** Place dans l'étape. Chaque étape a la sienne. */
   detail?: unknown
+  /** Ordre des étapes au moment de la sauvegarde. Absent : le premier. */
+  parcours?: number
 }
 
 /** Place dans une étape qui repose à la fin ce qui a été raté. */
@@ -21,6 +23,16 @@ const entier = (x: unknown): x is number => Number.isInteger(x) && (x as number)
 const estPlace = (x: unknown): x is Place => {
   const p = x as Place | null
   return typeof p === 'object' && p !== null && entier(p.etape) && typeof p.date === 'string' && typeof p.bloc === 'string'
+}
+
+export const PARCOURS_GRAMMAIRE = 2
+
+/** Le premier parcours montrait les règles avant les mots. Qui était dans les règles repart des mots : aucune n'est sautée. */
+export function migrerPlaceGrammaire(p: Place): Place {
+  if (p.parcours === PARCOURS_GRAMMAIRE) return p
+  const neuve = { ...p, parcours: PARCOURS_GRAMMAIRE }
+  if (p.etape === 1) return { ...neuve, detail: undefined }
+  return p.etape === 2 ? { ...neuve, etape: 1 } : neuve
 }
 
 /** `depuis` : dernière remise à zéro. Ce qui est plus ancien ne compte plus. */

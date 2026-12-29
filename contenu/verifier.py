@@ -242,16 +242,42 @@ erreurs += [f"{nom} : kanji sans lecture : {t}" for nom, t in cites if re.search
 vues = collections.Counter(r for l in g["lecons"] for r in l["regles"])
 erreurs += [f"leçons de grammaire : {r} {vues[r]} fois" for r in niveaux if vues[r] != 1]
 erreurs += [f"leçon {q['audio']} : audio absent ou à refaire" for q in dialogues() if q["audio"].startswith("lecon-") and not ((D / "audio" / f"{q['audio']}.mp3").is_file() and sons.get(q["audio"]) == empreinte(q))]
+def extrait(t):
+    return re.sub(r"[。、？！」「…\s]", "", sans_lectures(t))
+
+
 for l in g["lecons"]:
     i, textes = f"leçon {l['id']}", [x["jp"] for x in l["dialogue"]]
     if len(l["dialogue"]) < 6 or len(l["mots"]) < 4 or len(set(l["mots"])) != len(l["mots"]) or not l["titre"] or not l["situation"]: erreurs.append(f"{i} : incomplète")
     if any(m not in vus for m in l["mots"]): erreurs.append(f"{i} : mot inconnu")
+    expressions = l.get("expressions", [])
+    if (len(expressions) < 3 or any(not e["jp"] or not e["fr"] for e in expressions)
+            or any(len({sans_lectures(e[champ]) for e in expressions}) != len(expressions) for champ in ("jp", "fr"))):
+        erreurs.append(f"{i} : trois expressions distinctes et traduites attendues")
+    textes += [t for e in expressions for t in (e["jp"], e["fr"])]
     if len(set(l["question"]["choix"])) != 3: erreurs.append(f"{i} : question sur le dialogue incomplète")
     for nom in l["regles"]:
         x = g["regles"][nom]
         if niveaux.get(nom) != l["niveau"]: erreurs.append(f"{i} : {nom} n'est pas une règle N{l['niveau']}")
-        if any(not x.get(c) for c in ("repliques", "construire", "quand", "piege", "dire", "ordre")): erreurs.append(f"{i} : {nom} incomplète"); continue
-        if any(not 0 <= n < len(l["dialogue"]) for n in x["repliques"]): erreurs.append(f"{i} : {nom} renvoie à une réplique absente")
+        if any(not x.get(c) for c in ("repliques", "construire", "quand", "piege", "dire", "ordre", "observer", "nuance", "produire", "rappel")): erreurs.append(f"{i} : {nom} incomplète"); continue
+        if any(not 0 <= n < len(l["dialogue"]) for n in x["repliques"]): erreurs.append(f"{i} : {nom} renvoie à une réplique absente"); continue
+        parties = x["observer"]
+        phrase = extrait("".join(p["jp"] for p in parties))
+        if len(parties) < 2 or any(not p["jp"] or not p["role"] for p in parties):
+            erreurs.append(f"{i} : {nom} : décomposition incomplète")
+        if not any(phrase in extrait(l["dialogue"][n]["jp"]) for n in x["repliques"]):
+            erreurs.append(f"{i} : {nom} : extrait absent des répliques indiquées : {phrase}")
+        textes += [x["nuance"], *(t for p in parties for t in (p["jp"], p["role"]))]
+        for type_exercice in ("produire", "rappel"):
+            ex = x[type_exercice]
+            textes += [ex["consigne"], ex["phrase"], ex["pourquoi"]]
+            if not ex["consigne"] or not ex["pourquoi"] or ex["phrase"].count("（　）") != 1:
+                erreurs.append(f"{i} : {nom} : {type_exercice} attend une consigne, un seul trou et une correction")
+            solutions = ex["reponses"]
+            if not solutions or len(set(solutions)) != len(solutions) or any(not re.fullmatch("[ぁ-ゖー]+", s) for s in solutions):
+                erreurs.append(f"{i} : {nom} : {type_exercice} attend des réponses distinctes en hiragana")
+        if extrait(x["produire"]["phrase"]) == extrait(x["rappel"]["phrase"]):
+            erreurs.append(f"{i} : {nom} : le rappel doit proposer une autre phrase")
         for t in (x["dire"]["pourquoi"], *x["dire"]["raisons"]):
             # La correction montre la traduction à part, puis la raison.
             if not re.match(r"(«\s[^»]+[.!?…]\s»|[^«».]+(«\s[^»]+\s»)?\.) [^a-z,:]", t): erreurs.append(f"{i} : {nom} : commencer par « la traduction. », puis la raison, {t}")

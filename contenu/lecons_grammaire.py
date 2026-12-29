@@ -5,7 +5,12 @@ Entrées : lecons-grammaire-n5.txt, n4 et n3, lectures.json, grammaire.json et m
 Sortie : site/public/contenu/lecons-grammaire.json
 
 Une leçon : « # numéro | titre | situation », le dialogue « F: 文 = traduction », une question « ? demande | bon | faux | faux »,
-« mots: », puis ses règles « * identifiant | répliques du dialogue qui la montrent » avec :
+« mots: », des lignes « expression: japonais | traduction », puis ses règles « * identifiant | répliques du dialogue qui la montrent » avec :
+observer: morceau du dialogue = rôle / morceau suivant = rôle
+nuance: différence avec une construction proche
+produire: consigne | phrase avec （　） | réponse en hiragana / variante éventuelle | pourquoi
+rappel: même format, dans une nouvelle situation réservée aux révisions
+Ces cinq lignes portent toutes leurs lectures, même au milieu du français.
 + schéma | exemple | traduction
 quand: quand l'employer
 faux: phrase fausse > phrase juste = pourquoi
@@ -38,7 +43,7 @@ def lire(chemin, niveau, par_forme):
         ident, titre, situation = couper(lignes[0][2:], " | ", 3)
         if not re.fullmatch(rf"g{niveau}-\d+", ident) or any(l["id"] == ident for l in lecons):
             raise Erreur(f"numéro absent, faux ou en double : {lignes[0]}")
-        l = dict(id=ident, niveau=niveau, titre=titre, situation=situation, dialogue=[], audio=f"lecon-{ident}", regles=[], mots=[])
+        l = dict(id=ident, niveau=niveau, titre=titre, situation=situation, dialogue=[], audio=f"lecon-{ident}", regles=[], mots=[], expressions=[])
         r = None
         for x in lignes[1:]:
             tete, _, reste = x.partition(" ")
@@ -54,10 +59,25 @@ def lire(chemin, niveau, par_forme):
                     if len(trouves) != 1:
                         raise Erreur(f"{ident} : mot absent ou double : {m} {trouves}")
                     l["mots"].append(trouves[0])
+            elif tete == "expression:":
+                jp, fr = couper(reste, " | ", 2)
+                l["expressions"].append(dict(jp=jp, fr=fr))
             elif tete == "*":
                 nom, repliques = couper(reste, " | ", 2)
                 r = regles[nom] = dict(repliques=[int(n) - 1 for n in repliques.split()], construire=[])
                 l["regles"].append(nom)
+            elif tete in ("observer:", "nuance:", "produire:", "rappel:"):
+                cle = tete[:-1]
+                if r is None or cle in r:
+                    raise Erreur(f"{ident} : {tete} hors règle ou en double")
+                if cle == "observer":
+                    parties = [couper(t, " = ", 2) for t in reste.split(" / ")]
+                    r[cle] = [dict(jp=jp, role=role) for jp, role in parties]
+                elif cle == "nuance":
+                    r[cle] = reste
+                else:
+                    consigne, phrase, solutions, pourquoi = couper(reste, " | ", 4)
+                    r[cle] = dict(consigne=consigne, phrase=phrase, reponses=solutions.split(" / "), pourquoi=pourquoi)
             elif tete == "+":
                 schema, jp, fr = couper(reste, " | ", 3)
                 r["construire"].append(dict(schema=schema, jp=jp, fr=fr))

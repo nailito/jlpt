@@ -1,0 +1,20 @@
+.produire { display: flex; flex-direction: column; width: 100% }
+.produire label { font-weight: 600 }
+.produire input {
+  width: 100%;
+  min-height: 52px;
+  margin-top: .375rem;
+  padding: .5rem .875rem;
+  /* Au moins 16 px : l'iPhone n'agrandit pas la page à la saisie. */
+  font-size: 1.25rem;
+  text-align: center;
+  background: var(--papier);
+  border: 1px solid var(--trait);
+  border-radius: var(--rayon);
+}
+.produire input[data-etat="juste"] { background: var(--fond-juste); border: 2px solid var(--juste) }
+.produire input[data-etat="faux"] { background: var(--alerte); border: 2px solid var(--danger) }
+.produire p { margin: .25rem 0 0; text-align: center }
+.produire .lu { min-height: 1.5em }
+.produire .aide { font-size: .8125rem; color: var(--secondaire); text-wrap: balance }
+.produire [role="alert"] { color: var(--danger) }

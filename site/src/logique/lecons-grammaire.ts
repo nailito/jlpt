@@ -18,11 +18,25 @@ export interface LeconGrammaire {
   question: { demande: string; choix: string[] }
   regles: string[]
   mots: string[]
+  expressions: { jp: string; fr: string }[]
+}
+
+/** Une réponse écrite sans choix proposés. Plusieurs variantes peuvent être justes. */
+export interface Production {
+  consigne: string
+  phrase: string
+  reponses: string[]
+  pourquoi: string
 }
 
 export interface Regle {
   /** Rang des répliques du dialogue qui montrent la règle. */
   repliques: number[]
+  observer: { jp: string; role: string }[]
+  nuance: string
+  produire: Production
+  /** Situation réservée à la révision différée. */
+  rappel: Production
   construire: { schema: string; jp: string; fr: string }[]
   quand: string
   piege: { faux: string; juste: string; pourquoi: string }

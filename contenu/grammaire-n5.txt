@@ -1,6 +1,6 @@
 # wa-desu | 〜は〜です | 5 | c'est, être
-= Thème + は + nom + です。Négation : じゃありません / ではありません。Passé : でした
-は se prononce « wa » et annonce de quoi on parle. です termine la phrase poliment. じゃありません et ではありません veulent dire la même chose : じゃ s'entend surtout à l'oral, では est plus soigné.
+= Thème + は + nom + です。Négation : じゃありません
+は se prononce « wa » et annonce de quoi on parle. です termine la phrase poliment. Pour nier, on remplace です par じゃありません. À l'écrit, on lit souvent ではありません.
 - 私（は）学生です。 / を / で / へ / Je suis étudiant.
 > La phrase parle de « moi » et dit ce que je suis. は se met juste après la personne dont on parle.
 > « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit, comme le pain dans « manger du pain ». Ici, il n'y a pas d'action : on dit seulement ce que je suis.
@@ -11,40 +11,40 @@
 > « fin d'un verbe, au présent » : ます se colle à un verbe, comme dans 食べます. 医者 est un nom, donc il lui faut です.
 > « il y a » : あります s'emploie pour une chose. On ne dit pas qu'il y a un médecin, on dit que mon père en est un.
 > « il y a, se trouver » : います s'emploie pour quelqu'un. On ne dit pas où est mon père, on dit son métier.
-- ここは駅（じゃありません）。 / くないです / ません / いません / Ici, ce n'est pas la gare.
-> 駅 est un nom. Pour dire « ce n'est pas », un nom prend じゃありません.
-> « fin négative d'un adjectif en い » : くないです vient d'un adjectif en い, comme 高くないです, « pas cher ». 駅 est un nom.
-> « fin d'un verbe, négation » : ません se colle à un verbe, comme dans 食べません. 駅 est un nom, donc il faut じゃありません.
-> « il n'y a pas » : いません s'emploie pour une personne ou un animal. On dit ici ce que l'endroit n'est pas.
-- 昨日は日曜日（でした）。 / です / ました / ます / Hier, c'était dimanche.
-> « Hier » demande le passé, et 日曜日 est un nom : です devient でした.
-> « c'est, poli » : です est au présent. La phrase parle d'hier, donc il faut le passé, でした.
-> « fin d'un verbe, au passé » : ました est bien au passé, mais il se colle à un verbe. 日曜日 est un nom, donc il faut でした.
-> « fin d'un verbe, au présent » : ます se colle à un verbe, et il n'est pas au passé. Après un nom et pour hier, il faut でした.
+- 山田さんは先生（じゃありません）。 / くないです / ません / いません / Yamada n'est pas professeur.
+> 先生 est un nom. Pour dire « ce n'est pas », un nom prend じゃありません.
+> « fin négative d'un adjectif en い » : くないです vient d'un adjectif en い. 先生 est un nom.
+> « fin d'un verbe, négation » : ません se colle à un verbe. 先生 est un nom, donc il faut じゃありません.
+> « il n'y a pas » : いません dit que quelqu'un n'est pas là. On dit ici ce que Yamada n'est pas.
+- 「山田さんは先生ですか。」「いいえ、会社の社員（です）。」 / じゃありません / ます / います / « Yamada est professeur ? » « Non, c'est quelqu'un qui est employé dans une entreprise. »
+> On donne le vrai métier de Yamada. Après un nom, on affirme avec です.
+> « ce n'est pas » : じゃありません nierait aussi le vrai métier. Après いいえ, on donne ici la bonne réponse.
+> « fin d'un verbe, au présent » : ます se colle à un verbe. 社員 est un nom, donc il faut です.
+> « se trouver » : います dit que quelqu'un est quelque part. Ici, on dit son métier.
 
 # no | 〜の | 5 | de, relier deux noms
 = Nom + の + nom
 Le nom principal vient en dernier : 私の本 veut dire « mon livre ». の dit à qui, de quoi ou d'où.
-- 田中さん（の）かばんは黒いです。 / を / へ / が / Le sac de Tanaka est noir.
-> Le sac appartient à Tanaka. の relie les deux noms, avec le propriétaire en premier.
-> « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit et annonce un verbe. Ici, un nom suit, et il faut relier Tanaka à son sac.
-> « vers » : へ suit l'endroit où l'on va. Tanaka n'est pas une destination : c'est à lui qu'est le sac.
-> « sujet : qui fait l'action » : が montre qui fait l'action ou de quoi on parle. Il ne peut pas dire à qui est le sac.
+- 私（の）車はフランスの車です。 / を / へ / が / Ma voiture est une voiture française.
+> La voiture est à moi. の relie les deux noms, avec le propriétaire en premier.
+> « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit et annonce un verbe. Ici, un nom suit, et il faut relier « moi » à la voiture.
+> « vers » : へ suit l'endroit où l'on va. « Moi » n'est pas une destination.
+> « sujet : qui fait l'action » : が montre qui fait l'action ou de quoi on parle. Il ne peut pas dire à qui est la voiture.
 - 母は日本語（の）先生です。 / を / に / が / Ma mère est professeur de japonais.
 > « Professeur de japonais » : の relie la matière au professeur.
 > « ce que l'on mange, lit, fait… » : を irait devant un verbe, comme 日本語を教えます, « enseigner le japonais ». Devant le nom 先生, il faut の.
 > « à, vers » : に suit un moment, un endroit ou la personne qui reçoit. Il ne relie pas deux noms.
 > « sujet : qui fait l'action » : が montrerait que le japonais fait quelque chose. Il faut seulement relier la langue au professeur.
-- 学校（の）となりに公園があります。 / を / で / へ / Il y a un parc à côté de l'école.
-> « À côté de l'école » se dit « le côté de l'école » en japonais : 学校 et となり sont reliés par の.
-> « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit. となり est un nom, donc l'école doit lui être reliée par の.
-> « à, dans, avec » : で suit l'endroit d'une action, mais ce n'est pas dans l'école : c'est à côté d'elle. Il faut relier les deux noms.
-> « vers » : Personne ne va à l'école : le parc est à côté d'elle.
-- 「だれのかさですか。」「私（の）です。」 / は / が / を / « À qui est ce parapluie ? » « C'est le mien. »
-> On demande à qui est le parapluie. 私の veut dire « le mien » : on n'a pas besoin de répéter かさ.
-> « ce dont on parle » : « Moi, je suis. » は ne se met pas juste devant です, et il ne dit pas que l'objet est à toi.
-> « C'est moi que… » : が ne se met pas juste devant です, et il ne dit pas que l'objet est à toi.
-> « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit, avec un verbe après. Ici, il y a です, et il faut dire « le mien ».
+- 山田さんは車の会社（の）社員です。 / を / で / へ / Yamada est employé dans une entreprise automobile.
+> « Employé de l'entreprise » : の relie l'entreprise à l'employé.
+> « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit. 社員 est un nom, donc il faut の.
+> « à, dans, avec » : で suit l'endroit d'une action. Ici, il n'y a pas d'action : on relie deux noms.
+> « vers » : へ suit l'endroit où l'on va. Personne ne va nulle part dans cette phrase.
+- 「だれの車ですか。」「私（の）です。」 / は / が / を / « À qui est cette voiture ? » « C'est la mienne. »
+> On demande à qui est la voiture. 私の veut dire « la mienne » : on n'a pas besoin de répéter 車.
+> « ce dont on parle » : は ne se met pas juste devant です, et il ne dit pas que la voiture est à toi.
+> « C'est moi que… » : が ne se met pas juste devant です, et il ne dit pas que la voiture est à toi.
+> « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit, avec un verbe après. Ici, il y a です, et il faut dire « la mienne ».
 
 # ka-ne-yo | 〜か、〜ね、〜よ | 5 | question, accord, information
 = Phrase + か、ね、よ
@@ -54,21 +54,21 @@ Le nom principal vient en dernier : 私の本 veut dire « mon livre ». の dit
 > « information nouvelle pour l'autre » : よ sert à apprendre quelque chose à l'autre. Ici, on ne lui apprend rien, on lui demande son nom.
 > « n'est-ce pas ? » : ね cherche l'accord de l'autre : « n'est-ce pas ? ». On ne connaît pas encore son nom, donc on pose une vraie question.
 > « ce dont on parle » : は se met après ce dont on parle, jamais à la fin de la phrase. Il faut か pour demander.
-- 私もこの歌が好きです。いい歌です（ね）。 / か / を / に / Moi aussi, j'aime cette chanson. Elle est bien, hein ?
-> On vient de dire « moi aussi, je l'aime » : les deux sont d'accord. ね partage cet avis : « hein ? ».
-> « question » : か ferait une question : « est-ce une bonne chanson ? ». Or on la connaît déjà, et on l'aime.
+- 「いい天気です（ね）。」「ええ、そうですね。」 / か / を / に / « Il fait beau, hein ? » « Oui, c'est vrai. »
+> Les deux voient le même temps. ね cherche l'accord de l'autre : « hein ? ».
+> « question » : か demanderait « fait-il beau ? ». Or les deux voient le temps qu'il fait.
 > « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit et attend un verbe. Il ne peut pas terminer la phrase après です.
 > « à, vers » : に suit un moment ou un endroit. Il ne peut pas terminer la phrase après です.
-- 「あ、さいふが落ちました（よ）。」「ありがとうございます。」 / か / を / に / « Ah, votre portefeuille est tombé ! » « Merci. »
-> L'autre dit merci : il ne savait pas que son portefeuille était tombé. よ sert à lui apprendre.
-> « question » : か demanderait « est-ce que votre portefeuille est tombé ? ». On l'a vu tomber, donc on prévient.
-> « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit et vient avant le verbe. Il ne peut pas terminer la phrase.
-> « à, vers » : に suit un moment ou un endroit. Il ne peut pas terminer la phrase après un verbe en ました.
-- 「駅はどこです（か）。」「あそこです。」 / よ / ね / は / « Où est la gare ? » « Là-bas. »
-> On répond « là-bas » : c'était donc une question. Avec どこ, « où », la phrase se termine par か.
-> « information nouvelle pour l'autre » : よ apprend quelque chose à l'autre. Ici, on ne sait pas où est la gare, donc on demande.
-> « n'est-ce pas ? » : ね cherche l'accord de l'autre sur une chose connue. Ici, on ne connaît pas la réponse.
-> « ce dont on parle » : は se met après ce dont on parle, comme dans 駅は. Il ne termine pas la phrase.
+- 「山田さんは先生ですね。」「いいえ、会社の社員です（よ）。」 / か / を / に / « Yamada est professeur, hein ? » « Non, c'est quelqu'un qui travaille dans une entreprise, tu sais. »
+> L'autre se trompe : on lui apprend le vrai métier. よ sert à apporter une information.
+> « question » : か demanderait « est-ce un employé ? ». Or on connaît la réponse, puisqu'on corrige l'autre.
+> « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit et vient avant un verbe. Il ne peut pas terminer la phrase.
+> « à, vers » : に suit un moment ou un endroit. Il ne peut pas terminer la phrase après です.
+- 「アンナさんは学生です（か）。」「はい、大学の学生です。」 / よ / を / は / « Anna, vous êtes étudiante ? » « Oui, à l'université. »
+> L'autre répond « oui » à une chose qu'on ne savait pas : c'était une question, et elle finit par か.
+> « information nouvelle pour l'autre » : よ apprend quelque chose à l'autre. Ici, on ne lui apprend rien sur elle-même, on demande.
+> « objet d'une action » : を marque ce sur quoi on agit. Ici, on pose une question après です.
+> « ce dont on parle » : は se met après ce dont on parle. Il ne termine pas la phrase.
 
 # kore-kono | これ、この | 5 | ceci, ce…
 = これ、それ、あれ、どれ seuls。この、その、あの、どの + nom
@@ -755,11 +755,11 @@ La deuxième action vient seulement après la première. À ne pas confondre ave
 > « jusqu'à » : まで ne suit pas la forme en て. Ici, il faut dire « après ».
 > « après » : あとで veut bien dire « après », mais il suit la forme en た : したあとで. Après して, c'est から.
 > « avant » : 前に suit la forme du dictionnaire. Après して, c'est から.
-- 仕事が（終わって）から、飲みに行きませんか。 / 終わりて / 終わろう / 終わり / On va boire un verre après le travail ?
-> « Après la fin du travail » : pour dire « après que », から suit la forme en て.
-> « forme mal construite » : On ne remplace pas seulement ます par て. 終わる est un う-verbe : sa forme en て est 終わって.
-> « finissons » : « Après que » se dit avec la forme en て : 終わってから.
-> « début de “finir” » : Il manque て. « Après que » se dit avec la forme en て, puis から : 終わってから.
+- ご飯を（食べて）から、この薬を飲んでください。 / 食べた / 食べる / 食べます / Prenez ce médicament après avoir mangé.
+> « Après avoir mangé » : pour insister sur l'ordre, から suit la forme en て.
+> « forme en た » : 食べたから veut dire « parce que j'ai mangé ». La forme en た va avec あとで.
+> « forme du dictionnaire » : 食べるから veut dire « parce que je mange ». Pour « après », il faut 食べてから.
+> « manger, forme polie » : « Après avoir » se dit avec la forme en て : 食べてから.
 - 日本に来て（から）、日本語を始めました。 / まで / あとで / 前に / J'ai commencé le japonais après être arrivé au Japon.
 > « Après être arrivé au Japon » : から, après la forme en て, met une action après l'autre.
 > « jusqu'à » : まで ne suit pas la forme en て. Ici, il faut dire « après ».
@@ -779,7 +779,7 @@ La deuxième action vient seulement après la première. À ne pas confondre ave
 > « forme du dictionnaire » : La forme du dictionnaire va avec 前に, « avant de ». Devant あとで, il faut 食べた.
 > « forme en て » : あとで ne suit pas la forme en て. On dit 食べたあとで, ou bien 食べてから.
 > « manger, forme polie » : あとで ne suit pas ます. On emploie la forme en た : 食べた.
-- （食事の）前に、手を洗いましょう。 / 食事で / 食事に / 食事を / Lavons-nous les mains avant le repas.
+- （食事の）前に、この薬を飲んでください。 / 食事で / 食事に / 食事を / Prenez ce médicament avant le repas.
 > 食事 est un nom. Devant 前に, « avant », un nom prend の.
 > « au repas » : で suit l'endroit ou le moyen. Devant 前に, un nom prend の.
 > « au repas » : に est déjà après 前. Entre le nom et 前に, il faut の.

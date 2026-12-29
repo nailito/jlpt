@@ -1,4 +1,4 @@
-import { baseDe, cleGrammaire, cleLire, estEcoute, melangeFixe, type Carte } from './cartes'
+import { baseDe, cleGrammaire, cleLire, estEcoute, estGrammaire, melangeFixe, type Carte } from './cartes'
 import { jourDe } from './jours'
 import { dejaAcquis, type Niveau } from './niveaux'
 import { choisirQuestions, choisirTextes, cleQuestion, questionsTest } from './questions'
@@ -50,7 +50,8 @@ export interface Contexte {
   epreuve?: Epreuve
 }
 
-export type Element = { genre: 'voir' | 'question' | 'tri' | 'qcm'; cle: string }
+/** « rappel » : règle apprise en leçon et jamais révisée depuis, à produire au lieu de la reconnaître. */
+export type Element = { genre: 'voir' | 'question' | 'tri' | 'qcm'; cle: string; rappel?: true }
 
 /** Une carte prévue plus tard dans la journée compte déjà, sauf si son délai est de moins d'un jour. */
 function estDue(c: Carte, maintenant: Date): boolean {
@@ -153,7 +154,11 @@ export function composerBloc(type: TypeBloc, c: Contexte, hasard?: () => number)
   if (type === 'test') return questionsTest(c).map(enQcm)
   if (type === 'questions') return choisirQuestions(c).map(enQcm)
   if (type === 'lecture' || type === 'ecoute') return choisirTextes(type, c).map(enQcm)
-  if (type === 'revisions') return cartesDues(c).slice(0, tailleBloc('revisions', c.journal)).map((x) => ({ genre: 'question', cle: x.cle }))
+  if (type === 'revisions') {
+    // Une carte « apprise » n'est due que le lendemain de la leçon : le rappel n'a jamais lieu le jour même.
+    return cartesDues(c).slice(0, tailleBloc('revisions', c.journal))
+      .map((x) => ({ genre: 'question', cle: x.cle, ...(estGrammaire(x.cle) && x.etat === 'apprise' && { rappel: true as const }) }))
+  }
   // Nouveautés en pause quand trop de cartes attendent.
   if (cartesDues(c).length > SEUIL_PAUSE) return []
   if (type === 'grammaire') {
@@ -176,7 +181,9 @@ export function apresReponse(file: Element[], position: number, rate: boolean): 
   if (!rate || (e.genre !== 'question' && e.genre !== 'qcm')) return file
   const restantes = file.slice(position + 1).filter((x) => x.cle === e.cle).length
   const dejaPosees = file.slice(0, position + 1).filter((x) => x.genre === e.genre && x.cle === e.cle).length
-  return restantes === 0 && dejaPosees <= RETOURS_MAX ? [...file, e] : file
+  // La correction vient de montrer la phrase : la redemande se fait en QCM.
+  const { rappel: _, ...redemande } = e
+  return restantes === 0 && dejaPosees <= RETOURS_MAX ? [...file, redemande] : file
 }
 
 /** Date de la prochaine carte à venir, pour l'écran vide. */

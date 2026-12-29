@@ -12,6 +12,7 @@ D = ICI.parent / "site" / "public" / "contenu"
 charger = lambda nom: json.loads((D / f"{nom}.json").read_text(encoding="utf-8"))
 GENRES = {"mot": "carte de révision", "ecoute": "carte à l'écoute", "gram": "fiche de grammaire", "kanji": "flashcard de kanji",
           "lecture": "mini-quiz, lecture", "sens": "mini-quiz, sens", "ecriture": "mini-quiz, écriture",
+          "produire": "leçon de grammaire, production", "rappel": "révision de grammaire, production", "expression": "expression en contexte",
           "dire": "leçon de grammaire, « Que dis-tu ? »", "ordre": "leçon de grammaire, phrase en ordre", "dialogue": "leçon de grammaire, question sur le dialogue"}
 
 
@@ -34,8 +35,9 @@ def decrire(cle, questions, mots, regles):
     if q := questions.get(cle):
         return f"exercice {q['type']}, N{q['niveau']}", {k: v for k, v in q.items() if k not in ("id", "type", "niveau")}
     genre, _, ident = cle.partition(":")
-    trouve = {"dire": lambda: regles[ident]["dire"], "ordre": lambda: regles[ident]["ordre"]}.get(genre, lambda: mots.get(ident) or regles.get(ident) or ident)
-    return GENRES.get(genre, genre), trouve()
+    if genre in ("dire", "ordre", "produire", "rappel") and ident in regles:
+        return GENRES[genre], regles[ident][genre]
+    return GENRES.get(genre, genre), mots.get(ident) or regles.get(ident) or ident
 
 
 def main():

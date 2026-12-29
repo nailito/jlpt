@@ -7,18 +7,24 @@ F: そうですか。｛日本|にほん｝の｛車|くるま｝はいいです
 M: ええ。でも、｛私|わたし｝の｛車|くるま｝はフランスの｛車|くるま｝ですよ。 = Oui. Mais ma voiture à moi est française !
 ? Que fait Yamada ? | Il travaille dans une entreprise. | Il est professeur. | Il est étudiant.
 mots: 学生 大学 先生 会社 車
+expression: ｛大学|だいがく｝の｛学生|がくせい｝ | étudiant à l'université
+expression: ｛大学|だいがく｝の｛先生|せんせい｝ | professeur d'université
+expression: ｛車|くるま｝の｛会社|かいしゃ｝ | entreprise automobile
+expression: ｛会社|かいしゃ｝の｛社員|しゃいん｝ | employé d'une entreprise
+expression: ｛日本|にほん｝の｛車|くるま｝ | voiture japonaise
 
 * wa-desu | 1 4
-+ Nom + は + nom + です | ｛父|ちち｝は｛医者|いしゃ｝です。 | Mon père est médecin.
-+ Négation : じゃありません | ｛学生|がくせい｝じゃありません。 | Je ne suis pas étudiant.
-+ À l'écrit surtout : ではありません | ｛学生|がくせい｝ではありません。 | Je ne suis pas étudiant.
-+ Passé : でした | ｛昨日|きのう｝は｛休|やす｝みでした。 | Hier, c'était un jour de congé.
-+ Négation au passé : じゃありませんでした | ｛休|やす｝みじゃありませんでした。 | Ce n'était pas un jour de congé.
-+ À l'écrit surtout : ではありませんでした | ｛休|やす｝みではありませんでした。 | Ce n'était pas un jour de congé.
-quand: Pour dire qui est quelqu'un, ou ce qu'est une chose. Si on sait déjà de qui on parle, on ne le répète pas. じゃ est la forme courte de では, où は se lit « wa » : les deux sont justes.
++ Thème + は : ce dont on parle | ｛私|わたし｝はアンナです。 | Moi, je suis Anna.
++ Nom + です : c'est, je suis, poli | ｛学生|がくせい｝です。 | Je suis étudiant.
++ Négation : じゃありません | ｛先生|せんせい｝じゃありません。 | Je ne suis pas professeur.
+quand: Pour dire qui est quelqu'un, ou ce qu'est une chose. は se lit « wa ». Si on sait déjà de qui on parle, on ne le répète pas. À l'écrit, じゃありません devient souvent ではありません.
 faux: ｛私|わたし｝は｛学生|がくせい｝ます。 > ｛私|わたし｝は｛学生|がくせい｝です。 = ます suit un verbe. Après un nom, c'est です.
-dire: Tu dis que tu n'es pas professeur. | ｛私|わたし｝は｛先生|せんせい｝じゃありません。 = « Je ne suis pas professeur. » 先生 est un nom : pour dire « ne pas être », on ajoute じゃありません. | ｛私|わたし｝は｛先生|せんせい｝ません。 = Cette phrase ne se dit pas. ません se colle à un verbe, comme 食べません, « je ne mange pas ». 先生 est un nom, donc il faut じゃありません. | ｛私|わたし｝は｛先生|せんせい｝でした。 = « J'étais professeur. » でした est le passé de です. Tu dirais donc que tu l'étais avant, alors que tu veux dire que tu ne l'es pas.
-ordre: ｛母|はは｝ / は / ｛日本語|にほんご｝の / ｛先生|せんせい｝です = Ma mère est professeur de japonais.
+dire: Tu dis que tu n'es pas professeur. | ｛私|わたし｝は｛先生|せんせい｝じゃありません。 = « Je ne suis pas professeur. » 先生 est un nom : pour dire « ne pas être », on ajoute じゃありません. | ｛私|わたし｝は｛先生|せんせい｝ません。 = Cette phrase ne se dit pas. ません se colle à un verbe. 先生 est un nom, donc il faut じゃありません. | ｛私|わたし｝は｛先生|せんせい｝です。 = « Je suis professeur. » です affirme. Tu veux dire le contraire, donc il faut じゃありません.
+ordre: ｛母|はは｝ / は / ｛大学|だいがく｝の / ｛先生|せんせい｝です = Ma mère est professeur d'université.
+observer: ｛私|わたし｝ = la personne / は = annonce le thème / アンナ = le nom / です = « être », poli
+nuance: は dit de qui on parle, です dit ce que cette personne est. は ne veut pas dire « être » : il annonce seulement le thème.
+produire: Anna demande si tu es professeur. Tu ne l’es pas : réponds poliment. | いいえ、｛先生|せんせい｝（　）。 | じゃありません / ではありません / じゃないです / ではないです | Après un nom, です devient じゃありません, ou ではありません à l’écrit. じゃないです se dit aussi.
+rappel: En visite dans une entreprise, on te prend pour un salarié de cette société. Détrompe poliment la personne. | ｛私|わたし｝は｛社員|しゃいん｝（　）。 | じゃありません / ではありません / じゃないです / ではないです | Après un nom, on nie avec じゃありません, ではありません ou じゃないです.
 
 * no | 3 5 6
 + Personne + の + nom | ｛私|わたし｝の｛本|ほん｝ | mon livre
@@ -27,16 +33,24 @@ ordre: ｛母|はは｝ / は / ｛日本語|にほんご｝の / ｛先生|せ�
 quand: Le détail vient d'abord, la chose dont on parle vient à la fin. C'est l'ordre inverse du français.
 faux: ｛本|ほん｝の｛私|わたし｝です。 > ｛私|わたし｝の｛本|ほん｝です。 = Celui à qui est le livre vient d'abord.
 dire: Tu montres la voiture de ton père. | ｛父|ちち｝の｛車|くるま｝です。 = « C'est la voiture de mon père. » Avec の, le propriétaire vient en premier, et la chose après : 父 puis 車. | ｛車|くるま｝の｛父|ちち｝です。 = « C'est le père de la voiture. » Les deux mots sont à l'envers : le mot placé après の est celui dont on parle. Tu montres une voiture, donc 車 doit venir en dernier. | ｛父|ちち｝は｛車|くるま｝です。 = « Mon père est une voiture. » は et です disent que les deux sont la même chose. Pour dire à qui est la voiture, il faut の entre les deux.
-ordre: ｛日本|にほん｝ / の / ｛音楽|おんがく｝が / ｛好|す｝きです = J'aime la musique japonaise.
+ordre: ｛山田|やまだ｝さんは / ｛車|くるま｝の / ｛会社|かいしゃ｝の / ｛社員|しゃいん｝です = Yamada est employé dans une entreprise automobile.
+observer: ｛私|わたし｝ = le propriétaire / の = relie / ｛車|くるま｝は = ce qui est à moi, thème / フランスの = précise la voiture / ｛車|くるま｝です = c’est une voiture
+nuance: ｛日本|にほん｝の｛車|くるま｝ est une voiture, ｛車|くるま｝の｛会社|かいしゃ｝ est une entreprise : le dernier nom dit de quoi on parle.
+produire: On te demande à qui est cette voiture. Réponds poliment « C’est celle de mon père » sans répéter « voiture ». | ｛父|ちち｝（　）。 | のです | Après ｛父|ちち｝の, on omet ｛車|くるま｝ puisque la question en parle déjà.
+rappel: Au club, tu montres le sac d'Anna. Relie la personne et l'objet. | アンナさん（　）かばんです。 | の | La propriétaire vient d'abord, puis の, puis l'objet.
 
 * ka-ne-yo | 2 5 6
 + Phrase + か : une question | ｛学生|がくせい｝ですか。 | Vous êtes étudiant ?
 + Phrase + ね : on cherche l'accord | いい｛天気|てんき｝ですね。 | Il fait beau, hein ?
-+ Phrase + よ : l'autre ne le sait pas | あのレストランはおいしいですよ。 | Ce restaurant est bon, tu sais.
++ Phrase + よ : on apprend quelque chose à l'autre | ｛山田|やまだ｝さんは｛会社|かいしゃ｝の｛社員|しゃいん｝ですよ。 | Yamada est employé dans une entreprise, tu sais.
 quand: Ils se placent tout à la fin. Avec か, l'ordre des mots ne change pas, et on écrit 。 et pas « ? ».
-faux: これは｛何|なん｝ですよ。 > これは｛何|なん｝ですか。 = Avec 何, c'est une question : elle finit par か.
-dire: Quelqu'un perd son billet sans le voir. Tu l'avertis. | ｛切符|きっぷ｝が｛落|お｝ちましたよ。 = « Votre billet est tombé ! » よ sert à apprendre quelque chose à quelqu'un. La personne n'a rien vu, donc c'est ce qu'il faut. | ｛切符|きっぷ｝が｛落|お｝ちましたか。 = « Est-ce qu'un billet est tombé ? » か pose une question. Mais toi, tu as vu le billet tomber : tu ne demandes rien, tu préviens. | ｛切符|きっぷ｝が｛落|お｝ちましたね。 = « Le billet est tombé, hein ? » ね s'emploie quand l'autre sait déjà la même chose que toi. Ici, la personne n'a rien vu, donc ça ne l'avertit pas.
-ordre: この / ｛映画|えいが｝は / おもしろいです / ね = Ce film est intéressant, hein ?
+faux: お｛名前|なまえ｝は｛何|なん｝ですよ。 > お｛名前|なまえ｝は｛何|なん｝ですか。 = Avec 何, c'est une question : elle finit par か.
+dire: Ton ami croit que Yamada est professeur. Tu sais que non, et tu le lui apprends. | ｛山田|やまだ｝さんは｛会社|かいしゃ｝の｛社員|しゃいん｝ですよ。 = « Yamada est employé dans une entreprise, tu sais. » よ sert à apprendre quelque chose à quelqu'un. | ｛山田|やまだ｝さんは｛会社|かいしゃ｝の｛社員|しゃいん｝ですか。 = « Yamada est employé dans une entreprise ? » か pose une question. Toi, tu connais la réponse. | ｛山田|やまだ｝さんは｛会社|かいしゃ｝の｛社員|しゃいん｝ですね。 = « Yamada est employé dans une entreprise, hein ? » ね s'emploie quand l'autre le sait aussi.
+ordre: ｛日本|にほん｝の / ｛車|くるま｝は / いいです / ね = Les voitures japonaises sont bien, hein ?
+observer: アンナさんは = le thème / ｛学生|がくせい｝です = être étudiant, poli / か = question
+nuance: か demande une réponse, ね cherche l'accord sur une chose que les deux connaissent, よ apporte une nouvelle à l'autre.
+produire: Demande à Anna si elle est professeur : transforme « ｛先生|せんせい｝です » en question. | アンナさんは｛先生|せんせい｝（　）。 | ですか | です reste, et か à la fin fait la question.
+rappel: Tu rends son sac à quelqu'un qui le cherche et tu lui apprends que c'est le sien. Transforme « かばんです » en ajoutant la bonne particule. | あなたのかばん（　）。 | ですよ | La personne ne savait pas : よ lui apporte la nouvelle.
 
 # g5-16 | Un parapluie oublié | À l'école, tu cherches à qui est un parapluie.
 M: すみません。これはアンナさんのかさですか。 = Excusez-moi. Ce parapluie est à vous, Anna ?
@@ -47,6 +61,11 @@ M: このかさはだれのですか。 = Et celui-ci, il est à qui ?
 F: それは｛田中|たなか｝さんのです。｛田中|たなか｝さんはもう｛帰|かえ｝りましたよ。 = C'est celui de Tanaka. Mais il est déjà rentré.
 ? À qui est le parapluie rouge ? | À Anna | À Tanaka | On ne sait pas
 mots: 傘 赤い 誰 これ それ
+expression: このかさ | ce parapluie
+expression: ｛赤|あか｝いかさ | un parapluie rouge
+expression: だれのかさ | le parapluie de qui
+expression: これはだれのですか | à qui est ceci ?
+expression: それは｛私|わたし｝のです | ça, c'est à moi
 
 * kore-kono | 1 2 4 5
 + これ、それ、あれ : tout seuls | これは｛辞書|じしょ｝です。 | C'est un dictionnaire.
@@ -56,6 +75,10 @@ quand: こ : près de toi, qui parles. そ : près de celui qui t'écoute. あ :
 faux: これ｛本|ほん｝は｛私|わたし｝のです。 > この｛本|ほん｝は｛私|わたし｝のです。 = Devant un nom, c'est この. これ s'emploie tout seul.
 dire: Tu montres une montagne, loin de vous deux. | あの｛山|やま｝はきれいですね。 = « Cette montagne, là-bas, est belle. » あの montre une chose loin de vous deux, et il est suivi d'un nom : あの山. | あれ｛山|やま｝はきれいですね。 = Cette phrase ne se dit pas. あれ veut dire « cela » et s'emploie seul, sans nom derrière. Comme 山 suit, il faut あの. | この｛山|やま｝はきれいですね。 = « Cette montagne-ci est belle. » この montre une chose tout près de toi. La montagne est loin, donc il faut あの.
 ordre: その / ｛白|しろ｝い / かばんは / いくらですか = Combien coûte ce sac blanc ?
+observer: これは = ce que je montre, thème / アンナさんの = à Anna / かさ = le nom / ですか = question polie
+nuance: これ remplace un nom, この le précède. こ est près de toi, そ près de l'autre, あ loin des deux.
+produire: Tu tiens un sac et tu dis « ce sac est à moi ». Transforme これ pour le placer devant le nom. | （　）かばんは｛私|わたし｝のです。 | この | Devant un nom, これ devient この.
+rappel: En appel vidéo, ton ami tient un objet près de lui. Demande ce que c'est en transformant これ. | （　）は｛何|なん｝ですか。 | それ | Près de celui qui écoute : それ, employé seul.
 
 * wa-ga | 3 4 6
 + Thème + は + ce qu'on en dit | ｛兄|あに｝は｛医者|いしゃ｝です。 | Mon grand frère est médecin.
@@ -65,6 +88,10 @@ quand: は : on sait de qui on parle, le nouveau vient après. が : le nouveau,
 faux: だれは｛来|き｝ましたか。 > だれが｛来|き｝ましたか。 = だれ est ce que l'on cherche : jamais は.
 dire: On te demande qui a pris la photo. C'est ta sœur. | ｛姉|あね｝が｛撮|と｝りました。 = « C'est ma sœur qui a pris la photo. » On te demande « qui ? » : la réponse à cette question est toujours suivie de が. | ｛姉|あね｝は｛撮|と｝りました。 = « Ma sœur, elle, a pris la photo. » は sert à parler de quelqu'un dont il est déjà question. Ici, « ma sœur » est la réponse nouvelle à « qui ? », donc il faut が. | ｛姉|あね｝を｛撮|と｝りました。 = « J'ai pris ma sœur en photo. » を marque ce que l'on photographie. Ta sœur serait sur la photo, alors que c'est elle qui l'a prise.
 ordre: どれ / が / ｛先生|せんせい｝の / ｛本|ほん｝ですか = Lequel est le livre du professeur ?
+observer: あの = là-bas / ｛赤|あか｝いかさ = le parapluie rouge / が = c'est lui qui / ｛私|わたし｝の = le mien / です = « être », poli
+nuance: は annonce un sujet déjà connu, puis donne l'information. が met en avant la réponse : « c'est lui qui ».
+produire: On cherche le professeur. Demande « qui est le professeur ? » en plaçant la bonne particule après だれ. | だれ（　）｛先生|せんせい｝ですか。 | が | だれ est ce qu'on cherche : il prend が.
+rappel: À la réunion, on te demande « どれがあなたのかばんですか ». Réponds en désignant celui qui est près de toi. | これ（　）｛私|わたし｝のです。 | が | La réponse à « lequel ? » prend が.
 
 # g5-17 | Le week-end | Lundi matin, un collègue te demande ce que tu as fait.
 M: ｛日曜日|にちようび｝、｛何|なに｝をしましたか。 = Qu'est-ce que vous avez fait dimanche ?
@@ -75,6 +102,11 @@ M: ｛私|わたし｝は｛毎週|まいしゅう｝、｛家|いえ｝でテ�
 F: そうですか。｛来週|らいしゅう｝は｛私|わたし｝も｛家|いえ｝にいます。 = Ah bon. La semaine prochaine, moi aussi, je reste chez moi.
 ? Qu'a-t-elle fait à la mer ? | Elle a mangé du poisson. | Elle a nagé. | Elle a regardé la télé.
 mots: 友だち 海 魚 毎週 来週
+expression: ｛友|とも｝だちと | avec un ami
+expression: ｛海|うみ｝へ｛行|い｝きます | aller à la mer
+expression: ｛魚|さかな｝を｛食|た｝べます | manger du poisson
+expression: ｛毎週|まいしゅう｝テレビを｛見|み｝ます | regarder la télé chaque semaine
+expression: ｛来週|らいしゅう｝｛家|いえ｝にいます | rester chez soi la semaine prochaine
 
 * masu | 2 4 5
 + Présent, habitude, futur : ます | ｛毎日|まいにち｝、コーヒーを｛飲|の｝みます。 | Je bois du café tous les jours.
@@ -87,6 +119,10 @@ dire: Tu n'as rien acheté hier. | ｛昨日|きのう｝は｛買|か｝いま�
 ordre: ｛母|はは｝は / ｛毎朝|まいあさ｝ / パンを / ｛食|た｝べます = Ma mère mange du pain tous les matins.
 ou: ｛毎朝|まいあさ｝ / ｛母|はは｝は / パンを / ｛食|た｝べます
 ou: ｛母|はは｝は / パンを / ｛毎朝|まいあさ｝ / ｛食|た｝べます
+observer: ｛魚|さかな｝を = le poisson, ce qu'on mange / ｛食|た｝べました = j'ai mangé, au passé poli
+nuance: ます sert au présent et au futur, ました au passé. La négation change la fin : ません, puis ませんでした.
+produire: Tu n'es pas allé à la mer hier. Transforme ｛行|い｝きます au passé négatif. | ｛昨日|きのう｝、｛海|うみ｝へ（　）。 | いきませんでした | Passé et négation : ます devient ませんでした.
+rappel: Au restaurant, tu expliques poliment que tu ne manges jamais de viande. Transforme ｛食|た｝べます. | ｛肉|にく｝は（　）。 | たべません | Une habitude négative : ます devient ません.
 
 * to-e | 2
 + Personne + と : avec | ｛妹|いもうと｝と｛話|はな｝しました。 | J'ai parlé avec ma petite sœur.
@@ -97,6 +133,10 @@ faux: ｛妹|いもうと｝を｛公園|こうえん｝へ｛行|い｝きま�
 dire: Tu es allé à Kyoto avec ta mère. | ｛母|はは｝と｛京都|きょうと｝へ｛行|い｝きました。 = « Je suis allé à Kyoto avec ma mère. » と suit la personne qui t'accompagne, et へ suit l'endroit où tu vas. | ｛母|はは｝へ｛京都|きょうと｝と｛行|い｝きました。 = « Je suis allé vers ma mère avec Kyoto. » Les deux petits mots sont échangés. へ doit suivre le lieu, 京都, et と la personne, 母. | ｛母|はは｝も｛京都|きょうと｝へ｛行|い｝きました。 = « Ma mère aussi est allée à Kyoto. » も veut dire « aussi ». La phrase parle du voyage de ta mère, et ne dit pas que vous étiez ensemble.
 ordre: ｛友|とも｝だちと / ｛公園|こうえん｝ / へ / ｛行|い｝きます = Je vais au parc avec un ami.
 ou: ｛公園|こうえん｝ / へ / ｛友|とも｝だちと / ｛行|い｝きます
+observer: ｛友|とも｝だちと = avec un ami / ｛海|うみ｝へ = vers la mer / ｛行|い｝きました = je suis allé
+nuance: と relie deux noms, ou montre avec qui on fait l’action. へ montre la direction : on peut aussi employer に avec ｛行|い｝きます.
+produire: Tu fais les courses : il te faut du pain et des œufs. Relie les deux noms. | パン（　）｛卵|たまご｝を｛買|か｝います。 | と | と relie deux noms : « et ».
+rappel: Ton car part pour Kyoto la semaine prochaine. Mets la particule de direction. | ｛来週|らいしゅう｝、｛京都|きょうと｝（　）｛行|い｝きます。 | へ / に | Avec « aller », la destination prend へ ou に.
 
 # g5-1 | Ma journée | Une collègue te demande comment se passe ta journée.
 F: ｛毎朝|まいあさ｝、｛何時|なんじ｝に｛起|お｝きますか。 = Vous vous levez à quelle heure, le matin ?
@@ -107,6 +147,11 @@ F: ｛昼|ひる｝ご｛飯|はん｝はどこで｛食|た｝べますか。 =
 M: ｛会社|かいしゃ｝の｛近|ちか｝くの｛食堂|しょくどう｝で｛食|た｝べます。 = Dans un restaurant près du bureau.
 ? Que fait-il dans le train ? | Il lit. | Il mange du pain. | Il dort.
 mots: 毎朝 起きる 会社 電車 食堂
+expression: ｛六時|ろくじ｝に｛起|お｝きます | se lever à six heures
+expression: ｛毎朝|まいあさ｝パンを｛食|た｝べます | manger du pain chaque matin
+expression: ｛会社|かいしゃ｝へ｛行|い｝きます | aller au bureau
+expression: ｛電車|でんしゃ｝で｛行|い｝きます | y aller en train
+expression: ｛食堂|しょくどう｝で｛食|た｝べます | manger au restaurant
 
 * o | 2 4
 + Nom + を + verbe | パンを｛食|た｝べます。 | Je mange du pain.
@@ -115,6 +160,10 @@ quand: を montre ce que tu manges, lis ou achètes. Il montre aussi le lieu que
 faux: ｛友|とも｝だちを｛会|あ｝います。 > ｛友|とも｝だちに｛会|あ｝います。 = 会う (rencontrer) prend に, pas を.
 dire: Tu sors de chez toi à huit heures. | ｛八時|はちじ｝に｛家|いえ｝を｛出|で｝ます。 = « Je sors de chez moi à huit heures. » Avec 出る, l'endroit que tu quittes prend を, et l'heure prend に. | ｛八時|はちじ｝に｛家|いえ｝で｛出|で｝ます。 = Cette phrase ne va pas. で indique l'endroit où l'on fait quelque chose, comme « manger à la maison ». Ici, tu quittes la maison, et avec 出る il faut を. | ｛八時|はちじ｝を｛家|いえ｝に｛出|で｝ます。 = Les deux petits mots sont échangés. L'heure prend に : 八時に. La maison que tu quittes prend を : 家を.
 ordre: ｛日本語|にほんご｝ / の / ｛本|ほん｝を / ｛読|よ｝みます = Je lis un livre en japonais.
+observer: パンを = le pain, ce qu'on mange / ｛食|た｝べます = je mange
+nuance: を suit ce sur quoi on agit, で suit le lieu où l'on agit. Avec ｛出|で｝ます, を marque le lieu qu'on quitte.
+produire: Au café, tu dis que tu lis un journal. Relie l'objet au verbe avec la bonne particule. | ｛新聞|しんぶん｝（　）｛読|よ｝みます。 | を | Ce qu'on lit prend を.
+rappel: Le soir, tu quittes le bureau à sept heures. Choisis la particule du lieu quitté. | ｛七時|しちじ｝に｛会社|かいしゃ｝（　）｛出|で｝ます。 | を | Avec ｛出|で｝ます, le lieu qu’on quitte prend を.
 
 * ni | 1 2
 + Heure, date + に | ｛七時|しちじ｝に｛寝|ね｝ます。 | Je me couche à sept heures.
@@ -125,6 +174,10 @@ quand: に fixe un point : une heure, un endroit où l'on est, un but, une perso
 faux: ｛明日|あした｝に｛行|い｝きます。 > ｛明日|あした｝｛行|い｝きます。 = Aujourd'hui, demain, chaque jour : pas de に.
 dire: Ta sœur est dans sa chambre. | ｛姉|あね｝は｛部屋|へや｝にいます。 = « Ma sœur est dans sa chambre. » Avec いる, « se trouver », l'endroit prend に. | ｛姉|あね｝は｛部屋|へや｝でいます。 = Cette phrase ne va pas. で s'emploie quand on fait une action quelque part, comme « étudier dans sa chambre ». います dit seulement où elle se trouve, donc il faut に. | ｛姉|あね｝は｛部屋|へや｝をいます。 = Cette phrase ne se dit pas. を marque ce sur quoi on agit, comme le pain dans « manger du pain ». Une chambre où l'on se trouve prend に.
 ordre: ｛土曜日|どようび｝ / に / ｛友|とも｝だちに / ｛会|あ｝います = Je vois un ami samedi.
+observer: ｛六時|ろくじ｝ = l'heure / に = à ce moment-là / ｛起|お｝きます = je me lève
+nuance: に fixe un point : une heure, une présence, un but, une personne. で montre le lieu d'une action.
+produire: Tu donnes rendez-vous à une heure précise. Relie l'heure au verbe avec la bonne particule. | ｛三時|さんじ｝（　）｛会|あ｝います。 | に | Une heure précise prend に.
+rappel: Tu cherches ton chat : il est dans le jardin. Choisis la particule. | ｛猫|ねこ｝は｛庭|にわ｝（　）います。 | に | Avec います, le lieu où l’on se trouve prend に.
 
 * de | 4 6
 + Lieu + で + action | ｛図書館|としょかん｝で｛勉強|べんきょう｝します。 | J'étudie à la bibliothèque.
@@ -133,6 +186,10 @@ quand: Il se passe quelque chose à cet endroit, ou tu te sers de quelque chose.
 faux: ｛部屋|へや｝に｛勉強|べんきょう｝します。 > ｛部屋|へや｝で｛勉強|べんきょう｝します。 = Étudier est une action : le lieu prend で.
 dire: Tu vas à l'école à vélo. | ｛自転車|じてんしゃ｝で｛学校|がっこう｝へ｛行|い｝きます。 = « Je vais à l'école à vélo. » で marque ce que tu utilises pour faire l'action : ici, le vélo. | ｛自転車|じてんしゃ｝に｛学校|がっこう｝へ｛行|い｝きます。 = Cette phrase ne va pas. Avec « aller », に marque l'endroit où tu arrives. Le vélo n'est pas ta destination, c'est ton moyen de transport, donc il faut で. | ｛自転車|じてんしゃ｝を｛学校|がっこう｝へ｛行|い｝きます。 = Cette phrase ne va pas. を marque ce sur quoi on agit, comme le pain dans « manger du pain ». Le vélo te sert à te déplacer, donc il faut で.
 ordre: この / ペン / で / ｛書|か｝いてください = Écrivez avec ce stylo, s'il vous plaît.
+observer: ｛電車|でんしゃ｝ = le moyen / で = avec, au moyen de / ｛行|い｝きます = j'y vais
+nuance: で montre le moyen ou le lieu d’une action : ｛電車|でんしゃ｝で. に montre la destination : ｛学校|がっこう｝に｛行|い｝きます.
+produire: Tu expliques que tu rentres en taxi. Relie le véhicule au verbe avec la bonne particule. | タクシー（　）｛帰|かえ｝ります。 | で | Le moyen de transport prend で.
+rappel: Tu dis que tu travailles dans un café. Choisis la particule du lieu de l'action. | カフェ（　）｛働|はたら｝きます。 | で | Travailler est une action : le lieu prend で.
 
 # g5-2 | Faire connaissance | Marie rencontre Tanaka pour la première fois.
 F: はじめまして。マリーです。フランスから｛来|き｝ました。 = Enchantée, je m'appelle Marie. Je viens de France.
@@ -143,6 +200,11 @@ F: いいえ、まだ｛下手|へた｝です。でも、｛日本|にほん｝
 M: ｛私|わたし｝も｛音楽|おんがく｝が｛好|す｝きです。 = Moi aussi, j'aime la musique.
 ? Qu'est-ce qu'ils aiment tous les deux ? | La musique | La cuisine | Le sport
 mots: 好き 上手 下手 分かる 音楽
+expression: フランスが｛好|す｝きです | aimer la France
+expression: ｛日本語|にほんご｝が｛上手|じょうず｝です | bien parler japonais
+expression: ｛料理|りょうり｝が｛下手|へた｝です | mal cuisiner
+expression: フランス｛語|ご｝が｛分|わ｝かります | comprendre le français
+expression: ｛音楽|おんがく｝が｛好|す｝きです | aimer la musique
 
 * mo | 6
 + Nom + も | ｛弟|おとうと｝も｛学生|がくせい｝です。 | Mon petit frère aussi est étudiant.
@@ -151,6 +213,10 @@ quand: C'est pareil pour cette personne ou cette chose. も prend la place de �
 faux: ｛私|わたし｝はも｛学生|がくせい｝です。 > ｛私|わたし｝も｛学生|がくせい｝です。 = も remplace は, on ne garde pas les deux.
 dire: Ton ami ne boit pas de café. Toi non plus. | ｛私|わたし｝もコーヒーを｛飲|の｝みません。 = « Moi non plus, je ne bois pas de café. » も veut dire « aussi ». Avec un verbe négatif, il veut dire « non plus ». | ｛私|わたし｝はもコーヒーを｛飲|の｝みません。 = Cette phrase ne se dit pas. は et も ne se mettent jamais l'un après l'autre : も prend la place de は. On dit 私も. | ｛私|わたし｝もコーヒーを｛飲|の｝みます。 = « Moi aussi, je bois du café. » Le verbe n'est pas négatif. Or ton ami n'en boit pas, et toi non plus : il faut 飲みません.
 ordre: ｛昨日|きのう｝ / も / ｛雨|あめ｝ / でした = Hier aussi, il pleuvait.
+observer: ｛私|わたし｝も = moi aussi / ｛音楽|おんがく｝が = ce que j'aime / ｛好|す｝きです = j'aime, poli
+nuance: も ajoute « aussi » à la place de は, が ou を. Avec une négation, il veut dire « non plus ».
+produire: Ton amie est professeur. Toi aussi. Remplace は par la particule qui exprime cette idée. | ｛私|わたし｝（　）｛先生|せんせい｝です。 | も | も remplace は : « moi aussi ».
+rappel: Au marché, tu n'achètes pas de viande et pas de poisson non plus. Choisis la particule. | ｛肉|にく｝は｛買|か｝いません。｛魚|さかな｝（　）｛買|か｝いません。 | も | Avec la négation, も veut dire « non plus ».
 
 * ga-suki | 2 3 4
 + Nom + が + 好き、上手、下手 | ｛母|はは｝は｛料理|りょうり｝が｛上手|じょうず｝です。 | Ma mère cuisine bien.
@@ -159,6 +225,10 @@ quand: Pour ce que tu aimes, comprends ou veux avoir, et pour ce que quelqu'un f
 faux: ｛音楽|おんがく｝を｛好|す｝きです。 > ｛音楽|おんがく｝が｛好|す｝きです。 = 好き est un adjectif, pas un verbe : il prend が.
 dire: Tu demandes à quelqu'un s'il comprend l'anglais. | ｛英語|えいご｝が｛分|わ｝かりますか。 = « Est-ce que vous comprenez l'anglais ? » 分かる veut dire « comprendre », et ce que l'on comprend prend が. | ｛英語|えいご｝に｛分|わ｝かりますか。 = Cette phrase ne se dit pas. Le verbe est le bon, mais avec 分かる, ce que l'on comprend prend が, jamais に. | ｛英語|えいご｝が｛好|す｝きですか。 = « Est-ce que vous aimez l'anglais ? » 好き veut dire « aimer ». On peut aimer une langue sans la comprendre, donc ce n'est pas ta question.
 ordre: どんな / ｛音楽|おんがく｝ / が / ｛好|す｝きですか = Quel genre de musique aimez-vous ?
+observer: フランス｛語|ご｝が = ce qu'on comprend / ｛分|わ｝かります = comprendre, poli / か = question
+nuance: On aime, comprend ou maîtrise « quelque chose が ». On mange ou lit « quelque chose を ».
+produire: Tu dis que ton ami chante mal. Relie le chant à ｛下手|へた｝です. | ｛友|とも｝だちは｛歌|うた｝（　）｛下手|へた｝です。 | が | Avec ｛下手|へた｝, ce qu'on fait mal prend が.
+rappel: Devant une vitrine, tu dis que tu voudrais un vélo. Choisis la particule. | ｛自転車|じてんしゃ｝（　）ほしいです。 | が | Avec ほしい, ce qu'on veut prend が.
 
 # g5-3 | Dans le quartier | Tu cherches un supermarché.
 M: すみません。この｛近|ちか｝くにスーパーがありますか。 = Excusez-moi, il y a un supermarché près d'ici ?
@@ -169,6 +239,10 @@ M: ｛何時|なんじ｝から｛何時|なんじ｝までですか。 = C'est 
 F: ｛朝|あさ｝｛九時|くじ｝から｛夜|よる｝｛十時|じゅうじ｝までです。あ、あそこに｛店|みせ｝の｛人|ひと｝がいますよ。 = De neuf heures du matin à dix heures du soir. Ah, il y a un employé là-bas.
 ? Jusqu'à quelle heure est-ce ouvert ? | Dix heures du soir | Neuf heures du soir | Neuf heures du matin
 mots: スーパー 駅 魚 野菜 店
+expression: ｛駅|えき｝の｛前|まえ｝ | devant la gare
+expression: この｛近|ちか｝くのスーパー | un supermarché près d'ici
+expression: ｛魚|さかな｝や｛野菜|やさい｝ | du poisson et des légumes
+expression: ｛店|みせ｝の｛人|ひと｝ | un employé du magasin
 
 * aru-iru | 1 6
 + Lieu + に + chose + が + あります | ｛机|つくえ｝の｛上|うえ｝に｛本|ほん｝があります。 | Il y a un livre sur le bureau.
@@ -178,6 +252,10 @@ faux: ｛庭|にわ｝に｛猫|ねこ｝があります。 > ｛庭|にわ｝�
 dire: Il y a une banque devant la gare. | ｛駅|えき｝の｛前|まえ｝に｛銀行|ぎんこう｝があります。 = « Devant la gare, il y a une banque. » あります s'emploie pour les choses, et l'endroit où elles se trouvent prend に. | ｛駅|えき｝の｛前|まえ｝に｛銀行|ぎんこう｝がいます。 = Cette phrase ne va pas. います s'emploie pour ce qui est vivant : une personne, un animal. Une banque est une chose, donc il faut あります. | ｛駅|えき｝の｛前|まえ｝で｛銀行|ぎんこう｝があります。 = Cette phrase ne va pas. で s'emploie quand il se passe une action quelque part. La banque se trouve là, sans rien faire, donc l'endroit prend に.
 ordre: かばんの / ｛中|なか｝に / ｛本|ほん｝が / あります = Il y a un livre dans le sac.
 ou: ｛本|ほん｝が / かばんの / ｛中|なか｝に / あります
+observer: この = ce / ｛近|ちか｝くに = près d'ici / スーパーが = le supermarché / ありますか = y a-t-il ?
+nuance: あります dit qu'une chose se trouve là, います le dit d'une personne ou d'un animal. Le lieu prend に.
+produire: Tu vois un chien devant la maison. Choisis le verbe « il y a » poli pour un animal. | ｛家|いえ｝の｛前|まえ｝に｛犬|いぬ｝が（　）。 | います | Un chien est vivant : います.
+rappel: Tu remarques une clé sur la table et tu le signales poliment. | テーブルの｛上|うえ｝にかぎが（　）。 | あります | Une clé est une chose : あります.
 
 * ya-nado | 4
 + Nom + や + Nom + など | ｛本|ほん｝やノートなど | des livres, des cahiers, etc.
@@ -186,6 +264,10 @@ faux: ｛父|ちち｝や｛母|はは｝だけ｛来|き｝ました。 > ｛�
 dire: Tu as acheté du pain, du lait et d'autres choses. | パンや｛牛乳|ぎゅうにゅう｝などを｛買|か｝いました。 = « J'ai acheté du pain, du lait et d'autres choses. » や cite quelques exemples d'une liste plus longue, et など veut dire « et cætera ». | パンと｛牛乳|ぎゅうにゅう｝だけ｛買|か｝いました。 = « J'ai acheté seulement du pain et du lait. » だけ veut dire « seulement ». Or tu as acheté aussi d'autres choses. | パンを｛牛乳|ぎゅうにゅう｝や｛買|か｝いました。 = Cette phrase ne se dit pas. や se place entre deux noms pour les relier : パンや牛乳. Ici, il est après le deuxième, et rien ne relie le pain au lait.
 ordre: ｛肉|にく｝ / や / ｛魚|さかな｝ / などを｛買|か｝いました = J'ai acheté de la viande, du poisson, etc.
 ou: ｛魚|さかな｝ / や / ｛肉|にく｝ / などを｛買|か｝いました
+observer: ｛魚|さかな｝や = du poisson, entre autres / ｛野菜|やさい｝などが = des légumes et d'autres choses / あります = il y a
+nuance: や donne des exemples d'une liste ouverte. と donne la liste complète.
+produire: Tu cites deux exemples parmi les fruits que tu as achetés. Relie-les avec la particule d'exemple. | りんご（　）バナナなどを｛買|か｝いました。 | や | や cite des exemples : la liste continue.
+rappel: Dans ta chambre, il y a des livres, des cahiers et autres choses. Complète après le second exemple avec le mot qui signifie « et cætera ». | ｛本|ほん｝やノート（　）があります。 | など | など ferme les exemples en laissant entendre qu'il y en a d'autres.
 
 * kara-made | 5 6
 + Moment + から + moment + まで | ｛月曜日|げつようび｝から｛金曜日|きんようび｝まで | du lundi au vendredi
@@ -195,6 +277,10 @@ faux: ｛学校|がっこう｝は｛九時|くじ｝にから｛始|はじ｝�
 dire: Tu travailles de neuf heures à cinq heures. | ｛九時|くじ｝から｛五時|ごじ｝まで｛働|はたら｝きます。 = « Je travaille de neuf heures à cinq heures. » から marque le début, « à partir de », et まで la fin, « jusqu'à ». | ｛九時|くじ｝まで｛五時|ごじ｝から｛働|はたら｝きます。 = « Je travaille jusqu'à neuf heures, à partir de cinq heures. » から et まで sont échangés : tu commencerais à cinq heures et finirais à neuf heures. | ｛九時|くじ｝に｛五時|ごじ｝に｛働|はたら｝きます。 = Cette phrase ne va pas. に donne le moment précis d'une action, comme « je me lève à neuf heures ». Pour un début et une fin, il faut から et まで.
 ordre: ここから / ｛駅|えき｝まで / ｛十分|じゅっぷん｝ / かかります = Il faut dix minutes d'ici à la gare.
 ou: ｛駅|えき｝まで / ここから / ｛十分|じゅっぷん｝ / かかります
+observer: ｛朝|あさ｝ = le matin / ｛九時|くじ｝から = à partir de neuf heures / ｛夜|よる｝ = le soir / ｛十時|じゅうじ｝まで = jusqu'à dix heures / です = c'est
+nuance: から marque le début, まで la fin. に donne un seul moment précis.
+produire: Tu annonces que ta pause commence à midi. Choisis la particule du début. | ｛休|やす｝みは｛十二時|じゅうにじ｝（　）です。 | から | Le début prend から.
+rappel: Tu marches de la maison jusqu'au parc. Choisis la particule de l'arrivée. | ｛家|いえ｝から｛公園|こうえん｝（　）｛歩|ある｝きます。 | まで | La fin du trajet prend まで.
 
 # g5-4 | Après le voyage | Une amie te demande comment était ton voyage.
 F: ｛旅行|りょこう｝はどうでしたか。 = C'était comment, ce voyage ?
@@ -205,6 +291,11 @@ F: ホテルは｛高|たか｝くなかったですか。 = L'hôtel n'était p
 M: ｛高|たか｝くなかったです。きれいなホテルでした。でも、｛町|まち｝は｛静|しず｝かじゃなかったです。 = Non. C'était un bel hôtel. Mais la ville n'était pas calme.
 ? Comment était l'hôtel ? | Beau et pas cher | Cher mais calme | Vieux et froid
 mots: 旅行 楽しい 天気 寒い 静か
+expression: ｛旅行|りょこう｝はどうでしたか | le voyage était comment ?
+expression: とても｛楽|たの｝しいです | c'est très amusant
+expression: ｛天気|てんき｝がいいです | il fait beau
+expression: ｛少|すこ｝し｛寒|さむ｝いです | il fait un peu froid
+expression: ｛静|しず｝かな｛町|まち｝ | une ville calme
 
 * i-adj | 2 3 5
 + Négation : い → くない | ｛高|たか｝くないです。 | Ce n'est pas cher.
@@ -215,16 +306,27 @@ quand: C'est l'adjectif lui-même qui change. です reste pareil : il rend seul
 faux: ｛寒|さむ｝いでした。 > ｛寒|さむ｝かったです。 = Le passé se met sur l'adjectif, jamais sur です.
 dire: Le film d'hier était bien. | ｛昨日|きのう｝の｛映画|えいが｝はよかったです。 = « Le film d'hier était bien. » いい est un cas à part : au passé, il devient よかった. | ｛昨日|きのう｝の｛映画|えいが｝はいかったです。 = Cette forme n'existe pas. Pour un autre adjectif, on remplacerait い par かった. Mais いい change son début en よ : on dit よかった. | ｛昨日|きのう｝の｛映画|えいが｝はいいでした。 = Cette phrase ne se dit pas. Avec un adjectif en い, c'est l'adjectif qui se met au passé, et です ne change pas : よかったです.
 ordre: この / かばんは / ｛高|たか｝く / なかったです = Ce sac n'était pas cher.
+observer: とても = très / ｛楽|たの｝しかった = c’était amusant : い devenu かった / です = poli
+nuance: Les adjectifs en い changent eux-mêmes au passé. です reste là pour la politesse.
+produire: Hier, le repas était bon. Transforme おいしい au passé. | ｛昨日|きのう｝のご｛飯|はん｝は（　）です。 | おいしかった | い devient かった.
+rappel: Le livre acheté hier n'était pas cher. Transforme ｛高|たか｝い au passé négatif. | この｛本|ほん｝は（　）です。 | たかくなかった | い devient くなかった.
 
 * na-adj | 6
 + Devant un nom : な | ｛静|しず｝かな｛町|まち｝ | une ville calme
 + Négation : じゃない | ｛静|しず｝かじゃないです。 | Ce n'est pas calme.
 + À l'écrit surtout : ではありません | ｛静|しず｝かではありません。 | Ce n'est pas calme.
 + Passé : でした | ｛静|しず｝かでした。 | C'était calme.
-quand: Il se comporte comme un nom : c'est です qui change. な n'apparaît que devant un nom.
++ Négation au passé : じゃなかったです | ｛静|しず｝かじゃなかったです。 | Ce n'était pas calme.
++ Nom au passé : でした | ｛昨日|きのう｝は｛休|やす｝みでした。 | Hier, c'était un jour de congé.
++ Nom, négation au passé : じゃありませんでした | ｛昨日|きのう｝は｛休|やす｝みじゃありませんでした。 | Hier, ce n'était pas un jour de congé.
+quand: Il se comporte comme un nom : c'est la fin, après lui, qui change, et un nom suit le même modèle. な n'apparaît que devant un nom. À l'écrit, じゃ devient souvent では.
 faux: この｛部屋|へや｝はきれくないです。 > この｛部屋|へや｝はきれいじゃないです。 = きれい finit par い, mais c'est un adjectif en な.
 dire: Tu parles d'une ville animée. | にぎやかな｛町|まち｝です。 = « C'est une ville animée. » にぎやか est un adjectif en な : devant un nom, on ajoute な. | にぎやか｛町|まち｝です。 = Cette phrase ne se dit pas. にぎやか ne peut pas toucher directement le nom 町. Il faut mettre な entre les deux. | にぎやかの｛町|まち｝です。 = Cette phrase ne va pas. の relie deux noms, comme 父の車, « la voiture de mon père ». にぎやか est un adjectif, donc il faut な.
 ordre: とても / ｛有名|ゆうめい｝ / な / ｛人|ひと｝です = C'est quelqu'un de très connu.
+observer: きれい = beau / な = relie l'adjectif au nom / ホテル = le nom / でした = c'était
+nuance: Un adjectif en な prend な devant un nom. En fin de phrase, il est suivi de です, じゃないです, でした ou じゃなかったです, sans な.
+produire: Tu décris une personne gentille. Transforme ｛親切|しんせつ｝です pour mettre l'adjectif devant ｛人|ひと｝. | ｛親切|しんせつ｝（　）｛人|ひと｝です。 | な | Devant un nom, ｛親切|しんせつ｝ prend な.
+rappel: Ton ancienne chambre n’était pas pratique. Transforme ｛便利|べんり｝です au passé négatif. | ｛前|まえ｝の｛部屋|へや｝は（　）です。 | べんりじゃなかった / べんりではなかった | Un adjectif en な se nie comme un nom : じゃなかった, ou ではなかった.
 
 # g5-5 | Choisir un cadeau | Tu cherches un cadeau avec un ami.
 F: ｛母|はは｝の｛誕生日|たんじょうび｝のプレゼントを｛買|か｝います。 = J'achète un cadeau pour l'anniversaire de ma mère.
@@ -235,6 +337,11 @@ F: この｛店|みせ｝の｛中|なか｝で、どのかばんがいちばん
 M: これがいちばん｛軽|かる｝いです。 = C'est celui-ci le plus léger.
 ? Qu'est-ce qui coûte le moins cher ? | Le parapluie | Le sac | Les deux ont le même prix
 mots: 誕生日 色 赤 安い 軽い
+expression: ｛誕生日|たんじょうび｝のプレゼント | un cadeau d'anniversaire
+expression: ｛好|す｝きな｛色|いろ｝ | la couleur préférée
+expression: ｛赤|あか｝いかさ | un parapluie rouge
+expression: ｛安|やす｝いかばん | un sac pas cher
+expression: ｛軽|かる｝いかばん | un sac léger
 
 * yori-hou | 4
 + A は B より + adjectif | ｛電車|でんしゃ｝はバスより｛速|はや｝いです。 | Le train est plus rapide que le bus.
@@ -244,6 +351,10 @@ faux: ｛電車|でんしゃ｝のほうがバスのほうが｛速|はや｝い
 dire: L'hiver est plus froid que l'automne. | ｛冬|ふゆ｝は｛秋|あき｝より｛寒|さむ｝いです。 = « L'hiver est plus froid que l'automne. » より veut dire « que » dans une comparaison : 秋より, « que l'automne ». | ｛秋|あき｝は｛冬|ふゆ｝より｛寒|さむ｝いです。 = « L'automne est plus froid que l'hiver. » Tu dis l'inverse. より doit suivre la saison la moins froide, donc l'automne : 秋より. | ｛冬|ふゆ｝は｛秋|あき｝のほうが｛寒|さむ｝いです。 = Cette phrase ne va pas. のほうが se met après ce qui l'est le plus. Ici, ce serait l'automne le plus froid, alors que c'est l'hiver : 冬のほうが.
 ordre: ｛犬|いぬ｝より / ｛猫|ねこ｝の / ほうが / ｛好|す｝きです = Je préfère les chats aux chiens.
 ou: ｛猫|ねこ｝の / ほうが / ｛犬|いぬ｝より / ｛好|す｝きです
+observer: かさは = le parapluie / かばんより = comparé au sac / ｛安|やす｝い = moins cher / です = poli
+nuance: より suit le point de comparaison. のほうが désigne celui qui a le plus la qualité.
+produire: Dis que le bus est plus cher que le train en commençant par le bus : choisis la particule après le train. | バスは｛電車|でんしゃ｝（　）｛高|たか｝いです。 | より | より suit ce à quoi on compare.
+rappel: Au restaurant, tu choisis le thé plutôt que le café. Mets le thé en gagnant avec l'expression « du côté de ». | コーヒーよりお｛茶|ちゃ｝（　）いいです。 | のほうが | のほうが désigne le choix préféré.
 
 * ichiban | 5 6
 + Groupe + の中で + Nom + が + いちばん | ｛果物|くだもの｝の｛中|なか｝で、りんごがいちばん｛好|す｝きです。 | De tous les fruits, c'est la pomme que je préfère.
@@ -252,6 +363,10 @@ faux: ｛犬|いぬ｝と｛猫|ねこ｝と、どちらがいちばん｛好|�
 dire: Tu demandes à quelqu'un quel sport il préfère. | スポーツの｛中|なか｝で、｛何|なに｝がいちばん｛好|す｝きですか。 = « Parmi les sports, lequel aimes-tu le plus ? » の中で veut dire « parmi », et いちばん « le plus ». | スポーツの｛中|なか｝で、どちらが｛好|す｝きですか。 = « Lequel des deux aimes-tu ? » どちら fait choisir entre deux choses. Il y a beaucoup de sports, donc il faut 何 et いちばん. | スポーツより｛何|なに｝がいちばん｛好|す｝きですか。 = « Qu'est-ce que tu aimes le plus, plus que le sport ? » より compare le sport à autre chose. Tu veux un choix parmi les sports, donc スポーツの中で.
 ordre: ｛家族|かぞく｝の / ｛中|なか｝で / ｛父|ちち｝が / いちばん / ｛背|せ｝が｛高|たか｝いです = Dans la famille, c'est mon père le plus grand.
 ou: ｛父|ちち｝が / ｛家族|かぞく｝の / ｛中|なか｝で / いちばん / ｛背|せ｝が｛高|たか｝いです
+observer: これが = celui-ci / いちばん = le plus / ｛軽|かる｝い = léger / です = poli
+nuance: Avec trois choix ou plus, いちばん dit « le plus ». Entre deux, on emploie どちら et のほうが.
+produire: Parmi les saisons, tu préfères l'été. Choisis les mots qui limitent le groupe : « parmi les saisons ». | ｛季節|きせつ｝（　）、｛夏|なつ｝がいちばん｛好|す｝きです。 | のなかで | の｛中|なか｝で veut dire « parmi ».
+rappel: Devant trois vélos, tu indiques le plus neuf. Choisis le mot « le plus ». | この｛自転車|じてんしゃ｝が（　）｛新|あたら｝しいです。 | いちばん | いちばん place une chose au premier rang.
 
 * interrogatifs | 2 3 5
 + どんな + Nom | どんな｛人|ひと｝ですか。 | Quel genre de personne est-ce ?
@@ -262,6 +377,10 @@ quand: どんな demande une description, どの demande de choisir. どう dema
 faux: どれバスに｛乗|の｝りますか。 > どのバスに｛乗|の｝りますか。 = Devant un nom : どの. Seul : どれ.
 dire: Tu demandes comment aller à la gare. | ｛駅|えき｝までどうやって｛行|い｝きますか。 = « Comment fait-on pour aller à la gare ? » どうやって demande de quelle façon on fait quelque chose, et se met devant un verbe. | ｛駅|えき｝までどんな｛行|い｝きますか。 = Cette phrase ne se dit pas. どんな veut dire « quel genre de » et il lui faut un nom derrière, comme どんな人. Ici, c'est un verbe qui suit. | ｛駅|えき｝までどの｛行|い｝きますか。 = Cette phrase ne se dit pas. どの veut dire « lequel » et il lui faut un nom derrière, comme どの電車. Ici, c'est un verbe qui suit.
 ordre: ｛田中|たなか｝さんは / どんな / ｛人|ひと｝ / ですか = Comment est Tanaka ?
+observer: お｛母|かあ｝さんは = le thème / どんな = quel genre de / ｛色|いろ｝が = la couleur / ｛好|す｝きですか = aimez-vous
+nuance: どんな demande de décrire, どの de choisir parmi des noms, どちら entre deux, どうやって la manière.
+produire: Tu veux que ton ami décrive sa ville. Pose le mot « quel genre de » devant ｛町|まち｝. | （　）｛町|まち｝ですか。 | どんな | どんな précède un nom et demande une description.
+rappel: À la station, tu ne sais pas comment aller à l'aéroport. Choisis le mot « de quelle façon ». | ｛空港|くうこう｝まで（　）｛行|い｝きますか。 | どうやって | どうやって demande la manière et précède un verbe.
 
 # g5-18 | Chercher un verbe | Une amie t'aide à trouver un verbe dans le dictionnaire.
 M: すみません。「｛飲|の｝みます」は｛辞書|じしょ｝にありませんね。 = Dis, 飲みます n'est pas dans le dictionnaire, hein ?
@@ -272,17 +391,29 @@ M: ｛難|むずか｝しいですね。もう｛一度|いちど｝｛言|い�
 F: 「｛飲|の｝む」と「｛食|た｝べる」です。ノートに｛書|か｝いてください。 = 飲む et 食べる. Écris-les dans ton cahier.
 ? Que lui demande-t-elle à la fin ? | D'écrire dans son cahier | D'acheter un dictionnaire | De boire et de manger
 mots: 辞書 食べる 書く 言う 難しい
+expression: ｛辞書|じしょ｝を｛見|み｝る | regarder dans le dictionnaire
+expression: ノートに｛書|か｝く | écrire dans son cahier
+expression: もう｛一度|いちど｝｛言|い｝う | redire
+expression: ご｛飯|はん｝を｛食|た｝べる | prendre un repas
 
 * forme-dico | 2 4
+observer: ｛辞書|じしょ｝では = le cadre : dans le dictionnaire / 「｛飲|の｝む」 = le verbe sous sa forme du dictionnaire / です = « c’est », poli
+nuance: ｛飲|の｝みます et ｛飲|の｝む ont le même sens. ます est poli. La forme du dictionnaire est simple, et c’est sous elle qu’on cherche un mot.
+produire: Donne la forme du dictionnaire de ｛聞|き｝きます. | ｛辞書|じしょ｝では「（　）」です。 | きく | Verbe du groupe 1 : le son « ki » devient « ku ».
+rappel: Un camarade cherche ｛起|お｝きます. Donne-lui la forme du dictionnaire. | その｛言葉|ことば｝は「（　）」です。 | おきる | ｛起|お｝きます est du groupe 2 : ます devient る.
 + Groupe 1 : le son « i » devient « u » | ｛書|か｝きます → ｛書|か｝く | écrire
 + Groupe 2 : ます devient る | ｛食|た｝べます → ｛食|た｝べる | manger
 + À part, deux verbes | します → する、｛来|き｝ます → ｛来|く｝る | faire, venir
 quand: Dans le dictionnaire, entre amis, et dans beaucoup de règles à venir. Le son « e » devant ます : groupe 2. Le son « i » : souvent groupe 1, mais 見ます、起きます et います sont du groupe 2.
 faux: ｛飲|の｝みる > ｛飲|の｝む = 飲みます est du groupe 1 : « mi » devient « mu ».
-dire: Tu cherches 帰ります (rentrer) dans le dictionnaire. | ｛帰|かえ｝る = C'est la forme écrite dans le dictionnaire. 帰る est un う-verbe malgré sa fin en える : 帰ります perd ます, et り devient る. | ｛帰|かえ｝りる = Cette forme n'existe pas. On ne peut pas seulement remplacer ます par る, car 帰る est un う-verbe : c'est り qui devient る. | ｛帰|かえ｝ります = « Rentrer. » C'est la forme polie. Elle est juste pour parler, mais les verbes ne sont jamais rangés sous cette forme dans un dictionnaire.
+dire: Tu cherches 帰ります (rentrer) dans le dictionnaire. | ｛帰|かえ｝る = C'est la forme écrite dans le dictionnaire. 帰る est un verbe du groupe 1 malgré sa fin en える : 帰ります perd ます, et り devient る. | ｛帰|かえ｝りる = Cette forme n'existe pas. On ne peut pas seulement remplacer ます par る, car 帰る est un verbe du groupe 1 : c'est り qui devient る. | ｛帰|かえ｝ります = « Rentrer. » C'est la forme polie. Elle est juste pour parler, mais les verbes ne sont jamais rangés sous cette forme dans un dictionnaire.
 ordre: ｛本|ほん｝を / ｛読|よ｝む / ｛時間|じかん｝が / ありません = Je n'ai pas le temps de lire.
 
 * forme-te | 4 5 6
+observer: ここを = ce qu’on regarde, marqué par を / ｛見|み｝て = « regarder » à la forme en て / ください = la demande polie
+nuance: ｛見|み｝てください demande de faire une action. ｛見|み｝ます dit que quelqu’un la fait ou va la faire.
+produire: Demande poliment d’attendre, avec ｛待|ま｝つ. | ここで（　）ください。 | まって | つ devient って devant ください.
+rappel: Tu montres une lettre à ton voisin. Demande-lui poliment de la lire, avec ｛読|よ｝む. | この｛手紙|てがみ｝を（　）ください。 | よんで | Un verbe en む fait sa forme en て avec んで.
 + Groupe 2 : ます devient て | ｛見|み｝ます → ｛見|み｝て | regarder
 + い、ち、り → って | ｛待|ま｝ちます → ｛待|ま｝って | attendre
 + み、び、に → んで | ｛読|よ｝みます → ｛読|よ｝んで | lire
@@ -304,8 +435,17 @@ M: ｛今|いま｝は｛高|たか｝いですが、｛来月|らいげつ｝�
 F: じゃ、｛来月|らいげつ｝また｛来|き｝て、もう｛一度|いちど｝｛見|み｝ます。 = Alors, je reviens le mois prochain et je regarde encore une fois.
 ? Qu'est-ce qui change le mois prochain ? | Le loyer baisse. | La pièce est nettoyée. | La gare ouvre.
 mots: 部屋 広い 明るい 近い 掃除
+expression: ｛駅|えき｝に｛近|ちか｝い | près de la gare
+expression: ｛部屋|へや｝を｛掃除|そうじ｝する | nettoyer la pièce
+expression: きれいに｛掃除|そうじ｝する | bien nettoyer
+expression: ｛家賃|やちん｝が｛高|たか｝い | le loyer est cher
+expression: ｛広|ひろ｝い｛部屋|へや｝ | une grande pièce
 
 * te-lien | 1 2 7
+observer: この｛部屋|へや｝は = le thème : cette pièce / ｛広|ひろ｝くて = première qualité, qui relie : grande et / ｛明|あか｝るいですね = seconde qualité et fin de la phrase
+nuance: ｛広|ひろ｝いです。｛明|あか｝るいです fait deux phrases. ｛広|ひろ｝くて、｛明|あか｝るいです les réunit. Seul le dernier mot porte です.
+produire: Décris une cuisine spacieuse et lumineuse. Relie ｛広|ひろ｝い au second adjectif. | この｛台所|だいどころ｝は（　）、｛明|あか｝るいです。 | ひろくて | L’adjectif en い remplace い par くて.
+rappel: Tu décris ta ville, pratique (｛便利|べんり｝, adjectif en な) et jolie. Relie les deux qualités. | わたしの｛町|まち｝は（　）、きれいです。 | べんりで | Un adjectif en な se relie avec で.
 + Verbe : forme en て | ｛起|お｝きて、｛顔|かお｝を｛洗|あら｝います。 | Je me lève et je me lave le visage.
 + Adjectif en い : くて | ｛安|やす｝くて、おいしいです。 | C'est bon et pas cher.
 + Adjectif en な, nom : で | ｛静|しず｝かで、きれいです。 | C'est calme et joli.
@@ -315,6 +455,10 @@ dire: Ce sac est petit et léger. | このかばんは｛小|ちい｝さくて�
 ordre: ｛図書館|としょかん｝へ / ｛行|い｝って / ｛本|ほん｝を / ｛借|か｝ります = Je vais à la bibliothèque et j'emprunte un livre.
 
 * ku-ni-verbe | 4
+observer: ｛昨日|きのう｝ = le moment : hier / きれいに = la manière : proprement / ｛掃除|そうじ｝しました = l’action : j’ai nettoyé
+nuance: きれいな｛部屋|へや｝ décrit une pièce. きれいに｛掃除|そうじ｝します décrit la façon de nettoyer. な va devant un nom, に devant un verbe.
+produire: Dis que tu te lèves tôt, avec ｛早|はや｝い. | わたしは（　）｛起|お｝きます。 | はやく | Devant un verbe, い devient く.
+rappel: À la bibliothèque, demande à un enfant de parler doucement, avec ｛静|しず｝か. | （　）｛話|はな｝してください。 | しずかに | Un adjectif en な prend に devant le verbe.
 + Adjectif en い : く + verbe | ｛早|はや｝く｛起|お｝きます。 | Je me lève tôt.
 + Adjectif en な : に + verbe | ｛静|しず｝かに｛話|はな｝します。 | Je parle doucement.
 quand: Pour dire comment on fait l'action. いい devient よく.
@@ -323,6 +467,10 @@ dire: Ta fille chante bien. | ｛娘|むすめ｝は｛上手|じょうず｝に
 ordre: もっと / ｛大|おお｝きく / ｛書|か｝いて / ください = Écrivez plus gros, s'il vous plaît.
 
 * naru | 6
+observer: ｛来月|らいげつ｝ = le moment : le mois prochain / ｛安|やす｝く = le nouvel état : moins cher / なります = « devenir »
+nuance: ｛安|やす｝いです décrit l’état. ｛安|やす｝くなります décrit un changement : ce sera moins cher qu’avant.
+produire: L’hiver arrive : dis qu’il s’est mis à faire froid, avec ｛寒|さむ｝い. | ｛急|きゅう｝に（　）なりました。 | さむく | Devant なる, い devient く.
+rappel: Après des leçons, ton amie cuisine bien. Utilise ｛上手|じょうず｝. | ｛料理|りょうり｝が（　）なりましたね。 | じょうずに | ｛上手|じょうず｝ est un adjectif en な : il prend に devant なる.
 + Adjectif en い : くなる | ｛寒|さむ｝くなりました。 | Il s'est mis à faire froid.
 + Adjectif en な, nom : になる | ｛元気|げんき｝になりました。 | J'ai retrouvé la forme.
 quand: Quelque chose change. Si c'est toi qui le changes : くする, にする.
@@ -339,8 +487,16 @@ M: いいですよ。｛夜|よる｝はいっしょにご｛飯|はん｝を｛
 F: ええ、そうしましょう。 = Oui, faisons ça.
 ? Que font-ils en premier ? | Ils vont au cinéma. | Ils font des courses. | Ils dînent.
 mots: 土曜日 映画 新しい 会う 買い物
+expression: ｛映画|えいが｝を｛見|み｝る | voir un film
+expression: ｛駅|えき｝で｛会|あ｝う | se retrouver à la gare
+expression: ｛買|か｝い｛物|もの｝に｛行|い｝く | aller faire des courses
+expression: いっしょにご｛飯|はん｝を｛食|た｝べる | manger ensemble
 
 * tai | 2 4
+observer: ｛新|あたら｝しい｛日本|にほん｝の｛映画|えいが｝が = ce dont on a envie / ｛見|み｝たい = voir + envie / です = fin polie
+nuance: ｛見|み｝ます annonce qu’on va voir. ｛見|み｝たいです exprime l’envie de voir, sans dire qu’on le fera.
+produire: Dis que tu voudrais boire du thé, avec ｛飲|の｝む. | つめたいお｛茶|ちゃ｝が（　）です。 | のみたい | Retire ます de ｛飲|の｝みます et ajoute たい.
+rappel: Tu es fatigué : dis que tu n’as pas envie de voir de film, avec ｛見|み｝る. | きょうは｛映画|えいが｝を（　）です。 | みたくない | たい se met à la négation en たくない.
 + Verbe en ます sans ます + たい | ｛日本|にほん｝へ｛行|い｝きたいです。 | Je veux aller au Japon.
 + Négation, passé | ｛行|い｝きたくないです。｛行|い｝きたかったです。 | Je ne veux pas y aller. Je voulais y aller.
 quand: Pour tes propres envies, ou pour demander celles d'un ami.
@@ -349,6 +505,10 @@ dire: Tu n'as pas envie de travailler demain. | ｛明日|あした｝は｛働|
 ordre: ｛冷|つめ｝たい / ｛水|みず｝が / ｛飲|の｝み / たいです = Je voudrais boire de l'eau fraîche.
 
 * ni-iku | 1 4
+observer: ｛映画|えいが｝を = ce qu’on va voir / ｛見|み｝に = le but du déplacement : voir / ｛行|い｝きませんか = invitation à y aller
+nuance: ｛映画|えいが｝を｛見|み｝ます dit seulement qu’on regarde. ｛映画|えいが｝を｛見|み｝に｛行|い｝きます dit qu’on se déplace pour cela.
+produire: Dis que tu vas au parc pour prendre des photos, avec ｛撮|と｝る. | こうえんへ｛写真|しゃしん｝を（　）｛行|い｝きます。 | とりに | Verbe en ます sans ます, puis に.
+rappel: Tu arrives à la bibliothèque pour rendre un livre. Utilise ｛返|かえ｝す. | ｛本|ほん｝を（　）｛来|き｝ました。 | かえしに | ｛返|かえ｝します perd ます, puis prend に.
 + Verbe en ます sans ます + に + 行く、来る、帰る | ｛食|た｝べに｛行|い｝きます。 | Je vais manger.
 + Activité + に + 行く | ｛買|か｝い｛物|もの｝に｛行|い｝きます。 | Je vais faire des courses.
 quand: Pour dire dans quel but tu te déplaces.
@@ -358,6 +518,10 @@ ordre: ｛駅|えき｝へ / ｛友|とも｝だちを / ｛迎|むか｝えに 
 ou: ｛友|とも｝だちを / ｛駅|えき｝へ / ｛迎|むか｝えに / ｛行|い｝きます
 
 * masenka-mashou | 1 3 5
+observer: ｛土曜日|どようび｝、 = le moment : samedi / いっしょに = ensemble / ｛映画|えいが｝を｛見|み｝に = le but : voir un film / ｛行|い｝きませんか = invitation qui laisse le choix
+nuance: ｛行|い｝きませんか invite et laisse refuser. ｛行|い｝きましょう suppose qu’on est partant. ｛行|い｝きましょうか demande l’avis ou propose.
+produire: Invite poliment un ami à rentrer avec toi, en lui laissant le choix, avec ｛帰|かえ｝る. | いっしょに（　）。 | かえりませんか | ます devient ませんか.
+rappel: Ton professeur a chaud. Propose d’ouvrir la fenêtre à sa place, avec ｛開|あ｝ける. | ｛窓|まど｝を（　）。 | あけましょうか | ましょうか propose ton aide.
 + ます → ませんか | ｛少|すこ｝し｛休|やす｝みませんか。 | On fait une petite pause ?
 + ます → ましょう | ｛少|すこ｝し｛休|やす｝みましょう。 | Faisons une petite pause.
 + ます → ましょうか | ｛手伝|てつだ｝いましょうか。 | Je t'aide ?
@@ -376,8 +540,16 @@ M: ｛大変|たいへん｝だね。コーヒー、｛飲|の｝む？ = Dur…
 F: ううん、コーヒーは｛飲|の｝まない。お｛茶|ちゃ｝、ある？ = Non, je bois pas de café. T'as du thé ?
 ? Pourquoi n'est-elle pas allée à la fête ? | Elle avait du travail. | Elle était malade. | Elle n'aime pas les fêtes.
 mots: パーティー 仕事 大変 コーヒー お茶
+expression: パーティーに｛行|い｝く | aller à une fête
+expression: ｛仕事|しごと｝がある | avoir du travail
+expression: コーヒーを｛飲|の｝む | boire un café
+expression: ｛大変|たいへん｝だね | dur, dis donc
 
 * forme-nai | 2 6
+observer: コーヒーは = le thème : le café, en contraste / ｛飲|の｝まない = « je ne bois pas », familier
+nuance: ｛飲|の｝みません et ｛飲|の｝まない disent la même chose. Le premier est poli. Le second s’emploie entre amis.
+produire: À un ami, dis que tu ne bois pas d’alcool, avec ｛飲|の｝む. | お｛酒|さけ｝は（　）。 | のまない | Verbe du groupe 1 : « mu » devient « ma », puis ない.
+rappel: À ta sœur, dis que tu n’as pas regardé la télé hier, avec ｛見|み｝る. | ｛昨日|きのう｝はテレビを（　）。 | みなかった | La négation familière au passé finit par なかった.
 + Groupe 1 : le son « i » devient « a » | ｛書|か｝きます → ｛書|か｝かない | ne pas écrire
 + い devient わ | ｛買|か｝います → ｛買|か｝わない | ne pas acheter
 + Groupe 2 : ます devient ない | ｛食|た｝べます → ｛食|た｝べない | ne pas manger
@@ -385,10 +557,14 @@ mots: パーティー 仕事 大変 コーヒー お茶
 + Passé : ない devient なかった | ｛行|い｝かなかった。 | Je n'y suis pas allé.
 quand: Entre amis, à la place de ません. Pour ある, la négation est ない tout court.
 faux: ｛買|か｝あない > ｛買|か｝わない = Devant ない, い devient わ, pas あ.
-dire: Un ami t'offre du gâteau. Tu n'en manges pas. | ケーキは｛食|た｝べない。 = « Du gâteau, je n'en mange pas. » 食べる est un る-verbe : on remplace ます par ない, et c'est tout. | ケーキは｛食|た｝べらない。 = Cette forme n'existe pas. Ce ら vient des verbes comme 帰る, qui devient 帰らない. 食べる est un る-verbe : 食べない. | ケーキは｛食|た｝べなかった。 = « Du gâteau, je n'en ai pas mangé. » なかった est au passé. Ton ami t'en offre maintenant, donc tu réponds au présent.
+dire: Un ami t'offre du gâteau. Tu n'en manges pas. | ケーキは｛食|た｝べない。 = « Du gâteau, je n'en mange pas. » 食べる est un verbe du groupe 2 : on remplace ます par ない, et c'est tout. | ケーキは｛食|た｝べらない。 = Cette forme n'existe pas. Ce ら vient des verbes comme 帰る, qui devient 帰らない. 食べる est un verbe du groupe 2 : 食べない. | ケーキは｛食|た｝べなかった。 = « Du gâteau, je n'en ai pas mangé. » なかった est au passé. Ton ami t'en offre maintenant, donc tu réponds au présent.
 ordre: ｛今日|きょう｝は / どこへ / も / ｛行|い｝かない = Aujourd'hui, je ne vais nulle part.
 
 * forme-ta | 1 4
+observer: ｛十時|じゅうじ｝に = l’heure, marquée par に / ｛帰|かえ｝った = « je suis rentrée », passé familier
+nuance: ｛帰|かえ｝りました et ｛帰|かえ｝った sont deux passés : le premier poli, le second familier.
+produire: Demande à un ami s’il a déjà écrit la lettre, avec ｛書|か｝く. | ｛手紙|てがみ｝、もう（　）？ | かいた | La forme en て かいて donne かいた.
+rappel: Raconte à un ami que tu as joué au parc hier, avec ｛遊|あそ｝ぶ. | ｛昨日|きのう｝はこうえんで（　）。 | あそんだ | ぶ donne んで à la forme en て, donc んだ au passé.
 + て devient た | ｛食|た｝べて → ｛食|た｝べた | j'ai mangé
 + で devient だ | ｛飲|の｝んで → ｛飲|の｝んだ | j'ai bu
 + Question entre amis | もう｛見|み｝た？ | Tu l'as déjà vu ?
@@ -408,6 +584,11 @@ F: それから、｛寝|ね｝る｛前|まえ｝にお｛酒|さけ｝を｛�
 M: ｛分|わ｝かりました。ありがとうございます。 = Compris. Merci beaucoup.
 ? Quand doit-il prendre le médicament ? | Après le repas | Avant le repas | Avant de dormir
 mots: 薬 飲む 痛い 寝る お酒
+expression: ｛薬|くすり｝を｛飲|の｝む | prendre un médicament
+expression: お｛酒|さけ｝を｛飲|の｝む | boire de l'alcool
+expression: おなかが｛痛|いた｝い | avoir mal au ventre
+expression: ご｛飯|はん｝を｛食|た｝べる | prendre un repas
+expression: ｛寝|ね｝る｛前|まえ｝に | avant de dormir
 
 * te-kudasai | 3 6
 + Forme en て + ください | ここに｛書|か｝いてください。 | Écrivez ici, s'il vous plaît.
@@ -416,6 +597,10 @@ quand: Pour demander poliment, ou donner une consigne.
 faux: ｛入|はい｝らなくてください。 > ｛入|はい｝らないでください。 = La négation garde ない, suivi de で.
 dire: Tu demandes de ne pas prendre de photos. | ｛写真|しゃしん｝を｛撮|と｝らないでください。 = « Ne prenez pas de photos, s'il vous plaît. » Pour demander de ne pas faire, on met ないで devant ください. | ｛写真|しゃしん｝を｛撮|と｝ってください。 = « Prenez une photo, s'il vous plaît. » 撮って demande de le faire. Tu veux le contraire, donc il faut 撮らないで. | ｛写真|しゃしん｝を｛撮|と｝りませんください。 = Cette phrase ne se dit pas. ください ne suit jamais ません. Pour demander de ne pas faire, on dit 撮らないで, puis ください.
 ordre: もう / ｛一度|いちど｝ / ｛言|い｝って / ください = Répétez, s'il vous plaît.
+observer: この = ce, devant un nom / ｛薬|くすり｝を = ce qu'on prend / ｛飲|の｝んで = forme en て de ｛飲|の｝む / ください = s'il vous plaît
+nuance: ｛飲|の｝んでください demande de prendre, ｛飲|の｝まないでください demande de ne pas prendre. La fin ください reste, la forme du verbe change le sens.
+produire: Le médecin te demande de prendre ce médicament. Transforme ｛飲|の｝む. | この｛薬|くすり｝を（　）ください。 | のんで | ｛飲|の｝む finit par む : sa forme en て est ｛飲|の｝んで.
+rappel: Au musée, demande à un ami de ne pas s'asseoir ici. Transforme ｛座|すわ｝る. | ここに（　）ください。 | すわらないで | Pour interdire poliment : forme en ない, puis で, avant ください.
 
 * te-kara | 5
 + Forme en て + から | ｛手|て｝を｛洗|あら｝ってから｛食|た｝べます。 | Je me lave les mains, puis je mange.
@@ -423,6 +608,10 @@ quand: L'ordre compte : la deuxième action attend que la première soit finie.
 faux: ご｛飯|はん｝を｛食|た｝べたから、｛寝|ね｝ます。 > ご｛飯|はん｝を｛食|た｝べてから、｛寝|ね｝ます。 = たから veut dire « parce que ».
 dire: Tu prends ton bain, et ensuite tu dînes. | お｛風呂|ふろ｝に｛入|はい｝ってから、｛晩|ばん｝ご｛飯|はん｝を｛食|た｝べます。 = « Je prends mon bain, puis je dîne. » てから veut dire « après avoir » : la première action est finie quand la deuxième commence. | ｛晩|ばん｝ご｛飯|はん｝を｛食|た｝べてから、お｛風呂|ふろ｝に｛入|はい｝ります。 = « Je dîne, puis je prends mon bain. » L'action devant てから se fait en premier. Ici, ce serait le dîner, alors que tu commences par le bain. | お｛風呂|ふろ｝に｛入|はい｝ったから、｛晩|ばん｝ご｛飯|はん｝を｛食|た｝べます。 = « J'ai pris un bain, donc je dîne. » Après la forme en た, から veut dire « parce que ». Tu donnerais une raison, alors que tu veux donner un ordre.
 ordre: ｛宿題|しゅくだい｝を / して / から / ｛遊|あそ｝びます = Je fais mes devoirs, puis je joue.
+observer: ご｛飯|はん｝を = ce qu'on mange / ｛食|た｝べて = forme en て / から = seulement ensuite / ｛飲|の｝んでください = la demande
+nuance: てから insiste sur l'ordre : manger d'abord, prendre le médicament ensuite. たあとで dit plus simplement « après avoir », comme ｛食|た｝べたあとで. Les deux ne prennent pas la même forme du verbe.
+produire: Tu te laves les mains, et seulement ensuite tu manges. Transforme ｛洗|あら｝う pour marquer cet ordre. | ｛手|て｝を（　）、ご｛飯|はん｝を｛食|た｝べます。 | あらってから | ｛洗|あら｝う devient ｛洗|あら｝って, puis から.
+rappel: Au bureau, tu préviens que tu appelleras après la fin du travail. Transforme ｛終|お｝わる et insiste sur l'ordre. | ｛仕事|しごと｝が（　）、｛電話|でんわ｝します。 | おわってから | ｛終|お｝わる devient ｛終|お｝わって, puis から.
 
 * mae-ato | 2 6
 + Forme du dictionnaire + 前に | ｛寝|ね｝る｛前|まえ｝に | avant de dormir
@@ -432,6 +621,10 @@ quand: La forme ne dépend pas du temps de la phrase : 前に garde toujours la 
 faux: ｛寝|ね｝た｛前|まえ｝に、｛本|ほん｝を｛読|よ｝みました。 > ｛寝|ね｝る｛前|まえ｝に、｛本|ほん｝を｛読|よ｝みました。 = En lisant, tu ne dormais pas encore : 寝る.
 dire: Après les cours, tu vas à la bibliothèque. | ｛授業|じゅぎょう｝のあとで、｛図書館|としょかん｝へ｛行|い｝きます。 = « Après les cours, je vais à la bibliothèque. » あとで veut dire « après », et il se relie à un nom avec の. | ｛授業|じゅぎょう｝あとで、｛図書館|としょかん｝へ｛行|い｝きます。 = Cette phrase ne va pas. L'idée est la bonne, mais 授業 est un nom : il faut の entre lui et あとで. | ｛授業|じゅぎょう｝の｛前|まえ｝に、｛図書館|としょかん｝へ｛行|い｝きます。 = « Avant les cours, je vais à la bibliothèque. » 前に veut dire « avant ». Tu y vas après, donc il faut あとで.
 ordre: ｛日本|にほん｝へ / ｛来|く｝る / ｛前|まえ｝に / ｛勉強|べんきょう｝しました = J'ai étudié avant de venir au Japon.
+observer: ｛寝|ね｝る = forme du dictionnaire / ｛前|まえ｝に = avant de / お｛酒|さけ｝を = ce qu'on boit / ｛飲|の｝まないでください = ne buvez pas
+nuance: ｛前|まえ｝に suit la forme du dictionnaire, たあとで suit la forme en た. てから veut aussi dire « après », mais insiste sur l'ordre des deux actions.
+produire: Le médecin parle de ce qui se passe après le repas. Transforme ｛食|た｝べる pour aller avec あとで. | ご｛飯|はん｝を（　）あとで、｛薬|くすり｝を｛飲|の｝みます。 | たべた | Devant あとで, le verbe prend la forme en た.
+rappel: En voyage, tu achètes un billet avant de monter dans le train. Transforme ｛乗|の｝ります. | ｛電車|でんしゃ｝に（　）｛前|まえ｝に、｛切符|きっぷ｝を｛買|か｝います。 | のる | Devant ｛前|まえ｝に, on emploie la forme du dictionnaire : ｛乗|の｝る.
 
 # g5-9 | Au téléphone | Un ami t'appelle le soir.
 M: もしもし、｛今|いま｝、｛何|なに｝をしていますか。 = Allô, tu fais quoi, là ?
@@ -442,8 +635,16 @@ M: お｛姉|ねえ｝さんはもう｛帰|かえ｝りましたか。 = Ta sœ
 F: いいえ、まだ｛会社|かいしゃ｝で｛働|はたら｝いています。 = Non, elle travaille encore au bureau.
 ? Que fait sa sœur ? | Elle travaille encore. | Elle dîne. | Elle vient de rentrer.
 mots: 宿題 今 帰る お姉さん 働く
+expression: ｛宿題|しゅくだい｝をする | faire ses devoirs
+expression: ｛晩|ばん｝ご｛飯|はん｝を｛食|た｝べる | dîner
+expression: ｛会社|かいしゃ｝で｛働|はたら｝く | travailler au bureau
+expression: うちに｛帰|かえ｝る | rentrer chez soi
 
 * te-iru | 1 2 6
+observer: ｛部屋|へや｝で = le lieu : dans la chambre / ｛宿題|しゅくだい｝を = ce qu’on fait / しています = action en cours
+nuance: ｛宿題|しゅくだい｝をします peut parler d’une habitude ou d’une action à venir. しています la montre en cours.
+produire: Au téléphone, dis poliment que tu es en train de regarder la télé, avec ｛見|み｝る. | ｛今|いま｝、テレビを（　）。 | みています | Forme en て puis います.
+rappel: On te demande où habite ton frère. Utilise ｛住|す｝む, poliment. | ｛兄|あに｝は｛大阪|おおさか｝に（　）。 | すんでいます | Habiter est un état qui dure : ています.
 + Action en cours | ｛本|ほん｝を｛読|よ｝んでいます。 | Je suis en train de lire.
 + Habitude, métier | ｛銀行|ぎんこう｝で｛働|はたら｝いています。 | Je travaille dans une banque.
 + Résultat qui dure | ｛結婚|けっこん｝しています。 | Je suis marié.
@@ -453,6 +654,10 @@ dire: Tu connais monsieur Yamada. | ｛山田|やまだ｝さんを｛知|し｝
 ordre: ｛妹|いもうと｝は / ｛赤|あか｝い / ｛服|ふく｝を / ｛着|き｝ています = Ma petite sœur porte un vêtement rouge.
 
 * mou-mada | 3 4 6
+observer: いいえ、 = réponse : non / まだ = pas encore à cette heure / ｛食|た｝べていません = l’action n’est pas faite
+nuance: ｛食|た｝べませんでした : je n’ai pas mangé, à un moment passé. まだ｛食|た｝べていません : pas encore, cela peut venir.
+produire: On t’appelle pour sortir. Tu n’as pas encore dîné. Utilise ｛食|た｝べる, poliment. | ｛晩|ばん｝ご｛飯|はん｝はまだ（　）。 | たべていません / たべてないです / たべていないです | まだ va avec la forme en て suivie de いません.
+rappel: Devant le cinéma, dis poliment que le film a déjà commencé, avec ｛始|はじ｝まる. | ｛映画|えいが｝はもう（　）。 | はじまりました / はじまっています | もう : le changement a eu lieu. はじまりました le raconte, はじまっています montre que le film est en cours.
 + もう + passé | もう｛食|た｝べました。 | J'ai déjà mangé.
 + まだ + forme en て + いません | まだ｛食|た｝べていません。 | Je n'ai pas encore mangé.
 + まだ + forme en て + います | まだ｛寝|ね｝ています。 | Il dort encore.
@@ -471,8 +676,17 @@ F: ｛映画|えいが｝は｛二時|にじ｝ごろ｛始|はじ｝まりま�
 M: ｛疲|つか｝れましたけど、｛走|はし｝りましょう。 = Je suis fatigué, mais courons.
 ? Pourquoi est-il en retard ? | Son bus a eu du retard. | Il s'est levé tard. | Il s'est trompé d'heure.
 mots: 道 忘れる 始まる 急ぐ 走る
+expression: ｛道|みち｝が｛混|こ｝む | la route est encombrée
+expression: バスが｛遅|おく｝れる | le bus a du retard
+expression: ｛電話|でんわ｝をする | téléphoner
+expression: ｛電話|でんわ｝を｛忘|わす｝れる | oublier son téléphone
+expression: ｛映画|えいが｝が｛始|はじ｝まる | le film commence
 
 * kara-cause | 2 5
+observer: ｛道|みち｝が｛混|こ｝んでいましたから、 = la cause : la route était encombrée / バスが = le sujet : le bus / ｛遅|おく｝れました = la conséquence : a eu du retard
+nuance: から se colle à la fin de la cause. だから ouvre la phrase suivante. Dans les deux cas, la cause vient avant la conséquence.
+produire: Tu refuses de sortir : tu es occupé. Donne la cause avec ｛忙|いそが｝しい, à la forme en です, et から. | （　）、｛行|い｝きません。 | いそがしいですから | La cause, puis から.
+rappel: C’est férié (｛休|やす｝み), donc tu vas dormir. Forme familière avant から. | きょうは｛休|やす｝み（　）、ゆっくり｛寝|ね｝ます。 | だから | Après un nom, il faut だ avant から.
 + Cause + から、 + suite | ｛暑|あつ｝いですから、｛窓|まど｝を｛開|あ｝けます。 | Il fait chaud, alors j'ouvre la fenêtre.
 + Cause。だから、 + suite | ｛雨|あめ｝です。だから、｛行|い｝きません。 | Il pleut. Donc, je n'y vais pas.
 + Adjectif en な, nom : だから | ｛日曜日|にちようび｝だから、｛休|やす｝みです。 | C'est dimanche, donc je me repose.
@@ -482,6 +696,10 @@ dire: Tu as un examen demain, donc tu étudies. | ｛明日|あした｝｛試�
 ordre: ｛時間|じかん｝が / ない / から / ｛急|いそ｝ぎましょう = On n'a pas le temps, alors dépêchons-nous.
 
 * kedo | 3 6
+observer: ｛疲|つか｝れましたけど、 = premier fait, puis « mais » / ｛走|はし｝りましょう = la proposition qui contraste
+nuance: けど et が opposent deux idées dans une phrase. が est plus soigné. から donnerait une raison, pas une opposition.
+produire: Réunis « c’est calme » (｛静|しず｝か, familier) et « c’est petit » avec けど. | この｛部屋|へや｝は（　）、せまいです。 | しずかだけど | Un adjectif en な garde だ avant けど.
+rappel: Au restaurant, dis que c’est vieux (｛古|ふる｝い, forme en です) mais bon, avec が. | この｛店|みせ｝は（　）、おいしいです。 | ふるいですが | が relie après です.
 + Phrase + が、 + phrase | ｛高|たか｝いですが、おいしいです。 | C'est cher, mais c'est bon.
 + Phrase + けど、 + phrase | ｛高|たか｝いけど、おいしいです。 | C'est cher, mais c'est bon.
 + Phrase。でも、 + phrase | ｛高|たか｝いです。でも、おいしいです。 | C'est cher. Mais c'est bon.
@@ -491,6 +709,10 @@ dire: Le japonais est difficile, mais intéressant. | ｛日本語|にほんご�
 ordre: ｛古|ふる｝い / けど / いい / ｛車|くるま｝です = Elle est vieille, mais c'est une bonne voiture.
 
 * goro-gurai | 1 5
+observer: ｛映画|えいが｝は = le thème : le film / ｛二時|にじ｝ごろ = heure approximative : vers deux heures / ｛始|はじ｝まります = commence
+nuance: ｛二時|にじ｝ごろ situe un moment. ｛二時間|にじかん｝ぐらい mesure une durée.
+produire: Dis que tu te couches vers neuf heures. | ｛九時|くじ｝（　）｛寝|ね｝ます。 | ごろ / ごろに | ごろ suit une heure approximative.
+rappel: On te demande combien de temps tu as marché : environ vingt minutes. | ｛二十分|にじゅっぷん｝（　）あるきました。 | ぐらい / くらい | ぐらい donne une durée approximative.
 + Heure, date + ごろ | ｛七時|しちじ｝ごろ | vers sept heures
 + Durée, quantité + ぐらい | ｛一時間|いちじかん｝ぐらい | environ une heure
 quand: ごろ répond à « quand ? ». ぐらい répond à « combien ? ».
@@ -507,8 +729,16 @@ M: ｛雨|あめ｝が｛降|ふ｝ったときは？ = Et quand il pleuvait ?
 F: ｛家|いえ｝で｛本|ほん｝を｛読|よ｝んだり、ゲームをしたりしました。 = À la maison, je lisais, je jouais…
 ? Que faisait-elle quand il pleuvait ? | Elle lisait. | Elle nageait. | Elle rentrait chez elle.
 mots: 夏休み 海 泳ぐ 雨 降る
+expression: ｛夏休|なつやす｝み | les vacances d’été
+expression: ｛海|うみ｝で｛泳|およ｝ぐ | nager dans la mer
+expression: ｛魚|さかな｝を｛食|た｝べる | manger du poisson
+expression: ｛雨|あめ｝が｛降|ふ｝る | il pleut
 
 * toki | 1 5
+observer: ｛雨|あめ｝が = le sujet : la pluie / ｛降|ふ｝った = le verbe au passé : est tombée / ときは = « et quand… ? »
+nuance: ｛行|い｝くとき se place avant que l’arrivée ait lieu. ｛行|い｝ったとき se place après.
+produire: Dis que tu mets tes lunettes au moment de lire, avant de commencer, avec ｛読|よ｝む. | ｛本|ほん｝を（　）とき、めがねをかけます。 | よむ | L’action n’est pas faite : forme du dictionnaire.
+rappel: Tu montres un sac acheté au Japon, une fois arrivé là-bas. Utilise ｛行|い｝く. | ｛日本|にほん｝へ（　）とき、このかばんを｛買|か｝いました。 | いった | L’arrivée précède l’achat : forme en た.
 + Forme du dictionnaire + とき | ｛寝|ね｝るとき、｛電気|でんき｝を｛消|け｝します。 | Au moment de dormir, j'éteins la lumière.
 + Forme en た + とき | ｛駅|えき｝に｛着|つ｝いたとき、｛電話|でんわ｝します。 | Une fois à la gare, je téléphone.
 + Adjectif en い、な + とき | ｛暇|ひま｝なとき、｛本|ほん｝を｛読|よ｝みます。 | Quand je suis libre, je lis.
@@ -519,6 +749,10 @@ dire: Quand tu étais petit, tu aimais les chiens. | ｛小|ちい｝さいと�
 ordre: ｛暇|ひま｝ / な / とき / ｛本|ほん｝を｛読|よ｝みます = Quand je suis libre, je lis.
 
 * tari | 4 6
+observer: ｛泳|およ｝いだり、 = un premier exemple : nager / ｛魚|さかな｝を｛食|た｝べたり = un autre exemple : manger du poisson / しました = « j’ai fait », porte le passé
+nuance: ｛泳|およ｝いで、｛食|た｝べました raconte une suite dans l’ordre. ｛泳|およ｝いだり、｛食|た｝べたりしました cite des exemples.
+produire: Parmi tes activités du dimanche, cite le ménage puis la lessive, poliment, avec する. | ｛掃除|そうじ｝をしたり、せんたくを（　）。 | したりします | Le dernier verbe prend たり, puis する.
+rappel: À une fête, on a chanté (｛歌|うた｝う) et dansé, entre autres. | ｛歌|うた｝を（　）、｛踊|おど｝ったりしました。 | うたったり | Forme en た puis り.
 + Forme en た + り、forme en た + り + する | ｛飲|の｝んだり、｛食|た｝べたりします。 | On boit, on mange…
 quand: Pour citer quelques actions parmi d'autres. L'ordre ne compte pas. する se conjugue à la fin.
 faux: ｛本|ほん｝を｛読|よ｝んだり、テレビを｛見|み｝ました。 > ｛本|ほん｝を｛読|よ｝んだり、テレビを｛見|み｝たりしました。 = Le dernier verbe prend aussi たり, puis する.
@@ -535,8 +769,16 @@ F: そうですか。じゃ、｛私|わたし｝はこれをあげます。 = A
 M: わあ、ありがとうございます。 = Oh, merci beaucoup !
 ? Qui lui a offert la montre ? | Son père | Sa petite sœur | Son grand frère
 mots: 時計 妹 あげる もらう くれる
+expression: ｛時計|とけい｝をもらう | recevoir une montre
+expression: ｛妹|いもうと｝がケーキをくれる | ma petite sœur me donne un gâteau
+expression: ｛友|とも｝だちにプレゼントをあげる | offrir un cadeau à un ami
+expression: ｛誕生日|たんじょうび｝にもらう | recevoir pour son anniversaire
 
 * ageru-morau | 2 4 5
+observer: ｛妹|いもうと｝は = la personne qui donne, en thème / ケーキを = le cadeau / くれました = il est venu vers moi
+nuance: くれる et もらう peuvent raconter le même cadeau. Avec くれる, on part du donneur. Avec もらう, de celui qui reçoit.
+produire: Dis poliment que tu vas offrir un livre à un ami. | ｛友|とも｝だちに｛本|ほん｝を（　）。 | あげます | Le cadeau va de toi vers l’autre.
+rappel: Tu montres le sac que ton grand frère t’a offert. Fais de lui le sujet, au passé poli. | ｛兄|あに｝がこのかばんを（　）。 | くれました | Le cadeau vient vers toi et le donneur prend が.
 + De moi vers l'autre : あげる | ｛母|はは｝に｛花|はな｝をあげます。 | J'offre des fleurs à ma mère.
 + De l'autre vers moi : くれる | ｛母|はは｝が｛時計|とけい｝をくれました。 | Ma mère m'a offert une montre.
 + Recevoir : もらう | ｛母|はは｝に｛時計|とけい｝をもらいました。 | J'ai reçu une montre de ma mère.
@@ -546,6 +788,10 @@ dire: Tu as reçu un livre de ton professeur. | ｛先生|せんせい｝に｛�
 ordre: ｛父|ちち｝に / もらった / ｛時計|とけい｝ / です = C'est la montre que m'a offerte mon père.
 
 * nanika-nanimo | 1 4
+observer: ｛兄|あに｝は = le thème : mon grand frère / ｛何|なに｝も = « rien », avec la négation / くれませんでした = ne m’a pas donné
+nuance: ｛何|なに｝かくれました : on m’a donné quelque chose. ｛何|なに｝もくれませんでした : on ne m’a rien donné.
+produire: Demande à un ami s’il veut manger « quelque chose », sans préciser quoi. | （　）｛食|た｝べませんか。 | なにか / なにかを | か désigne une chose non précisée.
+rappel: Tu as attendu des invités, mais « personne » n’est venu. | きのうは（　）｛来|き｝ませんでした。 | だれも | だれも et un verbe négatif : personne.
 + 何か、だれか、どこか | ｛何|なに｝か｛飲|の｝みますか。 | Vous buvez quelque chose ?
 + 何も、だれも + négation | ｛何|なに｝も｛飲|の｝みません。 | Je ne bois rien.
 quand: か : quelque chose, on ne sait pas quoi. も avec une négation : zéro.
@@ -562,8 +808,16 @@ M: すごいですね。｛私|わたし｝は｛泳|およ｝ぐのが｛下手
 F: じゃ、｛今度|こんど｝いっしょにプールへ｛行|い｝きましょう。 = Alors, allons à la piscine ensemble un de ces jours.
 ? Qu'est-ce qu'elle ne sait pas faire ? | Skier | Nager | Prendre des photos
 mots: 山 登る 写真 速い プール
+expression: ｛山|やま｝に｛登|のぼ｝る | faire une ascension en montagne
+expression: ｛写真|しゃしん｝を｛撮|と｝る | prendre des photos
+expression: ｛速|はや｝く｛泳|およ｝ぐ | nager vite
+expression: プールへ｛行|い｝く | aller à la piscine
 
 * no-ga | 1 2 5
+observer: ｛山|やま｝に｛登|のぼ｝るの = l’activité transformée en nom / が = désigne ce qu’on aime / ｛好|す｝きです = j’aime
+nuance: ｛写真|しゃしん｝が｛好|す｝きです : j’aime les photos. ｛写真|しゃしん｝を｛撮|と｝るのが｛好|す｝きです : j’aime en prendre.
+produire: Dis que tu aimes lire des livres, avec ｛読|よ｝む. | わたしは｛本|ほん｝を（　）｛好|す｝きです。 | よむのが | Forme du dictionnaire, puis のが.
+rappel: Tu te plains : se lever tôt est dur. Fais de l’action le thème, avec ｛起|お｝きる. | ｛早|はや｝く（　）｛大変|たいへん｝です。 | おきるのは | の fait de l’action un nom, は en fait le thème.
 + Forme du dictionnaire + のが + 好き、上手 | ｛歌|うた｝うのが｛好|す｝きです。 | J'aime chanter.
 + Forme du dictionnaire + のは + adjectif | ｛漢字|かんじ｝を｛書|か｝くのは｛難|むずか｝しいです。 | Écrire les kanji est difficile.
 quand: の change une action en nom, pour pouvoir lui coller が, は ou を.
@@ -572,6 +826,10 @@ dire: Ta sœur est douée pour cuisiner. | ｛姉|あね｝は｛料理|りょ�
 ordre: ｛朝|あさ｝ / ｛早|はや｝く / ｛起|お｝きるのは / ｛大変|たいへん｝です = Se lever tôt le matin, c'est dur.
 
 * koto-ga-dekiru | 3 4
+observer: ｛速|はや｝く = la manière : vite / ｛泳|およ｝ぐこと = l’action transformée en nom : nager / ができます = est possible, je sais
+nuance: ｛泳|およ｝ぎたいです dit une envie. ｛泳|およ｝ぐことができます dit une capacité ou une possibilité.
+produire: Dis que tu sais jouer du piano, avec ｛弾|ひ｝く et こと. | ピアノを（　）。 | ひくことができます | Forme du dictionnaire, puis ことができます.
+rappel: Au musée, explique qu’on ne peut pas prendre de photos ici, avec ｛撮|と｝る et こと. | ここでは｛写真|しゃしん｝を（　）。 | とることができません | La négation se met sur できる.
 + Forme du dictionnaire + ことができる | ｛漢字|かんじ｝を｛読|よ｝むことができます。 | Je sais lire les kanji.
 + Nom + が + できる | ｛料理|りょうり｝ができます。 | Je sais cuisiner.
 quand: Pour ce que tu sais faire, ou pour ce qu'il est possible de faire quelque part.
@@ -588,8 +846,16 @@ F: このスープは｛辛|から｝いですか。 = Cette soupe est épicée 
 M: いいえ、あまり｛辛|から｝くないですよ。 = Non, pas très épicée.
 ? Que va-t-il boire ? | De l'eau | De l'alcool | Du thé
 mots: 肉 魚 水 辛い|からい 全然
+expression: ｛魚|さかな｝にする | choisir le poisson
+expression: ｛肉|にく｝を｛食|た｝べる | manger de la viande
+expression: ｛水|みず｝を｛飲|の｝む | boire de l’eau
+expression: ｛辛|から｝いスープ | une soupe épicée
 
 * amari-zenzen | 2 4 6
+observer: お｛酒|さけ｝は = le thème : l’alcool / ぜんぜん = « pas du tout » / ｛飲|の｝みません = la négation exigée
+nuance: あまり｛飲|の｝みません laisse la place à un peu. ぜんぜん｛飲|の｝みません veut dire zéro.
+produire: La météo est douce : dis qu’il ne fait pas très froid, avec ｛寒|さむ｝い. | きょうはあまり（　）です。 | さむくない | Après あまり, l’adjectif est à la négation.
+rappel: On te propose un café, mais tu n’en bois jamais. Utilise ｛飲|の｝む, poliment. | コーヒーはぜんぜん（　）。 | のみません | ぜんぜん s’emploie ici avec la négation.
 + あまり + négation | あまり｛高|たか｝くないです。 | Ce n'est pas très cher.
 + ぜんぜん + négation | ぜんぜん｛分|わ｝かりません。 | Je ne comprends pas du tout.
 quand: あまり : pas beaucoup, pas souvent. ぜんぜん : zéro.
@@ -598,6 +864,10 @@ dire: Tu regardes peu la télé. | テレビはあまり｛見|み｝ません�
 ordre: この / ｛本|ほん｝は / あまり / おもしろくないです = Ce livre n'est pas très intéressant.
 
 * dake | 4
+observer: ｛水|みず｝だけで = avec de l’eau seulement / いいです = cela suffit
+nuance: ｛水|みず｝をください demande de l’eau. ｛水|みず｝だけください précise qu’on ne veut rien d’autre.
+produire: Au café, demande seulement de l’eau (｛水|みず｝). | （　）ください。 | みずだけ | だけ se place après le nom limité.
+rappel: Tu attendais beaucoup de monde, mais seulement ｛三人|さんにん｝ personnes sont venues. | （　）｛来|き｝ました。 | さんにんだけ | だけ suit la quantité.
 + Nom, quantité + だけ | ｛一|ひと｝つだけください。 | Un seul, s'il vous plaît.
 quand: C'est tout, il n'y a rien de plus. だけ se place juste après ce que tu limites.
 faux: だけ｛一|ひと｝つください。 > ｛一|ひと｝つだけください。 = En français, « seulement » vient avant. だけ vient après.

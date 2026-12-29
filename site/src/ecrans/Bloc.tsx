@@ -7,7 +7,7 @@ import { adressePlacement } from '../logique/placement'
 import { reglesDuBloc } from '../logique/lecon-ratee'
 import { sansEcoute, seFaitALOreille } from '../logique/pauseEcoute'
 import { ADRESSE_TEST, CAUSES, composerSerie, effets, estQuestion, idQuestion, testFini } from '../logique/questions'
-import type { Mot, Resultat, TypeBloc } from '../logique/types'
+import type { Mot, PointGrammaire, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
 import { NOMS_BLOCS } from './Aujourdhui'
 import { VoirGrammaire } from './CarteGrammaire'
@@ -24,6 +24,7 @@ import { EcouteEnPause } from './PauseEcoute'
 import { ToucheContinuer } from './reponse'
 import { PremiersPas } from './PremiersPas'
 import { Depart, ResultatTest, useDejaSolide } from './ResultatTest'
+import { Produire } from './Produire'
 import { Japonais } from './Texte'
 import { Confettis, Fleche, Nombre } from './Transitions'
 import { useGrammaire } from './useLecons'
@@ -236,7 +237,7 @@ function UnBloc({ encore }: { encore: () => void }) {
     <article data-role="carte" data-genre={e.genre} data-type={plan.type}>
       <header>
         <h1>{NOMS_BLOCS[plan.type]}</h1>
-        {plan.type !== 'test' && <AideExercice key={vue} element={e} question={question} />}
+        {plan.type !== 'test' && !e.rappel && <AideExercice key={vue} element={e} question={question} />}
         <label><Nombre valeur={position + 1} /> / {plan.file.length} <progress max={plan.file.length} value={position} /></label>{' '}
         <button type="button" data-role="arreter" onClick={arreter}>Quitter</button>
       </header>
@@ -250,13 +251,26 @@ function UnBloc({ encore }: { encore: () => void }) {
           ? estGrammaire(e.cle)
             ? <VoirGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
             : <VoirMot key={vue} mot={motsParId.get(motDe(e.cle))!} {...test} />
-          : estGrammaire(e.cle)
-            ? <TestGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
-            : <TestMot key={vue} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} passerEcoute={passerEcoute} {...test} />}
+          : e.rappel
+            ? <RappelGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
+            : estGrammaire(e.cle)
+              ? <TestGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
+              : <TestMot key={vue} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} passerEcoute={passerEcoute} {...test} />}
       {e.genre === 'voir' && <ToucheContinuer key={`touche ${vue}`} continuer={test.continuer} />}
       {erreur && <p role="alert">{erreur}</p>}
     </article>
   )
+}
+
+/** Une situation inédite à produire. Sans elle, la phrase à trou habituelle. */
+function RappelGrammaire({ point, ...commandes }: { point: PointGrammaire; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }) {
+  // Le contenu ne change plus une fois chargé ou en échec : l'exercice affiché reste le même jusqu'à la fin.
+  const { contenu, erreur } = useGrammaire()
+  if (!contenu && !erreur) return <p role="status">Chargement…</p>
+  const exercice = contenu?.regles[point.id]?.rappel
+  return exercice
+    ? <Produire exercice={exercice} cle={`rappel:${point.id}`} {...commandes} />
+    : <TestGrammaire point={point} {...commandes} />
 }
 
 /** Règles ratées pendant l'exercice, avec leur leçon : trois au plus, les plus faciles. Les autres attendent dans Leçons. */

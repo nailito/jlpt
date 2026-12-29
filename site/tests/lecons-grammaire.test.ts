@@ -6,6 +6,7 @@ import { cleLecon, prochaineLecon, type Lecon } from '../src/logique/lecons'
 import { composerExercices, formesExpliquees, marquerSueGrammaire, melangerMorceaux, ordreJuste, type ContenuGrammaire } from '../src/logique/lecons-grammaire'
 import type { PointGrammaire, Question } from '../src/logique/types'
 import { entree, T0 } from './outils'
+import { lisible, productionJuste } from '../src/logique/production'
 
 const lire = <T,>(n: string): T => JSON.parse(readFileSync(`public/contenu/${n}.json`, 'utf8'))
 const { lecons, regles } = lire<ContenuGrammaire>('lecons-grammaire')
@@ -27,6 +28,18 @@ describe('leçons de grammaire', () => {
 })
 
 describe('exercices', () => {
+  it('chaque réponse de pratique et de rappel peut être saisie et validée', () => {
+    for (const [id, r] of Object.entries(regles)) {
+      for (const exercice of [r.produire, r.rappel]) {
+        expect(exercice.reponses.length, id).toBeGreaterThan(0)
+        for (const reponse of exercice.reponses) {
+          expect(lisible(reponse), id).toBe(true)
+          expect(productionJuste(reponse, exercice.reponses), id).toBe(true)
+        }
+        expect(productionJuste('', exercice.reponses), id).toBe(false)
+      }
+    }
+  })
   it('passe quatre fois par chaque règle, et un tour complet avant le suivant', () => {
     for (const l of lecons) {
       const ex = composerExercices(l, questions)

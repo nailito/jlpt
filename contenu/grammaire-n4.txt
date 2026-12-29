@@ -30,11 +30,11 @@ Permission et interdiction. いいですか à la fin demande la permission.
 > « si je le bois » : 飲んだら ne va pas avec なりません. Pour une obligation, il faut 飲まなければ.
 > « sans le boire » : Avec なりません, une obligation se dit 飲まなければ.
 > « après l'avoir bu » : Avec なりません, une obligation se dit 飲まなければ.
-- 明日は休みですから、会社に（来なくても）いいですよ。 / 来なくて / 来なくては / 来ないで / Demain est un jour de congé, vous n'êtes pas obligé de venir au bureau.
+- 明日は休みですから、会社に（来なくても）いいですよ。 / 来るなくても / 来なくては / 来ないても / Demain est un jour de congé, vous n'êtes pas obligé de venir au bureau.
 > C'est un jour de congé : on n'est pas obligé de venir. « Pas besoin de » se dit なくてもいい.
-> « comme il ne vient pas » : Il manque も. « Ce n'est pas nécessaire » se dit avec なくても, puis いいです.
+> « forme mal construite » : なくても ne suit pas 来る entier. On part de 来ない : 来なくても.
 > « s'il ne vient pas » : なくては va avec いけません, pour dire que c'est obligatoire. Ici, on n'est pas obligé, donc il faut なくても.
-> « sans venir, ne viens pas » : 来ないで ne va pas devant いいです. Il faut 来なくても.
+> « forme mal construite » : ても ne suit pas ない tel quel : son い devient く, donc 来なくても.
 - 明日は試験だから、今晩は勉強しなくては（いけません）。 / いいです / ください / できます / J'ai un examen demain, je dois étudier ce soir.
 > L'examen est demain, donc il faut étudier. なくては suivi de いけません veut dire « je dois ».
 > « c'est permis » : なくては ne va pas avec いいです. Pour « pas obligé », ce serait なくてもいい, mais ici l'examen oblige à étudier.
@@ -911,8 +911,8 @@ Celui qui agit prend に. Le japonais l'emploie aussi pour un événement subi.
 > « forme qui n'existe pas » : 踏む est un う-verbe : む devient ま, puis れる, donc 踏まれました.
 
 # causatif | 〜させる | 4 | faire faire, laisser faire
-= う-verbe : あ + せる、る-verbe : させる、する → させる、来る → 来させる
-Obliger ou autoriser. させてください demande la permission de faire soi-même.
+= う-verbe : あ + せる（う → わせる）、る-verbe : させる、する → させる、来る → 来させる
+Obliger ou laisser faire. Avec un objet en を, celui qui agit prend に. させてください demande la permission.
 - 体にいいですから、母は子どもに野菜を（食べさせます）。 / 食べられます / 食べらせます / 食べせます / La mère fait manger des légumes à son enfant, car c'est bon pour la santé.
 > La mère demande, et l'enfant mange. « Faire manger » se dit 食べさせる.
 > « pouvoir manger, être mangé » : C'est la mère qui fait manger, donc 食べさせます.
@@ -935,7 +935,7 @@ Obliger ou autoriser. させてください demande la permission de faire soi-m
 > « pouvoir apprendre » : Ici, je fais apprendre le piano à ma fille : 習わせて.
 
 # causatif-passif | 〜させられる | 4 | être obligé de faire
-= う-verbe : あ + される / せられる、る-verbe : させられる
+= う-verbe : あ + される / せられる（う → わされる / わせられる、す → させられる）、る-verbe : させられる
 On est forcé par quelqu'un, à contrecœur. Celui qui oblige prend に.
 - 友だちに一時間も（待たされました）。とても疲れました。 / 待たせました / 待てました / 待ちられました / Mon ami m'a fait attendre une heure entière. J'étais épuisé.
 > Mon ami m'a fait attendre, et je l'ai mal vécu. « Être obligé d'attendre » se dit 待たされる.
