@@ -4,7 +4,7 @@ import { avecLecture } from './niveaux'
 import type { ContenuGrammaire } from './lecons-grammaire'
 import type { Mot, PointGrammaire, Question } from './types'
 
-const NOMS_PROPRES = /^(Afrique|Amérique|Asie|Bouddha|Dieu|États-Unis|Europe|Japon|Noël|Nouvel An|Pôle|Tokyo|[A-Z]{2})/
+const NOMS_PROPRES = /^(Afrique|Amérique|Asie|Bouddha|Dieu|États-Unis|Europe|Japon|Noël|Nouvel An|Occident|Pôle|Tokyo|[A-Z]{2}|[A-D]$|M\.|(?:Mme|Aoki|Kenta|Kimura|Lee|Mori|Nakamura|Nakayama|Sasaki|Takagi|Tamura|Tanaka|Yamada|Yuki)\b)/
 const minuscule = (t: string) => (NOMS_PROPRES.test(t) ? t : t[0].toLowerCase() + t.slice(1))
 
 /** « Étage » : un immeuble a des étages. Le sens, puis la raison. Un choix de kanji peut ne rien vouloir dire : « Ce mot n’existe pas : … ». Sans sens au début, tout est la raison. */

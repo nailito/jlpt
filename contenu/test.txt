@@ -183,7 +183,8 @@ texte: ｛図書館|としょかん｝を｛利用|りよう｝する｛方|か�
 - ｛雑誌|ざっし｝は二週間｛借|か｝りることができる。 = « On peut emprunter les revues deux semaines » : deux semaines, c'est pour les livres. Les revues se lisent sur place, 図書館の中で.
 - ｛一度|いちど｝に｛借|か｝りられる本は二｛冊|さつ｝までだ。 = « On peut emprunter deux livres à la fois » : on peut en prendre dix, 十冊まで. Le chiffre deux, c'est le nombre de semaines.
 - 本を｛返|かえ｝すのが｛遅|おく｝れると、お金を｛払|はら｝わなければならない。 = « On paie si l'on rend un livre en retard » : le texte ne parle pas d'argent. On ne peut plus emprunter pendant une semaine.
-= 閉まっているときは、箱に本を入れてください : on rend les livres dans la boîte quand c'est fermé.
+> « On peut rendre un livre même quand c'est fermé » : la boîte est dehors, devant l'entrée. On y met les livres quand la bibliothèque est fermée. C'est une façon de les rendre.
+! 図書館が閉まっているときは、入口の前の箱に本を入れてください。 = Quand la bibliothèque est fermée, mettez les livres dans la boîte devant l'entrée.
 
 # n4-l2 | lecture | 4
 texte: 私は｛去年|きょねん｝の｛春|はる｝、日本へ来ました。｛初|はじ｝めは、｛近所|きんじょ｝の人に会っても、何を話したらいいか｛分|わ｝からなくて、いつも｛急|いそ｝いで｛家|いえ｝に入っていました。ある日、となりのおばあさんが「今日は｛暑|あつ｝いですね」と話しかけてくれました。私は「そうですね、｛暑|あつ｝いですね」と｛答|こた｝えただけでしたが、おばあさんはうれしそうに｛笑|わら｝いました。｛難|むずか｝しいことを話さなくてもいいのだと｛分|わ｝かって、それからは、私から天気の話をするようにしています。
@@ -192,7 +193,8 @@ texte: 私は｛去年|きょねん｝の｛春|はる｝、日本へ来まし�
 - おばあさんに天気について聞かれたから = « Parce que la vieille dame a posé une question sur le temps » : elle a seulement dit qu'il faisait chaud. Et cela n'explique pas le changement.
 - 天気のことをよく｛知|し｝っているから = « Parce que je connais bien la météo » : le texte ne le dit pas. Parler du temps est simple, c'est tout.
 - 日本語が｛上手|じょうず｝になったから = « Parce que mon japonais est devenu bon » : le texte ne le dit pas. Ce qui a changé, c'est de savoir que des mots simples suffisent.
-= 難しいことを話さなくてもいいのだと分かって : il a compris qu'il n'était pas nécessaire de dire des choses compliquées.
+> « Parce que j'ai compris qu'une conversation simple suffit » : それからは, « depuis », annonce le changement. Sa cause est juste avant : pas besoin de dire des choses difficiles.
+! 難しいことを話さなくてもいいのだと分かって、それからは、私から天気の話をするようにしています。 = J'ai compris qu'il n'était pas nécessaire de dire des choses difficiles, et depuis, c'est moi qui commence à parler du temps.
 
 # n4-e1 | ecoute | 4
 N: 会社で、男の人と女の人が話しています。女の人は、このあとまず、何をしますか。

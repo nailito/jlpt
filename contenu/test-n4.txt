@@ -527,7 +527,9 @@ texte: アルバイトの｛皆|みな｝さんへ　来週の｛月曜日|げ�
 - ｛月曜日|げつようび｝に店の｛工事|こうじ｝を｛手伝|てつだ｝う。 = « Aider aux travaux le lundi » : le magasin est fermé pour les travaux, 休みになります. On ne demande à personne d'aider.
 - ｛金曜日|きんようび｝に店へ｛働|はたら｝きに行く。 = « Venir travailler le vendredi » : vendredi est la date limite pour écrire au responsable, 金曜日までに. On ne travaille pas ce jour-là à la place.
 - ｛火曜日|かようび｝と｛木曜日|もくようび｝の｛両方|りょうほう｝に｛働|はたら｝く。 = « Travailler le mardi et le jeudi » : か veut dire « ou ». On choisit un seul jour, 火曜日か木曜日.
-= 金曜日までに店長にメールで知らせてください : il faut d'abord prévenir le responsable du jour choisi.
+> « Dire au responsable quel jour on peut travailler » : まず veut dire « d'abord ». Avant de venir le mardi ou le jeudi, il faut choisir et prévenir le responsable par mail.
+! 月曜日に働く予定だった人は、かわりに火曜日か木曜日に来てください。 = Ceux qui devaient travailler lundi, venez à la place mardi ou jeudi.
+! どちらの日がいいか、今週の金曜日までに店長にメールで知らせてください。 = Dites au responsable par mail, avant ce vendredi, quel jour vous préférez.
 
 # n4-l4 | lecture | 4
 texte: 私は子どものころ、｛野菜|やさい｝がきらいで、いつも｛残|のこ｝していました。母はおこらないで、「じゃあ、いっしょに｛作|つく｝ってみよう」と言って、｛庭|にわ｝に小さい｛畑|はたけ｝を｛作|つく｝りました。毎日水をやって、二か月後、｛初|はじ｝めてトマトができました。｛自分|じぶん｝で｛育|そだ｝てたトマトは、とてもおいしかったです。それからは、｛野菜|やさい｝を｛残|のこ｝さなくなりました。
@@ -536,7 +538,9 @@ texte: 私は子どものころ、｛野菜|やさい｝がきらいで、いつ
 - お母さんにおこられたから = « Parce que sa mère l'a grondé » : c'est l'inverse, 母はおこらないで, « ma mère ne s'est pas fâchée ».
 - お母さんの｛料理|りょうり｝が｛上手|じょうず｝になったから = « Parce que sa mère cuisinait mieux » : le texte ne parle pas de sa cuisine. Il parle du petit potager.
 - 店の｛野菜|やさい｝がおいしくなったから = « Parce que les légumes du magasin étaient meilleurs » : ces tomates venaient du jardin, 自分で育てたトマト.
-= 自分で育てたトマトは、とてもおいしかった : c'est en cultivant ses légumes qu'il a appris à les aimer.
+> « Parce que les légumes de son jardin étaient bons » : それからは, « depuis ce jour-là », lie les deux phrases. La tomate cultivée avec sa mère était bonne, donc 私 ne laisse plus de légumes.
+! 自分で育てたトマトは、とてもおいしかったです。 = Les tomates que j'avais fait pousser étaient très bonnes.
+! それからは、野菜を残さなくなりました。 = Depuis, je ne laisse plus de légumes dans mon assiette.
 
 # n4-l5 | lecture | 4
 texte: ｛森|もり｝さん、｛昨日|きのう｝はパーティーに来てくれてありがとう。｛森|もり｝さんが｛帰|かえ｝った後、いすの下に｛黒|くろ｝い｛手袋|てぶくろ｝があるのを見つけました。｛森|もり｝さんのではありませんか。もしそうなら、｛明日|あした｝大学へ｛持|も｝って行きます。ちがったら、ほかの人に聞いてみますから、今日中に｛返事|へんじ｝をください。　｛川口|かわぐち｝
@@ -545,7 +549,9 @@ texte: ｛森|もり｝さん、｛昨日|きのう｝はパーティーに来�
 - ｛明日|あした｝、大学に｛手袋|てぶくろ｝を｛持|も｝って来る。 = « Apporter les gants à l'université demain » : c'est Kawaguchi qui les apportera, 持って行きます, si ce sont ceux de Mori.
 - いすの下の｛手袋|てぶくろ｝を｛探|さが｝す。 = « Chercher les gants sous la chaise » : Kawaguchi les a déjà trouvés, 見つけました.
 - ほかの人に、だれの｛手袋|てぶくろ｝か聞く。 = « Demander aux autres à qui ils sont » : c'est Kawaguchi qui le fera, 聞いてみますから, si Mori répond non.
-= 今日中に返事をください : Kawaguchi veut savoir si les gants sont à Mori.
+> « Répondre si les gants sont à Mori ou non » : もしそうなら, « si c'est le cas », et ちがったら, « si ce n'est pas le cas » : il y a deux possibilités. Kawaguchi attend donc une réponse.
+! 森さんのではありませんか。 = Est-ce qu'ils sont à toi, Mori ?
+! ちがったら、ほかの人に聞いてみますから、今日中に返事をください。 = Si ce n'est pas le cas, je demanderai aux autres, alors réponds-moi aujourd'hui.
 
 # n4-l6 | lecture | 4
 texte: 私の会社では、｛去年|きょねん｝から、｛好|す｝きな時間に｛仕事|しごと｝を｛始|はじ｝められるようになりました。｛朝|あさ｝七時に来て、三時に｛帰|かえ｝る人もいます。私は子どもを学校に｛送|おく｝ってから来るので、十時に｛始|はじ｝めて、六時まで｛働|はたら｝きます。前は、｛朝|あさ｝いつも｛急|いそ｝いでいて｛大変|たいへん｝でしたが、今は子どもとゆっくり話しながら｛歩|ある｝けます。
@@ -554,7 +560,8 @@ texte: 私の会社では、｛去年|きょねん｝から、｛好|す｝き�
 - ｛早|はや｝く｛家|いえ｝に｛帰|かえ｝れるようになったこと = « Pouvoir rentrer tôt » : ce sont d'autres personnes, celles qui viennent à sept heures. 私 travaille jusqu'à six heures du soir.
 - ｛働|はたら｝く時間が｛短|みじか｝くなったこと = « Travailler moins longtemps » : le texte ne le dit pas. On choisit l'heure où l'on commence, 好きな時間に.
 - ｛朝|あさ｝七時に会社へ行けるようになったこと = « Pouvoir arriver à sept heures » : certains le font, 帰る人もいます. 私 commence à dix heures, après l'école de l'enfant.
-= 前は、朝いつも急いでいて大変でした : le matin est maintenant plus tranquille, avec son enfant.
+> « Ne plus avoir à se dépêcher le matin » : 前は et 今は comparent avant et maintenant. Avant, il fallait courir. Maintenant, 私 marche tranquillement avec son enfant.
+! 前は、朝いつも急いでいて大変でしたが、今は子どもとゆっくり話しながら歩けます。 = Avant, je courais toujours le matin et c'était dur, mais maintenant, je peux marcher en parlant tranquillement avec mon enfant.
 
 # n4-l7 | lecture | 4
 texte: 電車で本を読む人が少なくなったと言われています。｛確|たし｝かに、多くの人がスマートフォンを見ています。しかし、その人たちが何をしているか聞いてみると、ニュースや｛小説|しょうせつ｝を読んでいる人も多いそうです。｛紙|かみ｝の本を｛持|も｝たなくなっただけで、読むことをやめたわけではないのです。
@@ -563,7 +570,9 @@ texte: 電車で本を読む人が少なくなったと言われています。�
 - 電車では、｛紙|かみ｝の本を読んだほうがいい。 = « Dans le train, il vaut mieux lire un livre en papier » : le texte ne donne aucun conseil. Il décrit ce que font les gens.
 - ｛人々|ひとびと｝は、もう何も読まなくなった。 = « Les gens ne lisent plus rien » : c'est l'inverse, 読むことをやめたわけではない, « ils n'ont pas arrêté de lire ».
 - 電車でスマートフォンを｛使|つか｝ってはいけない。 = « Il ne faut pas utiliser son téléphone dans le train » : le texte n'interdit rien. Il dit que beaucoup y lisent.
-= 紙の本を持たなくなっただけ : le support change, mais on lit toujours.
+> « Aujourd'hui aussi, les gens lisent plusieurs sortes de textes » : しかし, « cependant », annonce l'avis de l'auteur. わけではない veut dire « cela ne veut pas dire que » : les gens n'ont pas arrêté de lire.
+! しかし、その人たちが何をしているか聞いてみると、ニュースや小説を読んでいる人も多いそうです。 = Cependant, quand on leur demande ce qu'ils font, beaucoup lisent des informations ou des romans, paraît-il.
+! 紙の本を持たなくなっただけで、読むことをやめたわけではないのです。 = Ils n'ont simplement plus de livre en papier, mais ils n'ont pas arrêté de lire.
 
 # n4-l8 | lecture | 4
 texte: ｛市民|しみん｝プールのお｛知|し｝らせ　八月は、｛夜|よる｝九時まで｛開|あ｝いています。小学生は、五時｛以降|いこう｝は｛大人|おとな｝といっしょでなければ入れません。水の中では、｛必|かなら｝ず｛帽子|ぼうし｝をかぶってください。｛帽子|ぼうし｝を｛忘|わす｝れた人は、｛受付|うけつけ｝で｛借|か｝りられます。｛食|た｝べ｛物|もの｝は、プールのまわりではなく、二｛階|かい｝の休む｛所|ところ｝で食べてください。
@@ -572,7 +581,9 @@ texte: ｛市民|しみん｝プールのお｛知|し｝らせ　八月は、�
 - 小学生は、一日中、一人で入ることができる。 = « Un écolier peut venir seul toute la journée » : après cinq heures, il lui faut un adulte, 大人といっしょでなければ入れません.
 - ｛食|た｝べ｛物|もの｝を｛持|も｝って入ってはいけない。 = « Il est interdit d'apporter à manger » : on peut manger, mais seulement au coin repos de 二階.
 - 八月は、五時に｛閉|し｝まる。 = « En août, la piscine ferme à cinq heures » : elle reste ouverte jusqu'à neuf heures, 夜九時まで. Cinq heures, c'est pour les écoliers.
-= 帽子を忘れた人は、受付で借りられます : le bonnet peut s'emprunter à l'accueil.
+> « On peut nager même sans avoir de bonnet » : le bonnet est obligatoire, 必ず. Mais l'accueil en prête à ceux qui l'ont oublié. On peut donc nager quand même.
+! 水の中では、必ず帽子をかぶってください。 = Dans l'eau, portez toujours un bonnet.
+! 帽子を忘れた人は、受付で借りられます。 = Si vous avez oublié votre bonnet, vous pouvez en emprunter un à l'accueil.
 
 # n4-l9 | lecture | 4
 texte: 先週、｛初|はじ｝めて一人で山に｛登|のぼ｝りました。いつもは友だちといっしょなので、話しているうちに上に｛着|つ｝いてしまいます。一人だと少しさびしいかなと｛思|おも｝いましたが、｛鳥|とり｝の｛声|こえ｝が聞こえたり、小さい花に気がついたりして、いつもとちがう｛楽|たの｝しさがありました。友だちと｛登|のぼ｝るのも｛好|す｝きですが、ときどきは一人で行こうと｛思|おも｝います。
@@ -581,7 +592,8 @@ texte: 先週、｛初|はじ｝めて一人で山に｛登|のぼ｝りまし�
 - さびしかったので、もう一人では｛登|のぼ｝りたくない。 = « C'était triste, je ne veux plus y aller seul » : c'est l'inverse. 私 veut recommencer, ときどきは一人で行こう.
 - 友だちと｛登|のぼ｝るより、一人で｛登|のぼ｝るほうがずっといい。 = « Seul, c'est bien mieux qu'avec des amis » : les deux plaisent, 友だちと登るのも好きです. L'un n'est pas mieux que l'autre.
 - 話す人がいないので、｛早|はや｝く上に｛着|つ｝いた。 = « Sans personne à qui parler, je suis arrivé plus tôt » : le texte ne le dit pas. C'est avec des amis que le temps passe vite.
-= いつもとちがう楽しさがありました : un plaisir différent, à refaire parfois.
+> « C'était bien, mais autrement qu'avec des amis » : いつも, « d'habitude », c'est avec des amis. いつもとちがう楽しさ veut donc dire un autre plaisir que celui des sorties entre amis.
+! 一人だと少しさびしいかなと思いましたが、鳥の声が聞こえたり、小さい花に気がついたりして、いつもとちがう楽しさがありました。 = Je pensais que ce serait un peu triste sans compagnie, mais j'ai entendu les oiseaux, j'ai remarqué de petites fleurs, et c'était un plaisir différent de d'habitude.
 
 # n4-l10 | lecture | 4
 texte: リンさんへ　たのまれていた本ですが、｛図書館|としょかん｝にはありませんでした。｛駅前|えきまえ｝の｛本屋|ほんや｝にも行ってみましたが、｛売|う｝り｛切|き｝れでした。店の人に聞いたら、｛注文|ちゅうもん｝すれば一週間で｛届|とど｝くそうです。｛値段|ねだん｝は千五百円です。｛注文|ちゅうもん｝してもいいですか。｛急|いそ｝いでいるなら、インターネットで｛探|さが｝したほうが｛早|はや｝いかもしれません。　｛西田|にしだ｝
@@ -590,7 +602,9 @@ texte: リンさんへ　たのまれていた本ですが、｛図書館|とし
 - ｛図書館|としょかん｝で本を｛借|か｝りるかどうか = « Si Lin veut emprunter le livre à la bibliothèque » : il n'y est pas, 図書館にはありませんでした.
 - 本の｛値段|ねだん｝がいくらか = « Combien coûte le livre » : Nishida le sait et l'écrit à Lin, 千五百円です.
 - どんな本がほしいか = « Quel livre Lin veut » : Nishida le sait déjà, c'est le livre demandé par Lin, たのまれていた本.
-= 注文してもいいですか : Nishida demande l'accord de Lin pour commander.
+> « Commander ou non le livre à la librairie » : ce que Nishida demande est la phrase avec か : 注文してもいいですか. てもいいですか demande la permission.
+! 店の人に聞いたら、注文すれば一週間で届くそうです。 = D'après la librairie, si on le commande, il arrive en une semaine.
+! 注文してもいいですか。 = Est-ce que je peux le commander ?
 
 # n4-l11 | lecture | 4
 texte: 日本では、｛家|いえ｝に入るとき、くつをぬぎます。私の国では、ぬがなくてもいいので、日本に来たばかりのころは、よく｛忘|わす｝れて、友だちに｛笑|わら｝われました。｛去年|きょねん｝、国へ｛帰|かえ｝ったとき、私は｛自分|じぶん｝の｛家|いえ｝の｛入口|いりぐち｝で、くつをぬいでいました。｛家族|かぞく｝は「何をしているの」と｛驚|おどろ｝きました。いつの間にか、日本の｛習慣|しゅうかん｝が｛体|からだ｝に入っていたのです。
@@ -599,7 +613,9 @@ texte: 日本では、｛家|いえ｝に入るとき、くつをぬぎます。
 - 「私」が、くつをはいたまま｛家|いえ｝に入ったから = « Parce que je suis entré avec mes chaussures » : dans ce pays, c'est normal, ぬがなくてもいい. Personne ne serait surpris.
 - 「私」が、｛急|きゅう｝に国へ｛帰|かえ｝ってきたから = « Parce que je suis rentré sans prévenir » : le texte ne le dit pas. La surprise vient des chaussures, 「何をしているの」.
 - 「私」が、友だちに｛笑|わら｝われたから = « Parce que des amis ont ri de moi » : c'était au Japon, au début. Ici, on parle de la famille.
-= 自分の家の入口で、くつをぬいでいました : l'habitude japonaise a surpris sa famille.
+> « Parce que j'ai enlevé mes chaussures à l'entrée » : dans ce pays, on garde ses chaussures. En voyant 私 les enlever, la famille demande « qu'est-ce que tu fais ? ». C'est cela, la surprise.
+! 去年、国へ帰ったとき、私は自分の家の入口で、くつをぬいでいました。 = L'année dernière, de retour dans mon pays, j'ai enlevé mes chaussures à l'entrée de chez moi.
+! 家族は「何をしているの」と驚きました。 = Ma famille, surprise, m'a demandé : « Qu'est-ce que tu fais ? »
 
 # n4-l12 | lecture | 4
 texte: ｛毎朝|まいあさ｝、私の｛家|いえ｝の前を、一人のおじいさんが｛散歩|さんぽ｝しています。会うと、いつも｛手|て｝を上げてあいさつしてくれます。先週、三日間おじいさんを見なかったので、｛病気|びょうき｝かもしれないと｛心配|しんぱい｝していました。｛今朝|けさ｝、また会えたので聞いてみると、「むすこの｛家|いえ｝に｛遊|あそ｝びに行っていたんだよ」と｛笑|わら｝って｛教|おし｝えてくれました。
@@ -608,7 +624,8 @@ texte: ｛毎朝|まいあさ｝、私の｛家|いえ｝の前を、一人の�
 - おじいさんが｛病気|びょうき｝になったと聞いたから = « Parce qu'on m'a dit qu'il était malade » : personne ne l'a dit. 私 l'a seulement imaginé, 病気かもしれない.
 - おじいさんがあいさつしてくれなかったから = « Parce qu'il ne m'a pas salué » : pendant trois jours, 私 ne l'a pas vu du tout, 見なかった.
 - おじいさんのむすこが来なかったから = « Parce que son fils n'est pas venu » : c'est l'inverse. C'est le vieil homme qui est allé chez son fils.
-= 三日間おじいさんを見なかったので : il ne l'avait pas vu depuis trois jours.
+> « Parce que le vieil homme n'est pas venu se promener pendant quelques jours » : ので donne la raison de l'inquiétude. 三日間, « trois jours », devient 何日か, « quelques jours », dans la réponse.
+! 先週、三日間おじいさんを見なかったので、病気かもしれないと心配していました。 = La semaine dernière, je ne l'ai pas vu pendant trois jours, alors j'avais peur qu'il soit malade.
 
 # n4-l13 | lecture | 4
 texte: この｛薬|くすり｝は、一日二｛回|かい｝、｛朝|あさ｝と｛夜|よる｝の｛食事|しょくじ｝の後に飲んでください。飲むと｛眠|ねむ｝くなることがありますから、飲んだ後、車を｛運転|うんてん｝しないでください。飲むのを｛忘|わす｝れたときは、｛次|つぎ｝の｛食事|しょくじ｝の後に一｛回分|かいぶん｝だけ飲んでください。二｛回分|かいぶん｝をいっしょに飲んではいけません。三日飲んでもよくならないときは、もう一｛度|ど｝｛病院|びょういん｝に来てください。
@@ -617,7 +634,8 @@ texte: この｛薬|くすり｝は、一日二｛回|かい｝、｛朝|あさ�
 - ｛夜|よる｝の｛食事|しょくじ｝の後に、二｛回分|かいぶん｝飲む。 = « Prendre deux doses après le dîner » : c'est interdit, 二回分をいっしょに飲んではいけません. On en prend une seule.
 - ｛忘|わす｝れたことに気がついたら、すぐ飲む。 = « La prendre dès que l'on s'en souvient » : non, il faut attendre le repas suivant, 次の食事の後に.
 - もう一｛度|ど｝｛病院|びょういん｝へ行く。 = « Retourner à l'hôpital » : c'est pour ceux qui ne vont pas mieux après trois jours, よくならないとき.
-= 次の食事の後に一回分だけ飲んでください : une seule dose, après le repas suivant.
+> « Prendre une dose après le dîner » : on prend ce médicament le matin et le soir. Si on oublie le matin, le repas suivant, 次の食事, est le dîner. だけ : une seule dose.
+! 飲むのを忘れたときは、次の食事の後に一回分だけ飲んでください。 = Si vous oubliez de le prendre, prenez une seule dose après le repas suivant.
 
 # n4-l14 | lecture | 4
 texte: ｛妹|いもうと｝は、小さいときから｛絵|え｝をかくのが｛好|す｝きでした。｛両親|りょうしん｝は、｛妹|いもうと｝が｛絵|え｝の大学に入ると｛思|おも｝っていました。ところが、｛妹|いもうと｝が｛選|えら｝んだのは、｛料理|りょうり｝の学校でした。「｛絵|え｝は、｛仕事|しごと｝にしないで、ずっと｛楽|たの｝しみたいから」と言うのです。今、｛妹|いもうと｝はレストランで｛働|はたら｝いています。｛妹|いもうと｝が｛作|つく｝るケーキは、まるで｛絵|え｝のようにきれいです。
@@ -626,7 +644,9 @@ texte: ｛妹|いもうと｝は、小さいときから｛絵|え｝をかく�
 - ｛絵|え｝をかくのが｛好|す｝きではなくなったから = « Parce qu'elle n'aimait plus dessiner » : c'est l'inverse. Elle veut y prendre plaisir toujours, ずっと楽しみたい.
 - ｛両親|りょうしん｝に｛料理|りょうり｝の学校をすすめられたから = « Parce que ses parents conseillaient l'école de cuisine » : ses parents pensaient à l'université d'art, 絵の大学. Le choix est à elle.
 - ｛絵|え｝の大学に入るのが｛難|むずか｝しかったから = « Parce que l'examen d'entrée était difficile » : le texte n'en parle pas. Elle a choisi autre chose, 選んだ.
-= 絵は、仕事にしないで、ずっと楽しみたいから : elle voulait garder le dessin comme plaisir.
+> « Parce qu'elle voulait garder le dessin comme un plaisir » : ところが, « pourtant », annonce un choix surprenant. Puis から donne sa raison : ne pas en faire son travail.
+! ところが、妹が選んだのは、料理の学校でした。 = Pourtant, ma petite sœur a choisi une école de cuisine.
+! 「絵は、仕事にしないで、ずっと楽しみたいから」と言うのです。 = Elle dit : « Le dessin, je ne veux pas en faire mon travail, je veux y prendre plaisir toute ma vie. »
 
 # n4-l15 | lecture | 4
 texte: ｛引|ひ｝っ｛越|こ｝しをするとき、いちばん｛大変|たいへん｝だったのは本でした。｛箱|はこ｝に入れると、｛重|おも｝くて｛運|はこ｝べません。それで、もう読まない本は、友だちにあげたり、｛古本屋|ふるほんや｝に｛売|う｝ったりしました。｛半分|はんぶん｝ぐらいになって、少しさびしかったですが、新しい｛部屋|へや｝は｛広|ひろ｝く｛感|かん｝じます。これからは、買う前に、｛本当|ほんとう｝に｛必要|ひつよう｝かどうか｛考|かんが｝えることにしました。
@@ -635,7 +655,8 @@ texte: ｛引|ひ｝っ｛越|こ｝しをするとき、いちばん｛大変|�
 - もう本を買わない。 = « Ne plus acheter de livres » : 私 en achètera encore, mais après avoir réfléchi, 買う前に.
 - 読んだ本は、すぐに｛売|う｝る。 = « Vendre les livres dès qu'ils sont lus » : des livres ont été vendus pour le déménagement. Ce n'est pas une règle pour l'avenir.
 - ｛広|ひろ｝い｛部屋|へや｝に｛引|ひ｝っ｛越|こ｝す。 = « Déménager dans un grand appartement » : le déménagement est déjà fait. Avec moins de livres, l'endroit semble grand.
-= 買う前に、本当に必要かどうか考えることにしました : réfléchir avant d'acheter.
+> « Acheter des livres après avoir bien réfléchi » : これからは veut dire « à partir de maintenant », et ことにしました « j'ai décidé de ». C'est la phrase qui répond à la question.
+! これからは、買う前に、本当に必要かどうか考えることにしました。 = J'ai décidé qu'à partir de maintenant, avant d'acheter, je me demanderai si c'est vraiment nécessaire.
 
 # n4-l16 | lecture | 4
 texte: ｛料理|りょうり｝｛教室|きょうしつ｝のご｛案内|あんない｝　｛初|はじ｝めての｛方|かた｝のための｛教室|きょうしつ｝です。毎週｛土曜日|どようび｝、十時から十二時まで、｛全部|ぜんぶ｝で四｛回|かい｝です。｛料金|りょうきん｝は｛一回|いっかい｝二千円ですが、四｛回分|かいぶん｝をいっしょに｛払|はら｝うと、七千円になります。｛必要|ひつよう｝なものは、こちらで｛用意|ようい｝しますから、エプロンだけ｛持|も｝ってきてください。｛申|もう｝し｛込|こ｝みは、電話でお｛願|ねが｝いします。
@@ -644,7 +665,8 @@ texte: ｛料理|りょうり｝｛教室|きょうしつ｝のご｛案内|あ�
 - ｛一回|いっかい｝ずつお金を｛払|はら｝う。 = « Payer à chaque fois » : quatre fois 2 000 yens, cela fait 8 000. En une fois, c'est 7 000 yens.
 - ｛自分|じぶん｝で｛材料|ざいりょう｝を｛持|も｝って行く。 = « Apporter ses ingrédients » : tout est fourni, こちらで用意します. On apporte seulement un tablier, et le prix ne change pas.
 - 電話で｛申|もう｝し｛込|こ｝む。 = « S'inscrire par téléphone » : tout le monde s'inscrit ainsi. Cela ne fait pas baisser le prix.
-= 四回分をいっしょに払うと、七千円 : 7 000 yens au lieu de 8 000.
+> « Payer les quatre cours en une fois » : quatre cours à 2 000 yens, cela fait 8 000 yens. と veut dire « si, quand » : si on paie tout ensemble, c'est 7 000 yens.
+! 料金は一回二千円ですが、四回分をいっしょに払うと、七千円になります。 = Le prix est de 2 000 yens par cours, mais si vous payez les quatre en une fois, c'est 7 000 yens.
 
 # n4-l17 | lecture | 4
 texte: 日本語を｛勉強|べんきょう｝し｛始|はじ｝めたころ、私はまちがえるのがはずかしくて、あまり話しませんでした。でも、ある日、先生が「まちがえた｛言葉|ことば｝は、｛忘|わす｝れませんよ」と言いました。それを聞いて、｛気持|きも｝ちが｛楽|らく｝になりました。今は、｛分|わ｝からないことがあっても、とにかく話してみます。まちがえたら、｛直|なお｝してもらえばいいのです。
@@ -653,7 +675,9 @@ texte: 日本語を｛勉強|べんきょう｝し｛始|はじ｝めたころ�
 - まちがえないように、よく｛準備|じゅんび｝してから話すようになった。 = « Je me prépare bien avant de parler, pour ne pas me tromper » : c'est l'inverse. Même sans être sûr, 私 parle, とにかく話してみます.
 - はずかしいので、あまり話さなくなった。 = « Je parle peu, par honte » : c'était au début, 勉強し始めたころ. Les mots du professeur ont tout changé.
 - ｛言葉|ことば｝を｛忘|わす｝れないように、｛何度|なんど｝も書くようになった。 = « J'écris les mots plusieurs fois pour les retenir » : le texte ne parle pas d'écrire, seulement de parler.
-= 分からないことがあっても、とにかく話してみます : il n'a plus peur de se tromper.
+> « Parler sans avoir peur de se tromper » : 今は, « maintenant », montre le changement. とにかく veut dire « de toute façon » : même sans être sûr, 私 essaie de parler.
+! それを聞いて、気持ちが楽になりました。 = En entendant cela, j'ai eu le cœur plus léger.
+! 今は、分からないことがあっても、とにかく話してみます。 = Maintenant, même s'il y a des choses que je ne comprends pas, j'essaie de parler quand même.
 
 # n4-l18 | lecture | 4
 texte: 私のアパートの一｛階|かい｝に、小さいパン｛屋|や｝があります。｛朝|あさ｝｛早|はや｝くからパンを｛焼|や｝くので、私の｛部屋|へや｝までいいにおいがします。｛初|はじ｝めは、｛朝|あさ｝からおなかがすいて｛困|こま｝ると｛思|おも｝っていました。でも、今では、そのにおいで｛目|め｝がさめるので、｛時計|とけい｝はいりません。店が休みの｛水曜日|すいようび｝だけ、ときどき｛寝坊|ねぼう｝をしてしまいます。
@@ -662,7 +686,9 @@ texte: 私のアパートの一｛階|かい｝に、小さいパン｛屋|や�
 - ｛仕事|しごと｝が休みだから = « Parce que je ne travaille pas » : c'est la boulangerie qui est fermée le mercredi, 店が休み.
 - ｛時計|とけい｝がこわれているから = « Parce que mon réveil est cassé » : 私 n'en a plus besoin, 時計はいりません. C'est l'odeur qui réveille.
 - 前の日にパンを食べすぎるから = « Parce que je mange trop de pain la veille » : le texte ne le dit pas. Il parle de l'odeur du pain, におい.
-= そのにおいで目がさめる : sans l'odeur du pain, il ne se réveille pas.
+> « Parce qu'il n'y a pas l'odeur du pain » : d'habitude, c'est cette odeur qui réveille 私. Le mercredi, la boulangerie est fermée, donc pas d'odeur, et 私 se lève tard.
+! でも、今では、そのにおいで目がさめるので、時計はいりません。 = Mais maintenant, cette odeur me réveille, alors je n'ai pas besoin de réveil.
+! 店が休みの水曜日だけ、ときどき寝坊をしてしまいます。 = Le mercredi seulement, quand la boulangerie est fermée, il m'arrive de me lever trop tard.
 
 # n4-l19 | lecture | 4
 texte: 先月、｛祖母|そぼ｝の｛家|いえ｝のテレビがこわれました。新しいのを買ってあげようと｛思|おも｝って、いっしょに店へ行きました。店の人は、いろいろなことができるテレビをすすめましたが、｛祖母|そぼ｝は「見るだけでいいの」と言って、いちばん｛簡単|かんたん｝なのを｛選|えら｝びました。｛祖母|そぼ｝にとっては、｛使|つか｝いやすいことがいちばん｛大切|たいせつ｝なのです。
@@ -671,7 +697,9 @@ texte: 先月、｛祖母|そぼ｝の｛家|いえ｝のテレビがこわれ�
 - いろいろなことができるテレビ = « Une télévision qui fait beaucoup de choses » : c'est celle que le vendeur conseillait. La grand-mère a répondu 見るだけでいいの.
 - 店でいちばん大きいテレビ = « La plus grande du magasin » : le texte ne parle pas de la taille. Elle a pris la plus simple, いちばん簡単なの.
 - 前と｛同|おな｝じテレビ = « La même qu'avant » : le texte ne le dit pas. L'ancienne est cassée, et elle en a choisi une facile à utiliser.
-= いちばん簡単なのを選びました : pour elle, la facilité compte avant tout.
+> « Une télévision facile à utiliser » : 簡単なの veut dire « celle qui est simple », の remplace テレビ. La dernière phrase le répète : l'important, c'est qu'elle soit facile à utiliser.
+! 店の人は、いろいろなことができるテレビをすすめましたが、祖母は「見るだけでいいの」と言って、いちばん簡単なのを選びました。 = Le vendeur conseillait une télévision qui fait beaucoup de choses, mais ma grand-mère a dit « je veux juste regarder » et a choisi la plus simple.
+! 祖母にとっては、使いやすいことがいちばん大切なのです。 = Pour ma grand-mère, le plus important est qu'elle soit facile à utiliser.
 
 # n4-l20 | lecture | 4
 texte: ｛昨日|きのう｝、｛自転車|じてんしゃ｝で会社へ行く｛途中|とちゅう｝、｛急|きゅう｝に雨が｛降|ふ｝り出しました。かさを｛持|も｝っていなかったので、｛近|ちか｝くの店の前で雨が｛止|や｝むのを｛待|ま｝っていました。すると、店の人が出てきて、「これ、｛使|つか｝ってください」と、かさを｛貸|か｝してくれました。｛初|はじ｝めて会った人なのに、とてもうれしかったです。今日、お｛菓子|かし｝を｛持|も｝って、｛返|かえ｝しに行きます。
@@ -680,7 +708,9 @@ texte: ｛昨日|きのう｝、｛自転車|じてんしゃ｝で会社へ行�
 - 店でかさを買う。 = « Acheter un parapluie au magasin » : on lui en a prêté un, 貸してくれました. Aujourd'hui, il faut le rendre.
 - 店の人にかさを｛貸|か｝す。 = « Prêter un parapluie à la personne du magasin » : c'est l'inverse. C'est elle qui a prêté le sien hier.
 - ｛自転車|じてんしゃ｝を｛取|と｝りに行く。 = « Aller chercher son vélo » : le texte ne dit pas que le vélo est resté là. C'est le parapluie qu'il faut rapporter.
-= お菓子を持って、返しに行きます : il rend le parapluie avec des gâteaux pour remercier.
+> « Rendre le parapluie et remercier » : 返しに行きます veut dire « je vais le rendre ». Le texte ne dit pas « remercier », mais on apporte des gâteaux pour dire merci : お礼.
+! すると、店の人が出てきて、「これ、使ってください」と、かさを貸してくれました。 = Alors, une personne du magasin est sortie et m'a prêté un parapluie en disant : « Tenez, prenez-le. »
+! 今日、お菓子を持って、返しに行きます。 = Aujourd'hui, je vais le rendre et j'apporte des gâteaux.
 
 # n4-e4 | ecoute | 4
 N: 大学で、女の学生と男の学生が話しています。

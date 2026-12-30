@@ -14,8 +14,24 @@ describe('correction d’un mot', () => {
     expect(separerSens('« Étage » : un immeuble en a.')).toEqual({ sens: 'étage', suite: 'Un immeuble en a.' })
     expect(separerSens('« Enregistrer » un son : on réécoute.')).toEqual({ sens: 'enregistrer un son', suite: 'On réécoute.' })
     expect(separerSens('« Noël » : en hiver.').sens).toBe('Noël')
+    expect(separerSens('« M. Ogawa a soigné ses jambes » : non.').sens).toBe('M. Ogawa a soigné ses jambes')
+    expect(separerSens('« B » : c’est le soir.').sens).toBe('B')
     expect(separerSens('だい compte les voitures. Ici : まい.')).toEqual({ suite: 'だい compte les voitures. Ici : まい.' })
   })
+  it('garde la majuscule des noms de personnes', () => {
+    const questions = JSON.parse(readFileSync('public/contenu/questions.json', 'utf8')) as Question[]
+    const raisons = questions.flatMap((x) => [x.pourquoi ?? '', ...(x.raisons ?? [])])
+    const mots = new Set(raisons.join(' ').match(/[\p{L}]+/gu))
+    // Un mot de quatre lettres ou plus, écrit avec une majuscule au milieu d'une phrase et jamais en minuscules, est un nom.
+    const noms = new Set([...raisons.join('\n').matchAll(/[\p{Ll},] (\p{Lu}\p{Ll}{3,})/gu)].map((m) => m[1]).filter((m) => !mots.has(m.toLowerCase())))
+    expect(noms.has('Yamada')).toBe(true)
+    for (const r of raisons) {
+      const premier = /^« (\p{L}+)[^»]*»/u.exec(r)?.[1]
+      const { sens } = separerSens(r)
+      if (premier && noms.has(premier) && sens) expect(sens.startsWith(premier), r).toBe(true)
+    }
+  })
+
   it('donne le sens du mot dans cette phrase, et son emploi', () => {
     expect(motAppris(q)).toEqual({ ecriture: '区', lecture: 'く', sens: 'arrondissement' })
     expect(motAppris({ ...q, explication: '鍵（かぎ） : clé. On dit かぎをかける : fermer.\nF.' })).toEqual({ ecriture: '鍵', lecture: 'かぎ', sens: 'clé', emploi: 'On dit かぎをかける : fermer.' })
