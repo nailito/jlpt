@@ -1,11 +1,14 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { sensCourt, sensNus, type Lecon } from '../src/logique/lecons'
+import type { Lecon } from '../src/logique/lecons'
+import { kanjiSynonymes, motsSynonymes, parenteKanji, sensCourt, seConfondent } from '../src/logique/proches'
 import { choixKanji, ecart, questionsMot } from '../src/logique/tri'
 import { avecLecture } from '../src/logique/niveaux'
 import type { Mot } from '../src/logique/types'
 
 const mots: Mot[] = JSON.parse(readFileSync('public/contenu/mots.json', 'utf8'))
+/** Les paires de choix qui veulent dire la même chose. */
+const confondus = (sens: string[]) => sens.flatMap((a, i) => sens.slice(i + 1).filter((b) => seConfondent({ sens: [a] }, { sens: [b] })).map((b) => [a, b]))
 
 describe('question de tri', () => {
   const kanji = mots.filter((m) => /[㐀-鿿々]/.test(m.ecriture) && m.lireDes !== 0), kana = mots.filter((m) => !/[㐀-鿿々]/.test(m.ecriture))
@@ -17,10 +20,8 @@ describe('question de tri', () => {
       // Un mauvais choix n'est jamais une autre lecture ni un autre sens de la même écriture.
       const jumeaux = mots.filter((m) => m.ecriture === mot.ecriture)
       expect(jumeaux.some((m) => lectures!.slice(1).includes(m.lecture)), ou).toBe(false)
-      const vrais = new Set(jumeaux.flatMap(sensNus))
-      expect(sens.slice(1).flatMap((x) => sensNus({ sens: [x] })).some((x) => vrais.has(x)), ou).toBe(false)
-      const nus = sens.flatMap((x) => sensNus({ sens: [x] }))
-      expect(new Set(nus).size, ou).toBe(nus.length)
+      expect(sens.slice(1).some((x) => jumeaux.some((m) => seConfondent(m, { sens: [x] }))), ou).toBe(false)
+      expect(confondus(sens), ou).toEqual([])
     }
   })
   it('ne laisse pas deviner la lecture en prenant la plus proche ou la plus éloignée des autres', { timeout: 60_000 }, () => {
@@ -39,8 +40,7 @@ describe('question de tri', () => {
     for (const mot of kana) {
       const { lectures, sens } = questionsMot(mot, mots, 3), ou = JSON.stringify([mot.id, sens])
       expect([lectures, sens.length], ou).toEqual([undefined, 4])
-      const nus = sens.flatMap((x) => sensNus({ sens: [x] }))
-      expect(new Set(nus).size, ou).toBe(nus.length)
+      expect(confondus(sens), ou).toEqual([])
     }
   })
   it('laisse les kana visibles dans la mauvaise lecture : ils ne la trahissent pas', { timeout: 60_000 }, () => {
@@ -118,10 +118,38 @@ describe('à l’oreille et en leçon', () => {
   it('propose quatre sens différents pour chaque kanji des leçons', () => {
     const lecons: Lecon[] = JSON.parse(readFileSync('public/contenu/lecons.json', 'utf8'))
     for (const fiche of lecons.flatMap((l) => l.kanji)) {
-      const c = choixKanji(fiche, lecons), nus = c.flatMap((x) => sensNus({ sens: [x] }))
+      const c = choixKanji(fiche, lecons)
       expect(c, fiche.kanji).toHaveLength(4)
       expect(c[0]).toBe(fiche.sens)
-      expect(new Set(nus).size, JSON.stringify(c)).toBe(nus.length)
+      expect(confondus(c)).toEqual([])
     }
+  })
+})
+
+describe('des mauvais choix du même thème', () => {
+  const lecons: Lecon[] = JSON.parse(readFileSync('public/contenu/lecons.json', 'utf8'))
+  const fiches = lecons.flatMap((l) => l.kanji)
+  const choix = (kanji: string) => choixKanji(fiches.find((k) => k.kanji === kanji)!, lecons)
+  const mot = (id: string) => mots.find((m) => m.id === id)!
+  it('oppose « grand frère » aux autres frères et sœurs, pas à « midi »', () => {
+    const fratrie = ['grand frère', 'grande sœur', 'petit frère', 'petite sœur']
+    for (let i = 0; i < 20; i++) for (const k of '兄姉弟妹') expect(choix(k).sort()).toEqual(fratrie)
+  })
+  it('trouve trois kanji de la même famille pour chaque kanji des leçons', () => {
+    for (const fiche of fiches) for (const sens of choixKanji(fiche, lecons).slice(1)) {
+      const possibles = fiches.filter((k) => k.sens === sens && !kanjiSynonymes(k.kanji, fiche.kanji))
+      expect(possibles.some((k) => parenteKanji(k.kanji, fiche.kanji) > 0), `${fiche.kanji} ${fiche.sens} : ${sens}`).toBe(true)
+    }
+  })
+  it('distingue « le mois prochain » du mois dernier, mais pas « grande sœur » de « sœur aînée »', () => {
+    const s = (a: string, b: string) => seConfondent({ sens: [a] }, { sens: [b] })
+    expect([s('grand frère', 'petit frère'), s('le mois prochain', 'le mois dernier'), s('mille', 'dix mille')]).toEqual([false, false, false])
+    expect([s('grande sœur', 'sœur aînée'), s('quatre', 'quatre (4)'), s('lune, mois', 'le mois dernier')]).toEqual([true, true, true])
+  })
+  it('ne met jamais face à face deux mots de même sens : 服 et 着物, 寒い et 冷たい', () => {
+    expect([['服|ふく', '着物|きもの'], ['寒い|さむい', '冷たい|つめたい'], ['兄|あに', '弟|おとうと']].map(([a, b]) => motsSynonymes(mot(a), mot(b)))).toEqual([true, true, false])
+  })
+  it('propose aussi la famille pour les mots', () => {
+    for (let i = 0; i < 20; i++) expect(questionsMot(mot('姉|あね'), mots, 3).sens.slice(1).every((x) => /frère|sœur|père|mère/.test(x))).toBe(true)
   })
 })

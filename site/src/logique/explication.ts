@@ -1,4 +1,5 @@
-import { sensCourt, type KanjiLecon, type Lecon } from './lecons'
+import type { KanjiLecon, Lecon } from './lecons'
+import { sensCourt } from './proches'
 import type { FicheKanji, Mot, Question, TypeQuestion } from './types'
 
 const AVEC_TRADUCTION: TypeQuestion[] = ['lecture_kanji', 'orthographe', 'contexte', 'paraphrase', 'usage', 'forme', 'ordre']
@@ -159,7 +160,8 @@ export function raisonsMot(type: 'sens' | 'lecture' | 'ecriture', mot: Mot, choi
 export function raisonsKanji(fiche: KanjiLecon, choix: string[], lecons: Lecon[]): string[] {
   const niveau = lecons.find((l) => l.kanji.some((k) => k.kanji === fiche.kanji))?.niveau
   return choix.slice(1).map((c) => {
-    const k = lecons.filter((l) => l.niveau === niveau).flatMap((l) => l.kanji).find((x) => x.sens === c)
+    const trouves = lecons.flatMap((l) => l.kanji.filter((x) => x.sens === c).map((x) => ({ x, n: l.niveau })))
+    const k = (trouves.find(({ n }) => n === niveau) ?? trouves[0])?.x
     return k ? `c’est ${k.kanji}` : ''
   })
 }

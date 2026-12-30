@@ -1,5 +1,5 @@
 import { melanger } from './blocs'
-import { sensCourt, sensNus } from './lecons'
+import { sensCourt, sensNus } from './proches'
 import type { Mot } from './types'
 
 /** Révision libre des kana, à part du test, des révisions et de la page Progrès. */

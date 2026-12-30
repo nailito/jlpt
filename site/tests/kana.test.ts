@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { composerSerie, ecritureDe, enKatakana, estKana, exemple, lettres, lignes, noterKana, sansSon, sonDe, TAILLE, type Ecriture, type Source } from '../src/logique/kana'
-import { sensNus, sensCourt } from '../src/logique/lecons'
+import { sensNus, sensCourt } from '../src/logique/proches'
 import { juger, pointsDe } from '../src/logique/trace'
 import type { Mot } from '../src/logique/types'
 

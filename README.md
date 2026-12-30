@@ -25,6 +25,7 @@ uv run --with sudachipy --with sudachidict_core python contenu/lectures.py
 python3 -I contenu/questions.py
 python3 -I contenu/textes_fr.py
 python3 -I contenu/lecons.py
+python3 -I contenu/synonymes.py
 python3 -I contenu/lecons_grammaire.py
 python3 -I contenu/audio.py
 uv run --with numpy python contenu/sons_mots.py
@@ -66,6 +67,8 @@ Le paysage de l'accueil bouge grâce à de petites couches posées sur l'image. 
 Le N5 du site compte 104 kanji : ceux de l'ancienne liste officielle, que les livrets N5 de 2012 et 2018 suivent encore, et 元. `KANJI_N5`, dans `contenu/preparer.py`, ajoute ceux que le dictionnaire range ailleurs. Un mot N5 qui a un kanji plus difficile (冷蔵庫) montre sa lecture et ne demande que son sens, comme à l'examen : `lireDes`, dans `mots.json`, dit à partir de quel niveau visé la lecture est demandée (朝 et 便利 : 4). Au N4 et au N3, `lireDes` vaut 0 (lecture toujours montrée) seulement pour les mots dont un kanji n'est jamais demandé avant le N2 (挨拶, 雰囲気) : `lire_kanji`, dans `preparer.py`, les trouve. Les phrases d'exemple du N5 et de ces mots ont la lecture de leurs kanji (`phrase.lu`). `preparer.py` efface ces lectures : relancer ensuite `lectures.py`, puis `questions.py`. `verifier.py` contrôle que chaque mot a la même lecture dans sa phrase.
 
 La liste d'origine oubliait des kanji que l'examen N3 demande (訓, 温, 雲) : 11 des 28 questions de kanji des livrets N3 de 2012 et 2018. Les 70 dernières leçons N3 ajoutent ces 282 kanji, marqués `ajoute` dans `kanji.json`. Leurs questions sont fabriquées à part, avec `RESSEMBLANCES_AJOUTS`, pour ne pas changer celles déjà relues.
+
+Dans les leçons et les révisions, les mauvais choix sont du même thème que la réponse : 兄 se joue contre 姉, 弟 et 妹. Les familles de sens sont écrites à la main dans `site/src/logique/familles.ts`, avec les kanji à ne jamais mettre face à face parce que leurs sens se recouvrent. Un kanji ajouté à une leçon doit y avoir au moins trois voisins, sinon les tests échouent. Après un changement des familles ou des mots, lancer `python3 -I contenu/synonymes.py` : il cherche dans le dictionnaire les mots proches qui peuvent vouloir dire la même chose, pour ne pas poser une question avec deux bonnes réponses.
 
 Les leçons viennent de `contenu/lecons-kanji.txt`. Leur numéro (`n5-1`) suit leur place dans le fichier et sert à retenir celles qui sont faites : ajouter une leçon seulement à la fin de son niveau, ne pas changer l'ordre. `lecons.py` prépare aussi dans `traits-mots.json` le tracé des kanji qui n'ont pas de leçon, pour retracer un mot raté : le relancer après avoir ajouté un mot, sinon `verifier.py` refuse le contenu.
 

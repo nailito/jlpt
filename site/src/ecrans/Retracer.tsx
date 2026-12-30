@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { sensCourt } from '../logique/lecons'
+import { sensCourt } from '../logique/proches'
 import { kanjiARetracer } from '../logique/trace'
 import type { Mot } from '../logique/types'
 import { Atelier } from './Atelier'

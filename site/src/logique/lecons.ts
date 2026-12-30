@@ -1,6 +1,7 @@
 import { melanger } from './blocs'
 import { cleLire, type Carte } from './cartes'
 import { dejaAcquis, lectureDonnee, viseEnLecon, type Niveau } from './niveaux'
+import { fauxSens, finKana, motsSynonymes, parenteMots, sensCourt, seConfondent } from './proches'
 import type { Entree, Mot } from './types'
 
 export interface KanjiLecon { kanji: string; sens: string; on: string[]; kun: string[]; mots: string[] }
@@ -74,53 +75,31 @@ export interface QuestionLecon {
 }
 
 const QUESTIONS_MAX = 8
-export const finKana = (e: string) => e.match(/[ぁ-ゖ]*$/)![0]
-export const sensCourt = (m: Mot) => m.sens.slice(0, 2).join(', ')
 
-/** Mots trop courants pour rapprocher deux sens. */
-const VIDES = new Set(['être', 'avoir', 'faire', 'dans', 'avec', 'pour', 'quelqu', 'quelque', 'chose', 'cette', 'tout', 'tous', 'plus', 'même'])
-
-const NUS = new WeakMap<Pick<Mot, 'sens'>, string[]>()
-
-/** Ce que deux choix ne doivent pas avoir en commun : « grande sœur » et « sœur aînée », « quatre » et « quatre (4) ». */
-export function sensNus(m: Pick<Mot, 'sens'>): string[] {
-  const connus = NUS.get(m)
-  if (connus) return connus
-  const nus = m.sens.flatMap((s) => s.replace(/\s*\([^)]*\)/g, '').toLowerCase().split(', ')).map((s) => s.trim())
-  const mots = nus.flatMap((s) => s.split(/[^a-zà-ÿœ]+/)).filter((x) => x.length > 3 && !VIDES.has(x))
-  const res = [...new Set([...nus, ...mots])].filter(Boolean)
-  NUS.set(m, res)
-  return res
-}
-
-/** Mini-quiz sur les mots de la leçon. Les mauvais choix viennent des leçons voisines du même niveau. */
+/** Mini-quiz sur les mots de la leçon. Les mauvais choix sont du même thème, puis des leçons voisines, jamais d'un niveau plus difficile. */
 export function composerQuiz(l: Lecon, lecons: Lecon[], motsParId: Map<string, Mot>, vise: Niveau, hasard?: () => number): QuestionLecon[] {
   const lire = (x: Lecon) => motsDe(x).map((id) => motsParId.get(id)).filter((m) => m !== undefined)
   const rang = lecons.findIndex((x) => x.id === l.id)
-  // Les plus proches d'abord : les mauvais choix sont des mots vus à peu près au même moment.
-  const voisines = lecons.map((x, i) => ({ x, d: Math.abs(i - rang) })).filter(({ x }) => x.niveau === l.niveau).sort((a, b) => a.d - b.d).map(({ x }) => x)
-  const reserve = voisines.flatMap(lire)
+  const voisines = lecons.map((x, i) => ({ x, d: Math.abs(i - rang) })).filter(({ x }) => x.niveau >= l.niveau).sort((a, b) => a.d - b.d).map(({ x }) => x)
+  const reserve = [...new Set(voisines.flatMap(lire))]
   const tous = [...motsParId.values()]
 
   const question = (mot: Mot, type: QuestionLecon['type']): QuestionLecon | null => {
+    if (type === 'sens') {
+      const faux = fauxSens(mot, tous, hasard)
+      return faux.length < 3 ? null : { type, mot, choix: [sensCourt(mot), ...faux] }
+    }
     // Tout ce qui pourrait aussi être une bonne réponse est écarté.
-    const lectures = new Set(tous.filter((m) => m.ecriture === mot.ecriture).map((m) => m.lecture))
-    const sens = new Set(tous.filter((m) => m.ecriture === mot.ecriture).flatMap(sensNus))
+    const jumeaux = tous.filter((m) => m.ecriture === mot.ecriture)
+    const lectures = new Set(jumeaux.map((m) => m.lecture))
     const fin = finKana(mot.ecriture)
-    const possibles = reserve.filter((m) => m.ecriture !== mot.ecriture && !lectures.has(m.lecture) && !sensNus(m).some((s) => sens.has(s)))
-    const memeForme = possibles.filter((m) => finKana(m.ecriture) === fin)
-    const valeur = { sens: sensCourt, lecture: (m: Mot) => m.lecture, ecriture: (m: Mot) => m.ecriture }[type]
+    const valeur = type === 'lecture' ? (m: Mot) => m.lecture : (m: Mot) => m.ecriture
     // La terminaison en kana trahirait la réponse : on garde la même quand il y a assez de mots.
-    const source = type === 'sens' ? possibles : [...memeForme, ...possibles.filter((m) => m.ecriture.length === mot.ecriture.length), ...possibles]
-    // Deux mauvais choix de même sens se trahiraient l'un l'autre.
-    const vus = new Set<string>()
-    const distincts = type !== 'sens' ? source : melanger(source.filter((m) => {
-      const nus = sensNus(m)
-      if (nus.some((s) => vus.has(s))) return false
-      nus.forEach((s) => vus.add(s))
-      return true
-    }).slice(0, 9), hasard)
-    const choix = [...new Set(distincts.map(valeur))].filter((v) => v !== valeur(mot)).slice(0, 3)
+    const forme = (m: Mot) => (finKana(m.ecriture) === fin ? 2 : m.ecriture.length === mot.ecriture.length ? 1 : 0)
+    const possibles = reserve
+      .filter((m) => m.ecriture !== mot.ecriture && !lectures.has(m.lecture) && !motsSynonymes(m, mot) && !jumeaux.some((j) => seConfondent(j, m)))
+      .map((m) => ({ m, f: forme(m), note: parenteMots(mot, m) })).sort((a, b) => b.f - a.f || b.note - a.note)
+    const choix = [...new Set(possibles.map(({ m }) => valeur(m)))].filter((v) => v !== valeur(mot)).slice(0, 3)
     return choix.length < 3 ? null : { type, mot, choix: [valeur(mot), ...choix] }
   }
 

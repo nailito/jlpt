@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { preuves } from '../logique/explication'
-import { sensCourt } from '../logique/lecons'
+import { sensCourt } from '../logique/proches'
 import { CAUSES, erreurs, SERIE, type Cause } from '../logique/questions'
 import { clesSignalees } from '../logique/signalement'
 import type { Question } from '../logique/types'

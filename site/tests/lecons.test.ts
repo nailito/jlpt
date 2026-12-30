@@ -3,7 +3,8 @@ import { beforeAll, describe, expect, it } from 'vitest'
 import { creerCalcul, cleLire, type Rejouer } from '../src/logique/cartes'
 import { lireEntree } from '../src/logique/entree'
 import { blocsParJour } from '../src/logique/jours'
-import { cleLecon, composerCartes, composerQuiz, etatsLecons, marquerSues, motsDe, prochaineLecon, sensNus, type Lecon } from '../src/logique/lecons'
+import { cleLecon, composerCartes, composerQuiz, etatsLecons, marquerSues, motsDe, prochaineLecon, type Lecon } from '../src/logique/lecons'
+import { seConfondent } from '../src/logique/proches'
 import type { Entree, Mot, Resultat } from '../src/logique/types'
 import { entree, T0 } from './outils'
 
@@ -80,8 +81,8 @@ describe('contenu de chaque leçon', () => {
         if (type === 'ecriture') expect(choix.slice(1).some((c) => mots.some((m) => m.ecriture === c && m.lecture === mot.lecture)), ou).toBe(false)
         // « quatre » et « quatre (4) », « grande sœur » et « sœur aînée » : jamais deux choix de même sens.
         if (type === 'sens') {
-          const nus = choix.map((c) => sensNus({ ...mot, sens: [c] }))
-          expect(new Set(nus.flat()).size, ou).toBe(nus.flat().length)
+          const s = choix.map((c) => ({ sens: [c] }))
+          expect(s.some((a, i) => s.slice(i + 1).some((b) => seConfondent(a, b))), ou).toBe(false)
         }
       }
       // Jamais deux fois la même question.
