@@ -1,5 +1,5 @@
 Écoute N3. Même format que ecoute-n4.txt, avec ecoute_generale en plus : la question et les quatre choix ne sont lus qu'après le texte.
-ecoute_tache et ecoute_points : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
+ecoute_tache, ecoute_points et ecoute_generale : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
 Chaque choix : « « sens » : raison ». La phrase clé est recopiée exactement ; ses lectures viennent du dialogue.
 
 # t3-shiryou | ecoute_tache | 3
@@ -494,7 +494,8 @@ M: 皆さんは、朝起きて、まず何をしますか。私は、窓を開�
 - 仕事のメールを早く書く方法 = « Comment écrire vite ses mails de travail » : il lisait ses mails le matin, 以前は, mais il a arrêté.
 - 窓から見える景色の美しさ = « La beauté de la vue » : il regarde dehors, mais il ne dit pas ce qu'il voit. Il parle du calme que cela lui apporte.
 - 朝早く起きることの難しさ = « La difficulté de se lever tôt » : il ne dit pas que se lever est dur. Il parle de ce qu'il fait une fois debout.
-= Il raconte comment cinq minutes à la fenêtre ont changé ses journées.
+! 外を見るようになってからは、落ち着いて一日を始められるようになりました。 = Depuis que je regarde dehors, j'arrive à commencer la journée au calme.
+> « Le bien que lui fait son nouveau début de journée » : 以前は, « avant », et ようになって, « depuis que », montrent un changement. Il compare son réveil d'avant et celui de maintenant, qui est meilleur.
 
 # g3-denwa | ecoute_generale | 3
 N: 留守番電話のメッセージを聞いています。
@@ -504,7 +505,9 @@ F: もしもし、中川です。昨日は、遅くまで引っ越しを手伝�
 - 引っ越しの手伝いを頼むため = « Demander de l'aide pour le déménagement » : il a eu lieu hier, et elle dit merci, 手伝ってくれて… ありがとう.
 - 手袋を買ってくれたお礼を言うため = « Remercier pour des gants » : elle remercie pour l'aide. Les gants, quelqu'un les a oubliés chez elle.
 - 食事会の日を変えるため = « Changer la date du repas » : elle annonce le repas de samedi, 食事をするつもり, mais elle n'en change pas la date.
-= 台所に黒い手袋があった… 連絡してください : elle a trouvé des gants, sans doute à Mori.
+! 台所に黒い手袋があったんだけど、これ、森さんのじゃない？ = Il y avait des gants noirs dans la cuisine. Ils ne sont pas à toi, Mori ?
+! もし、その前に必要だったら、連絡してください。 = Si tu en as besoin avant, fais-moi signe.
+> « Lui dire qu'il a oublié quelque chose » : それでね, « et donc », annonce le vrai sujet. Les remerciements viennent avant, et le repas est seulement le moment où elle rendra les gants.
 
 # g3-kaigi | ecoute_generale | 3
 N: 会社で、社長が社員に話しています。
@@ -514,7 +517,8 @@ M: 今年の売り上げは、去年より少し下がりました。しかし�
 - 売り上げを、すぐに二倍にしてほしい。 = « Il veut deux fois plus de ventes » : ce sont les appels qui ont doublé, 去年の二倍. Il dit de ne pas se presser, あせらないで.
 - 相談の電話を、もっと減らしてほしい。 = « Il veut moins d'appels » : c'est l'inverse, ces appels montrent que les produits intéressent les gens.
 - 新しい商品を、早く考えてほしい。 = « Il veut vite un nouveau produit » : il n'en parle pas. Il parle des clients qui appellent.
-= 一つ一つの相談にていねいに答えていけば、必ず結果につながります : c'est sa consigne.
+! 一つ一つの相談にていねいに答えていけば、必ず結果につながります。 = Si nous répondons avec soin à chaque demande, cela donnera forcément des résultats.
+> « Il veut qu'on réponde avec soin aux clients » : le message d'un chef est souvent à la fin. しかし, « mais », écarte les ventes, et il insiste sur les appels des clients.
 
 # g3-machi | ecoute_generale | 3
 N: テレビで、女の人が町を紹介しています。
@@ -524,7 +528,9 @@ F: 今日は、海の近くの小さな町に来ています。この町では�
 - 若い人が町を出ていく理由 = « Pourquoi les jeunes quittent la ville » : c'est l'inverse, des jeunes y louent des maisons, 若い人に安く貸しています.
 - 海の近くの家の建て方 = « Comment construire près de la mer » : on ne construit rien. On utilise des maisons vides, 使われなくなった古い家.
 - 人気がある喫茶店の選び方 = « Comment choisir un bon café » : le café est seulement un exemple de ce que deviennent ces maisons.
-= 使われなくなった古い家を貸しています : des maisons vides deviennent des boutiques.
+! 使われなくなった古い家を、若い人に安く貸しています。 = On loue à bas prix à des jeunes de vieilles maisons qui ne servaient plus.
+! 家は、喫茶店やパン屋、小さな美術館などに変わり = Les maisons sont devenues des cafés, des boulangeries, de petits musées…
+> « Une nouvelle façon d'utiliser les vieilles maisons » : tout le texte suit ces maisons, vides au début, puis pleines de vie. Les cafés et les visiteurs montrent seulement le résultat.
 
 # g3-tomodachi | ecoute_generale | 3
 N: 女の人と男の人が話しています。
@@ -539,7 +545,9 @@ M: 本当？助かるよ。えさは、これに入ってるから。
 - 犬を散歩に誘いに来た。 = « Inviter le chien à se promener » : c'est son chien à lui, うちの犬. La promenade dit seulement ce que le chien aime.
 - 出張のお土産を渡しに来た。 = « Donner un souvenir de voyage » : il ne part que demain, 明日から.
 - 子供たちと遊びに来た。 = « Jouer avec les enfants » : c'est la femme qui parle des enfants : ils seront contents d'avoir le chien.
-= 一週間、出張… うちの犬のこと : il demande de garder son chien.
+! 明日から一週間、出張になっちゃって。 = Je dois partir une semaine en déplacement, à partir de demain.
+! うちの犬のことなんだけど。いつも預けている店が、今週は休みなんだ。 = C'est au sujet de mon chien. L'endroit où je le laisse d'habitude est fermé cette semaine.
+> « Demander qu'elle garde son chien » : il ne dit pas la demande en entier, on la devine. のことなんだけど, « c'est au sujet de », l'annonce, et la femme répond いいよ, « d'accord ».
 
 # g3-benkyou | ecoute_generale | 3
 N: 日本語学校で、先生が話しています。
@@ -549,7 +557,8 @@ F: 漢字を覚えるとき、何度も書いて練習する人が多いと思�
 - 漢字をきれいに書くこつ = « Comment bien écrire les kanji » : elle ne parle pas de belle écriture, mais de mémoire, 覚える.
 - 漢字の試験のお知らせ = « L'annonce d'un examen de kanji » : elle ne parle d'aucun examen.
 - 漢字が難しい理由の説明 = « Pourquoi les kanji sont difficiles » : elle donne un conseil, 作ってみてください. Elle n'explique pas pourquoi c'est dur.
-= 漢字を使って短い文を作ってみてください : elle conseille de former des phrases.
+! そんな人は、漢字を使って短い文を作ってみてください。 = À ceux-là, je conseille d'essayer de faire de courtes phrases avec les kanji.
+> « Des conseils pour retenir les kanji » : でも, « mais », annonce sa méthode à elle. てみてください, « essayez de », sert à donner un conseil.
 
 # g3-kaimono | ecoute_generale | 3
 N: 男の人が、買い物について話しています。
@@ -559,7 +568,8 @@ M: 最近は、家から出なくても、何でもインターネットで買�
 - インターネットの買い物は、やめるべきだ。 = « Il faut arrêter d'acheter sur Internet » : il le fait lui-même pour l'eau et le riz, よく頼みます.
 - 何でもインターネットで買うのがいい。 = « Il vaut mieux tout acheter sur Internet » : pour les vêtements, il va toujours au magasin, 服だけは、必ず店へ.
 - 服は、写真をよく見て買えばいい。 = « Pour un vêtement, il suffit de bien regarder la photo » : une photo l'a justement trompé, 全然似合わなくて.
-= 物によって、買い方を変えたほうがいい : la façon d'acheter dépend de l'objet.
+! 便利なのはいいことですが、物によって、買い方を変えたほうがいいと思います。 = C'est bien que ce soit pratique, mais je pense qu'il vaut mieux changer de façon d'acheter selon l'objet.
+> « Il faut choisir la façon d'acheter selon l'objet » : と思います, « je pense que », donne son avis, à la fin. L'eau et les vêtements sont ses deux exemples.
 
 # g3-tenki | ecoute_generale | 3
 N: スキー場で、放送を聞いています。
@@ -569,7 +579,8 @@ F: 本日はご来場いただき、ありがとうございます。お客様�
 - スキー場が、もうすぐ閉まること = « La station va bientôt fermer » : deux remontées marchent encore, いつもどおり動いております.
 - 風が弱くなったこと = « Le vent est moins fort » : il est plus fort, 風が強くなっております. 弱まりましたら veut dire « quand il sera moins fort ».
 - 新しいリフトができたこと = « Il y a une nouvelle remontée » : on arrête la troisième, しばらく止めさせていただきます. Elle n'est pas nouvelle.
-= 第三リフトの運転を、しばらく止めさせていただきます : une seule remontée s'arrête.
+! 第三リフトの運転を、しばらく止めさせていただきます。 = Nous arrêtons le troisième télésiège pour un moment.
+> « L'arrêt d'un des télésièges » : そのため, « à cause de cela », relie le vent et la décision. 止めさせていただきます est une façon très polie de dire « nous arrêtons ».
 
 # g3-soudan | ecoute_generale | 3
 N: 男の学生と女の学生が話しています。
@@ -585,7 +596,9 @@ M: そうだね。明日、話してみるよ。
 - 国に帰るのを、やめたほうがいい。 = « Ne pas rentrer au pays » : elle lui dit au contraire de donner ses dates de départ et de retour.
 - アルバイトを、すぐにやめたほうがいい。 = « Quitter vite son petit travail » : il doit dire quand il revient, 戻ってくる日. Il garde donc son travail.
 - 別の人を、自分で探したほうがいい。 = « Chercher lui-même un remplaçant » : c'est le patron qui cherchera, s'il le sait assez tôt, 早く言えば.
-= 早く言えば、別の人を探せる : prévenir tôt arrange tout le monde.
+! 早く言えば、別の人を探せるでしょう。 = Si tu le dis tôt, il pourra chercher quelqu'un d'autre.
+! 帰る日と、戻ってくる日を、はっきり伝えたら？ = Et si tu lui disais clairement quand tu pars et quand tu reviens ?
+> « Il vaut mieux le dire vite et honnêtement » : たら？, « et si tu… ? », sert à donner un conseil. Le garçon n'osait pas dire à son chef qu'il rentre dans son pays.
 
 # g3-hon | ecoute_generale | 3
 N: 女の人が、ある本について話しています。
@@ -595,7 +608,9 @@ F: この本は、ある家族の五十年を書いた小説です。正直に�
 - 初めは面白いが、最後は退屈だ。 = « Amusant au début, ennuyeux à la fin » : c'est l'inverse, 最初の百ページは、ちょっと退屈, puis elle ne pouvait plus s'arrêter.
 - 登場する人が少なくて、読みやすい。 = « Peu de personnages, donc facile à lire » : il y en a beaucoup, 登場する人が多くて.
 - 短いので、一晩で全部読める。 = « Court, donc on le lit en une nuit » : elle a lu jusqu'au matin parce que c'était passionnant, 夢中になって.
-= 真ん中を過ぎたころから… 夢中になって : il faut tenir bon jusqu'au milieu.
+! 正直に言うと、最初の百ページは、ちょっと退屈でした。 = Pour être honnête, les cent premières pages étaient un peu ennuyeuses.
+! そこからは、夢中になって、朝まで読んでしまいました。 = À partir de là, je n'ai plus pu m'arrêter, et j'ai lu jusqu'au matin.
+> « Ennuyeux au début, mais intéressant ensuite » : でも、真ん中を過ぎたころから, « mais après le milieu », marque le changement. Elle demande donc de ne pas abandonner.
 
 # g3-kouen | ecoute_generale | 3
 N: 会議で、市の職員が話しています。
@@ -605,7 +620,8 @@ M: 中央公園の木についてですが、五十年前に植えられたも�
 - 台風で壊れた公園を直した結果 = « Le résultat des réparations après le typhon » : le typhon est cité pour montrer le danger. Les travaux sont à venir, 来年の春までに.
 - 公園に駐車場を作る計画 = « Le projet d'un parking » : il parle d'une voiture seulement parce qu'une branche est tombée dessus.
 - 五十年前の公園の様子 = « Le parc il y a cinquante ans » : cinquante ans, c'est l'âge des arbres, 五十年前に植えられた.
-= 危険な木だけを切り、新しい木を植えたい : couper les arbres dangereux et en replanter.
+! 来年の春までに、危険な木だけを切り、その場所に、新しい木を植えたいと考えています。 = D'ici le printemps prochain, nous voulons couper seulement les arbres dangereux et en planter de nouveaux à la place.
+> « Un projet pour remplacer des arbres du parc » : そこで, « c'est pourquoi », annonce le projet. Tout ce qui précède, l'âge des arbres et le typhon, explique pourquoi il faut le faire.
 
 # g3-shigoto | ecoute_generale | 3
 N: 女の人が、仕事について話しています。
@@ -615,7 +631,9 @@ F: 私は、電車の運転士をしています。子供のころからの夢�
 - 夢だったが、もうやめたい。 = « C'était son rêve, mais elle veut arrêter » : elle veut continuer, 明日も頑張ろうって思う.
 - 緊張することがなくて、楽だ。 = « C'est facile, elle n'est jamais tendue » : c'est l'inverse, いつも緊張しています.
 - 休みが多くて、うれしい。 = « Elle est contente d'avoir beaucoup de congés » : elle regrette qu'ils ne tombent pas avec ceux de ses amis, 合わない.
-= 疲れがどこかへ行ってしまいます : c'est dur, mais les enfants lui rendent courage.
+! いつも緊張しています。 = Je suis toujours tendue.
+! それでも、駅で小さい子が手を振ってくれると、疲れがどこかへ行ってしまいます。 = Mais malgré tout, quand un petit me fait signe à la gare, ma fatigue s'envole.
+> « C'est dur, mais cela en vaut la peine » : ただ, « seulement », ouvre la liste des difficultés, et それでも, « malgré tout », la ferme. やりがい veut dire « le plaisir de faire un travail utile ».
 
 # g3-ie | ecoute_generale | 3
 N: 夫と妻が話しています。
@@ -630,7 +648,9 @@ M: そうだね。よし、やってみよう。
 - 新しい家具を買う店 = « Où acheter des meubles » : ils déplacent l'étagère qu'ils ont déjà, 反対側の壁に動かそうか.
 - 電気代を安くする方法 = « Comment payer moins d'électricité » : ils parlent de lampes plus fortes, mais jamais du prix.
 - 大きい窓のある家への引っ越し = « Déménager dans une maison avec de grandes fenêtres » : la fenêtre est petite, mais ils restent et arrangent la pièce.
-= この部屋、暗くない？ : rideaux blancs, étagère déplacée, tout sert à gagner en lumière.
+! この部屋、やっぱりちょっと暗くない？ = Cette pièce est quand même un peu sombre, non ?
+! カーテンを白にしたら、少しは変わるんじゃない？ = Avec des rideaux blancs, ça changerait un peu, non ?
+> « Comment rendre la pièce plus claire » : la première phrase pose le problème. Les rideaux, l'étagère et la lampe sont trois solutions à ce même problème.
 
 # g3-shokudou | ecoute_generale | 3
 N: 大学で、学生が発表をしています。
@@ -640,7 +660,9 @@ M: 私は、この大学の学生三百人に、昼ご飯について聞きま�
 - 食堂の料理について、学生がどう思うか = « Ce que les étudiants pensent des plats » : il ne parle pas du goût, mais du nombre de personnes, 六割, 二割.
 - 四年生が、どんな会社に就職するか = « Où travailleront les étudiants de 4e année » : la recherche d'un emploi explique seulement pourquoi ils mangent seuls.
 - お弁当に、どんな料理を入れるか = « Ce qu'on met dans les repas de la maison » : il compte ceux qui en apportent, sans dire ce qu'il y a dedans.
-= Il a interrogé trois cents étudiants sur le lieu et la compagnie de leur déjeuner.
+! 私は、この大学の学生三百人に、昼ご飯について聞きました。 = J'ai interrogé trois cents étudiants de cette université sur leur repas de midi.
+! 一年生は友達と食べる人が多いのですが、四年生になると、一人で食べる人が半分を超えます。 = En première année, beaucoup mangent avec des amis, mais en quatrième année, plus de la moitié mangent seuls.
+> « Où et avec qui les étudiants mangent à midi » : la première phrase donne le sujet, 昼ご飯. Ensuite viennent les résultats : où, à la cantine ou avec un repas apporté, puis avec qui.
 
 # g3-koe | ecoute_generale | 3
 N: 講演会で、医者が話しています。
@@ -650,7 +672,8 @@ F: 年を取ると、耳が聞こえにくくなる人が増えます。聞こ�
 - お年寄りは、なるべく家にいたほうがいい。 = « Les personnes âgées devraient rester chez elles » : c'est justement le danger, 家から出なくなってしまう.
 - 耳が悪くなるのは、年のせいなので、しかたがない。 = « C'est l'âge, on n'y peut rien » : elle dit de ne pas penser cela, 年のせいだとあきらめないで.
 - 話を聞くときは、「うん、うん」と返事をしたほうがいい。 = « Il faut répondre "oui, oui" » : c'est ce qu'on fait quand on entend mal, 適当に返事をして, et cela cache le problème.
-= あきらめないで、早めに病院へ来てください : consulter dès qu'on entend moins bien.
+! 聞こえにくいと感じたら、年のせいだとあきらめないで、早めに病院へ来てください。 = Si vous sentez que vous entendez moins bien, ne vous dites pas que c'est l'âge : venez vite à l'hôpital.
+> « Si on entend moins bien, il faut vite consulter » : ce qu'elle veut le plus dire est dans てください, « faites cela ». Avant, elle explique seulement ce qui arrive si on attend.
 
 # x3-nimotsu | ecoute_expression | 3
 situation: Tu dois quitter ta place un instant et tu veux que ton voisin surveille ton sac.
@@ -1865,7 +1888,9 @@ F: 本日もご来店いただき、ありがとうございます。お客様�
 - 子供の服が安くなっていること = « Les vêtements d'enfant sont moins chers » : le t-shirt et le chapeau servent à décrire l'enfant perdu.
 - 帽子の忘れ物があること = « On a trouvé un chapeau » : c'est l'enfant qui le porte, 帽子をかぶっていらっしゃいます.
 - 案内所の場所が変わったこと = « L'accueil a changé de place » : elle dit seulement où venir chercher l'enfant, 案内所までお越しください.
-= 男のお子様をお預かりしております : un petit garçon perdu attend sa famille.
+! 三歳ぐらいの男のお子様をお預かりしております。 = Un petit garçon d'environ trois ans est avec nous.
+! お心当たりの方は、一階、正面入り口横の案内所までお越しください。 = Si vous le connaissez, venez à l'accueil, au rez-de-chaussée, à côté de l'entrée principale.
+> « Un enfant a perdu ses parents » : お預かりする veut dire « garder quelqu'un un moment ». Le magasin garde l'enfant et appelle sa famille. 親とはぐれる veut dire « perdre ses parents dans la foule ».
 
 # g3-rajio | ecoute_generale | 3
 N: ラジオで、女の人が話しています。
@@ -1875,7 +1900,8 @@ F: この番組には、毎日たくさんのメールが届きますが、週�
 - 番組へのメールの送り方 = « Comment envoyer un mail à l'émission » : elle dit que beaucoup arrivent, mais elle n'explique pas comment faire.
 - 九十歳の友達の思い出 = « Les souvenirs d'un ami de 90 ans » : c'est la lettre d'un auditeur. Elle sert d'exemple.
 - 字をきれいに書く方法 = « Comment bien écrire » : elle aime justement les traces effacées et les lettres qui tremblent, 消した跡や、少しふるえた字.
-= 紙の手紙には、言葉以外のものも入っている : elle dit ce que la lettre a de plus.
+! 紙の手紙には、言葉以外のものも一緒に入っているような気がするんですよね。 = J'ai l'impression que dans une lettre en papier, il y a aussi autre chose que des mots.
+> « Ce qu'il y a de bien dans les lettres » : でも, « mais », après メール, annonce son avis. L'histoire de l'homme de quatre-vingt-dix ans est un exemple.
 
 # g3-warai | ecoute_generale | 3
 N: 講演会で、医者が話しています。
@@ -1885,7 +1911,9 @@ M: 皆さんは、最近、大きな声で笑いましたか。ある病院で�
 - 薬を飲まないで、病気を治す方法 = « Guérir sans médicaments » : il ne va pas jusque-là, 薬の代わりになるとまでは言いません.
 - 面白い話の作り方 = « Comment inventer des histoires drôles » : elles ont seulement servi à faire rire les malades.
 - おなかの筋肉を強くする運動 = « Des exercices pour les muscles du ventre » : rire les fait travailler, mais c'est un exemple parmi d'autres.
-= 笑うと… 病気と戦う力が強くなった : le rire fait du bien au corps.
+! すると、その後、病気と戦う力が強くなった人が多かったのです。 = Et ensuite, beaucoup d'entre eux se défendaient mieux contre la maladie.
+! ぜひ、毎日の生活に取り入れてください。 = Mettez-en vraiment dans votre vie de tous les jours.
+> « Rire est bon pour la santé » : il commence par 笑いましたか, « avez-vous ri ? ». Ensuite, tout parle des effets du rire : la respiration, les muscles, les soucis oubliés.
 
 # g3-kouji | ecoute_generale | 3
 N: 女の人が、隣の家の人と話しています。
@@ -1900,7 +1928,8 @@ M: これはどうも、ごていねいに。
 - うるさい音を、注意しに来た。 = « Se plaindre du bruit » : c'est chez elle qu'il y aura du bruit, うちの屋根を直す.
 - 屋根を直すのを、頼みに来た。 = « Demander de réparer le toit » : c'est déjà décidé, 直すことになりまして. Elle prévient seulement.
 - 車を動かしてほしいと、言いに来た。 = « Demander de déplacer une voiture » : les voitures seront celles du chantier, et on pourra passer, 通れるようにはします.
-= 来週から、うちの屋根を直す… 大きな音がする : elle prévient et s'excuse d'avance.
+! 来週の月曜日から、うちの屋根を直すことになりまして。二週間ほど、昼間、大きな音がすると思うんです。 = À partir de lundi prochain, on répare notre toit. Pendant environ deux semaines, il y aura beaucoup de bruit dans la journée.
+> « Prévenir avant les travaux » : 実は, « en fait », annonce la raison de sa visite. 前もって veut dire « à l'avance ». Au Japon, on prévient ses voisins, souvent avec un petit cadeau.
 
 # g3-e | ecoute_generale | 3
 N: 美術館で、案内の人が話しています。
@@ -1910,7 +1939,9 @@ F: こちらの絵をご覧ください。窓の前に、女の人が立って�
 - 画家がこの絵をかいた場所 = « Le lieu où le peintre l'a peint » : elle n'en parle pas. Elle parle de l'homme qui a disparu.
 - 絵を長く守るための方法 = « Comment garder un tableau longtemps » : la machine a servi à voir sous la peinture, pas à protéger le tableau.
 - 女の人の服の美しさ = « La beauté des habits de la femme » : elle dit seulement que la femme est devant la fenêtre.
-= 絵の具の下から、男の人の姿が見つかりました : un homme se cachait sous la peinture.
+! 実は、最初は、この隣に男の人がいたんです。 = En fait, au début, il y avait un homme à côté d'elle.
+! 画家は、一度完成させた後で、わざわざ消したんですね。 = Le peintre avait fini le tableau, puis il l'a effacé exprès.
+> « Quelqu'un a été effacé du tableau » : 実は, « en fait », annonce le sujet. La machine sert à le prouver, et la fin cherche pourquoi le peintre a fait cela.
 
 # g3-nokori | ecoute_generale | 3
 N: 市民の集まりで、女の人が話しています。
@@ -1920,7 +1951,9 @@ F: この町では、一年に、一人がお茶わん百三十杯分の食べ�
 - 冷蔵庫は、いつもきれいに片付けよう。 = « Rangeons toujours bien le frigo » : elle le prend en photo, 写真を撮る, mais elle ne parle pas de le ranger.
 - 買い物に行く回数を、もっと減らそう。 = « Allons moins souvent faire les courses » : elle évite d'acheter deux fois la même chose. Elle ne dit pas d'y aller moins.
 - ご飯を、もっとたくさん食べよう。 = « Mangeons plus de riz » : les 130 bols servent à montrer combien on jette.
-= 自分にできることを、一つだけ : un petit geste suffit à jeter moins.
+! 一人がお茶わん百三十杯分の食べ物を捨てているそうです。 = Il paraît que chaque personne jette l'équivalent de cent trente bols de nourriture.
+! 皆さんも、自分にできることを、一つだけ探してみませんか。 = Et si vous cherchiez, vous aussi, une seule chose que vous pouvez faire ?
+> « Trouvons une astuce simple pour moins jeter » : てみませんか, « et si vous essayiez ? », donne son message, à la fin. La photo du frigo est son exemple à elle. 工夫 veut dire « une bonne idée pratique ».
 
 # g3-shinnyuu | ecoute_generale | 3
 N: 会社で、部長が新入社員に話しています。
@@ -1930,7 +1963,8 @@ M: 入社おめでとうございます。これから、分からないこと�
 - 昔からのやり方を、早く覚えてほしい。 = « Apprenez vite nos anciennes méthodes » : il reconnaît qu'elles sont parfois mauvaises, 昔からのやり方がおかしい.
 - 一年間は、先輩の話を静かに聞いてほしい。 = « Écoutez les anciens en silence pendant un an » : c'est l'inverse, 黙っていないでください.
 - 恥ずかしい失敗をしないように気をつけてほしい。 = « Évitez les erreurs qui font honte » : la honte dont il parle, c'est celle de poser une question.
-= 最初の一年は、どうか黙っていないでください : leurs questions aident toute l'entreprise.
+! 最初の一年は、どうか黙っていないでください。それも、皆さんの大切な仕事です。 = La première année, s'il vous plaît, ne restez pas silencieux. Cela aussi, c'est une partie importante de votre travail.
+> « Posez vos questions sans hésiter » : ですから, « c'est pourquoi », annonce sa conclusion. Ne pas rester silencieux, c'est demander どうしてですか, « pourquoi ? ». 遠慮しないで veut dire « sans se gêner ».
 
 # g3-yasai | ecoute_generale | 3
 N: テレビで、料理の先生が話しています。
@@ -1940,7 +1974,9 @@ F: 安いときにたくさん買ったのに、使い切れなくて困った�
 - 安い野菜を選ぶ方法 = « Comment choisir des légumes pas chers » : ils sont déjà achetés, 安いときにたくさん買ったのに. Il faut maintenant les garder.
 - 野菜をおいしく料理する方法 = « Comment bien les cuisiner » : c'est une prof de cuisine, mais elle parle seulement de les ranger au frigo.
 - 畑で野菜を育てる方法 = « Comment les cultiver » : le champ sert à comparer, 畑にいるときと同じ形.
-= 立てて入れて… 紙に包みます : des conseils pour garder les légumes une semaine de plus.
+! 葉の野菜は、冷蔵庫の中で、立てて入れてください。 = Les légumes à feuilles, mettez-les debout dans le réfrigérateur.
+! ちょっとしたことですが、これで一週間は違いますよ。 = C'est un petit rien, mais avec ça, ils tiennent une semaine de plus.
+> « Comment garder les légumes longtemps » : la première phrase pose le problème : on en a trop et on ne peut pas tout manger. Chaque conseil sert à les garder. 保存する veut dire « conserver ».
 
 # g3-sasoi | ecoute_generale | 3
 N: 留守番電話のメッセージを聞いています。
@@ -1950,7 +1986,9 @@ M: もしもし、テニスクラブの石井です。この前は、見学に�
 - クラブに入ってほしいと頼むため = « Lui demander d'entrer au club » : elle y est déjà, まだ入ったばかり veut dire « tu viens d'entrer ».
 - 大会が中止になったと知らせるため = « Annoncer que le tournoi est annulé » : il a bien lieu, mais il manque une joueuse.
 - けがの具合を聞くため = « Demander des nouvelles de sa blessure » : c'est une autre joueuse qui est blessée, 選手が一人、けがで.
-= 代わりに出てもらえないかな : il lui propose de remplacer une joueuse.
+! 女子の選手が一人、けがで出られなくなってしまって。 = Une de nos joueuses est blessée et ne peut plus participer.
+! よかったら、代わりに出てもらえないかな。 = Si tu veux bien, est-ce que tu pourrais jouer à sa place ?
+> « Lui demander de jouer au tournoi » : 実は, « en fait », annonce le vrai sujet, et てもらえないかな, « est-ce que tu pourrais ? », est la demande. 大会 veut dire « un tournoi ».
 
 # g3-koutai | ecoute_generale | 3
 N: 店で、男の人と女の人が話しています。
@@ -1965,7 +2003,9 @@ F: 本当？日曜日に休めるのはうれしいな。いいよ。
 - 試験の勉強を手伝ってほしい。 = « L'aider à réviser son examen » : l'examen explique seulement pourquoi il ne peut pas travailler vendredi.
 - 金曜日に、一緒に食事をしてほしい。 = « Manger avec lui vendredi » : c'est elle qui mange avec des amis ce soir-là, 夜は友達と食事.
 - アルバイトの仕事を紹介してほしい。 = « Lui trouver un petit travail » : ils travaillent déjà au même endroit, et il fera ses heures à elle, 木村さんの分.
-= 日曜日、木村さんの分は僕が働く : il propose d'échanger vendredi contre dimanche.
+! 金曜日の昼、アルバイトが入ってるんだけど、大学の試験の日と重なっちゃって。 = Vendredi midi, je travaille, mais ça tombe en même temps que mon examen à la fac.
+! その代わり、日曜日、木村さんの分は僕が働くから。 = En échange, dimanche, je travaillerai à ta place.
+> « Échanger leurs jours de travail » : il ne dit pas la demande en entier. その代わり, « en échange », permet de la deviner : elle travaille vendredi pour lui, et lui dimanche pour elle.
 
 # g3-petto | ecoute_generale | 3
 N: テレビで、男の人が、動物の施設について話しています。
@@ -1975,7 +2015,8 @@ M: 私たちの所には、飼い主をなくした犬や猫が、百匹以上�
 - お年寄りの家を、犬と一緒に訪ねる活動 = « Aller chez des personnes âgées avec un chien » : on leur confie l'animal, 預ける. Il vit chez elles.
 - 飼い主がいなくなった犬を、探す活動 = « Chercher des chiens perdus » : ces animaux n'ont plus de maître, 飼い主をなくした, et ils sont déjà au refuge.
 - 若い動物を、子供たちにあげる活動 = « Donner de jeunes animaux à des enfants » : ce sont des animaux de plus de dix ans, et on les confie à des personnes âgées.
-= 年を取った動物を、お年寄りに預ける : le refuge reprend l'animal si besoin.
+! 年を取った動物を、お年寄りに預けることにしました。 = Nous avons décidé de confier les animaux âgés à des personnes âgées.
+> « Confier des animaux âgés à des personnes âgées » : そこで, « c'est pourquoi », annonce l'activité. Avant, il pose deux problèmes : personne ne veut de ces animaux, et les personnes âgées ont peur de mourir avant le leur.
 
 # g3-gekijou | ecoute_generale | 3
 N: 劇場で、放送を聞いています。
@@ -1985,7 +2026,9 @@ F: まもなく始まります。お席にお着きください。上演中は�
 - 劇が始まるのが、遅れること = « La pièce commence en retard » : elle va commencer, まもなく始まります.
 - ロビーで、食事を売っていること = « On vend à manger dans le hall » : on demande de manger là-bas, お食事は、ロビーで, mais on ne parle pas de vente.
 - 携帯電話の忘れ物があること = « On a trouvé un téléphone » : on demande à chacun d'éteindre le sien, 電源をお切りください.
-= お切りください… お断りいたします : une suite de règles pour ne pas gêner les autres.
+! 上演中は、携帯電話の電源をお切りください。 = Pendant la pièce, éteignez votre téléphone.
+! 写真を撮ること、録音をすることは、固くお断りいたします。 = Il est strictement interdit de prendre des photos et d'enregistrer.
+> « Les règles à suivre pendant la pièce » : l'annonce est une liste de demandes, avec ください, « merci de », et お断りいたします, « c'est interdit ». 守る veut dire ici « respecter une règle ».
 
 # g3-jitensha | ecoute_generale | 3
 N: 大学で、女の学生が発表をしています。
@@ -1995,7 +2038,8 @@ F: 大学の前の道では、自転車の事故が、毎年十件以上起き�
 - 自転車が走る平均の速さ = « La vitesse moyenne des vélos » : elle croyait que c'était la cause, mais non, 速さとは関係がありませんでした.
 - 大学へ自転車で来る人の数 = « Combien d'étudiants viennent à vélo » : elle compte les accidents, 毎年十件以上, pas les cyclistes.
 - 店の前に車を止める人の考え = « Ce que pensent ceux qui se garent là » : elle a regardé la rue, 道に立って調べました. Elle n'a interrogé personne.
-= 車を避けようとして、急に真ん中へ出てくる : elle a trouvé la vraie cause des accidents.
+! 店の前に止めてある車を避けようとして、急に真ん中へ出てくるときに起きていたのです。 = Ils arrivaient quand un vélo voulait éviter une voiture garée devant un magasin et passait d'un coup au milieu de la route.
+> « Pourquoi il y a des accidents de vélo » : elle croyait que c'était la vitesse. ところが, « or », annonce ce qu'elle a trouvé : ce sont les voitures garées. 理由 est la raison.
 
 # g3-denshanaka | ecoute_generale | 3
 N: 女の人が、電車について話しています。
@@ -2005,7 +2049,9 @@ F: 日本では、電車の中で電話をしてはいけない、と言われ�
 - 初めから、電話をしないのがいいと思っていた。 = « Dès le début, elle était pour ne pas téléphoner » : en arrivant, elle trouvait cela trop strict, 厳しすぎると思いました.
 - 今も、日本の決まりは厳しすぎると思っている。 = « Elle trouve encore les règles trop strictes » : c'était avant, 考えが変わりました.
 - おしゃべりも電話も、自由にすればいいと思っている。 = « Chacun devrait parler et téléphoner librement » : elle aime maintenant ce silence, あの静かな時間に… 助けられている.
-= 考えが変わりました : ce silence l'aide le soir, après le travail.
+! 毎日一時間電車に乗るようになって、考えが変わりました。 = Depuis que je prends le train une heure par jour, j'ai changé d'avis.
+! 疲れて帰る夜、あの静かな時間に、どれだけ助けられているか。 = Le soir, quand je rentre fatiguée, ce moment de calme m'aide tellement !
+> « Maintenant, elle pense qu'il vaut mieux ne pas téléphoner » : 考えが変わりました, « j'ai changé d'avis », est la phrase à ne pas rater. Ce qui est dit avant n'est plus vrai, ce qui vient après est son avis.
 
 # g3-daijoubu | ecoute_generale | 3
 N: 日本語学校で、先生が話しています。
@@ -2015,7 +2061,8 @@ M: 今日は、「大丈夫」という言葉を考えてみましょう。転�
 - 買い物のときの、ていねいな断り方 = « Comment refuser poliment dans un magasin » : c'est un des exemples, 袋は要りますか. Il parle du mot en général.
 - けがをした人への、声のかけ方 = « Comment parler à une personne blessée » : c'est le premier exemple, le plus facile, 転んだ人に.
 - 友達との、約束のしかた = « Comment prendre rendez-vous avec un ami » : 明日、来られる？ est aussi un exemple de ce mot.
-= 同じ言葉でも、場面によって、反対の意味 : tout tourne autour du mot 大丈夫（だいじょうぶ）.
+! 同じ言葉でも、場面によって、反対の意味に聞こえることがあるんですね。 = Le même mot peut donc avoir un sens opposé selon la situation.
+> « Un mot qui change de sens selon la situation » : il annonce son sujet dès le début, le mot 大丈夫. Il donne ensuite trois exemples, puis cette phrase les résume.
 
 # g3-yama | ecoute_generale | 3
 N: 山の入り口で、案内の人が話しています。
@@ -2025,7 +2072,9 @@ F: 皆さん、今日は天気もいいし、早く頂上まで行きたいで�
 - 天気がいいうちに、早く登ってほしい。 = « Montez vite tant qu'il fait beau » : elle dit de monter lentement, ゆっくり登りましょう.
 - 何があっても、頂上まで行ってほしい。 = « Allez au sommet quoi qu'il arrive » : on peut faire demi-tour sans honte, 引き返しても、恥ずかしいことではありません.
 - 来年も、この山に来てほしい。 = « Revenez l'an prochain » : elle veut dire que rien ne presse, car la montagne sera toujours là.
-= 下りるときのほうが事故が多い : il faut garder des forces pour la descente.
+! 山の事故は、登るときより、下りるときのほうがずっと多いんです。 = En montagne, il y a bien plus d'accidents à la descente qu'à la montée.
+! 頂上に着いたとき、力を全部使ってしまわないように、ゆっくり登りましょう。 = Montons lentement, pour ne pas avoir utilisé toutes nos forces en arrivant au sommet.
+> « Gardez des forces pour le retour » : でも, « mais », annonce ce qui l'inquiète, et ましょう, son conseil. La réponse dit 帰り, « le retour », pour parler de la descente.
 
 # g3-gakki | ecoute_generale | 3
 N: 音楽教室で、先生が生徒の親と話しています。
@@ -2040,7 +2089,8 @@ M: ええ、上手に弾けなくても、直さずに聞いてあげてくだ�
 - 自分も、教室で楽器を習うこと = « Prendre des cours elle-même » : elle sera l'élève de son enfant, à la maison. Elle n'ira pas au cours.
 - 毎日、練習しなさいと言うこと = « Lui dire chaque jour de s'entraîner » : elle le fait déjà, 毎日「弾きなさい」, et cela ne marche pas.
 - 間違えたところを、すぐに直すこと = « Corriger tout de suite ses erreurs » : il conseille l'inverse, 直さずに聞いてあげてください.
-= 「教えて」と、お子さんに頼んでみてください : l'enfant rejoue pour expliquer.
+! 「今日は何を習ったの？教えて」と、お子さんに頼んでみてください。 = Essayez de demander à votre enfant : « Tu as appris quoi aujourd'hui ? Montre-moi. »
+> « Demander à son enfant de lui apprendre à jouer » : 実は, « en fait », annonce le conseil, et みてください, « essayez de », le donne. La mère a bien compris : c'est elle qui devient l'élève.
 
 # g3-tenkin | ecoute_generale | 3
 N: 男の人と女の人が、電話で話しています。
@@ -2056,7 +2106,9 @@ M: 川の向こうか。今度の週末、見に行ってみるよ。
 - 新しい仕事を探してもらうため = « Demander qu'on lui trouve un travail » : il a déjà un poste là-bas, そっちの町で働くことになった.
 - 週末に会う約束をするため = « Prévoir de se voir ce week-end » : ce week-end, il va voir le quartier, 見に行ってみるよ.
 - 引っ越しの手伝いを頼むため = « Demander de l'aide pour déménager » : il n'a pas encore de logement. Il demande d'abord où habiter.
-= 住むなら、どの辺がいい？ : il demande conseil sur le quartier.
+! 四月から、そっちの町で働くことになったんだ。 = À partir d'avril, je vais travailler dans ta ville.
+! 教えてほしいんだけど、会社が駅の北側なんだよ。住むなら、どの辺がいい？ = Je voudrais ton avis : l'entreprise est au nord de la gare. Pour habiter, quel coin est bien ?
+> « Demander conseil pour choisir où habiter » : 教えてほしいんだけど, « je voudrais ton avis », annonce la demande. Le nouveau travail explique seulement pourquoi il cherche un logement.
 
 # g3-omocha | ecoute_generale | 3
 N: ラジオで、男の人が、自分の活動について話しています。
@@ -2066,7 +2118,9 @@ M: 私は、会社を退職してから、月に二回、公民館で「おも�
 - 病気の子供たちを訪ねる活動 = « Aller voir des enfants malades » : 病院 est seulement le nom de l'atelier, 病院といっても. Les malades sont des jouets.
 - いらないおもちゃを集めて、売る活動 = « Récupérer des jouets et les vendre » : il ne prend pas d'argent, お金はいただきません.
 - 子供たちに、おもちゃの作り方を教える活動 = « Apprendre aux enfants à fabriquer des jouets » : les enfants regardent la réparation, 直すところを… 見てもらう.
-= 直すのは、動かなくなった人形や車 : il répare gratuitement les jouets.
+! 月に二回、公民館で「おもちゃ病院」を開いています。 = Deux fois par mois, j'ouvre un « hôpital des jouets » à la maison de quartier.
+! 直すのは、動かなくなった人形や車です。 = Ce que je répare, ce sont des poupées et des voitures qui ne marchent plus.
+> « Réparer des jouets cassés » : といっても, « même si on dit ça », corrige l'idée d'un vrai hôpital. おもちゃ veut dire « jouet », et 直す, « réparer ».
 
 # g3-hoshi | ecoute_generale | 3
 N: 女の人と男の人が、店について話しています。
@@ -2080,7 +2134,9 @@ F: そうだね。数字だけじゃ分からないね。
 - おいしい店を、どのように作るか = « Comment faire un bon restaurant » : ils parlent en clients. Ils cherchent où manger.
 - 駐車場のある店が、どこにあるか = « Où trouver un restaurant avec un parking » : 駐車場が狭い est un exemple de critique lue sur Internet.
 - 子供と一緒に、どの店へ行くか = « Où aller avec des enfants » : 子供の席がない est aussi un exemple de critique.
-= 星の数より、何が書いてあるか : lire les avis plutôt que compter les étoiles.
+! すごくおいしかったのに、インターネットでは星が二つだったの。 = C'était vraiment bon, et pourtant, sur Internet, il n'avait que deux étoiles.
+! 僕は、星の数より、何が書いてあるかを見るようにしてるよ。 = Moi, je regarde ce qui est écrit plutôt que le nombre d'étoiles.
+> « Comment lire les avis sur un restaurant » : les étoiles reviennent du début à la fin, c'est le sujet. 評価 veut dire « la note, l'avis des clients ».
 
 # g3-kodomoshokudou | ecoute_generale | 3
 N: テレビで、女の人が、ある食堂を紹介しています。
@@ -2090,7 +2146,9 @@ F: ここは、毎週水曜日の夜だけ開く食堂です。高校生以下�
 - 主婦や大学生が、お金をもうけられるように = « Pour que les bénévoles gagnent de l'argent » : c'est gratuit pour les jeunes, et 300 yens pour les adultes.
 - 子供たちに、料理の作り方を教えられるように = « Pour apprendre la cuisine aux enfants » : ce sont des adultes et des étudiants qui cuisinent, pas les enfants.
 - お年寄りが、安い食事を買えるように = « Pour que les personnes âgées mangent pour pas cher » : elles sont venues après, 今では. L'idée est née pour un enfant.
-= 夜はいつも一人でパンを食べている : c'est cette phrase d'un enfant qui a tout déclenché.
+! 近所の小学生に、「夜はいつも一人でパンを食べている」と聞いたことでした。 = C'est un écolier du quartier qui avait dit : « Le soir, je mange toujours du pain tout seul. »
+! だれかと話しながら食べることが大切だ、と思ったそうです。 = Aoki s'est dit que l'important, c'est de manger en parlant avec quelqu'un.
+> « Pour que les enfants ne dînent pas seuls » : きっかけ, « ce qui a tout commencé », annonce la raison. ように veut dire ici « pour que ».
 
 # g3-jishin | ecoute_generale | 3
 N: 会社で、男の人が話しています。
@@ -2100,7 +2158,9 @@ M: 来週の水曜日、地震のときの練習を行います。いつもは�
 - 先週の地震で壊れた場所 = « Les dégâts du séisme de la semaine dernière » : il n'y a pas eu de séisme. C'est un exercice, la semaine prochaine.
 - 会議の時間が変わること = « L'heure de la réunion change » : 会議の途中かもしれません dit seulement que l'alerte peut arriver pendant une réunion.
 - 昼休みの過ごし方 = « Comment passer la pause de midi » : la pause est un autre moment où l'alerte peut arriver.
-= 今回は、時間を知らせないことにしました : l'exercice aura lieu par surprise.
+! いつもは、時間を決めて、全員で外へ出ていましたね。 = D'habitude, on fixait une heure et on sortait tous ensemble.
+! 今回は、時間を知らせないことにしました。 = Cette fois, nous avons décidé de ne pas dire l'heure.
+> « L'exercice se fera autrement » : いつもは, « d'habitude », puis 今回は, « cette fois », montrent le changement. やり方 veut dire « la façon de faire ».
 
 # g3-pengin | ecoute_generale | 3
 N: 水族館で、係の人が話しています。
@@ -2110,7 +2170,9 @@ F: こちらのペンギンたち、みんな同じに見えますよね。私�
 - えさの食べ方 = « Leur façon de manger » : elle n'en parle pas. Elle parle de leur marche et de leur cri, 歩き方や、鳴き声.
 - 上手な育て方 = « Comment bien les élever » : elle ne parle pas des soins. Elle dit comment savoir qui est qui.
 - 羽の色が変わる理由 = « Pourquoi leurs plumes changent de couleur » : ce sont les bagues qui ont des couleurs différentes, 色の違う輪.
-= 歩き方や、鳴き声で分かる : elle explique comment on les reconnaît.
+! 歩き方や、鳴き声で分かるんです。 = On les reconnaît à leur façon de marcher et à leur cri.
+! 右に寄って歩くのがハナちゃん、いちばん声が大きいのがタロウ。 = Celle qui marche en allant vers la droite, c'est Hana. Celui qui crie le plus fort, c'est Taro.
+> « Comment reconnaître chaque pingouin » : elle commence par みんな同じに見えますよね, « ils se ressemblent tous, non ? ». Elle explique ensuite comment les distinguer, ce que veut dire 見分け方.
 
 # g3-ryokan | ecoute_generale | 3
 N: 旅館の主人が、インタビューに答えています。
@@ -2124,7 +2186,9 @@ F: 一人一人を、大切にするということですね。
 - 部屋を増やして、客を多くしたい。 = « Plus de chambres et plus de clients » : il a fait l'inverse, de trente chambres à dix, 十に減らした.
 - 忙しいので、旅館をやめたい。 = « Fermer, car il y a trop de travail » : il avait trop de travail, 忙しすぎて, mais il continue autrement.
 - 新しい、きれいな建物にしたい。 = « Un beau bâtiment neuf » : il veut retrouver l'accueil d'autrefois, もう一度、そんな宿に.
-= もう一度、そんな宿にしたい : accueillir chacun comme s'il rentrait chez lui.
+! 忙しすぎて、お客様の顔も覚えられなくて。 = J'avais trop de travail, et je n'arrivais même pas à retenir le visage des clients.
+! もう一度、そんな宿にしたいと思いましてね。 = Je voudrais en refaire une auberge comme ça.
+> « Une auberge où chaque client compte » : そんな宿, « une auberge comme ça », parle de celle de sa mère, qui disait « bon retour » aux clients. C'est pour cela qu'il a moins de chambres.
 
 # g3-kantoku | ecoute_generale | 3
 N: 体育館で、先生が選手たちに話しています。
@@ -2134,7 +2198,9 @@ F: いよいよ明日が最後の試合ですね。皆さんは、相手のほ�
 - 相手は強いから、勝つのはあきらめたほうがいい。 = « L'autre équipe est forte, mieux vaut renoncer » : elle leur demande de jouer comme ils savent le faire, そのまま見せてください.
 - 最後の試合だから、必ず勝たなければならない。 = « C'est le dernier match, il faut gagner » : pour elle, gagner ou perdre n'est pas important, 結果はどちらでもいい.
 - 今日は遅くまで、もっと練習したほうがいい。 = « Il faut s'entraîner jusqu'à tard » : elle ne demande pas plus d'efforts. Elle veut qu'ils se détendent.
-= 結果はどちらでもいい… そのまま見せてください : jouer comme d'habitude, sans pression.
+! 私は、明日の結果はどちらでもいいと思っています。 = Pour moi, le résultat de demain n'a pas d'importance.
+! それを、そのまま見せてください。 = Montrez-le, tel quel.
+> « Ne pensez pas au résultat, jouez comme d'habitude » : でもね, « mais vous savez », annonce son message. それ, c'est leur façon de s'aider. そのまま, « tel quel », devient いつものように, « comme d'habitude ».
 
 # g3-hatsumei | ecoute_generale | 3
 N: テレビで、女の人が、新しい商品を紹介しています。
@@ -2144,7 +2210,8 @@ F: 朝、なかなか起きられないというあなたに。この時計、�
 - とても大きな音が鳴る時計 = « Un réveil qui sonne très fort » : il ne sonne pas du tout, 音は鳴りません.
 - 太陽の光で動く時計 = « Un réveil qui marche au soleil » : le soleil sert à dire combien il éclaire, 朝の太陽と同じくらい.
 - 寝ている時間を記録する時計 = « Un réveil qui note le temps de sommeil » : elle n'en parle pas. Il éclaire la pièce petit à petit.
-= 少しずつ部屋を明るくしてくれる : la lumière remplace la sonnerie.
+! 時間になると、少しずつ部屋を明るくしてくれるんです。 = À l'heure prévue, il éclaire la pièce petit à petit.
+> « Un réveil qui réveille avec de la lumière » : 音は鳴りません, « il ne sonne pas », surprend et fait attendre la suite. 明るくする, « rendre clair », devient 光, « la lumière », dans la réponse.
 
 # g3-furusato | ecoute_generale | 3
 N: 男の人が、古い友達について話しています。
@@ -2154,7 +2221,9 @@ M: 小学校からの友達が一人います。会うのは、二年に一度�
 - 連絡をくれないので、少し寂しい。 = « Il est un peu triste de ne pas avoir de nouvelles » : lui aussi appelle peu, et cela ne le gêne pas.
 - 会う回数を、もっと増やしたい。 = « Il voudrait le voir plus souvent » : pour lui, ce n'est pas la question, 会う回数の問題じゃない.
 - もう、友達とは言えなくなった。 = « On ne peut plus dire qu'ils sont amis » : c'est sa femme qui le dit en riant, それで友達と言えるの.
-= 会う回数の問題じゃない : l'amitié ne se mesure pas au nombre de rencontres.
+! 会えば、昨日の続きのように話が始まるんです。 = Quand on se voit, on se met à parler comme si on s'était quittés la veille.
+! たぶん、会う回数の問題じゃないんですよね。 = Je crois que ce n'est pas une question de nombre de fois.
+> « Un ami important, même s'ils se voient peu » : でも, « mais », annonce ce qui compte pour lui. Son ami l'a aidé sans qu'il le demande, en lui envoyant du riz.
 
 # g3-machigai | ecoute_generale | 3
 N: 銀行で、係の人と男の人が話しています。
@@ -2170,7 +2239,9 @@ F: では、こちらの用紙に、送った日と金額をお書きくださ�
 - お金を引き出しに来た。 = « Retirer de l'argent » : l'employée le croit, お引き出しですか, mais il répond いえ.
 - 家賃を払いに来た。 = « Payer son loyer » : c'est l'argent du loyer, mais il l'a déjà envoyé, à la mauvaise personne.
 - 壊れた機械のことを知らせに来た。 = « Signaler une machine en panne » : la machine marche. C'est lui qui s'est trompé d'un chiffre, 数字が一つ違っていて.
-= 知らない人にお金を送ってしまった : il veut récupérer un virement mal adressé.
+! 機械で、知らない人にお金を送ってしまったみたいなんです。 = Je crois qu'à la machine, j'ai envoyé de l'argent à quelqu'un que je ne connais pas.
+! 返してもらえるんでしょうか。 = Est-ce qu'on pourra me le rendre ?
+> « Demander de l'aide pour de l'argent envoyé par erreur » : いえ, « non », corrige l'idée de l'employée, et la vraie raison vient juste après. てしまった montre qu'il regrette.
 
 # g3-seki | ecoute_generale | 3
 N: 会議で、女の人が、店の計画について話しています。
@@ -2180,7 +2251,8 @@ F: 駅前の店ですが、昼は込んでいるのに、午後三時から六�
 - 昼の料理の値段を下げること = « Baisser le prix du midi » : elle y a pensé, 考えましたが, mais le restaurant gagnerait moins à midi.
 - 午後は、店を閉めること = « Fermer l'après-midi » : c'est l'inverse, elle veut remplir le restaurant de trois heures à six heures.
 - 大学の近くに、新しい店を出すこと = « Ouvrir près de l'université » : il y en a déjà une tout près, 近くに大学もあります. Ses étudiants peuvent venir.
-= この時間だけ、席を勉強や仕事に : proposer les tables vides à ceux qui étudient ou travaillent.
+! この時間だけ、席を勉強や仕事に使ってもらってはどうでしょうか。 = Et si, seulement à ces heures-là, on laissait les gens étudier ou travailler à nos tables ?
+> « Comment utiliser les places aux heures creuses » : そこで, « c'est pourquoi », annonce sa proposition, et てはどうでしょうか, « et si on… ? », la donne. De trois à six heures, il n'y a presque personne.
 
 # g3-esukareetaa | ecoute_generale | 3
 N: 駅で、男の人が話しているのを聞いています。
@@ -2190,7 +2262,8 @@ M: 皆様、お急ぎのところ、申し訳ありません。東駅では、�
 - 急ぐ人のために、片側を空けること = « Laisser un côté libre pour ceux qui se pressent » : c'est l'habitude qu'il veut changer, 大変危険です.
 - 故障しているので、階段を使うこと = « Prendre l'escalier, car il est en panne » : il marche. L'escalier est pour les gens pressés, お急ぎの方は.
 - 大きなかばんを、持って乗らないこと = « Ne pas monter avec un grand sac » : il parle des sacs parce qu'on les heurte en marchant, かばんにぶつかり.
-= 二列に並んで、止まったままお乗りください : rester immobile, sur deux files.
+! どうぞ、二列に並んで、止まったままお乗りください。 = Merci de vous mettre sur deux files et de rester sans bouger.
+> « Ne pas marcher sur l'escalator » : お…ください sert à demander poliment. 止まったまま, « en restant arrêté », veut dire la même chose que 歩かない, « ne pas marcher ».
 
 # x3-kasu | ecoute_expression | 3
 situation: Ta collègue cherche un stylo. Tu lui proposes le tien.
@@ -3874,7 +3947,9 @@ M: 皆さんの町には、どんな音がありますか。私が子供のこ�
 - 昔の町の写真を、集める活動 = « Réunir de vieilles photos de la ville » : pour les photos, d'autres s'en occupent, だれかが撮っている. Lui, il garde les sons.
 - お年寄りの昔の話を、聞く活動 = « Écouter les histoires des personnes âgées » : c'est l'inverse, elles écoutent ses sons, 聞いてもらったら.
 - 古い学校を、新しく直す活動 = « Refaire de vieilles écoles » : l'école neuve est un exemple. Sa vieille cloche ne sonne plus.
-= 二度と聞けなくなります… 今のうちに集めている : il enregistre les sons de la ville avant qu'ils disparaissent. 今のうちに : pendant qu'il est encore temps.
+! 店が閉まり、学校が新しくなると、そういう音は二度と聞けなくなります。 = Quand un magasin ferme ou qu'une école est refaite, on n'entend plus jamais ces sons.
+! 私は、休みの日に機械を持って町を歩き、今のうちに集めているんです。 = Mes jours de repos, je marche en ville avec un appareil et je les recueille pendant qu'il est encore temps.
+> « Garder les sons de la ville qui disparaissent » : そこで, « c'est pourquoi », annonce ce qu'il fait. 今のうちに veut dire « pendant qu'il est encore temps » : bientôt, ces sons n'existeront plus.
 
 # gb-biyouin | ecoute_generale | 3
 N: テレビで、女の人が、ある美容院を紹介しています。
@@ -3884,7 +3959,9 @@ F: 美容院へ行くと、店の人に「今日はお休みですか」など�
 - 予約をしなくても入れるサービス = « Entrer sans réserver » : il faut réserver, car c'est là que l'on met la marque, 予約のときに.
 - 似合う髪型を選んでくれるサービス = « Choisir la coiffure qui te va » : on en parle au début, comme partout. Ce service vient après, 相談が終わった後は.
 - 仕事帰りの男性のための安いサービス = « Un prix bas pour les hommes après le travail » : ils aiment ce service, mais elle ne parle pas de prix.
-= 返事をするのが大変… 黙って切ってくれる : la marque veut dire qu'on préfère ne pas parler.
+! 予約のときに、小さな印を一つ付けることができます。 = Quand on réserve, on peut mettre une petite marque.
+! 髪型の相談が終わった後は、店の人は、黙って切ってくれるんです。 = Une fois qu'on a choisi la coiffure, la personne coupe sans parler.
+> « Un service pour ceux qui veulent être au calme » : 黙って veut dire « sans parler ». La réponse le dit autrement, avec 静かに過ごす, « passer un moment au calme ».
 
 # gb-setsumei | ecoute_generale | 3
 N: 会議で、女の人が話しています。
@@ -3894,7 +3971,9 @@ F: 先月、お客様から「掃除機が動かない」という電話が、�
 - 掃除機を、｛壊|こわ｝れにくくする。 = « Faire un aspirateur plus solide » : cinq seulement étaient cassés, sur quatre-vingts appels, 五台しかなかった.
 - ごみを入れる箱を、大きくする。 = « Agrandir la boîte à poussière » : elle était mal fermée, きちんと閉まっていない, pas trop petite.
 - 客の電話に、もっと早く出る。 = « Répondre plus vite au téléphone » : elle compte les appels, mais elle ne critique pas les réponses.
-= 絵にして、最初のページに載せたらどうでしょうか : elle veut un mode d'emploi plus clair. 〜たらどうでしょうか sert à proposer.
+! そのことは、説明書の二十ページに、小さい字で書いてあります。 = C'est écrit en petit à la page vingt du mode d'emploi.
+! 大切なことは、絵にして、最初のページに載せたらどうでしょうか。 = Et si on mettait les choses importantes en dessin, à la première page ?
+> « Rendre le mode d'emploi plus clair » : たらどうでしょうか, « et si on… ? », sert à proposer. L'appareil marche bien, mais personne ne lit l'explication à la page vingt.
 
 # gb-bus | ecoute_generale | 3
 N: 観光バスの中で、ガイドが話しています。
@@ -3904,7 +3983,9 @@ F: 皆様、おはようございます。朝からよく晴れて、湖がき�
 - 船に乗れなくなったこと = « On ne peut plus prendre le bateau » : on le prendra après le repas, 船には、その後.
 - 美術館へ行くのをやめること = « On n'ira pas au musée » : on y va même en premier, まず美術館へ.
 - 昼ご飯の場所が変わること = « On mangera ailleurs » : le restaurant ne change pas, 昼ご飯の店は、そのままです.
-= まず美術館へ… 船には、その後 : on fait tout, mais dans l'autre ordre, à cause d'un accident sur la route.
+! これから、まず美術館へご案内いたします。 = Nous allons donc commencer par le musée.
+! 船には、その後、ゆっくりお乗りいただけますので = Vous pourrez prendre le bateau après, tranquillement
+> « L'ordre des visites change » : まず, « d'abord », et その後, « ensuite », donnent le nouvel ordre. On fait tout ce qui était prévu, mais dans l'autre sens, à cause d'un accident.
 
 # gb-kuruma | ecoute_generale | 3
 N: 留守番電話のメッセージを聞いています。
@@ -3914,7 +3995,9 @@ M: 山田様のお電話でしょうか。東町の自動車工場の森と申�
 - 車を取りに来てほしいと、伝えるため = « Lui dire de venir chercher la voiture » : la voiture reste au garage. Il attend d'abord une réponse.
 - ドアに｛傷|きず｝をつけたことを、｛謝|あやま｝るため = « S'excuser d'avoir abîmé la portière » : cette rayure était à réparer, et c'est fait, もうきれいになりました.
 - 修理の代金を、払ってもらうため = « Demander l'argent de la réparation » : il donne un prix, 一万円ほど, mais seulement si le client est d'accord.
-= 一緒に新しくしておきます… お考えを聞かせていただけますか : il demande l'accord du client avant de changer la pièce.
+! もしよろしければ、今回、一緒に新しくしておきます。 = Si vous êtes d'accord, je la change en même temps, cette fois-ci.
+! お考えを聞かせていただけますか。 = Pouvez-vous me dire ce que vous en pensez ?
+> « Demander s'il faut changer la pièce » : ただ, « seulement », annonce le problème trouvé dans la voiture. Comme cela coûte plus cher, il attend l'accord du client.
 
 # gb-aji | ecoute_generale | 3
 N: 留守番電話のメッセージを聞いています。
@@ -3924,7 +4007,9 @@ F: もしもし、お母さん？私。この間は、お米と野菜をたく�
 - お米と野菜を送ってもらうため = « Demander du riz et des légumes » : elle les a déjà reçus, et elle dit merci.
 - 日曜日の食事に、母を呼ぶため = « Inviter sa mère dimanche » : dimanche, ce sont des amis du travail qui viennent, 会社の友達が.
 - お正月に帰ると伝えるため = « Dire qu'elle rentre au Nouvel An » : お正月に作る dit seulement de quel plat elle parle.
-= 何回やっても、あの味にならない… しょうゆを先に入れるんだっけ : il lui manque la recette. 〜っけ : on vérifie ce qu'on a oublié.
+! 今、練習してるんだけど、何回やっても、あの味にならないんだよね。 = Je m'entraîne en ce moment, mais j'ai beau essayer, ça n'a jamais ce goût-là.
+! しょうゆを先に入れるんだっけ？ = On met la sauce soja en premier, c'est ça ?
+> « Demander comment faire un plat » : それでね, « et donc », annonce le vrai sujet, après les remerciements. 〜っけ sert à demander une chose que l'on a oubliée.
 
 # gb-report | ecoute_generale | 3
 N: 大学で、先生が学生に話しています。
@@ -3934,7 +4019,8 @@ M: 皆さんのレポートを読みました。どれも、本や新聞をよ�
 - 本や新聞を、もっと調べてほしい。 = « Cherchez plus dans les livres » : ils l'ont déjà bien fait, よく調べてあって.
 - 名前を、忘れないで書いてほしい。 = « N'oubliez pas d'écrire votre nom » : les noms y sont. Il veut dire que tous les textes se ressemblent.
 - 字の間違いを、減らしてほしい。 = « Faites moins de fautes » : il y en avait peu, 字の間違いも少なかった.
-= 賛成でも反対でもかまいません… 読みたいのは、その先 : il attend ce que chaque étudiant pense lui-même.
+! 賛成でも反対でもかまいません。少しぐらい変でもいいんです。私が読みたいのは、その先です。 = D'accord ou pas d'accord, peu importe. Ça peut même être un peu bizarre. Ce que je veux lire, c'est la suite.
+> « Écrivez votre propre avis » : ただ, « seulement », annonce sa critique : les devoirs disent ce que pensent les livres. その先, « la suite », c'est ce que pense l'étudiant.
 
 # gb-shodou | ecoute_generale | 3
 N: 字を習う教室で、先生が話しています。
@@ -3944,7 +4030,9 @@ F: 皆さん、一つ一つの字は、とても上手になりましたね。�
 - 紙いっぱいに、大きく書くこと = « Écrire en grand sur toute la feuille » : c'est ce qui donne un air serré, 苦しそう.
 - 字が曲がらないように、注意すること = « Écrire des caractères bien droits » : son bon exemple est un peu penché, 少し曲がっていますが.
 - 音楽を聞きながら、楽しく書くこと = « Écrire en écoutant de la musique » : la musique sert seulement à comparer : elle a aussi des silences.
-= 周りが広く空いている… 黒いところばかり見ないで : le vide autour des caractères compte autant que l'encre.
+! 周りが広く空いているので、見ていて気持ちがいいでしょう。 = Il y a beaucoup de vide autour, alors c'est agréable à regarder, non ?
+! 書くときは、黒いところばかり見ないでくださいね。 = Quand vous écrivez, ne regardez pas seulement les parties noires.
+> « Bien laisser du blanc sur la feuille » : elle ne dit pas « le blanc » directement. 黒いところ, « le noir », c'est l'encre. Ne pas regarder seulement le noir, c'est donc penser aussi au blanc.
 
 # gb-raito | ecoute_generale | 3
 N: スーパーで、放送を聞いています。
@@ -3954,7 +4042,8 @@ M: 本日もご来店いただき、ありがとうございます。駐車場�
 - 車が動かなくなって、困っている客がいること = « Un client est bloqué avec une voiture en panne » : c'est seulement un risque, 動かなくなるおそれ, si les phares restent allumés.
 - 入り口の前に、車を止めてはいけないこと = « Il est interdit de se garer devant l'entrée » : l'entrée sert à dire où est la voiture, 入り口の近くに.
 - 駐車場が、いつもより早く閉まること = « Le parking ferme plus tôt » : il ferme comme d'habitude, いつもどおり、夜九時.
-= ライトがついたままになっております : les phares sont restés allumés. 〜たまま : laissé dans cet état.
+! 白い小さなお車ですが、ライトがついたままになっております。 = C'est une petite voiture blanche : ses phares sont restés allumés.
+> « Un client a oublié d'éteindre ses phares » : 〜たまま veut dire « resté dans cet état ». La réponse le dit autrement, avec 消し忘れた, « a oublié d'éteindre ».
 
 # gb-sekkei | ecoute_generale | 3
 N: 講演会で、家を設計する人が話しています。
@@ -3964,7 +4053,9 @@ M: 家を建てる人は、よく「子供部屋は二つ、台所は広く」�
 - 子供部屋が二つあって、台所が広い家 = « Deux chambres d'enfants et une grande cuisine » : c'est ce que demandent les clients. Mais les enfants partiront un jour.
 - 階段がなくて、部屋が全部一階にある家 = « Tout au rez-de-chaussée, sans escalier » : il prévoit seulement de pouvoir y dormir aussi, 一階にも.
 - 壁が厚くて、二十年たっても｛壊|こわ｝れない家 = « Des murs épais, solides pendant vingt ans » : ses murs se déplacent facilement, 簡単に動かせる. Il ne parle pas de solidité.
-= 壁を簡単に動かせる… 余裕を残しておく : la maison doit pouvoir évoluer avec la famille.
+! 壁を簡単に動かせるようにしたり、一階にも寝られる場所を考えておいたりします。 = Je fais des murs faciles à déplacer, ou je prévois aussi de quoi dormir au rez-de-chaussée.
+! 初めから全部決めてしまわないで、少し余裕を残しておく。 = Ne pas tout décider dès le début, laisser un peu de liberté.
+> « Une maison qu'on peut changer selon sa vie » : ですから, « c'est pourquoi », annonce son avis. Les enfants partent, on vieillit : la maison doit donc pouvoir changer aussi.
 
 # gb-jishin | ecoute_generale | 3
 N: 講演会で、女の人が話しています。
@@ -3974,7 +4065,8 @@ F: 地震のために、特別な食べ物を買ってある、という方は�
 - 特別な食べ物を、もっと買っておく。 = « Acheter plus de nourriture spéciale » : on l'oublie, et elle devient trop vieille, 気がついたら古くなっていた.
 - 食べ物を、｛棚|たな｝の奥にしまっておく。 = « La ranger au fond du placard » : c'est justement là qu'on l'oublie, 棚の奥に入れたまま.
 - 買った物を、食べないで取っておく。 = « Garder ce qu'on a acheté sans le manger » : elle en mange, puis elle en rachète, 食べたら、その分をまた買う.
-= よく食べる物を、いつも少し余分に買ってあります : un peu plus de ce qu'on mange déjà, sans rien gaspiller.
+! よく食べる物を、いつも少し余分に買ってあります。 = J'ai toujours un peu plus que nécessaire de ce que nous mangeons souvent.
+> « Avoir chez soi un peu plus de nourriture ordinaire » : でも, « mais », écarte la nourriture spéciale. 余分に et 多めに veulent dire la même chose : « un peu plus qu'il ne faut ».
 
 # gb-murabasu | ecoute_generale | 3
 N: テレビで、男の人が、ある村のバスを紹介しています。
@@ -3984,7 +4076,9 @@ M: この村のバスは、一日に四本しかありません。乗る人が�
 - 車内で、新しい野菜が買えること = « On peut y acheter des légumes » : le bus les porte aux magasins de la ville, 町の店まで.
 - 乗る人が、前より増えたこと = « Il y a plus de voyageurs qu'avant » : il y en a moins, 乗る人が減って. Ce sont les légumes qui paient.
 - もうすぐ、走らなくなること = « Il va bientôt s'arrêter » : on y a pensé une fois, 一度は, mais il est sauvé.
-= 農家が、町の店まで届けてもらっている : le bus transporte aussi des légumes, et c'est ce qui le fait vivre. 〜なくてすむ : ne pas avoir à faire.
+! 中身は、今朝とれたばかりの野菜です。 = Dedans, il y a des légumes cueillis ce matin même.
+! 村の農家が、町の店まで届けてもらっているんですね。 = Les agriculteurs du village les font livrer jusqu'aux magasins de la ville.
+> « Il transporte aussi des marchandises » : ところが, « or », annonce la surprise : le bus transporte des caisses. Le manque de voyageurs explique seulement pourquoi on a eu cette idée. 荷物 veut dire « des affaires, des paquets ».
 
 # gb-yuki | ecoute_generale | 3
 N: テレビで、女の人が話しています。
@@ -3994,7 +4088,9 @@ F: この町では、冬になると、道の横に、人の背より高く雪�
 - 道の雪を、早く片付ける方法 = « Enlever vite la neige des rues » : c'est le problème du début. Ensuite, elle dit à quoi sert cette neige.
 - 冬の電気代を、安くする方法 = « Payer moins d'électricité en hiver » : c'est l'été que l'on paie moins, 八月になっても, grâce à l'air froid.
 - 雪が多い町での、冬の楽しみ方 = « Les loisirs d'hiver dans une ville de neige » : elle ne parle pas de loisirs. La neige rafraîchit l'hôpital en été.
-= 八月になっても、半分ぐらいは残っています… 冷たい空気を : la neige gardée sert à rafraîchir l'hôpital en été.
+! 八月になっても、半分ぐらいは残っています。 = Même en août, il en reste environ la moitié.
+! その冷たい空気を、隣の病院に送ると、エアコンの電気代が、ずっと安くなりました。 = En envoyant cet air froid à l'hôpital d'à côté, on paie beaucoup moins d'électricité pour la climatisation.
+> « Une façon d'utiliser la neige en été » : 今, « maintenant », oppose le problème d'avant à la solution. 役立てる veut dire « rendre utile » : la neige rafraîchit l'hôpital.
 
 # gb-nikki | ecoute_generale | 3
 N: ラジオで、女の人が話しています。
@@ -4004,7 +4100,9 @@ F: 私は、何をやっても、三日でやめてしまう人間なんです�
 - きれいなノートの選び方 = « Comment choisir un beau cahier » : elle jetait les beaux cahiers presque vides, ほとんど白いまま.
 - 日記をやめてしまった理由 = « Pourquoi elle a arrêté son journal » : elle continue depuis plus de cinq ans, もう六年目.
 - バスから見た景色の美しさ = « La belle vue depuis le bus » : l'arc-en-ciel est un exemple de ce qu'elle écrit le soir.
-= それだけ… その日の匂いまで思い出せる : quelques mots par jour suffisent, et c'est pour cela qu'elle continue.
+! 毎晩書くのは、「雨。バスから、にじを見た」とか、それだけ。 = Chaque soir, j'écris juste « Pluie. Vu un arc-en-ciel depuis le bus », et c'est tout.
+! それでも、後で読むと、その日の匂いまで思い出せるんですから、不思議ですよね。 = Et pourtant, quand je le relis, je me rappelle même l'odeur de ce jour-là. C'est étonnant, non ?
+> « L'avantage d'un journal court » : それだけ, « c'est tout », montre qu'elle écrit peu. それでも, « et pourtant », annonce ce que cela lui apporte. C'est aussi pour cela qu'elle n'arrête pas.
 
 # gb-seifuku | ecoute_generale | 3
 N: 高校で、女の学生が発表をしています。
@@ -4014,7 +4112,9 @@ F: 私たちの学校では、制服をなくすかどうか、話し合いが�
 - 朝、服に迷わないので、今のままでいい。 = « C'est bien comme ça, on n'hésite pas le matin » : elle le reconnaît, 確かに, mais でも annonce ce qu'elle veut changer.
 - 暑い日に大変なので、なくしてほしい。 = « Il faut le supprimer, il fait trop chaud » : elle ne veut pas le supprimer, なくしたいわけではありません.
 - ふだんは要らないが、卒業式では着たい。 = « Seulement pour la remise des diplômes » : elle veut le garder tous les jours, mais pouvoir choisir, 自分で決められたら.
-= 確かに… でも… 自分で決められたら : garder l'uniforme, avec plusieurs possibilités. 〜わけではない : ce n'est pas que.
+! 私も、なくしたいわけではありません。 = Moi non plus, je ne veux pas le supprimer.
+! 上着を着るか着ないか、スカートかズボンか、自分で決められたら、毎日、もっと気持ちよく過ごせると思うんです。 = Mettre la veste ou non, une jupe ou un pantalon : si on pouvait décider soi-même, je pense qu'on serait mieux chaque jour.
+> « Il peut rester, mais elle voudrait pouvoir choisir » : 確かに… でも, « c'est vrai… mais », annonce son avis. 自分で決められたら, « si on pouvait décider soi-même », est ce qu'elle demande.
 
 # gb-genkin | ecoute_generale | 3
 N: 男の人が、お金の払い方について話しています。
@@ -4024,7 +4124,9 @@ M: 最近は、携帯電話一つで、何でも払えますよね。私も、�
 - ｛携帯|けいたい｝は困ることが多いので、現金がいい。 = « Le téléphone pose trop de problèmes, l'argent liquide est mieux » : il a eu un seul problème, et il paie encore avec son téléphone.
 - ｛携帯|けいたい｝で何でも払えるので、現金は要らない。 = « Avec le téléphone, on n'a plus besoin d'argent liquide » : c'était avant le typhon. Maintenant, il garde quelques billets.
 - 何に使ったか｛分|わ｝かるので、現金のほうがいい。 = « L'argent liquide montre ce qu'on a dépensé » : c'est un avantage du téléphone, 何に使ったかも、後で分かります.
-= 千円札を何枚か入れてあります… めったにない : le téléphone tous les jours, quelques billets au cas où.
+! 台風で町中の電気が止まったとき、どの店でも、携帯電話では払えませんでした。 = Quand un typhon a coupé l'électricité dans toute la ville, on ne pouvait payer par téléphone dans aucun magasin.
+! それからは、かばんの底に、千円札を何枚か入れてあります。 = Depuis, j'ai quelques billets de mille yens au fond de mon sac.
+> « Le téléphone est pratique, mais il faut aussi un peu d'argent liquide » : でも, « mais », annonce le problème, et それからは, « depuis », ce qu'il a changé. Il garde les deux.
 
 # gb-kaiin | ecoute_generale | 3
 N: スポーツクラブの会議で、女の人が話しています。
@@ -4034,7 +4136,9 @@ F: 去年、このクラブに入った人は二百人でしたが、そのう�
 - 機械の、正しい使い方 = « Comment bien utiliser les machines » : certains ne savaient pas le faire, mais elle ne l'explique pas.
 - 去年、会員が増えた理由 = « Pourquoi il y a eu plus de membres » : la moitié des nouveaux est partie, 半分が… 来なくなりました.
 - これからの、料金の決め方 = « Comment fixer les prix » : très peu de gens ont parlé du prix, わずかでした.
-= 半分が… 来なくなりました : puis elle rapporte pourquoi : personne à qui demander, et la gêne.
+! そのうちの半分が、三か月もしないうちに来なくなりました。 = La moitié d'entre eux ont cessé de venir en moins de trois mois.
+! 「機械の使い方が分からないのに、だれにも聞けなかった」という声です。 = Ils disent : « Je ne savais pas utiliser les machines, et je n'ai pu demander à personne. »
+> « Pourquoi les nouveaux membres ne viennent plus » : la première phrase pose le problème. Tout le reste cherche la cause : pas le prix, mais personne à qui demander. 原因 veut dire « la cause ».
 
 # gb-niwa | ecoute_generale | 3
 N: 古い庭で、案内の人が話しています。
@@ -4044,7 +4148,9 @@ M: では、お茶の部屋まで、この石の上を歩いていきましょ�
 - 石が古くなって、歩くと危ないこと = « Les pierres sont vieilles et dangereuses » : on marche mal exprès, pour que les gens avancent lentement.
 - 庭の道を、平らに作り直すこと = « On va refaire un chemin plat » : on aurait pu le faire, 作れたんですよ, mais on ne l'a pas voulu.
 - お茶の部屋から、池と山が見えること = « On voit l'étang depuis la salle de thé » : on le voit le mieux depuis la grande pierre, sur le chemin.
-= ゆっくり進むしかありません… ここだけ石が大きい : les pierres guident le pas, puis le regard. 〜しかない : ne pouvoir que.
+! こうしておくと、お客様は、足元を見て、ゆっくり進むしかありません。 = Comme ça, les invités sont obligés de regarder où ils marchent et d'avancer lentement.
+! 安心して立ち止まって、顔を上げると、池と山がいちばん美しく見えるんです。 = Quand on s'arrête là sans crainte et qu'on lève la tête, on voit l'étang et la montagne sous leur plus beau jour.
+> « Les pierres sont placées ainsi pour une raison » : でも、こうしておくと, « mais en faisant comme ça », annonce la raison. Petites pierres : on avance lentement. Grande pierre : on s'arrête pour regarder.
 
 # gb-seki | ecoute_generale | 3
 N: 大学で、男の学生が発表をしています。
@@ -4054,7 +4160,9 @@ M: 私は、一か月間、毎朝、始発の駅で電車を見ていました�
 - 朝の電車が、どのくらい込むか = « S'il y a du monde dans les trains le matin » : il regarde des trains encore vides, à la première gare, 始発の駅.
 - 客が、どの駅で乗るか = « Dans quelle gare les gens montent » : il est resté dans une seule gare. Il regarde où ils s'assoient.
 - 友達｛同士|どうし｝の客が、何を話すか = « Ce que se disent des amis » : il regarde leur place, 真ん中から座る, pas leurs paroles.
-= いちばん端に向かいます… 反対側の端… 真ん中 : il décrit l'ordre dans lequel les places se remplissent.
+! 人はまず、長いいすのいちばん端に向かいます。 = Les gens vont d'abord tout au bout de la banquette.
+! 真ん中に座るのは、たいてい、両方の端に人が座ってからでした。 = En général, on ne s'assoit au milieu que quand les deux bouts sont pris.
+> « Quelle place les gens choisissent » : まず, « d'abord », puis 次は, « ensuite », donnent l'ordre des places. Il parle toujours de l'endroit où l'on s'assoit.
 
 # gb-mondai | ecoute_generale | 3
 N: 会社で、社長が社員に話しています。
@@ -4064,7 +4172,9 @@ F: 先週、ある商品に傷が見つかりました。係の人は、三日�
 - 問題は、よく調べてから話してほしい。 = « Cherchez bien avant d'en parler » : c'est l'erreur de l'employé, もう少し調べてから. On a vendu 500 produits pendant ce temps.
 - いい話も悪い話も、毎日聞かせてほしい。 = « Racontez-moi tout chaque jour, le bon et le mauvais » : les bonnes nouvelles peuvent attendre, 来月でもかまいません.
 - 失敗しないように、もっと注意してほしい。 = « Faites plus attention aux erreurs » : elle promet de ne pas se fâcher. Elle veut surtout le savoir vite.
-= その反対の話は… その日のうちに聞かせてください : une mauvaise nouvelle se dit le jour même, même incomplète.
+! いい話は、来週でも来月でもかまいません。 = Les bonnes nouvelles, ça peut attendre la semaine ou le mois prochain.
+! その反対の話は、半分しか分かっていなくても、その日のうちに聞かせてください。 = Mais pour l'inverse, même si vous n'en savez que la moitié, dites-le-moi le jour même.
+> « Signalez vite les problèmes » : その反対の話, « l'inverse », ce sont les mauvaises nouvelles. その日のうちに, « le jour même », devient すぐに, « tout de suite », dans la réponse.
 
 # gb-ayamaru | ecoute_generale | 3
 N: 大学で、女の学生と先生が話しています。
@@ -4080,7 +4190,9 @@ F: 本当に申し訳ありません。新しいのを買って、必ずお返�
 - 借りていた本を、返しに来た。 = « Rendre le livre » : elle ne l'a plus, elle l'a oublié dans le train, 電車に置いてきてしまった.
 - 本をもう一冊、借りに来た。 = « Emprunter un autre livre » : c'est le professeur qui dit qu'il en a un deuxième, もう一冊あります.
 - 書いたレポートを、出しに来た。 = « Donner son devoir » : elle l'a donné hier, レポートは昨日出しました.
-= 電車に置いてきてしまった… 申し訳ありません : elle a perdu le livre prêté et vient le dire.
+! 電車に置いてきてしまったみたいなんです。 = Je crois que je l'ai oublié dans le train.
+! 本当に申し訳ありません。新しいのを買って、必ずお返しします。 = Je suis vraiment désolée. J'en achèterai un neuf et je vous le rendrai, c'est promis.
+> « Elle a perdu le livre et vient s'excuser » : それが, « justement », annonce la mauvaise nouvelle. 申し訳ありません est une façon très polie de s'excuser, donc de 謝る.
 
 # gb-tegami | ecoute_generale | 3
 N: アパートで、男の人と女の人が話しています。
@@ -4095,7 +4207,9 @@ F: 助かります。ずっと待っていた書類なんです。わざわざ�
 - 子供の声がうるさいと、言いに来た。 = « Se plaindre du bruit de l'enfant » : elle le craint, mais il répond いえいえ、全然, « non, pas du tout ».
 - 急ぎの書類を、書いてもらいに来た。 = « Lui faire remplir un papier urgent » : c'est son courrier à elle, ずっと待っていた書類. Il le lui apporte.
 - 引っ越しのあいさつをしに来た。 = « Se présenter après avoir emménagé » : il dit seulement qui il est. C'est le facteur qui est nouveau.
-= うちのポストに、これが入っていた… うちの名前ですね : une lettre pour elle était arrivée chez lui.
+! うちのポストに、これが入っていたんですが。 = J'ai trouvé ceci dans ma boîte aux lettres.
+! あら、木村って、うちの名前ですね。 = Oh, Kimura, c'est notre nom.
+> « Donner une lettre arrivée chez lui par erreur » : il ne dit pas « je vous l'apporte », on le devine. La lettre est au nom de la femme, et elle le remercie, 助かります.
 
 # gb-shain | ecoute_generale | 3
 N: 会社で、女の人と男の人が話しています。
@@ -4110,7 +4224,9 @@ M: 木曜とか金曜に、仕事として行くんだったら、喜んで参�
 - 楽しいので、来年も必ず参加したい。 = « C'est bien, il ira aussi l'an prochain » : il a aimé, mais il hésite, うーん、それがさ.
 - 話せる人がいないので、行きたくない。 = « Il n'a personne à qui parler, donc il n'ira pas » : c'est l'inverse, たくさん話せた.
 - 会社の人とではなく、家族と行きたい。 = « Il préfère partir avec sa famille » : il irait avec ses collègues, mais un jour de travail, 木曜とか金曜に.
-= よかったよね… また土曜と日曜なんだろう？ : le voyage lui plaît, mais pas pris sur son week-end en famille.
+! 去年の温泉、よかったよね。 = C'était bien, les sources chaudes, l'an dernier.
+! 木曜とか金曜に、仕事として行くんだったら、喜んで参加するんだけどなあ。 = Si c'était un jeudi ou un vendredi, comme du travail, j'irais avec plaisir…
+> « C'est agréable, mais pas pendant ses jours de repos » : んだったら… んだけどなあ, « si c'était… j'irais bien », dit un souhait. Le voyage a lieu le samedi et le dimanche, et c'est cela qui le gêne.
 
 # gb-keitai | ecoute_generale | 3
 N: 夫と妻が、息子について話しています。
@@ -4125,7 +4241,9 @@ F: それが守れなかったら、返してもらう。最初にちゃんと�
 - 小学生には、まだ早いと思う。 = « C'est trop tôt pour un écolier » : c'est l'avis de son mari, まだ早いよな.
 - ｛塾|じゅく｝に行く日だけ、持たせればいい。 = « Seulement les jours de cours du soir » : ces cours montrent que le téléphone est utile. Elle ne le limite pas à ces jours.
 - 安心だから、自由に使わせたい。 = « Qu'il l'utilise comme il veut » : elle veut des règles, et elle le reprend s'il ne les suit pas, 返してもらう.
-= 夜九時になったら、居間に置いて… 守れなかったら、返してもらう : oui, avec des règles claires. 〜っぱなし : laisser sans s'en occuper.
+! 夜九時になったら、居間に置いて寝る、とか。 = Par exemple, à neuf heures du soir, il le laisse au salon et va se coucher.
+! 最初にちゃんと話しておけば、大丈夫だと思う。 = Si on en parle bien dès le début, je pense que ça ira.
+> « D'accord pour lui en donner un, avec des règles » : 大丈夫だと思う, « je pense que ça ira », donne son avis. La réponse dit 約束, « une promesse, une règle » : elle en cite deux.
 
 # gb-ryou | ecoute_generale | 3
 N: 女の学生と男の学生が話しています。
@@ -4140,7 +4258,9 @@ M: うん。今は、隣の声が聞こえないと、かえって落ち着か�
 - うるさいので、早く出たい。 = « C'est bruyant, il veut vite partir » : il le pensait au début, 最初は. Ensuite, on l'a bien aidé.
 - 静かで、落ち着いて暮らせる。 = « C'est calme et reposant » : on entend les voisins. Il s'y est habitué, 聞こえないと、かえって落ち着かない.
 - おふろが自由に使えて、便利だ。 = « On prend son bain quand on veut » : les heures sont fixées, お風呂の時間は決まってる.
-= みんなが順番に、ご飯や薬を… 聞こえないと、かえって落ち着かない : le dortoir a ses défauts, mais il s'y sent entouré.
+! 先月、熱を出して寝てたら、みんなが順番に、ご飯や薬を持ってきてくれて。 = Le mois dernier, j'étais au lit avec de la fièvre, et ils m'ont tous apporté à manger et des médicaments, chacun son tour.
+! 今は、隣の声が聞こえないと、かえって落ち着かないくらいだよ。 = Maintenant, c'est même quand je n'entends pas les voisins que je me sens mal à l'aise.
+> « Ce n'est pas pratique, mais il est bien entouré » : 最初は, « au début », puis 今は, « maintenant », montrent que son avis a changé. 仲間 veut dire « les camarades ».
 
 # gb-ryokan | ecoute_generale | 3
 N: 女の人が、旅館の人と電話で話しています。
@@ -4155,7 +4275,8 @@ M: もちろんです。お部屋にお出しするお菓子も、気をつけ�
 - 子供の｛分|ぶん｝の食事を、取り消すため = « Annuler le repas de l'enfant » : il mangera, mais sans œuf, 卵を使わずに.
 - 泊まる人が一人増えたと、伝えるため = « Dire qu'il y aura une personne de plus » : ils sont trois, comme sur la réservation.
 - 息子が病気で行けないと、伝えるため = « Dire que son fils est malade et ne viendra pas » : il est malade seulement s'il mange des œufs, 卵を食べると.
-= 卵を食べると具合が悪くなる : elle prévient l'auberge pour les repas de son fils. 〜ずに : sans faire.
+! その夕食のことなんですが、息子は、卵を食べると具合が悪くなるんです。 = C'est au sujet du dîner : mon fils est malade quand il mange des œufs.
+> « Dire ce que son enfant ne peut pas manger » : のことなんですが, « c'est au sujet de », annonce la raison de l'appel. L'employé propose alors de cuisiner sans œuf.
 
 # gb-kagu | ecoute_generale | 3
 N: 小学校で、男の人と先生が話しています。
@@ -4170,7 +4291,8 @@ F: それは、みんな喜びます。校長にも、すぐに話してみま�
 - 作った木の車を、売りに来た。 = « Vendre une voiture en bois » : il ne veut pas d'argent, お金は要りません.
 - 学校で使う家具を、直しに来た。 = « Réparer les meubles de l'école » : il faisait des meubles, mais c'était son ancien métier.
 - まごのことで、相談に来た。 = « Parler de son petit-enfant » : il explique seulement d'où vient son idée : les amis veulent apprendre aussi.
-= 子供たちにも、道具の使い方を見せてあげられないか : il offre de montrer son savoir-faire à l'école.
+! こちらの子供たちにも、道具の使い方を見せてあげられないかと思いまして。 = Je me demandais si je ne pourrais pas montrer aux enfants d'ici comment on se sert des outils.
+> « Proposer d'apprendre quelque chose aux enfants » : それで, « alors », annonce sa demande, après l'histoire de la voiture en bois. ないかと思いまして est une façon polie de proposer.
 
 # gb-neko | ecoute_generale | 3
 N: 会社で、男の人と女の人が話しています。
@@ -4185,7 +4307,9 @@ F: 面白そう。うちの子たちの顔を見ながら、いくつか書い�
 - えさを、猫に食べさせてみてほしい。 = « Faire goûter le produit à ses chats » : le goût est déjà choisi, 味も、袋の絵も決まった.
 - 袋に使う、猫の絵をかいてほしい。 = « Dessiner un chat pour le sachet » : le dessin est choisi aussi, 袋の絵も.
 - ｛飼|か｝っている猫の名前を教えてほしい。 = « Lui dire le nom de ses chats » : il cherche un nom pour le produit, いい名前が浮かばなくて.
-= いい名前が浮かばなくて… ぴったりの言葉が出てくるんじゃないか : il compte sur elle pour trouver le nom.
+! いい名前が浮かばなくて。 = Je ne trouve pas de bon nom.
+! 猫と暮らしてる人なら、ぴったりの言葉が出てくるんじゃないかと思ってさ。 = Je me suis dit que quelqu'un qui vit avec des chats trouverait peut-être le mot parfait.
+> « Trouver un nom pour le produit » : il ne dit pas la demande en entier. んじゃないかと思って, « je me suis dit que peut-être », la fait comprendre, et elle répond qu'elle va en écrire quelques-uns.
 
 # gb-kimono | ecoute_generale | 3
 N: 女の人と男の人が話しています。
@@ -4201,7 +4325,10 @@ F: 私も、何か考えてみようかな。
 - 着物を、いつ着たらいいか = « Quand porter ce kimono » : elle n'a plus d'occasion de le porter, もう着る機会がない.
 - 古い着物を、どこで買うか = « Où acheter un vieux kimono » : ils parlent de le vendre, 売ったらどう？, pas d'en acheter un.
 - 母に、どんな袋を贈るか = « Quel sac offrir à sa mère » : le sac est un exemple. La sœur de l'homme en a fait un avec un kimono.
-= もう着る機会がない… 作り直して : le vendre, ou en faire autre chose, tout sauf le jeter.
+! もう着る機会がないんだよね。でも、捨てるのはもったいなくて。 = Je n'ai plus d'occasion de le porter. Mais ce serait dommage de le jeter.
+! 売ったらどう？ = Et si tu le vendais ?
+! 買い物袋に作り直して、毎日持って歩いてるよ。 = Elle en a fait un sac pour les courses, et elle l'emporte partout chaque jour.
+> « Que faire d'un kimono qu'on ne porte plus » : la première phrase pose le problème. Le vendre, en faire un sac ou des habits de poupée, ce sont des idées pour le régler.
 
 # gb-futatsu | ecoute_generale | 3
 N: 男の人と女の人が話しています。
@@ -4216,7 +4343,8 @@ F: 喜んで見せてくれるなら、安心だし。もし断られたら、�
 - 仕事が面白い会社を、選んだほうがいい。 = « Choisir celle où le travail est intéressant » : elle ne choisit pas pour lui. Elle lui dit d'aller voir.
 - 両方の会社を、断ったほうがいい。 = « Refuser les deux » : 断られたら parle de l'entreprise : si elle refuse de le laisser voir, c'est mauvais signe.
 - いい点と悪い点を、紙に書いたほうがいい。 = « Écrire les bons et les mauvais côtés » : il l'a déjà fait, et il n'arrive pas à choisir, 決まらない.
-= 一日だけ、中に入らせてもらったら？ : voir les gens au travail avant de choisir. 〜させてもらう : obtenir la permission de faire.
+! 一日だけ、中に入らせてもらったら？ = Et si tu demandais à y passer juste une journée ?
+> « Il vaut mieux aller voir comment sont les entreprises » : たら？, « et si tu… ? », sert à donner un conseil. Sur le papier, on ne voit pas les gens qui y travaillent. 様子 veut dire « comment c'est ».
 
 # xb-sakubun | ecoute_expression | 3
 situation: Tu as écrit une rédaction et tu veux que ton professeur la corrige.

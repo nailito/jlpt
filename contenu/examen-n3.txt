@@ -843,7 +843,8 @@ F: 休みの日には、いつもより長く寝るという方は多いでし�
 - 平日に疲れる原因 = « Pourquoi on est fatigué en semaine » : la fatigue est citée, mais les conseils parlent du sommeil le jour de repos.
 - 夜眠れないときの薬 = « Un médicament pour dormir » : le texte n'en parle pas. Le conseil est de se coucher plus tôt, 早く布団に入って.
 - 昼寝をすることのよさ = « Les bons côtés de la sieste » : 昼まで寝て veut dire « dormir jusqu'à midi », et c'est déconseillé.
-= 夜早く布団に入って、朝は同じ時間に : elle explique comment bien dormir le week-end.
+! 疲れているときは、夜いつもより早く布団に入って、朝はなるべく同じ時間に起きてみてください。 = Quand vous êtes fatigué, essayez de vous coucher plus tôt que d'habitude et de vous lever autant que possible à la même heure.
+> « Comment bien dormir les jours de repos » : 休みの日には, au tout début, donne le sujet. しかし, « mais », dit ce qu'il ne faut pas faire, puis vient le conseil.
 
 # e3-g-manshon | ecoute_generale | 3
 N: 市民の集まりで、男の人が話しています。
@@ -853,7 +854,9 @@ M: 駅前の古い映画館を壊して、駐車場にするという計画で�
 - 買い物が便利になるので、賛成だ。 = « D'accord, ce sera pratique pour les courses » : il le reconnaît, 便利になるでしょう, mais ただ annonce son vrai avis.
 - 映画館が古くて危ないので、賛成だ。 = « D'accord, le cinéma est vieux et dangereux » : il dit seulement qu'il est vieux, et que les gens l'aiment.
 - 駐車場は必要ないので、反対だ。 = « Pas d'accord, on n'a pas besoin de parking » : il dit que les places manquent, 足りない. On peut le faire ailleurs.
-= 一度壊してしまえば、元には戻せません… もう一度考えて : il veut sauver le cinéma.
+! 一度壊してしまえば、もう元には戻せません。 = Une fois détruit, on ne pourra plus revenir en arrière.
+! もう一度、よく考えていただけないでしょうか。 = Pourriez-vous bien y réfléchir encore une fois ?
+> « Il est contre, car il veut garder le cinéma » : 確かに… ただ, « c'est vrai… seulement », annonce son vrai avis. Il ne dit pas « contre », mais demander de réfléchir encore, c'est dire non poliment.
 
 # e3-g-rusuden | ecoute_generale | 3
 N: 留守番電話のメッセージを聞いています。
@@ -863,7 +866,8 @@ F: 本田様のお電話でしょうか。さくら書店でございます。�
 - 注文した本が届いたこと = « Le livre est arrivé » : il devait arriver aujourd'hui, 届く予定… ところが. Il aura du retard.
 - 本の注文ができなかったこと = « La commande n'a pas marché » : elle a marché, ご注文いただいた本. C'est le colis qui a du retard.
 - 雪で店が休みになること = « Le magasin ferme à cause de la neige » : la neige retarde le colis, 荷物が遅れて. On ne parle pas de fermer.
-= 大雪で荷物が遅れて… 早くても木曜日 : elle prévient d'un retard.
+! 大雪で荷物が遅れておりまして、こちらに着くのが、早くても木曜日になりそうです。 = À cause de la neige, le colis a du retard, et il ne devrait pas arriver chez nous avant jeudi.
+> « Le livre arrivera plus tard que prévu » : ところが, « or », annonce le problème. 予定になっておりました, au passé, montre déjà que cela ne s'est pas fait.
 
 # e3-g-kyoushi | ecoute_generale | 3
 N: 学校で、先生が生徒の親に話しています。
@@ -873,7 +877,8 @@ M: お子さんがテストを持って帰ったとき、皆さんは、まず�
 - テストの点数を、もっと上げてほしい。 = « Avoir de meilleures notes » : il dit justement de ne pas regarder d'abord la note, 点数.
 - 間違えた問題は、見なくてもいい。 = « Ne pas regarder les erreurs » : on les regarde, mais après, そのあとで構いません.
 - 家でも、毎日勉強を教えてほしい。 = « Faire étudier l'enfant chaque jour à la maison » : il n'en parle pas. Il dit de féliciter d'abord.
-= まず、できた問題を… 順番を変えるだけで : commencer par ce qui est réussi.
+! まず、できた問題を一緒に見て、「ここ、よく分かったね」と言ってあげてください。 = Regardez d'abord ensemble les questions réussies, et dites-lui : « Là, tu as bien compris. »
+> « Félicitez d'abord pour ce qui est réussi » : てあげてください, « faites cela pour lui », est sa demande. まず, « d'abord », devient 最初に dans la réponse, et ほめる veut dire « féliciter ».
 
 # e3-g-kasa | ecoute_generale | 3
 N: 駅で、女の人が案内をしています。
@@ -883,7 +888,9 @@ F: 本日も、ご利用ありがとうございます。この駅では、来�
 - 電車の中の忘れ物の受け取り方 = « Récupérer un objet oublié dans le train » : ce sont des parapluies prêtés par la gare, pas des objets perdus.
 - 駅で売っているかさの値段 = « Le prix des parapluies » : ils sont gratuits, 無料でお使いいただける.
 - 雨で電車が遅れていること = « Les trains en retard à cause de la pluie » : la pluie, 急な雨, est la raison de prêter des parapluies.
-= 無料でお使いいただける傘… どこへでもお返し : un service de prêt de parapluies.
+! どなたでも無料でお使いいただける傘を、改札口の横にご用意します。 = Nous mettrons à côté des portillons des parapluies que tout le monde pourra utiliser gratuitement.
+! 町の中の五つの駅の、どこへでもお返しいただけます。 = Vous pourrez les rendre dans n'importe laquelle des cinq gares de la ville.
+> « Un nouveau prêt de parapluies » : 来月一日から, « à partir du 1er du mois prochain », montre que c'est nouveau. On les utilise, puis on les rend : c'est donc un prêt, 貸し出し.
 
 # e3-g-ryouri | ecoute_generale | 3
 N: 講演会で、料理の先生が話しています。
@@ -893,7 +900,9 @@ F: 私は、三十年前から料理を教えています。昔の生徒さん�
 - 男性に人気のある料理 = « Les plats que les hommes aiment » : elle ne cite aucun plat. Elle dit que plus d'hommes viennent apprendre.
 - 先生が料理を始めた理由 = « Pourquoi elle a commencé la cuisine » : 習う理由 parle de ses élèves, pas d'elle.
 - ほうちょうの正しい使い方 = « Comment tenir un couteau » : 包丁 est un détail : certains en tiennent un pour la première fois.
-= 昔の生徒さんは… 今では : elle décrit l'évolution de ses élèves en trente ans.
+! 昔の生徒さんは、ほとんどが、結婚の前に習いに来る若い女性でした。 = Autrefois, mes élèves étaient presque toutes des jeunes femmes qui venaient apprendre avant leur mariage.
+! 今では、クラスの半分ぐらいが男性です。 = Aujourd'hui, environ la moitié de la classe, ce sont des hommes.
+> « Les gens qui apprennent la cuisine ont changé » : 昔, « autrefois », et 今では, « aujourd'hui », montrent qu'elle compare. 変化 veut dire « un changement ».
 
 # e3-x-seki | ecoute_expression | 3
 situation: Dans le train, tu veux laisser ta place à une dame âgée.
@@ -1954,7 +1963,9 @@ M: 皆さんは、靴を買いに行くとき、何時ごろに行きますか�
 - くつを長く使う方法 = « Garder ses chaussures longtemps » : il parle du moment où on les achète, 買いに行くとき.
 - 足が痛くなる病気 = « Une maladie des pieds » : on a mal parce que les chaussures sont trop petites le soir, 夕方になると痛い.
 - 朝の散歩のよさ = « Les bons côtés de la marche le matin » : on marche un peu dans le magasin, pour essayer, 店の中を少し歩いて.
-= 失敗しないこつ : à quelle heure et comment essayer ses chaussures.
+! 必ず両方はいて、店の中を少し歩いてみてください。 = Mettez toujours les deux, et marchez un peu dans le magasin.
+! 大きいほうの足に合わせるのが、失敗しないこつです。 = Le secret pour ne pas se tromper, c'est de choisir selon le pied le plus grand.
+> « Choisir des chaussures à sa taille » : la première phrase donne le sujet : 靴を買いに行くとき, « quand vous allez acheter des chaussures ». こつ veut dire « le truc, le secret pour réussir ».
 
 # e3-g-dousoukai | ecoute_generale | 3
 N: 留守番電話のメッセージを聞いています。
@@ -1964,7 +1975,9 @@ F: もしもし、中学のとき一緒だった、木村です。久しぶり�
 - 集まる日が決まったと知らせるため = « Dire que la date est choisie » : l'autre sait déjà qu'on se réunit, 聞いてるよね. Ce n'est pas le but.
 - 先生が来られないと伝えるため = « Dire que le professeur ne vient pas » : on ne l'a pas encore invité, 来ていただきたい.
 - 年賀状のお礼を言うため = « Remercier pour la carte » : la carte vient du professeur. Kimura veut l'adresse écrite dessus.
-= 新しい住所が分からなくて… 教えてもらえないかな : elle cherche l'adresse du professeur.
+! 山下先生にも来ていただきたいんだけど、先生の新しい住所が分からなくて。 = On voudrait que M. Yamashita vienne aussi, mais je ne connais pas sa nouvelle adresse.
+! もしまだ持ってたら、教えてもらえないかな。 = Si tu l'as encore, est-ce que tu pourrais me la donner ?
+> « Demander l'adresse du professeur » : それで, « et donc », annonce le vrai sujet, et てもらえないかな, « est-ce que tu pourrais ? », est la demande. L'adresse est écrite sur la carte de vœux.
 
 # e3-g-maigo | ecoute_generale | 3
 N: デパートで、放送を聞いています。
@@ -1974,7 +1987,9 @@ F: 本日も、ご来店くださいまして、ありがとうございます�
 - 子供の服を安く売っていること = « Des vêtements d'enfant pas chers » : la jupe et le chapeau servent à décrire la petite fille.
 - 人形の忘れ物があったこと = « Une poupée oubliée » : la petite fille l'a avec elle, 人形をお持ちです.
 - 案内所の場所が変わったこと = « L'accueil a changé de place » : c'est seulement l'endroit où elle attend, 一階の案内所.
-= 女のお子様をお預かりしております : une enfant perdue attend à l'accueil.
+! 三歳ぐらいの女のお子様をお預かりしております。 = Une petite fille d'environ trois ans est avec nous.
+! お連れ様は、案内所までお越しください。 = La personne qui l'accompagne est attendue à l'accueil.
+> « Un enfant a perdu ses parents » : お預かりする veut dire « garder quelqu'un un moment ». お連れ様 est la personne venue avec elle. 親とはぐれる veut dire « perdre ses parents dans la foule ».
 
 # e3-g-zaitaku | ecoute_generale | 3
 N: 女の人が、家で仕事をすることについて話しています。
@@ -1984,7 +1999,9 @@ F: 去年から、週に三日、家で仕事をしています。電車に乗�
 - 会社へは、もう行きたくない。 = « Elle ne veut plus aller au bureau » : c'était au début, 初めは. でも annonce son avis d'aujourd'hui.
 - 家では、仕事に集中できない。 = « Elle se concentre mal chez elle » : c'est l'inverse, 集中もできます.
 - 毎日会社へ行く形に、戻したい。 = « Elle veut y aller tous les jours » : deux jours par semaine lui vont bien, ちょうどいい.
-= 週に二日会社へ行く形が、ちょうどいい : un mélange des deux.
+! 困ったときに、隣の人にちょっと聞く、ということができないんですね。 = Quand on a un problème, on ne peut pas demander vite fait à son voisin.
+! 今の、週に二日会社へ行くという形が、私にはちょうどいいですね。 = La formule de maintenant, avec deux jours par semaine au bureau, me va très bien.
+> « Il vaut mieux aller aussi au bureau certains jours » : 初めは… でも, « au début… mais », montre que son avis a changé. ちょうどいい, « juste ce qu'il faut », donne sa conclusion.
 
 # e3-g-hougen | ecoute_generale | 3
 N: 講演会で、男の人が話しています。
@@ -1994,7 +2011,9 @@ M: 私は、東北の小さい町で生まれました。大学に入って東�
 - 東京では、方言を使わないほうがいい。 = « À Tokyo, mieux vaut éviter son parler » : c'est ce qu'il faisait avant, 使わないようにしていました. ところが montre le changement.
 - 知らない人にも、もっと話しかけてほしい。 = « Parlez plus aux inconnus » : il raconte une rencontre, mais il conclut sur 自分の町の言葉.
 - 方言を笑う人が増えて、残念だ。 = « Plus de gens se moquent des parlers » : on a ri de lui une fois. Il ne dit pas que cela augmente.
-= 方言は、人と人をつないでくれる… 大切にしてほしい : il invite les jeunes à garder leur parler.
+! 方言は、恥ずかしいものなんかじゃない、人と人をつないでくれるものだと思ったんです。 = Je me suis dit que le parler de sa région n'a rien de honteux, et qu'il relie les gens.
+! ぜひ、自分の町の言葉を大切にしてほしいですね。 = J'aimerais vraiment que vous preniez soin de la langue de votre ville.
+> « Prenez soin du parler de votre région » : てほしい, « je voudrais que vous… », donne son message, à la fin. 自分の町の言葉, « la langue de sa ville », c'est 方言, « le parler d'une région ».
 
 # e3-g-yasai | ecoute_generale | 3
 N: テレビで、女の人が話しています。
@@ -2004,7 +2023,9 @@ F: 最近、スーパーでキャベツを見て、びっくりした方も多�
 - おいしい野菜の選び方 = « Choisir de bons légumes » : elle ne donne pas de conseil. Elle explique le prix, 二倍の値段.
 - 台風の被害を減らす方法 = « Réduire les dégâts des typhons » : le typhon, 台風, est une des causes, avec la pluie et l'essence.
 - 農家の人が減っていること = « Il y a moins d'agriculteurs » : elle n'en parle pas. 農家の方 dit seulement quand les prix baisseront.
-= 二倍の値段… 雨が少なくて… 台風で… ガソリンが : elle explique pourquoi les légumes ont augmenté.
+! 去年の今ごろの、二倍の値段です。 = C'est deux fois plus cher que l'an dernier à la même époque.
+! 今年は、春に雨が少なくて、小さいうちに枯れてしまったものがたくさんありました。 = Cette année, il a peu plu au printemps, et beaucoup sont morts avant d'avoir grandi.
+> « Pourquoi les légumes sont devenus chers » : elle donne d'abord le fait, puis trois causes. その上, « en plus », et また, « et aussi », ajoutent le typhon et l'essence.
 
 # e3-x-akiseki | ecoute_expression | 3
 situation: Au café, tu veux savoir si la chaise à côté d'un client est libre.
