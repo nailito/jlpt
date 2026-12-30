@@ -11,3 +11,14 @@ Le parcours garde l’identifiant du catalogue, les fiches de grammaire, le dial
 7. Actualiser le périmètre dans `site/tests/parcours-riches.test.ts`. Exécuter `python3 -I contenu/verifier.py`, puis dans `site`, `npm test` et `CHEMIN_SITE=/jlpt/ npm run build`. Vérifier le parcours complet, la reprise après interruption, les erreurs, le bilan et le mode libre.
 
 Les clés locales comprennent la page et le rang de chaque question. Si une leçon publiée change d’ordre, prévoir la migration de sa place ou une nouvelle version de parcours. Ne jamais effacer les résultats du journal.
+
+## Relecture pédagogique des exercices
+
+Avant de publier une leçon, essayer de réussir chaque question sans comprendre la règle. Si un raccourci suffit, réécrire la question et sa reprise.
+
+- **Conjugaison.** Donner le verbe de départ et faire produire sa forme entière au clavier, y compris le radical. Accepter le japonais en kana et en kanji, les variantes valides et la conversion du clavier japonais. Utiliser un autre verbe dans le modèle visible. Dans un QCM, éviter qu’une seule option porte la terminaison annoncée.
+- **Intention.** Préciser qui agit, à qui on parle et ce qu’on veut obtenir. Demander la permission de prendre une photo et demander à quelqu’un de prendre la photo sont deux situations différentes.
+- **Écoute.** Garder les mêmes personnes, le même sujet et le même vocabulaire dans les choix. Faire varier la permission, la contrainte, la négation ou les rôles. Vérifier que le mot « silence » seul ne permet pas de trouver la réponse. Le titre reste neutre. La correction cite la réplique et explique la forme décisive.
+- **Construction.** Afficher la consigne en français et les morceaux en japonais, sans traduction individuelle avant validation. Réserver les aides qui donnent le sens à l’explication et au corrigé.
+- **Présentation.** Les couleurs, les longueurs des cases et les exemples ne doivent pas révéler la réponse. Les traductions superposées ont un fond opaque de jour comme de nuit.
+- **Après une erreur.** Faire réutiliser la règle sur un autre verbe ou dans une nouvelle situation. Conserver le résultat du premier essai.

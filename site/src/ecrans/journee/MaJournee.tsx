@@ -19,7 +19,8 @@ import './journee.css'
 
 const liste = ADRESSES.grammaire
 /** Version des places gardées. Les anciennes places des leçons à quatre étapes (2 ou aucune) ne sont pas relues. */
-const parcours = 3
+// Les choix des deux pilotes ont changé. Une ancienne position de bouton ne peut pas valoir réponse au clavier.
+const versionParcours = (id: string) => id === 'g5-1' ? 3 : 4
 
 type ParcoursLecon = ReturnType<typeof parcoursPour>
 type Libres = Record<string, readonly [number, number, string, string]>
@@ -88,7 +89,7 @@ export default function MaJournee({ action, debut, ...props }: Props & { action:
   useTitre(props.lecon.titre)
   const [place] = useState(() => lireToutesPlaces(reglages.repartirDe)[props.lecon.id])
   const P = parcoursPour(props.lecon.id), libres = etapesDe(P)
-  const ancienne = !!place && place.parcours !== parcours
+  const ancienne = !!place && place.parcours !== versionParcours(props.lecon.id)
   const libre = Object.hasOwn(libres, action) ? libres[action] : undefined
   const session = P.reprendre(ancienne ? undefined : place?.detail)
   if (!libre && (action !== 'suivre' || (!debut && (!place || ancienne)))) {
@@ -193,7 +194,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
 
   useLayoutEffect(() => {
     if (libre || fini || repetition) return
-    ecrirePlace(lecon.id, { bloc, date: new Date().toISOString(), etape: page - 1, parcours, detail: etat })
+    ecrirePlace(lecon.id, { bloc, date: new Date().toISOString(), etape: page - 1, parcours: versionParcours(lecon.id), detail: etat })
   }, [etat, bloc, libre, fini, lecon.id, page, repetition])
   useLayoutEffect(() => {
     // Deuxième question sous la même règle : on reste devant l'exercice.

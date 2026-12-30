@@ -56,6 +56,8 @@ describe('Ma journée', () => {
           verifier(phrase)
         }
         expect(estJuste(q, q.mots)).toBe(false)
+      } else if (q.type === 'ecrire') {
+        for (const forme of q.reponses) expect(estJuste(q, [forme])).toBe(true)
       } else {
         expect(estJuste(q, [String(q.juste)])).toBe(true)
         expect(q.juste).toBeLessThan(q.type === 'choix' ? q.choix.length : q.phrase.split('[').length - 1)
@@ -76,7 +78,7 @@ describe('Ma journée', () => {
     expect(note(4, 2, ['橋', '渡ります', 'を'])).toContain('Vérifie où tu as placé を')
     // Une bonne réponse n'annonce jamais d'erreur, et chaque correction dit quelque chose.
     for (const ex of exercices) for (const q of [ex.question, ex.reprise]) if (q) {
-      const bonne = q.type === 'trous' ? champs(q.phrase).map(o => o[0]) : q.type === 'construire' ? motsDe(q.phrase.slice(0, -1)) : [String(q.juste)]
+      const bonne = q.type === 'ecrire' ? [q.reponses[0]] : q.type === 'trous' ? champs(q.phrase).map(o => o[0]) : q.type === 'construire' ? motsDe(q.phrase.slice(0, -1)) : [String(q.juste)]
       expect(retourDe(q, bonne).notes.join(''), ex.id).not.toMatch(/Seule la case|Vérifie|Ta phrase est correcte|ne marque pas/)
       for (const rep of [bonne, []]) expect(retourDe(q, rep).notes.join('').length, ex.id).toBeGreaterThan(15)
     }

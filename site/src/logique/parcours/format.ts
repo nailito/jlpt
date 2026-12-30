@@ -15,6 +15,7 @@ interface Base {
 }
 
 export type QuestionJournee = Base & (
+  | { type: 'ecrire'; consigne: string; reponses: string[] }
   | { type: 'trous'; choix: string[][] }
   | { type: 'construire'; mots: string[]; variantes: string[] }
   | { type: 'choix'; choix: string[]; juste: number; preuve?: number }
@@ -27,6 +28,17 @@ export function trous(demande: string, phrase: string, pourquoi: string, options
   const choix = options.every(x => typeof x === 'string') ? champs(phrase).map(() => options) : options as string[][]
   return { type: 'trous', demande, phrase, pourquoi, choix, consigne: 'Choisis une particule pour chaque case.', ...plus }
 }
+/** Une seule forme entière entre crochets. Sa graphie sert aussi à la phrase enregistrée. */
+export function ecrire(demande: string, phrase: string, consigne: string, kana: string, pourquoi: string,
+  erreurs: Record<string, string> = {}, variantes: string[] = []): QuestionJournee {
+  const reponses = [champs(phrase)[0][0], kana, ...variantes]
+  return { type: 'ecrire', demande, phrase, consigne, reponses, pourquoi, ...selon(pourquoi, erreurs) }
+}
+
+// Accepter les kana étroits ou en katakana. Ne pas confondre deux kanji homophones.
+export const normaliserVerbe = (s: string) => s.normalize('NFKC').replace(/\s/g, '').replace(/[。.!?]+$/, '')
+  .replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96))
+
 export function construire(demande: string, mots: string, phrase: string, pourquoi: string, variantes: string[] = [], plus: Plus = {}): QuestionJournee {
   return { type: 'construire', demande, mots: mots.split(' '), phrase, variantes, pourquoi, ...plus }
 }
@@ -82,12 +94,13 @@ export interface Pilote {
 /** Les clés peuvent viser le choix en entier ou une réponse dans une case précise. */
 export function selon(pourquoi: string, erreurs: Record<string, string>) {
   return { retour: (rep: string[]) => {
-    const notes = rep.map((r, i) => erreurs[i + ':' + r] ?? erreurs[r]).filter(Boolean)
+    const notes = rep.map((r, i) => erreurs[i + ':' + r] ?? (Object.hasOwn(erreurs, r) ? erreurs[r] : '')).filter(Boolean)
     return { notes: [...new Set(notes), pourquoi] }
   } }
 }
 
 export function estJuste(q: QuestionJournee, saisie: string[]) {
+  if (q.type === 'ecrire') return saisie.length === 1 && q.reponses.includes(normaliserVerbe(saisie[0]))
   if (q.type === 'trous') return champs(q.phrase).every((options, i) => options.includes(saisie[i]))
   if (q.type === 'construire') return [q.phrase, ...q.variantes].includes(saisie.join('') + '。')
   return saisie[0] === String(q.juste)

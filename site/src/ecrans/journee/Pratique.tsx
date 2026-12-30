@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { autresHeures, autresPersonnes, dialogueFr, estJuste, retourDe, sansLectures, solution, type QuestionJournee } from '../../logique/journee'
+import { autresHeures, autresPersonnes, dialogueFr, estJuste, normaliserVerbe, retourDe, sansLectures, solution, type QuestionJournee } from '../../logique/journee'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
 import { Signaler } from '../Signaler'
 import { Texte } from '../Texte'
@@ -77,15 +77,40 @@ function Trous({ question: q, page, saisie, changer }: Saisie & { question: Extr
   </>
 }
 
+function Ecrire({ question: q, saisie, changer, repondre }: Saisie & { question: Extract<QuestionJournee, { type: 'ecrire' }> }) {
+  const [avant, apres] = q.phrase.split(/\[[^\]]+\]/)
+  const composition = useRef(false)
+  const valeur = saisie[0] ?? ''
+  return <>
+    <p className="mj-cible">{cite(q.demande)}</p>
+    <p><Riche>{q.consigne}</Riche></p>
+    <div className="mj-jp mj-exercice" lang="ja">
+      <Mots jp={avant} couleur={false} /><span className="mj-blanc">（　）</span><Mots jp={apres} couleur={false} />
+    </div>
+    <label className="mj-ecrire">Verbe complet en kana ou en kanji
+      <input lang="ja" value={valeur} maxLength={60} autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false}
+        onCompositionStart={() => { composition.current = true }}
+        onCompositionEnd={() => { composition.current = false }}
+        onChange={e => changer([e.target.value])}
+        onKeyDown={e => {
+          if (e.key !== 'Enter' || composition.current || e.nativeEvent.isComposing || e.keyCode === 229 || e.repeat) return
+          e.preventDefault()
+          if (normaliserVerbe(valeur)) repondre([valeur])
+        }} />
+    </label>
+  </>
+}
+
 /** Toucher un mot le pose dans la phrase, le toucher encore l'enlève. */
 function Composer({ question: q, page, saisie, changer }: Saisie & { question: Extract<QuestionJournee, { type: 'construire' }> }) {
-  const { sensDe } = useParcours()
+  const { pilote, sensDe } = useParcours()
   return <>
     <div className="mj-jp mj-construite" lang="ja" aria-live="polite">{saisie.length
       ? saisie.map(mot => <button key={mot} aria-label={'Enlever ' + mot} onClick={() => changer(saisie.filter(m => m !== mot))}><span><Lecture mot={mot} /></span></button>)
       : <span lang="fr">Ta phrase</span>}</div>
     <div className="mj-tuiles">{q.mots.map(mot => <button key={mot} disabled={saisie.includes(mot)} onClick={() => changer([...saisie, mot])}>
-      <span lang="ja"><Lecture mot={mot} /></span><small>{'にをへで'.includes(mot) ? 'particule' : sensDe(page, mot)}</small></button>)}</div>
+      <span lang="ja"><Lecture mot={mot} /></span>
+      {!pilote && <small>{'にをへで'.includes(mot) ? 'particule' : sensDe(page, mot)}</small>}</button>)}</div>
   </>
 }
 
@@ -168,7 +193,7 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
   }
   if (!reponse) {
     const champ = { page, saisie, changer, repondre }
-    const complet = q.type === 'trous' ? q.choix.every((_, i) => saisie[i]) : modele === 4 ? saisie.length === 3 : saisie.length > 0
+    const complet = q.type === 'ecrire' ? !!normaliserVerbe(saisie[0] ?? '') : q.type === 'trous' ? q.choix.every((_, i) => saisie[i]) : modele === 4 ? saisie.length === 3 : saisie.length > 0
     const phrase = q.type === 'choix' && q.phrase && <><Phrase jp={q.phrase} couleur={!pilote} /><Aide /></>
     return <fieldset className="mj-pratique" disabled={enCours}>
       {q.type === 'choix' ? <>
@@ -182,7 +207,7 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
         {modele !== 4 && <p><Riche>{q.demande}</Riche></p>}
         <Pointer question={q} page={page} repondre={rep => void repondre(rep)} />
         {modele === 4 && <><Aide /><p>{q.demande}</p></>}
-      </> : q.type === 'trous' ? <>
+      </> : q.type === 'ecrire' ? <Ecrire question={q} {...champ} /> : q.type === 'trous' ? <>
         {modele === 10 && <p className="mj-indication">{q.consigne}</p>}
         {modele !== 11 && <p className={modele === 10 ? 'mj-cible' : undefined}>{cite(q.demande)}</p>}
         {modele !== 10 && <p className={modele === 11 ? undefined : 'mj-note'}><Texte>{q.consigne!}</Texte></p>}
@@ -194,14 +219,14 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
         <Composer question={q} {...champ} />
       </>}
       {erreur && <p role="alert">La réponse n’a pas été enregistrée. Réessaie.</p>}
-      {(q.type === 'trous' || q.type === 'construire') && <button className="mj-aller" disabled={!complet} onClick={() => void repondre(saisie)}>Vérifier</button>}
+      {(q.type === 'trous' || q.type === 'construire' || q.type === 'ecrire') && <button className="mj-aller" disabled={!complet} onClick={() => void repondre(saisie)}>Vérifier</button>}
       <button className="mj-passer" onClick={() => void repondre([])}>Je ne sais pas</button>
     </fieldset>
   }
   const juste = estJuste(q, reponse)
   const choisi = decrire(q, reponse)
   const attendu = q.type === 'choix' ? q.choix[q.juste] : q.type === 'pointer' ? decrire(q, [String(q.juste)]) : solution(q, reponse)
-  const { titre, notes } = retourDe(q, reponse)
+  const { titre, notes } = retourDe(q, q.type === 'ecrire' ? reponse.map(normaliserVerbe) : reponse)
   const preuve = q.type === 'choix' ? q.preuve : undefined
   return <section className="mj-pratique">
     {q.type === 'choix' ? <>
@@ -221,6 +246,11 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
       })}</ul> : q.type === 'pointer' ? <>
         <Pointer question={q} page={page} reponse={reponse} />
         {!juste && reponse.length > 0 && <div className="mj-legende"><Etiquette etat="faux" /><Etiquette etat="juste" /></div>}
+      </> : q.type === 'ecrire' ? <>
+        {reponse.length > 0 && <div className="mj-compare"><small>Ta réponse</small>
+          <strong className="mj-verbe" lang="ja" data-etat={juste ? 'juste' : 'faux'}>{reponse[0]}</strong></div>}
+        <div className="mj-compare">{!juste && reponse.length > 0 && <Etiquette etat="juste" />}
+          <Phrase jp={solution(q)} couleur={false} /></div>
       </> : <>
         {!juste && reponse.length > 0 && <div className="mj-compare"><Etiquette etat="faux" /><Corrigee question={q} reponse={reponse} /></div>}
         <div className="mj-compare">{!juste && reponse.length > 0 && <Etiquette etat="juste" />}<Corrigee question={q} reponse={reponse} bonne /></div>

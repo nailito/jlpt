@@ -17,6 +17,12 @@ function assembler(phrase: string, mots: string[]): string[] | undefined {
 }
 
 function bonnes(q: QuestionJournee): string[][] {
+  if (q.type === 'ecrire') {
+    expect(champs(q.phrase)).toEqual([[q.reponses[0]]])
+    expect(q.reponses[1]).toMatch(/^[ぁ-ゖー]+$/)
+    expect(estJuste(q, [''])).toBe(false)
+    return q.reponses.map(m => [m])
+  }
   if (q.type === 'trous') {
     const cases = champs(q.phrase)
     expect(cases.length).toBeGreaterThan(0)
@@ -111,5 +117,36 @@ for (const l of lecons.filter(l => aParcours(l.id))) describe(l.titre, () => {
     const resultats = p.resultats(reponses)
     expect(resultats.every(x => !x.juste && x.acquis === !!x.reprise)).toBe(true)
     expect(p.reprendre({ page: bilan, rang: 0, reponses }).page).toBe(2)
+  })
+})
+
+describe('Produire une forme sans choix proposés', () => {
+  it('distingue appeler et lire même si les deux verbes se prononcent pareil', () => {
+    const p = parcoursPour('g4-1')
+    const q = p.series[2][0].question
+    expect(q.type).toBe('ecrire')
+    for (const s of ['呼んで', 'よんで', '　ヨンデ。', 'ﾖﾝﾃﾞ']) expect(estJuste(q, [s])).toBe(true)
+    for (const s of ['読んで', '呼ぶ', '呼って', 'んで', 'で', '呼んでください']) expect(estJuste(q, [s])).toBe(false)
+    expect(retourDe(q, ['読んで']).notes.join('')).toContain('lire')
+    expect(p.exemples[2].some(e => e.jp.includes('呼んで'))).toBe(false)
+    expect(p.resultats({ '2.0': ['読んで'], '2.0r': ['えらんで'] })[0]).toMatchObject({ juste: false, acquis: true })
+  })
+
+  it('accepte les deux causatifs-passifs, sans accepter le causatif seul', () => {
+    const p = parcoursPour('g4-21')
+    const q = p.exercices.find(x => x.question.phrase.includes('[待たされました]'))!.question
+    for (const s of ['待たされました', '待たせられました', 'またせられました']) expect(estJuste(q, [s])).toBe(true)
+    expect(estJuste(q, ['待たせました'])).toBe(false)
+  })
+
+  for (const id of ['g4-1', 'g4-21']) it(id + ' fait produire chaque règle et la teste à l’écoute', () => {
+    const p = parcoursPour(id)
+    const regles = p.exercices.filter(x => x.question.type === 'ecrire').map(x => x.regle)
+    expect(new Set(regles)).toEqual(new Set(p.regles))
+    expect(new Set(p.pilote!.comprehension.map(x => x.regle))).toEqual(new Set(p.regles))
+    for (const ex of p.exercices.filter(x => x.question.type === 'ecrire')) {
+      expect(ex.reprise?.type).toBe('ecrire')
+      expect(ex.reprise?.phrase).not.toEqual(ex.question.phrase)
+    }
   })
 })

@@ -1,4 +1,4 @@
-import { type Pilote, exercice, trous, construire, choix, ecoute, selon as cible } from './format.ts'
+import { type Pilote, exercice, ecrire, trous, construire, choix, ecoute, selon as cible } from './format.ts'
 
 const forme = (demande: string, phrase: string, options: string[] | string[][], consigne: string, pourquoi: string, erreurs: Record<string, string>) =>
   trous(demande, phrase, pourquoi, options, { consigne, ...cible(pourquoi, erreurs) })
@@ -9,7 +9,6 @@ const ordres = (groupes: string[], fin: string): string[] => groupes.length
   ? groupes.flatMap((g, i) => ordres(groupes.filter((_, j) => j !== i), fin).map(suite => g + suite)) : [fin]
 
 const roles = 'Complète avec は, に et を.'
-const devant = 'Choisis la forme qui va devant なさい.'
 const verbe = 'Choisis le verbe qui correspond au français.'
 const permission = 'Choisis la forme qui demande ou donne une permission.'
 const deuxVerbes = 'Choisis le verbe de chaque phrase.'
@@ -35,11 +34,11 @@ export default {
         { onglet: 'Avec un professeur', jp: '先生、お座りください。', fr: 'Professeur, asseyez-vous, je vous en prie.', explication: 'なさい sonne comme un ordre donné de haut. On ne l’emploie donc pas avec un professeur. Pour l’inviter à s’asseoir, on dit お｛座|すわ｝りください.' },
       ],
       exercices: [
-        exercice('La consigne', 'nasai', forme('Range ta chambre.', '部屋を[片付け]なさい。', ['片付けて', '片付け', '片付ける'], devant,
-          '｛片付|かたづ｝けます perd ます. On dit donc ｛片付|かたづ｝けなさい.', {
-            片付けて: 'La forme en て irait avec ください, pas avec なさい.',
-            片付ける: 'なさい ne suit pas la forme du dictionnaire.',
-          })),
+        exercice('La consigne', 'nasai',
+          ecrire('Range ta chambre.', '部屋を[片付けなさい]。', 'Un parent donne une consigne. Transforme ｛片付|かたづ｝けます et écris le verbe entier avec なさい.',
+            'かたづけなさい', 'Enlève ます de 片付けます et ajoute なさい. On obtient 片付けなさい.', { 片付けて: 'Tu as choisi la forme en て. Repars de 片付けます.', 片付け: 'Il manque la fin de la consigne.' }, ['片づけなさい']),
+          ecrire('Assieds-toi vite.', '早く[座りなさい]。', 'Un parent donne une consigne. Transforme ｛座|すわ｝ります et écris le verbe entier avec なさい.',
+            'すわりなさい', 'Garde le り de 座ります et remplace ます par なさい.')),
       ],
     },
     {
@@ -78,13 +77,11 @@ export default {
     {
       titre: 'Ordres et interdictions',
       exercices: [
-        exercice('Devant なさい', 'nasai',
-          forme('Fais tes devoirs.', '宿題を[し]なさい。', ['する', 'して', 'し'], devant, 'します perd ます. Il reste し, donc しなさい.', {
-            する: 'なさい ne suit pas la forme du dictionnaire.', して: 'La forme en て irait avec ください.',
-          }),
-          forme('Lis ce livre.', 'この本を[読み]なさい。', ['読み', '読んで', '読む'], devant, '｛読|よ｝みます perd ます. On dit ｛読|よ｝みなさい.', {
-            読む: 'なさい ne suit pas la forme du dictionnaire.', 読んで: 'La forme en て irait avec ください.',
-          })),
+        exercice('Une consigne à la maison', 'nasai',
+          ecrire('Fais tes devoirs.', '宿題を[しなさい]。', 'Un parent donne une consigne. Écris する en entier avec なさい.',
+            'しなさい', 'Enlève ます de します et ajoute なさい. On obtient しなさい.', { しろ: 'しろ serait un ordre plus brusque.', して: 'して seul est une demande familière.' }),
+          ecrire('Lis ce livre.', 'この本を[読みなさい]。', 'Écris ｛読|よ｝む en entier avec なさい.',
+            'よみなさい', '｛読|よ｝みます perd ます. Ajoute なさい à 読み.', { 読め: '読め est l’impératif direct.' })),
         exercice('Le bon message', 'nasai',
           forme('Défense de fumer.', 'たばこを[吸うな]。', ['吸え', '吸うな', '吸いなさい'], verbe, 'La forme du dictionnaire suivie de な interdit : ｛吸|す｝うな.', {
             吸え: '｛吸|す｝え donne l’ordre de fumer.', 吸いなさい: '｛吸|す｝いなさい demande aussi de fumer.',
@@ -170,15 +167,11 @@ export default {
             '｛兄|あに｝に indique la personne qui a fait le ménage.', { 0: 'Ma mère a décidé, elle n’a pas nettoyé.', 1: 'La phrase parle de ｛兄|あに｝, mon grand frère.' }),
           sens('Qui a écrit le nom ?', ['L’élève', 'Le professeur', 'Les deux'], 0, '先生は学生に名前を書かせました。', 'Le professeur a fait écrire son nom à l’élève.',
             '｛学生|がくせい｝に indique la personne qui a écrit.', { 1: '｛先生|せんせい｝は indique la personne qui a décidé.', 2: 'Le professeur a fait écrire, il n’a pas écrit.' })),
-        exercice('La forme en て', 'causatif',
-          forme('Le professeur a laissé tout le monde donner son avis.', '先生はみんなに意見を[言わせて]くれました。', ['言わせて', '言われて', '言って'], permission,
-            '｛言|い｝う devient ｛言|い｝わせる, puis ｛言|い｝わせて devant くれました.', {
-              言って: 'Avec ｛言|い｝って, c’est le professeur qui donnerait son avis.', 言われて: '｛言|い｝われて est le passif. Pour « laisser dire », il faut ｛言|い｝わせて.',
-            }),
-          forme('Mon père m’a laissé utiliser la voiture.', '父は私に車を[使わせて]くれました。', ['使って', '使わせて', '使われて'], permission,
-            '｛使|つか｝う devient ｛使|つか｝わせる, puis ｛使|つか｝わせて devant くれました.', {
-              使って: 'Avec ｛使|つか｝って, c’est mon père qui utiliserait la voiture.', 使われて: '｛使|つか｝われて est le passif. Pour « laisser utiliser », il faut ｛使|つか｝わせて.',
-            })),
+        exercice('Donner la parole', 'causatif',
+          ecrire('Le professeur a laissé tout le monde donner son avis.', '先生はみんなに意見を[言わせて]くれました。', 'Transforme ｛言|い｝う pour exprimer « laisser dire » devant くれました.',
+            'いわせて', '｛言|い｝う devient 言わせる, puis 言わせて devant くれました.', { 言って: 'Avec 言ってくれました, c’est le professeur qui a donné son avis.', 言われて: '言われて est au passif.' }),
+          ecrire('Mon père m’a laissé utiliser la voiture.', '父は私に車を[使わせて]くれました。', 'Transforme ｛使|つか｝う pour exprimer « laisser utiliser » devant くれました.',
+            'つかわせて', '｛使|つか｝う devient 使わせる, puis 使わせて devant くれました.', { 使って: 'Avec 使ってくれました, c’est ton père qui a utilisé la voiture.' })),
         exercice('Obligation ou permission', 'causatif',
           sens('Qu’a fait mon père ?', ['Il m’a forcé à y aller.', 'Il m’a laissé y aller.', 'Il y est allé à ma place.'], 1, '父は友達の家に行かせてくれました。', 'Mon père m’a laissé aller chez un ami.',
             '｛行|い｝かせて suivi de くれました présente l’action comme une faveur. C’est une permission.', {
@@ -250,15 +243,13 @@ export default {
     {
       titre: 'Faire faire ou être forcé',
       exercices: [
-        exercice('Le bon verbe', 'causatif-passif',
-          forme('Mon ami m’a fait attendre une heure.', '私は友達に一時間[待たされました]。', ['待たせました', '待たされました', '待ちました'], verbe,
-            'C’est moi qui attends, à cause de mon ami. ｛待|ま｝つ devient ｛待|ま｝たされる.', {
-              待たせました: '｛待|ま｝たせました dirait que j’ai fait attendre mon ami.', 待ちました: 'Pour dire « j’ai attendu mon ami », on dit 友達を待ちました. Ici, 友達に indique qui m’a fait attendre.',
-            }),
-          forme('Le chef m’a forcé à chanter.', '私は部長に歌を[歌わされました]。', ['歌わされました', '歌いました', '歌わせました'], verbe,
-            'C’est moi qui chante, sous la contrainte. ｛歌|うた｝う devient ｛歌|うた｝わされる.', {
-              歌わせました: '｛歌|うた｝わせました dirait que j’ai fait chanter le chef.', 歌いました: '｛歌|うた｝いました ne parle pas de contrainte.',
-            })),
+        exercice('Subir une contrainte', 'causatif-passif',
+          ecrire('Mon ami m’a fait attendre une heure.', '私は友達に一時間[待たされました]。', 'Écris ｛待|ま｝つ au causatif-passif, au passé poli. Forme courte ou longue.',
+            'またされました', 'C’est moi qui attends à cause de mon ami. On peut dire 待たされました ou 待たせられました.', { 待たせました: 'Cette forme inverse les rôles. C’est toi qui ferais attendre ton ami.' },
+            ['待たせられました', 'またせられました']),
+          ecrire('Le chef m’a forcé à chanter.', '私は部長に歌を[歌わされました]。', 'Écris ｛歌|うた｝う au causatif-passif, au passé poli. Forme courte ou longue.',
+            'うたわされました', 'C’est moi qui chante sous la contrainte. 歌わされました et 歌わせられました sont toutes les deux possibles.', { 歌わせました: 'Cette forme ferait chanter le chef.' },
+            ['歌わせられました', 'うたわせられました'])),
         exercice('Les trois rôles', 'causatif-passif',
           forme('Mon grand frère a forcé mon petit frère à porter les bagages.', '弟[は]兄[に]荷物[を]持たされました。', ['を', 'は', 'に'], roles,
             'Le petit frère porte : は. Le grand frère le force : に. Les bagages sont ce qu’il porte : を.', {
@@ -286,29 +277,27 @@ export default {
     onglets: ['Le matin', 'Le piano', 'Livres et mensonges'],
   },
   comprehension: [
-    exercice('Une consigne', 'nasai',
-      ecoute('Que disait la mère de l’homme ?', ['De se coucher tôt', 'De se lever vite', 'De travailler le piano'], 1, 1, '｛早|はや｝く｛起|お｝きなさい veut dire « lève-toi vite ».'),
-      ecoute('Quand entendait-il cette consigne ?', ['Tous les soirs', 'Le dimanche', 'Tous les matins'], 2, 1, '｛毎朝|まいあさ｝ veut dire « tous les matins ».')),
-    exercice('Une activité quotidienne', 'causatif-passif',
-      ecoute('Qu’est-ce que la femme était obligée de faire ?', ['Travailler le piano', 'Lire des livres', 'Se lever tôt'], 0, 2, 'ピアノを｛練習|れんしゅう｝させられました dit qu’on l’obligeait à travailler le piano.'),
-      ecoute('À quel rythme la femme travaillait-elle le piano ?', ['Une fois par semaine', 'Tous les jours', 'Quand elle en avait envie'], 1, 2, '｛毎日|まいにち｝ veut dire « tous les jours », et させられました montre qu’elle n’avait pas le choix.')),
-    exercice('Un bon souvenir', 'causatif',
-      ecoute('Que laissait-on faire à la femme ?', ['Arrêter le piano', 'Se lever tard', 'Lire les livres qu’elle aimait'], 2, 4, '｛読|よ｝ませてくれました veut dire « on me laissait lire ».'),
-      ecoute('Quel souvenir la femme garde-t-elle de ces livres ?', ['C’était une permission.', 'C’était une obligation.', 'C’était interdit.'], 0, 4, 'くれました montre qu’elle y voit une faveur. On la laissait lire.')),
+    exercice('Le réveil', 'nasai',
+      ecoute('Quelle est l’intention de la mère quand elle parle du réveil ?', ['Elle permet à son fils de se lever vite.', 'Elle demande à son fils de se lever vite.', 'Elle lui défend de se lever vite.'], 1, 1, 'Dans ｛起|お｝きなさい, なさい marque la consigne d’un parent à son enfant.'),
+      ecoute('Quel est le rôle du fils dans cette scène du matin ?', ['Il donne à sa mère l’ordre de se lever.', 'Il demande à sa mère la permission de se lever.', 'Il reçoit de sa mère l’ordre de se lever.'], 2, 1, 'なさい indique un ordre. ｛言|い｝われました signifie ici « on m’a dit ». Le fils rapporte la consigne reçue.')),
+    exercice('Le piano', 'causatif-passif',
+      ecoute('Que raconte la femme au sujet du piano ?', ['On l’obligeait à travailler le piano.', 'On la laissait travailler le piano.', 'Elle obligeait quelqu’un à travailler le piano.'], 0, 2, '｛練習|れんしゅう｝させられました met la femme du côté de la personne contrainte de travailler le piano.'),
+      ecoute('Quel rôle la femme avait-elle dans les séances de piano ?', ['Elle imposait les séances à quelqu’un.', 'Elle subissait les séances imposées.', 'Elle décidait librement des séances.'], 1, 2, 'Avec させられました, elle subit la contrainte. Avec させました, elle ferait travailler quelqu’un d’autre.')),
+    exercice('Les livres', 'causatif',
+      ecoute('Quelle situation décrit-elle à propos de ses livres préférés ?', ['On les lui lisait à voix haute.', 'On l’obligeait à les lire.', 'On la laissait les lire.'], 2, 4, '｛読|よ｝ませてくれました indique qu’on lui permettait de lire. 読んでくれました signifierait que quelqu’un lisait pour elle.'),
+      ecoute('Qui lisait et qui donnait la permission ?', ['Elle lisait avec l’autorisation de ses parents.', 'Ses parents lisaient avec son autorisation.', 'Elle lisait sur ordre de ses parents.'], 0, 4, '読ませて présente la personne qu’on laisse lire. くれました indique que la femme bénéficiait de cette permission.')),
     exercice('Les paroles du père', 'nasai',
-      ecoute('Que répétait le père de l’homme ?', ['De ne pas lire', 'De ne pas mentir', 'De ne pas jouer du piano'], 1, 5, 'うそをつく veut dire « mentir ». Avec な, le père l’interdit.'),
-      ecoute('Que veut dire « うそをつくな » ?', ['Tu as menti.', 'Tu peux mentir.', 'Ne mens pas.'], 2, 5, 'な après la forme du dictionnaire つく exprime ici une interdiction directe.')),
+      ecoute('Que fait le père quand il parle de mentir ?', ['Il demande si son fils a menti.', 'Il interdit à son fils de mentir.', 'Il accuse son fils d’avoir menti.'], 1, 5, '｛言|い｝いました rapporte les mots du père. Dans うそをつくな, な après le verbe interdit de mentir.'),
+      ecoute('Comment reformuler les paroles du père ?', ['Tu n’as pas menti.', 'Tu n’es pas obligé de mentir.', 'Ne mens pas.'], 2, 5, 'つくな donne un ordre négatif. Ce n’est ni un constat ni une absence d’obligation.')),
   ],
   fin: {
     titre: 'Raconter une enfance',
     exercices: [
       exercice('Encourager ou interdire', 'nasai',
-        forme('Cours jusqu’au bout !', '最後まで[走れ]。', ['走ろ', '走るな', '走れ'], 'Choisis l’impératif direct.', '｛走|はし｝る est un う-verbe. る devient れ : ｛走|はし｝れ.', {
-          走ろ: 'ろ convient aux る-verbes. ｛走|はし｝る est un う-verbe.', 走るな: '｛走|はし｝るな interdit de courir.',
-        }),
-        forme('Ne mens pas.', 'うそを[つくな]。', ['つけ', 'つくな', 'つきなさい'], verbe, 'つく reste à la forme du dictionnaire devant な : うそをつくな.', {
-          つけ: 'つけ donnerait l’ordre de mentir.', つきなさい: 'つきなさい demanderait de mentir.',
-        })),
+        ecrire('Cours jusqu’au bout !', '最後まで[走れ]。', 'Écris ｛走|はし｝る à l’impératif direct.',
+          'はしれ', '走る est un verbe du premier groupe. Le る devient れ.', { 走ろ: 'La terminaison ろ sert aux verbes du deuxième groupe.', 走りなさい: 'C’est une consigne en なさい. On cherche ici l’impératif direct.' }),
+        ecrire('Ne mens pas.', 'うそを[つくな]。', 'Écris l’interdiction directe à partir de つく.',
+          'つくな', 'Garde le verbe du dictionnaire et ajoute な. Le père dit うそをつくな.', {}, ['吐くな'])),
       exercice('Demander la permission', 'causatif',
         forme('Laissez-moi utiliser cet ordinateur.', '私にこのパソコンを[使わせて]ください。', ['使わせて', '使って', '使われて'], permission, '｛使|つか｝わせてください demande la permission d’utiliser quelque chose.', {
           使って: '｛使|つか｝ってください demande à l’autre d’utiliser l’ordinateur.', 使われて: '｛使|つか｝われて est le passif. Il ne demande pas la permission.',
