@@ -317,8 +317,8 @@
 ? この歌を聞く（　）、子どものころを思い出す。
 + たびに
 > « Chaque fois que » : たびに dit que la même chose se répète. À chaque écoute, le souvenir d'enfance revient.
-- とたんに = « Juste au moment où » : とたんに suit un verbe en た et raconte une seule fois. Ici, cela arrive à chaque écoute : たびに.
-- ｛最中|さいちゅう｝に = « En plein milieu de » : 最中に suit 〜ている, comme 聞いている最中に, et parle d'une seule fois. Ici, cela se répète : たびに.
+- わりに = « Pour quelqu'un qui écoute » : わりに annonce un résultat qui surprend. Ici, la même chose se répète à chaque écoute : たびに.
+- かわりに = « Au lieu d'écouter » : かわりに remplace une chose par une autre. Ici, tu écoutes vraiment la chanson, et le souvenir revient : たびに.
 - ついでに = « En profitant de » : ついでに ajoute une petite chose que l'on fait exprès. Un souvenir vient tout seul, à chaque écoute : たびに.
 = たびに : chaque fois que. Chaque fois que j'entends cette chanson, je repense à mon enfance.
 
@@ -326,7 +326,7 @@
 ? 買い物に行く（　）、この手紙を出してきてくれる？
 + ついでに
 > « Tant que tu y es » : ついでに ajoute une petite chose à une sortie déjà prévue. Il va faire des courses, il peut poster la lettre.
-- とたんに = « Juste au moment où » : とたんに suit un verbe en た et raconte une surprise. Ici, tu demandes un petit service en plus : ついでに.
+- たびに = « Chaque fois que tu vas faire des courses » : たびに parle d'une chose qui se répète. Or この手紙, « cette lettre », ne se poste qu'une fois : ついでに.
 - くせに = « Alors que tu vas faire des courses » : くせに est un reproche. Pour demander gentiment un service en passant, il faut ついでに.
 - おかげで = « Grâce à » : おかげで donne la cause d'un bon résultat déjà obtenu. Ici, tu demandes un service pour plus tard : ついでに.
 = ついでに : en profitant de. Puisque tu vas faire des courses, tu peux poster cette lettre ?
@@ -335,8 +335,8 @@
 ? ｛昨日|きのう｝は｛疲|つか｝れていて、｛歯|は｝も（　）｛寝|ね｝てしまった。
 + みがかずに
 > « Sans me brosser les dents » : ずに veut dire « sans faire ». On prend みがかない, on enlève ない et on ajoute ずに.
-- みがきずに = « forme qui n'existe pas » : ずに prend la même base que ない. みがく donne みがかない, donc みがかずに.
-- みがくずに = « forme qui n'existe pas » : ずに ne se colle pas à みがく. On part de みがかない, on enlève ない : みがかずに.
+- みがかなくて = « Je ne les ai pas brossées, et donc » : なくて donne une cause. Ce n'est pas la cause du sommeil. Pour « sans brosser », il faut みがかずに.
+- みがかないと = « Si je ne les brosse pas » : と pose une condition. Ici, tu racontes ce qui s'est passé hier : みがかずに, « sans brosser ».
 - みがいたまま = « Avec les dents brossées » : tu les aurais donc brossées. Or tu étais trop fatigué pour le faire : みがかずに, « sans brosser ».
 = 〜ずに : sans faire, comme 〜ないで. Hier, j'étais si fatigué que je me suis couché sans me brosser les dents.
 
@@ -380,9 +380,9 @@
 ? 日本での｛生活|せいかつ｝が長くなる（　）、友だちも｛増|ふ｝えてきた。
 + につれて
 > « À mesure que » : につれて relie deux choses qui changent ensemble. Plus le séjour s'allonge, plus il y a d'amis.
-- に｛比|くら｝べて = « Comparé à » : に比べて met deux choses côte à côte pour voir la différence. Ici, elles augmentent ensemble : につれて.
-- に｛対|たい｝して = « Envers » ou « au contraire de » : に対して oppose deux choses. Ici, elles vont dans le même sens et augmentent ensemble : につれて.
-- において = « Dans » : において suit un nom de lieu ou de domaine, comme 日本において. Après 長くなる, deux changements avancent ensemble : につれて.
+- わりに = « Pour une vie qui s'allonge » : わりに annonce un résultat qui surprend. Se faire des amis avec le temps est normal : につれて.
+- かわりに = « En échange de » : かわりに remplace ou compense. Ici, rien n'est remplacé, les deux choses augmentent ensemble : につれて.
+- くせに = « Alors que ma vie s'allonge » : くせに fait un reproche. Ici, tu racontes une bonne chose qui avance avec le temps : につれて.
 = につれて : à mesure que. Plus ma vie au Japon dure, plus j'ai d'amis.
 
 # n3-g13 | forme | 3 | gram:beki-da
@@ -398,7 +398,7 @@
 ? 明日は大事な｛会議|かいぎ｝があるから、休む（　）。
 + わけにはいかない
 > « Je ne peux pas me permettre de m'absenter » : わけにはいかない dit qu'une obligation t'en empêche, ici la réunion importante.
-- ようがない = « Il n'y a aucun moyen de » : ようがない suit 休み, sans ます, et dit que c'est impossible à faire. Ici, c'est ton devoir qui t'en empêche : わけにはいかない.
+- しかない = « Il ne me reste qu'à m'absenter » : c'est l'inverse. La réunion est importante, donc tu dois venir : わけにはいかない.
 - ことはない = « Ce n'est pas la peine de t'absenter » : ことはない rassure quelqu'un. Ici, la réunion t'oblige à venir : わけにはいかない.
 - ばかりだ = « Je ne fais que m'absenter de plus en plus » : ばかりだ parle d'une chose qui empire. Ici, la réunion t'interdit de t'absenter : わけにはいかない.
 = 〜わけにはいかない : ne pas pouvoir se permettre. J'ai une réunion importante demain, je ne peux pas m'absenter.
@@ -416,7 +416,7 @@
 ? ｛君|きみ｝が電話をくれなかったら、大切な｛約束|やくそく｝を｛忘|わす｝れる（　）よ。
 + ところだった
 > « J'ai failli oublier » : ところだった dit que c'était tout près d'arriver, mais que ce n'est pas arrivé. L'appel t'a sauvé.
-- ことだった = « c'était le fait d'oublier » : Pour une chose presque arrivée et évitée grâce à l'appel, il faut ところだった.
+- べきだった = « J'aurais dû oublier » : personne ne regrette cela. L'appel t'a évité un oubli, « j'ai failli » se dit ところだった.
 - はずだった = « J'étais censé oublier » : はずだった parle d'une chose prévue. On ne prévoit pas d'oublier un rendez-vous : on a failli, ところだった.
 - ばかりだった = « Je ne faisais qu'oublier de plus en plus » : ばかりだった parle d'une chose qui empire. Ici, c'est presque arrivé une fois : ところだった.
 = 〜ところだった : avoir failli. Si tu ne m'avais pas appelé, j'allais oublier un rendez-vous important.
@@ -425,37 +425,37 @@
 ? ｛昨日|きのう｝見たドラマの｛続|つづ｝きが、（　）たまらない。
 + 気になって
 > « Je meurs d'envie de savoir » : てたまらない dit qu'un sentiment est très fort. Il suit la forme en て : 気になって.
-- 気になり = « début de “intriguer” » : L'idée est bonne, mais たまらない ne suit pas 気になり. Pour dire « tellement que je n'en peux plus », il faut la forme en て : 気になって.
-- 気になる = « intriguer » : 気になる est la forme de base. Devant たまらない, le verbe doit passer à la forme en て : 気になってたまらない.
-- 気になった = « a intrigué » : 気になった est le passé, et たまらない ne le suit pas. Même pour une série vue hier, il faut la forme en て : 気になって.
+- 気になっても = « Même si cela m'intrigue » : ても annonce un obstacle. Ici, tu dis un sentiment très fort. Devant たまらない, il faut 気になって.
+- 気になれば = « Si cela m'intrigue » : ば pose une condition. Ici, tu es déjà très curieux de la suite : 気になってたまらない.
+- 気にしないで = « Sans m'en soucier » : c'est l'inverse, puisque tu penses tout le temps à cette série : 気になってたまらない.
 = 〜てたまらない : ne plus pouvoir se retenir de. Je meurs d'envie de connaître la suite de la série que j'ai vue hier.
 
 # n3-g18 | forme | 3 | gram:kiru
 ? この｛量|りょう｝は、一人では（　）よ。
 + 食べきれない
 > « Impossible de tout manger » : きる veut dire « faire jusqu'au bout ». 食べきれない dit que tu ne peux pas finir.
-- 食べかけない = « commencer sans finir » : かける s'emploie comme dans 食べかけのパン. Ici, il y en a trop pour finir : 食べきれない.
-- 食べ出せない = « se mettre à » : Le problème n'est pas de commencer à manger, mais de finir une si grande quantité : 食べきれない.
+- 食べすぎない = « Ne pas trop manger » : すぎる parle d'un excès. Ici, il y en a trop pour tout finir : 食べきれない.
+- 食べなおせない = « Ne pas pouvoir recommencer à manger » : なおす veut dire « refaire ». Ici, c'est finir qui est impossible : 食べきれない.
 - 食べ｛合|あ｝えない = « faire l'un avec l'autre » : Or 一人では dit que tu es tout seul. Tu ne peux pas finir : 食べきれない.
 = 〜きれない : ne pas pouvoir finir. Une seule personne ne peut pas tout manger.
 
 # n3-g19 | forme | 3 | gram:gachi-gimi
-? 冬は、運動不足になり（　）だ。
-+ がち
+? 冬は｛寒|さむ｝くて外に出ないので、運動不足になり（　）。
++ がちだ
 > « On a tendance à » : がち suit なり, de なります sans ます, et dit qu'une chose pas très bonne arrive souvent.
-- っぽい = « Qui fait un peu… » : っぽい suit surtout un nom, comme 子どもっぽい, et ne prend pas だ. Pour une chose qui arrive souvent en hiver, il faut がち.
-- だらけ = « Couvert de » : だらけ suit un nom, comme 泥だらけ, « couvert de boue ». Après なり, pour une tendance, il faut がち.
-- っぱなし = « Laissé tel quel » : っぱなし se dit d'une chose qu'on laisse, comme la télé allumée. Ici, on parle d'une chose qui arrive souvent : がち.
-= 〜がち : avoir tendance à. En hiver, on a tendance à manquer d'exercice.
+- にくい = « Difficilement » : にくい dirait que cela arrive peu. Or rester à la maison fait manquer d'exercice : なりがちだ.
+- たがる = « A envie de » : たがる dit l'envie d'une autre personne. Personne n'a envie de manquer d'exercice, cela arrive souvent : なりがちだ.
+- おわる = « Finit de » : おわる dit qu'une action est terminée. Ici, on parle d'une chose qui arrive souvent en hiver : なりがちだ.
+= 〜がち : avoir tendance à. En hiver, il fait froid et on ne sort pas, alors on a tendance à manquer d'exercice.
 
 # n3-g20 | forme | 3 | gram:ppanashi
-? ｛窓|まど｝を（　）っぱなしにして、出かけてしまった。
+? ｛窓|まど｝を（　）っぱなしにして出かけたら、｛部屋|へや｝に雨が入っていた。
 + 開け
 > « En laissant ouvert » : っぱなし suit le verbe sans ます. 開けます donne 開けっぱなし, une fenêtre que l'on a oublié de fermer.
-- 開けて = « forme en て » : L'idée est bonne, mais っぱなし ne suit pas la forme en て. On part de 開けます, on enlève ます : 開けっぱなし.
-- 開ける = « ouvrir » : L'idée est bonne, mais っぱなし ne suit pas 開ける. On part de 開けます, on enlève ます : 開けっぱなし.
-- 開いた = « s'est ouvert » : 開いた vient de 開く, « s'ouvrir tout seul ». Avec 窓を, c'est toi qui ouvres : 開けます, sans ます, donne 開けっぱなし.
-= 〜っぱなし : laisser tel quel. Je suis sorti en laissant la fenêtre ouverte.
+- ｛閉|し｝め = « En laissant fermé » : si la fenêtre était restée fermée, la pluie ne serait pas entrée. Elle était donc ouverte : 開けっぱなし.
+- つけ = « En laissant allumé » : つける va avec la lumière ou la télé, comme 電気をつけっぱなし. Pour une fenêtre, on dit 開けっぱなし.
+- 立ち = « En restant debout » : 立ちっぱなし parle d'une personne qui ne s'assoit pas. Pour une fenêtre, on dit 開けっぱなし.
+= 〜っぱなし : laisser tel quel. Je suis sorti en laissant la fenêtre ouverte, et la pluie est entrée dans la chambre.
 
 # n3-g21 | forme | 3 | gram:sasete-kudasai
 ? ｛課長|かちょう｝、すみません。私は｛熱|ねつ｝があるので、今日は早く（　）。
