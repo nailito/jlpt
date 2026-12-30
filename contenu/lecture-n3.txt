@@ -1,4 +1,5 @@
 Lecture N3. Même format que lecture-n4.txt, avec lecture_longue en plus.
+Seules les questions des textes courts (lecture_courte) ont déjà « > » et « ! » ; les autres gardent « = explication ».
 Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|ゆうびん｝.
 
 # rappu | texte_trous
@@ -141,7 +142,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 相手から元気な返事がもらえるから = « Pour recevoir une réponse joyeuse » : le grand-père dit que la réponse n'est pas le but, 返事はしないが. Saluer aide à bien regarder.
 - 祖父にそうするように言われたから = « Parce que son grand-père le lui a demandé » : il parlait seulement de l'arbre. L'idée de saluer ses collègues vient de 私.
 - 部下に声をかけてほしいと頼まれたから = « Parce que ses collègues le lui ont demandé » : le texte ne parle d'aucune demande. 私 veut voir comment ils vont.
-= 声をかけると、よく見るようになる : saluer oblige à bien regarder. Il fait de même avec ses collègues.
+> « Parce qu'on peut remarquer comment va l'autre » : la réponse vient du grand-père. Saluer l'arbre l'oblige à bien le regarder, donc à voir s'il va bien. 私 fait pareil avec les personnes de son équipe.
+! 返事はしないが、よく見れば元気かどうか分かる。声をかけると、よく見るようになるんだ = Il ne répond pas, mais en regardant bien, on voit s'il va bien. Quand on lui parle, on prend l'habitude de bien le regarder.
+! 大人になって部下を持った今、私は毎朝、一人一人の顔を見てあいさつをするようにしている。 = Maintenant que j'ai grandi et que je dirige une équipe, je salue chaque matin tout le monde en regardant chaque visage.
 
 # m-mail | lecture_courte
 件名：会議の時間について
@@ -153,7 +156,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 今日の五時までに木村さんに連絡する。 = « Appeler Kimura avant cinq heures » : c'est seulement pour ceux qui ne peuvent pas venir, 参加できない方は.
 - 会議に出す資料を今日中に送る。 = « Envoyer les documents aujourd'hui » : c'est Kimura qui les envoie, メールで送ります.
 - 新しい会議室の場所を確かめる。 = « Vérifier où est la nouvelle salle » : la salle ne change pas, 場所は変わりません. Seule l'heure change.
-= 始まる前に読んでおいてください : tout le monde doit lire le document avant la réunion.
+> « Lire les documents avant la réunion » : la question demande ce que tout le monde doit faire, 全員. Cette consigne n'a pas de condition. Celle de contacter Kimura en a une : seulement si l'on ne peut pas venir.
+! 今日中にメールで送りますので、始まる前に読んでおいてください。 = Je les envoie par mail aujourd'hui, alors lisez-les avant le début.
+! 四時に参加できない方は、今日の五時までに木村に連絡してください。 = Ceux qui ne peuvent pas venir à quatre heures, contactez Kimura avant cinq heures aujourd'hui.
 
 # m-hon | lecture_courte
 私は本を買うとき、必ず本屋へ行く。インターネットなら、欲しい本がすぐに見つかるし、家まで届けてくれる。だが、本屋を歩いていると、探していなかった本に出会うことがある。知らない作家の名前や、きれいな表紙にひかれて手に取り、そのまま買って帰る。そうして読んだ本が、今の仕事を選ぶきっかけにもなった。
@@ -162,7 +167,8 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 欲しい本がすぐに見つかるから = « On trouve vite le livre que l'on veut » : c'est l'avantage d'Internet, インターネットなら.
 - 本の値段が安いから = « Les livres sont moins chers » : le texte ne parle pas du prix.
 - 好きな作家に会えるから = « On rencontre un auteur que l'on aime » : 出会う parle des livres. 私 découvre des noms d'auteurs, pas les auteurs eux-mêmes.
-= 探していなかった本に出会うことがある : en librairie, il tombe sur des livres qu'il ne cherchait pas.
+> « Parce qu'on y rencontre des livres auxquels on ne pensait pas » : だが, « mais », annonce ce que la librairie a de plus qu'Internet. 思いがけない, « inattendu », dit la même chose que 探していなかった.
+! だが、本屋を歩いていると、探していなかった本に出会うことがある。 = Mais en marchant dans une librairie, il arrive qu'on tombe sur un livre qu'on ne cherchait pas.
 
 # m-gomi | lecture_courte
 さくらマンションにお住まいの皆様へ
@@ -172,7 +178,8 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 燃えるごみを出せる日が減る。 = « Moins de jours pour les déchets à brûler » : rien ne change pour eux, 今までと同じ.
 - びんと缶を出せる回数が増える。 = « Plus de jours pour les bouteilles et les boîtes » : c'est le jour qui change, 水曜日から木曜日に. C'est toujours une fois.
 - ごみを夜のうちに出せるようになる。 = « On peut sortir les poubelles la nuit » : c'est interdit, 前の日の夜に出すのは、やめてください.
-= 月に一回 → 二回 : on pourra sortir les journaux deux fois par mois.
+> « On pourra sortir les journaux plus souvent » : これまで, « jusqu'ici », c'était une fois par mois. Ce sera deux fois. 回数が増える veut dire « le nombre de fois augmente ».
+! 古い新聞と雑誌は、これまで月に一回でしたが、第二、第四月曜日の二回になります。 = Les vieux journaux et magazines, c'était une fois par mois jusqu'ici. Ce sera deux fois, les deuxième et quatrième lundis.
 
 # m-isu | lecture_courte
 私が通う喫茶店には、足が一本だけ少し短いいすがある。座るたびにかたかた音がするので、直さないのかと主人に聞いてみた。すると、「このいすが好きだというお客さんがいるんですよ。音がすると、昔の自分の家を思い出すそうで」と教えてくれた。それを聞いてから、その音が少しも気にならなくなった。
@@ -181,7 +188,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 直すお金がなくて困っているから = « Il n'a pas l'argent pour la réparer » : le texte ne parle pas d'argent.
 - 自分の昔の家にあったいすだから = « Elle était dans son ancienne maison » : c'est un client qui repense à sa maison, 思い出すそうで, pas le patron.
 - 音が気になる客が一人もいないから = « Le bruit ne gêne aucun client » : 私 l'avait remarqué et avait posé la question. La vraie raison est qu'un client aime cette chaise.
-= このいすが好きだというお客さんがいる : un client aime cette chaise et son bruit.
+> « Parce qu'un client aime cette chaise » : 私 demande pourquoi elle n'est pas réparée, et le patron répond んですよ, qui donne une explication. 気に入っている dans la réponse veut dire la même chose que 好きだ.
+! このいすが好きだというお客さんがいるんですよ。 = Il y a un client qui dit aimer cette chaise.
+! 音がすると、昔の自分の家を思い出すそうで = Quand elle fait du bruit, il se rappelle son ancienne maison, d'après lui.
 
 # m-kasa | lecture_courte
 駅に「ご自由にお使いください」と書かれたかさが置いてある。急な雨のときに、だれでも無料で借りられるものだ。ところが、始めたときは百本あったのに、半年後には十本しか残っていなかった。そこで駅では、かさに近所の小学生がかいた絵をはることにした。すると、ほとんどのかさが戻ってくるようになったという。
@@ -190,7 +199,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 借りるときに、お金がかかるようになったから = « Il faut maintenant payer » : on les prête toujours gratuitement, 無料で借りられる.
 - 小学生が、かさを集めて駅に届けたから = « Des écoliers les ont ramassés » : ils ont seulement fait les dessins, 小学生がかいた絵.
 - 駅が、かさの数を百本に戻したから = « La gare en a remis cent » : elle a collé des dessins, et ce sont les gens qui les ont rendus, 戻ってくる.
-= 小学生がかいた絵をはる… すると : le dessin d'enfant donne envie de rendre le parapluie.
+> « Parce qu'en voyant un dessin d'enfant, plus de gens ont envie de le rendre » : すると, « alors », relie les deux phrases. Le dessin est la seule chose qui a changé : c'est donc lui la cause.
+! そこで駅では、かさに近所の小学生がかいた絵をはることにした。 = La gare a donc décidé de coller sur les parapluies des dessins faits par les écoliers du quartier.
+! すると、ほとんどのかさが戻ってくるようになったという。 = Alors, presque tous les parapluies se sont mis à revenir, dit-on.
 
 # m-undou | lecture_courte
 健康のために運動を始めても、続かない人が多い。「毎日一時間走る」のように、最初から大きな目標を立ててしまうからだ。一日休むと、もうだめだと思ってやめてしまう。私がすすめたいのは、「くつをはいて外に出る」だけを目標にすることだ。外に出れば、少し歩いてみようという気になる。たとえすぐに帰ってきても、その日に決めたことは守れたことになる。
@@ -199,7 +210,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 毎日一時間は運動する。 = « Faire une heure de sport chaque jour » : c'est l'exemple du but trop grand, 大きな目標. On abandonne vite.
 - 目標を立てずに、好きなときに歩く。 = « Marcher quand on veut, sans but » : l'auteur propose bien un but, mais tout petit : mettre ses chaussures et sortir.
 - 休んだ日の分を、次の日に走る。 = « Rattraper le lendemain le jour manqué » : le texte n'en parle pas. Il dit qu'après un jour manqué, on abandonne.
-= 「くつをはいて外に出る」だけを目標にする : un objectif si petit qu'on le tient toujours.
+> « Se fixer un but facile à atteindre » : すすめたい, « je veux conseiller », annonce l'avis de l'auteur. だけ, « seulement », montre que le but est tout petit : mettre ses chaussures et sortir.
+! 「毎日一時間走る」のように、最初から大きな目標を立ててしまうからだ。 = C'est parce que l'on se fixe dès le début un grand but, comme « courir une heure par jour ».
+! 私がすすめたいのは、「くつをはいて外に出る」だけを目標にすることだ。 = Ce que je conseille, c'est d'avoir pour seul but de « mettre ses chaussures et sortir ».
 
 # m-shashin | lecture_courte
 旅行に行くと、つい写真をたくさん撮ってしまう。しかし、家に帰って見直すことはあまりない。この前の旅行では、思い切ってカメラを持っていかなかった。その代わりに、小さいノートに、見たものや感じたことを絵と言葉で書いた。書くためには、ゆっくり眺めなければならない。写真は一枚もないのに、今までの旅行の中でいちばんよく覚えている。
@@ -208,7 +221,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 写真を何度も見直したから = « Il a souvent regardé ses photos » : il n'en a pris aucune, 写真は一枚もない.
 - カメラを忘れて、とても困ったから = « Il avait oublié son appareil » : il l'a laissé exprès, 思い切って… 持っていかなかった.
 - 特別に美しい場所へ行ったから = « L'endroit était très beau » : le texte ne décrit pas l'endroit. Il dit comment l'auteur l'a regardé.
-= 書くためには、ゆっくり眺めなければならない : pour écrire, il a dû bien regarder.
+> « Parce que l'auteur a pris le temps de regarder, pour pouvoir écrire » : ためには veut dire « pour ». Écrire demandait de regarder longtemps. C'est ce temps passé à regarder qui a laissé des souvenirs.
+! 書くためには、ゆっくり眺めなければならない。 = Pour écrire, il faut regarder longuement.
+! 写真は一枚もないのに、今までの旅行の中でいちばんよく覚えている。 = Je n'ai pas une seule photo, et pourtant c'est le voyage dont je me souviens le mieux.
 
 # m-denwa | lecture_courte
 田中さんへ
@@ -219,7 +234,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 二時より前 = « Avant deux heures » : Hayashi est en réunion, 二時まで会議. Il faut appeler après, その後で.
 - 三時を過ぎてから = « Après trois heures » : l'usine n'accepte plus de changement, 三時までなら変更できる.
 - 高木さんが戻ってから = « Au retour de Takagi » : Takagi sort et confie ce travail à Tanaka. Le mot ne dit pas quand Takagi revient.
-= 二時まで会議 et 三時までなら変更できる : il faut appeler entre deux et trois heures.
+> « Entre deux et trois heures » : il faut réunir deux limites. Avant deux heures, Hayashi est en réunion. Après trois heures, l'usine n'accepte plus de changer la couleur.
+! 工場に確認したところ、今日の三時までなら変更できると言われました。 = J'ai vérifié avec l'usine : le changement est possible jusqu'à trois heures aujourd'hui.
+! 林様は二時まで会議です。その後で林様に電話をして、変えてもいいか確かめてから、工場に連絡してください。 = Hayashi est en réunion jusqu'à deux heures. Après cela, téléphone pour vérifier que le changement convient, puis contacte l'usine.
 
 # m-machigai | lecture_courte
 外国語を話すとき、間違えるのが恥ずかしくて黙ってしまう人がいる。私もそうだった。ある日、日本語で道を聞かれた。知っている言葉を並べて何とか説明すると、相手は「よく分かりました。ありがとう」と言って歩いていった。文法は間違いだらけだったと思う。でも、相手が知りたかったのは道であって、私の文法ではなかったのだ。
@@ -228,7 +245,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 文法を間違えると、道を説明できないということ = « Avec des fautes, on ne peut pas expliquer un chemin » : il en a fait beaucoup, 間違いだらけ, et l'autre a compris.
 - 日本人も、文法をよく間違えるということ = « Les Japonais aussi font des fautes » : le texte parle seulement des fautes de l'auteur.
 - 知らない人とは、話さないほうがいいということ = « Il vaut mieux ne pas parler à un inconnu » : c'est l'inverse, l'échange s'est bien passé, et l'inconnu a dit merci.
-= 知りたかったのは道であって、私の文法ではなかった : l'important est de se faire comprendre.
+> « Même avec des fautes, l'important est de se faire comprendre » : のだ, à la fin, donne ce que l'auteur a compris. AであってBではない veut dire « c'est A, et non B » : le chemin, et non la grammaire.
+! 知っている言葉を並べて何とか説明すると、相手は「よく分かりました。ありがとう」と言って歩いていった。 = J'ai aligné les mots que je connaissais pour expliquer tant bien que mal. La personne a dit « j'ai bien compris, merci » et est repartie.
+! でも、相手が知りたかったのは道であって、私の文法ではなかったのだ。 = Mais ce que la personne voulait connaître, c'était le chemin, et non ma grammaire.
 
 # m-mise | lecture_courte
 近所に、昼の二時間しか開いていないパン屋がある。もっと長く開ければ、もうかるはずだ。そう言うと、店の主人は首を振った。「作る量を増やすと、一つ一つを見る時間がなくなります。それに、夕方は子供と過ごしたいんです。」客は少し不便だが、だれも文句を言わない。このパンを食べれば、理由が分かるからだ。
@@ -237,7 +256,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - パンの値段がとても安いから = « Le pain est très bon marché » : le texte ne parle pas du prix. C'est en le mangeant qu'on comprend, このパンを食べれば.
 - 店がいつも開いているから = « Il est toujours ouvert » : il ouvre seulement deux heures à midi, 昼の二時間しか.
 - 主人に子供がいることを知らないから = « Ils ne savent pas que le patron a des enfants » : ce n'est pas dit. Ils acceptent parce que le pain est bon.
-= このパンを食べれば、理由が分かる : le pain est si bon qu'on accepte les horaires.
+> « Parce que le pain est très bon » : le texte ne le dit pas directement. ば veut dire « si » : il suffit de manger ce pain pour comprendre. La raison est donc dans son goût.
+! 客は少し不便だが、だれも文句を言わない。 = C'est un peu gênant pour les clients, mais personne ne se plaint.
+! このパンを食べれば、理由が分かるからだ。 = C'est parce que l'on comprend pourquoi en mangeant ce pain.
 
 # m-neru | lecture_courte
 寝る前にスマートフォンを見ると、眠りにくくなると言われている。画面の光のせいだと考えられてきたが、ある調査によると、原因はそれだけではないらしい。友人のメッセージや悲しいニュースを見て、心が落ち着かなくなることも大きいという。同じ画面でも、静かな音楽の動画を見た人は、比較的早く眠れたそうだ。
@@ -246,7 +267,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 画面の光は、眠りにまったく関係がない。 = « La lumière de l'écran n'a aucun effet » : 原因はそれだけではない veut dire « ce n'est pas la seule cause ». Elle compte donc aussi.
 - 音楽の動画を見ると、眠れなくなる。 = « Une vidéo de musique empêche de dormir » : ceux qui en regardaient une calme se sont endormis assez vite, 早く眠れた.
 - 友人と話すと、早く眠ることができる。 = « Parler à un ami aide à dormir » : les messages d'amis peuvent au contraire agiter, 心が落ち着かなくなる.
-= 原因はそれだけではない : le contenu compte aussi, pas seulement la lumière.
+> « Ce que l'on regarde sur l'écran joue aussi sur le sommeil » : même écran, 同じ画面でも, mais deux résultats. Un message ou une nouvelle triste agite, une musique calme aide. Le contenu compte donc aussi.
+! 友人のメッセージや悲しいニュースを見て、心が落ち着かなくなることも大きいという。 = Voir le message d'un ami ou une nouvelle triste agite l'esprit, et cela compte aussi beaucoup, dit-on.
+! 同じ画面でも、静かな音楽の動画を見た人は、比較的早く眠れたそうだ。 = Avec le même écran, ceux qui regardaient une vidéo de musique calme se sont endormis assez vite, paraît-il.
 
 # m-kouen | lecture_courte
 南公園をご利用の皆様へ
@@ -256,7 +279,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 池の周りの道を散歩する。 = « Se promener autour de l'étang » : on répare ce chemin, 池の近くには入れません.
 - 東の入り口から入って、子供を遊ばせる。 = « Entrer par l'est pour faire jouer les enfants » : l'aire de jeux est ouverte, mais l'entrée est est fermée, 閉めます.
 - 工事の車が通る道で、自転車に乗る。 = « Faire du vélo sur la route des camions » : cette entrée est fermée au public pendant les travaux.
-= テニスコートは、いつもどおり使えます : on peut jouer au tennis, en entrant par le nord ou l'ouest.
+> « Entrer par l'ouest et jouer au tennis » : il faut deux informations. いつもどおり veut dire « comme d'habitude » : le tennis reste ouvert. Et l'entrée ouest fait partie de celles que l'on peut prendre.
+! 子供の遊び場とテニスコートは、いつもどおり使えます。 = L'aire de jeux et le court de tennis sont ouverts comme d'habitude.
+! 北か西の入り口をお使いください。 = Prenez l'entrée nord ou l'entrée ouest.
 
 # m-aisatsu | lecture_courte
 引っ越してきたばかりのころ、エレベーターで会う人がだれもあいさつをしないので、冷たいマンションだと思っていた。ある朝、思い切って「おはようございます」と言ってみた。相手は驚いた顔をしたが、すぐに笑顔で返してくれた。次の日からは、向こうから声をかけてくれるようになった。みんな、だれかが始めるのを待っていただけだったのだ。
@@ -265,7 +290,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - あいさつをされるのが好きではない。 = « Ils n'aiment pas qu'on les salue » : la personne a répondu avec le sourire, 笑顔で返してくれた.
 - 引っ越してきた人には冷たい。 = « Ils sont froids avec les nouveaux » : c'était sa première idée, 冷たいマンションだと思っていた. Elle a changé.
 - 朝は忙しくて、話す時間がない。 = « Le matin, ils n'ont pas le temps de parler » : le texte ne parle pas de temps. Chacun attendait que l'autre commence.
-= だれかが始めるのを待っていただけだった : chacun attendait que l'autre commence.
+> « Il leur manquait seulement une occasion de saluer » : だけだった veut dire « c'était seulement cela ». Les gens n'étaient pas froids : personne n'osait commencer. きっかけ, « l'occasion », c'est ce premier bonjour.
+! 次の日からは、向こうから声をかけてくれるようになった。 = À partir du lendemain, ce sont les autres qui se sont mis à me parler.
+! みんな、だれかが始めるのを待っていただけだったのだ。 = Tout le monde attendait seulement que quelqu'un commence.
 
 # m-ocha | lecture_courte
 会議で新しい考えが出ないとき、うちの会社では、一度全員で立って、お茶を入れに行く。遊んでいるように見えるかもしれない。しかし、机を離れて何でもない話をしていると、「そういえば」と、さっきまで出なかった考えが急に浮かぶことが多い。考え続けることも大切だが、一度考えるのをやめることも、同じくらい大切なのだと思う。
@@ -274,7 +301,9 @@ Les kanji permis sont les 612 du site ; un autre porte sa lecture : ｛郵便|�
 - 会議が長くて、のどがかわくから = « La réunion est longue et on a soif » : le texte ne parle pas de soif. On le fait quand on n'a plus d'idées.
 - 会議を早く終わらせたいから = « Pour finir la réunion plus vite » : ils cherchent de nouvelles idées, 新しい考え, pas la fin de la réunion.
 - 立って話したほうが、よく聞こえるから = « On s'entend mieux debout » : le texte n'en parle pas. C'est parler d'autre chose qui aide.
-= 一度考えるのをやめることも、同じくらい大切 : s'arrêter fait venir les idées.
+> « Parce qu'en faisant une pause, les bonnes idées viennent plus facilement » : しかし, « mais », annonce la vraie raison. On croit qu'ils s'amusent, mais parler d'autre chose fait venir des idées.
+! しかし、机を離れて何でもない話をしていると、「そういえば」と、さっきまで出なかった考えが急に浮かぶことが多い。 = Mais quand on quitte son bureau pour parler de choses sans importance, une idée qui ne venait pas surgit souvent d'un coup : « Au fait ! »
+! 考え続けることも大切だが、一度考えるのをやめることも、同じくらい大切なのだと思う。 = Continuer à réfléchir est important, mais arrêter un moment de réfléchir l'est tout autant, je pense.
 
 # c-ryouri | lecture_moyenne
 私は一人暮らしを始めて五年になる。最初の三年間は、ほとんど料理をしなかった。仕事が忙しかったし、一人分だけ作るより、買ったほうが安いと思っていたからだ。
@@ -686,7 +715,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 塩の量は、料理の味にあまり関係がないから = « Le sel change peu le goût » : c'est l'inverse, il faut bien choisir la quantité, ちょうどいい量.
 - 作る人が、料理に慣れていないから = « La personne qui cuisine débute » : c'était le cas de 私, mais ce n'est pas la raison du livre.
 - 塩を入れすぎると、体によくないから = « Trop de sel est mauvais pour la santé » : le texte ne parle pas de santé, seulement de goût.
-= ちょうどいい量は変わる : elle dépend des légumes et des goûts de chacun.
+> « Parce que la bonne quantité de sel n'est pas toujours la même » : だから, « c'est pourquoi », relie les deux phrases. Comme la quantité change, 変わる, le livre ne peut pas donner un chiffre.
+! その日の野菜の甘さや、食べる人の好みによって、ちょうどいい量は変わるのだと分かってきた。 = J'ai compris peu à peu que la bonne quantité change selon le goût sucré des légumes du jour et les préférences de ceux qui mangent.
+! だから、本にははっきりした数字が書けないのだろう。 = C'est sans doute pour cela qu'un livre ne peut pas écrire un chiffre précis.
 
 # m-tonari | lecture_courte
 （会社で、机の上に置いてあったメモ）
@@ -698,7 +729,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 森さんに、すぐ電話をかける。 = « Appeler Mori tout de suite » : il faut d'abord lire le catalogue, 読み終わったら. たら veut dire « une fois que ».
 - 明日、森さんに会いに行く。 = « Aller voir Mori demain » : ce rendez-vous est annulé, 一度取り消して.
 - カタログを、林さんに返す。 = « Rendre le catalogue à Hayashi » : Hayashi l'a mis dans le tiroir de Kimura, pour que Kimura le lise.
-= 読み終わったら… 電話をしてください : la lecture d'abord, l'appel ensuite.
+> « Lire le catalogue » : まず demande la première chose à faire. L'ordre est dans てから et たら : Kimura lit le catalogue, puis appelle Mori, et ils choisissent ensuite une date.
+! 木村さんがこのカタログを見てから、日にちを決め直したいとのことです。 = Mori voudrait fixer une nouvelle date une fois que Kimura aura vu ce catalogue.
+! 読み終わったら、森さんに電話をしてください。 = Quand tu auras fini de le lire, téléphone à Mori.
 
 # m-michi | lecture_courte
 知らない町で道に迷うと、多くの人はすぐに携帯電話の地図を見る。私もそうだった。ところが、先月の旅行中に電池が切れてしまい、しかたなく、店の人や学生に道を聞きながら歩いた。遠回りもしたが、おいしいパン屋を教えてもらったり、途中まで一緒に歩いてもらったりした。
@@ -708,7 +741,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 電池が切れないように、気をつける。 = « Faire attention à la batterie » : 私 veut au contraire laisser son téléphone dans son sac, わざと.
 - 有名な場所を、できるだけたくさん回る。 = « Voir beaucoup d'endroits célèbres » : ses meilleurs souvenirs sont les gens, 有名な場所よりも.
 - 前に会った人たちに、もう一度会いに行く。 = « Revoir les gens rencontrés » : 私 pense à leur visage, mais ne parle pas d'aller les revoir.
-= わざと電話をかばんに入れておく : il laissera exprès son téléphone de côté.
+> « Marcher sans regarder la carte, en demandant son chemin aux gens » : わざと veut dire « exprès ». Ranger son téléphone oblige à parler aux gens, et c'est d'eux que 私 garde le meilleur souvenir.
+! 旅行から帰って思い出すのは、有名な場所よりも、道を教えてくれた人たちの顔だ。 = De retour de voyage, ce qui me revient, plus que les lieux célèbres, c'est le visage des gens qui m'ont montré le chemin.
+! 次の旅行では、わざと電話をかばんに入れておくつもりだ。 = Au prochain voyage, je compte laisser exprès mon téléphone dans mon sac.
 
 # m-kodomo | lecture_courte
 子供が「どうして空は青いの」と聞いてきたら、すぐに答えを教えない方がいい、と話す先生がいる。答えを聞けば、子供はそこで満足してしまう。それよりも、「どうしてだと思う？」と聞き返してみる。すると、子供は「海の色がうつったから」などと、自分で考え始める。その答えが間違っていても、直さなくていいそうだ。大切なのは、正しく知ることよりも、自分の頭で考える楽しさを知ることなのだという。
@@ -717,7 +752,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 子供の質問には、すぐに正しい答えを教えるといい。 = « Il faut donner vite la bonne réponse » : l'enfant s'arrêterait de chercher, そこで満足してしまう.
 - 子供が間違えたら、すぐに直すといい。 = « Il faut vite corriger ses erreurs » : ce n'est pas nécessaire, 直さなくていい.
 - 答えられない質問には、答えなくてもいい。 = « On peut ne pas répondre aux questions trop dures » : le professeur ne parle pas de questions trop dures. Il dit de demander « et toi, qu'en penses-tu ? ».
-= 自分の頭で考える楽しさ : renvoyer la question fait réfléchir l'enfant.
+> « Renvoyer la question, pour que l'enfant réfléchisse sans aide » : それよりも, « plutôt que cela », annonce le conseil. 聞き返す veut dire « demander à son tour » : c'est 質問を返す dans la réponse.
+! それよりも、「どうしてだと思う？」と聞き返してみる。 = Plutôt que cela, on lui demande à son tour : « Et toi, pourquoi, à ton avis ? »
+! 大切なのは、正しく知ることよりも、自分の頭で考える楽しさを知ることなのだという。 = L'important, dit-il, est moins de savoir juste que de découvrir le plaisir de réfléchir par soi-même.
 
 # m-tegami2 | lecture_courte
 図書館をご利用の皆様へ
@@ -729,7 +766,8 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - テープではってから、返す。 = « Le réparer au ruban adhésif, puis le rendre » : cela abîme encore plus le livre, かえって本が傷んでしまいます.
 - 特別な紙を買って、自分で直す。 = « Acheter un papier spécial et le réparer » : c'est la bibliothèque qui a ce papier. On ne répare pas soi-même, 自分で直さないで.
 - 同じ本を買って、図書館に渡す。 = « Acheter le même livre » : l'avis ne le demande pas. Il faut l'apporter comme il est, そのまま.
-= 自分で直さないで、そのまま受付に : l'apporter tel quel.
+> « Ne rien faire et l'apporter à l'accueil » : そのまま veut dire « tel quel ». La réponse dit la même chose avec 何もしないで, « sans rien faire ». Réparer chez soi abîme encore plus le livre.
+! もし、本を破ったり、ぬらしたりしてしまったときは、自分で直さないで、そのまま受付に持って来てください。 = Si vous avez déchiré ou mouillé un livre, ne le réparez pas vous-même : apportez-le tel quel à l'accueil.
 
 # m-neko | lecture_courte
 家の近くの道に、「猫がいます。ゆっくり走ってください」と書かれた手作りの看板がある。町には「スピードを落とせ」という看板もたくさんあるが、私はそちらを見ても、あまり気にしていなかった。ところが、猫の看板の前では、自然にブレーキを踏んでしまう。どこかから小さな猫が飛び出してくる様子が、頭に浮かぶからだ。
@@ -739,7 +777,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - その道で、猫をよく見かけるから = « Il voit souvent des chats sur cette route » : il les imagine seulement, 頭に浮かぶ.
 - 看板に、強い言葉で書かれているから = « Le panneau est écrit avec des mots forts » : c'est l'autre, スピードを落とせ, qui donne un ordre. Il n'y fait pas attention.
 - 手作りの看板が、珍しくて見たいから = « Il veut voir ce panneau fait à la main » : il freine en pensant à un chat qui sort, pas pour regarder le panneau.
-= 猫が飛び出してくる様子が、頭に浮かぶ : on obéit mieux quand on voit la raison.
+> « Parce que 私 imagine le chat en train de sortir » : からだ donne la raison. 頭に浮かぶ, « venir à l'esprit », veut dire la même chose que 想像する, « imaginer », dans la réponse.
+! ところが、猫の看板の前では、自然にブレーキを踏んでしまう。 = Pourtant, devant le panneau du chat, je freine sans même y penser.
+! どこかから小さな猫が飛び出してくる様子が、頭に浮かぶからだ。 = C'est parce que l'image d'un petit chat qui surgit de quelque part me vient à l'esprit.
 
 # m-bento | lecture_courte
 高校生の息子に、三年間、毎朝お弁当を作った。息子は無口で、「おいしかった」と言ったことは一度もない。空になった弁当箱が台所に置いてあるだけだ。正直に言うと、やめたいと思った日もある。
@@ -749,7 +789,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 息子が毎日、空にした弁当箱 = « La boîte vide de chaque jour » : cela, 私 l'avait tous les jours. Ce jour-là, il y avait autre chose dedans.
 - 息子が、三年間に書いたたくさんの手紙 = « Beaucoup de lettres écrites en trois ans » : il y a un seul petit papier, 小さな紙が一枚.
 - 息子が、初めて作ってくれた弁当 = « Le premier repas fait par son fils » : la boîte était lavée, avec seulement le mot dedans.
-= 「全部おいしかった」 : ces quelques mots répondent à trois ans de repas.
+> « Le mot de remerciement écrit par le fils » : 短い言葉, « ces quelques mots », renvoie au petit papier. En trois ans, le fils n'avait jamais dit que c'était bon. Ce mot répond pour toutes les fois.
+! 息子は無口で、「おいしかった」と言ったことは一度もない。 = Mon fils parle peu, et n'a jamais dit une seule fois « c'était bon ».
+! 「全部おいしかった」。短い言葉だが、三年分の返事をもらった気がした。 = « Tout était bon. » Quelques mots seulement, mais j'ai eu l'impression de recevoir trois ans de réponses.
 
 # m-kaidan | lecture_courte
 東中山駅をご利用のお客様へ
@@ -760,7 +802,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 三月の間は、ずっと北口を使うことができない。 = « La sortie nord est fermée tout le mois de mars » : c'est l'ascenseur qui est fermé, et seulement jusqu'au 20.
 - 工事の間、階段を使ってはいけない。 = « Il est interdit de prendre l'escalier » : on peut le prendre. L'avis aide ceux pour qui c'est difficile.
 - 車いすを借りたい人は、南口へ行かなければならない。 = « Pour un fauteuil roulant, il faut aller au sud » : on peut demander à l'employé du nord, 北口の駅員に声をかけて.
-= 三月十日の午前中だけは、南口も止まります : ce matin-là, aucun ascenseur ne marche.
+> « Le matin du 10 mars, aucun des deux ascenseurs ne marche » : il faut réunir deux informations. Le nord est arrêté du 1er au 20 mars. Le sud l'est aussi ce matin-là : も veut dire « aussi ».
+! 三月一日から三月二十日まで、北口のエレベーターの工事を行います。 = Du 1er au 20 mars, nous faisons des travaux sur l'ascenseur de la sortie nord.
+! 三月十日の午前中だけは、南口のエレベーターも点検のため止まります。 = Le matin du 10 mars seulement, l'ascenseur de la sortie sud s'arrête aussi, pour un contrôle.
 
 # m-kutsushita | lecture_courte
 私の祖父は、出かける前に必ず靴をみがく。もう仕事をしていないし、行き先はたいてい近所のスーパーだ。「だれも見ていないのに」と私が言うと、祖父は笑って、「見ている人が一人いるよ」と答えた。だれのことかと思ったら、「自分だよ。きれいな靴をはくと、歩き方まで変わる」と言う。
@@ -770,7 +814,8 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 近所の人に、ほめられたいから = « Pour que les voisins le félicitent » : il sait que personne ne regarde. La personne qui regarde, c'est lui, 自分だよ.
 - 仕事のときの習慣を、やめられないから = « Il garde une habitude de son travail » : il ne travaille plus, mais il ne donne pas cette raison.
 - 孫に、いいところを見せたいから = « Pour montrer le bon exemple à 私 » : il parle de lui-même, pas de sa famille.
-= 見ている人は「自分だよ」 : il le fait pour lui, et sa démarche change.
+> « Parce que cela lui fait du bien » : la personne qui regarde, c'est lui-même, 自分. まで veut dire ici « même » : avec des chaussures propres, même sa façon de marcher change. Il le fait donc pour se sentir bien.
+! 「自分だよ。きれいな靴をはくと、歩き方まで変わる」 = « C'est moi. Quand je porte des chaussures propres, même ma façon de marcher change. »
 
 # m-reizouko | lecture_courte
 （インターネットの買い物のページで）
@@ -781,7 +826,8 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 冷蔵庫が大きすぎて、置けないこと = « Le frigo est trop grand » : la taille était mesurée, 大きさは測りました. C'est le côté de la porte qui gêne.
 - 夜、音がうるさくて眠れないこと = « Il fait du bruit la nuit » : il est silencieux, 音も静かで.
 - 色が、部屋に合わないこと = « La couleur ne va pas » : elle plaît, 白くて、部屋が明るくなりました.
-= 開けるたびに体を横にしなければ : la porte ne s'ouvre que vers la droite.
+> « Le côté où s'ouvre la porte ne va pas avec la cuisine » : ただ, « seulement », arrive après les compliments et annonce le problème. しか avec une négation veut dire « seulement » : la porte ne s'ouvre qu'à droite.
+! ただ、ドアが右にしか開かないので、うちの台所では、開けるたびに体を横にしなければなりません。 = Seulement, la porte ne s'ouvre qu'à droite, alors dans ma cuisine, je dois me mettre de côté chaque fois que je l'ouvre.
 
 # m-ame | lecture_courte
 雨の日が好きだと言うと、変わっていると言われる。服はぬれるし、電車は込むし、いいことは何もない、と友人は言う。確かにそのとおりだ。でも、雨の日には、いつもの喫茶店に人が少ない。窓の外で、かさが花のように動いていくのを、一人でゆっくり眺めることができる。晴れた日には、どこかへ行かなければもったいないような気がして、落ち着かない。雨の日だけは、何もしなくてもいいと言われているような気がするのだ。
@@ -790,7 +836,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - きれいなかさを、使うことができるから = « Pour utiliser un beau parapluie » : 私 regarde passer les parapluies des autres, par la fenêtre.
 - 友人と、喫茶店で話すことができるから = « Pour parler avec un ami au café » : 私 y est seul, 一人でゆっくり. L'ami, lui, n'aime pas la pluie.
 - 電車に乗って、出かけなくてもいいから = « Pour ne pas prendre le train » : le train plein est une plainte de l'ami. 私 sort quand même, au café.
-= 雨の日だけは、何もしなくてもいい : la pluie lui permet de se reposer sans remords.
+> « Parce qu'on peut se détendre sans rien faire » : 私 compare deux jours. Quand il fait beau, on se sent obligé de sortir. だけは montre que seule la pluie donne le droit de ne rien faire.
+! 晴れた日には、どこかへ行かなければもったいないような気がして、落ち着かない。 = Les jours de beau temps, j'ai l'impression que c'est du gâchis de ne pas sortir, et je ne suis pas tranquille.
+! 雨の日だけは、何もしなくてもいいと言われているような気がするのだ。 = Les jours de pluie seulement, j'ai l'impression qu'on me dit que je peux ne rien faire.
 
 # m-hisho | lecture_courte
 山下先生
@@ -803,7 +851,8 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - レポートの締め切りを、延ばしてほしい。 = « Repousser la date du devoir » : elle aura fini mercredi, avant la date limite de vendredi.
 - レポートに役に立つ本を、教えてほしい。 = « Lui conseiller des livres » : c'est déjà fait, et elle remercie, 教えていただいた本を読んで.
 - 水曜日に、相談に乗ってほしい。 = « Avoir un rendez-vous mercredi » : mercredi, elle aura fini d'écrire. Elle enverra son texte par mail.
-= その前に一度、書いたものを見ていただく : relire le devoir avant vendredi.
+> « Lire le devoir avant qu'il soit rendu » : できないでしょうか est une façon très polie de demander. その前に, « avant cela », renvoie à la date limite de vendredi. 書いたもの, « ce que j'ai écrit », c'est le devoir.
+! 来週の金曜日が締め切りですが、その前に一度、書いたものを見ていただくことはできないでしょうか。 = La date limite est vendredi prochain, mais pourriez-vous regarder une fois ce que j'ai écrit avant cela ?
 
 # m-taimu | lecture_courte
 ある町の小学校では、昼休みに「一人で過ごす部屋」を開いている。本を読んでも、絵をかいても、ただ座っていてもいい。決まりは一つだけで、話をしないことだ。
@@ -813,7 +862,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 友達のいない子だけが、使っている。 = « Seuls les enfants sans amis y vont » : c'est ce que craignaient des professeurs. しかし実際には annonce le contraire.
 - 友達と静かに話すことができる。 = « On peut y parler doucement avec un ami » : la seule règle est de ne pas parler, 話をしないこと.
 - 本を読むために、作られた部屋である。 = « C'est une salle faite pour lire » : on peut aussi dessiner, ou ne rien faire, ただ座っていてもいい.
-= いつもは走り回っている子もよく来る : même les enfants très entourés aiment être seuls parfois.
+> « Des enfants qui ont beaucoup d'amis y vont aussi » : しかし実際には, « mais en réalité », corrige la crainte des professeurs. 子も, « ces enfants aussi » : ceux qui courent dans la cour viennent souvent.
+! しかし実際には、いつもは校庭で走り回っている子もよく来るという。 = Mais en réalité, même les enfants qui d'habitude courent dans la cour viennent souvent, dit-on.
+! 友達と遊ぶ時間と同じように、一人の時間も必要なのだ。 = Comme le temps de jeu avec les amis, le temps passé seul est nécessaire aussi.
 
 # m-tokei2 | lecture_courte
 駅の時計は、昔から大切なものだった。携帯電話がない時代、人は駅の時計を見て、電車の時間を確かめた。しかし最近、小さな駅では、時計をなくす動きが進んでいる。直したり、時間を合わせたりするのにお金がかかるからだ。鉄道会社は、「ほとんどのお客様が電話をお持ちなので、問題はない」と説明する。
@@ -823,7 +874,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - みんなが電話を持っているので、時計はもう必要ない。 = « Tout le monde a un téléphone, donc l'horloge est inutile » : c'est l'avis de la compagnie, 問題はないと説明する.
 - お金がかかるので、時計をなくすのはしかたがない。 = « Elle coûte cher, donc on doit la supprimer » : c'est la raison de la compagnie. L'auteur dit だが, « mais ».
 - 駅の時計は、もっと大きくしたほうがいい。 = « Il faut des horloges plus grandes » : le texte ne parle pas de la taille.
-= 少し早いのではないか : façon douce de dire qu'il ne faut pas se presser.
+> « Certains ont besoin de l'horloge, donc mieux vaut ne pas se presser de l'enlever » : だが, « mais », puis 私は annoncent l'avis de l'auteur. のではないかと思う est une façon douce de dire « je pense que ».
+! だが、利用する人の三割は六十五歳以上だという駅もある。 = Mais il y a aussi des gares où trois usagers sur dix ont soixante-cinq ans ou plus.
+! 私は、便利になる人だけを見て決めるのは、少し早いのではないかと思う。 = Je pense qu'il est un peu tôt pour décider en ne regardant que les gens pour qui c'est pratique.
 
 # m-sentaku | lecture_courte
 さくらマンションにお住まいの皆様
@@ -835,7 +888,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 音を小さくして、部屋で洗濯する。 = « Laver chez soi en faisant moins de bruit » : même faible, le bruit résonne à l'étage du dessous, 大きく響く.
 - 下の部屋の人に、先に話しておく。 = « Prévenir la personne du dessous » : l'avis ne le propose pas. Il demande de ne pas laver après dix heures.
 - 管理人に、洗濯室のお金を払う。 = « Payer la salle de lavage au gardien » : elle est gratuite, 無料で使えます.
-= 一階の洗濯室… 二十四時間、無料 : elle est ouverte à toute heure.
+> « Aller à la salle de lavage du rez-de-chaussée » : onze heures du soir tombe dans les heures interdites chez soi. どうしても, « absolument », vise ceux qui n'ont pas le choix : pour eux, il y a cette salle.
+! 夜十時から朝七時までは、洗濯機や掃除機を使わないようにお願いします。 = De dix heures du soir à sept heures du matin, merci de ne pas utiliser la machine à laver ni l'aspirateur.
+! お仕事などで、どうしてもその時間にしか使えない方は、一階の洗濯室をご利用ください。 = Si, à cause du travail par exemple, vous ne pouvez vraiment laver qu'à ces heures-là, utilisez la salle de lavage du rez-de-chaussée.
 
 # m-hana | lecture_courte
 花屋で働き始めて、驚いたことがある。花を買いに来る人は、花が好きな人ばかりだと思っていた。だが、実際は、「何を選べばいいか分からない」と困った顔で入ってくる人のほうが多い。妻とけんかした人、病気の友人に会いに行く人、初めてデートをする人。
@@ -845,7 +900,8 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 客の好きな花の名前 = « Le nom des fleurs préférées du client » : 私 parle de la personne d'abord, 花の名前より先に.
 - 花を買うための予算 = « L'argent que le client veut dépenser » : le texte n'en parle pas. La question est « c'est pour qui ? ».
 - 花を買いに来た日にち = « La date d'achat des fleurs » : 私 ne la demande pas. La question est どんな方に, « à quelle personne ».
-= 「どんな方にあげるんですか」 : en parlant de la personne, on trouve la fleur.
+> « La personne qui va recevoir les fleurs » : より先に veut dire « avant ». La première question porte sur どんな方, « quelle personne ». Dans la réponse, 相手 est cette personne, celle à qui l'on offre.
+! 私は花の名前より先に、「どんな方にあげるんですか」と聞くようにしている。 = Avant le nom des fleurs, je demande toujours : « À qui les offrez-vous ? »
 
 # m-kekkon | lecture_courte
 田中さん、高橋さんへ
@@ -857,7 +913,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - アルバムの写真を選んで、番号を知らせる。 = « Choisir les photos de l'album » : pour cela, rien ne presse, こちらは急がないので.
 - パスワードを、新しい数字に変える。 = « Changer le mot de passe » : c'est la date du mariage. Personne ne demande de le changer.
 - 写真を二百枚、メールで送ってもらう。 = « Recevoir les 200 photos par mail » : elles sont trop lourdes, donc il faut passer par la page, メールではなく.
-= ページは来月の終わりに消えてしまう : après, on ne pourra plus télécharger les photos.
+> « Enregistrer les photos que l'on aime sur son ordinateur » : それまでに, « avant ce moment-là », renvoie à la fin du mois prochain. Après, la page disparaît. Pour l'album, rien ne presse.
+! ページは来月の終わりに消えてしまうので、好きな写真は、それまでに自分のパソコンに入れておいてください。 = La page disparaît à la fin du mois prochain, alors d'ici là, mettez les photos que vous aimez sur votre ordinateur.
+! こちらは急がないので、ゆっくりで大丈夫です。 = Pour cela, rien ne presse, prenez votre temps.
 
 # m-taiyou | lecture_courte
 「忙しい」という言葉を、私は一週間使わないことにした。使いそうになったら、別の言い方をする。「今、本を書いています」「子供の靴を探しています」というように。
@@ -867,7 +925,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 仕事が減って、時間ができた。 = « Moins de travail et plus de temps » : c'est son impression qui a changé, 忙しいと感じなくなった, pas son travail.
 - 相手に、心配してもらえるようになった。 = « On s'inquiète pour l'auteur » : 大変ですね est ce qu'on répondait avant, quand il disait 忙しい.
 - 自分のことを、話さなくなった。 = « L'auteur ne parle plus de soi » : c'est l'inverse, il dit ce qu'il est en train de faire.
-= 何をしているのかを話すと… 次の会話が始まる : dire ce qu'on fait relance l'échange.
+> « Les conversations durent plus longtemps » : ところが, « au contraire », oppose deux cas. Avec 忙しい, l'échange s'arrête. Quand on dit ce qu'on fait, l'autre pose une question. 続く dit la même chose.
+! やってみて分かったのは、「忙しい」と言うと、話がそこで終わってしまうということだ。 = En essayant, j'ai compris que quand on dit « je suis occupé », la conversation s'arrête là.
+! ところが、何をしているのかを話すと、「どんな本ですか」と、次の会話が始まる。 = Au contraire, quand on dit ce qu'on est en train de faire, la suite vient : « C'est quel genre de livre ? »
 
 # m-suika | lecture_courte
 四角いすいかを見たことがあるだろうか。四角い箱の中で育てると、箱の形に合わせて大きくなるのだ。もともとは、冷蔵庫に入れやすいように、また、転がらないように考えられた。ところが、作るのに手間がかかるため、値段は普通のすいかの何倍もする。しかも、十分に甘くなる前に取るので、食べてもおいしくない。
@@ -877,7 +937,8 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 冷蔵庫に入れて、冷やすため = « Pour la mettre au frigo » : c'était l'idée du début, もともとは. 今では annonce ce qui se fait aujourd'hui.
 - 甘くて、おいしいすいかを食べるため = « Pour manger une pastèque bien sucrée » : on la cueille trop tôt, et elle n'est pas bonne, おいしくない.
 - 転がらないように、安全に運ぶため = « Pour la transporter sans qu'elle roule » : c'était aussi une idée du début, 転がらないように.
-= 食べ物としてではなく、店の入り口に飾るため : elle sert de décoration.
+> « Pour décorer le magasin » : la question demande 今, « aujourd'hui ». もともとは annonce l'idée du début, et 今では ce qui se fait maintenant. AではなくB veut dire « non pas A, mais B ».
+! 今では、食べ物としてではなく、店の入り口に飾るために買われているという。 = Aujourd'hui, on l'achète, dit-on, non pour la manger, mais pour décorer l'entrée des magasins.
 
 # m-untenshu | lecture_courte
 毎朝乗るバスに、必ず「お待たせしました」と言う運転手がいる。遅れていない日でも言うので、不思議に思って、降りるときに聞いてみた。すると、「お客さんは、時間より早く来て待っているでしょう。寒い日も、暑い日も。だから、時間どおりでも、待たせているんですよ」という答えが返ってきた。
@@ -887,7 +948,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - バスが、いつも時間に遅れるから = « Le bus est toujours en retard » : il le dit même quand il est à l'heure, 遅れていない日でも.
 - 会社の規則で、決められているから = « C'est la règle de l'entreprise » : il explique sa propre idée : les clients arrivent en avance.
 - 客が、待たされたと怒っているから = « Les clients sont en colère » : personne ne se plaint. Il pense à ceux qui attendent dans le froid ou la chaleur.
-= 時間どおりでも、待たせている : les passagers arrivent en avance, qu'il fasse chaud ou froid.
+> « Parce que les clients attendent avant que le bus arrive » : でも veut dire ici « même » : même à l'heure, il fait attendre. Les clients viennent en avance, donc il y a toujours une attente.
+! お客さんは、時間より早く来て待っているでしょう。寒い日も、暑い日も。 = Les clients viennent en avance et attendent, n'est-ce pas ? Les jours de froid comme les jours de chaleur.
+! だから、時間どおりでも、待たせているんですよ = Alors même à l'heure, je les fais attendre.
 
 # m-hikkoshi2 | lecture_courte
 アパートの部屋、ゆずります
@@ -900,7 +963,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 机 = « Un bureau » : Mike le donne si on veut, 必要なら無料であげます.
 - 洗濯機 = « Une machine à laver » : Mike la donne aussi, avec le bureau et le lit.
 - ベッド = « Un lit » : Mike le donne aussi. Seul le frigo est promis à un ami, 冷蔵庫だけは.
-= 冷蔵庫だけは… ありません : il l'a promis à un ami.
+> « Un réfrigérateur » : だけは, « seulement », sépare le frigo du reste. Mike donne le bureau, le lit et la machine à laver. Le frigo est promis à quelqu'un d'autre, donc il faudra l'acheter.
+! 机、ベッド、洗濯機は、必要なら無料であげます。 = Le bureau, le lit et la machine à laver, je les donne si vous en avez besoin.
+! 冷蔵庫だけは、友人にあげる約束をしているので、ありません。 = Seul le réfrigérateur ne sera pas là, car je l'ai promis à un ami.
 
 # m-warau | lecture_courte
 写真をとるとき、「笑って」と言われると、かえって顔が固くなる。写真家の友人にその話をすると、「プロは笑ってとは言わないよ」と教えてくれた。彼は、カメラを持ったまま、相手の好きな食べ物や、子供のころの遊びの話をする。相手が思い出しながら話しているうちに、いい顔が出てくるのだそうだ。
@@ -910,7 +975,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 相手に、笑ってくださいと頼む。 = « Demander de sourire » : un professionnel ne le dit pas, 笑ってとは言わない. Le visage devient raide.
 - 相手の顔が固くなるのを待つ。 = « Attendre que le visage devienne raide » : c'est le sourire qu'il attend, 出てくるのを待つ.
 - 相手に気づかれないように、カメラを隠す。 = « Cacher l'appareil » : il le garde à la main, カメラを持ったまま.
-= 話しているうちに、いい顔が出てくる : en parlant de souvenirs, on sourit sans y penser.
+> « Il fait parler la personne de choses agréables » : うちに veut dire « pendant que ». Il pose des questions sur un plat ou un jeu d'enfance. En y repensant, la personne sourit d'elle-même.
+! 彼は、カメラを持ったまま、相手の好きな食べ物や、子供のころの遊びの話をする。 = L'appareil à la main, il parle des plats que la personne aime ou de ses jeux d'enfant.
+! 相手が思い出しながら話しているうちに、いい顔が出てくるのだそうだ。 = Pendant qu'elle parle en se souvenant, une belle expression apparaît, dit-il.
 
 # m-kenkou | lecture_courte
 健康のために一日一万歩歩こう、とよく言われる。しかし、この数字には、実は、はっきりした理由がなかったそうだ。昔、ある会社が歩く数を数える機械を売り出すとき、覚えやすい数として使ったのが始まりだという。
@@ -920,7 +987,8 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 健康のためには、毎日必ず一万歩歩いたほうがいい。 = « Il faut faire dix mille pas chaque jour » : ce nombre n'a pas de vraie raison, はっきりした理由がなかった.
 - お年寄りは、七千歩より多く歩かないほうがいい。 = « Les personnes âgées ne doivent pas dépasser sept mille pas » : cela suffit, mais marcher plus n'est pas mauvais, 悪いわけではない.
 - 歩いた数を数える機械は、使わないほうがいい。 = « Mieux vaut ne pas utiliser d'appareil » : l'appareil explique seulement d'où vient le nombre.
-= やめてしまうのは、もったいない : même sans atteindre dix mille pas, il faut continuer.
+> « Même sans atteindre dix mille pas, mieux vaut continuer à marcher » : ただ, « seulement », annonce le message. もったいない veut dire « ce serait dommage » : dommage d'arrêter. Il faut donc continuer.
+! ただ、一万歩に届かないからといって、がっかりしてやめてしまうのは、もったいない。 = Seulement, ce serait dommage de se décourager et d'arrêter sous prétexte qu'on n'atteint pas dix mille pas.
 
 # m-enpitsu | lecture_courte
 仕事で失敗した日、私は机の中の短いえんぴつを見る。新人のころ、先輩がくれたものだ。私が書類を間違えて落ち込んでいると、先輩は長いえんぴつと短いえんぴつを並べて、こう言った。「短いほうが、よく働いたえんぴつだよ。間違えたのは、それだけ書いたからだ」。
@@ -930,7 +998,8 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 短いえんぴつは、早く捨てたほうがいい。 = « Un crayon court est à jeter » : c'est l'inverse, il a bien travaillé, よく働いたえんぴつ.
 - 間違えないように、ゆっくり書いたほうがいい。 = « Écris lentement pour ne pas te tromper » : il ne critique pas l'erreur. Elle montre qu'on a beaucoup écrit.
 - 長く働けば、だれでも間違えなくなる。 = « Avec le temps, on ne se trompe plus » : il ne dit pas cela. Il dit que plus on écrit, plus on peut se tromper.
-= 間違えたのは、それだけ書いたからだ : l'erreur prouve qu'on a travaillé.
+> « Quand on travaille beaucoup, il arrive de se tromper » : それだけ veut dire « autant que cela ». Le crayon est court parce qu'il a beaucoup servi. L'erreur vient aussi de là : 私 a beaucoup écrit.
+! 「短いほうが、よく働いたえんぴつだよ。間違えたのは、それだけ書いたからだ」 = « Le plus court, c'est le crayon qui a bien travaillé. Si tu as fait une erreur, c'est que tu as écrit beaucoup. »
 
 # m-furoshiki | lecture_courte
 ふろしきは、物を包むための四角い布である。昔の人は、これで何でも運んだ。箱でも、丸いびんでも、包み方を変えれば、どんな形の物にも合う。使わないときは、小さくたたんで、かばんに入れておける。
@@ -940,7 +1009,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 何でも一人で運ぶことができる人 = « Une personne qui porte tout toute seule » : le tissu porte tout, mais l'auteur pense à sa forme, qui change.
 - 付き合う相手を、よく選ぶ人 = « Une personne qui choisit bien ses amis » : c'est le sac qui choisit, かばんは、入れる物を選ぶ.
 - いつも荷物が少ない人 = « Une personne qui a peu de bagages » : le tissu prend peu de place, mais l'image parle des relations avec les gens.
-= 物のほうに自分を合わせる : comme le tissu, s'adapter à l'autre.
+> « Une personne qui sait s'adapter à l'autre » : しかし oppose les deux objets. Le sac choisit ce qu'il prend, le tissu prend la forme de l'objet. に合わせる, « s'adapter à », est aussi dans la réponse.
+! かばんは、入れる物を選ぶ。 = Le sac choisit ce qu'on y met.
+! しかし、ふろしきは、物のほうに自分を合わせる。 = Mais le furoshiki, lui, s'adapte à l'objet.
 
 # m-koukoku | lecture_courte
 日本語で話す会　参加者募集
@@ -951,7 +1022,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 申し込みをしないで、二百円持って行く。 = « Venir sans s'inscrire, avec 200 yens » : c'est la règle des autres jeudis. ただし annonce l'exception.
 - 前の日までに電話をして、材料を買って行く。 = « Appeler la veille et acheter les ingrédients » : appeler, oui, mais les organisateurs s'occupent des ingrédients, 用意します.
 - 市民センターへ行って、五百円払って申し込む。 = « S'inscrire sur place en payant 500 yens » : on s'inscrit par téléphone, avant ce jour-là, 前の日までに電話で.
-= この日だけは、前の日までに電話で : on cuisine, il faut donc s'inscrire.
+> « Téléphoner la veille au plus tard, et payer 500 yens ce jour-là » : ただし, « toutefois », annonce l'exception. Le premier jeudi, il faut s'inscrire, et le prix change aussi : も veut dire « aussi ».
+! ただし、第一木曜日は、料理を作りながら話します。 = Toutefois, le premier jeudi, on parle en faisant la cuisine.
+! この日だけは、前の日までに電話で申し込んでください。料金も五百円になります。 = Pour ce jour-là seulement, inscrivez-vous par téléphone la veille au plus tard. Le prix passe aussi à 500 yens.
 
 # m-sakana | lecture_courte
 水族館で、大きな魚と小さな魚が、同じ水そうの中で泳いでいることがある。なぜ、小さな魚は食べられないのだろう。係の人によると、大きな魚には、毎日、十分にえさをあげているのだそうだ。おなかがいっぱいなら、無理に追いかけることはない。それでも、新しい魚を入れた日は、よく見ておく必要がある。知らない魚が来ると、落ち着かなくなって、かみつくことがあるからだという。
@@ -961,7 +1034,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 大きな魚が、小さな魚に慣れているから = « Les grands sont habitués aux petits » : ce n'est pas la raison donnée. Ils n'ont pas faim, おなかがいっぱい.
 - 小さな魚が、上手に逃げるから = « Les petits savent bien s'échapper » : les grands ne les poursuivent même pas, 追いかけることはない.
 - 係の人が、いつもそばで見ているから = « Quelqu'un les surveille toujours » : on surveille surtout le jour où un nouveau poisson arrive, 新しい魚を入れた日.
-= 毎日、十分にえさをあげている : le ventre plein, les grands ne chassent pas.
+> « Parce que les grands poissons n'ont pas faim » : なら veut dire « si ». Le ventre plein, ils n'ont pas de raison de chasser. おなかをすかせていない, « ne pas avoir faim », dit la même chose que おなかがいっぱい.
+! 大きな魚には、毎日、十分にえさをあげているのだそうだ。 = On donne chaque jour assez à manger aux grands poissons, paraît-il.
+! おなかがいっぱいなら、無理に追いかけることはない。 = S'ils ont le ventre plein, ils n'ont pas besoin de poursuivre les autres.
 
 # m-kaisha | lecture_courte
 社員の皆さんへ
@@ -973,7 +1048,8 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 課長に相談して、約束をやめる。 = « Demander au chef et annuler » : on parle au chef quand le travail n'est pas fini. Pour un client, on a le droit de rester.
 - 六時に電気が消えたら、自分でつける。 = « Rallumer soi-même à six heures » : c'est le service 総務課 qui règle la lumière, 電気がつくようにします.
 - 約束を、必ずほかの日に変える。 = « Changer le jour du rendez-vous » : ce n'est pas obligé. Il suffit de prévenir la veille, 前の日までに.
-= 前の日までに、総務課に連絡 : la lumière restera allumée dans cette salle.
+> « Prévenir le service 総務課 mardi au plus tard » : どうしても六時を過ぎる, « dépasser forcément six heures », est bien ce cas. Le rendez-vous est un mercredi, donc 前の日, « la veille », est le mardi.
+! お客様との約束などで、どうしても六時を過ぎるときは、前の日までに、総務課に連絡してください。 = Si vous devez absolument dépasser six heures, par exemple pour un rendez-vous avec un client, prévenez le service 総務課 la veille au plus tard.
 
 # m-jisho | lecture_courte
 紙の辞書を使う人は、ずいぶん少なくなった。電子辞書や携帯電話なら、言葉を入れるだけで、すぐに意味が分かる。急いでいるときは、私もそうする。
@@ -983,7 +1059,9 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - 調べたい言葉が、すぐに見つかること = « On trouve vite le mot cherché » : c'est l'avantage du dictionnaire électronique, すぐに意味が分かる.
 - 言葉の意味が、くわしく書いてあること = « Le sens est expliqué en détail » : le texte ne compare pas les explications.
 - 電池がなくても、使うことができること = « Il marche sans pile » : le texte n'en parle pas. L'auteur aime trouver des mots par hasard.
-= 隣に、知らない言葉が並んでいる : on tombe sur des mots qu'on ne cherchait pas.
+> « On y rencontre d'autres mots que celui qu'on cherche » : それでも, « malgré tout », annonce l'avantage du papier. Le mot d'à côté est inconnu, on le lit, et c'est ainsi que 私 a appris beaucoup de mots.
+! 調べたい言葉の隣に、知らない言葉が並んでいるからだ。 = C'est parce qu'à côté du mot que je cherche, il y a des mots que je ne connais pas.
+! 私の知っている言葉の多くは、そうやって覚えたものだ。 = Beaucoup des mots que je connais, je les ai appris de cette façon.
 
 # m-yuki | lecture_courte
 雪の多い町に引っ越して、最初の冬のことだ。朝起きると、家の前の雪がきれいに片付けられていた。だれがしてくれたのか分からず、隣の人にお礼を言いに行くと、「私じゃないよ。早く起きた人がやるんだ」と言う。この町では、だれの家の前かは考えないで、早く起きた人が、通り道の雪を全部片付けるのだそうだ。
@@ -993,7 +1071,8 @@ D　おひとり様｜食事なし。一人で泊まる方だけのプランで�
 - それぞれが、自分の家の前だけ片付ける。 = « Chacun nettoie devant chez soi » : on ne regarde pas devant chez qui on est, だれの家の前かは考えないで.
 - 隣の家の人と、順番に片付ける。 = « Les voisins le font à tour de rôle » : il n'y a pas de tour. C'est celui qui se lève tôt, 早く起きた人.
 - 新しく引っ越してきた人が、片付ける。 = « Les nouveaux habitants le font » : 私 vient d'arriver, et on a nettoyé devant chez lui.
-= 早く起きた人が、通り道の雪を全部片付ける : sans se demander à qui est la neige.
+> « Ceux qui se lèvent tôt dégagent la neige pour tout le monde » : 全部, « tout », est important : on ne regarde pas à qui est la maison. みんなの分 veut dire « la part de tout le monde ».
+! この町では、だれの家の前かは考えないで、早く起きた人が、通り道の雪を全部片付けるのだそうだ。 = Dans cette ville, sans se demander devant chez qui c'est, ceux qui se lèvent tôt dégagent toute la neige du passage, paraît-il.
 
 # c-sentou | lecture_moyenne
 私の住む町には、銭湯が一軒だけ残っている。自分の部屋に風呂がある私が、わざわざそこへ通うようになったのは、去年の冬、部屋の風呂が壊れたからだった。直るまでの一週間だけのつもりだった。
@@ -2362,7 +2441,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 十日までに、黄色い紙を学校に出す。 = « Rendre la feuille jaune avant le 10 » : elle est pour ceux qui ne restent pas à la réunion, 話し合いに出られない方.
 - 十二日に、体育館の横に車を止める。 = « Se garer le 12 à côté du gymnase » : cet endroit est pour les vélos, 自転車は、体育館の横に.
 - 自分の子供に、先生に伝えてもらう。 = « Faire passer le message par son enfant » : l'enfant apporte la feuille jaune. Pour la voiture, il faut téléphoner.
-= 歩くのが難しい方は、前の日までに… お電話を : la visite est le 12, il faut donc appeler le 11 au plus tard. ご遠慮ください est une façon polie de dire non.
+> « Téléphoner à l'école le 11 au plus tard » : ご遠慮ください est une façon polie de dire non aux voitures. ただし, « toutefois », ouvre une exception. La visite est le 12, donc la veille est le 11.
+! 六月十二日（金）の午後一時半から、授業参観を行います。 = Le vendredi 12 juin, à partir de 13 h 30, les parents peuvent assister à un cours.
+! ただし、お体の具合などで歩くのが難しい方は、前の日までに学校へお電話をいただければ、場所をご用意します。 = Toutefois, si marcher vous est difficile pour raison de santé, téléphonez à l'école la veille au plus tard et nous vous réserverons une place.
 
 # mb-hinan | lecture_courte
 青葉マンションにお住まいの皆様へ
@@ -2374,7 +2455,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 前の日までに、管理人に知らせる。 = « Prévenir le gardien avant » : ce n'est pas la peine, 連絡する必要はありません.
 - ベルが鳴ったら、駐車場に行く。 = « Aller sur le parking quand ça sonne » : c'est ce que font ceux qui participent.
 - 係の人が来るまで、部屋で待つ。 = « Attendre chez soi le responsable » : il va chez ceux qui n'ont pas mis de serviette, タオルのない部屋.
-= その代わり… ドアの外に白いタオルを : la serviette remplace le message. その代わり = « à la place ».
+> « Laisser une serviette devant sa porte » : その代わり veut dire « à la place ». On n'a pas à prévenir le gardien, mais on accroche une serviette blanche. ドアの外 devient 部屋の外 dans la réponse.
+! 参加できない方は、管理人室に連絡する必要はありません。 = Si vous ne pouvez pas participer, il n'est pas nécessaire de prévenir le bureau du gardien.
+! その代わり、当日の朝、玄関のドアの外に白いタオルをかけておいてください。 = À la place, le matin même, accrochez une serviette blanche à l'extérieur de votre porte d'entrée.
 
 # mb-sutanpu | lecture_courte
 喫茶「こみち」からのお知らせ
@@ -2385,7 +2468,8 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 三月が終わると、スタンプは全部消えてしまう。 = « Les tampons disparaissent fin mars » : c'est l'échange contre un café qui s'arrête. On peut les passer dans l'application jusqu'au 30 avril.
 - 六個のままでも、コーヒーがもらえる。 = « Six tampons suffisent pour un café » : il en faut dix, 十個たまったカード.
 - 四月に、新しい紙のカードに換えられる。 = « En avril, on reçoit une nouvelle carte en papier » : il n'y a plus de papier, tout passe dans l'application, アプリに変わります.
-= 四月三十日までに… スタンプの数をアプリに移します : les tampons sont reportés si on montre la carte en avril.
+> « Même en avril, les tampons ne sont pas perdus » : まだ十個になっていない, « pas encore dix », est le cas d'une carte à six tampons. En la montrant avant le 30 avril, on garde ses six tampons dans l'application.
+! まだ十個になっていないカードは、四月三十日までにレジで見せていただければ、スタンプの数をアプリに移します。 = Pour les cartes qui n'ont pas encore dix tampons, montrez-les à la caisse avant le 30 avril et nous passerons leur nombre dans l'application.
 
 # mb-ueki | lecture_courte
 （隣の部屋の人に渡したメモ）
@@ -2399,7 +2483,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 花が雨に当たらないように、中に入れる。 = « Rentrer les fleurs à cause de la pluie » : le toit les protège déjà, 屋根があって雨が当たらない.
 - 花の土が乾いているときだけ、水をやる。 = « Arroser les fleurs seulement si la terre est sèche » : cette règle est pour l'arbre du salon, 居間の大きな木.
 - 花にはやらないで、サボテンに水をやる。 = « Arroser le cactus et pas les fleurs » : Mori s'occupera du cactus à son retour, 帰ってから私が.
-= 天気に関係なく : quel que soit le temps. La pluie n'arrive pas jusqu'aux fleurs, il faut donc les arroser.
+> « Arroser les fleurs, comme les autres matins » : 天気に関係なく veut dire « quel que soit le temps ». Le toit empêche la pluie d'arriver jusqu'aux fleurs, donc elles ont besoin d'eau même quand il pleut.
+! ベランダの花には、毎朝、水をやってください。 = Arrose les fleurs du balcon tous les matins.
+! 屋根があって雨が当たらないので、天気に関係なくお願いします。 = Il y a un toit et la pluie ne les touche pas, alors fais-le quel que soit le temps.
 
 # mb-yado | lecture_courte
 件名：ご予約の確認
@@ -2411,7 +2497,8 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 三日前までに、食べたい物を伝える。 = « Dire trois jours avant ce qu'on veut manger » : c'est la date limite pour dire ce qu'on ne peut pas manger, 食べられない物.
 - 十時までに、一階の食堂へ行く。 = « Aller au restaurant avant dix heures » : dix heures, c'est pour l'arrivée. Le restaurant ferme à huit heures.
 - 部屋に着いてから、弁当を頼む。 = « Demander le repas en arrivant » : ce sera trop tard, il faut appeler avant trois heures, 当日の三時までに.
-= 三時までにお電話をいただければ、お弁当を… : après huit heures, le repas devient un panier dans la chambre, à condition d'appeler.
+> « Téléphoner à l'auberge le jour même, avant trois heures » : à neuf heures, le restaurant est fermé. が, « mais », donne la solution : un repas laissé dans la chambre. いただければ veut dire « à condition d'appeler ».
+! 八時を過ぎますと、食堂は閉まりますが、当日の三時までにお電話をいただければ、お弁当をお部屋に置いておきます。 = Après huit heures, le restaurant est fermé, mais si vous téléphonez le jour même avant trois heures, nous laisserons un repas dans votre chambre.
 
 # mb-sekigae | lecture_courte
 件名：事務所の引っ越しについて
@@ -2424,7 +2511,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 机の中を空にして、机を五階まで運ぶ。 = « Vider son bureau et le porter au cinquième » : les déménageurs portent les bureaux, 引っ越しの会社が運びます.
 - パソコンの電源を切って、箱に入れる。 = « Éteindre l'ordinateur et le mettre dans une boîte » : l'éteindre, oui, mais il reste sur le bureau, 置いたままで結構.
 - 箱に名前を書いて、総務部に持って行く。 = « Écrire son nom et porter la boîte au service 総務部 » : on y prend les boîtes. Et on écrit un numéro, 名前ではなく.
-= 各自で箱に入れてください… 新しい席の番号を : 各自で = « chacun pour soi ».
+> « Mettre ses affaires dans une boîte et y écrire le numéro de sa place » : 各自で veut dire « chacun pour soi ». Les meubles, c'est l'entreprise. Les affaires des tiroirs, c'est à chaque employé de s'en occuper.
+! 引き出しの中の物は、金曜日の五時までに、各自で箱に入れてください。 = Les affaires des tiroirs, chacun doit les mettre dans une boîte avant vendredi cinq heures.
+! 箱には、名前ではなく、新しい席の番号を書いてください。 = Sur la boîte, n'écrivez pas votre nom, mais le numéro de votre nouvelle place.
 
 # mb-ryukku | lecture_courte
 （インターネットの買い物のページで）
@@ -2436,7 +2525,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 会社に行くときに使うなら、カバーは必ず要る。 = « Pour aller au travail, il faut une housse » : cette personne va au travail sans housse, 買わずに使っています.
 - 大切な書類を入れる人は、買わないほうがいい。 = « Si on porte des papiers importants, ne pas l'acheter » : elle ne dit pas cela. Elle conseille une housse à ceux qui marchent longtemps dehors.
 - 雨にぬれなければ、もっと軽いほうが使いやすい。 = « Il serait mieux s'il était plus léger » : il est déjà très léger, とにかく軽くて, et cela lui plaît.
-= 外を長く歩く方は… 一緒に買ったほうが安心 : la housse n'est utile qu'à ceux qui marchent longtemps dehors. 〜によっては = « selon ».
+> « Selon la personne, mieux vaut aussi avoir la housse » : によっては veut dire « selon ». Cette personne s'en passe, car son chemin est sous terre. Puis でも, « mais », annonce son conseil : la housse est utile à ceux qui marchent dehors.
+! 私は駅から会社まで地下を歩くので、買わずに使っています。 = Moi, je marche sous terre de la gare au bureau, alors j'utilise le sac sans avoir acheté la housse.
+! でも、外を長く歩く方は、初めから一緒に買ったほうが安心だと思います。 = Mais pour ceux qui marchent longtemps dehors, je pense qu'il est plus sûr de l'acheter tout de suite avec.
 
 # mb-teeburu | lecture_courte
 件名：ご注文のテーブルについて
@@ -2449,7 +2540,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 今月二十日に、注文が取り消される。 = « La commande sera annulée le 20 » : pour annuler, il faut répondre avant le 20, 取り消しをご希望の場合は.
 - 予定どおり、今週テーブルが届く。 = « La table arrivera cette semaine » : une machine est en panne, donc la table arrivera le mois prochain, 来月十日ごろ.
 - 取り消すかどうか、店が電話で聞く。 = « Le magasin appellera pour demander » : il appellera pour donner le jour de livraison, 日が決まりましたら.
-= お待ちいただける場合は、ご返事は必要ありません : ne pas répondre veut dire qu'on accepte d'attendre.
+> « La table arrivera le mois prochain » : ne pas répondre veut dire « j'accepte d'attendre ». La commande continue donc, et la table arrive vers le 10 du mois prochain. Seule une annulation demande une réponse.
+! 工場の機械が故障したため、来月十日ごろになります。 = Une machine de l'usine est en panne, alors ce sera vers le 10 du mois prochain.
+! お待ちいただける場合は、ご返事は必要ありません。 = Si vous pouvez attendre, il n'est pas nécessaire de répondre.
 
 # mb-shinryou | lecture_courte
 川口医院からのお知らせ
@@ -2460,7 +2553,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 半年前に診察を受けて、同じ薬が要る人 = « Quelqu'un venu il y a six mois pour le même médicament » : après trois mois, il faut revoir le médecin, 三か月以上たっている方.
 - 先週診察を受けて、せきがひどくなった人 = « Quelqu'un venu la semaine dernière, mais qui tousse plus » : son état a changé, donc il faut revoir le médecin, 調子が前と変わった方.
 - 仕事が忙しくて、家に薬を送ってほしい人 = « Quelqu'un qui veut recevoir le médicament chez lui » : on n'envoie rien, お送りすることはできません.
-= ただし、三か月以上たっている方や、調子が変わった方は… : après ただし vient l'exception. Il faut une visite récente et un état stable.
+> « La personne venue le mois dernier et dont l'état n'a pas changé » : ただし, « toutefois », écarte deux cas : plus de trois mois sans visite, ou un état différent. Il faut n'être dans aucun des deux.
+! また、いつもの薬だけが必要な方は、お電話で薬を頼めるようになります。 = Par ailleurs, si vous avez seulement besoin de votre médicament habituel, vous pourrez le demander par téléphone.
+! ただし、最後の診察から三か月以上たっている方や、体の調子が前と変わった方は、今までどおり、医者の診察を受けてください。 = Toutefois, si votre dernière visite date de plus de trois mois ou si votre état a changé, voyez le médecin comme avant.
 
 # mb-supiichi | lecture_courte
 学生の皆さんへ
@@ -2473,7 +2568,8 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 名前を書いた紙を、事務室に出す。 = « Déposer la feuille d'inscription » : on la donne avec le texte du discours, 一緒に, donc plus tard.
 - 五分で話せる長さの原稿を書く。 = « Écrire un discours de cinq minutes » : il faut d'abord parler du sujet au professeur, 原稿を書く前に.
 - 司会の人に会って、相談をする。 = « Voir la personne qui présente la soirée » : c'est avec le professeur que l'on parle, 担任の先生.
-= 原稿を書く前に、担任の先生にテーマを伝えて : l'ordre est sujet, texte, puis inscription.
+> « Dire à son professeur de quoi on va parler » : まず demande la première étape. 原稿を書く前に, « avant d'écrire le texte », vient avant tout le reste. テーマ, « le sujet », devient 何について話すか dans la réponse.
+! ただし、同じ話が重ならないように、原稿を書く前に、担任の先生にテーマを伝えて、相談してください。 = Toutefois, pour éviter deux discours pareils, avant d'écrire votre texte, donnez le sujet à votre professeur et parlez-en ensemble.
 
 # mb-ringo | lecture_courte
 健太へ
@@ -2485,7 +2581,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 赤いひもの袋に入ったりんご = « Celles du sac au ruban rouge » : elles se mangent cette semaine, mais après les trois du fond, 何よりも先に.
 - 青いひもの袋に入ったりんご = « Celles du sac au ruban bleu » : elles sont encore acides, すっぱい. Il faut attendre deux semaines.
 - 隣の人からもらったりんご = « Celles que le voisin a données » : c'est Kenta qui en donne au voisin, 分けてあげて.
-= 何よりも先に食べてしまうこと : « avant tout le reste ». 〜こと en fin de phrase donne une consigne.
+> « Les trois pommes abîmées » : 最初に, « en premier », correspond à 何よりも先に, « avant tout le reste ». こと à la fin d'une phrase donne une consigne. 傷 veut dire « un coup, une marque ».
+! それから、箱の底に、袋に入れていないのが三つあります。 = Et puis, au fond du carton, il y en a trois qui ne sont pas dans un sac.
+! 少し傷があって、すぐに悪くなるから、何よりも先に食べてしまうこと。 = Elles sont un peu abîmées et vont vite pourrir, alors mange-les avant tout le reste.
 
 # mb-chuurin | lecture_courte
 みどりハイツの皆様へ
@@ -2497,7 +2595,8 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - シールは、一人に二枚ずつもらうことができる。 = « On reçoit deux autocollants par personne » : c'est deux par logement, 一軒に二枚まで.
 - 三台以上持っている人は、一台捨てることになる。 = « Avec trois vélos, il faut en jeter un » : il faut en parler au gardien, ご相談ください. Rien n'est décidé.
 - 倉庫の自転車は、一か月後に元の場所に戻される。 = « Après un mois, le vélo revient à sa place » : sans nouvelles, on le jette, 処分いたします.
-= 倉庫で一か月お預かりします : le vélo est gardé un mois avant d'être jeté. 処分する = « se débarrasser de ».
+> « Même sans autocollant, un vélo n'est pas jeté tout de suite » : il part d'abord dans le hangar, où il reste un mois. 処分する veut dire « se débarrasser de » : cela n'arrive que si personne ne se manifeste.
+! 倉庫で一か月お預かりしますが、その間に連絡がなかったものは、処分いたします。 = Nous les gardons un mois dans le hangar, mais ceux pour lesquels personne ne nous contacte pendant ce temps seront jetés.
 
 # mb-seetaa | lecture_courte
 中学生のころ、気に入っていた黒いセーターのひじに穴が開いた。祖母に頼むと、次の日には直っていた。ただ、毛糸の色が違う。黒い服に、黄色い丸が一つ。友達に笑われそうで、私は学校で上着を脱がないようにしていた。
@@ -2507,7 +2606,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 黒い毛糸が、家に残っていなかったから = « Il n'y avait plus de laine noire » : elle est allée acheter la jaune exprès, わざわざ, dans la ville voisine.
 - 孫に、黄色が好きだと言われたから = « 私 avait dit aimer le jaune » : 私 portait toujours des couleurs sombres, 暗い色ばかり. C'est l'idée de la grand-mère.
 - 直した所を、目立たなくしたかったから = « Pour cacher la réparation » : un rond jaune sur du noir se voit beaucoup.
-= あの子は暗い色ばかり着るから : elle a choisi le jaune exprès, pour égayer. わざわざ = se donner la peine de.
+> « Parce qu'elle voulait rendre les vêtements de 私 un peu plus gais » : から donne la raison. Trop de couleurs sombres, donc du jaune. わざわざ, « en se donnant du mal », montre que c'était un choix.
+! 祖母がその毛糸を、わざわざ隣の町まで買いに行ったのだと母に聞いた。 = Ma mère m'a appris que ma grand-mère était allée exprès jusqu'à la ville voisine pour acheter cette laine.
+! 「あの子は暗い色ばかり着るから」と言っていたそうだ。 = Elle disait, paraît-il : « C'est que cet enfant ne porte que des couleurs sombres. »
 
 # mb-toriaezu | lecture_courte
 日本の会社で働き始めたころ、私は「とりあえず」という言葉が好きではありませんでした。上司に「とりあえず、できたところまで見せて」と言われるたびに、いいかげんな仕事でもかまわないと言われているように感じたのです。
@@ -2517,7 +2618,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 完成した計画でなければ、見せる意味がない。 = « Cela ne sert à rien si ce n'est pas fini » : un plan fini en une semaine était faux depuis le début, 初めの数字から.
 - いいかげんな人だと思われるので、したくない。 = « On paraît peu sérieux » : c'est ce que 私 pensait au début, いいかげんな仕事. ところが annonce le changement.
 - 上司に言われたときだけ、すればいい。 = « Seulement si le chef le demande » : maintenant, 私 le fait sans attendre, 私のほうから.
-= 途中で見せていれば、二日目には直せたはず : 〜ていれば… はず exprime un regret, « si j'avais montré, j'aurais pu ».
+> « C'est une bonne chose, pour corriger vite les erreurs » : ていれば et はず ensemble expriment un regret : « si j'avais montré, j'aurais pu corriger ». 今では annonce la nouvelle habitude, qui vient de cette leçon.
+! 途中で見せていれば、二日目には直せたはずです。 = Si je l'avais montré en cours de route, j'aurais pu corriger dès le deuxième jour.
+! 今では、私のほうから「とりあえず、ここまでですが」と言って、持っていくようにしています。 = Maintenant, c'est moi qui l'apporte en disant : « Pour l'instant, j'en suis là. »
 
 # mb-tsubame | lecture_courte
 駅の改札の上に、つばめという鳥が巣を作った。下を通ると、ふんが落ちてきて、服が汚れることがある。駅員は巣を取ってしまうのだろうと、私は思っていた。
@@ -2527,7 +2630,8 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 駅は、客の服が汚れるので、巣を片付けた。 = « La gare a enlevé le nid » : c'est ce que 私 croyait, 思っていた. ところが annonce autre chose.
 - かさは、鳥を雨から守るために置かれた。 = « Le parapluie protège les oiseaux de la pluie » : il est à l'envers, 逆さま. Il reçoit les saletés et protège les passants.
 - 客は、巣の下で止まらないように頼まれた。 = « On demande de ne pas s'arrêter » : on demande de la patience, et beaucoup s'arrêtent pour regarder, 立ち止まって.
-= 飛べるようになるまで、あと二十日ほど… ご協力ください : la gare demande de patienter jusqu'à l'envol.
+> « La gare compte garder le nid jusqu'à ce que les petits aient grandi » : まで veut dire « jusqu'à ». Le mot demande d'être patient encore vingt jours. 飛べるようになる, « pouvoir voler », c'est avoir grandi, 育つ.
+! 横には、「子供が飛べるようになるまで、あと二十日ほどです。ご協力ください」と書いた紙がある。 = À côté, il y a un papier : « Encore une vingtaine de jours avant que les petits puissent voler. Merci de votre aide. »
 
 # mb-ishi | lecture_courte
 六歳のおいは、出かけるたびに石を拾ってくる。きれいな石なら分かるが、どれも、どこにでもある灰色の石だ。「少し捨てたら？」と私が言うと、おいは箱から一つずつ出して、説明を始めた。「これは、おじいちゃんと魚を釣った川の。これは、バスが来なくて、ママと歩いた道の。」
@@ -2537,7 +2641,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 珍しい石を、たくさん集めているから = « Il collectionne des pierres rares » : ce sont des pierres grises ordinaires, どこにでもある.
 - 川や道で、家族が拾ってくれたから = « Sa famille les ramasse pour lui » : c'est lui qui les ramasse, 拾ってくる. La famille est dans ses souvenirs.
 - 高い人形より、数がずっと多いから = « Il en a plus que 私 n'a de poupées » : le texte ne compare pas les nombres. Il compare les souvenirs.
-= おじいちゃんと魚を釣った川の : l'enfant sait d'où vient chaque pierre, l'auteur a oublié pour ses poupées.
+> « Parce que chaque pierre a un souvenir » : l'enfant dit d'où vient chaque pierre et avec qui il était. だが, « mais », oppose 私, qui a oublié d'où viennent ses poupées. Le trésor, c'est le souvenir.
+! 「これは、おじいちゃんと魚を釣った川の。これは、バスが来なくて、ママと歩いた道の。」 = « Celle-ci vient de la rivière où j'ai pêché avec papi. Celle-ci, du chemin où j'ai marché avec maman, parce que le bus ne venait pas. »
+! だが、どこの店で買ったのか、もう思い出せない。 = Mais je ne me rappelle plus dans quel magasin je les ai achetées.
 
 # mb-yotei | lecture_courte
 私の手帳には、月に二回、「何もしない」と書いた日がある。以前は、空いている日があると、友人の誘いも仕事の頼みも、全部引き受けていた。断る理由がなかったからだ。その結果、休みの日のほうが疲れるようになってしまった。
@@ -2547,7 +2653,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 「私」は、前から理由を考えて断っていた。 = « Avant aussi, 私 cherchait des raisons pour refuser » : avant, 私 disait oui à tout, 全部引き受けていた.
 - 「私」は、その日は本も読まないようにしている。 = « Ces jours-là, 私 ne lit même pas » : 私 lit et se promène, 本を読んだり散歩をしたり.
 - 「私」は、空いている日を全部休むことにした。 = « 私 se repose tous les jours libres » : c'est seulement deux jours par mois, 月に二回.
-= 「その日は予定があって」と、気持ちよく言える : « ne rien faire » devient un rendez-vous, donc une raison de dire non.
+> « 私 refuse plus facilement qu'avant » : すると, « alors », donne le résultat. « Ne rien faire » est écrit dans l'agenda, donc 私 peut dire « j'ai quelque chose de prévu ». Avant, il n'y avait pas de raison de refuser.
+! 断る理由がなかったからだ。 = C'est que je n'avais pas de raison de refuser.
+! すると、「その日は予定があって」と、気持ちよく言えるようになった。 = Alors, j'ai pu dire sans gêne : « Ce jour-là, j'ai quelque chose de prévu. »
 
 # mb-eiga | lecture_courte
 映画が終わって、作った人たちの名前が流れ始めると、私はすぐに席を立っていた。出口が込む前に帰りたかったからだ。最後まで座っているのは、音楽が好きな人なのだろうと思っていた。
@@ -2557,7 +2665,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 終わりに流れる音楽の良さが、分かるようになったから = « 私 a compris que la musique est belle » : c'est la raison que 私 imaginait pour les autres, 音楽が好きな人なのだろう.
 - 名前を全部見てほしいと、友人に頼まれたから = « L'ami l'a demandé » : l'ami n'a rien dit, 黙っていた. Mais il avait l'air content.
 - 最後に出たほうが、出口が込んでいないから = « Plus tard, la sortie est moins pleine » : éviter la foule, c'était la raison de partir tôt.
-= 小さく二秒ほど出た… うれしそうだった : derrière chaque nom, il y a quelqu'un. それ以来 = « depuis ce jour ».
+> « Parce que chaque personne qui a fait le film compte maintenant pour 私 » : それ以来, « depuis ce jour », montre la cause. Le nom de l'ami est resté deux secondes, et cela l'a rendu heureux. Derrière chaque nom, il y a quelqu'un.
+! 友人の名前は、終わり近くに、小さく二秒ほど出た。友人は黙っていたが、うれしそうだった。 = Le nom de mon ami est apparu vers la fin, en petit, pendant deux secondes environ. Mon ami ne disait rien, mais avait l'air heureux.
+! それ以来、だれと見に行っても、私は明るくなるまで席を立たない。 = Depuis ce jour, peu importe avec qui j'y vais, je ne quitte pas mon siège avant que la lumière revienne.
 
 # mb-tsumikata | lecture_courte
 引っ越しの会社で働き始めたとき、必要なのは力だと思っていた。体の大きい私は、自信があった。ところが、いちばん仕事が速いのは、五十歳を過ぎた、細い先輩だった。
@@ -2567,7 +2677,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - すぐに使う物を、トラックの奥に入れるため = « Pour les mettre au fond du camion » : ce qui est au fond sort en dernier, 下ろすのが後になる.
 - 重い物を、ほかの人より先に運ぶため = « Pour porter les choses lourdes en premier » : c'est 私 qui pensait aux choses lourdes, pas le collègue.
 - 新しい家のどこに置くか、決めておくため = « Pour savoir où les poser dans la maison » : il demande ce qui servira vite, すぐに使う物, pas l'endroit.
-= 奥の荷物ほど、下ろすのが後になる : ce qui entre en dernier sort en premier. 〜ほど = « plus c'est…, plus… ».
+> « Pour charger en dernier ce qui servira tout de suite » : ほど veut dire « plus…, plus… ». Plus un carton est au fond, plus il sort tard. Ce qui sert vite doit donc entrer en dernier, près de la porte.
+! 見ていると、先輩は荷物を運ぶ前に、必ず客に「新しい家で、すぐに使う物はどれですか」と聞く。 = En l'observant, j'ai vu qu'avant de porter les affaires, il demande toujours au client : « De quoi aurez-vous besoin tout de suite dans la nouvelle maison ? »
+! トラックでは、奥の荷物ほど、下ろすのが後になるからだ。 = C'est que dans un camion, plus un carton est au fond, plus on le décharge tard.
 
 # mb-seisou | lecture_courte
 ビルの掃除の仕事を始めて、半年になる。初めは、だれにも何も言われないのがつまらなかった。廊下をどんなにきれいにしても、みんな、前を向いたまま通り過ぎていく。
@@ -2577,7 +2689,8 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 掃除をしても、床はすぐに汚れてしまうということ = « Le sol se salit vite, même nettoyé » : le collègue ne dit pas que ce travail est inutile.
 - 長く続ければ、いつかほめてもらえるということ = « Un jour, on te félicitera » : on le félicite parfois, たまに, mais le collègue n'en parle pas.
 - 人が通らない時間に、掃除をすればいいということ = « Il faut nettoyer quand personne ne passe » : le texte ne parle pas d'horaire.
-= 床を見るのは、汚れているときだけ : si personne ne regarde, c'est que le travail est bien fait.
+> « Si personne ne regarde le sol, c'est qu'il est propre » : だけ, « seulement », donne la clé. On regarde le sol seulement quand il est sale. Donc, si personne ne le regarde, le travail est bien fait.
+! 「それでいいんだよ。みんなが床を見るのは、汚れているときだけだから」と言われた。 = On m'a répondu : « C'est très bien comme ça. Les gens ne regardent le sol que quand il est sale. »
 
 # mb-terebi | lecture_courte
 娘は三歳のころ、テレビのことを「テベリ」と言っていた。かわいかったので、私も妻も直さなかった。大人まで「テベリ、消して」と言っていたくらいだ。
@@ -2587,7 +2700,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 娘に、言葉の間違いを直されて、恥ずかしかったから = « Leur fille les a corrigés, et ils avaient honte » : elle demande seulement à regarder la télé, 見てもいい？
 - 娘がまた言葉を間違えたので、直そうか迷ったから = « Elle s'est encore trompée de mot » : cette fois, elle le dit bien, 正しく言えるようになった.
 - 娘に、もうテレビを見せたくないと思っていたから = « Ils ne voulaient plus qu'elle regarde la télé » : c'est le mot qui les touche, pas la télé.
-= 喜ぶところだろう。けれども… : on devrait se réjouir, mais le petit mot d'enfant a disparu. L'auteur le dit encore aujourd'hui.
+> « Parce que le mot de sa petite enfance a disparu, et que c'était triste » : けれども, « pourtant », annonce une réaction inattendue. On devrait se réjouir, mais les parents aimaient ce mot d'enfant, かわいかった.
+! かわいかったので、私も妻も直さなかった。 = C'était mignon, alors ni ma femme ni moi ne la corrigions.
+! 正しく言えるようになったのだから、喜ぶところだろう。けれども、私と妻は、顔を見合わせて、少し黙ってしまった。 = Elle savait enfin le dire correctement, il y avait de quoi se réjouir. Pourtant, ma femme et moi nous sommes regardés, et nous sommes restés un moment silencieux.
 
 # mb-kagi | lecture_courte
 小学生のとき、かぎを忘れて、家に入れないことがよくあった。両親は夜まで仕事だ。そんな日は、隣のおばあさんが「うちで待っていなさい」と言って、お茶とお菓子を出してくれた。二人でテレビを見ながら、母の帰りを待った。
@@ -2597,7 +2712,8 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 子供が、かぎをなくして困っていたこと = « L'enfant avait perdu sa clé » : la clé était toujours dans son sac, いつもちゃんと入っていた.
 - おばあさんが、かぎを入れてくれたこと = « La voisine avait mis la clé dans le sac » : rien ne dit qu'elle y a touché. L'enfant l'avait toujours.
 - おばあさんが、子供を心配していたこと = « La voisine s'inquiétait pour l'enfant » : elle était gentille, mais ce que la mère savait, c'est que l'enfant faisait semblant.
-= かばんのポケットに、いつもちゃんと入っていた : la clé n'était pas oubliée, l'enfant aimait attendre chez la voisine : よほど楽しかったのね. 〜ふりをする = « faire semblant ».
+> « Son enfant faisait semblant d'avoir oublié la clé » : ふりをする veut dire « faire semblant ». La clé était toujours dans le sac. L'enfant ne l'oubliait donc pas : il aimait attendre chez la voisine.
+! 「あら、かばんのポケットに、いつもちゃんと入っていたわよ。隣で待つのが、よほど楽しかったのね。」 = « Tiens, elle était pourtant toujours bien là, dans la poche de ton sac. Ça devait vraiment te plaire, d'attendre chez la voisine. »
 
 # mb-iketara | lecture_courte
 食事会に誘うと、「行けたら行く」と答える人がいる。私は初め、来るつもりなのだと思い、その人の分まで料理を用意していた。しかし、本当に来た人はほとんどいない。あれは断る言葉なのだと、私は覚えた。
@@ -2607,7 +2723,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 同僚を誘ったことを、忘れてしまっていたから = « 私 avait oublié son invitation » : 私 s'en souvenait, mais avait compris « non », 断る言葉.
 - 同僚が何時に来るか、聞き間違えていたから = « 私 avait mal entendu l'heure » : aucune heure n'avait été dite. Depuis, 私 la demande.
 - 同僚の仕事を、手伝ってあげなかったから = « 私 n'avait pas aidé son collègue » : le travail explique seulement pourquoi le collègue est arrivé tard.
-= 断る言葉なのだと、私は覚えた : l'auteur a pris la réponse pour un refus, et n'a rien gardé. 〜しかない = « ne pouvoir que ».
+> « Parce que 私 était sûr que son collègue ne viendrait pas » : pour 私, « je viendrai si je peux » voulait dire non. ところが, « pourtant », le collègue est venu, et il ne restait plus rien à manger.
+! あれは断る言葉なのだと、私は覚えた。 = J'ai retenu que c'était une façon de refuser.
+! ところが先月、そう答えた同僚が、仕事の後、走って来てくれた。料理は、もう残っていなかった。 = Pourtant, le mois dernier, un collègue qui avait répondu cela est venu en courant après le travail. Il ne restait plus rien à manger.
 
 # mb-reji | lecture_courte
 近所のスーパーに、「ゆっくりレジ」ができました。お金を出すのに時間がかかっても、後ろの人を気にしなくていいレジです。お年寄りのために始めたそうですが、赤ちゃんを抱いた人や、日本のお金に慣れていない留学生も並んでいます。
@@ -2617,7 +2735,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 思ったより早く、自分の番になったから = « Son tour est venu plus vite que prévu » : la file avançait mal, なかなか進みません.
 - 前にいた人が、お年寄りだったから = « La personne devant était âgée » : le texte ne dit pas son âge. C'est le lieu qui change tout.
 - 時計を持っていなくて、時間を忘れたから = « Sans montre, on oublie l'heure » : 私 parle de regarder l'heure aux autres caisses, ほかのレジだったら.
-= 後ろの人を気にしなくていいレジ : tout le monde sait qu'ici on prend son temps, alors l'attente ne gêne plus.
+> « Parce que 私 s'est mis dans cette file en sachant qu'on peut y être lent » : ほかのレジだったら, « à une autre caisse », montre la différence. L'attente est la même, mais ici, on l'accepte d'avance.
+! お金を出すのに時間がかかっても、後ろの人を気にしなくていいレジです。 = C'est une caisse où l'on n'a pas à s'inquiéter des gens derrière, même si l'on met du temps à sortir son argent.
+! ほかのレジだったら、きっと何度も時計を見ていたでしょう。 = À une autre caisse, j'aurais sûrement regardé l'heure plusieurs fois.
 
 # mb-kaki | lecture_courte
 祖父の家には、大きな柿の木がある。秋の終わりに実を取るとき、祖父はいつも、上のほうの実を五つか六つ残す。子供のころは、手が届かないのだと思っていた。
@@ -2627,7 +2747,8 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 高い所に登るのは、危ないから = « Il est dangereux de monter » : 私 propose de monter, mais il refuse, car ces fruits sont pour les oiseaux.
 - 鳥が来ると、木が元気になるから = « Les oiseaux font du bien à l'arbre » : 私 le demande, mais il répond さあ、知らないな.
 - 冬になってから、自分で食べたいから = « Il veut les manger en hiver » : c'est la part des oiseaux, あれは鳥の分だ.
-= あれは鳥の分だ。冬は食べる物が少ない : 〜の分 = « la part de ». Il ne veut pas décevoir ses visiteurs.
+> « Parce qu'il veut donner aux oiseaux de quoi manger l'hiver » : の分 veut dire « la part de ». Ces fruits sont la part des oiseaux. からな donne la raison : en hiver, ils trouvent peu à manger.
+! 「あれは鳥の分だ。冬は食べる物が少ないからな。」 = « Ça, c'est la part des oiseaux. L'hiver, il y a peu à manger, tu sais. »
 
 # mb-henshin | lecture_courte
 新しい課長のメールは、いつも「返事は要りません」という一行で終わる。初めて見たとき、冷たい人だと思った。意見を言っても無駄だ、という意味に見えたのだ。
@@ -2637,7 +2758,8 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 意見を聞きたくないという言葉に見えるようになった。 = « Elle veut dire : je ne veux pas d'avis » : c'était l'impression du début, 意見を言っても無駄だ.
 - 課長が忙しいことを伝える言葉に見えるようになった。 = « Elle dit que le chef a trop de travail » : le chef pense au temps des autres, みんな忙しい.
 - 返事をしてほしいという言葉に見えるようになった。 = « Elle demande une réponse » : le chef n'en veut vraiment pas. Mais on peut venir lui parler, 私の席に来て.
-= 書くだけでも、手が止まるでしょう : le chef évite aux autres d'être interrompus. 手が止まる = s'arrêter dans son travail.
+> « La phrase paraît maintenant écrite en pensant aux employés » : 手が止まる veut dire « s'arrêter dans son travail ». Le chef veut éviter cela aux autres. La phrase qui semblait froide est donc gentille.
+! 『分かりました』と書くだけでも、手が止まるでしょう。みんな忙しいんだから。 = Rien que d'écrire « j'ai compris », on s'arrête dans son travail, non ? Tout le monde est occupé.
 
 # mb-omiyage | lecture_courte
 旅行のお土産には、いつも駅で売っている有名なお菓子を選んでいました。会社で配ると、みんな「おいしいね」と言ってくれて、それで終わりです。
@@ -2647,7 +2769,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - お土産は、おいしい物を選ぶのがいちばんだ。 = « Il vaut mieux choisir quelque chose de bon » : personne n'a dit que la soupe était bonne, et l'auteur veut recommencer.
 - 時間がないときは、スーパーで買うと便利だ。 = « Le supermarché est pratique quand on est pressé » : la prochaine fois, ce sera par choix, 次もスーパーへ行くつもり.
 - 安い物を配るのは、相手に失礼なことだ。 = « Offrir une chose bon marché est impoli » : l'auteur était gêné au début, mais les collègues ont ri et parlé.
-= 何人も話しに来た… 次もスーパーへ : les gâteaux connus plaisent, mais la soupe étrange a fait parler tout le monde.
+> « Un cadeau qui fait parler les gens, c'est agréable » : ところが, « pourtant », annonce la surprise : tout le monde vient en parler. それでも, « malgré cela » : ce n'était pas bon, mais 私 recommencera. C'est donc la conversation qui compte.
+! ところが次の日、「あれは何の味？」「家族で大笑いしたよ」と、何人も話しに来たのです。 = Pourtant, le lendemain, plusieurs personnes sont venues m'en parler : « C'était quel goût ? », « On a bien ri en famille ! »
+! それでも、私は次もスーパーへ行くつもりです。 = Malgré cela, la prochaine fois aussi, je compte aller au supermarché.
 
 # mb-baisoku | lecture_courte
 友人は、ドラマを一・五倍の速さで見る。同じ時間で、たくさん見られるからだそうだ。もったいない見方だと思ったが、私も試してみると、話はちゃんと分かるし、長い説明にも退屈しない。悪くないと思った。
@@ -2657,7 +2781,8 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - どんなものでも、普通の速さで見たほうがいい。 = « Il faut tout regarder à vitesse normale » : pour les informations, l'auteur accélère, ニュースは速く.
 - 話が分かるなら、何でも速く見たほうがいい。 = « Si on comprend, autant tout accélérer » : c'était son avis avant de voir un film qu'il aime, 悪くないと思った.
 - 長い説明があるものは、ゆっくり見たほうがいい。 = « Les longues explications se regardent lentement » : en accéléré, elles l'ennuient moins, 退屈しない.
-= ニュースは速く、映画は普通の速さで : un silence compte dans un film, pas dans les informations. 〜によって = « selon ».
+> « Il suffit de changer la vitesse selon ce qu'on regarde » : によって veut dire « selon ». それからは, « depuis », donne l'avis d'aujourd'hui : deux vitesses pour deux choses différentes.
+! それからは、ニュースは速く、映画は普通の速さで見ている。 = Depuis, je regarde les informations en accéléré et les films à vitesse normale.
 
 # mb-kutsuhimo | lecture_courte
 五歳の息子は、保育園へ行く前に、自分で靴のひもを結びたがる。小さな手では、三分はかかる。私は時計を見て、「ママがやるから」と、つい手を出していた。すると息子は泣いて、もっと遅くなる。
@@ -2667,7 +2792,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 息子の靴のひもを、結んであげたいから = « Pour lui nouer ses lacets » : elle ne le fait plus. Il n'avait pas besoin de ses mains, 私の手ではなく.
 - 息子に、結び方をゆっくり教えたいから = « Pour lui apprendre à faire le nœud » : il y arrive déjà seul, au troisième essai, 三回目に.
 - 電車が止まっても、遅れないようにしたいから = « Pour ne pas être en retard si le train s'arrête » : le train était arrêté un seul matin. Ce jour-là, elle a compris.
-= 必要だったのは、私の手ではなく、たった三分 : il fallait du temps, pas de l'aide. つい = « sans le vouloir ».
+> « Pour laisser à son fils le temps de le faire sans aide » : AではなくB veut dire « non pas A, mais B ». L'enfant n'avait pas besoin d'aide, il lui fallait trois minutes. Se lever plus tôt donne ces trois minutes.
+! 必要だったのは、私の手ではなく、たった三分だったのだ。 = Ce qu'il fallait, ce n'était pas mes mains, mais seulement trois minutes.
+! 今は、朝起きる時間を、少し早くしている。 = Maintenant, je me lève un peu plus tôt le matin.
 
 # mb-itsumono | lecture_courte
 毎朝寄る喫茶店で、ある日、店の人が「いつものですね」と言って、頼む前にコーヒーを出してくれました。覚えていてくれたのだと、うれしくなりました。
@@ -2677,7 +2804,9 @@ L　140センチまで｜20キロまで｜1,600円｜2,000円
 - 頼んだ物と違う物が、出てくるようになったこと = « On lui apporte autre chose que sa commande » : le café arrive avant sa commande, 頼む前に.
 - 店の人に、顔を覚えてもらえなくなったこと = « On ne reconnaît plus son visage » : c'est l'inverse, on le reconnaît tout de suite, 私の顔を見ると.
 - 冷たい紅茶が、その店からなくなってしまったこと = « Il n'y a plus de thé froid » : il y en a. C'est difficile d'en demander, et cela prend trois semaines.
-= もうコーヒーを入れ始めている… やっと「今日は紅茶を」 : la gentillesse du café empêche de commander autre chose. やっと = « enfin, après du mal ».
+> « C'est devenu difficile de dire qu'on veut autre chose » : ても veut dire « même si ». Même avec l'envie d'un thé froid, le café est déjà en route. やっと, « enfin », montre qu'il a fallu trois semaines pour oser.
+! 暑い日に冷たい紅茶が飲みたくても、店の人は私の顔を見ると、もうコーヒーを入れ始めているのです。 = Même quand j'ai envie d'un thé froid un jour de chaleur, dès que le serveur voit mon visage, il commence déjà à préparer le café.
+! 三週間後、やっと「今日は紅茶を」と言うと、店の人はほっとした顔をしました。 = Trois semaines plus tard, quand j'ai enfin dit « un thé, aujourd'hui », le serveur a eu l'air soulagé.
 
 # cb-kanshiin | lecture_moyenne
 夏休みの間、私は市民プールで監視員のアルバイトをした。高いいすに座って、泳ぐ人を見る仕事だ。友人には「座っているだけでお金がもらえて、いいね」とうらやましがられた。
