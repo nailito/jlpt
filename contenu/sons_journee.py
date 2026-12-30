@@ -10,13 +10,14 @@ from audio import appeler, CONTENU, VOIX
 
 # Le contenu et les variantes acceptées restent définis une seule fois.
 SOURCE = """
-import {lexique, exemples, exercices, solution, champs, autresPersonnes} from './src/logique/journee.ts'
+import {lexique, exemples, exercices, solution, champs, autresPersonnes, autresHeures, ehwa} from './src/logique/journee.ts'
 const prises = Object.fromEntries(Object.entries(lexique).map(([mot, [lu]]) => [mot, ['を', 'は', 'へ'].includes(mot) ? lu : mot]))
 function ajouter(texte) {
   for (const jp of texte.split('。')) if (jp) prises[jp + '。'] = jp + '。'
 }
 for (const ex of Object.values(exemples).flat()) ajouter(ex.jp)
-for (const q of autresPersonnes) ajouter(solution(q))
+ajouter(ehwa)
+for (const q of [...autresPersonnes, ...autresHeures]) ajouter(solution(q))
 for (const ex of exercices) for (const q of [ex.question, ex.reprise]) {
   if (!q) continue
   ajouter(solution(q))
@@ -31,6 +32,7 @@ for (const ex of exercices) for (const q of [ex.question, ex.reprise]) {
 }
 // Détacher 毎朝 de 家 pour éviter la lecture まいちょうか.
 prises['毎朝家を出ます。'] = '毎朝、家を出ます。'
+prises['毎朝駅を出ます。'] = '毎朝、駅を出ます。'
 console.log(JSON.stringify(prises))
 """
 SORTIE = CONTENU / "sons-journee.json"

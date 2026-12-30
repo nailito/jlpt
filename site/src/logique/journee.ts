@@ -1,10 +1,17 @@
-/** Ma journée. Les crochets délimitent les réponses, la barre sépare les variantes admises. */
+/** Ma journée. Les crochets délimitent les réponses, la barre sépare les variantes admises.
+    Dans les textes, *mot* est mis en avant, ~mot~ passe en vert et ｛行|い｝ porte sa lecture. */
 export type RegleJournee = 'o' | 'ni' | 'de'
+export interface Retour { titre?: string; notes: string[] }
 interface Base {
+  /** Ce qu'on demande : la phrase française, ou la question posée. */
   demande: string
   pourquoi: string
   phrase: string
   traduction?: string
+  consigne?: string
+  titre?: string
+  /** Correction selon la réponse. Sans elle, « pourquoi » suffit. */
+  retour?: (rep: string[]) => Retour
 }
 
 export type QuestionJournee = Base & (
@@ -14,22 +21,23 @@ export type QuestionJournee = Base & (
   | { type: 'pointer'; cible: string; juste: number; correction: string }
 )
 
-const particules = ['を', 'に', 'で', 'へ']
-function trous(demande: string, phrase: string, pourquoi: string, options: string[] | string[][] = particules): QuestionJournee {
+type Plus = Pick<Base, 'consigne' | 'titre' | 'retour'>
+const particules = ['に', 'を', 'へ', 'で']
+function trous(demande: string, phrase: string, pourquoi: string, options: string[] | string[][] = particules, plus: Plus = {}): QuestionJournee {
   const choix = options.every(x => typeof x === 'string') ? champs(phrase).map(() => options) : options as string[][]
-  return { type: 'trous', demande, phrase, pourquoi, choix }
+  return { type: 'trous', demande, phrase, pourquoi, choix, consigne: 'Choisis une particule pour chaque case.', ...plus }
 }
-function construire(demande: string, mots: string, phrase: string, pourquoi: string, ...variantes: string[]): QuestionJournee {
-  return { type: 'construire', demande, mots: mots.split(' '), phrase, variantes, pourquoi }
+function construire(demande: string, mots: string, phrase: string, pourquoi: string, variantes: string[] = [], plus: Plus = {}): QuestionJournee {
+  return { type: 'construire', demande, mots: mots.split(' '), phrase, variantes, pourquoi, ...plus }
 }
-function choix(demande: string, choix: string[], juste: number, pourquoi: string, phrase = '', traduction?: string, preuve?: number): QuestionJournee {
-  return { type: 'choix', demande, choix, juste, pourquoi, phrase, traduction, preuve }
+function choix(demande: string, choix: string[], juste: number, pourquoi: string, phrase = '', traduction?: string, plus: Plus & { preuve?: number } = {}): QuestionJournee {
+  return { type: 'choix', demande, choix, juste, pourquoi, phrase, traduction, ...plus }
 }
-function pointer(demande: string, phrase: string, cible: string, juste: number, correction: string, pourquoi: string): QuestionJournee {
-  return { type: 'pointer', demande, phrase, cible, juste, correction, pourquoi }
+function pointer(demande: string, traduction: string, phrase: string, cible: string, juste: number, correction: string, pourquoi: string, plus: Plus = {}): QuestionJournee {
+  return { type: 'pointer', demande, traduction, phrase, cible, juste, correction, pourquoi, ...plus }
 }
 function ecoute(demande: string, options: string[], juste: number, preuve: number, pourquoi: string) {
-  return choix(demande, options, juste, pourquoi, '', undefined, preuve)
+  return choix(demande, options, juste, pourquoi, '', undefined, { preuve })
 }
 
 export function champs(phrase: string) {
@@ -46,84 +54,204 @@ const exercice = (nom: string, regle: RegleJournee | null, question: QuestionJou
   ({ nom, regle, question, reprise })
 
 export const titres = [
-  '', 'Ma journée', 'Sur quoi porte l’action ?', 'Le chemin et le départ', 'Mini-test sur を',
-  'À quelle heure ?', 'D’où pars-\u2060tu ? Où vas-\u2060tu ?', 'に ou へ ?', 'Où se trouve-t-il ?', 'Avec quelle personne ?',
-  'Rendez-vous à la gare', 'Être là ou agir là ?', 'Comment ? Avec quoi ?', 'Mini-test sur で',
-  'Une matinée de travail', 'As-tu suivi la conversation ?', 'Raconte ta matinée', 'Ma journée',
+  '', 'Ma journée', 'La particule *を*', 'Un lieu suivi de *を*', 'Les trois usages de *を*',
+  'L’heure avec *に*', 'La destination avec *に*', 'に ou へ pour « aller » ?', 'Où est le chat ?', 'Une personne, に ou を ?',
+  'Rendez-vous à la gare', 'Le lieu de l’action avec *で*', 'Le moyen avec *で*', 'Les usages de で',
+  'Une matinée de travail', 'Compréhension', 'Ta journée en japonais', 'Ma journée',
+]
+export const titreNu = (page: number) => titres[page].replaceAll('*', '')
+
+/** Les cases qu'il reste à corriger. « Je ne sais pas » les explique toutes. */
+const faux = (rep: string[], ...bons: string[][]) => bons.map((b, i) => !b.includes(rep[i]))
+const garder = (notes: string[], fautes: boolean[]) => fautes.some(Boolean) ? notes.filter((_, i) => fautes[i]) : notes
+
+// Page 4 : le début de la correction dépend de l'erreur.
+const usages = ['Le chemin parcouru', 'L’objet de l’action', 'Le lieu qu’on quitte']
+const usage = (options: string[], juste: number, pourquoi: string) => (rep: string[]): Retour => {
+  const dit = options[Number(rep[0])]
+  return { notes: [(!rep.length || rep[0] === String(juste) ? '' : dit === usages[0] ? 'Aucun trajet ici. ' : 'Ici, personne ne quitte un lieu. ') + pourquoi] }
+}
+const depart4 = (pourquoi: string) => (rep: string[]): Retour => ({ notes: [(rep[0] === '0' ? '毎朝 indique quand tu sors. ' : '') + pourquoi] })
+const passage4 = (nom: string, pourquoi: string) => (rep: string[]): Retour => ({
+  notes: [(!rep.length || rep[2]?.endsWith('ます') && rep[0] === nom ? ''
+    : rep.indexOf('を') !== rep.indexOf(nom) + 1 ? 'Vérifie où tu as placé を. ' : 'Le verbe doit venir après le groupe qui indique le trajet. ') + pourquoi],
+})
+
+const heures: Record<string, string> = { 八時: 'huit', 七時: 'sept', 六時: 'six' }
+/** Page 5 : la même question se refait à une autre heure. */
+function departA(h: string): QuestionJournee {
+  const bon = 'に marque l’heure et を le lieu que tu quittes. 毎朝 s’emploie seul.'
+  return trous('Chaque matin, je quitte la maison à ' + heures[h] + ' heures.', '毎朝[Rien]' + h + '[に]家[を]出ます。', bon, ['に', 'を', 'Rien'], {
+    consigne: 'Pour chaque case, choisis に, を ou « Rien ».',
+    retour: rep => {
+      const f = faux(rep, ['Rien'], ['に'], ['を'])
+      return { notes: f.some(Boolean) ? garder(['毎朝 indique une habitude. On le laisse sans particule.',
+        'À quelle heure ? À ' + heures[h] + ' heures. On place に après ' + h + '.', 'On quitte la maison. 家 est donc suivi de を.'], f) : [bon] }
+    },
+  })
+}
+export const autresHeures = [departA('七時'), departA('六時')]
+
+const ecole = (quitter: boolean): Plus['retour'] => rep => {
+  const f = faux(rep, ['に'], [quitter ? 'を' : 'に'])
+  return { notes: f.some(Boolean) ? garder(['À quelle heure ? À huit heures. に suit 八時 pour indiquer l’heure.',
+    quitter ? 'Tu quittes l’école. Avec 出ます, le lieu que tu quittes prend を.' : 'Où vas-tu ? À l’école. Avec 行きます, に indique la destination.'], f)
+    : [quitter ? 'に indique l’heure et を le lieu que tu quittes.' : 'Les deux に ont des rôles différents. Le premier indique l’heure, le second la destination.'] }
+}
+
+const presence = (velo: boolean): Plus['retour'] => rep => {
+  const sujet = velo ? 'le vélo' : 'ton ami', verbe = velo ? 'あります' : 'います'
+  if (rep[1] === '行きます') return { notes: [velo
+    ? '行きます signifie « aller ». Pour indiquer où se trouve ton vélo, place に après 駅 et termine par あります.'
+    : 'Ta phrase est correcte et signifie « Mon ami va à la gare ». Pour dire qu’il y est déjà, utilise 駅にいます.'] }
+  const f = faux(rep, ['に'], [verbe])
+  return { notes: [f.some(Boolean) ? garder(['へ indique une direction. Ici, ' + sujet + ' est déjà à la gare. On garde に après 駅.',
+    velo ? 'Pour un vélo, on utilise あります.' : 'Pour une personne, on utilise います.'], f).join(' ')
+    : 'La gare est le lieu où se trouve ' + sujet + '. On met donc に après 駅.'] }
+}
+
+/** Page 9. Chaque phrase porte la raison de sa particule. */
+const raisons: Record<string, [string, string, string]> = {
+  電話します: ['に', 'Avec 電話します, on place に après la personne à qui on téléphone.', 'Je téléphone à '],
+  会います: ['に', 'Avec 会います, on peut mettre に après la personne qu’on retrouve.', 'Je retrouve '],
+  待ちます: ['を', 'Avec 待ちます, on place を après la personne qu’on attend.', 'J’attends '],
+}
+function personne9(qui: string, fr: string, verbes: string[], erreur: number): QuestionJournee {
+  const ligne = (v: string, i: number, corrige: boolean) => {
+    const bon = raisons[v][0]
+    return qui + (corrige ? bon : '[' + (i === erreur ? (bon === 'に' ? 'を' : 'に') : bon) + ']') + v + '。'
+  }
+  const [bon, pourquoi, debut] = raisons[verbes[erreur]]
+  return pointer('Touche la seule particule incorrecte.', debut + fr + '.', verbes.map((v, i) => ligne(v, i, false)).join(''), bon, erreur,
+    verbes.map((v, i) => ligne(v, i, true)).join(''), pourquoi, {
+      retour: rep => ({
+        titre: !rep.length ? 'La particule à changer était dans la phrase ' + (erreur + 1) + '.'
+          : rep[0] === String(erreur) ? 'Bien vu !' : 'La phrase ' + (Number(rep[0]) + 1) + ' était juste. ' + raisons[verbes[Number(rep[0])]][1],
+        notes: ['Dans la phrase ' + (erreur + 1) + ', on remplace ' + (bon === 'に' ? 'を' : 'に') + ' par ' + bon + '. ' + pourquoi, '« ' + debut + fr + '. »'],
+      }),
+    })
+}
+// Les deux séries supplémentaires de la page 9 sont facultatives.
+export const autresPersonnes = [
+  personne9('姉', 'ma grande sœur', ['待ちます', '電話します', '会います'], 0),
+  personne9('母', 'ma mère', ['会います', '待ちます', '電話します'], 2),
 ]
 
-const rolesO = ['Le lieu qu’on quitte', 'L’objet de l’action', 'Le chemin parcouru']
+// Page 10.
+const trois = ['に', 'を', 'へ']
+const depart10 = (heure: string, lieu: string): Plus['retour'] => rep => ({ notes: [garder([
+  heure + ' est l’heure du départ. On ajoute に.', 'Avec 出ます, を marque le lieu qu’on quitte, ici ' + lieu + '.'], faux(rep, ['に'], ['を'])).join(' ')] })
+const vers10 = (lieu: string): Plus['retour'] => rep => ({ notes: [(rep[0] === 'を' ? 'Avec 行きます, を ne marque pas la destination. ' : '')
+  + lieu + 'に行きます et ' + lieu + 'へ行きます conviennent. に met l’accent sur la destination, へ sur la direction.'] })
+const message10 = (options: string[]): Plus['retour'] => rep => {
+  const dit = options[Number(rep[0])] ?? ''
+  return { notes: [(dit.startsWith('Je vais') ? '« Je vais » se dit 行きます. ' : dit.startsWith('Je sors') ? '« Je sors » se dit 出ます. ' : '')
+    + 'Avec います, に indique où ton ami se trouve. もう précise qu’il y est déjà.'] }
+}
+const retrouver10 = (qui: string): Plus['retour'] => rep => ({ notes: [(rep.join('') === 'を待ちます'
+  ? 'Ta phrase est correcte, mais elle signifie « J’attends ' + qui + ' ». ' : rep[1] === '待ちます' ? '待ちます veut dire « attendre ». ' : '')
+  + 'Pour dire « retrouver quelqu’un », on peut placer に après la personne, puis ajouter 会います.'] })
+const verbes10 = [trois, ['待ちます', '会います']]
+const gare10 = ['Je vais à la gare.', 'Je sors de la gare.', 'Je suis déjà à la gare.']
+const parc10 = ['Je suis déjà au parc.', 'Je vais au parc.', 'Je sors du parc.']
+const deux = { consigne: 'Choisis la particule qui convient dans chaque case.' }
+const une = { consigne: 'Choisis une particule qui convient.' }
+const puis = { consigne: 'Choisis la particule, puis le verbe.' }
+
+// Page 11.
+const lieux11 = (bons: string[], notes: string[], bon: string): Plus => ({
+  consigne: 'Complète les deux phrases avec に ou で.',
+  retour: rep => {
+    const f = faux(rep, ...bons.map(b => [b])), n = f.filter(Boolean).length
+    return n ? { titre: !rep.length ? 'Comment choisir ?' : n === 1 ? 'Une réponse juste sur deux.' : 'Les deux particules sont à corriger.',
+      notes: garder(notes.map((t, i) => 'Phrase ' + (i + 1) + ' · ' + t), f) }
+      : { titre: 'Les deux réponses sont justes.', notes: [bon] }
+  },
+})
+
 const rolesDe = ['Le moyen de transport', 'Le lieu de l’action', 'La destination']
-const lieu = [['に', 'へ'], ['います', 'あります', '行きます']]
-const personne = [['を', 'に'], ['待ちます', '会います', '電話します']]
-const destination = 'Le moyen de transport prend で. Pour la destination, に et へ conviennent tous les deux.'
-const trajet = ['に', 'を', 'へ', 'Rien']
-const presence = ['に', 'で']
-const placer = 'Touche l’endroit où placer を.'
+const destination = 'Pour la destination, tu peux choisir に ou へ. Le moyen de transport prend で.'
+const journal = 'Tu lis quoi ? Le journal. を suit ici le nom qui désigne ce que tu lis.'
+const cafe = 'Tu bois quoi ? Du café. を suit ici le nom qui désigne ce que tu bois.'
+const cafes = [usages[1], usages[2], usages[0]]
+const maison = 'Tu sors de quel lieu ? De chez toi. を vient juste après 家, la maison.'
+const gare = 'Tu sors de la gare. を suit 駅, le lieu que tu quittes.'
+const pont = 'Le pont est le chemin que tu empruntes. Place を après 橋, puis termine par le verbe 渡ります.'
+const rue = 'Cette rue est le chemin que tu suis. Place を après この道, puis ajoute 歩きます.'
+const marque = 'Dans cette phrase, que marque を ?'
 
 export const series: Record<number, ExerciceJournee[]> = {
   2: [
-    exercice('L’objet du verbe', 'o', pointer(placer + ' Chaque matin, je lis un livre.', '毎朝[]本[]読みます。', 'を', 1,
-      '毎朝本を読みます。', 'Tu lis quoi ? Un livre. を se place après 本. 毎朝 indique quand tu lis.')),
+    exercice('L’objet du verbe', 'o', pointer('Touche l’endroit où placer *を*.', 'Chaque matin, je lis un livre.', '毎朝[]本[]読みます。', 'を', 1,
+      '毎朝、本を読みます。', 'Tu lis quoi ? Un livre (本). On écrit donc 本を読みます.', {
+        retour: rep => ({ titre: rep[0] === '1' ? 'Oui, juste après 本.' : rep[0] === '0' ? '毎朝 indique quand tu lis.' : 'On place を après 本.',
+          notes: ['Tu lis quoi ? Un livre (本). On écrit donc 本を読みます.'] }),
+      })),
   ],
   3: [
-    exercice('Le chemin suivi', 'o', pointer('Touche le を qui indique le chemin suivi.', '駅[を]出ます。この道[を]歩きます。', 'を', 1,
-      'この道を歩きます。', 'Tu marches sur cette route. Dans 駅を出ます, tu quittes la gare.')),
+    exercice('Le chemin suivi', 'o', pointer('Touche le *を* qui indique le chemin suivi.', 'Je sors de la gare. Je marche le long de cette rue.', '駅[を]出ます。この道[を]歩きます。', 'を', 1,
+      '駅を出ます。この道を歩きます。', 'Je sors de la gare (駅), puis je marche le long de cette rue (この道). C’est la rue que je parcours.', {
+        retour: rep => ({ titre: rep[0] === '1' ? 'Oui, c’est le deuxième を.' : rep[0] === '0' ? 'Le premier を indique le lieu qu’on quitte.' : 'C’est le deuxième を.',
+          notes: ['Je sors de la gare (駅), puis je marche le long de cette rue (この道). C’est la rue que je parcours.'] }),
+      })),
   ],
   4: [
-    exercice('L’objet', 'o',
-      choix('Que désigne le mot suivi de を ?', rolesO, 1, 'Tu lis le journal. 新聞 est ce que tu lis.', '新聞を読みます。', 'Je lis le journal.'),
-      choix('Quel rôle joue を ?', [rolesO[1], rolesO[2], rolesO[0]], 0, 'Le café est ce que tu bois.', 'コーヒーを飲みます。', 'Je bois un café.')),
-    exercice('Le départ', 'o',
-      pointer(placer + ' Je sors de chez moi chaque matin.', '毎朝[]家[]出ます。', 'を', 1, '毎朝家を出ます。', 'Avec 出ます, を suit le lieu que tu quittes, ici 家.'),
-      pointer(placer + ' Je sors de la gare à huit heures.', '八時[]に駅[]出ます。', 'を', 1, '八時に駅を出ます。', 'Tu quittes la gare, donc 駅を. 八時に indique l’heure.')),
-    exercice('Le passage', 'o',
-      construire('Je traverse le pont.', '渡ります を 橋 に', '橋を渡ります。', '橋 est le passage que tu traverses. Place を juste après.'),
-      construire('Je marche sur cette route.', '歩きます この 道 に を', 'この道を歩きます。', 'この道 désigne le chemin parcouru. Il est suivi de を.')),
+    exercice('L’objet de l’action', 'o',
+      choix(marque, usages, 1, journal, '新聞を読みます。', 'Je lis le journal.', { retour: usage(usages, 1, journal) }),
+      choix(marque, cafes, 0, cafe, 'コーヒーを飲みます。', 'Je bois du café.', { retour: usage(cafes, 0, cafe) })),
+    exercice('Le lieu qu’on quitte', 'o',
+      pointer('Touche la case 1 ou 2.', 'Chaque matin, je sors de chez moi.', '毎朝[]家[]出ます。', 'を', 1, '毎朝家を出ます。', maison, { titre: 'Où placer *を* ?', retour: depart4(maison) }),
+      pointer('Touche la case 1 ou 2.', 'Chaque matin, je sors de la gare.', '毎朝[]駅[]出ます。', 'を', 1, '毎朝駅を出ます。', gare, { titre: 'Où placer *を* ?', retour: depart4(gare) })),
+    exercice('Le chemin parcouru', 'o',
+      construire('Je traverse le pont.', '渡ります 橋 を', '橋を渡ります。', pont, [], { titre: 'Construis la phrase', retour: passage4('橋', pont) }),
+      construire('Je marche le long de cette rue.', 'を 歩きます この道', 'この道を歩きます。', rue, [], { titre: 'Construis la phrase', retour: passage4('この道', rue) })),
   ],
   5: [
-    exercice('L’habitude et l’heure', 'ni', trous('Chaque matin, je quitte la maison à huit heures.', '毎朝[Rien]八時[に]家[を]出ます。',
-      '毎朝 suffit pour dire « chaque matin ». 八時に fixe l’heure et 家を indique le lieu que tu quittes.', ['に', 'を', 'Rien'])),
+    exercice('L’habitude et l’heure', 'ni', departA('八時')),
   ],
   6: [
-    exercice('Aller à l’école', 'ni', trous('À huit heures, je vais à l’école.', '八時[に]学校[に/へ]行きます。',
-      '八時に donne l’heure. 学校に donne la destination. Tu peux aussi dire 学校へ.', trajet)),
+    exercice('Aller à l’école', 'ni', trous('À huit heures, je vais à l’école.', '八時[に]学校[に]行きます。',
+      'Le premier に indique l’heure, le second la destination.', ['に', 'を', 'Rien'], { consigne: 'Pour chaque case, choisis に, を ou « Rien ».', retour: ecole(false) })),
     exercice('Quitter l’école', 'o', trous('À huit heures, je quitte l’école.', '八時[に]学校[を]出ます。',
-      'L’heure reste la même. Avec 出ます, l’école est le lieu que tu quittes.', trajet)),
+      'に indique l’heure et を le lieu que tu quittes.', ['に', 'を', 'Rien'], { consigne: 'Pour chaque case, choisis に, を ou « Rien ».', retour: ecole(true) })),
   ],
   7: [
-    exercice('La direction', 'ni', pointer('Quel に peux-tu remplacer par へ ?', '八時[に]学校[に]行きます。', 'へ', 1,
-      '八時に学校へ行きます。', 'Seul le second に indique où tu vas. へ peut marquer cette direction. Il ne donne jamais l’heure.')),
+    exercice('La direction', 'ni', pointer('Touche le *に* que tu peux remplacer par *へ*.', 'À huit heures, je vais à l’école.', '八時[に]学校[に]行きます。', 'へ', 1,
+      '八時に学校へ行きます。', 'Après 八時 (« huit heures »), on garde に. Après 学校 (« école »), に et へ conviennent tous les deux.', {
+        retour: rep => ({ titre: rep[0] === '1' ? 'Oui, le deuxième に peut devenir へ.' : rep[0] === '0' ? 'Le premier に indique l’heure.' : 'On peut changer le deuxième に.',
+          notes: ['Après 八時 (« huit heures »), on garde に. Après 学校 (« école »), に et へ conviennent tous les deux.'] }),
+      })),
   ],
   8: [
     exercice('Une personne', 'ni', trous('Mon ami est à la gare.', '友達は駅[に][います]。',
-      'に situe ton ami. Pour une personne, on emploie います. 駅へ行きます voudrait dire « il va à la gare ».', lieu)),
-    exercice('Un objet', 'ni', trous('Le vélo est à la gare.', '自転車は駅[に][あります]。',
-      'Le vélo est un objet. Pour dire où il se trouve, on emploie に avec あります.', lieu)),
+      'La gare est le lieu où se trouve ton ami.', [['に', 'へ'], ['います', 'あります', '行きます']], { ...puis, retour: presence(false) })),
+    exercice('Un objet', 'ni', trous('Mon vélo est à la gare.', '自転車は駅[に][あります]。',
+      'La gare est le lieu où se trouve le vélo.', [['に', 'へ'], ['います', 'あります', '行きます']], { ...puis, retour: presence(true) })),
   ],
   9: [
-    exercice('Le verbe et la personne', 'ni', pointer('Touche la seule particule incorrecte.', '母[に]電話します。母[を]会います。母[を]待ちます。', 'に', 1,
-      '母に電話します。母に会います。母を待ちます。', 'Je téléphone à ma mère, je la retrouve, je l’attends. 電話します et 会います prennent に. 待ちます prend を.')),
+    exercice('Le verbe et la personne', 'ni', personne9('母', 'ma mère', ['電話します', '会います', '待ちます'], 1)),
   ],
   10: [
-    exercice('Le départ', 'o',
-      trous('Je quitte la maison à huit heures.', '八時[に]家[を]出ます。', 'L’heure prend に et le lieu de départ prend を.'),
-      trous('Je sors de la gare à sept heures.', '七時[に]駅[を]出ます。', '七時に donne l’heure. 駅を indique d’où tu sors.')),
+    exercice('L’heure et le départ', 'o',
+      trous('À huit heures, je quitte la maison.', '八時[に]家[を]出ます。', 'L’heure prend に et le lieu de départ prend を.', trois, { ...deux, titre: 'Rendez-vous à la gare', retour: depart10('八時', 'la maison') }),
+      trous('À sept heures, je sors de la gare.', '七時[に]駅[を]出ます。', 'L’heure prend に et le lieu de départ prend を.', trois, { ...deux, titre: 'À la sortie de la gare', retour: depart10('七時', 'la gare') })),
     exercice('La destination', 'ni',
-      trous('Je vais à la gare.', '駅[に/へ]行きます。', 'La gare est ta destination. に et へ sont possibles.'),
-      trous('Je vais au parc.', '公園[に/へ]行きます。', 'Tu te diriges vers le parc. に ou へ conviennent.')),
-    exercice('Le message', 'ni',
-      choix('Que te dit ton ami ?', ['Il va à la gare.', 'Il est déjà à la gare.', 'Il quitte la gare.'], 1, 'もう signifie « déjà ». います indique où il se trouve.', 'もう駅にいます。'),
-      choix('Où est ton ami ?', ['Au parc', 'À la gare', 'En route vers le parc'], 0, '公園に indique où ton ami se trouve.', '公園にいます。')),
-    exercice('Les retrouvailles', 'ni',
-      trous('Je retrouve mon ami.', '友達[に][会います]。', '友達に会います signifie « je retrouve mon ami ». 友達を待ちます signifie « j’attends mon ami ».', personne),
-      trous('Je téléphone à ma mère.', '母[に][電話します]。', 'Avec 電話します, に indique la personne que tu appelles.', personne)),
+      trous('Je vais à la gare.', '駅[に/へ]行きます。', 'に et へ conviennent.', trois, { ...une, titre: 'En chemin', retour: vers10('駅') }),
+      trous('Je vais au parc.', '公園[に/へ]行きます。', 'に et へ conviennent.', trois, { ...une, titre: 'Un autre trajet', retour: vers10('公園') })),
+    exercice('La présence dans un lieu', 'ni',
+      choix('Que te dit ton ami ?', gare10, 2, 'もう précise qu’il y est déjà.', 'もう駅にいます。', gare10[2], { titre: 'Un message de ton ami', retour: message10(gare10) }),
+      choix('Que te dit ton ami ?', parc10, 0, 'もう précise qu’il y est déjà.', 'もう公園にいます。', parc10[0], { titre: 'Un autre message', retour: message10(parc10) })),
+    exercice('La personne et le verbe', 'ni',
+      trous('Je retrouve mon ami.', '友達[に][会います]。', 'La personne prend に avec 会います.', verbes10, { ...puis, titre: 'Les retrouvailles', retour: retrouver10('mon ami') }),
+      trous('Je retrouve ma mère.', '母[に][会います]。', 'La personne prend に avec 会います.', verbes10, { ...puis, titre: 'Un autre rendez-vous', retour: retrouver10('ma mère') })),
   ],
   11: [
-    exercice('Dans la chambre', 'de', trous('Je lis un livre dans ma chambre. Le livre est dans ma chambre.', '部屋[で]本を読みます。本は部屋[に]あります。',
-      'Lire est une action, donc 部屋で. La seconde phrase situe le livre, donc 部屋に.', presence)),
-    exercice('À la gare', 'de', trous('Je suis à la gare. J’y attends un ami.', '駅[に]います。駅[で]友達を待ちます。',
-      '駅にいます dit où tu es. 駅で situe ce que tu fais, attendre un ami.', presence)),
+    exercice('Dans la chambre', 'de', trous('Je lis un livre dans ma chambre. Le livre est dans ma chambre.', '部屋[で]本を読みます。本は部屋[に]あります。', '', ['に', 'で'],
+      lieux11(['で', 'に'], ['La chambre est le lieu où tu lis. On met で après 部屋.', 'Avec あります, tu indiques où se trouve le livre. On met に après 部屋.'],
+        'Avec 読みます, tu dis où tu lis. Avec あります, tu dis où se trouve le livre.'))),
+    exercice('À la gare', 'de', trous('Je suis à la gare. J’attends un ami à la gare.', '駅[に]います。駅[で]友達を待ちます。', '', ['に', 'で'],
+      lieux11(['に', 'で'], ['います indique où tu te trouves. On met に après 駅.', 'La gare est le lieu où tu attends ton ami. On met で après 駅.'],
+        'Avec います, tu dis où tu es. Avec 待ちます, tu dis où tu attends.'))),
   ],
   12: [
     exercice('Moyen et destination', 'de',
@@ -133,7 +261,7 @@ export const series: Record<number, ExerciceJournee[]> = {
   13: [
     exercice('Le rôle de で', 'de',
       choix('Quel rôle joue で dans cette phrase ?', rolesDe, 1, 'Le parc est le lieu où tu lis. 本を indique ce que tu lis.', '公園で本を読みます。', 'Je lis un livre au parc.'),
-      choix('Que marque で ici ?', ['Le lieu de l’action', 'La destination', 'Le moyen de transport'], 0, 'La bibliothèque est le lieu où tu étudies.', '図書館で勉強します。', 'J’étudie à la bibliothèque.')),
+      choix('Que marque で ici ?', [rolesDe[1], rolesDe[2], rolesDe[0]], 0, 'La bibliothèque est le lieu où tu étudies.', '図書館で勉強します。', 'J’étudie à la bibliothèque.')),
     exercice('L’outil', 'de',
       trous('J’écris mon nom avec un stylo.', 'ペン[で]名前[を]書きます。', 'ペンで indique l’outil. 名前を désigne ce que tu écris.'),
       trous('Je mange du riz avec des baguettes.', 'はし[で]ご飯[を]食べます。', 'Les baguettes prennent で. Le riz, ce que tu manges, prend を.')),
@@ -172,29 +300,21 @@ export const series: Record<number, ExerciceJournee[]> = {
       construire('Je bois un café.', 'を 飲みます に コーヒー で', 'コーヒーを飲みます。', 'Le café est ce que tu bois. On place を après コーヒー.'),
       construire('Je bois de l’eau.', '水 飲みます で を に', '水を飲みます。', '水を désigne ce que tu bois.')),
     exercice('Le trajet à vélo', 'de',
-      construire('Je vais au bureau à vélo.', '会社 で 行きます 自転車 に を へ', '自転車で会社に行きます。', '自転車で indique le moyen. 会社に et 会社へ indiquent la destination. Les deux groupes peuvent changer de place.', '自転車で会社へ行きます。', '会社に自転車で行きます。', '会社へ自転車で行きます。'),
-      construire('Je vais à l’école à vélo.', '自転車 行きます へ に 学校 で を', '自転車で学校に行きます。', '自転車で indique le moyen. 学校に et 学校へ indiquent la destination.', '自転車で学校へ行きます。', '学校に自転車で行きます。', '学校へ自転車で行きます。')),
+      construire('Je vais au bureau à vélo.', '会社 で 行きます 自転車 に を へ', '自転車で会社に行きます。', '自転車で indique le moyen. 会社に et 会社へ indiquent la destination. Les deux groupes peuvent changer de place.', ['自転車で会社へ行きます。', '会社に自転車で行きます。', '会社へ自転車で行きます。']),
+      construire('Je vais à l’école à vélo.', '自転車 行きます へ に 学校 で を', '自転車で学校に行きます。', '自転車で indique le moyen. 学校に et 学校へ indiquent la destination.', ['自転車で学校へ行きます。', '学校に自転車で行きます。', '学校へ自転車で行きます。'])),
   ],
 }
-
-// Les deux séries supplémentaires de la page 9 sont facultatives.
-export const autresPersonnes = [
-  pointer('Touche la seule particule incorrecte.', '姉[に]待ちます。姉[に]電話します。姉[に]会います。', 'を', 0,
-    '姉を待ちます。姉に電話します。姉に会います。', 'J’attends ma grande sœur. Avec 待ちます, la personne attendue prend を.'),
-  pointer('Touche la seule particule incorrecte.', '母[に]会います。母[を]待ちます。母[を]電話します。', 'に', 2,
-    '母に会います。母を待ちます。母に電話します。', 'Je téléphone à ma mère. に introduit la personne à qui je téléphone.'),
-]
 
 export const lexique: Record<string, [string, string]> = {
   電車: ['でんしゃ', 'train'],
   で: ['で', 'lieu de l’action ou moyen employé'],
   学校: ['がっこう', 'école'],
-  に: ['に', 'heure, destination, lieu de présence ou personne visée'],
+  に: ['に', 'particule'],
   行きます: ['いきます', 'aller'],
   へ: ['え', 'direction'],
   はし: ['はし', 'baguettes'],
   ご飯: ['ごはん', 'riz, repas'],
-  を: ['お', 'objet du verbe, chemin ou lieu de départ'],
+  を: ['お', 'particule'],
   食べます: ['たべます', 'manger'],
   バス: ['ばす', 'bus'],
   会社: ['かいしゃ', 'bureau, entreprise'],
@@ -243,8 +363,7 @@ export const lexique: Record<string, [string, string]> = {
   九時: ['くじ', 'neuf heures'],
   橋: ['はし', 'pont'],
   渡ります: ['わたります', 'traverser'],
-  この: ['この', 'ce, cette'],
-  道: ['みち', 'rue, chemin'],
+  この道: ['このみち', 'cette rue'],
   歩きます: ['あるきます', 'marcher'],
   新聞: ['しんぶん', 'journal'],
   かばん: ['かばん', 'sac'],
@@ -258,56 +377,89 @@ export const sansLectures = (jp: string) => jp.replace(/｛(.+?)\|.+?｝/g, '$1'
 
 /** Les exemples sont également la source des prises audio. */
 export interface Exemple { onglet: string; jp: string; fr: string; explication: string }
-const exemple = (onglet: string, jp: string, fr: string, explication: string) => ({ onglet, jp, fr, explication })
+const exemple = (onglet: string, jp: string, fr: string, explication = '') => ({ onglet, jp, fr, explication })
 export const exemples: Record<number, Exemple[]> = {
-  2: [exemple('', 'パンを食べます。', 'Je mange du pain.', 'Je mange quoi ? Du pain. C’est l’objet du verbe. Place を juste après パン. On écrit を et on prononce « o ».')],
+  2: [exemple('', 'パンを食べます。', 'Je mange *du pain*.', 'Je mange quoi ? Du pain. L’objet, c’est パン. On écrit donc パン*を*.')],
   3: [
-    exemple('Le chemin', '公園を歩きます。', 'Je marche dans le parc.', 'Avec 歩きます, le parc est l’espace que tu parcours.'),
-    exemple('Le départ', '公園を出ます。', 'Je sors du parc.', 'Avec 出ます, le parc devient le lieu que tu quittes.'),
+    exemple('Le chemin', '公園を歩きます。', 'Je *marche* dans le parc.'),
+    exemple('Le départ', '公園を出ます。', 'Je *sors* du parc.'),
   ],
   5: ['六', '七', '八'].map((h, i) => exemple((i + 6) + ' h', '毎朝、' + h + '時に起きます。',
-    'Chaque matin, je me lève à ' + ['six', 'sept', 'huit'][i] + ' heures.',
-    'に suit l’heure précise. 毎朝 indique une habitude et se dit seul. Change l’heure pour comparer.')),
+    'Chaque matin, je me lève *à ' + ['six', 'sept', 'huit'][i] + ' heures*.', '｛毎朝|まいあさ｝ (« chaque matin ») indique une habitude. Ici, on l’emploie sans に.')),
   6: [
-    exemple('Maison → Gare', '家を出ます。駅に行きます。', 'Je sors de chez moi. Je vais à la gare.', 'を indique le lieu que tu quittes. に indique ta destination.'),
-    exemple('Gare → Bureau', '駅を出ます。会社に行きます。', 'Je sors de la gare. Je vais au bureau.', 'La gare est maintenant le point de départ. La particule change avec le verbe.'),
+    exemple('Maison → Gare', '家を出ます。駅に行きます。', 'Je sors de chez moi. Je vais à la gare.'),
+    exemple('Gare → Bureau', '駅を出ます。会社に行きます。', 'Je sors de la gare. Je vais au bureau.'),
   ],
   7: [
-    exemple('に', '会社に行きます。', 'Je vais au bureau.', 'に met l’accent sur la destination, le bureau.'),
-    exemple('へ', '会社へ行きます。', 'Je vais au bureau.', 'へ insiste sur la direction. On écrit へ et on prononce « é ».'),
+    exemple('に · Destination', '会社に行きます。', 'Je vais au bureau.', 'Avec *に*, on met l’accent sur la destination, ici le bureau.'),
+    exemple('へ · Direction', '会社へ行きます。', 'Je vais au bureau.', 'Avec *へ*, on souligne la direction du déplacement. On se dirige vers le bureau.'),
   ],
   8: [
-    exemple('Un chat', '猫は部屋にいます。', 'Le chat est dans la chambre.', 'に indique où se trouve le chat. Pour une personne ou un animal, utilise います.'),
-    exemple('Un sac', 'かばんは部屋にあります。', 'Le sac est dans la chambre.', 'Le lieu garde に. Pour un objet, utilise あります.'),
+    exemple('Le chat', '猫は部屋にいます。', 'Le chat est dans la chambre.', 'Pour une personne ou un animal, on utilise います. Essaie maintenant avec le sac.'),
+    exemple('Le sac', 'かばんは部屋にあります。', 'Le sac est dans la chambre.', 'Pour un objet, on utilise あります. Le lieu reste le même, donc on garde *部屋に*.'),
   ],
   9: [
-    exemple('Téléphoner', '友達に電話します。', 'Je téléphone à un ami.', 'Avec 電話します, に indique à qui tu téléphones.'),
-    exemple('Retrouver', '友達に会います。', 'Je retrouve un ami.', 'Avec 会います, に indique qui tu retrouves.'),
-    exemple('Attendre', '友達を待ちます。', 'J’attends un ami.', 'Avec 待ちます, la personne que tu attends est l’objet du verbe. Elle prend を.'),
+    exemple('Téléphoner', '友達に電話します。', 'Je téléphone à un ami.', 'Avec ｛電話|でんわ｝します, on place *に* après la personne à qui on téléphone.'),
+    exemple('Retrouver', '友達に会います。', 'Je retrouve un ami.', 'Avec ｛会|あ｝います, on peut mettre *に* après la personne qu’on retrouve.'),
+    exemple('Attendre', '友達を待ちます。', 'J’attends un ami.', 'Avec ｛待|ま｝ちます, on place ~を~ après la personne qu’on attend.'),
   ],
   11: [
-    exemple('Présence', '図書館にいます。', 'Je suis à la bibliothèque.', 'に indique où tu te trouves.'),
-    exemple('Action', '図書館で勉強します。', 'J’étudie à la bibliothèque.', 'で indique où tu fais quelque chose. Ici, tu étudies.'),
+    exemple('Présence', '図書館にいます。', 'Je ~suis~ à la bibliothèque.'),
+    exemple('Action', '図書館で勉強します。', 'J’*étudie* à la bibliothèque.'),
   ],
   12: [
-    exemple('Un transport', '電車で学校に行きます。', 'Je vais à l’école en train.', 'Comment vas-tu à l’école ? En train. で indique le moyen de transport.'),
-    exemple('Un outil', 'はしでご飯を食べます。', 'Je mange du riz avec des baguettes.', 'Avec quoi manges-tu ? Avec des baguettes. で indique l’outil utilisé.'),
+    exemple('Transport', '電車で学校に行きます。', 'Je vais à l’école *en train*.', 'Le train est le moyen de transport. L’école est la destination, indiquée ici par に.'),
+    exemple('Outil', 'はしでご飯を食べます。', 'Je mange du riz *avec des baguettes*.', 'はしで indique l’outil. ご飯を indique ce que tu manges.'),
   ],
 }
+export const lecons: Record<number, string> = {
+  2: 'La particule *を* se prononce « o ». Elle se place juste après l’objet du verbe, par exemple ce que tu manges ou ce que tu lis.',
+  3: 'Avec certains verbes de déplacement, *を* indique le chemin qu’on suit ou le lieu qu’on quitte. Ici, seul le verbe change.',
+  5: 'Place *に* après l’heure à laquelle se déroule l’action. Essaie de décaler le réveil.',
+  6: 'Avec ｛行|い｝きます (« aller »), place *に* après le lieu où tu vas. Avec ｛出|で｝ます (« sortir »), place ~を~ après le lieu que tu quittes.',
+  7: 'Pour dire « Je vais au bureau », tu peux utiliser *に* ou *へ*. La particule *へ* se lit え (« é »).',
+  8: 'Pour dire où se trouve quelqu’un ou quelque chose, place *に* après le lieu.',
+  9: 'Après ｛友達|ともだち｝ (« ami »), le choix entre に et を dépend du verbe. Compare les trois phrases.',
+  11: 'Pour dire où tu es, utilise ~に~. Pour indiquer où se déroule une activité, place *で* après le lieu.',
+  12: 'Place *で* après le moyen de transport ou l’outil que tu utilises.',
+}
+/** Dans le dialogue, à la page 7. */
+export const ehwa = '会社へはバスで行きますか。'
+export const dialogueFr = [
+  'Vous vous levez à quelle heure, le matin ?', 'À six heures. Ensuite, je mange du pain.', 'Vous allez au bureau en bus ?',
+  'Non, en train. Dans le train, je lis un livre.', 'Où déjeunez-vous ?', 'Dans un restaurant près du bureau.',
+]
 
-export function indiceErreur(q: QuestionJournee, rep: string[]) {
-  if (q.type !== 'trous' || !rep.length || estJuste(q, rep)) return ''
-  if (q.phrase.startsWith('友達は駅') && rep[1] === '行きます') {
-    return 'Ta phrase est correcte et signifie « Mon ami va à la gare ». Ici, il y est déjà.'
+/** Les premières pages donnent la forme « je » des verbes et le rôle de la particule du jour. */
+const auJe: Record<string, string> = {
+  食べます: 'je mange', 読みます: 'je lis', 出ます: 'je sors', 歩きます: 'je marche', 渡ります: 'je traverse', 飲みます: 'je bois', 起きます: 'je me lève', 行きます: 'je vais',
+}
+const roles: Record<string, string> = {
+  '2を': 'marque ici l’objet du verbe', '3を': 'particule qui suit ici un lieu', '7へ': 'particule de direction', '7で': 'en, par ce moyen',
+  '8に': 'particule de lieu ici', '8へ': 'particule de direction', '10へ': 'particule',
+  '11で': 'lieu de l’action', '11に': 'lieu de présence', '11を': 'marque ici l’objet du verbe',
+}
+export const sensDe = (page: number, mot: string) => roles[page + mot] ?? (page <= 7 ? auJe[mot] : undefined) ?? lexique[mot][1]
+/** Les particules mises en avant : celles du jour, puis en vert celles qu'on leur compare. */
+const couleurs: Record<number, [string, string?]> = {
+  2: ['を'], 3: ['を'], 4: ['を'], 5: ['に'], 6: ['に', 'を'], 7: ['にへ'], 8: ['に'], 9: ['に', 'を'], 10: ['にをへ'], 11: ['で', 'に'],
+}
+export function couleurDe(page: number, mot: string) {
+  const [bleu, vert] = couleurs[page] ?? ['にをへでは']
+  return bleu.includes(mot) ? 'bleu' : vert?.includes(mot) ? 'vert' : undefined
+}
+
+/** Ce qu'on explique après la réponse. À partir de la page 12, on dit d'abord quelle case corriger. */
+export function retourDe(q: QuestionJournee, rep: string[]): Retour {
+  if (q.retour) return q.retour(rep)
+  let note = ''
+  if (q.type === 'trous' && rep.length && !estJuste(q, rep)) {
+    const cases = champs(q.phrase).map((options, i) => options.includes(rep[i]) ? 0 : i + 1).filter(Boolean)
+    if (cases.length === 1) note = 'Seule la case ' + cases[0] + ' est à corriger. '
+    if (q.phrase.endsWith('友達[に]会います。') && rep[1] === 'を') note += 'Avec 会います, on dit 友達に会います. Avec 待ちます, on dirait 友達を待ちます. '
+    if (q.phrase.startsWith('駅[で]') && rep[0] === 'に') note += '駅にいます signifie « Je suis à la gare ». Ici, tu y fais quelque chose. '
   }
-  if (q.phrase.startsWith('友達[') && rep.join('') === 'を待ちます') {
-    return 'Ta phrase est correcte et signifie « J’attends mon ami ». On te demande de le retrouver.'
-  }
-  const cases = champs(q.phrase)
-  const erreurs = cases.map((options, i) => options.includes(rep[i]) ? 0 : i + 1).filter(Boolean)
-  if (erreurs.length === 1 && cases.length > 1) return 'Seule la case ' + erreurs[0] + ' est à corriger.'
-  if (erreurs.length > 1) return 'Cases à corriger · ' + erreurs.join(' et ') + '.'
-  return ''
+  return { notes: [note + q.pourquoi] }
 }
 
 export function estJuste(q: QuestionJournee, saisie: string[]) {
@@ -324,7 +476,7 @@ export function solution(q: QuestionJournee, saisie: string[] = []) {
   return q.phrase.replace(/\[([^\]]+)\]/g, (_, choix: string) => {
     const valeurs = choix.split('/'), mot = saisie[i++]
     const retenu = valeurs.includes(mot) ? mot : valeurs[0]
-    return retenu === 'Rien' ? '' : retenu
+    return retenu === 'Rien' ? '、' : retenu
   })
 }
 

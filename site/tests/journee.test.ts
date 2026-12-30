@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { autresPersonnes, champs, estJuste, exemples, exercices, fileJournee, indiceErreur, lexique, motsDe, reprendre, resultats, sansLectures, series, solution, type Reponses } from '../src/logique/journee'
+import { autresHeures, autresPersonnes, champs, dialogueFr, ehwa, estJuste, exemples, exercices, fileJournee, lexique, motsDe, reprendre, resultats, retourDe, sansLectures, series, solution, type Reponses } from '../src/logique/journee'
 import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
 
 const lire = <T,>(nom: string): T => JSON.parse(readFileSync('public/contenu/' + nom + '.json', 'utf8'))
@@ -26,7 +26,9 @@ describe('Ma journée', () => {
     expect(lecon.dialogue).toHaveLength(6)
     for (const ligne of lecon.dialogue) verifier(sansLectures(ligne.jp), false)
     for (const ex of Object.values(exemples).flat()) verifier(ex.jp)
-    for (const q of autresPersonnes) verifier(solution(q))
+    expect(dialogueFr).toHaveLength(6)
+    verifier(ehwa)
+    for (const q of [...autresPersonnes, ...autresHeures]) verifier(solution(q))
     for (const mot of Object.keys(lexique)) verifier(mot, false)
   })
 
@@ -63,10 +65,21 @@ describe('Ma journée', () => {
   })
 
   it('explique le sens d’une phrase possible et précise quelle case corriger', () => {
-    expect(indiceErreur(series[8][0].question, ['へ', '行きます'])).toContain('Mon ami va à la gare')
-    expect(indiceErreur(series[10][3].question, ['を', '待ちます'])).toContain('J’attends mon ami')
-    expect(indiceErreur(series[5][0].question, ['Rien', 'を', 'を'])).toContain('case 2')
-    expect(indiceErreur(series[6][0].question, ['に', 'へ'])).toBe('')
+    const note = (page: number, i: number, rep: string[]) => { const r = retourDe(series[page][i].question, rep); return [r.titre, ...r.notes].join(' ') }
+    expect(note(8, 0, ['へ', '行きます'])).toContain('Mon ami va à la gare')
+    expect(note(10, 3, ['を', '待ちます'])).toContain('J’attends mon ami')
+    expect(note(5, 0, ['Rien', 'を', 'を'])).toBe(' À quelle heure ? À huit heures. On place に après 八時.')
+    expect(note(12, 0, ['で', 'を'])).toContain('case 2')
+    expect(note(16, 1, ['に', 'を'])).toContain('友達を待ちます')
+    expect(note(11, 0, ['で', 'で'])).toMatch(/^Une réponse juste sur deux\. Phrase 2/)
+    expect(note(9, 0, ['0'])).toMatch(/^La phrase 1 était juste\. Avec 電話します/)
+    expect(note(4, 2, ['橋', '渡ります', 'を'])).toContain('Vérifie où tu as placé を')
+    // Une bonne réponse n'annonce jamais d'erreur, et chaque correction dit quelque chose.
+    for (const ex of exercices) for (const q of [ex.question, ex.reprise]) if (q) {
+      const bonne = q.type === 'trous' ? champs(q.phrase).map(o => o[0]) : q.type === 'construire' ? motsDe(q.phrase.slice(0, -1)) : [String(q.juste)]
+      expect(retourDe(q, bonne).notes.join(''), ex.id).not.toMatch(/Seule la case|Vérifie|Ta phrase est correcte|ne marque pas/)
+      for (const rep of [bonne, []]) expect(retourDe(q, rep).notes.join('').length, ex.id).toBeGreaterThan(15)
+    }
   })
 
   it('distingue la première réponse et la reprise, sans boucle après une deuxième erreur', () => {

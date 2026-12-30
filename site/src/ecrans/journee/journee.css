@@ -1,100 +1,282 @@
-/* Ma journée, sur le papier et dans les deux thèmes du lecteur de leçons. */
-.mj { max-width: 34rem; margin-inline: auto; line-height: 1.55 }
-.mj button, .mj summary { touch-action: manipulation }
-.mj summary { cursor: pointer; min-height: 44px; padding-block: .7rem; color: var(--accent); font-weight: 600 }
-.mj details { text-align: left; width: 100%; border-top: 1px solid var(--trait) }
-.mj h1 { font-size: clamp(1.85rem, 5vw, 2.45rem); text-wrap: balance }
-.mj h1:focus { outline: none }
-.mj h2 { font-size: 1.4rem; line-height: 1.25; text-wrap: balance }
-.mj > section, .mj-pratique, .mj-correction, .mj-exemples article, .mj-modele {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
+/* Ma journée : les 17 pages telles que dessinées, sur le papier et dans les deux thèmes du site.
+   Les tailles suivent la largeur de la leçon (cqw), pas celle de l'écran. */
+.mj.lecon {
+  --action: var(--bouton);
+  --lavis: #e9f4fc;
+  --secondaire: #345a78;
+  --filet: #cadce9;
+  --herbe: #dcf0e2;
+  --feuille: #458568;
+  --jp: clamp(1.125rem, 6.6cqw, 1.4375rem);
+  --jp-exercice: var(--jp);
+  container-type: inline-size;
+  display: block;
   width: 100%;
-  gap: .75rem;
+  max-width: 402px;
+  margin-inline: auto;
+  text-align: left;
+  font-size: 1rem;
+  line-height: 1.48;
+
+  & :is(h1, h2) { font: 400 2.0625rem/1.2 var(--serif); letter-spacing: -.03em; text-wrap: pretty }
+  & h1 { font-size: var(--titre, clamp(1.625rem, 9.4cqw, 2.0625rem)); overflow-wrap: normal }
+  & h1 > .mj-vert:not([lang]) { font-weight: 400 }
+  & h1:focus, & .mj-resultat:focus { outline: none }
+  & h2 { font-size: 1.5625rem }
+  & p { margin-top: .5rem; text-wrap: pretty }
+  & [lang="ja"] { white-space: nowrap }
+  & rt { font-size: .6875rem }
+  & strong { color: var(--action); font-weight: 600 }
+  & .mj-vert { color: var(--juste); font-weight: 600 }
+  & button { touch-action: manipulation }
+  & :is(button, summary, a):focus-visible { outline: 2px solid var(--action); outline-offset: 3px }
+  & fieldset { border: 0; margin: 0; padding: 0; min-width: 0 }
+  & details { border-top: 1px solid var(--filet) }
+  & summary { min-height: 44px; padding-block: .6875rem; color: var(--secondaire); font-size: .9375rem }
+
+  /* En-tête */
+  & nav, & header, & .mj-haut { display: flex; align-items: center; justify-content: space-between; gap: .75rem; font-size: .875rem; color: var(--secondaire) }
+  & :is(nav, .mj-haut) :is(a, button) { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; color: inherit; font-weight: 500; text-decoration: none }
+  & :is(nav, .mj-haut) :is(a, button):hover { color: var(--action) }
+  & header { margin-top: .125rem }
+  & .mj-segments { display: flex; gap: 5px; margin: .75rem 0 1.125rem }
+  & .mj-segments i { flex: 1; height: 4px; border-radius: 4px; background: var(--filet) }
+  & .mj-segments [data-etat="ici"] { background: var(--action) }
+  & .mj-segments [data-etat="fait"] { background: var(--juste) }
+
+  /* Phrases japonaises */
+  & .mj-cadre { position: relative }
+  & .mj-jp { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; column-gap: 1px; font-size: var(--jp); line-height: 1.6 }
+  & .mj-grande { font-size: var(--jp-grande, var(--jp)); margin-top: .875rem }
+  & .mj-pratique > .mj-jp:not(.mj-exercice, .mj-construite) { margin-top: 1rem }
+  & .mj-pratique > div > .mj-jp:not(.mj-exercice) { margin-top: .75rem }
+  & .mj-uni { display: inline-flex; align-items: baseline; column-gap: 1px }
+  & .mj-mot {
+    display: inline-block; min-height: 44px; font-weight: 400; line-height: inherit; color: inherit;
+    text-decoration: underline dotted var(--secondaire) 1px; text-underline-offset: 6px;
+  }
+  & .mj-mot[data-couleur] { font-weight: 600; color: var(--action) }
+  & .mj-mot[data-couleur="vert"] { color: var(--juste) }
+  & .mj-mot:is(:hover, [aria-expanded="true"]) { color: var(--action) }
+  & .mj-son { align-self: center; min-width: 40px; margin-left: 4px; border-radius: 50%; color: var(--action) }
+  & .mj-son:is(:hover, [data-joue]) { background: var(--lavis) }
+  & .mj-bulle {
+    position: absolute; z-index: 5; display: flex; align-items: center; gap: 8px; min-width: 190px; max-width: 100%;
+    padding: 8px 12px; border: 1px solid var(--filet); border-radius: 12px; background: var(--lavis); box-shadow: 0 7px 22px #0002; font-size: .9375rem;
+  }
+  & .mj-bulle > div { flex: 1 }
+  & .mj-bulle [lang="ja"] { font-size: 1.125rem }
+  & .mj-bulle > button:last-child { min-width: 34px; font-size: 1.3125rem; color: inherit }
+
+  /* Textes et boutons */
+  & .mj-sens { margin: .3125rem 0 0; text-align: center }
+  & .mj-petit-sens { font-size: .875rem; color: var(--secondaire); text-align: center }
+  & .mj-aide { margin-top: .75rem; font-size: .8125rem; color: var(--secondaire); text-align: center }
+  & .mj-note { margin-top: .3125rem; font-size: .875rem; color: var(--secondaire) }
+  & .mj-credit { font-size: .8125rem; color: var(--secondaire) }
+  & .mj-centre { margin-top: .5rem; text-align: center }
+  & .mj-indication { margin-top: .75rem; font-size: .9375rem; color: var(--secondaire) }
+  & .mj-demande { margin: .75rem 0; font-size: 1.0625rem }
+  & .mj-cible { margin: .875rem 0; font: 400 1.25rem/1.35 var(--serif) }
+  & .mj-aller {
+    display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin-top: .875rem; padding: .625rem 1rem;
+    border-radius: 13px; background: var(--action); color: var(--texte-bouton); font-weight: 600; text-decoration: none;
+  }
+  & .mj-aller:hover:not(:disabled) { color: var(--texte-bouton); filter: brightness(1.09) }
+  & .mj-aller:disabled { opacity: .42 }
+  & .mj-passer, & .mj-encore { display: block; margin: .25rem auto 0; font-size: .875rem; font-weight: 500; text-decoration: underline; text-underline-offset: 4px }
+  & .mj-passer { color: var(--secondaire); font-weight: 400 }
+  & .mj-encore { font-size: .9375rem }
+  & .mj-lien { font-size: .875rem; font-weight: 400; color: var(--secondaire); text-decoration: underline; text-underline-offset: 3px }
+  & .mj-reponse {
+    display: flex; justify-content: flex-start; width: 100%; min-height: 48px; margin-block: .5rem; padding: .6875rem .9375rem;
+    border-radius: 12px; background: var(--lavis); color: var(--encre); text-align: left;
+  }
+  & .mj-reponse:hover { box-shadow: inset 0 0 0 1px var(--action) }
+  & .mj-signaler { margin-top: .75rem; text-align: center; font-size: .8125rem }
+  & .mj-signaler button { font-size: .8125rem; font-weight: 400; color: var(--secondaire) }
+
+  /* Exemples */
+  & .mj-atoi { margin-top: .9375rem; padding-top: .9375rem; border-top: 1px solid var(--filet) }
+  & .mj-onglets { display: flex; gap: 6px; margin: .875rem 0 .625rem }
+  & .mj-onglets button { flex: 1; min-height: 44px; padding: 4px 6px; gap: 8px; border-radius: 11px; background: var(--lavis); color: var(--encre); font-size: .9375rem }
+  & .mj-onglets [aria-pressed="true"] { background: var(--action); color: var(--texte-bouton) }
+  & .mj-onglets svg { width: 26px; height: 26px }
+  & .mj-onglets [lang="ja"] { font-size: 1.1875rem }
+  & figure { display: grid; grid-template-columns: 24% minmax(0, 1fr); align-items: center; gap: 4%; margin-top: 1.125rem }
+  & figure .mj-jp { justify-content: flex-start; flex-wrap: nowrap }
+  & figure .mj-son { margin-left: auto }
+  & figcaption { margin-top: .3125rem }
+  & .mj-parc { width: 100% }
+  & .mj-symbole { width: 44px; height: 44px; color: var(--action) }
+  & .mj-symbole.mj-vert { color: var(--juste) }
+  & .mj-reveil { display: flex; align-items: center; justify-content: center; gap: 21px; margin: .6875rem 0 .4375rem }
+  & .mj-reveil > svg { width: 63px; height: 63px }
+  & .mj-reveil .mj-onglets { gap: 5px; margin: 0 }
+  & .mj-reveil button { min-width: 58px; color: var(--secondaire) }
+  & .mj-reveil [aria-pressed="true"] { color: var(--texte-bouton) }
+  & .mj-trajet { width: 100%; max-width: 350px; margin: .75rem auto 0 }
+  & .mj-lieu { color: var(--secondaire) }
+  & .mj-lieu[data-role-lieu="depart"] { color: var(--juste) }
+  & .mj-lieu[data-role-lieu="arrivee"] { color: var(--action) }
+  & .mj-lieu .plein { fill: var(--lavis) }
+  & .mj-lieu .vitre { fill: currentColor; stroke: none }
+  & .mj-fleche { color: var(--filet); stroke-dasharray: 3 5 }
+  & .mj-fleche[data-actif="true"] { color: var(--action); stroke-width: 2.5; stroke-dasharray: none }
+  & .mj-paire { display: grid; grid-template-columns: 1fr 1fr; text-align: center }
+  & .mj-paire > div + div { border-left: 1px solid var(--filet) }
+  & .mj-paire b { font-size: .8125rem; font-weight: 600; color: var(--action) }
+  & .mj-paire b.mj-vert { color: var(--juste) }
+  & .mj-paire .mj-jp { flex-wrap: nowrap; gap: 0; margin: 3px 0; font-size: clamp(.9375rem, 5.45cqw, 1.3125rem) }
+  & .mj-paire .mj-uni { gap: 0 }
+  & .mj-paire .mj-son { min-width: 26px; margin: 0 }
+  & .mj-paire .mj-son svg { width: 18px }
+  & .mj-paire small { font-size: .875rem; color: var(--secondaire) }
+  & .mj-pourquoi { margin-top: .75rem }
+  & .mj-pourquoi .mj-jp { flex-wrap: nowrap; gap: 0; font-size: clamp(1rem, 5.6cqw, 1.3125rem) }
+  & .mj-pourquoi .mj-son { min-width: 27px; margin: 0 }
+  & .mj-pourquoi p { font-size: .9375rem }
+
+  /* Exercices */
+  & .mj-exercice { margin: .75rem 0 .5rem; font-size: var(--jp-exercice) }
+  & .mj-case, & .mj-trou {
+    min-width: 42px; min-height: 44px; margin-inline: 2px; border: 1.5px solid var(--action); border-radius: 10px;
+    background: var(--lavis); color: var(--action); font-size: 1em; font-weight: 400; line-height: 1;
+  }
+  & .mj-case:hover:not(:disabled) { background: var(--action); color: var(--texte-bouton) }
+  & .mj-case:disabled { opacity: 1 }
+  & .mj-case[data-bonne="true"] { opacity: 1; background: var(--juste); border-color: var(--juste); color: var(--papier) }
+  & .mj-case[data-numero="true"] { border-style: dashed; font: 500 1rem "Avenir Next", "Helvetica Neue", sans-serif }
+  & .mj-trou { border: 1px solid var(--filet) }
+  & .mj-trou[aria-pressed="true"] { border: 2px solid var(--action) }
+  & .mj-trou[data-large="true"] { min-width: 5.5rem }
+  & .mj-trou small { font: .875rem "Avenir Next", "Helvetica Neue", sans-serif }
+  & .mj-choix { display: flex; gap: 8px; margin-top: .75rem }
+  & .mj-choix button { flex: 1; min-height: 46px; padding-inline: 2px; border-radius: 11px; background: var(--lavis); color: var(--action); font-weight: 600 }
+  & .mj-choix [lang="ja"] { font-size: 1.3125rem }
+  & .mj-choix button:hover { box-shadow: inset 0 0 0 1px var(--action) }
+  & .mj-choix [aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--action) }
+  & .mj-ligne { display: grid; grid-template-columns: 24px minmax(0, 1fr); align-items: center; gap: 6px; padding-block: 8px }
+  & .mj-ligne + .mj-ligne { border-top: 1px solid var(--filet) }
+  & .mj-ligne .mj-jp { justify-content: flex-start; margin: 0 }
+  & .mj-ligne .mj-case { border: 1px solid var(--filet); margin-inline: 6px }
+  & .mj-ligne .mj-case:disabled:not([data-bonne="true"]) { opacity: 1; background: none; border-color: transparent; color: var(--encre) }
+  & .mj-ligne .mj-son { margin-left: auto }
+  & .mj-numero { font-size: .9375rem; color: var(--secondaire); text-align: center }
+  & .mj-construite { min-height: 66px; padding-block: 6px; border-bottom: 1px solid var(--filet) ; align-items: center }
+  & .mj-construite > [lang="fr"] { font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-size: .9375rem; color: var(--secondaire) }
+  & .mj-tuiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; margin: .625rem 0 }
+  & .mj-tuiles button { flex-direction: column; min-width: 20%; min-height: 62px; padding: 7px 12px; gap: 2px; border-radius: 11px; background: var(--lavis); color: var(--encre); font-weight: 400 }
+  & .mj-tuiles button:hover:not(:disabled) { box-shadow: inset 0 0 0 1px var(--action) }
+  & .mj-tuiles button:disabled { opacity: .4 }
+  & .mj-tuiles [lang="ja"] { font-size: 1.3125rem }
+  & .mj-tuiles small { font-size: .78rem; color: var(--secondaire) }
+
+  /* Corrections */
+  & .mj-resultat { margin-top: .625rem; font-size: .9375rem }
+  & .mj-resultat b { font-weight: 600 }
+  & .mj-resultat[data-juste="true"] :is(h2, p:first-child > b) { color: var(--juste) }
+  & .mj-resultat[data-juste="true"] > b { color: var(--juste) }
+  & .mj-resultat h2 { font-size: 1.4375rem }
+  & .mj-resultat .mj-jp { margin-top: .8125rem }
+  & .mj-separe { margin-top: 1.125rem; padding-top: .875rem; border-top: 1px solid var(--filet); font-size: 1rem }
+  & .mj-preuve { margin-block: .875rem; padding-left: .75rem; border-left: 3px solid var(--action) }
+  & .mj-preuve .mj-jp { margin-top: .5rem }
+
+  /* Dialogue */
+  & audio { display: block; width: 100%; height: 43px; margin: .75rem 0 .375rem }
+  & .mj-rang { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 8px }
+  & label { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; font-size: .875rem; color: var(--secondaire); cursor: pointer }
+  & input { width: 17px; height: 17px; margin: 0; accent-color: var(--action) }
+  & .mj-replique { margin-block: .75rem; padding-left: .75rem; border-left: 3px solid var(--filet) }
+  & .mj-replique[data-active="true"] { border-color: var(--action) }
+  & .mj-replique b { font-size: .875rem; font-weight: 600 }
+  & :is(.mj-replique, .mj-preuve) .mj-jp { display: block; margin-top: 0; font-size: 1.25rem; line-height: 2; white-space: normal; line-break: strict }
+  & :is(.mj-replique, .mj-preuve) .mj-mot { min-height: 36px }
+  & .mj-replique p { margin-top: .3125rem; font-size: .875rem }
+
+  /* Bilans */
+  & .mj-lignes { margin-top: 1.25rem }
+  & .mj-bilan {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 47px; padding-block: 7px;
+    border-bottom: 1px solid var(--filet); color: var(--encre); font-size: .9375rem; font-weight: 400; text-align: left;
+  }
+  & .mj-bilan b { flex: none; font-size: .8125rem; font-weight: 600 }
+  & .mj-bilan [data-acquis="true"] { color: var(--juste) }
+  & .mj-score { display: flex; align-items: baseline; gap: 9px; margin-top: .75rem }
+  & .mj-score strong { font: 400 2.25rem/1.2 var(--serif) }
+  & .mj-detail { margin-top: .75rem }
+  & .mj-cadre > h2 { margin-top: 1.25rem }
+  & .mj-sorties { display: flex; gap: 8px; margin-top: .75rem }
+  & .mj-sorties a { flex: 1; display: grid; place-items: center; min-height: 48px; border-radius: 13px; background: var(--lavis); color: var(--action); font-weight: 600; text-decoration: none }
+
+  /* Accueil */
+  &.mj-accueil h1 { margin: 1.1875rem 0 .625rem; font-size: 2.625rem; line-height: 1.16; letter-spacing: -.035em }
+  &.mj-accueil blockquote { margin: .75rem 0 1.4375rem; padding-left: 14px; border-left: 3px solid var(--action); font: 400 1.3125rem/1.35 var(--serif); text-wrap: balance }
+  &.mj-accueil h2 { padding: 1.1875rem 0 1rem; border-top: 1px solid var(--filet); font-size: 1.5rem }
+  & ol { list-style: none; padding: 0 }
+  & li { position: relative; display: flex; align-items: center; gap: 13px; padding-bottom: 14px }
+  & li:last-child { padding-bottom: 0 }
+  & li i { flex: none; width: 28px; height: 28px; border: 1px solid var(--filet); border-radius: 50%; font: 600 .875rem/26px "Avenir Next", "Helvetica Neue", sans-serif; color: var(--secondaire); text-align: center }
+  & li[aria-current] i { border-color: var(--action); background: var(--action); color: var(--texte-bouton) }
+  & li:not(:last-child)::before { content: ""; position: absolute; left: 13px; top: calc(50% + 7px); bottom: -7px; border-left: 1px solid var(--filet) }
+  & li b { display: block; font-weight: 600 }
+  & li small { display: block; font-size: .875rem; line-height: 1.4; color: var(--secondaire) }
+  & li small [lang="ja"] { font-size: 1.0625rem; line-height: 1; color: var(--encre) }
+  &.mj-accueil .mj-aller { min-height: 52px; margin: 1.375rem 0 .375rem; border-radius: 14px }
+  &.mj-accueil > details { border: 0 }
+  &.mj-accueil > details > summary { display: flex; align-items: center; justify-content: center; gap: 12px; font-size: .875rem; font-weight: 500; list-style: none }
+  &.mj-accueil > details > summary::-webkit-details-marker { display: none }
+  &.mj-accueil > details > summary::after { content: ""; width: 7px; height: 7px; margin-bottom: 4px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg) }
+  &.mj-accueil > details[open] > summary::after { transform: rotate(225deg) }
+  &.mj-accueil > details > :is(a, div) { display: block; padding-block: 10px; border-top: 1px solid var(--filet); color: var(--secondaire); font-size: .875rem; text-decoration: none }
+  &.mj-accueil > details > :is(a, div) > b { display: block; font-size: .9375rem; font-weight: 600; color: var(--encre) }
+  & .mj-etapes { display: flex; flex-wrap: wrap; gap: 0 1rem }
+  & .mj-etapes a { display: inline-flex; align-items: center; min-height: 44px }
+  & .mj-regle { display: flex; align-items: baseline; gap: .75rem }
+  & .mj-regle > strong { font-size: 1.1875rem }
+  & .mj-regle details { flex: 1; min-width: 0; border: 0 }
+  & .mj-regle [lang="ja"] { white-space: normal }
+
+  /* Tailles propres à chaque page */
+  &[data-journee="2"] { --jp: clamp(1.25rem, 7.8cqw, 1.6875rem); --jp-grande: clamp(1.5rem, 10cqw, 2.125rem) }
+  &[data-journee="3"] { --jp: clamp(1.1875rem, 7.4cqw, 1.625rem) }
+  &[data-journee="3"] .mj-exercice { justify-content: flex-start }
+  &[data-journee="3"] .mj-exercice .mj-son { margin-left: auto }
+  &[data-journee="4"] { --jp: clamp(1.25rem, 8.2cqw, 2rem); --jp-exercice: clamp(1.125rem, 6.4cqw, 1.625rem) }
+  &[data-journee="5"] { --jp: clamp(1.125rem, 7.1cqw, 1.5625rem); --jp-exercice: clamp(1rem, 5.9cqw, 1.5rem) }
+  &[data-journee="6"] { --jp: clamp(1.1875rem, 7.4cqw, 1.5625rem); --jp-exercice: clamp(1.125rem, 6.35cqw, 1.5rem) }
+  &[data-journee="7"] { --jp-grande: clamp(1.375rem, 8.4cqw, 1.8125rem); --jp: clamp(1.0625rem, 6.9cqw, 1.5rem); --jp-exercice: clamp(1.0625rem, 6cqw, 1.4375rem) }
+  &[data-journee="8"], &[data-journee="10"] { --jp: clamp(1.125rem, 7.3cqw, 1.5625rem); --jp-exercice: clamp(1.125rem, 6.8cqw, 1.5rem) }
+  &[data-journee="9"] { --jp: clamp(1.1875rem, 6.35cqw, 1.5rem); --jp-grande: clamp(1.25rem, 8cqw, 1.6875rem) }
+  &[data-journee="11"] { --jp: clamp(1.0625rem, 6.45cqw, 1.5rem) }
+  &[data-journee="11"] .mj-pratique { --jp: clamp(1.0625rem, 7cqw, 1.5rem); --jp-exercice: var(--jp) }
+  &[data-journee="5"] .mj-exemples .mj-sens { text-align: left }
+  &[data-journee="11"] figure { grid-template-columns: 45px minmax(0, 1fr); gap: 14px }
+  &[data-journee="11"] figcaption { font-size: .9375rem }
+  &:is([data-journee="2"], [data-journee="3"], [data-journee="11"]) .mj-exemples .mj-aide { text-align: left }
+  &:is([data-journee="8"], [data-journee="10"]) .mj-choix button { min-height: 52px }
+
+  &:is([data-journee="12"], [data-journee="13"], [data-journee="14"], [data-journee="15"], [data-journee="16"], [data-journee="17"]) { --titre: 1.75rem }
+  &[data-journee="17"] h1 { margin-top: 1rem }
+
+  @container (max-width: 349px) {
+    & :is(.mj-case, .mj-trou) { min-width: 36px; margin-inline: 1px }
+    & .mj-trou[data-large="true"] { min-width: 5rem }
+    & .mj-son { min-width: 32px; margin-left: 2px }
+    & figure { grid-template-columns: 21% minmax(0, 1fr); gap: 3% }
+    & .mj-onglets button { font-size: .875rem }
+    & .mj-reveil { gap: 12px }
+    & .mj-reveil button { min-width: 50px }
+    & .mj-choix { gap: 5px }
+    &[data-journee="5"] .mj-pratique { --jp: 6.5cqw }
+  }
+  @container (max-width: 270px) {
+    & .mj-cadre { --jp: 1rem; --jp-exercice: .9375rem }
+    &[data-journee="5"] .mj-pratique { --jp: .9375rem }
+    &[data-journee="7"] .mj-pratique { --jp-exercice: .8125rem }
+    &[data-journee="11"] .mj-exemples { --jp: .875rem }
+    & .mj-son { min-width: 28px; margin-left: 0 }
+  }
 }
-.mj.mj-accueil { gap: .8rem; font-size: 1rem }
-.mj-accueil h1 { font-size: clamp(2.5rem, 7vw, 3.25rem) }
-.mj-accueil blockquote { font: 1.4rem/1.4 var(--serif); color: var(--accent); padding-left: 1rem; border-left: 3px solid var(--focus); text-wrap: pretty }
-.mj-accueil ol { padding: .3rem 0 .3rem 1.65rem; font-weight: 550; line-height: 1.9 }
-.mj-accueil li { padding-left: .5rem }
-.mj-accueil li::marker { color: var(--secondaire); font-variant-numeric: tabular-nums }
-.mj-accueil li span { padding-left: 1rem; color: var(--accent) }
-.mj-accueil > a + .compteur { text-align: center }
-.mj-accueil details[open] > :is(h2, .commandes) { margin-block: 1rem .5rem }
-.mj .entete-lecon { font-size: .9rem; gap: .35rem }
-.mj .entete-lecon a { text-decoration: none }
-.mj .avancement { max-width: none }
-.mj .avancement i { height: 5px }
-.mj .avancement > .interne { height: 5px; gap: 4px }
-.mj-ligne, .mj-options, .mj-compose, .mj-resultats li, .mj-erreur {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: .35rem .7rem;
-}
-.mj-ligne > .mj-jp { min-width: 0 }
-.mj-uni { white-space: nowrap }
-.mj-jp { font-size: clamp(1.25rem, 5.2vw, 1.625rem); line-height: 2; overflow-wrap: anywhere }
-.mj-jp rt, .mj-options rt { font-size: .53em }
-.mj .mj-terme { display: inline-block; line-height: 1.55; font-weight: 400; vertical-align: baseline; color: inherit; border-radius: .2em }
-.mj .mj-terme[data-accent="true"] { font-weight: 700; color: var(--accent); background: linear-gradient(transparent 65%, var(--actif) 65% 90%, transparent 90%) }
-.mj-mot { text-align: left; font-size: 1.125rem }
-.mj-mot section { padding-block: .75rem .25rem }
-.mj-mot .mj-ligne { justify-content: flex-start; margin-block: .5rem }
-.mj-son { width: 44px; border-radius: 50%; background-color: var(--clair) }
-.mj-onglets { display: flex; flex-wrap: wrap; gap: 3px; padding: 3px; background: var(--clair); border-radius: var(--rayon) }
-.mj-onglets button { flex: 1 1 auto; padding-inline: .5rem; border-radius: calc(var(--rayon) - 2px); font-size: .9rem }
-.mj-onglets button[aria-pressed="true"] { color: var(--texte-bouton); background: var(--bouton) }
-.mj-exemples svg:not(.mj-son svg) { justify-self: center; max-width: 100%; color: var(--accent) }
-.mj-modele { gap: .25rem; padding-block: .25rem }
-.mj-modele p, .mj-duo p:first-of-type { font: 1.16rem/1.35 var(--serif) }
-.mj-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) }
-.mj-duo article { align-content: start; padding: .45rem .75rem }
-.mj-duo article + article { border-left: 1px solid var(--trait) }
-.mj-duo .mj-jp { font-size: 1.2rem }
-.mj-exemples { padding-bottom: 1.1rem; border-bottom: 1px solid var(--trait) }
-.mj-pratique { gap: 1rem }
-.mj-choix { display: grid; gap: .6rem }
-.mj-choix button, .mj-options button, .mj-case {
-  min-height: 48px;
-  padding: .65rem .9rem;
-  border-radius: .75rem;
-  border: 1px solid var(--trait);
-  color: var(--encre);
-  background: var(--papier);
-}
-.mj-options button { flex-direction: column; min-width: 3.5rem; gap: .15rem; font-size: 1.2rem }
-.mj-options small { font-size: .75rem; font-weight: 400 }
-.mj-options button:disabled { opacity: .4 }
-.mj-case { min-width: 44px; min-height: 44px; margin-inline: .15em; padding: .25rem; border-style: dashed; vertical-align: middle; font-size: .9em }
-.mj :is(.mj-case, .mj-choix button, .mj-options button)[aria-pressed="true"] { color: var(--accent); border: 1px solid currentColor; box-shadow: inset 0 0 0 1px; background: var(--actif) }
-.mj-compose { min-height: 4.5rem; padding: .5rem .75rem; justify-content: space-between; border-block: 1px solid var(--trait) }
-.mj-correction { padding: 1rem; border-radius: var(--rayon); background: var(--alerte) }
-.mj-correction > strong { color: var(--danger); font-size: 1.1rem }
-.mj-correction[data-juste="true"] { background: var(--fond-juste) }
-.mj-correction[data-juste="true"] > strong { color: var(--juste) }
-.mj-dialogue audio { width: 100%; max-height: 48px }
-.mj-dialogue label { display: flex; gap: .25rem; min-height: 44px; align-items: center; cursor: pointer }
-.mj-dialogue input { accent-color: var(--accent); width: 1rem; height: 1rem; margin: 0 }
-.mj-dialogue article { padding: .25rem .8rem .75rem; text-align: left; border-left: 3px solid var(--trait) }
-.mj-dialogue article[data-active="true"] { background: var(--clair); border-color: var(--accent) }
-.mj-score strong { font: 2rem var(--serif); display: block }
-.mj-resultats { width: 100% }
-.mj-resultats li, .mj-erreur { width: 100%; justify-content: space-between; border-top: 1px solid var(--trait); padding: .7rem .2rem; text-align: left }
-.mj-resultats b { font-size: .85rem; color: var(--danger) }
-.mj-resultats b[data-acquis="true"] { color: var(--juste) }
-.mj-erreur span { font-size: .85rem }
-@media (hover: hover) {
-  .mj :is(.mj-terme, .mj-options button, .mj-case, .mj-choix button):hover:not(:disabled) { background-color: var(--clair); color: var(--accent) }
-}
-@media (max-width: 620px) {
-  .mj-duo { grid-template-columns: minmax(0, 1fr) }
-  .mj-duo article { padding: .6rem 0; gap: .35rem }
-  .mj-duo article + article { border-left: none; border-top: 1px solid var(--trait) }
-  .mj-duo article > svg { height: 44px }
-  .mj-onglets button { padding-inline: .35rem; font-size: .84rem }
-  .mj .commandes > * { flex-basis: 7rem }
-  .mj-options, .mj-ligne { gap: .45rem }
-  .mj-options button { min-width: 3rem; padding: .6rem }
-}
+[data-theme="nuit"] .mj.lecon { --lavis: var(--clair); --secondaire: #d2e0e8; --filet: #39516a; --herbe: #173b39; --feuille: #74b09a }
