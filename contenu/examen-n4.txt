@@ -309,7 +309,9 @@ F: ええ。来年は、友達と日本を旅行したいです。
 - 日本の会社ではたらきたいから = « Pour travailler dans une entreprise japonaise » : il le lui demande, et elle dit いいえ. Elle est professeure dans son pays.
 - 日本のまんがが好きだから = « Parce qu'elle aime les mangas » : elle n'en lit presque pas, あまり読みません.
 - 日本を旅行したいから = « Pour voyager au Japon » : c'est un projet pour l'an prochain, 来年は. La raison du début, c'est la famille de sa sœur.
-= 姉が日本人と結婚した… 家族と話したい : pour parler avec sa belle-famille.
+! 実は、姉が日本人と結婚したんです。 = En fait, ma sœur s'est mariée avec un Japonais.
+! それで、お兄さんの家族と話したいと思って。 = Alors je voulais parler avec la famille de mon beau-frère.
+> « Pour parler avec la famille du mari de sa sœur » : 実は, « en fait », annonce la vraie raison. お兄さん est ici le mari de sa sœur, son beau-frère.
 
 # e4-p-yasumi | ecoute_points | 4
 N: 会社で、女の人と男の人が話しています。
@@ -324,7 +326,8 @@ M: 引っ越しは、来月です。
 - かぜをひいたから = « Parce qu'il avait un rhume » : lui allait bien, 僕は元気だった. C'est son enfant qui avait de la fièvre.
 - つまの仕事をてつだったから = « Pour aider sa femme dans son travail » : elle ne pouvait pas s'arrêter de travailler, donc il a gardé l'enfant à la maison.
 - ひっこしをしたから = « Parce qu'il déménageait » : le déménagement est le mois prochain, 引っ越しは、来月です.
-= 子供が熱を出して… 僕が家にいた : il gardait son enfant malade.
+! 僕は元気だったんですが、子供が熱を出して。 = Moi, j'allais bien, mais mon enfant a eu de la fièvre.
+> « Parce que son enfant était malade » : 熱を出す veut dire « avoir de la fièvre ». La réponse le dit autrement, avec ぐあいが悪い, « ne pas aller bien ».
 
 # e4-p-resutoran | ecoute_points | 4
 N: 女の人と男の人が、レストランについて話しています。
@@ -339,7 +342,8 @@ M: ははは。安くはないですよ。駅からも遠いですしね。
 - 料理がおいしいこと = « La cuisine est bonne » : il est d'accord, 料理もいいですけど. Mais けど annonce ce qu'il préfère : la musique.
 - ねだんが安いこと = « Les prix sont bas » : c'est ce qu'elle croyait, mais 安くはないですよ, « ce n'est pas donné ».
 - 駅から近いこと = « C'est près de la gare » : c'est l'inverse, 駅からも遠い, « c'est loin de la gare aussi ».
-= 僕は、ここの音楽が好き : les vieux disques.
+! 料理もいいですけど、僕は、ここの音楽が好きなんです。 = La cuisine est bonne aussi, mais moi, c'est la musique d'ici que j'aime.
+> « La musique est bien » : けど, « mais », montre que la musique compte plus pour lui que la cuisine. C'est ce qu'il préfère.
 
 # e4-p-pasokon | ecoute_points | 4
 N: 店で、女の人と店の人が話しています。
@@ -354,7 +358,8 @@ F: 画面は、小さくてもいいです。そちらを見せてください�
 - 高いから = « Parce qu'il est cher » : il est un peu cher, mais elle peut payer, 大丈夫です.
 - 色が好きではないから = « Parce que la couleur ne lui plaît pas » : c'est l'inverse, 色もきれいですね, « la couleur aussi est jolie ».
 - がめんが小さいから = « Parce que l'écran est petit » : c'est le modèle léger qui a un petit écran. Et cela lui va, 小さくてもいいです.
-= 毎日学校へ持って行く… 少し重い : trop lourd à transporter.
+! 毎日学校へ持って行くんです。これは、少し重いですね。 = Je l'emporte tous les jours à l'école. Celui-ci est un peu lourd.
+> « Parce qu'il est lourd » : elle hésite, うーん, puis donne la raison. Elle demande ensuite à voir le modèle plus léger.
 
 # e4-p-shukudai | ecoute_points | 4
 N: 学校で、先生と男の学生が話しています。
@@ -369,7 +374,8 @@ M: いいえ、簡単でした。今日、もう一度書いて、明日持っ�
 - 家にわすれてきたから = « Parce qu'il l'a oublié chez lui » : on le lui demande, mais il l'a avec lui, ここにあります.
 - むずかしくて、できなかったから = « Parce que c'était trop dur » : c'est l'inverse, 簡単でした, « c'était facile ».
 - 弟のしゅくだいをてつだっていたから = « Parce qu'il aidait son frère à faire ses devoirs » : son petit frère a renversé du lait sur la feuille, 牛乳をこぼして. C'est tout.
-= 弟が牛乳をこぼして、字が読めなくなって : le lait a rendu la copie illisible.
+! 朝、弟が牛乳をこぼして、字が読めなくなってしまったんです。 = Ce matin, mon petit frère a renversé du lait, et on ne peut plus lire ce que j'ai écrit.
+> « Parce que le lait a sali la feuille et qu'on ne peut plus lire » : il a bien fait ses devoirs et il les a avec lui. Mais on ne peut plus les lire, donc il doit les refaire.
 
 # e4-p-haru | ecoute_points | 4
 N: 男の人と女の人が、季節について話しています。
@@ -384,7 +390,8 @@ F: 雪は、見るだけなら好きです。でも、一番じゃないです�
 - 春 = « Le printemps » : c'est la saison que l'homme préfère. Elle, elle a mal au nez au printemps, 鼻が痛くて.
 - 夏 = « L'été » : elle aime la mer, mais pas la chaleur, 暑いのはちょっと. ちょっと veut dire ici « je n'aime pas trop ».
 - 冬 = « L'hiver » : elle aime regarder la neige, mais 一番じゃない, « ce n'est pas ma préférée ».
-= 山の木の葉が赤くなるころ : quand les feuilles rougissent, donc l'automne.
+! 私は、山の木の葉が赤くなるころがいいですね。 = Moi, j'aime l'époque où les feuilles des arbres rougissent dans la montagne.
+> « L'automne » : elle ne dit pas le mot 秋. Elle parle des feuilles qui deviennent rouges, et l'homme comprend : 秋ですね.
 
 # e4-p-jitensha | ecoute_points | 4
 N: 男の人と女の人が話しています。
@@ -399,7 +406,8 @@ F: 夕方には、家に持って帰ってくれるはずです。
 - 駅 = « À la gare » : il y était jusqu'à ce matin. Son petit frère l'a pris pour aller à l'université.
 - 家 = « Chez elle » : il y sera ce soir seulement, 夕方には. La question demande où il est maintenant, 今.
 - バスてい = « À l'arrêt de bus » : elle est rentrée en bus hier, sans le vélo. Il était resté à la gare.
-= 弟が… 駅から大学へ乗って行った : le vélo est à l'université de son frère.
+! 今朝、弟が使いたいと言って、駅から大学へ乗って行ったんです。 = Ce matin, mon petit frère a voulu l'utiliser, et il est allé avec de la gare jusqu'à l'université.
+> « À l'université de son petit frère » : le vélo a bougé deux fois. Hier, il était à la gare. Ce matin, son frère l'a pris pour aller à l'université.
 
 # e4-x-basu | ecoute_expression | 4
 situation: Dans le bus bondé, tu veux descendre.

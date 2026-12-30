@@ -1,7 +1,7 @@
 Écoute N4. L'introduction (N:) et la question (?) sont lues avant le dialogue, puis la question est répétée.
 ecoute_expression : « situation: » en français remplace le dessin. ecoute_reponse : une réplique, puis trois réponses.
 Pour ces deux types, les trois choix sont lus et numérotés, dans un ordre calculé.
-ecoute_tache : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
+ecoute_tache et ecoute_points : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
 Chaque choix : « « sens » : raison ». La phrase clé est recopiée exactement ; ses lectures viennent du dialogue.
 
 # t-paatii | ecoute_tache | 4
@@ -264,7 +264,9 @@ F: ごめん。電話を家に忘れちゃって。
 - 電車が止まったから = « Parce que le train s'est arrêté » : c'est ce qu'il croit, mais elle dit non. Le train était à l'heure, 時間どおり.
 - ねぼうをしたから = « Parce qu'elle s'est réveillée trop tard » : il le demande, 寝坊？, et elle répond 違うよ, « non ».
 - 電話をとりに家に帰ったから = « Parce qu'elle est rentrée prendre son téléphone » : elle l'a oublié chez elle, mais elle n'est pas retournée le chercher.
-= ホテルまで一緒に行ったんだ : elle a accompagné quelqu'un jusqu'à son hôtel.
+! 駅で、外国の人に道を聞かれたの。 = À la gare, un étranger m'a demandé son chemin.
+! 説明するのが難しかったから、ホテルまで一緒に行ったんだ。 = C'était difficile à expliquer, alors je l'ai accompagné jusqu'à l'hôtel.
+> « Parce qu'elle a accompagné un étranger jusqu'à l'hôtel » : elle répond d'abord non deux fois, puis raconte ce qui s'est passé. んだ sert à expliquer : c'est la raison.
 
 # p-heya | ecoute_points | 4
 N: 女の人と男の人が話しています。
@@ -279,7 +281,8 @@ M: うん。近くにスーパーもあって便利だし、引っ越してよ�
 - 駅から近いこと = « Être près de la gare » : c'est l'inverse, 駅から遠くなって. Il marche vingt minutes par jour.
 - へやが広いこと = « Avoir un grand appartement » : la taille n'a presque pas changé, 広さは同じぐらい.
 - 近くに店があること = « Avoir un magasin tout près » : c'est pratique, mais il l'ajoute après. Le mieux, 一番, c'est la mer.
-= 海が見えるんだ。それが一番だよ : la vue sur la mer.
+! 窓から海が見えるんだ。それが一番だよ。 = De la fenêtre, on voit la mer. C'est ça, le mieux.
+> « Voir la mer par la fenêtre » : la question demande ce qui est 一番, « le mieux ». それが一番だよ parle de ce qu'il vient de dire : la mer.
 
 # p-yameru | ecoute_points | 4
 N: 男の人と女の人が、アルバイトについて話しています。
@@ -294,7 +297,8 @@ F: うん。本当は、お金もためたいし、続けたいんだけどね�
 - 店長がきびしいから = « Parce que le patron est sévère » : non, il est très gentil, とても優しいよ.
 - 店が遠いから = « Parce que le café est loin » : non, il est à dix minutes à vélo, 遠くないの.
 - もらえるお金が少ないから = « Parce qu'elle gagne peu » : elle ne le dit pas. Elle aimerait même continuer pour mettre de l'argent de côté, お金もためたい.
-= 来月、国へ帰ることになったんだ : elle rentre dans son pays.
+! 来月、国へ帰ることになったんだ。 = Le mois prochain, je rentre dans mon pays.
+> « Parce qu'elle rentre dans son pays » : elle voudrait continuer, mais elle ne peut pas. ことになった veut dire que c'est décidé.
 
 # p-odoroita | ecoute_points | 4
 N: 女の人が、外国から来た男の人に聞いています。
@@ -309,7 +313,8 @@ M: 私の国のほうが、もっと暑いですよ。
 - 電車が時間どおりに来ること = « Les trains à l'heure » : on le lui avait dit avant son voyage, 来る前に聞いていた. Il n'a pas été surpris.
 - 生の魚を食べること = « Manger du poisson cru » : il en mangeait déjà dans son pays, 魚は国でも食べていました.
 - 夏がとても暑いこと = « La chaleur de l'été » : il fait encore plus chaud dans son pays, もっと暑いですよ.
-= 一番びっくりしたのは、小さい子どもが、一人で : les enfants seuls dans le train.
+! 一番びっくりしたのは、小さい子どもが、一人で電車に乗って学校へ行くことです。 = Ce qui m'a le plus surpris, c'est que de petits enfants prennent le train seuls pour aller à l'école.
+> « Les enfants qui vont seuls à l'école » : びっくりした veut dire la même chose que 驚いた dans la question. 一番びっくりしたのは annonce la réponse.
 
 # p-yoyaku | ecoute_points | 4
 N: 女の人が、レストランに電話をしています。
@@ -325,7 +330,9 @@ F: じゃあ、それでお願いします。
 - 今週の土曜日の昼 = « Ce samedi midi » : il reste de la place, mais des personnes du groupe travaillent, 仕事がある人がいて.
 - 今週の土曜日の夜 = « Ce samedi soir » : c'est sa première demande, mais c'est complet, もういっぱい.
 - 今週の日曜日の夜 = « Ce dimanche soir » : le restaurant est fermé le dimanche soir, 夜はお休み.
-= 来週の土曜日の夜は？ — 大丈夫です : samedi soir de la semaine suivante.
+! 来週の土曜日の夜は？ = Et samedi soir, la semaine prochaine ?
+! 来週でしたら、大丈夫です。 = La semaine prochaine, c'est possible.
+> « Samedi soir, la semaine prochaine » : c'est la troisième idée, et la seule possible. Elle confirme avec それでお願いします.
 
 # p-tegami | ecoute_points | 4
 N: 男の人と女の人が話しています。
@@ -340,7 +347,8 @@ F: まだ半分ぐらいです。漢字が多くて。
 - 日本の会社ではたらきたかったから = « Pour travailler dans une entreprise japonaise » : c'est vrai aujourd'hui, mais pas au début, 始めたときは違いました.
 - まんがが好きだったから = « Parce qu'elle aimait les mangas » : c'est sa petite sœur qui les aime, それは妹です.
 - 日本の友だちに手紙を書きたかったから = « Pour écrire à des amis japonais » : ces amis sont ceux de sa grand-mère. Elle voulait lire leurs lettres, pas en écrire.
-= 祖母が昔、日本の友達にもらった手紙を読みたかったんです : lire les lettres reçues par sa grand-mère.
+! 祖母が昔、日本の友達にもらった手紙を読みたかったんです。 = Je voulais lire les lettres que ma grand-mère avait reçues autrefois d'amis japonais.
+> « Parce qu'elle voulait lire les lettres de sa grand-mère » : la question demande pourquoi elle a commencé, 始めた. C'est donc la raison d'avant, pas celle d'aujourd'hui.
 
 # p-kutsu | ecoute_points | 4
 N: 女の人と男の人が、靴について話しています。
@@ -355,7 +363,8 @@ M: それが、とても安かったんだ。だからかな。
 - 色がきれいではないこと = « La couleur n'est pas belle » : elle lui plaît, 色は気に入っている.
 - 大きさが合わないこと = « La taille ne va pas » : elle est parfaite, ちょうどいいよ. Il n'a pas mal aux pieds.
 - ねだんが高いこと = « Elles sont chères » : c'est l'inverse, とても安かった. C'est peut-être pour cela qu'elles glissent.
-= 雨の日に滑るんだ : elles glissent sous la pluie.
+! でも、雨の日に滑るんだ。 = Mais elles glissent les jours de pluie.
+> « Elles glissent quand il pleut » : でも, « mais », annonce le problème. Il ajoute qu'il a failli tomber hier dans l'escalier de la gare.
 
 # p-hokkaidou | ecoute_points | 4
 N: 男の人と女の人が、旅行について話しています。
@@ -371,7 +380,9 @@ M: それは残念だね。
 - 飛行機がおくれたこと = « Le retard de l'avion » : c'était une heure seulement, et cela ne la gêne pas, 別にいいの.
 - 写真をとらなかったこと = « Ne pas avoir pris de photos » : elle en a pris beaucoup, たくさん撮った. C'est l'appareil qu'elle a oublié.
 - 魚がおいしくなかったこと = « Le poisson n'était pas bon » : c'est l'inverse, 魚もおいしかった.
-= カメラをホテルに忘れてきちゃった : l'appareil est resté à l'hôtel, avec ses photos.
+! 残念だったのは、写真。 = Ce qui est dommage, c'est les photos.
+! カメラをホテルに忘れてきちゃったの。 = J'ai oublié mon appareil photo à l'hôtel.
+> « Avoir oublié son appareil photo » : 残念だったのは annonce la réponse. Elle parle de photos, mais il faut écouter la suite : les photos sont restées avec l'appareil.
 
 # p-tesuto | ecoute_points | 4
 N: 日本語の先生が、テストについて話しています。
@@ -381,7 +392,8 @@ M: 来週の月曜日に、テストをします。漢字は、先週テスト�
 - 漢字 = « Les kanji » : le test a eu lieu la semaine dernière. Cette fois, il n'y en a pas, 今度は出ません.
 - 会話 = « La conversation » : ce test aura lieu le mois prochain, un élève à la fois, 来月、一人ずつ.
 - 作文 = « La rédaction » : c'est un devoir à faire chez soi, 宿題, à rendre avant vendredi.
-= 五課と六課の文法をよく勉強しておいてください : la grammaire des leçons 5 et 6.
+! 五課と六課の文法をよく勉強しておいてください。 = Étudiez bien la grammaire des leçons 5 et 6.
+> « La grammaire » : le professeur ne dit pas « il y aura de la grammaire ». Il dit de bien l'étudier avant le test, et pour tout le reste, ce n'est pas cette fois.
 
 # p-purezento | ecoute_points | 4
 N: 男の人と女の人が、お母さんの誕生日について話しています。
@@ -397,7 +409,9 @@ M: じゃあ、僕たちは手袋にしよう。
 - 花 = « Des fleurs » : c'était le cadeau de l'an dernier, 去年は花だった. Ils veulent changer.
 - エプロン = « Un tablier » : elle vient de s'en acheter un, この間、自分で買っていたよ.
 - ケーキ = « Un gâteau » : c'est leur père qui l'achète, お父さんが買うって.
-= 手袋はどう？ — いいね : ils choisissent des gants.
+! 最近、手が冷たいって言っていたから、手袋はどう？ = Elle disait qu'elle avait froid aux mains ces temps-ci, alors pourquoi pas des gants ?
+! じゃあ、僕たちは手袋にしよう。 = Alors, nous, on prend des gants.
+> « Des gants » : にしよう veut dire « choisissons ». C'est la phrase où ils décident.
 
 # p-kuruma | ecoute_points | 4
 N: 女の人と男の人が話しています。
@@ -412,7 +426,8 @@ M: うん、電車と自転車があれば、十分だよ。
 - こしょうしたから = « Parce qu'elle était en panne » : non, elle roulait encore bien, まだよく走っていたよ.
 - 新しい車を買うから = « Pour acheter une nouvelle voiture » : il n'en veut pas. Le train et le vélo lui suffisent, 十分だよ.
 - 駅から遠くなったから = « Parce que la gare est devenue loin » : c'est l'inverse. Il habite maintenant près de la gare, 駅の近くに引っ越した.
-= ほとんど乗らなくなってね : il ne s'en servait presque plus.
+! 駅の近くに引っ越したら、ほとんど乗らなくなってね。 = Depuis que j'ai déménagé près de la gare, je ne l'utilisais presque plus.
+> « Parce qu'il ne l'utilisait presque plus » : ほとんど乗らなくなって et あまり乗らなくなった veulent dire presque la même chose. La gare est près, donc il prend le train.
 
 # p-pan | ecoute_points | 4
 N: パン屋で、男の人と店の人が話しています。
@@ -427,7 +442,8 @@ F: いいえ、二十年前から作っていますよ。
 - ほかのパンより安いから = « Parce qu'il est moins cher que les autres » : non, il est au même prix, 値段はほかのパンと同じ.
 - テレビに出たから = « Parce qu'il est passé à la télé » : non, cela n'est jamais arrivé, 出たことはありません.
 - 最近作り始めたパンだから = « Parce que c'est un pain nouveau » : non, ils le font depuis vingt ans, 二十年前から.
-= 朝、近くの村から届く牛乳で作っているんです。だから味が違う : le lait frais change le goût.
+! 朝、近くの村から届く牛乳で作っているんです。だから味が違うって、お客さんに言われます。 = Nous le faisons avec du lait livré le matin par un village voisin. Les clients nous disent que c'est pour ça que le goût est différent.
+> « Parce qu'il est fait avec le lait d'un village voisin et qu'il est bon » : 実は, « en fait », annonce la vraie raison, après deux mauvaises idées de l'homme.
 
 # p-piano | ecoute_points | 4
 N: 男の人と女の人が話しています。
@@ -442,7 +458,8 @@ F: うん、一年間、毎日練習してね。
 - 子どものとき = « Dans son enfance » : elle en avait envie, mais il n'y avait pas de piano chez elle, 家にピアノがなかった.
 - 大学生のとき = « Quand elle était étudiante » : elle ne faisait que du tennis, テニスばかり.
 - 友だちのけっこんしきの後 = « Après le mariage d'un ami » : c'est l'inverse. Elle a commencé avant, pour jouer à ce mariage.
-= 会社に入ってから… 始めたんだ : après son entrée dans l'entreprise.
+! 会社に入ってから、友達の結婚式で弾きたいと思って、始めたんだ。 = Après mon entrée dans l'entreprise, j'ai voulu jouer au mariage d'un ami, et j'ai commencé.
+> « Après être entrée dans l'entreprise » : 入ってから veut dire « après être entrée ». La réponse le dit autrement, avec 入った後.
 
 # p-tenki | ecoute_points | 4
 N: 女の人が、明日の天気について話しています。
@@ -452,7 +469,9 @@ F: 明日の天気です。朝はよく晴れますが、昼ごろから、雲�
 - はれて、風が弱い = « Beau temps, peu de vent » : il fait beau le matin seulement, 朝はよく晴れます. L'après-midi, le vent est fort, 強く.
 - 雨で、風が強い = « Pluie et vent fort » : le vent, oui. Mais la pluie arrive tard le soir, 夜遅くなってから.
 - 雨で、とても寒い = « Pluie et grand froid » : c'est le temps d'après-demain, あさって.
-= 昼ごろから、雲が多くなるでしょう。午後は風が強くなります : nuageux et venteux.
+! 昼ごろから、雲が多くなるでしょう。 = À partir de midi environ, il y aura plus de nuages.
+! 午後は風が強くなりますから、自転車に乗る方は、気をつけてください。 = L'après-midi, le vent sera fort, alors faites attention si vous êtes à vélo.
+> « Nuageux, avec un vent fort » : il faut réunir deux phrases. Les nuages arrivent vers midi et restent l'après-midi, et le vent devient fort.
 
 # p-tabenai | ecoute_points | 4
 N: 家で、女の人と男の人が話しています。
@@ -467,7 +486,8 @@ M: ごめん。明日の朝、食べるよ。
 - ぐあいが悪いから = « Parce qu'il est malade » : elle le demande, 具合が悪いの？, et il répond ううん, « non ».
 - カレーが好きではないから = « Parce qu'il n'aime pas le curry » : c'est un plat qu'il aime, あなたの好きなカレー. Il le mangera demain matin.
 - 会社でばんご飯を食べたから = « Parce qu'il a dîné au bureau » : au bureau, il a mangé des gâteaux, お菓子. Ce n'était pas un dîner.
-= お菓子をたくさんもらって、全部食べちゃった : il a mangé trop de gâteaux.
+! 会社で、お土産のお菓子をたくさんもらって、全部食べちゃったんだ。 = Au bureau, on m'a donné plein de gâteaux rapportés de voyage, et j'ai tout mangé.
+> « Parce qu'il a mangé trop de gâteaux » : il a tout mangé, donc il n'a plus faim. 食べすぎた veut dire « avoir trop mangé ».
 
 # x-seki | ecoute_expression | 4
 situation: Dans le train, tu voudrais t’asseoir à côté de quelqu’un.

@@ -1,5 +1,5 @@
 Écoute N3. Même format que ecoute-n4.txt, avec ecoute_generale en plus : la question et les quatre choix ne sont lus qu'après le texte.
-ecoute_tache : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
+ecoute_tache et ecoute_points : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
 Chaque choix : « « sens » : raison ». La phrase clé est recopiée exactement ; ses lectures viennent du dialogue.
 
 # t3-shiryou | ecoute_tache | 3
@@ -261,10 +261,11 @@ F: ううん。実は、後輩が計算を間違えて、一緒にやり直し�
 M: 大変だったね。僕は、パソコンが壊れたのかと思ったよ。
 F: それは先週の話。
 + 後輩の仕事を手伝ったから
-- 自分の仕事の量が多かったから = « Elle avait beaucoup de travail » : elle dit que non, そんなに多くない. Elle a aidé un collègue à refaire ses calculs.
-- 課長に急に仕事を頼まれたから = « Le chef lui a demandé un travail urgent » : c'est ce que l'homme imagine, mais elle répond ううん, « non ».
-- パソコンが壊れたから = « Son ordinateur est tombé en panne » : cela s'est passé la semaine dernière, それは先週の話.
-= 後輩が計算を間違えて、一緒にやり直してた : elle a refait les calculs avec un collègue plus jeune.
+- 自分の仕事の量が多かったから = « Parce qu'elle avait beaucoup de travail » : l'homme le pense, mais elle répond qu'il n'y en a pas tant que ça, そんなに多くない.
+- 課長に急に仕事を頼まれたから = « Parce que le chef lui a donné un travail urgent » : l'homme le propose, mais elle répond ううん, « non ».
+- パソコンが壊れたから = « Parce que l'ordinateur était en panne » : c'est arrivé, mais la semaine dernière, それは先週の話. La question parle d'hier.
+! 実は、後輩が計算を間違えて、一緒にやり直してたの。 = En fait, un collègue plus jeune s'est trompé dans ses calculs, et je les ai refaits avec lui.
+> « Parce qu'elle a aidé un collègue plus jeune » : 実は, « en fait », annonce la vraie raison. Refaire les calculs ensemble, c'est l'aider dans son travail.
 
 # p3-apaato | ecoute_points | 3
 N: 女の人と男の人が、新しいアパートについて話しています。
@@ -275,10 +276,11 @@ F: えっ、じゃあ、家賃が安いの？
 M: 前と同じぐらいかな。部屋は少し広くなったけど、それより、窓から大きな公園が見えるんだ。朝起きて、緑を見るのが楽しみでね。
 F: へえ、それで決めたんだ。
 + 窓からの眺め
-- 駅からの近さ = « Près de la gare » : c'est le contraire, il est plus loin qu'avant, 前より遠くなった.
-- 家賃の安さ = « Un loyer bas » : il paie à peu près comme avant, 前と同じぐらい.
-- 部屋の広さ = « Une grande pièce » : elle est un peu plus grande, mais il ajoute それより, « plus que ça » : c'est la vue qu'il préfère.
-= 窓から大きな公園が見える : la vue sur le parc l'a décidé.
+- 駅からの近さ = « Être près de la gare » : c'est l'inverse. Il est plus loin qu'avant, 前より遠くなった, à quinze minutes à pied.
+- 家賃の安さ = « Le loyer pas cher » : il paie à peu près comme avant, 前と同じぐらい. Ce n'est donc pas un avantage.
+- 部屋の広さ = « La taille de l'appartement » : il est un peu plus grand, et c'est bien. Mais けど、それより montre qu'il préfère la vue.
+! それより、窓から大きな公園が見えるんだ。 = Mais surtout, on voit un grand parc de la fenêtre.
+> « La vue de la fenêtre » : それより, « mais surtout », annonce ce qui compte le plus. 眺め veut dire « la vue ».
 
 # p3-ryokou | ecoute_points | 3
 N: 男の人と女の人が、旅行の話をしています。
@@ -290,10 +292,11 @@ F: それは、もう。ただ、行きたかったガラスの美術館が、�
 M: それは残念だったね。ホテルは？
 F: 古かったけど、温泉がよかったから満足。
 + 美術館に入れなかったこと
-- 天気がとても寒かったこと = « Il faisait très froid » : elle s'y attendait, donc cela ne l'a pas gênée, 覚悟してたから平気だった.
-- 食べ物がおいしくなかったこと = « La nourriture n'était pas bonne » : c'est le contraire. Ici, それは、もう veut dire « oh oui, bien sûr ! ».
-- ホテルが古かったこと = « L'hôtel était vieux » : c'est vrai, mais elle était contente grâce au bain, 温泉がよかったから満足.
-= ガラスの美術館が工事で閉まってて : le musée qu'elle voulait voir était fermé.
+- 天気がとても寒かったこと = « Le grand froid » : il faisait froid, mais elle s'y attendait. 平気だった veut dire « ça ne m'a pas gênée ».
+- 食べ物がおいしくなかったこと = « La nourriture n'était pas bonne » : c'est l'inverse. それは、もう est une façon de dire « oh oui, très bonne ».
+- ホテルが古かったこと = « L'hôtel était vieux » : c'est vrai, mais le bain chaud était bien, et elle est contente, 満足.
+! ただ、行きたかったガラスの美術館が、ちょうど工事で閉まってて。 = Seulement, le musée du verre où je voulais aller était justement fermé pour travaux.
+> « Ne pas avoir pu entrer au musée » : ただ, « seulement », annonce le point négatif. C'était même le but principal de son voyage, いちばんの目的.
 
 # p3-pianisuto | ecoute_points | 3
 N: ラジオで、アナウンサーがピアニストに話を聞いています。
@@ -305,10 +308,11 @@ M: 五歳のとき、隣に住んでいた女の子が弾いているのを見�
 F: かわいいですね。小学校の先生にほめられたという話も聞きましたが。
 M: それは、続けることができた理由ですね。
 + 隣の子が弾くのを見たから
-- 母に習うように言われたから = « Sa mère lui a dit d'apprendre » : elle ne l'a jamais fait, 一度も、習いなさいとは言いませんでした.
-- 小学校の先生にほめられたから = « Son institutrice l'a félicité » : c'est la raison pour laquelle il a continué, 続けることができた理由, pas celle du début.
-- 母のような先生になりたかったから = « Il voulait devenir professeur comme sa mère » : il voulait surtout jouer mieux que la petite voisine, あの子より上手に.
-= 隣に住んでいた女の子が弾いているのを見て : l'envie est venue en la voyant jouer.
+- 母に習うように言われたから = « Parce que sa mère lui a dit d'apprendre » : sa mère était professeure de piano, mais elle ne le lui a jamais demandé, 一度も… 言いませんでした.
+- 小学校の先生にほめられたから = « Parce que son maître d'école l'a félicité » : c'est vrai, mais c'est pour cela qu'il a continué, 続けることができた理由. La question demande le début.
+- 母のような先生になりたかったから = « Parce qu'il voulait devenir professeur comme sa mère » : il ne le dit jamais. Il voulait seulement jouer mieux que la petite voisine.
+! 隣に住んでいた女の子が弾いているのを見て、うらやましくなったんです。 = J'ai vu jouer la petite fille qui habitait à côté, et j'ai été jaloux.
+> « Parce qu'il a vu jouer la voisine » : うらやましい veut dire « envieux ». Il voulait jouer mieux qu'elle, et c'est comme cela qu'il a commencé.
 
 # p3-yasumeru | ecoute_points | 3
 N: 学校で、女の学生と男の学生が話しています。
@@ -321,10 +325,11 @@ F: じゃあ、どうして？もしかして、勉強？
 M: それもちょっとはあるけど、いちばんは、ほかにやりたいことができたんだ。友達と映画を作ることになってさ。
 F: へえ、楽しそう。
 + 映画を作りたいから
-- 足のけがが治らないから = « Sa blessure ne guérit pas » : sa jambe va bien, 足はもう治ったよ.
-- 練習がきつくて嫌いだから = « Il déteste l'entraînement, trop dur » : c'est dur, きつい, mais il ne déteste pas ça, 嫌いじゃないし.
-- 勉強の時間が足りないから = « Il manque de temps pour étudier » : cela compte un peu, ちょっとはある, mais いちばんは annonce la vraie raison : le film.
-= いちばんは、ほかにやりたいことができた : il va tourner un film avec des amis.
+- 足のけがが治らないから = « Parce que son pied ne guérit pas » : la fille le pense, mais il est guéri, もう治ったよ.
+- 練習がきつくて嫌いだから = « Parce que l'entraînement est dur et qu'il ne l'aime pas » : il est dur, c'est vrai. Mais il ajoute 嫌いじゃない, « je ne déteste pas ça ».
+- 勉強の時間が足りないから = « Parce qu'il n'a pas assez de temps pour étudier » : cela compte un peu, ちょっとはある, mais ce n'est pas la raison principale.
+! いちばんは、ほかにやりたいことができたんだ。友達と映画を作ることになってさ。 = Surtout, j'ai trouvé autre chose que j'ai envie de faire. Je vais faire un film avec des amis.
+> « Parce qu'il veut faire un film » : いちばんは veut dire « la raison la plus importante, c'est… ». C'est la phrase à attendre.
 
 # p3-mise | ecoute_points | 3
 N: テレビで、女の人が、あるパン屋の主人に話を聞いています。
@@ -337,10 +342,11 @@ F: それなのに、これだけ人気があるんですね。
 M: 近くの農家から届く小麦だけで作っているので、香りが違うと言ってくださる方が多いんです。
 F: 確かに、いい香りがしますね。
 + 材料がよくて、香りがいいから
-- いろいろな種類のパンがあるから = « Il y a beaucoup de sortes de pain » : il n'en fait que cinq, 五種類しか作っていません.
-- ほかの店より値段が安いから = « C'est moins cher qu'ailleurs » : c'est même un peu plus cher, ほかの店より少し高い.
-- 朝早くから夜まで開いているから = « C'est ouvert du matin au soir » : il ne parle pas des horaires. La file est là le matin, mais ce n'est pas la raison.
-= 近くの農家から届く小麦… 香りが違う : le blé local donne un parfum particulier.
+- いろいろな種類のパンがあるから = « Parce qu'il y a beaucoup de sortes de pains » : c'est l'inverse. Il en fait seulement cinq, 五種類しか作っていません.
+- ほかの店より値段が安いから = « Parce que c'est moins cher qu'ailleurs » : c'est même un peu plus cher que dans les autres magasins, 少し高いくらい.
+- 朝早くから夜まで開いているから = « Parce que c'est ouvert du matin au soir » : personne ne parle des horaires. On dit seulement qu'il y a la queue chaque matin.
+! 近くの農家から届く小麦だけで作っているので、香りが違うと言ってくださる方が多いんです。 = Nous le faisons seulement avec le blé d'une ferme voisine, et beaucoup de gens nous disent que l'odeur est différente.
+> « Parce que les ingrédients sont bons et qu'il sent bon » : le blé, 小麦, est l'ingrédient. 香り est l'odeur. La réponse résume sa phrase.
 
 # p3-eiga | ecoute_points | 3
 N: 映画を見た後で、女の人と男の人が話しています。
@@ -352,10 +358,11 @@ M: うーん、最後がね。急に全部うまくいっちゃって、ちょ�
 F: そう？私は、幸せな終わり方で好きだったけど。長さはどうだった？
 M: 三時間あったけど、それは全然気にならなかったよ。
 + 話の終わり方
-- 音楽 = « La musique » : il l'a aimée, 音楽はよかった.
-- 俳優の演技 = « Le jeu des acteurs » : ils l'ont surpris en bien, あんなに上手だとは思わなかった veut dire « je ne pensais pas qu'ils étaient si bons ».
-- 映画の長さ = « La durée » : le film dure trois heures, mais cela ne l'a pas gêné, 全然気にならなかった.
-= 最後がね。急に全部うまくいっちゃって : la fin trop heureuse ne l'a pas convaincu.
+- 音楽 = « La musique » : ils l'ont aimée tous les deux, 音楽はよかった.
+- 俳優の演技 = « Le jeu des acteurs » : c'est l'inverse. Il ne pensait pas qu'ils seraient aussi bons, あんなに上手だとは思わなかった.
+- 映画の長さ = « La longueur du film » : il dure trois heures, mais cela ne l'a pas du tout gêné, 全然気にならなかった.
+! うーん、最後がね。急に全部うまくいっちゃって、ちょっと信じられなかったな。 = Hum, c'est la fin. Tout s'arrange d'un coup, j'ai eu du mal à y croire.
+> « La fin de l'histoire » : うーん montre qu'il va dire quelque chose de négatif. 最後 veut dire « la fin », comme 終わり方 dans la réponse.
 
 # p3-kaisha | ecoute_points | 3
 N: 大学で、男の学生と女の学生が、就職について話しています。
@@ -367,10 +374,11 @@ F: 有名かどうかは、あまり気にしてないの。それより、先�
 M: なるほどね。休みの多さとかは？
 F: 多ければうれしいけど、二番目かな。
 + 職場の人の様子
-- 給料の高さ = « Un bon salaire » : la société A paie bien, mais elle hésite quand même, まだ迷ってる.
-- 会社が有名なこと = « Une entreprise connue » : elle n'y fait pas très attention, あまり気にしてない.
-- 休みの多さ = « Beaucoup de congés » : elle en serait contente, mais cela vient en second, 二番目かな.
-= 先輩たちが楽しそうに働いているかどうか : l'ambiance entre collègues passe avant tout.
+- 給料の高さ = « Un bon salaire » : une des entreprises paie bien, mais elle hésite quand même, まだ迷ってる. Ce n'est donc pas le plus important.
+- 会社が有名なこと = « Une entreprise connue » : c'est important pour l'homme. Elle, elle n'y pense pas trop, あまり気にしてない.
+- 休みの多さ = « Beaucoup de vacances » : elle serait contente, mais cela vient en deuxième, 二番目かな.
+! それより、先輩たちが楽しそうに働いているかどうかを見てる。 = Je regarde plutôt si les anciens ont l'air heureux de travailler.
+> « Comment sont les gens au travail » : それより, « plutôt », annonce ce qui compte pour elle. Elle passera toutes ses journées avec eux.
 
 # p3-neko | ecoute_points | 3
 N: 女の人と男の人が、猫について話しています。
@@ -382,10 +390,11 @@ M: 妻は、初めは反対だったよ。家具に傷がつくって。
 F: それなのに、どうして？
 M: 雨の日に、駐車場で鳴いてたんだ。まだ小さくて、ほうっておけなくてさ。今では、妻がいちばんかわいがってるよ。
 + 外にいた猫がかわいそうだったから
-- 子供に猫がほしいと言われたから = « Son enfant voulait un chat » : son enfant voulait un chien, 犬がほしい.
-- 妻が猫好きだったから = « Sa femme aimait les chats » : au début, elle était contre, 初めは反対だった. Elle l'aime maintenant.
-- 友達に猫をもらってほしいと頼まれたから = « Un ami lui a demandé de prendre un chat » : il ne parle pas d'un ami. Il a trouvé le chat sur un parking.
-= 雨の日に鳴いてた… ほうっておけなくて : il n'a pas pu laisser le chaton sous la pluie.
+- 子供に猫がほしいと言われたから = « Parce que ses enfants voulaient un chat » : ses enfants voulaient un chien, 犬がほしい.
+- 妻が猫好きだったから = « Parce que sa femme aimait les chats » : au début, elle était contre, 初めは反対. Elle l'adore maintenant, mais ce n'est pas la raison.
+- 友達に猫をもらってほしいと頼まれたから = « Parce qu'un ami lui a demandé de prendre un chat » : aucun ami n'en parle. Il a trouvé le chat lui-même, sur un parking.
+! 雨の日に、駐車場で鳴いてたんだ。まだ小さくて、ほうっておけなくてさ。 = Un jour de pluie, il miaulait sur un parking. Il était encore petit, je ne pouvais pas le laisser là.
+> « Parce que le chat dehors lui faisait de la peine » : ほうっておけない veut dire « ne pas pouvoir laisser comme ça ». Il a eu pitié du petit chat.
 
 # p3-okureru | ecoute_points | 3
 N: 駅の前で、男の人と女の人が話しています。
@@ -396,10 +405,11 @@ F: ううん、電車は時間どおりだったんだけど、降りてから�
 M: ああ、ここの駅、広いからね。電話してくれればよかったのに。
 F: それが、携帯の充電が切れてて。約束の十分前には、駅に着いてたのよ。
 + 出口を間違えたから
-- 電車が遅れたから = « Le train avait du retard » : l'homme le demande, mais le train était à l'heure, 時間どおり.
-- 家を出るのが遅かったから = « Elle est partie tard de chez elle » : elle était à la gare dix minutes en avance, 約束の十分前.
-- 電話で長く話していたから = « Elle a parlé longtemps au téléphone » : elle n'avait plus de batterie, 充電が切れてて. Elle n'a pas pu appeler.
-= 反対側の出口に出ちゃって : elle est sortie du mauvais côté.
+- 電車が遅れたから = « Parce que le train était en retard » : l'homme le pense, mais le train était à l'heure, 時間どおり.
+- 家を出るのが遅かったから = « Parce qu'elle est partie tard de chez elle » : non, elle était à la gare dix minutes avant le rendez-vous, 約束の十分前.
+- 電話で長く話していたから = « Parce qu'elle a parlé longtemps au téléphone » : son téléphone n'avait plus de batterie, 充電が切れてて. Elle ne pouvait donc pas appeler.
+! 降りてから、反対側の出口に出ちゃって。 = Une fois descendue, je suis sortie du mauvais côté.
+> « Parce qu'elle s'est trompée de sortie » : 反対側の出口 est la sortie de l'autre côté. Elle était à l'heure à la gare, mais du mauvais côté.
 
 # p3-undou | ecoute_points | 3
 N: 病院で、医者が女の人に話しています。
@@ -410,10 +420,11 @@ M: 食事は、今のままで十分です。ただ、睡眠が五時間とい�
 F: 仕事が忙しくて、つい。
 M: 一時間でも早く、布団に入ってくださいね。
 + 十分に寝ること
-- 塩を減らすこと = « Manger moins de sel » : elle le fait déjà, et cela suffit, 今のままで十分.
-- 毎日運動すること = « Faire du sport tous les jours » : c'est bien, 運動もいいですが, mais まずは annonce le plus important : dormir.
-- 薬をきちんと飲むこと = « Bien prendre ses médicaments » : elle va mieux, donc il les réduit de moitié, 半分に減らしましょう.
-= まずは、よく寝ることです : cinq heures de sommeil ne suffisent pas.
+- 塩を減らすこと = « Manger moins de sel » : elle le fait déjà, et le médecin dit que c'est suffisant, 今のままで十分です.
+- 毎日運動すること = « Faire du sport tous les jours » : c'est bien aussi, 運動もいいですが. Mais が, « mais », montre que le sommeil passe avant.
+- 薬をきちんと飲むこと = « Bien prendre ses médicaments » : le médecin en donne maintenant deux fois moins, 半分に減らしましょう.
+! まずは、よく寝ることです。 = Avant tout, il faut bien dormir.
+> « Dormir assez » : まずは, « avant tout », annonce le plus important. Elle dort cinq heures, et le médecin dit que c'est trop peu, 少なすぎます.
 
 # p3-kasa | ecoute_points | 3
 N: 会社で、女の人と男の人が話しています。
@@ -425,20 +436,22 @@ M: いえ、うちから会社までは、電車もあまり込まないんで�
 F: じゃあ、お金の節約？
 M: 会社が電車代を出してくれますから、それも関係ないんです。歩いていると、新しい仕事のアイデアが浮かぶんですよ。机の前では全然なのに。
 + いい考えが浮かぶから
-- 体にいいから = « C'est bon pour la santé » : on le lui dit souvent, mais ce n'est pas ça, 違うんです.
-- 電車が込んでいるから = « Le train est plein » : sur sa ligne, il n'y a pas beaucoup de monde, あまり込まない.
-- 電車代がかからないから = « Il économise le train » : l'entreprise paie son train, donc cela ne compte pas, 関係ない.
-= 新しい仕事のアイデアが浮かぶ : ses idées viennent en marchant.
+- 体にいいから = « Parce que c'est bon pour la santé » : tout le monde le pense, よくそう言われる, mais il répond 違うんです, « ce n'est pas ça ».
+- 電車が込んでいるから = « Parce que le train est plein » : non, il n'y a pas beaucoup de monde dans son train, あまり込まない.
+- 電車代がかからないから = « Parce que cela ne coûte rien » : l'entreprise paie son train, donc l'argent n'est pas la raison, 関係ない.
+! 歩いていると、新しい仕事のアイデアが浮かぶんですよ。 = Quand je marche, il me vient de nouvelles idées pour le travail.
+> « Parce qu'il lui vient de bonnes idées » : アイデアが浮かぶ et いい考えが浮かぶ veulent dire la même chose. んですよ montre que c'est l'explication.
 
 # p3-sensei | ecoute_points | 3
 N: 女の人が、高校のときの先生について話しています。
 ? 女の人は、先生のどんなところに感謝していますか。
 F: 高校三年のときの先生は、授業がとても分かりやすいと評判でした。でも、私が今でも感謝しているのは、別のことなんです。私は試験に落ちて、もう大学はあきらめようと思っていました。親も友達も「頑張れ」と言いましたが、先生だけは何も言わずに、私の話を最後まで聞いてくれました。それで気持ちが落ち着いて、もう一年やってみようと思えたんです。
 + 話をよく聞いてくれたところ
-- 授業が分かりやすかったところ = « Ses cours étaient clairs » : c'est vrai, mais elle dit ensuite でも… 別のこと : elle le remercie pour autre chose.
-- 「頑張れ」と言ってくれたところ = « Il lui a dit : courage ! » : ce sont ses parents et ses amis qui le disaient. Lui, 何も言わずに, n'a rien dit.
-- 大学の試験に合格させてくれたところ = « Il l'a fait réussir à l'examen » : elle avait raté, 試験に落ちて. Il lui a donné envie d'essayer encore.
-= 私の話を最後まで聞いてくれました : il l'a écoutée sans rien dire.
+- 授業が分かりやすかったところ = « Ses cours étaient faciles à comprendre » : c'est vrai, tout le monde le disait. Mais elle le remercie pour autre chose, 別のこと.
+- 「頑張れ」と言ってくれたところ = « Il lui a dit de tenir bon » : ce sont ses parents et ses amis qui le disaient, 親も友達も. Le professeur, lui, n'a rien dit.
+- 大学の試験に合格させてくれたところ = « Il l'a aidée à réussir l'examen d'entrée » : elle avait raté cet examen, 試験に落ちて. Elle le remercie pour ce qu'il a fait après.
+! 先生だけは何も言わずに、私の話を最後まで聞いてくれました。 = Seul mon professeur n'a rien dit et m'a écoutée jusqu'au bout.
+> « Il l'a bien écoutée » : 先生だけは veut dire « seul le professeur ». Les autres lui donnaient des conseils, mais lui l'a écoutée, et cela l'a calmée.
 
 # p3-basho | ecoute_points | 3
 N: 男の人と女の人が、忘年会の店について話しています。
@@ -450,10 +463,12 @@ F: じゃあ、ここは？ちょっと遠いし、値段も普通だけど、�
 M: あ、それはいいね。去年は、周りのお客さんに気をつかって、あまり話せなかったから。
 F: じゃあ、ここにしましょう。
 + ほかの客を気にしないで話せるから
-- 値段がとても安いから = « C'est très bon marché » : le prix est normal, 値段も普通. Le restaurant bon marché était complet.
-- 駅から近くて便利だから = « C'est près de la gare » : c'est un peu loin, ちょっと遠い.
-- 魚の料理がおいしいから = « Le poisson est bon » : c'est un autre restaurant, et Tanaka ne mange pas de poisson, 魚が食べられない.
-= 部屋を一つ全部使える : une salle rien que pour eux.
+- 値段がとても安いから = « Parce que c'est très peu cher » : le prix est normal, 値段も普通. Le restaurant pas cher est celui de la gare, et il est plein.
+- 駅から近くて便利だから = « Parce que c'est près de la gare et pratique » : non, c'est un peu loin, ちょっと遠い.
+- 魚の料理がおいしいから = « Parce que le poisson y est bon » : c'est un autre restaurant. Ils ne le prennent pas, car Tanaka ne peut pas manger de poisson.
+! 部屋を一つ全部使えるって。 = On peut avoir une salle entière pour nous.
+! 去年は、周りのお客さんに気をつかって、あまり話せなかったから。 = L'année dernière, on n'osait pas trop parler à cause des autres clients.
+> « Parce qu'ils peuvent parler sans penser aux autres clients » : il faut réunir les deux phrases. Avec une salle pour eux seuls, ils ne gêneront personne.
 
 # p3-ressun | ecoute_points | 3
 N: 女の人と男の人が、英会話の教室について話しています。
@@ -465,10 +480,11 @@ M: いや、電車で三十分かかる。でも、行けなくなっても、�
 F: ああ、急な仕事が多いもんね。安いの？
 M: 前のところより、ちょっと高いくらいだよ。
 + 都合が悪くなったら、日を変えられるから
-- いつも同じ、いい先生に習えるから = « Il a toujours le même bon professeur » : il change à chaque fois, 毎回変わる, et tous ne sont pas bons.
-- 会社から近くて、通いやすいから = « C'est près de son travail » : il a trente minutes de train, 電車で三十分かかる.
-- 前の教室より、お金がかからないから = « C'est moins cher que l'ancienne école » : c'est même un peu plus cher, ちょっと高いくらい.
-= 別の日に換えてくれる : on peut déplacer le cours jusqu'au matin même.
+- いつも同じ、いい先生に習えるから = « Parce qu'il a toujours le même bon professeur » : non, le professeur change à chaque fois, 毎回変わる.
+- 会社から近くて、通いやすいから = « Parce que c'est près de son travail » : non, il y a trente minutes de train, 電車で三十分.
+- 前の教室より、お金がかからないから = « Parce que cela coûte moins cher qu'avant » : c'est même un peu plus cher, ちょっと高いくらい.
+! 行けなくなっても、その日の朝までに連絡すれば、別の日に換えてくれるんだ。 = Même si je ne peux plus venir, si je préviens avant le matin même, ils me donnent un autre jour.
+> « Parce qu'on peut changer de jour en cas de problème » : 都合が悪くなったら veut dire « si on a un empêchement ». C'est ce qu'il explique après でも.
 
 # g3-asa | ecoute_generale | 3
 N: ラジオで、男の人が話しています。
@@ -1386,10 +1402,12 @@ F: じゃあ、お仕事のため？
 M: 今は仕事でも使っていますが、最初は違いました。高校生のとき、町で日本人のおじいさんに道を聞かれたんです。でも、何も答えられなくて、とても悔しかったんですよ。次は助けてあげたいと思って、その日に本を買いました。
 F: へえ、すてきな話ですね。
 + 日本人を助けられなくて、悔しかったから
-- アニメをよく見ていたから = « Il regardait beaucoup d'animes » : on le lui demande souvent, mais il n'en regarde presque pas, ほとんど見ない.
-- 仕事で日本語が必要だったから = « Il en avait besoin au travail » : c'est vrai aujourd'hui, mais pas au début, 最初は違いました.
-- 日本人のおじいさんに教えてもらったから = « Un vieux monsieur japonais lui a appris » : ce monsieur lui a demandé son chemin, 道を聞かれた, et il n'a pas su répondre.
-= 何も答えられなくて、とても悔しかった : il voulait pouvoir aider la fois suivante.
+- アニメをよく見ていたから = « Parce qu'il regardait beaucoup d'animés » : on le lui demande souvent, mais il n'en regarde presque pas, ほとんど見ない.
+- 仕事で日本語が必要だったから = « Parce qu'il en avait besoin pour son travail » : c'est vrai maintenant, mais 最初は違いました, « au début, non ».
+- 日本人のおじいさんに教えてもらったから = « Parce qu'un vieux monsieur japonais lui a appris » : le monsieur ne lui a rien appris. Il lui a seulement demandé son chemin.
+! 町で日本人のおじいさんに道を聞かれたんです。 = En ville, un vieux monsieur japonais m'a demandé son chemin.
+! でも、何も答えられなくて、とても悔しかったんですよ。 = Mais je n'ai rien pu répondre, et je m'en suis beaucoup voulu.
+> « Parce qu'il s'en voulait de ne pas avoir pu aider un Japonais » : 悔しい décrit ce qu'on sent quand on n'a pas réussi quelque chose. Il voulait pouvoir aider la prochaine fois.
 
 # p3-okoru | ecoute_points | 3
 N: 男の人と女の人が話しています。
@@ -1401,10 +1419,11 @@ F: ううん、貸してって言われたから、いいよって言ったの�
 M: それはひどいね。傷がついたりは？
 F: それはなかった。洗車までしてあったんだけどね。
 + 弟がガソリンを入れておかなかったから
-- 弟が黙って車を使ったから = « Son frère a pris la voiture sans rien dire » : il avait demandé, 貸して, et elle avait accepté.
-- 弟が車に傷をつけたから = « Son frère a abîmé la voiture » : il n'y avait pas de rayure, それはなかった.
-- 弟が車を汚したまま返したから = « Son frère l'a rendue sale » : il l'avait même lavée, 洗車までしてあった. まで veut dire ici « même ».
-= 返ってきたら、ガソリンが空っぽだった : le réservoir était vide.
+- 弟が黙って車を使ったから = « Parce que son frère a pris la voiture sans rien dire » : l'homme le pense, mais il avait demandé, et elle avait dit oui, いいよって言った.
+- 弟が車に傷をつけたから = « Parce que son frère a abîmé la voiture » : l'homme le demande, mais il n'y a rien, それはなかった.
+- 弟が車を汚したまま返したから = « Parce que son frère a rendu la voiture sale » : c'est l'inverse. Il l'avait même lavée, 洗車までしてあった.
+! それはいいんだけど、返ってきたら、ガソリンが空っぽだったのよ。 = Ça, ce n'est pas grave, mais quand il me l'a rendue, il n'y avait plus d'essence.
+> « Parce que son frère n'a pas remis d'essence » : それはいいんだけど, « ça, ce n'est pas grave, mais… », annonce la vraie raison. Le matin, elle a failli tomber en panne.
 
 # p3-osake | ecoute_points | 3
 N: 店で、女の人と男の人が話しています。
@@ -1416,10 +1435,11 @@ M: ううん、元気だよ。実は、明日の朝早く、マラソンの大�
 F: えっ、マラソン？だから最近、やせたのね。
 M: うん。前は、医者に減らせって言われても、毎日飲んでたのにね。
 + 明日、マラソンの大会があるから
-- 車を運転して帰るから = « Il rentre en voiture » : il est venu en train, いや、電車だよ.
-- 体の具合がよくないから = « Il ne se sent pas bien » : il va bien, ううん、元気だよ.
-- 医者にやめろと言われたから = « Le médecin lui a dit d'arrêter » : c'était avant, 前は, et il lui disait de réduire. Il buvait quand même tous les jours.
-= 明日の朝早く、マラソンの大会に出る : il doit se lever à quatre heures.
+- 車を運転して帰るから = « Parce qu'il rentre en voiture » : la femme le pense, mais il est venu en train, 電車だよ.
+- 体の具合がよくないから = « Parce qu'il ne se sent pas bien » : elle le demande aussi, mais il répond 元気だよ, « je vais bien ».
+- 医者にやめろと言われたから = « Parce que le médecin lui a dit d'arrêter » : le médecin lui avait dit de moins boire, mais c'était avant, 前は. Et il buvait quand même.
+! 実は、明日の朝早く、マラソンの大会に出るんだ。 = En fait, demain matin tôt, je participe à un marathon.
+> « Parce qu'il a un marathon demain » : 実は, « en fait », annonce la vraie raison. Il doit se lever à quatre heures, donc pas d'alcool ce soir.
 
 # p3-henpin | ecoute_points | 3
 N: 女の人が、店の人と話しています。
@@ -1431,10 +1451,11 @@ M: では、傷か何かが？
 F: いいえ。家に帰ってよく見たら、洗濯機で洗えないって書いてあったんです。毎日着たいのに、そのたびにお店に出すのは大変なので。
 M: 分かりました。それでは、家で洗えるものを、いくつかお持ちしましょうか。
 + 家で洗うことができないから
-- 大きさが合わなかったから = « Il n'est pas à sa taille » : la taille est parfaite, ぴったりです.
-- 色が気に入らなかったから = « La couleur ne lui plaît pas » : elle lui plaît beaucoup, とても気に入った.
-- 傷がついていたから = « Il est abîmé » : le vendeur le demande, 傷か何かが, mais elle répond いいえ.
-= 洗濯機で洗えないって書いてあった : elle veut le porter souvent.
+- 大きさが合わなかったから = « Parce que la taille n'allait pas » : la taille est parfaite, ぴったりです.
+- 色が気に入らなかったから = « Parce que la couleur ne lui plaisait pas » : c'est l'inverse. La couleur lui plaît beaucoup, とても気に入った. Mais けど annonce un autre problème.
+- 傷がついていたから = « Parce qu'il était abîmé » : le vendeur le demande, 傷か何かが？, et elle répond いいえ.
+! 家に帰ってよく見たら、洗濯機で洗えないって書いてあったんです。 = En regardant bien chez moi, j'ai vu qu'il ne passait pas à la machine.
+> « Parce qu'on ne peut pas le laver à la maison » : elle veut le mettre tous les jours. Le porter chaque fois au pressing serait trop compliqué, 大変.
 
 # p3-ryuugaku | ecoute_points | 3
 N: 男の学生と女の学生が、留学の話をしています。
@@ -1446,10 +1467,12 @@ F: 毎日同じようなものばかりだったけど、自分で作れたか�
 M: 寒さよりつらかった？
 F: うん、部屋の中は暖かかったから。
 + 冬の昼間が短いこと
-- 言葉が分からないこと = « Elle ne comprenait pas la langue » : seulement le premier mois, puis elle s'est habituée, すぐ慣れた.
-- 食べ物が合わないこと = « La nourriture ne lui allait pas » : elle cuisinait elle-même, donc cela allait, 自分で作れたから平気.
-- 冬の寒さが厳しいこと = « L'hiver était très froid » : il faisait chaud dans les pièces, 部屋の中は暖かかった. C'est la nuit trop longue qui lui pesait.
-= 三時には暗くなっちゃう… 最後まで慣れなかった : le manque de lumière lui a pesé.
+- 言葉が分からないこと = « Ne pas comprendre la langue » : c'était dur le premier mois seulement. Elle s'y est vite habituée, すぐ慣れた.
+- 食べ物が合わないこと = « La nourriture ne lui allait pas » : elle mangeait toujours la même chose, mais elle cuisinait elle-même. 平気 veut dire « pas de problème ».
+- 冬の寒さが厳しいこと = « Le froid de l'hiver » : c'est bien l'hiver, mais pas le froid. Il faisait chaud à l'intérieur, 部屋の中は暖かかった.
+! 冬の間、お昼の三時には暗くなっちゃうの。 = En hiver, il fait nuit dès trois heures de l'après-midi.
+! それだけは最後まで慣れなかったな。 = Il n'y a que ça à quoi je ne me suis jamais habituée.
+> « Les journées trop courtes en hiver » : それだけは veut dire « seulement cela ». Elle s'est habituée à tout, sauf au manque de lumière.
 
 # p3-kuruma | ecoute_points | 3
 N: 会社で、女の人と男の人が話しています。
@@ -1461,10 +1484,12 @@ M: まさか。実は、近所に、短い時間だけ車を借りられる所�
 F: ああ、必要なときだけ借りればいいんですね。
 M: ええ。家族は、車がないと寂しいって言ってますけどね。
 + 必要なときに、借りられるようになったから
-- ガソリンが高くなったから = « L'essence a augmenté » : cela compte un peu, それもあります, mais elle était déjà chère avant.
-- 事故を起こしてしまったから = « Il a eu un accident » : il répond まさか, « jamais de la vie ! ».
-- 家族に反対されたから = « Sa famille était contre la voiture » : c'est l'inverse, elle est triste de ne plus en avoir, 車がないと寂しい.
-= 短い時間だけ車を借りられる所ができた : il ne roulait que deux fois par mois.
+- ガソリンが高くなったから = « Parce que l'essence est devenue chère » : cela compte un peu, それもあります. Mais elle était déjà chère avant, donc ce n'est pas la vraie raison.
+- 事故を起こしてしまったから = « Parce qu'il a eu un accident » : la femme le demande, et il répond まさか, « bien sûr que non ».
+- 家族に反対されたから = « Parce que sa famille était contre » : c'est l'inverse. Sans voiture, sa famille est un peu triste, 寂しい.
+! 実は、近所に、短い時間だけ車を借りられる所ができたんです。 = En fait, il y a maintenant près de chez moi un endroit où on peut louer une voiture pour peu de temps.
+! よく考えたら、うちは月に二回ぐらいしか乗っていなくて。 = En y réfléchissant, nous ne la prenions que deux fois par mois.
+> « Parce qu'il peut maintenant en louer une quand il en a besoin » : 実は, « en fait », annonce la vraie raison. Pour deux fois par mois, louer suffit.
 
 # p3-sakka | ecoute_points | 3
 N: ラジオで、アナウンサーが作家に話を聞いています。
@@ -1476,10 +1501,12 @@ F: 本もたくさん読みますけど、まねになってしまうのが怖�
 M: なるほど。そこから話が生まれるんですね。
 F: ええ、だから、家の机では一行も書けないこともあります。
 + バスで、人の話を聞いているとき
-- 旅行で、知らない町を歩いているとき = « En marchant dans une ville inconnue, en voyage » : en voyage, elle essaie d'oublier son travail, 忘れるようにしています.
-- 昔の本を読んでいるとき = « En lisant de vieux livres » : elle en lit, mais elle a peur de copier, まねになってしまうのが怖い.
-- 家の机の前に座っているとき = « Assise à son bureau » : là, il lui arrive de ne pas écrire une seule ligne, 一行も書けない.
-= 周りの人が話しているのを… 聞いている : elle écoute les conversations dans le bus.
+- 旅行で、知らない町を歩いているとき = « Quand elle marche dans une ville inconnue, en voyage » : elle aime voyager, mais elle essaie alors d'oublier son travail, 忘れるようにしています.
+- 昔の本を読んでいるとき = « Quand elle lit de vieux livres » : elle en lit beaucoup, mais elle a peur de les copier, まねになってしまう.
+- 家の机の前に座っているとき = « Quand elle est assise à son bureau » : parfois, elle n'y écrit même pas une ligne, 一行も書けない.
+! よくバスに乗るんですよ。 = Je prends souvent le bus.
+! 後ろの席で、周りの人が話しているのを、聞くともなく聞いているんです。 = Assise au fond, j'écoute sans vraiment écouter ce que disent les gens autour.
+> « Quand elle écoute les gens dans le bus » : elle n'a rien à faire dans ce bus, 用事はない. Elle y va pour entendre les gens parler, et ses histoires viennent de là.
 
 # p3-undoukai | ecoute_points | 3
 N: 母親と、小学生の息子が話しています。
@@ -1491,10 +1518,11 @@ M: ううん。昨日まで雨だったでしょう。グラウンドに、ま�
 F: そうだったの。せっかくお弁当も作ったのに。
 M: お弁当は、今日、教室で食べるよ。午後は授業だって。
 + 運動をする場所がぬれているから
-- 雨が降りそうだから = « Il va peut-être pleuvoir » : il fait très beau, こんなにいい天気. La pluie, c'était jusqu'à hier.
-- けがをした人がいたから = « Quelqu'un s'est blessé » : la mère le demande, mais son fils répond ううん.
-- 先生の準備が終わっていないから = « Les professeurs n'ont pas fini de préparer » : ils ont mis du sable, mais le terrain est resté mouillé, だめだった.
-= まだ大きい水たまりがいっぱいある : le terrain n'a pas séché depuis la pluie d'hier.
+- 雨が降りそうだから = « Parce qu'il va sûrement pleuvoir » : il fait très beau aujourd'hui, こんなにいい天気. La pluie, c'était jusqu'à hier.
+- けがをした人がいたから = « Parce qu'une personne s'est blessée » : la mère le demande, mais il répond ううん, « non ».
+- 先生の準備が終わっていないから = « Parce que les professeurs n'ont pas fini de préparer » : ils ont mis du sable, mais cela n'a pas suffi, だめだった. Le problème, c'est l'eau.
+! グラウンドに、まだ大きい水たまりがいっぱいあるんだよ。 = Sur le terrain, il y a encore plein de grandes flaques.
+> « Parce que le terrain est mouillé » : 水たまり est une flaque d'eau. Il a plu jusqu'à hier, et le terrain n'a pas encore séché.
 
 # p3-musume | ecoute_points | 3
 N: 会社で、男の人と女の人が、子供について話しています。
@@ -1506,10 +1534,12 @@ F: 好きなことを勉強しているので、毎日楽しそうですよ。�
 M: ああ、それは心配ですね。お金に困っているわけじゃないんですね。
 F: ええ、そうじゃないんです。
 + 何でも引き受けて、無理をすること
-- 料理や掃除ができないこと = « Elle ne sait pas cuisiner ni faire le ménage » : elle le fait mieux que sa mère, 私より上手なくらい, donc sa mère est tranquille.
-- 大学の勉強が進まないこと = « Ses études n'avancent pas » : elle étudie ce qu'elle aime, et elle a l'air contente, 毎日楽しそう.
-- お金が足りなくて困っていること = « Elle manque d'argent » : l'homme le demande à la fin, mais la mère répond そうじゃない.
-= 頼まれると断れない性格 : elle accepte tout et finit épuisée.
+- 料理や掃除ができないこと = « Qu'elle ne sache ni cuisiner ni faire le ménage » : elle le fait mieux que sa mère, 私より上手なくらい.
+- 大学の勉強が進まないこと = « Que ses études n'avancent pas » : elle étudie ce qu'elle aime et elle est contente chaque jour, 毎日楽しそう.
+- お金が足りなくて困っていること = « Qu'elle manque d'argent » : l'homme le demande à la fin, et elle répond そうじゃないんです, « ce n'est pas ça ».
+! ただね、頼まれると断れない性格なんです。 = Seulement, elle ne sait pas dire non quand on lui demande quelque chose.
+! 全部引き受けてしまって、この前は倒れそうになったって。 = Elle accepte tout, et l'autre jour, elle a failli s'évanouir.
+> « Qu'elle accepte tout et se fatigue trop » : ただね, « seulement », annonce ce qui l'inquiète. 引き受ける veut dire « accepter un travail ».
 
 # p3-homerareru | ecoute_points | 3
 N: 学校で、女の学生と男の学生が話しています。
@@ -1521,10 +1551,12 @@ M: いや、作文は「字が汚い」って返されたよ。そうじゃな�
 F: ああ、早く来てるもんね。
 M: うちが遠いから、バスの時間で早くなっちゃうだけなんだけどね。
 + 毎朝、教室の窓を開けていること
-- 作文が上手に書けたこと = « Sa rédaction était bonne » : on la lui a rendue en disant qu'il écrit mal, 「字が汚い」って返された.
-- 字がきれいになったこと = « Son écriture est devenue belle » : c'est le contraire, 字が汚い. Le compliment parle des fenêtres.
-- 遠くから、遅れずに通っていること = « Il vient de loin sans être en retard » : cela explique pourquoi il arrive tôt, pas le compliment.
-= 毎朝、窓を開けてる… 先生、知ってた : un geste discret que le professeur avait remarqué.
+- 作文が上手に書けたこと = « Avoir bien écrit sa rédaction » : la fille le pense, mais on la lui a rendue en disant qu'il écrit mal, 字が汚い.
+- 字がきれいになったこと = « Écrire mieux qu'avant » : c'est l'inverse. Le professeur trouve son écriture sale, 汚い.
+- 遠くから、遅れずに通っていること = « Venir de loin sans jamais être en retard » : il habite loin, c'est vrai, mais cela explique seulement pourquoi il arrive tôt.
+! 毎朝、僕、教室の窓を開けてるじゃない。 = Tu sais, chaque matin, j'ouvre les fenêtres de la classe.
+! だれも見てないと思ってたら、先生、知ってたんだよ。 = Je croyais que personne ne me voyait, mais le professeur le savait.
+> « Ouvrir les fenêtres de la classe chaque matin » : そうじゃなくて, « ce n'est pas ça », annonce la vraie réponse. Le professeur avait remarqué son geste.
 
 # p3-nouka | ecoute_points | 3
 N: テレビで、女の人が、野菜を作っている男の人に話を聞いています。
@@ -1536,10 +1568,11 @@ M: 形が悪いものは、店では買ってもらえないんです。味は�
 F: なるほど。お客さんは、近所の方ですか。
 M: ええ、最近は、遠くから来てくれる人もいて、おしゃべりするのも楽しみになりました。
 + 形の悪い野菜を捨てたくなかったから
-- 店に売るより、もうかるから = « Cela rapporte plus que de vendre aux magasins » : il ne gagne presque rien, お金にはなりません.
-- 近所の人に頼まれたから = « Les voisins le lui ont demandé » : il ne parle pas d'une demande. Les voisins sont seulement ses clients.
-- 客とおしゃべりがしたかったから = « Il voulait parler avec les clients » : il aime ça, mais c'est venu après, 楽しみになりました.
-= 形が悪いものは… 捨てていて、もったいなくて : il ne supportait plus de les jeter.
+- 店に売るより、もうかるから = « Parce qu'il gagne plus qu'en vendant aux magasins » : non, cela ne rapporte presque rien, お金にはなりません.
+- 近所の人に頼まれたから = « Parce que des voisins le lui ont demandé » : personne ne le lui a demandé. Des voisins en achètent, c'est tout.
+- 客とおしゃべりがしたかったから = « Parce qu'il voulait parler avec les clients » : il aime ça maintenant, 楽しみになりました. Mais c'est venu après.
+! 形が悪いものは、店では買ってもらえないんです。味は同じなのに、毎年たくさん捨てていてね。それがもったいなくて。 = Les légumes mal formés, les magasins n'en veulent pas. Ils ont le même goût, et pourtant j'en jetais beaucoup chaque année. C'était du gâchis.
+> « Parce qu'il ne voulait plus jeter les légumes mal formés » : もったいない veut dire « c'est du gâchis ». Il préfère les vendre au bord de la route.
 
 # p3-kamera | ecoute_points | 3
 N: 男の人と女の人が、新しいカメラについて話しています。
@@ -1551,20 +1584,24 @@ F: 値段は、予算より少し高かったくらい。これ、水の中で�
 M: いいね。写真もきれい？
 F: きれいさなら、前に使ってたのと変わらないかな。
 + 水の中でも使えるから
-- いちばん小さくて軽いから = « C'est le plus petit et le plus léger » : il est petit, mais il y en avait de plus petits, もっと小さいのもあった.
-- 値段が安かったから = « Il n'était pas cher » : il coûtait un peu plus que prévu, 予算より少し高かった.
-- 写真がとてもきれいだから = « Les photos sont très belles » : elles sont comme avec l'ancien, 前に使ってたのと変わらない.
-= 水の中でも撮れる : elle veut photographier des poissons cet été.
+- いちばん小さくて軽いから = « Parce que c'est le plus petit et le plus léger » : il est petit, mais il y en avait de plus petits, もっと小さいのもあった.
+- 値段が安かったから = « Parce qu'il n'était pas cher » : il coûtait même un peu plus que prévu, 予算より少し高かった.
+- 写真がとてもきれいだから = « Parce que ses photos sont très belles » : elles sont à peu près comme avec l'ancien, 変わらない.
+! これ、水の中でも撮れるんだ。 = Celui-ci peut aussi faire des photos sous l'eau.
+! 夏に、海に潜りに行くから、魚を撮りたくて。 = Cet été, je vais faire de la plongée, et je veux photographier des poissons.
+> « Parce qu'il marche aussi sous l'eau » : 水の中でも veut dire « même dans l'eau ». Elle en a besoin pour la plongée.
 
 # p3-hirune | ecoute_points | 3
 N: テレビで、会社の社長が、昼寝の時間について話しています。
 ? この会社は、どうして昼寝の時間を作りましたか。
 F: うちの会社では、昼休みの後に、二十分の昼寝の時間があります。働く時間が短くなると反対する人もいました。始めたきっかけは、夕方の失敗の多さです。調べてみると、小さな間違いの半分以上が、午後三時から五時の間に起きていました。昼寝を始めてからは、それがずいぶん減ったんです。結果として、残業も少なくなり、社員にも喜ばれています。
 + 仕事の間違いを減らすため
-- 社員に頼まれたため = « Les employés l'ont demandé » : certains étaient même contre, 反対する人もいました.
-- 残業を少なくするため = « Pour faire moins d'heures en plus » : c'est ce qui s'est passé ensuite, 結果として, pas la raison du début.
-- 働く時間を短くするため = « Pour raccourcir le temps de travail » : c'est justement ce qui faisait peur à ceux qui étaient contre.
-= きっかけは、夕方の失敗の多さです : trop d'erreurs en fin d'après-midi.
+- 社員に頼まれたため = « Parce que les employés l'ont demandé » : non. Certains étaient même contre, 反対する人もいました.
+- 残業を少なくするため = « Pour faire moins d'heures supplémentaires » : il y en a moins, mais c'est un résultat, 結果として. Ce n'était pas le but au départ.
+- 働く時間を短くするため = « Pour travailler moins longtemps » : c'est ce que craignaient ceux qui étaient contre. L'entreprise ne voulait pas cela.
+! 始めたきっかけは、夕方の失敗の多さです。 = Ce qui nous a décidés, c'est le nombre d'erreurs en fin d'après-midi.
+! 昼寝を始めてからは、それがずいぶん減ったんです。 = Depuis que nous avons commencé la sieste, elles ont beaucoup diminué.
+> « Pour réduire les erreurs au travail » : きっかけ est ce qui fait commencer quelque chose. C'est donc la raison que la question demande.
 
 # p3-suutsu | ecoute_points | 3
 N: 会社で、女の人と男の人が話しています。
@@ -1575,20 +1612,23 @@ F: じゃあ、帰りに結婚式のパーティーでも？
 M: そんなに楽しい話じゃないんだ。昨日、洗濯物を外に出したまま寝ちゃって、夜の雨で全部ぬれちゃったんだよ。着られるのが、これしかなくて。
 F: なあんだ。会社を変わるための面接かと思って、心配しちゃった。
 + ほかの服がぬれてしまったから
-- 大切なお客さんに会うから = « Il voit un client important » : il travaille seul sur son ordinateur toute la journée, 一日中、一人で.
-- パーティーに行くから = « Il va à une fête » : il dit que ce n'est pas si gai, そんなに楽しい話じゃない.
-- 別の会社の面接を受けるから = « Il a un entretien dans une autre entreprise » : c'est ce que la femme craignait, 面接かと思って, mais elle s'est trompée.
-= 夜の雨で全部ぬれちゃった : il ne lui restait que ce costume.
+- 大切なお客さんに会うから = « Parce qu'il voit un client important » : non, il est seul devant son ordinateur toute la journée, 一人でパソコンの仕事.
+- パーティーに行くから = « Parce qu'il va à une fête » : la femme le demande, mais il répond que ce n'est pas aussi amusant, そんなに楽しい話じゃない.
+- 別の会社の面接を受けるから = « Parce qu'il a un entretien dans une autre entreprise » : c'est ce que la femme craignait. なあんだ montre qu'elle s'était trompée.
+! 昨日、洗濯物を外に出したまま寝ちゃって、夜の雨で全部ぬれちゃったんだよ。 = Hier, je me suis endormi en laissant le linge dehors, et la pluie de la nuit a tout mouillé.
+! 着られるのが、これしかなくて。 = Je n'avais que ça à mettre.
+> « Parce que ses autres vêtements étaient mouillés » : これしかなくて veut dire « il n'y avait que ça ». Il n'a pas choisi le costume, il n'avait rien d'autre.
 
 # p3-tegaki | ecoute_points | 3
 N: ラジオで、店の主人が、客に出すはがきについて話しています。
 ? 店の主人は、どうしてはがきを手で書いていますか。
 M: うちは小さな着物の店です。買ってくださったお客様には、一か月後に、必ずはがきを出しています。「メールのほうが早いし、お金もかからないのに」と言われますし、実は私、字も下手なんです。それでも手で書くのは、書いている間、そのお客様のことだけを考えられるからです。どんなお話をしたか、だれのために選んでいたか。思い出しながら書くと、次に会ったとき、自然に話ができるんですよ。
 + 客のことを、よく思い出せるから
-- 字を書くのが得意だから = « Il a une belle écriture » : il dit qu'il écrit mal, 実は私、字も下手なんです.
-- メールより、お金がかからないから = « C'est moins cher que le mail » : c'est le mail qui ne coûte rien, お金もかからない.
-- 客に、手書きにしてほしいと言われたから = « Les clients veulent une carte écrite à la main » : on lui dit au contraire que le mail serait plus rapide, メールのほうが早い.
-= そのお客様のことだけを考えられる : écrire à la main l'aide à se souvenir de chacun.
+- 字を書くのが得意だから = « Parce qu'il aime bien écrire et le fait bien » : non, il dit qu'il écrit mal, 字も下手.
+- メールより、お金がかからないから = « Parce que cela coûte moins cher qu'un mail » : c'est l'inverse. C'est le mail qui ne coûte rien, et on le lui répète.
+- 客に、手書きにしてほしいと言われたから = « Parce que les clients lui demandent d'écrire à la main » : non, on lui conseille plutôt le mail, メールのほうが早い.
+! それでも手で書くのは、書いている間、そのお客様のことだけを考えられるからです。 = Si j'écris quand même à la main, c'est que pendant ce temps, je peux penser seulement à ce client.
+> « Parce qu'il se souvient bien du client » : それでも… のは… からです donne la raison en une phrase. En écrivant, il se rappelle leurs discussions.
 
 # p3-mura | ecoute_points | 3
 N: 女の人と男の人が、ある村のニュースについて話しています。
@@ -1601,10 +1641,11 @@ F: 初めは、電気代を安くするためだったみたい。そうした�
 M: ホテルなんか、足りないんじゃない？
 F: 農家に泊めてもらうらしいよ。
 + 夜、星がよく見えるから
-- 有名な寺があるから = « Il y a un temple célèbre » : l'homme le demande, mais il n'y a rien de spécial, 特に何もない.
-- 新しいホテルができたから = « On a construit un nouvel hôtel » : les touristes dorment chez des agriculteurs, 農家に泊めてもらう.
-- 電気代が安いから = « L'électricité est bon marché » : c'est pour payer moins que le village a éteint ses lumières. Les touristes viennent pour les étoiles.
-= 星がすごくきれいに見える : des photos ont circulé sur Internet.
+- 有名な寺があるから = « Parce qu'il y a un temple célèbre » : l'homme le pense, mais elle répond ううん. Il n'y a rien de spécial, 特に何もない.
+- 新しいホテルができたから = « Parce qu'il y a un nouvel hôtel » : non, les touristes dorment chez des agriculteurs, 農家に泊めてもらう.
+- 電気代が安いから = « Parce que l'électricité n'est pas chère » : le village a éteint ses lumières pour payer moins. Mais ce n'est pas pour cela que les touristes viennent.
+! 特に何もないんだけど、星がすごくきれいに見えるらしいの。 = Il n'y a rien de spécial, mais il paraît qu'on y voit très bien les étoiles.
+> « Parce qu'on voit bien les étoiles la nuit » : le village éteint ses lumières. Une photo du ciel a ensuite circulé sur Internet, et les touristes sont venus.
 
 # p3-kaze | ecoute_points | 3
 N: 男の人と女の人が話しています。
@@ -1616,10 +1657,11 @@ F: ドライヤーが壊れて、そのうち乾くだろうと思ってたら�
 M: 子供から、うつったんじゃない？幼稚園で流行ってるんでしょう。
 F: うちの子は元気なのよ。私だけ。
 + 髪を乾かさないで寝たから
-- 急に寒くなったから = « Il a fait froid d'un coup » : c'est l'idée de l'homme, mais le froid ne la gêne pas, 寒いのは平気.
-- 子供から病気がうつったから = « Son enfant lui a donné son rhume » : son enfant va bien, うちの子は元気なのよ.
-- 夜遅くまで起きていたから = « Elle s'est couchée tard » : elle s'est endormie sans s'en rendre compte, いつの間にか寝てて, avec les cheveux mouillés.
-= 髪をぬらしたまま寝ちゃった : son sèche-cheveux était en panne.
+- 急に寒くなったから = « Parce qu'il a fait froid d'un coup » : c'est l'idée de l'homme, mais le froid ne la gêne pas, 寒いのは平気.
+- 子供から病気がうつったから = « Parce que son enfant lui a donné sa maladie » : l'homme le pense aussi, mais son enfant va bien, うちの子は元気.
+- 夜遅くまで起きていたから = « Parce qu'elle est restée debout tard » : non, elle s'est endormie sans s'en rendre compte, いつの間にか寝てて.
+! 昨日、髪をぬらしたまま寝ちゃったの。 = Hier, je me suis endormie avec les cheveux mouillés.
+> « Parce qu'elle a dormi sans se sécher les cheveux » : ぬらしたまま veut dire « en les laissant mouillés ». Son sèche-cheveux était en panne.
 
 # p3-shuumatsu | ecoute_points | 3
 N: 会社で、女の人と男の人が、週末について話しています。
@@ -1631,30 +1673,35 @@ M: ええ、朝早く出ようとしたんですけど、息子が急に、自�
 F: 乗れるようになりました？
 M: 夕方、やっと。僕は、今日、足が痛くて。釣りは、来週に延期です。
 + 子供に自転車を教えた。
-- 釣りに出かけた。 = « Il est allé pêcher » : il voulait y aller, mais ce sera la semaine prochaine, 来週に延期.
+- 釣りに出かけた。 = « Il est allé à la pêche » : il voulait y aller, mais ce sera la semaine prochaine, 来週に延期.
 - 家で映画を見た。 = « Il a regardé un film chez lui » : c'était samedi, parce qu'il faisait mauvais, 土曜日は天気が悪くて.
-- 一人で自転車に乗った。 = « Il a fait du vélo tout seul » : c'est son fils qui voulait apprendre. Lui, il l'a aidé, 付き合いました.
-= 一日中、公園で付き合いました : il a aidé son fils à apprendre le vélo.
+- 一人で自転車に乗った。 = « Il a fait du vélo seul » : c'est son fils qui est monté sur le vélo. Lui, il l'a aidé.
+! 息子が急に、自転車に乗れるようになりたいって言い出して。 = Mon fils a dit tout à coup qu'il voulait savoir faire du vélo.
+! 結局、一日中、公園で付き合いました。 = Finalement, je suis resté avec lui au parc toute la journée.
+> « Il a appris le vélo à son enfant » : 結局, « finalement », dit ce qui s'est vraiment passé. 付き合う veut dire ici « rester avec lui pour l'aider ».
 
 # p3-tenin | ecoute_points | 3
 N: 電気屋の店長が、ある店員について話しています。
 ? 店長は、この店員のどんなところがいいと言っていますか。
 F: 今年、いちばん売り上げがよかったのは、入って二年目の小林さんです。小林さんは、商品の説明は、実はあまり得意ではありません。話すのもゆっくりです。でも、お客様に「どんなお部屋で使いますか」「ご家族は何人ですか」と、とにかくよく聞くんです。そして、高い商品がいらないと分かれば、安いほうをすすめます。だから、お客様は安心して、また小林さんに会いに来てくださるんですね。
 + 客の話をよく聞くところ
-- 商品の説明が上手なところ = « Il explique bien les produits » : ce n'est pas son point fort, あまり得意ではありません.
-- 話すのが速くて、分かりやすいところ = « Il parle vite et clairement » : c'est le contraire, il parle lentement, 話すのもゆっくり.
-- 高い商品をたくさんすすめるところ = « Il propose beaucoup de produits chers » : si le client n'en a pas besoin, il conseille le moins cher, 安いほうをすすめます.
-= とにかくよく聞くんです : il pose des questions avant de conseiller.
+- 商品の説明が上手なところ = « Il explique bien les produits » : non, il n'est pas très bon pour cela, あまり得意ではありません.
+- 話すのが速くて、分かりやすいところ = « Il parle vite et clairement » : c'est l'inverse. Il parle lentement, 話すのもゆっくり.
+- 高い商品をたくさんすすめるところ = « Il vend beaucoup de produits chers » : si le client n'en a pas besoin, il conseille le moins cher, 安いほうをすすめます.
+! お客様に「どんなお部屋で使いますか」「ご家族は何人ですか」と、とにかくよく聞くんです。 = Aux clients, il demande « Pour quelle pièce est-ce ? », « Combien êtes-vous dans la famille ? » : il pose vraiment beaucoup de questions.
+> « Il écoute bien les clients » : でも, « mais », sépare ses points faibles de son point fort. とにかく veut dire « avant tout ».
 
 # p3-makeru | ecoute_points | 3
 N: テレビで、野球のチームの監督が話しています。
 ? 監督は、今日の試合に負けたのは、どうしてだと言っていますか。
 M: 今日は、応援してくださった皆さんに申し訳ない試合でした。相手が強かったのは確かですが、こちらも点は十分に取れていたと思います。新しい選手も、落ち着いてよくやってくれました。問題は、七回の交代です。続けて投げたいと言うので、私が迷ってしまい、代えるのが遅くなりました。あれは、選手ではなく、私の責任です。次は、同じ失敗をしないようにします。
 + 選手を代えるのが遅かったから
-- 点があまり取れなかったから = « Ils n'ont pas marqué assez de points » : pour lui, ils en ont marqué assez, 点は十分に取れていた.
-- 新しい選手が緊張していたから = « Le nouveau joueur était trop nerveux » : il est resté calme, 落ち着いてよくやってくれました.
-- 相手のチームが強すぎたから = « L'autre équipe était trop forte » : elle était forte, 確かですが, mais 問題は annonce la vraie raison : le changement trop tardif.
-= 問題は、七回の交代です… 代えるのが遅くなりました : il assume son hésitation.
+- 点があまり取れなかったから = « Parce qu'ils n'ont pas marqué assez de points » : il pense qu'ils en ont marqué assez, 点は十分に取れていた.
+- 新しい選手が緊張していたから = « Parce que les nouveaux joueurs étaient stressés » : non, ils étaient calmes et ont bien joué, 落ち着いてよくやってくれました.
+- 相手のチームが強すぎたから = « Parce que l'autre équipe était trop forte » : il dit qu'elle était forte, c'est vrai, 確かですが. Mais が montre que le problème est ailleurs.
+! 問題は、七回の交代です。 = Le problème, c'est le changement de la septième manche.
+! 私が迷ってしまい、代えるのが遅くなりました。 = J'ai hésité, et je l'ai remplacé trop tard.
+> « Parce qu'il a changé de joueur trop tard » : 問題は annonce la raison. Le lanceur voulait continuer, et l'entraîneur a hésité.
 
 # p3-kashu | ecoute_points | 3
 N: 歌手の女の人が、インタビューに答えています。
@@ -1665,10 +1712,11 @@ M: では、踊りでしょうか。
 F: 踊りは、苦手です。私がいつも考えているのは、一番後ろの席の人にも、言葉がはっきり届くかどうか、ということです。いい声でも、何を歌っているか分からなかったら、気持ちは伝わりませんから。
 M: それで、歌の意味がよく分かるんですね。
 + 言葉がよく聞こえること
-- 高い声をきれいに出すこと = « Bien chanter les notes hautes » : elle travaille sa voix chaque jour, mais pour elle c'est normal, 当たり前のこと.
-- 上手に踊ること = « Bien danser » : elle dit qu'elle ne sait pas bien danser, 踊りは、苦手です.
-- 毎日、休まずに走ること = « Courir tous les jours sans repos » : elle parle des sportifs qui courent seulement pour comparer, 走るのと同じで.
-= 言葉がはっきり届くかどうか : que l'on comprenne les paroles jusqu'au dernier rang.
+- 高い声をきれいに出すこと = « Bien chanter les notes hautes » : elle travaille sa voix chaque jour, mais pour elle, c'est normal, 当たり前のこと.
+- 上手に踊ること = « Bien danser » : elle dit qu'elle n'est pas douée pour ça, 踊りは、苦手です.
+- 毎日、休まずに走ること = « Courir tous les jours sans repos » : elle parle des sportifs qui courent seulement pour comparer avec ses exercices de voix.
+! 私がいつも考えているのは、一番後ろの席の人にも、言葉がはっきり届くかどうか、ということです。 = Ce à quoi je pense toujours, c'est de savoir si mes paroles arrivent clairement jusqu'au dernier rang.
+> « Qu'on entende bien les paroles » : 私がいつも考えているのは annonce la réponse. Si on ne comprend pas les mots, l'émotion ne passe pas.
 
 # p3-hikouki | ecoute_points | 3
 N: 空港で、女の人と男の人が話しています。
@@ -1679,20 +1727,23 @@ F: 今日は特別？おみやげを買うの？
 M: それは、昨日もう買ったよ。実は、ここの屋上で、飛行機を見るのが好きなんだ。今日は、珍しい飛行機が来る日だから、写真を撮ろうと思って。
 F: 子供みたいだね。じゃあ、私は下でコーヒーを飲んでるよ。
 + 飛行機の写真を撮りたいから
-- 道が込むと思ったから = « Il craignait les embouteillages » : pour cela, il vient deux heures avant, いつもは. Aujourd'hui, il est venu trois heures avant.
-- おみやげを買いたいから = « Il voulait acheter des souvenirs » : il les a achetés hier, 昨日もう買ったよ.
-- コーヒーを飲みたいから = « Il voulait boire un café » : c'est la femme qui va en boire un, 私は下でコーヒーを.
-= 珍しい飛行機が来る日… 写真を撮ろうと思って : il veut le photographier depuis le toit.
+- 道が込むと思ったから = « Parce qu'il pensait qu'il y aurait des bouchons » : pour cela, il vient d'habitude deux heures avant. Aujourd'hui, il est là trois heures avant.
+- おみやげを買いたいから = « Parce qu'il veut acheter des cadeaux » : il les a déjà achetés hier, 昨日もう買ったよ.
+- コーヒーを飲みたいから = « Parce qu'il veut boire un café » : c'est la femme qui va en boire un. Ici, 私 est la femme.
+! 今日は、珍しい飛行機が来る日だから、写真を撮ろうと思って。 = Aujourd'hui, un avion rare doit arriver, et je voudrais le prendre en photo.
+> « Parce qu'il veut photographier un avion » : 実は, « en fait », annonce la vraie raison. Il aime regarder les avions depuis le toit de l'aéroport.
 
 # p3-chichi | ecoute_points | 3
 N: 女の人が、父親について話しています。
 ? 女の人は、父親の何に驚きましたか。
 F: 私の父は、とても静かな人で、家ではほとんど話しませんでした。仕事ばかりで、学校の行事に来てくれたことも、あまりありません。先月、父が会社を辞めて、荷物を片付けていたときのことです。古い手帳が三十冊も出てきました。仕事のことが書いてあるのかと思ったら、「初めて歩いた」「熱が下がった」「笑った」と、私のことばかりだったんです。父がこんなに見ていてくれたなんて、思ってもいませんでした。
 + 自分のことを、手帳に書いていたこと
-- 家でほとんど話さなかったこと = « Il ne parlait presque pas à la maison » : elle l'a toujours su, とても静かな人で. Ce n'est pas une surprise.
-- 急に会社を辞めたこと = « Il a quitté son entreprise d'un coup » : elle a trouvé les carnets à ce moment-là, mais c'est leur contenu qui l'a étonnée.
-- 仕事のことを三十冊も書いていたこと = « Il a rempli trente carnets sur son travail » : c'est ce qu'elle croyait, かと思ったら, mais ils parlaient d'elle, 私のことばかり.
-= 私のことばかりだった : son père avait noté chaque étape de son enfance.
+- 家でほとんど話さなかったこと = « Il ne parlait presque pas à la maison » : elle le sait depuis toujours. Ce n'est pas une surprise.
+- 急に会社を辞めたこと = « Il a quitté son travail d'un coup » : il l'a quitté, mais elle ne s'en étonne pas. C'est à ce moment-là qu'elle a trouvé les carnets.
+- 仕事のことを三十冊も書いていたこと = « Il avait écrit trente carnets sur son travail » : c'est ce qu'elle croyait avant de les ouvrir, 仕事のことが書いてあるのかと思ったら.
+! 「初めて歩いた」「熱が下がった」「笑った」と、私のことばかりだったんです。 = « Elle a marché pour la première fois », « Sa fièvre est tombée », « Elle a ri » : il n'y avait que des choses sur moi.
+! 父がこんなに見ていてくれたなんて、思ってもいませんでした。 = Je n'aurais jamais pensé que mon père faisait autant attention à moi.
+> « Il avait écrit sur elle dans ses carnets » : ばかり veut dire « seulement ». 思ってもいませんでした montre sa surprise.
 
 # p3-terebi | ecoute_points | 3
 N: 男の人と女の人が話しています。
@@ -1704,10 +1755,12 @@ F: 逆よ。ついてると、つい見ちゃうの。気がついたら夜中�
 M: ニュースはどうしてるの？
 F: 朝、ラジオで聞いてる。
 + いつも見すぎてしまうから
-- 古くなって、壊れたから = « Elle était vieille et cassée » : elle marchait encore, まだ使えた.
-- 全然見なくなったから = « Elle ne la regardait plus » : c'est l'inverse, 逆よ. Elle la regardait trop.
-- 部屋を広く使いたかったから = « Elle voulait plus de place » : la pièce est plus grande maintenant, 部屋も広くなったし, mais c'est un avantage en plus.
-= つい見ちゃうの。気がついたら夜中で : elle ne pouvait plus s'arrêter.
+- 古くなって、壊れたから = « Parce qu'elle était vieille et en panne » : non, elle marchait encore, まだ使えた.
+- 全然見なくなったから = « Parce qu'elle ne la regardait plus du tout » : c'est l'idée de l'homme, mais elle répond 逆よ, « c'est l'inverse ».
+- 部屋を広く使いたかったから = « Parce qu'elle voulait plus de place » : elle a plus de place maintenant, et elle est contente. Mais ce n'était pas la raison.
+! ついてると、つい見ちゃうの。 = Quand elle est allumée, je ne peux pas m'empêcher de regarder.
+! 気がついたら夜中で、次の日、会社で眠くて。 = Et là, c'est déjà la nuit, et le lendemain, j'ai sommeil au travail.
+> « Parce qu'elle la regardait toujours trop » : 見すぎる veut dire « regarder trop ». 逆よ, « c'est l'inverse », annonce sa vraie raison.
 
 # p3-heiten | ecoute_points | 3
 N: 女の人が、喫茶店の主人と話しています。
@@ -1719,10 +1772,12 @@ M: いや、体は元気ですよ。この建物が、来年、新しくなる�
 F: 確かに、この古い感じが好きで通っていました。
 M: そう言ってもらえると、うれしいですね。
 + 今の建物がなくなるから
-- 客が少なくなったから = « Il y a moins de clients » : le café est toujours plein, いつもお客さんでいっぱい.
-- 主人が病気になったから = « Le patron est malade » : la femme le demande, mais il va bien, 体は元気ですよ.
-- 別の場所に、新しい店を出すから = « Il ouvre un nouveau café ailleurs » : il n'en parle pas. Il pourrait même rester au même endroit, mais il ne veut pas.
-= この建物が新しくなる… それはもう、この店じゃない : sans ce vieux décor, il préfère arrêter.
+- 客が少なくなったから = « Parce qu'il y a moins de clients » : non, le café est toujours plein, いつもお客さんでいっぱい.
+- 主人が病気になったから = « Parce que le patron est malade » : la femme le demande, mais il va bien, 体は元気ですよ.
+- 別の場所に、新しい店を出すから = « Parce qu'il ouvre un café ailleurs » : il n'en parle jamais. Il parle seulement de rester au même endroit, et il ne le veut pas.
+! この建物が、来年、新しくなるんです。 = Ce bâtiment va être refait l'année prochaine.
+! このカウンターも、壁も、全部なくなりますからね。それはもう、この店じゃないと思って。 = Le comptoir, les murs, tout va disparaître. Pour moi, ce ne sera plus ce café.
+> « Parce que le bâtiment actuel va disparaître » : il pourrait continuer au même endroit. Mais sans son vieux décor, il préfère arrêter.
 
 # p3-yameru | ecoute_points | 3
 N: 電話で、女の人と男の人が、旅行について話しています。
@@ -1735,10 +1790,12 @@ F: ううん、家にいるんだけど、右手だから、食事も作れな�
 M: そうか。お金のことは気にしないで。まだ、取り消しても無料だから。
 F: 本当にごめんね。
 + けがをした母を手伝うから
-- 仕事の休みが取れなかったから = « Elle n'a pas eu de congés » : elle les a eus, 休みはちゃんと取れた.
-- 自分が腕にけがをしたから = « Elle s'est blessée au bras » : c'est sa mère qui s'est cassé le bras, 母が腕の骨を折っちゃって.
-- 旅行のお金が足りないから = « Elle manque d'argent » : l'homme dit seulement qu'annuler ne coûte rien, 取り消しても無料.
-= 母が腕の骨を… 私が行って手伝わないと : sa mère ne peut plus cuisiner.
+- 仕事の休みが取れなかったから = « Parce qu'elle n'a pas eu ses congés » : l'homme le pense, mais elle les a bien eus, 休みはちゃんと取れた.
+- 自分が腕にけがをしたから = « Parce qu'elle s'est blessée au bras » : c'est sa mère qui s'est cassé le bras, 母が. Elle, elle va bien.
+- 旅行のお金が足りないから = « Parce qu'elle n'a pas assez d'argent » : l'homme parle d'argent seulement pour dire que l'annulation est gratuite.
+! 母が腕の骨を折っちゃって。 = Ma mère s'est cassé le bras.
+! しばらく、私が行って手伝わないと。 = Je dois aller l'aider pendant quelque temps.
+> « Pour aider sa mère blessée » : 手伝わないと est la forme courte de « il faut que j'aide ». Sa mère ne peut plus cuisiner seule.
 
 # p3-sotsugyou | ecoute_points | 3
 N: 大学で、男の学生と女の学生が話しています。
@@ -1749,20 +1806,23 @@ M: じゃあ、どこかに就職するんだ。
 F: 私もそのつもりで探してたんだけど、先生に相談したら、うちの仕事なら外国語が必要でしょう、若いうちに行ってきなさいって言われて。それで、一年、カナダの学校に行くことにしたの。働くのは、帰ってからでも遅くないし。
 M: 思い切ったね。
 + 外国で勉強する。
-- 父の会社で働く。 = « Travailler dans l'entreprise de son père » : elle le fera un jour, いつかはね, mais pas tout de suite.
-- 別の会社に就職する。 = « Entrer dans une autre entreprise » : elle le voulait, そのつもりで, mais elle a changé d'avis. Elle travaillera à son retour.
-- 大学に残って、研究を続ける。 = « Rester à l'université pour la recherche » : elle n'en parle pas. Elle part étudier dans une école au Canada.
-= 一年、カナダの学校に行くことにした : une année d'études avant de travailler.
+- 父の会社で働く。 = « Travailler dans l'entreprise de son père » : ce sera un jour, いつかはね, mais pas tout de suite.
+- 別の会社に就職する。 = « Entrer dans une autre entreprise » : c'était son idée, つもりで探してた. Mais elle a parlé avec son professeur et a changé d'avis.
+- 大学に残って、研究を続ける。 = « Rester à l'université pour continuer ses recherches » : elle n'en parle jamais. Elle va dans une école au Canada.
+! 一年、カナダの学校に行くことにしたの。働くのは、帰ってからでも遅くないし。 = J'ai décidé d'aller un an dans une école au Canada. Travailler, il sera encore temps en rentrant.
+> « Étudier à l'étranger » : la question demande まず, « d'abord ». それで annonce sa décision, et ことにした veut dire « j'ai décidé ».
 
 # p3-pasokon | ecoute_points | 3
 N: 市民センターの人が、パソコン教室について話しています。
 ? この教室が、お年寄りに人気がある理由は、何ですか。
 F: 私たちのパソコン教室は、六十五歳以上の方が対象です。料金は、ほかの教室と同じくらいですし、新しい機械があるわけでもありません。それなのに、いつも申し込みでいっぱいなんです。実は、教えているのが、近くの中学校の生徒たちなんですね。孫のような子供たちに教えてもらうと、何度でも気軽に聞けるし、話も楽しいとおっしゃいます。生徒のほうも、教えることで自信がつくようです。
 + 若い人に教えてもらえるから
-- 料金がとても安いから = « Le prix est très bas » : c'est à peu près le prix des autres cours, ほかの教室と同じくらい.
-- 新しい機械が使えるから = « On utilise des machines neuves » : il n'y en a pas, 新しい機械があるわけでもありません.
-- 自分の孫と一緒に習えるから = « On apprend avec son petit-fils ou sa petite-fille » : ce sont des collégiens du quartier, 孫のような, « comme des petits-enfants ».
-= 教えているのが、中学校の生徒たち : on ose poser ses questions, et on s'amuse.
+- 料金がとても安いから = « Parce que c'est très peu cher » : le prix est à peu près comme ailleurs, ほかの教室と同じくらい.
+- 新しい機械が使えるから = « Parce qu'il y a des machines neuves » : non, il n'y en a pas, 新しい機械があるわけでもありません.
+- 自分の孫と一緒に習えるから = « Parce qu'on peut apprendre avec ses petits-enfants » : ce sont des jeunes 孫のような, « comme des petits-enfants ». Ce ne sont pas les leurs.
+! 実は、教えているのが、近くの中学校の生徒たちなんですね。 = En fait, ceux qui enseignent, ce sont les élèves du collège d'à côté.
+! 孫のような子供たちに教えてもらうと、何度でも気軽に聞けるし、話も楽しいとおっしゃいます。 = Ils disent qu'avec des jeunes comme leurs petits-enfants, ils osent redemander autant qu'ils veulent, et que la discussion est agréable.
+> « Parce que ce sont des jeunes qui enseignent » : それなのに, « et pourtant », puis 実は, « en fait », annoncent la vraie raison.
 
 # p3-tonari | ecoute_points | 3
 N: 男の人と女の人が、マンションで話しています。
@@ -1774,10 +1834,11 @@ F: それは、普通でしょう。そうじゃなくて、うちのおばあ�
 M: へえ、今どき珍しいね。静かな人なの？
 F: 夜、ギターの音が少しするけどね。まあ、それくらいはいいかな。
 + 荷物を持って、助けてくれたから
-- おみやげを持って、あいさつに来たから = « Il est venu se présenter avec un cadeau » : pour elle, c'est normal, それは、普通でしょう.
-- いつも静かに生活しているから = « Il vit sans faire de bruit » : on entend un peu sa guitare le soir, ギターの音が少しする.
-- ギターがとても上手だから = « Il joue très bien de la guitare » : elle entend sa guitare, mais elle ne dit pas s'il joue bien.
-= 重い買い物袋を… さっと持ってくれた : il a aidé la grand-mère dans l'escalier.
+- おみやげを持って、あいさつに来たから = « Parce qu'il est venu se présenter avec un cadeau » : l'homme le pense, mais elle trouve que c'est normal, 普通でしょう.
+- いつも静かに生活しているから = « Parce qu'il vit sans faire de bruit » : on entend un peu sa guitare le soir, ギターの音が少しする.
+- ギターがとても上手だから = « Parce qu'il joue très bien de la guitare » : elle parle du bruit de la guitare, mais elle ne dit pas s'il joue bien.
+! うちのおばあちゃんが、重い買い物袋を持って階段を上ってたら、何も言わずに、さっと持ってくれたんだって。 = Ma grand-mère montait l'escalier avec un sac de courses lourd, et il le lui a pris aussitôt, sans rien dire.
+> « Parce qu'il a aidé à porter les courses » : そうじゃなくて, « ce n'est pas ça », annonce la vraie raison. 感心する veut dire « admirer ce que quelqu'un fait ».
 
 # p3-oyako | ecoute_points | 3
 N: 夫婦が、息子の習い事について話しています。
@@ -1790,10 +1851,11 @@ F: それも違うの。来月の発表会で、大勢の前で弾くのが怖�
 M: なんだ。じゃあ、発表会だけ出なければいいじゃないか。
 F: そうよね。先生に相談してみるわ。
 + 人の前で弾きたくないから
-- 先生が厳しいから = « Le professeur est sévère » : il l'adore, 先生のことは、大好き.
-- 毎日の練習が嫌だから = « Il n'aime pas s'entraîner tous les jours » : cela ne l'ennuie pas, 練習も、嫌じゃない.
-- サッカーがしたいから = « Il veut faire du football » : c'est l'idée du père, mais la mère répond それも違うの.
-= 大勢の前で弾くのが怖い : seul le concert lui fait peur.
+- 先生が厳しいから = « Parce que son professeur est sévère » : le père le pense, mais son fils l'adore, 大好きだって.
+- 毎日の練習が嫌だから = « Parce qu'il n'aime pas les exercices de tous les jours » : cela ne le dérange pas, 練習も、嫌じゃない.
+- サッカーがしたいから = « Parce qu'il veut faire du football » : le père le propose, mais la mère répond それも違うの, « ce n'est pas ça non plus ».
+! 来月の発表会で、大勢の前で弾くのが怖いんだって。 = Il dit qu'il a peur de jouer devant beaucoup de monde, au concert du mois prochain.
+> « Parce qu'il ne veut pas jouer devant des gens » : それも違うの, « ce n'est pas ça non plus », annonce la vraie raison. 大勢の前 veut dire « devant beaucoup de monde ».
 
 # g3-maigo | ecoute_generale | 3
 N: デパートで、放送を聞いています。
@@ -3217,10 +3279,12 @@ M: 忙しかったけど、楽しい仕事でしたよ。ある日、母が電�
 F: お母様、喜ばれたでしょう。
 M: 「給料が減るのに」って、怒られました。
 + 村のバスがなくなりそうだったから
-- 子供のころからバスが好きだったから = « Il aime les bus depuis l'enfance » : enfant, il y était tout de suite malade, 気持ちが悪くなる子供でした.
-- 銀行の仕事が｛自分|じぶん｝に合わなかったから = « Le travail à la banque ne lui allait pas » : il avait beaucoup à faire, mais cela lui plaisait, 楽しい仕事でした.
-- 母に仕事を変えてほしいと言われたから = « Sa mère voulait qu'il change de travail » : elle l'a au contraire grondé, car il gagne moins, 給料が減るのに.
-= 村のバスが来月で終わるかもしれない… じゃあ、自分がやろう : le village n'avait plus de chauffeur, alors il s'est proposé.
+- 子供のころからバスが好きだったから = « Parce qu'il aimait les bus depuis tout petit » : c'est l'inverse. Enfant, il était malade dès qu'il y montait, 気持ちが悪くなる.
+- 銀行の仕事が｛自分|じぶん｝に合わなかったから = « Parce que le travail à la banque ne lui allait pas » : il avait beaucoup de travail, mais cela lui plaisait, 楽しい仕事でした.
+- 母に仕事を変えてほしいと言われたから = « Parce que sa mère voulait qu'il change de travail » : elle l'a seulement prévenu pour le bus. Ensuite, elle s'est même fâchée, car il gagne moins.
+! 村のバスが来月で終わるかもしれないと言うんです。運転する人が見つからないって。 = Elle me dit que le bus du village va peut-être s'arrêter le mois prochain. On ne trouve pas de chauffeur.
+! じゃあ、自分がやろうと思ったんです。 = Alors je me suis dit : « Je vais le faire. »
+> « Parce que le bus du village allait disparaître » : ある日, « un jour », annonce ce qui a tout changé. Sans bus, les habitants ne peuvent plus aller faire leurs courses ni à l'hôpital.
 
 # pb-namae | ecoute_points | 3
 N: 食堂で、客の女の人が、店の主人と話しています。
@@ -3232,10 +3296,12 @@ M: 店を始めたころ、右に有名なラーメン屋がありましてね�
 F: ああ、それで。でも、今、右は花屋さんですよね。
 M: ええ、ラーメン屋は隣の町に移りました。あ、看板の字は、後で娘が書いてくれたんですよ。
 + 客が店をそう呼んでいたから
-- いつも客の近くにいたいと思ったから = « Il veut être toujours près des clients » : beaucoup le croient, mais il répond que l'histoire est moins belle, 格好いい話じゃない.
-- ｛隣の町|となりのまち｝から移ってきた店だから = « Le restaurant vient de la ville voisine » : c'est le restaurant de ramen qui est parti là-bas, 隣の町に移りました.
-- 主人の娘が考えてくれたから = « Sa fille a trouvé le nom » : elle a seulement écrit les lettres du panneau, plus tard, 看板の字は、後で.
-= みなさん、「ラーメン屋の隣」って。それがだんだん短くなった : les clients disaient « à côté du restaurant de ramen », et le nom est resté.
+- いつも客の近くにいたいと思ったから = « Parce qu'il veut toujours être près des clients » : on le croit souvent, mais il répond que l'histoire n'est pas aussi belle, 格好いい話じゃない.
+- ｛隣の町|となりのまち｝から移ってきた店だから = « Parce que le restaurant vient de la ville d'à côté » : c'est le restaurant de ramen qui est parti dans la ville voisine, 隣の町に移りました.
+- 主人の娘が考えてくれたから = « Parce que la fille du patron a trouvé ce nom » : elle a seulement écrit les lettres de l'enseigne, et plus tard, 後で.
+! うちは看板も出していなかったので、みなさん、「ラーメン屋の隣」って。 = Nous n'avions même pas d'enseigne, alors tout le monde disait « à côté du restaurant de ramen ».
+! それがだんだん短くなったんです。 = Et c'est devenu de plus en plus court.
+> « Parce que les clients l'appelaient comme ça » : 隣, « à côté », vient de « à côté du restaurant de ramen ». Le nom s'est fait tout seul.
 
 # pb-reji | ecoute_points | 3
 N: ニュース番組で、男の人が、あるスーパーの店長に話を聞いています。
@@ -3247,10 +3313,11 @@ F: そういう方は、どのレジでもお待ちしていますよ。きっ�
 M: なるほど。ほかの列が早く進むようになったとも聞きました。
 F: ええ、始めてから気がついて、私たちも驚きました。
 + 客に会話を楽しんでもらうため
-- 新しい店員に練習をさせるため = « Pour entraîner les nouveaux » : c'est l'inverse, 反対に. On y met des employés qui ont de l'expérience, 経験の長い店員.
-- 払うのに時間がかかる客のため = « Pour les clients lents à payer » : on les attend à toutes les caisses, どのレジでもお待ちしています.
-- ほかのレジの列を短くするため = « Pour raccourcir les autres files » : on l'a remarqué après, 始めてから気がついて. Ce n'était pas le but.
-= 買い物のついでに、ゆっくりおしゃべりしていただこう : un client seul n'avait parlé à personne de la journée. ついでに : « en même temps que », « au passage ».
+- 新しい店員に練習をさせるため = « Pour que les nouveaux employés s'entraînent » : c'est l'inverse. On y met les employés qui ont de l'expérience, 経験の長い店員.
+- 払うのに時間がかかる客のため = « Pour les clients qui mettent du temps à payer » : pour eux, on attend à toutes les caisses, どのレジでもお待ちしています.
+- ほかのレジの列を短くするため = « Pour que la queue aille plus vite aux autres caisses » : c'est vrai, mais ils l'ont remarqué après, 始めてから気がついて. Ce n'était pas le but.
+! 買い物のついでに、ゆっくりおしゃべりしていただこうと思いまして。 = Nous voulions qu'on puisse bavarder tranquillement en faisant ses courses.
+> « Pour que les clients aient le plaisir de parler » : きっかけ, « ce qui nous a décidés », annonce la raison. Une personne âgée qui vit seule n'avait parlé à personne de la journée.
 
 # pb-eiga | ecoute_points | 3
 N: 会社の昼休みに、女の人と男の人が話しています。
@@ -3264,10 +3331,12 @@ M: あれ、うちの子なんだよ。散歩中に、貸してくださいっ�
 F: すごい！じゃあ、券もたくさんもらったの？
 M: それが、一枚だけ。あとは自分で買ったよ。
 + ｛自分|じぶん｝の犬が出ているから
-- 一回では話が｛分|わ｝からなかったから = « Il n'avait pas compris la première fois » : il avait bien compris, 一回目でよく分かった.
-- 好きな｛俳優|はいゆう｝が出ているから = « Il aime un des acteurs » : c'est sa femme qui l'aime, それは妻のほう. Lui ne sait même pas son nom.
-- 無料の券をたくさんもらったから = « On lui a donné beaucoup de billets » : il n'en a eu qu'un, 一枚だけ. Il a payé les autres.
-= 白い犬が… あれ、うちの子なんだよ : le chien blanc du film est le sien. うちの子 se dit souvent d'un animal de la maison.
+- 一回では話が｛分|わ｝からなかったから = « Parce qu'il n'avait pas compris l'histoire en une fois » : la femme le pense, mais il a tout compris la première fois, 一回目でよく分かった.
+- 好きな｛俳優|はいゆう｝が出ているから = « Parce qu'un acteur qu'il aime y joue » : c'est sa femme qui l'aime, それは妻のほう. Lui, il ne connaît même pas son nom.
+- 無料の券をたくさんもらったから = « Parce qu'il a reçu beaucoup de billets gratuits » : il en a reçu un seul, 一枚だけ. Il a payé les autres.
+! 真ん中あたりで、白い犬が海のそばを走るでしょう。 = Vers le milieu, il y a un chien blanc qui court au bord de la mer.
+! あれ、うちの子なんだよ。 = C'est le mien.
+> « Parce que son chien est dedans » : うちの子 veut dire « l'enfant de chez nous ». On le dit souvent pour un animal de la maison.
 
 # pb-tokei | ecoute_points | 3
 N: 女の人の家で、男の人と女の人が話しています。
@@ -3281,10 +3350,12 @@ F: 駅前の店なら、すぐできるらしいよ。でもね、ちょっと�
 M: いいの？わっ、壁に穴が。
 F: 先月、いすを運んでて、ぶつけちゃったの。来週、直す人が来るまで、またそこにかけといて。お客さんに見られると、恥ずかしいから。
 + 壁の｛穴|あな｝を｛隠し|かくし｝たいから
-- 家族の思い出の品だから = « C'est un souvenir de famille » : son père l'a seulement achetée pas cher quelque part, 安く買ってきただけ.
-- デザインが部屋に合うから = « Elle va bien avec la pièce » : c'est l'homme qui le dit. Elle, elle ne l'aime pas beaucoup, あんまり好きじゃない.
-- 直してくれる店がないから = « Aucun magasin ne peut la réparer » : celui de la gare le ferait tout de suite, すぐできるらしい.
-= 壁に穴が… お客さんに見られると、恥ずかしい : elle a cogné une chaise contre le mur, et l'horloge cache le trou.
+- 家族の思い出の品だから = « Parce que c'est un souvenir de famille » : l'homme le demande, mais elle répond ううん. Son père l'a achetée pas cher, sans raison spéciale.
+- デザインが部屋に合うから = « Parce qu'elle va bien avec la pièce » : c'est l'avis de l'homme. Elle, elle ne l'aime pas beaucoup, あんまり好きじゃない.
+- 直してくれる店がないから = « Parce qu'aucun magasin ne peut la réparer » : le magasin devant la gare peut le faire tout de suite, すぐできるらしい.
+! わっ、壁に穴が。 = Oh, il y a un trou dans le mur.
+! 来週、直す人が来るまで、またそこにかけといて。お客さんに見られると、恥ずかしいから。 = Raccroche-la là jusqu'à ce qu'on vienne le réparer, la semaine prochaine. J'aurais honte que des invités le voient.
+> « Parce qu'elle veut cacher le trou du mur » : elle a tapé une chaise contre le mur. L'horloge ne marche pas, mais elle cache le trou.
 
 # pb-gyuunyuu | ecoute_points | 3
 N: 夫婦が、小学生の娘について話しています。
@@ -3298,10 +3369,12 @@ F: 夏休みまでに伸ばして、もう一度行くんだって。
 M: なあんだ。バスケットのためかと思ってたよ。
 F: バスケットは、もうやめたいって。
 + 遊園地の乗り物に乗りたいから
-- 先生に飲むように言われたから = « On lui a dit d'en boire à l'école » : on lui dit de ne pas se forcer, 無理に飲まなくていい.
-- クラスで一番小さいのがいやだから = « Elle n'aime pas être la plus petite de la classe » : elle est contente, car elle est assise devant, 喜んでるよ.
-- バスケットが上手になりたいから = « Elle veut être bonne au basket » : elle veut même arrêter, もうやめたい.
-= 身長が二センチ足りなくて… もう一度行く : elle veut grandir pour monter dans le manège qui lui a été refusé.
+- 先生に飲むように言われたから = « Parce que le professeur lui a dit d'en boire » : c'est l'inverse. On lui dit de ne pas se forcer, 無理に飲まなくていい.
+- クラスで一番小さいのがいやだから = « Parce qu'elle n'aime pas être la plus petite de la classe » : elle en est contente, car elle est toujours assise devant, 前の席に座れるって喜んでる.
+- バスケットが上手になりたいから = « Parce qu'elle veut être forte au basket » : le père le pensait, mais elle veut même arrêter, もうやめたい.
+! 身長が二センチ足りなくて、いちばん速いのに乗せてもらえなかったね。 = Il lui manquait deux centimètres, et on ne l'a pas laissée monter dans le plus rapide.
+! 夏休みまでに伸ばして、もう一度行くんだって。 = Elle dit qu'elle va grandir avant les vacances d'été et y retourner.
+> « Parce qu'elle veut monter dans un manège du parc » : 身長 est la taille. Elle boit du lait pour grandir, car elle était trop petite pour monter.
 
 # pb-matsuri | ecoute_points | 3
 N: 会社で、女の人と男の人が話しています。
@@ -3315,10 +3388,11 @@ M: うん、二万円も安くなった。まあ、それは、変えてから�
 F: それじゃ、しょうがないね。でも、お祭りはゆっくり見られるじゃない。
 M: いや、人が多いところは苦手なんだ。
 + 家の前の道が使えないから
-- 雨が降りそうだから = « Il va pleuvoir » : ce n'est pas un problème, on protège ses affaires, 雨でも… ぬれないように.
-- 平日のほうが安いから = « En semaine, c'est moins cher » : c'est vrai, mais il l'a su après avoir changé, 変えてから知った.
-- 町のお祭りを見に行きたいから = « Il veut voir la fête » : il n'aime pas la foule, 人が多いところは苦手.
-= うちの前の道に車が入れない : la rue est fermée à cause de la fête, donc pas de camion samedi.
+- 雨が降りそうだから = « Parce qu'il va pleuvoir » : la femme le pense, mais même sous la pluie, on protège les affaires, 雨でも.
+- 平日のほうが安いから = « Parce que c'est moins cher en semaine » : il paie 20 000 yens de moins, mais il l'a appris après avoir changé, 変えてから知った.
+- 町のお祭りを見に行きたいから = « Parce qu'il veut voir la fête » : il n'aime pas les endroits avec beaucoup de monde, 人が多いところは苦手.
+! 土曜日は町のお祭りで、朝から晩まで、うちの前の道に車が入れないんだって。 = Samedi, c'est la fête de la ville, et du matin au soir, les voitures ne peuvent pas entrer dans ma rue.
+> « Parce qu'on ne peut pas utiliser la rue devant chez lui » : le camion du déménagement ne pourrait pas venir samedi. Il a donc changé de jour.
 
 # pb-chiketto | ecoute_points | 3
 N: 大学で、男の学生と女の学生が話しています。
@@ -3330,10 +3404,12 @@ F: もともと一人で行くつもりだったの。それがね、昨日、�
 M: ああ、それは言いにくいね。いい席なの？
 F: 前から五列目だよ。店にも聞いてみたけど、返せないんだって。ねえ、一緒にどう？
 + 券が二枚になってしまったから
-- 授業があって、行けないから = « Elle a cours ce jour-là » : le cours est annulé, donc elle va au concert, 私は行くよ.
-- 友達が行けなくなったから = « Son ami ne peut plus venir » : elle voulait y aller seule dès le début, もともと一人で.
-- いい席が取れなかったから = « Elle n'a pas eu une bonne place » : la place est très bonne, 前から五列目, « au cinquième rang ».
-= 姉がくれたのが、同じ日の券で… 自分の分は買ってあった : sa sœur lui a offert un billet qu'elle avait déjà.
+- 授業があって、行けないから = « Parce qu'elle a cours et ne peut pas y aller » : l'homme le pense, mais le cours est annulé. Elle y va, 私は行くよ.
+- 友達が行けなくなったから = « Parce que son ami ne peut plus venir » : elle voulait y aller seule dès le début, もともと一人で行くつもり.
+- いい席が取れなかったから = « Parce qu'elle n'a pas eu une bonne place » : la place est très bonne, au cinquième rang, 前から五列目.
+! 姉がくれたのが、同じ日の券で。 = Ma sœur m'a offert un billet pour le même jour.
+! 自分の分は、春に買ってあったのに。 = Alors que j'avais déjà acheté le mien au printemps.
+> « Parce qu'elle se retrouve avec deux billets » : それがね annonce le problème. Elle a son billet, plus celui de sa sœur. Il y en a donc un de trop.
 
 # pb-kaidan | ecoute_points | 3
 N: 会社で、男の人と女の人が話しています。
@@ -3346,10 +3422,12 @@ M: へえ、気がつきませんでした。
 F: 今朝はどのくらい大きくなったかなって、つい。
 M: じゃあ、僕も今日は歩こうかな。エレベーター、ちょうど行っちゃったし。
 + 鳥の赤ちゃんを見たいから
-- 運動不足をなくしたいから = « Elle veut bouger plus » : c'était son idée au début, 最初は. Avec cette seule raison, elle aurait arrêté en trois jours.
-- エレベーターが込んでいるから = « L'ascenseur est plein » : à cette heure, il est vide, がらがら.
-- エレベーターが行ってしまったから = « L'ascenseur vient de partir » : c'est l'homme qui le dit à la fin, pour prendre lui aussi l'escalier.
-= すぐ外の木で… 鳥の赤ちゃんが三羽生まれた : elle les regarde grandir par la fenêtre. つい : « c'est plus fort que moi ».
+- 運動不足をなくしたいから = « Parce qu'elle veut faire plus de sport » : c'était l'idée au début, 最初は. Avec cette seule raison, elle aurait arrêté au bout de trois jours.
+- エレベーターが込んでいるから = « Parce qu'il y a trop de monde dans l'ascenseur » : à cette heure-là, il est vide. がらがら veut dire « presque personne ».
+- エレベーターが行ってしまったから = « Parce que l'ascenseur vient de partir » : c'est la raison de l'homme, à la fin du dialogue. La question parle de la femme, chaque matin.
+! すぐ外の木で、先週、鳥の赤ちゃんが三羽生まれたんです。 = Dans l'arbre juste dehors, trois petits oiseaux sont nés la semaine dernière.
+! 今朝はどのくらい大きくなったかなって、つい。 = Je me demande combien ils ont grandi ce matin, c'est plus fort que moi.
+> « Parce qu'elle veut voir les petits oiseaux » : on les voit par la petite fenêtre de l'escalier. つい veut dire qu'elle ne peut pas s'en empêcher.
 
 # pb-yama | ecoute_points | 3
 N: ラジオで、男の人が、山の上の宿で働いた女の人に話を聞いています。
@@ -3361,10 +3439,12 @@ F: 今は、ヘリコプターが運んでくれるんです。それより、�
 M: お風呂も入れなかったそうですね。
 F: ああ、それは三日で慣れました。
 + 客に登るのをやめてもらうこと
-- 朝早く起きて食事を作ること = « Se lever tôt pour faire le petit déjeuner » : elle se couchait à huit heures, donc cela allait, 平気でした.
-- 重い食べ物を運ぶこと = « Porter la nourriture » : c'est un hélicoptère qui l'apporte maintenant, ヘリコプターが運んでくれる.
-- ｛お風呂|おふろ｝に入れないこと = « Ne pas prendre de bain » : elle s'y est habituée en trois jours, 三日で慣れました.
-= 「今日は登らないでください」と言うのがね… つらくて : décevoir des gens venus de loin était le plus dur.
+- 朝早く起きて食事を作ること = « Se lever tôt pour préparer les repas » : elle se levait à trois heures, mais dormait dès huit heures du soir. 平気でした veut dire « ça allait ».
+- 重い食べ物を運ぶこと = « Porter la nourriture, très lourde » : un hélicoptère s'en charge maintenant, ヘリコプターが運んでくれる.
+- ｛お風呂|おふろ｝に入れないこと = « Ne pas pouvoir prendre de bain » : elle s'y est habituée en trois jours, 三日で慣れました.
+! それより、空の様子がおかしい日に、「今日は登らないでください」と言うのがね。 = Le pire, les jours où le ciel était mauvais, c'était de dire : « Ne montez pas aujourd'hui. »
+! 怒られるより、がっかりした顔を見るほうがつらくて。 = Voir leur visage déçu était plus dur que de me faire gronder.
+> « Demander aux clients de ne pas monter » : それより annonce ce qui était pire que le reste. つらい veut dire « dur à supporter ».
 
 # pb-gaido | ecoute_points | 3
 N: テレビで、男の人が、観光バスのガイドに話を聞いています。
@@ -3378,10 +3458,11 @@ F: ええ。私がしゃべっていると、お客様は外ではなくて、�
 M: なるほど。歌は歌わないんですか。
 F: 昔は歌いましたが、最近は、頼まれることもないですね。
 + 静かに景色を見てもらうこと
-- 町の歴史をよく知っていること = « Bien connaître l'histoire de la ville » : pour elle, c'est le minimum, できて当たり前.
-- いつも笑顔でいること = « Toujours sourire » : on le lui disait à ses débuts, 新人のころは. でも、今 annonce ce qui compte maintenant.
-- 歌で客を楽しませること = « Amuser les clients avec des chansons » : elle chantait avant, mais on ne le lui demande plus, 頼まれることもない.
-= 海や山が見えてきたら、話すのをやめる : elle se tait pour qu'on regarde dehors.
+- 町の歴史をよく知っていること = « Bien connaître l'histoire de la ville » : pour elle, c'est normal et ce n'est pas le plus important, できて当たり前.
+- いつも笑顔でいること = « Toujours sourire » : ses collègues le lui disaient quand elle débutait, 新人のころ. La question demande ce qui compte pour elle maintenant.
+- 歌で客を楽しませること = « Faire plaisir aux clients avec des chansons » : elle chantait autrefois, mais on ne le lui demande plus, 昔は歌いました.
+! 今、私がいちばん気をつけているのは、海や山が見えてきたら、話すのをやめることなんです。 = Aujourd'hui, ce à quoi je fais le plus attention, c'est d'arrêter de parler quand on commence à voir la mer ou la montagne.
+> « Laisser les gens regarder le paysage en silence » : quand elle parle, les clients la regardent, elle, et pas dehors. Elle se tait donc pour qu'ils voient le paysage.
 
 # pb-ressha | ecoute_points | 3
 N: 男の人と女の人が、女の人が泊まったホテルについて話しています。
@@ -3395,10 +3476,12 @@ F: ううん、また行きたい。夜、電気を消すとね、すぐ横の�
 M: うるさくて眠れなかったんじゃない？
 F: 夜中は走らないから、大丈夫。
 + 近くを走る電車の音
-- 運転席に座れること = « S'asseoir à la place du conducteur » : elle n'a pas pu, il y avait toujours des enfants, 私は見ただけ.
-- 電車の中のベッド = « Le lit dans le train » : il était trop étroit, 狭くて、手も伸ばせない.
-- 朝ご飯の｛お弁当|おべんとう｝ = « Le repas du matin » : il était ordinaire, まあ、普通かな.
-= 本物の電車がガタンガタンって通っていく… 自分も運ばれていくみたい : ce bruit lui donnait l'impression de voyager.
+- 運転席に座れること = « Pouvoir s'asseoir à la place du conducteur » : elle n'a pas pu, car il y avait toujours des enfants qui attendaient, 私は見ただけ.
+- 電車の中のベッド = « Le lit dans le train » : il était trop étroit, elle ne pouvait même pas étendre les bras, 狭くて、手も伸ばせない.
+- 朝ご飯の｛お弁当|おべんとう｝ = « Le repas du matin » : il était normal, sans plus, まあ、普通かな.
+! すぐ横の線路を、本物の電車がガタンガタンって通っていくの。 = Juste à côté, sur la voie, de vrais trains passent en faisant « gatan gatan ».
+! 目を閉じてると、自分も遠くへ運ばれていくみたいで。 = Les yeux fermés, j'avais l'impression d'être emportée loin, moi aussi.
+> « Le bruit des trains qui passent tout près » : ガタンガタン est le bruit du train. Elle répond ううん、また行きたい, puis explique ce qu'elle a aimé.
 
 # pb-soubetsu | ecoute_points | 3
 N: 会社で、女の人と男の人が、昨日の送別会について話しています。
@@ -3410,10 +3493,12 @@ M: うん、きれいだったけど、電車で持って帰るのが恥ずか�
 F: ああ、毎朝、玄関にいらっしゃる方ですね。
 M: 二十年間、だれよりも先に「おはよう」と言ってくれた人なんだ。昨日は休みだったのに。あれが、最高の贈り物だったなあ。
 + 掃除の人が会いに来てくれたこと
-- みんなが歌を歌ってくれたこと = « On a chanté pour lui » : ils chantaient si mal qu'il a pleuré de rire, 笑いすぎて涙が出た.
-- 大きい花をもらったこと = « On lui a offert de grandes fleurs » : elles étaient belles, mais il était gêné dans le train, 恥ずかしかった.
-- 写真のアルバムをもらったこと = « On lui a offert un album de photos » : il le trouve bien fait, mais でもね annonce ce qui l'a touché encore plus.
-= まさか、山下さんが顔を出してくれるとは… 最高の贈り物 : cette visite valait mieux que tous les cadeaux. 顔を出す : passer, faire une apparition.
+- みんなが歌を歌ってくれたこと = « Que tout le monde ait chanté pour lui » : il pleurait, mais de rire, car c'était très mal chanté, 笑いすぎて涙が出た.
+- 大きい花をもらったこと = « Recevoir un grand bouquet » : il était beau, mais il avait honte dans le train avec, 恥ずかしかった.
+- 写真のアルバムをもらったこと = « Recevoir un album de photos » : il l'a trouvé bien fait. Mais でもね, « mais tu sais », annonce quelque chose de mieux.
+! まさか、掃除の山下さんが顔を出してくれるとはなあ。 = Je n'aurais jamais cru que Yamashita, qui fait le ménage, passerait me voir.
+! あれが、最高の贈り物だったなあ。 = C'était le plus beau des cadeaux.
+> « Que la personne du ménage soit venue le voir » : 顔を出す veut dire « passer voir quelqu'un ». 最高 veut dire « le meilleur » : c'est donc ce qui l'a rendu le plus heureux.
 
 # pb-tawaa | ecoute_points | 3
 N: 女の人と男の人が、駅前の新しい建物について話しています。
@@ -3427,10 +3512,12 @@ M: そう、悔しいけど。
 F: 新しい店もたくさん入ったし。
 M: 店は、高くて、僕には関係ないかな。
 + 形は好きではないが、役に立った。
-- 町が明るくなって、よかった。 = « C'est bien, la ville est plus gaie » : c'est l'avis des voisins, 近所の人は.
-- 周りの家に日が当たらなくて、困る。 = « C'est gênant, les maisons n'ont plus de soleil » : on a déplacé un peu l'immeuble, et le problème est réglé, 問題なくなった.
-- いい店がたくさんできて、うれしい。 = « Je suis content, il y a de bons magasins » : ils sont trop chers pour lui, 僕には関係ない.
-= 何度見ても好きになれない… 駅はあっちだって、すぐ分かった : il le trouve laid, mais l'immeuble l'a aidé à retrouver la gare.
+- 町が明るくなって、よかった。 = « Tant mieux, la ville est plus gaie » : c'est l'avis des voisins, 近所の人. La question demande l'avis de l'homme.
+- 周りの家に日が当たらなくて、困る。 = « Les maisons autour n'ont plus de soleil, c'est embêtant » : ce problème est réglé, car on a changé un peu l'endroit, 問題なくなった.
+- いい店がたくさんできて、うれしい。 = « Il est content des nouveaux magasins » : ils sont trop chers pour lui. 僕には関係ない veut dire « ce n'est pas pour moi ».
+! 僕は、あの形、何度見ても好きになれないな。 = Moi, cette forme, j'ai beau la regarder, je n'arrive pas à l'aimer.
+! 駅はあっちだって、すぐ分かったよ。 = J'ai tout de suite compris que la gare était par là.
+> « Il n'aime pas sa forme, mais il lui a été utile » : il était perdu et il a vu l'immeuble doré au loin. Il a alors su où était la gare.
 
 # pb-kachou | ecoute_points | 3
 N: 会社で、男の人と女の人が、新しい課長について話しています。
@@ -3443,10 +3530,11 @@ M: まあね。でも、細かいことまで、うるさく言われない？
 F: 私もそう聞いてたんだけど、任せたら何も言わない人だよ。
 M: へえ、じゃあ、僕も一度、相談に行ってみようかな。
 + 返事が早いので、働きやすい。
-- あまり笑わないので、話しにくい。 = « Il sourit peu, donc on ose mal lui parler » : c'est l'avis de l'homme. Elle, elle est allée le voir plusieurs fois.
-- ｛冗談|じょうだん｝が多いので、職場が楽しい。 = « Il plaisante beaucoup, donc c'est gai » : c'est l'ancien chef qui plaisantait, 前の課長は.
-- 細かいことを言うので、疲れる。 = « Il s'occupe des détails, c'est fatigant » : on le lui avait dit, mais il laisse faire, 任せたら何も言わない人.
-= 今は五分で来るから、仕事が止まらなくて、楽 : les réponses arrivent en cinq minutes, plus en trois ou quatre jours.
+- あまり笑わないので、話しにくい。 = « Il rit peu, donc on n'ose pas lui parler » : c'est l'avis de l'homme, au début. Elle, elle est déjà allée le voir plusieurs fois.
+- ｛冗談|じょうだん｝が多いので、職場が楽しい。 = « Il plaisante beaucoup, donc le travail est amusant » : c'était l'ancien chef, 前の課長は、冗談ばかり.
+- 細かいことを言うので、疲れる。 = « Il fait des remarques sur tout, donc c'est fatigant » : on le lui avait dit, mais en vrai, il ne dit rien, 何も言わない人.
+! 今は五分で来るから、仕事が止まらなくて、本当に楽だよ。 = Maintenant, ça arrive en cinq minutes, alors le travail ne s'arrête pas, c'est vraiment plus facile.
+> « Il répond vite, donc on travaille bien avec lui » : elle parle des réponses aux mails. L'ancien chef mettait trois ou quatre jours, le nouveau cinq minutes.
 
 # pb-sobo | ecoute_points | 3
 N: 男の学生と女の学生が、女の学生の祖母について話しています。
@@ -3460,20 +3548,23 @@ F: とんでもない。五歳のいとこが相手でも、本気なの。負�
 M: ちょっと大人げなくない？
 F: そこがいいんだよ。八十五になって、あんなに悔しがれる人、ほかにいないもん。
 + 遊びでも、本気で勝とうとするところ
-- 年を取っても、｛畑|はたけ｝で働いているところ = « Elle travaille encore aux champs » : c'est vrai, mais à la campagne, ce n'est pas rare, 珍しくない.
-- ｛お年玉|おとしだま｝をたくさんくれるところ = « Elle lui donne beaucoup d'argent au Nouvel An » : elle n'en a jamais eu, もらったことない.
-- 子供には、わざと負けてあげるところ = « Elle fait exprès de perdre avec les enfants » : elle joue pour gagner, même contre un enfant de cinq ans, 本気なの.
-= 五歳のいとこが相手でも、本気なの… そこがいいんだよ : elle adore voir sa grand-mère si mauvaise perdante. 大人げない : puéril, pas digne d'un adulte.
+- 年を取っても、｛畑|はたけ｝で働いているところ = « Même âgée, elle travaille aux champs » : l'homme trouve cela formidable. Mais elle répond que ce n'est pas rare à la campagne, 珍しくない.
+- ｛お年玉|おとしだま｝をたくさんくれるところ = « Elle donne beaucoup d'argent au Nouvel An » : elle n'en a jamais reçu, もらったことない.
+- 子供には、わざと負けてあげるところ = « Elle fait exprès de perdre contre les enfants » : l'homme le pense, mais elle répond とんでもない, « pas du tout ».
+! 五歳のいとこが相手でも、本気なの。 = Même contre un cousin de cinq ans, elle joue pour de vrai.
+! そこがいいんだよ。 = C'est ça qui est bien.
+> « Même pour un jeu, elle veut vraiment gagner » : 本気 veut dire « pour de vrai ». L'homme trouve cela un peu enfantin, mais そこがいい : c'est ce qu'elle aime.
 
 # pb-shima | ecoute_points | 3
 N: 講演会で、女の人が、島での生活について話しています。
 ? 女の人は、島の生活のどんなところが好きだと言っていますか。
 F: 小さな島に引っ越して、四年になります。静かでいいですね、とよく言われますが、朝は鳥、夜は波の音で、町よりずっとにぎやかです。魚は近所の方がくださるのですが、毎日ですから、正直、もう飽きました。島では、風が強いと、船が来ません。荷物も、お客さんも、学校の先生も来ない。すると、その日の予定は、全部なくなります。それでも、困った顔をする人はいません。じゃあ、お茶でも飲もうか、となるんです。町にいたころの私は、電車が三分遅れただけで怒っていました。今は、風の音を聞くと、ちょっとうれしくなります。
 + 予定が変わっても、だれも怒らないところ
-- 静かなので、夜もゆっくり眠れるところ = « C'est calme, on dort bien » : les oiseaux et les vagues font plus de bruit qu'en ville, 町よりずっとにぎやか.
-- 近所の人から、毎日おいしい魚をもらえるところ = « Les voisins donnent du bon poisson » : elle en a chaque jour, et elle en a assez, もう飽きました.
-- 船で、どこへでもすぐに行けるところ = « On va partout en bateau » : quand il y a du vent, le bateau ne vient pas, 船が来ません.
-= 予定は、全部なくなります。それでも、困った顔をする人はいません : tout est annulé, et on boit du thé.
+- 静かなので、夜もゆっくり眠れるところ = « C'est calme et on dort bien la nuit » : on le lui dit souvent, mais les oiseaux et les vagues font plus de bruit que la ville, ずっとにぎやか.
+- 近所の人から、毎日おいしい魚をもらえるところ = « Les voisins donnent du bon poisson chaque jour » : c'est vrai, mais elle en a assez, もう飽きました.
+- 船で、どこへでもすぐに行けるところ = « On peut aller partout très vite en bateau » : quand il y a du vent, il n'y a pas de bateau, 船が来ません.
+! その日の予定は、全部なくなります。それでも、困った顔をする人はいません。 = Tout ce qui était prévu ce jour-là est annulé. Mais personne n'a l'air embêté.
+> « Personne ne se fâche quand les plans changent » : それでも, « mais malgré cela », annonce ce qui lui plaît. Avant, elle se fâchait pour un train en retard de trois minutes.
 
 # pb-shikai | ecoute_points | 3
 N: 女の人と男の人が、友達の結婚式について話しています。
@@ -3487,10 +3578,12 @@ M: でしょう？一度聞いたんだけどね。本番で間違えたら失�
 F: 私なら、お天気のほうが気になるけどな。庭でやるんだから。
 M: 降ったら、中の部屋が使えるんだって。
 + 人の名前を正しく言えるかどうか
-- ｛緊張|きんちょう｝しないで話せるかどうか = « Parler sans avoir peur » : il parle devant des étudiants tous les jours, それは平気だよ.
-- 時間どおりに終わるかどうか = « Finir à l'heure » : quelqu'un de l'hôtel regarde l'heure pour lui, 時計を見ててくれる.
-- 式の日に、天気がいいかどうか = « Le temps qu'il fera » : c'est la femme qui y pense, 私なら. S'il pleut, il y a une salle.
-= 何て読むの？… 本番で間違えたら失礼 : il a peur de mal lire les noms des invités.
+- ｛緊張|きんちょう｝しないで話せるかどうか = « S'il pourra parler sans être stressé » : il parle devant des étudiants chaque jour, donc それは平気, « ça, ça va ».
+- 時間どおりに終わるかどうか = « Si tout finira à l'heure » : une personne de l'hôtel surveillera l'heure à côté de lui.
+- 式の日に、天気がいいかどうか = « S'il fera beau ce jour-là » : c'est la femme qui y pense, 私なら. S'il pleut, il y a une salle à l'intérieur.
+! これ、何て読むの？ = Ça, ça se lit comment ?
+! 本番で間違えたら失礼だから、夜も眠れなくて。 = Ce serait impoli de me tromper le jour même, alors je n'en dors plus la nuit.
+> « S'il pourra bien dire les noms des gens » : la feuille donne les noms de ceux qui feront un discours, avec des kanji rares. それより, « mais surtout », annonce son vrai souci.
 
 # pb-koujou | ecoute_points | 3
 N: 男の人と女の人が、チョコレートの工場について話しています。
@@ -3504,10 +3597,12 @@ F: そうしたら、「えっ、今も匂いますか」って。毎日いる�
 M: へえ、もったいない。おみやげは？もらえた？
 F: ううん、普通に売ってた。まあ、そうだよね。
 + 働く人が｛匂い|におい｝に気がつかないこと
-- 工場がとても広いこと = « L'usine est très grande » : elle l'avait vue en photo, donc elle n'est pas étonnée, 写真で見てたとおり.
-- 人がたくさん働いていること = « Beaucoup de gens y travaillent » : cela l'a un peu étonnée, mais もっとびっくりしたのは annonce une surprise plus grande.
-- おみやげがもらえないこと = « On ne reçoit pas de cadeau » : pour elle, c'est normal, まあ、そうだよね.
-= 「えっ、今も匂いますか」… 何も感じなくなる : à force d'y être, le personnel ne sent plus le chocolat.
+- 工場がとても広いこと = « L'usine est très grande » : elle est grande, mais comme sur les photos, 写真で見てたとおり. Ce n'est pas une surprise.
+- 人がたくさん働いていること = « Beaucoup de gens y travaillent » : elle croyait qu'il y avait surtout des robots. Cela l'a surprise, mais moins que l'odeur.
+- おみやげがもらえないこと = « On ne reçoit pas de cadeau » : on en vendait, et elle trouve cela normal, まあ、そうだよね.
+! 「えっ、今も匂いますか」って。 = Il m'a dit : « Ah bon, ça sent encore ? »
+! 毎日いると、何も感じなくなるんだって。 = Il paraît qu'à force d'y être tous les jours, on ne sent plus rien.
+> « Ceux qui y travaillent ne sentent plus l'odeur » : もっとびっくりしたのはね, « ce qui m'a encore plus surprise », annonce la réponse. L'odeur était très forte pour elle.
 
 # pb-sumaho | ecoute_points | 3
 N: 会社で、男の人と女の人が話しています。
@@ -3521,10 +3616,11 @@ F: それがね、暇だから、夫に「お昼、何食べた？」なんて�
 M: いいねえ。
 F: 夫の会社の人の名前、もう全部言えますよ。
 + 夫とよく話すようになった。
-- 夜、早く寝るようになった。 = « Elle se couche plus tôt » : elle l'espérait, mais c'est la même heure, 前と同じ.
-- 目が疲れなくなった。 = « Ses yeux sont moins fatigués » : elle est toute la journée devant un ordinateur, それも変わりません.
-- 本をたくさん読むようになった。 = « Elle lit beaucoup » : elle a acheté des livres, mais elle s'est lassée en trois jours, 三日で飽きちゃって.
-= 夫に「お昼、何食べた？」なんて聞くようになった : à force de s'ennuyer, ils discutent tous les soirs.
+- 夜、早く寝るようになった。 = « Elle se couche plus tôt » : elle l'espérait, mais elle dort à la même heure qu'avant, 前と同じ.
+- 目が疲れなくなった。 = « Elle a moins mal aux yeux » : non, car elle est toute la journée devant l'ordinateur, それも変わりません.
+- 本をたくさん読むようになった。 = « Elle lit beaucoup de livres » : elle en a acheté, mais elle s'est lassée en trois jours, 三日で飽きちゃって.
+! 暇だから、夫に「お昼、何食べた？」なんて聞くようになったんです。 = Comme je m'ennuie, je me suis mise à demander à mon mari : « Tu as mangé quoi, ce midi ? »
+> « Elle parle beaucoup avec son mari » : それがね, « eh bien justement », annonce le seul vrai changement. Son mari aussi laisse son téléphone, et il prépare du thé chaque soir.
 
 # pb-tsukue | ecoute_points | 3
 N: 男の人が、ノートやペンを売る店の主人に話を聞いています。
@@ -3536,10 +3632,11 @@ F: ペンを試していただこうと思って置いたんです。そうし�
 M: へえ。若いお客さんも増えたでしょう。
 F: ここは高校の前ですから、昔から学生さんばかりです。売れる量も、残念ながら変わりません。でも、毎日が楽しくなりました。
 + 客｛同士|どうし｝が話をするようになった。
-- 店に置く商品が少なくなった。 = « Il y a moins de produits » : les étagères sont plus hautes, donc il y en a autant qu'avant, 前と同じ.
-- 若い客が多く来るようになった。 = « Il y a plus de jeunes » : le magasin est devant un lycée, il y en a toujours eu, 昔から学生さんばかり.
-- 商品がよく売れるようになった。 = « On vend plus » : malheureusement non, 残念ながら変わりません.
-= 知らない人同士が… しゃべり始めましてね : autour de la table, des inconnus se parlent. 〜同士 : entre personnes du même groupe.
+- 店に置く商品が少なくなった。 = « Il y a moins de produits dans le magasin » : non, le nombre n'a pas changé, car les étagères sont plus hautes, 前と同じ.
+- 若い客が多く来るようになった。 = « Il y a plus de jeunes clients » : le magasin est devant un lycée. Il y a toujours eu surtout des élèves, 昔から学生さんばかり.
+- 商品がよく売れるようになった。 = « Le magasin vend plus » : non, les ventes n'ont pas changé, 残念ながら変わりません.
+! 知らない人同士が、「それ、書きやすいですか」なんて、しゃべり始めましてね。 = Des gens qui ne se connaissent pas se sont mis à parler : « Il écrit bien, celui-là ? »
+> « Les clients se parlent entre eux » : 知らない人同士 veut dire « des gens qui ne se connaissent pas, entre eux ». Avant, chacun achetait en silence.
 
 # pb-uta | ecoute_points | 3
 N: ラジオで、男の人が、歌手に話を聞いています。
@@ -3551,10 +3648,12 @@ F: あのころは、勉強で精一杯でした。帰国して、新しい部�
 M: それで、一曲できてしまったんですね。
 F: ええ、トラックが来る前に。後で、友達の結婚式で歌ったら、みんなに笑われました。別れの歌なのにって。
 + 引っ越しの荷物を待っていたとき
-- 電車で旅行をしていたとき = « Pendant un voyage en train » : on le croit souvent, そう思われがち, mais dans le train, il dort toujours.
-- 外国に留学していたとき = « Pendant ses études à l'étranger » : il avait trop de travail, 勉強で精一杯.
-- 友達の結婚式に出たとき = « Au mariage d'un ami » : il l'a chantée là-bas plus tard, 後で. Elle existait déjà.
-= 新しい部屋に入った日… トラックが来る前に : elle attendait ses meubles dans l'appartement vide. 〜がち : « on a tendance à ».
+- 電車で旅行をしていたとき = « Pendant un voyage en train » : on le croit souvent, 思われがち, mais dans le train, elle dort toujours.
+- 外国に留学していたとき = « Pendant ses études à l'étranger » : elle n'avait pas le temps. 勉強で精一杯 veut dire que les études prenaient toute son énergie.
+- 友達の結婚式に出たとき = « Au mariage d'une amie » : elle y a chanté cette chanson, mais plus tard, 後で. Elle était déjà écrite.
+! 帰国して、新しい部屋に入った日なんです。 = C'est le jour où, rentrée au pays, je suis entrée dans mon nouvel appartement.
+! ええ、トラックが来る前に。 = Oui, avant l'arrivée du camion.
+> « En attendant ses affaires, le jour du déménagement » : ses affaires arrivaient le soir. Dans la pièce vide, sa voix sonnait bien, et elle a écrit la chanson avant l'arrivée du camion.
 
 # pb-kaiten | ecoute_points | 3
 N: 女の人と男の人が、男の人の新しい店について話しています。
@@ -3567,10 +3666,11 @@ F: 春まで待てばいいのに。川のそばだから、お花見の人が�
 M: うん、だから、桜が咲くまでに慣れておきたいんだよ。
 F: なるほど、ちゃんと考えてるんだね。
 + 年が明けて、少ししたころ
-- 十月になったら = « En octobre » : c'était prévu, そのつもりだったんだけど, mais les travaux ont pris du retard.
-- 年末の忙しいころ = « En fin d'année, quand il y a du monde » : il a peur de cette foule, それが怖い, car son équipe débute.
-- ｛桜|さくら｝が咲くころ = « Quand les cerisiers fleurissent » : il veut que l'équipe soit prête avant, 桜が咲くまでに慣れておきたい.
-= お正月が終わって、町が静かになったころに : il ouvrira doucement, après le Nouvel An. までに : « avant », avec une limite.
+- 十月になったら = « En octobre » : c'était prévu, そのつもりだった, mais les travaux ont pris du retard.
+- 年末の忙しいころ = « À la fin de l'année, quand il y a du monde » : les travaux seront finis, mais il a peur d'avoir trop de clients, それが怖い.
+- ｛桜|さくら｝が咲くころ = « Quand les cerisiers seront en fleurs » : c'est l'idée de la femme. Lui, il veut que l'équipe soit prête avant, 桜が咲くまでに.
+! お正月が終わって、町が静かになったころに、小さく始めようと思ってるんだ。 = Je pense commencer doucement après le Nouvel An, quand la ville sera redevenue calme.
+> « Un peu après le début de l'année » : 年が明ける veut dire « la nouvelle année commence ». C'est la même chose que お正月が終わって, dit autrement.
 
 # pb-purin | ecoute_points | 3
 N: 家で、妹と兄が話しています。
@@ -3583,10 +3683,12 @@ F: それだ！ふたに名前を書いておいたのに。お母さんも食�
 M: 歯が痛いからって、お茶だけ飲んでた。お客さんは、おいしい、おいしいって喜んでたけどね。
 F: もう！三時間も並んで買ったのに。
 + 母の友達
-- 兄 = « Son frère » : il a mangé le sien hier, 自分のは、昨日食べちゃった, pas celui de sa sœur.
-- 父 = « Son père » : le médecin lui interdit le sucre, 甘い物を止められてる.
-- 母 = « Sa mère » : elle avait mal aux dents et n'a bu que du thé, お茶だけ飲んでた.
-= お母さんの友達が来てた… お客さんは、おいしいって喜んでた : le dessert a été servi à l'invitée.
+- 兄 = « Son grand frère » : elle l'accuse d'abord, mais il a mangé le sien hier, 自分のは、昨日食べちゃった.
+- 父 = « Son père » : il ne peut pas, car le médecin lui interdit le sucre, 甘い物を止められてる.
+- 母 = « Sa mère » : elle avait mal aux dents et a seulement bu du thé, お茶だけ飲んでた.
+! 昼に、お母さんの友達が来てたな。お茶と、白い入れ物の何かが出てたよ。 = À midi, une amie de maman est venue. Il y avait du thé et quelque chose dans un pot blanc.
+! お客さんは、おいしい、おいしいって喜んでたけどね。 = L'invitée, elle, était contente et répétait que c'était bon.
+> « L'amie de sa mère » : la sœur reconnaît son dessert dans le pot blanc, それだ！ La mère a bu seulement du thé, donc c'est l'invitée qui l'a mangé.
 
 # pb-posutaa | ecoute_points | 3
 N: 会社で、女の人と男の人が、新しいポスターを見ながら話しています。
@@ -3600,10 +3702,11 @@ M: そう。メニューの横に、小さい魚の絵があってさ。だれ�
 F: 知らなかった。去年のは、課長のお嬢さんの絵でしたよね。
 M: うん、あれもかわいかったね。
 + 食堂で働いている人
-- デザインの会社の人 = « Une personne de l'agence de design » : ils ont seulement demandé, et c'était trop cher, 相談はしたんだけど、高くて.
-- 同じ会社の木村さん = « Kimura, de la même entreprise » : Kimura a fait le texte, 字のほう, pas le dessin.
-- 課長の娘 = « La fille du chef » : c'était l'affiche de l'année dernière, 去年のは.
-= 食堂で、いつもみそ汁を入れてくれる人 : la personne qui sert la soupe à la cantine enseignait autrefois le dessin.
+- デザインの会社の人 = « Quelqu'un d'une société de design » : ils ont demandé, mais c'était trop cher, 高くてね.
+- 同じ会社の木村さん = « Kimura, de la même entreprise » : Kimura a écrit les lettres, 字のほう, et n'a pas fait le dessin.
+- 課長の娘 = « La fille du chef » : elle a fait le dessin de l'année dernière, 去年の. La question parle de l'affiche de cette année.
+! 絵はね、食堂で、いつもみそ汁を入れてくれる人がいるでしょう。 = Le dessin, tu vois la personne qui nous sert toujours la soupe miso, à la cantine ?
+> « La personne qui travaille à la cantine » : 絵はね, « le dessin, lui », annonce la réponse. Cette personne enseignait le dessin autrefois.
 
 # pb-gitaa | ecoute_points | 3
 N: 男の人と女の人が、ギターについて話しています。
@@ -3617,10 +3720,12 @@ F: 妹は、ピアノにしか興味がないの。それで、駅前の喫茶�
 M: へえ、それはいいね。
 F: でしょう？うちで寝てるより、ギターも喜ぶと思って。明日、持って行くんだ。
 + 喫茶店に置いてもらう。
-- もう一度練習を始める。 = « Se remettre à jouer » : もう、練習はいいかな. Ici, いい veut dire « ça suffit », donc elle arrête.
-- 楽器の店に売る。 = « La vendre à un magasin de musique » : on lui en donnait trop peu, donc elle l'a rapportée, 持って帰ってきた.
-- 妹に使ってもらう。 = « La donner à sa petite sœur » : sa sœur n'aime que le piano, ピアノにしか興味がない.
-= 壁にかけておいて、お客さんに自由に弾いてもらいましょう : elle l'apporte demain au café.
+- もう一度練習を始める。 = « Se remettre à en jouer » : elle a arrêté parce qu'elle avait mal aux doigts. 練習はいいかな veut dire ici « non merci, plus d'exercices ».
+- 楽器の店に売る。 = « La vendre à un magasin de musique » : on lui en proposait seulement 5 000 yens. Elle l'a donc rapportée, 持って帰ってきた.
+- 妹に使ってもらう。 = « La donner à sa petite sœur » : sa sœur aime seulement le piano, ピアノにしか興味がない.
+! 壁にかけておいて、お客さんに自由に弾いてもらいましょうって。 = On m'a dit : « Accrochons-la au mur, et les clients en joueront comme ils veulent. »
+! 明日、持って行くんだ。 = Je l'apporte demain.
+> « La laisser au café » : elle a parlé avec quelqu'un du café devant la gare. Avec 明日、持って行く, on comprend que c'est décidé.
 
 # pb-yubiwa | ecoute_points | 3
 N: 女の人と男の人が、電話で話しています。
@@ -3635,10 +3740,11 @@ F: その、まさか。お肉を手で混ぜるときに、外すのを忘れ�
 M: 飲み込まなくてよかったね。歯は大丈夫？
 F: 歯は無事だったけど、夫が、おなかが痛くなるまで笑ってた。
 + ｛自分|じぶん｝で作った料理の中
-- 会社の机の中 = « Dans son bureau, au travail » : elle a tout sorti la semaine dernière, et elle n'y était pas, なかったの.
-- 家の洗面所 = « Dans la salle de bains » : elle y a cherché aussi, 洗面所も, sans la trouver.
-- 家の車の中 = « Dans la voiture » : elle y a cherché aussi, 車の中も, sans la trouver.
-= 冷凍しておいたハンバーグ… カチンって、歯に当たって : l'anneau était dans un steak haché maison. その、まさか : « eh bien si, justement ».
+- 会社の机の中 = « Dans son bureau, au travail » : l'homme le pense, mais elle a tout vidé la semaine dernière et n'a rien trouvé, なかった.
+- 家の洗面所 = « Dans la salle de bains » : elle avait cherché là aussi, 洗面所も, mais sans rien trouver.
+- 家の車の中 = « Dans la voiture » : elle avait cherché là aussi, 車の中も, mais la bague n'y était pas.
+! 先月作って冷凍しておいたハンバーグを焼いたの。一口食べたら、カチンって、歯に当たって。 = J'ai fait cuire un steak haché que j'avais préparé et congelé le mois dernier. À la première bouchée, « clac », j'ai senti quelque chose sous la dent.
+> « Dans un plat qu'elle avait préparé » : elle ne dit pas « la bague était dedans ». カチン est le bruit de la bague contre sa dent. Elle l'avait gardée en mélangeant la viande.
 
 # pb-tsuri | ecoute_points | 3
 N: 会社で、女の人と男の人が、釣りについて話しています。
@@ -3650,10 +3756,12 @@ M: 今の季節は寒くて、それどころじゃないです。むしろ、�
 F: ええっ、行く前がいちばんなんですか。私はてっきり、釣った魚を食べるのが楽しみなのかと。
 M: うちでは、焼くのも禁止なんですよ。匂いがつくって、妻が。
 + 前の夜に道具を選ぶこと
-- 大きい魚を｛釣る|つる｝こと = « Attraper un gros poisson » : il n'attrape presque rien, ほとんど釣れない.
-- 海を見て、のんびりすること = « Se détendre devant la mer » : il fait bien trop froid pour ça, 寒くて、それどころじゃない.
-- ｛釣った|つった｝魚を食べること = « Manger ses poissons » : sa femme lui interdit d'en griller à la maison, 焼くのも禁止.
-= むしろ、家なんですよ。夜、机に道具を並べて : la veille, il hésite entre ses outils avec impatience. てっきり : « j'étais sûr que », à tort.
+- 大きい魚を｛釣る|つる｝こと = « Attraper un gros poisson » : il n'en attrape presque jamais, ほとんど釣れない.
+- 海を見て、のんびりすること = « Se reposer en regardant la mer » : il fait bien trop froid en ce moment. それどころじゃない veut dire « ce n'est vraiment pas possible ».
+- ｛釣った|つった｝魚を食べること = « Manger le poisson attrapé » : la femme en était sûre, mais sa femme à lui interdit de le griller à la maison, à cause de l'odeur.
+! むしろ、家なんですよ。 = En fait, c'est plutôt à la maison.
+! 夜、机に道具を並べて、明日はこれにしようか、いや、こっちかなって考えてると、わくわくしてね。 = Le soir, j'étale mon matériel sur la table et je me demande : « Celui-ci pour demain ? Ou plutôt celui-là ? » Et ça me plaît beaucoup.
+> « Choisir son matériel la veille au soir » : むしろ, « plutôt », corrige l'idée de la femme. わくわくする veut dire « être impatient et content ».
 
 # pb-otto | ecoute_points | 3
 N: 会社で、男の人と女の人が、女の人の夫について話しています。
@@ -3667,30 +3775,35 @@ F: あんなにうれしそうに作ってるのに、それは言えません�
 M: あはは。高い肉を買ってきたりしませんか。
 F: そこは、私より厳しいんです。
 + 続けてもいいが、片付けもしてほしい。
-- 味がよくないので、もうやめてほしい。 = « Ce n'est pas bon, donc elle veut qu'il arrête » : il cuisine presque mieux qu'elle, 私よりおいしいくらい.
-- ｛自分|じぶん｝の家事が減って、助かっている。 = « Elle a moins de travail à la maison » : elle en a plus, car elle nettoie tout après lui, 床まで油だらけ.
-- ｛材料|ざいりょう｝にお金がかかるので、困っている。 = « Les produits coûtent trop cher » : il fait plus attention qu'elle aux dépenses, 私より厳しい.
-= それは言えません… 洗い方の教室に行ってくれないかしら : elle ne veut pas qu'il arrête, mais qu'il apprenne à laver derrière lui.
+- 味がよくないので、もうやめてほしい。 = « Ce n'est pas bon, elle veut qu'il arrête » : c'est l'inverse. C'est même meilleur que ce qu'elle fait, 私よりおいしい.
+- ｛自分|じぶん｝の家事が減って、助かっている。 = « Elle a moins à faire à la maison, cela l'aide » : l'homme le pense, mais elle répond いえいえ. C'est elle qui nettoie tout derrière lui.
+- ｛材料|ざいりょう｝にお金がかかるので、困っている。 = « Les ingrédients coûtent trop cher » : non, pour les dépenses, il fait encore plus attention qu'elle, 私より厳しい.
+! あんなにうれしそうに作ってるのに、それは言えませんよ。 = Il est si content de cuisiner, je ne peux pas lui dire ça.
+! 次は、洗い方の教室に行ってくれないかしら。 = J'aimerais bien qu'il aille ensuite à un cours de vaisselle.
+> « Il peut continuer, mais elle voudrait qu'il range aussi » : l'homme demande si elle veut qu'il arrête, et elle dit non. Le « cours de vaisselle » est une blague : elle voudrait qu'il nettoie.
 
 # pb-koukai | ecoute_points | 3
 N: 大学で、男の学生が、留学の経験について話しています。
 ? 男の学生は、何を残念に思っていますか。
 M: 去年、一年間、留学しました。日本人とばかりいると後悔するよ、と先輩に言われていたので、いろいろな国の学生と、同じ家で暮らしました。休みのたびに、遠くまで旅行もしました。授業は難しかったですが、最後の試験では、先生にほめられたんですよ。ただ、帰ってきて写真を見ていたら、山や、建物や、料理ばかり。三千枚もあるのに、毎晩一緒にご飯を作った仲間が、ほとんど写っていないんです。景色なら、インターネットでいくらでも見られますよね。これから留学する人は、どうか、隣にいる人を撮ってください。
 + 友達の写真が少ないこと
-- 日本人とばかり一緒にいたこと = « Il est resté avec des Japonais » : on l'avait prévenu, donc il a habité avec des étudiants de plusieurs pays, いろいろな国の学生.
-- あまり旅行をしなかったこと = « Il a peu voyagé » : il partait à chaque période de congés, 休みのたびに.
-- 試験でいい点が取れなかったこと = « Il a raté ses examens » : son professeur l'a félicité, 先生にほめられた.
-= 仲間が、ほとんど写っていないんです : trois mille photos, presque aucune de ses amis. 〜たびに : « chaque fois que ».
+- 日本人とばかり一緒にいたこと = « Il était toujours avec des Japonais » : on l'avait prévenu, donc il a vécu avec des étudiants de plusieurs pays, いろいろな国の学生.
+- あまり旅行をしなかったこと = « Il a peu voyagé » : c'est l'inverse. Il partait loin à chaque fois qu'il avait des vacances, 休みのたびに.
+- 試験でいい点が取れなかったこと = « Il a eu de mauvaises notes à l'examen » : les cours étaient difficiles, mais son professeur l'a félicité, ほめられた.
+! 毎晩一緒にご飯を作った仲間が、ほとんど写っていないんです。 = Les amis avec qui je cuisinais chaque soir ne sont presque pas dessus.
+> « Il a peu de photos de ses amis » : ただ, « seulement », annonce ce qu'il regrette. Il a trois mille photos, mais surtout des paysages et des plats.
 
 # pb-bando | ecoute_points | 3
 N: 大学の放送で、女の学生が、音楽クラブについて話しています。
 ? このクラブは、今、どんな人を探していますか。
 F: 音楽クラブから、お知らせです。私たちは、月に一度、近くの病院や保育園で演奏しています。春に、歌の上手な一年生が三人も入ってくれて、とてもにぎやかになりました。楽器は、全部クラブにそろっています。ただ、一つ、困っていることがあるんです。大きな太鼓は、電車では運べません。今までは、先輩が家の車を出してくれていましたが、その先輩が、来月、卒業してしまいます。免許をお持ちの方、演奏はしなくてもかまいません。毎週の練習にも、来なくて大丈夫です。月に一度、私たちと出かけませんか。
 + 車を運転できる人
-- 歌が上手な人 = « Une personne qui chante bien » : trois nouveaux sont déjà arrivés au printemps, 三人も入ってくれて.
-- 楽器を持っている人 = « Une personne qui a un instrument » : le club les a tous, 楽器は、全部クラブにそろっています.
-- 毎週練習に来られる人 = « Une personne libre chaque semaine » : ce n'est pas nécessaire, 来なくて大丈夫です. Une fois par mois suffit.
-= 大きな太鼓は、電車では運べません… 免許をお持ちの方 : il leur faut quelqu'un qui conduise. お持ちの方 : façon polie de dire 持っている人.
+- 歌が上手な人 = « Quelqu'un qui chante bien » : trois élèves de première année sont déjà arrivés au printemps, 三人も入ってくれて.
+- 楽器を持っている人 = « Quelqu'un qui a un instrument » : le club a déjà tous les instruments, 全部クラブにそろっています.
+- 毎週練習に来られる人 = « Quelqu'un qui peut venir s'entraîner chaque semaine » : ce n'est pas nécessaire, 来なくて大丈夫. Une fois par mois suffit.
+! 大きな太鼓は、電車では運べません。 = On ne peut pas transporter le grand tambour en train.
+! 免許をお持ちの方、演奏はしなくてもかまいません。 = Si vous avez le permis, vous n'avez même pas besoin de jouer.
+> « Quelqu'un qui sait conduire » : 免許 est le permis de conduire. L'élève qui conduisait finit ses études le mois prochain.
 
 # pb-inu | ecoute_points | 3
 N: 男の人と女の人が、いなくなった犬について話しています。
@@ -3703,30 +3816,36 @@ M: えっ、自分で行ったの？
 F: そうなの。いつもは、注射がいやで、近くを通るだけで逃げるくせに。
 M: 助けてくれる人がいるって、分かってたんだね。
 + 犬が｛自分|じぶん｝で病院へ行った。
-- 家族が公園で見つけた。 = « La famille l'a trouvé au parc » : ils y ont cherché trois fois, sans résultat, だめだった.
-- 紙を見た人が電話をくれた。 = « Quelqu'un a appelé après avoir vu l'affiche » : on a appelé dix fois, mais c'étaient d'autres chiens, 全部違う犬.
-- 警察に届けられていた。 = « Quelqu'un l'avait amené à la police » : elle y est allée hier, mais il n'y était pas, 届いてなくて.
-= 「入り口の前に座ってますよ」… 自分で行ったの？ そうなの : il est allé seul chez le vétérinaire. 〜くせに : « alors que », avec un reproche amusé.
+- 家族が公園で見つけた。 = « La famille l'a trouvé au parc » : ils y ont cherché trois fois, mais il n'y était pas, だめだった.
+- 紙を見た人が電話をくれた。 = « Quelqu'un a vu l'affiche et a téléphoné » : il y a eu dix appels, mais c'était toujours un autre chien, 全部違う犬.
+- 警察に届けられていた。 = « On l'avait apporté à la police » : elle y est allée, mais il n'y était pas, 届いてなくて.
+! 動物病院から、「入り口の前に座ってますよ」って。 = La clinique vétérinaire m'a dit : « Il est assis devant l'entrée. »
+! えっ、自分で行ったの？ = Quoi, il y est allé tout seul ?
+! そうなの。 = Eh oui.
+> « Le chien est allé tout seul à la clinique » : 自分で veut dire « tout seul ». D'habitude, il en a peur, et c'est pour cela qu'ils sont surpris.
 
 # pb-takushii | ecoute_points | 3
 N: ラジオで、タクシーの運転手が、仕事について話しています。
 ? 運転手は、何がいちばんうれしかったと言っていますか。
 M: 二十年も運転していると、いろいろなことがあります。仲間には、赤ちゃんが生まれそうな人を病院まで運んで、新聞に出た者もいます。私には、そんな立派な話はありません。有名な俳優さんを乗せたときも、緊張して、一言も話せませんでした。ただ、ある春の夜、とても疲れた様子の女性が乗ってこられましてね。料金はそのままで、少し遠い、川のそばの道を通ったんです。桜が、ちょうど満開でした。降りるとき、その方が、「今日は、これでいい日になりました」と。あの一言は、一生忘れません。
 + ｛桜|さくら｝の道を通って、客に喜ばれたこと
-- 客を急いで病院まで運んだこと = « Il a conduit vite un client à l'hôpital » : c'est un collègue qui l'a fait, 仲間には. Lui dit そんな立派な話はありません.
-- 有名な｛俳優|はいゆう｝と話ができたこと = « Il a parlé avec un acteur célèbre » : il était trop nerveux, et il n'a pas dit un mot, 一言も話せませんでした.
-- 客が料金を多く払ってくれたこと = « Un client a payé plus » : le prix est resté le même, 料金はそのまま. C'est la phrase de la cliente qui l'a touché.
-= 川のそばの道を通った… 「今日は、これでいい日になりました」 : le détour sous les cerisiers a changé la journée de sa cliente.
+- 客を急いで病院まで運んだこと = « Avoir conduit vite quelqu'un à l'hôpital » : c'est un collègue qui l'a fait, 仲間には. Lui, il n'a pas d'histoire pareille.
+- 有名な｛俳優|はいゆう｝と話ができたこと = « Avoir parlé avec un acteur connu » : il en a eu un dans son taxi, mais il était trop stressé pour parler, 一言も話せませんでした.
+- 客が料金を多く払ってくれたこと = « Avoir reçu plus d'argent d'un client » : il n'en parle pas. Il dit que le prix est resté le même, malgré la route plus longue.
+! 少し遠い、川のそばの道を通ったんです。桜が、ちょうど満開でした。 = Je suis passé par la route au bord de la rivière, un peu plus longue. Les cerisiers étaient justement tout en fleurs.
+! その方が、「今日は、これでいい日になりました」と。 = Elle m'a dit : « Grâce à ça, c'est devenu une bonne journée. »
+> « Avoir fait plaisir à une cliente en passant par les cerisiers » : ただ, « seulement », annonce son meilleur souvenir. 一生忘れません veut dire « je ne l'oublierai jamais ».
 
 # pb-tenki | ecoute_points | 3
 N: 講演会で、テレビで天気を伝えている女の人が話しています。
 ? 女の人は、天気を伝えるとき、何にいちばん気をつけていますか。
 F: 仕事を始めたころは、とにかく数字を間違えないように、そればかり考えていました。難しい言葉は、番組のスタッフが、前もって直してくれます。服の色で悩んだこともありますが、見ている方は、三分後には忘れています。ある日、母に言われたんです。「雨が四十パーセントって、結局、傘はいるの、いらないの」って。それからは、「今日は長い傘を持って行ってください」「洗濯物は、昼までに入れましょう」と、そこまで言うようにしています。忙しい朝に、テレビの前で考えている時間はありませんから。
 + どうすればいいかを伝えること
-- 数字を間違えないで言うこと = « Dire les chiffres sans erreur » : c'était son souci au début, 仕事を始めたころは. Depuis, sa mère l'a fait réfléchir.
-- 難しい言葉を使わないこと = « Éviter les mots difficiles » : l'équipe les change avant, 前もって直してくれます.
-- 服の色をよく考えて選ぶこと = « Bien choisir la couleur de ses habits » : les gens l'oublient trois minutes après, 三分後には忘れています.
-= 「長い傘を持って行ってください」… そこまで言うようにしています : elle dit quoi faire, pas seulement le temps prévu. 〜ようにする : s'efforcer de.
+- 数字を間違えないで言うこと = « Ne pas se tromper dans les chiffres » : c'était son souci quand elle débutait, 仕事を始めたころ. Aujourd'hui, c'est autre chose.
+- 難しい言葉を使わないこと = « Ne pas utiliser de mots difficiles » : l'équipe de l'émission les corrige avant, スタッフが、前もって直してくれます.
+- 服の色をよく考えて選ぶこと = « Bien choisir la couleur de ses vêtements » : elle y a pensé, mais les gens oublient au bout de trois minutes, 三分後には忘れています.
+! 「今日は長い傘を持って行ってください」「洗濯物は、昼までに入れましょう」と、そこまで言うようにしています。 = J'essaie d'aller jusqu'à dire : « Prenez un grand parapluie aujourd'hui », « Rentrez le linge avant midi ».
+> « Dire ce qu'il faut faire » : sa mère lui a demandé s'il fallait un parapluie, oui ou non. Depuis, それからは, elle ne donne plus seulement des chiffres.
 
 # pb-bijutsukan | ecoute_points | 3
 N: 女の人が、美術館で働いている男の人に話を聞いています。
@@ -3740,10 +3859,12 @@ M: それは別の係がいましてね。私は、トイレの場所を聞か�
 F: でも、だれもいない朝の美術館は、すてきでしょうね。
 M: 朝は準備で走り回っていて、ゆっくり見たことなんて、ありませんよ。
 + 絵を見る人の様子を見ること
-- 有名な絵をずっと見ていられること = « Voir des tableaux célèbres toute la journée » : après six mois, il les connaît par cœur, 目を閉じても見えます.
-- 客に絵の説明をすること = « Expliquer les tableaux aux visiteurs » : une autre personne s'en charge, 別の係がいまして.
-- だれもいない美術館を歩くこと = « Marcher dans le musée vide » : le matin, il court partout pour tout préparer, 準備で走り回っていて.
-= 泣き出す人もいれば、大笑いする子供もいる。今日はどんな顔に会えるかな : ce sont les visiteurs qu'il aime observer. AもいればBもいる : « il y a des A, et aussi des B ».
+- 有名な絵をずっと見ていられること = « Voir des tableaux célèbres toute la journée » : au bout de six mois, il les connaît si bien qu'il les voit les yeux fermés, 目を閉じても見えます.
+- 客に絵の説明をすること = « Expliquer les tableaux aux visiteurs » : c'est le travail d'une autre personne, 別の係. On lui demande surtout où sont les toilettes.
+- だれもいない美術館を歩くこと = « Marcher dans le musée vide » : le matin, il court partout pour tout préparer. Il n'a jamais le temps de regarder.
+! 同じ絵の前で、泣き出す人もいれば、大笑いする子供もいる。 = Devant le même tableau, il y a des gens qui se mettent à pleurer et des enfants qui rient très fort.
+! 今日はどんな顔に会えるかなと、毎朝思いますよ。 = Chaque matin, je me demande quels visages je vais voir.
+> « Observer les gens qui regardent les tableaux » : 顔, « les visages », ce sont ceux des visiteurs, pas ceux des tableaux. C'est cela qu'il attend chaque matin.
 
 # gb-oto | ecoute_generale | 3
 N: ラジオで、男の人が話しています。

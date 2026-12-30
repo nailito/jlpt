@@ -1,7 +1,7 @@
 Écoute N5. L'introduction (N:) et la question (?) sont lues avant le dialogue, puis la question est répétée.
 ecoute_expression : « situation: » en français remplace le dessin. ecoute_reponse : une réplique, puis trois réponses.
 Pour ces deux types, les trois choix sont lus et numérotés, dans un ordre calculé.
-ecoute_tache : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
+ecoute_tache et ecoute_points : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
 Chaque choix : « « sens » : raison ». La phrase clé est recopiée exactement ; ses lectures viennent du dialogue.
 
 # n5-t-kaimono | ecoute_tache | 5
@@ -255,10 +255,11 @@ F: いいえ、私は元気です。子どもが風邪をひきましたから�
 M: そうですか。お子さんは、もう大丈夫ですか。
 F: ええ、今日は元気に学校へ行きました。
 + 子どもが｛病気|びょうき｝でしたから
-- ｛自分|じぶん｝が｛病気|びょうき｝でしたから = Elle allait bien : 私は元気です
-- 子どもの学校へ行きましたから = L'enfant est retourné à l'école aujourd'hui
-- ｛友|とも｝だちと｛病院|びょういん｝へ行きましたから = Elle y est allée avec son enfant
-= 子どもが風邪をひきましたから.
+- ｛自分|じぶん｝が｛病気|びょうき｝でしたから = « Parce qu'elle était malade » : l'homme le pense, 病気でしたか. Mais elle répond いいえ、私は元気です, « non, moi, je vais bien ».
+- 子どもの学校へ行きましたから = « Parce qu'elle est allée à l'école de son enfant » : on parle bien de l'école, mais c'est l'enfant qui y est retourné aujourd'hui, 今日は元気に学校へ行きました.
+- ｛友|とも｝だちと｛病院|びょういん｝へ行きましたから = « Parce qu'elle est allée à l'hôpital avec un ami » : l'hôpital, oui. Mais elle y est allée avec son enfant, pas avec un ami.
+! 子どもが風邪をひきましたから、いっしょに病院へ行きました。 = Mon enfant a pris froid, alors je suis allée à l'hôpital avec lui.
+> « Parce que son enfant était malade » : から veut dire « parce que ». Elle dit que son enfant a un rhume, 風邪, et la réponse le dit plus simplement : il était malade.
 
 # n5-p-natsu | ecoute_points | 5
 N: 女の人と男の人が話しています。
@@ -269,10 +270,11 @@ F: じゃあ、ずっと家にいましたか。
 M: いいえ、おじいさんの家へ行って、川で泳ぎました。
 F: いいですね。私は京都へ行きましたよ。
 + おじいさんの｛家|いえ｝
-- ｛海|うみ｝ = Il voulait y aller, mais il faisait mauvais
-- ｛京都|きょうと｝ = C'est la femme qui y est allée
-- どこへも行きませんでした = Il n'est pas resté chez lui
-= おじいさんの家へ行って、川で泳ぎました.
+- ｛海|うみ｝ = « À la mer » : 行きたかったです veut dire « je voulais y aller ». Mais il faisait mauvais, et il n'y est pas allé, 行きませんでした.
+- ｛京都|きょうと｝ = « À Kyoto » : c'est la femme qui y est allée, 私は京都へ行きましたよ. La question parle de l'homme.
+- どこへも行きませんでした = « Il n'est allé nulle part » : la femme demande s'il est resté chez lui, et il répond いいえ, « non ».
+! おじいさんの家へ行って、川で泳ぎました。 = Je suis allé chez mon grand-père et j'ai nagé dans la rivière.
+> « Chez son grand-père » : il n'est pas allé à la mer. Il a quand même nagé, mais dans la rivière, près de chez son grand-père.
 
 # n5-p-ryouri | ecoute_points | 5
 N: 男の人と女の人が話しています。
@@ -283,10 +285,11 @@ M: じゃあ、おすしがいちばん好きですか。
 F: いいえ、日本へ来て、天ぷらがいちばん好きになりました。でも、高いですから、毎日食べるのは、うどんです。
 M: 私は、ラーメンがいちばん好きです。
 + てんぷら
-- おすし = Elle en mangeait beaucoup dans son pays
-- うどん = Elle en mange tous les jours parce que c'est moins cher
-- ラーメン = C'est le plat préféré de l'homme
-= 日本へ来て、天ぷらがいちばん好きになりました.
+- おすし = « Les sushis » : elle en mangeait souvent dans son pays. Mais quand on lui demande si c'est son plat préféré, elle répond いいえ.
+- うどん = « Les udon » : elle en mange tous les jours, 毎日食べる, mais parce que la tempura coûte cher. Ce n'est pas son plat préféré.
+- ラーメン = « Les ramen » : c'est le plat préféré de l'homme, 私は、ラーメンがいちばん好きです. La question parle de la femme.
+! 日本へ来て、天ぷらがいちばん好きになりました。 = Depuis que je suis au Japon, ce que je préfère, c'est la tempura.
+> « La tempura » : いちばん veut dire « le plus ». 好きになりました montre que son goût a changé : avant les sushis, maintenant la tempura.
 
 # n5-p-ane | ecoute_points | 5
 N: 女の人と男の人が話しています。
@@ -297,10 +300,11 @@ F: お姉さんもいますね。お姉さんは、京都ですか。
 M: 去年までは京都でした。今は、アメリカで働いています。
 F: へえ、いいですね。
 + アメリカ
-- ｛京都|きょうと｝ = C'était jusqu'à l'an dernier
-- ｛東京|とうきょう｝ = C'est le grand frère qui y habite
-- ｛北海道|ほっかいどう｝ = Ce sont ses parents qui y habitent
-= 今は、アメリカで働いています.
+- ｛京都|きょうと｝ = « À Kyoto » : elle y habitait, mais seulement jusqu'à l'année dernière, 去年まで.
+- ｛東京|とうきょう｝ = « À Tokyo » : c'est son grand frère qui y habite, 東京にいるのは、兄です. 兄 est le grand frère, 姉 la grande sœur.
+- ｛北海道|ほっかいどう｝ = « À Hokkaido » : ce sont ses parents qui y habitent, 父と母は、北海道です.
+! 今は、アメリカで働いています。 = Maintenant, elle travaille aux États-Unis.
+> « Aux États-Unis » : la question demande 今, « maintenant ». Il dit d'abord où sa sœur était avant, puis 今は annonce la réponse.
 
 # n5-p-tesuto | ecoute_points | 5
 N: 女の学生と男の学生が話しています。
@@ -311,10 +315,12 @@ F: そうですか。私は、漢字が難しかったです。
 M: でも、聞くテストは、全然分かりませんでした。
 F: 私は、聞くほうは大丈夫でしたよ。
 + ｛漢字|かんじ｝はよかったですが、聞くテストは｛悪|わる｝かったです
-- 聞くテストはよかったですが、｛漢字|かんじ｝は｛悪|わる｝かったです = C'est le cas de la fille
-- ｛漢字|かんじ｝も、聞くテストも、よかったです = Il n'a rien compris à l'écoute
-- ｛漢字|かんじ｝も、聞くテストも、｛悪|わる｝かったです = Les kanji étaient faciles pour lui
-= 漢字は、簡単でした。でも、聞くテストは、全然分かりませんでした.
+- 聞くテストはよかったですが、｛漢字|かんじ｝は｛悪|わる｝かったです = « Bien pour l'écoute, mais mal pour les kanji » : c'est le résultat de l'étudiante. Pour elle, les kanji étaient difficiles et l'écoute allait bien.
+- ｛漢字|かんじ｝も、聞くテストも、よかったです = « Bien pour les kanji et pour l'écoute » : les kanji, oui. Mais à l'écoute, il n'a rien compris, 全然分かりませんでした.
+- ｛漢字|かんじ｝も、聞くテストも、｛悪|わる｝かったです = « Mal pour les kanji et pour l'écoute » : l'écoute, oui. Mais il a trouvé les kanji faciles, 簡単でした.
+! 漢字は、簡単でした。 = Les kanji, c'était facile.
+! でも、聞くテストは、全然分かりませんでした。 = Mais le test d'écoute, je n'ai rien compris du tout.
+> « Bien pour les kanji, mais mal pour l'écoute » : でも, « mais », sépare les deux tests. Facile d'un côté, rien compris de l'autre.
 
 # n5-p-itsu | ecoute_points | 5
 N: 男の人と女の人が話しています。
@@ -325,10 +331,11 @@ M: 日本に三年いますか。
 F: いいえ。はじめの一年は、国で勉強しました。日本は、二年です。
 M: そうですか。
 + 二年前
-- 一年前 = Un an, c'est le temps d'étude dans son pays
-- 三年前 = C'est le début de ses études, dans son pays
-- 四年前 = Elle n'étudie que depuis trois ans
-= Trois ans d'étude, dont un dans son pays : elle est au Japon depuis deux ans.
+- 一年前 = « Il y a un an » : un an, c'est le temps où elle a étudié dans son pays, はじめの一年.
+- 三年前 = « Il y a trois ans » : c'est quand elle a commencé à étudier. L'homme croit qu'elle était déjà au Japon, mais elle répond いいえ.
+- 四年前 = « Il y a quatre ans » : ce nombre n'est jamais dit. Elle étudie le japonais depuis trois ans seulement.
+! はじめの一年は、国で勉強しました。日本は、二年です。 = La première année, j'ai étudié dans mon pays. Au Japon, cela fait deux ans.
+> « Il y a deux ans » : elle étudie depuis trois ans, dont un an dans son pays. Elle est donc au Japon depuis deux ans.
 
 # n5-p-keeki | ecoute_points | 5
 N: 男の人と女の人が、ケーキを食べながら話しています。
@@ -339,10 +346,11 @@ M: じゃあ、お母さんですか。
 F: 母は、今、旅行をしています。作ったのは、父ですよ。
 M: へえ、すごいですね。私の兄も、ときどき作ります。
 + 女の人のお父さん
-- 女の人のお母さん = Elle est en voyage
-- 女の人 = Elle dit qu'elle cuisine mal
-- 男の人のお｛兄|にい｝さん = Il fait parfois des gâteaux, mais pas celui-ci
-= 作ったのは、父ですよ.
+- 女の人のお母さん = « La mère de la femme » : l'homme le pense, mais elle est en voyage en ce moment, 旅行をしています.
+- 女の人 = « La femme » : l'homme le lui demande, mais elle répond non, car elle cuisine mal, 料理が下手ですから.
+- 男の人のお｛兄|にい｝さん = « Le grand frère de l'homme » : il fait parfois des gâteaux, 私の兄も、ときどき作ります. Mais il n'a pas fait celui-ci.
+! 作ったのは、父ですよ。 = Celui qui l'a fait, c'est mon père.
+> « Le père de la femme » : 作ったのは… veut dire « celui qui l'a fait, c'est… ». C'est la femme qui parle, donc 父 est son père à elle.
 
 # n5-p-kuruma | ecoute_points | 5
 N: 会社で、女の人と男の人が話しています。
@@ -353,10 +361,11 @@ F: じゃあ、電車ですか。
 M: いいえ、父の車で来ました。
 F: いいですね。私はバスで、四十分かかりました。
 + 車で来ました
-- ｛自転車|じてんしゃ｝で来ました = C'est d'habitude, mais il pleuvait
-- 電車で来ました = Il répond non
-- バスで来ました = C'est la femme qui a pris le bus
-= 父の車で来ました.
+- ｛自転車|じてんしゃ｝で来ました = « À vélo » : c'est comme d'habitude, いつもは自転車です. Mais が、今朝は…, « mais ce matin… », annonce que c'est différent aujourd'hui.
+- 電車で来ました = « En train » : la femme le demande, mais il répond いいえ, « non ».
+- バスで来ました = « En bus » : c'est la femme qui a pris le bus, 私はバスで. La question parle de l'homme.
+! 父の車で来ました。 = Je suis venu avec la voiture de mon père.
+> « En voiture » : la question demande 今日, « aujourd'hui ». D'habitude, il vient à vélo, mais ce matin, il pleuvait.
 
 # n5-p-shizuka | ecoute_points | 5
 N: 喫茶店で、男の人と女の人が話しています。
@@ -368,10 +377,11 @@ F: いいえ、私はコーヒーを飲みません。ここは静かで、ゆ�
 M: ああ、そうですか。でも、少し高いですね。
 F: ええ、そうですね。
 + ｛静|しず｝かですから
-- コーヒーがおいしいですから = Elle ne boit pas de café
-- ｛安|やす｝いですから = Ils trouvent que c'est un peu cher
-- ｛本屋|ほんや｝に｛近|ちか｝いですから = Elle y lit, mais il n'est pas question de librairie
-= ここは静かで、ゆっくり本を読むことができますから.
+- コーヒーがおいしいですから = « Parce que le café est bon » : c'est ce que l'homme pense. Mais elle répond いいえ : elle ne boit pas de café.
+- ｛安|やす｝いですから = « Parce que ce n'est pas cher » : c'est l'inverse. L'homme trouve que c'est un peu cher, 少し高いですね, et elle est d'accord.
+- ｛本屋|ほんや｝に｛近|ちか｝いですから = « Parce que c'est près d'une librairie » : tu entends 本, « livre », mais elle vient ici pour lire. Personne ne parle d'une librairie.
+! ここは静かで、ゆっくり本を読むことができますから。 = Ici, c'est calme, et je peux lire tranquillement.
+> « Parce que c'est calme » : から veut dire « parce que ». Elle vient pour lire, et il faut du calme pour cela.
 
 # n5-p-youbi | ecoute_points | 5
 N: 学校で、男の学生と女の学生が話しています。
@@ -382,10 +392,11 @@ M: あ、そうですね。じゃあ、木曜日ですか。
 F: 木曜日は、聞くテストです。漢字のテストは、その次の日です。
 M: じゃあ、まだ時間がありますね。今日は月曜日ですから。
 + 金｛曜日|ようび｝
-- 木｛曜日|ようび｝ = C'est le test d'écoute
-- 水｛曜日|ようび｝ = L'école est fermée
-- 月｛曜日|ようび｝ = C'est aujourd'hui
-= Le lendemain du jeudi : 金曜日.
+- 木｛曜日|ようび｝ = « Jeudi » : il y a bien un test ce jour-là, mais c'est le test d'écoute, 聞くテスト.
+- 水｛曜日|ようび｝ = « Mercredi » : c'est ce que l'étudiant croit au début. Mais l'école est fermée ce jour-là, 学校が休みです.
+- 月｛曜日|ようび｝ = « Lundi » : c'est aujourd'hui, 今日は月曜日です. Il a encore le temps d'étudier.
+! 木曜日は、聞くテストです。漢字のテストは、その次の日です。 = Jeudi, c'est le test d'écoute. Le test de kanji est le jour d'après.
+> « Vendredi » : elle ne dit pas le mot « vendredi ». その次の日 veut dire « le jour d'après » : après jeudi, c'est vendredi.
 
 # n5-p-inu | ecoute_points | 5
 N: 公園で、女の人と男の人が話しています。
@@ -396,10 +407,11 @@ F: そうですか。
 M: 私の犬も白いですが、とても大きいです。
 F: 大きい犬もいいですね。私の犬は、黒くて小さいですよ。
 + 白くて、大きい｛犬|いぬ｝
-- 白くて、小さい｛犬|いぬ｝ = C'est le chien de son ami
-- ｛黒|くろ｝くて、小さい｛犬|いぬ｝ = C'est le chien de la femme
-- ｛黒|くろ｝くて、大きい｛犬|いぬ｝ = Personne n'a ce chien
-= 私の犬も白いですが、とても大きいです.
+- 白くて、小さい｛犬|いぬ｝ = « Un petit chien blanc » : c'est le chien qu'on voit dans le parc. Mais c'est celui de son ami, 友だちの犬です.
+- ｛黒|くろ｝くて、小さい｛犬|いぬ｝ = « Un petit chien noir » : c'est le chien de la femme, 私の犬は、黒くて小さいですよ.
+- ｛黒|くろ｝くて、大きい｛犬|いぬ｝ = « Un grand chien noir » : personne n'a ce chien. Le chien de l'homme est grand, mais blanc.
+! 私の犬も白いですが、とても大きいです。 = Mon chien aussi est blanc, mais il est très grand.
+> « Un grand chien blanc » : le chien qu'il promène est celui d'un ami. Le sien est blanc aussi, も, mais grand.
 
 # n5-p-shigoto | ecoute_points | 5
 N: 男の人と女の人が話しています。
@@ -410,10 +422,12 @@ M: よかったですね。会社は、遠いですか。
 F: いいえ、歩いて十五分です。でも、仕事が朝六時に始まりますから、毎日四時半に起きます。
 M: それは大変ですね。
 + ｛朝|あさ｝が｛早|はや｝いです
-- ｛会社|かいしゃ｝が｛遠|とお｝いです = Elle y va à pied en quinze minutes
-- ｛仕事|しごと｝がつまらないです = Elle la trouve intéressante
-- ｛会社|かいしゃ｝の人が｛親切|しんせつ｝ではないです = Ils sont gentils
-= 毎日四時半に起きます — それは大変ですね.
+- ｛会社|かいしゃ｝が｛遠|とお｝いです = « L'entreprise est loin » : l'homme le demande, mais elle y va à pied en quinze minutes, 歩いて十五分.
+- ｛仕事|しごと｝がつまらないです = « Le travail est ennuyeux » : c'est l'inverse. Elle le trouve intéressant, おもしろいです.
+- ｛会社|かいしゃ｝の人が｛親切|しんせつ｝ではないです = « Les collègues ne sont pas gentils » : c'est l'inverse. Elle dit 会社の人は親切, « les collègues sont gentils ».
+! 仕事が朝六時に始まりますから、毎日四時半に起きます。 = Le travail commence à six heures du matin, alors je me lève tous les jours à quatre heures et demie.
+! それは大変ですね。 = C'est dur, ça.
+> « Commencer tôt le matin » : でも, « mais », annonce le seul problème. L'homme répond それは大変ですね, avec le mot 大変 de la question.
 
 # n5-p-purezento | ecoute_points | 5
 N: 女の人と男の人が話しています。
@@ -426,20 +440,22 @@ F: じゃあ、料理の本ですね。
 M: 本より、大きいお皿がほしいです。
 F: 分かりました。
 + 大きいお｛皿|さら｝
-- ｛時計|とけい｝ = Son père lui en a donné une
-- セーター = Il en a beaucoup
-- ｛料理|りょうり｝の本 = Il préfère une assiette : 本より
-= 本より、大きいお皿がほしいです.
+- ｛時計|とけい｝ = « Une montre » : son père lui en a déjà donné une, 父にもらいました.
+- セーター = « Un pull » : il en a déjà beaucoup, たくさんあります.
+- ｛料理|りょうり｝の本 = « Un livre de cuisine » : la femme le propose, car il aime cuisiner. Mais il préfère autre chose, 本より.
+! 本より、大きいお皿がほしいです。 = Plutôt qu'un livre, j'aimerais une grande assiette.
+> « Une grande assiette » : 本より veut dire « plus qu'un livre ». La chose qu'il préfère vient juste après.
 
 # n5-p-tenki | ecoute_points | 5
 N: テレビで、女の人が話しています。
 ? 明日の午後の天気は、どうですか。
 F: 天気のニュースです。今日は、一日中、雨でした。明日は、朝はまだ雨ですが、午後はいい天気で、暖かいでしょう。あさっては、天気はいいですが、風が強くて、寒いでしょう。
 + いい天気で、｛暖|あたた｝かいです
-- いい天気ですが、｛寒|さむ｝いです = C'est après-demain
-- 雨です = C'est demain matin, et aujourd'hui
-- ｛風|かぜ｝が｛強|つよ｝いです = C'est après-demain
-= 午後はいい天気で、暖かいでしょう.
+- いい天気ですが、｛寒|さむ｝いです = « Il fera beau, mais froid » : c'est le temps d'après-demain, あさって.
+- 雨です = « Il pleuvra » : c'est le temps d'aujourd'hui, et aussi de demain matin, 朝はまだ雨. Mais la question demande l'après-midi.
+- ｛風|かぜ｝が｛強|つよ｝いです = « Il y aura beaucoup de vent » : c'est pour après-demain, 風が強くて、寒いでしょう.
+! 午後はいい天気で、暖かいでしょう。 = L'après-midi, il fera beau et doux.
+> « Il fera beau et doux » : la question demande demain après-midi. Il faut attendre 明日は, « demain », puis 午後は, « l'après-midi ».
 
 # n5-p-denwa | ecoute_points | 5
 N: 男の人が、女の人に電話をしています。
@@ -451,10 +467,11 @@ F: 「さくら」ですよ。駅の北口です。
 M: 「さくら」ですね。分かりました。何か買って行きましょうか。
 F: いいえ、大丈夫です。
 + ｛店|みせ｝の名前を聞きたかったですから
-- パーティーへ行くことができませんから = Il vient à sept heures
-- パーティーの時間を聞きたかったですから = Il connaît l'heure : 七時に行きます
-- 何か｛買|か｝いたかったですから = Il le propose à la fin, ce n'est pas la raison de l'appel
-= 店の名前を忘れました : il appelle pour le redemander.
+- パーティーへ行くことができませんから = « Parce qu'il ne peut pas aller à la fête » : c'est l'inverse. Il vient à sept heures, はい、七時に行きます.
+- パーティーの時間を聞きたかったですから = « Parce qu'il voulait demander l'heure de la fête » : il la connaît déjà, puisqu'il dit lui-même 七時に行きます.
+- 何か｛買|か｝いたかったですから = « Parce qu'il voulait acheter quelque chose » : il le propose à la fin, par politesse. Ce n'est pas pour cela qu'il a appelé.
+! でも、店の名前を忘れました。 = Mais j'ai oublié le nom du restaurant.
+> « Parce qu'il voulait demander le nom du restaurant » : il ne dit pas « j'appelle pour ça ». Mais il a oublié le nom, et la femme le lui donne tout de suite.
 
 # n5-x-mizu | ecoute_expression | 5
 situation: Au restaurant, tu voudrais de l’eau. Tu parles au serveur.
