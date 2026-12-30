@@ -86,10 +86,12 @@ F: はい、そうしましょう。
 N: 二人は、何時に会いますか。
 ? 二人は、何時に｛会|あ｝いますか。
 + 二時半
-- 三時 = C'est l'heure du film, et la première proposition, refusée ensuite
-- 二時 = Personne ne propose deux heures
-- 三時十｛分|ぷん｝ = Dix minutes, c'est le trajet entre la gare et le cinéma
-= L'homme propose 二時半, car il faut dix minutes de la gare au cinéma. La femme accepte.
+- 三時 = « Trois heures » : c'est l'heure du film. La femme propose d'abord de se voir à trois heures, mais l'homme trouve cela trop tard.
+- 二時 = « Deux heures » : personne ne propose deux heures. On entend 二時半, « deux heures et demie » : 半 veut dire « et demie ».
+- 三時十｛分|ぷん｝ = « Trois heures dix » : les dix minutes sont le trajet entre la gare et le cinéma, 十分かかります.
+> « Deux heures et demie » : le film est à trois heures, et la gare est à dix minutes. ませんか propose autre chose : se voir plus tôt. La femme accepte avec そうしましょう.
+! 駅から映画館まで、十分かかりますよ。二時半に会いませんか。 = De la gare au cinéma, il faut dix minutes. On se retrouve à deux heures et demie ?
+! はい、そうしましょう。 = Oui, faisons comme ça.
 
 # n5-e2 | ecoute | 5
 N: お店で、女の人が話しています。女の人は、何を買いますか。
@@ -100,10 +102,12 @@ M: はい、ありがとうございます。
 N: 女の人は、何を買いますか。
 ? 女の人は、何を｛買|か｝いますか。
 + りんごと｛牛乳|ぎゅうにゅう｝
-- りんごとバナナ = Elle refuse les bananes, elle en a chez elle
-- バナナと｛牛乳|ぎゅうにゅう｝ = Elle refuse les bananes, elle en a chez elle
-- りんごだけ = Elle ajoute une bouteille de lait à la fin
-= けっこうです est ici un refus poli : pas de bananes. Elle prend trois pommes et une bouteille de lait.
+- りんごとバナナ = « Des pommes et des bananes » : elle ne veut pas de bananes, けっこうです. Elle en a déjà chez elle.
+- バナナと｛牛乳|ぎゅうにゅう｝ = « Des bananes et du lait » : le lait, oui. Mais elle refuse les bananes, et elle prend des pommes.
+- りんごだけ = « Seulement des pommes » : à la fin, elle demande aussi du lait, 牛乳を一本ください.
+> « Des pommes et du lait » : ください montre ce qu'elle achète. Elle le dit deux fois : pour les pommes, puis pour le lait. Pour les bananes, けっこうです veut dire « non merci ».
+! すみません。このりんごを三つください。 = Bonjour. Trois de ces pommes, s'il vous plaît.
+! 牛乳を一本ください。 = Une bouteille de lait, s'il vous plaît.
 
 # n5-e3 | ecoute | 5
 N: 女の人と男の人が話しています。男の人は、昨日、何をしましたか。
@@ -113,10 +117,11 @@ F: そうですか。私は友だちと買い物に行きました。
 N: 男の人は、昨日、何をしましたか。
 ? 男の人は、｛昨日|きのう｝、何をしましたか。
 + うちで本を読みました。
-- ｛海|うみ｝へ行きました。 = Il voulait y aller, mais il pleuvait
-- ｛買|か｝い｛物|もの｝に行きました。 = C'est la femme qui a fait des achats
-- 友だちに｛会|あ｝いました。 = C'est la femme qui a vu un ami
-= 行きたかったですが : il voulait aller à la mer, mais il a lu chez lui à cause de la pluie.
+- ｛海|うみ｝へ行きました。 = « Il est allé à la mer » : il voulait y aller, 行きたかったですが, mais il pleuvait. Il est resté chez lui.
+- ｛買|か｝い｛物|もの｝に行きました。 = « Il est allé faire des achats » : c'est la femme qui a fait des achats, 買い物に行きました.
+- 友だちに｛会|あ｝いました。 = « Il a vu un ami » : c'est la femme qui est sortie avec quelqu'un, 友だちと. Lui, il a lu.
+> « Il a lu un livre chez lui » : 行きたかったですが veut dire « je voulais y aller, mais… » : il n'est donc pas allé à la mer. から donne la raison, la pluie. Ensuite, il dit ce qu'il a fait.
+! 海へ行きたかったですが、雨でしたから、うちで本を読みました。 = Je voulais aller à la mer, mais il pleuvait, alors j'ai lu un livre chez moi.
 
 # n4-v1 | lecture_kanji | 4 | 運転|うんてん
 ? 父は　毎日、車を　【運転】します。
@@ -210,7 +215,9 @@ N: 女の人は、このあとまず、何をしますか。
 - いすを｛並|なら｝べる = « Ranger les chaises » : ce n'est pas encore fait, mais il lui demande d'appeler avant, その前に部長に電話して.
 - ｛資料|しりょう｝をコピーする = « Copier les documents » : c'est déjà fait, コピーは昨日しておきました.
 - ｛会議|かいぎ｝に出る = « Aller à la réunion » : elle commence à deux heures. Avant, il y a l'appel, puis les chaises.
-= その前に部長に電話して : avant d'installer les chaises, elle doit appeler le chef de service.
+> « Téléphoner au chef de service » : まず demande ce qu'elle fait en premier. その前に veut dire « avant cela » : avant de ranger les chaises, il y a l'appel. Elle répond すぐします.
+! じゃあ、その前に部長に電話して、時間を伝えてくれませんか。 = Alors, avant cela, tu peux appeler le chef de service pour lui dire l'heure ?
+! 分かりました。すぐします。 = D'accord. Je le fais tout de suite.
 
 # n4-e2 | ecoute | 4
 N: 女の人と男の人が話しています。男の人は、どうしてパーティーに行きませんか。
@@ -225,7 +232,8 @@ N: 男の人は、どうしてパーティーに行きませんか。
 - 仕事があるから = « Parce qu'il travaille » : elle le croit, mais il répond non, 仕事は休みなんだけど.
 - 国へ帰るから = « Parce qu'il rentre dans son pays » : c'est l'inverse. Ses parents viennent de son pays, 国から両親が来る.
 - パーティーが｛好|す｝きではないから = « Parce qu'il n'aime pas les fêtes » : il avait envie d'y aller, 行きたいんだけど.
-= 両親が来るから、空港まで迎えに行く : il va chercher ses parents à l'aéroport.
+> « Parce qu'il va chercher ses parents » : 行けなくなっちゃった veut dire « finalement, je ne peux plus y aller ». から donne la raison : ses parents arrivent, et 迎えに行く veut dire « aller chercher quelqu'un ».
+! 国から両親が来るから、空港まで迎えに行くんだ。 = Mes parents arrivent de mon pays, alors je vais les chercher à l'aéroport.
 
 # n4-e3 | ecoute | 4
 N: 駅で、放送を聞いています。大阪へ行く人は、どうしますか。
@@ -236,7 +244,8 @@ N: 大阪へ行く人は、どうしますか。
 - 三｛番|ばん｝｛線|せん｝で電車を待つ = « Attendre le train sur la voie trois » : ce train est arrêté à cause d'un accident, 事故のため、止まっております.
 - ｛地下鉄|ちかてつ｝に｛乗|の｝る = « Prendre le métro » : il roule, mais il ne va pas à Osaka, 大阪へは行きません.
 - 新しい｛切符|きっぷ｝を買う = « Acheter un nouveau billet » : celui que l'on a marche aussi pour le bus, そのままお使いになれます.
-= 駅前から出るバスをご利用ください : on demande de prendre le bus devant la gare.
+> « Prendre un bus devant la gare » : ご利用ください est une façon très polie de dire « utilisez ». Dans une annonce, c'est cette phrase qui dit quoi faire. Le train est arrêté, et le métro n'y va pas.
+! 大阪へいらっしゃるお客様は、駅前から出るバスをご利用ください。 = Pour aller à Osaka, prenez le bus qui part devant la gare.
 
 # n3-v1 | lecture_kanji | 3 | 相談|そうだん
 ? この問題について、みんなで【相談】しました。
@@ -303,7 +312,9 @@ texte: ｛最近|さいきん｝、買い物に行くときに｛自分|じぶ�
 - ｛環境|かんきょう｝を｛守|まも｝るため = « Pour protéger l'environnement » : c'est la raison des autres. L'auteur dit que la sienne est un peu différente, 理由は少し違う.
 - ｛袋|ふくろ｝を買うお金がもったいないため = « Parce que payer un sac est du gaspillage » : le texte ne parle pas du prix des sacs. Il parle des achats inutiles.
 - 食べ物を｛捨|す｝てたくなかったため = « Pour ne plus jeter de nourriture » : c'est un résultat, 結果として, et non la raison du départ.
-= つい必要のない物まで買ってしまうからだ : l'auteur achetait trop, et un petit panier l'en empêche.
+> « Pour ne pas acheter trop de choses » : つい veut dire « sans le vouloir », et からだ donne la raison. Avec un sac, l'auteur achetait trop. Un petit panier limite les achats.
+! 袋をもらうと、つい必要のない物まで買ってしまうからだ。 = C'est parce que, quand on me donne un sac, j'achète sans le vouloir même des choses inutiles.
+! 小さいかごに入る分だけ、と決めておけば、買いすぎることがない。 = Si je me limite à ce qui entre dans mon petit panier, je n'achète pas trop.
 
 # n3-l2 | lecture | 3
 texte: ｛失敗|しっぱい｝したとき、すぐに「｛次|つぎ｝は｛頑張|がんば｝ろう」と言う人がいる。｛前向|まえむ｝きでいいことのように見えるが、私はこの｛言葉|ことば｝を聞くと少し｛心配|しんぱい｝になる。なぜ｛失敗|しっぱい｝したのかを考えないまま｛次|つぎ｝に｛進|すす｝めば、同じことをくり｛返|かえ｝すかもしれないからだ。大切なのは、｛落|お｝ち｛込|こ｝むことでも、｛無理|むり｝に元気を出すことでもない。何がよくなかったのかを、一度｛落|お｝ち｛着|つ｝いて考えてみることだ。｛頑張|がんば｝るのは、それからでも｛遅|おそ｝くない。
@@ -312,7 +323,8 @@ texte: ｛失敗|しっぱい｝したとき、すぐに「｛次|つぎ｝は�
 - ｛失敗|しっぱい｝しても、すぐに元気を出すべきだ。 = « Après un échec, il faut vite retrouver le moral » : l'auteur dit que ce n'est pas l'important, 無理に元気を出すことでもない.
 - 同じ｛失敗|しっぱい｝をくり｛返|かえ｝しても、｛心配|しんぱい｝しなくていい。 = « On peut refaire la même erreur sans s'inquiéter » : c'est l'inverse. Refaire la même erreur, 同じことをくり返す, est justement ce qui l'inquiète.
 - ｛失敗|しっぱい｝したときは、｛頑張|がんば｝らないほうがいい。 = « Après un échec, il vaut mieux ne pas faire d'efforts » : l'auteur dit de réfléchir d'abord, puis de faire des efforts, それからでも遅くない.
-= 何がよくなかったのかを、一度落ち着いて考えてみること : comprendre d'abord ce qui n'allait pas.
+> « Après un échec, il est important de réfléchir d'abord à la cause » : 大切なのは annonce ce que l'auteur veut dire. 何がよくなかったのか, « ce qui n'allait pas », devient 原因, « la cause », dans la réponse.
+! 何がよくなかったのかを、一度落ち着いて考えてみることだ。 = C'est de réfléchir calmement, une fois, à ce qui n'allait pas.
 
 # n3-e1 | ecoute | 3
 N: 男の人と女の人が話しています。女の人が走り続けているのは、どうしてですか。
@@ -325,10 +337,11 @@ F: まさか。そんなに速くないよ。
 N: 女の人が走り続けているのは、どうしてですか。
 ? 女の人が走り続けているのは、どうしてですか。
 + よく眠れるから
-- やせたいから = C'était la raison au début : 最初はそうだった
-- 大会に出たいから = Elle écarte cette idée : まさか
-- 体重が｛減|へ｝ったから = Son poids n'a presque pas changé
-= 夜ぐっすり眠れるから、やめられなくなった : elle dort bien les jours où elle court.
+- やせたいから = « Parce qu'elle veut maigrir » : c'était sa raison au début, 最初はそうだった. La question demande pourquoi elle continue.
+- 大会に出たいから = « Parce qu'elle veut participer à une course » : l'homme le pensait, mais elle répond まさか, « mais non ! ».
+- 体重が｛減|へ｝ったから = « Parce qu'elle a perdu du poids » : son poids n'a presque pas changé, 体重はあんまり変わらなくて.
+> « Parce qu'elle dort bien » : から donne la raison, et やめられなくなった veut dire « je ne peux plus arrêter ». C'est donc le sommeil qui la fait continuer, 続けている.
+! でも、走った日は、夜ぐっすり眠れるから、やめられなくなったの。 = Mais les jours où je cours, je dors très bien la nuit, alors je ne peux plus m'arrêter.
 
 # n3-e2 | ecoute | 3
 N: 先生が授業で話しています。先生がいちばん言いたいことは、なんですか。
@@ -336,10 +349,11 @@ M: 皆さん、分からない言葉があると、すぐに辞書を引いて�
 N: 先生がいちばん言いたいことは、なんですか。
 ? 先生がいちばん言いたいことは、何ですか。
 + まず最後まで読んで、意味を考えたほうがいい
-- ｛分|わ｝からない言葉は、すぐに調べたほうがいい = C'est l'habitude qu'il critique
-- 辞書は使わないほうがいい = Il dit que le dictionnaire est important, mais après
-- ｛短|みじか｝い｛文章|ぶんしょう｝をたくさん読んだほうがいい = Il parle de textes longs
-= まず、最後まで読んでみてください : lire jusqu'au bout d'abord, puis vérifier dans le dictionnaire.
+- ｛分|わ｝からない言葉は、すぐに調べたほうがいい = « Il vaut mieux chercher tout de suite les mots inconnus » : c'est l'habitude qu'il critique, すぐに辞書を引いていませんか.
+- 辞書は使わないほうがいい = « Il vaut mieux ne pas se servir du dictionnaire » : il dit que le dictionnaire est important, 辞書は大切です. Il faut seulement l'ouvrir après.
+- ｛短|みじか｝い｛文章|ぶんしょう｝をたくさん読んだほうがいい = « Il vaut mieux lire beaucoup de textes courts » : il parle de longs textes, 長い文章, et de la façon de les lire.
+> « Il vaut mieux lire d'abord jusqu'au bout et chercher le sens » : でも annonce son vrai conseil, après l'éloge du dictionnaire. まず veut dire « d'abord » : lire en entier, et chercher dans le dictionnaire après.
+! でも、長い文章を読むときは、まず、最後まで読んでみてください。前後の文から、意味が想像できることも多いんです。 = Mais quand vous lisez un long texte, lisez-le d'abord jusqu'au bout. On peut souvent deviner le sens avec les phrases autour.
 
 # n3-e3 | ecoute | 3
 N: 店で、女の人と店員が話しています。女の人は、どうすることにしましたか。
@@ -351,8 +365,10 @@ F: じゃあ、それでお願いします。
 N: 女の人は、どうすることにしましたか。
 ? 女の人は、どうすることにしましたか。
 + 同じ色の大きいサイズが｛届|とど｝くのを待つ
-- 違う色のセーターに｛替|か｝える = Elle tient à cette couleur : この色が気に入っている
-- お金を返してもらう = Personne ne parle de remboursement
-- 今のセーターをそのまま着る = Le pull n'est pas à sa taille
-= 注文いたしましょうか — それでお願いします : elle fait commander la bonne taille, livrée la semaine suivante.
+- 違う色のセーターに｛替|か｝える = « Prendre un pull d'une autre couleur » : le vendeur le propose, mais elle tient à celle-ci, この色が気に入っているんです.
+- お金を返してもらう = « Se faire rembourser » : personne ne parle de rendre l'argent. Elle veut une autre taille, 替えてもらえますか.
+- 今のセーターをそのまま着る = « Garder ce pull tel quel » : il n'est pas à sa taille, サイズが合わなくて. C'est pour cela qu'elle est venue.
+> « Attendre la grande taille dans la même couleur » : la couleur lui plaît, donc elle n'en change pas. À la proposition de commander, elle répond それでお願いします : elle attendra une semaine.
+! では、注文いたしましょうか。来週には届くと思います。 = Voulez-vous que je le commande ? Il devrait arriver la semaine prochaine.
+! じゃあ、それでお願いします。 = Alors, faisons comme ça, s'il vous plaît.
 

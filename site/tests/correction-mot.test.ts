@@ -25,6 +25,8 @@ describe('correction d’un mot', () => {
     // Un mot de quatre lettres ou plus, écrit avec une majuscule au milieu d'une phrase et jamais en minuscules, est un nom.
     const noms = new Set([...raisons.join('\n').matchAll(/[\p{Ll},] (\p{Lu}\p{Ll}{3,})/gu)].map((m) => m[1]).filter((m) => !mots.has(m.toLowerCase())))
     expect(noms.has('Yamada')).toBe(true)
+    // Une annonce du texte à lire se nomme par sa lettre.
+    expect(separerSens('« A, le petit-déjeuner » : il faut venir le samedi.').sens).toBe('A, le petit-déjeuner')
     for (const r of raisons) {
       const premier = /^« (\p{L}+)[^»]*»/u.exec(r)?.[1]
       const { sens } = separerSens(r)
