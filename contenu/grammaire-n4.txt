@@ -11,11 +11,11 @@ Permission et interdiction. いいですか à la fin demande la permission.
 > « c'est permis » : いいです donnerait la permission, et il irait avec ても. Or ce n'est pas un parking.
 > « il y a » : Après ては, on interdit avec いけません.
 > « on peut » : ce serait le contraire. Après ては, on interdit avec いけません.
-- おなかがすいたら、先に（食べても）いいですよ。 / 食べるも / 食べたも / 食べては / Si tu as faim, tu peux manger avant nous.
-> On donne la permission de manger avant les autres. Elle se dit avec la forme en て, puis もいい.
-> « mauvais assemblage » : も ne suit pas ici la forme du dictionnaire. Il faut la forme en て : 食べても.
-> « mauvais assemblage » : も ne suit pas ici la forme en た. Il faut la forme en て : 食べても.
-> « manger, pour interdire » : ては va avec いけません, pour interdire. Ici, いいですよ donne la permission, donc il faut ても.
+- 私を待たなくてもいいですよ。おなかがすいたら、先に（食べてもいいです）。 / 食べてはいけません / 食べたことがあります / 食べたばかりです / Tu n'es pas obligé de m'attendre. Si tu as faim, tu peux manger avant moi.
+> « Tu peux manger » : on vient de dire que l'autre n'a pas besoin d'attendre. てもいい donne la permission.
+> « tu ne dois pas manger » : ce serait une interdiction. Or on vient de dire « pas besoin de m'attendre », donc on permet.
+> « j'ai déjà mangé une fois dans ma vie » : ことがある raconte une expérience. Ici, on donne une permission.
+> « je viens de manger » : たばかり dit que c'est déjà fait. Avec « si tu as faim », le repas est encore à venir.
 - 危ないですから、この部屋に（入っては）いけません。 / 入っても / 入るは / 入りは / C'est dangereux, il est interdit d'entrer dans cette pièce.
 > C'est dangereux : on interdit d'entrer. L'interdiction se dit avec la forme en て, puis はいけません.
 > « même si on entre » : ても va avec いいです, pour donner la permission. Ici, いけません interdit, donc il faut ては.
@@ -40,11 +40,11 @@ Permission et interdiction. いいですか à la fin demande la permission.
 > « c'est permis » : なくては ne va pas avec いいです. Pour « pas obligé », ce serait なくてもいい, mais ici l'examen oblige à étudier.
 > « s'il te plaît » : ください demande quelque chose à quelqu'un. Ici, je parle de ce que je dois faire : いけません.
 > « pouvoir » : Après なくては, l'obligation se dit いけません.
-- 日本の家では、くつを（脱がなければ）なりません。 / 脱ぐなければ / 脱ぎなければ / 脱がなくても / Dans une maison japonaise, il faut enlever ses chaussures.
-> « Il faut les enlever » : on part de la forme en ない, 脱がない, et on dit 脱がなければなりません.
-> « forme mal construite » : On ne part pas de la forme du dictionnaire. ぐ devient が devant ない : 脱がなければ.
-> « forme mal construite » : On ne part pas de 脱ぎます. ぐ devient が devant ない : 脱がなければ.
-> « même sans enlever » : なくても va avec いいです, pour dire « pas obligé ». Avec なりません, c'est une obligation : 脱がなければ.
+- 日本の家に入るときは、くつを（脱がなければなりません）。 / 脱がなくてもいいです / 脱いではいけません / 脱いだばかりです / Quand on entre dans une maison japonaise, il faut enlever ses chaussures.
+> « Il faut les enlever » : c'est la règle dans une maison japonaise. Une obligation se dit なければなりません.
+> « on n'est pas obligé de les enlever » : なくてもいい laisse le choix. Au Japon, on ne garde pas ses chaussures à la maison.
+> « il est interdit de les enlever » : ce serait le contraire de la règle. てはいけません interdit.
+> « je viens de les enlever » : たばかり raconte ce qui vient d'arriver. Ici, on donne une règle.
 
 # hou-ga-ii | 〜たほうがいい、〜ないほうがいい | 4 | il vaut mieux
 = V-た + ほうがいい ／ V-ない + ほうがいい
@@ -64,11 +64,11 @@ Conseil assez direct. L'affirmatif prend la forme en た, même pour l'avenir.
 > « le fait de » : ことが, après la forme en た, irait avec あります : « avoir déjà fait ». Pour un conseil, il faut ほうが.
 > « ne se dit pas ainsi » : ようが ne donne pas de conseil. Après la forme en た et devant いいです, il faut ほうが.
 > « or, pourtant » : Pour un conseil devant いいです, il faut ほうが.
-- 疲れているようですね。少し（休んだ）ほうがいいですよ。 / 休みて / 休んで / 休もう / Vous semblez fatigué. Vous feriez mieux de vous reposer un peu.
-> On conseille de se reposer. Pour un conseil, ほうがいい suit la forme en た, et celle de 休む est 休んだ.
-> « forme qui n'existe pas » : Avec 休む, on dit 休んで. Et devant ほうがいい, il faut la forme en た.
-> « forme en て » : ほうがいい ne suit pas la forme en て. Pour conseiller de faire, il faut 休んだ.
-> « reposons-nous » : Devant ほうがいい, pour un conseil, il faut 休んだ.
+- とても疲れているようですね。今日は早く（寝たほうがいいです）よ。 / 寝ないほうがいいです / 寝たことがあります / 寝てはいけません / Tu as l'air très fatigué. Tu ferais mieux de te coucher tôt aujourd'hui.
+> L'autre est fatigué, donc on lui conseille de dormir. Un conseil se dit avec la forme en た, puis ほうがいい.
+> « tu ferais mieux de ne pas dormir » : ない conseille de ne pas faire. L'autre est fatigué, donc il a besoin de dormir.
+> « tu as déjà dormi une fois dans ta vie » : ことがある raconte une expérience. Ici, on donne un conseil.
+> « tu ne dois pas dormir » : てはいけません interdit. L'autre est fatigué, donc on lui conseille le contraire.
 
 # ta-koto-ga-aru | 〜たことがある | 4 | avoir déjà fait
 = V-た + ことがある
@@ -83,11 +83,11 @@ Expérience vécue. Avec la forme du dictionnaire, ることがある veut dire 
 > « la chose, l'objet » : もの parle d'un objet ou d'une chose. Pour une expérience, le mot est こと : 乗ったことがありません.
 > « l'endroit, le moment » : ところ parle d'un endroit ou d'un moment. Pour une expérience, le mot est こと.
 > « le fait de, objet » : Le mot こと est juste, mais あります et ありません demandent が, jamais を.
-- 前に一度、富士山に（登った）ことがあります。 / 登って / 登り / 登ろう / Je suis déjà monté une fois au mont Fuji.
-> « Une fois, avant » : c'est une expérience de ma vie. ことがある suit alors la forme en た.
-> « forme en て » : ことがある ne suit pas la forme en て. Pour une expérience passée, il faut 登った.
-> « verbe sans ます » : ことがある ne suit pas le verbe sans ます. Pour une expérience passée, il faut 登った.
-> « montons » : Pour une expérience passée, il faut 登った.
+- 山が好きで、富士山にも一度（登ったことがあります）。とてもきれいでした。 / 登るつもりです / 登ったほうがいいです / 登らなくてもいいです / J'aime la montagne, et je suis déjà monté une fois au mont Fuji. C'était très beau.
+> きれいでした est au passé : j'y suis donc déjà allé. « Avoir déjà fait » se dit たことがあります.
+> « j'ai l'intention d'y monter » : つもり parle d'un projet. Mais きれいでした, « c'était beau », montre que c'est fait.
+> « tu ferais mieux d'y monter » : ほうがいい donne un conseil. Ici, je raconte ce que j'ai vécu.
+> « on n'est pas obligé d'y monter » : なくてもいい dit que ce n'est pas nécessaire. Ici, je raconte ce que j'ai vécu.
 - その本なら、子どものとき読んだことが（あります）。 / します / なります / できます / Ce livre, je l'ai déjà lu quand j'étais enfant.
 > « Je l'ai déjà lu » : après la forme en た, l'expérience se dit ことがあります.
 > « faire » : します irait avec ことに, « décider de ». Après 読んだことが, il faut あります.
@@ -107,16 +107,16 @@ Intention déjà décidée. On ne pose pas cette question à un supérieur.
 > « ne pas, et » : なくて ne va pas devant つもり. Il faut 吸わない.
 > « forme en て » : つもり ne suit pas la forme en て. En plus, on veut arrêter de fumer, donc il faut une négation.
 > « forme qui n'existe pas » : 吸う est un う-verbe, et う devient わ. C'est 吸わない.
-- 大学を出たら、国で（働く）つもりです。 / 働いて / 働き / 働こう / Après l'université, je compte travailler dans mon pays.
-> Je parle de mon projet après l'université. つもり, « intention », suit la forme du dictionnaire.
-> « forme en て » : つもり ne suit pas la forme en て. Pour dire ce que l'on compte faire, il faut 働く.
-> « verbe sans ます » : つもり ne suit pas le verbe sans ます. Pour dire ce que l'on compte faire, il faut 働く.
-> « travaillons, je vais travailler » : 働こう va avec と思っています, « je pense faire ». Devant つもり, il faut 働く.
-- 私は、車は買わない（つもり）です。電車が便利ですから。 / ばかり / ながら / あいだ / Je n'ai pas l'intention d'acheter de voiture. Le train est pratique.
+- 大学を出たら、国に帰って働く（つもりです）。もう両親にも話しました。 / ことがあります / ところです / ようになりました / Après l'université, je compte rentrer travailler dans mon pays. J'en ai déjà parlé à mes parents.
+> C'est un projet déjà décidé, et mes parents le savent. « J'ai l'intention de » se dit つもりです.
+> « il arrive que je travaille » : après la forme du dictionnaire, ことがあります parle de ce qui arrive parfois. Ici, c'est un projet.
+> « je suis sur le point de travailler » : ところ parle de ce qui commence tout de suite. Je n'ai pas encore fini l'université.
+> « j'en suis arrivé à travailler » : ようになりました dit qu'un changement est déjà fait. Ici, on parle de plus tard.
+- 私は、車は買わない（つもり）です。電車が便利ですから。 / ばかり / ところ / あいだ / Je n'ai pas l'intention d'acheter de voiture. Le train est pratique.
 > Le train me suffit : je n'ai pas l'intention d'acheter une voiture. « Intention » se dit つもり.
-> « ne faire que, venir de » : Ici, je dis ce que je compte faire.
-> « en même temps que » : ながら suit un verbe sans ます. Ici, il faut « intention ».
-> « pendant » : Ici, je dis ce que je compte faire, donc il faut つもり.
+> « ne faire que, venir de » : ばかり dit que l'on fait sans arrêt, ou que l'on vient de faire. Ici, je dis ce que je compte faire.
+> « moment de l'action » : ところ dit où en est une action : elle va commencer, elle est en cours ou finie. Ne pas acheter n'est pas une action en cours.
+> « pendant » : あいだ parle d'une durée. Ici, je dis ce que je compte faire, donc il faut つもり.
 
 # you-to-omou | 〜（よ）うと思う | 4 | penser faire
 = Forme volitive + と思う / と思っている
@@ -136,11 +136,11 @@ Volitive : 行く → 行こう、食べる → 食べよう、する → しよ
 > « forme mal construite » : On mélange deux règles. よう est pour les る-verbes. 行く est un う-verbe : 行こう.
 > « forme mal construite » : よう est pour les る-verbes, comme 食べよう. 行く est un う-verbe : く devient こう.
 > « forme en て » : La forme en て ne va pas devant と思う. Pour un projet, il faut 行こう.
-- 今日は図書館で（勉強しよう）と思います。 / 勉強するよう / 勉強しろう / 勉強して / Je pense étudier à la bibliothèque aujourd'hui.
-> する est un verbe à part : pour un projet, il devient しよう.
-> « forme mal construite » : On n'ajoute pas よう à する. C'est un verbe à part : しよう.
-> « forme mal construite » : しろ est un ordre. Pour un projet, する devient しよう.
-> « forme en て » : La forme en て ne va pas devant と思う. Pour un projet, il faut 勉強しよう.
+- 外は雨だから、今日は図書館で（勉強しようと思います）。 / 勉強したばかりです / 勉強してはいけません / 勉強したことがありません / Il pleut dehors, alors je pense étudier à la bibliothèque aujourd'hui.
+> Je dis ce que j'ai envie de faire aujourd'hui. する devient しよう, puis と思います : « je pense étudier ».
+> « je viens d'étudier » : たばかり dit que c'est déjà fait. La pluie me fait choisir ce que je vais faire.
+> « il ne faut pas étudier » : てはいけません interdit. Une bibliothèque est faite pour étudier.
+> « je n'ai jamais étudié » : ことがありません parle de toute la vie. Ici, je parle d'aujourd'hui.
 
 # koto-ni-suru | 〜ことにする、〜ことになる | 4 | décider de, il est décidé que
 = V-る / V-ない + ことにする ／ ことになる
@@ -150,16 +150,16 @@ Volitive : 行く → 行こう、食べる → 食べよう、する → しよ
 > « le fait de » : ことが va avec できる ou ある. Avec する, « décider de » demande に.
 > « le fait de, objet » : On pense à « faire une chose », mais « décider de » se dit toujours ことにする, avec に.
 > « par le fait de » : で suit l'endroit ou le moyen. « Décider de » se dit ことにする, avec に.
-- 会社が決めて、来月から大阪で働くことに（なりました）。 / ありました / できました / いました / L'entreprise l'a décidé : je vais travailler à Osaka à partir du mois prochain.
+- 会社が決めて、私は来月から大阪で働くことに（なりました）。 / しました / ありました / できました / L'entreprise l'a décidé : je vais travailler à Osaka à partir du mois prochain.
 > C'est l'entreprise qui a décidé, et pas moi. On dit alors ことになりました.
+> « j'ai décidé de » : ことにしました s'emploie quand je choisis moi-même. Ici, c'est l'entreprise qui a choisi.
 > « il y avait » : ありました irait avec ことが, « avoir déjà fait ». Après ことに, une décision des autres se dit なりました.
 > « a pu » : できました irait avec ことが, « avoir pu ». Après ことに, une décision des autres se dit なりました.
-> « il y avait » : いました s'emploie pour une personne. Après ことに, il faut なりました.
-- お酒はもう（飲まない）ことにしました。 / 飲んで / 飲まなくて / 飲み / J'ai décidé de ne plus boire d'alcool.
+- 体のために、お酒はもう（飲まないことにしました）。 / 飲むことにしました / 飲んだことがあります / 飲まなければなりません / Pour ma santé, j'ai décidé de ne plus boire d'alcool.
 > « J'ai décidé d'arrêter » : pour « ne pas », ことにする suit la forme en ない.
-> « forme en て » : ことにする ne suit pas la forme en て. En plus, もう montre que l'on arrête, donc il faut une négation.
-> « ne pas, et » : なくて ne va pas devant ことにする. Il faut 飲まない.
-> « verbe sans ます » : ことにする ne suit pas le verbe sans ます. Pour décider de ne pas boire, il faut 飲まない.
+> « j'ai décidé de boire » : ce serait le contraire. On arrête l'alcool pour sa santé, donc il faut ない.
+> « j'en ai déjà bu » : ことがあります raconte une expérience. 体のために, « pour ma santé », annonce une décision.
+> « je suis obligé de boire » : なければなりません oblige. L'alcool n'est pas bon pour la santé.
 - いろいろ考えて、この仕事はやめることに（しました）。 / ありました / できました / いました / Après réflexion, j'ai décidé de quitter ce travail.
 > J'ai réfléchi, et j'ai choisi moi-même. « Décider de » se dit ことにしました.
 > « il y avait » : ありました irait avec ことが, « avoir déjà fait ». Après ことに, une décision que je prends se dit しました.
@@ -179,11 +179,11 @@ Volitive : 行く → 行こう、食べる → 食べよう、する → しよ
 > « avoir l'air » : そうに dit « avoir l'air ». Pour « arriver maintenant à », il faut ように devant なる.
 > « pour » : ために donne un but. Pour un changement avec なる, il faut ように.
 > « avant, au plus tard » : Pour un changement avec なる, il faut ように.
-- 毎日、野菜を（食べる）ようにしています。 / 食べて / 食べ / 食べた / Je fais en sorte de manger des légumes tous les jours.
+- 体のために、毎日野菜を（食べるようにしています）。 / 食べたことがあります / 食べたばかりです / 食べないようにしています / Pour ma santé, je fais en sorte de manger des légumes tous les jours.
 > C'est un effort que je fais chaque jour. « Faire en sorte de » se dit ようにしている, après la forme du dictionnaire.
-> « forme en て » : ように ne suit pas la forme en て. « Faire en sorte de manger » se dit 食べるようにする.
-> « verbe sans ます » : ように ne suit pas le verbe sans ます. « Faire en sorte de manger » se dit 食べるようにする.
-> « j'ai mangé » : On parle d'une habitude, et pas du passé. Devant ようにしている, il faut 食べる.
+> « j'en ai déjà mangé » : ことがあります raconte une expérience. 毎日, « tous les jours », montre une habitude.
+> « je viens d'en manger » : たばかり parle de ce qui vient d'arriver. 毎日, « tous les jours », montre une habitude.
+> « je fais en sorte de ne pas en manger » : les légumes sont bons pour la santé, donc on essaie d'en manger, et pas de les éviter.
 - 大事な約束ですから、（忘れない）ようにしてください。 / 忘れなくて / 忘れて / 忘れません / C'est un rendez-vous important, veillez à ne pas l'oublier.
 > On demande de faire attention à ne pas oublier. Pour « ne pas », ようにする suit la forme en ない.
 > « ne pas, et » : なくて ne va pas devant ように. Il faut 忘れない.
@@ -203,11 +203,11 @@ Le but, avec une action volontaire. Avec un nom ou un passé, il peut aussi donn
 > « la famille » : Un nom ne peut pas toucher directement ために. Il faut ajouter の.
 > « à la famille » : に est déjà à la fin de ために. Entre le nom et ため, il faut の.
 > « forme mal construite » : な est pour les adjectifs en な. 家族 est un nom, donc il prend の devant ために.
-- 医者になる（ために）、大学で勉強しています。 / ながら / しか / ほど / J'étudie à l'université pour devenir médecin.
+- 医者になる（ために）、大学で勉強しています。 / ことに / までに / そうに / J'étudie à l'université pour devenir médecin.
 > Devenir médecin est mon but. ために, après la forme du dictionnaire, veut dire « pour ».
-> « en même temps que » : ながら suit un verbe sans ます. Ici, on donne un but.
-> « seulement » : しか a besoin d'une négation. Ici, on donne un but.
-> « au point de » : Ici, on donne un but, donc il faut ために.
+> « décision » : ことに attend する ou なる, « décider de ». Ici, on donne un but.
+> « avant, au plus tard » : までに donne une limite dans le temps. Ici, devenir médecin est le but des études.
+> « avoir l'air » : そうに décrit une apparence et ne suit pas ainsi なる. Ici, on donne un but.
 - （事故の）ために、電車が止まっています。 / 事故 / 事故に / 事故だ / Les trains sont arrêtés à cause d'un accident.
 > L'accident est la cause de l'arrêt. 事故 est un nom, et devant ために un nom prend の.
 > « un accident » : Un nom ne peut pas toucher directement ために. Il faut ajouter の.
@@ -222,21 +222,21 @@ Le résultat voulu ne dépend pas directement de la volonté : pouvoir, être vi
 > « ne pas, et » : なくて ne va pas devant ように. Il faut 忘れない.
 > « sans faire » : ないで ne va pas devant ように. Il faut 忘れない.
 > « si on n'oublie pas » : Devant ように, pour un but, il faut 忘れない.
-- 後ろの人にもよく（聞こえる）ように、大きい声で話してください。 / 聞こえて / 聞こえた / 聞こえ / Parlez fort pour que les gens du fond entendent bien.
-> On parle fort pour que les autres entendent. ように, « pour que », suit la forme du dictionnaire.
-> « forme en て » : ように ne suit pas la forme en て. Pour un but, il faut 聞こえる.
-> « forme en た » : La forme en た dirait que c'est déjà fait. Un but n'est pas encore atteint, donc il faut 聞こえる.
-> « verbe sans ます » : ように ne suit pas le verbe sans ます. Pour un but, il faut 聞こえる.
+- 後ろの人にもよく聞こえる（ように）、大きい声で話してください。 / ために / のに / ので / Parlez fort pour que les gens du fond entendent bien.
+> On parle fort pour que les autres entendent. 聞こえる ne dépend pas de leur volonté, donc « pour que » se dit ように.
+> « pour, dans le but de » : ために suit une action que l'on décide de faire, comme 買う. On ne décide pas d'entendre, donc il faut ように.
+> « et pourtant » : のに annonce une surprise. Ici, on donne le but.
+> « parce que » : si on entendait déjà bien, on n'aurait pas besoin de parler fort. Ici, on donne le but.
 - 試験に（合格できる）ように、毎日勉強しています。 / 合格した / 合格して / 合格し / J'étudie chaque jour pour pouvoir réussir l'examen.
 > J'étudie pour pouvoir réussir. ように va bien avec un verbe qui veut dire « pouvoir », comme できる.
 > « forme en た » : La forme en た dirait que j'ai déjà réussi. C'est encore un but, donc il faut 合格できる.
 > « forme en て » : ように ne suit pas la forme en て. Pour un but, il faut 合格できる.
 > « verbe sans ます » : ように ne suit pas le verbe sans ます. Pour un but, il faut 合格できる.
-- かぜをひかない（ように）、暖かくして寝ます。 / ながら / までに / しか / Je dors bien au chaud pour ne pas attraper froid.
+- かぜをひかない（ように）、暖かくして寝ます。 / までに / ので / ことに / Je dors bien au chaud pour ne pas attraper froid.
 > Je me couvre pour ne pas tomber malade. « Pour ne pas » se dit ないように.
-> « en même temps que » : ながら suit un verbe sans ます. Ici, on donne un but.
-> « avant, au plus tard » : Ici, on veut éviter quelque chose, donc il faut ように.
-> « seulement » : しか suit un nom ou un nombre. Ici, on donne un but.
+> « avant, au plus tard » : までに donne une limite dans le temps. Ici, on veut éviter quelque chose, donc il faut ように.
+> « parce que » : si je ne tombais jamais malade, je n'aurais pas besoin de me couvrir. Ici, on donne un but.
+> « décision » : ことに attend する ou なる, « décider de ». On ne décide pas de ne pas être malade, on essaie de l'éviter.
 
 # you-ni-iu | 〜ように言う | 4 | dire de faire
 = V-る / V-ない + ように + 言う / 頼む / 伝える
@@ -265,11 +265,11 @@ Rapporte un ordre ou une demande.
 # node | 〜ので | 4 | parce que
 = Phrase simple + ので、な-adj / Nom + な + ので
 Plus doux que から. Un nom ou un adjectif en な prend な.
-- バスが来なかった（ので）、タクシーで来ました。 / のに / まで / ながら / Le bus n'est pas venu, alors j'ai pris un taxi.
+- バスが来なかった（ので）、タクシーで来ました。 / のに / なら / ように / Le bus n'est pas venu, alors j'ai pris un taxi.
 > Pas de bus, donc un taxi : la première partie est la raison. ので veut dire « comme, parce que ».
 > « et pourtant » : Prendre un taxi quand le bus ne vient pas est normal, donc il faut ので.
-> « jusqu'à » : Le bus absent est la raison du taxi, donc il faut ので.
-> « en même temps que » : ながら suit un verbe sans ます. Ici, on donne une raison.
+> « si » : なら fait une supposition. Ici, tout est déjà arrivé, donc on donne la raison.
+> « pour que, comme » : ように donne un but ou une ressemblance. Le bus absent est la raison du taxi, donc il faut ので.
 - 今日は（休みな）ので、家でゆっくりします。 / 休み / 休みの / 休みだ / C'est mon jour de congé, alors je me repose à la maison.
 > 休み est un nom. Devant ので, un nom prend な.
 > « les vacances » : Un nom ne peut pas toucher directement ので. Il faut ajouter な.
@@ -371,11 +371,11 @@ La condition la plus large. La suite peut être une demande, un conseil ou un pr
 > « forme mal construite » : On garde い par erreur. On part de 安かった et on ajoute ら : 安かったら.
 > « forme mal construite » : Il manque かっ. On part de 安かった et on ajoute ら : 安かったら.
 > « forme mal construite » : だったら est pour les noms et les adjectifs en な. 安い devient 安かったら.
-- 仕事が（終わったら）、いっしょに帰りましょう。 / 終わりたら / 終わるたら / 終わっても / Rentrons ensemble quand le travail sera fini.
-> « Une fois le travail fini » : on part de la forme en た, 終わった, et on ajoute ら.
-> « forme mal construite » : On ne remplace pas seulement ます par たら. On part de 終わった : 終わったら.
-> « mauvais assemblage » : たら ne suit pas la forme du dictionnaire. On part de 終わった : 終わったら.
+- 仕事が（終わったら）、いっしょに帰りましょう。 / 終わると / 終わっても / 終わるのに / Rentrons ensemble quand le travail sera fini.
+> « Une fois le travail fini » : たら peut annoncer une proposition comme 帰りましょう.
+> « quand, à chaque fois » : と annonce une suite automatique. Il ne va pas devant une proposition comme 帰りましょう.
 > « même si c'est fini » : On rentre justement parce que c'est fini.
+> « alors que ça finit » : のに annonce une surprise. Rentrer après le travail est normal.
 - 明日（ひまだったら）、遊びに来ませんか。 / ひまたら / ひまなたら / ひまかったら / Si tu es libre demain, tu veux venir ?
 > ひま est un adjectif en な : on part de ひまだった et on ajoute ら.
 > « forme mal construite » : Il manque だっ. Un adjectif en な part de ひまだった : ひまだったら.
@@ -390,11 +390,11 @@ Conséquence automatique ou habituelle. Pas de demande ni de souhait dans la sui
 > « mauvais assemblage » : と ne suit pas la forme en た. Même pour un fait habituel, on emploie 押すと.
 > « mauvais assemblage » : と ne suit pas la forme en て. Il faut la forme du dictionnaire : 押すと.
 > « et pourtant » : La porte s'ouvre grâce au bouton, donc il faut 押すと.
-- 春に（なると）、桜が咲きます。 / なったと / なってと / なりと / Quand vient le printemps, les cerisiers fleurissent.
-> C'est vrai tous les ans. Ce と, « quand », suit la forme du dictionnaire.
-> « mauvais assemblage » : と ne suit pas la forme en た. Il faut la forme du dictionnaire : なると.
-> « mauvais assemblage » : と ne suit pas la forme en て. Il faut la forme du dictionnaire : なると.
-> « mauvais assemblage » : と ne suit pas le verbe sans ます. Il faut la forme du dictionnaire : なると.
+- 毎年、春に（なると）、桜が咲きます。 / なっても / なるのに / なるまで / Chaque année, quand vient le printemps, les cerisiers fleurissent.
+> C'est vrai tous les ans. Ce と, « quand », annonce ce qui arrive à chaque fois.
+> « même si le printemps vient » : ても annonce une suite qu'on n'attend pas. Des fleurs au printemps, c'est normal.
+> « alors que le printemps vient » : のに annonce une surprise. Des fleurs au printemps, c'est normal.
+> « jusqu'à ce que vienne le printemps » : les fleurs s'ouvrent quand le printemps arrive, et pas avant.
 - この道をまっすぐ行く（と）、右に銀行があります。 / のに / まで / ように / En allant tout droit par cette rue, vous trouverez la banque à droite.
 > On indique un chemin : en allant tout droit, on trouve la banque. と s'emploie beaucoup pour cela.
 > « et pourtant » : Trouver la banque est la suite logique du chemin, donc il faut と.
@@ -424,35 +424,35 @@ Pose la condition nécessaire. 来る → 来れば、する → すれば、い
 > « forme mal construite » : Pour un autre adjectif, on ferait ainsi. Mais いい change son début en よ : よければ.
 > « forme mal construite » : On garde い par erreur, et いい change son début en よ. C'est よければ.
 > « forme mal construite » : Le よ est juste, mais い doit disparaître devant ければ : よければ.
-- この本を（読めば）、日本の歴史が分かります。 / 読むれば / 読みば / 読まば / En lisant ce livre, on comprend l'histoire du Japon.
-> « Si on lit » : 読む est un う-verbe, donc む devient め devant ば.
-> « forme mal construite » : れば est pour les る-verbes, comme 食べれば. 読む est un う-verbe : 読めば.
-> « forme mal construite » : On ne part pas de 読みます. む devient め : 読めば.
-> « forme mal construite » : ま sert pour la forme en ない, 読まない. Devant ば, む devient め : 読めば.
+- この本を（読めば）、日本の歴史がよく分かります。 / 読んでも / 読むために / 読むのに / Si on lit ce livre, on comprend bien l'histoire du Japon.
+> « Si on lit » : 読む est un う-verbe, donc む devient め devant ば. Lire est la condition pour comprendre.
+> « même si on lit » : ても dirait que le livre n'aide pas. On comprend grâce à lui, donc il faut 読めば.
+> « pour lire » : ために donne un but. Ici, lire est le moyen de comprendre, et pas le but.
+> « alors qu'on lit » : のに annonce une surprise. Comprendre après avoir lu est normal.
 
 # nara | 〜なら | 4 | si c'est, s'il s'agit de
 = Nom / phrase simple + なら
 Reprend ce qui vient d'être dit pour donner un avis ou un conseil.
-- 日本料理（なら）、あの店がいちばんおいしいですよ。 / ので / しか / ながら / Pour la cuisine japonaise, c'est ce restaurant le meilleur.
+- 日本料理（なら）、あの店がいちばんおいしいですよ。 / ので / しか / より / Pour la cuisine japonaise, c'est ce restaurant le meilleur.
 > なら, « pour ce qui est de », reprend un sujet pour donner un conseil. Il suit directement un nom.
 > « parce que » : ので demanderait な après un nom. Ici, on donne un conseil sur un sujet.
 > « seulement » : しか a besoin d'une négation. Ici, on donne un conseil sur un sujet.
-> « en même temps que » : ながら suit un verbe. Ici, on donne un conseil sur un sujet.
-- 「パソコンを買いたいんです。」「パソコンを買う（なら）、駅前の店がいいですよ。」 / しか / まで / ながら / « Je voudrais acheter un ordinateur. » « Dans ce cas, le magasin devant la gare est bien. »
+> « que, dans une comparaison » : on ne compare pas la cuisine japonaise avec le restaurant. Elle est le sujet du conseil.
+- 「パソコンを買いたいんです。」「パソコンを買う（なら）、駅前の店がいいですよ。」 / と / まで / ので / « Je voudrais acheter un ordinateur. » « Dans ce cas, le magasin devant la gare est bien. »
 > L'autre vient de dire qu'il veut acheter. なら, « dans ce cas », reprend ses mots pour le conseiller.
-> « seulement » : しか a besoin d'une négation. Ici, on reprend ce que l'autre a dit.
-> « jusqu'à » : Ici, on reprend ce que l'autre a dit pour le conseiller : なら.
-> « en même temps que » : ながら suit un verbe sans ます. Ici, on donne un conseil.
+> « quand, à chaque fois » : と annonce une suite automatique. Le magasin n'est pas bien parce que l'on achète : c'est un conseil, donc なら.
+> « jusqu'à » : まで parle d'une durée. Ici, on reprend ce que l'autre a dit pour le conseiller.
+> « parce que » : ので donne une raison. Ici, on reprend ce que l'autre a dit pour le conseiller.
 - 「田中さんはいますか。」「田中さん（なら）、さっき帰りましたよ。」 / ので / ほど / しか / « Tanaka est là ? » « Tanaka ? Il vient de partir. »
 > On demande Tanaka, et なら reprend son nom : « Tanaka ? Il est parti ».
 > « parce que » : ので demanderait な après un nom. Ici, on reprend seulement le nom.
 > « à ce point, plus… plus » : ほど sert à comparer ou veut dire « au point de ». Ici, on reprend le nom dont l'autre a parlé.
 > « seulement » : しか a besoin d'une négation. Ici, on reprend le nom dont l'autre a parlé.
-- 京都へ行く（なら）、春がいちばんいいですよ。 / しか / まで / ずつ / Si vous allez à Kyoto, le printemps est la meilleure saison.
+- 京都へ行く（なら）、春がいちばんいいですよ。 / と / まで / ながら / Si vous allez à Kyoto, le printemps est la meilleure saison.
 > « Si vous comptez y aller, je conseille le printemps. » なら donne un conseil pour ce projet.
-> « seulement » : しか a besoin d'une négation. Ici, on donne un conseil.
-> « jusqu'à » : Ici, on donne un conseil sur un voyage, donc il faut なら.
-> « chacun, à la fois » : ずつ suit une quantité, comme 一つずつ, « un par un ». Ici, on donne un conseil.
+> « quand, à chaque fois » : と annonce ce qui arrive après. Le printemps n'est pas le résultat du voyage : c'est un conseil, donc なら.
+> « jusqu'à » : まで parle d'une durée. Ici, on donne un conseil sur un voyage.
+> « en même temps que » : ながら suit un verbe sans ます. Ici, on donne un conseil.
 
 # tara-ii | 〜たらいい、〜といい | 4 | conseil, souhait
 = V-た + らいい（ですか） ／ V-る + といい
@@ -462,11 +462,11 @@ Demande ou donne un conseil. といいですね exprime un souhait.
 > « mauvais assemblage » : たら ne suit pas la forme du dictionnaire. On part de した et on ajoute ら.
 > « forme qui n'existe pas » : On part de した et on ajoute ら : したら.
 > « forme mal construite » : Le た ne devient だ qu'après ん ou pour un verbe en ぐ. Avec する, c'est した, donc したら.
-- 分からないときは、先生に（聞いたら）いいですよ。 / 聞きたら / 聞くたら / 聞ったら / Quand tu ne comprends pas, demande au professeur.
-> On donne un conseil : たらいい, « tu n'as qu'à ». On part de 聞いた et on ajoute ら.
-> « forme mal construite » : On ne remplace pas seulement ます par たら. On part de la forme en た, 聞いた.
-> « mauvais assemblage » : たら ne suit pas la forme du dictionnaire. On part de 聞いた et on ajoute ら.
-> « forme mal construite » : ったら vient des verbes en う, つ et る. 聞く finit par く : 聞いた, donc 聞いたら.
+- 分からないときは、先生に（聞いたらいいです）よ。 / 聞いたばかりです / 聞いてはいけません / 聞いたことがあります / Quand tu ne comprends pas, tu n'as qu'à demander au professeur.
+> On donne un conseil simple : « tu n'as qu'à demander ». On part de 聞いた, on ajoute ら, puis いいです.
+> « je viens de demander » : たばかり dit que c'est déjà fait. 分からないときは, « quand tu ne comprends pas », annonce un conseil.
+> « il ne faut pas demander » : てはいけません interdit. Un professeur est là pour répondre.
+> « j'ai déjà demandé une fois » : ことがあります raconte une expérience. Ici, on dit quoi faire.
 - 明日、晴れる（と）いいですね。 / を / に / で / Espérons qu'il fera beau demain.
 > « Ce serait bien qu'il fasse beau » : un souhait se dit avec と, puis いいですね.
 > « ce que l'on mange, lit, fait… » : を suit ce sur quoi on agit. Après un verbe, un souhait se dit といいですね.
@@ -496,11 +496,11 @@ Deux actions en même temps par la même personne. L'action principale vient à 
 > « pendant que » : あいだに veut bien dire « pendant », mais il suit 見ている, et pas 見. Après 見, il faut ながら.
 > « avant » : まえに suit 見る. Ici, on fait les deux en même temps.
 > « quand » : とき suit 見る. Après 見 sans ます, il faut ながら.
-- 兄は（働きながら）、大学に通っています。 / 働くながら / 働いてながら / 働いながら / Mon grand frère va à l'université tout en travaillant.
-> « Tout en travaillant » : on enlève ます à 働きます et on ajoute ながら.
-> « mauvais assemblage » : ながら ne suit pas ici la forme du dictionnaire. On enlève ます à 働きます : 働きながら.
-> « mauvais assemblage » : ながら ne suit pas la forme en て. On enlève ます à 働きます : 働きながら.
-> « forme mal construite » : Ce い vient de la forme en て, 働いて. Devant ながら, on part de 働きます : 働きながら.
+- 兄は昼に会社で（働きながら）、夜の大学に通っています。 / 働いたまま / 働くように / 働くなら / Mon grand frère suit des cours du soir à l'université tout en travaillant la journée dans une entreprise.
+> « Tout en travaillant » : ながら dit aussi que l'on mène deux activités pendant la même période.
+> « en restant comme ça » : まま parle d'un état qui ne change pas, comme une lumière allumée. Travailler est une activité.
+> « pour que, comme » : ように donne un but. Ici, il fait les deux pendant la même période.
+> « s'il travaille » : なら fait une supposition. Ici, c'est un fait : il a les deux activités.
 
 # mama | 〜まま | 4 | en laissant dans cet état
 = V-た / Nom の / い-adj + まま
@@ -520,11 +520,11 @@ Un état reste inchangé, souvent à tort.
 > « en même temps » : ながら suit un verbe sans ます et dit deux actions en même temps. Ici, je n'ai pas enlevé mes lunettes : まま.
 > « jusqu'à » : Ici, je suis resté avec mes lunettes, donc il faut まま.
 > « ne faire que, venir de » : ばかり, après la forme en た, veut dire « venir de ». Ici, je suis resté avec mes lunettes.
-- 窓を（開けた）まま、出かけてはいけません。 / 開けて / 開け / 開けよう / Il ne faut pas sortir en laissant la fenêtre ouverte.
+- どろぼうが入りますよ。窓を（開けたまま）出かけてはいけません。 / 開けながら / 開けないで / 開けるように / Un voleur va entrer. Il ne faut pas sortir en laissant la fenêtre ouverte.
 > La fenêtre resterait ouverte. まま, « en laissant comme ça », suit la forme en た.
-> « forme en て » : まま ne suit pas la forme en て. Il faut la forme en た : 開けた.
-> « verbe sans ます » : まま ne suit pas le verbe sans ます. Il faut la forme en た : 開けた.
-> « ouvrons » : Devant まま, il faut la forme en た : 開けた.
+> « en même temps que j'ouvre » : ながら relie deux actions faites en même temps. Ici, la fenêtre est déjà ouverte et le reste.
+> « sans ouvrir » : une fenêtre fermée n'aide pas un voleur. On interdit de la laisser ouverte.
+> « pour qu'on ouvre » : ように donne un but. Ici, on parle d'une fenêtre qui reste ouverte.
 
 # te-oku | 〜ておく | 4 | faire à l'avance
 = V-て + おく
@@ -534,21 +534,21 @@ On fait quelque chose en prévision de la suite, ou on laisse tel quel.
 > « forme du dictionnaire » : おく ne suit pas la forme du dictionnaire. Pour « à l'avance », il faut 買って.
 > « forme en た » : おく ne suit pas la forme en た. Pour « à l'avance », il faut 買って.
 > « verbe sans ます » : Pour dire « à l'avance », おく ne suit pas le verbe sans ます. Il faut 買って.
-- 会議の前に、資料を（調べて）おいてください。 / 調べる / 調べ / 調べた / Renseignez-vous sur les documents avant la réunion.
+- 会議は三時からです。その前に、この資料を（読んでおいてください）。 / 読んでしまいました / 読んだことがあります / 読んだままです / La réunion est à trois heures. Lisez ces documents avant.
 > On se prépare avant la réunion. « Faire à l'avance » se dit avec la forme en て, puis おく.
-> « forme du dictionnaire » : おく ne suit pas la forme du dictionnaire. Pour « à l'avance », il faut 調べて.
-> « verbe sans ます » : Pour dire « à l'avance », おく ne suit pas le verbe sans ます. Il faut 調べて.
-> « forme en た » : おく ne suit pas la forme en た. Pour « à l'avance », il faut 調べて.
+> « je les ai lus jusqu'au bout » : しまいました raconte ce qui est fini. その前に, « avant cela », annonce ce qu'il faut encore faire.
+> « je les ai déjà lus une fois » : ことがあります raconte une expérience. Ici, on demande de se préparer.
+> « ils sont restés lus » : まま parle d'un état qui ne change pas. Lire est une action, et on demande de la faire avant.
 - 旅行に行く前に、ホテルを（予約して）おきました。 / 予約し / 予約する / 予約した / J'ai réservé l'hôtel avant de partir en voyage.
 > On réserve avant de partir. « Faire à l'avance » se dit avec la forme en て, puis おく.
 > « début de “réserver” » : Pour dire « à l'avance », おく ne suit pas し. Il faut la forme en て : 予約して.
 > « forme du dictionnaire » : おく ne suit pas la forme du dictionnaire. Il faut la forme en て : 予約して.
 > « a réservé » : On pense au passé, mais il est déjà dans おきました. Devant lui, il faut 予約して.
-- 友だちが来るから、ビールを（冷やして）おきましょう。 / 冷やし / 冷やす / 冷やした / Des amis viennent, mettons la bière au frais.
-> On prépare la bière avant l'arrivée des amis. « Faire à l'avance » se dit avec la forme en て, puis おく.
-> « verbe sans ます » : Pour dire « à l'avance », おく ne suit pas le verbe sans ます. Il faut 冷やして.
-> « forme du dictionnaire » : おく ne suit pas la forme du dictionnaire. Il faut la forme en て : 冷やして.
-> « forme en た » : おく ne suit pas la forme en た. Il faut la forme en て : 冷やして.
+- 夜、冷たいビールを飲みたいから、今、冷蔵庫に（入れておきます）。 / 入れないでおきます / 入れたことがあります / 入れてはいけません / Je veux boire une bière fraîche ce soir, alors je la mets au réfrigérateur maintenant.
+> Je prépare la bière pour ce soir. « Faire à l'avance » se dit avec la forme en て, puis おく.
+> « je la laisse en dehors » : ないでおく veut dire « ne pas faire, exprès ». Elle ne serait pas fraîche ce soir.
+> « je l'ai déjà fait une fois » : ことがあります raconte une expérience. Ici, je prépare ma soirée.
+> « il ne faut pas la mettre » : てはいけません interdit. Il faut du froid pour avoir une bière fraîche.
 
 # te-shimau | 〜てしまう | 4 | faire par erreur, finir complètement
 = V-て + しまう
@@ -563,11 +563,11 @@ Regret pour une erreur, ou action achevée jusqu'au bout. À l'oral : ちゃう.
 > « faire à l'avance » : ておく veut dire faire exprès, à l'avance. Je n'ai pas cassé ce verre pour me préparer !
 > « essayer, pour voir » : てみる veut dire essayer, pour voir. Je n'ai pas fait exprès de casser ce verre.
 > « résultat laissé exprès » : てある décrit un résultat voulu par quelqu'un, avec が. Ici, c'est un accident, donc il faut しまいました.
-- その本は、一日で全部（読んで）しまいました。 / 読む / 読み / 読んだ / J'ai fini ce livre en une journée.
+- とてもおもしろくて、その本は一日で全部（読んでしまいました）。 / 読んでほしいです / 読んだままです / 読んではいけません / Il était si intéressant que j'ai lu ce livre en entier en une journée.
 > « Jusqu'au bout, en un jour » : てしまう dit aussi que quelque chose est complètement fini.
-> « forme du dictionnaire » : しまう ne suit pas la forme du dictionnaire. Il faut la forme en て : 読んで.
-> « verbe sans ます » : Pour dire « jusqu'au bout », しまう ne suit pas le verbe sans ます. Il faut 読んで.
-> « a lu » : On pense au passé, mais il est déjà dans しまいました. Devant lui, il faut 読んで.
+> « je voudrais que quelqu'un le lise » : てほしい dit un souhait. Ici, je raconte ce que j'ai fait en une journée.
+> « il est resté lu » : まま parle d'un état qui ne change pas. Ici, on dit que la lecture est finie.
+> « il ne faut pas le lire » : てはいけません interdit. Le livre est intéressant, et je l'ai fini.
 - 寝坊して、授業に（遅れて）しまいました。 / 遅れ / 遅れる / 遅れた / Je me suis levé trop tard et je suis arrivé en retard en cours.
 > Je suis arrivé en retard, et je le regrette. Ce regret se dit avec la forme en て, puis しまう.
 > « verbe sans ます » : Pour dire le regret, しまう ne suit pas le verbe sans ます. Il faut 遅れて.
@@ -582,30 +582,30 @@ On fait pour voir le résultat. みる s'écrit en hiragana.
 > « forme du dictionnaire » : みる ne suit pas la forme du dictionnaire. Pour « essayer », il faut 着て.
 > « forme en た » : みる ne suit pas la forme en た. Pour « essayer », il faut 着て.
 > « forme qui n'existe pas » : 着る est ici un る-verbe, donc 着ます et 着て. Pour « essayer », il faut 着て.
-- おいしいですよ。一度（食べて）みてください。 / 食べ / 食べる / 食べた / C'est bon, goûtez donc une fois.
+- この店のラーメンはおいしいですよ。あなたも一度（食べてみてください）。 / 食べてしまってください / 食べないでください / 食べすぎてください / Les ramen de ce restaurant sont bons. Goûtez-les, vous aussi, une fois.
 > On invite l'autre à goûter, pour voir si c'est bon. Cela se dit avec la forme en て, puis みる.
-> « verbe sans ます » : Pour « essayer », みる ne suit pas le verbe sans ます. Il faut 食べて.
-> « forme du dictionnaire » : みる ne suit pas la forme du dictionnaire. Il faut la forme en て : 食べて.
-> « forme en た » : みる ne suit pas la forme en た. Il faut la forme en て : 食べて.
+> « mangez tout, finissez » : てしまう dit de finir. あなたも一度, « vous aussi, une fois », invite à essayer.
+> « n'en mangez pas » : ないでください demande de ne pas faire. Or on dit que c'est bon.
+> « mangez trop » : すぎる veut dire « trop ». On n'invite pas quelqu'un à trop manger, mais à goûter.
 - 分からないから、先生に（聞いて）みます。 / 聞き / 聞く / 聞いた / Je ne sais pas, je vais demander au professeur.
 > Je vais demander, pour voir ce qu'il répond. Cela se dit avec la forme en て, puis みる.
 > « verbe sans ます » : Pour « essayer », みる ne suit pas le verbe sans ます. Il faut 聞いて.
 > « forme du dictionnaire » : みる ne suit pas la forme du dictionnaire. Il faut la forme en て : 聞いて.
 > « forme en た » : みる ne suit pas la forme en た. Il faut la forme en て : 聞いて.
-- 初めて日本料理を（作って）みました。 / 作り / 作る / 作った / J'ai essayé de cuisiner japonais pour la première fois.
+- 初めて日本料理を（作ってみました）。思ったより簡単でした。 / 作ったことがあります / 作ってありました / 作りたがりました / J'ai essayé de faire de la cuisine japonaise pour la première fois. C'était plus simple que je ne le pensais.
 > C'était la première fois, pour essayer. Cela se dit avec la forme en て, puis みる.
-> « verbe sans ます » : Pour « essayer », みる ne suit pas le verbe sans ます. Il faut 作って.
-> « forme du dictionnaire » : みる ne suit pas la forme du dictionnaire. Il faut la forme en て : 作って.
-> « a fabriqué » : On pense au passé, mais il est déjà dans みました. Devant lui, il faut 作って.
+> « j'en ai déjà fait » : ことがあります dit que c'est arrivé au moins une fois avant. 初めて veut dire « pour la première fois ».
+> « elle était déjà préparée » : てある décrit ce qui est déjà prêt, avec が. Ici, c'est moi qui l'ai faite.
+> « il voulait en faire » : たがる parle de l'envie d'une autre personne. Ici, je raconte ce que j'ai fait.
 
 # te-aru | 〜てある | 4 | a été fait, et reste ainsi
 = Nom + が + V-て (transitif) + ある
 État qui résulte d'une action voulue. Avec un verbe intransitif, on emploie ている : 開いている.
-- 黒板に漢字が（書いて）あります。 / 書く / 書き / 書いた / Des kanji sont écrits au tableau.
-> Quelqu'un a écrit les kanji, et ils sont toujours là. Ce résultat se dit avec la forme en て, puis ある.
-> « forme du dictionnaire » : ある ne suit pas ici la forme du dictionnaire. Le résultat d'une action se dit 書いてある.
-> « verbe sans ます » : ある ne suit pas ici le verbe sans ます. Le résultat d'une action se dit 書いてある.
-> « j'ai écrit » : On pense au passé, car c'est déjà écrit. Mais devant ある, il faut la forme en て : 書いて.
+- 黒板に漢字が書いて（あります）。先生が書いたのでしょう。 / います / おきます / しまいます / Des kanji sont écrits au tableau. C'est sans doute le professeur qui les a écrits.
+> Quelqu'un a écrit les kanji, et ils sont toujours là. Avec 書く, « écrire quelque chose », ce résultat se dit てある.
+> « être en train d'écrire » : 書いています veut dire que quelqu'un écrit. Des kanji n'écrivent pas : ils ont été écrits, donc 書いてあります.
+> « faire à l'avance » : ておく dit ce que quelqu'un prépare. Ici, on décrit ce que l'on voit au tableau.
+> « finir, ou regretter » : てしまう parle d'une action finie ou d'une erreur. Ici, on décrit ce que l'on voit au tableau.
 - 壁にカレンダーが（貼って）あります。 / 貼り / 貼る / 貼った / Un calendrier est accroché au mur.
 > Quelqu'un a accroché le calendrier, et il est toujours là. Ce résultat se dit avec la forme en て, puis ある.
 > « verbe sans ます » : ある ne suit pas ici le verbe sans ます. Le résultat d'une action se dit 貼ってある.
@@ -625,21 +625,21 @@ On fait pour voir le résultat. みる s'écrit en hiragana.
 # te-iku-kuru | 〜ていく、〜てくる | 4 | en s'éloignant, en venant
 = V-て + いく / くる
 Déplacement ou évolution : くる vers ici ou jusqu'à maintenant, いく vers là-bas ou à partir de maintenant.
-- ちょっとパンを（買って）きます。ここで待っていてください。 / 買い / 買う / 買った / Je vais acheter du pain et je reviens. Attendez ici.
+- ちょっとパンを買って（きます）。ここで待っていてください。 / いきます / あります / ほしいです / Je vais acheter du pain et je reviens. Attendez ici.
 > Je pars acheter du pain, puis je reviens ici. « Faire et revenir » se dit avec la forme en て, puis くる.
-> « verbe sans ます » : くる ne suit pas ici le verbe sans ます. « Aller acheter et revenir » se dit 買ってくる.
-> « forme du dictionnaire » : くる ne suit pas ici la forme du dictionnaire. « Aller acheter et revenir » se dit 買ってくる.
-> « forme en た » : くる ne suit pas ici la forme en た. « Aller acheter et revenir » se dit 買ってくる.
+> « acheter, puis continuer mon chemin » : ていく part vers là-bas. L'autre m'attend ici, donc je reviens : きます.
+> « a été acheté » : てある décrit ce qui est déjà fait, avec が. Le pain n'est pas encore acheté.
+> « je voudrais que quelqu'un en achète » : てほしい demande à un autre. C'est moi qui y vais, puisque l'autre attend.
 - 空が暗くなって、雨が降って（きました）。 / おきました / ありました / みました / Le ciel s'est assombri et il s'est mis à pleuvoir.
 > Le ciel change et la pluie commence. てくる dit qu'un changement arrive jusqu'à nous.
 > « faire à l'avance » : ておく veut dire se préparer à l'avance. La pluie ne prépare rien, elle commence à tomber.
 > « résultat laissé exprès » : てある décrit le résultat d'une action faite par quelqu'un. Personne ne fait tomber la pluie.
 > « essayer, pour voir » : てみる veut dire essayer, pour voir. La pluie n'essaie rien, elle commence à tomber.
-- 雨が降りそうだから、かさを（持って）いきます。 / 持ち / 持つ / 持った / Il va pleuvoir, j'emporte un parapluie.
-> Je pars avec mon parapluie : « emporter » se dit 持っていく, avec la forme en て.
-> « verbe sans ます » : いく ne suit pas ici le verbe sans ます. « Emporter » se dit 持っていく.
-> « forme du dictionnaire » : いく ne suit pas ici la forme du dictionnaire. « Emporter » se dit 持っていく.
-> « forme en た » : いく ne suit pas ici la forme en た. « Emporter » se dit 持っていく.
+- 今から学校へ行きます。雨が降りそうだから、かさを持って（いきます）。 / きます / あります / しまいます / Je pars à l'école. Il va sans doute pleuvoir, alors j'emporte un parapluie.
+> Je pars avec mon parapluie : « emporter » se dit 持っていく. いく va vers là-bas.
+> « apporter ici » : くる vient vers l'endroit où je suis. Je pars à l'école, donc il faut いきます.
+> « est tenu, a été préparé » : てある décrit un résultat, et ne va pas avec を持つ ici. « Emporter » se dit 持っていく.
+> « tenir jusqu'au bout, ou par erreur » : てしまう dit un regret ou une action finie. Ici, je prends mon parapluie exprès.
 - これからも、日本に住む外国人は増えて（いく）でしょう。 / おく / ある / みる / Le nombre d'étrangers vivant au Japon va sans doute continuer à augmenter.
 > これからも, « à partir de maintenant encore » : le changement continue vers le futur. On le dit avec ていく.
 > « faire à l'avance » : ておく veut dire faire à l'avance. Le nombre augmente tout seul, donc il faut いく.
@@ -649,21 +649,21 @@ Déplacement ou évolution : くる vers ici ou jusqu'à maintenant, いく vers
 # tokoro | 〜ところ | 4 | sur le point de, en train de, venir de
 = V-る / V-ている / V-た + ところ
 Situe l'action : juste avant, pendant, ou juste après.
-- 今から（出かける）ところです。帰ったら電話します。 / 出かけて / 出かけ / 出かけよう / Je suis sur le point de sortir. Je t'appelle en rentrant.
+- 今から（出かける）ところです。帰ったら電話します。 / 出かけた / 出かけている / 出かけて / Je suis sur le point de sortir. Je t'appelle en rentrant.
 > 今から montre que ce n'est pas encore commencé. La forme du dictionnaire avec ところ veut dire « être sur le point de ».
+> « je viens de sortir » : la forme en た dit que c'est fait. Mais 今から, « à partir de maintenant », dit que ce n'est pas commencé.
+> « je suis sorti » : ている parle de ce qui est en cours. Mais 今から dit que ce n'est pas commencé.
 > « forme en て » : ところ ne suit pas la forme en て seule. Pour « être sur le point de », il faut 出かける.
-> « verbe sans ます » : ところ ne suit pas ici le verbe sans ます. Pour « être sur le point de », il faut 出かける.
-> « sortons » : Pour « être sur le point de », il faut 出かける.
-- 母は今、台所で晩ご飯を（作っている）ところです。 / 作って / 作り / 作ろう / Ma mère est en train de préparer le dîner dans la cuisine.
-> 今 et 台所で montrent que l'action est en cours. ているところ veut dire « être en train de ».
+- 母は台所で野菜を切っています。晩ご飯を（作っている）ところです。 / 作った / 作りたい / 作って / Ma mère coupe des légumes dans la cuisine. Elle est en train de préparer le dîner.
+> Elle coupe les légumes : l'action est en cours. ているところ veut dire « être en train de ».
+> « elle vient de préparer » : la forme en た dit que c'est fini. Mais elle coupe encore les légumes.
+> « elle veut préparer » : ところ dit où en est une action, et pas une envie. Pour « en train de », il faut 作っている.
 > « forme en て » : La forme en て ne suffit pas devant ところ. Pour « en train de », il faut ajouter いる.
-> « verbe sans ます » : ところ ne suit pas ici le verbe sans ます. Pour « en train de », il faut 作っている.
-> « préparons » : Pour « en train de », il faut 作っている.
-- 会議は、ちょうど今（終わった）ところです。 / 終わって / 終わり / 終わろう / La réunion vient juste de se terminer.
-> ちょうど今, « à l'instant » : c'est tout juste fini. La forme en た avec ところ veut dire « venir de ».
-> « forme en て » : ところ ne suit pas la forme en て seule. Pour « venir de », il faut 終わった.
-> « verbe sans ます » : ところ ne suit pas ici le verbe sans ます. Pour « venir de », il faut 終わった.
-> « finissons » : Pour « venir de », il faut 終わった.
+- 会議は五分前に（終わった）ところです。 / 終わる / 終わっている / 終わろう / La réunion vient de se terminer, il y a cinq minutes.
+> 五分前に, « il y a cinq minutes » : c'est tout juste fini. La forme en た avec ところ veut dire « venir de ».
+> « va finir » : la forme du dictionnaire dit que c'est sur le point d'arriver. Mais cinq minutes sont déjà passées.
+> « est finie » : devant ところ, ている veut dire « en train de ». Une réunion finie n'est plus en cours, donc il faut 終わった.
+> « finissons » : 終わろう est une proposition et ne va pas devant ところ. Pour « venir de », il faut 終わった.
 - 「もう食べましたか。」「いいえ、今から食べる（ところ）です。」 / まま / ながら / まで / « Tu as déjà mangé ? » « Non, j'allais le faire. »
 > 今から montre que c'est juste avant de manger. 食べるところ veut dire « sur le point de manger ».
 > « en laissant comme ça » : Ici, on est sur le point de manger, donc il faut ところ.
@@ -678,15 +678,15 @@ Après la forme en た : c'est tout récent. Après un nom ou la forme en て : 
 > « forme en て » : La forme en て avec ばかり va devant いる : « ne faire que ». Pour « venir de », il faut 買った.
 > « acheter » : 買うばかり ne dit pas que c'est déjà fait. Pour « venir de », il faut la forme en た.
 > « verbe sans ます » : ばかり ne suit pas le verbe sans ます. Pour « venir de », il faut 買った.
-- 先月日本に来た（ばかり）で、まだ日本語がよく分かりません。 / ながら / まで / しか / Je suis arrivé au Japon le mois dernier seulement, je ne comprends pas encore bien le japonais.
+- 先月日本に来た（ばかり）で、まだ日本語がよく分かりません。 / つもり / まで / しか / Je suis arrivé au Japon le mois dernier seulement, je ne comprends pas encore bien le japonais.
 > Je suis arrivé il y a peu, donc je comprends mal. ばかり, après la forme en た, veut dire « venir de ».
-> « en même temps » : ながら suit un verbe sans ます et veut dire « en même temps que ». Après 来た, il faut ばかり.
-> « jusqu'à » : Ici, on dit que l'arrivée est toute récente, donc il faut ばかり.
+> « avoir l'intention » : つもり parle d'un projet. Je suis déjà arrivé, donc il faut ばかり.
+> « jusqu'à » : まで ne suit pas ainsi la forme en た. Ici, on dit que l'arrivée est toute récente.
 > « seulement » : しか a besoin d'une négation juste avec lui. Après 来た, il faut ばかり.
-- 弟は毎日ゲーム（ばかり）しています。勉強しません。 / しか / ながら / ごろ / Mon petit frère ne fait que jouer toute la journée. Il n'étudie pas.
+- 弟は毎日ゲーム（ばかり）しています。勉強しません。 / しか / より / ごろ / Mon petit frère ne fait que jouer toute la journée. Il n'étudie pas.
 > Il joue sans arrêt et n'étudie pas. ばかり, après un nom, veut dire « rien que ».
 > « seulement, avec une négation » : しか veut aussi dire « seulement », mais il a besoin d'un verbe négatif. しています ne l'est pas.
-> « en même temps » : ながら suit un verbe sans ます. Après le nom ゲーム, « rien que » se dit ばかり.
+> « que, dans une comparaison » : より compare deux choses. Ici, il n'y a que le jeu.
 > « vers » : ごろ suit une heure ou une date. Un jeu n'est pas un moment.
 - 休みの日は（寝て）ばかりいます。 / 寝る / 寝た / 寝 / Les jours de repos, je ne fais que dormir.
 > « Je ne fais que dormir » : ばかりいる suit la forme en て.
@@ -880,11 +880,11 @@ Capacité ou possibilité. L'objet prend souvent が.
 > « forme qui n'existe pas » : On ne garde pas き : く devient directement け, donc 行ける.
 > « forme qui n'existe pas » : On ne garde pas く : il devient け, donc 行ける.
 > « forme mal construite » : On a mis deux fois « pouvoir ». 行ける suffit, sans られ.
-- 兄は一キロも（泳げます）。 / 泳ぎれます / 泳ぐれます / 泳げられます / Mon grand frère peut nager un kilomètre entier.
+- 兄は水泳が上手で、一キロも（泳げます）。 / 泳がせます / 泳がれます / 泳ぎれます / Mon grand frère nage bien : il peut nager un kilomètre entier.
 > « Pouvoir nager » : 泳ぐ est un う-verbe, donc ぐ devient げ. Avec ます, c'est 泳げます.
+> « il fait nager quelqu'un » : せる veut dire « faire faire ». C'est mon frère lui-même qui nage, donc il faut 泳げます.
+> « passif de nager » : avec un う-verbe, れる après « a » ne veut pas dire « pouvoir ». Il faut 泳げます.
 > « forme qui n'existe pas » : On ne garde pas ぎ : ぐ devient directement げ, donc 泳げます.
-> « forme qui n'existe pas » : On ne garde pas ぐ : il devient げ, donc 泳げます.
-> « forme mal construite » : On a mis deux fois « pouvoir ». 泳げます suffit, sans られ.
 
 # passif | 〜られる (passif) | 4 | être fait par
 = う-verbe : あ + れる、る-verbe : られる、する → される、来る → 来られる
@@ -971,11 +971,11 @@ On est forcé par quelqu'un, à contrecœur. Celui qui oblige prend に.
 > « sujet : qui fait l'action » : が irait avec てくれる : 山田さんが手伝ってくれた. Avec てもらう, la personne qui aide prend に.
 > « ce que l'on mange, lit, fait… » : を est déjà après 仕事, le travail. Avec てもらう, la personne qui aide prend に.
 > « à, dans, avec » : で suit l'endroit ou le moyen. Avec てもらう, la personne qui aide prend に.
-- 先生に作文を（直して）もらいました。 / 直し / 直す / 直した / Le professeur a corrigé ma rédaction.
-> « Le professeur l'a corrigée pour moi » : もらう suit la forme en て.
-> « verbe sans ます » : Pour recevoir une aide, もらう ne suit pas le verbe sans ます. Il faut 直して.
-> « forme du dictionnaire » : もらう ne suit pas la forme du dictionnaire. Il faut la forme en て : 直して.
-> « a réparé » : On pense au passé, mais il est déjà dans もらいました. Devant lui, il faut 直して.
+- 先生に私の作文を直して（もらいました）。 / くれました / あげました / ありました / Le professeur a corrigé ma rédaction.
+> « J'ai reçu l'aide du professeur » : la personne qui aide prend に, donc il faut もらいました.
+> « quelqu'un m'aide » : avec てくれる, la personne qui aide prend が ou は : 先生が直してくれました. Ici, on a 先生に.
+> « j'aide quelqu'un » : てあげる dit que c'est moi qui corrige. Or c'est ma rédaction, corrigée par le professeur.
+> « résultat laissé exprès » : てある va avec が et ne dit pas qui aide. Ici, je reçois l'aide du professeur.
 - 私は弟に本を読んで（あげました）。弟はすぐ寝ました。 / くれました / ありました / なりました / J'ai lu un livre à mon petit frère. Il s'est vite endormi.
 > C'est moi qui lis pour mon petit frère. Rendre service à un autre se dit てあげる.
 > « quelqu'un m'aide » : てくれる s'emploie quand un autre fait quelque chose pour moi. Ici, c'est moi qui lis : あげました.
@@ -995,11 +995,11 @@ De la plus polie à la plus simple. Plus délicat que てください.
 > « et si je recevais ? » : ましょうか propose sa propre aide. Ici, c'est le professeur qui doit regarder, donc on demande.
 > « voulez-vous que je donne ? » : さしあげる veut dire donner ou rendre service à l'autre. Ici, c'est moi qui demande un service.
 > « n'y a-t-il pas ? », très poli : ございませんか demande si une chose existe. Ici, on demande un service.
-- その辞書を、ちょっと（貸して）くださいませんか。 / 貸し / 貸す / 貸した / Pourriez-vous me prêter ce dictionnaire un instant ?
-> On demande poliment un prêt. くださいませんか suit la forme en て, comme ください.
-> « verbe sans ます » : くださいませんか ne suit pas ici le verbe sans ます. Il faut la forme en て : 貸して.
-> « forme du dictionnaire » : くださいませんか ne suit pas la forme du dictionnaire. Il faut la forme en て : 貸して.
-> « forme en た » : くださいませんか ne suit pas la forme en た. Il faut la forme en て : 貸して.
+- すみません、その辞書を私に貸して（くださいませんか）。 / あげませんか / しまいませんか / おきませんか / Excusez-moi, pourriez-vous me prêter ce dictionnaire ?
+> On demande poliment un prêt pour soi. くださいませんか suit la forme en て, comme ください.
+> « voulez-vous rendre ce service à quelqu'un ? » : あげる aide une autre personne. Avec 私に, « à moi », on demande くださいませんか.
+> « et si vous finissiez ? » : てしまう parle d'une action finie ou d'un regret. Ici, on demande un service.
+> « et si vous le faisiez à l'avance ? » : ておく parle d'une préparation. Ici, on demande un service.
 - すみません、窓を（閉めて）もらえませんか。 / 閉め / 閉める / 閉めた / Excusez-moi, pourriez-vous fermer la fenêtre ?
 > On demande un service. もらえませんか, « pourriez-vous », suit la forme en て.
 > « verbe sans ます » : もらえませんか ne suit pas ici le verbe sans ます. Il faut la forme en て : 閉めて.
@@ -1009,11 +1009,11 @@ De la plus polie à la plus simple. Plus délicat que てください.
 # yasui-nikui | 〜やすい、〜にくい、〜方 | 4 | facile à, difficile à, façon de
 = V-ます (sans ます) + やすい / にくい / 方
 Le résultat se conjugue comme un adjectif en い, ou comme un nom pour 方（かた）.
-- このペンはとても（書き）やすいです。 / 書く / 書いて / 書いた / Ce stylo écrit très bien.
-> « Facile à écrire » : on enlève ます à 書きます et on ajoute やすい.
-> « forme du dictionnaire » : やすい ne suit pas la forme du dictionnaire. On enlève ます à 書きます : 書きやすい.
-> « forme en て » : やすい ne suit pas la forme en て. On enlève ます à 書きます : 書きやすい.
-> « forme en た » : やすい ne suit pas la forme en た. On enlève ます à 書きます : 書きやすい.
+- このペンは軽くて、とても（書きやすい）です。 / 書きにくい / 書きすぎ / 書きたい / Ce stylo est léger, il est très agréable pour écrire.
+> Un stylo léger aide à écrire. « Facile à » se dit やすい, après le verbe sans ます.
+> « difficile à écrire » : にくい est le contraire. Un stylo léger ne gêne pas.
+> « écrire trop » : すぎ parle d'une personne qui écrit trop. Ici, on dit comment est le stylo.
+> « je veux écrire » : たい dit une envie. Ici, on dit comment est le stylo.
 - この説明は難しくて、（分かり）にくいです。 / 分かる / 分かって / 分かった / Cette explication est compliquée, difficile à comprendre.
 > « Difficile à comprendre » : on enlève ます à 分かります et on ajoute にくい.
 > « forme du dictionnaire » : にくい ne suit pas la forme du dictionnaire. On enlève ます à 分かります : 分かりにくい.
@@ -1024,20 +1024,20 @@ Le résultat se conjugue comme un adjectif en い, ou comme un nom pour 方（�
 > « la personne qui lit » : 方（かた） ne suit pas la forme du dictionnaire. On enlève ます à 読みます : 読み方.
 > « mauvais assemblage » : 方（かた） ne suit pas la forme en て. On enlève ます à 読みます : 読み方.
 > « la personne qui a lu » : 方（かた） ne suit pas la forme en た. On enlève ます à 読みます : 読み方.
-- この機械は簡単で、だれでも（使い）やすいです。 / 使う / 使って / 使った / Cette machine est simple, facile à utiliser pour tout le monde.
-> « Facile à utiliser » : on enlève ます à 使います et on ajoute やすい.
-> « forme du dictionnaire » : やすい ne suit pas la forme du dictionnaire. On enlève ます à 使います : 使いやすい.
-> « forme en て » : やすい ne suit pas la forme en て. On enlève ます à 使います : 使いやすい.
-> « forme en た » : やすい ne suit pas la forme en た. On enlève ます à 使います : 使いやすい.
+- このはさみは古くて、よく切れません。とても（使いにくい）です。 / 使いやすい / 使いたい / 使いすぎ / Ces ciseaux sont vieux et coupent mal. Ils sont très difficiles à utiliser.
+> Ils coupent mal, donc on a du mal à s'en servir. « Difficile à » se dit にくい, après le verbe sans ます.
+> « facile à utiliser » : やすい est le contraire. Des ciseaux qui coupent mal ne sont pas pratiques.
+> « je veux les utiliser » : たい dit une envie. Ici, on dit comment sont les ciseaux.
+> « trop les utiliser » : すぎ veut dire « trop ». Ici, on dit comment sont les ciseaux.
 
 # sugiru | 〜すぎる | 4 | trop
 = V-ます (sans ます) / い-adj sans い / な-adj + すぎる
 すぎる se conjugue comme un verbe en る.
-- （食べ）すぎて、おなかが痛いです。 / 食べて / 食べる / 食べた / J'ai trop mangé, j'ai mal au ventre.
-> « Trop manger » : on enlève ます à 食べます et on ajoute すぎる.
-> « forme en て » : すぎる ne suit pas la forme en て. On enlève ます à 食べます : 食べすぎる.
-> « forme du dictionnaire » : すぎる ne suit pas la forme du dictionnaire. On enlève ます à 食べます : 食べすぎる.
-> « forme en た » : すぎる ne suit pas la forme en た. On enlève ます à 食べます : 食べすぎる.
+- ケーキを五つも食べました。（食べすぎて）、おなかが痛いです。 / 食べたくて / 食べやすくて / 食べないで / J'ai mangé cinq gâteaux. J'ai trop mangé et j'ai mal au ventre.
+> Cinq gâteaux, c'est trop : on enlève ます à 食べます et on ajoute すぎる.
+> « je veux manger, et » : たい dit une envie. Le mal de ventre vient de ce que j'ai déjà mangé.
+> « c'est facile à manger, et » : やすい dit « facile à ». Le mal de ventre vient de la quantité : cinq gâteaux.
+> « sans manger » : je viens de manger cinq gâteaux, donc ce n'est pas possible.
 - このかばんは（高）すぎます。買えません。 / 高い / 高く / 高くて / Ce sac est trop cher. Je ne peux pas l'acheter.
 > « Trop cher » : le い de 高い disparaît devant すぎる.
 > « cher, haut » : On ne garde pas い devant すぎる. Il disparaît : 高すぎます.
@@ -1057,50 +1057,50 @@ Le résultat se conjugue comme un adjectif en い, ou comme un nom pour 方（�
 # hajimeru-owaru | 〜始める、〜終わる、〜続ける、〜出す | 4 | commencer à, finir de, continuer à
 = V-ます (sans ます) + 始める / 終わる / 続ける / 出す
 出す marque un début soudain : 泣き出す.
-- 三か月前に、日本語を（習い）始めました。 / 習って / 習う / 習った / J'ai commencé à apprendre le japonais il y a trois mois.
-> « Commencer à apprendre » : on enlève ます à 習います et on ajoute 始める.
-> « forme en て » : 始める ne suit pas la forme en て. On enlève ます à 習います : 習い始める.
-> « forme du dictionnaire » : 始める ne suit pas la forme du dictionnaire. On enlève ます à 習います : 習い始める.
-> « a appris » : On pense au passé, mais il est déjà dans 始めました. Devant lui, on met 習い.
-- その本を（読み）終わったら、貸してください。 / 読んで / 読む / 読んだ / Prête-moi ce livre quand tu l'auras fini.
-> « Finir de lire » : on enlève ます à 読みます et on ajoute 終わる.
-> « forme en て » : 終わる ne suit pas la forme en て. On enlève ます à 読みます : 読み終わる.
-> « forme du dictionnaire » : 終わる ne suit pas la forme du dictionnaire. On enlève ます à 読みます : 読み終わる.
-> « forme en た » : 終わる ne suit pas la forme en た. On enlève ます à 読みます : 読み終わる.
+- 先月、日本語を（習い始めました）。まだ、ひらがなしか読めません。 / 習い終わりました / 習いすぎました / 習いにくいです / J'ai commencé à apprendre le japonais le mois dernier. Je ne sais encore lire que les hiragana.
+> Je ne sais lire que les hiragana : je suis au début. « Commencer à » se dit 始める, après le verbe sans ます.
+> « j'ai fini d'apprendre » : 終わる veut dire « finir de ». Or まだ, « encore », montre que je suis au début.
+> « j'ai trop appris » : すぎる veut dire « trop ». Je ne connais que les hiragana.
+> « c'est difficile à apprendre » : にくい dit « difficile à », et ne va pas avec を. Ici, je raconte mon début, le mois dernier.
+- その本を（読み終わったら）、私に貸してください。 / 読み始めたら / 読み続けたら / 読みにくかったら / Prête-moi ce livre quand tu l'auras fini.
+> On prête un livre quand on n'en a plus besoin. « Finir de lire » se dit 読み終わる.
+> « quand tu auras commencé » : 始める veut dire « commencer à ». Si tu commences, tu en as encore besoin.
+> « si tu continues » : 続ける veut dire « continuer à ». Si tu continues à lire, tu en as encore besoin.
+> « s'il est difficile à lire » : にくい ne va pas avec を. Et on demande le livre une fois la lecture finie.
 - 三時間も（歩き）続けて、足が痛くなりました。 / 歩いて / 歩く / 歩いた / J'ai marché trois heures d'affilée et j'ai eu mal aux pieds.
 > « Continuer à marcher » : on enlève ます à 歩きます et on ajoute 続ける.
 > « forme en て » : 続ける ne suit pas la forme en て. On enlève ます à 歩きます : 歩き続ける.
 > « forme du dictionnaire » : 続ける ne suit pas la forme du dictionnaire. On enlève ます à 歩きます : 歩き続ける.
 > « forme en た » : 続ける ne suit pas la forme en た. On enlève ます à 歩きます : 歩き続ける.
-- 赤ちゃんが急に（泣き）出しました。 / 泣いて / 泣く / 泣いた / Le bébé s'est soudain mis à pleurer.
-> « Se mettre soudain à pleurer » : on enlève ます à 泣きます et on ajoute 出す.
-> « forme en て » : Pour « se mettre à », 出す ne suit pas la forme en て. On enlève ます à 泣きます : 泣き出す.
-> « forme du dictionnaire » : 出す ne suit pas la forme du dictionnaire. On enlève ます à 泣きます : 泣き出す.
-> « a pleuré » : On pense au passé, mais il est déjà dans 出しました. Devant lui, on met 泣き.
+- 赤ちゃんは静かに寝ていましたが、急に（泣き出しました）。 / 泣き終わりました / 泣きすぎました / 泣き続けました / Le bébé dormait calmement, mais il s'est soudain mis à pleurer.
+> 急に, « soudain », annonce un début. « Se mettre soudain à » se dit 出す, après le verbe sans ます.
+> « a fini de pleurer » : 終わる veut dire « finir de ». Il dormait, donc il ne pleurait pas avant.
+> « a trop pleuré » : すぎる veut dire « trop ». 急に, « soudain », annonce un début.
+> « a continué à pleurer » : 続ける veut dire « continuer à ». Il dormait, donc il ne pleurait pas avant.
 
 # aida-ni | 〜間、〜間に | 4 | pendant
 = V-ている / Nom の + 間 / 間に
 間 : pendant toute la durée. 間に : à un moment de cette durée.
-- 赤ちゃんが（寝ている）間に、掃除をしました。 / 寝て / 寝た / 寝よう / J'ai fait le ménage pendant que le bébé dormait.
+- 赤ちゃんが（寝ている）間に、掃除をしました。 / 寝て / 寝る / 寝よう / J'ai fait le ménage pendant que le bébé dormait.
 > Le bébé dort pendant tout ce temps. 間に, « pendant que », suit ている.
 > « forme en て » : La forme en て ne suffit pas devant 間に. Il faut ajouter いる : 寝ている.
-> « a dormi » : 寝た dit que c'est fini. Le bébé dort pendant le ménage, donc il faut 寝ている.
-> « dormons » : Devant 間に, il faut une action en cours : 寝ている.
-- （夏休みの）間、ずっと国に帰っていました。 / 夏休みを / 夏休みに / 夏休みな / Je suis rentré au pays pendant toutes les vacances d'été.
-> « Pendant les vacances d'été » : 夏休み est un nom, et devant 間 un nom prend の.
-> « les vacances d'été, objet » : を suit ce sur quoi on agit. Devant 間, un nom prend の.
-> « pendant les vacances d'été » : に suit un moment, mais pas devant 間. Un nom prend の : 夏休みの間.
-> « forme mal construite » : な est pour les adjectifs en な. 夏休み est un nom, donc il prend の.
+> « dormir, s'endormir » : 寝る dit que le bébé va s'endormir. Il dort déjà pendant le ménage, donc il faut 寝ている.
+> « dormons » : 寝よう est une proposition. Devant 間に, il faut une action en cours : 寝ている.
+- 夏休みの（間）、ずっと国に帰っていました。 / 間に / まま / ように / Je suis rentré au pays pendant toutes les vacances d'été.
+> ずっと, « sans arrêt », montre que cela a duré toutes les vacances. Pour toute la durée, on dit 間, sans に.
+> « à un moment pendant » : 間に parle d'une chose faite une fois pendant ce temps. Avec ずっと, il faut 間.
+> « en restant comme ça » : まま parle d'un état qui ne change pas. Ici, on parle d'une durée.
+> « comme » : ように fait une comparaison. Ici, on parle d'une durée.
 - 出かけている（間に）、どろぼうに入られました。 / ながら / まで / ほど / J'ai été cambriolé pendant que j'étais sorti.
 > Le vol est arrivé une fois, pendant mon absence. 間に dit « à un moment pendant que ».
 > « en même temps » : ながら suit un verbe sans ます, et la même personne ferait les deux. Ici, c'est un voleur qui entre.
 > « jusqu'à » : Le vol est arrivé pendant mon absence, donc il faut 間に.
 > « au point de » : Le vol est arrivé pendant mon absence, donc il faut 間に.
-- 日本にいる（間に）、富士山に登りたいです。 / ながら / まで / ほど / Je veux monter au mont Fuji pendant que je suis au Japon.
-> « Avant de repartir, tant que j'y suis » : 間に dit que je le ferai pendant mon séjour.
+- 日本にいる（間に）、一度富士山に登りたいです。 / ながら / まで / あとで / Je veux monter une fois au mont Fuji pendant que je suis au Japon.
+> 一度, « une fois » : je le ferai à un moment de mon séjour. On dit 間に.
 > « en même temps » : ながら suit un verbe sans ます, et pas いる. Pour « pendant que je suis au Japon », il faut 間に.
-> « jusqu'à » : Je le ferai une fois pendant mon séjour, donc il faut 間に.
-> « au point de » : Je le ferai pendant mon séjour, donc il faut 間に.
+> « jusqu'à » : まで dit qu'une action dure jusqu'à une limite. Je le ferai une seule fois, donc il faut 間に.
+> « après » : あとで suit la forme en た. Et je veux le faire avant de repartir, pas après.
 
 # made-ni | 〜まで、〜までに | 4 | jusqu'à, avant
 = Nom / V-る + まで ／ までに
@@ -1115,11 +1115,11 @@ Le résultat se conjugue comme un adjectif en い, ou comme un nom pour 方（�
 > « avant, au plus tard » : までに donne une limite pour une action faite une fois. Ici, le travail dure, avec ずっと : まで.
 > « seulement » : しか a besoin d'une négation. Ici, on donne la fin du travail : まで.
 > « chacun, à la fois » : ずつ suit une quantité, comme 一つずつ, « un par un ». Ici, on donne la fin du travail : まで.
-- 子どもが帰ってくる（までに）、ケーキを作っておきます。 / ながら / しか / ほど / Je vais préparer le gâteau avant le retour des enfants.
+- 子どもが帰ってくる（までに）、ケーキを作っておきます。 / まで / しか / ほど / Je vais préparer le gâteau avant le retour des enfants.
 > Le gâteau doit être prêt avant leur retour. までに donne cette limite.
-> « en même temps » : ながら suit un verbe sans ます, et pas くる. Le retour des enfants est la limite : までに.
+> « jusqu'à » : まで dit qu'une action dure jusqu'à ce moment. Le gâteau sera fait une fois, avant leur retour : までに.
 > « seulement » : しか a besoin d'une négation. Le retour des enfants est la limite.
-> « au point de » : Le retour des enfants est la limite, donc il faut までに.
+> « au point de » : ほど sert à comparer. Le retour des enfants est la limite, donc il faut までに.
 - 雨がやむ（まで）、ここで待ちましょう。 / までに / ながら / ずつ / Attendons ici jusqu'à ce que la pluie s'arrête.
 > On attend pendant tout ce temps, jusqu'à la fin de la pluie. Une action qui dure prend まで.
 > « avant, au plus tard » : までに donne une limite pour une action faite une fois. Ici, l'attente dure, donc il faut まで.
@@ -1192,11 +1192,11 @@ Désir envers une autre personne. がる décrit ce qu'un autre montre : ほし�
 > « forme mal construite » : On ne garde pas い devant がる. Il disparaît : ほしがっています.
 > « je veux, et » : ほしくて ne va pas devant います. Pour un autre, il faut ほしがって.
 > « forme mal construite » : ほしい finit par い, donc il ne prend pas で. Pour l'envie d'un autre, il faut ほしがって.
-- 体に悪いから、父にたばこを（やめて）ほしいです。 / やめる / やめた / やめ / C'est mauvais pour la santé, je voudrais que mon père arrête de fumer.
-> Je veux que mon père arrête. ほしい suit la forme en て.
-> « forme du dictionnaire » : ほしい ne suit pas la forme du dictionnaire. Il faut la forme en て : やめて.
-> « forme en た » : ほしい ne suit pas la forme en た. Il faut la forme en て : やめて.
-> « verbe sans ます » : ほしい ne suit pas le verbe sans ます. Il faut la forme en て : やめて.
+- 体に悪いから、父にたばこを（やめてほしいです）。 / やめたいです / やめてあげます / やめたがります / C'est mauvais pour la santé, je voudrais que mon père arrête de fumer.
+> Je veux que mon père arrête. Avec 父に, « vouloir qu'un autre fasse » se dit てほしい.
+> « je veux arrêter » : たい parle de ma propre envie. Avec 父に, c'est mon père qui doit arrêter.
+> « j'arrête pour lui rendre service » : てあげる dit que c'est moi qui agis. C'est mon père qui fume.
+> « il veut arrêter » : たがる dit l'envie d'un autre, et irait avec 父は. Ici, c'est moi qui le souhaite.
 
 # nasai | 〜なさい、impératif, 〜な | 4 | ordre, interdiction
 = V-ます (sans ます) + なさい ／ え ou ろ ／ V-る + な

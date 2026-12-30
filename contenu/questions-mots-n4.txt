@@ -47,9 +47,9 @@
 ? 車に（　）を入れてから、高い山へ向かいました。
 + ガソリン
 > « Essence » : on en met dans la voiture avant un long trajet.
-- エスカレーター = « Escalator » : on monte dessus dans un magasin, on ne le met pas dans une voiture. Il faut ガソリン, l'essence.
+- ガラス = « Verre », la matière : les vitres sont en ガラス. Ce que l'on met dans une voiture avant un trajet, c'est ガソリン.
 - アルコール = « Alcool » : une voiture ne roule pas à l'alcool, et on ne boit pas avant de conduire. Il faut ガソリン, l'essence.
-- ステレオ = « Chaîne stéréo » : elle joue de la musique, elle ne fait pas rouler. Avant un long trajet, il faut ガソリン, l'essence.
+- ブレーキ = « Frein » : il sert à s'arrêter, et la voiture en a déjà. Ce que l'on met avant un trajet, c'est ガソリン.
 = J'ai mis de l'essence dans la voiture, puis je suis parti vers la montagne.
 
 # m4-naru | contexte | 4 | 鳴る|なる
@@ -74,18 +74,18 @@
 ? この薬はとても（　）から、子どもは飲みたがりません。
 + 苦い
 > « Amer » : le médicament a mauvais goût, donc les enfants n'en veulent pas.
-- 浅い = « Peu profond » : あさい se dit d'une rivière. Un médicament que les enfants refusent a mauvais goût : にがい.
+- 甘い = « Sucré » : les enfants aiment ce qui est sucré, et ils en voudraient. S'ils refusent, c'est qu'il a mauvais goût : にがい.
+- 軽い = « Léger » : かるい parle du poids, pas du goût. Un médicament que les enfants refusent a mauvais goût : にがい.
 - 細かい = « Petit, fin » : こまかい se dit du sable ou d'un détail. Un médicament que les enfants refusent a mauvais goût : にがい.
-- 眠い = « Qui a sommeil » : ねむい se dit d'une personne. Un médicament que les enfants refusent a mauvais goût : にがい.
 = Ce médicament est très amer, alors les enfants ne veulent pas le prendre.
 
 # m4-waku | contexte | 4 | 沸く|わく
 ? おふろが（　）から、先に入ってください。
 + 沸きました
 > « Est chaud, prêt » : おふろがわく veut dire que l'eau du bain est chaude. On peut donc y entrer.
-- 焼けました = « Est cuit, a brûlé » : やける se dit de la viande ou du pain. L'eau du bain qui chauffe, c'est わく.
-- 晴れました = « Il fait beau » : はれる se dit du ciel. L'eau du bain qui chauffe, c'est わく.
-- 生まれました = « Est né » : 生まれる se dit d'un bébé. L'eau du bain qui chauffe, c'est わく.
+- 冷えました = « A refroidi » : on n'invite pas quelqu'un à entrer dans un bain froid. L'eau est chaude : わきました.
+- 壊れました = « Est cassé » : on ne peut pas prendre un bain qui ne marche plus. L'eau est chaude : わきました.
+- 乾きました = « A séché » : かわく se dit du linge. Un bain a de l'eau, et elle est chaude : わきました.
 = Le bain est chaud, allez-y en premier.
 
 # m4-iken | contexte | 4 | 意見|いけん
@@ -119,9 +119,9 @@
 ? 新しい（　）を買ったので、音楽がとてもいい音で聞けます。
 + ステレオ
 > « Chaîne stéréo » : elle sert à écouter de la musique avec un beau son.
-- カーテン = « Rideau » : il va à la fenêtre. Pour écouter de la musique, il faut ステレオ.
-- エレベーター = « Ascenseur » : il sert à changer d'étage. Pour écouter de la musique, il faut ステレオ.
-- ハンカチ = « Mouchoir » : il sert à s'essuyer. Pour écouter de la musique, il faut ステレオ.
+- カメラ = « Appareil photo » : il sert à prendre des photos. Pour écouter de la musique, il faut ステレオ.
+- エアコン = « Climatiseur » : il rafraîchit la pièce. Pour écouter de la musique, il faut ステレオ.
+- スクリーン = « Écran » : on y regarde des images. Pour écouter de la musique, il faut ステレオ.
 = J'ai acheté une nouvelle chaîne stéréo, alors la musique a un très beau son.
 
 # m4-igaku | contexte | 4 | 医学|いがく
@@ -164,8 +164,8 @@
 ? 来週、新しい先生を迎える（　）があるので、みんなで集まります。
 + 会
 > « Réunion, fête » : tout le monde se rassemble, あつまります, pour accueillir le professeur.
-- 駅 = « Gare » : on n'organise pas une gare la semaine prochaine. Ce qui rassemble tout le monde, c'est 会.
-- 熱 = « Fièvre » : ねつがある veut dire « avoir de la fièvre », et on ne se rassemble pas pour cela ! Il faut 会.
+- 番組 = « Émission » : ばんぐみ se regarde à la télévision. Ce qui rassemble tout le monde pour un accueil, c'est 会.
+- 席 = « Place assise » : せき est la chaise où l'on s'assoit. Pour accueillir un professeur, on fait 会, une réunion.
 - 夢 = « Rêve » : ゆめ ne rassemble pas les gens. Pour accueillir un professeur, on fait 会, une réunion.
 = La semaine prochaine, il y a une réunion pour accueillir le nouveau professeur, tout le monde sera là.
 
@@ -184,7 +184,7 @@
 > « Je n'entends pas » : la voix au téléphone est faible, donc on l'entend mal.
 - 触りません = « Je ne touche pas » : さわる se dit avec la main. Une voix trop faible, on ne l'entend pas : 聞こえません.
 - 光りません = « Ne brille pas » : ひかる se dit d'une lumière. Une voix trop faible, on ne l'entend pas : 聞こえません.
-- 起きません = « Je ne me réveille pas » : おきる se dit le matin. Une voix trop faible, on ne l'entend pas : 聞こえません.
+- 見えません = « Je ne vois pas » : みえる se fait avec les yeux. Une voix trop faible, on ne l'entend pas : 聞こえません.
 = La voix au téléphone est faible, je n'entends pas bien.
 
 # m4-boku | contexte | 4 | 僕|ぼく
@@ -218,9 +218,9 @@
 ? 約束を忘れて、友だちを（　）しまいました。
 + 怒らせて
 > « J'ai mis en colère » : おこる, c'est se fâcher. J'ai oublié le rendez-vous, donc mon ami s'est fâché.
-- 泳がせて = « J'ai fait nager » : およぐ n'a rien à voir avec un rendez-vous oublié. L'ami s'est fâché : おこらせて.
-- 太らせて = « J'ai fait grossir » : ふとる n'a rien à voir avec un rendez-vous oublié. L'ami s'est fâché : おこらせて.
-- 通わせて = « J'ai fait aller régulièrement » : かよう se dit d'une école. Après un rendez-vous oublié, l'ami se fâche : おこらせて.
+- 笑わせて = « J'ai fait rire » : わらう, c'est rire. Un rendez-vous oublié ne fait pas rire, il fâche : おこらせて.
+- 喜ばせて = « J'ai fait plaisir » : よろこぶ, c'est être content. Un rendez-vous oublié ne fait pas plaisir, il fâche : おこらせて.
+- 起こして = « J'ai réveillé » : attention, おこす ressemble à おこる. L'ami ne dormait pas, il s'est fâché : おこらせて.
 = J'ai oublié notre rendez-vous et j'ai mis mon ami en colère.
 
 # m4-tokoya | contexte | 4 | 床屋|とこや
@@ -238,16 +238,16 @@
 > « Moto » : on porte un casque, ヘルメット, pour en conduire une.
 - タクシー = « Taxi » : on y est assis sans casque. Avec ヘルメットをかぶって, il faut オートバイ.
 - エスカレーター = « Escalator » : on y monte sans casque, et il ne va pas au bureau. Avec ヘルメット, il faut オートバイ.
-- アパート = « Appartement » : on y habite, on ne se déplace pas avec. Avec ヘルメット, il faut オートバイ.
+- バス = « Bus » : on y monte sans casque. Avec ヘルメットをかぶって, « avec un casque », il faut オートバイ.
 = Tous les matins, mon grand frère met son casque et va au bureau à moto.
 
 # m4-undou | contexte | 4 | 運動|うんどう
 ? 体のために、毎日三十分（　）をしています。
 + 運動
 > « Exercice » : pour sa santé, からだのために, on fait du sport tous les jours.
-- 戦争 = « Guerre » : elle n'est pas bonne pour la santé ! Pour son corps, on fait うんどう, de l'exercice.
-- 輸出 = « Exportation » : ゆしゅつ, c'est vendre à l'étranger. Pour son corps, on fait うんどう, de l'exercice.
-- 入学 = « Entrée à l'école » : 入学 n'arrive pas trente minutes par jour. Pour son corps, on fait うんどう.
+- 会話 = « Conversation » : かいわ fait travailler une langue. Pour sa santé, からだのために, on fait うんどう, de l'exercice.
+- 相談 = « Demande de conseil » : そうだん, c'est parler d'un problème à quelqu'un. Pour sa santé, on fait うんどう, de l'exercice.
+- 翻訳 = « Traduction » : ほんやく se fait assis, avec un texte. Pour sa santé, on fait うんどう, de l'exercice.
 = Pour ma santé, je fais trente minutes d'exercice tous les jours.
 
 # m4-yamu | contexte | 4 | 止む|やむ
@@ -344,9 +344,9 @@
 ? このパンは焼いたばかりなので、（　）ておいしいです。
 + 柔らかく
 > « Moelleux » : le pain vient de sortir du four, il est encore tendre.
-- 難しく = « Difficile » : むずかしい se dit d'un test ou d'une langue. Du pain tout frais est moelleux : やわらかく.
-- 厳しく = « Sévère » : きびしい se dit d'un professeur ou d'une règle. Du pain tout frais est moelleux : やわらかく.
-- 寂しく = « Triste, seul » : さびしい se dit d'une personne ou d'un endroit. Du pain tout frais est moelleux : やわらかく.
+- 硬く = « Dur » : du pain qui vient de sortir du four n'est pas encore dur. Il est moelleux : やわらかく.
+- 冷たく = « Froid » : du pain qui sort du four est chaud. Il est moelleux : やわらかく.
+- 苦く = « Amer » : にがい se dit d'un café ou d'un médicament. Un bon pain tout frais est moelleux : やわらかく.
 = Ce pain sort du four, il est moelleux et délicieux.
 
 # m4-gozaimasu | contexte | 4 | ございます|ございます
@@ -767,16 +767,16 @@
 ? このネクタイは（　）でできているので、とても軽くて、きれいに光ります。
 + 絹
 > « Soie » : c'est un tissu léger et brillant, parfait pour une cravate.
-- ガラス = « Verre » : une cravate en verre se casserait ! Un tissu léger et brillant, c'est きぬ.
-- 米 = « Riz » : on le mange, on n'en fait pas une cravate. Un tissu léger et brillant, c'est きぬ.
-- 石 = « Pierre » : elle est lourde. Un tissu léger et brillant, c'est きぬ.
+- 紙 = « Papier » : une cravate en papier se déchirerait. Un tissu léger et brillant, c'est きぬ.
+- 木 = « Bois » : il est dur, on n'en fait pas une cravate. Un tissu léger et brillant, c'est きぬ.
+- ガラス = « Verre » : il brille, mais il est lourd et il casse. Un tissu léger et brillant, c'est きぬ.
 = Cette cravate est en soie, elle est très légère et brille joliment.
 
 # m4-chittomo | contexte | 4 | ちっとも|ちっとも
 ? 薬を飲みましたが、（　）よくなりません。
 + ちっとも
 > « Pas du tout » : ちっとも va avec un verbe négatif, ici よくなりません. Le médicament ne fait rien.
-- きっと = « Sûrement » : きっと irait avec よくなります, « ça ira mieux ». Avec が, « mais », et une négation, il faut ちっとも.
+- やっと = « Enfin » : やっと irait avec よくなりました, « je vais enfin mieux ». Avec une négation, il faut ちっとも.
 - もうすぐ = « Bientôt » : もうすぐ irait avec よくなります, « ça ira mieux ». Avec une négation, il faut ちっとも.
 - たいへん = « Très » : たいへん ne va pas avec une négation. Pour « pas du tout mieux », il faut ちっとも.
 = J'ai pris le médicament, mais ça ne va pas mieux du tout.
@@ -832,7 +832,7 @@
 > « Collège » : au Japon, on y entre juste après l'école primaire, 小学校, en avril.
 - 大学 = « Université » : on y entre après le lycée, pas après l'école primaire. Il faut 中学校.
 - 工場 = « Usine » : on y travaille, un enfant n'y entre pas après l'école primaire. Il faut 中学校.
-- 病院 = « Hôpital » : on y va quand on est malade. Après l'école primaire, on entre à 中学校.
+- 高校 = « Lycée » : on y entre après le collège, vers quinze ans. Juste après l'école primaire, on entre à 中学校.
 = Après l'école primaire, il entre au collège en avril.
 
 # m4-gasu | contexte | 4 | ガス|ガス
@@ -917,13 +917,13 @@
 = Ce roman est long, mais l'histoire est si prenante que je l'ai lu en un jour.
 
 # m4-oya | contexte | 4 | 親|おや
-? 子どもは、（　）と一緒でなければこのプールに入れません。
+? 子どもは、（　）と一緒にこのプールに入ってください。お父さんでもお母さんでもいいです。
 + 親
-> « Parent » : un enfant ne peut pas entrer à la piscine sans son père ou sa mère.
-- 糸 = « Fil » : il sert à coudre, il n'accompagne pas un enfant. Il faut おや, un parent.
-- 皆 = « Tous » : みな se dit d'un groupe entier. La règle demande un adulte de la famille : おや.
-- 島 = « Île » : elle n'accompagne pas un enfant à la piscine. Il faut おや, un parent.
-= Les enfants ne peuvent entrer dans cette piscine qu'avec un parent.
+> « Parent » : la suite dit « le père ou la mère, au choix ». Le mot pour les deux est おや.
+- 客 = « Client » : la suite dit « le père ou la mère, au choix ». Le mot pour les deux est おや.
+- 皆 = « Tous » : みな se dit d'un groupe entier. La suite parle du père ou de la mère : おや.
+- 赤ちゃん = « Bébé » : il ne peut pas surveiller un enfant. La suite parle du père ou de la mère : おや.
+= Les enfants doivent entrer dans cette piscine avec un parent. Le père ou la mère, au choix.
 
 # m4-soreni | contexte | 4 | それに|それに
 ? この店は安いです。（　）、料理もおいしいです。
@@ -1118,9 +1118,9 @@
 ? 日本の古い家には、（　）の部屋があります。くつを脱いで入ります。
 + 畳
 > « Tatami » : c'est un sol traditionnel en paille. On enlève ses chaussures pour marcher dessus.
-- 砂 = « Sable » : il n'y en a pas dans une maison. Le sol sans chaussures d'une vieille maison japonaise est en たたみ.
-- 糸 = « Fil » : il sert à coudre. Le sol sans chaussures d'une vieille maison japonaise est en たたみ.
-- 草 = « Herbe » : elle pousse dehors. Le sol sans chaussures d'une vieille maison japonaise est en たたみ.
+- 布団 = « Futon » : on l'étend le soir pour dormir, puis on le range. Le sol où l'on marche sans chaussures est en たたみ.
+- カーテン = « Rideau » : il est à la fenêtre. Le sol où l'on marche sans chaussures est en たたみ.
+- 棚 = « Étagère » : on y pose des objets. Le sol où l'on marche sans chaussures est en たたみ.
 = Les vieilles maisons japonaises ont des pièces à tatamis. On y entre sans chaussures.
 
 # m4-chiri | contexte | 4 | 地理|ちり
@@ -1145,9 +1145,9 @@
 ? 夜、一人で暗い道を歩くのは（　）です。
 + 怖い
 > « Qui fait peur » : marcher seul la nuit dans une rue sombre, cela fait peur.
-- 浅い = « Peu profond » : あさい se dit de l'eau. Une rue sombre la nuit fait peur : こわい.
+- うるさい = « Bruyant » : la nuit, dans une rue vide, il y a peu de bruit. Marcher seul dans le noir fait peur : こわい.
 - 甘い = « Sucré » : あまい se dit d'un goût. Une rue sombre la nuit fait peur : こわい.
-- 柔らかい = « Moelleux » : やわらかい se dit d'un pain. Une rue sombre la nuit fait peur : こわい.
+- 美しい = « Beau » : うつくしい se dit d'un paysage. Marcher seul dans le noir fait peur : こわい.
 = J'ai peur de marcher seul la nuit dans une rue sombre.
 
 # m4-tsutsumu | contexte | 4 | 包む|つつむ
@@ -1291,7 +1291,7 @@
 > « Courage ! » : がんばってください se dit pour encourager quelqu'un, ici avant un match important.
 - 間違って = « Trompez-vous » : on ne souhaite pas cela à quelqu'un avant un match ! On l'encourage : がんばって.
 - 怒って = « Fâchez-vous » : cela ne l'aide pas à gagner. Avant un match, on l'encourage : がんばって.
-- 笑って = « Riez » : ce n'est pas ce que l'on dit avant un match important. On encourage : がんばって.
+- 遅れて = « Soyez en retard » : on ne le souhaite à personne avant un match important. On encourage : がんばって.
 = C'est un match important demain. Bon courage !
 
 # m4-nageru | contexte | 4 | 投げる|なげる
@@ -1379,9 +1379,9 @@
 ? ワインは（　）から作られます。
 + ぶどう
 > « Raisin » : le vin, ワイン, est fait avec du raisin.
-- みそ = « Miso » : c'est une pâte de soja, on en fait de la soupe. Le vin vient du raisin : ぶどう.
-- 肉 = « Viande » : on n'en fait pas du vin ! Il vient du raisin : ぶどう.
-- 卵 = « Œuf » : on n'en fait pas du vin ! Il vient du raisin : ぶどう.
+- 米 = « Riz » : on en fait 日本しゅ, l'alcool japonais. Le vin, ワイン, vient du raisin : ぶどう.
+- 牛乳 = « Lait » : on en fait du fromage ou du beurre. Le vin, ワイン, vient du raisin : ぶどう.
+- 砂糖 = « Sucre » : on en met dans les gâteaux. Le vin, ワイン, vient du raisin : ぶどう.
 = Le vin est fait avec du raisin.
 
 # m4-nakunaru | contexte | 4 | 無くなる|なくなる
@@ -1435,7 +1435,7 @@
 > « Bois » : on marche entre les arbres, 木の間.
 - 港 = « Port » : on y voit des bateaux. L'endroit où il y a beaucoup d'arbres est はやし.
 - 海 = « Mer » : il n'y a pas d'arbres dedans. L'endroit où il y a beaucoup d'arbres est はやし.
-- 棚 = « Étagère » : on ne marche pas dedans. L'endroit où il y a beaucoup d'arbres est はやし.
+- 池 = « Étang » : il y a de l'eau, on n'y marche pas. L'endroit où il y a beaucoup d'arbres est はやし.
 = Derrière la maison, il y a un petit bois où il est agréable de marcher entre les arbres.
 
 # m4-bai | contexte | 4 | 倍|ばい
@@ -1533,7 +1533,7 @@
 + 坂
 > « Côte, pente » : l'école est en hauteur, donc il faut monter pour y aller.
 - 橋 = « Pont » : on le traverse, わたる. Avec 上る, « monter », il faut さか.
-- 枝 = « Branche » : on ne passe pas dessus pour aller à l'école ! Avec 上る, « monter », il faut さか.
+- 池 = « Étang » : on en fait le tour, on ne le monte pas. Avec 上る, « monter », il faut さか.
 - 港 = « Port » : il est au bord de la mer, pas en hauteur. Avec 上る, « monter », il faut さか.
 = L'école est en hauteur, il faut monter une longue côte tous les jours.
 
@@ -1560,8 +1560,8 @@
 + 柔道
 > « Judo » : c'est un sport de combat, où l'on peut être très fort, つよい.
 - ピアノ = « Piano » : on dit じょうず, pas つよい, et un grand corps n'aide pas. Il faut じゅうどう.
-- 文法 = « Grammaire » : un grand corps n'aide pas à la grammaire. Avec からだが大きくて et つよい, il faut じゅうどう.
-- 予習 = « Préparation d'un cours » : un grand corps n'y aide pas. Avec つよい, « fort », il faut じゅうどう.
+- 歌 = « Chant » : on dit うたがじょうず, pas つよい. Avec つよい, « fort », pour un sport de combat, il faut じゅうどう.
+- 絵 = « Dessin » : on dit えがじょうず, pas つよい. Avec つよい, « fort », pour un sport de combat, il faut じゅうどう.
 = Mon grand frère est costaud et très fort au judo.
 
 # m4-kesshite | contexte | 4 | 決して|けっして
@@ -1569,7 +1569,7 @@
 + 決して
 > « Jamais » : けっして va avec un verbe négatif, ici わすれません. C'est une promesse forte.
 - 必ず = « Sans faute » : かならず va avec un verbe positif, comme かならずおぼえます. Avec わすれません, il faut けっして.
-- きっと = « Sûrement » : きっと dit que l'on pense que c'est probable. Pour promettre « jamais », il faut けっして.
+- やっと = « Enfin » : やっと se dit quand on réussit après une longue attente. Pour promettre « jamais », il faut けっして.
 - ぜひ = « Absolument » : ぜひ sert à demander ou à souhaiter. Avec わすれません, il faut けっして.
 = Je n'oublierai jamais cette promesse.
 
@@ -1606,7 +1606,7 @@
 > « Client » : c'est lui qui fait des achats, かいものをする.
 - 泥棒 = « Voleur » : il prend sans payer, et le magasin n'en est pas rempli. Ceux qui achètent sont きゃく.
 - 店員 = « Vendeur » : il vend, il n'achète pas. Ceux qui font leurs achats sont きゃく.
-- 小鳥 = « Petit oiseau » : il ne fait pas d'achats ! Ceux qui en font sont きゃく.
+- 警官 = « Policier » : il surveille la rue. Ceux qui remplissent un magasin pour acheter sont きゃく.
 = Le dimanche, les grands magasins sont pleins de clients.
 
 # m4-mukashi | contexte | 4 | 昔|むかし
@@ -1641,7 +1641,7 @@
 + 事
 > « Chose », dont on parle : お話ししたいこと veut dire « quelque chose à vous dire ».
 - ところ = « Endroit » : on veut dire quelque chose, pas montrer un lieu. Ce que l'on dit est こと.
-- 者 = « Chose », que l'on touche : もの se dit d'un objet, こと de ce que l'on dit ou fait. Ici, on parle : こと.
+- 物 = « Chose », que l'on touche : もの se dit d'un objet, こと de ce que l'on dit ou fait. Ici, on parle : こと.
 - 日 = « Jour » : on demande si on peut parler maintenant, 今. Ce que l'on a à dire est こと.
 = J'ai quelque chose à vous dire, avez-vous un moment ?
 
@@ -1911,7 +1911,7 @@
 + 員
 > « Employé de » : えきいん est une personne qui travaille à la gare.
 - 家 = « Celui dont c'est l'art ou la spécialité » : か va avec おんがくか, « musicien ». Pour un employé de gare, on dit えきいん.
-- 者 = « Chose » : もの suit un verbe, comme たべもの. Pour un employé de gare, on dit えきいん.
+- 物 = « Chose » : もの suit un verbe, comme たべもの. Pour un employé de gare, on dit えきいん.
 - 屋 = « Magasin, marchand » : や va avec ほんや, « librairie ». Pour un employé de gare, on dit えきいん.
 = Mon grand frère travaille à la gare. C'est un employé de gare.
 
@@ -2127,8 +2127,8 @@
 + ステーキ
 > « Steak » : c'est un gros morceau de viande, 大きいにく.
 - ジャム = « Confiture » : elle est faite avec des fruits, pas de la viande. Il faut ステーキ.
-- サンダル = « Sandale » : on la porte, on ne la mange pas ! Il faut ステーキ.
-- スーツ = « Costume » : on le porte, on ne le mange pas ! Il faut ステーキ.
+- ケーキ = « Gâteau » : on le fait avec du sucre et des œufs, pas avec de la viande. Il faut ステーキ.
+- チーズ = « Fromage » : on le fait avec du lait, pas avec de la viande. Il faut ステーキ.
 = J'ai mangé un gros steak au restaurant.
 
 # m4-shokuryouhin | contexte | 4 | 食料品|しょくりょうひん
@@ -2198,9 +2198,9 @@
 ? 音楽が始まると、みんな立って（　）はじめました。
 + 踊り
 > « Danser » : la musique commence, tout le monde se lève et danse.
-- 沸き = « Bouillir » : わく se dit de l'eau. Quand la musique commence, on danse : おどり.
-- 折れ = « Se casser » : おれる se dit d'une branche. Quand la musique commence, on danse : おどり.
-- 建て = « Construire » : たてる se dit d'une maison. Quand la musique commence, on danse : おどり.
+- 眠り = « Dormir » : on ne se lève pas pour dormir. Quand la musique commence, on danse : おどり.
+- 座り = « S'asseoir » : tout le monde vient de se lever, 立って. Quand la musique commence, on danse : おどり.
+- 倒れ = « Tomber » : たおれる se dit d'un arbre ou d'un malade. Quand la musique commence, on danse : おどり.
 = Quand la musique a commencé, tout le monde s'est levé et s'est mis à danser.
 
 # m4-komakai | contexte | 4 | 細かい|こまかい
@@ -2234,9 +2234,9 @@
 ? 今晩は（　）があるので、パーティーには行けません。
 + 用
 > « Chose à faire » : ようがある veut dire « avoir quelque chose à faire ». On ne peut donc pas venir.
-- 夢 = « Rêve » : avoir un rêve n'empêche pas d'aller à une fête. Quand on est pris, on dit ようがある.
+- 暇 = « Temps libre » : si j'avais du temps libre, je pourrais y aller. Quand on est pris, on dit ようがある.
 - 味 = « Goût » : あじ se dit d'un plat. Quand on est pris, on dit ようがある.
-- 線 = « Ligne » : せん se trace. Quand on est pris, on dit ようがある.
+- 機会 = « Occasion » : きかいがある veut dire que l'on peut faire quelque chose. Quand on est pris, on dit ようがある.
 = J'ai quelque chose à faire ce soir, je ne peux pas aller à la fête.
 
 # m4-koumuin | contexte | 4 | 公務員|こうむいん
@@ -2297,9 +2297,9 @@
 ? 弟は、テレビでニュースを読む（　）になりたいそうです。
 + アナウンサー
 > « Présentateur » : c'est lui qui lit les informations à la télévision.
-- エレベーター = « Ascenseur » : on ne peut pas le devenir ! Celui qui lit les informations est アナウンサー.
-- コンピュータ = « Ordinateur » : on ne peut pas le devenir ! Celui qui lit les informations est アナウンサー.
-- オーバー = « Manteau » : on ne peut pas le devenir ! Celui qui lit les informations est アナウンサー.
+- 運転手 = « Chauffeur » : il conduit un taxi ou un bus. Celui qui lit les informations à la télé est アナウンサー.
+- 店員 = « Vendeur » : il travaille dans un magasin. Celui qui lit les informations à la télé est アナウンサー.
+- 医者 = « Médecin » : il soigne les malades. Celui qui lit les informations à la télé est アナウンサー.
 = Mon petit frère voudrait devenir présentateur et lire les informations à la télévision.
 
 # m4-omiyage | paraphrase | 4 | お土産|おみやげ
@@ -2343,7 +2343,7 @@
 + 寂しい
 > « Seul, triste » : tous les amis sont partis dans leur pays.
 - うれしい = « Content » : c'est le contraire. Quand tous ses amis sont partis, on se sent seul : さびしい.
-- 丸い = « Rond » : まるい se dit d'une forme. Quand tous ses amis sont partis, on se sent seul : さびしい.
+- うるさい = « Bruyant » : quand tous les amis sont partis, c'est plutôt trop calme. On se sent seul : さびしい.
 - 正しい = « Juste » : ただしい se dit d'une réponse. Quand tous ses amis sont partis, on se sent seul : さびしい.
 = Tous mes amis sont rentrés dans leur pays, je me sens très seul.
 
@@ -2361,8 +2361,8 @@
 + みそ
 > « Miso » : la soupe au miso est classique au petit déjeuner japonais.
 - ジャム = « Confiture » : on la met sur du pain, on n'en fait pas une soupe. Il faut みそ.
-- 砂 = « Sable » : cela ne se mange pas ! On fait la soupe avec みそ.
-- 絹 = « Soie » : c'est un tissu, cela ne se mange pas ! On fait la soupe avec みそ.
+- 砂糖 = « Sucre » : on en met dans un gâteau ou dans le café. La soupe du petit déjeuner japonais est au みそ.
+- ぶどう = « Raisin » : on en fait du vin. La soupe du petit déjeuner japonais est au みそ.
 = Les Japonais boivent souvent une soupe au miso au petit déjeuner.
 
 # m4-oiwai | contexte | 4 | お祝い|おいわい
@@ -2424,8 +2424,8 @@
 + 小鳥
 > « Petit oiseau » : il chante, ないて, dans un arbre du jardin.
 - 牛 = « Vache » : elle crie aussi, mais elle ne monte pas dans un arbre ! Il faut ことり.
-- 虫歯 = « Carie » : elle est dans une dent, pas dans un arbre. Il faut ことり.
-- 人形 = « Poupée » : elle ne chante pas dans un arbre. Il faut ことり.
+- 魚 = « Poisson » : il vit dans l'eau et ne chante pas dans un arbre. Il faut ことり.
+- 赤ん坊 = « Bébé » : ないて peut aussi vouloir dire « pleurer », mais un bébé ne monte pas dans un arbre. Il faut ことり.
 = Le matin, de petits oiseaux chantent dans l'arbre du jardin.
 
 # m4-geshuku | contexte | 4 | 下宿|げしゅく
@@ -2465,7 +2465,7 @@
 = Il a dit qu'il avait pris le train de deux heures, alors il devrait bientôt arriver.
 
 # m4-houritsu | contexte | 4 | 法律|ほうりつ
-? 日本の（　）では、二十さいまでお酒を飲んではいけません。
+? 日本の（　）では、はたちになるまでお酒を飲んではいけません。
 + 法律
 > « Loi » : c'est elle qui interdit l'alcool avant vingt ans au Japon.
 - 地理 = « Géographie » : c'est une matière, elle n'interdit rien. Ce qui interdit, c'est ほうりつ.
@@ -2532,8 +2532,8 @@
 + 試験
 > « Examen » : il est la semaine prochaine, donc on étudie tous les soirs.
 - 試合 = « Match » : attention, しあい ressemble à しけん. On ne fait pas de match de kanji. Il faut しけん.
-- 食事 = « Repas » : on ne mange pas de kanji ! On étudie pour しけん, un examen.
-- 天気 = « Temps qu'il fait » : les kanji n'ont pas de météo. On étudie pour しけん, un examen.
+- 約束 = « Promesse, rendez-vous » : on n'étudie pas tous les soirs pour un rendez-vous. On étudie pour しけん, un examen.
+- 都合 = « Disponibilité » : つごう dit si un moment convient. On étudie tous les soirs pour しけん, un examen.
 = J'ai un examen de kanji la semaine prochaine, alors j'étudie tous les soirs.
 
 # m4-majime | contexte | 4 | 真面目|まじめ
@@ -2559,8 +2559,8 @@
 + 店員
 > « Vendeur » : dans un magasin, c'est à lui que l'on demande la taille d'un vêtement.
 - 警官 = « Policier » : il ne connaît pas la taille des vêtements. Dans un magasin, on demande au てんいん.
-- 赤ん坊 = « Bébé » : il ne peut pas répondre ! Dans un magasin, on demande au てんいん.
-- アナウンサー = « Présentateur » : il lit les nouvelles à la télé. Dans un magasin, on demande au てんいん.
+- 校長 = « Directeur d'école » : il travaille dans une école. Pour la taille d'un vêtement, on demande au てんいん.
+- 運転手 = « Chauffeur » : il conduit un taxi ou un bus. Pour la taille d'un vêtement, on demande au てんいん.
 = Je ne connaissais pas la taille du vêtement, alors j'ai demandé au vendeur.
 
 # m4-tomaru | contexte | 4 | 泊まる|とまる
@@ -2594,9 +2594,9 @@
 ? レポートを出す前に、間違いがないかどうか（　）ください。
 + チェックして
 > « Vérifiez » : まちがいがないかどうか veut dire « s'il n'y a pas d'erreur ». On relit avant de rendre.
-- 運転して = « Conduisez » : うんてんする se dit d'une voiture. Pour chercher des erreurs, on vérifie : チェックして.
-- 入学して = « Entrez à l'école » : cela n'aide pas à trouver des erreurs. On vérifie : チェックして.
-- 注射して = « Faites une piqûre » : cela n'aide pas à trouver des erreurs. On vérifie : チェックして.
+- 予約して = « Réservez » : よやくする se dit d'une table ou d'un hôtel. Pour chercher des erreurs, on vérifie : チェックして.
+- 準備して = « Préparez » : le rapport est déjà écrit. Pour chercher des erreurs, on vérifie : チェックして.
+- 約束して = « Promettez » : promettre ne fait pas trouver les erreurs. On vérifie : チェックして.
 = Avant de rendre votre rapport, vérifiez qu'il n'y a pas d'erreur.
 
 # m4-kaiwa | contexte | 4 | 会話|かいわ
@@ -2639,17 +2639,17 @@
 ? プレゼントをあげたら、妹はとても（　）くれました。
 + 喜んで
 > « Se réjouir » : la petite sœur a été contente de son cadeau.
-- 踏んで = « Marcher sur » : elle n'a pas marché sur le cadeau ! Elle a été contente : よろこんで.
+- 怒って = « Se fâcher » : un cadeau ne fâche pas. Avec くれました, elle m'a fait le plaisir d'être contente : よろこんで.
 - 転んで = « Tomber » : attention, ころぶ ressemble à よろこぶ. Avec un cadeau, on est content : よろこんで.
-- 運んで = « Transporter » : elle n'a pas porté quelque chose « très ». Avec とても, elle a été contente : よろこんで.
+- 困って = « Être embêté » : こまる se dit devant un problème. Un cadeau rend content : よろこんで.
 = Ma petite sœur a été très contente de mon cadeau.
 
 # m4-kyuukou | contexte | 4 | 急行|きゅうこう
 ? 普通電車は遅いので、（　）に乗ったほうが早く着きます。
 + 急行
 > « Express » : il s'arrête moins souvent, donc on arrive plus vite qu'avec le train ordinaire.
-- 階段 = « Escalier » : on n'arrive pas plus vite à destination avec un escalier. Pour gagner du temps, on prend きゅうこう.
-- 坂 = « Côte » : elle fait plutôt ralentir. Pour gagner du temps, on prend きゅうこう.
+- 自転車 = « Vélo » : il est plus lent qu'un train. Pour gagner du temps, on prend きゅうこう, le train rapide.
+- エレベーター = « Ascenseur » : il change d'étage, pas de ville. Pour gagner du temps, on prend きゅうこう, le train rapide.
 - 乗り物 = « Moyen de transport » : le train ordinaire en est un aussi. Celui qui va plus vite est きゅうこう.
 = Le train omnibus est lent, on arrive plus vite en prenant l'express.
 
@@ -2703,8 +2703,8 @@
 + ごちそう
 > « Festin » : pour un anniversaire, la mère a préparé un bon repas, et tout le monde l'a mangé.
 - おもちゃ = « Jouet » : on joue avec, on ne le mange pas. Avec 食べました, il faut ごちそう.
-- 手袋 = « Gants » : on les porte, on ne les mange pas. Avec 食べました, il faut ごちそう.
-- 下着 = « Sous-vêtements » : on les porte, on ne les mange pas ! Avec 食べました, il faut ごちそう.
+- 飲み物 = « Boisson » : のみもの se boit, 飲む. Avec 食べました, « avons mangé », il faut ごちそう.
+- お土産 = « Souvenir » : おみやげ se rapporte d'un voyage. Ce que l'on cuisine pour une fête, c'est ごちそう.
 = C'est mon anniversaire, alors nous avons tous mangé le festin préparé par ma mère.
 
 # m4-odori | contexte | 4 | 踊り|おどり
@@ -2819,9 +2819,9 @@
 ? 兄は、（　）でメールを書いたり、レポートを作ったりします。
 + パソコン
 > « Ordinateur » : on s'en sert pour écrire des mails et des rapports.
-- スーツケース = « Valise » : on y met ses affaires. Pour écrire un mail, il faut パソコン.
-- エスカレーター = « Escalator » : on monte dessus dans un magasin. Pour écrire un mail, il faut パソコン.
-- カーテン = « Rideau » : il va à la fenêtre. Pour écrire un mail, il faut パソコン.
+- ラジオ = « Radio » : on l'écoute. Pour écrire un mail, il faut パソコン.
+- カメラ = « Appareil photo » : il sert à prendre des photos. Pour écrire un rapport, il faut パソコン.
+- ステレオ = « Chaîne stéréo » : elle joue de la musique. Pour écrire un mail, il faut パソコン.
 = Mon grand frère écrit ses mails et ses rapports sur son ordinateur.
 
 # m4-buchou | contexte | 4 | 部長|ぶちょう
@@ -2830,7 +2830,7 @@
 > « Chef de département » : c'est un supérieur dans une entreprise, 会社. Il demande si la réunion est prête.
 - 校長 = « Directeur d'école » : il est dans une école. Dans une entreprise, 会社, il faut ぶちょう.
 - 歯医者 = « Dentiste » : il soigne les dents. Dans une entreprise, 会社, il faut ぶちょう.
-- 赤ちゃん = « Bébé » : il ne demande pas si la réunion est prête ! Il faut ぶちょう.
+- 店員 = « Vendeur » : il sert les clients dans un magasin. Celui qui surveille ton travail au bureau est ぶちょう.
 = Mon chef de département m'a demandé si la réunion de demain était prête.
 
 # m4-kaji | contexte | 4 | 火事|かじ
@@ -2918,18 +2918,18 @@
 ? 結婚式で、姉は赤い（　）を着ました。日本の古い服です。
 + 着物
 > « Kimono » : c'est le vêtement traditionnel du Japon, 日本の古いふく.
-- 絵本 = « Livre d'images » : on le lit, on ne le porte pas. Avec きました, « a porté », il faut きもの.
+- 帽子 = « Chapeau » : on dit ぼうしをかぶる. Avec きました et ふく, « vêtement », il faut きもの.
 - 指輪 = « Bague » : on la porte au doigt, avec はめる ou つける. Avec きました et ふく, il faut きもの.
-- 畳 = « Tatami » : c'est un sol, on ne le porte pas. Avec きました, il faut きもの.
+- 靴下 = « Chaussettes » : on dit くつしたをはく. Avec きました et ふく, « vêtement », il faut きもの.
 = Au mariage, ma grande sœur portait un kimono rouge. C'est un vêtement traditionnel japonais.
 
 # m4-omocha | contexte | 4 | おもちゃ|おもちゃ
 ? 子どもの誕生日に、電車の（　）を買ってあげました。
 + おもちゃ
 > « Jouet » : 電車のおもちゃ est un petit train pour jouer. C'est un cadeau d'anniversaire.
-- におい = « Odeur » : on ne l'achète pas pour un enfant. Son cadeau est おもちゃ, un jouet.
+- 人形 = « Poupée » : にんぎょう a la forme d'une personne ou d'un animal. Un petit train est おもちゃ, un jouet.
 - 音 = « Bruit » : on ne l'achète pas. Son cadeau est おもちゃ, un jouet.
-- 交通 = « Transports » : on ne les achète pas pour un enfant ! Son cadeau est おもちゃ, un jouet.
+- 予約 = « Réservation » : よやく se fait avec する, on ne l'achète pas en cadeau. Son cadeau est おもちゃ, un jouet.
 = J'ai acheté un petit train à mon enfant pour son anniversaire.
 
 # m4-kureru-2 | contexte | 4 | 暮れる|くれる
@@ -3008,7 +3008,7 @@
 ? 日本人は（　）をよく食べます。朝も昼も夜もご飯だという人もいます。
 + 米
 > « Riz » : ごはん est le riz cuit. Certains en mangent matin, midi et soir.
-- 草 = « Herbe » : on n'en mange pas à chaque repas ! La suite parle de ごはん, donc de こめ.
+- パン = « Pain » : la suite parle de ごはん, le riz cuit, et pas de pain. Il faut こめ.
 - みそ = « Miso » : on en fait une soupe. La suite parle de ごはん, le riz cuit, donc de こめ.
 - ジャム = « Confiture » : la suite parle de ごはん, le riz cuit. Il faut こめ.
 = Les Japonais mangent beaucoup de riz. Certains en prennent matin, midi et soir.
@@ -3035,9 +3035,9 @@
 ? ごみ箱は、部屋の（　）に置いてあります。
 + 隅
 > « Coin » : on met souvent la poubelle dans un coin de la pièce.
-- 首 = « Cou » : une pièce n'a pas de cou ! La poubelle est dans un coin : すみ.
+- 壁 = « Mur » : on accroche au mur, on n'y pose pas une poubelle. Elle est dans un coin : すみ.
 - 線 = « Ligne » : on ne pose pas une poubelle dans une ligne. Elle est dans un coin : すみ.
-- 島 = « Île » : il n'y en a pas dans une pièce. La poubelle est dans un coin : すみ.
+- 底 = « Fond » : そこ se dit d'une boîte ou d'une rivière, pas d'une pièce. La poubelle est dans un coin : すみ.
 = La poubelle est posée dans un coin de la pièce.
 
 # m4-ukagau-2 | contexte | 4 | 伺う|うかがう
@@ -3233,8 +3233,8 @@
 ? 学校の（　）に全部の学生が集まって、校長先生の話を聞きました。
 + 講堂
 > « Auditorium » : c'est la grande salle où toute l'école peut se réunir.
-- 引き出し = « Tiroir » : on n'y met pas tous les élèves ! Ils se réunissent dans こうどう.
-- 押し入れ = « Placard » : on y range les futons. Tous les élèves se réunissent dans こうどう.
+- 廊下 = « Couloir » : on y passe, et il est trop étroit pour toute l'école. Les élèves se réunissent dans こうどう.
+- 受付 = « Accueil » : on y donne son nom en arrivant. Tous les élèves se réunissent dans こうどう.
 - 台所 = « Cuisine » : elle est trop petite. Tous les élèves se réunissent dans こうどう.
 = Tous les élèves se sont réunis dans l'auditorium de l'école pour écouter le directeur.
 
@@ -3422,9 +3422,9 @@
 ? 昔の子どもは、外でいろいろな（　）をしました。今は家でゲームをする子が多いです。
 + 遊び
 > « Jeux » : autrefois, les enfants jouaient dehors. La suite parle aussi de jeux, ゲーム.
-- 会議 = « Réunion » : ce sont les adultes qui en font au travail. Les enfants font des あそび.
-- 貿易 = « Commerce avec l'étranger » : ce n'est pas pour les enfants ! Ils font des あそび.
-- 注射 = « Piqûre » : les enfants n'en font pas dehors ! Ils font des あそび.
+- 授業 = « Cours » : じゅぎょう se fait à l'école, avec un professeur. La suite parle de jeux, ゲーム : あそび.
+- 約束 = « Promesse, rendez-vous » : la suite compare avec ゲーム, les jeux vidéo. Autrefois, on jouait dehors : あそび.
+- 放送 = « Émission, annonce » : ほうそう passe à la radio ou à la télé. La suite parle de jeux, ゲーム : あそび.
 = Autrefois, les enfants jouaient à toutes sortes de jeux dehors. Aujourd'hui, beaucoup jouent aux jeux vidéo à la maison.
 
 # m4-shitaku | paraphrase | 4 | 支度|したく
@@ -3477,8 +3477,8 @@
 + 遠く
 > « Loin » : とおくて donne la raison. Il faut une heure en bus.
 - 近く = « Près » : on n'aurait pas besoin d'une heure de bus. C'est le contraire : とおく.
-- 浅く = « Peu profond » : あさい se dit de l'eau. Avec une heure de bus, l'école est loin : とおく.
-- 眠く = « Qui a sommeil » : ねむい se dit d'une personne. Avec une heure de bus, l'école est loin : とおく.
+- 短く = « Court » : みじかい se dit d'une longueur ou d'une durée. Entre l'école et la maison, il y a une heure de bus : とおく.
+- 広く = « Vaste » : ひろい se dit d'une pièce ou d'un parc. Avec いえから, « depuis la maison », il faut とおく.
 = L'école est loin de chez moi, il faut une heure en bus.
 
 # m4-daitai | contexte | 4 | 大体|だいたい
@@ -3684,8 +3684,8 @@
 + 堅く
 > « Dur » : le pain a trois jours, donc on ne peut plus le manger.
 - 柔らかく = « Mou » : on pourrait le manger. C'est le contraire : かたく.
-- 優しく = « Gentil » ou « facile » : cela ne se dit pas d'un pain. Après trois jours, il est dur : かたく.
-- 浅く = « Peu profond » : あさい se dit de l'eau. Après trois jours, un pain est dur : かたく.
+- 新しく = « Neuf, frais » : un pain de trois jours n'est plus frais. Il est dur : かたく.
+- 熱く = « Très chaud » : un pain sorti du four il y a trois jours est froid. Il est dur : かたく.
 = Ce pain a trois jours, il est trop dur pour être mangé.
 
 # m4-chuushajou | contexte | 4 | 駐車場|ちゅうしゃじょう
@@ -3693,8 +3693,8 @@
 + 駐車場
 > « Parking » : il était plein, donc on n'a pas pu garer la voiture.
 - 屋上 = « Toit » : ce n'est pas là que l'on gare d'habitude. Une voiture se gare au ちゅうしゃじょう.
-- 会議室 = « Salle de réunion » : on n'y gare pas une voiture ! Il faut ちゅうしゃじょう.
-- 押し入れ = « Placard » : on n'y gare pas une voiture ! Il faut ちゅうしゃじょう.
+- 売り場 = « Rayon de magasin » : on y achète des choses, on n'y gare pas une voiture. Il faut ちゅうしゃじょう.
+- 受付 = « Accueil » : on y donne son nom, on n'y gare pas une voiture. Il faut ちゅうしゃじょう.
 = Le parking du magasin était plein, je n'ai pas pu me garer.
 
 # m4-suutsu | contexte | 4 | スーツ|スーツ
@@ -3818,8 +3818,8 @@
 ? このプールは、この町の（　）なら、だれでも安く使えます。
 + 市民
 > « Habitant de la ville » : tous ceux qui vivent ici paient moins cher à la piscine.
-- 海岸 = « Bord de mer » : il ne va pas à la piscine ! だれでも parle de personnes : しみん.
-- 動物 = « Animal » : il ne va pas à la piscine ! だれでも parle de personnes : しみん.
+- 市役所 = « Mairie » : c'est un bâtiment. だれでも parle de personnes, ici ceux qui habitent la ville : しみん.
+- 住所 = « Adresse » : attention, elle commence aussi par « habiter ». Mais だれでも parle de personnes : しみん.
 - 交通 = « Transports » : ils ne vont pas à la piscine. だれでも parle de personnes : しみん.
 = Tous les habitants de cette ville peuvent utiliser cette piscine à bas prix.
 
@@ -3827,9 +3827,9 @@
 ? 地図をかいて、会社の（　）に送ってください。
 + ファックス
 > « Fax » : on y envoie une feuille, ici un plan dessiné à la main.
-- カーテン = « Rideau » : on ne lui envoie rien. Une feuille s'envoie par ファックス.
-- オートバイ = « Moto » : on monte dessus, on ne lui envoie pas un plan. Une feuille s'envoie par ファックス.
-- ガソリン = « Essence » : on la met dans une voiture. Une feuille s'envoie par ファックス.
+- コピー = « Photocopie » : on en fait une, on n'envoie rien « à » une photocopie. Une feuille s'envoie par ファックス.
+- テレビ = « Télévision » : on la regarde, on ne lui envoie pas un plan. Une feuille s'envoie par ファックス.
+- ステレオ = « Chaîne stéréo » : on y écoute de la musique. Une feuille s'envoie par ファックス.
 = Dessinez un plan et envoyez-le au fax de l'entreprise.
 
 # m4-makeru | contexte | 4 | 負ける|まける
@@ -3837,8 +3837,8 @@
 + 負けて
 > « Ai perdu » : おとうとにまける veut dire « perdre contre son petit frère ». Il a pourtant couru très fort, が.
 - 勝って = « Ai gagné » : が, « mais », et しまいました montrent un regret. Il a perdu : まけて.
-- 晴れて = « S'est dégagé » : はれる se dit du ciel. Dans une course, on perd contre quelqu'un : まけて.
-- 沸いて = « A bouilli » : わく se dit de l'eau. Dans une course, on perd contre quelqu'un : まけて.
+- 間に合って = « Suis arrivé à temps » : まにあう se dit d'un train ou d'un cours, pas d'un petit frère. On perd contre lui : まけて.
+- 迎えて = « Suis allé chercher » : むかえる demande おとうとを. Ici, on a おとうとに : on perd contre lui, まけて.
 = J'ai couru de toutes mes forces, mais mon petit frère a fini par me battre.
 
 # m4-yubiwa | contexte | 4 | 指輪|ゆびわ
@@ -3847,7 +3847,7 @@
 > « Bague » : les mariés la portent au doigt, ゆび.
 - 時計 = « Montre » : elle se porte au bras. Au doigt, ゆび, on porte une ゆびわ.
 - 靴下 = « Chaussettes » : elles vont aux pieds. Au doigt, ゆび, on porte une ゆびわ.
-- 鏡 = « Miroir » : on ne le porte pas. Au doigt, ゆび, on porte une ゆびわ.
+- 手袋 = « Gants » : ils couvrent toute la main, て. Au doigt, ゆび, les mariés portent une ゆびわ.
 = Les deux mariés portent la même bague au doigt.
 
 # m4-inaka | contexte | 4 | 田舎|いなか
@@ -3935,9 +3935,9 @@
 ? 会議に遅れた（　）を、課長に話しました。
 + 訳
 > « Raison » : on explique à son chef pourquoi on est arrivé en retard.
-- 夢 = « Rêve » : おくれたゆめ n'a pas de sens ici. À son chef, on donne la raison : わけ.
-- 味 = « Goût » : un retard n'a pas de goût ! À son chef, on donne la raison : わけ.
-- 線 = « Ligne » : un retard n'a pas de ligne. À son chef, on donne la raison : わけ.
+- 約束 = « Promesse, rendez-vous » : on n'a rien promis ici, on est déjà en retard. À son chef, on donne la raison : わけ.
+- 予定 = « Projet, programme » : よてい parle de l'avenir, おくれた du passé. À son chef, on donne la raison : わけ.
+- 意見 = « Avis » : arriver en retard n'est pas une opinion. À son chef, on donne la raison : わけ.
 = J'ai expliqué au chef de section pourquoi j'étais arrivé en retard à la réunion.
 
 # m4-shouchi | contexte | 4 | 承知|しょうち
@@ -3954,7 +3954,7 @@
 + 日記
 > « Journal intime » : on y écrit chaque soir ce qui s'est passé dans la journée.
 - 辞典 = « Dictionnaire » : on y cherche des mots, on n'y écrit pas sa journée. Il faut にっき.
-- 壁 = « Mur » : on n'écrit pas sa journée sur un mur ! Il faut にっき.
+- 教科書 = « Manuel » : on y lit ses leçons, on n'y écrit pas sa journée. Il faut にっき.
 - 小説 = « Roman » : il raconte une histoire inventée. Ce que l'on a vécu s'écrit dans にっき.
 = Chaque soir, j'écris dans mon journal ce qui s'est passé dans la journée.
 
@@ -3963,7 +3963,7 @@
 + 高校
 > « Lycée » : on y entre après le collège, 中学校.
 - 小学校 = « École primaire » : elle vient avant le collège, 中学校. Après, c'est 高校.
-- 会場 = « Salle d'un événement » : on n'y va pas tous les jours, かよう. Après le collège, c'est 高校.
+- 大学 = « Université » : on y entre après le lycée. Juste après le collège, 中学校, c'est 高校.
 - 神社 = « Sanctuaire » : on y prie. Après le collège, 中学校, on va au 高校.
 = J'ai fini le collège, j'irai au lycée à partir du mois prochain.
 
@@ -4000,7 +4000,7 @@
 > « Temple » : à Kyoto, il y en a beaucoup. On y voit une statue de Bouddha, ぶつぞう.
 - 空港 = « Aéroport » : on y prend l'avion. Une statue de Bouddha, ぶつぞう, est dans un てら.
 - 工場 = « Usine » : on y fabrique des choses. Une statue de Bouddha, ぶつぞう, est dans un てら.
-- 湖 = « Lac » : c'est de l'eau. Une statue de Bouddha, ぶつぞう, est dans un てら.
+- 神社 = « Sanctuaire » : on y prie les dieux du Japon. Une statue de Bouddha, ぶつぞう, est dans un てら.
 = À Kyoto, j'ai visité un vieux temple et photographié une grande statue de Bouddha.
 
 # m4-nareru | contexte | 4 | 慣れる|なれる
@@ -4081,7 +4081,7 @@
 > « Ont ri » : l'histoire était drôle, おもしろくて.
 - 叱りました = « Ont grondé » : on ne gronde pas quelqu'un qui est drôle. On rit : わらいました.
 - 眠りました = « Ont dormi » : on ne dort pas « à voix haute ». L'histoire est drôle, donc on rit : わらいました.
-- 光りました = « Ont brillé » : ひかる se dit d'une lumière. L'histoire est drôle, donc on rit : わらいました.
+- 泣きました = « Ont pleuré » : l'histoire n'est pas triste, elle est drôle, おもしろくて. On rit : わらいました.
 = Son histoire était drôle, tout le monde a ri aux éclats.
 
 # m4-hakobu | contexte | 4 | 運ぶ|はこぶ
@@ -4107,8 +4107,8 @@
 + 光
 > « Lumière » : quand on ouvre les rideaux le matin, le soleil entre.
 - 影 = « Ombre » : ouvrir les rideaux fait entrer le contraire, la lumière : ひかり.
-- 味 = « Goût » : il n'entre pas par la fenêtre. Le matin, c'est la lumière qui entre : ひかり.
-- 夢 = « Rêve » : il n'entre pas par la fenêtre. Le matin, c'est la lumière qui entre : ひかり.
+- 雲 = « Nuage » : il reste dans le ciel. Par la fenêtre, le matin, c'est la lumière qui entre : ひかり.
+- 星 = « Étoile » : on les voit la nuit, et elles restent dans le ciel. Le matin, c'est la lumière qui entre : ひかり.
 = Quand j'ouvre les rideaux, la lumière du matin entre dans la pièce.
 
 # m4-omimai | contexte | 4 | お見舞い|おみまい
@@ -4125,8 +4125,8 @@
 + 席
 > « Place » : せきをゆずる veut dire « céder sa place » à quelqu'un, ici à une personne âgée.
 - 切符 = « Billet » : on ne le cède pas à une personne âgée dans le train. Elle a besoin de s'asseoir : せき.
-- 坂 = « Côte » : c'est une route qui monte. Dans le train, on cède sa place : せき.
-- 夢 = « Rêve » : on ne le cède pas. Dans le train, on cède sa place : せき.
+- 荷物 = « Bagage » : on aide à le porter, on ne le cède pas. Dans le train, on cède sa place : せき.
+- 窓 = « Fenêtre » : on la regarde, on ne la cède pas. Dans le train, on cède sa place : せき.
 = Dans le train, j'ai cédé ma place à une personne âgée.
 
 # m4-sama | contexte | 4 | 様|さま
@@ -4179,8 +4179,8 @@
 + 褒められました
 > « J'ai été félicité » : j'ai eu cent points au contrôle, donc ma mère est contente.
 - 叱られました = « J'ai été grondé » : pas avec cent points ! C'est le contraire : ほめられました.
-- 盗まれました = « J'ai été volé » : ma mère ne me vole pas pour cent points. Elle me félicite : ほめられました.
-- 踏まれました = « On m'a marché dessus » : ma mère ne fait pas cela pour cent points. Elle me félicite : ほめられました.
+- 断られました = « On m'a dit non » : je n'ai rien demandé. Avec cent points, ma mère est contente : ほめられました.
+- 起こされました = « On m'a réveillé » : je ne dormais pas. Avec cent points, ma mère est contente : ほめられました.
 = J'ai eu cent points au contrôle et ma mère m'a félicité.
 
 # m4-a | contexte | 4 | あ|あ
@@ -4205,7 +4205,7 @@
 ? このくつは小さくて、私の足に（　）。
 + 合いません
 > « Ne vont pas » : あしにあわない veut dire que la taille ne va pas. Elles sont trop petites.
-- 会話しません = « Ne parlent pas » : des chaussures ne parlent jamais ! Leur taille ne va pas : あいません.
+- 間に合いません = « N'arrivent pas à temps » : attention, まにあう finit comme あう, mais il parle de l'heure. La taille ne va pas : あいません.
 - 集まりません = « Ne se réunissent pas » : あつまる se dit de personnes. La taille ne va pas : あいません.
 - 決まりません = « Ne se décident pas » : きまる se dit d'une date. La taille ne va pas : あいません.
 = Ces chaussures sont petites, elles ne vont pas à mes pieds.
@@ -4278,7 +4278,7 @@
 + 汽車
 > « Train à vapeur » : il faisait une fumée noire, くろいけむり.
 - 自転車 = « Vélo » : il ne fait pas de fumée. Avec くろいけむり, il faut きしゃ.
-- 牛 = « Vache » : elle ne fait pas de fumée ! Avec くろいけむり, il faut きしゃ.
+- 地下鉄 = « Métro » : il roule à l'électricité, sans fumée. Avec くろいけむり, il faut きしゃ.
 - エスカレーター = « Escalator » : il ne fait pas de fumée. Avec くろいけむり, il faut きしゃ.
 = Autrefois, les trains à vapeur roulaient en crachant une fumée noire.
 
@@ -4466,9 +4466,9 @@
 ? お茶や着物など、日本の（　）に興味があります。
 + 文化
 > « Culture » : le thé et le kimono font partie de la culture du Japon.
-- 交通 = « Transports » : le thé n'est pas un train ! Le thé et le kimono, c'est ぶんか.
-- 科学 = « Sciences » : le kimono n'est pas une science. Le thé et le kimono, c'est ぶんか.
-- 天気 = « Temps qu'il fait » : le thé n'a rien à voir avec la météo. Le thé et le kimono, c'est ぶんか.
+- 政治 = « Politique » : elle parle de lois et d'élections. Le thé et le kimono, c'est ぶんか.
+- 科学 = « Sciences » : attention, かがく n'est pas ぶんか. Le thé et le kimono, c'est la culture : ぶんか.
+- 人口 = « Population » : c'est un nombre d'habitants. Le thé et le kimono, c'est ぶんか.
 = Je m'intéresse à la culture japonaise, comme le thé et le kimono.
 
 # m4-harau | contexte | 4 | 払う|はらう
@@ -4511,7 +4511,7 @@
 ? （　）、駅で高校の先生に会いました。とても元気そうでした。
 + この間
 > « L'autre jour » : この間 parle d'un passé proche. Le verbe est au passé, 会いました.
-- 今度 = « La prochaine fois » : こんど parle ici de l'avenir. Avec 会いました, il faut この間.
+- 来月 = « Le mois prochain » : c'est l'avenir. Avec 会いました, on parle du passé : この間.
 - 将来 = « Plus tard dans la vie » : しょうらい parle de l'avenir. Avec 会いました, il faut この間.
 - もうすぐ = « Bientôt » : もうすぐ parle de l'avenir. Avec 会いました, il faut この間.
 = L'autre jour, j'ai croisé mon professeur de lycée à la gare. Il avait l'air très en forme.
@@ -4521,7 +4521,7 @@
 + 格好
 > « Tenue » : うすいかっこう veut dire « des vêtements légers ». Il fait froid, donc on risque un rhume.
 - 味 = « Goût » : うすいあじ se dit d'un plat. Pour sortir dans le froid, on parle des vêtements : かっこう.
-- 壁 = « Mur » : on ne sort pas « avec un mur » ! On parle des vêtements : かっこう.
+- 天気 = « Temps qu'il fait » : on dit さむい天気, pas うすい天気. On parle des vêtements légers : かっこう.
 - 景色 = « Paysage » : on ne sort pas « dans un paysage léger ». On parle des vêtements : かっこう.
 = Si tu sors habillé aussi légèrement par ce froid, tu vas t'enrhumer.
 
@@ -4592,9 +4592,9 @@
 ? 兄は（　）で働いていて、毎日、ニュースを書いています。
 + 新聞社
 > « Journal », l'entreprise : on y écrit des nouvelles, ニュース, tous les jours.
-- 飛行場 = « Aéroport » : on y prend l'avion. Pour écrire des ニュース, on travaille dans un 新聞社.
-- 動物園 = « Zoo » : on y voit des animaux. Pour écrire des ニュース, on travaille dans un 新聞社.
-- 床屋 = « Coiffeur » : on s'y fait couper les cheveux. Pour écrire des ニュース, on travaille dans un 新聞社.
+- 銀行 = « Banque » : on s'y occupe d'argent. Pour écrire des ニュース, on travaille dans un 新聞社.
+- 図書館 = « Bibliothèque » : on y prête des livres. Pour écrire des ニュース, on travaille dans un 新聞社.
+- 郵便局 = « Poste » : on y envoie des lettres. Pour écrire des ニュース, on travaille dans un 新聞社.
 = Mon grand frère travaille dans un journal, il écrit des articles tous les jours.
 
 # m4-ijimeru | contexte | 4 | いじめる|いじめる
@@ -4656,8 +4656,8 @@
 + スーパー
 > « Supermarché » : on y achète de la viande, des légumes et du pain.
 - コンサート = « Concert » : on y écoute de la musique. Pour acheter de la viande, on va au スーパー.
-- ガソリンスタンド = « Station-service » : on y met de l'essence. Pour acheter de la viande, on va au スーパー.
-- スクリーン = « Écran » : on y voit un film. Pour acheter de la viande, on va au スーパー.
+- プール = « Piscine » : on y nage. Pour acheter de la viande et des légumes, on va au スーパー.
+- レストラン = « Restaurant » : on y mange, on n'y fait pas ses courses. Pour acheter de la viande, on va au スーパー.
 = J'ai acheté de la viande, des légumes et du pain au supermarché.
 
 # m4-akusesarii | contexte | 4 | アクセサリー|アクセサリー
@@ -4764,7 +4764,7 @@
 + スーツケース
 > « Valise » : on y met tous ses vêtements pour un voyage.
 - ポケット = « Poche » : elle est trop petite pour tous les vêtements. Il faut une スーツケース.
-- カーテン = « Rideau » : on ne met rien dedans. Pour un voyage, il faut une スーツケース.
+- テーブル = « Table » : on pose des choses dessus, pas dedans, に入れる. Pour un voyage, il faut une スーツケース.
 - エレベーター = « Ascenseur » : on n'y range pas ses vêtements. Pour un voyage, il faut une スーツケース.
 = J'ai mis tous mes vêtements de voyage dans une grande valise.
 
@@ -4773,7 +4773,7 @@
 + ひげ
 > « Barbe » : on la rase, そる, avant d'aller au travail.
 - 指 = « Doigt » : on ne le rase pas ! Sur le visage, かお, on rase ひげ.
-- 力 = « Force » : on ne la rase pas. Sur le visage, かお, on rase ひげ.
+- 耳 = « Oreille » : on ne la rase pas ! Sur le visage, かお, on rase ひげ.
 - 汗 = « Sueur » : on l'essuie, on ne la rase pas. Sur le visage, かお, on rase ひげ.
 = Tous les matins, mon père se rase la barbe avant d'aller au bureau.
 
@@ -4791,7 +4791,7 @@
 + 工場
 > « Usine » : on y fabrique trois cents voitures par jour.
 - 駐車場 = « Parking » : on y gare les voitures, on ne les fabrique pas. Il faut こうじょう.
-- 神社 = « Sanctuaire » : on y prie. Des voitures se fabriquent dans un こうじょう.
+- ガソリンスタンド = « Station-service » : on y met de l'essence dans les voitures. On les fabrique dans un こうじょう.
 - 新聞社 = « Journal », l'entreprise : on y écrit des nouvelles. Des voitures se fabriquent dans un こうじょう.
 = Dans cette usine, on fabrique trois cents voitures par jour.
 
@@ -4801,7 +4801,7 @@
 > « Présentation » : l'ami et les parents se rencontrent pour la première fois, はじめて.
 - 案内 = « Guide » : あんない montre un lieu. Ici, on fait se rencontrer des personnes : しょうかい.
 - 説明 = « Explication » : on n'explique pas un ami. On fait se rencontrer des personnes : しょうかい.
-- 注射 = « Piqûre » : on n'en fait pas à ses parents ! On leur présente un ami : しょうかい.
+- 相談 = « Demander conseil » : on dit 両親にそうだんする, sans 友だちを. On fait se rencontrer des personnes : しょうかい.
 = J'ai présenté un ami à mes parents. Ils se rencontraient pour la première fois.
 
 # m4-keredo | contexte | 4 | けれど|けれど
@@ -4871,7 +4871,7 @@
 ? 仕事では、一日中（　）の前に座って、メールやデータを見ています。
 + コンピュータ
 > « Ordinateur » : on y regarde des mails et des données au travail.
-- カーテン = « Rideau » : on n'y lit pas de mails. Il faut コンピュータ.
+- 黒板 = « Tableau » d'une classe : le professeur écrit dessus. Pour lire des メール, il faut コンピュータ.
 - ピアノ = « Piano » : on en joue, on n'y lit pas de mails. Il faut コンピュータ.
 - 鏡 = « Miroir » : on s'y regarde, on n'y lit pas de mails. Il faut コンピュータ.
 = Au travail, je suis assis toute la journée devant un ordinateur à regarder des mails et des données.
@@ -4934,9 +4934,9 @@
 ? 家に泥棒が入ったので、すぐ（　）に電話しました。
 + 警察
 > « Police » : on l'appelle quand un voleur, どろぼう, est entré chez soi.
-- 歯医者 = « Dentiste » : il soigne les dents. Pour un voleur, どろぼう, on appelle けいさつ.
+- 病院 = « Hôpital » : on l'appelle pour un malade. Ici, il y a un voleur, どろぼう : on appelle けいさつ.
 - 新聞社 = « Journal », l'entreprise : on y écrit des nouvelles. Pour un voleur, どろぼう, on appelle けいさつ.
-- 美術館 = « Musée d'art » : on y voit des tableaux. Pour un voleur, どろぼう, on appelle けいさつ.
+- 市役所 = « Mairie » : on y va pour des papiers. Pour un voleur, どろぼう, on appelle けいさつ.
 = Un voleur est entré chez moi, alors j'ai tout de suite appelé la police.
 
 # m4-torikaeru | contexte | 4 | 取り替える|とりかえる
@@ -5088,7 +5088,7 @@
 + 花見
 > « Voir les cerisiers » : 花見 se fait au printemps, sous les cerisiers en fleurs, さくら.
 - 月見 = « Regarder la lune » : 月見 se fait en automne, le soir. Sous les cerisiers, on fait 花見.
-- 入院 = « Hospitalisation » : on ne la fait pas sous un arbre ! Sous les cerisiers, on fait 花見.
+- 水泳 = « Natation » : elle se fait dans l'eau, pas sous un arbre. Sous les cerisiers, on fait 花見.
 - お見舞い = « Visite à un malade » : elle se fait à l'hôpital. Sous les cerisiers, on fait 花見.
 = Au printemps, allons admirer les fleurs sous les cerisiers.
 
@@ -5151,7 +5151,7 @@
 + 見物
 > « Visite » : on va voir des lieux célèbres, un peu partout, あちこち.
 - 出席 = « Présence » : しゅっせき se dit d'un cours ou d'une réunion. Des lieux célèbres se visitent : けんぶつ.
-- 注射 = « Piqûre » : on n'en fait pas à des lieux ! Ils se visitent : けんぶつ.
+- 招待 = « Invitation » : on invite une personne, pas un lieu. Des lieux célèbres se visitent : けんぶつ.
 - 研究 = « Recherches » : on en fait à l'université. Pour un premier voyage, on visite : けんぶつ.
 = Je suis allé à Tokyo pour la première fois et j'ai visité plein d'endroits célèbres.
 
@@ -5169,7 +5169,7 @@
 + ガソリンスタンド
 > « Station-service » : on y met de l'essence, ガソリン. Il n'y en avait presque plus.
 - スーパー = « Supermarché » : on y achète à manger. Pour de l'essence, il faut un ガソリンスタンド.
-- エスカレーター = « Escalator » : une voiture n'y monte pas ! Pour de l'essence, il faut un ガソリンスタンド.
+- 駐車場 = « Parking » : on y laisse sa voiture, mais on n'y trouve pas d'essence. Il faut un ガソリンスタンド.
 - コンサート = « Concert » : on y écoute de la musique. Pour de l'essence, il faut un ガソリンスタンド.
 = Il n'y avait presque plus d'essence, alors je me suis arrêté à la station-service.
 
@@ -5204,9 +5204,9 @@
 ? 今晩、レストランで一緒に（　）しませんか。
 + 食事
 > « Repas » : しょくじをする veut dire « manger ». On est au restaurant.
-- 入院 = « Hospitalisation » : on n'invite pas quelqu'un à cela ! Au restaurant, on mange : しょくじ.
-- 発音 = « Prononciation » : on la travaille en cours. Au restaurant, on mange : しょくじ.
-- 故障 = « Panne » : こしょう se dit d'une machine. Au restaurant, on mange : しょくじ.
+- 水泳 = « Natation » : on nage à la piscine. Au restaurant, on mange ensemble : しょくじ.
+- 洗濯 = « Lessive » : on lave son linge chez soi. Au restaurant, on mange ensemble : しょくじ.
+- 運転 = « Conduite » : on conduit une voiture. Au restaurant, on mange ensemble : しょくじ.
 = Ça te dit de dîner ensemble au restaurant ce soir ?
 
 # m4-okage | contexte | 4 | お陰|おかげ
@@ -5251,7 +5251,7 @@
 > « Réunion » : les employés y parlent ensemble d'un nouveau travail, はなしあいます.
 - 試合 = « Match » : on y joue contre une autre équipe. Pour parler de travail, il faut かいぎ.
 - お祭り = « Fête » : on s'y amuse. Pour parler de travail, il faut かいぎ.
-- 地震 = « Séisme » : personne ne sait à quelle heure il vient ! Pour parler de travail, il faut かいぎ.
+- 授業 = « Cours » : c'est à l'école, avec des élèves. Ici, des employés, しゃいん, parlent de leur travail : かいぎ.
 = Il y a une réunion aujourd'hui à dix heures : les employés vont discuter d'un nouveau travail.
 
 # m4-mizuumi | contexte | 4 | 湖|みずうみ
@@ -5339,9 +5339,9 @@
 ? 読んだ本は、（　）に戻してください。
 + 棚
 > « Étagère » : on y remet les livres après les avoir lus.
-- 鏡 = « Miroir » : on n'y range pas de livres. Leur place est sur une étagère : たな.
-- 屋上 = « Toit » : on n'y range pas de livres ! Leur place est sur une étagère : たな.
-- 湖 = « Lac » : les livres seraient mouillés ! Leur place est sur une étagère : たな.
+- 入口 = « Entrée » : on passe par là, on n'y range pas de livres. Leur place est sur une étagère : たな.
+- 壁 = « Mur » : on y accroche une photo. Les livres se rangent sur une étagère : たな.
+- 階段 = « Escalier » : on y monte, et des livres y seraient gênants. Leur place est sur une étagère : たな.
 = Remettez les livres sur l'étagère après les avoir lus.
 
 # m4-momen | contexte | 4 | 木綿|もめん
@@ -5349,8 +5349,8 @@
 + 木綿
 > « Coton » : c'est un tissu. Une chemise en coton est fraîche l'été.
 - ガラス = « Verre » : on n'en fait pas une chemise ! Il faut un tissu : もめん.
-- 米 = « Riz » : on n'en fait pas une chemise ! Il faut un tissu : もめん.
-- 砂 = « Sable » : on n'en fait pas une chemise ! Il faut un tissu : もめん.
+- 石 = « Pierre » : on en fait un mur, pas une chemise. Il faut un tissu : もめん.
+- 紙 = « Papier » : on écrit dessus, et il se déchire. Pour une chemise, il faut un tissu : もめん.
 = Cette chemise est en coton, elle reste fraîche même en été.
 
 # m4-yushutsu | contexte | 4 | 輸出|ゆしゅつ
@@ -5393,7 +5393,7 @@
 ? ビールやワインには、（　）が入っています。
 + アルコール
 > « Alcool » : la bière et le vin en contiennent.
-- ガソリン = « Essence » : on la met dans une voiture, on ne la boit pas ! Il faut アルコール.
+- 牛乳 = « Lait » : on en met dans le café, pas dans la bière. La bière et le vin contiennent de l'アルコール.
 - サラダ = « Salade » : il n'y en a pas dans la bière. La bière et le vin contiennent de l'アルコール.
 - ジャム = « Confiture » : il n'y en a pas dans la bière. La bière et le vin contiennent de l'アルコール.
 = La bière et le vin contiennent de l'alcool.
@@ -5402,7 +5402,7 @@
 ? このパソコンに、絵をかくための（　）を入れました。
 + ソフト
 > « Logiciel » : on l'installe sur un ordinateur, ici pour dessiner.
-- カーテン = « Rideau » : il va à la fenêtre. Sur un ordinateur, on installe un ソフト.
+- ニュース = « Informations » : on les lit ou on les regarde, elles ne servent pas à dessiner. Il faut ソフト.
 - テキスト = « Manuel » : on le lit. Sur un ordinateur, on installe un ソフト.
 - テープ = « Cassette » : on y enregistre de la musique. Pour dessiner sur un ordinateur, il faut un ソフト.
 = J'ai installé sur cet ordinateur un logiciel de dessin.
@@ -5411,8 +5411,8 @@
 ? お正月に、家族で近くの（　）へ行って、一年の幸せを祈りました。
 + 神社
 > « Sanctuaire » : au Nouvel An, les Japonais y vont prier, いのりました.
-- 事務所 = « Bureau » : on y travaille. Pour prier, on va au じんじゃ.
-- 工場 = « Usine » : on y fabrique des choses. Pour prier, on va au じんじゃ.
+- 美術館 = « Musée d'art » : on y voit des tableaux. Pour prier, いのる, on va au じんじゃ.
+- 市役所 = « Mairie » : on y va pour des papiers. Pour prier, いのる, on va au じんじゃ.
 - 駐車場 = « Parking » : on y gare sa voiture. Pour prier, on va au じんじゃ.
 = Au Nouvel An, nous sommes allés en famille au sanctuaire du quartier prier pour une année heureuse.
 
@@ -5492,7 +5492,7 @@
 ? 学校を卒業して（　）に出ると、いろいろな人と働きます。
 + 社会
 > « Société » : 社会に出る veut dire « entrer dans la vie active », après l'école.
-- 島 = « Île » : quitter l'école ne veut pas dire partir sur une île. Pour commencer à travailler, on dit 社会に出る.
+- 経済 = « Économie » : けいざいに出る ne se dit pas. Pour commencer à travailler, on dit 社会に出る.
 - 展覧会 = « Exposition » : on y montre des tableaux. Pour commencer à travailler, on dit 社会に出る.
-- 季節 = « Saison » : on n'entre pas dans une saison pour travailler. On dit 社会に出る.
+- 政治 = « Politique » : せいじに出る ne se dit pas. Pour commencer à travailler, on dit 社会に出る.
 = Quand on finit l'école et qu'on entre dans la vie active, on travaille avec toutes sortes de gens.

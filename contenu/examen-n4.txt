@@ -40,8 +40,8 @@ Examen blanc N4 : questions jamais posées à l'entraînement. Même format que 
 ? はさみは、つくえの（　）に入っています。
 + 引き出し
 > « Tiroir » : つくえのひきだし est le tiroir du bureau. Les ciseaux y sont rangés.
-- 屋上 = « Toit » : un bureau n'en a pas ! Les ciseaux sont dans le tiroir : ひきだし.
-- カーテン = « Rideau » : un bureau n'en a pas. Les ciseaux sont dans le tiroir : ひきだし.
+- 押し入れ = « Grand placard » : il est dans le mur d'une chambre, un bureau n'en a pas. Il faut le tiroir : ひきだし.
+- ポケット = « Poche » : elle est sur un vêtement ou un sac. Dans un bureau, il y a un tiroir : ひきだし.
 - 受付 = « Accueil » : on y reçoit les visiteurs. Les ciseaux sont dans le tiroir : ひきだし.
 = Les ciseaux sont dans le tiroir du bureau.
 
@@ -173,9 +173,9 @@ N: 学校で、先生が学生に話しています。
 ? 学生は、明日、何を持って来ますか。
 F: 明日は、みんなで山に登ります。山の上は寒いですから、上着を忘れないでください。飲み物は、学校で用意しますから、いりません。お弁当も、山の上の店で食べますから、持って来なくていいです。それから、天気予報では雨は降らないと言っていますから、傘もいりませんよ。
 + うわぎ
-- 飲み物 = L'école s'en occupe
-- おべんとう = Le repas se prend là-haut, au restaurant
-- かさ = La météo n'annonce pas de pluie
+- 飲み物 = « Des boissons » : l'école s'en occupe, 学校で用意します. いりません veut dire « pas besoin ».
+- おべんとう = « Un repas » : on mange au restaurant, en haut de la montagne, 山の上の店で食べます. Pas besoin d'en apporter un.
+- かさ = « Un parapluie » : la météo n'annonce pas de pluie, donc 傘もいりません, « pas besoin de parapluie non plus ».
 = 上着を忘れないで : il fera froid au sommet.
 
 # e4-t-kaimono | ecoute_tache | 4
@@ -189,9 +189,9 @@ F: パンは、さっき買ってきた。あ、卵も少ないんだった。
 M: じゃあ、卵もだね。
 F: うん。果物は、母がたくさん送ってくれたから、いいよ。
 + 牛乳とたまご
-- 牛乳とパン = Elle a déjà acheté le pain
-- パンとたまご = Elle a déjà acheté le pain
-- たまごとくだもの = Sa mère a envoyé des fruits
+- 牛乳とパン = « Du lait et du pain » : le lait, oui. Mais le pain, elle l'a déjà acheté, さっき買ってきた.
+- パンとたまご = « Du pain et des œufs » : les œufs, oui. Mais elle a déjà acheté le pain, et il manque le lait.
+- たまごとくだもの = « Des œufs et des fruits » : les œufs, oui. Mais sa mère a envoyé beaucoup de fruits. いいよ veut dire ici « pas la peine ».
 = 牛乳をお願い… 卵もだね : du lait et des œufs.
 
 # e4-t-yakusoku | ecoute_tache | 4
@@ -204,9 +204,9 @@ F: あ、すみません。木曜日は、八時からピアノのレッスン�
 M: じゃあ、来週にしましょうか。来週の火曜日は、早く帰れますよ。
 F: 来週の火曜日ですね。はい、大丈夫です。
 + 来週の火曜日
-- 今週の火曜日 = Il finira tard ce jour-là
-- 今週の木曜日 = Elle a sa leçon de piano
-- 来週の木曜日 = Ils choisissent le mardi
+- 今週の火曜日 = « Mardi, cette semaine » : elle est libre, mais lui finira tard ce soir-là, 仕事が遅くなりそう.
+- 今週の木曜日 = « Jeudi, cette semaine » : il n'est libre qu'à sept heures, et elle a sa leçon de piano à huit heures.
+- 来週の木曜日 = « Jeudi, la semaine prochaine » : la semaine est juste, mais ils choisissent le mardi, 来週の火曜日.
 = 来週の火曜日ですね。はい、大丈夫です : mardi prochain.
 
 # e4-t-kaigi | ecoute_tache | 4
@@ -219,9 +219,9 @@ M: 分かりました。
 F: あ、でも、その前に、この紙を十枚コピーしてほしいの。部長が待っているから。
 M: はい、すぐやります。
 + コピーをする
-- エアコンをつける = その前に : la copie passe avant
-- いすをならべる = Elle l'a déjà fait
-- お茶を用意する = Ce sera plus tard
+- エアコンをつける = « Allumer la climatisation » : elle le demande en premier, mais ajoute ensuite その前に, « avant cela ». La copie passe donc avant.
+- いすをならべる = « Ranger les chaises » : il le propose, mais elle l'a déjà fait, もう並べたから大丈夫.
+- お茶を用意する = « Préparer le thé » : c'est pour les clients, avant deux heures. Les copies sont plus urgentes, その前に.
 = その前に… コピーしてほしい : le chef attend les copies.
 
 # e4-t-michi | ecoute_tache | 4
@@ -234,9 +234,9 @@ M: ええと、さっき出たばかりですから、次は三十分後です�
 F: 急いでいないので、待ちます。
 M: そうですか。自転車を借りる人もいますけど、坂が多いですからね。
 + バスで行く
-- 歩いて行く = Il faudrait quarante minutes
-- タクシーで行く = Elle n'est pas pressée
-- 自転車で行く = Il y a beaucoup de côtes
+- 歩いて行く = « À pied » : c'était son idée, mais il faut quarante minutes, 四十分ぐらいかかります.
+- タクシーで行く = « En taxi » : on le lui conseille si elle est pressée. Elle ne l'est pas, 急いでいないので.
+- 自転車で行く = « À vélo » : l'homme en parle, mais il y a beaucoup de côtes, 坂が多い. Elle a déjà choisi d'attendre le bus.
 = 急いでいないので、待ちます : elle attend le bus.
 
 # e4-t-kusuri | ecoute_tache | 4
@@ -248,9 +248,9 @@ F: はい、朝と夜だけです。それから、こちらの赤い薬は、�
 M: 今は、熱はありません。
 F: じゃあ、白い薬だけで大丈夫ですよ。寝る前に飲む人もいますが、ご飯の後、すぐに飲んでくださいね。
 + 朝ご飯とばんご飯の後
-- 朝ご飯とばんご飯の前 = ご飯を食べた後に
-- 朝、昼、ばんのご飯の後 = Pas à midi
-- 夜、ねる前 = Elle dit de le prendre juste après le repas
+- 朝ご飯とばんご飯の前 = « Avant le petit déjeuner et le dîner » : les repas sont justes, mais c'est après, ご飯を食べた後に.
+- 朝、昼、ばんのご飯の後 = « Après les trois repas » : il demande pour midi, et la réponse est 朝と夜だけ, « matin et soir seulement ».
+- 夜、ねる前 = « Le soir, avant de dormir » : d'autres le font, mais elle lui dit de le prendre juste après le repas, ご飯の後、すぐに.
 = 朝と夜、ご飯を食べた後 : le matin et le soir, après manger.
 
 # e4-t-heya | ecoute_tache | 4
@@ -263,9 +263,9 @@ M: じゃあ、荷物を置いたら、海のほうを散歩してこようか�
 F: 今日は風が強いですから、寒いですよ。お庭の花が今とてもきれいですから、そちらはいかがですか。
 M: いいですね。じゃあ、そうします。
 + にわの花を見る
-- 食事をする = Le repas commence à six heures
-- おふろに入る = Le bain ouvre à cinq heures
-- 海へさんぽに行く = Il y a trop de vent, il choisit le jardin
+- 食事をする = « Manger » : le repas est à partir de six heures, et il est quatre heures, まだ四時ですね.
+- おふろに入る = « Prendre un bain » : il le voudrait, mais le bain ouvre à cinq heures, おふろは五時から.
+- 海へさんぽに行く = « Se promener à la mer » : c'était son idée. Mais il y a du vent et il fait froid, donc il choisit le jardin.
 = お庭の花が今とてもきれい… そうします : il va voir le jardin.
 
 # e4-t-denwa | ecoute_tache | 4
@@ -278,9 +278,9 @@ M: よかった。今から取りに行ってもいいですか。
 F: 申し訳ございません。今日は、もうすぐ閉めるんです。明日の十一時から開いています。お送りすることもできますが。
 M: いえ、近くですから、明日行きます。
 + 明日、店へ行く
-- 今から、店へ行く = Le restaurant va fermer
-- 手ぶくろを送ってもらう = Il refuse : いえ、近くですから
-- 新しい手ぶくろを買う = Ses gants ont été retrouvés
+- 今から、店へ行く = « Aller au restaurant maintenant » : il le demande, mais le restaurant va fermer, もうすぐ閉めるんです.
+- 手ぶくろを送ってもらう = « Se faire envoyer ses gants » : on le lui propose, mais il refuse, いえ. Il habite tout près.
+- 新しい手ぶくろを買う = « Acheter des gants neufs » : pas besoin, on a retrouvé les siens, ございますよ.
 = 明日行きます : il passera demain les récupérer.
 
 # e4-p-nihongo | ecoute_points | 4
@@ -293,9 +293,9 @@ F: 漫画は、あまり読みません。実は、姉が日本人と結婚し�
 M: そうですか。それはいいですね。
 F: ええ。来年は、友達と日本を旅行したいです。
 + あねがけっこんした人の家族と話したいから
-- 日本の会社ではたらきたいから = Elle répond non : いいえ
-- 日本のまんがが好きだから = Elle en lit peu
-- 日本を旅行したいから = C'est un projet, pas la raison du début
+- 日本の会社ではたらきたいから = « Pour travailler dans une entreprise japonaise » : il le lui demande, et elle dit いいえ. Elle est professeure dans son pays.
+- 日本のまんがが好きだから = « Parce qu'elle aime les mangas » : elle n'en lit presque pas, あまり読みません.
+- 日本を旅行したいから = « Pour voyager au Japon » : c'est un projet pour l'an prochain, 来年は. La raison du début, c'est la famille de sa sœur.
 = 姉が日本人と結婚した… 家族と話したい : pour parler avec sa belle-famille.
 
 # e4-p-yasumi | ecoute_points | 4
@@ -308,9 +308,9 @@ M: ええ、今日は学校へ行きました。
 F: よかった。引っ越しかと思っていました。
 M: 引っ越しは、来月です。
 + 子どものぐあいが悪かったから
-- かぜをひいたから = Lui allait bien : 僕は元気だった
-- つまの仕事をてつだったから = Sa femme travaillait, lui gardait l'enfant
-- ひっこしをしたから = Le déménagement est le mois prochain
+- かぜをひいたから = « Parce qu'il avait un rhume » : lui allait bien, 僕は元気だった. C'est son enfant qui avait de la fièvre.
+- つまの仕事をてつだったから = « Pour aider sa femme dans son travail » : elle ne pouvait pas s'arrêter de travailler, donc il a gardé l'enfant à la maison.
+- ひっこしをしたから = « Parce qu'il déménageait » : le déménagement est le mois prochain, 引っ越しは、来月です.
 = 子供が熱を出して… 僕が家にいた : il gardait son enfant malade.
 
 # e4-p-resutoran | ecoute_points | 4
@@ -323,9 +323,9 @@ M: 料理もいいですけど、僕は、ここの音楽が好きなんです�
 F: そういえば、きれいな曲ですね。安いから来るのかと思いました。
 M: ははは。安くはないですよ。駅からも遠いですしね。
 + 音楽がいいこと
-- 料理がおいしいこと = C'est bien aussi, mais il préfère la musique
-- ねだんが安いこと = 安くはないですよ
-- 駅から近いこと = Il est loin de la gare
+- 料理がおいしいこと = « La cuisine est bonne » : il est d'accord, 料理もいいですけど. Mais けど annonce ce qu'il préfère : la musique.
+- ねだんが安いこと = « Les prix sont bas » : c'est ce qu'elle croyait, mais 安くはないですよ, « ce n'est pas donné ».
+- 駅から近いこと = « C'est près de la gare » : c'est l'inverse, 駅からも遠い, « c'est loin de la gare aussi ».
 = 僕は、ここの音楽が好き : les vieux disques.
 
 # e4-p-pasokon | ecoute_points | 4
@@ -338,9 +338,9 @@ F: うーん、毎日学校へ持って行くんです。これは、少し重�
 M: 軽いものは、画面が小さくなりますが。
 F: 画面は、小さくてもいいです。そちらを見せてください。
 + 重いから
-- 高いから = Le prix lui va : 大丈夫です
-- 色が好きではないから = Elle la trouve jolie
-- がめんが小さいから = Celui-ci a un grand écran, et un petit lui irait
+- 高いから = « Parce qu'il est cher » : il est un peu cher, mais elle peut payer, 大丈夫です.
+- 色が好きではないから = « Parce que la couleur ne lui plaît pas » : c'est l'inverse, 色もきれいですね, « la couleur aussi est jolie ».
+- がめんが小さいから = « Parce que l'écran est petit » : c'est le modèle léger qui a un petit écran. Et cela lui va, 小さくてもいいです.
 = 毎日学校へ持って行く… 少し重い : trop lourd à transporter.
 
 # e4-p-shukudai | ecoute_points | 4
@@ -353,9 +353,9 @@ M: いいえ、ここにあります。でも、朝、弟が牛乳をこぼし�
 F: まあ、本当ですね。難しかったですか。
 M: いいえ、簡単でした。今日、もう一度書いて、明日持って来ます。
 + 牛乳でよごれて、字が読めないから
-- 家にわすれてきたから = Il l'a sur lui : ここにあります
-- むずかしくて、できなかったから = 簡単でした
-- 弟のしゅくだいをてつだっていたから = Son frère a renversé le lait, c'est tout
+- 家にわすれてきたから = « Parce qu'il l'a oublié chez lui » : on le lui demande, mais il l'a avec lui, ここにあります.
+- むずかしくて、できなかったから = « Parce que c'était trop dur » : c'est l'inverse, 簡単でした, « c'était facile ».
+- 弟のしゅくだいをてつだっていたから = « Parce qu'il aidait son frère à faire ses devoirs » : son petit frère a renversé du lait sur la feuille, 牛乳をこぼして. C'est tout.
 = 弟が牛乳をこぼして、字が読めなくなって : le lait a rendu la copie illisible.
 
 # e4-p-haru | ecoute_points | 4
@@ -368,9 +368,9 @@ F: 海は好きですけど、暑いのはちょっと。私は、山の木の�
 M: 秋ですね。雪の季節はどうですか。
 F: 雪は、見るだけなら好きです。でも、一番じゃないですね。
 + 秋
-- 春 = Son nez la fait souffrir au printemps
-- 夏 = Elle n'aime pas la chaleur
-- 冬 = Elle aime voir la neige, sans plus
+- 春 = « Le printemps » : c'est la saison que l'homme préfère. Elle, elle a mal au nez au printemps, 鼻が痛くて.
+- 夏 = « L'été » : elle aime la mer, mais pas la chaleur, 暑いのはちょっと. ちょっと veut dire ici « je n'aime pas trop ».
+- 冬 = « L'hiver » : elle aime regarder la neige, mais 一番じゃない, « ce n'est pas ma préférée ».
 = 山の木の葉が赤くなるころ : quand les feuilles rougissent, donc l'automne.
 
 # e4-p-jitensha | ecoute_points | 4
@@ -383,103 +383,103 @@ F: それが、今朝、弟が使いたいと言って、駅から大学へ乗�
 M: そうですか。盗まれたのかと思いましたよ。
 F: 夕方には、家に持って帰ってくれるはずです。
 + 弟の大学
-- 駅 = Elle y était jusqu'à ce matin
-- 家 = Elle y sera seulement ce soir
-- バスてい = Elle est rentrée en bus, sans le vélo
+- 駅 = « À la gare » : il y était jusqu'à ce matin. Son petit frère l'a pris pour aller à l'université.
+- 家 = « Chez elle » : il y sera ce soir seulement, 夕方には. La question demande où il est maintenant, 今.
+- バスてい = « À l'arrêt de bus » : elle est rentrée en bus hier, sans le vélo. Il était resté à la gare.
 = 弟が… 駅から大学へ乗って行った : le vélo est à l'université de son frère.
 
 # e4-x-basu | ecoute_expression | 4
 situation: Dans le bus bondé, tu veux descendre.
 N: 込んでいるバスで、降りたいです。何と言いますか。
 + すみません、降ります。
-- すみません、降りてください。 = Tu demanderais aux autres de descendre
-- すみません、降りましたか。 = « Êtes-vous descendu ? »
+- すみません、降りてください。 = 降りてください demande aux autres de descendre. Mais c'est toi qui descends : 降ります.
+- すみません、降りましたか。 = 降りましたか demande à quelqu'un s'il est déjà descendu. Pour passer, tu dis ce que tu vas faire : 降ります.
 = 降ります : phrase courante pour qu'on te laisse passer.
 
 # e4-x-kasa | ecoute_expression | 4
 situation: Il pleut. Tu proposes ton parapluie à une amie.
 N: 雨が降っています。友達は傘を持っていません。何と言いますか。
 + この傘、使って。
-- この傘、借りてもいい？ = Ce serait lui demander son parapluie
-- この傘、返してね。 = « Rends-moi ce parapluie »
+- この傘、借りてもいい？ = 借りてもいい？ sert à demander le parapluie de l'autre. Mais ton amie n'en a pas, et c'est toi qui prêtes le tien.
+- この傘、返してね。 = 返してね demande de rendre une chose déjà prêtée. Il faut d'abord proposer ton parapluie : 使って.
 = 使って : utilise-le. Une façon simple de prêter quelque chose.
 
 # e4-x-omedetou | ecoute_expression | 4
 situation: Ton collègue vient d'avoir un bébé.
 N: 会社の人に、赤ちゃんが生まれました。何と言いますか。
 + おめでとうございます。
-- お大事に。 = Se dit à un malade
-- お世話になりました。 = Se dit pour remercier en partant
+- お大事に。 = お大事に se dit à une personne malade ou blessée. Une naissance est une bonne nouvelle : おめでとうございます.
+- お世話になりました。 = お世話になりました remercie quelqu'un quand on s'en va. Pour une bonne nouvelle, on félicite : おめでとうございます.
 = おめでとうございます : félicitations.
 
 # e4-x-denki | ecoute_expression | 4
 situation: Tu sors d’une pièce où quelqu’un reste. Tu demandes s’il faut éteindre.
 N: 部屋を出ます。電気がついています。中の人に何と言いますか。
 + 電気、消しましょうか。
-- 電気、消えましたか。 = « La lumière s'est éteinte ? »
-- 電気、つけてくれませんか。 = « Pouvez-vous allumer ? », le contraire
+- 電気、消えましたか。 = 消えましたか demande si la lumière s'est éteinte toute seule. Mais tu vois qu'elle est allumée, et tu proposes de l'éteindre.
+- 電気、つけてくれませんか。 = C'est le contraire : つける veut dire « allumer ». La lumière est déjà allumée, il faut 消す.
 = 〜ましょうか : proposer de faire. J'éteins la lumière ?
 
 # e4-x-menyuu | ecoute_expression | 4
 situation: Au restaurant, tu voudrais voir la carte.
 N: レストランで、メニューが見たいです。店の人に何と言いますか。
 + メニューを見せてください。
-- メニューを見てください。 = « Regardez la carte » : c'est toi qui veux la voir
-- メニューを見せましょうか。 = « Voulez-vous que je vous montre la carte ? »
+- メニューを見てください。 = 見る veut dire « regarder » : tu dirais au serveur de regarder la carte. Pour la voir, toi, il faut 見せる, « montrer ».
+- メニューを見せましょうか。 = 見せましょうか propose de montrer la carte. C'est le serveur qui pourrait le dire, pas toi.
 = 見せてください : montrez-moi. 見る, « regarder », et 見せる, « montrer ».
 
 # e4-r-itsu | ecoute_reponse | 4
 F: 日本には、いつまでいらっしゃるんですか。
 + 来月の五日までです。
-- 先月来たばかりです。 = Elle demande jusqu'à quand, pas depuis quand
-- 飛行機で帰ります。 = Elle ne demande pas comment
+- 先月来たばかりです。 = On te demande jusqu'à quand tu restes, いつまで. 先月来た répond à « depuis quand ».
+- 飛行機で帰ります。 = 飛行機で répond à « comment ». Avec いつまで, il faut une date et まで : 五日まで.
 = いつまで : jusqu'à quand. Jusqu'au 5 du mois prochain.
 
 # e4-r-totte | ecoute_reponse | 4
 M: ごめん、そこのしお、取ってくれる？
 + はい、どうぞ。
-- いいえ、取りませんでした。 = Il demande un service, pas ce que tu as fait
-- うん、もう食べたよ。 = Il veut le sel, pas savoir si tu as mangé
+- いいえ、取りませんでした。 = 取ってくれる？ demande un service pour maintenant. Ce n'est pas une question sur ce que tu as fait.
+- うん、もう食べたよ。 = On te demande le sel, しお. On ne te demande pas si tu as mangé.
 = 〜てくれる？ : demander un service. On donne le sel en disant どうぞ.
 
 # e4-r-nareru | ecoute_reponse | 4
 F: 新しい仕事には、もう慣れましたか。
 + はい、だいぶ慣れました。
-- いいえ、仕事は九時からです。 = Elle ne demande pas l'heure
-- はい、もう辞めました。 = « J'ai déjà démissionné » ne va pas avec はい
+- いいえ、仕事は九時からです。 = On te demande si tu t'es habitué, 慣れましたか. 九時から répond à « à quelle heure ».
+- はい、もう辞めました。 = 辞めました veut dire « j'ai quitté ce travail ». Après はい, on attend que tu sois habitué, pas parti.
 = 慣れる : s'habituer. Oui, je commence à bien m'y faire.
 
 # e4-r-issho | ecoute_reponse | 4
 M: 一緒に写真を撮りませんか。
 + いいですね。撮りましょう。
-- はい、撮りませんでした。 = 〜ませんか invite, il ne parle pas du passé
-- 写真は、机の上にありますよ。 = Il ne cherche pas une photo
+- はい、撮りませんでした。 = 〜ませんか sert ici à inviter. Ce n'est pas une question sur le passé, donc 撮りませんでした ne va pas.
+- 写真は、机の上にありますよ。 = On ne cherche pas une photo déjà faite. On t'invite à en prendre une ensemble, 一緒に.
 = 〜ませんか : inviter. Bonne idée, faisons une photo.
 
 # e4-r-osoi | ecoute_reponse | 4
 F: 森さん、まだ来ないね。
 + 電話してみようか。
-- うん、もう来たね。 = Le contraire de ce qu'elle dit
-- じゃあ、来なくてもいいよ。 = Se dirait à Mori, pas à elle
+- うん、もう来たね。 = C'est l'inverse : elle vient de dire que Mori n'est pas encore là, まだ来ない.
+- じゃあ、来なくてもいいよ。 = 来なくてもいい veut dire « tu n'as pas besoin de venir ». On le dirait à Mori, pas à la personne qui attend avec toi.
 = まだ来ない : pas encore arrivé. On essaie de l'appeler ?
 
 # e4-r-shitsurei | ecoute_reponse | 4
 M: どうぞ、こちらにおかけください。
 + ありがとうございます。失礼します。
-- はい、電話をかけます。 = Un autre かける : ici, « s'asseoir »
-- いいえ、かけていません。 = Il invite à s'asseoir, il ne pose pas de question
+- はい、電話をかけます。 = Attention, かける a plusieurs sens : 電話をかける est « téléphoner ». Ici, おかけください veut dire « asseyez-vous ».
+- いいえ、かけていません。 = On ne te pose pas de question : on t'invite à t'asseoir. On remercie, puis on dit 失礼します.
 = おかけください : asseyez-vous, je vous prie.
 
 # e4-r-dare | ecoute_reponse | 4
 F: このケーキ、だれが作ったんですか。
 + 母が作ってくれました。
-- 卵と牛乳で作りました。 = Répond à « avec quoi »
-- 昨日の夜、作りました。 = Répond à « quand »
+- 卵と牛乳で作りました。 = 卵と牛乳で répond à « avec quoi ». La question est だれが, « qui ».
+- 昨日の夜、作りました。 = 昨日の夜 répond à « quand ». La question est だれが, « qui ».
 = だれが : qui. C'est ma mère qui l'a fait.
 
 # e4-r-kinshi | ecoute_reponse | 4
 M: あ、ここで写真を撮ってはいけませんよ。
 + すみません、知りませんでした。
-- はい、撮ってください。 = Il interdit de photographier
-- じゃあ、ここで撮りましょう。 = C'est justement interdit ici
+- はい、撮ってください。 = C'est l'inverse : 撮ってはいけません interdit de prendre des photos. On ne peut pas répondre « allez-y ».
+- じゃあ、ここで撮りましょう。 = 撮りましょう propose de prendre la photo ici, juste après l'interdiction. Il faut s'excuser.
 = 〜てはいけません : interdiction. On s'excuse.

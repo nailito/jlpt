@@ -246,272 +246,272 @@ Le nom et le niveau donnent le fichier audio (d5-eki) : ne pas les changer. Apr�
 
 # furisou | 4
 雨が / 降りそうだから / 傘を / 持っていったほうが / いいですよ
-- 降ったから = parce qu'il a plu
-- 置いていったほうが = mieux vaut laisser
+- 降ったから = « parce qu'il a plu » : la pluie n'est pas encore tombée. On entend 降りそう, « on dirait qu'il va pleuvoir ».
+- 置いていったほうが = « mieux vaut le laisser » : ce serait l'inverse du conseil. On entend 持っていった, « l'emporter ».
 = On dirait qu'il va pleuvoir, tu ferais mieux de prendre un parapluie.
 
 # kaigi | 4
 会議は / 十時から / 始まる / はずです
-- 始める = commencer quelque chose. Ici, la réunion commence d'elle-même
-- つもりです = avoir l'intention de
+- 始める = « commencer quelque chose » : 始める demande を. Ici, la réunion commence d'elle-même : 会議は始まる.
+- つもりです = « avoir l'intention de » : つもり se dit d'une personne. Une réunion n'a pas d'intention : はずです.
 = La réunion devrait commencer à dix heures.
 
 # samuku | 4
 窓が / 開いていたので / 部屋が / 寒くなっていました
-- 窓を = avec を, quelqu'un ouvre la fenêtre
-- 開けていたので = de 開ける, ouvrir quelque chose
+- 窓を = « la fenêtre », avec を : il faudrait 開ける, « ouvrir quelque chose ». Avec 開いていた, on dit 窓が.
+- 開けていたので = « on avait ouvert », de 開ける : il faudrait 窓を. Ici, on dit seulement que la fenêtre était ouverte.
 = La fenêtre était ouverte, alors la chambre s'était refroidie.
 
 # senpai | 4
 先輩に / 仕事を / 手伝って / もらいました
-- 先輩が = la personne qui aide, avec くれました
-- くれました = quelqu'un l'a fait pour moi
+- 先輩が = « le collègue », avec が : il irait avec くれました. Avec もらいました, celui qui aide prend に.
+- くれました = « il l'a fait pour moi » : il faudrait 先輩が. On entend 先輩に, donc もらいました.
 = Un collègue plus ancien m'a aidé dans mon travail.
 
 # goukaku | 4
 試験に / 合格できるように / 毎日 / 勉強しています
-- 合格したから = parce que j'ai réussi
-- 毎朝 = tous les matins
+- 合格したから = « parce que j'ai réussi » : l'examen n'est pas encore passé. On étudie pour réussir : できるように.
+- 毎朝 = « tous les matins » : attention à la fin du mot. On entend まいにち, « tous les jours », pas まいあさ.
 = J'étudie tous les jours pour réussir l'examen.
 
 # netsu | 4
 この / 薬を / 飲めば / すぐに / 熱が / 下がります
-- 飲んでも = même si on le prend
-- 上がります = monte
+- 飲んでも = « même si on le prend » : la fièvre baisserait sans lien avec le médicament. On entend 飲めば, « si on le prend ».
+- 上がります = « monte » : c'est le contraire. Un médicament fait baisser la fièvre : 下がります.
 = Si tu prends ce médicament, ta fièvre baissera tout de suite.
 
 # okaeri | 4
 先生は / もう / お帰りに / なりました
-- お休みに = se reposer, ou dormir, en langage respectueux
-- なります = au présent
+- お休みに = « se reposer, dormir », avec respect : on entend お帰り, « rentrer », pas お休み.
+- なります = « devient », au présent : もう, « déjà », annonce une action finie : なりました.
 = Le professeur est déjà rentré chez lui.
 
 # denwa | 4
 ご飯を / 食べている / ときに / 電話が / かかってきました
-- 食べた = une fois le repas fini
-- 電話を = avec を, on appelle quelqu'un
+- 食べた = « j'ai mangé » : le repas serait fini. On entend 食べている, « être en train de manger ».
+- 電話を = « le téléphone », avec を : on dit 電話をかける, quand on appelle. Quand il sonne, on dit 電話がかかってくる.
 = Le téléphone a sonné pendant que je mangeais.
 
 # okurete | 4
 約束の / 時間に / 遅れて / しまって / すみません
-- 送って = de 送る, envoyer
-- 約束を = avec を : « un rendez-vous » que l'on prend
+- 送って = « envoyer », de 送る : attention, おくって ressemble à おくれて, « être en retard ».
+- 約束を = « un rendez-vous », avec を : il faudrait un verbe comme 忘れる. Ici, on parle de l'heure du rendez-vous : 約束の時間.
 = Excusez-moi d'être arrivé après l'heure du rendez-vous.
 
 # yomenai | 4
 日本に / 来たばかりの / ころは / 漢字が / 読めませんでした
-- 読みませんでした = je ne lisais pas
-- 来る前の = d'avant ma venue
+- 読みませんでした = « je ne lisais pas » : la phrase dit que l'on ne savait pas lire. C'est la forme « pouvoir » : 読めません.
+- 来る前の = « d'avant ma venue » : c'est l'inverse. On entend 来たばかりの, « quand je venais d'arriver ».
 = Quand je venais d'arriver au Japon, je ne savais pas lire les kanji.
 
 # yasai | 4
 子どもの / とき、 / 母に / 野菜を / 食べさせられました
-- 食べさせました = j'ai fait manger
-- 母は = ma mère, qui fait l'action
+- 食べさせました = « j'ai fait manger » : c'est la mère qui oblige, et l'enfant qui subit : 食べさせられました.
+- 母は = « ma mère », qui fait l'action : il faudrait 食べさせました. Avec la forme subie, la mère prend に.
 = Quand j'étais enfant, ma mère me forçait à manger des légumes.
 
 # hokkaidou | 4
 夏休みに / 北海道へ / 旅行する / つもりです
-- 冬休みに = pendant les vacances d'hiver
-- ところです = être sur le point de
+- 冬休みに = « pendant les vacances d'hiver » : on entend なつ, « été », pas ふゆ.
+- ところです = « être sur le point de » : on partirait à l'instant. Pour une intention, on dit つもりです.
 = J'ai l'intention d'aller à Hokkaido pendant les vacances d'été.
 
 # shimeta | 4
 出かける / 前に / 窓を / 閉めたかどうか / 見て / ください
-- 開けたかどうか = si tu l'as ouverte
-- 後に = après
+- 開けたかどうか = « si tu l'as ouverte » : c'est le contraire. Avant de sortir, on vérifie que la fenêtre est fermée : 閉めた.
+- 後に = « après » : 後に suit la forme en た. Après 出かける, on dit 前に, « avant de ».
 = Avant de sortir, regarde si tu as fermé la fenêtre.
 
 # koe | 4
 もう少し / 大きい / 声で / 話して / いただけませんか
-- 小さい = petit
-- 声を = avec を, la voix serait ce que l'on dit
+- 小さい = « petite » : c'est le contraire. On entend 大きい, pour demander de parler plus fort.
+- 声を = « la voix », avec を : la voix serait ce que l'on dit. Pour la façon de parler, on met で : 大きい声で.
 = Pourriez-vous parler un peu plus fort ?
 
 # hana | 4
 花に / 水を / やるのを / 忘れないで / ください
-- 忘れて = oubliez
-- 花が = avec が, la fleur ferait l'action
+- 忘れて = « oublie » : ce serait le contraire. On entend 忘れないで, « n'oublie pas ».
+- 花が = « la fleur », avec が : c'est la fleur qui donnerait l'eau ! Elle la reçoit, donc 花に.
 = N'oublie pas d'arroser les fleurs.
 
 # unten | 4
 やっと / 車の / 運転が / できるように / なりました
-- しました = avec ように : faire en sorte que
-- もっと = plus, davantage
+- しました = « j'ai fait en sorte de » : ようにする est un effort que l'on choisit. Savoir conduire vient peu à peu : ようになりました.
+- もっと = « davantage » : attention, もっと ressemble à やっと, « enfin ».
 = J'arrive enfin à conduire une voiture.
 
 # saifu | 4
 電車の / 中で / 財布を / とられました
-- とりました = j'ai pris
-- 外で = dehors
+- とりました = « j'ai pris » : ce serait toi le voleur ! Le portefeuille a été volé : とられました.
+- 外で = « dehors » : on entend 中で, « dans » le train.
 = On m'a volé mon portefeuille dans le train.
 
 # kaze | 4
 風邪を / ひいた / ようなので / 早く / 帰っても / いいですか
-- 帰っては = avec いけません : interdit de rentrer
-- ひきそうな = sur le point d'attraper
+- 帰っては = « rentrer », avec は : cela irait avec いけません, « il est interdit de ». Pour demander la permission, on dit 帰っても.
+- ひきそうな = « sur le point d'attraper » : ひきそう dit que le rhume va venir. On entend ひいたよう, « on dirait que je l'ai attrapé ».
 = Je crois que j'ai attrapé un rhume. Est-ce que je peux rentrer plus tôt ?
 
 # omosou | 4
 荷物が / 重そうですから / 一つ / お持ちしましょうか
-- 重いですから = parce que c'est lourd
-- 二つ = deux
+- 重いですから = « parce que c'est lourd » : 重い est un fait. On n'a pas porté le sac, on le devine en le voyant : 重そう.
+- 二つ = « deux » : on entend ひとつ, « un ».
 = Vos bagages ont l'air lourds, voulez-vous que j'en porte un ?
 
 # chuugokugo | 4
 兄は / 英語だけでなく / 中国語も / 話せます
-- 話します = parle
-- 英語だけ = seulement l'anglais
+- 話します = « parle » : on entend 話せます, « sait parler ».
+- 英語だけ = « seulement l'anglais » : il ne parlerait pas chinois. On entend だけでなく, « pas seulement ».
 = Mon grand frère sait parler non seulement l'anglais, mais aussi le chinois.
 
 # kikoeru | 4
 公園で / 遊んでいる / 子どもたちの / 声が / 聞こえます
-- 聞きます = j'écoute
-- 遊んだ = qui ont joué
+- 聞きます = « j'écoute » : 聞く demande を, 声を聞きます. Avec 声が, le son arrive tout seul : 聞こえます.
+- 遊んだ = « qui ont joué » : ils auraient fini. On entend 遊んでいる, « qui sont en train de jouer ».
 = On entend la voix des enfants qui jouent dans le parc.
 
 # tabako | 4
 ここで / たばこを / 吸っては / いけません
-- 吸っても = même si on fume. Avec かまいません : on peut
-- かまいません = ça ne me dérange pas
+- 吸っても = « même si on fume » : cela irait avec かまいません, pour permettre. Pour interdire, on dit 吸ってはいけません.
+- かまいません = « cela ne me dérange pas » : ce serait permettre. On entend いけません, « il est interdit ».
 = Il est interdit de fumer ici.
 
 # kaimono | 4
 母に / 頼まれた / 買い物を / 忘れて / 帰ってきました
-- 頼んだ = que j'ai demandé
-- 帰っていきました = est reparti, en s'éloignant
+- 頼んだ = « que j'ai demandé » : c'est la mère qui demande. Avec 母に, on dit 頼まれた, « qu'on m'a demandé ».
+- 帰っていきました = « est reparti », en s'éloignant : on rentre à la maison, vers soi, donc 帰ってきました.
 = J'ai oublié les courses que ma mère m'avait demandées et je suis rentré.
 
 # jisho | 4
 辞書を / 使わないで / この / 文を / 読んで / みてください
-- 使って = en utilisant
-- 呼んで = de 呼ぶ, appeler
+- 使って = « en utilisant » : c'est le contraire. On entend 使わないで, « sans utiliser ».
+- 呼んで = « en appelant », de 呼ぶ : attention, よんで se dit aussi de 読む, « lire ». Une phrase, on la lit.
 = Essayez de lire cette phrase sans dictionnaire.
 
 # kaesu | 4
 図書館で / 借りた / 本を / 来週までに / 返さなければ / なりません
-- 貸した = que j'ai prêté
-- 来週まで = jusqu'à la semaine prochaine, sans date limite
+- 貸した = « que j'ai prêté » : c'est la bibliothèque qui prête. Moi, j'emprunte : 借りた.
+- 来週まで = « jusqu'à la semaine prochaine » : まで dit que cela dure. Rendre un livre se fait une fois, avant une limite : までに.
 = Je dois rendre avant la semaine prochaine les livres empruntés à la bibliothèque.
 
 # atsuku | 4
 私の / 国の / 夏は / 日本ほど / 暑くないです
-- 日本より = plus que le Japon
-- 暑いです = il fait chaud
+- 日本より = « plus que le Japon » : より irait avec 暑いです. Avec une négation, on dit ほど : 日本ほど暑くない.
+- 暑いです = « il fait chaud » : ほど demande une négation : 暑くないです.
 = L'été de mon pays n'est pas aussi chaud qu'au Japon.
 
 # shinaiyouni | 4
 電車の / 中では / 電話を / しないように / しましょう
-- するように = de façon à le faire
-- なりましょう = de なる, devenir
+- するように = « pour le faire » : c'est le contraire. On entend しないように, « pour ne pas le faire ».
+- なりましょう = « devenons », de なる : ici, on fait un effort ensemble : ようにしましょう.
 = Évitons de téléphoner dans le train.
 
 # michi | 4
 道が / すいていたので / 三十分しか / かかりませんでした
-- 込んでいたので = comme il y avait du monde
-- 三十分も = trente minutes, et c'est long
+- 込んでいたので = « comme il y avait du monde » : c'est le contraire. Trente minutes seulement, donc la route était vide : すいていた.
+- 三十分も = « trente minutes, et c'est long » : も va avec かかりました. Avec une négation, on dit しか, « seulement ».
 = La route était dégagée, alors il n'a fallu que trente minutes.
 
 # tokei | 4
 友だちが / 誕生日に / 時計を / くれました
-- 友だちに = avec もらいました
-- もらいました = j'ai reçu
+- 友だちに = « à un ami » : 友だちに va avec もらいました. Avec くれました, celui qui offre prend が.
+- もらいました = « j'ai reçu » : il faudrait 友だちに. On entend 友だちが, donc くれました.
 = Un ami m'a offert une montre pour mon anniversaire.
 
 # kikinagara | 4
 音楽を / 聞きながら / 勉強するのが / 好きです
-- 聞いてから = après avoir écouté
-- 聞かないで = sans écouter
+- 聞いてから = « après avoir écouté » : ce serait l'un, puis l'autre. On entend ながら, « en même temps ».
+- 聞かないで = « sans écouter » : c'est le contraire. On entend ながら, « en écoutant ».
 = J'aime étudier en écoutant de la musique.
 
 # kekkon | 4
 姉は / 来年の / 春に / 結婚することに / なりました
-- 秋に = en automne
-- しました = avec ことに : elle a décidé
+- 秋に = « en automne » : on entend はる, « le printemps », pas あき.
+- しました = « elle a décidé » : ことにしました dit que l'on choisit soi-même. On entend ことになりました, « c'est prévu ».
 = Il est prévu que ma grande sœur se marie au printemps prochain.
 
 # pasokon | 4
 パソコンが / 壊れて / しまったので / 直して / もらいました
-- 壊して = de 壊す, casser quelque chose
-- あげました = je l'ai fait pour quelqu'un
+- 壊して = « casser quelque chose », de 壊す : il faudrait パソコンを. Avec パソコンが, on dit 壊れて.
+- あげました = « je l'ai fait pour quelqu'un » : c'est l'inverse. Quelqu'un a réparé pour moi : 直してもらいました.
 = Mon ordinateur est tombé en panne, alors je l'ai fait réparer.
 
 # nomisugi | 4
 お酒を / 飲みすぎて / 気分が / 悪くなりました
-- よくなりました = s'est amélioré
-- 飲みはじめて = en commençant à boire
+- よくなりました = « s'est amélioré » : c'est le contraire. Trop boire rend malade : 悪くなりました.
+- 飲みはじめて = « en commençant à boire » : on entend 飲みすぎて, « en buvant trop ».
 = J'ai trop bu et je me suis senti mal.
 
 # kabe | 4
 壁に / 家族の / 写真が / はってあります
-- 写真を = avec を et はっています
-- はっています = quelqu'un est en train de coller
+- 写真を = « une photo », avec を : il faudrait はっています. Avec はってあります, on dit 写真が.
+- はっています = « quelqu'un est en train de coller » : la photo est déjà au mur. On décrit le résultat : はってあります.
 = Une photo de ma famille est accrochée au mur.
 
 # taiin | 4
 祖母は / 来週 / 退院できる / そうです
-- 祖父は = mon grand-père
-- 入院する = entrer à l'hôpital
+- 祖父は = « mon grand-père » : attention, そふ ressemble à そぼ, « ma grand-mère ».
+- 入院する = « entrer à l'hôpital » : c'est le contraire. On entend 退院, « sortir de l'hôpital ».
 = On m'a dit que ma grand-mère pourrait sortir de l'hôpital la semaine prochaine.
 
 # kinishinai | 4
 何を / 言われても / 気に / しないほうが / いいですよ
-- 言っても = quoi que tu dises
-- したほうが = mieux vaut le faire
+- 言っても = « quoi que tu dises » : ce sont les autres qui parlent. On entend 言われても, « quoi qu'on te dise ».
+- したほうが = « mieux vaut le faire » : c'est le contraire. On conseille de ne pas s'en soucier : しないほうが.
 = Quoi qu'on te dise, tu ferais mieux de ne pas t'en soucier.
 
 # shiai | 4
 明日 / 雨が / 降ったら / 試合は / 中止です
-- 降っても = même s'il pleut
-- 昨日 = hier
+- 降っても = « même s'il pleut » : le match aurait lieu. Il est annulé à cause de la pluie : 降ったら, « s'il pleut ».
+- 昨日 = « hier » : on parle de demain, 明日, et la pluie n'est pas encore sûre.
 = S'il pleut demain, le match est annulé.
 
 # nenasai | 4
 もう / 遅いから / テレビを / 消して / 寝なさい
-- 寝ました = a dormi
-- 早いから = parce qu'il est tôt
+- 寝ました = « a dormi » : c'est du passé. On donne un ordre à un enfant : 寝なさい, « va dormir ».
+- 早いから = « parce qu'il est tôt » : on n'enverrait pas dormir l'enfant. On entend 遅い, « tard ».
 = Il est déjà tard, éteins la télé et va dormir.
 
 # mieru | 4
 天気の / いい / 日は / ここから / 富士山が / 見えます
-- 見ます = je regarde
-- 雨の = de pluie
+- 見ます = « je regarde » : il faudrait 富士山を. Avec 富士山が, la montagne se voit d'elle-même : 見えます.
+- 雨の = « de pluie » : on ne verrait pas la montagne. On entend 天気のいい日, « les jours de beau temps ».
 = Les jours de beau temps, on voit le mont Fuji d'ici.
 
 # wasuremono | 4
 忘れ物を / しないように / もう一度 / 見て / ください
-- もう一つ = encore un
-- 忘れ物が = avec が, il y aurait un oubli
+- もう一つ = « encore un » : on parle d'une chose de plus. Pour refaire une action, on dit もう一度.
+- 忘れ物が = « un oubli », avec が : le verbe する demande を : 忘れ物をする.
 = Regardez encore une fois pour ne rien oublier.
 
 # maniau | 4
 早く / 行かないと / 電車に / 間に合いませんよ
-- 行けば = si on y va
-- 間に合いますよ = on sera à l'heure
+- 行けば = « si on y va » : on serait à l'heure. On entend 行かないと, « si on n'y va pas ».
+- 間に合いますよ = « on sera à l'heure » : c'est le contraire. Sans partir vite, on rate le train : 間に合いません.
 = Si on ne part pas vite, on n'aura pas le train.
 
 # sakubun | 4
 先生に / 作文を / 直して / いただきました
-- 先生が = la personne qui corrige, avec くださいました
-- くださいました = a eu la gentillesse de le faire
+- 先生が = « le professeur », avec が : il irait avec くださいました. Avec いただきました, celui qui aide prend に.
+- くださいました = « a eu la gentillesse de le faire » : il faudrait 先生が. On entend 先生に, donc いただきました.
 = Le professeur a bien voulu corriger ma rédaction.
 
 # noni | 4
 友だちは / 来ると / 言っていたのに / 来ませんでした
-- 言っていたので = comme il l'avait dit
-- 来ました = est venu
+- 言っていたので = « comme il l'avait dit » : on s'attendrait à le voir. Il n'est pas venu, c'est une surprise : のに.
+- 来ました = « est venu » : のに annonce le contraire de ce qu'il avait dit : 来ませんでした.
 = Mon ami avait dit qu'il viendrait, mais il n'est pas venu.
 
 # shokuji | 4
 仕事が / 終わったら / 一緒に / 食事に / 行きませんか
-- 終わっても = même si c'est fini
-- 食事を = avec を et します
+- 終わっても = « même si c'est fini » : on propose d'y aller une fois le travail fini : 終わったら.
+- 食事を = « un repas », avec を : cela irait avec します. Devant 行きませんか, on dit 食事に, « aller manger ».
 = On va manger ensemble après le travail ?
 
 # isoide | 4
 空が / 暗くなって / きたから / 急いで / 帰ろう
-- 明るくなって = en s'éclairant
-- 帰った = est rentré
+- 明るくなって = « en s'éclairant » : c'est le contraire. On entend 暗く, « sombre », donc on se dépêche.
+- 帰った = « est rentré » : c'est du passé. On propose de partir maintenant : 帰ろう, « rentrons ».
 = Le ciel s'assombrit, dépêchons-nous de rentrer.
 
 # seide | 3

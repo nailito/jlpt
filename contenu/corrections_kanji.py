@@ -247,8 +247,16 @@ class Correcteur:
             return f"Ici, {c} se lit « {p} », avec un petit rond (゜) : le son change dans ce mot."
         if cause == "sans_rond":
             return f"Ici, {c} se lit « {p} », sans petit rond (゜)."
-        voisin = " qui lui ressemble" if k in self.proches.get(c, []) else ""
-        return f"« {v} » est la lecture de {k} (« {self.sens_kanji[k]} »), un autre kanji{voisin}. {c} se lit « {p} »."
+        if k in self.proches.get(c, []):
+            return f"« {v} » est la lecture de {k} (« {self.sens_kanji[k]} »), un autre kanji qui lui ressemble. {c} se lit « {p} »."
+        # もうしさげる : la fin du mot désigne un autre verbe, 下げる. C'est lui qu'il faut montrer, pas un kanji pris au hasard.
+        suite = hira(re.match(r"[^一-鿿々]*", e[i + 1:])[0])
+        if suite and any(f == v + suite for f, *_ in self.formes(c)):
+            m = self.emploi(c, v + suite, sauf, niveau)
+            return f"{c} se lit aussi « {v + suite} »" + (f", comme dans {self.cite(*m[2:])}" if m else "") + f". {dans}"
+        if suite and (m := self.par_lecture.get(v + suite)) and KANJI.search(m[0]) and hira(m[0]).endswith(suite):
+            return f"« {m[1]} », « {m[2]} », s'écrit {m[0]}. Ici, {c} se lit « {p} »."
+        return f"Ici, {c} se lit « {p} », pas « {v} »."
 
     def lecture(self, e, l, faux, niveau, connu=None):
         """La raison d'une lecture fausse. « connu » : le mot (écriture, lecture, sens) que ce choix désigne, s'il a été trouvé autrement."""

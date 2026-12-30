@@ -178,18 +178,18 @@ N: 男の人は、昨日、何をしましたか。
 texte: ｛図書館|としょかん｝を｛利用|りよう｝する｛方|かた｝へ　本は一人十｛冊|さつ｝まで、二週間｛借|か｝りることができます。｛雑誌|ざっし｝と｛辞書|じしょ｝は｛借|か｝りられませんから、｛図書館|としょかん｝の中で読んでください。｛返|かえ｝す日に｛遅|おく｝れると、その後一週間、新しい本が｛借|か｝りられません。｛図書館|としょかん｝が｛閉|し｝まっているときは、｛入口|いりぐち｝の前の｛箱|はこ｝に本を入れてください。
 ? この｛図書館|としょかん｝について、｛正|ただ｝しいものはどれですか。
 + ｛閉|し｝まっているときでも、本を｛返|かえ｝すことができる。
-- ｛雑誌|ざっし｝は二週間｛借|か｝りることができる。 = Les revues ne s'empruntent pas : 雑誌と辞書は借りられません
-- ｛一度|いちど｝に｛借|か｝りられる本は二｛冊|さつ｝までだ。 = La limite est de dix livres : 十冊まで
-- 本を｛返|かえ｝すのが｛遅|おく｝れると、お金を｛払|はら｝わなければならない。 = On ne peut plus emprunter pendant une semaine, il n'est pas question d'argent
+- ｛雑誌|ざっし｝は二週間｛借|か｝りることができる。 = « On peut emprunter les revues deux semaines » : deux semaines, c'est pour les livres. Les revues se lisent sur place, 図書館の中で.
+- ｛一度|いちど｝に｛借|か｝りられる本は二｛冊|さつ｝までだ。 = « On peut emprunter deux livres à la fois » : on peut en prendre dix, 十冊まで. Le chiffre deux, c'est le nombre de semaines.
+- 本を｛返|かえ｝すのが｛遅|おく｝れると、お金を｛払|はら｝わなければならない。 = « On paie si l'on rend un livre en retard » : le texte ne parle pas d'argent. On ne peut plus emprunter pendant une semaine.
 = 閉まっているときは、箱に本を入れてください : on rend les livres dans la boîte quand c'est fermé.
 
 # n4-l2 | lecture | 4
 texte: 私は｛去年|きょねん｝の｛春|はる｝、日本へ来ました。｛初|はじ｝めは、｛近所|きんじょ｝の人に会っても、何を話したらいいか｛分|わ｝からなくて、いつも｛急|いそ｝いで｛家|いえ｝に入っていました。ある日、となりのおばあさんが「今日は｛暑|あつ｝いですね」と話しかけてくれました。私は「そうですね、｛暑|あつ｝いですね」と｛答|こた｝えただけでしたが、おばあさんはうれしそうに｛笑|わら｝いました。｛難|むずか｝しいことを話さなくてもいいのだと｛分|わ｝かって、それからは、私から天気の話をするようにしています。
 ? 「私」は、どうして｛自分|じぶん｝から天気の話をするようになりましたか。
 + ｛簡単|かんたん｝な会話でもいいと｛分|わ｝かったから
-- おばあさんに天気について聞かれたから = Elle a seulement dit qu'il faisait chaud, sans rien demander
-- 天気のことをよく｛知|し｝っているから = Le texte ne le dit pas
-- 日本語が｛上手|じょうず｝になったから = Ce n'est pas la raison donnée
+- おばあさんに天気について聞かれたから = « Parce que la vieille dame a posé une question sur le temps » : elle a seulement dit qu'il faisait chaud. Et cela n'explique pas le changement.
+- 天気のことをよく｛知|し｝っているから = « Parce que je connais bien la météo » : le texte ne le dit pas. Parler du temps est simple, c'est tout.
+- 日本語が｛上手|じょうず｝になったから = « Parce que mon japonais est devenu bon » : le texte ne le dit pas. Ce qui a changé, c'est de savoir que des mots simples suffisent.
 = 難しいことを話さなくてもいいのだと分かって : il a compris qu'il n'était pas nécessaire de dire des choses compliquées.
 
 # n4-e1 | ecoute | 4
@@ -203,9 +203,9 @@ F: 分かりました。すぐします。
 N: 女の人は、このあとまず、何をしますか。
 ? 女の人は、このあとまず、何をしますか。
 + ｛部長|ぶちょう｝に電話をする
-- いすを｛並|なら｝べる = Elle le fera après l'appel : その前に電話
-- ｛資料|しりょう｝をコピーする = C'est déjà fait depuis hier
-- ｛会議|かいぎ｝に出る = La réunion est à deux heures, plus tard
+- いすを｛並|なら｝べる = « Ranger les chaises » : ce n'est pas encore fait, mais il lui demande d'appeler avant, その前に部長に電話して.
+- ｛資料|しりょう｝をコピーする = « Copier les documents » : c'est déjà fait, コピーは昨日しておきました.
+- ｛会議|かいぎ｝に出る = « Aller à la réunion » : elle commence à deux heures. Avant, il y a l'appel, puis les chaises.
 = その前に部長に電話して : avant d'installer les chaises, elle doit appeler le chef de service.
 
 # n4-e2 | ecoute | 4
@@ -218,9 +218,9 @@ F: そうか。残念だけど、しかたがないね。
 N: 男の人は、どうしてパーティーに行きませんか。
 ? 男の人は、どうしてパーティーに行きませんか。
 + ｛両親|りょうしん｝を｛迎|むか｝えに行くから
-- 仕事があるから = Il ne travaille pas : 仕事は休み
-- 国へ帰るから = Ce sont ses parents qui viennent de son pays
-- パーティーが｛好|す｝きではないから = Il dit qu'il voulait y aller : 行きたいんだけど
+- 仕事があるから = « Parce qu'il travaille » : elle le croit, mais il répond non, 仕事は休みなんだけど.
+- 国へ帰るから = « Parce qu'il rentre dans son pays » : c'est l'inverse. Ses parents viennent de son pays, 国から両親が来る.
+- パーティーが｛好|す｝きではないから = « Parce qu'il n'aime pas les fêtes » : il avait envie d'y aller, 行きたいんだけど.
 = 両親が来るから、空港まで迎えに行く : il va chercher ses parents à l'aéroport.
 
 # n4-e3 | ecoute | 4
@@ -229,9 +229,9 @@ F: お客様にお知らせします。三番線の、大阪行きの電車は�
 N: 大阪へ行く人は、どうしますか。
 ? ｛大阪|おおさか｝へ行く人は、どうしますか。
 + 駅前からバスに｛乗|の｝る
-- 三｛番|ばん｝｛線|せん｝で電車を待つ = Ce train est arrêté à cause d'un accident
-- ｛地下鉄|ちかてつ｝に｛乗|の｝る = Le métro roule, mais ne va pas à Osaka
-- 新しい｛切符|きっぷ｝を買う = Le billet reste valable : そのままお使いになれます
+- 三｛番|ばん｝｛線|せん｝で電車を待つ = « Attendre le train sur la voie trois » : ce train est arrêté à cause d'un accident, 事故のため、止まっております.
+- ｛地下鉄|ちかてつ｝に｛乗|の｝る = « Prendre le métro » : il roule, mais il ne va pas à Osaka, 大阪へは行きません.
+- 新しい｛切符|きっぷ｝を買う = « Acheter un nouveau billet » : celui que l'on a marche aussi pour le bus, そのままお使いになれます.
 = 駅前から出るバスをご利用ください : on demande de prendre le bus devant la gare.
 
 # n3-v1 | lecture_kanji | 3 | 相談|そうだん

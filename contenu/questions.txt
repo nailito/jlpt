@@ -62,21 +62,21 @@
 = Il y en a beaucoup, mangez sans vous gêner.
 
 # rusu | contexte | 4 | 留守|るす
-? 家に電話をかけましたが、山田さんは（　）でした。
+? 家に電話をかけましたが、だれも出ません。山田さんは（　）のようです。
 + 留守
-> « Absent de chez soi » : on a appelé chez Yamada, mais personne n'a répondu.
-- 会話 = « Conversation » : une personne n'est pas une conversation. Si l'appel n'a servi à rien, Yamada était るす, absent.
-- 景色 = « Paysage » : une personne n'est pas un paysage ! Si l'appel n'a servi à rien, Yamada était るす, absent.
-- 返事 = « Réponse » : justement, il n'y en a pas eu. Quelqu'un qui n'est pas chez lui est るす.
-= J'ai appelé chez Yamada, mais il n'y avait personne.
+> « Absent de chez soi » : personne ne répond au téléphone chez Yamada.
+- 故障 = « Panne » : こしょう se dit d'une machine. Une personne qui n'est pas chez elle est るす.
+- 出席 = « Présence » : しゅっせき veut dire être présent, à un cours ou à une réunion. Personne ne répond, donc Yamada est るす.
+- 卒業 = « Fin des études » : そつぎょう ne dit pas pourquoi personne ne répond. Yamada n'est pas chez lui : るす.
+= J'ai appelé, mais personne ne répond. Yamada doit être sorti.
 
 # genin | contexte | 4 | 原因|げんいん
 ? 警察は、火事の（　）を調べています。
 + 原因
 > « Cause » : la police cherche pourquoi l'incendie est arrivé.
-- 約束 = « Promesse, rendez-vous » : un incendie ne promet rien. La police cherche pourquoi il est arrivé : げんいん.
-- 習慣 = « Habitude » : un incendie n'a pas d'habitude. La police cherche pourquoi il est arrivé : げんいん.
-- 会話 = « Conversation » : un incendie ne parle pas. La police cherche pourquoi il est arrivé : げんいん.
+- 意味 = « Sens » : いみ se dit d'un mot ou d'une phrase. La police cherche pourquoi l'incendie est arrivé : げんいん.
+- 規則 = « Règle » : きそく dit ce que l'on a le droit de faire. La police cherche pourquoi l'incendie est arrivé : げんいん.
+- 経験 = « Expérience » : けいけん est ce qu'une personne a vécu. La police cherche pourquoi l'incendie est arrivé : げんいん.
 = La police cherche la cause de l'incendie.
 
 # shikkari | contexte | 4 | しっかり|しっかり
@@ -583,7 +583,7 @@
 > « En chemin » : 学校へ行くとちゅうで veut dire « pendant que j'allais à l'école ».
 - くだもののとちゅうで、りんごがいちばん好きです。 = « Parmi les fruits, c'est la pomme que je préfère » : « Parmi les fruits » se dit くだものの中で. とちゅう se dit d'un trajet ou d'une action pas finie.
 - つくえのとちゅうに、花がおいてあります。 = « Il y a des fleurs au milieu du bureau » : « Au milieu du bureau » se dit まんなかに. とちゅう se dit d'un trajet ou d'une action pas finie.
-- 新しい家は、駅ととちゅうにあります。 = « Ma nouvelle maison est entre la gare et un autre lieu » : une maison se trouve « entre » deux lieux : 間に. とちゅう se dit de ce qui arrive pendant un trajet.
+- 兄と弟のとちゅうに、妹がすわっています。 = « Ma petite sœur est assise entre mes deux frères » : entre deux personnes, on dit 間に. とちゅう se dit d'un trajet ou d'une action pas finie.
 = 途中（とちゅう） : en chemin, en cours. J'ai croisé mon professeur en allant à l'école.
 
 # u-teinei | usage | 4 | 丁寧|ていねい
@@ -4724,10 +4724,10 @@
 > 京都へ attend 行く. なら reprend ce projet : « si vous y allez ». Le conseil vient après : 秋がいい.
 
 # o4-nara-2 | ordre | 4 | gram:nara
-? 日本語の{辞書/なら/この/小さい}のがいいです。 | 1
-= Si c'est un dictionnaire de japonais que vous cherchez, ce petit-là est bien.
-* dictionnaire / si c'est de cela que l'on parle / ce, ici / petit
-> 日本語の attend 辞書. なら reprend ce sujet. Le conseil vient après : この小さいの, « ce petit-là ».
+? 日本語の辞書を{買う/なら/駅前の/本屋}がいいですよ。 | 3
+= Si vous achetez un dictionnaire de japonais, la librairie devant la gare est bien.
+* acheter / si c'est le cas / devant la gare / librairie
+> 辞書を attend 買う. なら reprend ce projet : « si vous achetez ». Le conseil vient après : 駅前の décrit 本屋, juste avant がいい.
 
 # o4-tara-ii-1 | ordre | 4 | gram:tara-ii
 ? 漢字は{どう/やって/覚え/たら}いいですか。 | 1
