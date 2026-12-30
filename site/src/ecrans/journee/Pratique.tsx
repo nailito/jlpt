@@ -53,6 +53,11 @@ function Trous({ question: q, page, saisie, changer }: Saisie & { question: Extr
     const vide = valeurs.indexOf('')
     if (vide !== -1) choisir(vide)
   }
+  // Toucher une case remplie la vide, prête pour un autre mot.
+  function vider(rang: number) {
+    choisir(rang)
+    if (saisie[rang]) changer(q.choix.map((_, i) => i === rang ? '' : saisie[i] ?? ''))
+  }
   let i = -1
   const phrases = q.phrase.split(/(?<=。)/), sens = q.demande.split(/(?<=\.) /)
   return <>
@@ -61,7 +66,7 @@ function Trous({ question: q, page, saisie, changer }: Saisie & { question: Extr
         if (k % 2 === 0) return partie !== '。' && <Mots key={k} jp={partie} />
         const rang = ++i, mot = saisie[rang]
         return <span key={k} className="mj-uni"><button className="mj-trou" data-large={q.choix[rang][0].length > 1} lang={mot && mot !== 'Rien' ? 'ja' : 'fr'}
-          aria-label={'Case ' + (rang + 1) + ', ' + (mot || 'vide')} aria-pressed={actif === rang} onClick={() => choisir(rang)}>{mot && mot !== 'Rien' ? mot : <small>{mot || rang + 1}</small>}</button>{tout[k + 1] === '。' && '。'}</span>
+          aria-label={'Case ' + (rang + 1) + ', ' + (mot || 'vide')} aria-pressed={actif === rang} onClick={() => vider(rang)}>{mot && mot !== 'Rien' ? mot : <small>{mot || rang + 1}</small>}</button>{tout[k + 1] === '。' && '。'}</span>
       })}</div>
       {phrases.length > 1 && <div className="mj-petit-sens">{sens[n]}</div>}
     </div>)}
@@ -71,11 +76,12 @@ function Trous({ question: q, page, saisie, changer }: Saisie & { question: Extr
   </>
 }
 
+/** Toucher un mot le pose dans la phrase, le toucher encore l'enlève. */
 function Composer({ question: q, page, saisie, changer }: Saisie & { question: Extract<QuestionJournee, { type: 'construire' }> }) {
   return <>
     <div className="mj-jp mj-construite" lang="ja" aria-live="polite">{saisie.length
-      ? <Mots jp={saisie.join('') + (saisie.length === q.mots.length ? '。' : '')} /> : <span lang="fr">Ta phrase</span>}</div>
-    <button className="mj-encore" disabled={!saisie.length} onClick={() => changer(saisie.slice(0, -1))}>{page === 4 ? 'Retirer le dernier morceau' : 'Retirer le dernier mot'}</button>
+      ? saisie.map(mot => <button key={mot} aria-label={'Enlever ' + mot} onClick={() => changer(saisie.filter(m => m !== mot))}><span><Lecture mot={mot} /></span></button>)
+      : <span lang="fr">Ta phrase</span>}</div>
     <div className="mj-tuiles">{q.mots.map(mot => <button key={mot} disabled={saisie.includes(mot)} onClick={() => changer([...saisie, mot])}>
       <span lang="ja"><Lecture mot={mot} /></span><small>{'にをへで'.includes(mot) ? 'particule' : sensDe(page, mot)}</small></button>)}</div>
   </>
