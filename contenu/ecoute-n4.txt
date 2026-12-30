@@ -1,6 +1,8 @@
 Écoute N4. L'introduction (N:) et la question (?) sont lues avant le dialogue, puis la question est répétée.
 ecoute_expression : « situation: » en français remplace le dessin. ecoute_reponse : une réplique, puis trois réponses.
 Pour ces deux types, les trois choix sont lus et numérotés, dans un ordre calculé.
+ecoute_tache : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
+Chaque choix : « « sens » : raison ». La phrase clé est recopiée exactement ; ses lectures viennent du dialogue.
 
 # t-paatii | ecoute_tache | 4
 N: 男の人と女の人が、パーティーの準備をしています。
@@ -15,7 +17,9 @@ M: 分かった。じゃあ、行ってくる。
 - 花 = « Des fleurs » : il l'a proposé, mais elle coupera celles du jardin, 庭のを切るからいいよ. Ici, いいよ veut dire « pas la peine ».
 - こおり = « De la glace » : il en manque aussi, mais c'est elle qui l'achètera plus tard, 後で私が買うから.
 - 飲み物 = « Des boissons » : elles sont déjà au frigo, もう冷蔵庫に入れてあるよ.
-= 紙のお皿が足りない — 買ってくるよ : il va acheter des assiettes en papier.
+! 紙のお皿が足りないの。 = Il manque des assiettes en papier.
+! じゃあ、買ってくるよ。 = Alors, je vais en acheter.
+> « Des assiettes en papier » : la femme dit ce qui manque, et l'homme répond tout de suite 買ってくるよ. C'est la seule chose qu'il doit acheter.
 
 # t-bijutsukan | ecoute_tache | 4
 N: 学校で、先生と男の学生が話しています。
@@ -30,7 +34,9 @@ M: はい、分かりました。
 - 八時四十五分 = « 8 h 45 » : c'est l'heure des autres élèves, ほかの人はそうです. Lui doit venir encore quinze minutes plus tôt.
 - 九時 = « 9 h » : c'est l'heure où le bus part, バスは九時に出ます. Il faut être là avant.
 - 八時十五分 = « 8 h 15 » : c'est quinze minutes de trop. Quinze minutes avant 8 h 45, cela fait 8 h 30.
-= Les autres viennent à 8h45, lui quinze minutes plus tôt : 8h30.
+! 出る十五分前には、学校に来ていてください。 = Soyez à l'école quinze minutes avant le départ.
+! 山本さんには手伝ってもらいたいことがあるので、もう十五分早く来てください。 = Yamamoto, j'ai besoin de votre aide, alors venez encore quinze minutes plus tôt.
+> « 8 h 30 » : il faut calculer. Le bus part à 9 h. Les élèves viennent à 8 h 45. Lui vient encore quinze minutes plus tôt, donc à 8 h 30. Ici, もう veut dire « encore ».
 
 # t-byouin | ecoute_tache | 4
 N: 病院で、医者と女の人が話しています。
@@ -44,7 +50,9 @@ M: ええ、薬をもらうときにお願いします。
 - くすりをもらう = « Prendre les médicaments » : on les lui donne après la piqûre, au rez-de-chaussée, 薬は、その後、一階で.
 - お金をはらう = « Payer » : elle paiera en recevant les médicaments, 薬をもらうときに. C'est donc à la fin.
 - おふろに入る = « Prendre un bain » : le médecin lui dit de ne pas le faire aujourd'hui, 今日はやめておいてください.
-= あちらで注射をしましょう。薬は、その後 : la piqûre vient en premier.
+! あちらで注射をしましょう。 = On va vous faire une piqûre, là-bas.
+! 薬は、その後、一階で渡します。 = Les médicaments, on vous les donnera après, au rez-de-chaussée.
+> « Avoir une piqûre » : la question demande まず, « d'abord ». その後 veut dire « après cela » : les médicaments viennent donc après la piqûre.
 
 # t-kopii | ecoute_tache | 4
 N: 会社で、女の人と男の人が話しています。
@@ -59,7 +67,9 @@ M: 分かりました。
 - 二十まい = « Vingt feuilles » : c'était le premier compte. Mais il y a deux personnes de plus, 二人増えたんだ.
 - 四十まい = « Quarante feuilles » : ce serait deux feuilles pour vingt personnes. Mais la deuxième n'est pas prête, 一枚目だけでいい.
 - 四十四まい = « Quarante-quatre feuilles » : ce serait deux feuilles pour vingt-deux personnes. Aujourd'hui, on copie seulement la première.
-= Une feuille par personne, pour vingt personnes plus deux : 22.
+! 今は一枚目だけでいいわ。 = Pour l'instant, la première feuille suffit.
+! 二人増えたんだ。その人たちの分もお願い。 = Il y a deux personnes de plus. Fais aussi des copies pour elles.
+> « Vingt-deux feuilles » : il faut calculer. Une seule feuille par personne, pour vingt personnes. Puis deux personnes s'ajoutent : 20 + 2 = 22.
 
 # t-chikatetsu | ecoute_tache | 4
 N: 駅で、女の人と駅の人が話しています。
@@ -74,7 +84,9 @@ M: 地下鉄は、あちらの階段を下りてください。
 - バスに乗って行く = « En bus » : c'était son idée au début. Mais le dimanche, le prochain est dans une heure, 次は一時間後.
 - ここから歩いて行く = « À pied d'ici » : cela prend quarante minutes, 四十分ぐらいかかります. En métro, il ne reste que cinq minutes à pied.
 - タクシーに乗って行く = « En taxi » : elle n'en veut pas, car c'est cher, タクシーは高いですから.
-= 次の駅で降りて、そこから歩いて五分 : métro, puis cinq minutes à pied.
+! 地下鉄なら、次の駅で降りて、そこから歩いて五分ですが。 = En métro, vous descendez à la prochaine station, et c'est à cinq minutes à pied.
+! じゃあ、そうします。 = Alors, je vais faire comme ça.
+> « Prendre le métro, puis marcher un peu » : l'homme parle du métro, puis elle répond そうします. そう reprend ce qu'il vient de dire : le métro, puis cinq minutes à pied.
 
 # t-kaban | ecoute_tache | 4
 N: 店で、男の人と店の人が話しています。
@@ -90,7 +102,10 @@ M: 父は手で持つほうが好きなので、肩にかけないほうをお�
 - 茶色くて大きい、手で持つかばん = « Un grand sac marron, à porter à la main » : le marron lui plaît, mais son père porte surtout du noir, 黒にします.
 - 黒くて小さい、手で持つかばん = « Un petit sac noir, à porter à la main » : il faut y mettre un ordinateur, donc il en veut un plus grand, もう少し大きいの.
 - 黒くて大きい、かたにかけるかばん = « Un grand sac noir, à porter à l'épaule » : son père préfère le tenir à la main, 手で持つほうが好き.
-= もう少し大きいのがいい — 黒にします — 手で持つほうが好き : noir, grand, à main.
+! もう少し大きいのがいいです。 = J'en voudrais un un peu plus grand.
+! 父の服は黒が多いから、黒にします。 = Mon père porte surtout du noir, alors je prends le noir.
+! 肩にかけないほうをお願いします。 = Donnez-moi celui qui ne se porte pas à l'épaule.
+> « Un grand sac noir, à porter à la main » : il choisit en trois fois. D'abord la taille, plus grand. Puis la couleur, noir. Et à la fin, à la main et pas à l'épaule.
 
 # t-denwa | ecoute_tache | 4
 N: 会社で、男の人と女の人が話しています。
@@ -105,7 +120,10 @@ F: 分かりました。
 - 田中さん = « Tanaka » : il ne travaille pas aujourd'hui, 休みなんだ. C'est pour cela que l'on cherche une autre personne.
 - おきゃくさん = « Le client » : c'est l'homme qui l'appellera, 僕がお客さんに電話して, et seulement si Aoki ne peut pas.
 - 銀行の人 = « Quelqu'un de la banque » : elle doit aller à la banque à trois heures. Elle ne parle pas d'y téléphoner.
-= 青木さんはどうかな — 電話して、聞いてみましょうか : elle appelle Aoki.
+! 青木さんはどうかな。 = Et Aoki ?
+! 電話して、聞いてみましょうか。 = Je lui téléphone pour lui demander ?
+! うん、頼むよ。 = Oui, s'il te plaît.
+> « Aoki » : Aoki est sorti déjeuner, alors elle propose de lui téléphoner. L'homme accepte avec 頼むよ, « je compte sur toi ».
 
 # t-niku | ecoute_tache | 4
 N: 家で、女の人と男の人が料理をしています。
@@ -120,7 +138,8 @@ M: うん。
 - 肉をやく = « Cuire la viande » : il le propose, 焼こうか, mais elle répond ちょっと待って. Il faut d'abord saler, puis attendre dix minutes.
 - サラダを作る = « Préparer la salade » : il le propose, mais c'est elle qui la fait, 私が作っているから.
 - おさらを出す = « Sortir les assiettes » : il le fera, mais après avoir salé la viande, 塩をかけたら.
-= その前に塩をかけて : saler la viande avant de la cuire.
+! その前に塩をかけて、十分ぐらい置いて。 = Avant ça, mets du sel dessus et laisse reposer environ dix minutes.
+> « Saler la viande » : la question demande まず, « d'abord ». その前に veut dire « avant cela » : le sel passe avant la cuisson.
 
 # t-sakubun | ecoute_tache | 4
 N: 学校で、先生と男の学生が話しています。
@@ -134,7 +153,9 @@ F: いいえ、題はとてもいいですよ。
 - まちがえた漢字を書き直す = « Réécrire les kanji faux » : il n'y en a pas, 漢字も、間違いはありませんでした.
 - 全部を、もっと短くする = « Tout raccourcir » : il a peur que ce soit trop court, mais la longueur va très bien, ちょうどいいです.
 - 題をかえる = « Changer le titre » : il le propose, mais la professeure répond いいえ. Le titre est très bien.
-= 最後のところが分かりにくいですね。どうしてそう思ったのか、もう少し書いてください : expliquer davantage à la fin.
+! 最後のところが分かりにくいですね。 = La fin est difficile à comprendre.
+! どうしてそう思ったのか、もう少し書いてください。 = Expliquez un peu plus pourquoi vous avez pensé cela.
+> « Écrire à la fin pourquoi il a pensé cela » : ただ, « seulement », annonce le seul problème. Tout le reste va bien, mais la fin n'est pas claire.
 
 # t-yama | ecoute_tache | 4
 N: 男の人と女の人が、明日行く山について話しています。
@@ -150,7 +171,9 @@ F: ありがとう。
 - かさ = « Un parapluie » : c'était son idée, mais en montagne, c'est dangereux, 傘は危ないよ. Elle change d'avis.
 - べんとう = « Un repas » : il y a un restaurant en haut de la montagne, 山の上に食堂がある. Pas besoin d'en apporter un.
 - 水 = « De l'eau » : c'est l'homme qui la porte, pour eux deux, 僕が二人分持って行くよ.
-= レインコートのほうがいい — それを持って行く : elle prend un imperméable.
+! 山で傘は危ないよ。レインコートのほうがいい。 = Un parapluie en montagne, c'est dangereux. Un imperméable, c'est mieux.
+! じゃあ、それを持って行く。 = Alors, je prends ça.
+> « Un imperméable » : l'homme conseille l'imperméable, et elle répond それを持って行く. それ est la chose dont on vient de parler : l'imperméable, et non le parapluie.
 
 # t-kaigi | ecoute_tache | 4
 N: 会社で、女の人と男の人が話しています。
@@ -165,7 +188,9 @@ M: よかった。じゃあ、そうしよう。
 - 火曜日の午後 = « Mardi après-midi » : c'était prévu, mais ce jour-là, le chef n'est pas là, 火曜日は部長がいない.
 - 水曜日の午前 = « Mercredi matin » : elle est libre, mais pas le chef. Le mercredi, il n'a du temps que l'après-midi, 午後しか.
 - 水曜日の午後 = « Mercredi après-midi » : le chef est libre, mais pas elle. Le mercredi, elle ne peut que le matin, 午前中なら.
-= 木曜日の午後は？ — 一日中空いています : jeudi après-midi.
+! じゃあ、木曜日の午後は？ = Alors, jeudi après-midi ?
+! 木曜日なら、一日中空いています。 = Jeudi, je suis libre toute la journée.
+> « Jeudi après-midi » : c'est le seul moment où tout le monde est libre. L'homme répond そうしよう, « faisons comme ça ».
 
 # t-souji | ecoute_tache | 4
 N: 教室で、先生が話しています。
@@ -175,7 +200,8 @@ M: 皆さん、これから教室の掃除をします。グループで仕事�
 - ゆかのそうじをする = « Nettoyer le sol » : c'est bien leur travail, mais les tables gênent. Il faut d'abord les sortir, 先に.
 - まどをきれいにする = « Nettoyer les fenêtres » : c'est le travail du groupe A.
 - ごみを外にすてる = « Jeter les ordures dehors » : c'est le travail du groupe C.
-= 先に机を廊下に出してください : sortir les tables avant de nettoyer le sol.
+! 先に机を廊下に出してください。 = Sortez d'abord les tables dans le couloir.
+> « Sortir les tables dans le couloir » : la question demande まず, « d'abord », et la réponse est après 先に, qui veut dire la même chose. Le sol se nettoie ensuite.
 
 # t-rusuden | ecoute_tache | 4
 N: ケンさんが、お母さんからの電話のメッセージを聞いています。
@@ -185,7 +211,8 @@ F: もしもし、ケン。お母さんです。今日は仕事で遅くなる�
 - カレーを作る = « Préparer le curry » : il est déjà prêt, 作っておいたから. Ken doit seulement le réchauffer.
 - 犬のさんぽに行く = « Promener le chien » : c'est pour plus tard, quand le père sera rentré. いいです veut dire ici « pas la peine ».
 - お父さんに電話をする = « Téléphoner au père » : le message parle du père pour le chien, mais ne demande pas de l'appeler.
-= 窓を全部閉めておいてね : fermer toutes les fenêtres avant la pluie.
+! 雨が降りそうだから、窓を全部閉めておいてね。 = Il va sûrement pleuvoir, alors ferme toutes les fenêtres.
+> « Fermer les fenêtres » : la mère parle de plusieurs choses, mais demande seulement celle-là. 閉めておいてね veut dire « ferme-les, pour que ce soit fait ».
 
 # t-chiketto | ecoute_tache | 4
 N: 電話で、男の人とコンサートの会場の人が話しています。
@@ -201,7 +228,10 @@ M: じゃあ、それでお願いします。
 - 七千円 = « 7 000 yens » : c'est le prix sans réduction. Mais sa femme est étudiante, donc 500 yens de moins.
 - 六千円 = « 6 000 yens » : c'est le prix des deux adultes seulement. Il faut ajouter l'enfant, puis enlever 500 yens.
 - 一万千円 = « 11 000 yens » : c'est le prix des places de devant, 5 000 + 5 000 + 1 000. Il choisit celles de derrière.
-= 3,000 × 2 + 1,000 = 7,000, moins 500 pour l'étudiante : 6,500.
+! 大人二枚と子ども一枚、お願いします。 = Deux adultes et un enfant, s'il vous plaît.
+! では、全部で七千円です。 = Cela fait 7 000 yens en tout.
+! 学生の方は五百円安くなります。 = Pour les étudiants, c'est 500 yens de moins.
+> « 6 500 yens » : il faut calculer. Derrière, les deux adultes et l'enfant coûtent 3 000 + 3 000 + 1 000 = 7 000 yens. Sa femme est étudiante : 7 000 - 500 = 6 500.
 
 # t-hondana | ecoute_tache | 4
 N: 男の人と女の人が、新しい部屋で話しています。
@@ -217,7 +247,9 @@ M: ああ、今ベッドがある所か。いいね、そうしよう。
 - まどのとなり = « À côté de la fenêtre » : c'est sa première idée. Mais le soleil abîmerait les livres, 日が当たるから、本によくない.
 - ドアのよこ = « À côté de la porte » : la porte serait difficile à ouvrir, 開けにくくなる.
 - つくえの後ろ = « Derrière le bureau » : elle a peur que ce soit dangereux en cas de séisme, 地震のとき、危なくない？
-= ベッドを窓のほうに動かしたら、その場所が空くよ : à la place actuelle du lit.
+! ベッドを窓のほうに動かしたら、その場所が空くよ。 = Si on pousse le lit vers la fenêtre, cette place se libère.
+! いいね、そうしよう。 = Bonne idée, faisons ça.
+> « Là où est le lit maintenant » : le lit va près de la fenêtre, et l'étagère prend sa place. そうしよう montre que l'homme est d'accord.
 
 # p-okureta | ecoute_points | 4
 N: 男の人と女の人が話しています。

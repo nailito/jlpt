@@ -1,7 +1,8 @@
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { autresChoix, kanjiExpliques, lecturesDansMot, lireExplication, morceauxEnOrdre, preuves, raisonsKanji, raisonsMot, surligner, traductionDe } from '../src/logique/explication'
+import { autresChoix, kanjiExpliques, lecturesDansMot, lireExplication, morceauxEnOrdre, phrasesCles, preuves, raisonsKanji, raisonsMot, surligner, traductionDe } from '../src/logique/explication'
 import type { Lecon } from '../src/logique/lecons'
-import type { Mot } from '../src/logique/types'
+import type { Mot, Question } from '../src/logique/types'
 import { question } from './outils'
 
 const mot = (ecriture: string, lecture: string): Mot => ({ id: `${ecriture}|${lecture}`, ecriture, lecture, niveau: 4, sens: ['x'], kanji: [] })
@@ -55,6 +56,19 @@ describe('texte et dialogue', () => {
     const dialogue = question('d', { type: 'ecoute_expression', phrase: '｛何|なん｝？', choix: ['に', 'いち'], ordre: [1, 0], script: 'N: 何？\nN: 1\nF: いち\nN: 2\nF: に' })
     expect(traductionDe(dialogue, fr)).toMatchObject({ question: 's', choix: ['deux', 'un'] })
     expect(traductionDe(texte, {})).toBeNull()
+  })
+})
+
+describe('phrases clés d’un dialogue', () => {
+  const script = 'N: 店で、話しています。\nM: ｛卵|たまご｝は？\nF2: まだあります。パンをお｛願|ねが｝いします。'
+  it('donne la voix, la phrase et sa traduction', () => {
+    const q = question('a', { type: 'ecoute_tache', script, explication: 'パンをお｛願|ねが｝いします。\n｛卵|たまご｝は？', cles: ['Du pain.', 'Et les œufs ?'] })
+    expect(phrasesCles(q)).toEqual([{ voix: 'F2', jp: 'パンをお｛願|ねが｝いします。', fr: 'Du pain.' }, { voix: 'M', jp: '｛卵|たまご｝は？', fr: 'Et les œufs ?' }])
+  })
+  it('trouve chaque phrase clé dans le dialogue du site', () => {
+    const l = (JSON.parse(readFileSync('public/contenu/questions.json', 'utf8')) as Question[]).filter((q) => q.cles)
+    expect(l.length).toBeGreaterThan(0)
+    for (const q of l) for (const c of phrasesCles(q)) expect(q.script!.includes(c.jp) && !!c.fr, q.id).toBe(true)
   })
 })
 

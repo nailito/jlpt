@@ -1,4 +1,6 @@
 Écoute N3. Même format que ecoute-n4.txt, avec ecoute_generale en plus : la question et les quatre choix ne sont lus qu'après le texte.
+ecoute_tache : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
+Chaque choix : « « sens » : raison ». La phrase clé est recopiée exactement ; ses lectures viennent du dialogue.
 
 # t3-shiryou | ecoute_tache | 3
 N: 会社で、女の人と男の人が話しています。
@@ -10,10 +12,12 @@ M: あっ、本当だ。すぐ直します。
 F: 直したら、部長に一度見てもらってね。コピーはその後で。
 M: 分かりました。会議室の予約は、もうしてあります。
 + グラフを直す
-- 資料をコピーする = 直して、部長に見せた後です : la copie vient en dernier
-- 部長に資料を見せる = Il doit d'abord corriger le graphique
-- 会議室を予約する = C'est déjà fait : もうしてあります
-= すぐ直します : il corrige d'abord le graphique, puis le chef relit, et enfin il copie.
+- 資料をコピーする = « Copier le dossier » : c'est ce qu'il voulait faire au début. Mais la femme l'arrête, あ、待って, et dit que les copies viennent après, コピーはその後で.
+- 部長に資料を見せる = « Montrer le dossier au chef » : il le fera, mais seulement après la correction. 直したら veut dire « une fois que c'est corrigé ».
+- 会議室を予約する = « Réserver la salle de réunion » : c'est déjà fait. もうしてあります veut dire « c'est déjà prêt ».
+! 本当だ。すぐ直します。 = C'est vrai. Je corrige tout de suite.
+! 直したら、部長に一度見てもらってね。コピーはその後で。 = Quand ce sera corrigé, fais-le relire au chef. Les copies, ce sera après.
+> « Corriger le graphique » : la question demande まず, « d'abord ». Le graphique a encore les chiffres de l'année dernière. L'ordre est donc : corriger, montrer au chef, puis copier.
 
 # t3-hikkoshi | ecoute_tache | 3
 N: 夫と妻が、引っ越しの準備について話しています。
@@ -25,10 +29,12 @@ F: あ、忘れてた。期限も今日までだ。すぐ行ってくる。
 M: じゃあ、ついでに箱ももう少しもらってきてくれる？
 F: 箱は、まだたくさんあるから大丈夫。
 + 本を返しに行く
-- 食器を箱に入れる = C'est son mari qui s'en charge : 僕がやるよ
-- ガス会社に連絡する = Il l'a fait hier
-- 箱をもらいに行く = Il en reste assez
-= 図書館の本… すぐ行ってくる : elle va rendre les livres à la bibliothèque.
+- 食器を箱に入れる = « Mettre la vaisselle dans les cartons » : elle le propose, mais son mari préfère le faire lui-même, car la vaisselle est fragile, 僕がやるよ.
+- ガス会社に連絡する = « Contacter la compagnie de gaz » : c'est son mari qui l'a fait hier, 昨日しておいたよ. Ce n'est plus à faire.
+- 箱をもらいに行く = « Aller chercher des cartons » : son mari le lui demande, mais elle répond qu'il en reste beaucoup. Son 大丈夫 veut dire « pas besoin ».
+! 図書館の本、返した？ = Tu as rendu les livres de la bibliothèque ?
+! 忘れてた。期限も今日までだ。すぐ行ってくる。 = J'ai oublié. Et c'est aujourd'hui le dernier jour. J'y vais tout de suite.
+> « Aller rendre les livres » : elle ne répète pas le mot « livres », mais 行ってくる répond à la question de son mari. Elle va donc à la bibliothèque.
 
 # t3-haisha | ecoute_tache | 3
 N: 男の人が、歯医者に電話をしています。
@@ -41,10 +47,12 @@ F: 夕方ですと、金曜日の五時か、土曜日の四時ですね。
 M: 土曜日は出かけるので、その前の日でお願いします。
 F: かしこまりました。
 + 金曜日の五時
-- 木曜日の午前 = Le matin ne lui convient pas : 午前中はちょっと
-- 土曜日の四時 = Il sort le samedi
-- 水曜日の三時 = Le cabinet est fermé le mercredi
-= 土曜日… その前の日 : la veille du samedi, donc vendredi à cinq heures.
+- 木曜日の午前 = « Jeudi matin » : la secrétaire le propose, mais le matin ne lui va pas. 午前中はちょっと est une façon polie de dire non.
+- 土曜日の四時 = « Samedi à quatre heures » : on le lui propose aussi, mais il sort ce jour-là, 土曜日は出かけるので.
+- 水曜日の三時 = « Mercredi à trois heures » : trois heures, c'est son rendez-vous d'aujourd'hui, qu'il annule. Et le mercredi, le dentiste est fermé.
+! 夕方ですと、金曜日の五時か、土曜日の四時ですね。 = En fin d'après-midi, il y a vendredi à cinq heures ou samedi à quatre heures.
+! 土曜日は出かけるので、その前の日でお願いします。 = Samedi, je sors, alors je prends la veille.
+> « Vendredi à cinq heures » : il ne dit pas le mot « vendredi ». その前の日 veut dire « le jour d'avant » : la veille du samedi, donc vendredi.
 
 # t3-present | ecoute_tache | 3
 N: 男の学生と女の学生が、先生への贈り物について話しています。
@@ -59,20 +67,24 @@ M: いいけど、ちょっと高いなあ。
 F: みんなで集めれば、一人千円ぐらいで済むよ。
 M: それなら大丈夫だね。そうしよう。
 + 旅行かばん
-- 花 = L'université en offre déjà
-- お酒 = Le professeur a arrêté de boire
-- 千円ずつ集めたお金 = L'argent sert à acheter le sac
-= みんなで集めれば一人千円 : à plusieurs, le sac de voyage n'est plus trop cher.
+- 花 = « Des fleurs » : c'est la première idée. Mais l'université en offre déjà, et l'étudiant trouve qu'un cadeau identique n'a pas d'intérêt.
+- お酒 = « De l'alcool » : le professeur aimait ça, mais il a arrêté de boire pour sa santé, 体のためにやめた.
+- 千円ずつ集めたお金 = « L'argent réuni, mille yens chacun » : ces mille yens servent à payer le sac. Ils n'offrent pas l'argent lui-même.
+! それなら、旅行かばんは？ = Dans ce cas, un sac de voyage ?
+! みんなで集めれば、一人千円ぐらいで済むよ。 = Si on se cotise tous, ça fera à peine mille yens chacun.
+! それなら大丈夫だね。そうしよう。 = Dans ce cas, ça va. Faisons comme ça.
+> « Un sac de voyage » : l'homme le trouve d'abord un peu cher. Mais à plusieurs, cela fait mille yens par personne, et il accepte avec そうしよう.
 
 # t3-ryouri | ecoute_tache | 3
 N: 料理教室で、先生が話しています。
 ? 生徒は、最初に何をしますか。
 F: 今日は、野菜のスープを作ります。まず、野菜を小さく切って、いためるんですが、その前に、なべにお湯をわかしておいてください。お湯がわくまでに時間がかかりますからね。肉は、もう私が切っておきました。塩を入れるのは最後です。スープが少なくなると、味が濃くなってしまいますからね。では、始めましょう。
 + お湯をわかす
-- 野菜を切る = Il faut d'abord mettre l'eau à chauffer : その前に
-- 肉を切る = La professeure l'a déjà coupée
-- 塩を入れる = Cela vient à la fin
-= その前に、なべにお湯をわかしておいてください : on commence par faire chauffer l'eau.
+- 野菜を切る = « Couper les légumes » : c'est le piège. Tu entends まず juste avant, mais elle précise ensuite qu'il faut d'abord mettre l'eau à chauffer.
+- 肉を切る = « Couper la viande » : la professeure l'a déjà fait elle-même, もう私が切っておきました.
+- 塩を入れる = « Mettre le sel » : cela vient tout à la fin, 最後です. Sinon, la soupe devient trop salée.
+! その前に、なべにお湯をわかしておいてください。 = Avant ça, faites chauffer de l'eau dans une casserole.
+> « Faire chauffer de l'eau » : la professeure dit まず, « d'abord », pour les légumes. Mais elle ajoute その前に, « avant cela ». L'eau passe donc en premier.
 
 # t3-kippu | ecoute_tache | 3
 N: 駅で、女の人が駅員に聞いています。
@@ -85,10 +97,12 @@ F: タクシーも同じですよね。
 M: ええ。隣の駅まで地下鉄で行けば、そこから別の会社の急行が出ています。五十分ほどで着きますよ。
 F: じゃあ、そうします。
 + 地下鉄と急行で行く
-- 普通電車で行く = Cela prend près de deux heures
-- バスで行く = Les routes sont encombrées
-- 特急で行く = Il est arrêté à cause d'un accident
-= 隣の駅まで地下鉄… 別の会社の急行 : métro puis express, cinquante minutes environ.
+- 普通電車で行く = « En train ordinaire » : il roule, mais il met presque deux heures, 二時間近くかかります. Elle raterait son avion.
+- バスで行く = « En bus » : il met une heure, mais il y a des bouchons, 道が込んでいる. Il risque d'être en retard.
+- 特急で行く = « En express spécial » : c'est ce qu'elle voulait prendre. Mais il ne roule pas, à cause d'un accident, 事故のため.
+! 隣の駅まで地下鉄で行けば、そこから別の会社の急行が出ています。 = Si vous allez en métro jusqu'à la gare voisine, il y a un express d'une autre compagnie.
+! じゃあ、そうします。 = Alors, je vais faire comme ça.
+> « En métro, puis en express » : c'est la dernière solution proposée, et la plus rapide, cinquante minutes. Elle l'accepte avec そうします.
 
 # t3-kaiin | ecoute_tache | 3
 N: 図書館の受付で、男の人が話しています。
@@ -100,10 +114,12 @@ F: 学生証にはご住所がないので、運転免許証などをお願い�
 M: あ、それなら車の中にあります。取ってきます。
 F: では、紙はその後で結構ですよ。
 + 車に運転免許証を取りに行く
-- 紙に名前を書く = L'employée dit que cela peut attendre : その後で結構です
-- 学生証を見せる = L'adresse n'y figure pas
-- 借りたい本を探す = Il lui faut d'abord une carte
-= 車の中にあります。取ってきます : il va chercher son permis de conduire dans la voiture.
+- 紙に名前を書く = « Écrire son nom sur le formulaire » : il devra le faire, mais plus tard. その後で結構です veut dire « après, ça ira ».
+- 学生証を見せる = « Montrer sa carte d'étudiant » : il le propose, mais son adresse n'est pas écrite dessus. La bibliothèque ne peut donc pas l'accepter.
+- 借りたい本を探す = « Chercher le livre qu'il veut emprunter » : il veut emprunter un livre, mais il lui faut d'abord une carte. Il est en train de la demander.
+! それなら車の中にあります。取ってきます。 = Ça, je l'ai dans la voiture. Je vais le chercher.
+! 紙はその後で結構ですよ。 = Le formulaire, vous pourrez le remplir après.
+> « Aller chercher son permis dans la voiture » : il faut un papier avec son adresse, par exemple le permis de conduire. 取ってきます veut dire « je vais le chercher et je reviens ».
 
 # t3-happyou | ecoute_tache | 3
 N: 大学で、先生と女の学生が話しています。
@@ -115,10 +131,12 @@ F: 話すのを速くしたほうがいいですか。
 M: それでは聞きにくくなります。最初の歴史の説明を、短くしたらどうですか。
 F: 分かりました。そうしてみます。
 + 歴史の説明を短くする
-- 写真を増やす = Il y en a assez : 写真は十分です
-- もっと速く話す = Ce serait dur à suivre
-- 声を大きくする = Sa voix porte déjà bien
-= 最初の歴史の説明を短くしたら : elle raccourcit la partie d'histoire.
+- 写真を増やす = « Ajouter des photos » : elle a peur d'en avoir trop peu, mais le professeur répond qu'il y en a assez, 写真は十分です.
+- もっと速く話す = « Parler plus vite » : c'est son idée pour gagner du temps. Mais on la comprendrait mal, 聞きにくくなります.
+- 声を大きくする = « Parler plus fort » : le professeur dit que sa voix était déjà forte et facile à entendre, 声も大きくて、聞きやすかった.
+! 最初の歴史の説明を、短くしたらどうですか。 = Et si vous raccourcissiez l'explication historique du début ?
+! 分かりました。そうしてみます。 = D'accord. Je vais essayer.
+> « Raccourcir la partie sur l'histoire » : l'exposé dure quinze minutes au lieu de dix. Pour gagner du temps, le professeur conseille de couper le début, et elle accepte.
 
 # t3-kaimono | ecoute_tache | 3
 N: 電話で、母親と息子が話しています。
@@ -132,10 +150,12 @@ M: じゃあ、一つだけだね。
 F: うん。それと、駅前の店でお花を買ってきて。明日、おばあちゃんの誕生日だから。
 M: 分かった。
 + 牛乳と花
-- 牛乳と卵 = Il reste trois œufs, cela attendra demain
-- パンと花 = Le père a acheté du pain hier
-- 牛乳とパン = Le père a acheté du pain hier
-= Il ne reste que le lait sur la liste, et elle ajoute des fleurs.
+- 牛乳と卵 = « Du lait et des œufs » : le lait, oui. Mais il reste trois œufs, et demain suffira. 明日でいいや veut dire « demain, ça ira ».
+- パンと花 = « Du pain et des fleurs » : les fleurs, oui. Mais le père a acheté du pain hier, donc パンはいい, « pas besoin de pain ».
+- 牛乳とパン = « Du lait et du pain » : le lait, oui. Mais il y a déjà du pain, acheté hier par le père. Et il manque les fleurs.
+! じゃあ、一つだけだね。 = Alors, il ne reste qu'une chose.
+! それと、駅前の店でお花を買ってきて。 = Et aussi, achète des fleurs au magasin devant la gare.
+> « Du lait et des fleurs » : la mère demande du lait, des œufs et du pain, puis enlève le pain et les œufs. Il reste le lait. Puis elle ajoute les fleurs.
 
 # t3-kopii | ecoute_tache | 3
 N: 会社で、男の人と女の人が話しています。
@@ -148,20 +168,23 @@ F: それが、さっき電話したら、来られるのは夕方だそうで�
 M: それじゃ間に合わないね。悪いけど、隣のビルの店でコピーしてきてくれる？会議は一時からだから。
 F: 分かりました。
 + 外の店でコピーをする
-- 修理の会社に電話する = Elle a déjà appelé
-- 詰まった紙を取る = Il n'y a pas de papier coincé
-- 会議の時間を変える = La réunion reste à une heure
-= 隣のビルの店でコピーしてきて : elle va faire les copies dans l'immeuble voisin.
+- 修理の会社に電話する = « Téléphoner au réparateur » : le chef y pense, mais elle l'a déjà fait, さっき電話したら. Il ne peut venir qu'en fin de journée.
+- 詰まった紙を取る = « Enlever le papier coincé » : le chef pense que c'est la panne. Mais elle a ouvert la machine, et il n'y avait pas de papier coincé.
+- 会議の時間を変える = « Changer l'heure de la réunion » : personne ne le propose. La réunion reste à une heure, et c'est pour cela qu'il faut faire vite.
+! 悪いけど、隣のビルの店でコピーしてきてくれる？ = Désolé, mais tu peux aller faire les copies au magasin de l'immeuble voisin ?
+! 分かりました。 = D'accord.
+> « Faire les copies dans un magasin » : le réparateur ne vient que ce soir et la réunion est à une heure. Le chef demande donc de faire les copies ailleurs.
 
 # t3-natsuyasumi | ecoute_tache | 3
 N: 高校で、先生が生徒に話しています。
 ? 生徒は、明日、何を持ってこなければなりませんか。
 M: 明日の山登りについて、もう一度言います。お弁当は学校で用意しますから、いりません。水は、一人一本ずつ配りますが、足りない人が多いので、自分でも必ず持ってきてください。かさは危ないので、雨のときは学校のレインコートを貸します。カメラは、持ってきてもいいですが、自分で気をつけてください。
 + 水
-- お弁当 = L'école le fournit
-- かさ = C'est dangereux, l'école prête des imperméables
-- カメラ = C'est permis, pas obligatoire
-= 自分でも必ず持ってきてください : chacun doit apporter de l'eau en plus.
+- お弁当 = « Un repas » : l'école s'en occupe, 学校で用意します. Le professeur dit いりません, « pas besoin ».
+- かさ = « Un parapluie » : c'est dangereux en montagne. S'il pleut, l'école prête des imperméables.
+- カメラ = « Un appareil photo » : on a le droit, 持ってきてもいい, mais ce n'est pas obligatoire. La question demande ce qu'il faut apporter.
+! 足りない人が多いので、自分でも必ず持ってきてください。 = Beaucoup en manquent, alors apportez-en aussi vous-mêmes, sans faute.
+> « De l'eau » : la question demande ce qu'il faut apporter, 持ってこなければなりません. 必ず veut dire « sans faute » : l'école donne une bouteille, mais ce n'est pas assez.
 
 # t3-shigoto | ecoute_tache | 3
 N: レストランで、店長とアルバイトの女の人が話しています。
@@ -173,10 +196,12 @@ F: すみません、十時までは授業があるんです。学校からこ�
 M: そうか。じゃあ、着いたらすぐでいいよ。
 F: 分かりました。急いで来ます。
 + 十時半
-- 十時 = Son cours finit à dix heures
-- 十二時 = C'est son horaire habituel
-- 九時半 = Elle est encore en cours
-= 十時まで授業 + 三十分 : elle arrivera à dix heures et demie.
+- 十時 = « À partir de dix heures » : c'est ce que veut le gérant. Mais à dix heures, elle sort tout juste de cours, 十時までは授業.
+- 十二時 = « À partir de midi » : c'est son heure habituelle, いつもは十二時から. Mais ce samedi, elle vient plus tôt.
+- 九時半 = « À partir de neuf heures et demie » : à cette heure-là, elle est encore en cours. Et le gérant ne demande pas de venir si tôt.
+! 十時までは授業があるんです。学校からここまで三十分かかりますし。 = J'ai cours jusqu'à dix heures. Et il faut trente minutes pour venir de l'école.
+! じゃあ、着いたらすぐでいいよ。 = Alors, commence dès que tu arrives.
+> « À partir de dix heures et demie » : l'heure n'est pas dite, il faut la calculer. Le cours finit à dix heures, puis il y a trente minutes de trajet.
 
 # t3-byouki | ecoute_tache | 3
 N: 薬屋で、店の人と男の人が話しています。
@@ -187,10 +212,12 @@ F: でしたら、朝と夜の二回飲むタイプもありますよ。効き�
 M: じゃあ、そちらにします。それも食後ですか。
 F: いいえ、こちらは食事の前にお願いします。眠くなることがあるので、飲んだら運転はしないでください。
 + 一日二回、食事の前に飲む
-- 一日三回、食事の後に飲む = C'est le premier médicament, qu'il ne prend pas
-- 一日二回、食事の後に飲む = Le second se prend avant le repas
-- 一日三回、食事の前に飲む = Le second se prend deux fois par jour
-= 朝と夜の二回… 食事の前に : il choisit l'autre médicament, matin et soir avant le repas.
+- 一日三回、食事の後に飲む = « Trois fois par jour, après le repas » : c'est le premier médicament. Il n'en veut pas, car il oublierait celui de midi au travail.
+- 一日二回、食事の後に飲む = « Deux fois par jour, après le repas » : le nombre est juste. Mais il demande si c'est après manger, それも食後ですか, et on lui répond いいえ.
+- 一日三回、食事の前に飲む = « Trois fois par jour, avant le repas » : avant le repas, oui. Mais le médicament qu'il a choisi se prend deux fois, 朝と夜の二回.
+! 朝と夜の二回飲むタイプもありますよ。 = Il y en a aussi un à prendre deux fois, matin et soir.
+! こちらは食事の前にお願いします。 = Celui-ci, prenez-le avant le repas.
+> « Deux fois par jour, avant le repas » : il choisit le deuxième médicament. Il faut donc retenir ce qui va avec : matin et soir, et avant de manger.
 
 # t3-jitensha | ecoute_tache | 3
 N: 自転車屋で、女の人と店の人が話しています。
@@ -201,10 +228,12 @@ F: 五千円ですか。新しいのはいくらぐらいでしょう。
 M: 安いので一万五千円からですね。でも、この自転車、ほかは全然悪くないですよ。中古もありますが、今は子供用しかなくて。
 F: そうですか。気に入っているし、まだ乗れるなら、お願いします。
 + 今の自転車の部品を換える
-- 新しい自転車を買う = Cela coûte trois fois plus, et le reste du vélo est bon
-- 中古の自転車を買う = Il n'y a que des vélos d'enfant
-- 直さないで、このまま乗る = Elle demande la réparation : お願いします
-= 気に入っているし、お願いします : elle fait changer la pièce pour cinq mille yens.
+- 新しい自転車を買う = « Acheter un vélo neuf » : elle demande le prix, mais c'est quinze mille yens au moins, trois fois plus cher. Et le reste de son vélo est en bon état.
+- 中古の自転車を買う = « Acheter un vélo d'occasion » : le vendeur en a, mais seulement pour les enfants en ce moment, 子供用しかなくて.
+- 直さないで、このまま乗る = « Continuer à rouler sans le réparer » : elle veut garder ce vélo, mais elle dit お願いします : elle demande la réparation.
+! 換えるなら、五千円です。 = Si on la change, ça fait cinq mille yens.
+! 気に入っているし、まだ乗れるなら、お願いします。 = Je l'aime bien, et s'il roule encore, allez-y.
+> « Changer la pièce de son vélo » : 気に入っている veut dire « il me plaît » : elle garde donc son vélo. お願いします veut dire qu'elle accepte la réparation.
 
 # t3-matsuri | ecoute_tache | 3
 N: 町の人たちが、祭りの準備について話しています。
@@ -215,10 +244,12 @@ F: それは、中学生が今やってくれています。それより、飲�
 M: 店に聞いてみましょうか。
 F: お願いします。私は、その間に、舞台のマイクを確認してきます。
 + 飲み物の店に連絡する
-- ポスターをはる = Des collégiens le font déjà
-- マイクを確認する = C'est la femme qui y va
-- いすを並べる = C'est terminé
-= 店に聞いてみましょうか — お願いします : il appelle le magasin de boissons.
+- ポスターをはる = « Coller les affiches » : il le propose, mais des collégiens sont en train de le faire, 中学生が今やってくれています.
+- マイクを確認する = « Vérifier le micro » : c'est la femme qui y va pendant ce temps, 私は、その間に. Ici, 私 est la femme.
+- いすを並べる = « Installer les chaises » : c'est déjà fini. もう全部並びました veut dire « tout est en place ».
+! 店に聞いてみましょうか。 = Je demande au magasin ?
+! お願いします。 = Oui, s'il vous plaît.
+> « Contacter le magasin de boissons » : les boissons ont une heure de retard. L'homme propose de demander au magasin, et la femme accepte.
 
 # p3-osoi | ecoute_points | 3
 N: 会社で、男の人と女の人が話しています。
@@ -848,10 +879,12 @@ F: 飛行機で送るのは？
 M: 大阪でしたら、飛行機でも速達でも着く日は同じで、飛行機のほうが高いですよ。
 F: じゃあ、早くて安いほうでお願いします。
 + 速達で送る
-- 普通の送り方で送る = Le colis arriverait dans trois jours, trop tard
-- 飛行機で送る = Il arriverait le même jour, pour plus cher
-- 自分で大阪へ持って行く = Elle n'en parle pas
-= 早くて安いほうで : l'envoi express arrive demain et coûte moins cher que l'avion.
+- 普通の送り方で送る = « Par l'envoi ordinaire » : c'est le moins cher, mais le colis arrive dans trois jours. Elle en a besoin d'ici après-demain, 明後日まで.
+- 飛行機で送る = « Par avion » : elle pose la question, mais il arrive le même jour que l'express et coûte plus cher, 飛行機のほうが高い.
+- 自分で大阪へ持って行く = « L'apporter elle-même à Osaka » : elle n'en parle jamais. Elle demande seulement comment envoyer le colis.
+! 速達はいかがですか。明日の午後には着きます。 = Et l'envoi express ? Il arrive demain après-midi.
+! じゃあ、早くて安いほうでお願いします。 = Alors, le plus rapide et le moins cher.
+> « En envoi express » : elle ne dit pas 速達. L'express et l'avion arrivent le même jour, mais l'avion coûte plus cher. « Rapide et moins cher », c'est donc l'express.
 
 # t3-mensetsu | ecoute_tache | 3
 N: 大学で、先生と男の学生が、面接の練習をしています。
@@ -863,10 +896,12 @@ M: あ、忘れないように、紙を見てしまって。
 F: 少しぐらい言葉を忘れてもいいですから、相手の顔を見て話してください。
 M: 分かりました。やってみます。
 + 相手の顔を見て話すこと
-- もっとゆっくり話すこと = Le rythme était bon : ちょうどよかった
-- 答えをよく準備すること = Ses réponses étaient déjà bien préparées
-- 大きな声で話すこと = Elle trouve qu'il a de l'énergie
-= 相手の顔を見て話してください : il gardait les yeux sur sa feuille.
+- もっとゆっくり話すこと = « Parler plus lentement » : il a peur d'avoir parlé trop vite, mais la professeure répond que la vitesse était bonne, 速さはちょうどよかった.
+- 答えをよく準備すること = « Bien préparer ses réponses » : c'est déjà le cas. Elle le félicite, よく準備してありました.
+- 大きな声で話すこと = « Parler fort » : elle ne le demande pas. Elle dit au début qu'il a de l'énergie, 元気があって、いいですね.
+! 話すとき、ずっと下を見ていましたよ。 = Quand vous parliez, vous regardiez tout le temps vers le bas.
+! 相手の顔を見て話してください。 = Parlez en regardant la personne.
+> « Regarder la personne quand il parle » : ただね, « seulement », annonce le reproche. Tout était bien, sauf son regard : il lisait sa feuille.
 
 # t3-keeki | ecoute_tache | 3
 N: 姉と弟が、父の誕生日の準備について話しています。
@@ -877,10 +912,12 @@ F: ケーキは五時半にできるから、まだ早いよ。私は料理を�
 M: うん、分かった。プレゼントは？もう包んだ？
 F: それは、昨日お店でやってもらった。
 + テーブルを片付ける
-- ケーキを取りに行く = Il ne sera prêt qu'à cinq heures et demie
-- 部屋を飾る = C'est déjà fait
-- プレゼントを包む = La boutique s'en est chargée hier
-= その間に、テーブルの上を片付けてくれる？ : il doit d'abord libérer la table.
+- ケーキを取りに行く = « Aller chercher le gâteau » : il ira, mais plus tard. Le gâteau n'est prêt qu'à cinq heures et demie, donc まだ早いよ, « c'est trop tôt ».
+- 部屋を飾る = « Décorer la pièce » : il vient de finir, 部屋の飾りは終わったよ. Ce n'est plus à faire.
+- プレゼントを包む = « Emballer le cadeau » : il pose la question, mais le magasin l'a fait hier, 昨日お店でやってもらった.
+! その間に、テーブルの上を片付けてくれる？ = Pendant ce temps, tu peux débarrasser la table ?
+! うん、分かった。 = Oui, d'accord.
+> « Débarrasser la table » : il est quatre heures, et le gâteau sera prêt à cinq heures et demie. En attendant, sa sœur lui demande de faire de la place pour les assiettes.
 
 # t3-kyanpu | ecoute_tache | 3
 N: 男の人と女の人が、キャンプの準備について話しています。
@@ -893,10 +930,12 @@ M: うん、結構冷えるよ。布団みたいなのは向こうで借りら�
 F: 分かった。あと、明かりは？
 M: それは、テントと一緒に入ってるから大丈夫。
 + 厚い上着
-- 食べ物 = Ils l'achèteront au marché, sur place
-- 布団 = On peut en louer là-bas
-- 明かり = Il l'a déjà, rangée avec la tente
-= 厚い上着は自分で持ってこないと : la seule chose qu'elle doit apporter.
+- 食べ物 = « De la nourriture » : elle le propose, mais ils l'achèteront sur place, 着いてから買おう. Il y a un marché à côté.
+- 布団 = « Une couverture » : on peut en louer là-bas, 向こうで借りられる. Pas besoin d'en apporter.
+- 明かり = « Une lampe » : elle pose la question, mais la lampe est déjà rangée avec la tente, et c'est l'homme qui apporte la tente.
+! 厚い上着は自分で持ってこないと。 = Mais la grosse veste, chacun doit apporter la sienne.
+! 分かった。 = D'accord.
+> « Une veste épaisse » : 持ってこないと est une phrase courte pour 持ってこないといけない, « il faut l'apporter ». C'est la seule chose qu'elle doit prendre.
 
 # t3-enchou | ecoute_tache | 3
 N: 図書館で、女の学生と係の人が話しています。
@@ -908,10 +947,12 @@ M: 必要なページだけでしたら、あちらの機械でコピーでき�
 F: じゃあ、コピーしてから返します。歴史の本は、延ばしてください。
 M: はい、手続きしておきます。
 + 辞書をコピーして、返す
-- 二冊とも、一週間借りる = Le dictionnaire est attendu par quelqu'un d'autre
-- 歴史の本をコピーして、返す = Celui-là, elle peut le garder une semaine de plus
-- 二冊とも、すぐに返す = Elle garde le livre d'histoire
-= コピーしてから返します : elle copie les pages du dictionnaire, puis le rend.
+- 二冊とも、一週間借りる = « Garder les deux une semaine de plus » : c'est ce qu'elle voulait. C'est possible pour le livre d'histoire, mais pas pour le dictionnaire, que quelqu'un attend.
+- 歴史の本をコピーして、返す = « Copier le livre d'histoire, puis le rendre » : c'est l'inverse. Le livre d'histoire, elle le garde une semaine de plus, 延ばしてください.
+- 二冊とも、すぐに返す = « Rendre les deux tout de suite » : elle garde le livre d'histoire. Et elle fait des copies avant de rendre le dictionnaire.
+! もう一冊の辞書は、次に待っている方がいるので、延ばせませんね。 = L'autre, le dictionnaire, quelqu'un l'attend, alors vous ne pouvez pas le garder plus longtemps.
+! じゃあ、コピーしてから返します。歴史の本は、延ばしてください。 = Alors, je le rends après avoir fait des copies. Le livre d'histoire, prolongez-le.
+> « Copier le dictionnaire, puis le rendre » : elle a deux livres. Elle garde le livre d'histoire. Pour le dictionnaire, elle copie les pages utiles, puis le rend.
 
 # t3-heyasagashi | ecoute_tache | 3
 N: 不動産屋で、店の人と男の人が話しています。
@@ -923,10 +964,12 @@ M: 昼間は会社にいるので、暗いのは気になりません。三つ�
 F: こちらは五万円ですが、駅からバスになります。
 M: 毎朝バスは大変だなあ。じゃあ、一階の部屋を見せてください。
 + 六万円の、駅から歩いて行ける部屋
-- 八万円の、駅からいちばん近い部屋 = Il ne veut pas dépasser 70 000 yens
-- 五万円の、バスで駅へ行く部屋 = Prendre le bus chaque matin le décourage
-- 七万円の、明るい部屋 = 70 000 yens, c'est son budget, pas un des loyers proposés
-= 一階の部屋を見せてください : c'est la deuxième, à 60 000 yens.
+- 八万円の、駅からいちばん近い部屋 = « Celui à 80 000 yens, le plus près de la gare » : c'est le premier, mais il est trop cher. Son budget est de 70 000 yens au maximum.
+- 五万円の、バスで駅へ行く部屋 = « Celui à 50 000 yens, avec un bus pour la gare » : c'est le troisième, le moins cher. Mais prendre le bus chaque matin est fatigant, 毎朝バスは大変だなあ.
+- 七万円の、明るい部屋 = « Celui à 70 000 yens, bien clair » : aucun appartement n'est à ce prix. 70 000 yens, c'est l'argent qu'il peut payer, 予算.
+! 六万円で、駅から十分です。ただ、一階なので、少し暗いんですが。 = 60 000 yens, à dix minutes de la gare. Mais il est au rez-de-chaussée, alors un peu sombre.
+! じゃあ、一階の部屋を見せてください。 = Alors, montrez-moi celui du rez-de-chaussée.
+> « Celui à 60 000 yens, d'où l'on va à pied à la gare » : il dit seulement « celui du rez-de-chaussée ». C'est le deuxième. Il est sombre, mais cela ne le gêne pas.
 
 # t3-suidou | ecoute_tache | 3
 N: 女の人が、アパートの管理人に電話をしています。
@@ -938,10 +981,11 @@ M: その前に、玄関の外に、水を止めるハンドルがあります�
 F: 玄関の外ですね。分かりました。
 M: 下の階の人には、私から話しておきますね。
 + 玄関の外で水を止める
-- 床をふく = Il faut d'abord couper l'eau : その前に
-- 修理の人に電話する = Le gardien s'en charge
-- 下の階の人に謝りに行く = Le gardien va leur parler
-= 水を止めるハンドル… 右に回してください : la première urgence est de couper l'eau.
+- 床をふく = « Essuyer le sol » : elle le propose, et c'est utile. Mais tant que l'eau coule, cela ne sert à rien. Il faut d'abord la couper.
+- 修理の人に電話する = « Téléphoner au réparateur » : c'est le gardien qui l'appelle, すぐに修理の人を呼びます.
+- 下の階の人に謝りに行く = « S'excuser auprès des voisins du dessous » : le gardien leur parlera lui-même, 私から話しておきます.
+! その前に、玄関の外に、水を止めるハンドルがありますから、それを右に回してください。 = Avant ça, il y a une poignée pour couper l'eau, devant l'entrée. Tournez-la vers la droite.
+> « Couper l'eau, devant l'entrée » : la question demande 最初に, « en premier ». Elle veut essuyer le sol, mais le gardien dit その前に, « avant cela » : il faut d'abord arrêter l'eau.
 
 # t3-chiketto | ecoute_tache | 3
 N: 男の学生と女の学生が、コンサートについて話しています。
@@ -954,10 +998,12 @@ M: そうだ、大学の店でも、少し売ってるらしいよ。明日の�
 F: それ、いいね。当日、会場で並ぶよりずっと楽だし。
 M: じゃあ、明日、店の前で会おう。
 + 大学の店で買う
-- インターネットで買う = Tout est déjà vendu en ligne
-- 電話で申し込む = Cela commence la semaine prochaine, et la ligne est souvent occupée
-- 当日、会場に並んで買う = Ils trouvent la boutique bien plus simple
-= 大学の店でも売ってる… 明日、店の前で会おう : ils iront à la boutique demain matin.
+- インターネットで買う = « Les acheter sur Internet » : elle a déjà regardé, et il n'y en a plus. 売り切れ veut dire « tout est vendu ».
+- 電話で申し込む = « Les demander par téléphone » : cela commence la semaine prochaine, et on dit que la ligne est toujours occupée, つながらない.
+- 当日、会場に並んで買う = « Faire la queue sur place, le jour même » : elle en parle seulement pour comparer. La boutique est ずっと楽, « bien plus simple ».
+! 大学の店でも、少し売ってるらしいよ。明日の朝、九時から。 = Il paraît que la boutique de l'université en vend aussi quelques-uns. Demain matin, à partir de neuf heures.
+! じゃあ、明日、店の前で会おう。 = Alors, on se retrouve demain devant la boutique.
+> « Les acheter à la boutique de l'université » : elle trouve l'idée bonne, それ、いいね, et ils se donnent rendez-vous devant la boutique. C'est donc leur choix.
 
 # t3-sofaa | ecoute_tache | 3
 N: 女の人が、市役所に電話をしています。
@@ -969,10 +1015,11 @@ M: では、長いところが何センチか測ってから、もう一度お�
 F: シールを買って、はるんですよね。
 M: はい、料金が分かったら、その分のシールをコンビニで買って、当日の朝、家の前に出してください。
 + ソファーの大きさを測る
-- コンビニでシールを買う = Il faut d'abord connaître le tarif
-- ソファーを家の前に出す = Ce sera le matin du ramassage
-- 取りに来てもらう日を決める = Cela se fera au prochain appel
-= 測ってから、もう一度お電話ください : la taille fixe le prix, elle commence donc par mesurer.
+- コンビニでシールを買う = « Acheter un autocollant au magasin » : il faudra le faire, mais seulement quand elle connaîtra le prix, 料金が分かったら.
+- ソファーを家の前に出す = « Mettre le canapé devant la maison » : c'est la dernière étape, le matin du ramassage, 当日の朝.
+- 取りに来てもらう日を決める = « Choisir le jour du ramassage » : ils le choisiront quand elle rappellera, そのとき, donc après avoir mesuré.
+! 長いところが何センチか測ってから、もう一度お電話ください。 = Mesurez d'abord la partie la plus longue, puis rappelez-nous.
+> « Mesurer le canapé » : 測ってから veut dire « après avoir mesuré ». Sans la taille, on ne connaît pas le prix, donc tout le reste vient après.
 
 # t3-eigajikan | ecoute_tache | 3
 N: 男の人と女の人が、映画館の前で話しています。
@@ -985,10 +1032,12 @@ M: そっか。別の部屋で、三時からもやってるみたいだけど�
 F: 私はそれでもいいよ。席もたくさんあるし。
 M: じゃあ、そうしよう。
 + 三時
-- 二時十分 = Il ne reste que le premier rang
-- 四時半 = Elle risquerait d'être en retard à son rendez-vous
-- 七時 = C'est l'heure de son rendez-vous
-= 三時からも… 私はそれでもいいよ : ils prennent la séance en version japonaise.
+- 二時十分 = « À deux heures dix » : il reste seulement des places au premier rang. Elle a peur d'avoir mal au cou, 首が痛くなりそう.
+- 四時半 = « À quatre heures et demie » : le film finirait à six heures quarante, et elle a rendez-vous à sept heures. Elle risque d'être en retard.
+- 七時 = « À sept heures » : c'est l'heure de son rendez-vous, 七時から約束がある, et non celle d'un film.
+! 別の部屋で、三時からもやってるみたいだけど、そっちは日本語の声なんだよね。 = Dans une autre salle, il y a aussi une séance à trois heures, mais avec les voix en japonais.
+! 私はそれでもいいよ。 = Moi, ça me va quand même.
+> « À trois heures » : それでもいい veut dire « même comme ça, ça me va ». Elle accepte la version japonaise, et l'homme répond そうしよう.
 
 # t3-saifu | ecoute_tache | 3
 N: 駅で、男の人と駅員が話しています。
@@ -1001,10 +1050,12 @@ M: 送ってもらうことはできませんか。
 F: 申し訳ありませんが、窓口でのお渡しになります。今日は八時まで開いています。
 M: じゃあ、今から行ってきます。
 + 中山駅へ財布を見に行く
-- この駅で、財布が届くのを待つ = On ne le remet qu'au guichet de Nakayama
-- 財布を家まで送ってもらう = L'employée dit que ce n'est pas possible
-- 警察に電話をする = Il n'en est pas question
-= 窓口でのお渡し… 今から行ってきます : il va au terminus vérifier que c'est bien le sien.
+- この駅で、財布が届くのを待つ = « Attendre ici que le portefeuille arrive » : on ne l'envoie pas. On le donne seulement au guichet de Nakayama, 窓口でのお渡し.
+- 財布を家まで送ってもらう = « Se faire envoyer le portefeuille chez lui » : il le demande, mais l'employée s'excuse, 申し訳ありませんが. C'est donc non.
+- 警察に電話をする = « Téléphoner à la police » : personne ne parle de la police. Le portefeuille est déjà retrouvé.
+! 終点の中山駅に、黒い財布が届いているそうです。 = On me dit qu'un portefeuille noir est arrivé à Nakayama, le terminus.
+! じゃあ、今から行ってきます。 = Alors, j'y vais maintenant.
+> « Aller voir le portefeuille à la gare de Nakayama » : il n'y a pas de nom dedans, donc il doit venir vérifier lui-même. La gare ferme à huit heures, et il y va tout de suite.
 
 # t3-inusewa | ecoute_tache | 3
 N: 女の人が、隣の家の男の人に、犬の世話を頼んでいます。
@@ -1017,10 +1068,12 @@ F: 水も、妹が換えてくれます。
 M: 分かりました。体を洗ったりは？
 F: 先週、店で洗ってもらったばかりですから。
 + 夕方、散歩に連れて行く
-- 朝、えさをやる = C'est la sœur de la femme qui vient
-- 夜、えさをやる = Une machine s'en charge
-- 新しい水に換える = La sœur s'en occupe aussi
-= お願いしたいのは、散歩なんです : une promenade, une fois, en fin de journée.
+- 朝、えさをやる = « Lui donner à manger le matin » : c'est la petite sœur de la femme qui vient le matin, 朝だけ、私の妹が.
+- 夜、えさをやる = « Lui donner à manger le soir » : l'homme le pense, mais elle répond いえ, « non ». Le soir, une machine donne la nourriture toute seule.
+- 新しい水に換える = « Changer son eau » : il pose la question, mais la petite sœur s'en occupe aussi, 水も、妹が換えてくれます.
+! お願いしたいのは、散歩なんです。夕方、一回だけ。 = Ce que je voudrais vous demander, c'est la promenade. Une seule fois, en fin de journée.
+! ええ、いいですよ。 = Oui, d'accord.
+> « L'emmener se promener en fin de journée » : お願いしたいのは… veut dire « ce que je vous demande, c'est… ». C'est la phrase à attendre dans ce type de dialogue.
 
 # t3-kanban | ecoute_tache | 3
 N: 喫茶店で、店長とアルバイトの男の人が話しています。
@@ -1032,10 +1085,12 @@ M: あ、そうでした。書き直します。
 F: それと、「冷たいお茶」っていうのは消さなくてもいいからね。寒くなったけど、まだ出てるから。
 M: 分かりました。
 + ケーキの値段を変える
-- コーヒーの絵を消す = Elle la trouve jolie et la garde
-- 字をもっと大きく書く = Elle dit que c'est facile à lire
-- 冷たいお茶を消す = On en vend encore
-= ケーキの値段、今日から五十円上がった : seul le prix est à corriger.
+- コーヒーの絵を消す = « Effacer le dessin du café » : elle le trouve mignon. このままでいい veut dire « c'est bien comme ça ».
+- 字をもっと大きく書く = « Écrire plus gros » : elle dit au début que l'écriture est belle et facile à lire, 字がきれいで読みやすい.
+- 冷たいお茶を消す = « Effacer le thé froid » : elle dit 消さなくてもいい, « pas besoin de l'effacer », car on en vend encore.
+! ケーキの値段、今日から五十円上がったの。 = Le prix du gâteau a augmenté de cinquante yens aujourd'hui.
+! 書き直します。 = Je le réécris.
+> « Changer le prix du gâteau » : ただ, « seulement », annonce la seule chose à corriger. Le prix a changé, et il répond 書き直します, « je réécris ».
 
 # t3-kankou | ecoute_tache | 3
 N: ホテルで、女の人と男の人が、今日の予定について話しています。
@@ -1048,10 +1103,12 @@ F: 市場で食べてからだと、間に合わないね。
 M: 美術館の中の店でパンでも食べて、市場は昼にしようよ。
 F: そうだね。お城は、明日でいいよね。
 + 美術館
-- お寺 = Il est plus beau le soir, ils y finiront la journée
-- 市場 = Ils iront à midi
-- お城 = Ce sera pour demain
-= 十時までに入ると半額 : ils commencent par le musée pour payer moitié prix.
+- お寺 = « Au temple » : c'est sa première idée. Mais il est plus beau en fin de journée, donc elle dit 最後にしよう, « gardons-le pour la fin ».
+- 市場 = « Au marché » : elle voulait y prendre le petit déjeuner. Mais ils arriveraient trop tard au musée, alors ils iront à midi.
+- お城 = « Au château » : ce n'est pas pour aujourd'hui. Elle dit 明日でいいよね, « demain, ça ira ».
+! 美術館は十時までに入ると、半額になるんだ。 = Au musée, si on entre avant dix heures, c'est moitié prix.
+! 美術館の中の店でパンでも食べて、市場は昼にしようよ。 = Mangeons quelque chose au café du musée, et gardons le marché pour midi.
+> « Au musée » : la question demande 最初に, « en premier ». Il est neuf heures et le musée est à moitié prix avant dix heures, alors ils commencent par là.
 
 # t3-kensa | ecoute_tache | 3
 N: 病院で、看護師が男の人に、明日の検査の説明をしています。
@@ -1064,20 +1121,22 @@ F: それは、検査が終わってからにしてください。
 M: 毎朝、走っているんですが、それは。
 F: 激しい運動も、明日はやめておきましょう。
 + 水を飲む
-- 薬を飲む = Seulement après l'examen
-- コーヒーを飲む = Ni lait ni café
-- 外を走る = Pas d'effort intense ce matin-là
-= 水だけは、飲んでもかまいません : l'eau est la seule chose permise.
+- 薬を飲む = « Prendre son médicament » : il devra attendre la fin de l'examen, 検査が終わってから.
+- コーヒーを飲む = « Boire du café » : le lait et le café sont interdits, 牛乳やコーヒーもだめです.
+- 外を走る = « Courir dehors » : il le fait chaque matin. Mais l'infirmière lui dit de ne pas faire de sport intense demain, やめておきましょう.
+! 水だけは、飲んでもかまいません。 = L'eau seulement, vous pouvez en boire.
+> « Boire de l'eau » : la question demande ce qu'il peut faire, してもいい. 飲んでもかまいません veut dire « vous pouvez en boire », et だけ dit que c'est la seule chose permise.
 
 # t3-ryou | ecoute_tache | 3
 N: 学生の寮で、係の人が、新しく入った学生に話しています。
 ? 学生は、友達を部屋に泊めたいとき、どうしなければなりませんか。
 M: 寮の規則を説明します。門は、夜十一時に閉まります。遅くなるときは、門の横のボタンを押してください。友達が遊びに来るのは自由ですが、泊まるときは、三日前までに、この紙に名前を書いて出してください。電話や、当日の申し込みは、受け付けていません。それから、台所はだれでも使えますが、使った後は、必ずきれいにしてください。
 + 三日前までに、紙を出す
-- 前の日に、電話で知らせる = Les demandes par téléphone ne sont pas acceptées
-- 門の横のボタンを押す = C'est pour ceux qui rentrent après onze heures
-- 台所をきれいにする = C'est la règle après avoir cuisiné
-= 三日前までに、この紙に名前を書いて出してください : il faut remplir le papier trois jours avant.
+- 前の日に、電話で知らせる = « Prévenir la veille par téléphone » : c'est interdit. 電話や、当日の申し込みは、受け付けていません : pas de demande par téléphone ni le jour même.
+- 門の横のボタンを押す = « Appuyer sur le bouton près du portail » : c'est pour les étudiants qui rentrent après onze heures du soir, 遅くなるときは.
+- 台所をきれいにする = « Nettoyer la cuisine » : c'est une autre règle, pour ceux qui ont utilisé la cuisine. Elle n'a rien à voir avec les amis.
+! 泊まるときは、三日前までに、この紙に名前を書いて出してください。 = Si un ami reste dormir, écrivez son nom sur ce papier et rendez-le au moins trois jours avant.
+> « Rendre le papier au moins trois jours avant » : la question parle de faire dormir un ami, 泊めたい. Il faut attendre 泊まるときは, « quand il reste dormir » : la règle vient juste après.
 
 # t3-hatsubi | ecoute_tache | 3
 N: スーパーで、店長が、今日から働く女の人に話しています。
@@ -1088,10 +1147,11 @@ M: それは、朝早く来る人たちがもう終わらせました。今日�
 F: 分かりました。掃除はいいですか。
 M: 掃除は、閉店の後に、みんなでやります。川上さんは五時までですから、気にしなくていいですよ。
 + 商品の場所を覚える
-- レジを打つ = Elle s'entraînera d'abord, la semaine prochaine
-- 商品を並べる = L'équipe du matin l'a déjà fait
-- 店の掃除をする = Cela se fait après la fermeture
-= 店の中を歩いて、何がどこにあるか覚えてください : elle apprend où sont les produits.
+- レジを打つ = « Tenir la caisse » : ce sera plus tard. Elle doit d'abord s'entraîner, la semaine prochaine, 来週、練習してから.
+- 商品を並べる = « Ranger les produits » : elle pose la question, mais l'équipe du matin a déjà fini, もう終わらせました.
+- 店の掃除をする = « Nettoyer le magasin » : le ménage se fait après la fermeture, et elle part à cinq heures. 気にしなくていい veut dire « ne vous en occupez pas ».
+! 店の中を歩いて、何がどこにあるか覚えてください。 = Marchez dans le magasin et retenez où se trouve chaque chose.
+> « Retenir la place des produits » : 今日は, « aujourd'hui », annonce son travail du jour. Elle doit pouvoir répondre aux clients qui cherchent un produit.
 
 # t3-shorui | ecoute_tache | 3
 N: 学校の事務室で、留学生の男の人と係の人が話しています。
@@ -1103,10 +1163,12 @@ F: どうぞ。それと、先生の推薦状は？
 M: 先生が、今日中に書いてくださることになっているので、明日持って来ます。
 F: 分かりました。成績の証明書は、こちらで用意しますから、いりませんよ。
 + 先生に書いてもらった手紙
-- 自分の写真 = Il l'a sur lui et la colle tout de suite
-- 成績の証明書 = Le secrétariat s'en occupe
-- 新しい申込書 = Le sien convient, une fois la photo collée
-= 推薦状… 明日持って来ます : il ne manque que la recommandation du professeur.
+- 自分の写真 = « Sa photo » : elle manque sur le papier, mais il l'a sur lui, ここに持っています. Il la colle tout de suite.
+- 成績の証明書 = « Son relevé de notes » : le secrétariat le prépare, こちらで用意します. Donc いりません, « pas besoin ».
+- 新しい申込書 = « Un nouveau formulaire » : le sien est bon. Il manquait seulement la photo.
+! 先生の推薦状は？ = Et la lettre de recommandation du professeur ?
+! 先生が、今日中に書いてくださることになっているので、明日持って来ます。 = Mon professeur doit l'écrire aujourd'hui, je l'apporterai demain.
+> « La lettre écrite par son professeur » : 推薦状 est une lettre de recommandation. La réponse le dit avec des mots plus simples. C'est la seule chose qu'il apportera demain.
 
 # t3-niwa | ecoute_tache | 3
 N: 祖母と孫の男の子が、庭で話しています。
@@ -1117,10 +1179,12 @@ F: 雨が降ったから、今日はいらないよ。それより、あの木�
 M: 分かった、切ればいいんだね。はしごは？
 F: 倉庫から、もう出してあるよ。
 + 木の枝を切る
-- 草を取る = La grand-mère a fini ce matin
-- 花に水をやる = Il a plu, ce n'est pas la peine
-- はしごを出しに行く = Elle est déjà sortie de la remise
-= あの木の枝、伸びすぎて… 切ればいいんだね : il va couper les branches trop longues.
+- 草を取る = « Arracher les herbes » : c'était prévu, mais elle a déjà fini ce matin, 朝のうちに終わっちゃった.
+- 花に水をやる = « Arroser les fleurs » : il le propose, mais il a plu hier, donc 今日はいらない, « pas besoin aujourd'hui ».
+- はしごを出しに行く = « Aller chercher l'échelle » : il pose la question, mais sa grand-mère l'a déjà sortie, もう出してあるよ.
+! あの木の枝、伸びすぎて、道のほうまで出ちゃってるでしょう。 = Les branches de cet arbre ont trop poussé, elles vont jusque sur le chemin.
+! 分かった、切ればいいんだね。 = Compris, il faut les couper.
+> « Couper les branches de l'arbre » : la grand-mère ne dit pas « coupe ». Elle explique le problème et dit qu'elle ne peut pas les atteindre. C'est le garçon qui comprend.
 
 # t3-kutsu | ecoute_tache | 3
 N: 靴屋で、女の人と店の人が話しています。
@@ -1132,10 +1196,12 @@ M: 二週間ほどです。隣の町の店になら一足ありますから、�
 F: 来週の結婚式で履きたいんです。隣の町なら車で二十分だし、これから行きます。
 M: かしこまりました。
 + 別の店へ買いに行く
-- 茶色の靴を買う = Elle tient au blanc
-- 注文して、二週間待つ = Le mariage a lieu la semaine prochaine
-- 結婚式の後で、もう一度来る = Elle la veut justement pour le mariage
-= 隣の町なら… これから行きます : l'autre magasin en a une paire.
+- 茶色の靴を買う = « Acheter les chaussures marron » : le vendeur en a à sa taille, mais elle veut du blanc, 白がいいんです.
+- 注文して、二週間待つ = « Commander et attendre deux semaines » : c'est trop long. Le mariage est la semaine prochaine, 来週の結婚式.
+- 結婚式の後で、もう一度来る = « Revenir après le mariage » : elle a besoin de ces chaussures pour le mariage. Après, ce serait trop tard.
+! 隣の町の店になら一足ありますから、今日行かれるなら、連絡しておきますが。 = Le magasin de la ville voisine en a une paire. Si vous y allez aujourd'hui, je les préviens.
+! 隣の町なら車で二十分だし、これから行きます。 = La ville voisine est à vingt minutes en voiture, j'y vais maintenant.
+> « Aller les acheter dans un autre magasin » : elle veut du blanc, en 24, avant la semaine prochaine. Seul l'autre magasin peut les lui donner à temps.
 
 # t3-kurasu | ecoute_tache | 3
 N: スポーツセンターの受付で、男の人が話しています。
@@ -1148,10 +1214,13 @@ M: 夜は仕事が終わらないかもしれないなあ。朝にします。
 F: 初めての方のクラスも土曜日の朝にありますが、よろしいですか。
 M: ええ、泳げますから。
 + 土曜日の朝の普通のクラス
-- 火曜日の夜の普通のクラス = Son travail risque de le retenir
-- 土曜日の朝の初めての人のクラス = Il sait nager : 泳げますから
-- 競争に出る人のクラス = Il n'a pas nagé depuis vingt ans
-= 普通のクラスでも大丈夫… 朝にします : cours normal, le samedi matin.
+- 火曜日の夜の普通のクラス = « Le cours normal du mardi soir » : le cours est le bon, mais son travail finit peut-être trop tard, 夜は仕事が終わらないかもしれない.
+- 土曜日の朝の初めての人のクラス = « Le cours pour débutants du samedi matin » : on le lui propose à la fin, mais il sait déjà nager, 泳げますから.
+- 競争に出る人のクラス = « Le cours pour ceux qui font des compétitions » : il existe, mais il n'a pas nagé depuis vingt ans, 二十年ぶり.
+! それでしたら、普通のクラスでも大丈夫だと思いますよ。 = Dans ce cas, je pense que le cours normal ira.
+! 朝にします。 = Je prends le matin.
+! ええ、泳げますから。 = Oui, puisque je sais nager.
+> « Le cours normal du samedi matin » : le cours normal a lieu le mardi soir ou le samedi matin. Il choisit le matin, donc le samedi. À la fin, il confirme qu'il ne veut pas le cours des débutants.
 
 # t3-bentou | ecoute_tache | 3
 N: 会社で、女の人と男の人が、会議の昼ご飯について話しています。
@@ -1164,20 +1233,25 @@ F: あ、でも、部長が急に参加するって言ってたから、一つ�
 M: 部長の分ですね。社長は？
 F: 社長は外で食べるって。もともと数に入ってないから、そのままでいいよ。
 + 十八
-- 十七 = Il faut ajouter celui du directeur
-- 二十 = Trois personnes d'Osaka repartent le matin
-- 二十一 = Il faut aussi retirer trois repas
-= 20 − 3 + 1 = 18 : le président n'était pas compté au départ.
+- 十七 = « Dix-sept » : c'est le nombre sans les trois personnes d'Osaka, 20 - 3. Mais il faut encore ajouter le chef, 一つ増やして.
+- 二十 = « Vingt » : c'est le nombre du début, 二十人. Ensuite, trois personnes partent et une arrive.
+- 二十一 = « Vingt et un » : c'est 20 + 1, avec le chef. Mais il faut aussi enlever les trois personnes d'Osaka.
+! 参加する人は二十人でしたよね。 = Il y avait vingt participants, c'est ça ?
+! 大阪の三人は、午前中で帰ることになったの。 = Les trois d'Osaka repartent finalement en fin de matinée.
+! 部長が急に参加するって言ってたから、一つ増やして。 = Le chef a dit qu'il venait finalement, alors ajoutes-en un.
+> « Dix-huit » : il faut compter. 20 - 3 = 17, puis 17 + 1 = 18. Le président mange dehors, mais il n'était pas compté, donc le nombre ne change pas.
 
 # t3-ensoku | ecoute_tache | 3
 N: 小学校の先生が、子供たちの親に話しています。
 ? 明日の朝、雨が降っていたら、子供たちはどうしますか。
 F: 明日の遠足についてお知らせします。行き先は山の上の公園ですが、雨の場合は、水族館に変わります。バスの時間は同じですので、いつもどおり、八時までに学校へ来てください。お弁当も、どちらの場合も必要です。中止になるのは、台風など、特に天気が悪いときだけで、そのときは、朝六時に電話でお知らせします。
 + 弁当を持って、学校へ行く
-- 自分で水族館へ行く = Ils y vont en bus depuis l'école
-- 家で学校からの電話を待つ = L'appel n'a lieu qu'en cas d'annulation, pour un typhon
-- 弁当を持たないで、学校へ行く = Le repas est nécessaire dans les deux cas
-= どちらの場合も必要… 八時までに学校へ : même heure, même repas, seule la destination change.
+- 自分で水族館へ行く = « Aller seuls à l'aquarium » : ils iront bien à l'aquarium, mais en bus depuis l'école, バスの時間は同じ.
+- 家で学校からの電話を待つ = « Attendre chez eux un appel de l'école » : l'école appelle seulement si la sortie est annulée, par exemple pour un typhon. Une simple pluie ne suffit pas.
+- 弁当を持たないで、学校へ行く = « Aller à l'école sans repas » : l'école, oui. Mais il faut un repas dans les deux cas, どちらの場合も必要です.
+! いつもどおり、八時までに学校へ来てください。 = Venez à l'école avant huit heures, comme d'habitude.
+! お弁当も、どちらの場合も必要です。 = Le repas aussi est nécessaire dans les deux cas.
+> « Aller à l'école avec un repas » : s'il pleut, seul l'endroit change : l'aquarium au lieu du parc. L'heure et le repas restent les mêmes.
 
 # t3-furima | ecoute_tache | 3
 N: 夫婦が、いらなくなった物について話しています。
@@ -1190,10 +1264,13 @@ M: そうだ、保育園で集めてるって言ってなかった？
 F: ああ、着替え用にね。まだきれいだし、使ってもらえたらうれしいな。
 M: じゃあ、明日、迎えに行くときに持って行くよ。
 + 保育園にあげる
-- インターネットで売る = Les photos et l'envoi demandent trop de travail
-- 古い服の店に売る = On n'en tire presque rien
-- ごみに出す = Ils sont encore en bon état
-= 保育園で集めてる… 使ってもらえたらうれしい : ils les donnent à la crèche.
+- インターネットで売る = « Les vendre sur Internet » : c'est la première idée. Mais la dernière fois, les photos et l'envoi étaient trop de travail, 大変だった.
+- 古い服の店に売る = « Les vendre à un magasin de vêtements d'occasion » : le mari le propose, mais ce magasin les achète vraiment pas cher, すごく安く.
+- ごみに出す = « Les jeter » : personne n'en parle. Les vêtements sont encore en bon état, まだきれいだし.
+! 保育園で集めてるって言ってなかった？ = Tu n'avais pas dit que la crèche en récupérait ?
+! まだきれいだし、使ってもらえたらうれしいな。 = Ils sont encore en bon état, je serais contente qu'ils servent.
+! じゃあ、明日、迎えに行くときに持って行くよ。 = Alors, je les apporterai demain en allant chercher le petit.
+> « Les donner à la crèche » : 集めてる veut dire que la crèche récupère des vêtements. La femme aime l'idée, et l'homme les apportera demain.
 
 # t3-shitei | ecoute_tache | 3
 N: 駅の切符売り場で、女の人が係の人と話しています。
@@ -1206,10 +1283,12 @@ F: ああ、それじゃあ意味がないですね。
 M: 十一時でしたら、見える側の窓側がまだ二つあります。
 F: ちょっと遅くなるけど、それにします。
 + 十一時の窓側
-- 十時の通路側 = Elle veut une fenêtre pour voir le mont Fuji
-- 十時半の窓側 = C'est du mauvais côté du train
-- 十時の窓側 = Il n'y en a plus
-= 見える側の窓側… それにします : elle part à onze heures, du côté du mont Fuji.
+- 十時の通路側 = « Côté couloir, à dix heures » : on le lui propose, mais du couloir, elle ne verrait pas bien le mont Fuji. 窓側がいい : elle veut la fenêtre.
+- 十時半の窓側 = « Côté fenêtre, à dix heures et demie » : c'est bien une fenêtre, mais du mauvais côté, 反対の側. Elle répond 意味がない, « ça ne sert à rien ».
+- 十時の窓側 = « Côté fenêtre, à dix heures » : c'est sa première demande, mais il n'y en a plus, もういっぱいです.
+! 十一時でしたら、見える側の窓側がまだ二つあります。 = Pour celui de onze heures, il reste deux places côté fenêtre, du côté où on le voit.
+! ちょっと遅くなるけど、それにします。 = C'est un peu plus tard, mais je prends ça.
+> « Côté fenêtre, à onze heures » : elle veut voir le mont Fuji. Il faut donc une fenêtre, et du bon côté du train. C'est le cas seulement à onze heures.
 
 # t3-kouban | ecoute_tache | 3
 N: 道で、男の人が女の人に、市民ホールへの行き方を聞いています。
@@ -1222,10 +1301,12 @@ M: 自転車か。でも、この大きい荷物があるから。
 F: ああ、それじゃ無理ですね。向こうの銀行の前に、いつもタクシーが止まっていますけど。
 M: 助かりました。そうします。
 + タクシーで行く
-- 歩いて行く = Trente minutes de marche, il serait en retard
-- バスで行く = Le prochain passe après deux heures
-- 自転車で行く = Il a un gros bagage
-= 銀行の前にタクシー… そうします : c'est la seule solution pour arriver à deux heures.
+- 歩いて行く = « À pied » : il faut trente minutes et cela commence à deux heures. Il arriverait en retard, 間に合わない.
+- バスで行く = « En bus » : il vient de partir, et le prochain passe après deux heures, 二時過ぎ. C'est trop tard.
+- 自転車で行く = « À vélo » : ce serait rapide, mais il a un gros bagage. La femme répond elle-même 無理ですね, « c'est impossible ».
+! 向こうの銀行の前に、いつもタクシーが止まっていますけど。 = Devant la banque, là-bas, il y a toujours des taxis.
+! 助かりました。そうします。 = Vous me sauvez. Je vais faire ça.
+> « En taxi » : それ et そう reprennent la dernière idée. La femme vient de parler des taxis, et il répond そうします.
 
 # t3-bunkasai | ecoute_tache | 3
 N: 高校で、女の生徒と男の生徒が、文化祭のポスターについて話しています。
@@ -1237,10 +1318,12 @@ M: あ、本当だ。十時からだよね。
 F: うん。入場料のことも、聞かれるかもしれないけど、無料だから、いいよね。
 M: 去年も書いてなかったしね。じゃあ、すぐ書くよ。
 + 始まる時間
-- 文化祭の場所 = Il y est déjà, bien visible
-- 新しい絵 = Elle trouve que ce serait trop chargé
-- 入場料 = C'est gratuit, ils ne le mettent pas
-= 何時からか書いてないよ : il manque l'heure d'ouverture.
+- 文化祭の場所 = « Le lieu de la fête » : il est déjà écrit en grand, avec la date, 日にちも場所も、大きくて分かりやすい.
+- 新しい絵 = « Un nouveau dessin » : il le propose, mais elle trouve qu'il y en a déjà assez. うるさい veut dire ici « trop chargé ».
+- 入場料 = « Le prix d'entrée » : ils en parlent, mais l'entrée est gratuite, 無料. Ils décident de ne pas l'écrire, comme l'année dernière.
+! それより、何時からか書いてないよ。 = Mais surtout, l'heure de début n'est pas écrite.
+! じゃあ、すぐ書くよ。 = Alors, je l'écris tout de suite.
+> « L'heure de début » : 書き足す veut dire « ajouter par écrit ». それより, « mais surtout », annonce le plus important : il manque l'heure.
 
 # t3-machiawase | ecoute_tache | 3
 N: 電話で、男の人と女の人が話しています。
@@ -1253,10 +1336,12 @@ M: 本屋か。でも、雨が降りそうだよ。外で待つのはちょっ�
 F: じゃあ、本屋の中にしない？二階の、旅行の本のところ。
 M: いいね。先に着いたほうが、本を読んで待っていられるし。
 + 本屋の中
-- 本屋の前 = Il risque de pleuvoir
-- 駅の改札 = Il y aura foule à cause du feu d'artifice
-- 駅前の喫茶店 = Il sera sans doute plein
-= 本屋の中にしない？ : au premier étage, au rayon voyage.
+- 本屋の前 = « Devant la librairie » : l'endroit est presque bon. Mais il va peut-être pleuvoir, et l'homme n'a pas envie d'attendre dehors, 外で待つのはちょっと.
+- 駅の改札 = « Aux portiques de la gare » : c'est l'idée du début. Mais il y a un feu d'artifice ce soir, donc trop de monde, すごい人.
+- 駅前の喫茶店 = « Au café devant la gare » : l'homme le propose, mais elle pense qu'il sera plein aussi, きっといっぱいだよ.
+! じゃあ、本屋の中にしない？ = Alors, si on se retrouvait dans la librairie ?
+! いいね。 = Bonne idée.
+> « Dans la librairie » : elle propose d'abord devant, 前, puis à l'intérieur, 中. C'est ce petit mot qu'il fallait entendre.
 
 # t3-soubetsu | ecoute_tache | 3
 N: 会社で、女の人と男の人が、送別会について話しています。
@@ -1268,10 +1353,12 @@ M: 当日、店の入り口で集めようと思っています。
 F: そう。それから、みんなで書くカードだけど、まだ半分ぐらいの人が書いてないみたいね。明日には花屋さんに渡して、花と一緒に包んでもらうんでしょう。
 M: そうなんです。今から、書いていない人のところを回ります。
 + カードを書いてもらう
-- 店を予約する = C'est fait, pour vendredi à sept heures
-- 参加する人からお金を集める = Il le fera sur place, le soir même
-- 花屋へ花を取りに行く = C'est demain qu'il passe chez le fleuriste
-= 書いていない人のところを回ります : la carte doit être finie avant demain.
+- 店を予約する = « Réserver le restaurant » : c'est déjà fait, pour vendredi à sept heures. Il a aussi donné le nombre de personnes.
+- 参加する人からお金を集める = « Collecter l'argent des participants » : il le fera le jour de la fête, à l'entrée du restaurant, 当日、店の入り口で.
+- 花屋へ花を取りに行く = « Aller chercher les fleurs chez le fleuriste » : ce n'est pas pour aujourd'hui. Demain, il donnera la carte au fleuriste pour l'emballer avec les fleurs.
+! まだ半分ぐらいの人が書いてないみたいね。 = On dirait que la moitié des gens ne l'ont pas encore écrite.
+! 今から、書いていない人のところを回ります。 = Je vais passer maintenant voir ceux qui ne l'ont pas écrite.
+> « Faire écrire la carte » : la question demande ce qu'il fait 今日中に, « avant ce soir ». La carte part demain chez le fleuriste, donc il faut la finir aujourd'hui.
 
 # t3-keitai | ecoute_tache | 3
 N: 電話の店で、店の人と女の人が話しています。
@@ -1283,10 +1370,12 @@ F: うーん。写真がたくさん入ってるんですけど、直すと、�
 M: 画面だけの修理ですから、消えません。ただ、三日ほどお預かりします。その間は、別の電話を無料でお貸しします。
 F: それなら困りませんね。まだ買って一年だし、お願いします。
 + 三日預けて、直してもらう
-- 同じものを新しく買う = 80 000 yens, c'est bien plus cher que la réparation
-- 小さいものに買い換える = Le sien n'a qu'un an, elle le garde
-- 割れたまま使う = Elle le confie au magasin
-= まだ買って一年だし、お願いします : elle accepte la réparation, avec un téléphone de prêt.
+- 同じものを新しく買う = « En racheter un pareil » : c'est possible, mais il coûte 80 000 yens. La réparation coûte seulement 20 000 yens.
+- 小さいものに買い換える = « Le changer pour un petit modèle » : il coûte 40 000 yens, deux fois plus que la réparation. Et son téléphone n'a qu'un an.
+- 割れたまま使う = « L'utiliser comme ça, cassé » : elle accepte de le faire réparer. Elle le laisse donc au magasin pendant trois jours.
+! 三日ほどお預かりします。その間は、別の電話を無料でお貸しします。 = Nous le gardons environ trois jours. Pendant ce temps, nous vous prêtons gratuitement un autre téléphone.
+! まだ買って一年だし、お願いします。 = Je l'ai acheté il y a seulement un an, alors allez-y.
+> « Le laisser trois jours pour le faire réparer » : elle garde son téléphone, car il est encore récent. お願いします veut dire ici qu'elle accepte la réparation.
 
 # p3-nihongo | ecoute_points | 3
 N: 女の人が、留学生の男の人と話しています。
@@ -2516,20 +2605,23 @@ F: 待って。倉庫は昼休みで、一時まで電話に出ないよ。そ�
 M: 分かりました。箱に入れ直すのは、全部そろってからでいいですよね。
 F: うん、お願い。
 + 割れた物がないか調べる
-- ｛倉庫|そうこ｝に電話する = La pause dure jusqu'à une heure : 一時まで電話に出ない
-- カップの数を数える = C'est déjà fait : 数え終わったところ
-- カップを箱に入れる = Il le fera quand tout sera là : 全部そろってから
-= その間に、割れてるのがないか、見といてくれる？ : en attendant de pouvoir appeler, il vérifie les tasses. 見といて est la forme orale de 見ておいて.
+- ｛倉庫|そうこ｝に電話する = « Téléphoner à l'entrepôt » : il veut le faire tout de suite, mais elle l'arrête, 待って. C'est la pause, et personne ne répond avant une heure.
+- カップの数を数える = « Compter les tasses » : c'est déjà fait. 数え終わったところ veut dire « je viens de finir de compter ».
+- カップを箱に入れる = « Remettre les tasses dans la boîte » : il le fera quand toutes les tasses seront là, 全部そろってから.
+! その間に、割れてるのがないか、見といてくれる？ = Pendant ce temps, tu peux regarder s'il y en a de cassées ?
+! 分かりました。 = D'accord.
+> « Vérifier s'il y a des tasses cassées » : l'entrepôt ne répond pas avant une heure. En attendant, その間に, il vérifie les tasses. 見といて est la forme orale de 見ておいて.
 
 # tb-hinan | ecoute_tache | 3
 N: 会社で、係の人が、社員に訓練の説明をしています。
 ? ベルが鳴ったら、社員は最初に何をしますか。
 M: 今日の三時から、火事の訓練を行います。ベルが鳴ると、すぐに外へ出ようとする人が多いんですが、それでは、火に近いほうの階段へ行ってしまうかもしれません。ですから、まず席で放送を聞いて、どちらの階段が安全か、確かめてください。エレベーターは止まりますので、使えません。荷物も持たないでください。外に出たら、駐車場に集まって、課ごとに人数を数えます。パソコンは、つけたままでかまいません。では、よろしくお願いします。
 + 使う階段を確かめる
-- 急いで外へ出る = すぐに外へ出ようとする : c'est justement l'erreur à éviter
-- 駐車場に集まる = Cela vient après être sorti : 外に出たら
-- パソコンを消す = On peut le laisser allumé : つけたままでかまいません
-= まず席で放送を聞いて、どちらの階段が安全か、確かめて : on écoute d'abord l'annonce pour savoir quel escalier prendre. 〜てもかまわない veut dire « ce n'est pas grave si ».
+- 急いで外へ出る = « Sortir vite » : beaucoup de gens le font, mais c'est l'erreur à éviter. それでは, « dans ce cas », annonce le danger : ils risquent d'aller vers le feu.
+- 駐車場に集まる = « Se rassembler au parking » : cela vient à la fin, une fois dehors, 外に出たら.
+- パソコンを消す = « Éteindre l'ordinateur » : pas besoin. つけたままでかまいません veut dire « vous pouvez le laisser allumé ».
+! まず席で放送を聞いて、どちらの階段が安全か、確かめてください。 = Écoutez d'abord l'annonce à votre place et vérifiez quel escalier est sûr.
+> « Vérifier quel escalier prendre » : まず, « d'abord », répond à 最初に dans la question. Il faut rester à sa place et écouter avant de bouger.
 
 # tb-hoikuen | ecoute_tache | 3
 N: 保育園で、父親と先生が話しています。
@@ -2542,10 +2634,12 @@ M: 分かりました。あ、今日、服を汚しませんでしたか。
 F: ええ、少し。汚れた服は、袋に入れて、もうかばんにしまってありますよ。
 M: ありがとうございます。じゃあ、ちょっと行ってきます。
 + 事務室へ行く
-- 子供を起こす = その前に : il doit d'abord voir la direction
-- 汚れた服を袋に入れる = C'est déjà fait : しまってあります
-- 遠足の荷物を準備する = La sortie n'a lieu que la semaine prochaine
-= その前に、園長が… 事務室で待っています : il va d'abord parler à la direction, puis il réveillera son fils.
+- 子供を起こす = « Réveiller son enfant » : c'est ce qu'il voulait faire, 起こしてきます. Mais la dame l'arrête : il doit d'abord aller au bureau.
+- 汚れた服を袋に入れる = « Mettre les vêtements sales dans un sac » : c'est déjà fait, et ils sont rangés dans le cartable, もうかばんにしまってあります.
+- 遠足の荷物を準備する = « Préparer les affaires de la sortie » : on parle de la sortie, mais elle est la semaine prochaine. Personne ne lui demande de préparer des affaires maintenant.
+! その前に、園長が来週の遠足のことで、お話ししたいそうです。事務室で待っていますので。 = Avant ça, la direction voudrait vous parler de la sortie de la semaine prochaine. On vous attend au bureau.
+! じゃあ、ちょっと行ってきます。 = Alors, j'y vais un instant.
+> « Aller au bureau » : その前に, « avant cela », change l'ordre. Le père va d'abord au bureau, puis il réveille son fils.
 
 # tb-bataa | ecoute_tache | 3
 N: 家で、妻と夫が、ケーキを作ろうとしています。
@@ -2558,10 +2652,12 @@ M: あ、まだ冷蔵庫の中だ。
 F: じゃあ、出しといて。柔らかくなるまで、お茶でも飲んで待とう。
 M: 分かった。卵はそのあとだね。
 + 冷蔵庫からバターを出す
-- 粉を量る = C'est déjà fait : もう私がやっといた
-- 卵を三つ割る = Le beurre passe avant : 卵より先にバター
-- オーブンを温める = Ce sera quand ils commenceront à mélanger
-= 卵より先にバター… 出しといて : il sort le beurre pour qu'il ramollisse. 冷たいまま veut dire « en restant froid ».
+- 粉を量る = « Peser la farine » : sa femme l'a déjà fait. やっといた est la forme orale de やっておいた, « je l'ai fait d'avance ».
+- 卵を三つ割る = « Casser trois œufs » : il le propose, mais le beurre passe avant. À la fin, il dit lui-même 卵はそのあとだね, « les œufs, c'est après ».
+- オーブンを温める = « Faire chauffer le four » : c'est trop tôt. Ils le feront quand ils commenceront à mélanger, 混ぜ始めてから.
+! 卵より先にバターだよ。 = Le beurre d'abord, avant les œufs.
+! じゃあ、出しといて。 = Alors, sors-le.
+> « Sortir le beurre du frigo » : より先に veut dire « avant ». Le beurre froid est trop dur, donc il faut le sortir en premier pour qu'il devienne mou.
 
 # tb-gakuseika | ecoute_tache | 3
 N: 大学のパソコン室で、男の学生が係の人と話しています。
@@ -2574,10 +2670,12 @@ M: あ、携帯は寮に置いてきちゃいました。取りに帰らない�
 F: 学生課で学生証を見せれば、すぐに変えてもらえますよ。
 M: 学生証なら、ここにあります。寮は遠いから、そっちにします。
 + 学生課へ行く
-- ｛携帯|けいたい｝電話を取りに帰る = 寮は遠い : il choisit l'autre solution
-- パソコンの｛電源|でんげん｝を入れ直す = Il a déjà essayé, sans résultat
-- ｛学生証|がくせいしょう｝を作ってもらう = Il l'a sur lui : ここにあります
-= 学生課で学生証を見せれば… そっちにします : il va au bureau des étudiants faire changer son mot de passe.
+- ｛携帯|けいたい｝電話を取りに帰る = « Rentrer chercher son téléphone » : ce serait possible, mais il est resté dans son logement, et c'est loin, 寮は遠いから.
+- パソコンの｛電源|でんげん｝を入れ直す = « Redémarrer l'ordinateur » : il a déjà essayé, et cela n'a rien changé, 同じでした.
+- ｛学生証|がくせいしょう｝を作ってもらう = « Se faire faire une carte d'étudiant » : il en a déjà une sur lui, ここにあります.
+! 学生課で学生証を見せれば、すぐに変えてもらえますよ。 = Si vous montrez votre carte au bureau des étudiants, on vous le changera tout de suite.
+! 寮は遠いから、そっちにします。 = Mon logement est loin, alors je choisis cette solution.
+> « Aller au bureau des étudiants » : il a deux solutions, son téléphone ou sa carte. そっち est la deuxième : montrer sa carte au bureau.
 
 # tb-engeki | ecoute_tache | 3
 N: 高校で、演劇部の女の生徒と男の生徒が話しています。
@@ -2590,10 +2688,12 @@ F: あ、そうだ。先生に言って、開けてもらわないと。私、�
 M: いいよ、僕が行く。その間に、一年生にせりふの紙を配っといて。
 F: 分かった。じゃあ、箱は、戻ってきてからね。
 + 先生に頼みに行く
-- 机といすを運ぶ = C'est fait depuis hier : 昨日… 置いといた
-- 衣装の箱を運ぶ = Ils le feront à deux, à son retour : 戻ってきてから
-- せりふの紙を配る = Il demande à la fille de s'en charger
-= 先生に言って、開けてもらわないと… 僕が行く : c'est finalement lui qui va demander qu'on ouvre le gymnase.
+- 机といすを運ぶ = « Porter les tables et les chaises » : c'est déjà fait depuis hier, 昨日、舞台の横に置いといたよ.
+- 衣装の箱を運ぶ = « Porter la boîte de costumes » : ils le feront à deux, quand il sera revenu, 戻ってきてから.
+- せりふの紙を配る = « Distribuer le texte » : c'est la fille qui le fera pendant son absence. 配っといて veut dire « distribue-le en attendant ».
+! 先生に言って、開けてもらわないと。 = Il faut demander au professeur de nous ouvrir.
+! いいよ、僕が行く。 = Laisse, c'est moi qui y vais.
+> « Aller demander au professeur » : le gymnase est fermé. La fille dit d'abord qu'elle y va, mais le garçon répond 僕が行く. Ce が montre que c'est lui, et pas elle.
 
 # tb-ryokan | ecoute_tache | 3
 N: 旅館の受付で、女の客が係の人と話しています。
@@ -2605,10 +2705,12 @@ F: そうですか。じゃあ、それまで海の方を散歩してきます�
 M: 海でしたら、夕日がきれいですから、もう少しあとがいいですよ。それと、お土産をお考えでしたら、前の店は五時に閉まってしまいます。
 F: あ、明日は朝早く出るので、それは困ります。じゃあ、そっちが先ですね。お風呂はそのあとにします。
 + 買い物をする
-- お｛風呂|ふろ｝に入る = On le nettoie jusqu'à cinq heures
-- 海を散歩する = もう少しあとがいい : ce sera plus beau au coucher du soleil
-- 食事をする = Le repas ne commence qu'à six heures et demie
-= 前の店は五時に閉まって… そっちが先ですね : elle va d'abord acheter ses souvenirs, avant la fermeture du magasin.
+- お｛風呂|ふろ｝に入る = « Prendre un bain » : c'est sa première idée. Mais on nettoie le bain jusqu'à cinq heures, donc ce sera après, お風呂はそのあと.
+- 海を散歩する = « Se promener à la mer » : elle y pense ensuite. Mais l'homme conseille d'attendre le coucher du soleil, もう少しあとがいい.
+- 食事をする = « Manger » : le repas commence à six heures et demie, et il est seulement quatre heures, まだ四時.
+! 前の店は五時に閉まってしまいます。 = Le magasin d'en face ferme à cinq heures.
+! じゃあ、そっちが先ですね。 = Alors, c'est par là que je commence.
+> « Faire des achats » : elle part tôt demain et le magasin ferme dans une heure. そっち est donc le magasin, et 先 veut dire « en premier ».
 
 # tb-omimai | ecoute_tache | 3
 N: 病院の受付で、女の人が係の人と話しています。
@@ -2623,10 +2725,11 @@ F: 分かりました。友達に、飲み物も買っていこうかな。
 M: 飲み物は、看護師に聞いてからのほうがいいですよ。
 F: じゃあ、それはあとにします。
 + マスクを買う
-- 紙に時間を書く = Elle le fera en partant : お帰りの時に
-- 飲み物を買う = Il faut d'abord demander à l'infirmerie, elle remet cela à plus tard
-- 友達に花を渡す = Elle ne peut pas entrer dans la chambre sans masque
-= マスク… あちらの売店にありますので、先にお願いします : elle passe d'abord à la boutique acheter un masque.
+- 紙に時間を書く = « Écrire l'heure sur le papier » : elle le fera en partant, お帰りの時に. C'est la première chose dite, mais la dernière à faire.
+- 飲み物を買う = « Acheter une boisson » : il vaut mieux demander d'abord à l'infirmier. Elle décide donc de le faire plus tard, あとにします.
+- 友達に花を渡す = « Donner les fleurs à son amie » : elle ne peut pas entrer dans la chambre sans masque. Il faut donc l'acheter avant.
+! あちらの売店にありますので、先にお願いします。 = Il y en a à la boutique, là-bas. Faites-le d'abord, s'il vous plaît.
+> « Acheter un masque » : il faut un masque pour entrer dans la chambre, et elle n'en a pas. 先に, « d'abord », montre que cela passe avant tout.
 
 # tb-guraundo | ecoute_tache | 3
 N: 電話で、子供のサッカーチームの監督と、母親の一人が話しています。
@@ -2639,10 +2742,12 @@ F: 分かりました。体育館が空いてるかどうか、市に電話し�
 M: それは、さっき聞いたんですが、今日はもういっぱいだそうです。
 F: そうですか。じゃあ、またあとで連絡しますね。
 + グラウンドの様子を見る
-- みんなにメールを送る = Seulement si le terrain est inutilisable : もし使えなかったら
-- 体育館が空いているか聞く = L'entraîneur l'a déjà fait, tout est pris
-- 電車で練習に行く = C'est l'entraîneur qui prend le train
-= うちからすぐですから、行ってきましょうか : elle habite tout près et va voir si le terrain est encore mouillé.
+- みんなにメールを送る = « Envoyer un mail à tout le monde » : seulement si le terrain est trop mouillé, もし使えなかったら. Il faut donc aller voir avant.
+- 体育館が空いているか聞く = « Demander si le gymnase est libre » : l'entraîneur l'a déjà fait, さっき聞いた. Il n'y a plus de place aujourd'hui.
+- 電車で練習に行く = « Aller à l'entraînement en train » : c'est l'entraîneur qui prend le train. 僕 veut dire « moi », quand un homme parle.
+! うちからすぐですから、行ってきましょうか。 = C'est tout près de chez moi, je vais voir ?
+! 助かります。 = Cela m'aiderait beaucoup.
+> « Regarder l'état du terrain » : l'entraîneur ne peut pas aller voir si le terrain est mouillé. Elle propose d'y aller, et 助かります veut dire qu'il accepte.
 
 # tb-panya | ecoute_tache | 3
 N: パン屋で、店長とアルバイトの男の人が話しています。
@@ -2654,10 +2759,12 @@ M: 本当だ。滑ったら危ないですね。
 F: うん。それが終わったら、レジを代わってね。私、十時に銀行へ行かなきゃいけないから。
 M: 分かりました。パンは、そのあとで並べますね。
 + 入り口の床をふく
-- パンを｛棚|たな｝に並べる = Il est encore chaud : もう少しあとでいい
-- 看板を外に出す = Inutile aujourd'hui, il pleut
-- レジの仕事をする = Seulement après l'entrée : それが終わったら
-= それより、入り口を… 床がぬれちゃってる : il essuie d'abord le sol mouillé. それより fait passer une chose avant une autre.
+- パンを｛棚|たな｝に並べる = « Mettre le pain en rayon » : il veut commencer par là, mais le pain est encore chaud. もう少しあとでいい veut dire « un peu plus tard, ça ira ».
+- 看板を外に出す = « Sortir le panneau » : pas aujourd'hui, car il pleut, 出さなくていい.
+- レジの仕事をする = « Tenir la caisse » : il le fera, mais après l'entrée. それが終わったら veut dire « quand ce sera fini ».
+! それより、入り口をお願いできる？ = Plutôt que ça, tu peux t'occuper de l'entrée ?
+! お客さんのかさで、床がぬれちゃってるの。 = Le sol est mouillé à cause des parapluies des clients.
+> « Essuyer le sol de l'entrée » : elle ne dit pas le mot « essuyer ». Elle dit que le sol est mouillé, et il faut comprendre. それより fait passer cela avant le pain.
 
 # tb-shinbun | ecoute_tache | 3
 N: 夫と妻が、旅行の前の日に話しています。
@@ -2670,10 +2777,12 @@ M: 店に言えば、その間、止めてくれるよ。
 F: もう五時だね。店が閉まると困るから、夕飯を作る前に電話しちゃう。
 M: うん、そうして。
 + 新聞を止めてもらう
-- 夕飯を作る = Elle téléphone avant : 夕飯を作る前に
-- ごみを出す = Son mari le fera demain en partant
-- 花に水をやる = Sa mère viendra le faire
-= 夕飯を作る前に電話しちゃう : elle appelle d'abord le marchand de journaux pour suspendre la livraison. 今日のうちに veut dire « avant la fin de la journée ».
+- 夕飯を作る = « Préparer le dîner » : elle le fera juste après son appel. Elle dit 夕飯を作る前に, « avant de faire le dîner ».
+- ごみを出す = « Sortir les poubelles » : c'est son mari qui le fera demain, en partant, 僕が出すよ.
+- 花に水をやる = « Arroser les fleurs » : c'est sa mère qui viendra le faire, 母が来てくれる.
+! 店に言えば、その間、止めてくれるよ。 = Si on le dit au magasin, ils arrêtent les livraisons pendant ce temps.
+! 夕飯を作る前に電話しちゃう。 = Je téléphone avant de faire le dîner.
+> « Faire arrêter le journal » : ils partent une semaine. Elle appelle le marchand de journaux avant qu'il ferme. 前に veut dire « avant ».
 
 # tb-shucchou | ecoute_tache | 3
 N: 会社で、部長と女の人が、出張について話しています。
@@ -2686,10 +2795,12 @@ M: ホテルも切符も、日にちが決まってからでいいよ。
 F: そうですね。持っていく資料は、どうしましょうか。
 M: それは、僕が今晩作っとくよ。
 + 工場の人に都合を聞く
-- ｛新幹線|しんかんせん｝の切符を買う = Il faut d'abord fixer le jour : 日にちが決まってから
-- ホテルの予約を変える = Même chose, quand la date sera sûre
-- 持っていく資料を作る = Le directeur s'en charge ce soir
-= 木曜でもいいか、聞いてみてくれる？ : elle demande d'abord à l'usine si jeudi convient ; tout le reste en dépend.
+- ｛新幹線|しんかんせん｝の切符を買う = « Acheter les billets de train » : elle allait le faire, mais il faut attendre de connaître le jour, 日にちが決まってから.
+- ホテルの予約を変える = « Changer la réservation de l'hôtel » : l'hôtel est déjà réservé. Elle le changera peut-être, mais seulement quand le jour sera fixé.
+- 持っていく資料を作る = « Préparer les documents à emporter » : c'est le chef qui le fera ce soir, 僕が今晩作っとく.
+! 木曜でもいいか、聞いてみてくれる？ = Tu peux leur demander si jeudi leur va ?
+! ホテルも切符も、日にちが決まってからでいいよ。 = L'hôtel et les billets, ça peut attendre que la date soit fixée.
+> « Demander à l'usine quel jour lui convient » : le jour n'est pas sûr. Tant qu'il n'est pas fixé, elle ne peut rien réserver. Il faut donc demander d'abord.
 
 # tb-hondana | ecoute_tache | 3
 N: 兄と妹が、買ってきた本棚を組み立てようとしています。
@@ -2702,10 +2813,12 @@ F: じゃあ、持ってきて。私は、その間にドライバーを借り�
 M: ありがとう。古い本棚の本は、これができてから出せばいいよね。
 F: うん、そうしよう。
 + 毛布を取りに行く
-- 部品を数える = C'est déjà fait : さっき数えたら
-- ｛隣|となり｝の人に道具を借りる = Sa sœur s'en charge
-- 古い｛本棚|ほんだな｝の本を出す = Ce sera quand la nouvelle étagère sera montée
-= 先に毛布か何かを敷いて… 僕の部屋にあるな : il va chercher une couverture pour protéger le sol.
+- 部品を数える = « Compter les pièces » : c'est déjà fait. Il les a comptées tout à l'heure, さっき数えたら, et rien ne manque.
+- ｛隣|となり｝の人に道具を借りる = « Emprunter un outil au voisin » : c'est sa sœur qui y va, 私は、その間に. Ici, 私 est la sœur.
+- 古い｛本棚|ほんだな｝の本を出す = « Sortir les livres de la vieille étagère » : ils le feront quand la nouvelle étagère sera montée, できてから.
+! 先に毛布か何かを敷いてくださいって書いてあるよ。 = C'est écrit de mettre d'abord une couverture ou autre chose par terre.
+! じゃあ、持ってきて。 = Alors, va la chercher.
+> « Aller chercher une couverture » : il faut protéger le sol avant de monter l'étagère. La couverture est dans la chambre du frère, et sa sœur lui demande de l'apporter.
 
 # tb-ankeeto | ecoute_tache | 3
 N: 大学で、女の学生と先輩の男の学生が話しています。
@@ -2718,10 +2831,12 @@ F: はい。もう一度、先生にもお見せしたほうがいいでしょ�
 M: 新しい質問を入れるわけじゃないから、そこまでしなくていいと思うよ。
 F: 分かりました。さっそくやってみます。
 + 質問の数を減らす
-- 友達に答えてもらう = Il faut d'abord raccourcir : それができたら
-- 先生に見てもらう = Ce n'est pas la peine : そこまでしなくていい
-- ｛分|わ｝かりにくい質問を直す = Elles sont toutes claires : どれも分かりやすい
-= 三十もある… 二十ぐらいにします : elle ramène d'abord le questionnaire de trente à vingt questions. 〜わけじゃない veut dire « ce n'est pas que ».
+- 友達に答えてもらう = « Faire répondre des amis » : elle le fera, mais seulement quand la nouvelle version sera prête, それができたら.
+- 先生に見てもらう = « Le montrer au professeur » : elle le propose, mais ce n'est pas la peine, そこまでしなくていい.
+- ｛分|わ｝かりにくい質問を直す = « Corriger les questions difficiles à comprendre » : il n'y en a pas. Il dit au début qu'elles sont toutes claires, どれも分かりやすい.
+! 三十もあると、最後まで答えてもらえないんじゃないかな。 = S'il y en a trente, j'ai peur que les gens ne répondent pas jusqu'au bout.
+! じゃあ、二十ぐらいにします。 = Alors, j'en mets une vingtaine.
+> « Réduire le nombre de questions » : le も de 三十も veut dire « autant que ça » : c'est trop. Elle passe donc de trente à vingt questions, avant tout le reste.
 
 # tb-inu | ecoute_tache | 3
 N: 女の人が、動物病院に電話をしています。
@@ -2734,10 +2849,12 @@ F: はい。いつも食べている物も、持って行きましょうか。�
 M: 今日は要りません。この病院のカードも、次の時でいいですよ。とにかく、急いで来てください。
 F: 分かりました。すぐ行きます。
 + 薬の残り
-- 薬の箱 = Elle l'a jetée : 捨てちゃいました
-- 犬の食べ物 = Pas aujourd'hui : 今日は要りません
-- 病院のカード = La prochaine fois suffira : 次の時でいい
-= 薬はまだ少しあります… それで分かりますから : les comprimés qui restent suffisent pour savoir de quel médicament il s'agit.
+- 薬の箱 = « La boîte du médicament » : c'est ce qu'on lui demande d'abord, mais elle l'a jetée, 捨てちゃいました.
+- 犬の食べ物 = « La nourriture du chien » : elle le propose, mais il n'en a pas besoin aujourd'hui, 今日は要りません.
+- 病院のカード = « La carte de la clinique » : elle pourra l'apporter la prochaine fois, 次の時でいい. Aujourd'hui, c'est urgent.
+! 薬はまだ少しあります。袋に名前も書いてあります。 = Il me reste encore quelques médicaments. Le nom est écrit sur le sachet.
+! それで分かりますから、お願いします。 = Cela suffira pour savoir, apportez-les.
+> « Le reste des médicaments » : il faut savoir quel médicament le chien a mangé. Elle n'a plus la boîte, mais le nom est écrit sur le sachet. それ est donc le reste des médicaments.
 
 # tb-kimono | ecoute_tache | 3
 N: 男の人が、着物の教室に電話をしています。
@@ -2751,10 +2868,11 @@ F: 分かりました。あ、それから、タオルを二枚お願いしま�
 M: はい。写真も撮りたいんですが、カメラを持って行ってもいいですか。
 F: 私が撮って、あとでお送りしますから、要りませんよ。
 + タオル
-- 白い靴下 = Il l'achètera sur place : そちらで買います
-- 着物と帯 = L'école les prête : お貸しします
-- カメラ = C'est la professeure qui prendra les photos
-= それから、タオルを二枚お願いします : deux serviettes, à enrouler autour du ventre pour que le kimono tombe bien.
+- 白い靴下 = « Des chaussettes blanches » : elle lui demande d'en avoir, mais l'école en vend. Il répond そちらで買います, « je les achèterai chez vous ».
+- 着物と帯 = « Le kimono et sa ceinture » : l'école les prête, こちらでお貸しします.
+- カメラ = « Un appareil photo » : pas besoin, 要りません. C'est la professeure qui fera les photos et les enverra.
+! タオルを二枚お願いします。 = Apportez deux serviettes, s'il vous plaît.
+> « Des serviettes » : あ、それから, « ah, et aussi », annonce une chose oubliée. C'est la seule qu'il doit vraiment apporter.
 
 # tb-penki | ecoute_tache | 3
 N: 父親と娘が、いすの色を塗り直す準備をしています。
@@ -2768,10 +2886,12 @@ M: 台所に、古いのが何枚かあるよ。
 F: じゃあ、それでいいや。あ、マスクもしないと。においが強いから、気分が悪くなるよ。
 M: そうだな。うちにはもうないから、一緒に買ってこよう。床に敷く新聞紙は、用意しとくよ。
 + ペンキとマスク
-- ペンキとブラシ = Le pinceau est encore bon : まだ大丈夫
-- マスクと手袋 = Il y a de vieux gants dans la cuisine
-- ブラシと新聞紙 = Ils ont déjà les deux
-= 固まっちゃってる… 新しいのを買おう et マスク… うちにはもうない : la peinture a séché et il n'y a plus de masques.
+- ペンキとブラシ = « De la peinture et un pinceau » : la peinture, oui. Mais le pinceau est encore bon, まだ大丈夫.
+- マスクと手袋 = « Des masques et des gants » : les masques, oui. Mais il y a de vieux gants dans la cuisine, et ils suffisent, それでいいや.
+- ブラシと新聞紙 = « Un pinceau et des journaux » : ils ont déjà les deux. Le père préparera les journaux pour protéger le sol.
+! 新しいのを買おう。 = Achetons-en une nouvelle.
+! うちにはもうないから、一緒に買ってこよう。 = On n'en a plus à la maison, achetons-en en même temps.
+> « De la peinture et des masques » : la première phrase parle de la peinture, qui a séché. La deuxième parle des masques, contre l'odeur. Ce sont les deux seules choses qui manquent.
 
 # tb-omiyage | ecoute_tache | 3
 N: 駅で、女の人と男の人が、会社へのお土産を選んでいます。
@@ -2785,20 +2905,24 @@ M: それもそうだね。お茶じゃつまらないしなあ。
 F: ねえ、これ、エビの味だって。木村さんのは普通のしょうゆ味だったから、同じ物でもいいんじゃない？
 M: なるほど。じゃあ、それにしよう。
 + おせんべい
-- チーズケーキ = Il faudrait le garder au frais jusqu'au bureau
-- りんごのゼリー = Pour quinze personnes, ce serait trop lourd
-- お茶 = Il trouve cela sans intérêt : つまらない
-= エビの味… 同じ物でもいいんじゃない？ : ils reviennent aux biscuits de riz, d'un autre goût que ceux de Kimura. いいんじゃない？ propose, il ne nie pas.
+- チーズケーキ = « Un gâteau au fromage » : elle le propose, mais il faut le garder au froid jusqu'au bureau, 冷やしとかないといけない.
+- りんごのゼリー = « De la gelée de pomme » : pour quinze personnes, c'est très lourd, et ils ont déjà beaucoup de bagages.
+- お茶 = « Du thé » : l'homme trouve que ce n'est pas intéressant, お茶じゃつまらない.
+! これ、エビの味だって。 = Ceux-ci sont au goût de crevette.
+! 木村さんのは普通のしょうゆ味だったから、同じ物でもいいんじゃない？ = Ceux de Kimura étaient à la sauce soja, alors on peut prendre la même chose, non ?
+! じゃあ、それにしよう。 = Alors, prenons ça.
+> « Des biscuits de riz » : le mot おせんべい n'est pas répété à la fin. Mais « la même chose que Kimura », ce sont les biscuits de riz, avec un autre goût.
 
 # tb-ranpu | ecoute_tache | 3
 N: 市民センターで、先生が、教室に来た人に話しています。
 ? 教室に来た人は、来週、何を持って来なければなりませんか。
 F: 今日は、お疲れさまでした。来週は、ガラスの瓶を使って、小さい明かりを作ります。瓶は、私が用意するつもりだったんですが、いろいろな形があったほうが楽しいので、皆さんのおうちで空いた瓶を、一つずつ持って来てください。中に入れる電気と、周りにはる紙は、こちらにあります。はさみも、今日と同じ物をお貸しします。それから、今日作った箱は、まだ乾いていませんから、持って帰らないで、ここに置いていってください。来週お渡しします。
 + ガラスの｛瓶|びん｝
-- 周りにはる紙 = Elle est fournie : こちらにあります
-- はさみ = La professeure en prête
-- 今日作った箱 = Elle reste sur place pour sécher
-= 皆さんのおうちで空いた瓶を、一つずつ : chacun apporte un bocal vide de chez soi. 〜つもりだった annonce un changement de plan.
+- 周りにはる紙 = « Le papier à coller autour » : l'école en a, こちらにあります. Les élèves n'ont pas besoin d'en apporter.
+- はさみ = « Des ciseaux » : la professeure prête les mêmes qu'aujourd'hui, 今日と同じ物をお貸しします.
+- 今日作った箱 = « La boîte faite aujourd'hui » : elle reste à l'école, car elle n'est pas encore sèche. Ils ne l'emportent donc pas chez eux.
+! 皆さんのおうちで空いた瓶を、一つずつ持って来てください。 = Apportez chacun un bocal vide de chez vous.
+> « Un bocal en verre » : la professeure voulait les préparer elle-même, つもりだった. Mais elle a changé d'avis : avec des formes différentes, c'est plus amusant.
 
 # tb-mensetsu | ecoute_tache | 3
 N: 電話で、喫茶店の店長と、アルバイトをしたい男の学生が話しています。
@@ -2812,10 +2936,12 @@ F: じゃあ、それをお願いします。来るときは、ほかの靴で�
 M: 分かりました。学生証も必要ですか。
 F: それは、働くことが決まってからでいいですよ。
 + 靴
-- 写真 = Elle était jointe au dossier : 書類に付いていた
-- エプロン = Le café en prête un
-- ｛学生証|がくせいしょう｝ = Seulement s'il est pris : 決まってから
-= 黒い靴はありますか… それをお願いします : il doit avoir des chaussures noires pour l'essai de travail.
+- 写真 = « Une photo » : il le propose, mais elle était déjà avec son dossier, 書類に付いていた.
+- エプロン = « Un tablier » : le café en prête un, エプロンは貸します.
+- ｛学生証|がくせいしょう｝ = « Sa carte d'étudiant » : elle servira plus tard, seulement s'il est pris, 働くことが決まってから.
+! 黒い靴はありますか。 = Vous avez des chaussures noires ?
+! じゃあ、それをお願いします。 = Alors, apportez-les.
+> « Des chaussures » : après l'entretien, il fera un essai. それ, ce sont les chaussures noires dont ils viennent de parler. Il peut venir avec d'autres chaussures aux pieds.
 
 # tb-sentakuki | ecoute_tache | 3
 N: 電気屋で、女の人が店の人と話しています。
@@ -2829,10 +2955,12 @@ F: 来週まで洗濯できないのは困るなあ。あ、そうだ。発表�
 M: では、そのお時間でよろしいですか。
 F: はい、お願いします。
 + 土曜日の午後
-- 木曜日の夕方 = Elle travaille et rentre à huit heures
-- 日曜日の午前 = Le magasin n'a plus de place ce jour-là
-- 月曜日の夜 = Elle ne veut pas attendre la semaine prochaine
-= 発表会は、夫に先に行ってもらえばいい : son mari ira devant à l'audition, elle peut donc attendre la livraison samedi après-midi.
+- 木曜日の夕方 = « Jeudi en fin de journée » : c'est le plus tôt possible, mais elle travaille et rentre à huit heures, 八時まで帰れない.
+- 日曜日の午前 = « Dimanche matin » : c'est elle qui le demande, mais le magasin n'a plus de place, 日曜日はもういっぱい.
+- 月曜日の夜 = « Lundi soir » : le magasin le propose, mais elle ne veut pas attendre la semaine prochaine sans laver son linge.
+! 土曜日は、午後でしたら空いています。 = Samedi, il y a de la place l'après-midi.
+! 発表会は、夫に先に行ってもらえばいいんだ。 = Pour le spectacle, mon mari n'a qu'à y aller avant moi.
+> « Samedi après-midi » : elle refuse d'abord, à cause du piano de son enfant. Puis elle trouve une solution : son mari y va en premier. そのお時間 est donc samedi après-midi.
 
 # tb-gasshou | ecoute_tache | 3
 N: 電話で、歌のクラブの女の人と男の人が話しています。
@@ -2846,10 +2974,12 @@ M: うん。じゃあ、十二時ちょうどに着けるように会おうか�
 F: 分かった。練習のあと、みんなでお茶でもどう？
 M: いいね。
 + 十一時四十五｛分|ふん｝
-- 十二時 = C'est l'heure où il doit être dans la salle
-- 十二時半 = Trop tard, puisqu'il doit installer les chaises
-- 十二時四十五｛分|ふん｝ = C'est quinze minutes avant la répétition, pas avant l'installation des chaises
-= 歩いて十五分… 十二時ちょうどに着けるように : midi moins quinze minutes de marche, donc onze heures quarante-cinq.
+- 十二時 = « Midi » : c'est l'heure où ils doivent être dans la salle. La question demande l'heure du rendez-vous à la gare.
+- 十二時半 = « Midi et demi » : c'est sa première proposition. Mais l'homme doit installer les chaises, donc il faut venir plus tôt.
+- 十二時四十五｛分|ふん｝ = « Une heure moins le quart » : ce serait bon pour être là à une heure, au début de la répétition. Mais ils doivent arriver à midi.
+! 駅から部屋まで、歩いて十五分だよね。 = De la gare à la salle, il y a quinze minutes à pied, c'est ça ?
+! じゃあ、十二時ちょうどに着けるように会おうか。 = Alors, retrouvons-nous pour y être à midi pile.
+> « Onze heures quarante-cinq » : l'heure n'est pas dite, il faut la calculer. Ils doivent être dans la salle à midi. Midi moins quinze minutes de marche, cela fait 11 h 45.
 
 # tb-teishutsu | ecoute_tache | 3
 N: 大学で、先生と男の学生が話しています。
@@ -2862,20 +2992,23 @@ M: 本当ですか。ありがとうございます。
 F: その代わり、発表の準備は、早めに始めてくださいね。次の週の月曜日ですから。
 M: はい、分かりました。
 + 金曜日
-- 月曜日 = C'est le jour de l'exposé, la semaine d'après
-- 水曜日 = C'est la nouvelle date, mais il a deux examens ce jour-là
-- 木曜日 = C'est le jour où la professeure part en déplacement
-= メールで送ってくれるなら… 元のままでいい : par mail, la date d'origine reste valable, donc vendredi.
+- 月曜日 = « Lundi » : c'est le jour de son exposé, la semaine suivante, 次の週の月曜日. Ce n'est pas pour le rapport.
+- 水曜日 = « Mercredi » : c'est la nouvelle date pour les autres. Mais il a deux examens ce jour-là, et la professeure accepte un mail plus tard.
+- 木曜日 = « Jeudi » : c'est le jour où la professeure part en déplacement, 木曜日から出張. Personne ne rend de rapport ce jour-là.
+! メールで送ってくれるなら、出張先で読みますから、元のままでいいですよ。 = Si vous me l'envoyez par mail, je le lirai pendant mon déplacement. La date d'avant me va.
+> « Vendredi » : 元のまま veut dire « comme avant ». La date d'avant, c'est celle qu'il dit au début : 金曜日までですよね, « c'est pour vendredi, non ? ».
 
 # tb-basu | ecoute_tache | 3
 N: バスの中で、旅行会社の人が客に話しています。
 ? 客は、何時までにバスに戻らなければなりませんか。
 F: 皆さん、間もなく、お城に着きます。予定では、三時に次の町へ出発することになっていましたが、道が込んできましたので、三十分早く出ることにいたします。人数を確認しますので、出発の十分前には、バスにお戻りください。お城の中は、一時から、係の方が案内してくださいます。案内は、一時間ぐらいで終わりますので、そのあとは、お買い物などをお楽しみください。では、バスを降りたら、まず門の前で写真を撮りましょう。
 + 二時二十｛分|ぷん｝
-- 二時 = C'est à peu près la fin de la visite guidée
-- 二時半 = C'est la nouvelle heure de départ, il faut revenir dix minutes avant
-- 二時五十｛分|ぷん｝ = C'est dix minutes avant l'ancien départ de trois heures
-= 三時… 三十分早く… 出発の十分前 : départ à deux heures et demie, retour au car dix minutes avant.
+- 二時 = « Deux heures » : c'est à peu près la fin de la visite. Elle commence à une heure et dure une heure.
+- 二時半 = « Deux heures et demie » : c'est la nouvelle heure de départ. Il faut être là dix minutes avant, 十分前.
+- 二時五十｛分|ぷん｝ = « Trois heures moins dix » : c'est dix minutes avant trois heures, l'ancienne heure de départ. Mais le car part maintenant trente minutes plus tôt.
+! 三時に次の町へ出発することになっていましたが、道が込んできましたので、三十分早く出ることにいたします。 = Le départ pour la prochaine ville était prévu à trois heures, mais il y a des bouchons, alors nous partirons trente minutes plus tôt.
+! 出発の十分前には、バスにお戻りください。 = Revenez au car dix minutes avant le départ.
+> « Deux heures vingt » : il faut calculer. Trois heures moins trente minutes, le départ est à deux heures et demie. Il faut revenir dix minutes avant, donc à 14 h 20.
 
 # tb-doubutsuen | ecoute_tache | 3
 N: 動物園の入り口で、男の人が係の人と話しています。
@@ -2889,10 +3022,13 @@ F: では、そのお値段にしますね。中を走る電車の切符は、�
 M: 今日は歩いて見るので、いいです。
 F: かしこまりました。
 + 二千百円
-- 二千五百円 = Il manque la réduction de deux cents yens par adulte
-- 二千六百円 = L'enfant de trois ans ne paie pas
-- 三千円 = C'est le prix sans réduction, avec les deux enfants
-= 八百円 pour chaque adulte, 五百円 pour l'enfant de sept ans, rien pour celui de trois ans : deux mille cent yens. いいです refuse ici les billets du petit train.
+- 二千五百円 = « 2 500 yens » : c'est 1 000 + 1 000 + 500. Il faut encore enlever 200 yens par adulte, car ils habitent la ville.
+- 二千六百円 = « 2 600 yens » : ici, on fait payer les deux enfants. Mais celui de trois ans entre gratuitement, 無料.
+- 三千円 = « 3 000 yens » : c'est le prix sans aucune réduction : deux adultes et deux enfants. Il y a en fait deux réductions.
+! 大人は千円、お子さんは五百円です。 = C'est mille yens pour un adulte, cinq cents pour un enfant.
+! 三歳のお子さんは無料です。 = Pour l'enfant de trois ans, c'est gratuit.
+! この市に住んでいる方は、大人だけ、お一人二百円安くなります。 = Pour les habitants de la ville, c'est deux cents yens de moins, pour les adultes seulement.
+> « 2 100 yens » : il faut calculer. Deux adultes à 800 yens, cela fait 1 600. Un enfant de sept ans à 500 yens. Celui de trois ans ne paie pas. 1 600 + 500 = 2 100.
 
 # tb-baabekyuu | ecoute_tache | 3
 N: 男の学生と女の学生が、バーベキューのお金について話しています。
@@ -2905,10 +3041,13 @@ M: じゃあ、二千円か。
 F: それと、先生が、来られない代わりに、五千円出してくださるって。
 M: 本当？じゃあ、もっと安くできるね。計算して、みんなに知らせとくよ。
 + 千五百円
-- 二千円 = Il manque encore l'argent offert par le professeur
-- 二千五百円 = C'est le premier calcul, avant les deux baisses
-- 五千円 = C'est ce que donne le professeur, ou le prix de la place
-= 二万五千円 moins cinq mille (légumes), moins cinq mille (professeur), à dix : mille cinq cents yens. 来られない代わりに veut dire « pour compenser son absence ».
+- 二千円 = « 2 000 yens » : c'est le prix sans les légumes. Mais il faut encore enlever l'argent du professeur, もっと安くできる.
+- 二千五百円 = « 2 500 yens » : c'est le premier calcul, avant les deux bonnes nouvelles. L'homme le trouve un peu cher.
+- 五千円 = « 5 000 yens » : tu entends ce nombre trois fois, pour la place, les légumes et le professeur. Mais ce n'est jamais le prix par personne.
+! 食べ物が二万円で、場所を借りるのが五千円。十人で割ると、二千五百円だね。 = La nourriture coûte 20 000 yens et la place 5 000. Divisé par dix, ça fait 2 500 yens.
+! 野菜は山田さんが家から持ってくるって言ってたから、五千円は減るよ。 = Yamada a dit qu'il apportait les légumes de chez lui, alors ça fait 5 000 yens de moins.
+! 先生が、来られない代わりに、五千円出してくださるって。 = Le professeur ne peut pas venir, mais à la place, il offre 5 000 yens.
+> « 1 500 yens » : il faut calculer. 25 000 - 5 000 pour les légumes, - 5 000 du professeur = 15 000 yens. Divisé par dix personnes, cela fait 1 500.
 
 # tb-hagaki | ecoute_tache | 3
 N: 会社で、女の人と男の人が、客に送るはがきについて話しています。
@@ -2922,10 +3061,13 @@ M: 分かりました。店に置く分はどうしますか。
 F: 店にはポスターをはるから、いいよ。でも、住所を書き間違えたときのために、十枚多く作っといて。
 M: はい。すぐやります。
 + 百九十枚
-- 百五十枚 = Il manque les trente nouveaux clients et les dix de réserve
-- 百八十枚 = Il manque les dix cartes de réserve
-- 二百枚 = C'est le nombre de l'année dernière
-= 二百 − 五十 + 三十 + 十 : les cinquante clients passés au mail en moins, trente nouveaux et dix de réserve en plus.
+- 百五十枚 = « 150 cartes » : c'est 200 - 50, au milieu du dialogue. Il faut encore ajouter les nouveaux clients et les dix cartes en plus.
+- 百八十枚 = « 180 cartes » : c'est 200 - 50 + 30. Il manque les dix cartes en plus, 十枚多く, pour les erreurs.
+- 二百枚 = « 200 cartes » : c'est le nombre de l'année dernière, 去年と同じ. Cette année, il change.
+! 五十人のお客様にはメールで送ることにしたから、その分は要らないよ。 = On a décidé d'envoyer un mail à cinquante clients, alors pas besoin de cartes pour eux.
+! 新しいお客様が三十人いるんだ。その人たちには、はがきで送りたいの。 = Il y a trente nouveaux clients. À eux, je veux envoyer une carte.
+! 住所を書き間違えたときのために、十枚多く作っといて。 = Fais-en dix de plus, au cas où on se trompe d'adresse.
+> « 190 cartes » : il faut calculer à partir des 200 de l'année dernière. 200 - 50 + 30 + 10 = 190. Pour le magasin, il y a une affiche, donc on n'ajoute rien.
 
 # tb-kairan | ecoute_tache | 3
 N: アパートで、男の人と、隣の部屋の女の人が話しています。
@@ -2938,10 +3080,11 @@ M: いつもならそうなんですが、山田さんは今週、旅行中な�
 F: 分かりました。最後は管理人さんに返すんですよね。
 M: ええ、それは山田さんがしてくれます。
 + 森さん
-- 木村さん = Kimura a déménagé la semaine dernière
-- 山田さん = En voyage cette semaine, Yamada l'aura plus tard, par Mori
-- 管理人さん = Le dossier lui revient à la fin, et Yamada s'en chargera
-= 先に森さんに回してください : elle passe le dossier à Mori, avant Yamada. 回す veut dire ici « faire passer au suivant ».
+- 木村さん = « À Kimura » : c'est ce qu'elle pense au début. Mais Kimura a déménagé la semaine dernière, 先週引っ越しちゃった.
+- 山田さん = « À Yamada » : d'habitude, oui, いつもなら. Mais Yamada est en voyage cette semaine, et Mori lui donnera le dossier plus tard.
+- 管理人さん = « Au gardien » : le dossier lui revient à la fin, 最後は, et c'est Yamada qui le lui rendra.
+! 先に森さんに回してください。 = Faites-le passer d'abord à Mori.
+> « À Mori » : 回す veut dire ici « faire passer au suivant ». Kimura est parti et Yamada est en voyage, donc le dossier va d'abord chez Mori.
 
 # tb-seki | ecoute_tache | 3
 N: 女の人が、レストランに電話をしています。
@@ -2954,10 +3097,12 @@ F: 入り口の横は、静かですか。
 M: ええ。ただ、ドアが開くたびに、寒いかもしれません。
 F: それは困りますね。じゃあ、にぎやかでも、もう一つのほうにします。
 + 一階の真ん中の席
-- 一階の窓側の席 = Elles sont pour deux, et ils seront cinq
-- 二階の｛個室|こしつ｝ = L'escalier est trop dur pour sa grand-mère
-- 入り口の横の席 = Il y fait froid chaque fois que la porte s'ouvre
-= にぎやかでも、もう一つのほう : l'autre possibilité au rez-de-chaussée, la grande table du milieu. 〜たびに veut dire « chaque fois que ».
+- 一階の窓側の席 = « La table près de la fenêtre, au rez-de-chaussée » : c'est ce qu'elle voulait. Mais ces tables sont pour deux personnes, et ils seront cinq.
+- 二階の｛個室|こしつ｝ = « La salle privée à l'étage » : elle a une belle vue, mais sa grand-mère a mal aux jambes. 階段はちょっと veut dire que l'escalier est un problème.
+- 入り口の横の席 = « La table à côté de l'entrée » : elle est calme, mais il y fait froid chaque fois que la porte s'ouvre, ドアが開くたびに.
+! 一階の真ん中の大きいテーブルか、入り口の横の席になります。 = Ce sera la grande table au milieu du rez-de-chaussée, ou celle à côté de l'entrée.
+! じゃあ、にぎやかでも、もう一つのほうにします。 = Alors, je prends l'autre, même si c'est animé.
+> « La table du milieu, au rez-de-chaussée » : il reste deux tables. Il fait froid près de l'entrée, donc もう一つのほう, « l'autre », est celle du milieu.
 
 # tb-kaaten | ecoute_tache | 3
 N: 店で、妻と夫が、カーテンを選んでいます。
@@ -2970,10 +3115,13 @@ F: それは大変だね。じゃあ、もう一つの色にしよう。花の�
 M: 花も悪くないけど、すぐ飽きちゃいそうだな。
 F: 確かに。じゃあ、ないほうにしよう。ベッドの色にも合うし。
 + 花の｛模様|もよう｝がない、茶色のカーテン
-- 花の｛模様|もよう｝がある、茶色のカーテン = Ils risquent de se lasser des fleurs
-- うちで洗えない、青いカーテン = Ils veulent pouvoir le laver à la maison
-- 薄くて、白いカーテン = La lumière du matin les réveillerait
-= もう一つの色… ないほうにしよう : l'autre couleur est le marron, et ils le prennent sans fleurs.
+- 花の｛模様|もよう｝がある、茶色のカーテン = « Le rideau marron, avec des fleurs » : la couleur est juste. Mais ils ont peur de se lasser vite des fleurs, すぐ飽きちゃいそう.
+- うちで洗えない、青いカーテン = « Le rideau bleu, qu'on ne peut pas laver à la maison » : elle le préférait, mais le laver serait trop compliqué, 大変だね.
+- 薄くて、白いカーテン = « Le rideau blanc et fin » : c'est celui qu'elle aime. Mais la lumière du matin les réveillerait, donc il en faut un épais, 厚いの.
+! 青いのは、うちで洗えないって書いてあるよ。 = C'est écrit que le bleu ne se lave pas à la maison.
+! じゃあ、もう一つの色にしよう。 = Alors, prenons l'autre couleur.
+! じゃあ、ないほうにしよう。 = Alors, prenons celui sans fleurs.
+> « Le rideau marron, sans fleurs » : ils hésitent entre le bleu et le marron. Le bleu ne va pas, donc « l'autre couleur » est le marron. Puis ないほう veut dire « celui qui n'en a pas » : sans fleurs.
 
 # tb-tenji | ecoute_tache | 3
 N: 写真クラブの男の人と女の人が、市民ホールで話しています。
@@ -2986,10 +3134,12 @@ M: いいね。でも、二十枚は無理だよ。残りは、階段のとこ�
 F: 分けないほうがいいよ。いい写真だけ選んで、十枚にしない？
 M: そうだね。じゃあ、そうしよう。
 + 食堂だけ
-- 食堂と階段 = 分けないほうがいい : elle préfère tout mettre au même endroit
-- 入り口 = Des dessins d'enfants y seront exposés le mois prochain
-- 二階の｛廊下|ろうか｝ = C'est sombre et peu de gens y montent
-= 分けないほうがいい… 十枚にしない？ : ils choisissent moins de photos pour qu'elles tiennent toutes au mur du réfectoire.
+- 食堂と階段 = « À la cafétéria et dans l'escalier » : l'homme le propose, mais elle préfère tout mettre au même endroit, 分けないほうがいい.
+- 入り口 = « À l'entrée » : c'est l'endroit que tout le monde voit. Mais le mois prochain, il y aura des dessins d'enfants.
+- 二階の｛廊下|ろうか｝ = « Dans le couloir de l'étage » : il y a assez de place, mais c'est sombre et peu de gens y montent, 暗いし、二階まで来る人は少ない.
+! 食堂の壁なら、みんな座ってゆっくり見てくれると思うけど。 = Sur le mur de la cafétéria, je pense que les gens s'assoiraient et les regarderaient tranquillement.
+! いい写真だけ選んで、十枚にしない？ = Si on choisissait seulement les bonnes, et qu'on en mettait dix ?
+> « Seulement à la cafétéria » : les vingt photos ne tiennent pas sur ce mur. Au lieu d'utiliser deux endroits, ils en gardent dix. Tout tient donc à la cafétéria.
 
 # tb-bin | ecoute_tache | 3
 N: 台所で、妻と夫が話しています。
@@ -3002,10 +3152,12 @@ F: じゃあ、スプーンでたたいてみる？
 M: ふたが曲がっちゃうよ。あ、皿を洗うときの手袋は？ゴムだから、布と違って滑らないよ。
 F: なるほど、やってみる。だめだったら、お隣さんに頼もう。
 + 手袋をして回す
-- 布を｛巻|ま｝いて回す = Elle a déjà essayé, cela glisse
-- お湯で温める = Le verre froid pourrait se casser
-- スプーンでたたく = Cela tordrait le couvercle
-= 皿を洗うときの手袋は？… やってみる : elle essaie avec les gants de vaisselle, dont le caoutchouc ne glisse pas.
+- 布を｛巻|ま｝いて回す = « Tourner avec un tissu autour » : elle a déjà essayé, mais le tissu glisse, 滑っちゃうの.
+- お湯で温める = « Le chauffer avec de l'eau chaude » : le pot sort du frigo. Chauffé d'un coup, le verre pourrait casser, ガラスが割れるかもしれない.
+- スプーンでたたく = « Taper avec une cuillère » : elle le propose, mais cela abîmerait le couvercle, ふたが曲がっちゃう.
+! 皿を洗うときの手袋は？ゴムだから、布と違って滑らないよ。 = Et les gants de vaisselle ? C'est du caoutchouc, alors ça ne glisse pas comme le tissu.
+! なるほど、やってみる。 = Ah oui, je vais essayer.
+> « Mettre des gants et tourner » : plusieurs idées ne marchent pas. やってみる, « je vais essayer », vient juste après les gants : c'est donc ce qu'elle va faire.
 
 # tb-jugyou | ecoute_tache | 3
 N: 電話で、女の学生と男の学生が話しています。
@@ -3018,20 +3170,23 @@ F: そうなの？じゃあ、治ってから、ゆっくりそれを見るね�
 M: うん、それがいいよ。休むことは、僕が先生に言っとこうか。
 F: さっきメールしたから、大丈夫。ありがとう。
 + あとでビデオを見る
-- 今日、うちで授業を見る = Elle a trop mal à la tête pour regarder un écran
-- 友達のノートを読む = 僕の字、読みにくい : il lui propose mieux
-- 先生にメールで質問する = Son mail prévenait seulement de son absence
-= 治ってから、ゆっくりそれを見る : elle regardera l'enregistrement une fois guérie. 行けそうにない veut dire « il y a peu de chances que je puisse y aller ».
+- 今日、うちで授業を見る = « Regarder le cours chez elle aujourd'hui » : c'est possible, mais elle a mal à la tête et ne peut pas regarder un écran, 画面を見るのも無理.
+- 友達のノートを読む = « Lire les notes de son ami » : elle le demande, mais il dit que son écriture est difficile à lire, et il propose mieux, それより.
+- 先生にメールで質問する = « Poser des questions au professeur par mail » : elle a bien écrit un mail, mais seulement pour prévenir de son absence.
+! 先生が授業をビデオに撮ってくれてて、来週まで見られるはずだよ。 = Le professeur filme son cours, et on devrait pouvoir le regarder jusqu'à la semaine prochaine.
+! じゃあ、治ってから、ゆっくりそれを見るね。 = Alors, je le regarderai tranquillement quand j'irai mieux.
+> « Regarder la vidéo plus tard » : それ est la vidéo du cours. 治ってから veut dire « une fois guérie », donc pas aujourd'hui.
 
 # tb-koujou | ecoute_tache | 3
 N: お菓子の工場で、係の人が、新しいアルバイトの人に話しています。
 ? 割れたクッキーが一枚あったら、どうしますか。
 M: 皆さんの仕事は、機械から出てくるクッキーを、十二枚ずつ箱に入れることです。割れているものがあったら、箱には入れないで、横の青いかごに入れてください。あとで集めて、安く売りますから、捨てないでくださいね。ただし、床に落ちたものは、割れていなくても、必ずごみ箱に捨ててください。それから、何枚も続けて割れているときは、機械が故障しているかもしれません。自分で直そうとしないで、すぐに私を呼んでください。
 + 青いかごに入れる
-- ごみ箱に捨てる = Seulement ceux qui sont tombés par terre
-- 係の人を呼ぶ = Seulement si plusieurs de suite sont cassés : 何枚も続けて
-- ほかのクッキーと箱に入れる = Les cassés ne vont pas dans la boîte : 箱には入れないで
-= 横の青いかごに入れてください : un biscuit cassé va dans le panier bleu, il sera vendu moins cher. ただし introduit une exception.
+- ごみ箱に捨てる = « Le jeter à la poubelle » : c'est pour les biscuits tombés par terre, 床に落ちたもの. Un biscuit cassé ne se jette pas, 捨てないでください.
+- 係の人を呼ぶ = « Appeler le responsable » : c'est seulement si plusieurs biscuits de suite sont cassés, 何枚も続けて. Ici, il n'y en a qu'un.
+- ほかのクッキーと箱に入れる = « Le mettre dans la boîte avec les autres » : les boîtes sont pour les biscuits entiers. Il dit 箱には入れないで, « pas dans la boîte ».
+! 割れているものがあったら、箱には入れないで、横の青いかごに入れてください。 = S'il y en a un de cassé, ne le mettez pas dans la boîte, mais dans le panier bleu à côté.
+> « Le mettre dans le panier bleu » : les biscuits cassés sont vendus moins cher. Les autres règles sont pour d'autres cas : ただし, « par contre », annonce une exception.
 
 # tb-kisei | ecoute_tache | 3
 N: 会社で、男の人と女の人が、冬休みについて話しています。
@@ -3045,10 +3200,12 @@ F: ええ。そうしたら、兄が、自分も帰るから乗っていけば�
 M: 遅くなっても、猫にはそれがいちばんですね。
 F: ええ、そう思って、頼みました。
 + 兄の車で帰る
-- 飛行機で帰る = Le chat voyagerait seul, à part
-- ｛新幹線|しんかんせん｝とバスで帰る = Il faudrait encore deux heures de car
-- 車を借りて帰る = Elle n'a jamais conduit sur la neige
-= 兄が、自分も帰るから乗っていけばって… 頼みました : elle part avec son frère, même si c'est plus tard que prévu. 乗っていけば（どう）propose de profiter de la voiture.
+- 飛行機で帰る = « En avion » : c'est ce qu'elle fait d'habitude. Mais cette année, elle emmène son chat, et il voyagerait seul, à part.
+- ｛新幹線|しんかんせん｝とバスで帰る = « En Shinkansen, puis en bus » : elle resterait avec le chat, mais il y a encore deux heures de bus après, バスで二時間も.
+- 車を借りて帰る = « Louer une voiture » : elle y a pensé, mais elle n'a jamais conduit sur la neige. L'homme dit que c'est dangereux, 危ない.
+! 兄が、自分も帰るから乗っていけばって。 = Mon frère m'a dit : « Je rentre aussi, viens avec moi en voiture. »
+! ええ、そう思って、頼みました。 = Oui, je me suis dit ça aussi, et je lui ai demandé.
+> « Avec la voiture de son frère » : 乗っていけば est une façon courte de proposer « et si tu montais avec moi ? ». Elle accepte, même si le départ est tard.
 
 # pb-basu | ecoute_points | 3
 N: テレビで、女の人が、バスの運転手に話を聞いています。

@@ -57,7 +57,11 @@ def champs_aides(q):
             yield "phrase", None, q["phrase"]
         for i, c in enumerate(q["choix"] if "ordre" in q or q["type"] in TYPES_DIALOGUE else []):
             yield "choix", i, c
-        yield "explication", None, q["explication"]
+        # Les phrases clés viennent du dialogue aidé (voir finir_ecoute).
+        if "cles" not in q:
+            yield "explication", None, q["explication"]
+        if "pourquoi" in q:
+            yield "pourquoi", None, q["pourquoi"]
         for i, r in enumerate(q["raisons"]):
             yield "raisons", i, r
         return
@@ -286,6 +290,21 @@ def finir_dictee(q):
     q["morceaux"], q["choix"], q["script"] = morceaux, [q["phrase"]], f"{q['script'][:3]}{q['phrase']}"
 
 
+def finir_ecoute(q):
+    """Les phrases clés sont coupées dans le dialogue aidé : elles ont les mêmes lectures que lui."""
+    lignes = []
+    for jp in map(sans_lectures, q["explication"].split("\n")):
+        l = next((l for l in q["script"].split("\n") if jp in sans_lectures(l)), None)
+        if not l:
+            raise Erreur(f"{q['id']} : « {jp} » n'est pas dans le dialogue")
+        debut = sans_lectures(l).index(jp)
+        pris = "".join(t if t[0] == "｛" else nu[max(0, debut - a):max(0, debut + len(jp) - a)] for a, b, t, nu in places(l) if a < debut + len(jp) and b > debut)
+        if sans_lectures(pris) != jp:
+            raise Erreur(f"{q['id']} : « {jp} » coupe un mot en deux")
+        lignes.append(pris)
+    q["explication"] = "\n".join(lignes)
+
+
 def espacer(questions):
     """« ナイフでパンを【きります】。 » n'a pas de kanji, donc pas d'aide : ses espaces viennent de la même phrase dans l'exercice de lecture."""
     modeles = {q["lien"]: q["phrase"] for q in questions if q["type"] == "lecture_kanji" and not q.get("test") and not q.get("examen") and q["niveau"] > 3}
@@ -358,6 +377,11 @@ def lire_questions(chemin, mots, test=False, examen=False):
             elif tete == "+": bon = reste
             elif tete == "=": q["explication"] = reste
             elif tete == ">": q["pourquoi"] = reste
+            # Écoute : une phrase du dialogue qui donne la réponse, avec sa traduction.
+            elif tete == "!":
+                jp, fr = paire(reste, " = ")
+                q["explication"] = "\n".join([*q.get("explication", "").split("\n"), jp]).strip()
+                q.setdefault("cles", []).append(fr)
             # Phrase à remettre en ordre : le sens de chaque morceau, dans l'ordre de la phrase.
             elif tete == "*": q["sensMorceaux"] = [s.strip() for s in reste.split(" / ")]
             elif tete == "-":
@@ -983,6 +1007,8 @@ def main():
             aider(q, table)
             if q["type"] == "ecoute_dictee":
                 finir_dictee(q)
+            if "cles" in q:
+                finir_ecoute(q)
             separer_traduction(q, mots)
         espacer(questions)
         ajouter_exemples(mots.values(), questions, entieres, table)

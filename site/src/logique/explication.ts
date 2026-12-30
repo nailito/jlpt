@@ -98,6 +98,12 @@ export function traductionDe(q: Question, textes: Record<string, TexteFr>): Trad
   return { lignes, question: dire(q.phrase) ?? lignes.at(-1), reponse: textes[q.id]?.reponse, choix: q.ordre && q.choix.map(dire) }
 }
 
+/** Les phrases du dialogue qui donnent la réponse, avec la voix qui les dit : « F », « M2 ». */
+export function phrasesCles(q: Question): { voix: string; jp: string; fr: string }[] {
+  const lignes = q.script!.split('\n')
+  return q.explication.split('\n').map((jp, i) => ({ voix: lignes.find((l) => nu(l).includes(nu(jp)))!.split(':')[0], jp, fr: q.cles![i] }))
+}
+
 const AVEC_PREUVE: TypeQuestion[] = ['lecture', 'lecture_courte', 'lecture_moyenne', 'lecture_longue', 'lecture_info', 'ecoute', 'ecoute_tache', 'ecoute_points', 'ecoute_generale']
 
 /** Les passages du texte ou du dialogue que l'explication cite. */

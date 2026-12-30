@@ -111,6 +111,11 @@ for q in questions:
         for t in (*([q["pourquoi"]] if q["type"] in MOTS else []), *q["raisons"]):
             if not re.match(r"« [^»]+ »[^:.]* : .", t): erreurs.append(f"{q['id']} : commencer par « le sens » : puis la raison, {t}")
         if q["type"] != "texte_trous" and (q["type"] in MOTS or not q.get("lien")) and not re.match(r"[^A-Za-zÀ-ÿ]+ : .+\n.", q["explication"]): erreurs.append(f"{q['id']} : la dernière ligne commence par mot（lecture） : sens, puis la traduction")
+    # À l'écoute, la correction montre les phrases du dialogue qui donnent la réponse.
+    if q["type"] == "ecoute_tache":
+        if not q.get("cles") or len(q["cles"]) != len(q["explication"].split("\n")) or not all(q["cles"]): erreurs.append(f"{i} : écrire les phrases clés du dialogue et leur traduction (« ! »)")
+        for t in (q.get("pourquoi", ""), *q["raisons"]):
+            if not re.match(r"« [^»]+ »[^:.]* : .", t): erreurs.append(f"{i} : commencer par « le sens » : puis la raison, {t}")
     if q["type"] in ("lecture_kanji", "orthographe"):
         for t in q["raisons"]:
             if not re.match(r"(« [^»]+ »|Ce mot n’existe pas|Ce n’est pas [^:«».]+) : .{15,}", t): erreurs.append(f"{i} : dire ce que veut dire ce choix, puis pourquoi il est faux, {t}")

@@ -70,6 +70,8 @@ export interface Question {
   ordre?: number[]
   /** Phrase à remettre en ordre : le sens de chaque morceau, dans l'ordre de la phrase. « pourquoi » dit comment trouver cet ordre. */
   sensMorceaux?: string[]
+  /** Écoute : la traduction de chaque phrase clé du dialogue. « explication » les donne en japonais, une par ligne. */
+  cles?: string[]
   /** Dictée : les morceaux de la phrase, dans l'ordre entendu. */
   morceaux?: string[]
   /** Dictée : les morceaux en trop. « raisons » donne le sens de chacun. */

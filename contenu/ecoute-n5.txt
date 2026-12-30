@@ -1,6 +1,8 @@
 Écoute N5. L'introduction (N:) et la question (?) sont lues avant le dialogue, puis la question est répétée.
 ecoute_expression : « situation: » en français remplace le dessin. ecoute_reponse : une réplique, puis trois réponses.
 Pour ces deux types, les trois choix sont lus et numérotés, dans un ordre calculé.
+ecoute_tache : « ! phrase du dialogue = traduction » pour chaque phrase qui donne la réponse, puis « > « sens » : pourquoi » pour le bon choix.
+Chaque choix : « « sens » : raison ». La phrase clé est recopiée exactement ; ses lectures viennent du dialogue.
 
 # n5-t-kaimono | ecoute_tache | 5
 N: 女の人と男の人が、電話で話しています。
@@ -12,20 +14,23 @@ M: 牛乳ですね。卵は？
 F: 卵はまだあります。あ、パンがありませんから、パンもお願いします。
 M: 分かりました。
 + ｛牛乳|ぎゅうにゅう｝とパン
-- ｛牛乳|ぎゅうにゅう｝と｛卵|たまご｝ = Il reste des œufs : 卵はまだあります
-- ｛卵|たまご｝とパン = Il reste des œufs, et le lait manque
-- ｛牛乳|ぎゅうにゅう｝だけ = Elle ajoute le pain à la fin
-= 牛乳をお願いします, puis パンもお願いします : du lait et du pain.
+- ｛牛乳|ぎゅうにゅう｝と｛卵|たまご｝ = « Du lait et des œufs » : le lait, oui. Mais pour les œufs, elle répond 卵はまだあります, « il y en a encore ». Il n'a donc pas besoin d'en acheter.
+- ｛卵|たまご｝とパン = « Des œufs et du pain » : le pain, oui. Mais il reste des œufs à la maison, 卵はまだあります, et il manque le lait, qu'elle a demandé en premier.
+- ｛牛乳|ぎゅうにゅう｝だけ = « Seulement du lait » : c'est vrai au début du dialogue. Mais ensuite, elle se rappelle qu'il n'y a plus de pain et ajoute パンもお願いします.
+! 牛乳をお願いします。 = Du lait, s'il te plaît.
+! パンがありませんから、パンもお願いします。 = Il n'y a pas de pain, alors prends aussi du pain.
+> « Du lait et du pain » : la femme demande deux choses. D'abord le lait, puis le pain. Le も de パンも veut dire « aussi » : le pain s'ajoute au lait.
 
 # n5-t-karee | ecoute_tache | 5
 N: 学校で、先生が話しています。
 ? 学生は、明日、何を持って来ますか。
 F: 明日は、みんなでカレーを作ります。肉と野菜は、先生が朝、買います。お皿は、学校にたくさんあります。みなさんは、家でご飯を作って、持って来てください。飲み物も、先生が買いますから、いりませんよ。
 + ご｛飯|はん｝
-- お｛皿|さら｝ = Il y en a beaucoup à l'école
-- ｛肉|にく｝と｛野菜|やさい｝ = Le professeur les achète
-- ｛飲|の｝み｛物|もの｝ = Le professeur les achète aussi
-= 家でご飯を作って、持って来てください : ils apportent le riz.
+- お｛皿|さら｝ = « Des assiettes » : il y en a déjà beaucoup à l'école, 学校にたくさんあります. Les élèves n'ont pas besoin d'en apporter.
+- ｛肉|にく｝と｛野菜|やさい｝ = « De la viande et des légumes » : il en faut pour le curry, mais c'est la professeure qui les achète le matin, 先生が朝、買います.
+- ｛飲|の｝み｛物|もの｝ = « Des boissons » : la professeure les achète aussi. Elle ajoute いりませんよ, « pas besoin ».
+! みなさんは、家でご飯を作って、持って来てください。 = Vous, préparez du riz chez vous et apportez-le.
+> « Du riz » : c'est la seule chose que la professeure demande aux élèves. 持って来てください veut dire « apportez ».
 
 # n5-t-takushii | ecoute_tache | 5
 N: 男の人が、タクシーに乗りました。
@@ -37,10 +42,12 @@ F: 病院の前にありますが、今日は休みですよ。駅の花屋は�
 M: じゃあ、先に駅へ行ってください。そのあとは、病院まで歩きます。
 F: はい、駅ですね。
 + ｛駅|えき｝
-- ｛病院|びょういん｝ = Il ira à pied, après la gare
-- ｛病院|びょういん｝の前の｛花屋|はなや｝ = Ce fleuriste est fermé aujourd'hui
-- ｛友|とも｝だちの｛家|いえ｝ = Son ami est à l'hôpital
-= 先に駅へ行ってください : le fleuriste de la gare est ouvert.
+- ｛病院|びょういん｝ = « À l'hôpital » : c'est sa première demande. Mais il change d'avis pour acheter des fleurs. Il ira à l'hôpital après, à pied, 病院まで歩きます.
+- ｛病院|びょういん｝の前の｛花屋|はなや｝ = « Chez le fleuriste devant l'hôpital » : ce magasin existe, mais il est fermé aujourd'hui, 今日は休みです. L'homme choisit donc celui de la gare.
+- ｛友|とも｝だちの｛家|いえ｝ = « Chez son ami » : il achète des fleurs pour un ami, mais il lui rend visite à l'hôpital. Personne ne parle de la maison de cet ami.
+! じゃあ、先に駅へ行ってください。 = Alors, allez d'abord à la gare.
+! そのあとは、病院まで歩きます。 = Après, j'irai à pied jusqu'à l'hôpital.
+> « À la gare » : l'homme veut acheter des fleurs, et le fleuriste de la gare est ouvert. Le taxi s'arrête donc à la gare, et l'homme finit à pied.
 
 # n5-t-bangou | ecoute_tache | 5
 N: 女の人と男の人が話しています。
@@ -51,10 +58,12 @@ F: ３、４、５の、８、２、１、６ですね。
 M: いいえ。８、２、６、１です。
 F: 分かりました。ありがとうございます。
 + ３４５－８２６１
-- ３４５－８２１６ = C'est ce qu'elle avait mal noté
-- ３５４－８２６１ = Le début est 3, 4, 5
-- ３４５－６２８１ = La fin est 8, 2, 6, 1
-= L'homme corrige : ８、２、６、１.
+- ３４５－８２１６ = « 345-8216 » : c'est ce que la femme répète, mais elle a mal entendu la fin. L'homme répond いいえ et corrige : 6, puis 1.
+- ３５４－８２６１ = « 354-8261 » : la fin est juste, mais le numéro commence par 3, 4, 5. Ici, le 4 et le 5 sont dans le mauvais ordre.
+- ３４５－６２８１ = « 345-6281 » : le début est juste, mais la fin est 8, 2, 6, 1. Ici, le 8 et le 6 ont changé de place.
+! ３、４、５の、８、２、６、１です。 = C'est le 3, 4, 5, puis 8, 2, 6, 1.
+! いいえ。８、２、６、１です。 = Non. C'est 8, 2, 6, 1.
+> « 345-8261 » : l'homme donne le numéro deux fois. La deuxième fois, il répète la fin, car la femme s'est trompée.
 
 # n5-t-shukudai | ecoute_tache | 5
 N: 学校で、先生と学生が話しています。
@@ -65,10 +74,11 @@ F: あ、そうですね。じゃあ、二十ページと二十二ページを�
 M: 二十三ページもですか。
 F: いいえ、それは、明日、いっしょにします。
 + 二十ページと二十二ページ
-- 二十ページと二十一ページ = La page 21 a été faite en classe
-- 二十一ページと二十二ページ = La page 21 a été faite en classe
-- 二十二ページと二十三ページ = La page 23 sera faite demain, ensemble
-= 二十ページと二十二ページをしてください.
+- 二十ページと二十一ページ = « Les pages 20 et 21 » : c'est ce qu'elle dit au début. Puis un élève lui rappelle que la page 21 vient d'être faite en classe, 今、教室でしました.
+- 二十一ページと二十二ページ = « Les pages 21 et 22 » : la page 22, oui. Mais la page 21 est déjà faite, et il manque la page 20.
+- 二十二ページと二十三ページ = « Les pages 22 et 23 » : la page 22, oui. Mais la page 23, ils la feront demain, tous ensemble, 明日、いっしょにします. Et il manque la page 20.
+! 二十ページと二十二ページをしてください。 = Faites les pages 20 et 22.
+> « Les pages 20 et 22 » : la professeure a d'abord dit 20 et 21. Mais la page 21 est déjà faite, alors elle la remplace par la page 22.
 
 # n5-t-heya | ecoute_tache | 5
 N: 会社で、女の人と男の人が話しています。
@@ -80,10 +90,12 @@ M: はい。机もですか。
 F: 机は、もう並べました。あ、部屋が少し暑いですから、先に窓を開けてください。いすは、そのあとでいいです。
 M: はい、分かりました。
 + ｛窓|まど｝を｛開|あ｝ける
-- いすを｛並|なら｝べる = Après la fenêtre : そのあとでいいです
-- ｛机|つくえ｝を｛並|なら｝べる = C'est déjà fait
-- エアコンをつける = On ouvre la fenêtre, personne ne parle de climatiseur
-= 先に窓を開けてください : d'abord la fenêtre.
+- いすを｛並|なら｝べる = « Installer les chaises » : c'est ce qu'elle demande au début, et il le fera. Mais elle ajoute そのあとでいいです : ce sera après les fenêtres.
+- ｛机|つくえ｝を｛並|なら｝べる = « Installer les tables » : l'homme pose la question, mais c'est déjà fait, もう並べました.
+- エアコンをつける = « Allumer la climatisation » : il fait un peu chaud, mais personne n'en parle. La femme demande seulement d'ouvrir les fenêtres.
+! 先に窓を開けてください。 = Ouvrez d'abord les fenêtres.
+! いすは、そのあとでいいです。 = Les chaises, ce sera après.
+> « Ouvrir les fenêtres » : la question demande はじめに, « en premier ». 先に veut dire « d'abord » : il fait chaud, donc les fenêtres passent avant les chaises.
 
 # n5-t-kaban | ecoute_tache | 5
 N: 店で、女の人と店の人が話しています。
@@ -95,10 +107,12 @@ M: では、こちらは、いかがですか。白いのと、赤いのがあ�
 F: 白いのは、きれいですが、すぐに汚くなりますね。赤いのをください。
 M: ありがとうございます。
 + 小さくて、｛赤|あか｝いかばん
-- 小さくて、白いかばん = Il se salit vite, dit-elle
-- 大きくて、｛赤|あか｝いかばん = Elle en veut un plus petit
-- 大きくて、｛黒|くろ｝いかばん = Elle en veut un plus petit
-= Elle veut un petit sac, et choisit le rouge : 赤いのをください.
+- 小さくて、白いかばん = « Un petit sac blanc » : la taille est juste. Elle trouve le blanc joli, きれいですが, mais il se salit vite. Ce が, « mais », annonce qu'elle ne le prend pas.
+- 大きくて、｛赤|あか｝いかばん = « Un grand sac rouge » : la couleur est juste. Mais ce sac fait partie des premiers, qu'elle trouve trop grands, もう少し小さいのがいいです.
+- 大きくて、｛黒|くろ｝いかばん = « Un grand sac noir » : le vendeur le montre au début, mais elle veut un sac plus petit. Et les petits sacs sont blancs ou rouges, pas noirs.
+! もう少し小さいのがいいです。 = J'en voudrais un un peu plus petit.
+! 赤いのをください。 = Donnez-moi le rouge.
+> « Un petit sac rouge » : elle choisit en deux fois. D'abord la taille, plus petit. Puis la couleur, rouge et pas blanc. Dans 赤いの, の remplace le mot « sac ».
 
 # n5-t-basu | ecoute_tache | 5
 N: 駅で、男の人と女の人が話しています。
@@ -109,10 +123,12 @@ M: どちらが早く着きますか。
 F: 八番ですが、八番のバスは、今、出ましたよ。次は一時間あとです。五番は、すぐに来ます。
 M: じゃあ、それに乗ります。
 + 五｛番|ばん｝
-- 三｛番|ばん｝ = Il va à l'hôpital
-- 八｛番|ばん｝ = Il vient de partir, le prochain est dans une heure
-- 一｛番|ばん｝ = « Un », c'est l'heure d'attente : 一時間
-= 五番は、すぐに来ます — それに乗ります.
+- 三｛番|ばん｝ = « Le 3 » : c'est le bus de sa question au début. Mais la femme répond qu'il va à l'hôpital, 病院へ行きます, et non à l'université.
+- 八｛番|ばん｝ = « Le 8 » : il va à l'université et il est plus rapide. Mais il vient de partir, 今、出ました, et le prochain est dans une heure.
+- 一｛番|ばん｝ = « Le 1 » : aucun bus n'a ce numéro ici. On entend « un » dans 一時間, « une heure » : c'est l'attente avant le prochain bus 8.
+! 五番は、すぐに来ます。 = Le 5 arrive tout de suite.
+! じゃあ、それに乗ります。 = Alors, je prends celui-là.
+> « Le 5 » : il veut aller à l'université. Le 5 et le 8 y vont, mais le 5 arrive tout de suite. Dans la réponse de l'homme, それ est le bus dont on vient de parler : le 5.
 
 # n5-t-haisha | ecoute_tache | 5
 N: 病院で、男の人と女の人が話しています。
@@ -124,10 +140,12 @@ F: 会社が遠いですから、五時は、ちょっと……。五時半は�
 M: 五時半は、ほかの人が来ます。六時は大丈夫ですよ。
 F: じゃあ、六時に来ます。
 + 六時
-- 五時半 = Quelqu'un d'autre vient à cette heure-là
-- 五時 = Son travail est loin, elle n'arrive pas à temps
-- 四時 = C'est la fin de son travail
-= じゃあ、六時に来ます.
+- 五時半 = « À cinq heures et demie » : c'est elle qui le propose, mais l'homme refuse : une autre personne vient à cette heure-là, ほかの人が来ます.
+- 五時 = « À cinq heures » : l'homme le propose, mais son travail est loin. Elle répond ちょっと……, une façon polie de dire non.
+- 四時 = « À quatre heures » : c'est l'heure où elle finit son travail, 四時まで仕事があります. Personne ne propose de venir à cette heure-là.
+! 六時は大丈夫ですよ。 = À six heures, c'est possible.
+! じゃあ、六時に来ます。 = Alors, je viens à six heures.
+> « À six heures » : ils essaient plusieurs heures avant d'être d'accord. じゃあ, « alors », montre qu'elle a décidé.
 
 # n5-t-hon | ecoute_tache | 5
 N: 図書館で、男の学生と女の人が話しています。
@@ -139,10 +157,12 @@ F: じゃあ、この二つですね。こちらは、漢字がたくさんあ�
 M: 漢字は、まだ難しいですから……。こちらを借ります。
 F: はい、どうぞ。
 + ひらがなだけの本
-- ｛漢字|かんじ｝がたくさんある本 = Les kanji sont encore difficiles pour lui
-- ｛写真|しゃしん｝がたくさんある本 = Ce livre est en anglais
-- ｛英語|えいご｝の本 = Il ne comprend pas l'anglais
-= 漢字は、まだ難しいですから : il prend celui tout en hiragana.
+- ｛漢字|かんじ｝がたくさんある本 = « Le livre avec beaucoup de kanji » : la femme le propose. Mais il répond que les kanji sont encore difficiles pour lui, 漢字は、まだ難しいです.
+- ｛写真|しゃしん｝がたくさんある本 = « Le livre avec beaucoup de photos » : c'est le premier livre proposé, mais il est en anglais, et l'étudiant ne comprend pas l'anglais.
+- ｛英語|えいご｝の本 = « Le livre en anglais » : c'est le même que celui avec les photos. Il répond 英語は、分かりません, « je ne comprends pas l'anglais ».
+! こちらは、ひらがなだけです。 = Celui-ci est seulement en hiragana.
+! 漢字は、まだ難しいですから……。こちらを借ります。 = Les kanji sont encore difficiles pour moi… J'emprunte celui-ci.
+> « Le livre seulement en hiragana » : il reste deux livres, un avec beaucoup de kanji et un sans kanji. Il trouve les kanji difficiles, donc こちら est le livre en hiragana.
 
 # n5-t-hoteru | ecoute_tache | 5
 N: ホテルで、女の人と男の人が話しています。
@@ -153,10 +173,11 @@ F: すみません、お部屋は、今、そうじをしています。六時�
 M: そうですか。じゃあ、一階の喫茶店で、コーヒーを飲んで待っています。
 F: すみません。お願いします。
 + ｛一階|いっかい｝の｛喫茶店|きっさてん｝
-- ｛二階|にかい｝のレストラン = Il n'ouvre qu'à six heures
-- ｛八階|はちかい｝の｛部屋|へや｝ = On y fait le ménage jusqu'à six heures
-- ホテルの外の｛喫茶店|きっさてん｝ = Le café est au rez-de-chaussée de l'hôtel
-= 一階の喫茶店で、コーヒーを飲んで待っています. Au Japon, 一階 est le rez-de-chaussée.
+- ｛二階|にかい｝のレストラン = « Au restaurant du premier étage » : c'est là qu'il dînera, mais seulement à partir de six heures, 六時からです. Il est cinq heures et demie.
+- ｛八階|はちかい｝の｛部屋|へや｝ = « Dans sa chambre au septième étage » : il veut d'abord y aller. Mais on y fait le ménage jusqu'à six heures, 今、そうじをしています.
+- ホテルの外の｛喫茶店|きっさてん｝ = « Dans un café en dehors de l'hôtel » : il va bien dans un café, mais celui du 一階, le rez-de-chaussée de l'hôtel. Il ne sort pas.
+! 一階の喫茶店で、コーヒーを飲んで待っています。 = Je vais attendre au café du rez-de-chaussée, en buvant un café.
+> « Au café du rez-de-chaussée » : la question demande où il va すぐ, « tout de suite ». Sa chambre n'est pas prête et le restaurant n'est pas ouvert, donc il attend au café. Au Japon, 一階 est le rez-de-chaussée.
 
 # n5-t-kouen | ecoute_tache | 5
 N: 男の人と女の人が話しています。
@@ -169,10 +190,12 @@ M: いいですね。お願いします。
 F: コップもいりますね。
 M: コップは、私の家にたくさんありますから、大丈夫です。
 + ｛果物|くだもの｝
-- サンドイッチ = Yamada prépare la nourriture
-- ｛飲|の｝み｛物|もの｝ = L'homme les achète
-- コップ = L'homme en a beaucoup chez lui
-= 果物は、どうですか — お願いします.
+- サンドイッチ = « Des sandwichs » : elle propose d'en faire, mais l'homme répond que Yamada prépare la nourriture, 食べ物は、山田さんが作ります.
+- ｛飲|の｝み｛物|もの｝ = « Des boissons » : c'est l'homme qui les achète, 飲み物は、私が買います. Dans sa phrase, 私 veut dire « moi », donc lui.
+- コップ = « Des verres » : il en faut, mais l'homme en a beaucoup chez lui. Son 大丈夫です veut dire ici « pas besoin ».
+! じゃあ、果物は、どうですか。 = Alors, et des fruits ?
+! いいですね。お願いします。 = Très bien. Je compte sur toi.
+> « Des fruits » : elle propose les fruits, et l'homme accepte avec お願いします. C'est donc elle qui les apporte.
 
 # n5-t-teeburu | ecoute_tache | 5
 N: レストランで、店の人と男の人が話しています。
@@ -183,10 +206,11 @@ F: すみません、窓の近くは、もうありません。ドアの近く�
 M: ドアの近くも、寒いですね。じゃあ、二階へ行きます。
 F: はい、どうぞ。
 + ｛二階|にかい｝
-- ｛外|そと｝ = Il fait froid aujourd'hui
-- ｛窓|まど｝の｛近|ちか｝く = Il n'y a plus de place
-- ドアの｛近|ちか｝く = Il y fait froid aussi
-= じゃあ、二階へ行きます.
+- ｛外|そと｝ = « Dehors » : c'est la première proposition. Mais il fait froid aujourd'hui, et il préfère être à l'intérieur, 中がいいです.
+- ｛窓|まど｝の｛近|ちか｝く = « Près de la fenêtre » : c'est la place qu'il demande. Mais il n'y en a plus, もうありません.
+- ドアの｛近|ちか｝く = « Près de la porte » : il y a de la place, mais il dit qu'il y fait froid aussi, ドアの近くも、寒いですね.
+! じゃあ、二階へ行きます。 = Alors, je vais au premier étage.
+> « Au premier étage » : il reste deux places, près de la porte ou à l'étage. Il fait froid près de la porte, donc il monte. Au Japon, 二階 est notre premier étage.
 
 # n5-t-uwagi | ecoute_tache | 5
 N: 朝、お母さんと男の子が話しています。
@@ -198,10 +222,12 @@ M: じゃあ、この青い上着は？
 F: いいですよ。帽子もかぶりますか。
 M: いいえ、帽子は、いりません。行ってきます。
 + ｛青|あお｝い｛上着|うわぎ｝
-- セーター = Il ne l'aime pas
-- コート = Lavé hier, il n'est pas sec
-- ｛青|あお｝い｛上着|うわぎ｝とぼうし = Il ne veut pas de bonnet : 帽子は、いりません
-= この青い上着は？ — いいですよ.
+- セーター = « Le pull » : c'est l'idée de sa mère. Mais il répond qu'il n'aime pas les pulls, セーターは嫌いです.
+- コート = « Le manteau » : il veut le mettre, mais il a été lavé hier. まだ着ることができません : il ne peut pas encore le porter.
+- ｛青|あお｝い｛上着|うわぎ｝とぼうし = « La veste bleue et le bonnet » : la veste, oui. Mais pour le bonnet, il répond いいえ、帽子は、いりません, « non, je n'en ai pas besoin ».
+! じゃあ、この青い上着は？ = Alors, et cette veste bleue ?
+! いいですよ。 = D'accord.
+> « La veste bleue » : le garçon propose la veste bleue, et sa mère accepte. Ici, いいですよ veut dire « oui, d'accord ».
 
 # n5-t-yuubinkyoku | ecoute_tache | 5
 N: 郵便局で、男の人と女の人が話しています。
@@ -213,10 +239,13 @@ F: 八十円です。五枚で、四百円ですね。
 M: あ、すみません。はがきは三枚でいいです。
 F: はい。じゃあ、手紙が一つと、はがきが三枚ですね。
 + 三百九十円
-- 二百四十円 = C'est seulement le prix des trois cartes
-- 四百円 = C'est le prix de cinq cartes, sans la lettre
-- 五百五十円 = C'est la lettre avec cinq cartes, mais il n'en prend que trois
-= 150 + 80 × 3 = 390 yens.
+- 二百四十円 = « 240 yens » : c'est seulement le prix des trois cartes, 80 × 3. Il faut encore ajouter la lettre, 150 yens.
+- 四百円 = « 400 yens » : tu l'entends dans le dialogue, mais c'est le prix de cinq cartes. Ensuite, il change d'avis et en prend trois. Et il manque la lettre.
+- 五百五十円 = « 550 yens » : c'est la lettre avec cinq cartes, 150 + 400. Mais il ne prend plus que trois cartes, 三枚でいいです.
+! 百五十円です。 = C'est 150 yens.
+! 八十円です。 = C'est 80 yens.
+! はがきは三枚でいいです。 = Trois cartes suffiront.
+> « 390 yens » : il faut calculer. La lettre coûte 150 yens. Les trois cartes coûtent 80 × 3 = 240 yens. 150 + 240 = 390.
 
 # n5-p-yasumi | ecoute_points | 5
 N: 会社で、男の人と女の人が話しています。

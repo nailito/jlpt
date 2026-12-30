@@ -176,7 +176,8 @@ F: 明日は、みんなで山に登ります。山の上は寒いですから�
 - 飲み物 = « Des boissons » : l'école s'en occupe, 学校で用意します. いりません veut dire « pas besoin ».
 - おべんとう = « Un repas » : on mange au restaurant, en haut de la montagne, 山の上の店で食べます. Pas besoin d'en apporter un.
 - かさ = « Un parapluie » : la météo n'annonce pas de pluie, donc 傘もいりません, « pas besoin de parapluie non plus ».
-= 上着を忘れないで : il fera froid au sommet.
+! 山の上は寒いですから、上着を忘れないでください。 = Il fait froid en haut de la montagne, alors n'oubliez pas votre veste.
+> « Une veste » : 忘れないでください veut dire « n'oubliez pas ». Pour les autres choses, la professeure dit いりません, « pas besoin », ou 持って来なくていい, « inutile d'en apporter ».
 
 # e4-t-kaimono | ecoute_tache | 4
 N: 妻と夫が、電話で話しています。
@@ -192,7 +193,9 @@ F: うん。果物は、母がたくさん送ってくれたから、いいよ�
 - 牛乳とパン = « Du lait et du pain » : le lait, oui. Mais le pain, elle l'a déjà acheté, さっき買ってきた.
 - パンとたまご = « Du pain et des œufs » : les œufs, oui. Mais elle a déjà acheté le pain, et il manque le lait.
 - たまごとくだもの = « Des œufs et des fruits » : les œufs, oui. Mais sa mère a envoyé beaucoup de fruits. いいよ veut dire ici « pas la peine ».
-= 牛乳をお願い… 卵もだね : du lait et des œufs.
+! 牛乳をお願い。 = Du lait, s'il te plaît.
+! じゃあ、卵もだね。 = Alors, des œufs aussi.
+> « Du lait et des œufs » : elle demande le lait, puis se rappelle qu'il reste peu d'œufs. Le mari le confirme : も veut dire « aussi ».
 
 # e4-t-yakusoku | ecoute_tache | 4
 N: 男の人と女の人が話しています。
@@ -207,7 +210,9 @@ F: 来週の火曜日ですね。はい、大丈夫です。
 - 今週の火曜日 = « Mardi, cette semaine » : elle est libre, mais lui finira tard ce soir-là, 仕事が遅くなりそう.
 - 今週の木曜日 = « Jeudi, cette semaine » : il n'est libre qu'à sept heures, et elle a sa leçon de piano à huit heures.
 - 来週の木曜日 = « Jeudi, la semaine prochaine » : la semaine est juste, mais ils choisissent le mardi, 来週の火曜日.
-= 来週の火曜日ですね。はい、大丈夫です : mardi prochain.
+! 来週の火曜日は、早く帰れますよ。 = Mardi prochain, je peux rentrer tôt.
+! 来週の火曜日ですね。はい、大丈夫です。 = Mardi prochain, c'est ça ? Oui, ça me va.
+> « Mardi, la semaine prochaine » : cette semaine, ils ne sont jamais libres en même temps. L'homme propose donc la semaine d'après, et elle accepte avec 大丈夫です.
 
 # e4-t-kaigi | ecoute_tache | 4
 N: 会社で、女の人と男の人が話しています。
@@ -222,7 +227,9 @@ M: はい、すぐやります。
 - エアコンをつける = « Allumer la climatisation » : elle le demande en premier, mais ajoute ensuite その前に, « avant cela ». La copie passe donc avant.
 - いすをならべる = « Ranger les chaises » : il le propose, mais elle l'a déjà fait, もう並べたから大丈夫.
 - お茶を用意する = « Préparer le thé » : c'est pour les clients, avant deux heures. Les copies sont plus urgentes, その前に.
-= その前に… コピーしてほしい : le chef attend les copies.
+! その前に、この紙を十枚コピーしてほしいの。 = Avant ça, je voudrais que tu fasses dix copies de cette feuille.
+! はい、すぐやります。 = Oui, je le fais tout de suite.
+> « Faire les copies » : la question demande 最初に, « en premier ». その前に veut dire « avant cela » : les copies passent avant le reste, car le chef les attend.
 
 # e4-t-michi | ecoute_tache | 4
 N: 女の人が、道を聞いています。
@@ -237,7 +244,8 @@ M: そうですか。自転車を借りる人もいますけど、坂が多い�
 - 歩いて行く = « À pied » : c'était son idée, mais il faut quarante minutes, 四十分ぐらいかかります.
 - タクシーで行く = « En taxi » : on le lui conseille si elle est pressée. Elle ne l'est pas, 急いでいないので.
 - 自転車で行く = « À vélo » : l'homme en parle, mais il y a beaucoup de côtes, 坂が多い. Elle a déjà choisi d'attendre le bus.
-= 急いでいないので、待ちます : elle attend le bus.
+! 急いでいないので、待ちます。 = Je ne suis pas pressée, alors je vais attendre.
+> « En bus » : le prochain bus est dans trente minutes. Elle dit 待ちます, « je vais attendre » : elle attend donc ce bus. Elle ne dit pas le mot « bus », il faut le comprendre.
 
 # e4-t-kusuri | ecoute_tache | 4
 N: 病院で、医者が男の人に話しています。
@@ -251,7 +259,9 @@ F: じゃあ、白い薬だけで大丈夫ですよ。寝る前に飲む人も�
 - 朝ご飯とばんご飯の前 = « Avant le petit déjeuner et le dîner » : les repas sont justes, mais c'est après, ご飯を食べた後に.
 - 朝、昼、ばんのご飯の後 = « Après les trois repas » : il demande pour midi, et la réponse est 朝と夜だけ, « matin et soir seulement ».
 - 夜、ねる前 = « Le soir, avant de dormir » : d'autres le font, mais elle lui dit de le prendre juste après le repas, ご飯の後、すぐに.
-= 朝と夜、ご飯を食べた後 : le matin et le soir, après manger.
+! 白い薬は、朝と夜、ご飯を食べた後に飲んでください。 = Le médicament blanc, prenez-le matin et soir, après avoir mangé.
+! 白い薬だけで大丈夫ですよ。 = Le blanc seulement, ça suffira.
+> « Après le petit déjeuner et le dîner » : le rouge est pour la fièvre, et il n'en a pas. Il prend donc seulement le blanc : le matin et le soir, 食べた後に, « après avoir mangé ».
 
 # e4-t-heya | ecoute_tache | 4
 N: 旅館で、旅館の人がお客さんに話しています。
@@ -266,7 +276,9 @@ M: いいですね。じゃあ、そうします。
 - 食事をする = « Manger » : le repas est à partir de six heures, et il est quatre heures, まだ四時ですね.
 - おふろに入る = « Prendre un bain » : il le voudrait, mais le bain ouvre à cinq heures, おふろは五時から.
 - 海へさんぽに行く = « Se promener à la mer » : c'était son idée. Mais il y a du vent et il fait froid, donc il choisit le jardin.
-= お庭の花が今とてもきれい… そうします : il va voir le jardin.
+! お庭の花が今とてもきれいですから、そちらはいかがですか。 = Les fleurs du jardin sont très belles en ce moment, cela vous dirait ?
+! いいですね。じゃあ、そうします。 = Bonne idée. Alors, je vais faire ça.
+> « Voir les fleurs du jardin » : la dame conseille le jardin, et il accepte. そうします veut dire « je vais faire ce que vous venez de dire ».
 
 # e4-t-denwa | ecoute_tache | 4
 N: 男の人が、電話で店の人と話しています。
@@ -281,7 +293,8 @@ M: いえ、近くですから、明日行きます。
 - 今から、店へ行く = « Aller au restaurant maintenant » : il le demande, mais le restaurant va fermer, もうすぐ閉めるんです.
 - 手ぶくろを送ってもらう = « Se faire envoyer ses gants » : on le lui propose, mais il refuse, いえ. Il habite tout près.
 - 新しい手ぶくろを買う = « Acheter des gants neufs » : pas besoin, on a retrouvé les siens, ございますよ.
-= 明日行きます : il passera demain les récupérer.
+! いえ、近くですから、明日行きます。 = Non, j'habite à côté, je passerai demain.
+> « Aller au restaurant demain » : le restaurant ferme bientôt et rouvre demain à onze heures. On lui propose un envoi, mais il préfère venir demain.
 
 # e4-p-nihongo | ecoute_points | 4
 N: 男の人と、外国人の女の人が話しています。

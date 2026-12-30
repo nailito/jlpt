@@ -3,6 +3,7 @@ import { preuves, surligner, traductionDe, type Traduction } from '../logique/ex
 import { causeDe } from '../logique/questions'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
+import { CorrectionEcoute, nomVoix } from './CorrectionEcoute'
 import { CorrectionKanji, CorrectionMot, CorrectionPhrases } from './CorrectionMot'
 import { CorrectionOrdre } from './CorrectionOrdre'
 import { CorrectionRegle } from './CorrectionRegle'
@@ -39,6 +40,7 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
   // Un livret officiel a ses propres explications.
   if ((q.type === 'lecture_kanji' || q.type === 'orthographe') && !q.pourquoi) return <CorrectionKanji question={q} mot={mot} choisi={choisi} />
   if ((q.type === 'forme' || q.type === 'texte_trous') && q.pourquoi) return <><CorrectionRegle question={q} choisi={choisi} versLecon={seule} /><TexteEnFrancais fr={fr} /></>
+  if (q.cles) return <><CorrectionEcoute question={q} choisi={choisi} seule={seule} questionFr={fr?.question} /><LeDialogue question={q} fr={fr} /></>
   if (q.type === 'ordre' && q.sensMorceaux) return <CorrectionOrdre question={q} choisi={choisi} versLecon={seule} />
   const bon = q.choix[0]
   const juste = choisi === bon
@@ -61,22 +63,28 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
       {q.texte && passages.length > 0 && <p className="traduction">Le passage qui le dit est surligné dans le texte.</p>}
       <Details question={q} choisi={choisi} replie={juste} sansAutres={!!q.ordre || (!!q.pourquoi && !juste)} versLecon={seule} />
       {!q.script && <TexteEnFrancais fr={fr} />}
-      {q.script && (
-        <details data-role="script">
-          <summary>Lire le dialogue</summary>
-          <dl>
-            {/* Le numéro dit avant chaque choix n'apprend rien ici. */}
-            {q.script.split('\n').map((l, i) => !/^N: \d$/.test(l) && (
-              <div key={i}>
-                <dt>{nomVoix(l.split(':')[0])}</dt>
-                <dd lang="ja"><Japonais>{surligner(l.slice(l.indexOf(' ') + 1), passages)}</Japonais></dd>
-                {fr?.lignes[i] && <dd className="traduction"><Texte>{fr.lignes[i]}</Texte></dd>}
-              </div>
-            ))}
-          </dl>
-        </details>
-      )}
+      {q.script && <LeDialogue question={q} fr={fr} />}
     </>
+  )
+}
+
+/** Tout ce qui est dit, avec les phrases clés surlignées. */
+function LeDialogue({ question: q, fr }: { question: Question; fr?: Traduction | null }) {
+  const passages = preuves(q)
+  return (
+    <details data-role="script">
+      <summary>Lire le dialogue</summary>
+      <dl>
+        {/* Le numéro dit avant chaque choix n'apprend rien ici. */}
+        {q.script!.split('\n').map((l, i) => !/^N: \d$/.test(l) && (
+          <div key={i}>
+            <dt>{nomVoix(l.split(':')[0])}</dt>
+            <dd lang="ja"><Japonais>{surligner(l.slice(l.indexOf(' ') + 1), passages)}</Japonais></dd>
+            {fr?.lignes[i] && <dd className="traduction"><Texte>{fr.lignes[i]}</Texte></dd>}
+          </div>
+        ))}
+      </dl>
+    </details>
   )
 }
 
@@ -105,9 +113,6 @@ function CorrectionDictee({ question: q, choisi, seule }: Pick<Proprietes, 'ques
     </>
   )
 }
-
-/** « F2 » : Femme 2, quand plusieurs femmes parlent. */
-export const nomVoix = (voix: string) => `${{ N: 'Voix', F: 'Femme', M: 'Homme' }[voix[0]]}${voix[1] ? ` ${voix[1]}` : ''}`
 
 /** Un choix, le plus souvent en japonais. Un dessin d'un livret est décrit en français. */
 function Choix({ children }: { children: string }) {
