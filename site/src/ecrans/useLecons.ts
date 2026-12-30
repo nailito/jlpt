@@ -42,7 +42,28 @@ export const useTextesFr = creerChargement<Record<string, TexteFr>>(() => charge
 export const useTraits = creerChargement<Traits>(async () => Object.assign({}, ...await Promise.all([charger<Traits>('traits'), charger<Traits>('traits-mots')])))
 export const useTraitsKana = creerChargement<Traits>(() => charger('kana'))
 /** Un MP3 par son, en base64 : un seul fichier, donc tout marche hors ligne. */
-export const useSonsJournee = creerChargement<Record<string, string>>(() => charger('sons-journee'))
+const useSonsJournee = creerChargement<Record<string, string>>(() => charger('sons-journee'))
+type Banque = Record<string, [string, string]>
+const banques = new Map<string, Promise<Banque>>()
+function banque(nom: string) {
+  if (!banques.has(nom)) banques.set(nom, charger<Banque>('sons-parcours/' + nom.replace(/\.json$/, '')).catch(e => {
+    banques.delete(nom)
+    throw e
+  }))
+  return banques.get(nom)!
+}
+
+const chargeurs = new Map([['g5-1', useSonsJournee]])
+/** Une banque partagée et une banque par leçon, chargées à sa première ouverture. */
+export function useSonsParcours(id: string) {
+  if (!chargeurs.has(id)) chargeurs.set(id, creerChargement<Record<string, string>>(async () => {
+    const index = await charger<Record<string, string[]>>('sons-parcours')
+    const parties = await Promise.all(index[id].map(banque))
+    return Object.fromEntries(parties.flatMap(b => Object.entries(b).map(([mot, [, son]]) => [mot, son])))
+  }))
+  const useBanques = chargeurs.get(id)!
+  return useBanques()
+}
 export const useSonsKana = creerChargement<Record<string, string>>(() => charger('sons-kana'))
 export const useGrammaire = creerChargement<ContenuGrammaire>(() => charger('lecons-grammaire'))
 

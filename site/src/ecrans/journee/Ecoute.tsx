@@ -1,10 +1,12 @@
 import { createContext, Fragment, useContext, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
-import { couleurDe, dialogueFr, lexique, motsDe, sansLectures, sensDe } from '../../logique/journee'
+import { parcoursPour } from '../../logique/parcours/moteur'
+import { dialogueFr, sansLectures } from '../../logique/journee'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
 import { Texte } from '../Texte'
-import { useSonsJournee } from '../useLecons'
+import { useSonsParcours } from '../useLecons'
 
 interface Lecteur {
+  parcours: ReturnType<typeof parcoursPour>
   page: number
   ouvrir: (mot: string, bouton: HTMLElement) => void
   ecouter: (jp: string, bouton: HTMLElement) => void
@@ -14,8 +16,12 @@ interface Lecteur {
 }
 const Contexte = createContext<Lecteur | null>(null)
 
-export function Ecoute({ page, children }: { page: number; children: ReactNode }) {
-  const { contenu, erreur, reessayer } = useSonsJournee()
+export const useParcours = () => useContext(Contexte)!.parcours
+
+export function Ecoute({ page, lecon, children }: { page: number; lecon: LeconGrammaire; children: ReactNode }) {
+  const parcours = parcoursPour(lecon.id)
+  const { lexique, sensDe } = parcours
+  const { contenu, erreur, reessayer } = useSonsParcours(lecon.id)
   const extrait = useRef<HTMLAudioElement | null>(null)
   const joue = useRef<HTMLElement | null>(null)
   const dialogue = useRef<HTMLAudioElement | null>(null)
@@ -60,7 +66,7 @@ export function Ecoute({ page, children }: { page: number; children: ReactNode }
   }
   return (
     <Contexte.Provider value={{
-      page, ecouter, arreter, dialogue, pret: !!contenu,
+      parcours, page, ecouter, arreter, dialogue, pret: !!contenu,
       ouvrir: (mot, bouton) => montrer(bulle?.bouton === bouton ? undefined : { mot, bouton }),
     }}>
       <div className="mj-cadre" ref={cadre}>
@@ -87,12 +93,16 @@ export function Son({ jp }: { jp: string }) {
 }
 
 export function Lecture({ mot }: { mot: string }) {
+  const { lexique } = useParcours()
   const lecture = lexique[mot]?.[0]
   if (!lecture || !/\p{Script=Han}/u.test(mot)) return mot
   if (mot === '昼ご飯') return <><ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby></>
   if (mot === 'ご飯') return <>ご<ruby>飯<rt>はん</rt></ruby></>
   if (mot === 'この道') return <>この<ruby>道<rt>みち</rt></ruby></>
-  const fin = mot.match(/[ぁ-ん]+$/)?.[0] ?? ''
+  const suffixe = mot.match(/[ぁ-ん]+$/)?.[0] ?? ''
+  // Les lectures audio notent la prononciation des particules finales (夜は → よるわ).
+  const finalLu = suffixe.replace(/は$/, 'わ').replace(/を$/, 'お').replace(/へ$/, 'え')
+  const fin = lecture.endsWith(suffixe) || lecture.endsWith(finalLu) ? suffixe : ''
   return <><ruby>{mot.slice(0, mot.length - fin.length)}<rt>{lecture.slice(0, lecture.length - fin.length)}</rt></ruby>{fin}</>
 }
 
@@ -101,7 +111,7 @@ export type Etat = 'juste' | 'faux'
 
 /** Une phrase dont chaque mot se touche. Un signe de ponctuation reste collé au mot qui précède. */
 export function Mots({ jp, couleur = true, etat }: { jp: string; couleur?: boolean; etat?: Etat }) {
-  const { page, ouvrir } = useContext(Contexte)!
+  const { page, ouvrir, parcours: { lexique, motsDe, couleurDe } } = useContext(Contexte)!
   return <>{jp.split(/(?<=[。、])/).map((partie, n) => {
     const mots = motsDe(partie).map((mot, i) => lexique[mot]
       ? <button key={i} className="mj-mot" lang="ja" data-couleur={couleur && !etat ? couleurDe(page, mot) : undefined} data-etat={etat}
@@ -130,14 +140,11 @@ export function Riche({ children }: { children: string }) {
 
 export const Aide = () => <div className="mj-aide">Touche un mot souligné pour le traduire et l’écouter.</div>
 
-// Bornes dans les silences du fichier lecon-g5-1.mp3, en secondes.
-const temps = [0, 2.77, 6.31, 8.85, 13.09, 15.83, 18.76]
-
-/** Le lecteur du dialogue. À la page 14 il est suivi du texte ; à la page 15, des questions. */
 export function Conversation({ lecon, texte, partie, choisir, children }: {
   lecon: LeconGrammaire; texte: boolean; partie: number; choisir: (i: number) => void; children?: (lire: (i: number) => void) => ReactNode
 }) {
-  const { dialogue, arreter } = useContext(Contexte)!
+  const { dialogue, arreter, parcours: { pilote, temps } } = useContext(Contexte)!
+  const onglets = pilote?.dialogue.onglets ?? ['Le réveil', 'Le trajet', 'Le déjeuner']
   const [active, marquer] = useState(-1)
   const [japonais, voirJp] = useState(true)
   const [francais, voirFr] = useState(false)
@@ -167,7 +174,7 @@ export function Conversation({ lecon, texte, partie, choisir, children }: {
     const a = dialogue.current!
     if (a.paused) return
     if (fin.current && a.currentTime >= fin.current) { a.pause(); return }
-    const i = Math.min(5, temps.findLastIndex(t => a.currentTime >= t))
+    const i = Math.min(lecon.dialogue.length - 1, temps.findLastIndex(t => a.currentTime >= t))
     choisir(Math.floor(i / 2))
     marquer(i)
   }
@@ -180,7 +187,7 @@ export function Conversation({ lecon, texte, partie, choisir, children }: {
   const coche = (nom: string, oui: boolean, changer: (v: boolean) => void) =>
     <label><input type="checkbox" checked={oui} onChange={() => changer(!oui)} />{nom}</label>
   return <>
-    <audio ref={dialogue} src={url || undefined} controls aria-label="Dialogue entre collègues"
+    <audio ref={dialogue} src={url || undefined} controls aria-label={'Dialogue · ' + lecon.titre}
       onPlay={() => { arreter(); echec(false); suivre() }} onTimeUpdate={suivre}
       onPause={() => { fin.current = 0; marquer(-1) }} onError={() => echec(true)} />
     {erreur && <p role="alert">Audio indisponible. <button className="mj-lien" onClick={() => { source(''); echec(false); reessayer(essai + 1) }}>Réessayer</button></p>}
@@ -189,15 +196,15 @@ export function Conversation({ lecon, texte, partie, choisir, children }: {
       <button className="mj-lien" onClick={() => { dialogue.current!.playbackRate = lent ? 1 : .8; ralentir(!lent) }}>{lent ? 'Vitesse normale' : 'Ralentir à 0,8×'}</button>
     </div>
     {texte ? <>
-      <div className="mj-rang">{coche('Japonais', japonais, voirJp)}{coche('Français', francais, voirFr)}{coche('Particules', particules, accentuer)}</div>
-      <Onglets noms={['Le réveil', 'Le trajet', 'Le déjeuner']} actif={partie} choisir={i => { dialogue.current?.pause(); choisir(i) }} />
-      {[2 * partie, 2 * partie + 1].map(i => <article key={i} className="mj-replique" data-active={active === i}>
-        <div className="mj-rang"><b>{i % 2 ? 'Réponse' : 'Question'}</b><button className="mj-lien" disabled={!url} onClick={() => lire(i)}>Écouter</button></div>
+      <div className="mj-rang">{coche('Japonais', japonais, voirJp)}{coche('Français', francais, voirFr)}{coche(pilote ? 'Formes' : 'Particules', particules, accentuer)}</div>
+      <Onglets noms={onglets} actif={partie} choisir={i => { dialogue.current?.pause(); choisir(i) }} />
+      {[2 * partie, 2 * partie + 1].filter(i => i < lecon.dialogue.length).map(i => <article key={i} className="mj-replique" data-active={active === i}>
+        <div className="mj-rang"><b>{pilote ? 'Réplique ' + (i + 1) : i % 2 ? 'Réponse' : 'Question'}</b><button className="mj-lien" disabled={!url} onClick={() => lire(i)}>Écouter</button></div>
         {japonais && <div lang="ja" className="mj-jp"><Mots jp={sansLectures(lecon.dialogue[i].jp)} couleur={particules} /></div>}
-        {francais && <p><Texte>{dialogueFr[i]}</Texte></p>}
+        {francais && <p><Texte>{pilote ? lecon.dialogue[i].fr : dialogueFr[i]}</Texte></p>}
       </article>)}
       {japonais ? <Aide /> : <p className="mj-note">Tu peux afficher le japonais ou le français à tout moment.</p>}
-      {partie === 1 && particules && <p className="mj-note"><Texte>Dans 電車で, le train est le moyen de transport. Dans 電車の中で, l’intérieur du train est le lieu où il lit.</Texte></p>}
+      {!pilote && partie === 1 && particules && <p className="mj-note"><Texte>Dans 電車で, le train est le moyen de transport. Dans 電車の中で, l’intérieur du train est le lieu où il lit.</Texte></p>}
     </> : <div className="mj-credit">Voix du dialogue · VOICEVOX Nemo</div>}
     {children?.(lire)}
   </>

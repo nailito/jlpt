@@ -310,3 +310,22 @@
   }
 }
 [data-theme="nuit"] .mj.lecon { --lavis: var(--clair); --secondaire: #d2e0e8; --filet: #39516a; --herbe: #173b39; --feuille: #74b09a; --compare: #8fcbff; --faux: #ff9a9a; --fond-faux: #56232c }
+
+/* Leçons guidées des autres niveaux : le schéma de transformation, une étape par ligne. */
+.mj.lecon[data-pilote] { --titre: 1.75rem }
+.mj.lecon .mj-schema { display: grid; gap: 1.25rem; margin: .875rem 0 0; padding: 0; list-style: none; text-align: center }
+.mj.lecon .mj-schema li { display: block; position: relative; padding: .5rem .75rem; border-radius: 12px; background: var(--lavis) }
+.mj.lecon ol.mj-schema li::before { content: none }
+.mj.lecon ol.mj-schema li + li::before { content: "↓"; position: absolute; inset: -1.25rem 0 auto; color: var(--secondaire); font-size: .875rem; line-height: 1.25rem }
+.mj.lecon .mj-schema [lang="ja"] { white-space: normal }
+
+/* Les conjugaisons prennent plus de place que les particules. */
+.mj[data-pilote] {
+  & .mj-choix, & .mj-onglets { flex-wrap: wrap }
+  & .mj-choix button { flex: 1 1 max-content; padding: 6px 12px }
+  & .mj-choix button, & .mj-tuiles button, & .mj-construite button, & .mj-uni, & .mj-mot { max-width: 100% }
+  & .mj-trou, & .mj-mot { white-space: normal; overflow-wrap: anywhere }
+  & .mj-onglets button { flex: 1 1 5rem }
+  & .mj-grande { font-size: clamp(1.125rem, 6.8cqw, 1.625rem) }
+  & .mj-bulle { max-width: 100% }
+}

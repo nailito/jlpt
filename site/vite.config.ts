@@ -13,8 +13,13 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,json,mp3,png,webp,svg,woff2}'],
         // Les dialogues des examens blancs se chargent au moment de passer l'écoute.
         // La voix des mots aussi se charge au besoin, puis reste : 3 700 fichiers d'un coup, c'est trop pour une première visite.
-        globIgnores: ['**/node_modules/**/*', '**/audio/e[34]-*.mp3', '**/contenu/voix/*'],
+        globIgnores: ['**/node_modules/**/*', '**/audio/e[34]-*.mp3', '**/contenu/voix/*', '**/contenu/sons-parcours/*'],
         runtimeCaching: [{
+          // Le nom porte l'empreinte du contenu. Une correction donne une nouvelle URL.
+          urlPattern: ({ url }) => url.pathname.includes('/contenu/sons-parcours/'),
+          handler: 'CacheFirst',
+          options: { cacheName: 'sons-parcours', expiration: { maxEntries: 80 } },
+        }, {
           urlPattern: ({ url }) => url.pathname.includes('/contenu/voix/'),
           handler: 'CacheFirst',
           // Une prise corrigée arrive au bout de 60 jours. rangeRequests : Safari demande l'audio par morceaux.

@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { autresHeures, autresPersonnes, dialogueFr, estJuste, retourDe, sansLectures, sensDe, solution, type QuestionJournee } from '../../logique/journee'
+import { autresHeures, autresPersonnes, dialogueFr, estJuste, retourDe, sansLectures, solution, type QuestionJournee } from '../../logique/journee'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
 import { Signaler } from '../Signaler'
 import { Texte } from '../Texte'
-import { Aide, Lecture, Mots, Phrase, Riche, Son, type Etat } from './Ecoute'
+import { Aide, Lecture, Mots, Phrase, Riche, Son, useParcours, type Etat } from './Ecoute'
 
 type Props = {
   id: string
@@ -46,6 +46,7 @@ function Pointer({ question: q, page, repondre, reponse }: { question: Extract<Q
 }
 
 function Trous({ question: q, page, saisie, changer }: Saisie & { question: Extract<QuestionJournee, { type: 'trous' }> }) {
+  const { pilote } = useParcours()
   const [actif, choisir] = useState(0)
   function remplir(mot: string) {
     const valeurs = q.choix.map((_, i) => i === actif ? mot : saisie[i] ?? '')
@@ -63,14 +64,14 @@ function Trous({ question: q, page, saisie, changer }: Saisie & { question: Extr
   return <>
     {phrases.map((phrase, n) => <div key={n}>
       <div className="mj-jp mj-exercice" lang="ja">{phrase.split(/\[([^\]]*)\]/).map((partie, k, tout) => {
-        if (k % 2 === 0) return partie !== '。' && <Mots key={k} jp={partie} />
+        if (k % 2 === 0) return partie !== '。' && <Mots key={k} jp={partie} couleur={!pilote} />
         const rang = ++i, mot = saisie[rang]
         return <span key={k} className="mj-uni"><button className="mj-trou" data-large={q.choix[rang][0].length > 1} lang={mot && mot !== 'Rien' ? 'ja' : 'fr'}
           aria-label={'Case ' + (rang + 1) + ', ' + (mot || 'vide')} aria-pressed={actif === rang} onClick={() => vider(rang)}>{mot && mot !== 'Rien' ? mot : <small>{mot || rang + 1}</small>}</button>{tout[k + 1] === '。' && '。'}</span>
       })}</div>
       {phrases.length > 1 && <div className="mj-petit-sens">{sens[n]}</div>}
     </div>)}
-    {page >= 10 && page !== 11 && page !== 12 && <Aide />}
+    {(pilote || (page >= 10 && page !== 11 && page !== 12)) && <Aide />}
     <div className="mj-choix">{q.choix[actif].map(mot =>
       <button key={mot} lang={mot === 'Rien' ? 'fr' : 'ja'} aria-pressed={mot === saisie[actif]} onClick={() => remplir(mot)}><span><Lecture mot={mot} /></span></button>)}</div>
   </>
@@ -78,6 +79,7 @@ function Trous({ question: q, page, saisie, changer }: Saisie & { question: Extr
 
 /** Toucher un mot le pose dans la phrase, le toucher encore l'enlève. */
 function Composer({ question: q, page, saisie, changer }: Saisie & { question: Extract<QuestionJournee, { type: 'construire' }> }) {
+  const { sensDe } = useParcours()
   return <>
     <div className="mj-jp mj-construite" lang="ja" aria-live="polite">{saisie.length
       ? saisie.map(mot => <button key={mot} aria-label={'Enlever ' + mot} onClick={() => changer(saisie.filter(m => m !== mot))}><span><Lecture mot={mot} /></span></button>)
@@ -129,7 +131,8 @@ function decrire(q: QuestionJournee, rep: string[]) {
 export function Pratique(props: Props) {
   const [tour, recommencer] = useState(0)
   const [nouvelle, repondre] = useState<string[]>()
-  const { page, question, corriger } = props
+  const { question, corriger } = props
+  const page = useParcours().pilote ? undefined : props.page
   const autres = !corriger ? [] : page === 5 ? autresHeures : page === 9 ? autresPersonnes : []
   const rang = autres.length ? tour % (autres.length + 1) : 0
   const q = rang ? autres[rang - 1] : question
@@ -141,12 +144,14 @@ export function Pratique(props: Props) {
     else if (estJuste(q, saisie) && question.type === 'pointer') corriger?.([String(question.juste)])
   }
   const refaire = !rep || !corriger ? '' : page === 5 ? 'Essayer avec une autre heure' : page === 9 ? 'Essayer une autre série'
-    : [2, 3, 7].includes(page) ? 'Refaire l’exercice' : estJuste(q, rep) ? '' : 'Réessayer'
+    : page && [2, 3, 7].includes(page) ? 'Refaire l’exercice' : estJuste(q, rep) ? '' : 'Réessayer'
   return <Tentative key={tour} {...props} id={rang ? props.id + 'b' + (rang - 1) : props.id} question={q} reponse={rep} valider={tour ? valider : props.valider}
     encore={refaire && <button className="mj-encore" onClick={() => { repondre(undefined); recommencer(tour + 1) }}>{refaire}</button>} />
 }
 
 function Tentative({ id, page, question: q, reponse, valider, suite, suivant, encore, objectif, dialogue, lire }: Props & { encore: ReactNode }) {
+  const { pilote } = useParcours()
+  const modele = pilote ? undefined : page
   const [saisie, changer] = useState<string[]>([])
   const [enCours, attendre] = useState(false)
   const [erreur, echec] = useState(false)
@@ -163,29 +168,29 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
   }
   if (!reponse) {
     const champ = { page, saisie, changer, repondre }
-    const complet = q.type === 'trous' ? q.choix.every((_, i) => saisie[i]) : page === 4 ? saisie.length === 3 : saisie.length > 0
-    const phrase = q.type === 'choix' && q.phrase && <><Phrase jp={q.phrase} /><Aide /></>
+    const complet = q.type === 'trous' ? q.choix.every((_, i) => saisie[i]) : modele === 4 ? saisie.length === 3 : saisie.length > 0
+    const phrase = q.type === 'choix' && q.phrase && <><Phrase jp={q.phrase} couleur={!pilote} /><Aide /></>
     return <fieldset className="mj-pratique" disabled={enCours}>
       {q.type === 'choix' ? <>
-        {page === 10 && <p className="mj-indication">{q.demande}</p>}
-        {(page === 4 || page === 10) && phrase}
-        {page !== 10 && <p className={page === 4 ? 'mj-demande' : 'mj-cible'}><Texte>{q.demande}</Texte></p>}
-        {page > 10 && phrase}
+        {modele === 10 && <p className="mj-indication">{q.demande}</p>}
+        {(modele === 4 || modele === 10) && phrase}
+        {modele !== 10 && <p className={modele === 4 ? 'mj-demande' : 'mj-cible'}><Texte>{q.demande}</Texte></p>}
+        {(pilote || page > 10) && phrase}
         {q.choix.map((texte, i) => <button key={texte} className="mj-reponse" onClick={() => void repondre([String(i)])}><Texte>{texte}</Texte></button>)}
       </> : q.type === 'pointer' ? <>
-        {[2, 4, 7].includes(page) && <p className={page === 4 ? 'mj-demande' : undefined}>{cite(q.traduction!)}</p>}
-        {page !== 4 && <p><Riche>{q.demande}</Riche></p>}
+        {(pilote || [2, 4, 7].includes(page)) && <p className={modele === 4 ? 'mj-demande' : undefined}>{cite(q.traduction!)}</p>}
+        {modele !== 4 && <p><Riche>{q.demande}</Riche></p>}
         <Pointer question={q} page={page} repondre={rep => void repondre(rep)} />
-        {page === 4 && <><Aide /><p>{q.demande}</p></>}
+        {modele === 4 && <><Aide /><p>{q.demande}</p></>}
       </> : q.type === 'trous' ? <>
-        {page === 10 && <p className="mj-indication">{q.consigne}</p>}
-        {page !== 11 && <p className={page === 10 ? 'mj-cible' : undefined}>{cite(q.demande)}</p>}
-        {page !== 10 && <p className={page === 11 ? undefined : 'mj-note'}><Texte>{q.consigne!}</Texte></p>}
+        {modele === 10 && <p className="mj-indication">{q.consigne}</p>}
+        {modele !== 11 && <p className={modele === 10 ? 'mj-cible' : undefined}>{cite(q.demande)}</p>}
+        {modele !== 10 && <p className={modele === 11 ? undefined : 'mj-note'}><Texte>{q.consigne!}</Texte></p>}
         <Trous question={q} {...champ} />
       </> : <>
         {objectif && <p className="mj-note">{objectif}</p>}
-        <p className={page === 4 ? 'mj-demande' : 'mj-cible'}>{cite(q.demande)}</p>
-        <p>{page === 4 ? 'Touche les morceaux dans le bon ordre.' : 'Remets les mots en ordre. Laisse les particules inutiles de côté.'}</p>
+        <p className={modele === 4 ? 'mj-demande' : 'mj-cible'}>{cite(q.demande)}</p>
+        <p>{pilote || modele === 4 ? 'Touche les morceaux dans le bon ordre.' : 'Remets les mots en ordre. Laisse les particules inutiles de côté.'}</p>
         <Composer question={q} {...champ} />
       </>}
       {erreur && <p role="alert">La réponse n’a pas été enregistrée. Réessaie.</p>}
@@ -203,9 +208,9 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
       <p className="mj-cible"><Texte>{q.demande}</Texte></p>
       {q.phrase && <><Phrase jp={q.phrase} couleur={false} /><p className="mj-sens"><Texte>{q.traduction!}</Texte></p></>}
     </> : q.type === 'pointer' ? <>
-      {[2, 4, 7].includes(page) && <p>{cite(q.traduction!)}</p>}
-      {page !== 4 && <p><Riche>{q.demande}</Riche></p>}
-    </> : page !== 11 && <p className={page < 10 ? undefined : 'mj-cible'}>{cite(q.demande)}</p>}
+      {(pilote || [2, 4, 7].includes(page)) && <p>{cite(q.traduction!)}</p>}
+      {modele !== 4 && <p><Riche>{q.demande}</Riche></p>}
+    </> : modele !== 11 && <p className={!pilote && page < 10 ? undefined : 'mj-cible'}>{cite(q.demande)}</p>}
     <div ref={correction} tabIndex={-1} role="status" className="mj-resultat" data-juste={juste}>
       <p className="mj-verdict" data-etat={juste ? 'juste' : reponse.length ? 'faux' : undefined}>
         {(juste || reponse.length > 0) && <Signe etat={juste ? 'juste' : 'faux'} />}{juste ? 'Bonne réponse' : reponse.length ? 'Mauvaise réponse' : 'Voici la réponse'}</p>
@@ -223,7 +228,7 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
       {preuve !== undefined && dialogue && <div className="mj-preuve">
         <small>Dans le dialogue</small>
         <div lang="ja" className="mj-jp"><Mots jp={sansLectures(dialogue[preuve].jp)} couleur={false} /></div>
-        <div className="mj-note"><Texte>{dialogueFr[preuve]}</Texte></div>
+        <div className="mj-note"><Texte>{pilote ? dialogue[preuve].fr : dialogueFr[preuve]}</Texte></div>
         <button className="mj-encore" onClick={() => lire?.(preuve)}>Réécouter la réplique</button>
       </div>}
       {titre && <p><b><Texte>{titre}</Texte></b></p>}
@@ -231,6 +236,6 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
     </div>
     <button className="mj-aller" onClick={suite}><Texte>{suivant}</Texte></button>
     {encore}
-    <div className="mj-signaler"><Signaler cle={'g5-1:' + id + ' ' + q.demande.replaceAll('*', '')} choisi={choisi} choix={[attendu, ...(q.type === 'choix' ? q.choix.filter(v => v !== attendu) : [])]} /></div>
+    <div className="mj-signaler"><Signaler cle={(pilote?.id ?? 'g5-1') + ':' + id + ' ' + q.demande.replaceAll('*', '')} choisi={choisi} choix={[attendu, ...(q.type === 'choix' ? q.choix.filter(v => v !== attendu) : [])]} /></div>
   </section>
 }

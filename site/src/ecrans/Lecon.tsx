@@ -3,6 +3,7 @@ import { cleGrammaire, cleLire, type Carte } from '../logique/cartes'
 import { prochaineGrammaire } from '../logique/lecon-ratee'
 import { cleLecon, composerCartes, etatsLecons, marquerSues, prochaineLecon, type Lecon as TLecon } from '../logique/lecons'
 import { apresLecon } from '../logique/guide'
+import { aParcours } from '../logique/parcours/catalogue'
 import { migrerPlaceGrammaire, PARCOURS_GRAMMAIRE, repere, type Place } from '../logique/reprise'
 import { estLeconGrammaire, marquerSueGrammaire, type ContenuGrammaire, type LeconGrammaire } from '../logique/lecons-grammaire'
 import type { Entree, Mot, PointGrammaire, TypeBloc } from '../logique/types'
@@ -137,9 +138,9 @@ function LeconDeGrammaire({ id }: { id: string }) {
   const { grammaireParId } = useApplication()
   const charge = useGrammaire()
   const lecon = charge.contenu?.lecons.find((l) => l.id === id)
-  if (lecon?.id === 'g5-1' && action !== 'test') {
+  if (lecon && action !== 'test' && aParcours(lecon.id)) {
     return <Suspense fallback={<p role="status">Chargement…</p>}>
-      <MaJournee key={action + '/' + debut} lecon={lecon} lecons={charge.contenu!.lecons} action={action} debut={debut} />
+      <MaJournee key={[lecon.id, action, debut].join('/')} lecon={lecon} lecons={charge.contenu!.lecons} action={action} debut={debut} />
     </Suspense>
   }
   return <Page {...charge} pret={!!charge.contenu} cours={lecon && coursGrammaire(lecon, charge.contenu!, grammaireParId)} />

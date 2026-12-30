@@ -1,57 +1,6 @@
-/** Ma journée. Les crochets délimitent les réponses, la barre sépare les variantes admises.
-    Dans les textes, *mot* est mis en avant, ~mot~ prend la seconde couleur et ｛行|い｝ porte sa lecture. */
-export type RegleJournee = 'o' | 'ni' | 'de'
-export interface Retour { titre?: string; notes: string[] }
-interface Base {
-  /** Ce qu'on demande : la phrase française, ou la question posée. */
-  demande: string
-  pourquoi: string
-  phrase: string
-  traduction?: string
-  consigne?: string
-  titre?: string
-  /** Correction selon la réponse. Sans elle, « pourquoi » suffit. */
-  retour?: (rep: string[]) => Retour
-}
-
-export type QuestionJournee = Base & (
-  | { type: 'trous'; choix: string[][] }
-  | { type: 'construire'; mots: string[]; variantes: string[] }
-  | { type: 'choix'; choix: string[]; juste: number; preuve?: number }
-  | { type: 'pointer'; cible: string; juste: number; correction: string }
-)
-
-type Plus = Pick<Base, 'consigne' | 'titre' | 'retour'>
-const particules = ['に', 'を', 'へ', 'で']
-function trous(demande: string, phrase: string, pourquoi: string, options: string[] | string[][] = particules, plus: Plus = {}): QuestionJournee {
-  const choix = options.every(x => typeof x === 'string') ? champs(phrase).map(() => options) : options as string[][]
-  return { type: 'trous', demande, phrase, pourquoi, choix, consigne: 'Choisis une particule pour chaque case.', ...plus }
-}
-function construire(demande: string, mots: string, phrase: string, pourquoi: string, variantes: string[] = [], plus: Plus = {}): QuestionJournee {
-  return { type: 'construire', demande, mots: mots.split(' '), phrase, variantes, pourquoi, ...plus }
-}
-function choix(demande: string, choix: string[], juste: number, pourquoi: string, phrase = '', traduction?: string, plus: Plus & { preuve?: number } = {}): QuestionJournee {
-  return { type: 'choix', demande, choix, juste, pourquoi, phrase, traduction, ...plus }
-}
-function pointer(demande: string, traduction: string, phrase: string, cible: string, juste: number, correction: string, pourquoi: string, plus: Plus = {}): QuestionJournee {
-  return { type: 'pointer', demande, traduction, phrase, cible, juste, correction, pourquoi, ...plus }
-}
-function ecoute(demande: string, options: string[], juste: number, preuve: number, pourquoi: string) {
-  return choix(demande, options, juste, pourquoi, '', undefined, { preuve })
-}
-
-export function champs(phrase: string) {
-  return Array.from(phrase.matchAll(/\[([^\]]+)\]/g), m => m[1].split('/'))
-}
-
-export interface ExerciceJournee {
-  nom: string
-  regle: RegleJournee | null
-  question: QuestionJournee
-  reprise?: QuestionJournee
-}
-const exercice = (nom: string, regle: RegleJournee | null, question: QuestionJournee, reprise?: QuestionJournee): ExerciceJournee =>
-  ({ nom, regle, question, reprise })
+import { champs, choix, construire, ecoute, estJuste, exercice, pointer, suivi, trous,
+  type Exemple, type ExerciceJournee, type Plus, type QuestionJournee, type Retour } from './parcours/format.ts'
+export * from './parcours/format.ts'
 
 export const titres = [
   '', 'Ma journée', 'La particule *を*', 'Un lieu suivi de *を*', 'Les trois usages de *を*',
@@ -376,7 +325,6 @@ export const motsDe = (jp: string) => jp.split(decoupe).filter(Boolean)
 export const sansLectures = (jp: string) => jp.replace(/｛(.+?)\|.+?｝/g, '$1')
 
 /** Les exemples sont également la source des prises audio. */
-export interface Exemple { onglet: string; jp: string; fr: string; explication: string }
 const exemple = (onglet: string, jp: string, fr: string, explication = '') => ({ onglet, jp, fr, explication })
 export const exemples: Record<number, Exemple[]> = {
   2: [exemple('', 'パンを食べます。', 'Je mange *du pain*.', 'Je mange quoi ? Du pain. L’objet, c’est パン. On écrit donc パン*を*.')],
@@ -462,53 +410,4 @@ export function retourDe(q: QuestionJournee, rep: string[]): Retour {
   return { notes: [note + q.pourquoi] }
 }
 
-export function estJuste(q: QuestionJournee, saisie: string[]) {
-  if (q.type === 'trous') return champs(q.phrase).every((options, i) => options.includes(saisie[i]))
-  if (q.type === 'construire') return [q.phrase, ...q.variantes].includes(saisie.join('') + '。')
-  return saisie[0] === String(q.juste)
-}
-
-/** En cas de bonne réponse, réécouter la formulation choisie. */
-export function solution(q: QuestionJournee, saisie: string[] = []) {
-  if (q.type === 'pointer') return q.correction
-  if (q.type === 'construire' && estJuste(q, saisie)) return saisie.join('') + '。'
-  let i = 0
-  return q.phrase.replace(/\[([^\]]+)\]/g, (_, choix: string) => {
-    const valeurs = choix.split('/'), mot = saisie[i++]
-    const retenu = valeurs.includes(mot) ? mot : valeurs[0]
-    return retenu === 'Rien' ? '、' : retenu
-  })
-}
-
-export type Reponses = Record<string, string[]>
-export const exercices = Object.entries(series).flatMap(([page, liste]) =>
-  liste.map((ex, i) => ({ ...ex, page: Number(page), id: page + '.' + i })))
-
-export function resultats(reponses: Reponses) {
-  return exercices.map(ex => {
-    const premier = reponses[ex.id], bis = reponses[ex.id + 'r']
-    const juste = !!premier && estJuste(ex.question, premier)
-    const acquis = juste || (!!bis && estJuste(ex.reprise ?? ex.question, bis))
-    return { ...ex, juste, acquis }
-  })
-}
-
-/** Seuls les mini-tests et les exercices avec une variante reposent la question en fin de série. */
-export function fileJournee(page: number, reponses: Reponses) {
-  const origine = resultats(reponses).filter(x => x.page === page)
-  return [...origine, ...origine.filter(x => x.reprise && reponses[x.id] && !x.juste)
-    .map(x => ({ ...x, id: x.id + 'r', question: x.reprise! }))]
-}
-
-export interface SessionJournee { page: number; rang: number; reponses: Reponses }
-export function reprendre(detail: unknown): SessionJournee {
-  const s = detail as Partial<SessionJournee> | undefined
-  const debut = { page: 2, rang: 0, reponses: {} }
-  if (!s?.page || !Number.isInteger(s.page) || s.page < 2 || s.page > 16 || !s.reponses
-    || typeof s.reponses !== 'object' || !Object.values(s.reponses).every(r => Array.isArray(r) && r.every(v => typeof v === 'string'))) return debut
-  const file = fileJournee(s.page, s.reponses)
-  const premierVide = file.findIndex(x => !s.reponses![x.id])
-  const max = premierVide < 0 ? file.length : premierVide
-  const rang = Number.isInteger(s.rang) && s.rang! >= 0 ? Math.min(s.rang!, max) : 0
-  return { page: s.page, rang, reponses: s.reponses }
-}
+export const { exercices, resultats, fileJournee, reprendre } = suivi(series, titres.length - 1)

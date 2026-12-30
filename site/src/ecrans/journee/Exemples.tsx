@@ -1,4 +1,5 @@
-import { ehwa, exemples, lecons } from '../../logique/journee'
+import { ehwa } from '../../logique/journee'
+import { parcoursPour } from '../../logique/parcours/moteur'
 import { Texte } from '../Texte'
 import { Aide, Mots, Onglets, Phrase, Riche, Son } from './Ecoute'
 
@@ -48,23 +49,29 @@ function Lieu({ action }: { action: boolean }) {
 }
 
 /** L'explication d'une page de règle : la règle, puis son exemple. */
-export function Exemples({ page, indice, choisir }: { page: number; indice: number; choisir: (i: number) => void }) {
+export function Exemples({ id, page, indice, choisir }: { id: string; page: number; indice: number; choisir: (i: number) => void }) {
+  const { pilote, exemples, lecons } = parcoursPour(id)
   const liste = exemples[page], ex = liste[indice]
+  // Les dessins appartiennent à certaines pages de Ma journée. Les autres leçons ont des exemples et, parfois, un schéma.
+  const dessin = pilote ? 0 : page
+  const regle = pilote?.pages[page - 2]
+  const schema = regle && 'exemples' in regle ? regle.schema : undefined
   const phrases = ex.jp.split(/(?<=。)/), sens = ex.fr.split(/(?<=\.) /)
-  const onglets = <Onglets noms={liste.map(e => e.onglet)} actif={indice} choisir={choisir} dessins={page === 8 ? [chat, sac] : undefined} />
+  const onglets = <Onglets noms={liste.map(e => e.onglet)} actif={indice} choisir={choisir} dessins={dessin === 8 ? [chat, sac] : undefined} />
   return <section className="mj-exemples">
     <p><Riche>{lecons[page]}</Riche></p>
-    {page === 3 || page === 11 ? liste.map((e, i) => <figure key={e.jp}>
-      {page === 3 ? <Parc sortie={i === 1} /> : <Lieu action={i === 1} />}
+    {schema && <ol className="mj-schema">{schema.map((etape, i) => <li key={i}><Riche>{etape}</Riche></li>)}</ol>}
+    {dessin === 3 || dessin === 11 ? liste.map((e, i) => <figure key={e.jp}>
+      {dessin === 3 ? <Parc sortie={i === 1} /> : <Lieu action={i === 1} />}
       <div><Phrase jp={e.jp} /><figcaption><Riche>{e.fr}</Riche></figcaption></div>
-    </figure>) : page === 6 ? <>
+    </figure>) : dessin === 6 ? <>
       {onglets}
       <Trajet etape={indice} />
       <div className="mj-paire" aria-live="polite">{phrases.map((jp, i) => <div key={jp}>
         <b className={i ? undefined : 'mj-vert'}>{i ? 'Destination' : 'Départ'}</b><Phrase jp={jp} /><small>{sens[i]}</small>
       </div>)}</div>
     </> : <>
-      {page === 5 ? <div className="mj-reveil"><Heure heure={indice + 6} />{onglets}</div> : liste.length > 1 && onglets}
+      {dessin === 5 ? <div className="mj-reveil"><Heure heure={indice + 6} />{onglets}</div> : liste.length > 1 && onglets}
       <div aria-live="polite">
         <Phrase jp={ex.jp} grande />
         <div className="mj-sens"><Riche>{ex.fr}</Riche></div>
