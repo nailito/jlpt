@@ -13,7 +13,7 @@ import { Texte } from '../Texte'
 import { ADRESSES, ecrirePlace, lireToutesPlaces } from '../useLecons'
 import { Conversation, Ecoute, Phrase, Riche } from './Ecoute'
 import { Exemples, Pourquoi } from './Exemples'
-import { pleine, Pratique } from './Pratique'
+import { Pratique } from './Pratique'
 import './journee.css'
 
 const adresse = '#/lecon/g5-1'
@@ -223,12 +223,16 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
   const regle = numero <= 3 ? 0 : numero < 10 && numero !== 4 ? 1 : numero === 11 || numero === 12 ? 2 : -1
   const compte = regle >= 0 || numero === 14 ? 3 : serie.length
   const place = regle >= 0 ? regle : numero === 14 ? partie : cible ? serie.findIndex(x => x.id === cible.id) : rang
+  // Dans une série, chaque trait garde le résultat du premier essai. Pour les règles, il dit seulement où on en est.
+  const etatSegment = (i: number) => {
+    const x = regle < 0 && numero !== 14 && !cible ? serie[i] : undefined
+    return x && reponses[x.id] ? x.juste ? 'juste' : 'faux' : i === place ? 'ici' : i < place ? 'fait' : undefined
+  }
   const reprises = file.length - serie.length
   const ou = cible ? 'Reprise ciblée' : regle >= 0 ? 'Règle ' + (regle + 1) + ' sur 3' : numero === 14 ? 'Dialogue' : fini ? 'Bilan'
     : bilanSerie ? numero <= 10 ? 'Bilan' : 'Résultats'
       : rate ? 'Nouvel essai ' + (rang - serie.length + 1) + ' sur ' + reprises : 'Question ' + (rang + 1) + ' sur ' + serie.length
   const nomTitre = bilanSerie && numero !== 4 ? reussis + ' sur ' + serie.length + ' du premier coup'
-    : pleine(numero) && rep ? estJuste(question!, rep) ? numero === 4 ? '~Bonne réponse~' : 'Bonne réponse' : 'La bonne réponse'
       : question?.titre ?? (numero === 15 && actuel ? actuel.nom : numero === 16 && question?.type === 'construire' ? rate ? 'Autre phrase' : 'À toi de raconter'
         : numero === 8 && indice ? 'Où est le sac ?' : titres[numero])
   const apres = cible ? 'Retour au bilan'
@@ -253,7 +257,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
     </nav>
     <header><span>Ma journée · {numero === 10 ? 'Mini-test' : numero < 12 ? 'Grammaire' : 'N5'}</span><span>{ou}</span></header>
     {compte > 0 && <div className="mj-segments" aria-hidden="true">{Array.from({ length: compte }, (_, i) =>
-      <i key={i} data-etat={i === place ? 'ici' : i > place ? undefined : numero === 4 || numero === 10 ? 'ici' : 'fait'} />)}</div>}
+      <i key={i} data-etat={etatSegment(i)} />)}</div>}
     <Ecoute page={numero} key={numero === 15 || exemples[numero] ? numero : numero + '-' + rang}>
       <h1 ref={titre} tabIndex={-1}><Riche>{nomTitre}</Riche></h1>
       {numero === 17 ? <>

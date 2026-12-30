@@ -96,12 +96,15 @@ export function Lecture({ mot }: { mot: string }) {
   return <><ruby>{mot.slice(0, mot.length - fin.length)}<rt>{lecture.slice(0, lecture.length - fin.length)}</rt></ruby>{fin}</>
 }
 
+/** Après la réponse : vert pour ce qui est juste, rouge pour ce qui est faux, et rien d'autre. */
+export type Etat = 'juste' | 'faux'
+
 /** Une phrase dont chaque mot se touche. Un signe de ponctuation reste collé au mot qui précède. */
-export function Mots({ jp, couleur = true }: { jp: string; couleur?: boolean }) {
+export function Mots({ jp, couleur = true, etat }: { jp: string; couleur?: boolean; etat?: Etat }) {
   const { page, ouvrir } = useContext(Contexte)!
   return <>{jp.split(/(?<=[。、])/).map((partie, n) => {
     const mots = motsDe(partie).map((mot, i) => lexique[mot]
-      ? <button key={i} className="mj-mot" lang="ja" data-couleur={couleur ? couleurDe(page, mot) : undefined}
+      ? <button key={i} className="mj-mot" lang="ja" data-couleur={couleur && !etat ? couleurDe(page, mot) : undefined} data-etat={etat}
           onClick={e => ouvrir(mot, e.currentTarget)}><Lecture mot={mot} /></button>
       : mot)
     return <Fragment key={n}>{mots.slice(0, -2)}<span className="mj-uni">{mots.slice(-2)}</span></Fragment>
@@ -109,12 +112,12 @@ export function Mots({ jp, couleur = true }: { jp: string; couleur?: boolean }) 
 }
 
 /** Une phrase et son bouton d'écoute, ou plusieurs l'une sous l'autre. */
-export function Phrase({ jp, grande }: { jp: string; grande?: boolean }) {
+export function Phrase({ jp, grande, couleur }: { jp: string; grande?: boolean; couleur?: boolean }) {
   return <>{jp.split(/(?<=。)/).map(phrase =>
-    <div key={phrase} lang="ja" className={grande ? 'mj-jp mj-grande' : 'mj-jp'}><Mots jp={phrase} /><Son jp={phrase} /></div>)}</>
+    <div key={phrase} lang="ja" className={grande ? 'mj-jp mj-grande' : 'mj-jp'}><Mots jp={phrase} couleur={couleur} /><Son jp={phrase} /></div>)}</>
 }
 
-/** Texte français : *mot* en avant, ~mot~ en vert, ｛行|い｝きます avec sa lecture. */
+/** Texte français : *mot* en avant, ~mot~ dans la seconde couleur, ｛行|い｝きます avec sa lecture. */
 export function Riche({ children }: { children: string }) {
   return <>{children.split(/(\*[^*]+\*|~[^~]+~|｛[^｝]+｝[ぁ-ん]*)/).map((t, i) => {
     if (t.startsWith('*')) return <strong key={i}><Texte>{t.slice(1, -1)}</Texte></strong>

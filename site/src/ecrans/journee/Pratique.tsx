@@ -3,7 +3,7 @@ import { autresHeures, autresPersonnes, dialogueFr, estJuste, retourDe, sansLect
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
 import { Signaler } from '../Signaler'
 import { Texte } from '../Texte'
-import { Aide, Lecture, Mots, Phrase, Riche, Son } from './Ecoute'
+import { Aide, Lecture, Mots, Phrase, Riche, Son, type Etat } from './Ecoute'
 
 type Props = {
   id: string
@@ -19,24 +19,25 @@ type Props = {
   dialogue?: LeconGrammaire['dialogue']
   lire?: (i: number) => void
 }
-/** Sur ces pages, la question tient toute la place et sa correction prend le titre. */
-export const pleine = (page: number) => page === 4 || page === 10
 const cite = (fr: string) => <Texte>{'« ' + fr + ' »'}</Texte>
 
 type Saisie = { question: QuestionJournee; page: number; saisie: string[]; changer: (rep: string[]) => void; repondre: (rep: string[]) => void }
 
-/** Toucher un endroit de la phrase : la réponse part aussitôt. Après la réponse, la bonne particule est en couleur. */
-function Pointer({ question: q, page, repondre, fini }: { question: Extract<QuestionJournee, { type: 'pointer' }>; page: number; repondre?: (rep: string[]) => void; fini?: boolean }) {
+/** Toucher un endroit de la phrase : la réponse part aussitôt. Ensuite, le bon endroit est en vert et l'erreur en rouge. */
+function Pointer({ question: q, page, repondre, reponse }: { question: Extract<QuestionJournee, { type: 'pointer' }>; page: number; repondre?: (rep: string[]) => void; reponse?: string[] }) {
   let i = -1
+  const fini = !!reponse
   return <>{q.phrase.split(/(?<=。)/).map((phrase, n) => {
     const morceaux = phrase.split(/\[([^\]]*)\]/)
     const ligne = morceaux.map((partie, k) => {
-      if (k % 2 === 0) return partie && <Mots key={k} jp={partie} />
-      const rang = ++i, bon = rang === q.juste
-      return <button key={k} className="mj-case" lang={partie ? 'ja' : 'fr'} disabled={fini} data-bonne={fini && bon} data-numero={!partie}
-        aria-label={(partie || 'Position') + ' ' + (rang + 1)} onClick={() => repondre?.([String(rang)])}>{fini && bon ? q.cible : partie || rang + 1}</button>
+      if (k % 2 === 0) return partie && <Mots key={k} jp={partie} couleur={!fini} />
+      const rang = ++i, etat = !fini ? undefined : rang === q.juste ? 'juste' : reponse[0] === String(rang) ? 'faux' : undefined
+      if (fini && !etat && !partie) return null
+      const mot = etat === 'juste' ? q.cible : partie || (etat ? q.cible : '')
+      return <button key={k} className="mj-case" lang={mot ? 'ja' : 'fr'} disabled={fini} data-etat={etat} data-numero={!mot}
+        aria-label={(mot || 'Position') + ' ' + (rang + 1) + (etat ? etat === 'juste' ? ', bonne réponse' : ', ta réponse' : '')} onClick={() => repondre?.([String(rang)])}>{mot || rang + 1}</button>
     })
-    const son = page === 9 ? fini && q.correction.split(/(?<=。)/)[n] : morceaux[1] && phrase.replace(/[[\]]/g, '')
+    const son = fini ? q.correction.split(/(?<=。)/)[n] : page !== 9 && morceaux[1] && phrase.replace(/[[\]]/g, '')
     return <div key={n} className={page === 9 ? 'mj-ligne' : undefined}>
       {page === 9 && <span className="mj-numero">{n + 1}</span>}
       <div lang="ja" className="mj-jp mj-exercice">{ligne}{son && <Son jp={son} />}</div>
@@ -78,6 +79,27 @@ function Composer({ question: q, page, saisie, changer }: Saisie & { question: E
     <div className="mj-tuiles">{q.mots.map(mot => <button key={mot} disabled={saisie.includes(mot)} onClick={() => changer([...saisie, mot])}>
       <span lang="ja"><Lecture mot={mot} /></span><small>{'にをへで'.includes(mot) ? 'particule' : sensDe(page, mot)}</small></button>)}</div>
   </>
+}
+
+const Signe = ({ etat }: { etat: Etat }) => <svg className="mj-signe" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+  <path d={etat === 'juste' ? 'M2.5 8.5l3.6 3.7 7.4-8' : 'M3.5 3.5l9 9M12.5 3.5l-9 9'} /></svg>
+const Etiquette = ({ etat }: { etat: Etat }) => <small className="mj-etiquette" data-etat={etat}><Signe etat={etat} />{etat === 'juste' ? 'Bonne réponse' : 'Ta réponse'}</small>
+
+/** La phrase remplie par la personne, ou la bonne. Seul ce qu'elle devait trouver est en couleur. */
+function Corrigee({ question: q, reponse, bonne }: { question: Extract<QuestionJournee, { type: 'trous' | 'construire' }>; reponse: string[]; bonne?: boolean }) {
+  const jp = solution(q, reponse)
+  if (q.type === 'construire') return <div lang="ja" className="mj-jp">{bonne ? <Mots jp={jp} etat="juste" /> : reponse.map(mot => <Mots key={mot} jp={mot} etat="faux" />)}{bonne && <Son jp={jp} />}</div>
+  let i = -1
+  const phrases = q.phrase.split(/(?<=。)/), sens = q.demande.split(/(?<=\.) /), sons = jp.split(/(?<=。)/)
+  return <>{phrases.map((phrase, n) => <div key={n}>
+    <div lang="ja" className="mj-jp">{phrase.split(/\[([^\]]*)\]/).map((partie, k, tout) => {
+      if (k % 2 === 0) return partie !== '。' && <Mots key={k} jp={partie} couleur={false} />
+      const bons = partie.split('/'), ok = bons.includes(reponse[++i]), mot = ok || !bonne ? reponse[i] : bons[0]
+      return <span key={k} className="mj-uni">{mot !== 'Rien' ? <Mots jp={mot} etat={ok || bonne ? 'juste' : 'faux'} />
+        : ok || bonne ? '、' : <small className="mj-rien" lang="fr" data-etat="faux">rien</small>}{tout[k + 1] === '。' && '。'}</span>
+    })}{bonne && <Son jp={sons[n]} />}</div>
+    {bonne && phrases.length > 1 && <div className="mj-petit-sens">{sens[n]}</div>}
+  </div>)}</>
 }
 
 function decrire(q: QuestionJournee, rep: string[]) {
@@ -133,7 +155,6 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
     try { await valider(rep, Date.now() - debut) }
     catch { echec(true); verrou.current = false; attendre(false) }
   }
-  const regle = page < 10 && page !== 4 || page === 11
   if (!reponse) {
     const champ = { page, saisie, changer, repondre }
     const complet = q.type === 'trous' ? q.choix.every((_, i) => saisie[i]) : page === 4 ? saisie.length === 3 : saisie.length > 0
@@ -167,43 +188,41 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
     </fieldset>
   }
   const juste = estJuste(q, reponse)
-  const jp = solution(q, reponse)
   const choisi = decrire(q, reponse)
-  const attendu = q.type === 'choix' ? q.choix[q.juste] : q.type === 'pointer' ? decrire(q, [String(q.juste)]) : jp
-  const { titre = juste ? 'Bonne réponse' : page >= 12 && !reponse.length ? 'La réponse expliquée' : 'La bonne réponse', notes } = retourDe(q, reponse)
-  const fr = q.traduction ?? q.demande, sens = fr.split(/(?<=\.) /)
+  const attendu = q.type === 'choix' ? q.choix[q.juste] : q.type === 'pointer' ? decrire(q, [String(q.juste)]) : solution(q, reponse)
+  const { titre, notes } = retourDe(q, reponse)
   const preuve = q.type === 'choix' ? q.preuve : undefined
   return <section className="mj-pratique">
-    {regle ? <>
-      {page !== 3 && page !== 9 && page !== 11 && <p>{cite(q.traduction ?? q.demande)}</p>}
-      {(page === 3 || page === 7) && <p><Riche>{q.demande}</Riche></p>}
-      {page === 9 && <p>Après correction</p>}
-      {page === 11 && <p>Les deux phrases complètes</p>}
-      {q.type === 'pointer' && (page === 3 || page === 9) ? <Pointer question={q} page={page} fini />
-        : jp.split(/(?<=。)/).map((phrase, i, tout) => <div key={phrase}><Phrase jp={phrase} />{tout.length > 1 && <div className="mj-petit-sens">{sens[i]}</div>}</div>)}
-      <div ref={correction} tabIndex={-1} role="status" className="mj-resultat" data-juste={juste}>
-        {page < 4 ? <p><b><Texte>{titre}</Texte></b> <Texte>{notes[0]}</Texte></p>
-          : <><b><Texte>{titre}</Texte></b>{notes.map(n => <p key={n}><Texte>{n}</Texte></p>)}</>}
-      </div>
-    </> : pleine(page) ? <>
-      <Phrase jp={jp} />
-      <div className="mj-sens"><Texte>{fr}</Texte></div>
-      <div ref={correction} tabIndex={-1} role="status" className="mj-resultat mj-separe" data-juste={juste}><Texte>{notes[0]}</Texte></div>
-    </> : <div ref={correction} tabIndex={-1} role="status" className="mj-resultat" data-juste={juste}>
-      <h2>{titre}</h2>
-      {!juste && choisi && <p className="mj-note"><Texte>{'Tu as répondu « ' + choisi.replace('。', '') + ' ».'}</Texte></p>}
-      {preuve !== undefined && dialogue ? <div className="mj-preuve">
-        <b>{attendu}</b>
-        <div lang="ja" className="mj-jp"><Mots jp={sansLectures(dialogue[preuve].jp)} /></div>
+    {q.type === 'choix' ? <>
+      <p className="mj-cible"><Texte>{q.demande}</Texte></p>
+      {q.phrase && <><Phrase jp={q.phrase} couleur={false} /><p className="mj-sens"><Texte>{q.traduction!}</Texte></p></>}
+    </> : q.type === 'pointer' ? <>
+      {[2, 4, 7].includes(page) && <p>{cite(q.traduction!)}</p>}
+      {page !== 4 && <p><Riche>{q.demande}</Riche></p>}
+    </> : page !== 11 && <p className={page < 10 ? undefined : 'mj-cible'}>{cite(q.demande)}</p>}
+    <div ref={correction} tabIndex={-1} role="status" className="mj-resultat" data-juste={juste}>
+      <p className="mj-verdict" data-etat={juste ? 'juste' : reponse.length ? 'faux' : undefined}>
+        {(juste || reponse.length > 0) && <Signe etat={juste ? 'juste' : 'faux'} />}{juste ? 'Bonne réponse' : reponse.length ? 'Mauvaise réponse' : 'Voici la réponse'}</p>
+      {q.type === 'choix' ? <ul className="mj-choisis">{q.choix.map((texte, i) => {
+        const etat = i === q.juste ? 'juste' : reponse[0] === String(i) ? 'faux' : undefined
+        return <li key={texte} data-etat={etat}>{etat && <Signe etat={etat} />}<span><Texte>{texte}</Texte></span>
+          {etat && !juste && <small>{etat === 'juste' ? 'Bonne réponse' : 'Ta réponse'}</small>}</li>
+      })}</ul> : q.type === 'pointer' ? <>
+        <Pointer question={q} page={page} reponse={reponse} />
+        {!juste && reponse.length > 0 && <div className="mj-legende"><Etiquette etat="faux" /><Etiquette etat="juste" /></div>}
+      </> : <>
+        {!juste && reponse.length > 0 && <div className="mj-compare"><Etiquette etat="faux" /><Corrigee question={q} reponse={reponse} /></div>}
+        <div className="mj-compare">{!juste && reponse.length > 0 && <Etiquette etat="juste" />}<Corrigee question={q} reponse={reponse} bonne /></div>
+      </>}
+      {preuve !== undefined && dialogue && <div className="mj-preuve">
+        <small>Dans le dialogue</small>
+        <div lang="ja" className="mj-jp"><Mots jp={sansLectures(dialogue[preuve].jp)} couleur={false} /></div>
         <div className="mj-note"><Texte>{dialogueFr[preuve]}</Texte></div>
         <button className="mj-encore" onClick={() => lire?.(preuve)}>Réécouter la réplique</button>
-      </div> : <>
-        <Phrase jp={jp} />
-        <p className="mj-sens"><Texte>{fr}</Texte></p>
-        {q.type === 'choix' && <p><b>{attendu}</b></p>}
-      </>}
-      <p><Texte>{notes[0]}</Texte></p>
-    </div>}
+      </div>}
+      {titre && <p><b><Texte>{titre}</Texte></b></p>}
+      {notes.map(n => <p key={n}><Texte>{n}</Texte></p>)}
+    </div>
     <button className="mj-aller" onClick={suite}><Texte>{suivant}</Texte></button>
     {encore}
     <div className="mj-signaler"><Signaler cle={'g5-1:' + id + ' ' + q.demande.replaceAll('*', '')} choisi={choisi} choix={[attendu, ...(q.type === 'choix' ? q.choix.filter(v => v !== attendu) : [])]} /></div>

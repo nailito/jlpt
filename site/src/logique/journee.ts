@@ -1,5 +1,5 @@
 /** Ma journée. Les crochets délimitent les réponses, la barre sépare les variantes admises.
-    Dans les textes, *mot* est mis en avant, ~mot~ passe en vert et ｛行|い｝ porte sa lecture. */
+    Dans les textes, *mot* est mis en avant, ~mot~ prend la seconde couleur et ｛行|い｝ porte sa lecture. */
 export type RegleJournee = 'o' | 'ni' | 'de'
 export interface Retour { titre?: string; notes: string[] }
 interface Base {
@@ -440,7 +440,7 @@ const roles: Record<string, string> = {
   '11で': 'lieu de l’action', '11に': 'lieu de présence', '11を': 'marque ici l’objet du verbe',
 }
 export const sensDe = (page: number, mot: string) => roles[page + mot] ?? (page <= 7 ? auJe[mot] : undefined) ?? lexique[mot][1]
-/** Les particules mises en avant : celles du jour, puis en vert celles qu'on leur compare. */
+/** Les particules mises en avant : celles du jour, puis dans une seconde couleur celles qu'on leur compare. */
 const couleurs: Record<number, [string, string?]> = {
   2: ['を'], 3: ['を'], 4: ['を'], 5: ['に'], 6: ['に', 'を'], 7: ['にへ'], 8: ['に'], 9: ['に', 'を'], 10: ['にをへ'], 11: ['で', 'に'],
 }

@@ -7,6 +7,9 @@
   --filet: #cadce9;
   --herbe: #dcf0e2;
   --feuille: #458568;
+  --compare: #8a3d78;
+  --faux: #a32b2b;
+  --fond-faux: #fdeae8;
   --jp: clamp(1.125rem, 6.6cqw, 1.4375rem);
   --jp-exercice: var(--jp);
   container-type: inline-size;
@@ -27,7 +30,7 @@
   & [lang="ja"] { white-space: nowrap }
   & rt { font-size: .6875rem }
   & strong { color: var(--action); font-weight: 600 }
-  & .mj-vert { color: var(--juste); font-weight: 600 }
+  & .mj-vert { color: var(--compare); font-weight: 600 }
   & button { touch-action: manipulation }
   & :is(button, summary, a):focus-visible { outline: 2px solid var(--action); outline-offset: 3px }
   & fieldset { border: 0; margin: 0; padding: 0; min-width: 0 }
@@ -42,7 +45,9 @@
   & .mj-segments { display: flex; gap: 5px; margin: .75rem 0 1.125rem }
   & .mj-segments i { flex: 1; height: 4px; border-radius: 4px; background: var(--filet) }
   & .mj-segments [data-etat="ici"] { background: var(--action) }
-  & .mj-segments [data-etat="fait"] { background: var(--juste) }
+  & .mj-segments [data-etat="fait"] { background: color-mix(in srgb, var(--action) 50%, var(--filet)) }
+  & .mj-segments [data-etat="juste"] { background: var(--juste) }
+  & .mj-segments [data-etat="faux"] { background: var(--faux) }
 
   /* Phrases japonaises */
   & .mj-cadre { position: relative }
@@ -56,7 +61,7 @@
     text-decoration: underline dotted var(--secondaire) 1px; text-underline-offset: 6px;
   }
   & .mj-mot[data-couleur] { font-weight: 600; color: var(--action) }
-  & .mj-mot[data-couleur="vert"] { color: var(--juste) }
+  & .mj-mot[data-couleur="vert"] { color: var(--compare) }
   & .mj-mot:is(:hover, [aria-expanded="true"]) { color: var(--action) }
   & .mj-son { align-self: center; min-width: 40px; margin-left: 4px; border-radius: 50%; color: var(--action) }
   & .mj-son:is(:hover, [data-joue]) { background: var(--lavis) }
@@ -109,7 +114,7 @@
   & figcaption { margin-top: .3125rem }
   & .mj-parc { width: 100% }
   & .mj-symbole { width: 44px; height: 44px; color: var(--action) }
-  & .mj-symbole.mj-vert { color: var(--juste) }
+  & .mj-symbole.mj-vert { color: var(--compare) }
   & .mj-reveil { display: flex; align-items: center; justify-content: center; gap: 21px; margin: .6875rem 0 .4375rem }
   & .mj-reveil > svg { width: 63px; height: 63px }
   & .mj-reveil .mj-onglets { gap: 5px; margin: 0 }
@@ -117,7 +122,7 @@
   & .mj-reveil [aria-pressed="true"] { color: var(--texte-bouton) }
   & .mj-trajet { width: 100%; max-width: 350px; margin: .75rem auto 0 }
   & .mj-lieu { color: var(--secondaire) }
-  & .mj-lieu[data-role-lieu="depart"] { color: var(--juste) }
+  & .mj-lieu[data-role-lieu="depart"] { color: var(--compare) }
   & .mj-lieu[data-role-lieu="arrivee"] { color: var(--action) }
   & .mj-lieu .plein { fill: var(--lavis) }
   & .mj-lieu .vitre { fill: currentColor; stroke: none }
@@ -126,7 +131,7 @@
   & .mj-paire { display: grid; grid-template-columns: 1fr 1fr; text-align: center }
   & .mj-paire > div + div { border-left: 1px solid var(--filet) }
   & .mj-paire b { font-size: .8125rem; font-weight: 600; color: var(--action) }
-  & .mj-paire b.mj-vert { color: var(--juste) }
+  & .mj-paire b.mj-vert { color: var(--compare) }
   & .mj-paire .mj-jp { flex-wrap: nowrap; gap: 0; margin: 3px 0; font-size: clamp(.9375rem, 5.45cqw, 1.3125rem) }
   & .mj-paire .mj-uni { gap: 0 }
   & .mj-paire .mj-son { min-width: 26px; margin: 0 }
@@ -145,7 +150,7 @@
   }
   & .mj-case:hover:not(:disabled) { background: var(--action); color: var(--texte-bouton) }
   & .mj-case:disabled { opacity: 1 }
-  & .mj-case[data-bonne="true"] { opacity: 1; background: var(--juste); border-color: var(--juste); color: var(--papier) }
+  & .mj-case[data-etat] { border: 1.5px solid; font-weight: 600 }
   & .mj-case[data-numero="true"] { border-style: dashed; font: 500 1rem "Avenir Next", "Helvetica Neue", sans-serif }
   & .mj-trou { border: 1px solid var(--filet) }
   & .mj-trou[aria-pressed="true"] { border: 2px solid var(--action) }
@@ -160,7 +165,7 @@
   & .mj-ligne + .mj-ligne { border-top: 1px solid var(--filet) }
   & .mj-ligne .mj-jp { justify-content: flex-start; margin: 0 }
   & .mj-ligne .mj-case { border: 1px solid var(--filet); margin-inline: 6px }
-  & .mj-ligne .mj-case:disabled:not([data-bonne="true"]) { opacity: 1; background: none; border-color: transparent; color: var(--encre) }
+  & .mj-ligne .mj-case:disabled:not([data-etat]) { opacity: 1; background: none; border-color: transparent; color: var(--encre) }
   & .mj-ligne .mj-son { margin-left: auto }
   & .mj-numero { font-size: .9375rem; color: var(--secondaire); text-align: center }
   & .mj-construite { min-height: 66px; padding-block: 6px; border-bottom: 1px solid var(--filet) ; align-items: center }
@@ -175,12 +180,29 @@
   /* Corrections */
   & .mj-resultat { margin-top: .625rem; font-size: .9375rem }
   & .mj-resultat b { font-weight: 600 }
-  & .mj-resultat[data-juste="true"] :is(h2, p:first-child > b) { color: var(--juste) }
-  & .mj-resultat[data-juste="true"] > b { color: var(--juste) }
-  & .mj-resultat h2 { font-size: 1.4375rem }
-  & .mj-resultat .mj-jp { margin-top: .8125rem }
-  & .mj-separe { margin-top: 1.125rem; padding-top: .875rem; border-top: 1px solid var(--filet); font-size: 1rem }
-  & .mj-preuve { margin-block: .875rem; padding-left: .75rem; border-left: 3px solid var(--action) }
+  /* Vert : juste. Rouge : faux. La couleur des boutons ne sert jamais à corriger. */
+  & .mj-resultat :is(.mj-verdict, .mj-choisis li, .mj-case, .mj-mot, .mj-rien)[data-etat="juste"] { background: var(--fond-juste); color: var(--juste) }
+  & .mj-resultat :is(.mj-verdict, .mj-choisis li, .mj-case, .mj-mot, .mj-rien)[data-etat="faux"] { background: var(--fond-faux); color: var(--faux) }
+  & .mj-resultat .mj-case:not([data-etat]) { min-width: 0; margin: 0; border: 0; background: none; color: inherit }
+  & .mj-resultat .mj-son { color: var(--secondaire) }
+  & .mj-verdict { display: flex; align-items: center; gap: 9px; margin: 0; padding: .625rem .875rem; border-radius: 12px; background: var(--lavis); font-size: 1.0625rem; font-weight: 600 }
+  & .mj-choisis { list-style: none; margin: .75rem 0; padding: 0 }
+  & .mj-choisis li { display: flex; align-items: center; gap: 9px; min-height: 46px; margin-top: .375rem; padding: .5rem .875rem; border-radius: 12px; color: var(--secondaire) }
+  & .mj-choisis li[data-etat] { box-shadow: inset 0 0 0 1.5px; font-weight: 600 }
+  & .mj-choisis li > span { flex: 1 }
+  & .mj-choisis li > small { flex: none; font-size: .8125rem; line-height: 1.4; color: inherit; font-weight: 500 }
+  & .mj-choisis li:not([data-etat]) { padding-left: calc(.875rem + 25px) }
+  & .mj-compare { margin-top: .75rem }
+  & .mj-compare + .mj-compare { padding-top: .75rem; border-top: 1px solid var(--filet) }
+  & .mj-compare:last-of-type, & .mj-legende { margin-bottom: .75rem }
+  & .mj-etiquette { display: flex; align-items: center; gap: 6px; font-size: .875rem; font-weight: 600 }
+  & .mj-etiquette[data-etat="juste"] { color: var(--juste) }
+  & .mj-etiquette[data-etat="faux"] { color: var(--faux) }
+  & .mj-legende { display: flex; justify-content: center; gap: 1.25rem }
+  & .mj-resultat .mj-mot[data-etat] { padding-inline: .06em; border-radius: 6px; font-weight: 600 }
+  & .mj-rien { align-self: center; padding: 2px 6px; border-radius: 6px; font: 600 .875rem "Avenir Next", "Helvetica Neue", sans-serif }
+  & .mj-preuve { margin-block: .875rem; padding-left: .75rem; border-left: 3px solid var(--filet) }
+  & .mj-preuve small { font-size: .8125rem; color: var(--secondaire) }
   & .mj-preuve .mj-jp { margin-top: .5rem }
 
   /* Dialogue */
@@ -203,6 +225,7 @@
   }
   & .mj-bilan b { flex: none; font-size: .8125rem; font-weight: 600 }
   & .mj-bilan [data-acquis="true"] { color: var(--juste) }
+  & .mj-bilan [data-acquis="false"] { color: var(--faux) }
   & .mj-score { display: flex; align-items: baseline; gap: 9px; margin-top: .75rem }
   & .mj-score strong { font: 400 2.25rem/1.2 var(--serif) }
   & .mj-detail { margin-top: .75rem }
@@ -215,11 +238,11 @@
   &.mj-accueil blockquote { margin: .75rem 0 1.4375rem; padding-left: 14px; border-left: 3px solid var(--action); font: 400 1.3125rem/1.35 var(--serif); text-wrap: balance }
   &.mj-accueil h2 { padding: 1.1875rem 0 1rem; border-top: 1px solid var(--filet); font-size: 1.5rem }
   & ol { list-style: none; padding: 0 }
-  & li { position: relative; display: flex; align-items: center; gap: 13px; padding-bottom: 14px }
-  & li:last-child { padding-bottom: 0 }
+  & ol li { position: relative; display: flex; align-items: center; gap: 13px; padding-bottom: 14px }
+  & ol li:last-child { padding-bottom: 0 }
   & li i { flex: none; width: 28px; height: 28px; border: 1px solid var(--filet); border-radius: 50%; font: 600 .875rem/26px "Avenir Next", "Helvetica Neue", sans-serif; color: var(--secondaire); text-align: center }
   & li[aria-current] i { border-color: var(--action); background: var(--action); color: var(--texte-bouton) }
-  & li:not(:last-child)::before { content: ""; position: absolute; left: 13px; top: calc(50% + 7px); bottom: -7px; border-left: 1px solid var(--filet) }
+  & ol li:not(:last-child)::before { content: ""; position: absolute; left: 13px; top: calc(50% + 7px); bottom: -7px; border-left: 1px solid var(--filet) }
   & li b { display: block; font-weight: 600 }
   & li small { display: block; font-size: .875rem; line-height: 1.4; color: var(--secondaire) }
   & li small [lang="ja"] { font-size: 1.0625rem; line-height: 1; color: var(--encre) }
@@ -239,6 +262,8 @@
   & .mj-regle [lang="ja"] { white-space: normal }
 
   /* Tailles propres à chaque page */
+  &[data-journee="2"] .mj-resultat { --jp-exercice: clamp(.9375rem, 6cqw, 1.6875rem) }
+  &[data-journee="16"] .mj-resultat { --jp: clamp(1rem, 6cqw, 1.4375rem) }
   &[data-journee="2"] { --jp: clamp(1.25rem, 7.8cqw, 1.6875rem); --jp-grande: clamp(1.5rem, 10cqw, 2.125rem) }
   &[data-journee="3"] { --jp: clamp(1.1875rem, 7.4cqw, 1.625rem) }
   &[data-journee="3"] .mj-exercice { justify-content: flex-start }
@@ -279,4 +304,4 @@
     & .mj-son { min-width: 28px; margin-left: 0 }
   }
 }
-[data-theme="nuit"] .mj.lecon { --lavis: var(--clair); --secondaire: #d2e0e8; --filet: #39516a; --herbe: #173b39; --feuille: #74b09a }
+[data-theme="nuit"] .mj.lecon { --lavis: var(--clair); --secondaire: #d2e0e8; --filet: #39516a; --herbe: #173b39; --feuille: #74b09a; --compare: #8fcbff; --faux: #ff9a9a; --fond-faux: #56232c }
