@@ -1,5 +1,6 @@
 Lecture N5. Un texte par bloc « # id | type », puis ses questions.
 Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question, avec la fiche liée.
+Dans une question sur un texte : « > « sens » : pourquoi » pour le bon choix, puis « ! phrase du texte = traduction » pour chaque phrase qui donne la réponse.
 ｜ sépare les cases d'un tableau. Les lectures sont ajoutées au-dessus de tous les kanji par lectures.py.
 
 # n5-nichiyoubi | texte_trous
@@ -147,7 +148,8 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - カレーを作ります。 = « Préparer un curry » : il est déjà prêt. Il est dans le frigo, 冷蔵庫の中にカレーがあります.
 - お皿を洗います。 = « Laver les assiettes » : ce n'est pas An qui le fait. Nakagawa les lavera plus tard, あとで私が洗います.
 - 中川さんの妹に電話をします。 = « Téléphoner à la petite sœur de Nakagawa » : c'est l'inverse. C'est la sœur qui va appeler, 妹から電話があります.
-= サラダはまだですから、作ってください : la salade n'est pas encore faite. An doit la préparer avant de manger.
+> « Préparer la salade » : tout le reste est prêt ou sera fait par quelqu'un d'autre. Pour la salade, まだ veut dire « pas encore », et 作ってください demande à An de la faire. C'est donc avant le repas.
+! サラダはまだですから、作ってください。 = La salade n'est pas encore faite, alors prépare-la.
 
 # n5-kouen-mae | lecture_courte
 私の家は、駅から遠いです。駅まで、バスで十五分かかります。朝は車が多いですから、もっとかかります。でも、家の前に大きい公園があって、毎日、木や花を見ることができます。駅の近くの家は便利ですが、私は今の家が大好きです。
@@ -156,7 +158,8 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 駅に近いですから。 = « Parce qu'elle est près de la gare » : c'est l'inverse, elle en est loin, 駅から遠いです.
 - 朝、車が多いですから。 = « Parce qu'il y a beaucoup de voitures le matin » : c'est vrai, 朝は車が多いです, mais c'est un défaut. Le bus met plus de temps.
 - 家が大きいですから。 = « Parce que la maison est grande » : 大きい parle du parc, 大きい公園. Le texte ne dit pas si la maison est grande.
-= 家の前に大きい公園があって : grâce au parc, 私 peut voir des arbres et des fleurs tous les jours.
+> « Parce qu'il y a un parc devant la maison » : après でも, « mais », le texte donne le bon côté de la maison. Grâce au parc, on voit des arbres et des fleurs tous les jours.
+! でも、家の前に大きい公園があって、毎日、木や花を見ることができます。 = Mais il y a un grand parc devant la maison, et je peux voir des arbres et des fleurs tous les jours.
 
 # n5-jisho | lecture_courte
 ヤンさんへ
@@ -167,7 +170,9 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 三時の前に、キムさんの家へ行きます。 = « Aller chez Kim avant trois heures » : l'heure est bonne, pas le lieu. Le dictionnaire est sur le bureau du professeur, 先生の机の上.
 - 三時に、教室で先生を待ちます。 = « Attendre le professeur en classe à trois heures » : à trois heures, il s'en va, 先生は、三時に帰ります. Il faut y aller avant.
 - 先生に、辞書を貸します。 = « Prêter un dictionnaire au professeur » : c'est le dictionnaire de Yan, oublié en classe. Yan va le reprendre.
-= その前に、先生の部屋へ行ってください : その前, « avant cela », veut dire avant trois heures, l'heure où le professeur part.
+> « Aller au bureau du professeur avant trois heures » : その前に veut dire « avant cela ». « Cela », c'est la phrase d'avant : trois heures, l'heure où le professeur part.
+! 先生は、三時に帰ります。 = Le professeur part à trois heures.
+! その前に、先生の部屋へ行ってください。 = Va à son bureau avant cela.
 
 # n5-neko | lecture_courte
 私の家には、猫が二匹います。白い猫は「ゆき」、黒い猫は「くろ」です。ゆきは元気で、いつも外で遊んでいます。くろは、外が好きではありません。一日中、私のベッドの上で寝ています。でも、私が魚を食べるときは、二匹ともすぐに来ます。
@@ -176,7 +181,10 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - いつも外で遊ぶ、黒い猫 = « Un chat noir qui joue toujours dehors » : la couleur est bonne. Mais celui qui joue dehors, c'est Yuki, le blanc : ゆきは… いつも外で遊んでいます.
 - いつも家の中にいる、白い猫 = « Un chat blanc qui est toujours à la maison » : le chat blanc, c'est Yuki, 白い猫は「ゆき」. Kuro est noir.
 - 魚が好きではない、黒い猫 = « Un chat noir qui n'aime pas le poisson » : quand il y a du poisson, les deux chats arrivent tout de suite, 二匹ともすぐに来ます.
-= くろは、外が好きではありません : Kuro, le chat noir, dort toute la journée sur le lit.
+> « Un chat noir qui est toujours à la maison » : il faut deux informations. Kuro est noir, et il n'aime pas être dehors : il dort toute la journée sur le lit.
+! 白い猫は「ゆき」、黒い猫は「くろ」です。 = Le chat blanc s'appelle Yuki, le noir s'appelle Kuro.
+! くろは、外が好きではありません。 = Kuro n'aime pas être dehors.
+! 一日中、私のベッドの上で寝ています。 = Il dort toute la journée sur mon lit.
 
 # n5-kyuukou | lecture_courte
 学生のみなさんへ
@@ -186,7 +194,9 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 午前、図書館で日本語を勉強します。 = « Étudier le japonais à la bibliothèque le matin » : il n'y a pas de cours de japonais le matin, 午前の日本語の授業はありません.
 - 午後、二階の教室で漢字を勉強します。 = « Étudier les kanji dans la salle de l'étage l'après-midi » : c'est la salle habituelle, いつもは. Demain, on va à la bibliothèque.
 - 学校を休みます。 = « Ne pas aller à l'école » : c'est le professeur Yamada qui est absent. Le cours de kanji a lieu, 午後の漢字の授業はあります.
-= 午後の漢字の授業はあります : le cours a lieu l'après-midi et, demain seulement, à la bibliothèque : 明日は図書館でします.
+> « L'après-midi, étudier les kanji à la bibliothèque » : le cours a bien lieu, mais pas au même endroit. いつもは dit l'habitude, et 明日は dit ce qui change demain.
+! 午後の漢字の授業はあります。 = Le cours de kanji de l'après-midi a lieu.
+! 漢字の授業は、いつもは二階の教室ですが、明日は図書館でします。 = D'habitude, le cours de kanji est dans la salle de l'étage, mais demain, il est à la bibliothèque.
 
 # n5-obentou | lecture_courte
 私の母は、毎朝五時に起きて、お弁当を作ります。前は、父と兄と私のお弁当を、三つ作りました。今年の四月、兄は東京の会社に入って、家を出ました。ですから、今は二つです。でも、母は「三つ作るほうが楽しかったです」と言います。
@@ -195,7 +205,10 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - お父さんとお兄さん = « Celui du père et celui du grand frère » : le grand frère n'habite plus là, 家を出ました. Sa mère ne prépare plus son repas.
 - お兄さんと「私」 = « Celui du grand frère et le mien » : le grand frère travaille à Tokyo, il est parti de la maison, 家を出ました.
 - お父さんとお兄さんと「私」 = « Celui du père, du grand frère et le mien » : ça, c'était avant, quand il y en avait trois, 前は… 三つ作りました.
-= 今は二つです : le grand frère est parti. Il reste le repas du père et celui de 私.
+> « Le père et moi » : avant, il y avait trois repas : le père, le grand frère et 私. Le grand frère est parti, donc il reste deux repas.
+! 前は、父と兄と私のお弁当を、三つ作りました。 = Avant, elle en préparait trois : pour mon père, mon grand frère et moi.
+! 今年の四月、兄は東京の会社に入って、家を出ました。 = En avril, mon grand frère est entré dans une entreprise de Tokyo et il a quitté la maison.
+! ですから、今は二つです。 = Alors maintenant, il y en a deux.
 
 # n5-kamera | lecture_courte
 昨日、デパートへカメラを買いに行きました。小さいカメラは三万円、大きいカメラは五万円でした。小さいほうがほしかったですが、財布の中には二万円だけでした。来週、アルバイトのお金をもらってから、もう一度行きます。
@@ -204,7 +217,9 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 好きなカメラがありませんでしたから。 = « Parce qu'aucun appareil ne me plaisait » : c'est l'inverse, 私 voulait le petit, 小さいほうがほしかったです.
 - カメラが大きかったですから。 = « Parce que l'appareil était grand » : il y en avait aussi un petit, et c'est celui-là que 私 voulait.
 - デパートが休みでしたから。 = « Parce que le grand magasin était fermé » : 私 y est entré et a vu les prix. Le magasin était donc ouvert.
-= 財布の中には二万円だけでした : le petit appareil coûte 30 000 yens, et 私 n'en avait que 20 000.
+> « Parce qu'il n'y avait pas assez d'argent » : le petit appareil coûte 30 000 yens, et il n'y avait que 20 000 yens. だけ veut dire « seulement ».
+! 小さいカメラは三万円、大きいカメラは五万円でした。 = Le petit appareil coûtait 30 000 yens, le grand 50 000 yens.
+! 小さいほうがほしかったですが、財布の中には二万円だけでした。 = Je voulais le petit, mais il n'y avait que 20 000 yens dans mon portefeuille.
 
 # n5-konsaato | lecture_courte
 ワンさんへ
@@ -215,7 +230,9 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 三時に駅へ行って、車を待ちます。 = « Aller à la gare à trois heures » : trois heures, c'est le début du concert, コンサートは三時からです. Le rendez-vous est à deux heures.
 - 二時に中川さんの家へ行きます。 = « Aller chez Nakagawa à deux heures » : c'est Ali et son père qui passent d'abord chez Nakagawa, 私と父は、先に中川さんの家へ.
 - 飲み物を買って、駅へ行きます。 = « Acheter des boissons, puis aller à la gare » : Ali apporte les boissons, 飲み物は、私が持って行きます. Ici, 私 est Ali, qui écrit le mot.
-= 二時に駅の前で待っていてください : Wan attend devant la gare à deux heures, et la voiture du père d'Ali vient l'y chercher.
+> « Aller à la gare à deux heures et attendre la voiture » : le mot dit où et quand attendre. La voiture, c'est celle du père d'Ali, qui vient chercher Wan à la gare.
+! 父の車で行きましょう。 = Allons-y avec la voiture de mon père.
+! ワンさんは、二時に駅の前で待っていてください。 = Wan, attends-nous devant la gare à deux heures.
 
 # n5-akai-kasa | lecture_courte
 日本の六月は、雨の日が多いです。私は、雨が嫌いでしたから、雨の日はいつも家にいました。でも、去年、友だちに赤い傘をもらいました。とてもきれいな傘です。その傘をさして歩くのが好きで、今は、雨の日によく散歩をします。
@@ -224,7 +241,9 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 家にいるのが嫌いですから。 = « Parce que je n'aime pas être à la maison » : le texte ne le dit pas. Avant, 私 restait même à la maison les jours de pluie, いつも家にいました.
 - 友だちと会いたいですから。 = « Parce que je veux voir un ami » : l'ami a offert le parapluie, 友だちに赤い傘をもらいました. Le texte ne parle pas de se promener ensemble.
 - 六月は雨が少ないですから。 = « Parce qu'il pleut peu en juin » : c'est l'inverse, 六月は、雨の日が多いです.
-= その傘をさして歩くのが好きで : 私 aime marcher avec son beau parapluie rouge. C'est pour cela que la pluie ne gêne plus.
+> « Parce que j'ai reçu un beau parapluie » : でも, « mais », annonce un changement. Avec ce parapluie, marcher sous la pluie devient agréable.
+! でも、去年、友だちに赤い傘をもらいました。 = Mais l'année dernière, un ami m'a offert un parapluie rouge.
+! その傘をさして歩くのが好きで、今は、雨の日によく散歩をします。 = J'aime marcher avec ce parapluie, et maintenant, je me promène souvent les jours de pluie.
 
 # n5-piano | lecture_courte
 私は、子どものとき、ピアノを習っていました。でも、毎日の練習が嫌いでしたから、一年だけでした。今、私の子どもがピアノを習っています。いつもその練習を聞いていて、私も、また弾きたくなりました。先月から、子どもといっしょに習っています。
@@ -233,7 +252,8 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 子どもに、ピアノを教えています。 = « J'apprends le piano à mon enfant » : 教えます veut dire « enseigner ». Ici, les deux prennent des cours, いっしょに習っています.
 - 子どもの練習を、聞くだけです。 = « J'écoute seulement les exercices de mon enfant » : c'était avant. Depuis le mois dernier, 先月から, 私 joue aussi.
 - 練習が嫌いで、ピアノを弾きません。 = « Je n'aime pas les exercices et je ne joue pas » : c'était dans l'enfance de 私, 子どものとき. Maintenant, l'envie est revenue.
-= 先月から、子どもといっしょに習っています : depuis le mois dernier, 私 apprend le piano avec son enfant.
+> « J'apprends le piano avec mon enfant » : la question demande ce qui se passe « maintenant », 今. 先月から, « depuis le mois dernier », dit que cela a commencé et que cela continue.
+! 先月から、子どもといっしょに習っています。 = Depuis le mois dernier, je l'apprends avec mon enfant.
 
 # n5-rusu | lecture_courte
 けんたへ
@@ -244,7 +264,8 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 買い物に行きます。 = « Aller faire des courses » : c'est la mère qui y va, お母さんは、買い物に行きます.
 - ケーキを食べます。 = « Manger le gâteau » : c'est interdit, 食べないでください. C'est le gâteau d'anniversaire du père.
 - りんごを買います。 = « Acheter des pommes » : il y en a déjà dans le frigo, 冷蔵庫の中のりんご. Kenta peut les manger, pas besoin d'en acheter.
-= 友だちと遊ぶ前に、宿題をしてください : les devoirs d'abord, puis les amis.
+> « Faire ses devoirs » : la question demande ce que Kenta fait « avant », 前に. Dans le mot, la mère emploie aussi 前に : les devoirs d'abord, les amis ensuite.
+! 友だちと遊ぶ前に、宿題をしてください。 = Fais tes devoirs avant de jouer avec tes amis.
 
 # n5-hagaki | lecture_courte
 アンナさん、お元気ですか。私は今、北海道にいます。昨日は山に登りました。八月ですが、山の上は、とても寒かったです。今日は、海の近くの町で、おいしい魚を食べました。明日は、動物園へ行って、夜、飛行機で東京へ帰ります。
@@ -254,7 +275,8 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 魚を食べました。 = « Manger du poisson » : c'est aujourd'hui, 今日は… おいしい魚を食べました. La question parle d'hier.
 - 動物園へ行きました。 = « Aller au zoo » : c'est prévu pour demain, 明日は、動物園へ行って.
 - 飛行機に乗りました。 = « Prendre l'avion » : c'est demain soir, pour rentrer à Tokyo, 飛行機で東京へ帰ります.
-= 昨日は山に登りました : hier, Ben a fait une montagne. Chaque jour a son activité, il faut bien regarder 昨日, 今日 et 明日.
+> « Faire une montagne » : la carte raconte trois jours. La question demande 昨日, « hier », et c'est la phrase qui commence par ce mot.
+! 昨日は山に登りました。 = Hier, je suis monté en haut d'une montagne.
 
 # n5-kanji-nikki | lecture_courte
 日本語の勉強で、いちばん難しいのは漢字です。私は、毎日、漢字を五つ覚えます。でも、次の日に三つ忘れます。昨日、先生にそう言いました。先生は、「覚えた漢字を使って、短い日記を書いてください」と言いました。今日から、寝る前に書きます。
@@ -263,7 +285,9 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 毎日、漢字を五つ覚えます。 = « Apprendre cinq kanji par jour » : 私 le fait déjà, 毎日、漢字を五つ覚えます. La question demande ce qui est nouveau.
 - 寝る前に、先生と話します。 = « Parler avec le professeur avant de dormir » : 寝る前に, c'est le moment où 私 va écrire. Le professeur a donné son conseil hier.
 - 漢字の本を読みます。 = « Lire un livre de kanji » : le professeur ne parle pas de livre. Il conseille d'écrire un petit journal, 短い日記を書いてください.
-= 今日から、寝る前に書きます : 私 va écrire un petit journal chaque soir, avec les kanji appris.
+> « Écrire un journal avec les kanji » : 今日から, « à partir d'aujourd'hui », annonce ce qui est nouveau. Ce que 私 va écrire est dans la phrase d'avant : le journal conseillé par le professeur.
+! 先生は、「覚えた漢字を使って、短い日記を書いてください」と言いました。 = Le professeur a dit : « Écrivez un petit journal avec les kanji que vous avez appris. »
+! 今日から、寝る前に書きます。 = À partir d'aujourd'hui, j'écris avant de dormir.
 
 # n5-kissaten | lecture_courte
 駅の前に、古い喫茶店があります。小さい店で、テーブルは三つだけです。コーヒーは、おいしいですが、少し高いです。でも、私は毎週行きます。店の人と、いろいろな話をすることができるからです。私は一人で住んでいますから、その時間がとても楽しいです。
@@ -272,7 +296,9 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - コーヒーが安いですから。 = « Parce que le café est bon marché » : c'est l'inverse, il est un peu cher, 少し高いです.
 - 店が大きいですから。 = « Parce que l'endroit est grand » : c'est l'inverse, 小さい店で. Il n'y a que trois tables.
 - 一人でいるのが好きですから。 = « Parce que j'aime être seul » : 一人で住んでいます dit seulement que 私 vit seul. Et justement, parler avec quelqu'un lui fait plaisir.
-= 店の人と、いろいろな話をすることができるからです : 私 vit seul et vient pour parler avec les gens du café.
+> « Parce que c'est agréable de parler avec les gens du café » : からです, à la fin de la phrase, donne la raison. Elle explique la phrase d'avant, « j'y vais toutes les semaines ».
+! でも、私は毎週行きます。 = Mais j'y vais toutes les semaines.
+! 店の人と、いろいろな話をすることができるからです。 = C'est parce que je peux parler de beaucoup de choses avec les gens du café.
 
 # n5-isha | lecture_courte
 私の兄は医者です。家の近くの病院で働いています。夜も働く日が多くて、いつも忙しいです。先週の日曜日は、休みでした。私は兄に「どこかへ行きましたか」と聞きました。兄は「いいえ、一日中寝ていました」と言いました。
@@ -281,7 +307,8 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 病院で働きました。 = « Travailler à l'hôpital » : il travaille beaucoup d'habitude, mais ce dimanche-là, il était en congé, 休みでした.
 - 「私」と出かけました。 = « Sortir avec moi » : à la question « es-tu allé quelque part ? », il répond non, いいえ.
 - 病院へ行って、薬をもらいました。 = « Aller à l'hôpital et recevoir des médicaments » : il est médecin, 兄は医者です. L'hôpital est l'endroit où il travaille.
-= 一日中寝ていました : son jour de congé, il a dormi toute la journée.
+> « Dormir à la maison » : la réponse est dans ce que dit le grand frère. いいえ veut dire qu'il n'est allé nulle part, et 一日中 veut dire « toute la journée ».
+! 兄は「いいえ、一日中寝ていました」と言いました。 = Mon frère a répondu : « Non, j'ai dormi toute la journée. »
 
 # n5-m-kaban | lecture_moyenne
 先週の金曜日、私は電車の中にかばんを忘れました。かばんの中には、辞書とノートと、母にもらった時計がありました。私はすぐに駅の人のところへ行きました。
@@ -292,13 +319,16 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 駅の人が、速く話しましたから。 = « Parce que l'employé parlait vite » : c'est l'inverse, il a parlé lentement, ゆっくり話しました.
 - 大切な時計を忘れましたから。 = « Parce que j'avais oublié une montre importante » : la montre était bien dans le sac. Mais la peur vient d'autre chose : 駅の人と話すのは、少し怖かったです.
 - 駅に、人が大勢いましたから。 = « Parce qu'il y avait beaucoup de monde à la gare » : le texte ne le dit pas. Il parle seulement de l'employé.
-= 日本語がまだ上手ではありませんから : 私 parle encore mal le japonais, donc parler à l'employé fait un peu peur.
+> « Parce que je ne parle pas bien japonais » : から donne la raison, puis la même phrase dit la peur. まだ上手ではありません veut dire « pas encore doué ».
+! 私は、日本語がまだ上手ではありませんから、駅の人と話すのは、少し怖かったです。 = Je ne parle pas encore bien japonais, alors parler à l'employé de la gare me faisait un peu peur.
 ? 「私」は、次の日、どうして駅へ行きましたか。
 + 駅の人に、「ありがとう」を言いたかったですから。
 - かばんを、もらいたかったですから。 = « Parce que je voulais récupérer mon sac » : 私 l'a récupéré le jour même, かばんをもらいました. 次の日 est le lendemain.
 - 時計が、ありませんでしたから。 = « Parce que la montre n'était pas là » : elle était bien dans le sac, 時計も、辞書も、ありました.
 - 母に、手紙を出したかったですから。 = « Parce que je voulais envoyer une lettre à ma mère » : la mère a offert la montre. La lettre est pour l'employé de la gare.
-= 「ありがとうございました」と言いたかったですが、その駅の人は、もういませんでした : l'employé était déjà parti, alors 私 lui a écrit une lettre.
+> « Parce que je voulais dire merci à l'employé » : le jour même, l'employé était déjà parti. Le lendemain, 次の日, la lettre sert donc à lui dire merci.
+! 帰りに、「ありがとうございました」と言いたかったですが、その駅の人は、もういませんでした。 = En repartant, je voulais lui dire merci, mais cet employé n'était plus là.
+! 次の日、私は短い手紙を書いて、駅へ持って行きました。 = Le lendemain, j'ai écrit une petite lettre et je l'ai apportée à la gare.
 
 # n5-m-suupu | lecture_moyenne
 昨日、初めて一人で晩ご飯を作りました。母が風邪をひいて、寝ていたからです。父はいつも遅く帰りますから、弟と二人で食べる晩ご飯です。
@@ -309,13 +339,16 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - お父さんが遅く帰りますから。 = « Parce que mon père rentre tard » : c'est vrai, mais c'est tous les jours, いつも. Hier, c'est la mère qui ne pouvait pas cuisiner.
 - 弟が、カレーが好きですから。 = « Parce que mon petit frère aime le curry » : il a tout mangé, mais le texte ne donne pas cette raison.
 - お母さんの帰りが遅いですから。 = « Parce que ma mère rentre tard » : c'est le père qui rentre tard, 父はいつも遅く帰ります. La mère était au lit, malade.
-= 母が風邪をひいて、寝ていたからです : la mère avait un rhume et dormait, donc 私 a cuisiné.
+> « Parce que ma mère était malade » : からです donne la raison de la phrase d'avant. 風邪をひいて veut dire « avoir pris froid », donc être malade.
+! 昨日、初めて一人で晩ご飯を作りました。 = Hier, j'ai préparé le dîner sans aide pour la première fois.
+! 母が風邪をひいて、寝ていたからです。 = C'est parce que ma mère avait un rhume et qu'elle était au lit.
 ? お母さんの晩ご飯は、何でしたか。
 + 卵のスープ
 - 辛いカレー = « Un curry épicé » : c'est le repas de 私 et de son petit frère. Pour une malade, ce n'était pas une bonne idée, カレーはよくない.
 - 肉と野菜のスープ = « Une soupe de viande et de légumes » : la viande et les légumes sont dans le curry. La soupe est aux œufs, 卵のスープ.
 - 何も食べませんでした = « Elle n'a rien mangé » : c'est faux, elle a dit que la soupe était très bonne, とてもおいしいです.
-= 母には、温かい卵のスープを作りました : 母には, « pour ma mère », montre que son repas était différent.
+> « Une soupe aux œufs » : 母には veut dire « pour ma mère ». Le は montre que son repas est différent : les enfants mangent le curry, elle mange la soupe.
+! それで、母には、温かい卵のスープを作りました。 = Alors, pour ma mère, j'ai fait une soupe chaude aux œufs.
 
 # n5-m-ojiisan | lecture_moyenne
 私は毎朝、犬と川の近くを散歩します。そこで、いつも同じおじいさんに会います。黒い帽子をかぶって、木の下に座っています。「おはようございます」と言いますが、話をしたことはありませんでした。
@@ -326,13 +359,16 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 病気でしたから。 = « Parce qu'il était malade » : c'est ce que 私 croyait, 「病気だ」と思いました. Mais ce n'était pas vrai.
 - 学校で教えていましたから。 = « Parce qu'il enseignait à l'école » : c'était son métier avant, 前は学校の先生でした. Il ne travaille plus.
 - 犬と散歩していましたから。 = « Parce qu'il promenait un chien » : c'est 私 qui promène un chien, 犬と川の近くを散歩します.
-= 大阪の、子どもの家へ行っていました : le vieil homme est allé à Osaka voir le bébé qui venait de naître.
+> « Parce qu'il était à Osaka » : 私 croyait que le vieil homme était malade. La vraie raison vient après, quand il l'explique lui-même.
+! おじいさんは、「大阪の、子どもの家へ行っていました。赤ちゃんが生まれました。」と言って、写真を見せました。 = Le vieil homme a dit : « J'étais à Osaka, chez mon enfant. Un bébé est né », et il m'a montré une photo.
 ? 「私」は、おじいさんについて、初めて何を知りましたか。
 + 名前と、前の仕事
 - 帽子の色と、好きな場所 = « La couleur de son chapeau et l'endroit qu'il aime » : 私 le voyait déjà chaque matin, avec son chapeau noir, sous l'arbre.
 - 名前と、今の仕事 = « Son nom et son travail actuel » : le nom est juste. Mais 前は veut dire « avant » : il était professeur, il ne l'est plus.
 - 子どもの名前と、仕事 = « Le nom et le travail de son enfant » : on sait seulement que son enfant habite à Osaka et a eu un bébé.
-= 名前は木村さんで、前は学校の先生でした : 私 apprend son nom, Kimura, et son ancien métier, professeur.
+> « Son nom et son ancien métier » : 初めて veut dire « pour la première fois ». Ce jour-là, 私 apprend deux choses : le nom, Kimura, et le métier « d'avant », 前は.
+! それから、初めてゆっくり話しました。 = Ensuite, nous avons pris le temps de parler pour la première fois.
+! おじいさんの名前は木村さんで、前は学校の先生でした。 = Il s'appelle Kimura, et avant, il était professeur.
 
 # n5-m-apaato | lecture_moyenne
 先月から、新しいアパートに住んでいます。前のアパートは、駅の近くで便利でしたが、部屋が狭くて、電車の音がうるさかったです。
@@ -344,13 +380,16 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 前のアパートより狭いです。 = « Il est plus petit que l'ancien » : c'est l'ancien qui était petit, 部屋が狭くて. Le nouveau est grand, 部屋が広くて.
 - 前のアパートより駅に近いです。 = « Il est plus près de la gare que l'ancien » : c'est l'inverse. L'ancien était près, le nouveau est à vingt minutes à pied.
 - 前のアパートよりうるさいです。 = « Il est plus bruyant que l'ancien » : c'est l'ancien qui était bruyant, à cause des trains. Le nouveau est très calme, とても静かです.
-= お金も、前より一万円安いです : 前より veut dire « par rapport à avant ». Le nouveau coûte 10 000 yens de moins.
+> « Il coûte moins cher que l'ancien » : 前より veut dire « par rapport à avant ». L'appartement d'aujourd'hui coûte 10 000 yens de moins par mois.
+! お金も、前より一万円安いです。 = Il coûte aussi 10 000 yens de moins qu'avant.
 ? 「私」は、今、どうやって買い物に行きますか。
 + となりの人の自転車で行きます。
 - となりの人の車で行きます。 = « Avec la voiture de la voisine » : elle a acheté une voiture, mais elle a proposé son vélo, 自転車を使ってください.
 - 重いものを持って、歩いて行きます。 = « À pied, avec des choses lourdes » : c'était le problème avant d'avoir le vélo, 歩くのは大変です.
 - 駅から電車に乗って行きます。 = « En train, depuis la gare » : les trains, c'était le bruit de l'ancien appartement. Le texte ne parle pas de courses en train.
-= 今、私はその自転車で買い物に行っています : その自転車, « ce vélo », est celui de la voisine.
+> « Avec le vélo de la voisine » : その自転車, « ce vélo », renvoie à la phrase d'avant. C'est celui que la voisine ne prend plus, car elle a une voiture.
+! ある日、となりの部屋の女の人が、「自転車を使ってください。」と言いました。 = Un jour, la voisine m'a dit : « Prenez mon vélo. »
+! 今、私はその自転車で買い物に行っています。 = Maintenant, je vais faire les courses avec ce vélo.
 
 # n5-m-hiru | lecture_moyenne
 私の会社の近くには、レストランがたくさんあります。去年、私は毎日、レストランで昼ご飯を食べました。おいしかったですが、一か月に二万円ぐらいかかりました。
@@ -361,13 +400,17 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 近くに、レストランがありませんから。 = « Parce qu'il n'y a pas de restaurant à côté » : c'est l'inverse, il y en a beaucoup, たくさんあります.
 - 朝、早く起きるのが好きですから。 = « Parce que j'aime me lever tôt » : le texte dit le contraire, はじめは大変でした, « au début, c'était dur ».
 - レストランは、おいしくなかったですから。 = « Parce que les restaurants n'étaient pas bons » : c'est l'inverse, おいしかったです. Le problème, c'était le prix.
-= 一か月に二万円ぐらいかかりました : それで, « c'est pourquoi », vient juste après. Les restaurants coûtaient trop cher.
+> « Parce que les restaurants coûtent cher » : それで veut dire « c'est pourquoi ». La raison est donc juste avant : 20 000 yens par mois. Aujourd'hui, c'est environ 8 000 yens.
+! おいしかったですが、一か月に二万円ぐらいかかりました。 = C'était bon, mais cela coûtait environ 20 000 yens par mois.
+! それで、今年から、お弁当を作っています。 = C'est pourquoi, depuis cette année, je prépare mon repas.
 ? 「私」は、金曜日の昼、どうしますか。
 + 会社の人たちと、店で食べます。
 - 会社の人たちと、お弁当を食べます。 = « Manger un repas préparé avec les collègues » : les collègues, oui. Mais le vendredi, pas de repas préparé, お弁当を作りません.
 - 一人で、新しい店へ行きます。 = « Aller seul dans un nouveau restaurant » : 私 essaie bien des restaurants, mais avec ses collègues, 会社の人たちと.
 - 会社の人たちに、お弁当を作ります。 = « Préparer un repas pour les collègues » : le vendredi, 私 ne prépare rien. Tout le monde va au restaurant.
-= 会社の人たちと、いろいろな店へ行きます : le vendredi, 私 mange au restaurant avec ses collègues, parce que c'est agréable.
+> « Manger au restaurant avec les collègues » : でも, « mais », annonce que le vendredi est différent. Ce jour-là, pas de repas préparé, on sort avec les collègues.
+! でも、金曜日は、お弁当を作りません。 = Mais le vendredi, je ne prépare pas de repas.
+! 会社の人たちと、いろいろな店へ行きます。 = Je vais dans différents restaurants avec mes collègues.
 
 # n5-m-obaasan | lecture_moyenne
 子どものとき、夏休みは、いつもおばあさんの家へ行きました。おばあさんの家は、海の前にあります。昼は海で泳いで、夜は庭でご飯を食べました。おばあさんは、魚の料理がとても上手でした。
@@ -378,13 +421,16 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 海が嫌いになりましたから。 = « Parce que je n'aimais plus la mer » : le texte ne le dit pas. Enfant, 私 nageait dans la mer tous les étés.
 - おばあさんが、病気でしたから。 = « Parce que ma grand-mère était malade » : elle a un peu vieilli, 少し小さくなりました, mais le texte ne parle pas de maladie.
 - 休みが三日だけでしたから。 = « Parce que je n'avais que trois jours de congé » : les trois jours, c'est cet été, 今年の夏. Et cette fois, 私 y est allé.
-= 仕事が忙しくて、五年間、行きませんでした : 忙しくて donne la raison, le travail.
+> « Parce que j'avais beaucoup de travail » : 忙しくて donne la raison de ce qui suit. « J'étais très occupé par le travail, donc je n'y suis pas allé. »
+! 大人になってから、私は仕事が忙しくて、五年間、行きませんでした。 = Une fois adulte, j'avais trop de travail et je n'y suis pas allé pendant cinq ans.
 ? 今年の夏、魚の料理を作ったのは、だれですか。
 + 「私」
 - おばあさん = « Ma grand-mère » : elle cuisinait autrefois. Cet été, elle a seulement expliqué, assise sur une chaise, いすに座って.
 - 「私」のお母さん = « Ma mère » : le texte ne parle pas d'elle. Il parle de la grand-mère, おばあさん.
 - 「私」とおばあさんの二人 = « Ma grand-mère et moi, à deux » : elle a expliqué la recette, 魚の料理を教えました, mais 私 a cuisiné.
-= 今日は、私が作ります : が montre bien qui cuisine. C'est 私, et non la grand-mère.
+> « Moi » : le が de 私が insiste sur la personne : « aujourd'hui, c'est moi qui cuisine ». La grand-mère reste assise et explique seulement la recette.
+! 私は「今日は、私が作ります。」と言って、台所へ行きました。 = J'ai dit : « Aujourd'hui, c'est moi qui cuisine », et je suis allé dans la cuisine.
+! おばあさんは、いすに座って、魚の料理を教えました。 = Ma grand-mère, assise sur une chaise, m'a expliqué la recette du poisson.
 
 # n5-m-chotto | lecture_moyenne
 日本へ来て、六か月になりました。日本語は少しできますが、分からないことが、まだたくさんあります。
@@ -396,13 +442,15 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 土曜日は、少し時間があります。 = « Le samedi, j'ai un peu de temps » : c'est l'erreur de 私, 「ちょっと」は「少し」だと思いました. Ici, ちょっと sert à refuser.
 - 土曜日は、短い映画が見たいです。 = « Le samedi, je veux voir un film court » : l'idée du film court vient de 私, qui n'avait pas compris.
 - 土曜日も日曜日も、行きたくないです。 = « Je ne veux y aller ni samedi ni dimanche » : c'est faux pour le dimanche, 日曜日は大丈夫です.
-= 『行くことができません』と同じですよ : le professeur explique que ちょっと…… est une façon polie de dire non.
+> « Je ne peux pas samedi » : le professeur donne le sens. Quand on refuse une invitation, ちょっと…… est une façon douce de dire non, sans finir la phrase.
+! 先生は、「『ちょっと……』は、『行くことができません』と同じですよ。」と言いました。 = Le professeur a dit : « “Chotto…”, c'est comme “je ne peux pas y aller”. »
 ? 二人は、いつ、どんな映画を見ますか。
 + 日曜日に、長い映画を見ます。
 - 日曜日に、短い映画を見ます。 = « Un film court, dimanche » : le jour est bon. Mais Yamamoto propose un film long, 長い映画を見ましょう.
 - 土曜日に、長い映画を見ます。 = « Un film long, samedi » : le film est bon, pas le jour. Yamamoto a refusé le samedi, 土曜日は、ちょっと…….
 - 土曜日に、短い映画を見ます。 = « Un film court, samedi » : c'est la première idée de 私, et Yamamoto a refusé ce jour.
-= 日曜日は大丈夫です。長い映画を見ましょう : Yamamoto choisit le jour, dimanche, et le film, un long.
+> « Un film long, dimanche » : la dernière idée est celle de Yamamoto, et elle change tout : le jour devient dimanche, et le film devient long.
+! 次の日、山本さんが、「日曜日は大丈夫です。長い映画を見ましょう。」と言いました。 = Le lendemain, Yamamoto a dit : « Dimanche, je peux. Allons voir un film long. »
 
 # n5-m-uta | lecture_moyenne
 私はフランスから来ました。土曜日の午前、家の近くの小学校で、子どもたちにフランスの歌を教えています。お金はもらいませんが、とても楽しいです。
@@ -413,13 +461,16 @@ Dans un texte à trous, 〔1〕 est un trou et « ? 1 | gram:… » sa question,
 - 「私」が日本語で話しましたから。 = « Parce que j'ai parlé en japonais » : les enfants ne comprenaient pas bien son japonais, よく分かりませんでした.
 - みんなで、短い歌を歌いましたから。 = « Parce que nous avons chanté une courte chanson » : c'est arrivé après, それから. Les enfants étaient déjà calmes.
 - 「私」が、写真を見せましたから。 = « Parce que j'ai montré une photo » : la photo, c'était la semaine dernière, 先週, pour une petite fille. Pas le premier jour.
-= ギターを弾きました。みんな、すぐに静かになりました : すぐに, « tout de suite », montre que la guitare a calmé les enfants.
+> « Parce que j'ai joué de la guitare » : les deux phrases se suivent. すぐに, « tout de suite », montre que les enfants se calment grâce à la guitare.
+! 私は困って、ギターを弾きました。 = Je ne savais plus quoi faire, alors j'ai joué de la guitare.
+! みんな、すぐに静かになりました。 = Tout le monde s'est calmé tout de suite.
 ? 「私」について、正しいものはどれですか。
 + 子どもたちに、日本語を習いました。
 - お金をもらって、歌を教えています。 = « Je reçois de l'argent pour apprendre des chansons aux enfants » : c'est l'inverse, お金はもらいません.
 - 毎日、小学校へ行っています。 = « Je vais à l'école tous les jours » : c'est seulement le samedi matin, 土曜日の午前.
 - 女の子と、フランスへ行きました。 = « Je suis allé en France avec une petite fille » : elle voudrait y aller un jour, いつか、フランスへ行きたいです. Ce n'est pas arrivé.
-= 子どもたちに日本語をたくさん習いました : に習いました veut dire « apprendre de quelqu'un ». Chacun apprend quelque chose à l'autre.
+> « J'ai appris du japonais avec les enfants » : avec 習いました, に montre la personne qui apprend quelque chose à l'autre. Ici, ce sont donc les enfants qui aident 私.
+! 私も、子どもたちに日本語をたくさん習いました。 = Moi aussi, j'ai appris beaucoup de japonais avec les enfants.
 
 # n5-i-toshokan | lecture_info
 みどり図書館
@@ -438,13 +489,15 @@ DVD｜三まい｜一週間
 - 月曜日 = « Le lundi » : la bibliothèque est fermée ce jour-là, 月曜日は休みです.
 - 土曜日 = « Le samedi » : elle ferme à 17 heures. Lin finit à 18 heures, c'est trop tard.
 - 日曜日 = « Le dimanche » : elle ferme à 17 heures, comme le samedi. Lin finit à 18 heures.
-= 火曜日〜金曜日 : du mardi au vendredi, elle ferme à 20 heures. Après 18 heures, Lin peut donc y aller le mercredi.
+> « Le mercredi » : il faut un jour où la bibliothèque est encore ouverte après 18 heures. Du mardi au vendredi, elle ferme à 20 heures, et le mercredi est l'un de ces jours.
+! 火曜日〜金曜日｜9:00〜20:00 = Du mardi au vendredi : de 9 heures à 20 heures
 ? 図書館で、できることはどれですか。
 + 一階で、飲み物を飲むこと
 - 新しいざっしを、借りること = « Emprunter un nouveau magazine » : c'est interdit, 借りることができません. Il faut le lire sur place.
 - 本を十さつ、借りること = « Emprunter dix livres » : cinq au plus, 五さつ, pour deux semaines.
 - お弁当を食べること = « Manger son repas » : la nourriture est interdite, 食べ物は、だめです.
-= 飲み物は、一階のロビーで飲んでください : on peut boire, mais seulement dans le hall, au rez-de-chaussée.
+> « Boire au rez-de-chaussée » : la nourriture est interdite, mais pas les boissons. Il faut seulement boire dans le hall du rez-de-chaussée, 一階.
+! 飲み物は、一階のロビーで飲んでください。 = Pour les boissons, buvez dans le hall du rez-de-chaussée.
 
 # n5-i-menyuu | lecture_info
 レストラン「やま」　昼のメニュー
@@ -460,16 +513,22 @@ D　肉の料理とパン｜1,200円
 ●土曜日と日曜日は、昼のメニューはありません。
 ? ヤンさんは、今日、魚の料理とご飯、コーヒー、ケーキを頼みます。全部でいくらですか。
 + 1,300円
-- 1,000円 = C'est le menu C tout seul. Il manque le gâteau, à 300 yens.
-- 1,200円 = C'est le menu D, avec la viande. Yan prend le poisson, le menu C.
-- 1,500円 = C'est 1 000 + 200 + 300. Mais avec le menu C, on ne paie pas la boisson, 飲み物のお金はいりません.
-= CとDは、飲み物のお金はいりません : le café est donc compris. 1 000 yens pour le menu C, 300 pour le gâteau : 1 300 yens.
+- 1,000円 = « 1 000 yens » : c'est le menu C tout seul. Il manque le gâteau, à 300 yens.
+- 1,200円 = « 1 200 yens » : c'est le menu D, avec la viande. Yan prend le poisson, le menu C.
+- 1,500円 = « 1 500 yens » : c'est 1 000 + 200 + 300. Mais avec le menu C, on ne paie pas la boisson, 飲み物のお金はいりません.
+> « 1 300 yens » : le poisson est le menu C, à 1 000 yens. Avec C, la boisson est comprise, donc le café ne compte pas. On ajoute le gâteau : 1 000 + 300 = 1 300.
+! C　魚の料理とご飯｜1,000円 = C : plat de poisson et riz, 1 000 yens
+! CとDは、飲み物のお金はいりません。 = Avec C et D, on ne paie pas la boisson.
+! ケーキ｜300円 = Gâteau : 300 yens
 ? 今日は水曜日です。アンナさんは、1,000円だけ持っています。どれを頼むことができますか。
 + カレーと、紅茶と、ケーキ
 - カレーと、ラーメン = « Un curry et des ramen » : 500 + 800 = 1 300 yens. C'est trop cher pour Anna.
 - ラーメンと、ケーキ = « Des ramen et un gâteau » : 800 + 300 = 1 100 yens. Il manque 100 yens à Anna.
 - 肉の料理と、パン = « La viande et le pain » : c'est le menu D, à 1 200 yens. C'est trop cher.
-= 水曜日は、カレーが500円です : 500 pour le curry, 200 pour le thé et 300 pour le gâteau. Cela fait juste 1 000 yens.
+> « Un curry, un thé et un gâteau » : le mercredi, le curry passe de 700 à 500 yens. Donc 500 + 200 + 300 = 1 000 yens, juste ce qu'Anna a sur elle.
+! 水曜日は、カレーが500円です。 = Le mercredi, le curry est à 500 yens.
+! 飲み物（コーヒー・紅茶・ジュース）｜200円 = Boissons (café, thé, jus) : 200 yens
+! ケーキ｜300円 = Gâteau : 300 yens
 
 # n5-i-basu | lecture_info
 動物園へ行くバス
@@ -484,16 +543,20 @@ D　肉の料理とパン｜1,200円
 ●大きい荷物を持って乗らないでください。
 ? 今日は土曜日です。キムさんは、駅前でバスに乗って、十時の前に動物園に着きたいです。いちばん遅いバスは、何時に駅前を出ますか。
 + 9:30
-- 9:00 = Il arrive à 9:25, donc à temps. Mais la question demande le dernier possible, いちばん遅いバス.
-- 9:10 = C'est l'heure où le premier bus passe devant l'hôpital, 病院前. Kim part de la gare, 駅前.
-- 10:00 = Il arrive à 10:25. C'est trop tard : Kim veut arriver avant dix heures.
-= 土曜日と日曜日は、駅前を9:30に出るバスもあります : le samedi, il y a un bus de plus. Il arrive à 9:55, juste avant dix heures.
+- 9:00 = « 9 heures » : ce bus arrive à 9 h 25, donc à temps. Mais la question demande le dernier possible, いちばん遅いバス.
+- 9:10 = « 9 h 10 » : c'est l'heure où le premier bus passe devant l'hôpital, 病院前. Kim part de la gare, 駅前.
+- 10:00 = « 10 heures » : ce bus arrive à 10 h 25. C'est trop tard : Kim veut arriver avant dix heures.
+> « 9 h 30 » : l'heure du samedi n'est pas dans le tableau, elle est dans la note en dessous. Ce bus arrive à 9 h 55. Le suivant arrive à 10 h 25, trop tard.
+! 土曜日と日曜日は、駅前を9:30に出るバスもあります。 = Le samedi et le dimanche, il y a aussi un bus qui part de la gare à 9 h 30.
+! 動物園に9:55に着きます。 = Il arrive au zoo à 9 h 55.
 ? 大人二人と、五さいの子ども一人と、二さいの子ども一人が、駅前から動物園まで行きます。全部でいくらですか。
 + 750円
-- 600円 = C'est seulement les deux adultes. L'enfant de cinq ans paie aussi, 子ども 150円.
-- 900円 = C'est avec deux enfants qui paient. Mais celui de deux ans ne paie pas, お金がいりません.
-- 1,200円 = C'est quatre fois le prix adulte. Un enfant paie 150 yens, et le plus petit rien.
-= 三さいの子どもと、三さいより小さい子どもは、お金がいりません : l'enfant de deux ans ne paie pas. 300 + 300 + 150 = 750 yens.
+- 600円 = « 600 yens » : c'est seulement les deux adultes. L'enfant de cinq ans paie aussi, 子ども 150円.
+- 900円 = « 900 yens » : c'est avec deux enfants qui paient. Mais celui de deux ans ne paie pas, お金がいりません.
+- 1,200円 = « 1 200 yens » : c'est quatre fois le prix adulte. Un enfant paie 150 yens, et le plus petit ne paie rien.
+> « 750 yens » : deux adultes, 300 + 300. L'enfant de cinq ans paie 150 yens. Celui de deux ans ne paie pas, car il a moins de trois ans. Cela fait 750 yens.
+! お金　大人 300円、子ども 150円 = Prix : adulte 300 yens, enfant 150 yens
+! 三さいの子どもと、三さいより小さい子どもは、お金がいりません。 = Les enfants de trois ans et moins ne paient pas.
 
 # n5-i-kurasu | lecture_info
 日本語のクラス
@@ -511,13 +574,17 @@ D　たくさん話したい人｜金曜日｜18:00〜19:30
 - Cだけ = « Seulement C » : le cours D est possible aussi. Il est le vendredi à 18 heures, et Ben finit à 17 heures.
 - Dだけ = « Seulement D » : le cours C est possible aussi. Il est le samedi, et Ben travaille du lundi au vendredi.
 - AとB = « A et B » : ils sont en semaine, le matin et l'après-midi. Ben travaille à ces heures-là.
-= 漢字を習いたい人 : c'est le cours C, le samedi, un jour sans travail. たくさん話したい人 : c'est le cours D, le vendredi à 18 heures, après le travail.
+> « C et D » : Ben travaille en semaine jusqu'à 17 heures. Le cours C est le samedi, un jour libre. Le cours D est le vendredi à 18 heures, après le travail.
+! C　漢字を習いたい人｜土曜日｜14:00〜16:00 = C : pour apprendre les kanji, le samedi, de 14 heures à 16 heures
+! D　たくさん話したい人｜金曜日｜18:00〜19:30 = D : pour beaucoup parler, le vendredi, de 18 heures à 19 h 30
 ? Dのクラスに行く人は、はじめの月、全部でいくら払いますか。
 + 2,000円
-- 3,000円 = C'est le prix d'un mois pour les cours A, B et C. Le cours D coûte moins cher.
-- 3,500円 = C'est 2 000 + 1 500 pour le livre. Mais seuls A, B et C ont un livre, A、B、Cは、本を使います.
-- 4,500円 = C'est 3 000 + 1 500 : un autre cours, avec son livre.
-= Dは、2,000円です : et le cours D n'a pas besoin du livre. On paie donc 2 000 yens en tout.
+- 3,000円 = « 3 000 yens » : c'est le prix d'un mois pour les cours A, B et C. Le cours D coûte moins cher.
+- 3,500円 = « 3 500 yens » : c'est 2 000 + 1 500 pour le livre. Mais seuls A, B et C ont un livre, A、B、Cは、本を使います.
+- 4,500円 = « 4 500 yens » : c'est 3 000 + 1 500, donc le prix d'un autre cours avec son livre.
+> « 2 000 yens » : le cours D a son propre prix. Et le livre est seulement pour A, B et C, donc il n'y a rien d'autre à payer.
+! Dは、2,000円です。 = Le cours D coûte 2 000 yens.
+! A、B、Cは、本を使います。 = Les cours A, B et C utilisent un livre.
 
 # n5-i-heya | lecture_info
 アパートを借りませんか
@@ -535,13 +602,16 @@ D｜歩いて8分｜大きい部屋が一つ｜75,000円
 - Bの部屋 = « L'appartement B » : il est à vingt minutes à pied, 歩いて20分. Et 70,000円より安い veut dire moins de 70 000 yens.
 - Cの部屋 = « L'appartement C » : il est bon marché, mais loin. Il faut quinze minutes de bus, バスで15分.
 - Dの部屋 = « L'appartement D » : il est près de la gare, à huit minutes. Mais il coûte 75 000 yens, c'est trop cher.
-= 歩いて5分 : l'appartement A est à cinq minutes à pied et coûte 60 000 yens. C'est le seul qui va pour les deux.
+> « L'appartement A » : il faut les deux conditions à la fois. A est à cinq minutes à pied, et il coûte 60 000 yens. より, « plus que », sert à comparer.
+! A｜歩いて5分｜小さい部屋が一つ｜60,000円 = A : à 5 minutes à pied, une petite pièce, 60 000 yens
 ? 一か月のお金がいちばん安い部屋は、どんな部屋ですか。
 + 前にスーパーがある部屋
 - 駅にいちばん近い部屋 = « Le plus près de la gare » : c'est A, à cinq minutes. Il coûte 60 000 yens, C est moins cher.
 - 新しい部屋 = « Le nouveau » : c'est D, Dの部屋は、新しいです. C'est le plus cher, à 75 000 yens.
 - 犬や猫と住むことができる部屋 = « Celui où l'on peut vivre avec un chien ou un chat » : c'est B, à 70 000 yens. C est moins cher.
-= Cの部屋は、前にスーパーがあります : C est le moins cher, à 55 000 yens, et il a un supermarché juste devant.
+> « Celui avec un supermarché devant » : il faut deux étapes. Dans le tableau, le moins cher est C. Ensuite, la note sur C dit ce qu'il a de spécial.
+! C｜バスで15分｜大きい部屋が二つ｜55,000円 = C : à 15 minutes en bus, deux grandes pièces, 55 000 yens
+! Cの部屋は、前にスーパーがあります。 = L'appartement C a un supermarché juste devant.
 
 # n5-i-suupaa | lecture_info
 スーパーみなみ　今週の安いもの
@@ -558,13 +628,15 @@ D｜歩いて8分｜大きい部屋が一つ｜75,000円
 - 魚 = « Le poisson » : c'était hier, mardi, 火曜日. La question demande pour aujourd'hui.
 - 野菜と果物 = « Les légumes et les fruits » : ce sera demain, jeudi, 木曜日.
 - 牛乳と卵 = « Le lait et les œufs » : c'était avant-hier, lundi, 月曜日.
-= Hier, c'était mardi. Aujourd'hui, c'est donc mercredi, 水曜日 : le jour de la viande, 肉.
+> « La viande » : le jour n'est pas donné, il faut le trouver. Hier, c'était mardi, 火曜日. Aujourd'hui, c'est donc mercredi, 水曜日.
+! 水曜日｜肉 = Mercredi : la viande
 ? 今日は日曜日です。マリアさんは、夜八時にスーパーへ行きます。どうなりますか。
 + 店は、もう閉まっています。
 - お弁当が、百円安いです。 = « Les repas préparés coûtent cent yens de moins » : c'est du lundi au samedi, 月曜日から土曜日まで. Pas le dimanche.
 - ジュースを一本もらいます。 = « Elle reçoit une bouteille de jus » : c'est bien le week-end, mais il faut acheter pour 3 000 yens. Et à huit heures, le magasin est fermé.
 - 夜九時まで、買い物ができます。 = « Elle peut faire ses courses jusqu'à neuf heures » : c'est vrai les autres jours. Le dimanche, le magasin ferme à sept heures.
-= 日曜日は、夜七時までです : le dimanche, il ferme à sept heures. À huit heures, c'est trop tard.
+> « Le magasin est déjà fermé » : le dimanche a son propre horaire. Il ferme à sept heures du soir, et Maria arrive à huit heures. もう veut dire « déjà ».
+! 日曜日は、夜七時までです。 = Le dimanche, c'est jusqu'à sept heures du soir.
 
 # n5-i-ryokou | lecture_info
 さくら大学　秋の旅行
@@ -582,13 +654,16 @@ D｜歩いて8分｜大きい部屋が一つ｜75,000円
 - 飲み物 = « Une boisson » : il faut l'apporter, 飲み物と、傘を持って来てください.
 - 傘 = « Un parapluie » : il faut l'apporter, 傘を持って来てください.
 - 上着 = « Une veste » : il en faut une, car il fait froid à la montagne, 上着もいります.
-= レストランで昼ご飯を食べる : le déjeuner est au restaurant, et il est compris dans les 2 500 yens. Pas besoin d'apporter son repas.
+> « Son repas » : 持って行かなくていい veut dire « pas besoin d'apporter ». Le déjeuner est au restaurant, et il est compris dans les 2 500 yens.
+! 12:30｜レストランで昼ご飯を食べる = 12 h 30 : déjeuner au restaurant
+! お金は、2,500円です。（バスと昼ご飯） = Le prix est de 2 500 yens (bus et déjeuner).
 ? 旅行に行きたい人は、九月に、何をしますか。
 + 教室へ行って、お金を払います。
 - 大学の前で、バスに乗ります。 = « Prendre le bus devant l'université » : c'est le jour du voyage, le 12 octobre. La question parle de septembre.
 - 大学に電話をします。 = « Téléphoner à l'université » : il faut venir dans la salle, 教室へ来て. L'affiche ne parle pas de téléphone.
 - 町で、上着を買います。 = « Acheter une veste en ville » : les achats en ville, 町で買い物をする, sont pendant le voyage, en octobre.
-= 九月三十日の前に、二階の教室へ来て、お金を払ってください : on vient s'inscrire et payer avant le 30 septembre.
+> « Aller dans la salle et payer » : le voyage est en octobre, mais on s'inscrit avant le 30 septembre. L'affiche donne les deux actions : venir dans la salle, puis payer.
+! 行きたい人は、九月三十日の前に、二階の教室へ来て、お金を払ってください。 = Si vous voulez venir, passez dans la salle de l'étage et payez avant le 30 septembre.
 
 # n5-i-paatii | lecture_info
 さくら町　夏のパーティー
@@ -606,10 +681,14 @@ D｜歩いて8分｜大きい部屋が一つ｜75,000円
 - ゲームをして、料理を食べること = « Jouer et goûter les plats » : les plats, oui. Mais les jeux finissent à midi, et Maria arrive à une heure.
 - 歌を聞いて、ダンスをすること = « Écouter les chansons et danser » : les chansons, oui. Mais la danse commence à trois heures, quand Maria s'en va.
 - ゲームをして、ダンスをすること = « Jouer et danser » : les jeux finissent avant son arrivée, et la danse commence quand elle part.
-= いろいろな国の料理 : les plats sont là jusqu'à 14 heures. ギターと歌 : la musique va de 14 à 15 heures. Maria est là de 13 à 15 heures, elle a donc les deux.
+> « Manger et écouter des chansons » : Maria est là de 13 à 15 heures. À 13 heures, on sert encore les plats. À 14 heures, la musique commence.
+! 12:00〜14:00｜公園｜いろいろな国の料理 = De midi à 14 heures, au parc : des plats de différents pays
+! 14:00〜15:00｜小学校｜ギターと歌 = De 14 à 15 heures, à l'école : guitare et chansons
 ? 雨の日は、どうなりますか。
 + 小学校で、料理を食べます。
 - 小学校で、ゲームをします。 = « Faire des jeux à l'école » : l'école, oui, mais les jeux sont annulés, 雨の日は、ゲームはありません.
 - 公園で、料理を食べます。 = « Manger au parc » : c'est quand il fait beau. S'il pleut, on mange à l'école, 小学校で食べます.
 - パーティーは、ありません。 = « La fête n'a pas lieu » : seuls les jeux sont annulés. On mange quand même, à l'école.
-= 料理は、小学校で食べます : s'il pleut, le repas passe du parc à l'école.
+> « Manger à l'école » : 雨の日は annonce ce qui change quand il pleut. Les jeux sont annulés, mais les plats restent : on les mange à l'école, pas au parc.
+! 雨の日は、ゲームはありません。 = Les jours de pluie, il n'y a pas de jeux.
+! 料理は、小学校で食べます。 = On mange à l'école.

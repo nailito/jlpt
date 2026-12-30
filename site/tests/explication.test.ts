@@ -59,16 +59,19 @@ describe('texte et dialogue', () => {
   })
 })
 
-describe('phrases clés d’un dialogue', () => {
+describe('phrases clés d’un dialogue ou d’un texte', () => {
   const script = 'N: 店で、話しています。\nM: ｛卵|たまご｝は？\nF2: まだあります。パンをお｛願|ねが｝いします。'
   it('donne la voix, la phrase et sa traduction', () => {
     const q = question('a', { type: 'ecoute_tache', script, explication: 'パンをお｛願|ねが｝いします。\n｛卵|たまご｝は？', cles: ['Du pain.', 'Et les œufs ?'] })
     expect(phrasesCles(q)).toEqual([{ voix: 'F2', jp: 'パンをお｛願|ねが｝いします。', fr: 'Du pain.' }, { voix: 'M', jp: '｛卵|たまご｝は？', fr: 'Et les œufs ?' }])
   })
-  it('trouve chaque phrase clé dans le dialogue du site', () => {
+  it('trouve chaque phrase clé dans le dialogue ou le texte du site, et la surligne dans le texte', () => {
     const l = (JSON.parse(readFileSync('public/contenu/questions.json', 'utf8')) as Question[]).filter((q) => q.cles)
     expect(l.length).toBeGreaterThan(0)
-    for (const q of l) for (const c of phrasesCles(q)) expect(q.script!.includes(c.jp) && !!c.fr, q.id).toBe(true)
+    for (const q of l) {
+      for (const c of phrasesCles(q)) expect((q.script ?? q.texte)!.includes(c.jp) && !!c.fr, q.id).toBe(true)
+      if (q.texte) for (const p of preuves(q)) expect(q.texte.split('\n').some((t) => surligner(t, [p]).includes('⟦')), `${q.id} ${p}`).toBe(true)
+    }
   })
 })
 

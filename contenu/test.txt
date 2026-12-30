@@ -63,7 +63,8 @@ texte: ｛私|わたし｝は｛先週|せんしゅう｝の｛土曜日|どよ�
 - よかったです。 = « Il faisait beau » : c'était le matin, 朝は天気がよかったです. が, « mais », annonce que le temps a changé.
 - ｛雪|ゆき｝でした。 = « Il neigeait » : le texte ne parle pas de neige. À partir de midi, c'est la pluie, 雨が降りました.
 - くもりでした。 = « C'était nuageux » : le texte ne parle pas de nuages. À partir de midi, il a plu, 雨が降りました.
-= 昼から雨が降りました : la pluie est tombée à partir de midi.
+> « Il pleuvait » : la question parle de l'après-midi, 午後. Le texte dit 昼から, « à partir de midi ». C'est la même partie de la journée, et il a plu.
+! 朝は天気がよかったですが、昼から雨が降りました。 = Le matin, il faisait beau, mais à partir de midi, il a plu.
 
 # n5-l2 | lecture | 5
 texte: ｛山田|やまだ｝さんへ　｛明日|あした｝のパーティーは｛六時|ろくじ｝からです。｛私|わたし｝は｛飲|の｝み｛物|もの｝を｛買|か｝って｛行|い｝きます。｛山田|やまだ｝さんは｛果物|くだもの｝をお｛願|ねが｝いします。ケーキは｛田中|たなか｝さんが｛作|つく｝ります。｛五時半|ごじはん｝に｛駅|えき｝で｛会|あ｝いましょう。　リー
@@ -72,7 +73,8 @@ texte: ｛山田|やまだ｝さんへ　｛明日|あした｝のパーティ�
 - ｛飲|の｝み｛物|もの｝ = « Des boissons » : c'est Lee qui les apporte, 私は飲み物を買って行きます. Ici, 私 est Lee, qui écrit le mot.
 - ケーキ = « Un gâteau » : c'est Tanaka qui le prépare, ケーキは田中さんが作ります.
 - ｛何|なに｝も｛持|も｝って｛行|い｝きません = « Yamada n'apporte rien » : Lee lui demande des fruits, 果物をお願いします.
-= 山田さんは果物をお願いします : Lee demande à Yamada d'apporter des fruits.
+> « Des fruits » : をお願いします demande une chose à quelqu'un. Lee partage les courses : les boissons pour Lee, les fruits pour Yamada, le gâteau pour Tanaka.
+! 山田さんは果物をお願いします。 = Yamada, je compte sur toi pour les fruits.
 
 # n5-e1 | ecoute | 5
 N: 男の人と女の人が話しています。二人は、何時に会いますか。

@@ -111,9 +111,9 @@ for q in questions:
         for t in (*([q["pourquoi"]] if q["type"] in MOTS else []), *q["raisons"]):
             if not re.match(r"« [^»]+ »[^:.]* : .", t): erreurs.append(f"{q['id']} : commencer par « le sens » : puis la raison, {t}")
         if q["type"] != "texte_trous" and (q["type"] in MOTS or not q.get("lien")) and not re.match(r"[^A-Za-zÀ-ÿ]+ : .+\n.", q["explication"]): erreurs.append(f"{q['id']} : la dernière ligne commence par mot（lecture） : sens, puis la traduction")
-    # À l'écoute, la correction montre les phrases du dialogue qui donnent la réponse.
-    if q["type"] in ("ecoute_tache", "ecoute_points", "ecoute_generale"):
-        if not q.get("cles") or len(q["cles"]) != len(q["explication"].split("\n")) or not all(q["cles"]): erreurs.append(f"{i} : écrire les phrases clés du dialogue et leur traduction (« ! »)")
+    # La correction montre les phrases du dialogue ou du texte qui donnent la réponse.
+    if q["type"] in ("ecoute_tache", "ecoute_points", "ecoute_generale") or q["type"] in LECTURE and q["niveau"] == 5:
+        if not q.get("cles") or len(q["cles"]) != len(q["explication"].split("\n")) or not all(q["cles"]): erreurs.append(f"{i} : écrire les phrases clés du dialogue ou du texte et leur traduction (« ! »)")
         for t in (q.get("pourquoi", ""), *q["raisons"]):
             if not re.match(r"« [^»]+ »[^:.]* : .", t): erreurs.append(f"{i} : commencer par « le sens » : puis la raison, {t}")
     # Une réponse entendue : sa traduction est dans textes-fr.txt, l'explication dit pourquoi elle va avec la phrase ou la situation.

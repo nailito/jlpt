@@ -2692,14 +2692,14 @@ Qu'a décidé la femme ?
 Attendre la grande taille dans la même couleur
 
 # test:n5-l3 | c7b2952b
-Dans ma chambre, il y a un bureau et un lit. Sur le bureau, il y a une horloge et des fleurs. Les livres ne sont pas sur le bureau, mais dans la bibliothèque à côté du lit. Il n'y a pas de télévision. Quand je veux la regarder, je vais dans la chambre de mes parents.
+Dans ma chambre, il y a un bureau et un lit. Sur le bureau, il y a une horloge et des fleurs. Les livres ne sont pas sur le bureau, mais dans l'étagère à côté du lit. Il n'y a pas de télévision. Quand je veux la regarder, je vais dans la chambre de mes parents.
 Où sont les livres ?
-Dans la bibliothèque
+Dans l'étagère
 
 # test:n5-l4 | 96c3f719
-À Anne : merci de m'avoir prêté ton livre hier. Il était très intéressant. Je voulais te le rendre aujourd'hui à l'école, mais tu étais absente. Je le rapporterai demain. Remets-toi vite. Mori
+À An : merci de m'avoir prêté ton livre hier. Il était très intéressant. Je voulais te le rendre aujourd'hui à l'école, mais tu n'étais pas là. Je le rapporterai demain. Remets-toi vite. Mori
 Que fait Mori demain ?
-Rendre le livre à Anne.
+Rendre le livre à An.
 
 # test:n5-l5 | 56bfd867
 Le dimanche matin, je vais toujours à la piscine. Mais cette semaine, la piscine était fermée, alors j'ai couru au parc. Le parc le matin était très calme et agréable. La semaine prochaine, après avoir nagé à la piscine, je veux encore aller au parc.

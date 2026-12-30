@@ -98,10 +98,10 @@ export function traductionDe(q: Question, textes: Record<string, TexteFr>): Trad
   return { lignes, question: dire(q.phrase) ?? lignes.at(-1), reponse: textes[q.id]?.reponse, choix: q.ordre && q.choix.map(dire) }
 }
 
-/** Les phrases du dialogue qui donnent la réponse, avec la voix qui les dit : « F », « M2 ». */
-export function phrasesCles(q: Question): { voix: string; jp: string; fr: string }[] {
-  const lignes = q.script!.split('\n')
-  return q.explication.split('\n').map((jp, i) => ({ voix: lignes.find((l) => nu(l).includes(nu(jp)))!.split(':')[0], jp, fr: q.cles![i] }))
+/** Les phrases du dialogue ou du texte qui donnent la réponse. Dans un dialogue, avec la voix qui les dit : « F », « M2 ». */
+export function phrasesCles(q: Question): { voix?: string; jp: string; fr: string }[] {
+  const lignes = q.script?.split('\n')
+  return q.explication.split('\n').map((jp, i) => ({ voix: lignes?.find((l) => nu(l).includes(nu(jp)))!.split(':')[0], jp, fr: q.cles![i] }))
 }
 
 const AVEC_PREUVE: TypeQuestion[] = ['lecture', 'lecture_courte', 'lecture_moyenne', 'lecture_longue', 'lecture_info', 'ecoute', 'ecoute_tache', 'ecoute_points', 'ecoute_generale']
@@ -110,6 +110,7 @@ const AVEC_PREUVE: TypeQuestion[] = ['lecture', 'lecture_courte', 'lecture_moyen
 export function preuves(q: Question): string[] {
   const source = nu(q.texte ?? q.script ?? '').replace(/\u3000/g, '')
   if (!source || !AVEC_PREUVE.includes(q.type)) return []
+  if (q.texte && q.cles) return nu(q.explication).replace(/\u3000/g, '').split('\n')
   return nu(q.explication).replace(/\u3000/g, '').split(/[^\u3001-\u30ff\u3400-\u9fff\uff00-\uffef0-9]+|[「」：]/)
     .map((p) => p.replace(/^[、。〜]+|[、。〜]+$/g, ''))
     .filter((p) => p.length > 2 && !/^\d+$/.test(p) && source.includes(p))

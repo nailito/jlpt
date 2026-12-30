@@ -40,7 +40,7 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
   // Un livret officiel a ses propres explications.
   if ((q.type === 'lecture_kanji' || q.type === 'orthographe') && !q.pourquoi) return <CorrectionKanji question={q} mot={mot} choisi={choisi} />
   if ((q.type === 'forme' || q.type === 'texte_trous') && q.pourquoi) return <><CorrectionRegle question={q} choisi={choisi} versLecon={seule} /><TexteEnFrancais fr={fr} /></>
-  if (q.cles) return <><CorrectionEcoute question={q} choisi={choisi} seule={seule} questionFr={fr?.question} /><LeDialogue question={q} fr={fr} /></>
+  if (q.cles) return <><CorrectionEcoute question={q} choisi={choisi} seule={seule} questionFr={fr?.question} />{q.script ? <LeDialogue question={q} fr={fr} /> : <TexteEnFrancais fr={fr} />}</>
   // Un livret officiel a ses propres explications. Après une bonne réponse, les autres ne sont écrites que dans le dialogue.
   if ((q.type === 'ecoute_reponse' || q.type === 'ecoute_expression') && !donnee) return <><CorrectionReponse question={q} choisi={choisi} seule={seule} fr={fr} />{choisi === q.choix[0] && <LeDialogue question={q} fr={fr} />}</>
   if (q.type === 'ordre' && q.sensMorceaux) return <CorrectionOrdre question={q} choisi={choisi} versLecon={seule} />
