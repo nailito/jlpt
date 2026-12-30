@@ -116,8 +116,8 @@ for q in questions:
         if not q.get("cles") or len(q["cles"]) != len(q["explication"].split("\n")) or not all(q["cles"]): erreurs.append(f"{i} : écrire les phrases clés du dialogue et leur traduction (« ! »)")
         for t in (q.get("pourquoi", ""), *q["raisons"]):
             if not re.match(r"« [^»]+ »[^:.]* : .", t): erreurs.append(f"{i} : commencer par « le sens » : puis la raison, {t}")
-    # Une réponse entendue : sa traduction est dans textes-fr.txt, l'explication dit pourquoi elle répond à la phrase.
-    if q["type"] == "ecoute_reponse":
+    # Une réponse entendue : sa traduction est dans textes-fr.txt, l'explication dit pourquoi elle va avec la phrase ou la situation.
+    if q["type"] in ORAUX:
         for t in (q["explication"], *q["raisons"]):
             if len(sans_lectures(t)) < 40: erreurs.append(f"{i} : explication trop courte : {t}")
     if q["type"] in ("lecture_kanji", "orthographe"):

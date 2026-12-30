@@ -2395,91 +2395,91 @@ Les personnes âgées devraient rester chez elles le plus possible.
 Si on entend moins bien, il faut consulter tôt.
 
 # ecoute_expression:x3-nimotsu | 1a1af533
-Vous quittez votre place un moment. Vous voulez que votre voisin surveille vos affaires. Que dites-vous ?
+Tu quittes ta place un moment. Tu veux que ton voisin surveille tes affaires. Que dis-tu ?
 Excusez-moi, pourriez-vous surveiller un peu mes affaires ?
 Excusez-moi, pourriez-vous me montrer un peu vos affaires ?
 Excusez-moi, je peux surveiller un peu vos affaires ?
 
 # ecoute_expression:x3-osoku | 8fe0f39e
-Au bureau, vous partez avant vos collègues. Que dites-vous ?
+Au bureau, tu pars avant tes collègues. Que dis-tu ?
 Bon retour. (à quelqu'un qui rentre)
 Désolé de vous avoir fait attendre.
 Je pars avant vous, excusez-moi.
 
 # ecoute_expression:x3-kopii | 1ec025da
-Le directeur a l'air occupé. Vous voulez l'aider pour les copies. Que dites-vous ?
+Le directeur a l'air occupé. Tu veux l'aider pour les copies. Que dis-tu ?
 Si vous voulez bien, pourriez-vous faire les copies ?
 Si vous voulez, pourquoi ne pas faire les copies vous-même ?
 Si vous voulez, je fais les copies ?
 
 # ecoute_expression:x3-urusai | 39532377
-La nuit, la musique du voisin est trop forte. Vous demandez poliment. Que dites-vous ?
+La nuit, la musique du voisin est trop forte. Tu vas lui parler poliment. Que dis-tu ?
 Excusez-moi, pourriez-vous baisser un peu le son ?
 Excusez-moi, le son devrait être un peu plus bas.
 Excusez-moi, pourriez-vous me laisser baisser un peu le son moi-même ?
 
 # ecoute_expression:x3-shichaku | 32fea803
-Au magasin, vous voulez essayer une veste. Que dites-vous ?
+Au magasin, tu veux essayer une veste. Que dis-tu ?
 Vous avez essayé ceci ?
 Je devrais essayer ceci ?
 Je peux essayer ceci ?
 
 # ecoute_expression:x3-mimai | 942561fe
-Vous êtes venu voir un ami à l'hôpital. En partant, que dites-vous ?
+Tu es à l'hôpital pour voir une amie. En partant, que dis-tu ?
 Allez, porte-toi bien. (quand on ne se reverra pas de sitôt)
 Allez, soigne-toi bien.
 Allez, ne te gêne pas.
 
 # ecoute_expression:x3-machigai | 45eb2e84
-Au restaurant, on vous apporte un plat que vous n'avez pas commandé. Que dites-vous au serveur ?
+Au restaurant, on t'apporte un plat que tu n'as pas commandé. Que dis-tu au serveur ?
 Euh, ceci, ne le commandez pas, s'il vous plaît.
 Euh, ceci, je peux le commander ?
 Euh, ceci, je ne l'ai pas commandé…
 
 # ecoute_expression:x3-kaeru | 42958b8e
-Vous avez de la fièvre et voulez rentrer tôt. Que dites-vous à votre chef ?
+Tu as de la fièvre et veux rentrer tôt. Que dis-tu à ton chef ?
 Excusez-moi, pourriez-vous rentrer plus tôt aujourd'hui ?
 Excusez-moi, pourriez-vous me laisser rentrer plus tôt aujourd'hui ?
 Excusez-moi, vous ne rentrez pas plus tôt aujourd'hui ?
 
 # ecoute_expression:x3-michi | 8bae5a00
-Dans l'escalier de la gare, une vieille dame porte un bagage lourd. Que dites-vous ?
+Dans l'escalier de la gare, une vieille dame porte un bagage lourd. Que dis-tu ?
 Votre bagage, vous le portez vous-même ?
 Votre bagage, vous voulez bien le porter pour moi ?
 Votre bagage, je vous le porte ?
 
 # ecoute_expression:x3-hon | 5a4edeed
-Vous rendez un livre emprunté à votre professeur. Que dites-vous ?
+Tu rends un livre emprunté à ton professeur. Que dis-tu ?
 Merci de vous l'avoir prêté si longtemps.
 Merci de me l'avoir prêté si longtemps.
 Merci de vous l'avoir rendu si longtemps.
 
 # ecoute_expression:x3-denwa | e397d82f
-Au bureau, il y a un appel pour Tanaka. Tanaka n'est pas là. Que dites-vous ?
+Au bureau, il y a un appel pour Tanaka. Tanaka n'est pas là. Que dis-tu ?
 Monsieur Tanaka a bien voulu sortir. (trop respectueux pour un collègue)
 Tanaka, j'y vais et je reviens.
 Tanaka est sorti pour le moment.
 
 # ecoute_expression:x3-shashin | 563fbbf7
-Au musée, vous voulez savoir si on peut prendre des photos. Que dites-vous ?
+Au musée, tu veux savoir si on peut prendre des photos. Que dis-tu ?
 Je peux ne pas prendre de photos ici ?
 Vous voulez bien prendre une photo ici pour moi ?
 Cela ne vous dérange pas si je prends des photos ici ?
 
 # ecoute_expression:x3-sasou | 982ae6fb
-Vous avez deux billets de concert. Vous invitez une amie. Que dites-vous ?
+Tu as deux billets de concert. Tu invites un ami. Que dis-tu ?
 Si tu veux, on a dû y aller ensemble.
 Si tu veux, on y va ensemble ?
 Si tu veux, vas-y avec quelqu'un.
 
 # ecoute_expression:x3-mado | 2f267552
-Il fait chaud dans la pièce, vous voulez ouvrir la fenêtre. Que dites-vous aux gens autour ?
+Il fait chaud dans la pièce, tu veux ouvrir la fenêtre. Que dis-tu aux gens autour ?
 Je peux ouvrir la fenêtre ?
 Je suis obligé d'ouvrir la fenêtre ?
 La fenêtre peut s'ouvrir ?
 
 # ecoute_expression:x3-omiyage | 20731464
-Vous donnez un souvenir de voyage à un voisin. Que dites-vous ?
+Tu donnes un souvenir de voyage à un voisin. Que dis-tu ?
 Si c'est une petite chose, je la prends.
 Ce n'est pas grand-chose, mais tenez.
 Merci pour cette chose sans valeur.
@@ -3844,31 +3844,31 @@ Où est le vélo de la femme en ce moment ?
 À l'université de son petit frère
 
 # ecoute_expression:e4-x-basu | 798222e2
-Dans un bus bondé, vous voulez descendre. Que dites-vous ?
+Dans un bus bondé, tu veux descendre. Que dis-tu ?
 Excusez-moi, descendez.
 Excusez-moi, vous êtes descendu ?
 Excusez-moi, je descends.
 
 # ecoute_expression:e4-x-kasa | 0cb5f3b5
-Il pleut. Votre ami n'a pas de parapluie. Que dites-vous ?
+Il pleut. Ton amie n'a pas de parapluie. Que dis-tu ?
 Ce parapluie, rends-le-moi.
 Ce parapluie, je peux te l'emprunter ?
 Tiens, prends ce parapluie.
 
 # ecoute_expression:e4-x-omedetou | 144b0d14
-Un collègue vient d'avoir un bébé. Que dites-vous ?
+Un collègue vient d'avoir un bébé. Que dis-tu ?
 Merci pour tout ce que vous avez fait pour moi.
 Félicitations !
 Soignez-vous bien.
 
 # ecoute_expression:e4-x-denki | b2a68640
-Vous sortez de la pièce. La lumière est allumée. Que dites-vous à la personne qui est dedans ?
+Tu sors de la pièce. La lumière est allumée. Que dis-tu à la personne qui est dedans ?
 La lumière s'est éteinte ?
 J'éteins la lumière ?
 Tu peux allumer la lumière ?
 
 # ecoute_expression:e4-x-menyuu | 2ebc4c98
-Au restaurant, vous voulez voir le menu. Que dites-vous au serveur ?
+Au restaurant, tu veux voir le menu. Que dis-tu au serveur ?
 Regardez le menu, s'il vous plaît.
 Montrez-moi le menu, s'il vous plaît.
 Je vous montre le menu ?
@@ -4295,49 +4295,49 @@ De la raison pour laquelle elle a commencé la cuisine
 De la bonne façon de se servir d'un couteau de cuisine
 
 # ecoute_expression:e3-x-seki | 87592f68
-Dans le train, vous voulez laisser votre place à une personne âgée. Que dites-vous ?
+Dans le train, tu veux laisser ta place à une personne âgée. Que dis-tu ?
 Je vous en prie, prenez ma place.
 Je vous en prie, levez-vous.
 Je peux m'asseoir ?
 
 # ecoute_expression:e3-x-kikoenai | 79e59388
-Au téléphone pour le travail, vous entendez mal votre interlocuteur. Que dites-vous ?
+Au téléphone, pour le travail, tu entends mal la personne qui te parle. Que dis-tu ?
 Excusez-moi, pourriez-vous faire un peu moins de bruit ?
 Excusez-moi, vous entendez la voix ?
 Excusez-moi, je vous entends un peu mal…
 
 # ecoute_expression:e3-x-okure | fe40fca5
-Le train s'est arrêté et vous risquez d'être en retard au travail. Que dites-vous à votre chef au téléphone ?
+Le train s'est arrêté et tu risques d'être en retard au travail. Que dis-tu à ton chef au téléphone ?
 Je suis désolée. Pourriez-vous avoir trente minutes de retard ?
 Je suis désolée. Et si vous aviez trente minutes de retard ?
 Je suis désolée. Je risque d'avoir environ trente minutes de retard…
 
 # ecoute_expression:e3-x-omiyage | 5d258cf2
-On vous propose encore un gâteau, mais vous n'avez plus faim. Que dites-vous ?
+On te propose encore un gâteau, mais tu n'as plus faim. Que dis-tu ?
 Merci beaucoup. J'ai déjà très bien mangé.
 Merci beaucoup. Alors, je me sers sans façon.
 Merci beaucoup. Prenez-en encore un.
 
 # ecoute_expression:e3-x-shashin | 150aa578
-Vous voulez lire chez vous un livre de votre professeur. Que dites-vous ?
+Tu veux lire chez toi un livre de ton professeur. Que dis-tu ?
 Ce livre, puis-je vous laisser l'emprunter ? (respect mal placé : on parle de soi)
 Ce livre, puis-je vous le prêter ?
 Ce livre, puis-je vous l'emprunter ?
 
 # ecoute_expression:e3-x-doa | 23942ade
-Le sac de la personne qui marche devant vous est ouvert. Que dites-vous ?
+Le sac de la personne qui marche devant toi est ouvert. Que dis-tu ?
 Euh, votre sac est ouvert.
 Euh, je peux ouvrir votre sac ?
 Euh, je vous ai ouvert votre sac.
 
 # ecoute_expression:e3-x-yoyaku | 02bef467
-Vous ne pouvez plus aller au restaurant réservé. Que dites-vous au téléphone ?
+Tu ne peux plus aller au restaurant réservé. Que dis-tu au téléphone ?
 Je n'arrive pas à avoir de réservation…
 Je voudrais annuler ma réservation…
 Je voudrais faire une réservation…
 
 # ecoute_expression:e3-x-shinpai | 965f8e8d
-Un ami s'inquiète pour son entretien de demain. Que dites-vous ?
+Un ami s'inquiète pour son entretien de demain. Que dis-tu ?
 Si tu fais comme d'habitude, ça ira.
 Tu devrais t'inquiéter davantage.
 Si ça va, tu n'as pas besoin d'y aller.
@@ -5563,181 +5563,181 @@ De ne pas marcher dans les escaliers mécaniques
 De laisser un côté libre pour les gens pressés
 
 # ecoute_expression:x3-kasu | 7c1e4421
-Une collègue cherche un stylo. Vous voulez lui prêter le vôtre. Que dites-vous ?
+Une collègue cherche un stylo. Tu veux lui prêter le tien. Que dis-tu ?
 Si vous voulez bien, prêtez-moi celui-ci.
 Si vous voulez, prenez celui-ci.
 Si vous voulez, je vous emprunte celui-ci ?
 
 # ecoute_expression:x3-chuumon | 5f2c099d
-Dans un café, vous voulez commander une boisson. Que dites-vous au serveur ?
+Dans un café, tu veux commander une boisson. Que dis-tu au serveur ?
 Excusez-moi, je voudrais commander.
 Excusez-moi, avez-vous choisi ?
 Excusez-moi, pourriez-vous commander ?
 
 # ecoute_expression:x3-seki | 7e906fc0
-Votre ami tousse depuis ce matin. Vous voulez lui dire d'aller chez le médecin. Que dites-vous ?
+Ton ami tousse depuis ce matin. Tu veux lui dire d'aller chez le médecin. Que dis-tu ?
 Et si tu examinais quelqu'un à l'hôpital ?
 Et si tu te faisais examiner à l'hôpital ?
 Tu es allé à l'hôpital une fois ?
 
 # ecoute_expression:x3-oriru | aff19a2d
-Vous voulez descendre d'un bus bondé, mais il y a quelqu'un devant vous. Que dites-vous ?
+Tu veux descendre d'un bus bondé, mais il y a quelqu'un devant toi. Que dis-tu ?
 Pardon, j'ai réussi à descendre.
 Pardon, je descends.
 Pardon, vous êtes descendu ?
 
 # ecoute_expression:x3-shitsurei | a5de15c0
-Vous êtes chez une amie, il est tard et vous voulez rentrer. Que dites-vous ?
+Tu es chez une amie, il est tard et tu veux rentrer. Que dis-tu ?
 Excusez-moi de vous déranger. (en entrant)
 Bonne journée ! (à quelqu'un qui part)
 Je vais bientôt y aller.
 
 # ecoute_expression:x3-chawan | 547b6924
-Vous avez cassé la tasse d'un ami. Que dites-vous ?
+Tu as cassé la tasse d'un ami. Que dis-tu ?
 Désolé, elle s'est cassée pour toi.
 Désolé, je l'ai cassée.
 Désolé, je l'ai fait casser par quelqu'un.
 
 # ecoute_expression:x3-shoukai | 0f8bf20b
-Vous présentez la directrice de votre entreprise à un client. Que dites-vous ?
+Tu présentes la directrice de ton entreprise à un client. Que dis-tu ?
 Voici Tanaka, la directrice.
 Voici Madame Tanaka, la directrice. (trop respectueux)
 Ici se trouve Tanaka, la directrice. (trop respectueux)
 
 # ecoute_expression:x3-hayaku | a538f363
-Le professeur parle vite et vous ne comprenez pas. Que dites-vous ?
+Le professeur parle vite et tu ne comprends pas. Que dis-tu ?
 Pourriez-vous parler un peu plus lentement ?
 Vaut-il mieux que je parle un peu plus lentement ?
 Puis-je parler un peu plus lentement ?
 
 # ecoute_expression:x3-okaeshi | e76ada9a
-Hier, un voisin vous a donné des légumes. Aujourd'hui, vous le rencontrez. Que dites-vous ?
+Hier, un voisin t'a donné des légumes. Aujourd'hui, tu le rencontres. Que dis-tu ?
 Hier, avez-vous mangé de bons légumes ?
 Merci pour les bons légumes d'hier.
 Hier, je vous ai offert de bons légumes.
 
 # ecoute_expression:x3-tenpo | 64719fb0
-Dans un magasin, vous voulez savoir s'il y a un pull noir. Que dites-vous ?
+Dans un magasin, tu veux savoir s'il y a un pull noir. Que dis-tu ?
 Ce pull, vous l'avez en noir ?
 Ce pull, il devient noir ?
 Ce pull, vous l'avez rendu noir ?
 
 # ecoute_expression:x3-osaki | f265f52c
-Devant l'ascenseur, vous voulez laisser quelqu'un monter en premier. Que dites-vous ?
+Devant l'ascenseur, tu veux laisser quelqu'un monter en premier. Que dis-tu ?
 Merci, je passe devant.
 Bon, je pars avant vous.
 Je vous en prie, après vous.
 
 # ecoute_expression:x3-kowareta | 29ff880e
-La climatisation de votre chambre d'hôtel ne s'allume pas. Que dites-vous au téléphone à la réception ?
+La climatisation de ta chambre d'hôtel ne s'allume pas. Que dis-tu au téléphone à la réception ?
 La climatisation ne s'allume pas, vous irez la voir là-bas.
 La climatisation ne s'allume pas, pourriez-vous venir voir ?
 Je n'allume pas la climatisation, pourriez-vous venir voir ?
 
 # ecoute_expression:x3-mataseru | ef9ae03c
-Vous êtes en retard à un rendez-vous et le client vous attendait. Que dites-vous ?
+Tu es en retard à un rendez-vous et le client t'attendait. Que dis-tu ?
 Je suis désolée de vous avoir fait attendre.
 Je suis désolée de vous attendre.
 Je suis désolée que vous attendiez.
 
 # ecoute_expression:x3-murishinai | dd672d5c
-Une amie travaille alors qu'elle est fatiguée. Vous vous inquiétez. Que dites-vous ?
+Une amie travaille alors qu'elle est fatiguée. Tu t'inquiètes. Que dis-tu ?
 Ne te force pas trop.
 Il faut un peu te forcer.
 Ça, c'est impossible.
 
 # ecoute_expression:x3-shiharai | debb89f1
-Dans un magasin, vous voulez payer par carte. Que dites-vous ?
+Dans un magasin, tu veux payer par carte. Que dis-tu ?
 Est-ce que la carte est utilisée ?
 Est-ce que je peux payer par carte ?
 Vous ne voulez pas utiliser une carte ?
 
 # ecoute_expression:x3-aite | bcd0ac8f
-Dans un café plein, vous voulez vous asseoir à côté d'un inconnu. Que dites-vous ?
+Dans un café plein, tu veux t'asseoir à côté d'un inconnu. Que dis-tu ?
 Cette place est libre ?
 Vous l'ouvrez, ici ?
 Vous êtes assis ici ?
 
 # ecoute_expression:x3-gochisou | d2f54431
-Votre chef a payé le repas. Que dites-vous en sortant du restaurant ?
+Ton chef a payé le repas. Que dis-tu en sortant du restaurant ?
 Merci pour ce repas.
 Bon travail, à bientôt.
 Bon appétit.
 
 # ecoute_expression:x3-kotowaru | 9073bdb2
-On vous invite samedi, mais vous avez quelque chose. Que dites-vous à votre ami ?
+On t'invite samedi, mais tu as quelque chose. Que dis-tu à ton ami ?
 Désolée, samedi, ça va être difficile.
 Désolée, samedi aussi, ça me va.
 Samedi, ça tombe bien.
 
 # ecoute_expression:x3-tsutaeru | e42ac7a5
-Vous avez téléphoné, mais Yamada n'était pas là. Que dites-vous à la personne qui a répondu ?
+Tu as téléphoné, mais Yamada n'était pas là. Que dis-tu à la personne qui a répondu ?
 Il a dit qu'il y avait eu un appel.
 S'il y a un appel, je lui dirai.
 Pourriez-vous lui dire que j'ai appelé ?
 
 # ecoute_expression:x3-tetsudatte | 3fc77d48
-La table est lourde, vous ne pouvez pas la porter seul. Que dites-vous à un ami ?
+La table est lourde, il faut de l'aide pour la porter. Que dis-tu à un ami ?
 Tu peux prendre ce côté-là ?
 Et si on aidait quelqu'un à porter ce côté-là ?
 Tu ne veux pas essayer de prendre ce côté-là ?
 
 # ecoute_expression:x3-omedetou | 6190cf3a
-Votre ami a réussi l'examen d'entrée à l'université. Que dites-vous ?
+Ton ami a réussi l'examen d'entrée à l'université. Que dis-tu ?
 Dommage. On refera des efforts.
 Félicitations. Tes efforts ont payé.
 Grâce à toi, j'ai réussi.
 
 # ecoute_expression:x3-kyouka | a4482c28
-Vous voulez utiliser la salle de réunion ce soir. Que dites-vous à votre chef ?
+Tu veux utiliser la salle de réunion ce soir. Que dis-tu à ton chef ?
 Pourrais-je utiliser la salle de réunion ce soir ?
 Utiliserez-vous la salle de réunion ce soir ?
 Pourriez-vous utiliser la salle de réunion ce soir ?
 
 # ecoute_expression:x3-annai | 6ff9b6ef
-Vous conduisez un client à la salle de réunion. Que dites-vous ?
+Tu conduis un client à la salle de réunion. Que dis-tu ?
 Je vous conduis. Par ici, je vous en prie.
 Conduisez-moi. C'est par ici ?
 Il vous conduit. Par là-bas, je vous en prie.
 
 # ecoute_expression:x3-kikoeru | a7e8587b
-En cours, vous n'avez pas entendu le numéro de page donné par le professeur. Que dites-vous ?
+En cours, tu n'as pas entendu le numéro de page donné par le professeur. Que dis-tu ?
 Pardon, quelle page avez-vous dit ?
 Pardon, quelle page ai-je dit ?
 Pardon, y a-t-il beaucoup de pages ?
 
 # ecoute_expression:x3-kinen | 7d728761
-Quelqu'un fume dans un endroit où c'est interdit. Que dites-vous ?
+Quelqu'un fume dans un endroit où c'est interdit. Que dis-tu ?
 Excusez-moi, vous pouvez fumer ici.
 Excusez-moi, il est interdit de fumer ici.
 Excusez-moi, et si on interdisait de fumer ici ?
 
 # ecoute_expression:x3-retsu | 6a46d8d5
-Il y a une longue file devant un magasin. Vous voulez faire la queue. Que dites-vous à quelqu'un de la file ?
+Il y a une longue file devant un magasin. Tu veux faire la queue. Que dis-tu à quelqu'un de la file ?
 Excusez-moi, vous les faites attendre ici ?
 Excusez-moi, vous arrêtez la file ici ?
 Excusez-moi, la fin de la file, c'est ici ?
 
 # ecoute_expression:x3-renraku | 74e6f5b7
-Vous quittez une amie qui part vivre loin. Vous voulez rester en contact. Que dites-vous ?
+Tu quittes une amie qui part vivre loin. Tu veux rester en contact. Que dis-tu ?
 Te voilà. Tu rentres tard.
 Porte-toi bien. Je te donnerai des nouvelles.
 Soigne-toi bien. Remets-toi vite.
 
 # ecoute_expression:x3-kaisatsu | c824383c
-Vous êtes descendu par erreur à la mauvaise gare. Que dites-vous à l'employé ?
+Par erreur, tu descends à la mauvaise gare. Que dis-tu à l'employé ?
 Il paraît que je suis descendue par erreur, qu'en pensez-vous ?
 Je suis descendue par erreur, que dois-je faire ?
 Je risque de descendre par erreur, que dois-je faire ?
 
 # ecoute_expression:x3-kaimono | 3d3390f8
-Vous allez au supermarché. Vous demandez à l'amie avec qui vous vivez ce qu'il lui faut. Que dites-vous ?
+Tu vas au supermarché. Tu demandes à l'amie avec qui tu vis ce qu'il lui faut. Que dis-tu ?
 Je vais au supermarché, je te rapporte quelque chose ?
 Je vais au supermarché, on se fait acheter quelque chose ?
 Je vais au supermarché, tu vas nous acheter quelque chose ?
 
 # ecoute_expression:x3-memo | 8d669419
-Vous voulez écrire une adresse, mais vous n'avez rien pour écrire. Que dites-vous à l'accueil ?
+Tu veux écrire une adresse, mais tu n'as rien pour écrire. Que dis-tu à l'accueil ?
 Excusez-moi, puis-je vous prêter de quoi écrire ?
 Excusez-moi, avez-vous quelque chose d'écrit ?
 Excusez-moi, puis-je vous emprunter de quoi écrire ?
@@ -6909,13 +6909,13 @@ De la façon de choisir de bons légumes
 Des raisons de la hausse du prix des légumes
 
 # ecoute_expression:e3-x-akiseki | 45f55701
-Dans un café, vous voulez savoir si la place à côté est libre. Que dites-vous ?
+Dans un café, tu veux savoir si la place à côté est libre. Que dis-tu ?
 Cette place est libre ?
 Je vous libère cette place ?
 Asseyez-vous ici, je vous en prie.
 
 # ecoute_expression:e3-x-osaki | d17ddc30
-Vous partez avant vos collègues. Que dites-vous ?
+Tu pars avant tes collègues. Que dis-tu ?
 Désolé de vous avoir fait attendre.
 Après vous, je vous en prie.
 Excusez-moi de partir avant vous.
@@ -6927,31 +6927,31 @@ On vous a mis un ruban ?
 Pourriez-vous me mettre un ruban ?
 
 # ecoute_expression:e3-x-kaeshi | d22ac75d
-Vous rendez à votre voisin le parapluie emprunté. Que dites-vous ?
+Tu rends à ton voisin le parapluie emprunté. Que dis-tu ?
 Le parapluie, je l'ai aidé.
 Le parapluie, je vous le prête ?
 Votre parapluie m'a bien servi, merci.
 
 # ecoute_expression:e3-x-shizuka | 9d82c936
-À la bibliothèque, vos voisins parlent fort. Que dites-vous ?
+À la bibliothèque, les gens à côté de toi parlent fort. Que dis-tu ?
 Excusez-moi, pourriez-vous faire un peu moins de bruit ?
 Excusez-moi, je fais un peu moins de bruit ?
 Excusez-moi, je peux faire un peu moins de bruit ?
 
 # ecoute_expression:e3-x-jikan | 4dd1aeb0
-Vous voulez demander conseil à votre chef. Que dites-vous ?
+Tu veux demander conseil à ton chef. Que dis-tu ?
 Chef, vous auriez un instant ?
 Chef, attendez un instant, je vous prie.
 Chef, que diriez-vous d'un peu, maintenant ?
 
 # ecoute_expression:e3-x-saifu | 6a06b5f4
-Votre amie a oublié son portefeuille et ne sait pas quoi faire. Que dites-vous ?
+Ton amie a oublié son portefeuille et ne sait pas quoi faire. Que dis-tu ?
 Aujourd'hui, tu me prêtes de l'argent ?
 Aujourd'hui, ne m'oublie pas non plus.
 Aujourd'hui, c'est moi qui paie.
 
 # ecoute_expression:e3-x-namae | 784f94a5
-Au téléphone, vous avez mal entendu le nom de la personne. Que dites-vous ?
+Au téléphone, tu as mal entendu le nom de la personne. Que dis-tu ?
 Excusez-moi, pourriez-vous me redire votre nom ?
 Excusez-moi, je vous redis votre nom ?
 Excusez-moi, je vous rappelle encore une fois ?

@@ -477,121 +477,121 @@ F: いいえ、大丈夫です。
 situation: Au restaurant, tu voudrais de l’eau. Tu parles au serveur.
 N: レストランで、水が飲みたいです。店の人に、何と言いますか。
 + すみません、お水をください。
-- すみません、お水はいかがですか。 = « Voulez-vous de l'eau ? » : c'est la phrase du serveur
-- すみません、お水を飲んでください。 = « Buvez de l'eau » : c'est toi qui as soif
-= 〜をください : je voudrais…, s'il vous plaît.
+- すみません、お水はいかがですか。 = いかがですか sert à proposer : « en voulez-vous ? ». C'est le serveur qui le dit au client, pas toi.
+- すみません、お水を飲んでください。 = 飲んでください veut dire « buvez ». Tu dirais au serveur de boire, mais c'est toi qui veux de l'eau.
+= 〜をください veut dire « donnez-moi…, s'il vous plaît ». C'est la phrase du client, pour demander une chose. すみません sert à appeler le serveur.
 
 # n5-x-osoku | ecoute_expression | 5
 situation: Tu arrives en retard en cours. Tu parles au professeur.
 N: 学校に、遅く着きました。先生に、何と言いますか。
 + 遅くなって、すみません。
-- もっと早く来てください。 = « Venez plus tôt » : c'est toi qui es en retard
-- では、また明日。 = « À demain » se dit en partant
-= 遅くなって、すみません : excusez-moi pour le retard.
+- もっと早く来てください。 = 来てください demande à l'autre de venir. Tu dirais au professeur d'arriver plus tôt, mais c'est toi qui es en retard.
+- では、また明日。 = また明日 se dit quand on part, pour dire « à demain ». Ici, tu arrives.
+= すみません sert à s'excuser. 遅くなって donne la raison : « d'être en retard ». C'est la phrase à dire quand on arrive après l'heure.
 
 # n5-x-shitsurei | ecoute_expression | 5
 situation: Tu entres dans le bureau de ton professeur.
 N: 先生の部屋に入ります。何と言いますか。
 + 失礼します。
-- いらっしゃいませ。 = Se dit aux clients d'un magasin
-- ただいま。 = Se dit en rentrant chez soi
-= 失礼します : se dit en entrant dans le bureau de quelqu'un.
+- いらっしゃいませ。 = いらっしゃいませ se dit aux clients qui entrent dans un magasin. Ici, c'est toi qui entres.
+- ただいま。 = ただいま se dit quand on rentre chez soi. Le bureau du professeur n'est pas ta maison.
+= 失礼します veut dire « excusez-moi de vous déranger ». On le dit en entrant dans le bureau de quelqu'un, et aussi en sortant.
 
 # n5-x-shashin | ecoute_expression | 5
 situation: Tu veux une photo avec ton ami. Tu demandes à une passante.
 N: 友だちと二人の写真がほしいです。近くの人に、何と言いますか。
 + すみません、写真を撮ってください。
-- すみません、写真を撮りましょうか。 = « Je vous prends en photo ? » : c'est toi qui proposes
-- すみません、写真を見せてください。 = « Montrez-moi la photo » : elle n'est pas encore prise
-= 〜てください : pourriez-vous nous prendre en photo ?
+- すみません、写真を撮りましょうか。 = 撮りましょうか propose ton aide : c'est toi qui prendrais la photo. Mais tu veux être sur la photo.
+- すみません、写真を見せてください。 = 見せてください veut dire « montrez-moi ». La photo n'existe pas encore : il faut d'abord la prendre, 撮る.
+= 〜てください demande à l'autre de faire une chose. Ici, c'est la passante qui prend la photo, 撮る, et tu es dessus avec ton ami.
 
 # n5-x-nomimono | ecoute_expression | 5
 situation: Une amie arrive chez toi. Tu lui proposes à boire.
 N: 友だちが家に来ました。飲み物を出したいです。何と言いますか。
 + 何か飲みませんか。
-- 何を飲みましたか。 = « Qu'as-tu bu ? » : c'est au passé
-- 何も飲みません。 = « Je ne bois rien » : tu ne lui proposes rien
-= 〜ませんか : proposer. « Tu veux boire quelque chose ? »
+- 何を飲みましたか。 = 飲みましたか est au passé : tu demanderais ce qu'elle a déjà bu. Tu veux lui proposer à boire maintenant.
+- 何も飲みません。 = 何も飲みません parle de toi : « je ne bois rien ». Ton amie ne saurait pas que tu lui proposes à boire.
+= 〜ませんか sert à proposer. 何か veut dire « quelque chose » : ton amie peut dire oui, puis choisir.
 
 # n5-x-kasa | ecoute_expression | 5
 situation: Il pleut. Tu as deux parapluies, ton amie n’en a pas.
 N: 雨です。友だちは、傘がありません。あなたは、二本あります。何と言いますか。
 + 傘を貸しましょうか。
-- 傘を貸してください。 = « Prête-moi un parapluie » : c'est toi qui en as
-- 傘を借りましたか。 = « Tu as emprunté un parapluie ? » : tu veux lui en prêter un
-= 〜ましょうか : proposer son aide. 貸す, prêter ; 借りる, emprunter.
+- 傘を貸してください。 = 貸してください demande à ton amie de te prêter un parapluie. Mais elle n'en a pas, et toi, tu en as deux.
+- 傘を借りましたか。 = 借りる veut dire « emprunter », et 借りましたか est au passé. Tu ne lui proposes donc rien.
+= 〜ましょうか sert à proposer son aide. 貸す veut dire « prêter » : c'est ce que fait la personne qui a le parapluie, donc toi.
 
 # n5-x-odaiji | ecoute_expression | 5
 situation: Une collègue malade rentre plus tôt chez elle.
 N: 会社の人が、病気で、早く帰ります。何と言いますか。
 + お大事に。
-- おめでとうございます。 = « Félicitations » ne va pas avec une maladie
-- いただきます。 = Se dit avant de manger
-= お大事に : bon rétablissement.
+- おめでとうございます。 = おめでとうございます veut dire « félicitations ». On le dit pour une bonne nouvelle, comme un mariage, pas pour une maladie.
+- いただきます。 = いただきます se dit juste avant de manger. Ici, personne ne mange : ta collègue rentre chez elle.
+= お大事に se dit à une personne malade ou blessée : « soigne-toi bien ». On le dit quand on se quitte.
 
 # n5-x-namae | ecoute_expression | 5
 situation: Tu rencontres quelqu’un et tu veux connaître son nom.
 N: 初めて会った人の名前を聞きたいです。何と言いますか。
 + すみません、お名前は？
-- はい、私の名前です。 = « Oui, c'est mon nom » : tu demandes le sien
-- すみません、あの人はだれですか。 = Demande qui est une autre personne
-= お名前は？ : quel est votre nom ? Le お est poli, pour le nom de l'autre.
+- はい、私の名前です。 = はい、私の〜です parle de toi : « oui, c'est mon nom ». Mais tu veux connaître le nom de l'autre.
+- すみません、あの人はだれですか。 = あの人 veut dire « cette personne là-bas ». Tu demanderais qui est quelqu'un d'autre, pas la personne à qui tu parles.
+= お名前は？ est une question courte : « votre nom ? ». La suite, 何ですか, se devine. Le お est poli, car c'est le nom de l'autre.
 
 # n5-x-yukkuri | ecoute_expression | 5
 situation: Ton professeur parle trop vite, tu ne comprends pas.
 N: 先生の日本語が速くて、分かりません。何と言いますか。
 + すみません、もう少しゆっくり話してください。
-- すみません、もう少し速く話してください。 = « Parlez plus vite » : c'est l'inverse
-- すみません、ゆっくり歩いてください。 = « Marchez lentement » : 話す, parler
-= ゆっくり : lentement. もう少し : un peu plus.
+- すみません、もう少し速く話してください。 = 速く veut dire « vite ». Le professeur parle déjà trop vite pour toi : tu demanderais l'inverse.
+- すみません、ゆっくり歩いてください。 = 歩いて vient de 歩く, « marcher ». Le professeur doit ralentir quand il parle, 話す, pas quand il marche.
+= ゆっくり veut dire « lentement », et もう少し « un peu plus ». Avec 話してください, tu demandes au professeur de parler moins vite.
 
 # n5-x-ikura | ecoute_expression | 5
 situation: Dans un magasin, tu ne vois pas le prix d’un sac.
 N: 店で、このかばんのお金を聞きたいです。何と言いますか。
 + このかばんは、いくらですか。
-- このかばんは、いくつですか。 = いくつ demande combien il y en a
-- このかばんは、だれのですか。 = « À qui est ce sac ? »
-= いくら : combien, pour un prix.
+- このかばんは、いくつですか。 = いくつ veut dire « combien », pour compter des choses, ou pour demander un âge. Pour un prix, il faut いくら.
+- このかばんは、だれのですか。 = だれの veut dire « à qui ». Tu demanderais à qui est le sac, pas combien il coûte.
+= いくら veut dire « combien », pour un prix. C'est la question à connaître pour acheter quelque chose.
 
 # n5-x-gochisou | ecoute_expression | 5
 situation: Chez un ami, tu as fini de manger.
 N: 友だちの家で、ご飯を全部食べました。何と言いますか。
 + ごちそうさまでした。
-- いただきます。 = Se dit avant de manger
-- ごめんください。 = Se dit à la porte, pour appeler quelqu'un
-= ごちそうさまでした : se dit à la fin du repas pour remercier.
+- いただきます。 = いただきます se dit juste avant de manger. Ici, tu as tout mangé, 全部食べました.
+- ごめんください。 = ごめんください se dit à la porte d'une maison, pour appeler quelqu'un. Ici, tu es déjà chez ton ami.
+= ごちそうさまでした se dit quand on a fini de manger. On remercie ainsi la personne qui a fait le repas.
 
 # n5-x-mado | ecoute_expression | 5
 situation: Il fait chaud. Ton ami est à côté de la fenêtre fermée.
 N: 教室が暑いです。窓の近くに、友だちがいます。何と言いますか。
 + すみません、窓を開けてください。
-- すみません、窓を閉めてください。 = « Ferme la fenêtre » : elle est déjà fermée
-- すみません、窓が開きました。 = « La fenêtre s'est ouverte » : tu ne demandes rien
-= 開ける, ouvrir ; 閉める, fermer.
+- すみません、窓を閉めてください。 = 閉める veut dire « fermer » : c'est l'inverse. La fenêtre est déjà fermée, et tu as chaud.
+- すみません、窓が開きました。 = 開きました veut dire « elle s'est ouverte ». Tu dirais ce qui est arrivé, mais tu ne demanderais rien.
+= 開ける veut dire « ouvrir ». Il fait chaud et la fenêtre est fermée : 〜てください demande à ton ami de l'ouvrir.
 
 # n5-x-eki | ecoute_expression | 5
 situation: Tu cherches la gare. Tu demandes à un passant.
 N: 駅へ行きたいですが、道が分かりません。何と言いますか。
 + すみません、駅はどこですか。
-- すみません、駅へ行きませんか。 = Tu lui proposes d'aller à la gare avec toi
-- すみません、駅はいつですか。 = いつ demande quand, pas où
-= どこ : où.
+- すみません、駅へ行きませんか。 = 〜ませんか sert à inviter : tu proposerais à cette personne d'aller à la gare avec toi. Tu veux seulement savoir où elle est.
+- すみません、駅はいつですか。 = いつ veut dire « quand ». Pour un endroit, il faut どこ, « où ».
+= どこですか veut dire « où est-ce ? ». C'est la question la plus simple pour demander son chemin.
 
 # n5-x-tanjoubi | ecoute_expression | 5
 situation: C’est l’anniversaire de ton amie, tu lui offres un cadeau.
 N: 友だちの誕生日です。プレゼントをあげます。何と言いますか。
 + おめでとうございます。これ、どうぞ。
-- ありがとうございます。とてもうれしいです。 = C'est la réponse de ton amie
-- おめでとうございます。これをください。 = « Donne-moi ça » : c'est toi qui offres
-= どうぞ : tiens, c'est pour toi.
+- ありがとうございます。とてもうれしいです。 = ありがとうございます est ce que dit la personne qui reçoit le cadeau. Ici, c'est toi qui l'offres.
+- おめでとうございます。これをください。 = これをください veut dire « donne-moi ça ». Tu demanderais le cadeau, alors que c'est toi qui le donnes.
+= おめでとうございます sert à féliciter, et どうぞ se dit quand on offre une chose : « tiens, c'est pour toi ».
 
 # n5-x-ittekimasu | ecoute_expression | 5
 situation: Le matin, tu pars. Ta famille reste à la maison.
 N: 朝、家を出ます。家族に、何と言いますか。
 + 行ってきます。
-- 行ってらっしゃい。 = Se dit par ceux qui restent
-- お帰りなさい。 = Se dit à quelqu'un qui rentre
-= 行ってきます : j'y vais, à tout à l'heure.
+- 行ってらっしゃい。 = 行ってらっしゃい est la réponse de ceux qui restent à la maison. Ici, c'est toi qui pars.
+- お帰りなさい。 = お帰りなさい se dit à une personne qui rentre à la maison. Ici, tu sors.
+= 行ってきます veut dire « je pars et je reviens ». On le dit en sortant de chez soi, à ceux qui restent.
 
 # n5-r-nanji | ecoute_reponse | 5
 F: 昨日は、何時に寝ましたか。

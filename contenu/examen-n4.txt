@@ -415,7 +415,7 @@ N: 込んでいるバスで、降りたいです。何と言いますか。
 + すみません、降ります。
 - すみません、降りてください。 = 降りてください demande aux autres de descendre. Mais c'est toi qui descends : 降ります.
 - すみません、降りましたか。 = 降りましたか demande à quelqu'un s'il est déjà descendu. Pour passer, tu dis ce que tu vas faire : 降ります.
-= 降ります : phrase courante pour qu'on te laisse passer.
+= 降ります veut dire « je descends ». Dans un bus plein, cela suffit : les gens comprennent et te laissent passer.
 
 # e4-x-kasa | ecoute_expression | 4
 situation: Il pleut. Tu proposes ton parapluie à une amie.
@@ -423,7 +423,7 @@ N: 雨が降っています。友達は傘を持っていません。何と言�
 + この傘、使って。
 - この傘、借りてもいい？ = 借りてもいい？ sert à demander le parapluie de l'autre. Mais ton amie n'en a pas, et c'est toi qui prêtes le tien.
 - この傘、返してね。 = 返してね demande de rendre une chose déjà prêtée. Il faut d'abord proposer ton parapluie : 使って.
-= 使って : utilise-le. Une façon simple de prêter quelque chose.
+= 使って est la forme courte de 使ってください, « utilise-le ». Entre amis, on prête souvent une chose avec ces mots.
 
 # e4-x-omedetou | ecoute_expression | 4
 situation: Ton collègue vient d'avoir un bébé.
@@ -431,7 +431,7 @@ N: 会社の人に、赤ちゃんが生まれました。何と言いますか�
 + おめでとうございます。
 - お大事に。 = お大事に se dit à une personne malade ou blessée. Une naissance est une bonne nouvelle : おめでとうございます.
 - お世話になりました。 = お世話になりました remercie quelqu'un quand on s'en va. Pour une bonne nouvelle, on félicite : おめでとうございます.
-= おめでとうございます : félicitations.
+= おめでとうございます veut dire « félicitations ». On le dit pour toutes les bonnes nouvelles : une naissance, un mariage, un examen réussi.
 
 # e4-x-denki | ecoute_expression | 4
 situation: Tu sors d’une pièce où quelqu’un reste. Tu demandes s’il faut éteindre.
@@ -439,7 +439,7 @@ N: 部屋を出ます。電気がついています。中の人に何と言い�
 + 電気、消しましょうか。
 - 電気、消えましたか。 = 消えましたか demande si la lumière s'est éteinte toute seule. Mais tu vois qu'elle est allumée, et tu proposes de l'éteindre.
 - 電気、つけてくれませんか。 = C'est le contraire : つける veut dire « allumer ». La lumière est déjà allumée, il faut 消す.
-= 〜ましょうか : proposer de faire. J'éteins la lumière ?
+= 〜ましょうか propose de faire une chose. 消す veut dire « éteindre ». La personne qui reste peut répondre oui ou non.
 
 # e4-x-menyuu | ecoute_expression | 4
 situation: Au restaurant, tu voudrais voir la carte.
@@ -447,7 +447,7 @@ N: レストランで、メニューが見たいです。店の人に何と言�
 + メニューを見せてください。
 - メニューを見てください。 = 見る veut dire « regarder » : tu dirais au serveur de regarder la carte. Pour la voir, toi, il faut 見せる, « montrer ».
 - メニューを見せましょうか。 = 見せましょうか propose de montrer la carte. C'est le serveur qui pourrait le dire, pas toi.
-= 見せてください : montrez-moi. 見る, « regarder », et 見せる, « montrer ».
+= 見せる veut dire « montrer ». Pour voir la carte, tu demandes au serveur de te la montrer : 見せてください.
 
 # e4-r-itsu | ecoute_reponse | 4
 F: 日本には、いつまでいらっしゃるんですか。

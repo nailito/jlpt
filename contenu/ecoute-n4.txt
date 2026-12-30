@@ -495,7 +495,7 @@ N: 電車で、隣の席に座りたいです。何と言いますか。
 + ここ、空いていますか。
 - ここ、座ってください。 = C'est l'inverse : 座ってください propose une place à quelqu'un. Ici, c'est toi qui veux t'asseoir.
 - ここ、開けていますか。 = Attention, ces deux verbes se ressemblent : 開ける est « ouvrir », et 空く est « être libre ». Pour une place, il faut 空いていますか.
-= 空いていますか（あいていますか） : est-ce que c'est libre ?
+= 空いています veut dire « la place est libre ». Avant de s'asseoir à côté de quelqu'un, on pose cette question. Elle suffit pour demander la permission.
 
 # x-kaoiro | ecoute_expression | 4
 situation: Ton ami est tout pâle.
@@ -503,7 +503,7 @@ N: 友達の顔色が悪いです。何と言いますか。
 + 大丈夫？少し休んだら？
 - 元気そうで、よかったね。 = C'est l'inverse : 元気そう se dit à quelqu'un qui a l'air en forme. Ton ami est tout pâle.
 - 少し休んでもいい？ = 〜てもいい？ demande une permission pour soi. Mais c'est ton ami qui doit se reposer, pas toi.
-= 〜たら？ : et si tu… ? Ça va ? Repose-toi un peu.
+= 大丈夫？ demande si ça va. 〜たら？ donne un conseil à un ami : « et si tu te reposais ? ». C'est lui qui ferait l'action.
 
 # x-pen | ecoute_expression | 4
 situation: Tu as oublié ton stylo et tu veux emprunter celui de ton voisin.
@@ -511,7 +511,7 @@ N: ペンを忘れました。隣の人に借りたいです。何と言いま�
 + すみません、ペンを貸していただけませんか。
 - すみません、ペンを借りていただけませんか。 = Attention à l'inverse : 借りる, c'est ce que tu fais, toi. Ce que fait ton voisin, c'est 貸す.
 - すみません、ペンを貸しましょうか。 = 〜ましょうか propose de l'aide : tu prêterais ton stylo. Mais c'est toi qui n'en as pas.
-= 貸す : prêter. 〜ていただけませんか : pourriez-vous… pour moi ?
+= 貸す veut dire « prêter » : c'est ce que ferait ton voisin. 〜ていただけませんか lui demande très poliment de le faire pour toi.
 
 # x-saki | ecoute_expression | 4
 situation: Tu quittes le bureau, tes collègues travaillent encore.
@@ -519,7 +519,7 @@ N: 先に帰ります。まだ仕事をしている人に、何と言います�
 + お先に失礼します。
 - お帰りなさい。 = お帰りなさい se dit à quelqu'un qui rentre à la maison. Ici, c'est toi qui pars.
 - 行ってきます。 = 行ってきます se dit quand on sort et que l'on va revenir. Le soir, on quitte le bureau avec お先に失礼します.
-= お先に失礼します : je pars avant vous, veuillez m'excuser.
+= お先に veut dire « avant vous », et 失礼します, « excusez-moi ». C'est la phrase habituelle quand on part du travail avant les autres.
 
 # x-ocha | ecoute_expression | 4
 situation: Tu sers du thé à un invité.
@@ -527,7 +527,7 @@ N: お客さんに、お茶を出します。何と言いますか。
 + お茶をどうぞ。
 - お茶をいただきます。 = いただきます se dit quand on boit ou mange soi-même. Ici, le thé est pour ton invité.
 - お茶をお願いします。 = お願いします sert à demander du thé pour soi. Ici, c'est toi qui le sers.
-= どうぞ : je vous en prie. On le dit en offrant quelque chose.
+= どうぞ se dit quand on offre une chose : « je vous en prie ». Tu poses le thé devant ton invité et tu dis cette phrase.
 
 # x-shitsurei | ecoute_expression | 4
 situation: Tu entres dans le bureau de ton professeur.
@@ -535,7 +535,7 @@ N: 先生の部屋に入ります。何と言いますか。
 + 失礼します。
 - 行ってまいります。 = 行ってまいります se dit quand on part de chez soi. Ici, tu entres chez quelqu'un.
 - いらっしゃいませ。 = いらっしゃいませ se dit aux clients d'un magasin ou d'un restaurant. Un élève ne le dit pas à son professeur.
-= 失礼します : excusez-moi de vous déranger, en entrant dans une pièce.
+= 失礼します veut dire « excusez-moi de vous déranger ». Un élève le dit en entrant dans le bureau de son professeur, et aussi en sortant.
 
 # x-shashin | ecoute_expression | 4
 situation: Tu veux qu’un passant te prenne en photo avec tes amis.
@@ -543,7 +543,7 @@ N: 知らない人に、写真を撮ってもらいたいです。何と言い�
 + すみません、写真を撮っていただけませんか。
 - すみません、写真を撮ってもいいですか。 = 〜てもいいですか demande une permission : c'est toi qui prendrais la photo. Ici, tu veux que l'autre la prenne.
 - すみません、写真を撮りましょうか。 = 〜ましょうか propose ton aide : c'est toi qui prendrais la photo. Ici, c'est toi qui as besoin d'aide.
-= 〜ていただけませんか : demander poliment à quelqu'un de faire quelque chose.
+= 〜ていただけませんか demande très poliment à l'autre de faire une chose pour toi. C'est donc le passant qui prend la photo.
 
 # x-nimotsu | ecoute_expression | 4
 situation: Une dame âgée porte un sac très lourd. Tu veux l’aider.
@@ -551,7 +551,7 @@ N: おばあさんが、重い荷物を持っています。手伝いたいで�
 + お持ちしましょうか。
 - お持ちになりますか。 = お〜になる est une forme de respect pour ce que fait l'autre. Tu demandes à la dame si elle va le porter, tu ne l'aides pas.
 - 持っていただけますか。 = 〜ていただけますか demande un service. La dame porterait le sac à ta place : c'est l'inverse de l'aider.
-= お〜しましょうか : proposer son aide avec politesse. Je vous le porte ?
+= お〜しましょうか propose son aide avec respect. 持つ veut dire « porter » : c'est toi qui porterais le sac de la dame.
 
 # x-fuku | ecoute_expression | 4
 situation: Dans un magasin, tu veux essayer un vêtement.
@@ -559,7 +559,7 @@ N: 店で、服を着てみたいです。何と言いますか。
 + これ、着てみてもいいですか。
 - これ、着てみましょうか。 = 〜てみましょうか propose quelque chose. Dans un magasin, il faut demander la permission : 〜てもいいですか.
 - これ、着てみてください。 = 〜てみてください invite l'autre à essayer. C'est ce que dit le vendeur, pas le client.
-= 〜てもいいですか : demander la permission. Je peux l'essayer ?
+= 〜てみる veut dire « essayer », et 〜てもいいですか demande la permission. C'est la phrase du client avant d'essayer un vêtement.
 
 # x-mouichido | ecoute_expression | 4
 situation: Tu n’as pas bien entendu ce que ton professeur a dit.
@@ -567,7 +567,7 @@ N: 先生の話が、よく聞こえませんでした。何と言いますか�
 + すみません、もう一度言っていただけますか。
 - すみません、もう一度聞いていただけますか。 = 聞いて veut dire « écouter » : c'est toi qui dois écouter. Le professeur, lui, doit redire : 言って.
 - すみません、もう一度言いましょうか。 = 〜ましょうか propose ton aide : c'est toi qui répéterais. Mais c'est toi qui n'as pas entendu.
-= 言っていただけますか : pourriez-vous le redire ?
+= もう一度 veut dire « encore une fois ». C'est le professeur qui doit parler, donc 言って, « dire », avec la demande polie 〜ていただけますか.
 
 # x-shiken | ecoute_expression | 4
 situation: Ton ami passe un examen important demain.
@@ -575,7 +575,7 @@ N: 友達は、明日、大切な試験があります。何と言いますか�
 + 頑張ってね。
 - お疲れさま。 = お疲れさま se dit après un travail ou un effort. L'examen est demain, il n'a pas encore commencé.
 - おめでとう。 = おめでとう se dit pour une bonne nouvelle, quand l'examen est réussi. Avant, on encourage : 頑張ってね.
-= 頑張ってね : bon courage.
+= 頑張ってね veut dire « bon courage ». On le dit à un ami avant une chose difficile. L'examen est demain : c'est le bon moment.
 
 # x-mado | ecoute_expression | 4
 situation: Il fait froid. Tu demandes à la personne près de la fenêtre de la fermer.
@@ -583,7 +583,7 @@ N: 部屋が寒いです。窓の近くにいる人に、何と言いますか�
 + すみません、窓を閉めてもらえませんか。
 - すみません、窓が閉まりませんか。 = 閉まる se dit de la fenêtre, qui se ferme toute seule. Pour demander à quelqu'un de la fermer, il faut 閉める et を.
 - すみません、窓を閉めてあげませんか。 = 〜てあげる est un service que l'on rend à un autre. Ici, le service est pour toi, qui as froid : 〜てもらえませんか.
-= 〜てもらえませんか : pourriez-vous… ? Fermer la fenêtre : 窓を閉める.
+= 〜てもらえませんか demande poliment un service. 閉める veut dire « fermer », et 窓を montre que c'est la personne qui ferme la fenêtre.
 
 # x-hon | ecoute_expression | 4
 situation: Tu rends à un ami le livre qu’il t’a prêté.
@@ -591,7 +591,7 @@ N: 友達に借りた本を返します。何と言いますか。
 + これ、ありがとう。おもしろかったよ。
 - これ、いつ返してくれる？ = 返してくれる？ réclame un livre que l'on a prêté. Ici, c'est ton ami qui te l'a prêté, et tu le rends.
 - これ、貸してくれない？ = 貸してくれない？ demande un livre avant de le lire. Celui-ci, tu l'as déjà lu, et tu le rends.
-= On remercie en rendant le livre.
+= En rendant une chose, on dit ありがとう. Ajouter おもしろかった, « c'était bien », fait plaisir : cela montre que tu as lu le livre.
 
 # x-buchou | ecoute_expression | 4
 situation: Au bureau, un client appelle. Ton chef n’est pas là.
@@ -599,7 +599,7 @@ N: お客さんから電話がありました。部長は、今、会社にい�
 + 部長は、今、出かけております。
 - 部長は、今、いただいております。 = いただく veut dire « recevoir » ou « manger », avec modestie. Cela ne dit pas que le chef est sorti.
 - 部長は、今、おかけになっております。 = おかけになる veut dire « s'asseoir » ou « téléphoner », avec respect. À un client, on parle de son propre chef sans respect : 出かけております.
-= 〜ておる : ている en langage humble. On parle ainsi de son chef à un client.
+= 出かけております est la forme modeste de 出かけています, « il est sorti ». Devant un client, on parle ainsi de son propre chef, et on dit 部長 sans さん.
 
 # x-okure | ecoute_expression | 4
 situation: Tu arrives en retard, ton ami t’attendait.
@@ -607,7 +607,7 @@ N: 約束の時間に遅れました。待っていた友達に、何と言い�
 + ごめん、待たせちゃったね。
 - ごめん、待っていてあげるね。 = 待っていてあげる dit que c'est toi qui vas attendre. Mais ton ami a déjà attendu, et tu es enfin là.
 - ごめん、もう少し待とうか。 = 待とうか propose d'attendre encore ensemble. Ici, tu dois t'excuser de ton retard : 待たせちゃった.
-= 待たせる, causatif : faire attendre. Désolé de t'avoir fait attendre.
+= 待たせる veut dire « faire attendre ». 待たせちゃった est la forme orale de 待たせてしまった : tu reconnais ta faute, et ごめん t'excuse.
 
 # r-eiga | ecoute_reponse | 4
 F: 週末、映画を見に行かない？

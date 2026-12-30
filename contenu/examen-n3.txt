@@ -910,7 +910,7 @@ N: 電車で、お年寄りに席を譲りたいです。何と言いますか�
 + よろしければ、どうぞ。
 - 座っても、よろしいですか。 = 座ってもよろしいですか demande si toi, tu peux t'asseoir. Or tu es déjà à cette place.
 - どうぞ、お立ちください。 = お立ちください lui demande de se lever. Tu veux au contraire que cette personne s'assoie.
-= よろしければ、どうぞ : si vous voulez, je vous en prie. Une façon simple d'offrir sa place.
+= よろしければ veut dire « si vous voulez », et どうぞ invite à prendre la place. Pas besoin de dire « asseyez-vous » : ton geste le montre.
 
 # e3-x-kikoenai | ecoute_expression | 3
 situation: Au téléphone, tu entends mal ton client.
@@ -918,7 +918,7 @@ N: 仕事の電話で、相手の声がよく聞こえません。何と言い�
 + 恐れ入りますが、少しお電話が遠いようですが。
 - 恐れ入りますが、少し静かにしていただけますか。 = 静かにする veut dire « faire moins de bruit ». L'autre ne fait pas de bruit, tu l'entends mal.
 - 恐れ入りますが、声が聞こえますでしょうか。 = 声が聞こえますでしょうか demande si l'autre t'entend. C'est toi qui entends mal.
-= お電話が遠い : formule polie pour dire qu'on entend mal, sans accuser l'autre.
+= お電話が遠い veut dire « la ligne est mauvaise ». Tu ne dis pas que l'autre parle mal : c'est pour cela que la phrase est polie.
 
 # e3-x-okure | ecoute_expression | 3
 situation: Ton train est arrêté. Tu préviens ta cheffe que tu seras en retard.
@@ -926,7 +926,7 @@ N: 電車が止まって、会社に遅れそうです。上司に電話で何�
 + 申し訳ありません。三十分ほど遅れそうなんですが。
 - 申し訳ありません。三十分ほど遅れていただけますか。 = 遅れていただけますか demande à l'autre d'être en retard. C'est toi qui le seras : 遅れそうです.
 - 申し訳ありません。三十分ほど遅れたらどうですか。 = 遅れたらどうですか est un conseil. Tu lui dirais d'arriver en retard.
-= 〜そうなんですが : prévenir en douceur. Je risque d'avoir une demi-heure de retard.
+= 遅れそう veut dire « je vais sans doute être en retard ». 三十分ほど, « environ trente minutes », aide ta cheffe à s'organiser.
 
 # e3-x-omiyage | ecoute_expression | 3
 situation: Une collègue te propose encore du gâteau, mais tu n'as plus faim.
@@ -934,7 +934,7 @@ N: お菓子をもう一つ勧められましたが、もうおなかがいっ�
 + ありがとうございます。もう十分いただきました。
 - ありがとうございます。では、遠慮なくいただきます。 = いただきます et 遠慮なく disent « oui, avec plaisir ». Tu veux refuser.
 - ありがとうございます。もう一つ召し上がってください。 = 召し上がる parle de l'autre personne qui mange. Tu l'inviterais à en reprendre.
-= もう十分いただきました : j'ai déjà bien mangé. Un refus poli.
+= もう十分 veut dire « bien assez ». いただきました, au passé, dit que tu as déjà bien mangé. Après un merci, c'est un refus poli.
 
 # e3-x-shashin | ecoute_expression | 3
 situation: Tu veux emprunter un livre à ta professeure.
@@ -942,7 +942,7 @@ N: 先生の本を、家で読みたいです。何と言いますか。
 + この本、お借りしてもよろしいでしょうか。
 - この本、お貸ししてもよろしいでしょうか。 = 貸す veut dire « prêter », 借りる « emprunter ». Ici, c'est la professeure qui prête.
 - この本、お借りになってもよろしいでしょうか。 = お借りになる parle avec respect de l'autre personne. Pour toi-même, il faut お借りする.
-= お借りする : forme humble de 借りる. Puis-je vous emprunter ce livre ?
+= お借りする est la forme modeste de 借りる, « emprunter » : c'est toi qui empruntes. 〜てもよろしいでしょうか demande la permission.
 
 # e3-x-doa | ecoute_expression | 3
 situation: Le sac du monsieur devant toi est ouvert.
@@ -950,7 +950,7 @@ N: 前を歩いている人のかばんが開いています。何と言いま�
 + あの、かばんが開いていますよ。
 - あの、かばんを開けてもいいですか。 = 開ける, c'est « ouvrir ». Tu demanderais à ouvrir le sac. 開いている, c'est « être ouvert ».
 - あの、かばんを開けておきましたよ。 = 開けておきました veut dire que c'est toi qui l'as ouvert exprès.
-= 開いていますよ : よ sert à signaler quelque chose que l'autre n'a pas vu.
+= 開いている veut dire « être ouvert ». よ sert à prévenir quelqu'un d'une chose que cette personne n'a pas vue.
 
 # e3-x-yoyaku | ecoute_expression | 3
 situation: Tu ne pourras pas aller au restaurant que tu as réservé.
@@ -958,7 +958,7 @@ N: 予約したレストランに行けなくなりました。電話で何と�
 + 予約を取り消したいんですが。
 - 予約が取れないんですが。 = 予約が取れない veut dire que tu n'arrives pas à réserver. Ta réservation existe déjà.
 - 予約をお願いしたいんですが。 = 予約をお願いしたい, c'est pour réserver. Toi, tu veux annuler, 取り消す.
-= 取り消す : annuler. Je voudrais annuler ma réservation.
+= 取り消す veut dire « annuler ». 〜たいんですが dit ce que tu veux, en douceur, et la personne du restaurant s'en occupe.
 
 # e3-x-shinpai | ecoute_expression | 3
 situation: Une amie s'inquiète pour son entretien d'embauche de demain.
@@ -966,7 +966,7 @@ N: 友達は、明日の面接を心配しています。何と言いますか�
 + いつもどおりにすれば、大丈夫だよ。
 - 大丈夫だったら、行かなくてもいいよ。 = 行かなくてもいい veut dire « tu n'es pas obligé d'y aller ». Cela ne rassure pas avant un entretien.
 - もっと心配したほうがいいよ。 = 心配したほうがいい conseille de s'inquiéter encore plus. Tu veux faire l'inverse.
-= いつもどおりにすれば : fais comme d'habitude, et tout ira bien.
+= いつもどおりに veut dire « comme d'habitude ». 〜ば、大丈夫だよ rassure ton amie : il suffit de faire comme toujours.
 
 # e3-r-kaeri | ecoute_reponse | 3
 M: もうこんな時間か。そろそろ帰ろうか。
@@ -2033,7 +2033,7 @@ N: 喫茶店で、隣の席が空いているかどうか、知りたいです�
 + こちら、空いていますか。
 - こちら、お座りください。 = お座りください invite l'autre à s'asseoir. Toi, tu poses une question sur la chaise.
 - こちら、空けましょうか。 = 空ける, c'est « libérer » une place. Tu proposerais de partir. 空いている, c'est « être libre ».
-= 空いていますか : est-ce libre ? La phrase habituelle avant de s'asseoir.
+= 空いています veut dire « la place est libre ». Avant de s'asseoir à côté de quelqu'un, on pose cette question. こちら est la forme polie de ここ.
 
 # e3-x-osaki | ecoute_expression | 3
 situation: Tu pars du bureau, tes collègues travaillent encore.
@@ -2041,7 +2041,7 @@ N: 会社の人より早く帰ります。何と言いますか。
 + お先に失礼します。
 - お先にどうぞ。 = お先にどうぞ se dit pour laisser l'autre passer avant toi. Ici, c'est toi qui pars avant.
 - お待たせしました。 = お待たせしました se dit quand on a fait attendre quelqu'un. Ici, personne ne t'attend.
-= お先に失礼します : je pars avant vous, excusez-moi. On le dit chaque soir au bureau.
+= お先に veut dire « avant vous », et 失礼します, « excusez-moi ». C'est la phrase habituelle quand on part du travail avant les autres.
 
 # e3-x-tsutsumi | ecoute_expression | 3
 situation: Tu travailles dans un magasin. Un client achète un cadeau.
@@ -2049,7 +2049,7 @@ N: 客が、プレゼントを買いました。店の人は、何と言いま�
 + リボンをお付けしましょうか。
 - リボンを付けてくださいませんか。 = 付けてくださいませんか demande au client de le faire. C'est ton travail.
 - リボンを付けてもらいましたか。 = 付けてもらいましたか demande si quelqu'un l'a déjà fait. Or le client vient d'acheter le cadeau.
-= お付けしましょうか : proposer poliment son aide. Voulez-vous que je mette un ruban ?
+= 付ける veut dire « ajouter, mettre ». お〜しましょうか propose un service avec respect : c'est toi, dans le magasin, qui mets le ruban.
 
 # e3-x-kaeshi | ecoute_expression | 3
 situation: Tu rends à ton voisin le parapluie qu'il t'a prêté.
@@ -2057,7 +2057,7 @@ N: 借りた傘を、近所の人に返します。何と言いますか。
 + 傘、おかげで助かりました。
 - 傘、お貸ししましょうか。 = お貸ししましょうか propose de prêter. Ici, tu rends le parapluie.
 - 傘、助けてあげました。 = 助けてあげました veut dire « j'ai aidé quelqu'un ». Pour dire que cela t'a aidé : 助かりました.
-= 助かりました : ça m'a bien aidé. On remercie ainsi pour un service.
+= おかげで veut dire « grâce à vous », et 助かりました, « cela m'a bien aidé ». On remercie ainsi en rendant une chose.
 
 # e3-x-shizuka | ecoute_expression | 3
 situation: À la bibliothèque, les gens à côté de toi parlent fort.
@@ -2065,7 +2065,7 @@ N: 図書館で、隣の人たちの話し声が大きいです。何と言い�
 + すみません、もう少し静かにしていただけませんか。
 - すみません、もう少し静かにしましょうか。 = 静かにしましょうか propose que toi, tu fasses moins de bruit. Ce sont les autres qui parlent fort.
 - すみません、もう少し静かにしてもいいですか。 = 〜てもいいですか demande la permission pour toi. Pour demander à l'autre : 〜ていただけませんか.
-= 〜ていただけませんか : demander poliment à l'autre de faire quelque chose.
+= 静かにする veut dire « faire moins de bruit ». 〜ていただけませんか le demande très poliment aux autres.
 
 # e3-x-jikan | ecoute_expression | 3
 situation: Tu entres dans le bureau de ton chef pour lui parler.
@@ -2073,7 +2073,7 @@ N: 課長に、相談したいことがあります。何と言いますか。
 + 課長、今、少しよろしいでしょうか。
 - 課長、今、少しいかがでしょうか。 = いかがでしょうか sert à proposer, par exemple du thé. Pour demander un moment : よろしいでしょうか.
 - 課長、今、少しお待ちください。 = お待ちください demande au chef d'attendre. Tu veux lui parler maintenant.
-= 少しよろしいでしょうか : avez-vous un moment ? Une façon polie d'aborder quelqu'un d'occupé.
+= よろしいでしょうか est la forme très polie de いいですか. Avec 今、少し, tu demandes à ton chef s'il a un moment pour toi.
 
 # e3-x-saifu | ecoute_expression | 3
 situation: Au restaurant, ton amie a oublié son portefeuille.
@@ -2081,7 +2081,7 @@ N: 友達が、財布を忘れて困っています。何と言いますか。
 + 今日は、私が払っておくよ。
 - 今日は、私に貸してくれる？ = 貸してくれる？ demande à l'autre de te prêter de l'argent. Mais l'autre n'en a pas.
 - 今日は、私も忘れないでね。 = 私も忘れないでね veut dire « ne m'oublie pas non plus ». Cela n'aide pas à payer.
-= 払っておくよ : je paie pour l'instant. Elle remboursera plus tard.
+= 払っておく veut dire « payer pour l'instant ». Tu règles le problème tout de suite, et ton amie te rendra l'argent plus tard.
 
 # e3-x-namae | ecoute_expression | 3
 situation: Tu n'as pas bien entendu le nom de la personne au téléphone.
@@ -2089,7 +2089,7 @@ N: 電話で、相手の名前がよく聞こえませんでした。何と言�
 + すみません、もう一度お名前をお願いできますか。
 - すみません、もう一度お名前を申しましょうか。 = 申す est le mot modeste pour dire son propre nom. Tu veux entendre celui de l'autre.
 - すみません、もう一度お電話しましょうか。 = お電話しましょうか propose de rappeler. Tu veux seulement qu'on répète le nom.
-= お名前をお願いできますか : puis-je avoir votre nom ? Avec もう一度, on demande de répéter.
+= もう一度 veut dire « encore une fois ». お願いできますか demande poliment à l'autre de redire son nom.
 
 # e3-r-hirugohan | ecoute_reponse | 3
 F: お昼、まだだったら、一緒にどう？

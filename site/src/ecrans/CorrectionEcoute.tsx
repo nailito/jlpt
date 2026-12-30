@@ -38,7 +38,7 @@ export function CorrectionEcoute({ question: q, choisi, seule, questionFr }: Pro
   )
 }
 
-/** Une réplique entendue, puis trois réponses. Le même ordre, mais chaque choix est une phrase entière, traduite avec le dialogue. */
+/** Une réplique ou une situation, puis trois phrases entendues. Le même ordre, mais chaque choix est une phrase entière, traduite avec le dialogue. */
 export function CorrectionReponse({ question: q, choisi, seule, fr }: Proprietes & { fr?: Traduction | null }) {
   const [bonne, ...autres] = q.choix.map((jp, i) => ({ jp, traduction: fr?.choix?.[i], suite: q.raisons[i - 1] }))
   const prise = autres.find((c) => c.jp === choisi)
@@ -46,7 +46,7 @@ export function CorrectionReponse({ question: q, choisi, seule, fr }: Proprietes
     <div className="details-correction correction-en-parties">
       {prise && <PhraseDite titre="Ta réponse" {...prise} />}
       <PhraseDite titre="La bonne réponse" {...bonne} />
-      <Partie titre="La phrase entendue">
+      <Partie titre={q.situation ? 'La situation' : 'La phrase entendue'}>
         {!seule && <p lang="ja" className="phrase-expliquee"><Japonais>{q.phrase}</Japonais></p>}
         <p><Texte>{fr?.question ?? ''}</Texte></p>
       </Partie>
