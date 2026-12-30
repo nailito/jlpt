@@ -42,6 +42,7 @@ export const useTextesFr = creerChargement<Record<string, TexteFr>>(() => charge
 export const useTraits = creerChargement<Traits>(async () => Object.assign({}, ...await Promise.all([charger<Traits>('traits'), charger<Traits>('traits-mots')])))
 export const useTraitsKana = creerChargement<Traits>(() => charger('kana'))
 /** Un MP3 par son, en base64 : un seul fichier, donc tout marche hors ligne. */
+export const useSonsJournee = creerChargement<Record<string, string>>(() => charger('sons-journee'))
 export const useSonsKana = creerChargement<Record<string, string>>(() => charger('sons-kana'))
 export const useGrammaire = creerChargement<ContenuGrammaire>(() => charger('lecons-grammaire'))
 

@@ -1,0 +1,100 @@
+/* Ma journée, sur le papier et dans les deux thèmes du lecteur de leçons. */
+.mj { max-width: 34rem; margin-inline: auto; line-height: 1.55 }
+.mj button, .mj summary { touch-action: manipulation }
+.mj summary { cursor: pointer; min-height: 44px; padding-block: .7rem; color: var(--accent); font-weight: 600 }
+.mj details { text-align: left; width: 100%; border-top: 1px solid var(--trait) }
+.mj h1 { font-size: clamp(1.85rem, 5vw, 2.45rem); text-wrap: balance }
+.mj h1:focus { outline: none }
+.mj h2 { font-size: 1.4rem; line-height: 1.25; text-wrap: balance }
+.mj > section, .mj-pratique, .mj-correction, .mj-exemples article, .mj-modele {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  gap: .75rem;
+}
+.mj.mj-accueil { gap: .8rem; font-size: 1rem }
+.mj-accueil h1 { font-size: clamp(2.5rem, 7vw, 3.25rem) }
+.mj-accueil blockquote { font: 1.4rem/1.4 var(--serif); color: var(--accent); padding-left: 1rem; border-left: 3px solid var(--focus); text-wrap: pretty }
+.mj-accueil ol { padding: .3rem 0 .3rem 1.65rem; font-weight: 550; line-height: 1.9 }
+.mj-accueil li { padding-left: .5rem }
+.mj-accueil li::marker { color: var(--secondaire); font-variant-numeric: tabular-nums }
+.mj-accueil li span { padding-left: 1rem; color: var(--accent) }
+.mj-accueil > a + .compteur { text-align: center }
+.mj-accueil details[open] > :is(h2, .commandes) { margin-block: 1rem .5rem }
+.mj .entete-lecon { font-size: .9rem; gap: .35rem }
+.mj .entete-lecon a { text-decoration: none }
+.mj .avancement { max-width: none }
+.mj .avancement i { height: 5px }
+.mj .avancement > .interne { height: 5px; gap: 4px }
+.mj-ligne, .mj-options, .mj-compose, .mj-resultats li, .mj-erreur {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .35rem .7rem;
+}
+.mj-ligne > .mj-jp { min-width: 0 }
+.mj-uni { white-space: nowrap }
+.mj-jp { font-size: clamp(1.25rem, 5.2vw, 1.625rem); line-height: 2; overflow-wrap: anywhere }
+.mj-jp rt, .mj-options rt { font-size: .53em }
+.mj .mj-terme { display: inline-block; line-height: 1.55; font-weight: 400; vertical-align: baseline; color: inherit; border-radius: .2em }
+.mj .mj-terme[data-accent="true"] { font-weight: 700; color: var(--accent); background: linear-gradient(transparent 65%, var(--actif) 65% 90%, transparent 90%) }
+.mj-mot { text-align: left; font-size: 1.125rem }
+.mj-mot section { padding-block: .75rem .25rem }
+.mj-mot .mj-ligne { justify-content: flex-start; margin-block: .5rem }
+.mj-son { width: 44px; border-radius: 50%; background-color: var(--clair) }
+.mj-onglets { display: flex; flex-wrap: wrap; gap: 3px; padding: 3px; background: var(--clair); border-radius: var(--rayon) }
+.mj-onglets button { flex: 1 1 auto; padding-inline: .5rem; border-radius: calc(var(--rayon) - 2px); font-size: .9rem }
+.mj-onglets button[aria-pressed="true"] { color: var(--texte-bouton); background: var(--bouton) }
+.mj-exemples svg:not(.mj-son svg) { justify-self: center; max-width: 100%; color: var(--accent) }
+.mj-modele { gap: .25rem; padding-block: .25rem }
+.mj-modele p, .mj-duo p:first-of-type { font: 1.16rem/1.35 var(--serif) }
+.mj-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+.mj-duo article { align-content: start; padding: .45rem .75rem }
+.mj-duo article + article { border-left: 1px solid var(--trait) }
+.mj-duo .mj-jp { font-size: 1.2rem }
+.mj-exemples { padding-bottom: 1.1rem; border-bottom: 1px solid var(--trait) }
+.mj-pratique { gap: 1rem }
+.mj-choix { display: grid; gap: .6rem }
+.mj-choix button, .mj-options button, .mj-case {
+  min-height: 48px;
+  padding: .65rem .9rem;
+  border-radius: .75rem;
+  border: 1px solid var(--trait);
+  color: var(--encre);
+  background: var(--papier);
+}
+.mj-options button { flex-direction: column; min-width: 3.5rem; gap: .15rem; font-size: 1.2rem }
+.mj-options small { font-size: .75rem; font-weight: 400 }
+.mj-options button:disabled { opacity: .4 }
+.mj-case { min-width: 44px; min-height: 44px; margin-inline: .15em; padding: .25rem; border-style: dashed; vertical-align: middle; font-size: .9em }
+.mj :is(.mj-case, .mj-choix button, .mj-options button)[aria-pressed="true"] { color: var(--accent); border: 1px solid currentColor; box-shadow: inset 0 0 0 1px; background: var(--actif) }
+.mj-compose { min-height: 4.5rem; padding: .5rem .75rem; justify-content: space-between; border-block: 1px solid var(--trait) }
+.mj-correction { padding: 1rem; border-radius: var(--rayon); background: var(--alerte) }
+.mj-correction > strong { color: var(--danger); font-size: 1.1rem }
+.mj-correction[data-juste="true"] { background: var(--fond-juste) }
+.mj-correction[data-juste="true"] > strong { color: var(--juste) }
+.mj-dialogue audio { width: 100%; max-height: 48px }
+.mj-dialogue label { display: flex; gap: .25rem; min-height: 44px; align-items: center; cursor: pointer }
+.mj-dialogue input { accent-color: var(--accent); width: 1rem; height: 1rem; margin: 0 }
+.mj-dialogue article { padding: .25rem .8rem .75rem; text-align: left; border-left: 3px solid var(--trait) }
+.mj-dialogue article[data-active="true"] { background: var(--clair); border-color: var(--accent) }
+.mj-score strong { font: 2rem var(--serif); display: block }
+.mj-resultats { width: 100% }
+.mj-resultats li, .mj-erreur { width: 100%; justify-content: space-between; border-top: 1px solid var(--trait); padding: .7rem .2rem; text-align: left }
+.mj-resultats b { font-size: .85rem; color: var(--danger) }
+.mj-resultats b[data-acquis="true"] { color: var(--juste) }
+.mj-erreur span { font-size: .85rem }
+@media (hover: hover) {
+  .mj :is(.mj-terme, .mj-options button, .mj-case, .mj-choix button):hover:not(:disabled) { background-color: var(--clair); color: var(--accent) }
+}
+@media (max-width: 620px) {
+  .mj-duo { grid-template-columns: minmax(0, 1fr) }
+  .mj-duo article { padding: .6rem 0; gap: .35rem }
+  .mj-duo article + article { border-left: none; border-top: 1px solid var(--trait) }
+  .mj-duo article > svg { height: 44px }
+  .mj-onglets button { padding-inline: .35rem; font-size: .84rem }
+  .mj .commandes > * { flex-basis: 7rem }
+  .mj-options, .mj-ligne { gap: .45rem }
+  .mj-options button { min-width: 3rem; padding: .6rem }
+}

@@ -1,4 +1,4 @@
-import { useLayoutEffect, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useLayoutEffect, useState, type ReactNode } from 'react'
 import { cleGrammaire, cleLire, type Carte } from '../logique/cartes'
 import { prochaineGrammaire } from '../logique/lecon-ratee'
 import { cleLecon, composerCartes, etatsLecons, marquerSues, prochaineLecon, type Lecon as TLecon } from '../logique/lecons'
@@ -17,6 +17,8 @@ import { Quitter } from './Quitter'
 import { TouteLaRegle } from './Regle'
 import { Japonais } from './Texte'
 import { ADRESSES, ecrirePlace, lireToutesPlaces, useAdresse, useGrammaire, useLecons, type ContenuLecons, type Sorte } from './useLecons'
+
+const MaJournee = lazy(() => import('./journee/MaJournee'))
 
 /** Temps compté au plus pour une carte : au-delà, l'écran a été laissé ouvert. */
 const DUREE_MAX = 60_000
@@ -131,9 +133,15 @@ function LeconDeKanji({ id }: { id: string }) {
 }
 
 function LeconDeGrammaire({ id }: { id: string }) {
+  const [, , action, debut] = useAdresse()
   const { grammaireParId } = useApplication()
   const charge = useGrammaire()
   const lecon = charge.contenu?.lecons.find((l) => l.id === id)
+  if (lecon?.id === 'g5-1' && action !== 'test') {
+    return <Suspense fallback={<p role="status">Chargement…</p>}>
+      <MaJournee key={action + '/' + debut} lecon={lecon} lecons={charge.contenu!.lecons} action={action} debut={debut} />
+    </Suspense>
+  }
   return <Page {...charge} pret={!!charge.contenu} cours={lecon && coursGrammaire(lecon, charge.contenu!, grammaireParId)} />
 }
 
