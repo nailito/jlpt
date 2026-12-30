@@ -39,14 +39,14 @@ export const AutreExemple = ({ jp, fr }: { jp: string; fr: string }) => (
   </Partie>
 )
 
-interface PhraseTraduite { jp: string; traduction?: string; suite: string }
+interface PhraseTraduite { jp: string; traduction?: string; suite?: string }
 
 /** Une phrase entière : ce qu'elle veut dire, puis pourquoi elle va ou non. */
 export const PhraseDite = ({ titre, jp, traduction, suite }: PhraseTraduite & { titre: string }) => (
   <Partie titre={titre}>
     <p lang="ja" className="phrase-expliquee"><Japonais>{jp}</Japonais></p>
     <p><Texte>{traduction ?? ''}</Texte></p>
-    <p className="traduction"><Texte>{suite}</Texte></p>
+    {suite && <p className="traduction"><Texte>{suite}</Texte></p>}
   </Partie>
 )
 
@@ -56,7 +56,7 @@ export const AutresPhrases = ({ phrases }: { phrases: PhraseTraduite[] }) => (
     {phrases.map((c) => (
       <details key={c.jp}>
         <summary data-long><span lang="ja" className="choix-ja"><Japonais>{c.jp}</Japonais></span> <span><Texte>{c.traduction ?? ''}</Texte></span></summary>
-        <p><Texte>{c.suite}</Texte></p>
+        <p><Texte>{c.suite ?? ''}</Texte></p>
       </details>
     ))}
   </Partie>

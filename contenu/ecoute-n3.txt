@@ -800,112 +800,112 @@ F: レポート、もう出した？
 + それが、まだ書き終わってないんだ。
 - うん、もうすぐ出るところだよ。 = On te demande si tu as rendu le devoir, 出す. Tu répondrais que tu vas bientôt partir, 出る : les deux verbes se ressemblent.
 - じゃあ、出してもいいよ。 = Tu donnerais la permission de le rendre, 出してもいい. Mais la question est : « tu l'as déjà rendu ? »
-= それが : annonce une réponse décevante. En fait, je n'ai pas fini de l'écrire.
+= それが, au début d'une réponse, annonce une mauvaise nouvelle : « eh bien, justement… ». On comprend donc que le devoir n'est pas rendu, avant même la suite.
 
 # r3-tetsudau | ecoute_reponse | 3
 M: 忙しそうだね。何か手伝おうか。
 + ありがとう。じゃあ、これを運んでくれる？
 - うん、手伝ってあげるよ。 = C'est l'inverse : 手伝ってあげる veut dire « je t'aide ». Or c'est lui qui te propose son aide.
 - いや、そんなに忙しそうじゃないよ。 = 忙しそう parle de toi. Avec 忙しそうじゃない, tu parlerais d'une autre personne que tu regardes.
-= 〜てくれる？ : demander un service. Merci, tu peux porter ça ?
+= 〜おうか propose son aide : « je t'aide ? ». On accepte avec ありがとう, puis 〜てくれる？ dit ce qu'il peut faire.
 
 # r3-kinou | ecoute_reponse | 3
 F: 昨日の試験、どうだった？
 + 思ったより難しくて、だめだったよ。
 - 明日だから、もう寝ないと。 = L'examen était hier, 昨日. Tu ne peux pas aller dormir parce qu'il est demain.
 - 一緒に受けたらどう？ = 〜たらどう？ propose une chose à faire : « et si on le passait ensemble ? » Mais il est déjà passé.
-= 思ったより : plus que je ne pensais. C'était plus dur que prévu, c'est raté.
+= どうだった？ demande comment cela s'est passé. On répond donc avec une impression, au passé. 思ったより veut dire « plus que je ne le pensais ».
 
 # r3-okureru | ecoute_reponse | 3
 M: すみません、バスが来なくて、遅くなりました。
 + 大丈夫ですよ。今始まったところですから。
 - じゃあ、もう少し遅く来てください。 = Tu lui dirais de venir encore plus tard. Or il vient de s'excuser d'être en retard.
 - いいえ、バスでは行きませんでした。 = Il n'a pas demandé comment tu es venu. Il explique son retard : on le rassure, 大丈夫ですよ.
-= 〜たところ : on vient de commencer. Ce n'est rien, on commence à peine.
+= Il s'excuse d'être en retard. Le plus naturel est de le rassurer : 始まったところ veut dire « on vient juste de commencer », donc il n'a rien raté.
 
 # r3-taberu | ecoute_reponse | 3
 F: このケーキ、田中さんが作ったんだって。
 + へえ、お店のみたいだね。
 - うん、田中さんが作るといいね。 = 作るといいね veut dire « j'espère que Tanaka en fera ». Mais le gâteau est déjà fait, 作ったんだって.
 - じゃあ、田中さんに作ってあげよう。 = Tu proposerais de faire un gâteau pour Tanaka. Or c'est Tanaka qui vient d'en faire un.
-= 〜みたい : on dirait. Ah oui ? On dirait un gâteau de pâtissier.
+= 〜んだって veut dire « il paraît que » : elle t'apprend une nouvelle. へえ montre la surprise, et お店のみたい, « on dirait un gâteau de pâtissier », est un compliment.
 
 # r3-kachou | ecoute_reponse | 3
 M: 課長は、何時ごろお戻りになりますか。
 + 三時には戻ると申しておりました。
 - 三時に戻っていただきました。 = 〜ていただきました veut dire « il a eu la gentillesse de revenir ». Mais il n'est pas encore revenu.
 - はい、三時にお戻りします。 = お〜する s'emploie pour ce que l'on fait soi-même pour quelqu'un. Pour dire que le chef revient, on dit simplement 戻ります.
-= 申しておりました : il a dit, forme modeste. Il a dit qu'il serait là à trois heures.
+= 申しておりました est la forme modeste de 言っていました, « il a dit que ». On l'emploie pour parler de son chef à quelqu'un d'une autre entreprise.
 
 # r3-ame | ecoute_reponse | 3
 F: 雨、降りそうだね。洗濯物、入れておいたほうがいいかな。
 + そうだね、ぬれないうちに入れよう。
 - そうだね、もうすっかりぬれちゃったね。 = ぬれちゃった veut dire « il est déjà mouillé ». Mais la pluie n'est pas encore tombée, 降りそう.
 - いや、まだ洗っていないうちだよ。 = Tu dirais que le linge n'est pas lavé. Or il est déjà dehors, en train de sécher.
-= 〜ないうちに : avant que. Oui, rentrons-le avant qu'il soit mouillé.
+= 〜ないうちに veut dire « avant que ». Elle demande s'il vaut mieux rentrer le linge. On répond oui, avant qu'il soit mouillé, ぬれないうちに.
 
 # r3-eiga | ecoute_reponse | 3
 M: あの映画、見るんじゃなかったよ。
 + そんなにつまらなかったの？
 - じゃあ、今度一緒に見に行こう。 = 見るんじゃなかった veut dire « je n'aurais pas dû le voir ». On ne propose pas de voir un film qui a déçu.
 - どうして見なかったの？ = Attention, 見るんじゃなかった ne veut pas dire qu'il ne l'a pas vu. Il l'a vu, et il le regrette.
-= 〜んじゃなかった : je n'aurais pas dû. C'était si ennuyeux que ça ?
+= 〜んじゃなかった exprime un regret : « je n'aurais pas dû le voir ». On comprend que le film était mauvais, donc on demande : つまらなかったの？
 
 # r3-nomikai | ecoute_reponse | 3
 F: 今日の飲み会、来られないんだって？
 + うん、急に仕事が入っちゃって。
 - うん、ぜひ行かせてもらうよ。 = 行かせてもらう veut dire « je viendrai avec plaisir ». Mais elle vient d'entendre que tu ne peux pas, 来られない.
 - えっ、だれが来なかったの？ = La soirée est ce soir, 今日の. On ne peut pas encore demander qui n'est pas venu.
-= 〜ちゃって : てしまって à l'oral. Oui, un travail de dernière minute.
+= 来られないんだって？ veut dire « il paraît que tu ne peux pas venir ? ». On confirme et on donne la raison. 入っちゃって, à l'oral pour 入ってしまって, montre que c'est dommage.
 
 # r3-kasa | ecoute_reponse | 3
 M: よかったら、このかさ、使ってください。
 + いいんですか。助かります。
 - どうぞ、遠慮しないでください。 = C'est à la personne qui offre de dire どうぞ、遠慮しないで, « ne vous gênez pas ». Ici, c'est lui qui offre.
 - いいえ、使わないでください。 = Il te prête son parapluie. Lui dire « ne l'utilisez pas » n'a pas de sens.
-= 助かります : cela m'aide bien. Vraiment ? Vous me sauvez.
+= よかったら, « si vous voulez », accompagne une offre. 助かります, « cela m'aide bien », sert à accepter avec un merci.
 
 # r3-shiranai | ecoute_reponse | 3
 F: 駅前の本屋、来月閉まるらしいよ。
 + えっ、そうなの？残念だなあ。
 - えっ、もう閉めたの？早いね。 = 閉めた veut dire qu'elle a déjà fermé. Mais elle ferme le mois prochain, 来月.
 - うん、来月から開くらしいね。 = 開く veut dire « ouvrir ». Elle vient de dire le contraire, 閉まる, « fermer ».
-= 〜らしい : il paraît que. Ah bon ? Quel dommage.
+= 〜らしい veut dire « il paraît que » : elle t'apprend une nouvelle. On réagit avec surprise, そうなの？, puis avec un sentiment, 残念だなあ, « quel dommage ».
 
 # r3-hayaku | ecoute_reponse | 3
 M: 早くしないと、電車に間に合わないよ。
 + 分かってる。あと五分だけ待って。
 - うん、間に合ってよかったね。 = 間に合ってよかった se dit quand on a réussi à prendre le train. Vous n'êtes pas encore partis.
 - じゃあ、もっとゆっくりしよう。 = Il faut se presser, 早くしないと. Proposer d'aller plus lentement ne va pas.
-= あと五分だけ : encore cinq minutes. Je sais, attends-moi juste cinq minutes.
+= 早くしないと、間に合わない veut dire « si on ne se presse pas, on sera en retard ». On répond qu'on a compris, 分かってる, et on demande encore un peu de temps.
 
 # r3-goenryo | ecoute_reponse | 3
 F: 申し訳ありませんが、ここでのお食事は、ご遠慮ください。
 + あ、すみません。知りませんでした。
 - はい、じゃあ、遠慮なくいただきます。 = Attention à 遠慮. ご遠慮ください veut dire « merci de ne pas le faire ». 遠慮なく veut dire « avec plaisir » : tu mangerais.
 - いいえ、おなかはすいていません。 = Elle ne te propose pas à manger. Elle te dit qu'il est interdit de manger ici.
-= ご遠慮ください : merci de ne pas. Ah, pardon, je ne savais pas.
+= ご遠慮ください est une façon très polie d'interdire : « merci de ne pas le faire ». On s'excuse donc, et on arrête de manger.
 
 # r3-yasete | ecoute_reponse | 3
 M: 最近、ちょっとやせたんじゃない？
 + そう？毎日歩いているからかな。
 - うん、やせなくてもいいよ。 = やせなくてもいい veut dire « tu n'as pas besoin de maigrir ». Mais il parle de toi et te trouve plus mince.
 - いや、やせたらいいのに。 = やせたらいいのに veut dire « si seulement tu maigrissais ». Ce serait un reproche contre lui, sans rapport.
-= 〜んじゃない？ : ne serait-ce pas que. Ah bon ? Peut-être parce que je marche tous les jours.
+= 〜んじゃない？ sert à dire son impression : « tu n'aurais pas maigri ? ». On répond そう？, « ah bon ? », et 〜からかな cherche une raison.
 
 # r3-setsumei | ecoute_reponse | 3
 F: 何度説明しても、分かってもらえないんです。
 + 言い方を変えてみたらどうですか。
 - 分かってあげて、よかったですね。 = 分かってもらえない veut dire qu'on ne la comprend pas. Tu ne peux pas dire que c'est bien.
 - 一度も説明しなかったんですか。 = 何度説明しても veut dire « même en expliquant plusieurs fois ». Elle a donc bien expliqué.
-= 〜てみたらどうですか : et si vous essayiez de. Et si vous le disiez autrement ?
+= 何度説明しても veut dire « j'ai beau expliquer plusieurs fois ». Elle a un problème, donc on lui donne un conseil avec 〜てみたらどうですか, « et si vous essayiez ? ».
 
 # r3-ocha | ecoute_reponse | 3
 M: どうぞ、冷めないうちに召し上がってください。
 + では、遠慮なくいただきます。
 - はい、どうぞ召し上がります。 = 召し上がる montre du respect pour l'autre. Pour soi, on dit いただきます.
 - いいえ、まだ冷めていません。 = Il ne demande pas si c'est froid. 冷めないうちに veut dire « avant que ça refroidisse » : il t'invite à manger.
-= 遠慮なくいただきます : avec plaisir, je me sers.
+= 召し上がってください veut dire « mangez » ou « buvez », avec respect. On répond avec le verbe modeste, いただきます. 遠慮なく veut dire « sans me gêner ».
 
 # t3-kozutsumi | ecoute_tache | 3
 N: 郵便局で、女の人と係の人が話しています。
@@ -2510,224 +2510,224 @@ F: この近くに、銀行はありませんか。
 + ええと、あの角を曲がると、すぐですよ。
 - ええ、銀行はもう閉まりましたよ。 = Elle cherche où est une banque. Elle ne demande pas si elle est ouverte.
 - いいえ、銀行では働いていません。 = 銀行はありませんか demande où il y en a une. Elle ne te demande pas si tu y travailles.
-= 〜はありませんか : demande poliment où trouver. Au coin, vous y êtes tout de suite.
+= Elle ne demande pas seulement s'il y a une banque : elle veut savoir où elle est. On lui indique donc le chemin. 角を曲がると veut dire « si vous tournez au coin ».
 
 # r3-nemui | ecoute_reponse | 3
 M: 昨日は、三時まで起きてたよ。
 + それじゃ、眠いはずだよ。
 - じゃあ、三時に起こしてあげるね。 = Il parle de la nuit dernière, 昨日は. Tu ne peux pas proposer de le réveiller à trois heures.
 - 三時に寝れば、間に合ったのに。 = 三時に寝れば veut dire « si tu t'étais couché à trois heures ». Or c'est justement ce qu'il a fait.
-= 〜はずだ : c'est normal que. Pas étonnant que tu aies sommeil.
+= 〜はずだ veut dire « c'est normal que… ». Il s'est couché après trois heures : それじゃ, « dans ce cas », il est normal qu'il ait sommeil.
 
 # r3-mado | ecoute_reponse | 3
 F: 悪いけど、その窓、閉めてもらってもいい？
 + うん、寒かった？ごめんね。
 - うん、もう閉めてもらったよ。 = 閉めてもらった veut dire que quelqu'un l'a déjà fermée. Mais elle te le demande maintenant.
 - ううん、開けてもいいよ。 = Attention, elle veut fermer, 閉める. Tu répondrais qu'elle peut ouvrir, 開ける.
-= 〜てもらってもいい？ : demander gentiment. Oui, tu avais froid ? Pardon.
+= 〜てもらってもいい？ est une façon douce de demander un service. On accepte avec うん. Comme la fenêtre ouverte la gênait, on ajoute ごめんね.
 
 # r3-meishi | ecoute_reponse | 3
 M: 初めまして。山田と申します。
 + 川口です。こちらこそ、よろしくお願いいたします。
 - 山田さんと申すんですね。お久しぶりです。 = 申す est modeste : on le dit pour soi, pas pour l'autre. Et お久しぶり ne va pas pour une première rencontre.
 - はい、山田です。どうぞよろしく。 = C'est lui qui s'appelle Yamada. Toi, tu dois donner ton nom.
-= À une présentation, on donne son nom à son tour.
+= À une première rencontre, chacun donne son nom. こちらこそ, « moi de même », répond à 初めまして, et la phrase finit par よろしくお願いいたします.
 
 # r3-muri | ecoute_reponse | 3
 F: 締め切り、明日までに間に合うわけないよ。
 + じゃあ、一日延ばしてもらおうか。
 - 間に合って、本当によかったね。 = 間に合うわけない veut dire « impossible d'être à temps ». Tu ne peux pas dire que c'est réussi.
 - うん、明日から始めれば十分だよ。 = La limite est demain, 明日まで. Commencer demain serait trop tard.
-= 〜わけない : c'est impossible que. Et si on demandait un jour de plus ?
+= 〜わけない veut dire « c'est impossible ». Le travail ne sera pas prêt à temps. On propose donc une solution : demander un jour de plus, 延ばしてもらう.
 
 # r3-hako | ecoute_reponse | 3
 M: 店長、この箱、どこに置いときましょうか。
 + 奥の棚の上に置いといて。
 - もう、だれかに置かれちゃったよ。 = 置かれちゃった veut dire que quelqu'un l'a déjà posée. Mais l'employé a la boîte et demande où la mettre.
 - うん、置いておいたほうがいいね。 = Il demande どこに, « où ». Répondre « oui, il vaut mieux la poser » ne le dit pas.
-= 〜ときましょうか : 〜ておきましょうか à l'oral. Mets-la sur l'étagère du fond.
+= 置いときましょうか est la forme orale de 置いておきましょうか, « je la pose ? ». Il demande どこに, « où », donc on donne un endroit : 奥の棚の上に.
 
 # r3-jisho | ecoute_reponse | 3
 F: この辞書、古いけど、捨てるにはもったいないよね。
 + だれか、使いたい人にあげたら？
 - うん、もったいないから捨てよう。 = もったいない veut dire « c'est du gâchis ». On ne jette pas une chose pour cette raison, on la garde.
 - じゃあ、もう捨てちゃったんだね。 = Elle hésite encore, donc elle a toujours le dictionnaire. もう捨てちゃった dirait qu'il est déjà jeté.
-= 〜たら？ : suggérer. Et si tu la donnais à quelqu'un ?
+= 捨てるにはもったいない veut dire « ce serait dommage de le jeter ». On cherche donc une autre idée, et あげたら？, « et si tu le donnais ? », en propose une.
 
 # r3-okure2 | ecoute_reponse | 3
 M: 電車、事故で止まってるらしいよ。
 + えっ、じゃあ、バスで行くしかないね。
 - へえ、事故がなくてよかったね。 = Il vient de dire qu'il y a eu un accident, 事故で. Tu dirais le contraire.
 - うん、電車のほうが速いからね。 = Le train est arrêté, 止まってる. Dire qu'il est plus rapide n'aide pas.
-= 〜しかない : il n'y a plus qu'à. Alors il faut prendre le bus.
+= 〜しかない veut dire « il n'y a plus qu'à ». Le train est arrêté, donc on cherche un autre moyen : バスで行くしかない, « il ne reste que le bus ».
 
 # r3-kaigi2 | ecoute_reponse | 3
 F: 今日の会議、長くなりそうですね。
 + ええ、話し合うことが多いですからね。
 - ええ、思ったより早く終わりましたね。 = 長くなりそう parle d'une réunion qui commence ou va commencer. 終わりました dit qu'elle est finie.
 - いいえ、会議室はそんなに広くないです。 = 長い parle ici de la durée. Tu répondrais sur la taille de la salle.
-= 〜そう : on dirait que cela va. Oui, il y a beaucoup de points à voir.
+= 〜そう veut dire ici « on dirait que ». Elle pense que la réunion sera longue. ええ montre qu'on est d'accord, et から donne la raison : 話し合うことが多い, « il y a beaucoup de points à voir ».
 
 # r3-kureru | ecoute_reponse | 3
 M: このかばん、妻がくれたんです。
 + 優しい奥さんですね。
 - 奥さん、喜んだでしょう。 = くれた veut dire « elle me l'a offert ». C'est donc lui qui a reçu le sac, pas sa femme.
 - じゃあ、早く返さないと。 = C'est un cadeau, くれた. On rend une chose prêtée, 貸してくれた.
-= くれる : on me l'a offert. Votre femme est gentille.
+= くれた veut dire « on me l'a offert ». C'est donc sa femme qui a fait un cadeau, et on la complimente : 優しい奥さん, « une femme gentille ».
 
 # r3-benkyou | ecoute_reponse | 3
 F: 勉強しなさいって言われると、余計にしたくなくなるんだよね。
 + 分かる。自分のペースでやりたいよね。
 - じゃあ、もっと言ってもらえばいいね。 = Plus on le lui dit, moins elle a envie, 余計にしたくなくなる. Il ne faut donc pas le lui dire encore.
 - そんなに勉強が好きなんだ。 = Elle dit qu'elle perd l'envie d'étudier. Ce n'est pas aimer l'étude.
-= 余計に : encore moins ici. Je comprends, on préfère avancer à son rythme.
+= 余計に veut dire « encore plus » : quand on lui dit d'étudier, elle en a encore moins envie. 分かる, « je te comprends », et 自分のペースで, « à son rythme », sont de son côté.
 
 # r3-nokoru | ecoute_reponse | 3
 M: 今日中に終わらせるつもりだったんだけどなあ。
 + しょうがないよ。続きは明日やろう。
 - 今日中に終わって、よかったね。 = つもりだったんだけど veut dire « je voulais, mais… ». Ce n'est donc pas fini.
 - 明日は、もう終わったの？ = On ne peut pas dire 明日, « demain », avec 終わった, « c'était fini ».
-= 〜つもりだったんだけど : je comptais bien. Tant pis, on finira demain.
+= 〜つもりだったんだけど veut dire « je comptais le faire, mais… ». La phrase s'arrête là : on comprend que ce n'est pas fini. On le console avec しょうがない, « on n'y peut rien ».
 
 # r3-osusume | ecoute_reponse | 3
 F: お客様、こちらの色もお似合いですよ。
 + そうですか。じゃあ、ちょっと着てみようかな。
 - いいえ、私が似合わせました。 = お似合い veut dire que la couleur te va bien. 似合わせる ne se dit pas comme ça : on ne « fait » pas aller une couleur.
 - ええ、お客様にぴったりですね。 = C'est la vendeuse qui dit お客様. Toi, tu es le client.
-= お似合いですよ : cela vous va bien. Alors, je vais peut-être l'essayer.
+= お似合いですよ veut dire « cela vous va bien ». C'est ce que dit une vendeuse. Une réponse naturelle est de vouloir essayer : 着てみようかな.
 
 # r3-shitsumon | ecoute_reponse | 3
 M: 今、ちょっといい？
 + うん、どうしたの？
 - うん、ちょっとだけよかった。 = ちょっといい？ veut dire « tu as une minute ? ». よかった donnerait un avis sur une chose passée.
 - いや、とてもよくなったよ。 = Il ne demande pas si tu vas mieux, よくなった. Il veut te parler un moment.
-= ちょっといい？ : tu as une minute ? Oui, qu'y a-t-il ?
+= ちょっといい？ veut dire « tu as une minute ? ». On répond うん, puis どうしたの？, « qu'est-ce qu'il y a ? », pour le laisser parler.
 
 # r3-atsui2 | ecoute_reponse | 3
 F: 暑くてたまらないね。
 + うん、冷たい物でも飲もうか。
 - うん、何もたまっていないよ。 = たまらない veut dire « insupportable » ici. Cela n'a rien à voir avec 「たまる」, « s'accumuler ».
 - じゃあ、暖房をつけようか。 = 暖房, c'est le chauffage. Il fait déjà trop chaud, 暑くてたまらない.
-= 〜てたまらない : c'est insupportable. On boit quelque chose de frais ?
+= 〜てたまらない veut dire « c'est insupportable ». Elle a très chaud. On est d'accord, et on propose une boisson fraîche avec 飲もうか.
 
 # r3-kekkon | ecoute_reponse | 3
 M: 実は、来月、結婚することになったんです。
 + それは、おめでとうございます。
 - それは、お気の毒に。 = お気の毒に veut dire « c'est bien triste ». On le dit pour un malheur, pas pour un mariage.
 - それで、だれが結婚したんですか。 = Il parle de lui, et le mariage est le mois prochain, 来月. 結婚した dirait que c'est déjà fait.
-= 〜ことになった : il a été décidé que. Toutes mes félicitations.
+= 〜ことになった annonce une décision. Un mariage est une bonne nouvelle, donc on félicite : おめでとうございます.
 
 # r3-wasureru | ecoute_reponse | 3
 F: 牛乳、買ってきてくれた？
 + あ、いけない。すっかり忘れてた。
 - うん、買ってあげてもいいよ。 = 買ってあげてもいい veut dire « je veux bien l'acheter ». Mais elle demande si c'est déjà fait, 買ってきてくれた？
 - ううん、買ってこなくていいよ。 = 買ってこなくていい veut dire « ce n'est pas la peine d'en acheter ». C'est elle qui t'en avait demandé.
-= あ、いけない : zut ! J'ai complètement oublié.
+= 〜てくれた？ demande si tu as fait ce qu'elle voulait. あ、いけない veut dire « zut ! », et すっかり忘れてた, « j'ai complètement oublié ».
 
 # r3-kaze2 | ecoute_reponse | 3
 M: 顔色が悪いですよ。早く帰ったほうがいいんじゃないですか。
 + そうですね。そうさせてもらいます。
 - そうですね。早く帰ってください。 = C'est toi qui as mauvaise mine. Tu lui dirais, à lui, de rentrer vite.
 - いいえ、顔はまだ洗っていません。 = 顔色 veut dire « la mine ». Il ne te demande pas si tu t'es lavé le visage.
-= そうさせてもらいます : j'accepte ton conseil. Oui, c'est ce que je vais faire.
+= 〜ほうがいいんじゃないですか donne un conseil avec douceur. そうさせてもらいます veut dire « je vais faire comme vous dites » : on l'accepte poliment.
 
 # r3-kopiiki | ecoute_reponse | 3
 F: このコピー機、使い方が分からないんですけど。
 + ああ、このボタンを押すだけですよ。
 - じゃあ、使わせてください。 = 使わせてください veut dire « laissez-moi l'utiliser ». Mais elle demande de l'aide, 使い方が分からない.
 - ええ、とても使いやすいですよね。 = Elle n'arrive pas à s'en servir. Dire que c'est facile à utiliser ne l'aide pas.
-= 〜んですけど : demande d'aide indirecte. Il suffit d'appuyer sur ce bouton.
+= 〜んですけど laisse la phrase ouverte : c'est une façon de demander de l'aide. On explique donc comment faire. 〜だけ veut dire « il suffit de ».
 
 # r3-tabako | ecoute_reponse | 3
 M: たばこ、やめたんじゃなかったの？
 + やめようとは思ってるんだけどね。
 - うん、一度も吸ったことがないよ。 = やめたんじゃなかったの veut dire « je croyais que tu avais arrêté ». Tu as donc déjà fumé.
 - よかったね。体にいいよ。 = C'est toi qu'il voit fumer. Tu ne peux pas le féliciter, lui, d'avoir arrêté.
-= 〜んじゃなかったの？ : je croyais que. J'ai bien l'intention d'arrêter, mais…
+= 〜んじゃなかったの？ veut dire « je croyais que… ? ». Il te voit fumer. やめようとは思ってる dit que tu en as envie, et けどね, que tu n'y arrives pas.
 
 # r3-hareru | ecoute_reponse | 3
 F: 明日、晴れるといいね。
 + うん、せっかくのピクニックだからね。
 - うん、晴れてよかったね。 = 晴れてよかった se dit quand il a fait beau. Mais elle parle de demain, 明日.
 - いや、昨日は雨だったよ。 = Elle espère du beau temps demain. Le temps d'hier ne répond pas.
-= 〜といいね : pourvu que. Oui, puisque pour une fois on pique-nique.
+= 〜といいね exprime un souhait pour plus tard. On est d'accord, et on dit pourquoi. せっかくの se dit d'une occasion spéciale qu'on ne veut pas gâcher.
 
 # r3-omoi | ecoute_reponse | 3
 M: 荷物、重そうだね。半分持つよ。
 + 本当？じゃあ、こっちをお願い。
 - うん、半分は軽くなったよ。 = 軽くなった veut dire « c'est plus léger ». Mais il n'a encore rien pris : il le propose, 持つよ.
 - いいよ、重かったら言ってね。 = 重かったら言ってね se dit à la personne qui porte. Or c'est toi qui portes.
-= 半分持つよ : il propose de l'aide. Vraiment ? Alors prends celui-ci.
+= 持つよ propose son aide : « je t'en porte la moitié ». On accepte avec 本当？, puis こっちをお願い, « prends celui-ci ».
 
 # r3-yasumi | ecoute_reponse | 3
 F: あの店、また休みだね。開いてるのを見たことがないよ。
 + 本当にやってるのかなあ。
 - じゃあ、いつも開いてるんだね。 = Elle n'a jamais vu ce magasin ouvert, 見たことがない. « Toujours ouvert » est le contraire.
 - うん、休まないで頑張ってるね。 = 休まないで veut dire « sans se reposer ». Or le magasin est encore fermé, また休み.
-= やってる : être ouvert, à l'oral. On se demande si elle ouvre vraiment.
+= Elle n'a jamais vu ce magasin ouvert. À l'oral, やってる veut dire « être ouvert », pour un magasin. のかなあ montre qu'on se pose la question, comme elle.
 
 # r3-tegami | ecoute_reponse | 3
 M: 先生に、お礼の手紙を書いたほうがいいかな。
 + うん、きっと喜んでくださるよ。
 - うん、先生が書いてくださったよ。 = C'est toi qui veux écrire au professeur. 先生が書いてくださった dirait que le professeur t'a écrit.
 - いや、先生はお礼を言わなかったよ。 = C'est toi qui veux remercier. Savoir si le professeur a dit merci n'est pas la question.
-= 〜てくださる : respectueux pour le professeur. Oui, ça lui fera sûrement plaisir.
+= 〜ほうがいいかな demande un avis. On répond oui, avec la raison : 喜んでくださる, « cela lui fera plaisir ». くださる montre du respect pour le professeur.
 
 # r3-hima | ecoute_reponse | 3
 F: 今度の日曜、暇だったら、手伝いに来てくれない？
 + ごめん、日曜は先約があるんだ。
 - うん、日曜は手伝ってくれてありがとう。 = 今度の日曜 est dimanche prochain. On ne remercie pas pour une aide qui n'a pas encore eu lieu.
 - いいよ、日曜に来てくれるんだね。 = C'est toi qui irais l'aider, 来てくれない？ Tu dirais que c'est elle qui vient.
-= 先約（せんやく） : un engagement déjà pris. Désolé, dimanche, j'ai déjà quelque chose.
+= 〜てくれない？ demande un service. Pour refuser, on s'excuse et on donne la raison. 先約 veut dire « quelque chose de déjà prévu ».
 
 # r3-manseki | ecoute_reponse | 3
 M: 申し訳ありませんが、ただいま満席でございます。
 + どのくらい待ちますか。
 - では、席をお取りしましょうか。 = お取りしましょうか veut dire « je vous garde une table ? ». C'est l'employé qui le dirait.
 - はい、おなかがいっぱいです。 = 満席 veut dire « toutes les tables sont prises ». Tu répondrais que tu n'as plus faim, おなかがいっぱい.
-= 満席（まんせき） : complet. Combien de temps faut-il attendre ?
+= 満席 veut dire « toutes les places sont prises ». Le client peut attendre, donc il demande combien de temps : どのくらい待ちますか.
 
 # r3-michi2 | ecoute_reponse | 3
 F: 道、間違えたんじゃない？さっきも、この店の前を通ったよ。
 + 本当だ。地図を見てみよう。
 - うん、この店はまだ見てないね。 = Vous repassez devant le même magasin, さっきも. Tu dirais que tu ne l'as pas encore vu.
 - よかった。もう着いたんだね。 = Vous êtes perdus, 道、間違えた. Vous n'êtes donc pas arrivés.
-= 〜んじゃない？ : j'ai l'impression que. C'est vrai, regardons la carte.
+= 〜んじゃない？ dit son impression : « on s'est trompés, non ? ». 本当だ veut dire « c'est vrai », et 見てみよう propose de regarder la carte.
 
 # r3-kaeru | ecoute_reponse | 3
 M: あ、もう五時だ。帰らなきゃ。
 + えっ、もう帰っちゃうの？
 - うん、早く帰ってきてね。 = 早く帰ってきてね veut dire « reviens vite ». On le dit à quelqu'un qui part de la maison, pas à un ami qui rentre chez lui.
 - いや、帰らなくて残念だったね。 = 帰らなきゃ veut dire « je dois rentrer ». Il va le faire : tu ne peux pas dire qu'il ne l'a pas fait.
-= 〜なきゃ : 〜なければ à l'oral, il faut que. Quoi, tu pars déjà ?
+= 帰らなきゃ est la forme orale de 帰らなければ, « il faut que je rentre ». もう帰っちゃうの？, « tu pars déjà ? », montre qu'on est un peu déçu.
 
 # r3-keeki | ecoute_reponse | 3
 F: このケーキ、甘すぎなくて、ちょうどいいね。
 + でしょう？砂糖を半分にしたんだ。
 - ごめん、砂糖を入れすぎたね。 = Elle trouve le sucre bien dosé, ちょうどいい. Tu n'as pas à t'excuser d'en avoir trop mis.
 - じゃあ、もっと甘くすればよかったね。 = Elle l'aime comme il est. もっと甘くすればよかった serait un regret.
-= でしょう？ : n'est-ce pas ? J'ai mis moitié moins de sucre.
+= Elle fait un compliment : le gâteau n'est pas trop sucré. でしょう？ veut dire « n'est-ce pas ? », avec fierté, et la suite explique comment on a fait.
 
 # r3-natsukashii | ecoute_reponse | 3
 M: この歌、高校のころ、よく聞いたものだよ。
 + 懐かしいね。私も好きだった。
 - へえ、最近、始めたんだね。 = よく聞いたものだ parle d'une habitude d'autrefois. Ce n'est pas une chose commencée il y a peu.
 - うん、高校に入ったら聞いてみて。 = Ses années de lycée sont finies. Tu lui dirais d'écouter la chanson une fois au lycée.
-= 〜たものだ : souvenir d'une habitude passée. Que de souvenirs, je l'aimais aussi.
+= 〜たものだ rappelle une habitude d'autrefois. 懐かしい se dit d'un souvenir qui fait du bien. On partage ainsi son souvenir de lycée.
 
 # r3-owaru | ecoute_reponse | 3
 F: このアンケート、書いていただけませんか。すぐ終わりますので。
 + ええ、少しだけなら、いいですよ。
 - はい、書いていただきました。 = 書いていただきました veut dire « vous l'avez rempli pour moi ». Or c'est elle qui te le demande maintenant.
 - いいえ、まだ終わりませんよ。 = Elle dit que ce sera vite fait. 終わりません dirait que tu es déjà en train de répondre.
-= 〜ていただけませんか : demande polie. Oui, si c'est rapide, d'accord.
+= 〜ていただけませんか est une demande polie. ええ l'accepte, et 少しだけなら, « si c'est rapide », met une condition.
 
 # r3-katazuke | ecoute_reponse | 3
 M: 部屋、片付けたばかりなのに、もうこんなに散らかって。
 + 子供がいると、すぐこうなるよね。
 - うん、すごくきれいになったね。 = La pièce est encore en désordre, 散らかって. « C'est bien propre » est le contraire.
 - まだ一度も片付けていないの？ = 片付けたばかり veut dire « je viens de ranger ». Il l'a donc déjà fait.
-= 〜たばかりなのに : alors qu'on vient de. Avec des enfants, c'est toujours comme ça.
+= 〜たばかりなのに veut dire « alors que je viens de le faire ». Il se plaint du désordre. On le comprend : すぐこうなる, « ça devient vite comme ça ».
 
 # tb-souko | ecoute_tache | 3
 N: 会社で、女の人と男の人が、届いた商品について話しています。
@@ -4591,291 +4591,291 @@ M: 悪い、今、ちょっと手が離せないんだ。
 + じゃあ、終わったら声をかけて。
 - うん、しっかり手をつないでおこうね。 = 手が離せない veut dire « je suis occupé ». Rien à voir avec 手をつなぐ, « se donner la main ».
 - よかった、もう終わったんだね。 = Il est encore occupé. Tu ne peux pas dire que c'est fini, 終わったんだね.
-= 手が離せない : ne pas pouvoir s'arrêter, être occupé. Dis-le-moi quand ce sera fini.
+= 手が離せない veut dire « je suis trop occupé pour m'arrêter ». On lui laisse donc du temps : 終わったら声をかけて, « appelle-moi quand tu auras fini ».
 
 # rb-shinkansen | ecoute_reponse | 3
 F: 五時の新幹線、間に合いそう？
 + うん、道が込んでいなければ。
 - うん、とても似合いそうだね。 = 間に合う veut dire « être à temps ». 似合う, qui lui ressemble, veut dire « aller bien à quelqu'un ».
 - うん、間に合わなくて残念だったね。 = Le train n'est pas encore parti, 間に合いそう？ Tu dirais que c'est déjà raté.
-= 間に合いそう : on dirait que ce sera à temps. Oui, si la route est dégagée.
+= 間に合いそう？ veut dire « tu penses être à temps ? ». On répond oui, avec une condition : 〜なければ, « si la route n'est pas pleine ».
 
 # rb-kigasusumanai | ecoute_reponse | 3
 M: 今度の旅行、どうも気が進まないんだよね。
 + じゃあ、無理に行かなくてもいいよ。
 - よかった、準備が進んでいるんだね。 = 気が進まない veut dire « je n'ai pas envie ». Tu répondrais que les préparatifs avancent, 準備が進んでいる.
 - 私も、今からすごく楽しみなんだ。 = 私も veut dire « moi aussi ». Mais lui n'a pas envie d'y aller.
-= 気が進まない : ne pas avoir envie. 無理に : en se forçant.
+= 気が進まない veut dire « ne pas avoir envie ». On rassure donc : 無理に行かなくてもいい, « tu n'as pas à te forcer ».
 
 # rb-sekkaku | ecoute_reponse | 3
 F: せっかくお弁当を作ったのに、だれも食べてくれなくて。
 + え、もったいない。もらってもいい？
 - せっかくだから、作ってみたらどう？ = Le repas est déjà fait, 作ったのに. Tu ne peux pas lui proposer de le préparer.
 - みんな、喜んで食べてくれたんだね。 = だれも食べてくれなくて veut dire que personne n'a mangé. Tu dis le contraire.
-= せっかく〜のに : s'être donné du mal pour rien. もったいない : c'est du gâchis.
+= せっかく〜のに veut dire qu'on s'est donné du mal pour rien. もったいない, « quel gâchis », répond à ce regret, et on propose de manger ce repas.
 
 # rb-namae | ecoute_reponse | 3
 M: ほら、あの新しい人、何ていったっけ。
 + 確か、中山さんじゃなかった？
 - うん、もう行っちゃったよ。 = 何ていった vient de 言う, « s'appeler » ici. 行っちゃった vient de 行く, « partir » : le son est le même.
 - うん、新しい人が来るらしいね。 = La personne est déjà là, あの新しい人. Il cherche seulement son nom.
-= 何ていったっけ : comment il s'appelle, déjà ? 〜っけ : chercher un souvenir.
+= 〜っけ se dit quand on cherche un souvenir : « comment il s'appelle, déjà ? ». 確か, « si je me souviens bien », aide à retrouver le nom.
 
 # rb-hayakuitte | ecoute_reponse | 3
 F: もっと早く言ってくれればよかったのに。
 + ごめん、なかなか言い出せなくて。
 - いや、こちらこそ、ありがとう。 = 〜てくれればよかったのに est un reproche. On s'excuse, on ne dit pas merci.
 - うん、早めに言っておいてよかったよ。 = Elle te reproche de l'avoir dit trop tard. Tu dirais que tu l'as dit à temps.
-= 〜てくれればよかったのに : reproche doux. 言い出せない : ne pas oser en parler.
+= 〜てくれればよかったのに est un reproche : « tu aurais dû me le dire plus tôt ». On s'excuse, et 言い出せなくて, « je n'osais pas en parler », donne la raison.
 
 # rb-wakenimo | ecoute_reponse | 3
 M: 社長に頼まれたら、断るわけにもいかないしなあ。
 + それは、やるしかないね。
 - 断ってくれて、助かったよ。 = 断るわけにもいかない veut dire qu'il ne peut pas refuser. Tu le remercierais d'avoir refusé.
 - じゃあ、社長に頼んでみたら？ = 社長に頼まれたら : c'est le patron qui demande. Tu dirais à l'homme de demander au patron.
-= 〜わけにもいかない : on ne peut pas se le permettre. 〜しかない : il n'y a plus qu'à.
+= 〜わけにもいかない veut dire « on ne peut pas se le permettre ». On ne peut pas dire non au patron. やるしかない en tire la conclusion : il n'y a plus qu'à le faire.
 
 # rb-dekakerutoko | ecoute_reponse | 3
 F: あ、もしかして、出かけるとこだった？
 + うん、でも、少しなら大丈夫だよ。
 - うん、静かでとてもいいところだったよ。 = 出かけるとこ veut dire « sur le point de sortir ». Tu prendrais ところ pour « un endroit ».
 - うん、出かけてみたらどう？ = 〜たらどう？ donne un conseil : « et si tu sortais ? ». Or elle demande si toi, tu allais sortir.
-= 〜るとこ : ところ à l'oral, « sur le point de ». Oui, mais j'ai un peu de temps.
+= 出かけるとこ, à l'oral pour ところ, veut dire « sur le point de sortir ». On dit que oui, et 少しなら大丈夫, « j'ai quand même un petit moment ».
 
 # rb-terebinooto | ecoute_reponse | 3
 F: ねえ、テレビの音、もう少し小さくならない？
 + あ、ごめん。うるさかった？
 - うん、もっと大きいのを買おうよ。 = Elle parle du son, 音. Tu proposerais d'acheter une télé plus grande.
 - うん、小さくて全然聞こえないね。 = Pour elle, le son est trop fort. Tu dirais qu'il est trop bas, 全然聞こえない.
-= 〜ならない？ : demande déguisée en question. Le son la gêne.
+= Sa question cache une demande : elle voudrait que tu baisses le son. On comprend, on s'excuse, et うるさかった？ veut dire « ça te gênait ? ».
 
 # rb-osara | ecoute_reponse | 3
 M: お皿、洗っといてくれるって言ったよね。
 + ごめん、すぐやるから。
 - うん、洗っといてくれて、ありがとう。 = C'est toi qui devais laver. Tu le remercierais de l'avoir fait, alors que rien n'est lavé.
 - じゃあ、洗い終わったら教えてね。 = C'est à toi de laver. 洗い終わったら教えて dirait que c'est lui qui lave.
-= 〜といてくれる : ておいてくれる à l'oral. 〜って言ったよね rappelle une promesse oubliée.
+= 洗っといてくれるって言ったよね rappelle une promesse : « tu avais dit que tu le ferais ». C'est un reproche, donc on s'excuse et on dit qu'on s'y met, すぐやる.
 
 # rb-densanige | ecoute_reponse | 3
 M: そんなに走らなくても、電車は逃げないよ。
 + でも、早く行って座りたいんだもん。
 - うん、電車が遅れて、大変だったね。 = 電車は逃げない veut dire « le train ne va pas partir sans nous ». Personne ne parle de retard.
 - えっ、もう行っちゃったの？ = Il dit que vous avez le temps. Le train n'est donc pas parti.
-= 電車は逃げない : on a le temps. 〜もん : parce que, à l'oral.
+= 電車は逃げない veut dire « le train ne va pas s'envoler » : on a le temps. でも explique pourquoi on court quand même. 〜もん donne une raison, comme un enfant.
 
 # rb-hitoride | ecoute_reponse | 3
 F: 一人で全部やることないのに。
 + でも、みんな忙しそうだったから。
 - じゃあ、みんながやってくれたんだね。 = 一人で全部 : tu fais tout sans aide. Tu dirais que les autres l'ont fait.
 - うん、一度もやったことがないんだ。 = やることない veut dire ici « ce n'est pas la peine de le faire ». やったことがない veut dire « je ne l'ai jamais fait ».
-= 〜ることはない : pas la peine de. Elle s'inquiète de le voir tout faire.
+= 〜ことない veut dire ici « tu n'as pas à le faire ». Elle trouve que tu en fais trop. On explique : みんな忙しそうだった, « les autres avaient l'air occupés ».
 
 # rb-fukuro | ecoute_reponse | 3
 M: 袋は、ご利用になりますか。
 + いえ、このままでけっこうです。
 - ええ、このお店は、よく利用しています。 = ご利用になりますか demande si tu veux un sac. Tu répondrais que tu viens souvent dans ce magasin.
 - はい、袋は一枚五円でございます。 = C'est au vendeur de dire le prix. でございます est sa façon polie de parler.
-= このままでけっこうです : refus poli. Non merci, ça ira sans sac.
+= ご利用になりますか est la forme polie de « voulez-vous l'utiliser ? ». けっこうです sert ici à refuser poliment, et このままで veut dire « comme ça ».
 
 # rb-kimurasan | ecoute_reponse | 3
 M: 木村さんって、最近、元気ないよね。何かあったのかな。
 + さあ、私も気になってたんだ。
 - 私は元気だよ。心配してくれてありがとう。 = 木村さんって veut dire « Kimura, tu sais… ». Il ne parle pas de toi.
 - そう、何もなくて安心したよ。 = Il est inquiet, 何かあったのかな, « il s'est passé quelque chose ? ». Rien n'est encore réglé.
-= 〜って : à propos de, à l'oral. 気になる : préoccuper. Moi aussi, je me posais la question.
+= Il parle de quelqu'un d'absent et s'inquiète. さあ veut dire « je ne sais pas », et 気になってた, « cela me préoccupait », dit que toi aussi, tu l'as remarqué.
 
 # rb-tenkin | ecoute_reponse | 3
 F: 実は、来月から大阪で働くことになりまして。
 + 急ですね。寂しくなります。
 - じゃあ、大阪から引っ越してくるんですね。 = 大阪で働く : elle va à Osaka. 大阪から dirait qu'elle en vient.
 - 大阪でのお仕事は、いかがでしたか。 = Elle commence le mois prochain, 来月から. Tu ne peux pas demander comment c'était, いかがでしたか.
-= 〜ことになりまして : annonce une décision, souvent prise par l'entreprise. 寂しくなります : vous allez nous manquer.
+= 〜ことになりまして annonce une décision, souvent prise par l'entreprise. Elle s'en va, donc on dit sa surprise, 急ですね, et que l'on sera triste, 寂しくなります.
 
 # rb-an | ecoute_reponse | 3
 M: この案、悪くないと思うんだけど、どうかな。
 + うん、これでいこうか。
 - えっ、そんなに悪いの？ = 悪くない veut dire « pas mal » : c'est un avis positif. Tu as compris 悪い, « mauvais ».
 - うん、だれも悪くないよ。 = だれも悪くない veut dire « ce n'est la faute de personne ». Il parle d'une idée, この案.
-= これでいこう : faisons comme ça. 悪くない est un compliment discret.
+= 悪くない veut dire « pas mal » : il aime bien cette idée. どうかな demande ton avis. これでいこう veut dire « faisons comme ça ».
 
 # rb-eiganoseki | ecoute_reponse | 3
 F: 夕方の映画、もう席が残ってないかも。
 + じゃあ、夜のにしようか。
 - 残さないで、全部食べようよ。 = Ici, 残る veut dire « rester », pour des places. Tu parlerais de ne pas laisser de nourriture, 残さないで.
 - よかった、まだあいてるんだね。 = 残ってないかも veut dire « il n'en reste peut-être plus ». Tu dirais qu'il y en a encore.
-= 夜の : celui du soir, の remplace 映画. 〜にしようか : et si on choisissait… ?
+= Il n'y a peut-être plus de places pour ce film. On propose une autre solution : 夜の, « celui du soir ». の remplace le mot 映画.
 
 # rb-denwadare | ecoute_reponse | 3
 M: さっきの電話、だれからだった？
 + 母から。日曜に遊びに来るって。
 - 母なら、今、買い物に出かけてるよ。 = Il demande qui a appelé, だれから. Tu répondrais où est ta mère.
 - うん、だれも出なかったよ。 = だれも出なかった veut dire « personne n'a répondu ». Tu dirais donc que c'est toi qui appelais.
-= だれから : de la part de qui. 〜って : il ou elle dit que, à l'oral.
+= だれから veut dire « de qui ». On répond avec から : 母から. Ensuite, って rapporte ce qu'elle a dit : elle vient dimanche.
 
 # rb-shashindame | ecoute_reponse | 3
 F: ここ、写真撮っちゃいけないんだって。
 + えっ、もう何枚か撮っちゃったよ。
 - うん、忙しくて行けなかったんだ。 = 撮っちゃいけない veut dire « il est interdit de prendre des photos ». 行けない veut dire « ne pas pouvoir aller ».
 - よかった。じゃあ、たくさん撮ろう。 = C'est interdit. Tu ne peux pas dire « tant mieux, prenons-en beaucoup ».
-= 〜ちゃいけない : てはいけない à l'oral. 〜んだって : il paraît que.
+= 撮っちゃいけない est la forme orale de 撮ってはいけない, « il est interdit de prendre des photos ». On est gêné, car on en a déjà pris : 撮っちゃった.
 
 # rb-mabushii | ecoute_reponse | 3
 F: この席、ちょっとまぶしくない？
 + じゃあ、カーテンを閉めようか。
 - うん、暗くてよく見えないよね。 = まぶしい veut dire qu'il y a trop de lumière. Tu dirais qu'il fait trop sombre, 暗くて.
 - いや、その席はあいてないよ。 = Elle parle de la lumière. Tu répondrais que la place est prise.
-= まぶしい : éblouissant. 〜くない？ demande à l'autre s'il est du même avis.
+= まぶしい veut dire « il y a trop de lumière dans les yeux ». 〜くない？ demande si tu es du même avis. On propose une solution : fermer les rideaux.
 
 # rb-guai | ecoute_reponse | 3
 F: お父様の具合は、その後、いかがですか。
 + おかげさまで、だいぶよくなりました。
 - 父は、明日なら都合がいいそうです。 = 具合 veut dire « l'état de santé ». 都合 lui ressemble, mais veut dire « être libre ».
 - ええ、父もとても心配していました。 = C'est ton père qui est malade. Tu dirais qu'il s'inquiète pour quelqu'un d'autre.
-= 具合 : état de santé. その後 : depuis la dernière fois.
+= 具合 veut dire « l'état de santé ». On répond avec おかげさまで, « merci, grâce à vous », puis on donne des nouvelles : よくなりました, « il va mieux ».
 
 # rb-tsutaeru | ecoute_reponse | 3
 M: 森さんに、明日の集合時間、伝えといてくれる？
 + 分かった。あとでメールしておくね。
 - うん、森さんに教えてもらうね。 = Tu dois donner l'heure à Mori. 教えてもらう dirait que c'est Mori qui te la donne.
 - 分かった。伝えてくれて助かったよ。 = 伝えてくれて助かった remercie quelqu'un qui a déjà prévenu. Or c'est toi qui dois le faire.
-= 〜といてくれる？ : ておいてくれる à l'oral, demander de faire à l'avance.
+= 伝えといてくれる？ demande un service : prévenir Mori. On accepte avec 分かった. メールしておく dit comment on va le faire.
 
 # rb-hikkoshi | ecoute_reponse | 3
 F: 週末、引っ越しなんだけど、手伝ってくれる人が足りなくて。
 + 土曜なら、行けるよ。
 - え、もう引っ越したの？ = Le déménagement est ce week-end, 週末. Tu demanderais s'il est déjà fait.
 - そんなに大勢来てくれるの？ = 足りない veut dire qu'il manque des gens. Tu dirais que beaucoup viennent, 大勢.
-= 足りなくて : phrase laissée ouverte, une façon discrète de demander de l'aide.
+= Elle ne dit pas « aide-moi », mais 足りなくて, « il me manque des gens », le fait comprendre. On répond donc à cette demande : 土曜なら, « samedi, je peux ».
 
 # rb-sakinitabe | ecoute_reponse | 3
 M: 先に食べててって言ったのに。
 + だって、一緒に食べたかったんだもん。
 - うん、先に食べちゃってごめんね。 = 食べててって言ったのに veut dire « je t'avais dit de manger ». Tu as donc attendu, tu n'as pas mangé.
 - えっ、もう全部食べちゃったの？ = C'est toi qui pouvais manger avant lui. Tu lui demanderais, à lui, s'il a tout mangé.
-= 〜ててって : ていてと à l'oral. だって〜もん : se justifier entre proches.
+= 〜って言ったのに veut dire « je te l'avais pourtant dit ». Tu as attendu au lieu de manger. だって〜もん sert à se justifier entre proches.
 
 # rb-yasuku | ecoute_reponse | 3
 F: すみません、これ、もう少し安くなりませんか。
 + では、五百円お引きします。
 - ええ、本当に安くなりましたね。 = Le client demande de baisser le prix, 安くなりませんか. Il n'a pas encore baissé.
 - 高いものは、あちらにございます。 = Il cherche à payer moins. Tu lui montrerais des choses chères, 高いもの.
-= 〜なりませんか : demande déguisée en question. 引く : enlever du prix.
+= Sa question est une demande : ce client voudrait payer moins. 引く veut dire « enlever » : on baisse le prix de 500 yens.
 
 # rb-onajipeeji | ecoute_reponse | 3
 M: さっきから、ずっと同じページを見てるね。
 + 難しくて、なかなか進まないの。
 - えっ、同じ本を持ってるの？ = 同じページ veut dire « la même page ». Tu as compris « le même livre ».
 - うん、どんどん進むから、もうすぐ読み終わるよ。 = Il voit que tu n'avances pas. どんどん進む, « avancer vite », dit le contraire.
-= なかなか進まない : ne pas avancer comme on veut. さっきから : depuis tout à l'heure.
+= Il remarque que tu ne tournes pas la page. On explique pourquoi : なかなか進まない veut dire « ça n'avance pas », car c'est difficile.
 
 # rb-renrakugurai | ecoute_reponse | 3
 F: 遅れるなら、連絡ぐらいしてよ。
 + ごめん、電池が切れちゃって。
 - うん、遅れないで来てね。 = C'est toi qui es en retard. Tu lui dirais, à elle, de ne pas être en retard.
 - じゃあ、着いたら連絡してね。 = 着いたら連絡して se dit à quelqu'un qui est en route. Or elle est déjà là et t'attend.
-= 〜ぐらいしてよ : tu pourrais au moins… 電池が切れる : ne plus avoir de batterie.
+= 〜ぐらいしてよ est un reproche : « tu pourrais au moins prévenir ». On s'excuse et on dit pourquoi : 電池が切れちゃって, « je n'avais plus de batterie ».
 
 # rb-uchiawase | ecoute_reponse | 3
 F: 課長、三時の打ち合わせですが、なくなりました。
 + そう。じゃあ、その間に書類を見ておくよ。
 - えっ、大変だ。いつなくしたの？ = なくなりました veut dire ici « elle est annulée ». なくす veut dire « perdre un objet ».
 - そう。じゃあ、三時までに準備しないと。 = La réunion n'a plus lieu. Il n'y a donc rien à préparer pour trois heures.
-= なくなる : ici, être annulé. その間に : pendant ce temps-là.
+= なくなりました veut dire ici « la réunion est annulée ». L'heure de trois heures est donc libre : その間に veut dire « pendant ce temps-là ».
 
 # rb-natsuyasumi | ecoute_reponse | 3
 M: 夏休み、どっか行った？
 + それが、ずっとアルバイトで。
 - うん、楽しんできてね。 = 楽しんできて se dit à quelqu'un qui part. Mais il te demande ce que tu as fait.
 - うん、どこでもいいよ。 = どこでもいい répond à « où veux-tu aller ? ». Il demande si tu es allé quelque part, どっか行った？
-= どっか : どこか à l'oral. それが annonce une réponse décevante.
+= どっか est どこか, « quelque part », à l'oral. それが annonce une réponse décevante : « eh bien, en fait… ». On a travaillé tout l'été, donc pas de voyage.
 
 # rb-nattou | ecoute_reponse | 3
 F: 最近、やっと納豆が食べられるようになったんです。
 + 前は、苦手だったんですか。
 - 早く食べられるようになるといいですね。 = Elle y arrive déjà, やっと食べられるようになった. Tu dirais que tu l'espères pour plus tard.
 - どうして食べられなくなったんですか。 = 食べられなくなった veut dire « ne plus pouvoir en manger ». C'est le contraire de なった ici.
-= 〜られるようになる : en venir à pouvoir. やっと : enfin, après des efforts.
+= 食べられるようになった veut dire « j'arrive maintenant à en manger ». やっと, « enfin », montre que c'était dur. On demande donc si avant, elle n'aimait pas ça : 苦手.
 
 # rb-tonari | ecoute_reponse | 3
 M: すみません、隣、よろしいですか。
 + ええ。今、荷物をどけますね。
 - ええ、とても親切な方ですよ。 = 隣 veut dire ici « la place à côté ». Tu as compris « la personne d'à côté ».
 - ええ、隣の店のほうがいいですね。 = よろしいですか demande la permission de s'asseoir. Tu comparerais deux magasins.
-= 隣、よろしいですか : puis-je m'asseoir à côté de vous ? Le sac occupait la place.
+= 隣、よろしいですか veut dire « je peux m'asseoir à côté de vous ? ». On accepte, et on libère la place : どける veut dire « enlever, déplacer ».
 
 # rb-gosenen | ecoute_reponse | 3
 F: ごめん、五千円、貸してくれない？
 + いいけど、いつ返せる？
 - ありがとう。来週、必ず返すね。 = C'est elle qui te demande de l'argent. C'est donc elle qui doit dire merci et rendre.
 - えっ、もう返してくれるの？早いね。 = 貸して veut dire « prête-moi ». Tu as compris qu'elle te rend de l'argent, 返す.
-= 貸してくれない？ : tu me prêtes… ? 返せる : pouvoir rendre.
+= 貸してくれない？ veut dire « tu me prêtes… ? ». いいけど accepte, mais avec une question : いつ返せる？, « tu peux me rendre ça quand ? ».
 
 # rb-kyuuni | ecoute_reponse | 3
 M: そんなこと、急に言われてもなあ。
 + 無理なのは分かってるけど、お願い。
 - うん、急いで行ってきたよ。 = 急に veut dire « au dernier moment ». 急いで veut dire « en se pressant » : ce n'est pas le même sens.
 - 早めに教えてくれて、ありがとう。 = Il se plaint d'être prévenu trop tard. C'est toi qui l'as prévenu, pas lui.
-= 急に言われても : tu me préviens trop tard, c'est difficile. Elle insiste.
+= 急に言われても veut dire « si on me prévient au dernier moment… ». C'est presque un refus. On le reconnaît, 無理なのは分かってる, mais on insiste : お願い.
 
 # rb-chuushi | ecoute_reponse | 3
 F: 今晩のコンサート、中止だって。
 + えー、楽しみにしてたのに。
 - 大変だ、早く行かないと。 = 中止 veut dire « annulé ». Se presser ne sert plus à rien.
 - へえ、どんな曲をやったの？ = Le concert n'a pas eu lieu. Tu ne peux pas demander ce qu'on y a joué.
-= 中止 : annulation. 〜のに exprime le regret. 〜だって : il paraît que.
+= 中止 veut dire « annulé », et だって, « il paraît que ». 楽しみにしてたのに montre la déception : « moi qui m'en réjouissais ».
 
 # rb-tenisu | ecoute_reponse | 3
 M: 明日のテニス、もし雨だったらどうする？
 + 来週にすればいいんじゃない？
 - 雨でできなくて、残念だったね。 = Le tennis est demain, 明日の. できなくて残念だった dirait que c'est déjà passé.
 - じゃあ、晴れたらやめようか。 = Il demande que faire s'il pleut, 雨だったら. Tu parles d'arrêter s'il fait beau, 晴れたら.
-= 〜ればいいんじゃない？ : il suffit de…, non ? 来週にする : choisir la semaine prochaine.
+= もし雨だったら veut dire « et s'il pleut ? ». On propose une solution : 〜ばいいんじゃない？, « il n'y a qu'à… », et le faire la semaine prochaine.
 
 # rb-eakon | ecoute_reponse | 3
 M: このエアコン、そろそろ新しくしない？
 + うん、最近、変な音もするしね。
 - うん、新しいのは、やっぱり静かだね。 = Il propose d'en changer, 新しくしない？ Le nouveau n'est pas encore là.
 - ううん、今日はまだつけてないよ。 = つけてない veut dire « je ne l'ai pas allumé ». Il parle de le remplacer.
-= 新しくする : remplacer par du neuf. 〜しない？ propose de le faire ensemble.
+= 新しくしない？ propose de le remplacer. On est d'accord, et on ajoute une raison avec し : 変な音がする, « il fait un drôle de bruit ».
 
 # rb-inu | ecoute_reponse | 3
 F: お宅の犬、昨日も夜遅くまで鳴いていましたね。
 + ご迷惑をおかけして、すみません。
 - ええ、うちにも犬がいるといいですね。 = お宅の犬 veut dire « votre chien ». Tu as donc déjà un chien.
 - よかったら、今度連れてきてください。 = Le chien est à toi. Tu lui dirais, à elle, d'amener le sien.
-= お宅の : de chez vous. Une simple remarque en apparence, mais c'est un reproche.
+= Elle dit seulement que ton chien a aboyé tard, mais c'est une plainte. On s'excuse donc : ご迷惑をおかけして veut dire « de vous avoir dérangée ».
 
 # rb-aiteru | ecoute_reponse | 3
 M: 今度の土曜、あいてたら、映画に行かない？
 + いいね。何を見ようか。
 - うん、とてもいい映画だったね。 = 今度の土曜 est samedi prochain. Tu parlerais d'un film déjà vu, 映画だったね.
 - ドアなら、もう閉めておいたよ。 = あいてたら veut dire ici « si tu es libre », 空く. 開く, « être ouvert », a le même son, mais on ne parle pas de porte.
-= 空いてたら : ici, si tu n'as rien de prévu. 〜ない？ sert à inviter un proche.
+= あいてたら veut dire ici « si tu es libre », et 行かない？ sert à inviter. On accepte avec いいね, puis on parle du film à choisir.
 
 # rb-happyou | ecoute_reponse | 3
 F: 発表のとき、緊張してたの、分かっちゃった？
 + ううん、落ち着いて見えたよ。
 - うん、緊張しないで頑張ってね。 = L'exposé est passé, 緊張してた. 頑張ってね se dit avant.
 - うん、分からなかったら聞いてね。 = 分かっちゃった？ veut dire « ça se voyait ? ». Tu as compris 分かる au sens de « comprendre un cours ».
-= 分かっちゃった？ : ça s'est vu ? 落ち着いて見える : avoir l'air calme.
+= 分かっちゃった？ veut dire ici « ça se voyait ? ». Elle a peur d'avoir eu l'air stressée. On la rassure : 落ち着いて見えた, « tu avais l'air calme ».
 
 # rb-gochisou | ecoute_reponse | 3
 M: 昨日のお礼に、今日は僕にごちそうさせてください。
 + そんな、気を使わないでください。
 - いいですよ。何をごちそうしましょうか。 = ごちそうさせてください veut dire « laissez-moi vous inviter ». Tu dirais que c'est toi qui l'invites.
 - いえ、昨日は何も食べませんでしたよ。 = 昨日のお礼に veut dire « pour vous remercier d'hier ». Il ne demande pas si tu as mangé.
-= 〜させてください : laissez-moi faire. 気を使う : se donner du souci pour l'autre.
+= 〜させてください veut dire « laissez-moi le faire » : il veut t'offrir le repas. 気を使わないでください, « ne vous donnez pas cette peine », est la réponse modeste.
 
 # rb-janakya | ecoute_reponse | 3
 F: この仕事は、森さんじゃなきゃだめなんです。
 + じゃあ、森さんに頼みましょう。
 - えっ、森さんじゃだめなんですか。 = じゃなきゃだめ veut dire « il faut que ce soit Mori ». じゃだめ veut dire « Mori ne convient pas ».
 - じゃあ、ほかの人を探しましょう。 = Seul Mori convient. Chercher quelqu'un d'autre va contre ce qu'elle dit.
-= 〜じゃなきゃだめ : でなければだめ à l'oral. Personne d'autre ne convient.
+= 〜じゃなきゃだめ veut dire « il faut absolument que ce soit… ». Seul Mori convient, donc on va lui demander : 森さんに頼みましょう.
 
 # rb-yasumitai | ecoute_reponse | 3
 F: 店長、明日、休ませていただけませんか。
 + 急だなあ。代わりの人は、いるの？
 - ありがとう。じゃあ、休ませてもらうよ。 = C'est elle qui demande un congé, 休ませていただけませんか. Tu dirais merci, comme si elle t'en donnait un.
 - いや、私は明日も休まないよ。 = Elle demande un congé pour elle. Que toi, tu travailles demain ne répond pas.
-= 休ませていただけませんか : demander un congé. 急だなあ : tu me préviens tard.
+= 休ませていただけませんか est une façon très polie de demander un congé. Avant de dire oui, le patron s'inquiète : 代わりの人, « quelqu'un pour vous remplacer ».

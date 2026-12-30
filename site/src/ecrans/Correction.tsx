@@ -3,7 +3,7 @@ import { preuves, surligner, traductionDe, type Traduction } from '../logique/ex
 import { causeDe } from '../logique/questions'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
-import { CorrectionEcoute, nomVoix } from './CorrectionEcoute'
+import { CorrectionEcoute, CorrectionReponse, nomVoix } from './CorrectionEcoute'
 import { CorrectionKanji, CorrectionMot, CorrectionPhrases } from './CorrectionMot'
 import { CorrectionOrdre } from './CorrectionOrdre'
 import { CorrectionRegle } from './CorrectionRegle'
@@ -41,6 +41,8 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
   if ((q.type === 'lecture_kanji' || q.type === 'orthographe') && !q.pourquoi) return <CorrectionKanji question={q} mot={mot} choisi={choisi} />
   if ((q.type === 'forme' || q.type === 'texte_trous') && q.pourquoi) return <><CorrectionRegle question={q} choisi={choisi} versLecon={seule} /><TexteEnFrancais fr={fr} /></>
   if (q.cles) return <><CorrectionEcoute question={q} choisi={choisi} seule={seule} questionFr={fr?.question} /><LeDialogue question={q} fr={fr} /></>
+  // Un livret officiel a ses propres explications. Après une bonne réponse, les autres ne sont écrites que dans le dialogue.
+  if (q.type === 'ecoute_reponse' && !donnee) return <><CorrectionReponse question={q} choisi={choisi} seule={seule} fr={fr} />{choisi === q.choix[0] && <LeDialogue question={q} fr={fr} />}</>
   if (q.type === 'ordre' && q.sensMorceaux) return <CorrectionOrdre question={q} choisi={choisi} versLecon={seule} />
   const bon = q.choix[0]
   const juste = choisi === bon

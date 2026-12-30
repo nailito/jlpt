@@ -614,109 +614,109 @@ F: 週末、映画を見に行かない？
 + いいね。何を見ようか。
 - うん、見に行かなかった。 = Attention, 行かない？ n'est pas une question sur le passé. C'est une invitation pour ce week-end, donc on accepte ou on refuse.
 - 映画館は駅の前だよ。 = On ne demande pas où est le cinéma. On t'invite : il faut dire oui ou non.
-= 〜ない？ propose : « on va voir un film ce week-end ? »
+= 見に行かない？ a l'air d'une question négative, mais c'est une invitation entre amis. On accepte avec いいね, puis on parle du film à choisir.
 
 # r-densha | ecoute_reponse | 4
 M: すみません、この電車は東京駅に止まりますか。
 + いいえ、次の電車に乗ってください。
 - はい、東京駅で乗りました。 = La question parle du train : s'arrête-t-il à Tokyo ? Elle ne demande pas où tu es monté.
 - いいえ、東京駅を止めないでください。 = 止まる veut dire « s'arrêter », 止める « arrêter quelque chose ». On n'arrête pas une gare !
-= Ce train ne s'y arrête pas, il faut prendre le suivant.
+= On demande si le train s'arrête à Tokyo, 止まりますか. いいえ dit que non, et la suite aide la personne : il faut prendre 次の電車, « le train suivant ».
 
 # r-konakatta | ecoute_reponse | 4
 F: 昨日は、どうして来なかったんですか。
 + すみません、急に熱が出てしまって。
 - ええ、来てよかったです。 = 来てよかった dit que l'on est venu et content. Mais la question dit que tu n'es pas venu, 来なかった.
 - はい、友達と一緒に来ました。 = Cette personne n'est pas venue, 来なかった. Et à « pourquoi », どうして, on ne répond pas par はい.
-= どうして demande la raison : une fièvre soudaine.
+= どうして demande la raison de l'absence. On s'excuse, puis on donne la raison : 熱が出てしまって, « j'ai eu de la fièvre ». La phrase reste ouverte, c'est poli.
 
 # r-hiru | ecoute_reponse | 4
 M: もう昼ご飯、食べた？
 + ううん、これから。
 - うん、いただきます。 = いただきます se dit juste avant de manger. À もう食べた？, « tu as déjà mangé ? », on répond うん ou ううん.
 - ううん、おいしかったよ。 = ううん veut dire « non, pas encore ». Si l'on n'a pas mangé, on ne peut pas dire que c'était bon.
-= これから : pas encore, j'y vais.
+= もう食べた？ veut dire « tu as déjà mangé ? ». ううん répond non, et これから, « c'est maintenant que je vais le faire », dit que le repas est pour bientôt.
 
 # r-kuruma | ecoute_reponse | 4
 F: あの、ここに車を止めないでください。
 + あ、すみません。すぐ動かします。
 - はい、ここに止めてください。 = C'est l'inverse : elle vient de dire 止めないでください, « ne vous garez pas ici ».
 - いいえ、車で来ました。 = Elle ne demande pas si tu es venu en voiture : elle la voit. Il faut s'excuser et la déplacer.
-= On s'excuse et on déplace la voiture.
+= 〜ないでください demande de ne pas faire une chose. On s'excuse, puis on règle le problème : 動かします, « je la déplace ».
 
 # r-tetsudau | ecoute_reponse | 4
 M: 重そうですね。手伝いましょうか。
 + ありがとうございます。お願いします。
 - はい、手伝いましょう。 = 手伝いましょう propose d'aider quelqu'un d'autre. Ici, c'est toi qui portes, et on t'aide : お願いします.
 - いいえ、手伝いませんでした。 = 手伝いましょうか n'est pas une question sur le passé. On te propose de l'aide maintenant.
-= 〜ましょうか propose de l'aide : on accepte en remerciant.
+= 〜ましょうか sert à proposer son aide. On remercie, puis on accepte avec お願いします.
 
 # r-otousan | ecoute_reponse | 4
 F: お父さんは、何時ごろお帰りになりますか。
 + 七時ごろには帰ると思います。
 - はい、どうぞお帰りください。 = La question demande l'heure à laquelle ton père rentre. Ici, tu dirais à la personne de rentrer chez elle.
 - 七時ごろに帰りましょう。 = 帰りましょう propose de rentrer ensemble. L'heure est là, mais on ne parle plus de ton père.
-= お帰りになる : rentrer, respectueux. On répond sur son père avec 帰る.
+= お帰りになります est la forme respectueuse de 帰る, pour parler du père de l'autre. Pour son propre père, on répond simplement avec 帰る.
 
 # r-dare | ecoute_reponse | 4
 M: その本、だれに借りたの？
 + 田中さんが貸してくれたの。
 - 田中さんに貸したの。 = C'est l'inverse : 貸す est « prêter », 借りる est « emprunter ». Le livre est chez toi, donc quelqu'un te l'a prêté.
 - 田中さんも読んだって。 = Que Tanaka l'ait lu aussi ne dit pas à qui est le livre. La question est だれに借りた, « à qui l'as-tu emprunté ? ».
-= だれに借りた : à qui l'as-tu emprunté ? Tanaka me l'a prêté.
+= だれに借りた veut dire « à qui l'as-tu emprunté ? ». On peut répondre avec 貸してくれた, « me l'a prêté » : c'est la même chose, vue de l'autre côté.
 
 # r-denki | ecoute_reponse | 4
 F: 部屋の電気、ついたままだったよ。
 + あ、消すのを忘れてた。
 - じゃあ、つけておくね。 = つけておく veut dire « laisser allumé ». Mais on te fait remarquer un oubli : il fallait éteindre.
 - うん、もう消えていたよ。 = 消えていた veut dire « elle était éteinte ». C'est l'inverse de ついたまま, « restée allumée ».
-= 〜たまま : resté dans cet état. La lumière était restée allumée.
+= 〜たまま veut dire « resté dans cet état » : la lumière était restée allumée. C'est un petit reproche, donc on reconnaît l'oubli : 忘れてた.
 
 # r-kasa | ecoute_reponse | 4
 M: 雨が降りそうだから、傘を持って行ったら？
 + うん、そうする。
 - うん、持って行ったよ。 = 〜たら？ donne un conseil pour maintenant. 持って行った parle du passé, comme si l'on était déjà rentré.
 - えっ、もうやんだの？ = やんだ veut dire « la pluie s'est arrêtée ». Mais il ne pleut pas encore : 降りそう, « il va pleuvoir ».
-= 〜たら？ donne un conseil : « prends donc un parapluie ».
+= 〜たら？ donne un conseil : « tu devrais prendre un parapluie ». Pour l'accepter, on dit そうする, « je vais faire ça ».
 
 # r-yamada | ecoute_reponse | 4
 F: あの、中山と申しますが、山田さんはいらっしゃいますか。
 + すみません、山田は今、出かけております。
 - はい、山田さんはいらっしゃいました。 = Elle demande si Yamada est là maintenant, pas s'il était là. Et à un client, on parle d'un collègue sans さん ni いらっしゃる.
 - いいえ、私は中山ではありません。 = C'est elle qui s'appelle Nakayama, 中山と申します. Elle ne te demande pas ton nom, elle cherche Yamada.
-= À une personne extérieure à l'entreprise, on parle d'un collègue sans さん, avec ておる.
+= À quelqu'un d'une autre entreprise, on parle de ses collègues avec modestie. On dit donc 山田, sans さん, et 出かけております au lieu de 出かけています.
 
 # r-jouzu | ecoute_reponse | 4
 M: 日本語、お上手ですね。
 + いいえ、まだまだです。
 - はい、お上手です。 = お上手 est une forme polie pour parler de l'autre. On ne la dit pas de soi, et accepter ainsi un compliment ne se fait pas.
 - いいえ、どういたしまして。 = どういたしまして répond à « merci ». À un compliment, on répond まだまだです.
-= まだまだです : réponse modeste habituelle à un compliment.
+= お上手ですね est un compliment. On répond avec modestie, même si l'on parle bien : まだまだです, « j'ai encore beaucoup à apprendre ».
 
 # r-dochira | ecoute_reponse | 4
 F: コーヒーと紅茶と、どちらがいいですか。
 + 紅茶をお願いします。
 - はい、とてもいいです。 = どちら demande de choisir entre le café et le thé. はい ne dit pas lequel tu veux.
 - どちらへも行きません。 = どちら veut aussi dire « où », avec politesse. Mais ici, on choisit entre deux boissons, コーヒーと紅茶と.
-= どちらがいいですか demande de choisir.
+= どちらがいいですか demande de choisir entre deux choses. On nomme celle que l'on veut, puis on ajoute お願いします, « s'il vous plaît ».
 
 # r-kopiiki | ecoute_reponse | 4
 M: あれ、このコピー機、動かないんだけど。
 + ああ、昨日から壊れているんです。
 - じゃあ、動かないでください。 = 動かない parle ici de la machine, qui ne marche pas. 動かないでください demande à une personne de ne pas bouger.
 - はい、もうコピーしました。 = On ne te demande pas si les copies sont faites. On te signale un problème : la machine ne marche pas.
-= 〜んだけど signale un problème : la machine est en panne depuis hier.
+= 〜んだけど signale un problème et attend une explication. La réponse la donne : 昨日から壊れている, « elle est en panne depuis hier ».
 
 # r-jikan | ecoute_reponse | 4
 F: 会議の時間、変わったんだって？
 + ええ、三時からになったそうですよ。
 - ええ、時間がかかりましたね。 = 時間がかかる veut dire « prendre du temps ». Ici, 時間 est l'heure de la réunion, qui a changé.
 - いいえ、会議室は二階ですよ。 = On te parle de l'heure, 時間, pas de l'endroit où est la salle, 会議室.
-= 〜んだって？ : il paraît que… ? On confirme le nouvel horaire.
+= 〜んだって？ veut dire « il paraît que… ? ». On confirme avec ええ, puis on donne la nouvelle heure. そうです montre qu'on l'a aussi entendu dire.
 
 # r-arigatou | ecoute_reponse | 4
 M: 昨日は、引っ越しを手伝ってくれて、ありがとう。
 + ううん、また何かあったら言ってね。
 - うん、手伝ってもらうね。 = 手伝ってもらう veut dire « se faire aider ». Mais c'est toi qui as aidé, et l'on t'en remercie.
 - じゃあ、早く引っ越したら？ = Le déménagement est déjà fait, 昨日は. On ne peut plus conseiller de déménager vite.
-= ううん répond ici à un merci : « de rien, n'hésite pas ».
+= On te remercie, ありがとう. Entre proches, ううん veut dire ici « de rien », et 何かあったら言ってね, « dis-moi si tu as besoin ».

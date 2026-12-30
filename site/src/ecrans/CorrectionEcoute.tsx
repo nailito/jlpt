@@ -1,7 +1,7 @@
 import { separerSens } from '../logique/correction-mot'
-import { phrasesCles } from '../logique/explication'
+import { phrasesCles, type Traduction } from '../logique/explication'
 import type { Question } from '../logique/types'
-import { AutresReponses, Partie, TaReponse } from './PartiesCorrection'
+import { AutresPhrases, AutresReponses, Partie, PhraseDite, TaReponse } from './PartiesCorrection'
 import { Japonais, Texte } from './Texte'
 
 /** « F2 » : Femme 2, quand plusieurs femmes parlent. */
@@ -34,6 +34,24 @@ export function CorrectionEcoute({ question: q, choisi, seule, questionFr }: Pro
       </Partie>
       <Partie titre="Pourquoi"><p><Texte>{suite}</Texte></p></Partie>
       {choisi !== q.choix[0] && <AutresReponses question={q} choisi={choisi} />}
+    </div>
+  )
+}
+
+/** Une réplique entendue, puis trois réponses. Le même ordre, mais chaque choix est une phrase entière, traduite avec le dialogue. */
+export function CorrectionReponse({ question: q, choisi, seule, fr }: Proprietes & { fr?: Traduction | null }) {
+  const [bonne, ...autres] = q.choix.map((jp, i) => ({ jp, traduction: fr?.choix?.[i], suite: q.raisons[i - 1] }))
+  const prise = autres.find((c) => c.jp === choisi)
+  return (
+    <div className="details-correction correction-en-parties">
+      {prise && <PhraseDite titre="Ta réponse" {...prise} />}
+      <PhraseDite titre="La bonne réponse" {...bonne} />
+      <Partie titre="La phrase entendue">
+        {!seule && <p lang="ja" className="phrase-expliquee"><Japonais>{q.phrase}</Japonais></p>}
+        <p><Texte>{fr?.question ?? ''}</Texte></p>
+      </Partie>
+      <Partie titre="Pourquoi"><p><Texte>{q.explication}</Texte></p></Partie>
+      {choisi !== bonne.jp && <AutresPhrases phrases={autres.filter((c) => c !== prise)} />}
     </div>
   )
 }

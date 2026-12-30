@@ -454,53 +454,53 @@ F: 日本には、いつまでいらっしゃるんですか。
 + 来月の五日までです。
 - 先月来たばかりです。 = On te demande jusqu'à quand tu restes, いつまで. 先月来た répond à « depuis quand ».
 - 飛行機で帰ります。 = 飛行機で répond à « comment ». Avec いつまで, il faut une date et まで : 五日まで.
-= いつまで : jusqu'à quand. Jusqu'au 5 du mois prochain.
+= いつまで veut dire « jusqu'à quand ». La réponse reprend まで, « jusqu'à », avec une date : 来月の五日, « le 5 du mois prochain ».
 
 # e4-r-totte | ecoute_reponse | 4
 M: ごめん、そこのしお、取ってくれる？
 + はい、どうぞ。
 - いいえ、取りませんでした。 = 取ってくれる？ demande un service pour maintenant. Ce n'est pas une question sur ce que tu as fait.
 - うん、もう食べたよ。 = On te demande le sel, しお. On ne te demande pas si tu as mangé.
-= 〜てくれる？ : demander un service. On donne le sel en disant どうぞ.
+= 〜てくれる？ demande un service à un proche. On le rend tout de suite en disant どうぞ, « tiens ».
 
 # e4-r-nareru | ecoute_reponse | 4
 F: 新しい仕事には、もう慣れましたか。
 + はい、だいぶ慣れました。
 - いいえ、仕事は九時からです。 = On te demande si tu t'es habitué, 慣れましたか. 九時から répond à « à quelle heure ».
 - はい、もう辞めました。 = 辞めました veut dire « j'ai quitté ce travail ». Après はい, on attend que tu sois habitué, pas parti.
-= 慣れる : s'habituer. Oui, je commence à bien m'y faire.
+= 慣れる veut dire « s'habituer ». もう慣れましたか demande si c'est fait. On répond はい, et だいぶ, « bien, pas mal », dit à quel point.
 
 # e4-r-issho | ecoute_reponse | 4
 M: 一緒に写真を撮りませんか。
 + いいですね。撮りましょう。
 - はい、撮りませんでした。 = 〜ませんか sert ici à inviter. Ce n'est pas une question sur le passé, donc 撮りませんでした ne va pas.
 - 写真は、机の上にありますよ。 = On ne cherche pas une photo déjà faite. On t'invite à en prendre une ensemble, 一緒に.
-= 〜ませんか : inviter. Bonne idée, faisons une photo.
+= 〜ませんか sert à inviter. On accepte avec いいですね, « bonne idée », puis 撮りましょう, « prenons-en une ».
 
 # e4-r-osoi | ecoute_reponse | 4
 F: 森さん、まだ来ないね。
 + 電話してみようか。
 - うん、もう来たね。 = C'est l'inverse : elle vient de dire que Mori n'est pas encore là, まだ来ない.
 - じゃあ、来なくてもいいよ。 = 来なくてもいい veut dire « tu n'as pas besoin de venir ». On le dirait à Mori, pas à la personne qui attend avec toi.
-= まだ来ない : pas encore arrivé. On essaie de l'appeler ?
+= まだ来ない veut dire « ne vient toujours pas ». Vous attendez ensemble. 〜てみようか propose une solution : appeler Mori, pour voir.
 
 # e4-r-shitsurei | ecoute_reponse | 4
 M: どうぞ、こちらにおかけください。
 + ありがとうございます。失礼します。
 - はい、電話をかけます。 = Attention, かける a plusieurs sens : 電話をかける est « téléphoner ». Ici, おかけください veut dire « asseyez-vous ».
 - いいえ、かけていません。 = On ne te pose pas de question : on t'invite à t'asseoir. On remercie, puis on dit 失礼します.
-= おかけください : asseyez-vous, je vous prie.
+= おかけください est la façon polie de dire « asseyez-vous ». Avant de s'asseoir devant quelqu'un, on dit 失礼します, « avec votre permission ».
 
 # e4-r-dare | ecoute_reponse | 4
 F: このケーキ、だれが作ったんですか。
 + 母が作ってくれました。
 - 卵と牛乳で作りました。 = 卵と牛乳で répond à « avec quoi ». La question est だれが, « qui ».
 - 昨日の夜、作りました。 = 昨日の夜 répond à « quand ». La question est だれが, « qui ».
-= だれが : qui. C'est ma mère qui l'a fait.
+= だれが veut dire « qui ». La réponse nomme donc une personne : 母が. 作ってくれました ajoute l'idée qu'elle l'a fait pour toi.
 
 # e4-r-kinshi | ecoute_reponse | 4
 M: あ、ここで写真を撮ってはいけませんよ。
 + すみません、知りませんでした。
 - はい、撮ってください。 = C'est l'inverse : 撮ってはいけません interdit de prendre des photos. On ne peut pas répondre « allez-y ».
 - じゃあ、ここで撮りましょう。 = 撮りましょう propose de prendre la photo ici, juste après l'interdiction. Il faut s'excuser.
-= 〜てはいけません : interdiction. On s'excuse.
+= 〜てはいけません interdit de faire une chose. On s'excuse, et 知りませんでした, « je ne savais pas », explique l'erreur.

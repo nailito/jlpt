@@ -596,111 +596,111 @@ N: 朝、家を出ます。家族に、何と言いますか。
 # n5-r-nanji | ecoute_reponse | 5
 F: 昨日は、何時に寝ましたか。
 + 十一時ごろです。
-- 八時間です。 = Huit heures de sommeil : elle demande l'heure
-- 今日は寝ません。 = « Je ne dors pas aujourd'hui » : elle parle d'hier
-= 何時に : à quelle heure ? Vers onze heures.
+- 八時間です。 = 八時間 dit combien de temps on a dormi, « pendant huit heures ». Une heure sur l'horloge se dit 八時.
+- 今日は寝ません。 = Elle parle d'hier, 昨日, avec 寝ました. Cette réponse parle d'aujourd'hui, 今日, et ne donne pas d'heure.
+= 何時に veut dire « à quelle heure ». La réponse doit donc donner une heure : 十一時, « onze heures ». ごろ veut dire « vers ».
 
 # n5-r-dareno | ecoute_reponse | 5
 M: これは、だれの傘ですか。
 + あ、私のです。
-- はい、傘です。 = Il demande à qui il est, pas ce que c'est
-- 傘は、あそこです。 = Il ne demande pas où il est
-= だれの : à qui ? 私の : le mien.
+- はい、傘です。 = On voit bien que c'est un parapluie. Il demande だれの, « à qui ». À cette question, on ne répond pas par はい.
+- 傘は、あそこです。 = あそこ veut dire « là-bas ». Cela répond à どこ, « où ». Mais il demande だれの, « à qui ».
+= だれの veut dire « à qui ». La réponse doit donc nommer quelqu'un : 私の, « à moi ». On ne répète pas 傘, car on sait de quoi on parle.
 
 # n5-r-kaeru | ecoute_reponse | 5
 F: いっしょに帰りませんか。
 + ええ、帰りましょう。
-- いいえ、帰りませんでした。 = « Non, je ne suis pas rentré » : elle propose, elle ne parle pas du passé
-- 今、帰りました。 = « Je viens de rentrer » : elle propose de partir
-= 〜ませんか propose, 〜ましょう accepte.
+- いいえ、帰りませんでした。 = 帰りませんでした parle du passé. Mais 帰りませんか n'est pas une question sur le passé : c'est une invitation pour maintenant.
+- 今、帰りました。 = Cela veut dire que tu es déjà chez toi. Mais vous êtes encore ensemble, et elle propose de partir avec toi.
+= 〜ませんか sert à inviter : elle propose de rentrer ensemble. Pour accepter, on répond avec 〜ましょう, « faisons-le ».
 
 # n5-r-dochira | ecoute_reponse | 5
 M: コーヒーと紅茶と、どちらがいいですか。
 + 紅茶をお願いします。
-- はい、いいです。 = Il faut choisir l'un des deux
-- コーヒーはどちらですか。 = « Où est le café ? » : il te demande de choisir
-= AとBと、どちらがいいですか : lequel des deux préfères-tu ?
+- はい、いいです。 = はい ne dit pas ce que tu choisis. Après どちら, « lequel des deux », il faut dire café ou thé.
+- コーヒーはどちらですか。 = Ici, どちら voudrait dire « où ». Mais il ne te montre pas un endroit : il te demande ce que tu préfères.
+= AとBと、どちらが demande de choisir entre deux choses. La réponse doit donc en nommer une : ici, 紅茶, « le thé ».
 
 # n5-r-temoii | ecoute_reponse | 5
 F: すみません、ここに座ってもいいですか。
 + はい、どうぞ。
-- はい、座りました。 = « Oui, je me suis assis » : elle demande la permission
-- いいえ、いすです。 = « Non, c'est une chaise » ne répond pas
-= 〜てもいいですか demande la permission. どうぞ : je vous en prie.
+- はい、座りました。 = C'est elle qui veut s'asseoir. 座りました dirait que c'est toi, et que c'est déjà fait.
+- いいえ、いすです。 = Elle ne demande pas si c'est une chaise. Elle demande si elle peut s'asseoir, 座ってもいいですか.
+= 〜てもいいですか demande la permission. はい、どうぞ veut dire « oui, allez-y » : c'est la réponse la plus courante.
 
 # n5-r-okuni | ecoute_reponse | 5
 M: お国は、どちらですか。
 + フランスです。
-- あちらです。 = « Par là-bas » : il demande de quel pays tu viens
-- 去年、来ました。 = Il ne demande pas quand
-= お国はどちらですか : de quel pays venez-vous ?
+- あちらです。 = あちら montre un endroit, « là-bas ». Mais il demande de quel pays tu viens, お国.
+- 去年、来ました。 = 去年 veut dire « l'année dernière ». Cela répond à いつ, « quand ». Mais il demande どちら, « où ».
+= お国 veut dire « votre pays ». どちら est ici la forme polie de どこ, « où ». On répond donc par le nom de son pays.
 
 # n5-r-shigoto | ecoute_reponse | 5
 F: 新しい仕事は、どうですか。
 + 忙しいですが、おもしろいです。
-- バスで行きます。 = Elle ne demande pas comment tu y vas
-- 来月からです。 = Elle ne demande pas quand
-= どうですか : comment est-ce ? On donne son avis.
+- バスで行きます。 = バスで veut dire « en bus ». Cela répond à « comment y vas-tu ? ». Mais elle demande comment est le travail.
+- 来月からです。 = 来月から veut dire « à partir du mois prochain ». Cela répond à いつ, « quand ». Mais elle demande ton avis.
+= どうですか veut dire « comment est-ce ? ». Elle attend ton avis sur le travail : 忙しい, « on est très occupé », mais おもしろい, « intéressant ».
 
 # n5-r-mou | ecoute_reponse | 5
 M: 宿題は、もうしましたか。
 + いいえ、まだです。
-- はい、あとでします。 = « Oui » et « plus tard » ne vont pas ensemble
-- いいえ、もうしました。 = « Non, je l'ai déjà fait » se contredit
-= もう〜ましたか — いいえ、まだです : déjà ? Non, pas encore.
+- はい、あとでします。 = はい veut dire que c'est fait. Mais あとでします veut dire « je le ferai plus tard ». Les deux ne vont pas ensemble.
+- いいえ、もうしました。 = いいえ veut dire que ce n'est pas fait. Mais もうしました veut dire « je l'ai déjà fait ». Les deux ne vont pas ensemble.
+= もう〜ましたか veut dire « as-tu déjà… ? ». Si ce n'est pas fait, on répond まだです, « pas encore ».
 
 # n5-r-osaki | ecoute_reponse | 5
 F: お先に失礼します。
 + お疲れさまでした。
-- お帰りなさい。 = Se dit à quelqu'un qui rentre chez lui
-- いらっしゃいませ。 = Se dit aux clients d'un magasin
-= Au travail, celle qui part la première dit お先に失礼します ; on lui répond お疲れさまでした.
+- お帰りなさい。 = On dit お帰りなさい à quelqu'un qui rentre à la maison. Mais elle quitte le travail : elle part, elle n'arrive pas.
+- いらっしゃいませ。 = いらっしゃいませ se dit aux clients qui entrent dans un magasin. Mais c'est une collègue, et elle s'en va.
+= お先に失礼します se dit quand on part du travail avant les autres. Ceux qui restent répondent お疲れさまでした, « merci pour ton travail ».
 
 # n5-r-donokurai | ecoute_reponse | 5
 M: ここから駅まで、どのくらいかかりますか。
 + 歩いて十五分ぐらいです。
-- 十時に着きます。 = C'est une heure d'arrivée, pas une durée
-- 駅は、とても大きいです。 = Il ne demande pas la taille de la gare
-= どのくらいかかりますか : combien de temps faut-il ?
+- 十時に着きます。 = 十時に est une heure sur l'horloge. Il demande combien de temps cela prend, donc il faut des minutes ou des heures de trajet.
+- 駅は、とても大きいです。 = 大きい parle de la taille de la gare. Ici, どのくらい parle du temps, car il y a かかります, « prendre du temps ».
+= どのくらいかかりますか veut dire « combien de temps faut-il ? ». La réponse doit donc donner une durée : 十五分, « quinze minutes ».
 
 # n5-r-kyoudai | ecoute_reponse | 5
 F: 兄弟がいますか。
 + はい、弟が一人います。
-- はい、兄弟です。 = « Oui, nous sommes frères » : elle demande si tu en as
-- いいえ、一人で行きます。 = « Non, j'y vais seul » : 行きます, aller ; います, avoir
-= 兄弟がいますか : as-tu des frères et sœurs ?
+- はい、兄弟です。 = 兄弟です voudrait dire « nous sommes frères ». Elle demande si tu en as, avec いますか.
+- いいえ、一人で行きます。 = 行きます veut dire « aller », et います « avoir », pour des personnes. Les deux mots se ressemblent, mais elle ne parle pas d'aller quelque part.
+= 兄弟がいますか demande si tu as des frères et sœurs. On répond はい, puis on dit combien. 一人 veut dire « une personne ».
 
 # n5-r-tanjoubi | ecoute_reponse | 5
 M: 誕生日は、いつですか。
 + 五月五日です。
-- 二十一歳です。 = C'est ton âge
-- はい、誕生日です。 = Il demande quand
-= いつ : quand ? Le 5 mai.
+- 二十一歳です。 = 二十一歳 est un âge. Cela répond à « quel âge as-tu ? ». Mais il demande la date, avec いつ.
+- はい、誕生日です。 = À une question avec いつ, « quand », on ne répond pas par はい. Il faut dire le jour.
+= いつ veut dire « quand ». La réponse doit donc donner une date : 五月五日, « le 5 mai ».
 
 # n5-r-nimotsu | ecoute_reponse | 5
 F: その荷物、持ちましょうか。
 + ありがとうございます。お願いします。
-- いいえ、どういたしまして。 = Répond à un merci
-- はい、持ちませんでした。 = « Oui, je ne l'ai pas porté » : elle propose son aide
-= 〜ましょうか : elle propose de porter ton bagage.
+- いいえ、どういたしまして。 = どういたしまして veut dire « de rien ». On le dit quand l'autre dit merci. Ici, c'est toi qui dois remercier.
+- はい、持ちませんでした。 = 持ちませんでした parle du passé. Mais elle propose de porter le bagage maintenant, 持ちましょうか.
+= 〜ましょうか sert à proposer son aide : elle veut porter ton bagage. On remercie, puis on accepte avec お願いします.
 
 # n5-r-nichiyoubi | ecoute_reponse | 5
 M: 日曜日は、何をしましたか。
 + 家で、映画を見ました。
-- 友だちに会いたいです。 = C'est un souhait, il parle du passé
-- はい、しました。 = On ne répond pas « oui » à 何を
-= 何をしましたか : qu'as-tu fait ?
+- 友だちに会いたいです。 = 会いたい est une envie, pour plus tard. Mais il demande ce que tu as fait, avec しました, au passé.
+- はい、しました。 = À une question avec 何, « quoi », on ne répond pas par はい. Il faut dire ce que tu as fait.
+= 何をしましたか veut dire « qu'as-tu fait ? ». La réponse doit donc dire une activité, au passé : 映画を見ました.
 
 # n5-r-jouzu | ecoute_reponse | 5
 F: 日本語が上手ですね。
 + いいえ、まだまだです。
-- いいえ、下手ですね。 = Avec ですね, tu parlerais d'elle ou d'un autre
-- はい、日本人です。 = Elle parle de ton japonais, pas de ta nationalité
-= まだまだです : réponse modeste à un compliment, « j'ai encore à apprendre ».
+- いいえ、下手ですね。 = ね se dit pour parler d'une chose que l'on voit chez l'autre. Tu dirais donc que c'est elle qui est mauvaise.
+- はい、日本人です。 = 日本人 veut dire « une personne japonaise ». Mais elle parle de la langue, 日本語, et de ton niveau.
+= 上手ですね est un compliment. Au Japon, on répond souvent avec modestie : まだまだです, « j'ai encore beaucoup à apprendre ».
 
 # n5-r-donohito | ecoute_reponse | 5
 M: 田中さんは、どの人ですか。
 + あの、帽子をかぶっている人です。
-- とても親切な人です。 = Il veut savoir qui c'est, pas son caractère
-- 田中さんは、今日、来ません。 = Il ne demande pas s'il vient
-= どの人 : laquelle de ces personnes ?
+- とても親切な人です。 = 親切な人 dit comment est Tanaka, pas où regarder. Cela répond à どんな人, « quel genre de personne ».
+- 田中さんは、今日、来ません。 = Il ne demande pas si Tanaka vient. Il cherche qui c'est, parmi les gens qui sont là, どの人.
+= どの人 veut dire « laquelle de ces personnes ». Il veut reconnaître Tanaka. On répond donc par un détail que l'on voit : 帽子, « un chapeau ».
