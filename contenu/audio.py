@@ -11,7 +11,7 @@ from pathlib import Path
 CONTENU = Path(__file__).resolve().parent.parent / "site" / "public" / "contenu"
 MOTEUR = "http://127.0.0.1:50121"
 VOIX = {"N": 10004, "F": 10005, "M": 10001}  # 女声3, 女声1, 男声1
-VITESSE = {5: 0.85, 4: 0.95, 3: 1.05}
+VITESSE = {5: 0.70, 4: 0.72, 3: 0.78}  # celle des livrets officiels, mesurée à texte égal
 PAUSE = {"N": 1.0, "F": 0.45, "M": 0.45}
 PAUSE_NUMERO = 0.3
 EMPREINTES = Path(__file__).resolve().parent / "audio.json"
