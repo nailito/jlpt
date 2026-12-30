@@ -60,18 +60,18 @@
 texte: ｛私|わたし｝は｛先週|せんしゅう｝の｛土曜日|どようび｝、｛友|とも｝だちと｛海|うみ｝へ｛行|い｝きました。｛朝|あさ｝は｛天気|てんき｝がよかったですが、｛昼|ひる｝から｛雨|あめ｝が｛降|ふ｝りました。それで、｛海|うみ｝の｛近|ちか｝くのレストランで｛昼|ひる｝ご｛飯|はん｝を｛食|た｝べて、｛早|はや｝く｛帰|かえ｝りました。｛日曜日|にちようび｝はどこへも｛行|い｝きませんでした。｛家|いえ｝で｛宿題|しゅくだい｝をしました。
 ? ｛土曜日|どようび｝の｛午後|ごご｝、｛天気|てんき｝はどうでしたか。
 + ｛雨|あめ｝でした。
-- よかったです。 = C'était le temps du matin : 朝は天気がよかった
-- ｛雪|ゆき｝でした。 = Le texte ne parle pas de neige
-- くもりでした。 = Le texte ne parle pas de nuages
+- よかったです。 = « Il faisait beau » : c'était le matin, 朝は天気がよかったです. が, « mais », annonce que le temps a changé.
+- ｛雪|ゆき｝でした。 = « Il neigeait » : le texte ne parle pas de neige. À partir de midi, c'est la pluie, 雨が降りました.
+- くもりでした。 = « C'était nuageux » : le texte ne parle pas de nuages. À partir de midi, il a plu, 雨が降りました.
 = 昼から雨が降りました : la pluie est tombée à partir de midi.
 
 # n5-l2 | lecture | 5
 texte: ｛山田|やまだ｝さんへ　｛明日|あした｝のパーティーは｛六時|ろくじ｝からです。｛私|わたし｝は｛飲|の｝み｛物|もの｝を｛買|か｝って｛行|い｝きます。｛山田|やまだ｝さんは｛果物|くだもの｝をお｛願|ねが｝いします。ケーキは｛田中|たなか｝さんが｛作|つく｝ります。｛五時半|ごじはん｝に｛駅|えき｝で｛会|あ｝いましょう。　リー
 ? ｛山田|やまだ｝さんは｛何|なに｝を｛持|も｝って｛行|い｝きますか。
 + ｛果物|くだもの｝
-- ｛飲|の｝み｛物|もの｝ = C'est Lee qui les achète
-- ケーキ = C'est Tanaka qui le prépare
-- ｛何|なに｝も｛持|も｝って｛行|い｝きません = Lee demande des fruits à Yamada
+- ｛飲|の｝み｛物|もの｝ = « Des boissons » : c'est Lee qui les apporte, 私は飲み物を買って行きます. Ici, 私 est Lee, qui écrit le mot.
+- ケーキ = « Un gâteau » : c'est Tanaka qui le prépare, ケーキは田中さんが作ります.
+- ｛何|なに｝も｛持|も｝って｛行|い｝きません = « Yamada n'apporte rien » : Lee lui demande des fruits, 果物をお願いします.
 = 山田さんは果物をお願いします : Lee demande à Yamada d'apporter des fruits.
 
 # n5-e1 | ecoute | 5
@@ -296,18 +296,18 @@ N: 大阪へ行く人は、どうしますか。
 texte: ｛最近|さいきん｝、買い物に行くときに｛自分|じぶん｝のかごや｛袋|ふくろ｝を持っていく人が｛増|ふ｝えている。｛環境|かんきょう｝のためだと言う人が多いが、私がかごを使い始めた｛理由|りゆう｝は少し｛違|ちが｝う。｛袋|ふくろ｝をもらうと、つい｛必要|ひつよう｝のない物まで買ってしまうからだ。小さいかごに入る｛分|ぶん｝だけ、と｛決|き｝めておけば、買いすぎることがない。｛結果|けっか｝として、食べ物を｛捨|す｝てることも｛減|へ｝った。｛環境|かんきょう｝のために始めたわけではないが、｛結局|けっきょく｝は｛環境|かんきょう｝にもいいことをしているのかもしれない。
 ? ｛筆者|ひっしゃ｝がかごを使い始めたのは、なぜか。
 + 物を買いすぎないようにするため
-- ｛環境|かんきょう｝を｛守|まも｝るため = C'est la raison des autres, pas la sienne : 理由は少し違う
-- ｛袋|ふくろ｝を買うお金がもったいないため = Le texte ne parle pas du prix des sacs
-- 食べ物を｛捨|す｝てたくなかったため = C'est un résultat, pas la raison du départ : 結果として
+- ｛環境|かんきょう｝を｛守|まも｝るため = « Pour protéger l'environnement » : c'est la raison des autres. L'auteur dit que la sienne est un peu différente, 理由は少し違う.
+- ｛袋|ふくろ｝を買うお金がもったいないため = « Parce que payer un sac est du gaspillage » : le texte ne parle pas du prix des sacs. Il parle des achats inutiles.
+- 食べ物を｛捨|す｝てたくなかったため = « Pour ne plus jeter de nourriture » : c'est un résultat, 結果として, et non la raison du départ.
 = つい必要のない物まで買ってしまうからだ : l'auteur achetait trop, et un petit panier l'en empêche.
 
 # n3-l2 | lecture | 3
 texte: ｛失敗|しっぱい｝したとき、すぐに「｛次|つぎ｝は｛頑張|がんば｝ろう」と言う人がいる。｛前向|まえむ｝きでいいことのように見えるが、私はこの｛言葉|ことば｝を聞くと少し｛心配|しんぱい｝になる。なぜ｛失敗|しっぱい｝したのかを考えないまま｛次|つぎ｝に｛進|すす｝めば、同じことをくり｛返|かえ｝すかもしれないからだ。大切なのは、｛落|お｝ち｛込|こ｝むことでも、｛無理|むり｝に元気を出すことでもない。何がよくなかったのかを、一度｛落|お｝ち｛着|つ｝いて考えてみることだ。｛頑張|がんば｝るのは、それからでも｛遅|おそ｝くない。
 ? ｛筆者|ひっしゃ｝がいちばん言いたいことは何か。
 + ｛失敗|しっぱい｝したら、まず｛原因|げんいん｝を考えることが大切だ。
-- ｛失敗|しっぱい｝しても、すぐに元気を出すべきだ。 = L'auteur dit le contraire : 無理に元気を出すことでもない
-- 同じ｛失敗|しっぱい｝をくり｛返|かえ｝しても、｛心配|しんぱい｝しなくていい。 = C'est justement ce qui l'inquiète
-- ｛失敗|しっぱい｝したときは、｛頑張|がんば｝らないほうがいい。 = Il dit de faire des efforts après avoir réfléchi : それからでも遅くない
+- ｛失敗|しっぱい｝しても、すぐに元気を出すべきだ。 = « Après un échec, il faut vite retrouver le moral » : l'auteur dit que ce n'est pas l'important, 無理に元気を出すことでもない.
+- 同じ｛失敗|しっぱい｝をくり｛返|かえ｝しても、｛心配|しんぱい｝しなくていい。 = « On peut refaire la même erreur sans s'inquiéter » : c'est l'inverse. Refaire la même erreur, 同じことをくり返す, est justement ce qui l'inquiète.
+- ｛失敗|しっぱい｝したときは、｛頑張|がんば｝らないほうがいい。 = « Après un échec, il vaut mieux ne pas faire d'efforts » : l'auteur dit de réfléchir d'abord, puis de faire des efforts, それからでも遅くない.
 = 何がよくなかったのかを、一度落ち着いて考えてみること : comprendre d'abord ce qui n'allait pas.
 
 # n3-e1 | ecoute | 3

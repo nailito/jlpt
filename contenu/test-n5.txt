@@ -524,163 +524,163 @@
 texte: ｛私|わたし｝の｛部屋|へや｝には、｛机|つくえ｝とベッドがあります。｛机|つくえ｝の｛上|うえ｝には、｛時計|とけい｝と｛花|はな｝があります。｛本|ほん｝は、｛机|つくえ｝の｛上|うえ｝ではなくて、ベッドの｛横|よこ｝の｛本棚|ほんだな｝にあります。テレビは、ありません。｛見|み｝たいときは、｛父|ちち｝と｛母|はは｝の｛部屋|へや｝で｛見|み｝ます。
 ? ｛本|ほん｝はどこにありますか。
 + ｛本棚|ほんだな｝
-- ｛机|つくえ｝の｛上|うえ｝ = Il y a une horloge et des fleurs sur le bureau, pas les livres
-- ベッドの｛上|うえ｝ = L'étagère est à côté du lit : ベッドの横
-- ｛父|ちち｝と｛母|はは｝の｛部屋|へや｝ = C'est là qu'est la télévision
+- ｛机|つくえ｝の｛上|うえ｝ = « Sur le bureau » : sur le bureau, il y a une horloge et des fleurs. Pour les livres, le texte dit 机の上ではなくて, « pas sur le bureau ».
+- ベッドの｛上|うえ｝ = « Sur le lit » : le lit sert à dire où est l'étagère, ベッドの横, « à côté du lit ». Rien n'est posé dessus.
+- ｛父|ちち｝と｛母|はは｝の｛部屋|へや｝ = « Dans la chambre des parents » : c'est là qu'on regarde la télévision, pas là que sont les livres.
 = ベッドの横の本棚にあります : les livres sont dans l'étagère à côté du lit.
 
 # n5-l4 | lecture | 5
 texte: アンさんへ　｛昨日|きのう｝は、｛本|ほん｝を｛貸|か｝してくれてありがとうございました。とてもおもしろかったです。｛今日|きょう｝、｛学校|がっこう｝で｛返|かえ｝したかったですが、アンさんは｛休|やす｝みでしたね。｛明日|あした｝、また｛持|も｝って｛行|い｝きます。｛早|はや｝く｛元気|げんき｝になってください。　｛森|もり｝
 ? ｛森|もり｝さんは｛明日|あした｝、｛何|なに｝をしますか。
 + アンさんに｛本|ほん｝を｛返|かえ｝します。
-- アンさんに｛本|ほん｝を｛借|か｝ります。 = Mori l'a déjà emprunté hier
-- アンさんと｛本|ほん｝を｛買|か｝います。 = Il n'est pas question d'achat
-- アンさんの｛家|いえ｝で｛休|やす｝みます。 = C'est Anne qui était absente
-= 明日、また持って行きます : Mori rapportera demain le livre qu'il voulait rendre aujourd'hui.
+- アンさんに｛本|ほん｝を｛借|か｝ります。 = « Emprunter un livre à An » : c'est déjà fait. Mori remercie pour le livre prêté, 本を貸してくれて.
+- アンさんと｛本|ほん｝を｛買|か｝います。 = « Acheter un livre avec An » : le mot ne parle pas d'achat. Il parle d'un livre à rendre, 返したかった.
+- アンさんの｛家|いえ｝で｛休|やす｝みます。 = « Se reposer chez An » : c'est An qui n'était pas à l'école, 休みでしたね.
+= 明日、また持って行きます : Mori voulait rendre le livre aujourd'hui, mais An n'était pas là. Mori le rapportera demain.
 
 # n5-l5 | lecture | 5
 texte: ｛私|わたし｝は、｛日曜日|にちようび｝の｛朝|あさ｝、いつもプールへ｛行|い｝きます。でも、｛今週|こんしゅう｝はプールが｛休|やす｝みでしたから、｛公園|こうえん｝を｛走|はし｝りました。｛朝|あさ｝の｛公園|こうえん｝は、とても｛静|しず｝かで｛気持|きも｝ちがよかったです。｛来週|らいしゅう｝は、プールで｛泳|およ｝いだあとで、また｛公園|こうえん｝へ｛行|い｝きたいです。
 ? ｛今週|こんしゅう｝の｛日曜日|にちようび｝、「｛私|わたし｝」は｛何|なに｝をしましたか。
 + ｛公園|こうえん｝を｛走|はし｝りました。
-- プールで｛泳|およ｝ぎました。 = La piscine était fermée : プールが休みでした
-- ｛家|いえ｝で｛休|やす｝みました。 = C'est la piscine qui était fermée, l'auteur est sorti
-- プールと｛公園|こうえん｝へ｛行|い｝きました。 = C'est ce qu'il veut faire la semaine prochaine
-= プールが休みでしたから、公園を走りました : il a couru au parc à la place.
+- プールで｛泳|およ｝ぎました。 = « Nager à la piscine » : c'est l'habitude du dimanche. Mais cette semaine, la piscine était fermée, プールが休みでした.
+- ｛家|いえ｝で｛休|やす｝みました。 = « Se reposer à la maison » : 休み parle de la piscine, « fermée ». 私 a couru au parc.
+- プールと｛公園|こうえん｝へ｛行|い｝きました。 = « Aller à la piscine et au parc » : c'est l'idée pour la semaine prochaine, 来週は.
+= プールが休みでしたから、公園を走りました : la piscine était fermée, alors 私 a couru au parc.
 
 # n5-l6 | lecture | 5
 texte: レストラン「さくら」　｛昼|ひる｝は｛十一時|じゅういちじ｝から｛二時|にじ｝まで、｛夜|よる｝は｛五時|ごじ｝から｛九時|くじ｝までです。｛昼|ひる｝は、カレーが｛安|やす｝いです。｛土曜日|どようび｝と｛日曜日|にちようび｝は、｛夜|よる｝だけ｛開|あ｝いています。｛水曜日|すいようび｝は｛休|やす｝みです。
 ? ｛日曜日|にちようび｝の｛昼|ひる｝、このレストランはどうですか。
 + ｛閉|し｝まっています。
-- カレーが｛安|やす｝いです。 = C'est vrai le midi, mais pas le week-end
-- ｛二時|にじ｝まで｛開|あ｝いています。 = Le week-end, il n'ouvre que le soir
-- ｛人|ひと｝が｛多|おお｝いです。 = Le texte ne le dit pas
+- カレーが｛安|やす｝いです。 = « Le curry est bon marché » : c'est vrai le midi en semaine. Mais le dimanche midi, le restaurant n'est pas ouvert.
+- ｛二時|にじ｝まで｛開|あ｝いています。 = « Il est ouvert jusqu'à deux heures » : c'est l'horaire du midi en semaine. Le week-end, il ouvre seulement le soir, 夜だけ.
+- ｛人|ひと｝が｛多|おお｝いです。 = « Il y a beaucoup de monde » : le texte ne le dit pas. Il donne seulement les heures et les jours.
 = 土曜日と日曜日は、夜だけ開いています : le week-end, le restaurant n'ouvre que le soir.
 
 # n5-l7 | lecture | 5
 texte: ｛私|わたし｝の｛家族|かぞく｝は｛五人|ごにん｝です。｛父|ちち｝と｛母|はは｝と、｛姉|あね｝が｛一人|ひとり｝と、｛弟|おとうと｝が｛一人|ひとり｝います。｛姉|あね｝は｛去年|きょねん｝｛結婚|けっこん｝して、｛今|いま｝は｛大阪|おおさか｝に｛住|す｝んでいます。ですから、｛今|いま｝、｛家|いえ｝にいるのは｛四人|よにん｝です。｛姉|あね｝は、お｛正月|しょうがつ｝に｛家|いえ｝へ｛帰|かえ｝ります。
 ? ｛今|いま｝、｛大阪|おおさか｝にいるのは、だれですか。
 + ｛姉|あね｝
-- ｛弟|おとうと｝ = Il habite à la maison
-- ｛父|ちち｝と｛母|はは｝ = Ils habitent à la maison
-- 「｛私|わたし｝」 = L'auteur fait partie des quatre personnes de la maison
+- ｛弟|おとうと｝ = « Le petit frère » : il habite à la maison. Seule la grande sœur est partie, 姉は去年結婚して.
+- ｛父|ちち｝と｛母|はは｝ = « Le père et la mère » : ils font partie des quatre personnes qui sont à la maison, 家にいるのは四人です.
+- 「｛私|わたし｝」 = « Moi » : 私 habite à la maison, avec ses parents et son petit frère. Cela fait quatre.
 = 姉は去年結婚して、今は大阪に住んでいます : la grande sœur vit à Osaka depuis son mariage.
 
 # n5-l8 | lecture | 5
 texte: ｛先週|せんしゅう｝、｛新|あたら｝しい｛靴|くつ｝を｛買|か｝いました。｛色|いろ｝がきれいで、｛安|やす｝かったです。でも、｛少|すこ｝し｛小|ちい｝さくて、｛長|なが｝い｛時間|じかん｝｛歩|ある｝くと｛足|あし｝が｛痛|いた｝くなります。｛昨日|きのう｝、｛店|みせ｝へ｛行|い｝きましたが、｛大|おお｝きい｛靴|くつ｝はもうありませんでした。それで、この｛靴|くつ｝は｛妹|いもうと｝にあげます。
 ? どうして｛靴|くつ｝を｛妹|いもうと｝にあげますか。
 + ｛自分|じぶん｝には｛小|ちい｝さいですから。
-- ｛高|たか｝かったですから。 = Elles étaient bon marché : 安かったです
-- ｛色|いろ｝が｛好|す｝きではありませんから。 = La couleur est jolie : 色がきれいで
-- ｛妹|いもうと｝の｛誕生日|たんじょうび｝ですから。 = Le texte ne parle pas d'anniversaire
-= 少し小さくて… 足が痛くなります : les chaussures sont trop petites, et il n'y a plus la taille au-dessus.
+- ｛高|たか｝かったですから。 = « Parce qu'elles étaient chères » : c'est l'inverse, 安かったです, « elles étaient bon marché ».
+- ｛色|いろ｝が｛好|す｝きではありませんから。 = « Parce que je n'aime pas la couleur » : c'est l'inverse, 色がきれいで, « la couleur est jolie ».
+- ｛妹|いもうと｝の｛誕生日|たんじょうび｝ですから。 = « Parce que c'est l'anniversaire de ma petite sœur » : le texte ne parle pas d'anniversaire. それで renvoie à la taille.
+= 少し小さくて : les chaussures sont trop petites et font mal aux pieds. Et le magasin n'avait plus la taille au-dessus.
 
 # n5-l9 | lecture | 5
 texte: ｛学生|がくせい｝のみなさんへ　｛来週|らいしゅう｝の｛月曜日|げつようび｝、｛教室|きょうしつ｝の｛掃除|そうじ｝をします。｛朝|あさ｝｛九時|くじ｝に、｛二階|にかい｝の｛教室|きょうしつ｝に｛来|き｝てください。｛掃除|そうじ｝のあとで、みんなで｛昼|ひる｝ご｛飯|はん｝を｛食|た｝べます。｛飲|の｝み｛物|もの｝はありますが、｛食|た｝べ｛物|もの｝は｛自分|じぶん｝で｛持|も｝って｛来|き｝てください。
 ? ｛学生|がくせい｝は、｛何|なに｝を｛持|も｝って｛行|い｝きますか。
 + ｛食|た｝べ｛物|もの｝
-- ｛飲|の｝み｛物|もの｝ = L'école les fournit : 飲み物はあります
-- ｛食|た｝べ｛物|もの｝と｛飲|の｝み｛物|もの｝ = Seule la nourriture est à apporter
-- ｛何|なに｝も｛持|も｝って｛行|い｝きません = On demande d'apporter à manger
+- ｛飲|の｝み｛物|もの｝ = « Des boissons » : il y en a déjà, 飲み物はあります. Pas besoin d'en apporter.
+- ｛食|た｝べ｛物|もの｝と｛飲|の｝み｛物|もの｝ = « À manger et à boire » : à manger, oui. Mais les boissons sont déjà là, 飲み物はあります.
+- ｛何|なに｝も｛持|も｝って｛行|い｝きません = « Ils n'apportent rien » : il faut apporter son repas, 食べ物は自分で持って来てください.
 = 食べ物は自分で持って来てください : chacun apporte son repas.
 
 # n5-l10 | lecture | 5
 texte: ｛今日|きょう｝は｛朝|あさ｝から｛頭|あたま｝が｛痛|いた｝かったです。それで、｛会社|かいしゃ｝に｛電話|でんわ｝をして、｛病院|びょういん｝へ｛行|い｝きました。｛病院|びょういん｝には｛人|ひと｝がたくさんいて、｛一時間|いちじかん｝｛待|ま｝ちました。｛薬|くすり｝をもらって、｛家|いえ｝に｛帰|かえ｝ってから、すぐ｛寝|ね｝ました。｛夜|よる｝には、｛元気|げんき｝になりました。
 ? 「｛私|わたし｝」は、｛病院|びょういん｝のあとで｛何|なに｝をしましたか。
 + ｛家|いえ｝で｛寝|ね｝ました。
-- ｛会社|かいしゃ｝へ｛行|い｝きました。 = L'auteur a téléphoné au travail pour ne pas y aller
-- ｛会社|かいしゃ｝に｛電話|でんわ｝をしました。 = C'était avant l'hôpital
-- ｛一時間|いちじかん｝｛待|ま｝ちました。 = C'était à l'hôpital, avant de recevoir le médicament
-= 家に帰ってから、すぐ寝ました : rentré à la maison, il s'est couché aussitôt.
+- ｛会社|かいしゃ｝へ｛行|い｝きました。 = « Aller au travail » : 私 a téléphoné au travail le matin, puis est allé à l'hôpital. Le texte ne parle pas d'aller travailler.
+- ｛会社|かいしゃ｝に｛電話|でんわ｝をしました。 = « Téléphoner au travail » : c'était avant l'hôpital, 会社に電話をして、病院へ行きました.
+- ｛一時間|いちじかん｝｛待|ま｝ちました。 = « Attendre une heure » : c'était à l'hôpital, 一時間待ちました. La question demande ce qui vient après.
+= 家に帰ってから、すぐ寝ました : après l'hôpital, 私 rentre et va au lit tout de suite.
 
 # n5-l11 | lecture | 5
 texte: ｛私|わたし｝は｛毎日|まいにち｝、｛電車|でんしゃ｝で｛大学|だいがく｝へ｛行|い｝きます。｛家|いえ｝から｛駅|えき｝まで｛歩|ある｝いて｛十分|じゅっぷん｝、｛電車|でんしゃ｝に｛乗|の｝って｛三十分|さんじゅっぷん｝です。｛駅|えき｝から｛大学|だいがく｝までは、バスもありますが、｛近|ちか｝いですから、｛五分|ごふん｝｛歩|ある｝きます。｛電車|でんしゃ｝の｛中|なか｝では、いつも｛音楽|おんがく｝を｛聞|き｝いています。
 ? 「｛私|わたし｝」は、｛駅|えき｝から｛大学|だいがく｝までどうやって｛行|い｝きますか。
 + ｛歩|ある｝いて｛行|い｝きます。
-- バスで｛行|い｝きます。 = Le bus existe, mais l'auteur ne le prend pas
-- ｛電車|でんしゃ｝で｛行|い｝きます。 = Le train va jusqu'à la gare
-- ｛自転車|じてんしゃ｝で｛行|い｝きます。 = Le texte ne parle pas de vélo
-= 近いですから、五分歩きます : l'université est proche, il marche cinq minutes.
+- バスで｛行|い｝きます。 = « En bus » : le bus existe, バスもあります, mais c'est tout près, alors 私 marche.
+- ｛電車|でんしゃ｝で｛行|い｝きます。 = « En train » : le train va de la première gare à la deuxième. La question parle de la suite, jusqu'à l'université.
+- ｛自転車|じてんしゃ｝で｛行|い｝きます。 = « À vélo » : le texte ne parle pas de vélo.
+= 近いですから、五分歩きます : l'université est près de la gare, donc 私 y va à pied, en cinq minutes.
 
 # n5-l12 | lecture | 5
 texte: ｛山川|やまかわ｝さんは、｛私|わたし｝の｛会社|かいしゃ｝の｛人|ひと｝です。｛背|せ｝が｛高|たか｝くて、いつも｛黒|くろ｝いめがねをかけています。｛髪|かみ｝は｛短|みじか｝いです。｛前|まえ｝は｛長|なが｝かったですが、｛先月|せんげつ｝｛切|き｝りました。｛山川|やまかわ｝さんはとてもおもしろい｛人|ひと｝で、みんな｛山川|やまかわ｝さんが｛好|す｝きです。
 ? ｛今|いま｝の｛山川|やまかわ｝さんは、どんな｛人|ひと｝ですか。
 + ｛背|せ｝が｛高|たか｝くて、｛髪|かみ｝が｛短|みじか｝い｛人|ひと｝
-- ｛背|せ｝が｛高|たか｝くて、｛髪|かみ｝が｛長|なが｝い｛人|ひと｝ = Ses cheveux étaient longs avant : 先月切りました
-- ｛背|せ｝が｛低|ひく｝くて、めがねをかけている｛人|ひと｝ = Yamakawa est grand : 背が高くて
-- ｛髪|かみ｝が｛短|みじか｝くて、めがねをかけていない｛人|ひと｝ = Yamakawa porte toujours des lunettes noires
-= Yamakawa est grand, porte des lunettes et a les cheveux courts depuis le mois dernier.
+- ｛背|せ｝が｛高|たか｝くて、｛髪|かみ｝が｛長|なが｝い｛人|ひと｝ = « Grand, avec les cheveux longs » : grand, oui. Mais les cheveux longs, c'était avant, 前は長かったです.
+- ｛背|せ｝が｛低|ひく｝くて、めがねをかけている｛人|ひと｝ = « Petit, avec des lunettes » : les lunettes, oui. Mais Yamakawa est de grande taille, 背が高くて.
+- ｛髪|かみ｝が｛短|みじか｝くて、めがねをかけていない｛人|ひと｝ = « Cheveux courts, sans lunettes » : les cheveux courts, oui. Mais Yamakawa porte toujours des lunettes, いつも黒いめがねをかけています.
+= 髪は短いです : Yamakawa est de grande taille, 背が高くて, et a les cheveux courts depuis le mois dernier, 先月切りました.
 
 # n5-l13 | lecture | 5
 texte: ｛田中|たなか｝さん　｛今日|きょう｝の｛晩|ばん｝ご｛飯|はん｝のことですが、｛仕事|しごと｝がまだ｛終|お｝わりません。すみませんが、｛先|さき｝に｛店|みせ｝へ｛行|い｝って、｛食|た｝べていてください。｛私|わたし｝は｛八時|はちじ｝ごろ｛行|い｝きます。｛店|みせ｝の｛場所|ばしょ｝が｛分|わ｝からないときは、｛電話|でんわ｝をしてください。　｛中村|なかむら｝
 ? ｛田中|たなか｝さんは、このあとどうしますか。
 + ｛先|さき｝に｛店|みせ｝で｛食|た｝べます。
-- ｛中村|なかむら｝さんの｛会社|かいしゃ｝で｛待|ま｝ちます。 = Nakamura lui demande d'aller au restaurant
-- ｛八時|はちじ｝に｛店|みせ｝へ｛行|い｝きます。 = C'est l'heure d'arrivée de Nakamura
-- ｛今日|きょう｝は｛店|みせ｝へ｛行|い｝きません。 = Le dîner a toujours lieu
+- ｛中村|なかむら｝さんの｛会社|かいしゃ｝で｛待|ま｝ちます。 = « Attendre au bureau de Nakamura » : Nakamura demande d'aller au restaurant, 先に店へ行って.
+- ｛八時|はちじ｝に｛店|みせ｝へ｛行|い｝きます。 = « Aller au restaurant à huit heures » : huit heures, c'est l'heure de Nakamura, 私は八時ごろ行きます. Tanaka y va avant.
+- ｛今日|きょう｝は｛店|みせ｝へ｛行|い｝きません。 = « Ne pas aller au restaurant aujourd'hui » : le dîner a bien lieu. Nakamura arrive seulement en retard.
 = 先に店へ行って、食べていてください : Tanaka doit y aller et commencer sans attendre.
 
 # n5-l14 | lecture | 5
 texte: ｛日本|にほん｝へ｛来|き｝て、｛一年|いちねん｝になりました。はじめは、｛日本|にほん｝の｛食|た｝べ｛物|もの｝があまり｛好|す｝きではありませんでした。でも、｛今|いま｝は、｛魚|さかな｝も｛野菜|やさい｝も｛大好|だいす｝きです。まだ｛食|た｝べることができないのは、｛生|なま｝の｛卵|たまご｝だけです。
 ? ｛今|いま｝、「｛私|わたし｝」が｛食|た｝べないものは、｛何|なん｝ですか。
 + ｛生|なま｝の｛卵|たまご｝
-- ｛魚|さかな｝ = Il adore maintenant le poisson
-- ｛野菜|やさい｝ = Il adore maintenant les légumes
-- ｛日本|にほん｝の｛食|た｝べ｛物|もの｝は｛全部|ぜんぶ｝｛食|た｝べません = C'était un peu vrai au début seulement
-= まだ食べることができないのは、生の卵だけです : seul l'œuf cru lui pose encore problème.
+- ｛魚|さかな｝ = « Le poisson » : 私 l'adore maintenant, 今は、魚も野菜も大好きです.
+- ｛野菜|やさい｝ = « Les légumes » : 私 les adore maintenant, comme le poisson, 魚も野菜も大好きです.
+- ｛日本|にほん｝の｛食|た｝べ｛物|もの｝は｛全部|ぜんぶ｝｛食|た｝べません = « Aucun plat japonais » : 私 ne les aimait pas beaucoup au début, はじめは. Maintenant, un seul aliment reste difficile.
+= まだ食べることができないのは、生の卵だけです : だけ veut dire « seulement ». Il ne reste que l'œuf cru.
 
 # n5-l15 | lecture | 5
 texte: ｛今日|きょう｝、｛駅|えき｝の｛前|まえ｝で｛財布|さいふ｝を｛拾|ひろ｝いました。｛中|なか｝には、お｛金|かね｝と、｛銀行|ぎんこう｝のカードと、｛小|ちい｝さい｛写真|しゃしん｝がありました。すぐに｛交番|こうばん｝へ｛持|も｝って｛行|い｝きました。おまわりさんは、「ありがとうございます。｛写真|しゃしん｝の｛子|こ｝どもの｛名前|なまえ｝がカードと｛同|おな｝じですから、すぐに｛分|わ｝かるでしょう。」と｛言|い｝いました。
 ? 「｛私|わたし｝」は、｛財布|さいふ｝をどうしましたか。
 + ｛交番|こうばん｝へ｛持|も｝って｛行|い｝きました。
-- ｛銀行|ぎんこう｝へ｛持|も｝って｛行|い｝きました。 = Il y avait une carte de banque, mais il est allé au poste de police
-- ｛駅|えき｝の｛人|ひと｝に｛渡|わた｝しました。 = Le portefeuille était devant la gare, rien de plus
-- ｛自分|じぶん｝の｛家|いえ｝へ｛持|も｝って｛帰|かえ｝りました。 = Il est allé tout de suite au poste de police
-= すぐに交番へ持って行きました : il l'a remis au poste de police.
+- ｛銀行|ぎんこう｝へ｛持|も｝って｛行|い｝きました。 = « Je l'ai apporté à la banque » : il y avait une carte de banque dedans, 銀行のカード. Mais 私 est allé au poste de police.
+- ｛駅|えき｝の｛人|ひと｝に｛渡|わた｝しました。 = « Je l'ai donné à un employé de la gare » : 駅の前 est l'endroit où il était. 私 ne l'a pas donné à la gare.
+- ｛自分|じぶん｝の｛家|いえ｝へ｛持|も｝って｛帰|かえ｝りました。 = « Je l'ai rapporté chez moi » : 私 est allé tout de suite au poste de police, すぐに交番へ.
+= すぐに交番へ持って行きました : 私 a apporté le portefeuille au poste de police, et l'agent a dit merci.
 
 # n5-l16 | lecture | 5
 texte: ｛私|わたし｝の｛町|まち｝には、｛大|おお｝きい｛川|かわ｝があります。｛夏|なつ｝は、｛子|こ｝どもたちが｛川|かわ｝で｛泳|およ｝いだり、｛魚|さかな｝をとったりします。｛冬|ふゆ｝は、とても｛寒|さむ｝くて、だれも｛川|かわ｝へ｛行|い｝きません。｛私|わたし｝は｛春|はる｝がいちばん｛好|す｝きです。｛川|かわ｝の｛近|ちか｝くに、たくさん｛花|はな｝が｛咲|さ｝くからです。
 ? 「｛私|わたし｝」は、どうして｛春|はる｝が｛好|す｝きですか。
 + ｛花|はな｝がたくさん｛咲|さ｝きますから。
-- ｛川|かわ｝で｛泳|およ｝ぐことができますから。 = C'est en été : 夏は…泳いだり
-- ｛魚|さかな｝をとることができますから。 = C'est aussi en été
-- ｛川|かわ｝にだれもいませんから。 = C'est en hiver
-= 川の近くに、たくさん花が咲くからです : pour les fleurs au bord de la rivière.
+- ｛川|かわ｝で｛泳|およ｝ぐことができますから。 = « Parce qu'on peut nager dans la rivière » : c'est en été, 夏は、子どもたちが川で泳いだり.
+- ｛魚|さかな｝をとることができますから。 = « Parce qu'on peut pêcher » : c'est aussi en été, 魚をとったりします.
+- ｛川|かわ｝にだれもいませんから。 = « Parce qu'il n'y a personne à la rivière » : c'est en hiver, 冬は… だれも川へ行きません.
+= 川の近くに、たくさん花が咲くからです : から donne la raison, les fleurs près de la rivière.
 
 # n5-l17 | lecture | 5
 texte: ｛昨日|きのう｝、｛友|とも｝だちと｛買|か｝い｛物|もの｝に｛行|い｝きました。｛私|わたし｝はセーターがほしかったですが、いいセーターがありませんでした。｛友|とも｝だちは、｛白|しろ｝いシャツを｛二枚|にまい｝｛買|か｝いました。｛私|わたし｝は、｛何|なに｝も｛買|か｝いませんでしたが、｛店|みせ｝のとなりの｛喫茶店|きっさてん｝で、おいしいケーキを｛食|た｝べました。
 ? 「｛私|わたし｝」は、｛昨日|きのう｝、｛店|みせ｝で｛何|なに｝を｛買|か｝いましたか。
 + ｛何|なに｝も｛買|か｝いませんでした。
-- セーター = Il en voulait un, mais n'en a pas trouvé
-- ｛白|しろ｝いシャツ = C'est l'ami qui les a achetées
-- ケーキ = Il l'a mangé au café d'à côté, pas acheté au magasin
-= 私は、何も買いませんでした : il n'a rien acheté.
+- セーター = « Un pull » : 私 en voulait un, mais il n'y en avait pas de bien, いいセーターがありませんでした.
+- ｛白|しろ｝いシャツ = « Des chemises blanches » : c'est l'ami qui les a achetées, 友だちは、白いシャツを二枚買いました.
+- ケーキ = « Un gâteau » : 私 l'a mangé au café d'à côté, となりの喫茶店で. La question parle du magasin.
+= 私は、何も買いませんでした : 何も avec une négation veut dire « rien ».
 
 # n5-l18 | lecture | 5
 texte: ｛来週|らいしゅう｝の｛旅行|りょこう｝のお｛知|し｝らせ　｛土曜日|どようび｝の｛朝|あさ｝｛八時|はちじ｝に、｛学校|がっこう｝の｛前|まえ｝に｛集|あつ｝まってください。バスで｛山|やま｝へ｛行|い｝きます。｛山|やま｝は｛寒|さむ｝いですから、｛上着|うわぎ｝を｛持|も｝って｛来|き｝てください。｛雨|あめ｝の｛日|ひ｝は、｛山|やま｝へ｛行|い｝かないで、｛美術館|びじゅつかん｝へ｛行|い｝きます。｛時間|じかん｝と｛場所|ばしょ｝は｛同|おな｝じです。
 ? ｛雨|あめ｝の｛日|ひ｝は、どうしますか。
 + ｛八時|はちじ｝に｛学校|がっこう｝の｛前|まえ｝に｛集|あつ｝まって、｛美術館|びじゅつかん｝へ｛行|い｝く。
-- ｛八時|はちじ｝に｛美術館|びじゅつかん｝の｛前|まえ｝に｛集|あつ｝まる。 = Le lieu de rendez-vous ne change pas : 場所は同じ
-- ｛旅行|りょこう｝に｛行|い｝かないで、｛学校|がっこう｝で｛勉強|べんきょう｝する。 = Le voyage a lieu, vers un autre endroit
-- ｛上着|うわぎ｝を｛持|も｝って、｛山|やま｝へ｛行|い｝く。 = En cas de pluie, on ne va pas à la montagne
-= 雨の日は… 美術館へ行きます。時間と場所は同じです : même heure, même lieu, mais on va au musée.
+- ｛八時|はちじ｝に｛美術館|びじゅつかん｝の｛前|まえ｝に｛集|あつ｝まる。 = « Se retrouver à huit heures devant le musée » : l'heure est bonne. Mais le rendez-vous reste devant l'école, 時間と場所は同じです.
+- ｛旅行|りょこう｝に｛行|い｝かないで、｛学校|がっこう｝で｛勉強|べんきょう｝する。 = « Rester étudier à l'école » : le voyage a lieu quand même. On va seulement dans un autre endroit, 美術館へ行きます.
+- ｛上着|うわぎ｝を｛持|も｝って、｛山|やま｝へ｛行|い｝く。 = « Prendre une veste et aller à la montagne » : c'est quand il ne pleut pas. S'il pleut, 山へ行かないで, « on n'y va pas ».
+= 時間と場所は同じです : même s'il pleut, rendez-vous à huit heures devant l'école. Puis on va au musée.
 
 # n5-l19 | lecture | 5
 texte: ｛私|わたし｝は｛料理|りょうり｝が｛好|す｝きで、｛毎日|まいにち｝、｛晩|ばん｝ご｛飯|はん｝を｛作|つく｝ります。｛月曜日|げつようび｝から｛金曜日|きんようび｝までは、｛時間|じかん｝がありませんから、｛簡単|かんたん｝な｛料理|りょうり｝だけです。｛土曜日|どようび｝は、｛時間|じかん｝がありますから、｛難|むずか｝しい｛料理|りょうり｝を｛作|つく｝ります。｛日曜日|にちようび｝は、｛作|つく｝りません。｛家族|かぞく｝とレストランへ｛行|い｝きます。
 ? 「｛私|わたし｝」は、いつ｛難|むずか｝しい｛料理|りょうり｝を｛作|つく｝りますか。
 + ｛土曜日|どようび｝
-- ｛日曜日|にちようび｝ = Ce jour-là, la famille va au restaurant
-- ｛金曜日|きんようび｝ = En semaine, l'auteur fait des plats simples
-- ｛毎日|まいにち｝ = Seul le samedi laisse assez de temps
-= 土曜日は、時間がありますから、難しい料理を作ります : le samedi.
+- ｛日曜日|にちようび｝ = « Le dimanche » : ce jour-là, 私 ne cuisine pas, 作りません. La famille va au restaurant.
+- ｛金曜日|きんようび｝ = « Le vendredi » : du lundi au vendredi, le temps manque, 簡単な料理だけです, « seulement des plats simples ».
+- ｛毎日|まいにち｝ = « Tous les jours » : 毎日 va avec le dîner en général. Les plats difficiles, c'est seulement le samedi.
+= 土曜日は、時間がありますから、難しい料理を作ります : le samedi, 私 a le temps de faire des plats difficiles.
 
 # n5-l20 | lecture | 5
 texte: ｛弟|おとうと｝は｛今年|ことし｝、｛小学校|しょうがっこう｝に｛入|はい｝りました。｛学校|がっこう｝は｛家|いえ｝から｛近|ちか｝いですが、はじめは｛一人|ひとり｝で｛行|い｝くことができませんでした。それで、｛私|わたし｝がいっしょに｛行|い｝きました。｛今|いま｝は、となりの｛家|いえ｝の｛友|とも｝だちと｛二人|ふたり｝で｛行|い｝っています。｛私|わたし｝は、｛朝|あさ｝、｛少|すこ｝し｛長|なが｝く｛寝|ね｝ることができます。
 ? ｛弟|おとうと｝は｛今|いま｝、だれと｛学校|がっこう｝へ｛行|い｝っていますか。
 + ｛友|とも｝だち
-- 「｛私|わたし｝」 = C'était au début : はじめは
-- ｛一人|ひとり｝ = Ils y vont à deux : 二人で
-- お｛母|かあ｝さん = Le texte ne parle pas de la mère
-= 今は、となりの家の友だちと二人で行っています : avec le voisin, son ami.
+- 「｛私|わたし｝」 = « Moi » : c'était au début, はじめは. Maintenant, 私 peut dormir plus longtemps.
+- ｛一人|ひとり｝ = « Seul » : au début, il ne pouvait pas y aller seul. Maintenant, ils sont deux, 二人で.
+- お｛母|かあ｝さん = « Sa mère » : le texte ne parle pas d'elle. C'est 私 qui l'accompagnait au début.
+= 今は、となりの家の友だちと二人で行っています : 今は, « maintenant », montre que cela a changé. Il y va avec l'enfant d'à côté.
 
 # n5-e4 | ecoute | 5
 N: 女の人と男の人が話しています。
