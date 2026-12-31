@@ -333,14 +333,14 @@
 }
 
 .mj.lecon {
-  & .mj-blanc { color: var(--action) }
-  & .mj-ecrire { display: block; margin-top: .75rem; font-size: .9375rem; color: var(--secondaire) }
+  & .mj-ecrire { display: inline-flex; align-items: baseline; max-width: 100%; margin-inline: .12em }
   & .mj-ecrire input {
-    display: block; width: 100%; box-sizing: border-box; margin-top: .375rem;
-    padding: .6rem .75rem; border: 1px solid var(--filet); border-radius: 10px;
-    background: var(--papier); color: var(--encre); font-size: 1.25rem;
+    min-width: 0; min-height: 44px; box-sizing: border-box; padding: .08em .25em;
+    appearance: none; border: 0; border-bottom: 2px solid var(--action); border-radius: .3em .3em 0 0;
+    background: var(--lavis); color: var(--encre); caret-color: var(--action);
+    font: inherit; text-align: center;
   }
-  & .mj-ecrire input:focus { outline: 2px solid var(--action); outline-offset: 1px }
+  & .mj-ecrire input:focus { outline: 2px solid var(--action); outline-offset: 1px; background: var(--papier) }
   & .mj-verbe { display: block; overflow-wrap: anywhere; font-size: 1.25rem; color: var(--juste) }
   & .mj-verbe[data-etat="faux"] { color: var(--faux) }
 }

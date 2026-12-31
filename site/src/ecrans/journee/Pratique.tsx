@@ -85,19 +85,24 @@ function Ecrire({ question: q, saisie, changer, repondre }: Saisie & { question:
     <p className="mj-cible">{cite(q.demande)}</p>
     <p><Riche>{q.consigne}</Riche></p>
     <div className="mj-jp mj-exercice" lang="ja">
-      <Mots jp={avant} couleur={false} /><span className="mj-blanc">（　）</span><Mots jp={apres} couleur={false} />
+      <Mots jp={avant} couleur={false} />
+      <span className="mj-ecrire">
+        <input lang="ja" aria-label="Verbe complet en kana ou en kanji" value={valeur}
+          style={{ width: Math.max(6.75, Array.from(valeur).length + .75) + 'em' }}
+          maxLength={60} autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false}
+          onCompositionStart={() => { composition.current = true }}
+          onCompositionEnd={() => { composition.current = false }}
+          onChange={e => changer([e.target.value])}
+          onKeyDown={e => {
+            if (e.key !== 'Enter' || composition.current || e.nativeEvent.isComposing || e.keyCode === 229 || e.repeat) return
+            e.preventDefault()
+            if (normaliserVerbe(valeur)) repondre([valeur])
+          }} />
+        {apres === '。' && '。'}
+      </span>
+      {apres !== '。' && <Mots jp={apres} couleur={false} />}
     </div>
-    <label className="mj-ecrire">Verbe complet en kana ou en kanji
-      <input lang="ja" value={valeur} maxLength={60} autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false}
-        onCompositionStart={() => { composition.current = true }}
-        onCompositionEnd={() => { composition.current = false }}
-        onChange={e => changer([e.target.value])}
-        onKeyDown={e => {
-          if (e.key !== 'Enter' || composition.current || e.nativeEvent.isComposing || e.keyCode === 229 || e.repeat) return
-          e.preventDefault()
-          if (normaliserVerbe(valeur)) repondre([valeur])
-        }} />
-    </label>
+    <p className="mj-note mj-centre">Écris dans la phrase, en kana ou en kanji.</p>
   </>
 }
 
