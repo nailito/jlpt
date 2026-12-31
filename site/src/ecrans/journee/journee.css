@@ -42,6 +42,7 @@
   & :is(nav, .mj-haut) :is(a, button) { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; color: inherit; font-weight: 500; text-decoration: none }
   & :is(nav, .mj-haut) :is(a, button):hover { color: var(--action) }
   & header { margin-top: .125rem }
+  & header > :last-child { flex: none; white-space: nowrap }
   & .mj-segments { display: flex; gap: 5px; margin: .75rem 0 1.125rem }
   & .mj-segments i { flex: 1; height: 4px; border-radius: 4px; background: var(--filet) }
   & .mj-segments [data-etat="ici"] { background: var(--action) }
@@ -192,11 +193,14 @@
   & .mj-resultat .mj-son { color: var(--secondaire) }
   & .mj-verdict { display: flex; align-items: center; gap: 9px; margin: 0; padding: .625rem .875rem; border-radius: 12px; background: var(--lavis); font-size: 1.0625rem; font-weight: 600 }
   & .mj-choisis { list-style: none; margin: .75rem 0; padding: 0 }
-  & .mj-choisis li { display: flex; align-items: center; gap: 9px; min-height: 46px; margin-top: .375rem; padding: .5rem .875rem; border-radius: 12px; color: var(--secondaire) }
+  & .mj-choisis li { display: flex; position: relative; flex-wrap: wrap; align-items: center; gap: 2px 9px; min-height: 46px; margin-top: .375rem; padding: .5rem .875rem .5rem calc(.875rem + 25px); border-radius: 12px; color: var(--secondaire) }
+  & .mj-choisis .mj-signe { position: absolute; top: calc(50% - 8px); left: .875rem }
   & .mj-choisis li[data-etat] { box-shadow: inset 0 0 0 1.5px; font-weight: 600 }
-  & .mj-choisis li > span { flex: 1 }
+  /* L'étiquette passe sous la phrase quand la place manque. */
+  & .mj-choisis li > span { flex: 0 1 auto; margin-right: auto }
   & .mj-choisis li > small { flex: none; font-size: .8125rem; line-height: 1.4; color: inherit; font-weight: 500 }
-  & .mj-choisis li:not([data-etat]) { padding-left: calc(.875rem + 25px) }
+  /* Une phrase entière ne tient pas toujours sur une ligne de téléphone. */
+  & :is(.mj-reponse, .mj-choisis) [lang="ja"] { white-space: normal; word-break: auto-phrase; line-break: strict; line-height: 1.9 }
   & .mj-compare { margin-top: .75rem }
   & .mj-compare + .mj-compare { padding-top: .75rem; border-top: 1px solid var(--filet) }
   & .mj-compare:last-of-type, & .mj-legende { margin-bottom: .75rem }
@@ -327,7 +331,7 @@
   & .mj-choix button { flex: 1 1 max-content; padding: 6px 12px }
   & .mj-choix button, & .mj-tuiles button, & .mj-construite button, & .mj-uni, & .mj-mot { max-width: 100% }
   & .mj-trou, & .mj-mot { white-space: normal; overflow-wrap: anywhere }
-  & .mj-onglets button { flex: 1 1 5rem }
+  & .mj-onglets button { flex: 1 1 auto; min-width: 3.25rem }
   & .mj-grande { font-size: clamp(1.125rem, 6.8cqw, 1.625rem) }
   & .mj-bulle { max-width: 100% }
 }
