@@ -54,7 +54,8 @@ def main():
         for nom in fichiers:
             fichier = DOSSIER / nom
             if fichier.exists():
-                sons.update(json.loads(fichier.read_text()))
+                # Le texte lu fait partie de la clé : 何 se lit なに ou なん selon la leçon.
+                sons.update({(k, v[0]): v for k, v in json.loads(fichier.read_text()).items()})
     # Les mots isolés sont lus avec la lecture du lexique, y compris les particules.
     # Une même graphie peut se prononcer différemment dans deux leçons.
     communs = {}
@@ -73,11 +74,17 @@ def main():
                 texte = texte.replace("たくさんにほんじん", "たくさん、にほんじん")
                 for ecrit, prononce in LECTURES.items():
                     texte = texte.replace(ecrit, prononce)
+                # N5 : sans pause ou en kanji, Nemo se trompe de découpe (« きのお、かで », « らいしゅうに、ほんえ »).
+                for ecrit, prononce in {
+                    "昨日家で": "昨日、家で", "来週にほんへ": "来週、にほんへ", "まで十分かかります": "まで10分かかります",
+                    "来月二十歳": "来月、はたち", "二十歳": "はたち", "辛い料理": "からい料理", "今台所": "今、台所", "今料理": "今、料理", "暇なとき本": "暇なとき、本",
+                    "子どものとき山": "子どものとき、山",
+                }.items():
+                    texte = texte.replace(ecrit, prononce)
             partage = sum(t.get(cle) == lu for t in lecons.values()) > 1 and all(t.get(cle, lu) == lu for t in lecons.values())
             banque = communs if partage else banques[id_]
             if cle not in banque:
-                ancien = sons.get(cle)
-                banque[cle] = ancien if ancien and ancien[0] == texte else [texte, fabriquer(texte)]
+                banque[cle] = sons.get((cle, texte)) or [texte, fabriquer(texte)]
     def enregistrer(nom, banque):
         contenu = encoder(banque).encode()
         fichier = nom + "-" + hashlib.sha256(contenu).hexdigest()[:12] + ".json"

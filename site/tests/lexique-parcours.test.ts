@@ -21,9 +21,15 @@ const cas: [chapitre: string, phrase: string, attendu: string][] = [
   ['g4-13', '来るかどうか', '来る|かどうか'],
   ['g4-13', 'いつ来るか', 'いつ|来るか'],
 ]
+const casN5: typeof cas = [
+  ['g5-17', '昨日はテレビを見ませんでした', '昨日|は|テレビ|を|見ませんでした'],
+  ['g5-15', '先生じゃありません', '先生|じゃありません'],
+  ['g5-3', '家から駅まで', '家|から|駅|まで'],
+  ['g5-8', '歯を磨いてから寝ます', '歯|を|磨いて|から|寝ます'],
+]
 
-describe('Infobulles des parcours N4', () => {
-  it.each(cas)('%s découpe %s selon son sens', (id, phrase, attendu) => {
+describe('Infobulles des parcours', () => {
+  it.each([...cas, ...casN5])('%s découpe %s selon son sens', (id, phrase, attendu) => {
     const p = parcoursPour(id), mots = p.motsDe(phrase)
     expect(mots.join('|')).toBe(attendu)
     for (const m of mots) expect(p.lexique[m], m).toBeDefined()
@@ -43,8 +49,15 @@ describe('Infobulles des parcours N4', () => {
   })
 
   it('le fichier source du lexique couvre ce que la découpe attend', () => {
-    const source = readFileSync('../contenu/lexique-n4.txt', 'utf8')
-    for (const [id, , attendu] of cas) for (const m of attendu.split('|'))
-      expect(source, id).toContain('\n' + m + '|')
+    for (const [n, liste] of [[4, cas], [5, casN5]] as const) {
+      const source = readFileSync(`../contenu/lexique-n${n}.txt`, 'utf8')
+      for (const [id, , attendu] of liste) for (const m of attendu.split('|'))
+        expect(source, id).toContain('\n' + m + '|')
+    }
+  })
+
+  it('から dit l’ordre des actions chez le médecin, le début ou la cause ailleurs', () => {
+    const sens = ['g5-3', 'g5-8', 'g5-10'].map(id => parcoursPour(id).lexique['から'][1])
+    expect(new Set(sens).size).toBe(3)
   })
 })

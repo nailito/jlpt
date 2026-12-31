@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { beforeAll, describe, expect, it } from 'vitest'
+import { alternerRappels } from '../src/logique/blocs'
 import { cleGrammaire, creerCalcul, type Rejouer } from '../src/logique/cartes'
 import { lireEntree } from '../src/logique/entree'
 import { cleLecon, prochaineLecon, type Lecon } from '../src/logique/lecons'
@@ -16,6 +17,16 @@ let rejouer: Rejouer
 beforeAll(async () => { rejouer = await creerCalcul() })
 
 describe('leçons de grammaire', () => {
+  it('après un échec écrit, change de phrase même sans les indications de lecture', () => {
+    const texte = (s: string) => s.replace(/｛([^|]+)\|[^｝]+｝/g, '$1').replace(/[\s。、！？]/g, '')
+    for (const lecon of lecons.filter(l => alternerRappels(l.niveau))) {
+      for (const id of lecon.regles) {
+        const { produire, rappel } = regles[id]
+        expect(texte(produire.phrase), id).not.toBe(texte(rappel.phrase))
+      }
+    }
+  })
+
   it('chaque règle a une leçon et une seule', () => {
     expect(lecons.flatMap((l) => l.regles).sort()).toEqual(points.map((p) => p.id).sort())
   })

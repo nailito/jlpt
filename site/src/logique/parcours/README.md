@@ -2,7 +2,7 @@
 
 Le parcours garde l’identifiant du catalogue, les fiches de grammaire, le dialogue et le journal. Le test de dispense et les révisions utilisent toujours les données du catalogue. Les leçons absentes du registre continuent à utiliser le parcours classique.
 
-1. Prendre le dialogue, les règles et les objectifs dans `contenu/lecons-grammaire-n4.txt`. Conserver les identifiants. Réserver les questions de rappel aux révisions différées.
+1. Prendre le dialogue, les règles et les objectifs dans `contenu/lecons-grammaire-n4.txt` ou `-n5.txt`. Conserver les identifiants. Réserver les questions de rappel aux révisions différées.
 2. Ajouter un fichier par leçon comme `g4-1.ts`, conforme à `Pilote` dans `format.ts`. Alterner explications, exemples et questions. Prévoir une autre situation pour chaque reprise de mini-test. Les erreurs donnent lieu à un retour ciblé avec `selon`. L’apprenant répond toujours à une question, y compris pour les prérequis.
 3. Chaque exemple japonais reste en texte brut. Dans les explications, utiliser *mot* pour la première couleur, ~mot~ pour la seconde et ｛行|い｝ pour une lecture. Les clés du lexique sont reconnues du groupe le plus long au plus court. Inclure les tuiles, les formes fléchies, les répliques et les variantes. Donner la lecture phonétique des particules.
 4. Numéroter les choix et les répliques de preuve à partir de zéro. Un onglet couvre deux répliques. Éviter les titres qui dévoilent la réponse. Terminer par les constructions qui réalisent l’objectif annoncé. Prévoir chaque ordre de mots naturel dans les variantes.
@@ -23,11 +23,11 @@ Avant de publier une leçon, essayer de réussir chaque question sans comprendre
 - **Présentation.** Les couleurs, les longueurs des cases et les exemples ne doivent pas révéler la réponse. Les traductions superposées ont un fond opaque de jour comme de nuit.
 - **Après une erreur.** Faire réutiliser la règle sur un autre verbe ou dans une nouvelle situation. Conserver le résultat du premier essai.
 
-## Séances de grammaire N4
+## Séances de grammaire N5 et N4
 
 Chaque mini-test clôt une séance avec son propre bilan. Le dialogue, les questions d’écoute et les constructions finales constituent la dernière séance. Le journal conserve la clé du chapitre pour le test de dispense et les anciens résultats. Une séance terminée ajoute une entrée de la forme `lecon:g4-2/1`. Une fois toutes les séances faites, le chapitre est marqué terminé. Garder les clés et l’ordre des séances publiées ou prévoir une migration.
 
-Les deux pilotes gardent leurs pages écrites à la main. Pour les autres chapitres, modifier les sources dans `contenu`.
+`g5-1`, `g4-1` et `g4-21` gardent leurs pages écrites à la main. Pour les autres chapitres, modifier les sources dans `contenu`. Chaque fichier ci-dessous existe pour les deux niveaux, avec `-n5` à la place de `-n4`.
 
 - `chapitres-n4.txt` donne un objectif concret et les trois moments du dialogue.
 - `modeles-n4.txt` contient les deux ou trois exemples de la première page. Ils montrent la formation avec d’autres verbes que ceux demandés. Quand deux formes se font concurrence (それで et それに, まで et までに, 間 et 間に), les deux restent visibles et l’élève doit trancher.
@@ -40,13 +40,22 @@ Les deux pilotes gardent leurs pages écrites à la main. Pour les autres chapit
 - `ateliers-ecoute-n4.txt` indique la réplique à partir de 1, la question, la bonne réponse, deux interprétations concurrentes et l’indice décisif.
 - `lexique-n4.txt` associe forme écrite, lecture et sens. Une tuile composée conserve les lectures de ses mots. Quand une suite de kana change de sens selon ses voisins, ajouter une condition dans `moteur.ts`.
 
+Particularités utiles au N5, prévues par `contenu/ateliers.py` :
+
+- `exemples-n5.txt`, facultatif, remplace les exemples de la fiche sur la page des formulations, quand ceux de la fiche donnent une réponse.
+- `*` dans le champ des autres ordres accepte toutes les permutations des morceaux, le dernier restant à sa place. À réserver aux phrases où tous ces ordres sont naturels.
+- Une clé `g5-8:から` dans le lexique remplace le sens du mot dans ce seul chapitre.
+- Un exemple de la fiche contenu dans une bonne réponse est retiré de la page au N5.
+
+Les repères audio du N5 ont été calculés en synthétisant de nouveau chaque réplique avec Nemo et en additionnant les durées. La même méthode retrouve ceux de `g5-1` à 0,01 s près.
+
 La première ligne de chaque fichier rappelle l’ordre des champs. La reprise du mini-test à construire vient de l’exercice `ordre` de `lecons-grammaire-n4.txt`.
 
-Après une modification, lancer dans l’ordre `lectures.py` (avec sudachi, voir son en-tête), `lecons_grammaire.py`, `ateliers_n4.py`, puis `sons_parcours.py` avec Nemo. Relire les lignes nouvelles de `lectures.json` et les lectures annoncées par Nemo. L’assemblage s’arrête si un exemple ou une question au clavier donne déjà une phrase du mini-test.
+Après une modification, lancer dans l’ordre `lectures.py` (avec sudachi, voir son en-tête), `lecons_grammaire.py`, `ateliers.py`, puis `sons_parcours.py` avec Nemo. Relire les lignes nouvelles de `lectures.json` et les lectures annoncées par Nemo. L’assemblage s’arrête si un exemple ou une question au clavier donne déjà une phrase du mini-test.
 
 Au bilan, une réussite après erreur demande une autre question : la variante du mini-test, à son premier essai. La même question refaite après la correction donne « Corrigé, à revoir ». Elle quitte la liste à retravailler sans compter comme réussie.
 
-`rappel` et `produire`, dans `lecons-grammaire-n4.txt`, sont réservés aux révisions. Le premier rappel d’une règle est une phrase à écrire. Raté, il laisse la place à l’autre phrase à une révision d’un autre jour, et ainsi de suite jusqu’à une réussite écrite. Aucune des deux ne doit recopier une phrase de la leçon.
+`rappel` et `produire`, dans `lecons-grammaire-n4.txt` et `lecons-grammaire-n5.txt`, sont réservés aux révisions. Le premier rappel d’une règle est une phrase à écrire. Raté, il laisse la place à l’autre phrase à une révision d’un autre jour, et ainsi de suite jusqu’à une réussite écrite. Aucune des deux ne doit recopier une phrase de la leçon.
 
 Quand la consigne laisse plusieurs réponses naturelles, les accepter toutes ou nommer la construction attendue. Ne jamais compter comme fausse une phrase japonaise juste qui répond à la demande.
 

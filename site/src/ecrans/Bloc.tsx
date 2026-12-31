@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { apresReponse, choisirBloc, composerBloc, dureeMax, type Contexte, type Element } from '../logique/blocs'
+import { alternerRappels, apresReponse, choisirBloc, composerBloc, dureeMax, type Contexte, type Element } from '../logique/blocs'
 import { cleLire, estEcoute, estGrammaire, motDe } from '../logique/cartes'
 import { adresseEpreuve, conseiller, contexteEpreuve, epreuveDuHash, NOMS_EPREUVES } from '../logique/epreuves'
 import { accueilGuide } from '../logique/guide'
@@ -234,9 +234,9 @@ function UnBloc({ encore }: { encore: () => void }) {
   const valider = (juste: boolean, lecture?: boolean) => enregistrer(juste, [...effets(plan.type, question!, juste), ...trace(lecture)])
   /** Une question sur une carte : c'est la réponse qui la note, jamais la personne. */
   const noter = (juste: boolean, lecture?: boolean) => enregistrer(juste, [{ element: e.cle, resultat: e.genre === 'tri' ? (juste ? 'connu' : 'a_apprendre') : juste ? 'su' : 'rate' }, ...trace(lecture)])
-  /** Une phrase écrite se note aussi à part : au N4, ratée, elle sera redemandée autrement un autre jour. */
+  /** Une phrase écrite se note aussi à part : aux niveaux N5 et N4, ratée, elle sera redemandée autrement un autre jour. */
   const noterEcrit = (phrase: Ecrit) => (juste: boolean) => enregistrer(juste, [
-    ...(niveau === 4 ? [{ element: cleEcrit(phrase, e.cle.slice(5)), resultat: juste ? 'juste' as const : 'faux' as const }] : []),
+    ...(alternerRappels(niveau) ? [{ element: cleEcrit(phrase, e.cle.slice(5)), resultat: juste ? 'juste' as const : 'faux' as const }] : []),
     { element: e.cle, resultat: juste ? 'su' : 'rate' },
   ])
   /** Une question retirée laisse sa place à la suivante : la position ne suffit pas à les distinguer. */

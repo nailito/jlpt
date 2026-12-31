@@ -1,0 +1,43 @@
+# règle | phrase | traduction | ce qu’elle montre. Ils remplacent, sur la deuxième page, les exemples de la fiche quand ceux-ci donneraient la réponse d’une question.
+wa-ga|姉は会社員です。|Ma grande sœur est employée de bureau.|は : on parle d’elle, et la nouveauté vient après
+wa-ga|田中さんが来ます。|C’est Tanaka qui vient.|が : la réponse à « qui ? »
+mo|魚も食べません。|Je ne mange pas de poisson non plus.|も + négation : « non plus »
+mo|日曜日も働きます。|Je travaille aussi le dimanche.|も : « aussi »
+i-adj|高くないです。|Ce n’est pas cher.|Négation : い devient くない
+i-adj|安くなかったです。|Ce n’était pas bon marché.|Négation au passé : い devient くなかった
+i-adj|天気がよくないです。|Le temps n’est pas beau.|いい commence par よ dans toutes ses autres formes
+na-adj|便利な駅です。|C’est une gare pratique.|Devant un nom : な
+na-adj|この町は静かじゃないです。|Cette ville n’est pas calme.|Négation : じゃないです
+na-adj|前は静かでした。|Avant, c’était calme.|Passé : でした
+na-adj|昨日は休みじゃありませんでした。|Hier, ce n’était pas un jour de congé.|Un nom suit le même modèle : じゃありませんでした
+yori-hou|今日は昨日より暑いです。|Aujourd’hui, il fait plus chaud qu’hier.|A は B より + adjectif
+yori-hou|映画より本のほうがおもしろいです。|Le livre est plus intéressant que le film.|B より A のほうが + adjectif
+interrogatifs|どんな仕事ですか。|C’est quel genre de travail ?|どんな + nom : décrire
+interrogatifs|どの人が先生ですか。|Laquelle de ces personnes est le professeur ?|どの + nom : choisir
+interrogatifs|どちらが安いですか。|Lequel des deux est moins cher ?|どちら : choisir entre deux
+interrogatifs|どうやって作りますか。|Comment le prépare-t-on ?|どうやって + verbe : la manière
+forme-te|見ます、見て。|regarder|Groupe 2 : ます devient て
+forme-te|買います、買って。|acheter|い、ち、り deviennent って
+forme-te|遊びます、遊んで。|jouer|み、び、に deviennent んで
+forme-te|急ぎます、急いで。|se dépêcher|き devient いて、ぎ devient いで
+forme-te|話します、話して。|parler|し devient して
+ku-ni-verbe|静かに話します。|Je parle doucement.|Adjectif en な : に + verbe
+ku-ni-verbe|髪を短く切りました。|Je me suis fait couper les cheveux court.|Adjectif en い : く + verbe
+naru|元気になりました。|J’ai retrouvé la forme.|Adjectif en な, nom : になる
+naru|外が暗くなりました。|Il s’est mis à faire sombre dehors.|Adjectif en い : くなる
+forme-nai|書きます、書かない。|ne pas écrire|Groupe 1 : le son « i » devient « a »
+forme-nai|会います、会わない。|ne pas voir quelqu’un|い devient わ
+forme-nai|起きます、起きない。|ne pas se lever|Groupe 2 : ます devient ない
+forme-nai|来ます、来ない。|ne pas venir|À retenir à part, avec しない
+forme-nai|行かなかった。|Je n’y suis pas allé.|Passé : ない devient なかった
+mou-mada|もう食べました。|J’ai déjà mangé.|もう + passé
+mou-mada|姉はまだ学校にいます。|Ma grande sœur est encore à l’école.|まだ : la situation n’a pas changé
+toki|駅に着いたとき、電話します。|Une fois à la gare, je téléphone.|Forme en た + とき : l’arrivée a déjà eu lieu
+toki|子どものとき、海が好きでした。|Enfant, j’aimais la mer.|Nom + の + とき
+toki|眠いとき、コーヒーを飲みます。|Quand j’ai sommeil, je bois du café.|Adjectif en い + とき, directement
+no-ga|漢字を書くのは難しいです。|Écrire les kanji est difficile.|Forme du dictionnaire + のは + adjectif
+no-ga|兄は走るのが速いです。|Mon grand frère court vite.|Forme du dictionnaire + のが
+amari-zenzen|ぜんぜん分かりません。|Je ne comprends pas du tout.|ぜんぜん + négation
+amari-zenzen|駅はあまり遠くないです。|La gare n’est pas très loin.|あまり + négation
+dake|三十分だけ待ちます。|J’attends trente minutes, pas plus.|Quantité + だけ
+dake|今日はこれだけです。|Pour aujourd’hui, c’est tout.|だけ, puis です

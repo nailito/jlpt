@@ -34,7 +34,7 @@ export interface Regle {
   repliques: number[]
   observer: { jp: string; role: string }[]
   nuance: string
-  /** Au N4, réservée aux révisions : elle remplace le rappel après un échec. Ailleurs, elle fait partie de la leçon. */
+  /** Aux niveaux N5 et N4, réservée aux révisions : elle remplace le rappel après un échec. Ailleurs, elle fait partie de la leçon. */
   produire: Production
   /** Situation réservée à la révision différée. */
   rappel: Production

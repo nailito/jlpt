@@ -30,7 +30,7 @@ describe('rappel différé après une leçon de grammaire', () => {
     expect(await revision(lecon, lendemain)).toEqual([{ genre: 'question', cle, rappel: 'rappel' }])
   })
 
-  it('revient au QCM après ce premier rappel', async () => {
+  it('conserve le QCM pour les anciennes réponses sans trace écrite', async () => {
     for (const resultat of ['su', 'rate'] as const) {
       const file = await revision([...lecon, entree('2', lendemain.getTime(), 'revisions', resultat)], new Date(2027, 5, 1))
       expect(file).toEqual([{ genre: 'question', cle }])
@@ -48,8 +48,8 @@ describe('rappel différé après une leçon de grammaire', () => {
   })
 })
 
-describe('au N4, une phrase ratée est redemandée par écrit', () => {
-  const n4 = [{ ...point, niveau: 4 as const }]
+describe.each([5, 4] as const)('au N%i, une phrase ratée est redemandée par écrit', (niveau) => {
+  const regles = [{ ...point, niveau }]
   const JOUR = 86_400_000
   const loin = new Date(2028, 0, 1, 12)
   const lecon = entree('1', LECON, 'grammaire', 'su')
@@ -59,7 +59,7 @@ describe('au N4, une phrase ratée est redemandée par écrit', () => {
     entree(id, LECON + jour * JOUR, 'revisions', juste ? 'su' : 'rate'),
   ]
   const qcm = (id: string, jour: number, resultat: 'su' | 'rate' = 'su') => entree(id, LECON + jour * JOUR + 60_000, 'revisions', resultat)
-  const demande = async (entrees: Entree[], quand = loin) => (await revision(entrees, quand, n4))[0]?.rappel
+  const demande = async (entrees: Entree[], quand = loin) => (await revision(entrees, quand, regles))[0]?.rappel
 
   it('propose l’autre phrase, même après la réussite du QCM', async () => {
     expect(await demande([lecon, ...ecrit('2', 1, 'rappel', false), qcm('3', 1)])).toBe('produire')
@@ -73,12 +73,12 @@ describe('au N4, une phrase ratée est redemandée par écrit', () => {
   })
   it('ne la redemande pas le jour même', async () => {
     const journal = [lecon, ...ecrit('2', 1, 'rappel', false)]
-    const plusTard = await revision(journal, new Date(LECON + JOUR + 3_600_000), n4)
+    const plusTard = await revision(journal, new Date(LECON + JOUR + 3_600_000), regles)
     expect(plusTard).toEqual([{ genre: 'question', cle }])
   })
-  it('ne change ni les autres niveaux ni les réponses d’avant', async () => {
+  it('préserve le N3 et les réponses antérieures', async () => {
     const journal = [lecon, ...ecrit('2', 1, 'rappel', false)]
-    expect(await revision(journal, loin)).toEqual([{ genre: 'question', cle }])
+    expect(await revision(journal, loin, [{ ...point, niveau: 3 }])).toEqual([{ genre: 'question', cle }])
     expect(await demande([lecon, entree('2', LECON + JOUR, 'revisions', 'rate')])).toBeUndefined()
   })
   it('garde les mêmes dates de révision : la phrase écrite n’a pas de carte', async () => {
@@ -88,7 +88,7 @@ describe('au N4, une phrase ratée est redemandée par écrit', () => {
   })
   it('se lit dans la partie Grammaire et passe la synchronisation', () => {
     const [phrase] = ecrit('2', 1, 'rappel', false)
-    const c: Contexte = { maintenant: loin, mots: [], grammaire: n4, questions: [], journal: [phrase], son: true, audio: true, niveauVise: 4, cartes: new Map() }
+    const c: Contexte = { maintenant: loin, mots: [], grammaire: regles, questions: [], journal: [phrase], son: true, audio: true, niveauVise: 4, cartes: new Map() }
     expect(contexteEpreuve('grammaire', c).journal).toEqual([phrase])
     expect(contexteEpreuve('vocabulaire', c).journal).toEqual([])
     expect(lireEntree({ ...phrase, id: crypto.randomUUID(), bloc: crypto.randomUUID() })?.element).toBe('q:rappel:g1')

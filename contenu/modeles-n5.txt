@@ -1,0 +1,104 @@
+# règle | phrase | traduction | ce qu’il faut observer. Ces exemples précèdent la saisie : ils montrent la construction avec d’autres mots.
+wa-desu|ジュリーさんはフランス人です。|Julie est française.|は annonce de qui on parle. です suit le nom qui dit ce que cette personne est.
+wa-desu|弟は学生じゃありません。|Mon petit frère n’est pas étudiant.|Pour dire « ne pas être », です devient じゃありません.
+no|母のかばんです。|C’est le sac de ma mère.|La propriétaire vient d’abord. の la relie à l’objet.
+no|東京の会社です。|C’est une entreprise de Tokyo.|Le détail vient d’abord. Le mot placé après の dit de quoi on parle.
+ka-ne-yo|田中さんは会社員ですか。|Tanaka est-il employé de bureau ?|か transforme la phrase en question. L’ordre des mots ne change pas.
+ka-ne-yo|いい車ですね。|C’est une belle voiture, n’est-ce pas ?|ね cherche l’accord sur une chose que vous voyez tous les deux.
+ka-ne-yo|兄は社員ですよ。|Mon grand frère est employé, tu sais.|よ apprend quelque chose à l’autre.
+kore-kono|これは私のノートです。|C’est mon cahier, ici.|これ s’emploie seul, pour une chose près de toi.
+kore-kono|その辞書は先生のです。|Ce dictionnaire, près de toi, est au professeur.|Devant un nom, それ devient その.
+wa-ga|どれが山田さんの本ですか。|Lequel est le livre de Yamada ?|どれ est ce que l’on cherche. Il prend が.
+wa-ga|これが私の辞書です。|C’est celui-ci, mon dictionnaire.|これ répond à « lequel ? ». La réponse prend が.
+wa-ga|兄は先生です。|Mon grand frère est professeur.|On sait déjà de qui on parle. は l’annonce et la nouveauté vient après.
+masu|毎日、日本語を勉強します。|J’étudie le japonais tous les jours.|ます sert pour une habitude, et aussi pour le futur.
+masu|昨日、本を読みました。|Hier, j’ai lu un livre.|Au passé, ます devient ました.
+masu|昨日は新聞を読みませんでした。|Hier, je n’ai pas lu le journal.|Pour nier au passé, ます devient ませんでした.
+to-e|兄と映画を見ました。|J’ai vu un film avec mon grand frère.|と suit la personne avec qui tu fais l’action.
+to-e|学校へ行きます。|Je vais à l’école.|へ suit l’endroit vers lequel tu vas. Cette particule se lit « e ».
+mo|妹も先生です。|Ma petite sœur aussi est professeur.|も prend la place de は.
+mo|野菜も食べます。|Je mange aussi des légumes.|Ici, も prend la place de を.
+ga-suki|犬が好きです。|J’aime les chiens.|Ce qu’on aime prend が.
+ga-suki|兄は歌が上手です。|Mon grand frère chante bien.|Ce que quelqu’un fait bien prend が.
+aru-iru|公園に木があります。|Il y a des arbres dans le parc.|あります s’emploie pour les choses et les plantes. Le lieu prend に.
+aru-iru|教室に先生がいます。|Il y a un professeur dans la classe.|います s’emploie pour les personnes et les animaux.
+ya-nado|犬や猫などがいます。|Il y a des chiens, des chats, etc.|や relie deux exemples. など laisse la liste ouverte.
+ya-nado|日本語や英語を勉強します。|J’étudie le japonais et l’anglais, entre autres.|On peut enlever など. や suffit à dire que la liste n’est pas complète.
+kara-made|日曜日から水曜日まで休みです。|Je suis en congé de dimanche à mercredi.|から suit le début, まで suit la fin.
+kara-made|東京から大阪まで行きます。|Je vais de Tokyo à Osaka.|Avec un lieu, から marque le départ et まで l’arrivée.
+i-adj|昨日は暑かったです。|Il faisait chaud hier.|暑い perd い et prend かった. です ne change pas.
+i-adj|この本は古くないです。|Ce livre n’est pas vieux.|Pour nier, い devient くない.
+i-adj|駅は遠くなかったです。|La gare n’était pas loin.|Pour nier au passé, い devient くなかった.
+na-adj|有名な店です。|C’est un magasin connu.|Devant un nom, 有名 prend な.
+na-adj|電車は便利でした。|Le train était pratique.|En fin de phrase, です devient でした au passé, sans な.
+na-adj|町は静かじゃなかったです。|La ville n’était pas calme.|Pour nier au passé, on ajoute じゃなかったです.
+yori-hou|父は母より背が高いです。|Mon père est plus grand que ma mère.|より suit la personne à laquelle on compare.
+yori-hou|夏より春のほうが好きです。|Je préfère le printemps à l’été.|のほうが suit ce que tu préfères.
+ichiban|季節の中で、春がいちばん好きです。|De toutes les saisons, c’est le printemps que je préfère.|の中で donne le groupe. いちばん désigne le premier.
+ichiban|この店がいちばん安いです。|C’est ce magasin le moins cher.|いちばん se place devant l’adjectif.
+interrogatifs|どんな音楽を聞きますか。|Quel genre de musique écoutes-tu ?|どんな demande une description. Il est suivi d’un nom.
+interrogatifs|どの本を買いますか。|Quel livre achètes-tu ?|どの demande de choisir parmi plusieurs. Il est suivi d’un nom.
+interrogatifs|肉と魚と、どちらが好きですか。|Entre la viande et le poisson, que préfères-tu ?|どちら fait choisir entre deux. Il s’emploie seul.
+forme-dico|読みます、読む。|lire, à la forme polie, puis dans le dictionnaire|Groupe 1 : le son « mi » devient « mu ».
+forme-dico|寝ます、寝る。|dormir, à la forme polie, puis dans le dictionnaire|Groupe 2 : ます devient る.
+forme-dico|起きます、起きる。|se lever, à la forme polie, puis dans le dictionnaire|Le son « i » précède ます, mais 起きます est du groupe 2.
+forme-te|ここで休んでください。|Reposez-vous ici, s’il vous plaît.|Groupe 1 : 休みます devient 休んで.
+forme-te|窓を閉めてください。|Fermez la fenêtre, s’il vous plaît.|Groupe 2 : ます devient て.
+forme-te|名前を書いてください。|Écrivez votre nom, s’il vous plaît.|Groupe 1 : 書きます devient 書いて.
+te-lien|このりんごは赤くて、大きいです。|Cette pomme est rouge et grosse.|Un adjectif en い remplace い par くて.
+te-lien|兄は元気で、明るいです。|Mon grand frère est plein d’énergie et joyeux.|Un adjectif en な prend で.
+te-lien|朝ご飯を食べて、出かけます。|Je prends mon petit déjeuner et je sors.|Le premier verbe se met à la forme en て.
+ku-ni-verbe|みんなで楽しく話します。|On discute joyeusement tous ensemble.|Devant un verbe, 楽しい devient 楽しく.
+ku-ni-verbe|先生は親切に教えます。|Le professeur explique avec gentillesse.|Un adjectif en な prend に devant le verbe.
+naru|部屋が明るくなりました。|La pièce est devenue claire.|Devant なる, い devient く.
+naru|町が静かになりました。|La ville est devenue calme.|Un adjectif en な prend に.
+naru|もう十二時になりました。|Il est déjà midi.|Un nom prend に, lui aussi.
+tai|海で泳ぎたいです。|J’ai envie de nager dans la mer.|泳ぎます perd ます et prend たい.
+tai|今日は出かけたくないです。|Je n’ai pas envie de sortir aujourd’hui.|たい se nie comme un adjectif en い : たくない.
+ni-iku|公園へ遊びに行きます。|Je vais jouer au parc.|遊びます perd ます et prend に devant 行きます.
+ni-iku|姉は荷物を取りに来ました。|Ma grande sœur est venue chercher ses affaires.|Le but du déplacement se place juste avant 来ます.
+masenka-mashou|いっしょに歌いませんか。|Et si on chantait ensemble ?|ませんか invite et laisse le choix.
+masenka-mashou|じゃ、始めましょう。|Bon, commençons.|ましょう entraîne l’autre, qui est déjà d’accord.
+masenka-mashou|電気をつけましょうか。|J’allume la lumière ?|Ici, ましょうか propose ton aide.
+forme-nai|今日は学校に行かない。|Aujourd’hui, je ne vais pas à l’école.|Groupe 1 : le son « ki » devient « ka », puis ない.
+forme-nai|今晩はテレビを見ない。|Ce soir, je ne regarde pas la télé.|Groupe 2 : ます devient ない.
+forme-nai|昨日は寝なかった。|Je n’ai pas dormi hier.|Au passé, ない devient なかった.
+forme-ta|昨日、海で泳いだ。|Hier, j’ai nagé dans la mer.|泳いで finit par で : il devient 泳いだ.
+forme-ta|朝ご飯を作った。|J’ai préparé le petit déjeuner.|作って finit par て : il devient 作った.
+te-kudasai|窓を開けてください。|Ouvrez la fenêtre, s’il vous plaît.|Pour demander de faire, la forme en て précède ください.
+te-kudasai|ここで走らないでください。|Ne courez pas ici, s’il vous plaît.|Pour demander de ne pas faire, ない est suivi de でください.
+te-kara|電話してから行きます。|Je téléphone, puis j’y vais.|する devient して devant から.
+te-kara|新聞を読んでから、出かけます。|Je lis le journal, puis je sors.|読む devient 読んで. Sortir attend que la lecture soit finie.
+mae-ato|出かける前に、電気を消します。|Avant de sortir, j’éteins la lumière.|前に suit la forme du dictionnaire.
+mae-ato|泳いだあとで、シャワーを浴びます。|Après avoir nagé, je prends une douche.|あとで suit la forme en た.
+mae-ato|テストの前に、勉強します。|J’étudie avant l’examen.|Après un nom, on ajoute の.
+te-iru|妹は歌を歌っています。|Ma petite sœur est en train de chanter.|L’action est en cours.
+te-iru|窓が開いています。|La fenêtre est ouverte.|La fenêtre s’est ouverte et ce résultat dure.
+mou-mada|電車はもう来ました。|Le train est déjà arrivé.|もう et le passé : c’est fait.
+mou-mada|手紙はまだ来ていません。|La lettre n’est pas encore arrivée.|まだ et ていません : ce n’est pas fait pour l’instant.
+mou-mada|弟はまだ勉強しています。|Mon petit frère étudie encore.|まだ et ています : cela continue.
+kara-cause|高いですから、買いません。|C’est cher, donc je ne l’achète pas.|La cause vient d’abord, suivie de から.
+kara-cause|病気だから、休みます。|Je suis malade, donc je me repose.|Avec un nom, il faut です ou だ devant から.
+kedo|寒いですが、出かけます。|Il fait froid, mais je sors.|が suit です et oppose les deux idées.
+kedo|便利だけど、高いです。|C’est pratique, mais cher.|Un adjectif en な garde だ devant けど.
+goro-gurai|五時ごろ帰ります。|Je rentre vers cinq heures.|五時 est une heure de la journée : ごろ.
+goro-gurai|二時間ぐらい寝ました。|J’ai dormi environ deux heures.|二時間 est une durée : ぐらい.
+toki|出かけるとき、かさを持ちます。|Au moment de sortir, je prends un parapluie.|La sortie n’a pas encore eu lieu : 出かける reste à la forme du dictionnaire.
+toki|疲れたとき、お風呂に入ります。|Quand je suis fatigué, je prends un bain.|La fatigue est déjà là : forme en た.
+toki|学生のとき、東京にいました。|Quand j’étais étudiant, je vivais à Tokyo.|Un nom prend の devant とき.
+tari|音楽を聞いたり、友だちと話したりします。|J’écoute de la musique, je discute avec des amis, entre autres.|Chaque verbe se met à la forme en た et prend り. する termine la liste.
+tari|昨日は料理をしたり、手紙を書いたりしました。|Hier, j’ai cuisiné, écrit des lettres, entre autres.|Le passé se marque une seule fois, sur しました.
+ageru-morau|妹に辞書をあげました。|J’ai offert un dictionnaire à ma petite sœur.|Le cadeau part de toi : あげる. Celle qui reçoit prend に.
+ageru-morau|祖父がお金をくれました。|Mon grand-père m’a donné de l’argent.|Le cadeau vient vers toi : くれる. Celui qui donne prend が.
+ageru-morau|友だちに切符をもらいました。|J’ai reçu un billet d’un ami.|Tu reçois : もらう. Celui qui donne prend に.
+nanika-nanimo|だれか来ましたか。|Quelqu’un est venu ?|だれか : une personne, sans savoir laquelle.
+nanika-nanimo|今日は何も買いませんでした。|Je n’ai rien acheté aujourd’hui.|何も et un verbe négatif : rien.
+no-ga|絵を見るのが好きです。|J’aime regarder des tableaux.|の fait de l’action un nom. が peut alors le suivre.
+no-ga|日本語を話すのは楽しいです。|Parler japonais est amusant.|Avec は, l’action devient le thème de la phrase.
+koto-ga-dekiru|兄は車を直すことができます。|Mon grand frère sait réparer les voitures.|こと suit la forme du dictionnaire.
+koto-ga-dekiru|ここでは泳ぐことができません。|On ne peut pas nager ici.|La négation se met sur できる.
+amari-zenzen|お菓子はあまり食べません。|Je ne mange pas beaucoup de sucreries.|あまり et un verbe négatif : pas beaucoup.
+amari-zenzen|昨日はぜんぜん寝ませんでした。|Je n’ai pas du tout dormi hier.|ぜんぜん et un verbe négatif : pas du tout.
+amari-zenzen|この部屋はあまり広くないです。|Cette pièce n’est pas très grande.|Un adjectif se met lui aussi à la négation.
+dake|朝だけ働きます。|Je travaille seulement le matin.|だけ se place juste après le mot qu’il limite.
+dake|卵だけ買いました。|J’ai acheté seulement des œufs.|だけ peut prendre la place de を.

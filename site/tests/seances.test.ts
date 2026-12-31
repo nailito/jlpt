@@ -5,7 +5,7 @@ import { parcoursPour, seancesDe } from '../src/logique/parcours/moteur'
 import { seancesAnterieures, versionParcours } from '../src/logique/parcours/reprise'
 import { entree, JOUR, T0 } from './outils'
 
-const chapitres = Array.from({ length: 23 }, (_, i) => 'g4-' + (i + 1))
+const chapitres = [...Array.from({ length: 23 }, (_, i) => 'g4-' + (i + 1)), ...Array.from({ length: 18 }, (_, i) => 'g5-' + (i + 2))]
 const faite = (cle: string, jour = 0) => entree(cleLecon(cle), 'termine', T0 + jour * JOUR, { typeBloc: 'grammaire' })
 
 describe('séances d’un chapitre', () => {
@@ -18,6 +18,11 @@ describe('séances d’un chapitre', () => {
     expect(etatsLecons(toutes).get('g4-2')).toBe('faite')
     expect(etatsLecons([...toutes].reverse()).get('g4-2')).toBe('faite')
     for (const manque of toutes) expect(etatsLecons(toutes.filter((e) => e !== manque)).has('g4-2')).toBe(false)
+  })
+  it('un chapitre N5 fini avant le découpage en séances reste fini', () => {
+    expect(etatsLecons([faite('g5-2')]).get('g5-2')).toBe('faite')
+    expect(etatsLecons([faite('g5-2/1')]).has('g5-2')).toBe(false)
+    expect(etatsLecons(seancesDe('g5-2').map((x) => faite(x.cle))).get('g5-2')).toBe('faite')
   })
   it('la leçon conseillée ensuite est la suivante', () => {
     const lecons = ['g4-1', 'g4-2', 'g4-3'].map((id) => ({ id, niveau: 4 as const }))

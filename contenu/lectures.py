@@ -13,7 +13,7 @@ from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
-from ateliers_n4 import assembler as assembler_ateliers  # noqa: E402
+from ateliers import assembler as assembler_ateliers  # noqa: E402
 from lecons_grammaire import aider_lecons, tout_lire  # noqa: E402
 from questions import COURANTS, SORTIE, aider_mots, aider_points, aides, assembler, phrases_entieres, sans_lectures  # noqa: E402
 from sudachipy import dictionary, tokenizer  # noqa: E402

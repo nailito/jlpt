@@ -146,16 +146,18 @@ export function melanger<T>(liste: T[], hasard: () => number = Math.random): T[]
   return r
 }
 
+export const alternerRappels = (niveau?: Niveau) => niveau === 5 || niveau === 4
+
 /**
  * La phrase à écrire pour une règle due, ou undefined pour un QCM.
- * Une règle apprise en leçon et jamais révisée : son rappel. Au N4, une phrase écrite ratée laisse la place à l'autre
+ * Une règle apprise en leçon et jamais révisée : son rappel. Aux niveaux N5 et N4, une phrase écrite ratée laisse la place à l'autre
  * à une révision d'un autre jour, jusqu'à une réussite écrite. Les QCM faits entre-temps n'y changent rien.
  */
 function phraseAEcrire({ cle, etat }: Carte, { grammaire, maintenant }: Contexte, ecrits: Map<string, Entree>): Ecrit | undefined {
   if (!estGrammaire(cle)) return
   if (etat === 'apprise') return 'rappel'
   const regle = cle.slice(5), dernier = ecrits.get(regle)
-  if (dernier?.resultat !== 'faux' || grammaire.find((g) => g.id === regle)?.niveau !== 4) return
+  if (dernier?.resultat !== 'faux' || !alternerRappels(grammaire.find((g) => g.id === regle)?.niveau)) return
   if (jourDe(new Date(dernier.date)) >= jourDe(maintenant)) return
   return dernier.element === cleEcrit('rappel', regle) ? 'produire' : 'rappel'
 }

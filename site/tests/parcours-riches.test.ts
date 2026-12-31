@@ -7,6 +7,9 @@ import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
 const lire = (nom: string) => JSON.parse(readFileSync('public/contenu/' + nom, 'utf8'))
 const { lecons }: ContenuGrammaire = lire('lecons-grammaire.json')
 const index: Record<string, string[]> = lire('sons-parcours.json')
+/** Tous les chapitres du nouveau parcours, puis ceux qui viennent des sources éditoriales. */
+const riches = lecons.filter(l => aParcours(l.id) && l.id !== 'g5-1')
+const ateliers = riches.filter(l => l.id !== 'g4-1' && l.id !== 'g4-21')
 
 function assembler(phrase: string, mots: string[]): string[] | undefined {
   if (!phrase) return []
@@ -51,7 +54,7 @@ function bonnes(q: QuestionJournee): string[][] {
 }
 
 it('réserve le nouveau parcours aux leçons préparées', () => {
-  expect(lecons.filter(l => aParcours(l.id)).map(l => l.id).sort()).toEqual(lecons.filter(l => l.niveau === 4 || l.id === 'g5-1').map(l => l.id).sort())
+  expect(lecons.filter(l => aParcours(l.id)).map(l => l.id).sort()).toEqual(lecons.filter(l => l.niveau !== 3).map(l => l.id).sort())
   expect(aParcours('inconnu')).toBe(false)
 })
 
@@ -139,7 +142,7 @@ describe('Produire une forme sans choix proposés', () => {
     expect(estJuste(q, ['待たせました'])).toBe(false)
   })
 
-  for (const id of lecons.filter(l => l.niveau === 4).map(l => l.id)) it(id + ' fait produire chaque règle et la teste à l’écoute', () => {
+  for (const id of riches.map(l => l.id)) it(id + ' fait produire chaque règle et la teste à l’écoute', () => {
     const p = parcoursPour(id)
     const regles = p.exercices.filter(x => x.question.type === 'ecrire').map(x => x.regle)
     expect(new Set(regles)).toEqual(new Set(p.regles))
@@ -151,10 +154,9 @@ describe('Produire une forme sans choix proposés', () => {
   })
 })
 
-it('découpe les 23 chapitres N4 sans perdre de règle ni de page', () => {
-  const chapitres = lecons.filter(l => l.niveau === 4)
-  expect(chapitres).toHaveLength(23)
-  for (const l of chapitres) {
+it('découpe les 18 chapitres N5 et les 23 chapitres N4 sans perdre de règle ni de page', () => {
+  expect([5, 4].map(n => riches.filter(l => l.niveau === n).length)).toEqual([18, 23])
+  for (const l of riches) {
     const p = parcoursPour(l.id), seances = seancesDe(l.id)
     expect(seances).toHaveLength(l.regles.length + 1)
     for (const x of p.exercices) {
@@ -163,7 +165,7 @@ it('découpe les 23 chapitres N4 sans perdre de règle ni de page', () => {
         const exemples = p.exemples[x.page] ?? [], ecrites = [q, x.reprise].flatMap(e => e?.type === 'ecrire' ? [e.reponses[0]] : [])
         const vues = ecrites.filter(m => exemples.some(e => e.jp.includes(m)))
         // Deux formes en concurrence : les exemples montrent les deux, l'élève doit trancher.
-        expect(vues, x.regle!).toEqual(['connecteurs', 'made-ni', 'aida-ni'].includes(x.regle!) ? ecrites : [])
+        expect(vues, x.regle!).toEqual(['connecteurs', 'made-ni', 'aida-ni', 'ageru-morau'].includes(x.regle!) ? ecrites : [])
       } else if (q.type === 'construire') {
         expect([q.phrase, ...q.variantes]).not.toContain(q.mots.join('') + '。')
       }
@@ -187,7 +189,7 @@ it('découpe les 23 chapitres N4 sans perdre de règle ni de page', () => {
 it('ne recopie jamais au mini-test une phrase déjà lue dans la séance, et change de situation à la reprise', () => {
   const nue = (s: string) => s.replace(/｛(.*?)\|.*?｝/g, '$1').replace(/[、。[\]]/g, '')
   const phrases = (q: QuestionJournee) => q.type === 'construire' ? [q.phrase, ...q.variantes] : q.type === 'choix' ? [q.choix[q.juste]] : [q.phrase]
-  for (const l of lecons.filter(l => l.niveau === 4 && l.id !== 'g4-1' && l.id !== 'g4-21')) {
+  for (const l of ateliers) {
     const p = parcoursPour(l.id)
     for (const s of seancesDe(l.id).slice(0, -1)) {
       const vues = new Set<string>()
@@ -206,6 +208,8 @@ it('ne recopie jamais au mini-test une phrase déjà lue dans la séance, et cha
 })
 
 it.each([
+  ['g5-15', '会社員じゃありません', '会社員ではないです'], ['g5-17', '海へ', 'うみに'], ['g5-3', '八時から', '8時から'], ['g5-5', 'バスより', 'ばすより'],
+  ['g5-10', '雨ですから', '雨だから'], ['g5-9', '読んでいません', '読んでないです'], ['g5-10', '八時ごろ', '８時ごろ'],
   ['g4-1', '返さなければ', '返さなくては'], ['g4-6', '暇なので', 'ひまですので'], ['g4-9', '行くなら', '行くのなら'],
   ['g4-9', '便利だし', '便利ですし'], ['g4-12', '買うために', '買うため'], ['g4-13', '来るかどうか', '来るか来ないか'],
   ['g4-16', '読んでいる', '読んでる'], ['g4-23', 'お持ちします', 'お持ちいたします'],
@@ -253,10 +257,16 @@ describe('bilan : première réponse, variante, correction', () => {
   })
 })
 
-it('les cinq finales ont un morceau en trop, refusé et expliqué', () => {
-  const attendus: Record<string, string> = { 'koto-ni-suru': 'ことになりました', 'you-ni-naru': 'ようになりました', 'made-ni': 'まで', 'te-ageru-kureru': 'くれました', 'aida-ni': '間' }
+it('les finales choisies ont un morceau en trop, refusé et expliqué', () => {
+  const attendus: Record<string, string> = {
+    'ka-ne-yo': 'よ', 'kore-kono': 'これ', 'wa-ga': 'は', masu: 'ました', mo: 'は', 'ga-suki': 'を', 'aru-iru': 'います', 'i-adj': 'でした', 'yori-hou': 'いちばん',
+    'forme-dico': '見ます', 'forme-te': '読む', 'te-lien': '新しいと', 'ku-ni-verbe': 'きれいな', tai: '行く', 'ni-iku': '買うに', 'forme-nai': 'ない', 'te-kudasai': '行って',
+    'te-kara': '食べた', 'mou-mada': 'もう', 'kara-cause': 'けど', 'goro-gurai': 'ごろ', toki: 'な', tari: 'します', 'ageru-morau': 'もらいました', 'nanika-nanimo': '何も',
+    'no-ga': 'が', 'amari-zenzen': '食べます', dake: 'も',
+    'koto-ni-suru': 'ことになりました', 'you-ni-naru': 'ようになりました', 'made-ni': 'まで', 'te-ageru-kureru': 'くれました', 'aida-ni': '間',
+  }
   const vus: Record<string, string> = {}
-  for (const l of lecons.filter(l => l.niveau === 4 && l.id !== 'g4-1' && l.id !== 'g4-21')) for (const { regle, question: q } of parcoursPour(l.id).pilote!.fin.exercices) {
+  for (const l of ateliers) for (const { regle, question: q } of parcoursPour(l.id).pilote!.fin.exercices) {
     if (q.type !== 'construire') continue
     const bon = bonnes(q)[0], reste = q.mots.filter(m => !bon.includes(m))
     expect(aIntrus(q), regle!).toBe(reste.length > 0)
@@ -277,7 +287,7 @@ it('les cinq finales ont un morceau en trop, refusé et expliqué', () => {
 it('chaque nuance a trois choix, mélangés à l’écran sans déplacer les réponses enregistrées', () => {
   const places = [0, 0, 0]
   let total = 0
-  for (const l of lecons.filter(l => l.niveau === 4 && l.id !== 'g4-1' && l.id !== 'g4-21')) for (const x of parcoursPour(l.id).exercices.filter(x => x.nom === 'La nuance')) {
+  for (const l of ateliers) for (const x of parcoursPour(l.id).exercices.filter(x => x.nom === 'La nuance')) {
     for (const q of [x.question, x.reprise!]) {
       if (q.type !== 'choix') throw Error(x.regle!)
       expect(q.choix, x.regle!).toHaveLength(3)
@@ -290,8 +300,8 @@ it('chaque nuance a trois choix, mélangés à l’écran sans déplacer les ré
       total++
     }
   }
-  expect(total).toBe(100)
-  for (const n of places) expect(n).toBeGreaterThan(20)
+  expect(total).toBe(186)
+  for (const n of places) expect(n).toBeGreaterThan(45)
 })
 
 it('repose une construction dont la phrase a changé, sans toucher aux autres réponses', () => {
@@ -306,7 +316,7 @@ it('les phrases à écrire en révision ne recopient pas la leçon', () => {
   const { regles }: ContenuGrammaire = lire('lecons-grammaire.json')
   // Le lexique écrit les particules comme elles se prononcent.
   const nue = (s: string) => s.replace(/[はわをおへえ、。！？「」…\s]/g, '')
-  for (const l of lecons.filter(l => l.niveau === 4)) {
+  for (const l of lecons.filter(l => aParcours(l.id))) {
     const p = parcoursPour(l.id)
     const enKana = (jp: string) => nue(p.motsDe(jp).map(m => p.lexique[m]?.[0] ?? m).join(''))
     const vues = new Set([...l.dialogue.map(d => sansLectures(d.jp)), ...Object.values(p.exemples).flat().map(e => e.jp),

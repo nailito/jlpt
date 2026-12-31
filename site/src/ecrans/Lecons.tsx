@@ -6,6 +6,7 @@ import type { Niveau } from '../logique/niveaux'
 import { adressePlacement, leconsAPlacer, placementUtile } from '../logique/placement'
 import { resultatTest } from '../logique/questions'
 import { apresLecon } from '../logique/guide'
+import { nombreSeances } from '../logique/parcours/catalogue'
 import { niveauDe, pluriel, useAcquis, useApplication, useProgression } from './contexte'
 import { Guide } from './Guide'
 import { Kana } from './Kana'
@@ -147,7 +148,7 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
       <ol className="liste-lecons" data-sorte={sorte} aria-label={`Leçons N${niveau}`}>
         {duNiveau(niveau).map((l) => {
           const etat = etats.get(l.id)
-          const nb = l.niveau === 4 && 'regles' in l && Array.isArray(l.regles) ? l.regles.length + 1 : 0
+          const nb = nombreSeances(l.id)
           const faites = Array.from({ length: nb }, (_, i) => etats.has(l.id + '/' + (i + 1))).filter(Boolean).length
           return (
             <li key={l.id} data-etat={etat}>
