@@ -45,19 +45,21 @@ export function CorrectionMot({ question: q, mot, choisi }: Proprietes) {
 }
 
 /** Lire un mot, ou l'écrire en kanji : le même ordre, avec en plus chaque kanji du mot. */
-export function CorrectionKanji({ question: q, mot, choisi }: Proprietes) {
+export function CorrectionKanji({ question: q, mot, choisi, ecrite }: Proprietes & { /** Lecture tapée : aucun choix n'a été montré. */ ecrite?: boolean }) {
   const { motsParId, kanji: fiches } = useApplication()
   const { contenu: lecons } = useFichesKanji()
   const juste = choisi === q.choix[0]
   const exemple = autreExempleKanji(q, mot)
   return (
     <div className="details-correction correction-en-parties">
-      <TaReponse question={q} choisi={choisi} />
+      {ecrite && choisi !== null && !q.choix.includes(choisi)
+        ? <Partie titre="Ta réponse"><p><span lang="ja" className="choix-ja">{choisi}</span></p></Partie>
+        : <TaReponse question={q} choisi={choisi} />}
       <LeMot appris={motAppris(q, mot)} mot={mot} />
       {!juste && <LesKanji kanji={kanjiExpliques(q, lecons ?? [], motsParId, fiches)} />}
       <DansLaPhrase jp={phraseEnKanji(q)} fr={lireExplication(q).traduction!} />
       {!juste && exemple && <AutreExemple {...exemple} />}
-      {!juste && <AutresReponses question={q} choisi={choisi} />}
+      {!juste && !ecrite && <AutresReponses question={q} choisi={choisi} />}
     </div>
   )
 }

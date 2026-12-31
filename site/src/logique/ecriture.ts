@@ -1,52 +1,28 @@
-import { cleLire, estEcoute, type Carte } from './cartes'
+import { cleLire, type Carte } from './cartes'
 import { debutDuLendemain, jourDe } from './jours'
+import { enKanji, JOURS_CONNU, reponsesLecture } from './lecture'
 import { avecLecture, dejaAcquis, lectureDonnee, type Niveau } from './niveaux'
-import { cleQuestion } from './questions'
 import type { Entree, Mot, Question } from './types'
 
 /**
  * Comment écrire un mot, d'après les réponses. Personne ne se juge : seules comptent les questions où sa lecture est à trouver, sans aide.
  * 1, pas encore connu : きのう
  * 2, en cours, sa lecture a été trouvée une fois : 昨日 avec きのう au-dessus
- * 3, connu, trouvée deux jours différents depuis la dernière erreur : 昨日 seul
+ * 3, connu, trouvée deux jours différents depuis la dernière erreur, dont une fois en l'écrivant : 昨日 seul.
+ *    Si la lecture est donnée au niveau visé, elle n'est jamais à écrire : les choix suffisent.
  */
 export type EtapeEcriture = 1 | 2 | 3
-const JOURS_CONNU = 2
 
 /** Les mots à l'étape 2 ou 3. Les autres sont à l'étape 1. */
 export function etapesMots({ journal, mots, questions, vise, acquis }: { journal: Entree[]; mots: Mot[]; questions: Question[]; vise: Niveau; acquis?: 5 | 4 }): Map<string, 2 | 3> {
-  const testes = new Map(mots.filter((m) => /[㐀-鿿々]/.test(m.ecriture)).map((m) => [cleLire(m.id), m]))
-  const lues = new Map(questions.filter((q) => q.type === 'lecture_kanji' && q.lien).map((q) => [cleQuestion(q.id), q.lien!]))
-  const liens = new Map(questions.filter((q) => q.lien).map((q) => [cleQuestion(q.id), q.lien!]))
-  // Une faute dans une question marque aussi la carte de son mot, à la même date : elle est jugée par la question, pas deux fois.
-  const parQuestion = new Set(journal.filter((e) => e.resultat === 'faux').map((e) => `${e.date} ${liens.get(e.element)}`))
-
-  const reponses = new Map<string, { date: string; juste: boolean }[]>()
-  for (const e of journal) {
-    let cle: string | undefined, juste: boolean
-    if (e.resultat === 'juste' || e.resultat === 'faux') {
-      cle = lues.get(e.element)
-      juste = e.resultat === 'juste'
-      // Laissée vide dans un examen : elle ne dit rien.
-      if (!juste && e.duree === 0) continue
-    } else {
-      if (estEcoute(e.element) || !['su', 'connu', 'rate', 'a_apprendre'].includes(e.resultat) || parQuestion.has(`${e.date} ${e.element}`)) continue
-      cle = e.element
-      juste = e.resultat === 'su' || e.resultat === 'connu'
-      const mot = testes.get(cle)
-      if (mot && lectureDonnee(mot, vise)) continue
-    }
-    if (!cle || !testes.has(cle)) continue
-    if (!reponses.has(cle)) reponses.set(cle, [])
-    reponses.get(cle)!.push({ date: e.date, juste })
-  }
-
+  const reponses = reponsesLecture({ journal, mots, questions, vise })
   const res = new Map<string, 2 | 3>()
-  for (const [cle, mot] of testes) {
-    const l = reponses.get(cle)?.sort((a, b) => (a.date < b.date ? -1 : 1)) ?? []
-    const jours = new Set(l.slice(l.findLastIndex((r) => !r.juste) + 1).map((r) => jourDe(new Date(r.date))))
-    if (jours.size >= JOURS_CONNU) res.set(mot.id, 3)
-    else if (l.some((r) => r.juste) || dejaAcquis(mot.niveau, acquis)) res.set(mot.id, 2)
+  for (const mot of mots) {
+    const l = reponses.get(mot.id) ?? []
+    const depuis = l.slice(l.findLastIndex((r) => !r.juste) + 1)
+    const jours = new Set(depuis.map((r) => jourDe(new Date(r.date))))
+    if (jours.size >= JOURS_CONNU && (lectureDonnee(mot, vise) || depuis.some((r) => r.ecrite))) res.set(mot.id, 3)
+    else if (l.some((r) => r.juste) || (enKanji(mot) && dejaAcquis(mot.niveau, acquis))) res.set(mot.id, 2)
   }
   return res
 }

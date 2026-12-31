@@ -1,9 +1,12 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { melanger, phrasesDe } from '../logique/blocs'
 import { cleGrammaire } from '../logique/cartes'
 import { raisonsKanji, raisonsMot } from '../logique/explication'
+import { aBesoinDunePhrase, lectureJuste, lecturesDuMot } from '../logique/lecture'
 import type { KanjiLecon, Lecon } from '../logique/lecons'
 import { lectureDonnee } from '../logique/niveaux'
+import { enHiragana } from '../logique/production'
+import { sensCourt } from '../logique/proches'
 import { questionsMot, type QuestionsMot } from '../logique/tri'
 import type { Mot, PointGrammaire, Question } from '../logique/types'
 import { useApplication, useVise } from './contexte'
@@ -14,37 +17,48 @@ import { FicheMot } from './FicheMot'
 import { PasDEcoute } from './PauseEcoute'
 import { useDelai, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
+import { SaisieLecture } from './SaisieLecture'
 import { Signaler } from './Signaler'
 import { Exemple, Japonais, MotEcrit, Phrase, Texte } from './Texte'
 import { useVoixMot } from './voixMot'
 
 /** Le site ne demande jamais « Tu le savais ? » : il pose une question, et la réponse note la carte. */
 interface Commandes {
-  /** Enregistre dès la réponse. Faux si l'enregistrement a échoué. */
-  noter: (juste: boolean) => Promise<boolean>
+  /** Enregistre dès la réponse. « lecture » : juste ou non, quand elle a été écrite. Faux si l'enregistrement a échoué. */
+  noter: (juste: boolean, lecture?: boolean) => Promise<boolean>
   continuer: () => void
 }
 
 /** Une question d'une carte. Le premier choix est le bon. « raisons » : ce qu'était chaque mauvais choix, dans l'ordre. */
-export interface Etape { consigne: string; choix: Choix[]; raisons?: string[] }
+export interface Etape {
+  consigne: string
+  choix: Choix[]
+  raisons?: string[]
+  /** Réponse à écrire, sans choix : toutes les lectures acceptées. */
+  saisie?: string[]
+  /** Les lectures de la même écriture dans un autre sens, avec ce sens : 一日 lu いちにち, « une journée ». */
+  homographes?: Map<string, string>
+}
 
 const enChoix = (textes: string[], lang?: 'ja'): Choix[] => textes.map((t) => ({ cle: t, vue: <span lang={lang}>{t}</span> }))
 
-/** Pour un mot : comment il se lit, puis ce qu'il veut dire. */
-export const etapesMot = (mot: Mot, { lectures, sens }: QuestionsMot, mots: Mot[]): Etape[] => [
-  ...(lectures ? [{ consigne: 'Comment se lit ce mot ?', choix: enChoix(lectures, 'ja'), raisons: raisonsMot('lecture', mot, lectures, mots) }] : []),
+/** Pour un mot : comment il se lit, puis ce qu'il veut dire. « aEcrire » : sa lecture est à écrire (voir lecture.ts). */
+export const etapesMot = (mot: Mot, { lectures, sens }: QuestionsMot, mots: Mot[], aEcrire = false): Etape[] => [
+  ...(lectures && aEcrire ? [{ consigne: 'Comment se lit ce mot ?', choix: enChoix([mot.lecture], 'ja'), saisie: lecturesDuMot(mot),
+    homographes: new Map(mots.filter((m) => m.ecriture === mot.ecriture && m.id !== mot.id).map((m) => [m.lecture, sensCourt(m)])) }]
+    : lectures ? [{ consigne: 'Comment se lit ce mot ?', choix: enChoix(lectures, 'ja'), raisons: raisonsMot('lecture', mot, lectures, mots) }] : []),
   { consigne: 'Que veut dire ce mot ?', choix: enChoix(sens), raisons: raisonsMot('sens', mot, sens, mots) },
 ]
 export const etapesKanji = (fiche: KanjiLecon, sens: string[], lecons: Lecon[]): Etape[] =>
   [{ consigne: 'Que veut dire ce kanji ?', choix: enChoix(sens), raisons: raisonsKanji(fiche, sens, lecons) }]
 
 /** Une carte sur un mot, écrit ou entendu. */
-export function TestMot({ mot, oreille, indice, passerEcoute, ...commandes }: Commandes & { mot: Mot; oreille?: boolean; indice?: boolean; passerEcoute?: () => void }) {
+export function TestMot({ mot, oreille, indice, aEcrire, passerEcoute, ...commandes }: Commandes & { mot: Mot; oreille?: boolean; indice?: boolean; aEcrire?: boolean; passerEcoute?: () => void }) {
   const { mots } = useApplication()
   const vise = useVise()
   const dire = useVoixMot(mot)
   const [lu] = useState(() => lectureDonnee(mot, vise))
-  const [etapes] = useState(() => etapesMot(mot, questionsMot(mot, mots, vise, { oreille }), mots))
+  const [etapes] = useState(() => etapesMot(mot, questionsMot(mot, mots, vise, { oreille }), mots, aEcrire))
   useEffect(() => { if (oreille) dire() }, [])
   return (
     <Ecriture mode="lu"><CarteTest {...commandes} etapes={etapes} passerEcoute={oreille ? passerEcoute : undefined} retrace={oreille ? undefined : { bon: mot.ecriture, mot }} cle={`${oreille ? 'ecoute' : 'mot'}:${mot.id}`} correction={<FicheMot mot={mot} />}>
@@ -57,7 +71,7 @@ export function TestMot({ mot, oreille, indice, passerEcoute, ...commandes }: Co
           {/* La ligne est réservée dès la première question : les choix ne bougent pas. */}
           {etapes.length > 1 && <p data-role="lecture" lang="ja">{rang > 0 ? mot.lecture : '\u00a0'}</p>}
           {/* Les lectures de la phrase diraient celle du mot : seulement quand elle est déjà donnée. */}
-          {!oreille && indice && mot.phrase && <p data-role="indice" lang="ja">{lu ? <Exemple de={mot.phrase} /> : mot.phrase.jp}</p>}
+          {!oreille && (indice || (etapes[0].saisie && aBesoinDunePhrase(mot))) && mot.phrase && <p data-role="indice" lang="ja">{lu ? <Exemple de={mot.phrase} /> : mot.phrase.jp}</p>}
         </div>
       )}
     </CarteTest></Ecriture>
@@ -108,23 +122,28 @@ export function CarteTest({ etapes, cle: signale, correction, retrace, passerEco
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
   const pret = useDelai(corrige ? -1 : rang)
-  const { choix, raisons } = etapes[rang]
+  /** Gardée jusqu'à la fin de la carte : elle est notée avec le sens. */
+  const lecture = useRef<boolean>(undefined)
+  const { choix, raisons, saisie, homographes } = etapes[rang]
   const bon = choix[0].cle
   const juste = choisi === bon
   const repondre = async (cle: string | null) => {
     if (corrige || !pret()) return
+    if (saisie) lecture.current = cle === bon
     if (cle === bon && rang + 1 < etapes.length) {
       setRang(rang + 1)
       return
     }
-    if (!await noter(cle === bon)) return
+    if (!await noter(cle === bon, lecture.current)) return
     setChoisi(cle)
     setCorrige(true)
   }
+  /** Une autre lecture juste vaut la bonne réponse. */
+  const ecrire = (reponse: string | null) => void repondre(reponse === null ? null : lectureJuste(reponse, saisie!) ? bon : enHiragana(reponse).trim())
   const { bloque, retracer } = useRetracer(corrige && !juste && retrace ? retrace : null, continuer)
   const suite = () => { if (pret() && !bloque) continuer() }
   useTouches(corrige ? { continuer: suite } : {
-    repondre: (n) => { if (n < ordres[rang].length) void repondre(ordres[rang][n]) },
+    repondre: (n) => { if (!saisie && n < ordres[rang].length) void repondre(ordres[rang][n]) },
     passer: () => void repondre(null),
   })
   const raison = raisons?.[choix.findIndex((c) => c.cle === choisi) - 1]
@@ -132,6 +151,7 @@ export function CarteTest({ etapes, cle: signale, correction, retrace, passerEco
   return (
     <>
       {children({ rang, corrige })}
+      {saisie ? <SaisieLecture corrige={corrige} juste={juste} inconnue={choisi === null} bloque={bloque} repondre={ecrire} continuer={suite} /> : <>
       <div className="choix-lecon">
         {ordres[rang].map((cle) => (
           <button key={`${rang}-${cle}`} type="button" aria-disabled={corrige} onClick={() => void repondre(cle)}
@@ -145,15 +165,17 @@ export function CarteTest({ etapes, cle: signale, correction, retrace, passerEco
           {corrige ? 'Continuer' : 'Je ne sais pas'}
         </button>
       </div>
+      </>}
       {passerEcoute && !corrige && <PasDEcoute passer={() => { if (pret()) passerEcoute() }} />}
-      <p className="verdict" role="status">
+      {!saisie && <p className="verdict" role="status">
         {corrige && <span data-resultat={juste ? 'juste' : 'faux'}><strong>{juste ? 'Juste' : choisi === null ? 'À apprendre' : 'Faux'}</strong></span>}
-      </p>
+      </p>}
+      {corrige && !juste && saisie && <p data-role="raison">{choisi !== null && <>Ta réponse : <span lang="ja">{choisi}</span>{homographes?.has(choisi) && `, l’autre lecture, pour « ${homographes.get(choisi)} »`}. </>}Bonne lecture : <span lang="ja">{saisie.join('、')}</span></p>}
       {corrige && raison && <p data-role="raison"><Texte>{choisi!}</Texte> : <Texte>{raison}</Texte></p>}
       {retracer}
       {corrige && !juste && raisons && <div className="details-correction"><AutresChoix choix={choix.map((c) => c.cle)} raisons={raisons} choisi={choisi} /></div>}
       {corrige && (typeof correction === 'function' ? correction(choisi) : correction)}
-      {corrige && <Signaler cle={signale} choisi={choisi ?? ''} choix={choix.map((c) => c.cle)} />}
+      {corrige && <Signaler cle={signale} choisi={choisi ?? ''} choix={saisie ?? choix.map((c) => c.cle)} />}
     </>
   )
 }

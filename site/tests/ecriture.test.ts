@@ -16,26 +16,30 @@ let n = 0
 const e = (jour: number, element: string, resultat: Resultat, typeBloc: TypeBloc = 'revisions', duree = 1000): Entree =>
   ({ id: String(++n), appareil: 'a', bloc: 'b', date: `2027-01-${String(jour).padStart(2, '0')}T12:00:00.000Z`, typeBloc, element, resultat, duree })
 const etape = (journal: Entree[], plus = {}) => etapesMots({ journal, mots, questions, vise: 3, ...plus }).get(hier.id) ?? 1
-const HIER = 'mot:昨日|きのう'
+const HIER = 'mot:昨日|きのう', SAISIE = 'q:saisie:昨日|きのう'
 
 describe('étape d’un mot', () => {
-  it('monte avec une lecture trouvée, puis une autre un autre jour', () => {
+  it('monte avec une lecture trouvée, puis une autre écrite un autre jour', () => {
     expect(etape([])).toBe(1)
     expect(etape([e(1, HIER, 'su')])).toBe(2)
     expect(etape([e(1, HIER, 'su'), e(1, 'q:lire', 'juste')])).toBe(2)
-    expect(etape([e(1, HIER, 'su'), e(2, 'q:lire', 'juste')])).toBe(3)
+    // Deux jours de choix justes ne suffisent plus.
+    expect(etape([e(1, HIER, 'su'), e(2, 'q:lire', 'juste')])).toBe(2)
+    expect(etape([e(1, HIER, 'su'), e(2, HIER, 'su'), e(2, SAISIE, 'juste')])).toBe(3)
   })
   it('redescend à 2 après une erreur, et il faut de nouveau deux jours', () => {
     const l = [e(1, HIER, 'su'), e(2, HIER, 'su'), e(3, HIER, 'rate')]
     expect(etape(l)).toBe(2)
     expect(etape([...l, e(4, HIER, 'su')])).toBe(2)
-    expect(etape([...l, e(4, HIER, 'su'), e(5, HIER, 'su')])).toBe(3)
+    expect(etape([...l, e(4, HIER, 'su'), e(5, HIER, 'su'), e(5, SAISIE, 'juste')])).toBe(3)
     expect(etape([e(1, HIER, 'a_apprendre')])).toBe(1)
   })
   it('ne compte que les questions où la lecture est à trouver', () => {
     expect(etape([e(1, 'q:sens', 'juste'), e(2, 'q:sens', 'juste')])).toBe(1)
     expect(etape([e(1, `${HIER}#ecoute`, 'su'), e(2, `${HIER}#ecoute`, 'su')])).toBe(1)
-    const su = [e(1, HIER, 'su'), e(2, HIER, 'su')]
+    const su = [e(1, HIER, 'su'), e(2, HIER, 'su'), e(2, SAISIE, 'juste')]
+    // Lecture écrite juste, puis sens raté : la carte est ratée, pas la lecture.
+    expect(etape([...su, e(3, HIER, 'rate'), e(3, SAISIE, 'juste')])).toBe(3)
     // La faute sur le sens marque la carte, mais la lecture n'était pas demandée.
     expect(etape([...su, e(3, 'q:sens', 'faux', 'questions'), e(3, HIER, 'rate', 'questions')])).toBe(3)
     expect(etape([...su, e(3, 'q:lire', 'faux', 'questions'), e(3, HIER, 'rate', 'questions')])).toBe(2)
@@ -43,9 +47,13 @@ describe('étape d’un mot', () => {
   })
   it('ne compte pas une carte où la lecture est donnée', () => {
     const dur = mot('昨日', 'きのう', { lireDes: 3 })
-    const journal = [e(1, HIER, 'su'), e(2, HIER, 'su')]
-    expect(etapesMots({ journal, mots: [dur], questions, vise: 5 }).size).toBe(0)
+    const journal = [e(1, HIER, 'su'), e(2, HIER, 'su'), e(2, SAISIE, 'juste')]
+    expect(etapesMots({ journal: journal.slice(0, 2), mots: [dur], questions, vise: 5 }).size).toBe(0)
     expect(etapesMots({ journal, mots: [dur], questions, vise: 3 }).get(dur.id)).toBe(3)
+  })
+  it('se contente des choix quand la lecture n’est jamais à écrire', () => {
+    const dur = mot('昨日', 'きのう', { lireDes: 3 })
+    expect(etapesMots({ journal: [e(1, 'q:lire', 'juste'), e(2, 'q:lire', 'juste')], mots: [dur], questions, vise: 5 }).get(dur.id)).toBe(3)
   })
   it('commence à 2 quand le test a montré le niveau', () => {
     expect(etape([], { acquis: 5 })).toBe(2)

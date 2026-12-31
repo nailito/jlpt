@@ -1,8 +1,9 @@
 import { baseDe, cleGrammaire, cleLire, comparer, estEcoute, estGrammaire, melangeFixe, type Carte } from './cartes'
 import { jourDe } from './jours'
 import { dejaAcquis, type Niveau } from './niveaux'
-import { choisirQuestions, choisirTextes, cleEcrit, cleQuestion, estEcrit, questionsTest, type Ecrit } from './questions'
+import { choisirQuestions, choisirTextes, cleEcrit, cleQuestion, estEcrit, estSaisie, questionsTest, type Ecrit } from './questions'
 import type { Epreuve } from './epreuves'
+import type { EtatLecture } from './lecture'
 import type { Entree, Mot, PointGrammaire, Question, TypeBloc } from './types'
 
 const JOUR = 86_400_000
@@ -48,6 +49,8 @@ export interface Contexte {
   graineTest?: string
   /** Présent quand le contexte est réduit à une épreuve (voir epreuves.ts). */
   epreuve?: Epreuve
+  /** Pour chaque mot dont on demande la lecture : comment la demander (voir lecture.ts). */
+  lectures?: Map<string, EtatLecture>
 }
 
 /** « rappel » : la phrase à écrire, au lieu de reconnaître la règle. Voir phraseAEcrire. */
@@ -125,7 +128,7 @@ export function choisirBloc(c: Contexte): TypeBloc | null {
 export function tailleBloc(type: 'revisions' | 'tri', journal: Entree[]): number {
   const { depart, min, max } = TAILLES[type]
   const durees = journal
-    .filter((e) => e.typeBloc === type && e.resultat !== 'termine' && !estEcrit(e.element))
+    .filter((e) => e.typeBloc === type && e.resultat !== 'termine' && !estEcrit(e.element) && !estSaisie(e.element))
     .sort((a, b) => (a.date < b.date ? 1 : -1))
     .slice(0, 50)
     .map((e) => Math.min(e.duree, DUREE_MAX))

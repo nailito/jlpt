@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { melanger } from '../logique/blocs'
 import { choixAvecKanji } from '../logique/ecriture'
 import { preuves } from '../logique/explication'
+import { lectureJuste, lecturesDeQuestion } from '../logique/lecture'
+import { enHiragana } from '../logique/production'
 import type { Question, TypeQuestion } from '../logique/types'
 import { aRetracer } from '../logique/trace'
 import { useApplication } from './contexte'
@@ -11,6 +13,7 @@ import { PasDEcoute } from './PauseEcoute'
 import { Ecriture, EcritureFigee } from './Ecriture'
 import { useDelai, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
+import { SaisieLecture } from './SaisieLecture'
 import { Signaler } from './Signaler'
 import { Japonais, Phrase, TexteALire } from './Texte'
 
@@ -41,8 +44,10 @@ interface Proprietes {
   question: Question
   /** Une seule écoute avant de répondre. */
   test: boolean
-  /** Enregistre la réponse. Faux si l'enregistrement a échoué. */
-  valider: (juste: boolean) => Promise<boolean>
+  /** La lecture du mot marqué est à écrire, sans choix. Lu au départ : répondre ne change pas la question. */
+  aEcrire?: boolean
+  /** Enregistre la réponse. « lecture » : juste ou non, quand elle a été écrite. Faux si l'enregistrement a échoué. */
+  valider: (juste: boolean, lecture?: boolean) => Promise<boolean>
   continuer: () => void
   passer: () => void
   /** Met l'écoute en pause. */
@@ -54,7 +59,7 @@ export function CarteQuestion(p: Proprietes) {
   return <EcritureFigee><Ecriture mode={p.test ? 'examen' : undefined}><Carte {...p} /></Ecriture></EcritureFigee>
 }
 
-function Carte({ question: q, test, valider, continuer, passer, passerEcoute }: Proprietes) {
+function Carte({ question: q, test, aEcrire, valider, continuer, passer, passerEcoute }: Proprietes) {
   const [choix] = useState(() => q.ordre?.map((i) => q.choix[i]) ?? melanger(q.choix))
   const [choisi, setChoisi] = useState<string | null>(null)
   const [corrige, setCorrige] = useState(false)
@@ -65,6 +70,7 @@ function Carte({ question: q, test, valider, continuer, passer, passerEcoute }: 
   const bon = q.choix[0]
   const juste = choisi === bon
   const mot = q.lien?.startsWith('mot:') ? motsParId.get(q.lien.slice(4)) : undefined
+  const [lectures] = useState(() => (aEcrire && !test && mot && q.type === 'lecture_kanji' ? lecturesDeQuestion(q, mot) : null))
   const { bloque, retracer } = useRetracer(!corrige || juste || test ? null
     : q.type === 'orthographe' ? { bon: aRetracer(bon, mot), choisi, mot }
       : q.type === 'lecture_kanji' && mot ? { bon: mot.ecriture, mot } : null, continuer)
@@ -77,10 +83,18 @@ function Carte({ question: q, test, valider, continuer, passer, passerEcoute }: 
     setChoisi(reponse)
     setCorrige(true)
   }
+  /** Une autre lecture juste vaut la bonne réponse. */
+  const ecrire = async (saisie: string | null) => {
+    if (corrige || !pret()) return
+    const reussi = saisie !== null && lectureJuste(saisie, lectures!)
+    if (!await valider(reussi, reussi)) return
+    setChoisi(reussi ? bon : saisie && enHiragana(saisie).trim())
+    setCorrige(true)
+  }
   const suite = () => { if (pret() && !bloque) continuer() }
   useTouches(corrige ? { continuer: suite } : {
-    repondre: (rang) => { if (lance && rang < choix.length) void repondre(choix[rang]) },
-    passer: () => void repondre(null),
+    repondre: (rang) => { if (!lectures && lance && rang < choix.length) void repondre(choix[rang]) },
+    passer: () => void (lectures ? ecrire(null) : repondre(null)),
   })
 
   return (
@@ -92,6 +106,7 @@ function Carte({ question: q, test, valider, continuer, passer, passerEcoute }: 
         {q.audio && <Dialogue key={String(corrige)} nom={q.audio} test={test} corrige={corrige} lancer={() => setLance(true)} passer={corrige ? continuer : passer} />}
         {!phraseEntendue && <Phrase>{q.avecKanji?.phrase ?? q.phrase}</Phrase>}
       </div>
+      {lectures ? <SaisieLecture corrige={corrige} juste={juste} inconnue={choisi === null} bloque={bloque} repondre={(s) => void ecrire(s)} continuer={suite} /> : <>
       <fieldset data-role="choix" data-entendus={choixEntendus || undefined} data-attente={!lance || undefined} disabled={corrige || !lance}>
         <legend className="masque">Réponses</legend>
         <Ecriture appui={false}>
@@ -117,14 +132,15 @@ function Carte({ question: q, test, valider, continuer, passer, passerEcoute }: 
           </span>
         )}
       </div>
+      </>}
       {q.audio && !corrige && <PasDEcoute passer={() => { if (pret()) passerEcoute() }} />}
       {retracer}
       {corrige && (
         <section data-role="correction" data-resultat={juste ? 'juste' : 'faux'} aria-label="Correction">
-          <Correction question={q} choix={choix} choisi={choisi} />
+          <Correction question={q} choix={choix} choisi={choisi} ecrite={!!lectures} />
         </section>
       )}
-      {corrige && <Signaler cle={q.id} choisi={choisi ?? ''} choix={q.choix} />}
+      {corrige && <Signaler cle={q.id} choisi={choisi ?? ''} choix={lectures ?? q.choix} />}
     </>
   )
 }

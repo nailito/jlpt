@@ -20,6 +20,8 @@ interface Proprietes {
   choisi: string | null
   /** La question est revue plus tard, sans ses choix à l'écran. */
   seule?: boolean
+  /** La réponse a été écrite : aucun choix n'a été montré. */
+  ecrite?: boolean
   /** Traduction d'un livret officiel, qui n'est pas dans les textes du site. */
   fr?: Traduction
 }
@@ -29,7 +31,7 @@ export function Correction(p: Proprietes) {
   return <Ecriture mode={['mot', 'kanji'].includes(causeDe(p.question)) ? 'lu' : undefined}><TouteLaCorrection {...p} /></Ecriture>
 }
 
-function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Proprietes) {
+function TouteLaCorrection({ question: q, choix, choisi, seule, ecrite, fr: donnee }: Proprietes) {
   const { contenu } = useTextesFr()
   const { motsParId } = useApplication()
   const fr = donnee ?? (contenu && traductionDe(q, contenu))
@@ -38,7 +40,7 @@ function TouteLaCorrection({ question: q, choix, choisi, seule, fr: donnee }: Pr
   if (q.type === 'contexte' && q.pourquoi) return <CorrectionMot question={q} mot={mot} choisi={choisi} />
   if ((q.type === 'paraphrase' || q.type === 'usage') && q.pourquoi) return <CorrectionPhrases question={q} mot={mot} choisi={choisi} />
   // Un livret officiel a ses propres explications.
-  if ((q.type === 'lecture_kanji' || q.type === 'orthographe') && !q.pourquoi) return <CorrectionKanji question={q} mot={mot} choisi={choisi} />
+  if ((q.type === 'lecture_kanji' || q.type === 'orthographe') && !q.pourquoi) return <CorrectionKanji question={q} mot={mot} choisi={choisi} ecrite={ecrite} />
   if ((q.type === 'forme' || q.type === 'texte_trous') && q.pourquoi) return <><CorrectionRegle question={q} choisi={choisi} versLecon={seule} /><TexteEnFrancais fr={fr} /></>
   if (q.cles) return <><CorrectionEcoute question={q} choisi={choisi} seule={seule} questionFr={fr?.question} />{q.script ? <LeDialogue question={q} fr={fr} /> : <TexteEnFrancais fr={fr} />}</>
   // Un livret officiel a ses propres explications. Après une bonne réponse, les autres ne sont écrites que dans le dialogue.

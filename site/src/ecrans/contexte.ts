@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import type { Contexte } from '../logique/blocs'
 import { avancerAides } from '../logique/ecriture'
+import { etatsLecture, prevoirSaisies } from '../logique/lecture'
 import type { Niveau } from '../logique/niveaux'
 import { graineTest, niveauAcquis } from '../logique/questions'
 import type { FicheKanji, Mot, PointGrammaire, Question, Reglages } from '../logique/types'
@@ -102,20 +103,29 @@ export function useAcquis(): 5 | 4 | undefined {
   return useMemo(() => niveauAcquis({ questions, journal, mots, grammaire, niveauVise }), [questions, journal, mots, grammaire, niveauVise])
 }
 
+/** Ce que l'historique dit de la lecture de chaque mot (voir lecture.ts). */
+export function useLectures() {
+  const { questions, mots } = useApplication()
+  const { journal, reglages } = useProgression()
+  const vise = niveauDe(reglages)
+  return useMemo(() => etatsLecture({ journal, mots, questions, vise }), [journal, mots, questions, vise])
+}
+
 export function useContexteBloc(): Contexte {
   const { progression, mots, grammaire, questions, pauseEcoute } = useApplication()
   const ecoute = !pauseEcoute.fin
   const { cartes: notees, aides, journal, reglages } = useProgression()
-  const cartes = useMemo(() => avancerAides(notees, aides), [notees, aides])
+  const lectures = useLectures()
+  const cartes = useMemo(() => avancerAides(prevoirSaisies(notees, lectures), aides), [notees, lectures, aides])
   const maintenant = useMaintenant()
   const niveauVise = niveauDe(reglages)
   const acquis = useAcquis()
   return useMemo(
     () => ({
-      maintenant, mots, grammaire, questions, cartes, journal, son: ecoute, audio: ecoute, niveauVise, acquis,
+      maintenant, mots, grammaire, questions, cartes, journal, son: ecoute, audio: ecoute, niveauVise, acquis, lectures,
       graine: reglages.repartirDe, graineTest: graineTest(journal, progression.appareil, reglages.repartirDe),
     }),
-    [progression, maintenant, mots, grammaire, questions, cartes, journal, ecoute, niveauVise, acquis, reglages.repartirDe],
+    [progression, maintenant, mots, grammaire, questions, cartes, journal, ecoute, niveauVise, acquis, lectures, reglages.repartirDe],
   )
 }
 

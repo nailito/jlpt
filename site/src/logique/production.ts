@@ -10,19 +10,33 @@ for (const partie of ['base', 'accents', 'composes'] as const) {
   }
 }
 /** Les autres façons de taper, comme sur un clavier japonais. */
-const AUTRES = 'si し ti ち tu つ hu ふ zi じ di ぢ du づ wo を sya しゃ syu しゅ syo しょ tya ちゃ tyu ちゅ tyo ちょ zya じゃ zyu じゅ zyo じょ jya じゃ jyu じゅ jyo じょ dya ぢゃ dyu ぢゅ dyo ぢょ xa ぁ xi ぃ xu ぅ xe ぇ xo ぉ xya ゃ xyu ゅ xyo ょ xtu っ xtsu っ ltu っ ltsu っ - ー'.split(' ')
+const AUTRES = 'si し ti ち tu つ hu ふ zi じ di ぢ du づ wo を sya しゃ syu しゅ syo しょ tya ちゃ tyu ちゅ tyo ちょ zya じゃ zyu じゅ zyo じょ jya じゃ jyu じゅ jyo じょ dya ぢゃ dyu ぢゅ dyo ぢょ xa ぁ xi ぃ xu ぅ xe ぇ xo ぉ xya ゃ xyu ゅ xyo ょ xtu っ xtsu っ ltu っ ltsu っ - ー fa ふぁ fi ふぃ fe ふぇ fo ふぉ she しぇ sye しぇ je じぇ zye じぇ che ちぇ tye ちぇ wi うぃ we うぇ thi てぃ dhi でぃ'.split(' ')
 for (let i = 0; i < AUTRES.length; i += 2) SONS.set(AUTRES[i], AUTRES[i + 1])
 
 /** NFKC ramène les kana étroits et les lettres larges à leur forme habituelle. */
 const uniforme = (t: string) => t.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
 
 /** Les lettres latines deviennent des hiragana. Ce qui ne forme pas un son reste tel quel, pour qu'on le voie. */
-export function enHiragana(saisie: string): string {
-  const s = uniforme(saisie)
+export const enHiragana = (saisie: string): string => convertir(uniforme(saisie), false)
+
+/**
+ * La même conversion pendant la frappe, sans toucher aux kana déjà écrits. Un « n » final attend la lettre suivante : な ou ん ?
+ * Seul le texte avant le curseur est converti, pour pouvoir corriger au milieu.
+ */
+export function pendantLaFrappe(texte: string, curseur = texte.length): { texte: string; curseur: number } {
+  const avant = convertir(texte.slice(0, curseur).replace(/[Ａ-Ｚａ-ｚ]/g, (c) => c.normalize('NFKC')).toLowerCase(), true)
+  return { texte: avant + texte.slice(curseur), curseur: avant.length }
+}
+
+function convertir(texte: string, enCours: boolean): string {
+  // Pendant la frappe, « nn » s'affiche « んn » : ce second n commence le son suivant (onna) ou ne compte pas (honn).
+  const s = texte.replace(/んn(?=n)/g, 'ん').replace(/んn'/g, 'ん').replace(enCours ? /んn(?=[^aiueoyn])/g : /んn(?![aiueoyn])/g, 'ん')
   let res = '', i = 0
   while (i < s.length) {
     const c = s[i], suivant = s[i + 1] ?? ''
     if (c === 'n') {
+      if (enCours && /^y?$/.test(s.slice(i + 1))) { res += c; i += 1; continue }
+      if (enCours && suivant === 'n' && i + 2 === s.length) { res += 'んn'; i += 2; continue }
       if (suivant === "'") { res += 'ん'; i += 2; continue }
       // « nn » : un seul ん, sauf devant une voyelle (onna, konnichiha), où le second n commence le son suivant.
       if (suivant === 'n') { res += 'ん'; i += /[aiueoy]/.test(s[i + 2] ?? '') ? 1 : 2; continue }

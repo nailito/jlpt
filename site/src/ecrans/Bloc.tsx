@@ -6,7 +6,7 @@ import { accueilGuide } from '../logique/guide'
 import { adressePlacement } from '../logique/placement'
 import { reglesDuBloc } from '../logique/lecon-ratee'
 import { sansEcoute, seFaitALOreille } from '../logique/pauseEcoute'
-import { ADRESSE_TEST, CAUSES, cleEcrit, composerSerie, effets, estQuestion, idQuestion, testFini, type Ecrit } from '../logique/questions'
+import { ADRESSE_TEST, CAUSES, cleEcrit, cleSaisie, composerSerie, effets, estQuestion, idQuestion, testFini, type Ecrit } from '../logique/questions'
 import type { Mot, PointGrammaire, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
 import { NOMS_BLOCS } from './Aujourdhui'
@@ -227,9 +227,13 @@ function UnBloc({ encore }: { encore: () => void }) {
   const e = plan.file[position]
   const question = estQuestion(e.cle) ? questionsParId.get(idQuestion(e.cle)) : undefined
   const niveau = (question ?? (estGrammaire(e.cle) ? grammaireParId.get(e.cle.slice(5)) : motsParId.get(motDe(e.cle))))!.niveau
-  const valider = (juste: boolean) => enregistrer(juste, effets(plan.type, question!, juste))
+  const idMot = question ? question.lien?.replace(/^mot:/, '') : motDe(e.cle)
+  /** Une lecture écrite se note aussi à part : la carte ne dit pas si c'est la lecture ou le sens qui manque. */
+  const trace = (lecture?: boolean) => (lecture === undefined ? [] : [{ element: cleSaisie(idMot!), resultat: lecture ? 'juste' as const : 'faux' as const }])
+  const aEcrire = !!idMot && complet.lectures?.get(idMot)?.aEcrire
+  const valider = (juste: boolean, lecture?: boolean) => enregistrer(juste, [...effets(plan.type, question!, juste), ...trace(lecture)])
   /** Une question sur une carte : c'est la réponse qui la note, jamais la personne. */
-  const noter = (juste: boolean) => enregistrer(juste, [{ element: e.cle, resultat: e.genre === 'tri' ? (juste ? 'connu' : 'a_apprendre') : juste ? 'su' : 'rate' }])
+  const noter = (juste: boolean, lecture?: boolean) => enregistrer(juste, [{ element: e.cle, resultat: e.genre === 'tri' ? (juste ? 'connu' : 'a_apprendre') : juste ? 'su' : 'rate' }, ...trace(lecture)])
   /** Une phrase écrite se note aussi à part : au N4, ratée, elle sera redemandée autrement un autre jour. */
   const noterEcrit = (phrase: Ecrit) => (juste: boolean) => enregistrer(juste, [
     ...(niveau === 4 ? [{ element: cleEcrit(phrase, e.cle.slice(5)), resultat: juste ? 'juste' as const : 'faux' as const }] : []),
@@ -250,7 +254,7 @@ function UnBloc({ encore }: { encore: () => void }) {
       {e.genre !== 'voir' && <p className="niveau-question"><span className="masque">Niveau </span>N{niveau}</p>}
       {question
         ? question.morceaux ? <CarteDictee key={vue} question={question} valider={valider} continuer={() => void continuer()} passerEcoute={passerEcoute} />
-          : <CarteQuestion key={vue} question={question} test={plan.type === 'test'} valider={valider}
+          : <CarteQuestion key={vue} question={question} test={plan.type === 'test'} aEcrire={aEcrire} valider={valider}
             continuer={() => void continuer()} passer={() => void continuer()} passerEcoute={passerEcoute} />
         : e.genre === 'voir'
           ? estGrammaire(e.cle)
@@ -260,7 +264,7 @@ function UnBloc({ encore }: { encore: () => void }) {
             ? <RappelGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} phrase={e.rappel} {...test} noterEcrit={noterEcrit(e.rappel)} />
             : estGrammaire(e.cle)
               ? <TestGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
-              : <TestMot key={vue} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} passerEcoute={passerEcoute} {...test} />}
+              : <TestMot key={vue} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} aEcrire={aEcrire} passerEcoute={passerEcoute} {...test} />}
       {e.genre === 'voir' && <ToucheContinuer key={`touche ${vue}`} continuer={test.continuer} />}
       {erreur && <p role="alert">{erreur}</p>}
     </article>

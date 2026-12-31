@@ -1,9 +1,10 @@
 import { useMemo } from 'react'
 import { cleGrammaire, cleLire, estAcquise, motDe } from '../logique/cartes'
+import { motAcquis } from '../logique/lecture'
 import { dejaAcquis, type Niveau } from '../logique/niveaux'
 import type { Mot } from '../logique/types'
 import { Activite } from './Activite'
-import { useAcquis, useApplication, useProgression } from './contexte'
+import { useAcquis, useApplication, useLectures, useProgression } from './contexte'
 import { EtatCompte } from './EtatCompte'
 import { Info } from './Info'
 import { Parties } from './Parties'
@@ -49,9 +50,11 @@ function Connaissances() {
   const { mots, kanji, grammaire } = useApplication()
   const { cartes } = useProgression()
   const valide = useAcquis()
+  const lectures = useLectures()
   const groupes = useMemo((): [string, Compte[]][] => {
     const rencontres = mots.filter((m) => cartes.has(cleLire(m.id)))
-    const acquis = rencontres.filter((m) => estAcquise(cartes.get(cleLire(m.id))))
+    const estSu = (m: Mot) => motAcquis(cartes.get(cleLire(m.id)), lectures.get(m.id))
+    const acquis = rencontres.filter(estSu)
     const kanjiDe = (l: Mot[]) => new Set(l.flatMap((m) => m.kanji))
     const kanjiAcquis = kanjiDe(acquis), kanjiRencontres = kanjiDe(rencontres)
     const compter = <T,>(l: T[], niveau: (x: T) => number, estAcquis: (x: T) => boolean, estRencontre: (x: T) => boolean) => NIVEAUX.map((n): Compte => {
@@ -59,16 +62,16 @@ function Connaissances() {
       return { niveau: n, acquis: duNiveau.filter(estAcquis).length, rencontres: duNiveau.filter(estRencontre).length, total: duNiveau.length }
     })
     return [
-      ['Mots', compter(mots, (m) => m.niveau, (m) => estAcquise(cartes.get(cleLire(m.id))), (m) => cartes.has(cleLire(m.id)))],
+      ['Mots', compter(mots, (m) => m.niveau, estSu, (m) => cartes.has(cleLire(m.id)))],
       ['Kanji', compter(Object.keys(kanji), (k) => kanji[k].niveau, (k) => kanjiAcquis.has(k), (k) => kanjiRencontres.has(k))],
       ['Règles de grammaire', compter(grammaire, (g) => g.niveau, (g) => estAcquise(cartes.get(cleGrammaire(g.id))), (g) => cartes.has(cleGrammaire(g.id)))],
     ]
-  }, [mots, kanji, grammaire, cartes])
+  }, [mots, kanji, grammaire, cartes, lectures])
 
   return (
     <section data-role="connaissances">
       <Info titre="Connaissances" libelle="Explication : acquis et rencontré">
-        Un mot ou une règle est acquis quand il a été vérifié ou que sa prochaine révision est prévue dans 21 jours ou plus. Les kanji comptés sont ceux des mots.{valide && ' La coche marque un niveau validé par le test.'}
+        Un mot ou une règle est acquis quand il a été vérifié ou que sa prochaine révision est prévue dans 21 jours ou plus. Pour un mot en kanji, il faut aussi avoir écrit sa lecture. Les kanji comptés sont ceux des mots.{valide && ' La coche marque un niveau validé par le test.'}
       </Info>
       <p className="cle" aria-hidden="true"><span><i data-part="acquis" />Acquis</span><span><i data-part="rencontre" />Rencontré</span></p>
       <div className="groupes">

@@ -7,11 +7,14 @@ import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types
 
 export const cleQuestion = (id: string) => `q:${id}`
 export const estQuestion = (cle: string) => cle.startsWith('q:')
-/** Fin d'une épreuve d'examen blanc (voir examen.ts). */
 /** Une phrase écrite en révision : « q:rappel:hodo-nai » ou « q:produire:hodo-nai ». La règle garde sa note à part. */
 export type Ecrit = 'rappel' | 'produire'
 export const cleEcrit = (phrase: Ecrit, regle: string) => `q:${phrase}:${regle}`
 export const estEcrit = (cle: string) => /^q:(rappel|produire):/.test(cle)
+/** Une lecture tapée au clavier : « q:saisie:朝|あさ ». Elle seule prouve qu'on sait lire le mot. La carte et la question gardent leur note à part. */
+export const cleSaisie = (idMot: string) => `q:saisie:${idMot}`
+export const estSaisie = (cle: string) => cle.startsWith('q:saisie:')
+/** Fin d'une épreuve d'examen blanc (voir examen.ts). */
 export const estExamen = (cle: string) => cle.startsWith('examen:')
 export const idQuestion = (cle: string) => cle.slice(2)
 

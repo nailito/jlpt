@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { lignes } from '../src/logique/kana'
-import { enHiragana, lisible, productionJuste } from '../src/logique/production'
+import { enHiragana, lisible, pendantLaFrappe, productionJuste } from '../src/logique/production'
 
 describe('la saisie en lettres latines', () => {
   it('écrit chaque son des tableaux de kana', () => {
@@ -24,6 +24,30 @@ describe('la saisie en lettres latines', () => {
   it('laisse voir ce qui n’est pas fini', () => {
     expect(enHiragana('nar')).toBe('なr')
     expect(lisible('nar')).toBe(false)
+  })
+})
+
+describe('la conversion pendant la frappe', () => {
+  /** Lettre par lettre, comme au clavier. */
+  const taper = (t: string) => [...t].reduce((s, c) => pendantLaFrappe(s + c).texte, '')
+  it('montre les kana dès qu’un son est complet', () => {
+    expect(['k', 'ki', 'kit', 'kitt', 'kitte'].map((t) => taper(t))).toEqual(['k', 'き', 'きt', 'きっt', 'きって'])
+    expect(['ky', 'kyo', 'kyou'].map(taper)).toEqual(['ky', 'きょ', 'きょう'])
+  })
+  it('donne à la fin le même kana que la conversion d’un coup', () => {
+    for (const t of ['onna', 'sonnna', 'hon', 'honn', 'honnda', 'sannin', 'konnyaku', 'konya', 'nyuusu', 'kon\'ya', 'kin\'en', 'minna', 'shinbun', 'matcha', 'issho', 'gakkou', 'tsuduku', 'jettoki', 'keshigomu', 'fi-ru', 'NARA']) {
+      expect(enHiragana(taper(t)), t).toBe(enHiragana(t))
+    }
+  })
+  it('n’écrit ん qu’une fois et laisse le n final en attente', () => {
+    expect([taper('hon'), taper('honn'), taper('honnn')]).toEqual(['ほn', 'ほんn', 'ほんn'])
+    expect(productionJuste(taper('honn'), ['ほん'])).toBe(true)
+  })
+  it('garde le curseur à sa place au milieu du mot', () => {
+    expect(pendantLaFrappe('きkaて', 3)).toEqual({ texte: 'きかて', curseur: 2 })
+  })
+  it('ne touche pas aux kana du clavier japonais', () => {
+    for (const t of ['きって', 'けしゴム', 'コーヒー']) expect(pendantLaFrappe(t).texte).toBe(t)
   })
 })
 

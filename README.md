@@ -26,6 +26,7 @@ python3 -I contenu/questions.py
 python3 -I contenu/textes_fr.py
 python3 -I contenu/lecons.py
 python3 -I contenu/synonymes.py
+python3 -I contenu/homographes.py
 python3 -I contenu/lecons_grammaire.py
 python3 -I contenu/audio.py
 uv run --with numpy python contenu/sons_mots.py
@@ -88,7 +89,13 @@ Après le dialogue, l’élève découvre les mots et leurs expressions en conte
 
 Le champ `rappel` est réservé à la première révision espacée d’une carte de grammaire à l’état `apprise`. Prévoir une situation différente, compréhensible sans la leçon. La saisie accepte les kana et les lettres latines. Écrire chaque variante recevable en hiragana dans les réponses et préciser dans la consigne le registre, le verbe ou la tournure à employer. Une erreur au rappel fait revenir la règle en QCM.
 
-L'écriture d'un mot suit ce que la personne sait lire (`site/src/logique/ecriture.ts`) : きのう, puis 昨日 avec sa lecture au-dessus dès qu'elle l'a trouvée une fois, puis 昨日 seul quand elle l'a trouvée deux jours différents. Une erreur ramène la lecture. Seules comptent les questions où la lecture est à trouver sans aide. Un appui sur un mot affiché seul montre sa lecture, et le mot revient le lendemain ; ces appuis restent sur l'appareil. Le test de niveau, les examens blancs et les livrets ne changent pas. Pour les phrases de vocabulaire N5 et N4, écrites en kana, `lectures.py` garde les kanji à côté (`avecKanji` dans `questions.json`, ‹昨日|きのう›).
+L'écriture d'un mot suit ce que la personne sait lire (`site/src/logique/ecriture.ts`) : きのう, puis 昨日 avec sa lecture au-dessus dès qu'elle l'a trouvée une fois, puis 昨日 seul quand elle l'a trouvée deux jours différents, dont une fois en l'écrivant. Une erreur ramène la lecture. Seules comptent les questions où la lecture est à trouver sans aide. Un appui sur un mot affiché seul montre sa lecture, et le mot revient le lendemain ; ces appuis restent sur l'appareil. Le test de niveau, les examens blancs et les livrets ne changent pas. Pour les phrases de vocabulaire N5 et N4, écrites en kana, `lectures.py` garde les kanji à côté (`avecKanji` dans `questions.json`, ‹昨日|きのう›).
+
+La lecture d'un mot en kanji se demande d'abord avec quatre choix, puis s'écrit au clavier (`site/src/logique/lecture.ts`), dans les révisions et dans « Comment se lit le mot marqué ? ». Elle est à écrire dès que le mot est supposé su : lecture trouvée deux jours différents sans erreur, ou mot déclaré connu au tri ou par une leçon sautée. Deux lectures écrites ratées à la suite ramènent aux choix, jusqu'à deux nouveaux jours justes. « Je ne sais pas » compte comme une erreur. Restent en choix : les leçons, le test de niveau, les examens blancs, et les mots dont la lecture est donnée au niveau visé (`lireDes`). Chaque lecture écrite ajoute au journal une ligne `q:saisie:<mot>`, en plus de la note de la carte ou de la question : un sens raté n'efface donc pas une lecture juste.
+
+Un mot en kanji n'est « acquis » dans Progrès que si sa lecture a été écrite depuis la dernière erreur. Ceux qui l'étaient par choix seuls ne le sont plus : ils reviennent pour une vérification écrite, entre 3 et 62 jours après le 1er janvier 2027 (ou après leur dernière réponse), pour ne pas tout redemander d'un coup.
+
+La saisie accepte les hiragana, un clavier japonais ou les lettres latines, converties sur l'appareil. La lecture doit être exacte : おばさん n'est pas おばあさん. `AUTRES_LECTURES`, dans `lecture.ts`, donne les autres lectures de même sens (明日 : あした, あす, みょうにち), relues à la main : en ajouter une seulement si elle est juste dans la phrase d'exemple du mot. Quand une écriture se lit autrement avec un autre sens (一日, 空), la phrase d'exemple s'affiche : `contenu/homographes.py` les trouve, à relancer après avoir ajouté un mot.
 
 « Pourquoi ces kanji ? » vient de `contenu/pourquoi-kanji.txt` : une ou deux phrases qui relient les kanji d'un mot à son sens, pour chaque mot écrit avec au moins deux kanji. Les règles d'écriture sont au début du fichier. Après avoir ajouté un mot, y écrire sa ligne, sinon `preparer.py` s'arrête. Une origine incertaine est dite, jamais inventée.
 
