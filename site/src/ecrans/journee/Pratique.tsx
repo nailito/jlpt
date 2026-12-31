@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { aIntrus, autresHeures, autresPersonnes, dialogueFr, estJuste, normaliserVerbe, retourDe, sansLectures, solution, type QuestionJournee } from '../../logique/journee'
+import { aIntrus, autresHeures, autresPersonnes, dialogueFr, estJuste, normaliserVerbe, retourDe, sansLectures, solution, type QuestionJournee, type Reponses, type resultats } from '../../logique/journee'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
 import { Signaler } from '../Signaler'
 import { Texte } from '../Texte'
@@ -17,6 +17,8 @@ type Props = {
   objectif?: string
   /** `variante` : une question pas encore vue. */
   corriger?: (rep: string[], variante: boolean) => void
+  /** La réponse mène aussitôt à la question suivante : le corrigé vient après la dernière. */
+  enchaine?: boolean
   dialogue?: LeconGrammaire['dialogue']
   lire?: (i: number) => void
 }
@@ -185,7 +187,7 @@ export function Pratique(props: Props) {
     encore={refaire && <button className="mj-encore" onClick={() => { repondre(undefined); recommencer(tour + 1) }}>{refaire}</button>} />
 }
 
-function Tentative({ id, page, question: q, reponse, valider, suite, suivant, encore, objectif, dialogue, lire }: Props & { encore: ReactNode }) {
+function Tentative({ id, page, question: q, reponse, valider, suite, suivant, encore, objectif, enchaine, dialogue, lire }: Props & { encore: ReactNode }) {
   const { pilote } = useParcours()
   const modele = pilote ? undefined : page
   const [saisie, changer] = useState<string[]>([])
@@ -196,7 +198,8 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
   const correction = useRef<HTMLDivElement>(null)
   useEffect(() => { if (reponse && aRepondu.current) correction.current?.focus({ preventScroll: true }) }, [reponse])
   async function repondre(rep: string[]) {
-    if (verrou.current) return
+    // Un double appui ne doit pas répondre aussi à la question qui vient de s'afficher.
+    if (verrou.current || (enchaine && Date.now() - debut < 500)) return
     verrou.current = aRepondu.current = true
     attendre(true)
     try { await valider(rep, Date.now() - debut) }
@@ -232,13 +235,9 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
       {erreur && <p role="alert">La réponse n’a pas été enregistrée. Réessaie.</p>}
       {(q.type === 'trous' || q.type === 'construire' || q.type === 'ecrire') && <button className="mj-aller" disabled={!complet} onClick={() => void repondre(saisie)}>Vérifier</button>}
       <button className="mj-passer" onClick={() => void repondre([])}>Je ne sais pas</button>
+      {enchaine && <p className="mj-note mj-centre">Les corrigés arrivent après la dernière question.</p>}
     </fieldset>
   }
-  const juste = estJuste(q, reponse)
-  const choisi = decrire(q, reponse)
-  const attendu = q.type === 'choix' ? q.choix[q.juste] : q.type === 'pointer' ? decrire(q, [String(q.juste)]) : solution(q, reponse)
-  const { titre, notes } = retourDe(q, q.type === 'ecrire' ? reponse.map(normaliserVerbe) : reponse)
-  const preuve = q.type === 'choix' ? q.preuve : undefined
   return <section className="mj-pratique">
     {q.type === 'choix' ? <>
       <p className="mj-cible"><Texte>{q.demande}</Texte></p>
@@ -247,36 +246,78 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
       {(pilote || [2, 4, 7].includes(page)) && <p>{cite(q.traduction!)}</p>}
       {modele !== 4 && <p><Riche>{q.demande}</Riche></p>}
     </> : modele !== 11 && <p className={!pilote && page < 10 ? undefined : 'mj-cible'}>{cite(q.demande)}</p>}
-    <div ref={correction} tabIndex={-1} role="status" className="mj-resultat" data-juste={juste}>
-      <p className="mj-verdict" data-etat={juste ? 'juste' : reponse.length ? 'faux' : undefined}>
-        {(juste || reponse.length > 0) && <Signe etat={juste ? 'juste' : 'faux'} />}{juste ? 'Bonne réponse' : reponse.length ? 'Mauvaise réponse' : 'Voici la réponse'}</p>
-      {q.type === 'choix' ? <ul className="mj-choisis">{affichage(q).map(i => {
-        const texte = q.choix[i], etat = i === q.juste ? 'juste' : reponse[0] === String(i) ? 'faux' : undefined
-        return <li key={texte} data-etat={etat}>{etat && <Signe etat={etat} />}<span><Texte>{texte}</Texte></span>
-          {etat && !juste && <small>{etat === 'juste' ? 'Bonne réponse' : 'Ta réponse'}</small>}</li>
-      })}</ul> : q.type === 'pointer' ? <>
-        <Pointer question={q} page={page} reponse={reponse} />
-        {!juste && reponse.length > 0 && <div className="mj-legende"><Etiquette etat="faux" /><Etiquette etat="juste" /></div>}
-      </> : q.type === 'ecrire' ? <>
-        {reponse.length > 0 && <div className="mj-compare"><small>Ta réponse</small>
-          <strong className="mj-verbe" lang="ja" data-etat={juste ? 'juste' : 'faux'}>{reponse[0]}</strong></div>}
-        <div className="mj-compare">{!juste && reponse.length > 0 && <Etiquette etat="juste" />}
-          <Phrase jp={solution(q)} couleur={false} /></div>
-      </> : <>
-        {!juste && reponse.length > 0 && <div className="mj-compare"><Etiquette etat="faux" /><Corrigee question={q} reponse={reponse} /></div>}
-        <div className="mj-compare">{!juste && reponse.length > 0 && <Etiquette etat="juste" />}<Corrigee question={q} reponse={reponse} bonne /></div>
-      </>}
-      {preuve !== undefined && dialogue && <div className="mj-preuve">
-        <small>Dans le dialogue</small>
-        <div lang="ja" className="mj-jp"><Mots jp={sansLectures(dialogue[preuve].jp)} couleur={false} /></div>
-        <div className="mj-note"><Texte>{pilote ? dialogue[preuve].fr : dialogueFr[preuve]}</Texte></div>
-        <button className="mj-encore" onClick={() => lire?.(preuve)}>Réécouter la réplique</button>
-      </div>}
-      {titre && <p><b><Texte>{titre}</Texte></b></p>}
-      {notes.map(n => <p key={n}><Texte>{n}</Texte></p>)}
+    <div ref={correction} tabIndex={-1} role="status" className="mj-resultat" data-juste={estJuste(q, reponse)}>
+      <Correction page={page} question={q} reponse={reponse} dialogue={dialogue} lire={lire} />
     </div>
     <button className="mj-aller" onClick={suite}><Texte>{suivant}</Texte></button>
     {encore}
-    <div className="mj-signaler"><Signaler cle={(pilote?.id ?? 'g5-1') + ':' + id + ' ' + q.demande.replaceAll('*', '')} choisi={choisi} choix={[attendu, ...(q.type === 'choix' ? q.choix.filter(v => v !== attendu) : [])]} /></div>
+    <Signalement id={id} question={q} reponse={reponse} />
   </section>
+}
+
+type Corrige = Pick<Props, 'question' | 'dialogue' | 'lire'> & { reponse: string[] }
+
+/** Le verdict, la bonne réponse, la réplique à réécouter et l'explication. */
+function Correction({ page, question: q, reponse, dialogue, lire }: Corrige & { page: number }) {
+  const { pilote } = useParcours()
+  const juste = estJuste(q, reponse)
+  const { titre, notes } = retourDe(q, q.type === 'ecrire' ? reponse.map(normaliserVerbe) : reponse)
+  const preuve = q.type === 'choix' ? q.preuve : undefined
+  return <>
+    <p className="mj-verdict" data-etat={juste ? 'juste' : reponse.length ? 'faux' : undefined}>
+      {(juste || reponse.length > 0) && <Signe etat={juste ? 'juste' : 'faux'} />}{juste ? 'Bonne réponse' : reponse.length ? 'Mauvaise réponse' : 'Voici la réponse'}</p>
+    {q.type === 'choix' ? <ul className="mj-choisis">{affichage(q).map(i => {
+      const texte = q.choix[i], etat = i === q.juste ? 'juste' : reponse[0] === String(i) ? 'faux' : undefined
+      return <li key={texte} data-etat={etat}>{etat && <Signe etat={etat} />}<span><Texte>{texte}</Texte></span>
+        {etat && !juste && <small>{etat === 'juste' ? 'Bonne réponse' : 'Ta réponse'}</small>}</li>
+    })}</ul> : q.type === 'pointer' ? <>
+      <Pointer question={q} page={page} reponse={reponse} />
+      {!juste && reponse.length > 0 && <div className="mj-legende"><Etiquette etat="faux" /><Etiquette etat="juste" /></div>}
+    </> : q.type === 'ecrire' ? <>
+      {reponse.length > 0 && <div className="mj-compare"><small>Ta réponse</small>
+        <strong className="mj-verbe" lang="ja" data-etat={juste ? 'juste' : 'faux'}>{reponse[0]}</strong></div>}
+      <div className="mj-compare">{!juste && reponse.length > 0 && <Etiquette etat="juste" />}
+        <Phrase jp={solution(q)} couleur={false} /></div>
+    </> : <>
+      {!juste && reponse.length > 0 && <div className="mj-compare"><Etiquette etat="faux" /><Corrigee question={q} reponse={reponse} /></div>}
+      <div className="mj-compare">{!juste && reponse.length > 0 && <Etiquette etat="juste" />}<Corrigee question={q} reponse={reponse} bonne /></div>
+    </>}
+    {preuve !== undefined && dialogue && <div className="mj-preuve">
+      <small>Dans le dialogue</small>
+      <div lang="ja" className="mj-jp"><Mots jp={sansLectures(dialogue[preuve].jp)} couleur={false} /></div>
+      <div className="mj-note"><Texte>{pilote ? dialogue[preuve].fr : dialogueFr[preuve]}</Texte></div>
+      <button className="mj-encore" onClick={() => lire?.(preuve)}>Réécouter la réplique</button>
+    </div>}
+    {titre && <p><b><Texte>{titre}</Texte></b></p>}
+    {notes.map(n => <p key={n}><Texte>{n}</Texte></p>)}
+  </>
+}
+
+function Signalement({ id, question: q, reponse }: { id: string; question: QuestionJournee; reponse: string[] }) {
+  const { pilote } = useParcours()
+  const attendu = q.type === 'choix' ? q.choix[q.juste] : q.type === 'pointer' ? decrire(q, [String(q.juste)]) : solution(q, reponse)
+  return <div className="mj-signaler"><Signaler cle={(pilote?.id ?? 'g5-1') + ':' + id + ' ' + q.demande.replaceAll('*', '')} choisi={decrire(q, reponse)} choix={[attendu, ...(q.type === 'choix' ? q.choix.filter(v => v !== attendu) : [])]} /></div>
+}
+
+type Lignes = ReturnType<typeof resultats>
+
+/** Les corrigés d'écoute, tous ensemble. Ceux des questions ratées sont déjà ouverts. */
+export function Corriges({ page, lignes, reponses, statut, dialogue, lire }: Pick<Props, 'page' | 'dialogue' | 'lire'> & {
+  lignes: Lignes; reponses: Reponses; statut: (x: Lignes[number]) => string
+}) {
+  const un = (id: string, question: QuestionJournee) => reponses[id] && <>
+    <div className="mj-resultat" data-juste={estJuste(question, reponses[id])}>
+      <Correction page={page} question={question} reponse={reponses[id]} dialogue={dialogue} lire={lire} />
+    </div>
+    <Signalement id={id} question={question} reponse={reponses[id]} />
+  </>
+  return <div className="mj-lignes">{lignes.map(x => <details key={x.id} className="mj-corrige" open={!x.juste}>
+    <summary><Texte>{x.question.demande}</Texte><b data-acquis={x.corrige ? undefined : x.acquis}>{statut(x)}</b></summary>
+    {un(x.id, x.question)}
+    {x.reprise && reponses[x.id + 'r'] && <>
+      <p className="mj-note">Nouvel essai</p>
+      <p className="mj-cible"><Texte>{x.reprise.demande}</Texte></p>
+      {un(x.id + 'r', x.reprise)}
+    </>}
+  </details>)}</div>
 }

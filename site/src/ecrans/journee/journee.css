@@ -235,6 +235,11 @@
   & .mj-bilan b { flex: none; font-size: .8125rem; font-weight: 600 }
   & .mj-bilan [data-acquis="true"] { color: var(--juste) }
   & .mj-bilan [data-acquis="false"] { color: var(--faux) }
+  & .mj-corrige { padding-bottom: .25rem }
+  & .mj-corrige > summary { color: var(--encre); font-weight: 500 }
+  & .mj-corrige > summary b { display: block; font-size: .8125rem; font-weight: 600 }
+  & .mj-corrige [data-acquis="true"] { color: var(--juste) }
+  & .mj-corrige [data-acquis="false"] { color: var(--faux) }
   & .mj-score { display: flex; align-items: baseline; gap: 9px; margin-top: .75rem }
   & .mj-score strong { font: 400 2.25rem/1.2 var(--serif) }
   & .mj-detail { margin-top: .75rem }

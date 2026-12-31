@@ -225,8 +225,8 @@ export const series: Record<number, ExerciceJournee[]> = {
     exercice('Le trajet', null,
       ecoute('Comment va-t-il au bureau ?', ['En bus', 'À vélo', 'En train'], 2, 3, 'Sa collègue propose le bus. Il répond いいえ, puis précise 電車で, « en train ».'),
       ecoute('Quel moyen de transport sa collègue suggère-t-elle ?', ['Le bus', 'Le train', 'La voiture'], 0, 2, 'Elle demande バスで行きますか, « Vous y allez en bus ? ».')),
-    exercice('Dans le train', null,
-      ecoute('Que fait-il dans le train ?', ['Il lit un livre.', 'Il mange du pain.', 'Il dort.'], 0, 3, '電車の中で situe l’action dans le train. 本を読みます indique qu’il lit un livre.'),
+    exercice('Le matin', null,
+      ecoute('Que raconte-t-il juste avant la question sur le déjeuner ?', ['Il lit un livre.', 'Il mange du pain.', 'Il dort.'], 0, 3, '電車の中で situe l’action dans le train. 本を読みます indique qu’il lit un livre.'),
       ecoute('Où lit-il son livre ?', ['Au bureau', 'Dans le train', 'Au restaurant'], 1, 3, '電車の中で signifie « dans le train ».')),
     exercice('Le déjeuner', null,
       ecoute('Où déjeune-t-il ?', ['Chez lui', 'Dans un restaurant près du bureau', 'À la gare'], 1, 5, '会社の近く signifie « près du bureau ». 食堂で indique le lieu du repas.'),
@@ -410,4 +410,4 @@ export function retourDe(q: QuestionJournee, rep: string[]): Retour {
   return { notes: [note + q.pourquoi] }
 }
 
-export const { exercices, resultats, fileJournee, reprendre } = suivi(series, titres.length - 1)
+export const { exercices, resultats, fileJournee, aRepondre, reprendre } = suivi(series, titres.length - 1)

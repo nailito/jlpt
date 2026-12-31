@@ -160,6 +160,14 @@ export function suivi(series: Record<number, ExerciceJournee[]>, bilan: number) 
       .map(x => ({ ...x, id: x.id + 'r', question: x.reprise! }))]
   }
 
+  /** Première question sans réponse, ou la longueur de la file quand tout est fait.
+      Les questions d’écoute s’enchaînent ainsi, variantes comprises : leurs corrigés, souvent tirés des mêmes répliques, n’apparaissent qu’à la fin. */
+  function aRepondre(page: number, reponses: Reponses) {
+    const file = fileJournee(page, reponses)
+    const i = file.findIndex(x => !reponses[x.id])
+    return i < 0 ? file.length : i
+  }
+
   /** Sur la page en cours, une phrase changée depuis n'a plus les mêmes morceaux : sa réponse ne veut plus rien dire, on la repose. */
   function encoreLisibles(page: number, reponses: Reponses): Reponses {
     const perimees = exercices.filter(ex => ex.page === page).flatMap(ex => ([['', ex.question], ['r', ex.reprise ?? ex.question], ['c', ex.reprise ?? ex.question]] as const)
@@ -173,11 +181,9 @@ export function suivi(series: Record<number, ExerciceJournee[]>, bilan: number) 
     if (!s?.page || !Number.isInteger(s.page) || s.page < 2 || s.page >= bilan || !s.reponses
       || typeof s.reponses !== 'object' || !Object.values(s.reponses).every(r => Array.isArray(r) && r.every(v => typeof v === 'string'))) return debut
     const reponses = encoreLisibles(s.page, s.reponses)
-    const file = fileJournee(s.page, reponses)
-    const premierVide = file.findIndex(x => !reponses[x.id])
-    const max = premierVide < 0 ? file.length : premierVide
+    const max = aRepondre(s.page, reponses)
     const rang = Number.isInteger(s.rang) && s.rang! >= 0 ? Math.min(s.rang!, max) : 0
     return { page: s.page, rang, reponses }
   }
-  return { exercices, resultats, fileJournee, reprendre }
+  return { exercices, resultats, fileJournee, aRepondre, reprendre }
 }
