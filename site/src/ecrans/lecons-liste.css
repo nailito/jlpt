@@ -84,3 +84,5 @@
   .fil i { forced-color-adjust: none }
   .sortes [aria-current], .niveaux [aria-pressed="true"], .liste-lecons [data-prochaine] { outline: 2px solid Highlight; outline-offset: -2px }
 }
+
+.titre-lecon .compte-seances { display: block; margin-top: 2px; font-size: .75rem; font-weight: 400 }

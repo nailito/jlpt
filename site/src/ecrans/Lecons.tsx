@@ -147,11 +147,13 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
       <ol className="liste-lecons" data-sorte={sorte} aria-label={`Leçons N${niveau}`}>
         {duNiveau(niveau).map((l) => {
           const etat = etats.get(l.id)
+          const nb = l.niveau === 4 && 'regles' in l && Array.isArray(l.regles) ? l.regles.length + 1 : 0
+          const faites = Array.from({ length: nb }, (_, i) => etats.has(l.id + '/' + (i + 1))).filter(Boolean).length
           return (
             <li key={l.id} data-etat={etat}>
               <a href={`#/lecon/${l.id}`} data-prochaine={l === prochaine || undefined}>
                 {petit(l)}
-                <span className="titre-lecon">{etat && <Coche texte={etat === 'faite' ? 'Faite' : 'Déjà su'} />}<span>{l.titre}</span></span>
+                <span className="titre-lecon">{etat && <Coche texte={etat === 'faite' ? 'Faite' : 'Déjà su'} />}<span>{l.titre}{nb > 0 && !etat && <small className="compte-seances">{faites ? faites + ' / ' : ''}{nb} séances</small>}</span></span>
               </a>
             </li>
           )

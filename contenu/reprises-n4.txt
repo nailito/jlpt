@@ -1,0 +1,50 @@
+hou-ga-ii|飲む|Tu ferais mieux de ne pas boire d’alcool.|お酒を[飲まない]ほうがいいです。|のまない|Le conseil négatif utilise ない. む devient まない.|Déconseille à ton ami d’y aller.
+sugiru|食べる|J’ai trop mangé de gâteau.|ケーキを[食べ]すぎました。|たべ|食べます perd ます devant すぎる.|Le prix de ce sac dépasse ton budget.
+n-desu|休み|C’est que demain, je suis en congé.|明日は[休みなんです]。|やすみなんです|Avec le nom 休み, insère な avant んです.|Explique que tu es en congé aujourd’hui.
+tsumori|行く|Je n’ai pas l’intention d’aller au Japon.|日本に[行かない]つもりです。|いかない|行く devient 行かない pour nier le projet.|Tu observes les nuages. On dirait qu’il va pleuvoir demain.
+you-to-omou|買う|Je pense acheter ce sac.|このかばんを[買おう]と思います。|かおう|Le う final de 買う devient おう.|Tu penses te coucher tôt.
+ta-koto-ga-aru|飲む|J’ai déjà bu ce thé.|このお茶を[飲んだ]ことがあります。|のんだ|飲む se termine par む, donc le passé est 飲んだ.|Raconte simplement que tu as vu ce film hier.
+koto-ni-suru|食べる|J’ai décidé de ne pas manger de viande.|肉を[食べない]ことにしました。|たべない|La décision porte sur une action négative. 食べる perd る devant ない.|Tu as décidé d’arrêter de boire.
+connecteurs|un connecteur en それ|C’est pratique. En plus, c’est bon marché.|便利です。[それに]、安いです。|それに|Le second avantage s’ajoute au premier avec それに.|Il pleut. Demande à ton ami de prendre un parapluie en conséquence.
+potentiel|書く|Je sais écrire ce kanji.|この漢字が[書けます]。|かけます|Au potentiel, 書く devient 書ける puis 書けます.|Tu sais lire les kanji.
+you-ni-naru|泳ぐ|J’ai appris à nager dans la mer.|海で[泳げる]ようになりました。|およげる|Le potentiel 泳げる précède le changement ようになりました.|Tu as acquis la capacité de parler japonais.
+node|雨|Comme il pleut, je n’y vais pas.|[雨なので]、行きません。|あめなので|雨 est un nom. Ajoute な avant ので.|C’est fermé parce que c’est dimanche.
+te-shimau|忘れる|J’ai malheureusement oublié mon livre.|本を[忘れて]しまいました。|わすれて|忘れる donne 忘れて avant しまいました.|Tu as fini tes devoirs, tu ne les as pas rangés.
+te-oku|買う|J’achète le thé à l’avance.|お茶を[買って]おきます。|かって|買う devient 買って devant おく.|Tu vérifies le vocabulaire à l’avance.
+te-aru|書く|Le nom a été écrit et figure toujours là.|名前が[書いて]あります。|かいて|書く se transforme en 書いて avant あります.|Quelqu’un a délibérément ouvert la fenêtre, qui reste ouverte.
+made-ni|まで avec ou sans に|Je travaille jusqu’à demain.|明日[まで]働きます。|まで|Le travail dure jusqu’au repère. Il faut まで seul.|Demande qu’on te rende le livre au plus tard vendredi.
+to-condition|行く|Quand on va tout droit, on voit le pont.|まっすぐ[行くと]、橋が見えます。|いくと|行く reste au dictionnaire devant と.|Demande à ton ami d’appeler une fois arrivé à la gare.
+to-iu|雨|Je pense qu’il pleuvra demain.|明日は[雨だ]と思います。|あめだ|La proposition citée se termine par le nom 雨 suivi de だ.|Tu donnes ton avis sur le temps qu’il fera demain.
+nara|買う|Si tu comptes acheter un livre, je conseille ce magasin.|本を[買うなら]、この店がいいです。|かうなら|Le projet d’achat est repris avec なら.|Conseille le train rapide à une personne qui envisage d’aller à Kyoto.
+yasui-nikui|読む|Ce kanji est difficile à lire.|この漢字は[読みにくい]です。|よみにくい|Prends 読み de 読みます, puis ajoute にくい.|Demande comment écrire les kanji.
+shi|静か|C’est calme et en plus c’est pratique.|[静かだし]、便利です。|しずかだし|静か est un adjectif en な, suivi de だし.|C’est calme et aussi proche de la gare.
+tara|着く|Quand j’arriverai à Tokyo, je t’appellerai.|東京に[着いたら]、電話します。|ついたら|着く donne 着いた puis 着いたら.|Tu appelleras dès ton retour à la maison.
+te-mo|飲む|Même en prenant le médicament, je ne guéris pas.|薬を[飲んでも]、治りません。|のんでも|飲む donne 飲んで. Ajoute も.|Tu l’achèteras malgré son prix élevé.
+ba|読む|Si tu lis ce livre, tu comprendras.|この本を[読めば]、分かります。|よめば|む devient め devant ば.|Tu achèteras l’article à condition qu’il soit bon marché.
+tara-ii|聞く|À qui devrais-je demander ?|だれに[聞いたら]いいですか。|きいたら|聞いたら vient du passé 聞いた suivi de ら.|Exprime le souhait qu’il fasse beau demain.
+nagara|見る|Je mange en regardant la télévision.|テレビを[見ながら]、ご飯を食べます。|みながら|見ます perd ます devant ながら.|Ta mère cuisine et toi tu fais le ménage en même temps.
+tame-ni|買う|J’économise pour acheter une voiture.|車を[買うために]、お金をためています。|かうために|La forme du dictionnaire précède le but volontaire ために.|Tu étudies pour parvenir à parler japonais.
+you-ni-but|読む|Je m’entraîne pour pouvoir lire les kanji.|漢字が[読める]ように、練習します。|よめる|La capacité recherchée est 読める.|Tu écris en grand pour que ce soit bien visible.
+you-ni-iu|行く|J’ai dit à mon frère de ne pas y aller.|弟に[行かない]ように言いました。|いかない|La consigne négative garde 行かない devant ように.|Tu as dit de venir tôt.
+ka-dou-ka|来る|Je ne sais pas si mon frère viendra ou non.|弟が[来るかどうか]、分かりません。|くるかどうか|La question porte sur oui ou non. Ajoute かどうか au verbe simple.|Tu ignores à quelle heure il viendra.
+sou-da-apparence|落ちる|Le livre est sur le point de tomber.|本が[落ちそう]です。|おちそう|落ちます donne 落ち devant そう.|Tu constates directement que cette personne est belle.
+sou-da-ouidire|来る|On dit que le professeur viendra demain.|明日、先生が[来るそう]です。|くるそう|Garde 来る en entier pour rapporter l’information.|Tu rapportes qu’on t’a annoncé un jour de congé demain.
+te-iku-kuru|なる|Il a commencé à faire froid.|寒く[なってきました]。|なってきました|Le changement mène au présent avec てきました.|Tu vas acheter du pain et tu reviens tout de suite.
+hazu|雨|D’après la météo, il devrait pleuvoir demain.|明日は[雨の]はずです。|あめの|Le nom 雨 prend の devant はず.|Annonce ta propre intention d’aller à Kyoto demain.
+kamoshirenai|行く|Il se peut que je n’y aille pas demain.|明日は[行かない]かもしれません。|いかない|La forme négative simple précède かもしれません.|Tu envisages qu’il soit malade.
+you-da|休み|Il semble que le magasin soit fermé aujourd’hui.|今日は[休みの]ようです。|やすみの|Le nom 休み prend の pour se relier à よう.|Tu dis que c’est comme un rêve.
+tokoro|食べる|Je suis en train de manger.|今、ご飯を[食べている]ところです。|たべている|L’action a déjà commencé et continue, d’où 食べている.|Tu es arrivé au Japon l’année dernière et tu trouves cela encore récent.
+ta-bakari|買う|Je viens d’acheter ce livre.|この本を[買った]ばかりです。|かった|Le passé de 買う est 買った.|L’achat de cette voiture te paraît tout récent.
+te-miru|食べる|Je vais goûter ce gâteau pour voir.|このケーキを[食べて]みます。|たべて|La forme en て précède みます.|Tu as tenté de te lever sans y parvenir.
+hajimeru-owaru|読む|J’ai fini de lire le livre.|本を[読み終わりました]。|よみおわりました|読みます perd ます devant 終わりました.|Tu as commencé à lire un livre.
+noni|休み|Alors que c’est un jour de congé, je travaille.|[休みなのに]、働いています。|やすみなのに|Avec un nom, な précède のに.|Il pleut, mais tu proposes de sortir sans exprimer de reproche.
+hodo-nai|寒い|Il fait moins froid qu’hier.|今日は昨日ほど[寒くない]です。|さむくない|Le い final devient くない après la comparaison en ほど.|Il fait moins froid aujourd’hui qu’hier.
+shika-nai|飲む|Je ne bois que du thé.|お茶しか[飲みません]。|のみません|Le verbe prend la forme polie négative après しか.|Tu n’as que cent yens.
+te-ageru-kureru|手伝う|Ma mère a eu la gentillesse de m’aider.|母が[手伝ってくれました]。|てつだってくれました|Le sujet rend un service au locuteur, avec てくれました.|Propose poliment ton aide à ton professeur.
+te-itadakemasen-ka|待つ|Pourriez-vous patienter ici ?|ここで[待って]いただけませんか。|まって|待つ passe à 待って devant la demande polie.|Demande très poliment une explication.
+passif|呼ぶ|Le chef m’a appelé. Parle de toi au passif.|部長に[呼ばれました]。|よばれました|呼ぶ devient 呼ばれる au passif.|Mets-toi au centre du récit quand on t’a marché sur le pied.
+mama|開ける|J’ai dormi en laissant la fenêtre ouverte.|窓を[開けた]まま寝ました。|あけた|L’état est maintenu après l’ouverture, d’où 開けた.|Tu t’es endormi en laissant la lumière allumée.
+aida-ni|間 avec ou sans に|J’ai travaillé pendant toutes les vacances d’été.|夏休みの[間]、ずっと働きました。|あいだ|ずっと confirme que l’action couvre toute la période.|Une personne est passée à un moment de ton absence.
+te-hoshii|来る|Je voudrais que tu viennes demain.|明日[来て]ほしいです。|きて|La forme en て de 来る se lit きて.|Tu décris le désir d’avoir une voiture que manifeste ton frère.
+keigo-respect|帰る|Le professeur est-il rentré ?|先生は[お帰りになりました]か。|おかえりになりました|Encadre 帰り par お et になる au passé poli.|Annonce humblement que tu viendras demain.
+keigo-humble|持つ|Je porterai vos bagages.|荷物を[お持ちします]。|おもちします|Entoure 持ち de お et します pour offrir ton service.|C’est le professeur qui porte les bagages. Honore son action.

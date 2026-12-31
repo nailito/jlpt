@@ -5,7 +5,7 @@ import { estJuste, type Reponses, type SessionJournee } from '../../logique/jour
 import { prochaineGrammaire } from '../../logique/lecon-ratee'
 import { cleLecon, etatsLecons } from '../../logique/lecons'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
-import { parcoursPour } from '../../logique/parcours/moteur'
+import { parcoursPour, seancesDe } from '../../logique/parcours/moteur'
 import { useAcquis, useApplication, useProgression } from '../contexte'
 import { Guide, GuideBravo } from '../Guide'
 import { Remplace, sortirVers, Sortie, useRetour, useTitre } from '../navigation'
@@ -23,6 +23,7 @@ const liste = ADRESSES.grammaire
 const versionParcours = (id: string) => id === 'g5-1' ? 3 : 4
 
 type ParcoursLecon = ReturnType<typeof parcoursPour>
+type Seance = ReturnType<typeof seancesDe>[number]
 type Libres = Record<string, readonly [number, number, string, string]>
 
 /** Les quatre étapes, qu'on peut aussi travailler seules. Le bilan suit les exercices. */
@@ -43,7 +44,8 @@ function Accueil({ lecon, page, ancienne }: { lecon: LeconGrammaire; page?: numb
   const { journal } = useProgression()
   const P = parcoursPour(lecon.id), { pilote } = P, libres = etapesDe(P)
   const adresse = '#/lecon/' + lecon.id, niveau = 'N' + lecon.niveau
-  const etat = etatsLecons(journal).get(lecon.id)
+  const etats = etatsLecons(journal)
+  const etat = etats.get(lecon.id)
   const [erreur, echec] = useState(false)
   const reactiver = async () => {
     try {
@@ -52,6 +54,9 @@ function Accueil({ lecon, page, ancienne }: { lecon: LeconGrammaire; page?: numb
       void synchroniserMaintenant()
     } catch { echec(true) }
   }
+  const seances = seancesDe(lecon.id)
+  const faite = (s: Seance) => !!etat || etats.has(s.cle)
+  const active = seances.find(s => page && page >= s.debut && page <= s.fin) ?? seances.find(s => !faite(s)) ?? seances[0]
   const actuelle = page ? Object.values(libres).findIndex(([, fin]) => page <= fin) : 0
   return <div className="lecon mj mj-accueil" data-pilote={pilote?.id}>
     <div className="mj-haut">
@@ -61,16 +66,25 @@ function Accueil({ lecon, page, ancienne }: { lecon: LeconGrammaire; page?: numb
     <h1>{lecon.titre}</h1>
     <p><Texte>{pilote?.introduction ?? 'Une collègue te demande de raconter ta matinée. Apprends à lui répondre en japonais.'}</Texte></p>
     <blockquote><Texte>{pilote?.objectif ?? '« Je me lève à sept heures. Je bois un café. Je vais au bureau à vélo. »'}</Texte></blockquote>
-    <h2>Les 5 étapes</h2>
+    {pilote ? <>
+      <h2>{seances.length} séances</h2>
+      <ol>{seances.map((s, i) => <li key={s.cle} aria-current={active === s ? 'step' : undefined}>
+        <i>{faite(s) ? '✓' : i + 1}</i>
+        <a className="mj-seance" href={adresse + '/suivre/' + (i + 1)}>
+          <b>{s.titre}</b><small>{faite(s) ? 'Terminée · ' : ''}{s.fin - s.debut + 2} pages · {i === seances.length - 1 ? 'Écoute et construction' : 'Mini-test et bilan'}</small>
+        </a>
+      </li>)}</ol>
+    </> : <><h2>Les 5 étapes</h2>
     <ol>{[...Object.values(libres), [0, 0, 'Bilan', 'Vois ce que tu sais et ce qu’il reste à travailler.'] as const].map(([, , nom, but], i) =>
-      <li key={nom} aria-current={i === actuelle ? 'step' : undefined}><i>{i + 1}</i><div><b>{nom}</b><small><Texte>{but}</Texte></small></div></li>)}</ol>
+      <li key={nom} aria-current={i === actuelle ? 'step' : undefined}><i>{i + 1}</i><div><b>{nom}</b><small><Texte>{but}</Texte></small></div></li>)}</ol></>}
     {ancienne && <p className="mj-note">Le parcours a changé. Tu reprendras aux premières explications. Tes anciens résultats sont conservés.</p>}
     <a className="mj-aller" data-guide-cible="commencer" href={adresse + '/suivre/debut'}>
-      {page ? 'Reprendre · Page ' + page : etat ? 'Refaire la leçon' : 'Commencer la leçon'}
+      {active ? (page ? 'Reprendre' : etat ? 'Refaire' : 'Commencer') + ' la séance ' + (seances.indexOf(active) + 1)
+        : page ? 'Reprendre · Page ' + page : etat ? 'Refaire la leçon' : 'Commencer la leçon'}
     </a>
     <details>
       <summary>Autres options</summary>
-      {page && <a href={adresse + '/suivre/debut'} onClick={() => ecrirePlace(lecon.id, null)}><b>Recommencer au début</b>Ta place actuelle, page {page}, sera oubliée.</a>}
+      {page && <a href={adresse + '/suivre/' + (active ? seances.indexOf(active) + 1 : 'debut')} onClick={() => { ecrirePlace(lecon.id, null); if (active) ecrirePlace(active.cle, null) }}><b>Recommencer au début</b>Ta place actuelle sera oubliée.</a>}
       {!etat && <a href={adresse + '/test'}><b>Passer le test</b>Une erreur maximum pour valider la leçon directement.</a>}
       <div><b>Travailler une seule étape</b>Sans modifier ta progression.
         <span className="mj-etapes">{Object.entries(libres).map(([cle, [, , nom]]) => <a key={cle} href={adresse + '/' + cle}>{nom}</a>)}</span></div>
@@ -85,15 +99,28 @@ function Accueil({ lecon, page, ancienne }: { lecon: LeconGrammaire; page?: numb
 
 interface Props { lecon: LeconGrammaire; lecons: LeconGrammaire[] }
 export default function MaJournee({ action, debut, ...props }: Props & { action: string; debut?: string }) {
-  const { reglages } = useProgression()
+  const { reglages, journal } = useProgression()
   useTitre(props.lecon.titre)
-  const [place] = useState(() => lireToutesPlaces(reglages.repartirDe)[props.lecon.id])
+  const [places] = useState(() => lireToutesPlaces(reglages.repartirDe))
+  // Un ajout au journal ne doit pas faire changer de séance pendant le bilan.
+  const [auDepart] = useState(() => etatsLecons(journal))
+  const place = places[props.lecon.id]
   const P = parcoursPour(props.lecon.id), libres = etapesDe(P)
   const ancienne = !!place && place.parcours !== versionParcours(props.lecon.id)
   const libre = Object.hasOwn(libres, action) ? libres[action] : undefined
   const session = P.reprendre(ancienne ? undefined : place?.detail)
   if (!libre && (action !== 'suivre' || (!debut && (!place || ancienne)))) {
     return <Accueil lecon={props.lecon} page={place && !ancienne ? session.page : undefined} ancienne={ancienne} />
+  }
+  const seances = seancesDe(props.lecon.id)
+  if (!libre && seances.length) {
+    const enCours = place && !ancienne && seances.find(s => session.page >= s.debut && session.page <= s.fin)
+    const seance = seances[Number(debut) - 1] ?? (enCours || seances.find(s => !auDepart.has(s.cle)) || seances[0])
+    const sauvegarde = enCours === seance ? place : places[seance.cle]
+    const debutSeance = P.reprendre(sauvegarde?.detail)
+    const initial = debutSeance.page >= seance.debut && debutSeance.page <= seance.fin
+      ? debutSeance : { page: seance.debut, rang: 0, reponses: {} }
+    return <Parcours {...props} seance={seance} initial={initial} blocInitial={sauvegarde?.bloc} />
   }
   return <Parcours key={action} {...props} libre={libre} initial={session} blocInitial={ancienne ? undefined : place?.bloc} />
 }
@@ -112,10 +139,10 @@ function Resultats({ lignes, reprise }: { lignes: ReturnType<ParcoursLecon['resu
   </div>)}</>
 }
 
-function Bilan({ P, reponses, reprendreErreur }: { P: ParcoursLecon; reponses: Reponses; reprendreErreur: (id: string) => void }) {
+function Bilan({ P, reponses, reprendreErreur, seance }: { seance?: Seance; P: ParcoursLecon; reponses: Reponses; reprendreErreur: (id: string) => void }) {
   const { pilote, titres, titreNu } = P
   const fin = titres.length - 2, reprise = pilote ? titres.length - 4 : 12
-  const toutes = P.resultats(reponses), lignes = toutes.filter(x => reponses[x.id])
+  const toutes = P.resultats(reponses).filter(x => !seance || (x.page >= seance.debut && x.page <= seance.fin)), lignes = toutes.filter(x => reponses[x.id])
   const manques = lignes.filter(x => !x.acquis)
   // Les dernières phrases à construire réalisent l'objectif annoncé au début.
   const finales = toutes.filter(x => x.page === fin && x.question.type === 'construire').slice(-(pilote?.nbObjectifs ?? 3))
@@ -138,19 +165,23 @@ function Bilan({ P, reponses, reprendreErreur }: { P: ParcoursLecon; reponses: R
   </>
 }
 
-interface Depart extends Props { initial: SessionJournee; blocInitial?: string; libre?: Libres[string] }
+interface Depart extends Props { seance?: Seance; initial: SessionJournee; blocInitial?: string; libre?: Libres[string] }
 
-function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
+function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart) {
   const P = parcoursPour(lecon.id), { pilote, titres, exemples } = P
   const adresse = '#/lecon/' + lecon.id
   // Les quatre dernières pages : dialogue, compréhension, exercices, bilan.
   const bilan = titres.length - 1, final = bilan - 1, questions = bilan - 2, scene = bilan - 3
+  const { journal, reglages } = useProgression()
+  const seances = seancesDe(lecon.id)
+  const etats = etatsLecons(journal)
+  const restantes = seances.filter(s => s.cle !== seance?.cle && !etats.has(s.cle))
+  const prochaineSeance = seance && (restantes.find(s => s.debut > seance.fin) ?? restantes[0])
   const miniTest = (p: number) => { const x = pilote?.pages[p - 2]; return !!x && !('exemples' in x) }
   // Les séries qui finissent sur leur propre bilan.
-  const bilanEtape = (p: number) => pilote ? miniTest(p) : p === 4 || p === 10
+  const bilanEtape = (p: number) => pilote ? miniTest(p) && p !== seance?.fin : p === 4 || p === 10
   const bilanResultats = (p: number) => pilote ? p === questions : p === 13 || p === questions
   const { progression, synchroniserMaintenant, guide } = useApplication()
-  const { journal } = useProgression()
   const acquis = useAcquis()
   const [bloc] = useState(() => blocInitial ?? crypto.randomUUID())
   const [etat, modifier] = useState<SessionJournee>(() => libre ? { page: libre[0], rang: 0, reponses: {} } : initial)
@@ -167,14 +198,14 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
   const vu = useRef<HTMLHeadingElement>(null)
   const verrou = useRef(false)
   const fini = page === bilan
-  const tous = P.resultats(reponses)
+  const tous = P.resultats(reponses).filter(x => !seance || (x.page >= seance.debut && x.page <= seance.fin))
   const cible = tous.find(x => x.id === revision)
   const numero = relecture ? scene : cible?.page ?? page
   const file = P.fileJournee(numero, reponses)
   const actuel = cible ? { ...cible, question: cible.reprise ?? cible.question } : file[rang]
   const rep = cible ? essai : actuel && reponses[actuel.id]
   const question = actuel?.question
-  const derniere = numero === (libre?.[1] ?? final)
+  const derniere = numero === (libre?.[1] ?? seance?.fin ?? final)
   const serie = tous.filter(x => x.page === numero)
   const bilanSerie = !actuel && serie.length > 0
   const reussis = serie.filter(x => x.juste).length
@@ -185,16 +216,18 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
   const suivantDe = !pilote ? suitePage[numero]
     : numero === final ? 'Voir le bilan' : numero === questions ? 'Exercices finaux' : numero === scene ? 'Passer aux questions'
       : numero === scene - 1 ? 'Écouter le dialogue' : miniTest(numero + 1) ? 'Passer au mini-test' : undefined
-  const prochain = libre && derniere ? 'Terminer' : suivantDe ?? 'Continuer'
+  const prochain = seance && derniere ? 'Voir le bilan' : libre && derniere ? 'Terminer' : suivantDe ?? 'Continuer'
   useRetour(fini, () => {
     if (revision) revoir('')
     else if (relecture) relire(false)
-    else sortirVers(libre ? adresse : liste)
+    else sortirVers(libre || seance ? adresse : liste)
   })
 
   useLayoutEffect(() => {
     if (libre || fini || repetition) return
-    ecrirePlace(lecon.id, { bloc, date: new Date().toISOString(), etape: page - 1, parcours: versionParcours(lecon.id), detail: etat })
+    const position = { bloc, date: new Date().toISOString(), etape: page - 1, parcours: versionParcours(lecon.id), detail: etat }
+    ecrirePlace(lecon.id, position)
+    if (seance) ecrirePlace(seance.cle, position)
   }, [etat, bloc, libre, fini, lecon.id, page, repetition])
   useLayoutEffect(() => {
     // Deuxième question sous la même règle : on reste devant l'exercice.
@@ -220,8 +253,13 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
     terminer(true)
     try {
       if (!libre) {
-        await progression.ajouter({ bloc, typeBloc: 'grammaire', element: cleLecon(lecon.id), resultat: 'termine', duree: 0 })
-        ecrirePlace(lecon.id, null)
+        const finir = (id: string) => progression.ajouter({ bloc, typeBloc: 'grammaire', element: cleLecon(id), resultat: 'termine', duree: 0 })
+        if (seance) await finir(seance.cle)
+        if (!seance || !restantes.length) await finir(lecon.id)
+        if (seance) ecrirePlace(seance.cle, null)
+        const places = lireToutesPlaces(reglages.repartirDe)
+        const autre = seances.map(s => places[s.cle]).filter(Boolean).sort((a, b) => b.date.localeCompare(a.date))[0]
+        ecrirePlace(lecon.id, autre ?? null)
         if (apresLecon(guide.phase) !== guide.phase) {
           guide.changer(apresLecon(guide.phase))
           feliciter(true)
@@ -249,7 +287,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
     }
     modifier({ ...etat, reponses: { ...reponses, [actuel.id]: saisie } })
   }
-  const prochaine = fini && !libre && prochaineGrammaire(lecons, journal, acquis)
+  const prochaine = fini && !libre && !prochaineSeance && prochaineGrammaire(lecons, journal, acquis)
   const finSerie = rang + 1 >= file.length
 
   // L'en-tête et ses segments : les règles, ou les questions de la série.
@@ -269,12 +307,12 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
     : bilanSerie ? bilanResultats(numero) ? 'Résultats' : 'Bilan'
       : rate ? 'Nouvel essai ' + (rang - serie.length + 1) + ' sur ' + reprises : 'Question ' + (rang + 1) + ' sur ' + serie.length
   const rubrique = (pilote ? miniTest(numero) : numero === 10) ? 'Mini-test' : (pilote ? numero < scene : numero < 12) ? 'Grammaire' : 'N' + lecon.niveau
-  const nomTitre = bilanSerie && (pilote || numero !== 4) ? reussis + ' sur ' + serie.length + ' du premier coup'
+  const nomTitre = fini && seance && !cible && !relecture ? seance.titre : bilanSerie && (pilote || numero !== 4) ? reussis + ' sur ' + serie.length + ' du premier coup'
       : question?.titre ?? (numero === questions && actuel ? actuel.nom : !pilote && numero === final && question?.type === 'construire' ? rate ? 'Autre phrase' : 'À toi de raconter'
         : !pilote && numero === 8 && indice ? 'Où est le sac ?' : titres[numero])
   const apres = cible ? 'Retour au bilan'
     : !finSerie ? (pilote ? undefined : exemplesEtapes[numero]) ?? (rang + 1 !== serie.length ? 'Continuer'
-      : !pilote && numero === 4 ? 'Passer aux nouveaux exemples' : bilanEtape(numero) ? 'Passer au second essai' : 'Essayer les nouvelles questions')
+      : !pilote && numero === 4 ? 'Passer aux nouveaux exemples' : miniTest(numero) || bilanEtape(numero) ? 'Passer au second essai' : 'Essayer les nouvelles questions')
       : bilanEtape(numero) ? 'Voir le bilan' : bilanResultats(numero) ? 'Voir mes résultats' : repetition ? 'Retour aux résultats' : prochain
   // La place de la phrase parmi celles qui réalisent l'objectif.
   const nbObjectifs = pilote?.nbObjectifs ?? 3
@@ -293,10 +331,12 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
     <nav aria-label="Pages de la leçon">
       {repetition ? <button onClick={() => rejouer(undefined)}>‹ Résultats</button>
         : cible || relecture ? <button onClick={() => { revoir(''); relire(false) }}>‹ Bilan</button>
-        : fini || numero === libre?.[0] || numero === 2 ? <Sortie direct vers={adresse}>‹ Accueil</Sortie>
+        : fini || numero === libre?.[0] || numero === seance?.debut || numero === 2 ? <Sortie direct vers={adresse}>‹ Accueil</Sortie>
         : <button onClick={() => aller(page - 1)}>‹ Précédent</button>}
-      <span>{libre || repetition ? 'Sans enregistrement' : 'Page ' + numero + ' / ' + bilan}</span>
-      <Sortie direct vers={libre ? adresse : liste}>Quitter</Sortie>
+      <span>{libre || repetition ? 'Sans enregistrement' : seance
+        ? 'Page ' + ((numero === bilan ? seance.fin + 1 : numero) - seance.debut + 1) + ' / ' + (seance.fin - seance.debut + 2)
+        : 'Page ' + numero + ' / ' + bilan}</span>
+      <Sortie direct vers={libre || seance ? adresse : liste}>Quitter</Sortie>
     </nav>
     <header><span>{lecon.titre} · {rubrique}</span><span>{ou}</span></header>
     {compte > 0 && <div className="mj-segments" aria-hidden="true">{Array.from({ length: compte }, (_, i) =>
@@ -305,11 +345,12 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial }: Depart) {
       <h1 ref={titre} tabIndex={-1}><Riche>{nomTitre}</Riche></h1>
       {numero === bilan ? <>
         {libre && !Object.keys(reponses).length ? <p>Dialogue terminé.</p>
-          : <Bilan P={P} reponses={reponses} reprendreErreur={id => { reessayer(undefined); revoir(id) }} />}
-        <button className={tous.some(x => reponses[x.id] && !x.acquis) ? 'mj-encore' : 'mj-aller'} onClick={() => relire(true)}>Réécouter le dialogue</button>
+          : <Bilan seance={seance} P={P} reponses={reponses} reprendreErreur={id => { reessayer(undefined); revoir(id) }} />}
+        {(!seance || seance.fin === final) && <button className={tous.some(x => reponses[x.id] && !x.acquis) ? 'mj-encore' : 'mj-aller'} onClick={() => relire(true)}>Réécouter le dialogue</button>}
         <div className="mj-sorties">
+          {prochaineSeance && <Remplace vers={'#/lecon/' + lecon.id + '/suivre/' + (seances.indexOf(prochaineSeance) + 1)}>Suite · {prochaineSeance.titre}</Remplace>}
           {prochaine && <Remplace vers={'#/lecon/' + prochaine.id + '/suivre'}>Leçon suivante</Remplace>}
-          <Sortie direct vers={libre ? adresse : liste}>{libre ? 'Retour à la leçon' : 'Toutes les leçons'}</Sortie>
+          <Sortie direct vers={libre || seance ? adresse : liste}>{libre || seance ? 'Retour à la leçon' : 'Toutes les leçons'}</Sortie>
         </div>
         {bravo && <GuideBravo />}
       </> : numero === scene || (numero === questions && actuel) ? <>

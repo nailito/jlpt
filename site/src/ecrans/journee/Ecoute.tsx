@@ -93,8 +93,12 @@ export function Son({ jp }: { jp: string }) {
 }
 
 export function Lecture({ mot }: { mot: string }) {
-  const { lexique } = useParcours()
+  const { lexique, motsDe } = useParcours()
   const lecture = lexique[mot]?.[0]
+  // Une tuile peut assembler plusieurs mots. Garder les lectures de chaque kanji.
+  if (!lecture && /\p{Script=Han}/u.test(mot)) {
+    return <>{motsDe(mot).map((partie, i) => lexique[partie] ? <Lecture key={i} mot={partie} /> : partie)}</>
+  }
   if (!lecture || !/\p{Script=Han}/u.test(mot)) return mot
   if (mot === '昼ご飯') return <><ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby></>
   if (mot === 'ご飯') return <>ご<ruby>飯<rt>はん</rt></ruby></>

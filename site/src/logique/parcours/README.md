@@ -22,3 +22,17 @@ Avant de publier une leçon, essayer de réussir chaque question sans comprendre
 - **Construction.** Afficher la consigne en français et les morceaux en japonais, sans traduction individuelle avant validation. Réserver les aides qui donnent le sens à l’explication et au corrigé.
 - **Présentation.** Les couleurs, les longueurs des cases et les exemples ne doivent pas révéler la réponse. Les traductions superposées ont un fond opaque de jour comme de nuit.
 - **Après une erreur.** Faire réutiliser la règle sur un autre verbe ou dans une nouvelle situation. Conserver le résultat du premier essai.
+
+## Séances de grammaire N4
+
+Chaque mini-test clôt une séance avec son propre bilan. Le dialogue, les questions d’écoute et les constructions finales constituent la dernière séance. Le journal conserve la clé du chapitre pour le test de dispense et les anciens résultats. Une séance terminée ajoute une entrée de la forme `lecon:g4-2/1`. Une fois toutes les séances faites, le chapitre est marqué terminé. Garder les clés et l’ordre des séances publiées ou prévoir une migration.
+
+Les deux pilotes gardent leurs pages écrites à la main. Pour les autres chapitres, modifier les sources dans `contenu`.
+
+- `chapitres-n4.txt` donne un objectif concret et les trois moments du dialogue.
+- `ateliers-n4.txt` contient la consigne au clavier, la réponse entre crochets, sa lecture et les tuiles du mini-test.
+- `reprises-n4.txt` propose une seconde situation et précise l’intention du contraste grammatical.
+- `ateliers-ecoute-n4.txt` indique la réplique à partir de 1, la question, la bonne réponse, deux interprétations concurrentes et l’indice décisif.
+- `lexique-n4.txt` associe forme écrite, lecture et sens. Une tuile composée conserve les lectures de ses mots.
+
+Après une modification, lancer `python3 -I contenu/ateliers_n4.py` puis `python3 -I contenu/sons_parcours.py` avec Nemo. Le premier assemble les exercices avec les fiches de grammaire dans `ateliers.json`. Vérifier que le premier exemple ne donne pas la forme à saisir et que les autres formes naturelles sont acceptées.

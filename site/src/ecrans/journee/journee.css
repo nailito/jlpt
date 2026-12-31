@@ -344,3 +344,5 @@
   & .mj-verbe { display: block; overflow-wrap: anywhere; font-size: 1.25rem; color: var(--juste) }
   & .mj-verbe[data-etat="faux"] { color: var(--faux) }
 }
+.mj-accueil .mj-seance { flex: 1; color: var(--encre); text-decoration: none; padding-block: .25rem }
+.mj-accueil .mj-seance:hover b { text-decoration: underline }

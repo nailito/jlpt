@@ -87,7 +87,7 @@ function Ecrire({ question: q, saisie, changer, repondre }: Saisie & { question:
     <div className="mj-jp mj-exercice" lang="ja">
       <Mots jp={avant} couleur={false} />
       <span className="mj-ecrire">
-        <input lang="ja" aria-label="Verbe complet en kana ou en kanji" value={valeur}
+        <input lang="ja" aria-label="Réponse en kana ou en kanji" value={valeur}
           style={{ width: Math.max(6.75, Array.from(valeur).length + .75) + 'em' }}
           maxLength={60} autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false}
           onCompositionStart={() => { composition.current = true }}
@@ -126,7 +126,9 @@ const Etiquette = ({ etat }: { etat: Etat }) => <small className="mj-etiquette" 
 /** La phrase remplie par la personne, ou la bonne. Seul ce qu'elle devait trouver est en couleur. */
 function Corrigee({ question: q, reponse, bonne }: { question: Extract<QuestionJournee, { type: 'trous' | 'construire' }>; reponse: string[]; bonne?: boolean }) {
   const jp = solution(q, reponse)
-  if (q.type === 'construire') return <div lang="ja" className="mj-jp">{bonne ? <Mots jp={jp} etat="juste" /> : reponse.map(mot => <Mots key={mot} jp={mot} etat="faux" />)}{bonne && <Son jp={jp} />}</div>
+  if (q.type === 'construire') return bonne
+    ? <>{jp.split(/(?<=。)/).map((partie, i) => <div key={i} lang="ja" className="mj-jp"><Mots jp={partie} etat="juste" /><Son jp={partie} /></div>)}</>
+    : <div lang="ja" className="mj-jp">{reponse.map(mot => <Mots key={mot} jp={mot} etat="faux" />)}</div>
   let i = -1
   const phrases = q.phrase.split(/(?<=。)/), sens = q.demande.split(/(?<=\.) /), sons = jp.split(/(?<=。)/)
   return <>{phrases.map((phrase, n) => <div key={n}>

@@ -65,6 +65,8 @@ def main():
             texte = "使う" if cle == "使う" else lu
             if cle == lu:
                 texte = texte.replace("来させ", "こさせ")
+                texte = texte.replace("降りそう", "ふりそう").replace("雨が降りました", "雨がふりました")
+                texte = texte.replace("十分しか", "じゅっぷんしか").replace("日本に来た", "にほんに来た")
                 for ecrit, prononce in LECTURES.items():
                     texte = texte.replace(ecrit, prononce)
             partage = sum(t.get(cle) == lu for t in lecons.values()) > 1 and all(t.get(cle, lu) == lu for t in lecons.values())

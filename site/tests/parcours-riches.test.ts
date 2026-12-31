@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { describe, it, expect } from 'vitest'
 import { champs, estJuste, retourDe, sansLectures, solution, type QuestionJournee, type Reponses } from '../src/logique/journee'
-import { aParcours, parcoursPour } from '../src/logique/parcours/moteur'
+import { aParcours, parcoursPour, seancesDe } from '../src/logique/parcours/moteur'
 import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
 
 const lire = (nom: string) => JSON.parse(readFileSync('public/contenu/' + nom, 'utf8'))
@@ -51,7 +51,7 @@ function bonnes(q: QuestionJournee): string[][] {
 }
 
 it('réserve le nouveau parcours aux leçons préparées', () => {
-  expect(lecons.filter(l => aParcours(l.id)).map(l => l.id).sort()).toEqual(['g4-1', 'g4-21', 'g5-1'])
+  expect(lecons.filter(l => aParcours(l.id)).map(l => l.id).sort()).toEqual(lecons.filter(l => l.niveau === 4 || l.id === 'g5-1').map(l => l.id).sort())
   expect(aParcours('inconnu')).toBe(false)
 })
 
@@ -94,7 +94,7 @@ for (const l of lecons.filter(l => aParcours(l.id))) describe(l.titre, () => {
       expect(estJuste(q, [])).toBe(false)
       expect(retourDe(q, []).notes.join('').length, ex.nom).toBeGreaterThan(10)
       if (p.pilote && q.type === 'trous') for (const mot of q.choix.flat()) expect(p.lexique[mot], mot).toBeDefined()
-      if (q.type === 'construire') for (const mot of q.mots) expect(p.lexique[mot], mot).toBeDefined()
+      if (q.type === 'construire') for (const mot of q.mots) verifier(mot, false)
       if (ex.page === bilan - 2) expect(q.type === 'choix' && l.dialogue[q.preuve!], ex.nom).toBeTruthy()
       for (const bonne of bonnes(q)) {
         expect(estJuste(q, bonne), ex.nom).toBe(true)
@@ -139,7 +139,7 @@ describe('Produire une forme sans choix proposés', () => {
     expect(estJuste(q, ['待たせました'])).toBe(false)
   })
 
-  for (const id of ['g4-1', 'g4-21']) it(id + ' fait produire chaque règle et la teste à l’écoute', () => {
+  for (const id of lecons.filter(l => l.niveau === 4).map(l => l.id)) it(id + ' fait produire chaque règle et la teste à l’écoute', () => {
     const p = parcoursPour(id)
     const regles = p.exercices.filter(x => x.question.type === 'ecrire').map(x => x.regle)
     expect(new Set(regles)).toEqual(new Set(p.regles))
@@ -149,4 +149,35 @@ describe('Produire une forme sans choix proposés', () => {
       expect(ex.reprise?.phrase).not.toEqual(ex.question.phrase)
     }
   })
+})
+
+it('découpe les 23 chapitres N4 sans perdre de règle ni de page', () => {
+  const chapitres = lecons.filter(l => l.niveau === 4)
+  expect(chapitres).toHaveLength(23)
+  for (const l of chapitres) {
+    const p = parcoursPour(l.id), seances = seancesDe(l.id)
+    expect(seances).toHaveLength(l.regles.length + 1)
+    for (const x of p.exercices) {
+      const q = x.question
+      if (q.type === 'ecrire') {
+        const solution = q.reponses[0]
+        expect(p.exemples[x.page]?.some(e => e.jp.includes(solution))).not.toBe(true)
+      } else if (q.type === 'construire') {
+        expect([q.phrase, ...q.variantes]).not.toContain(q.mots.join('') + '。')
+      }
+    }
+    let page = 2
+    for (const s of seances) {
+      expect(s.debut).toBe(page)
+      expect(s.fin - s.debut + 2).toBeLessThanOrEqual(8)
+      if (s !== seances.at(-1)) {
+        expect(p.pilote!.pages[s.fin - 2]).not.toHaveProperty('texte')
+        expect(p.series[s.debut][0].regle).toBe(p.regles[seances.indexOf(s)])
+      }
+      page = s.fin + 1
+    }
+    expect(page).toBe(p.titres.length - 1)
+    expect(seances.at(-1)!.debut).toBe(page - 3)
+  }
+  expect(seancesDe('g5-1')).toEqual([])
 })
