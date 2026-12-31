@@ -1,4 +1,6 @@
-import { lignes } from './kana'
+import type { Production } from './lecons-grammaire.ts'
+import { graphiesLues } from './parcours/graphies.ts'
+import { lignes } from './tableaux-kana.ts'
 
 /** Écrire une réponse courte en japonais, avec ou sans clavier japonais. */
 
@@ -52,7 +54,7 @@ function convertir(texte: string, enCours: boolean): string {
 }
 
 /** Sans les espaces, ni la ponctuation qui finit la phrase. */
-const normaliser = (t: string) => enHiragana(t).replace(/\s/g, '').replace(/[。、．.!?]+$/, '')
+const normaliser = (t: string) => enHiragana(t).replace(/\s/g, '').replace(/[。、.,!?]+$/, '')
 
 /** Peut-on juger cette saisie ? Une lettre restée latine ou un kanji est une faute de frappe à corriger, pas une réponse. */
 export const lisible = (saisie: string) => /^[ぁ-ゖー]+$/.test(normaliser(saisie))
@@ -63,3 +65,23 @@ export function solutionAcceptee(saisie: string, reponses: string[]): string | u
 }
 
 export const productionJuste = (saisie: string, reponses: string[]) => solutionAcceptee(saisie, reponses) !== undefined
+
+/** Peut-on juger cette saisie, kanji compris ? Un kanji inattendu est une réponse, une lettre restée latine une faute de frappe. */
+export const jugeable = (saisie: string) => /^[ぁ-ゖー々〇0-9\p{Script=Han}]+$/u.test(normaliser(saisie))
+
+/** Ce qui a été écrit, une fois les dernières lettres latines converties. */
+export const saisieFinie = (saisie: string) => (/[a-zａ-ｚ]/i.test(saisie) ? enHiragana(saisie) : saisie).trim()
+
+const sansLecture = (r: string) => r.replace(/｛[^|]+\|([^｝]+)｝/g, '$1')
+
+/** Les réponses à montrer, avec leurs lectures : une seule écriture par formulation. */
+export const reponsesMontrees = ({ reponses, ecritures }: Production): string[] =>
+  ecritures ? reponses.map((r) => ecritures.find((e) => sansLecture(e) === r) ?? r) : reponses
+
+/** La formulation reconnue, telle qu'on la montre, ou undefined si la réponse est fausse. Sans `ecritures`, les kana seuls comptent. */
+export function formulationAcceptee(saisie: string, exercice: Production): string | undefined {
+  const { reponses, ecritures } = exercice
+  if (!ecritures) return solutionAcceptee(saisie, reponses)
+  const donnee = normaliser(saisie)
+  return donnee ? reponsesMontrees(exercice).find((r) => graphiesLues(r).has(donnee)) ?? ecritures.find((r) => graphiesLues(r).has(donnee)) : undefined
+}

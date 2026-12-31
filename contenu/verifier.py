@@ -289,6 +289,12 @@ for l in g["lecons"]:
             solutions = ex["reponses"]
             if not solutions or len(set(solutions)) != len(solutions) or any(not re.fullmatch("[ぁ-ゖー]+", s) for s in solutions):
                 erreurs.append(f"{i} : {nom} : {type_exercice} attend des réponses distinctes en hiragana")
+            ecritures = ex.get("ecritures", [])
+            if (l["niveau"] > 3) != bool(ecritures): erreurs.append(f"{i} : {nom} : {type_exercice} : écritures en kanji attendues aux niveaux N5 et N4 seulement")
+            if ecritures and (len(set(ecritures)) != len(ecritures) or list(dict.fromkeys(re.sub(r"｛[^|]+\|([^｝]+)｝", r"\1", e) for e in ecritures)) != solutions
+                    or any(not re.fullmatch("(?:[ぁ-ゖー]|｛[一-龯々]+\\|[ぁ-ゖー]+｝)+", e) for e in ecritures)):
+                erreurs.append(f"{i} : {nom} : {type_exercice} : écritures en double, sans lecture ou différentes des réponses")
+            textes += ecritures
         if extrait(x["produire"]["phrase"]) == extrait(x["rappel"]["phrase"]):
             erreurs.append(f"{i} : {nom} : le rappel doit proposer une autre phrase")
         for t in (x["dire"]["pourquoi"], *x["dire"]["raisons"]):

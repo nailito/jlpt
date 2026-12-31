@@ -1,3 +1,7 @@
+/** Entrée valide une réponse écrite, sauf si elle termine la conversion du clavier japonais (229) ou reste enfoncée. */
+export const entreeValide = (e: Pick<KeyboardEvent, 'key' | 'repeat' | 'isComposing' | 'keyCode'>) =>
+  e.key === 'Enter' && !e.isComposing && e.keyCode !== 229 && !e.repeat
+
 export type Appui = Pick<KeyboardEvent, 'code' | 'key' | 'repeat' | 'metaKey' | 'ctrlKey' | 'altKey'>
 
 /**

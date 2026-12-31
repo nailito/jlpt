@@ -1,6 +1,8 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { aIntrus, autresHeures, autresPersonnes, dialogueFr, estJuste, normaliserVerbe, retourDe, sansLectures, solution, type QuestionJournee, type Reponses, type resultats } from '../../logique/journee'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
+import { jugeable, saisieFinie } from '../../logique/production'
+import { AideSaisie, ChampJaponais } from '../ChampJaponais'
 import { Signaler } from '../Signaler'
 import { Texte } from '../Texte'
 import { Aide, Lecture, Mots, Phrase, Riche, Son, useParcours, type Etat } from './Ecoute'
@@ -80,32 +82,19 @@ function Trous({ question: q, page, saisie, changer }: Saisie & { question: Extr
   </>
 }
 
-function Ecrire({ question: q, saisie, changer, repondre }: Saisie & { question: Extract<QuestionJournee, { type: 'ecrire' }> }) {
+function Ecrire({ question: q, saisie, changer, verifier, illisible }: Omit<Saisie, 'repondre'> & { question: Extract<QuestionJournee, { type: 'ecrire' }>; verifier: () => void; illisible: boolean }) {
   const [avant, apres] = q.phrase.split(/\[[^\]]+\]/)
-  const composition = useRef(false)
+  const id = useId()
   const valeur = saisie[0] ?? ''
   return <>
     <p className="mj-cible">{cite(q.demande)}</p>
     <p><Riche>{q.consigne}</Riche></p>
     <div className="mj-jp mj-exercice" lang="ja">
       <Mots jp={avant} couleur={false} />
-      <span className="mj-ecrire">
-        <input lang="ja" aria-label="Réponse en kana ou en kanji" value={valeur}
-          style={{ width: Math.max(6.75, Array.from(valeur).length + .75) + 'em' }}
-          maxLength={60} autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false}
-          onCompositionStart={() => { composition.current = true }}
-          onCompositionEnd={() => { composition.current = false }}
-          onChange={e => changer([e.target.value])}
-          onKeyDown={e => {
-            if (e.key !== 'Enter' || composition.current || e.nativeEvent.isComposing || e.keyCode === 229 || e.repeat) return
-            e.preventDefault()
-            if (normaliserVerbe(valeur)) repondre([valeur])
-          }} />
-        {apres === '。' && '。'}
-      </span>
+      <ChampJaponais id={id} valeur={valeur} changer={v => changer([v])} valider={verifier} illisible={illisible}>{apres === '。' && '。'}</ChampJaponais>
       {apres !== '。' && <Mots jp={apres} couleur={false} />}
     </div>
-    <p className="mj-note mj-centre">Écris dans la phrase, en kana ou en kanji.</p>
+    <AideSaisie id={id} valeur={valeur} illisible={illisible} />
   </>
 }
 
@@ -190,7 +179,9 @@ export function Pratique(props: Props) {
 function Tentative({ id, page, question: q, reponse, valider, suite, suivant, encore, objectif, enchaine, dialogue, lire }: Props & { encore: ReactNode }) {
   const { pilote } = useParcours()
   const modele = pilote ? undefined : page
-  const [saisie, changer] = useState<string[]>([])
+  const [saisie, saisir] = useState<string[]>([])
+  const [illisible, signaler] = useState(false)
+  const changer = (rep: string[]) => { saisir(rep); signaler(false) }
   const [enCours, attendre] = useState(false)
   const [erreur, echec] = useState(false)
   const [debut] = useState(Date.now)
@@ -204,6 +195,14 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
     attendre(true)
     try { await valider(rep, Date.now() - debut) }
     catch { echec(true); verrou.current = false; attendre(false) }
+  }
+  /** Une lettre restée latine est une faute de frappe : elle se corrige avant d'être jugée. */
+  function verifier() {
+    if (q.type !== 'ecrire') return void repondre(saisie)
+    const ecrit = saisie[0] ?? ''
+    if (!normaliserVerbe(ecrit)) return
+    if (jugeable(ecrit)) void repondre([saisieFinie(ecrit)])
+    else signaler(true)
   }
   if (!reponse) {
     const champ = { page, saisie, changer, repondre }
@@ -221,7 +220,7 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
         {modele !== 4 && <p><Riche>{q.demande}</Riche></p>}
         <Pointer question={q} page={page} repondre={rep => void repondre(rep)} />
         {modele === 4 && <><Aide /><p>{q.demande}</p></>}
-      </> : q.type === 'ecrire' ? <Ecrire question={q} {...champ} /> : q.type === 'trous' ? <>
+      </> : q.type === 'ecrire' ? <Ecrire question={q} {...champ} verifier={verifier} illisible={illisible} /> : q.type === 'trous' ? <>
         {modele === 10 && <p className="mj-indication">{q.consigne}</p>}
         {modele !== 11 && <p className={modele === 10 ? 'mj-cible' : undefined}>{cite(q.demande)}</p>}
         {modele !== 10 && <p className={modele === 11 ? undefined : 'mj-note'}><Texte>{q.consigne!}</Texte></p>}
@@ -233,7 +232,7 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
         <Composer question={q} {...champ} />
       </>}
       {erreur && <p role="alert">La réponse n’a pas été enregistrée. Réessaie.</p>}
-      {(q.type === 'trous' || q.type === 'construire' || q.type === 'ecrire') && <button className="mj-aller" disabled={!complet} onClick={() => void repondre(saisie)}>Vérifier</button>}
+      {(q.type === 'trous' || q.type === 'construire' || q.type === 'ecrire') && <button className="mj-aller" disabled={!complet} onClick={verifier}>Vérifier</button>}
       <button className="mj-passer" onClick={() => void repondre([])}>Je ne sais pas</button>
       {enchaine && <p className="mj-note mj-centre">Les corrigés arrivent après la dernière question.</p>}
     </fieldset>

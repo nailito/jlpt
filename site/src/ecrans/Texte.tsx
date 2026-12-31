@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { createContext, Fragment, useContext, useState, type ReactNode } from 'react'
 import { ecrire, motConnu } from '../logique/ecriture'
 import { surligner } from '../logique/explication'
 import { avecLecture } from '../logique/niveaux'
@@ -27,7 +27,11 @@ export function Japonais({ children: brut }: { children: string }) {
   return <Morceaux>{children}</Morceaux>
 }
 
+/** Ce qui prend la place du trou （　）, par exemple un champ où écrire. */
+export const ContexteTrou = createContext<ReactNode>(null)
+
 function Morceaux({ children }: { children: string }) {
+  const trou = useContext(ContexteTrou)
   return (
     <>
       {children.split(/(⟦.+?⟧|【.+?】|（　）|＿＿|★|〔\d〕|｛.+?｝)/).map((t, i) => {
@@ -38,6 +42,7 @@ function Morceaux({ children }: { children: string }) {
           return <MotLu key={i} kanji={mot} lecture={lecture} />
         }
         if (t.startsWith('〔')) return <span key={i} data-role="autre-trou">{t}</span>
+        if (t === '（　）' && trou) return <Fragment key={i}>{trou}</Fragment>
         if (t === '（　）' || t === '＿＿') return <span key={i} data-role="trou" role="img" aria-label="trou">{t}</span>
         if (t === '★') return <span key={i} data-role="etoile" role="img" aria-label="place à trouver">{t}</span>
         return t

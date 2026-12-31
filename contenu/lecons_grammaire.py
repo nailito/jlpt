@@ -8,7 +8,8 @@ Une leçon : « # numéro | titre | situation », le dialogue « F: 文 = traduc
 « mots: », des lignes « expression: japonais | traduction », puis ses règles « * identifiant | répliques du dialogue qui la montrent » avec :
 observer: morceau du dialogue = rôle / morceau suivant = rôle
 nuance: différence avec une construction proche
-produire: consigne | phrase avec （　） | réponse en hiragana / variante éventuelle | pourquoi
+produire: consigne | phrase avec （　） | réponse / variante éventuelle | pourquoi
+  N5 et N4 : la réponse porte ses kanji et leurs lectures. Une même réponse sous un autre kanji (｛見|み｝る / ｛観|み｝る) est une écriture de plus. N3 : hiragana
 rappel: même format, dans une nouvelle situation réservée aux révisions
 Ces cinq lignes portent toutes leurs lectures, même au milieu du français.
 + schéma | exemple | traduction
@@ -77,7 +78,10 @@ def lire(chemin, niveau, par_forme):
                     r[cle] = reste
                 else:
                     consigne, phrase, solutions, pourquoi = couper(reste, " | ", 4)
-                    r[cle] = dict(consigne=consigne, phrase=phrase, reponses=solutions.split(" / "), pourquoi=pourquoi)
+                    ecritures = solutions.split(" / ")
+                    reponses = list(dict.fromkeys(re.sub(r"｛[^|]+\|([^｝]+)｝", r"\1", s) for s in ecritures))
+                    # Aux niveaux N5 et N4, on écrit dans la phrase, en kana ou en kanji.
+                    r[cle] = dict(consigne=consigne, phrase=phrase, reponses=reponses, **(dict(ecritures=ecritures) if niveau > 3 else {}), pourquoi=pourquoi)
             elif tete == "+":
                 schema, jp, fr = couper(reste, " | ", 3)
                 r["construire"].append(dict(schema=schema, jp=jp, fr=fr))

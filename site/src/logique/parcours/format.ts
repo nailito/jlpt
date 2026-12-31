@@ -1,3 +1,4 @@
+import { enHiragana } from '../production.ts'
 import { graphies } from './graphies.ts'
 
 /** Les crochets délimitent les réponses, la barre sépare les variantes admises.
@@ -38,9 +39,8 @@ export function ecrire(demande: string, phrase: string, consigne: string, kana: 
   return { type: 'ecrire', demande, phrase, consigne, reponses, pourquoi, ...selon(pourquoi, erreurs) }
 }
 
-// Accepter les kana étroits ou en katakana. Ne pas confondre deux kanji homophones.
-export const normaliserVerbe = (s: string) => s.normalize('NFKC').replace(/\s/g, '').replace(/[。、.,!?]+$/, '')
-  .replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96))
+// Accepter les kana étroits, en katakana ou tapés en lettres latines. Ne pas confondre deux kanji homophones.
+export const normaliserVerbe = (s: string) => enHiragana(s).replace(/\s/g, '').replace(/[。、.,!?]+$/, '')
 
 export function construire(demande: string, mots: string, phrase: string, pourquoi: string, variantes: string[] = [], plus: Plus = {}): QuestionJournee {
   return { type: 'construire', demande, mots: mots.split(' '), phrase, variantes, pourquoi, ...plus }

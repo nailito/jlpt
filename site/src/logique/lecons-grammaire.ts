@@ -25,7 +25,10 @@ export interface LeconGrammaire {
 export interface Production {
   consigne: string
   phrase: string
+  /** En hiragana. */
   reponses: string[]
+  /** N5 et N4 : les mêmes réponses avec leurs kanji et leurs lectures, parfois sous deux écritures. On répond alors dans la phrase, en kana ou en kanji. */
+  ecritures?: string[]
   pourquoi: string
 }
 

@@ -16,7 +16,7 @@ Les clés locales comprennent la page et le rang de chaque question. Si une leç
 
 Avant de publier une leçon, essayer de réussir chaque question sans comprendre la règle. Si un raccourci suffit, réécrire la question et sa reprise.
 
-- **Conjugaison.** Donner le verbe de départ et faire produire sa forme entière au clavier, y compris le radical. Accepter le japonais en kana et en kanji, les variantes valides et la conversion du clavier japonais. Utiliser un autre verbe dans le modèle visible. Dans un QCM, éviter qu’une seule option porte la terminaison annoncée.
+- **Conjugaison.** Donner le verbe de départ et faire produire sa forme entière au clavier, y compris le radical. Accepter le japonais en kana et en kanji, les variantes valides, la conversion du clavier japonais et les lettres latines (« tabete » donne たべて). Utiliser un autre verbe dans le modèle visible. Dans un QCM, éviter qu’une seule option porte la terminaison annoncée.
 - **Intention.** Préciser qui agit, à qui on parle et ce qu’on veut obtenir. Demander la permission de prendre une photo et demander à quelqu’un de prendre la photo sont deux situations différentes.
 - **Écoute.** Garder les mêmes personnes, le même sujet et le même vocabulaire dans les choix. Faire varier la permission, la contrainte, la négation ou les rôles. Vérifier que le mot « silence » seul ne permet pas de trouver la réponse. Le titre reste neutre. La correction cite la réplique et explique la forme décisive.
 - **Corrigés d’écoute.** Sur la page Compréhension, chaque réponse est enregistrée aussitôt puis la question suivante s’affiche, sans verdict ni corrigé. Les variantes des questions ratées (`g5-1`, `g4-1`, `g4-21`) passent avant les corrigés, car elles portent souvent sur la même réplique : une bonne réponse ne peut pas venir du souvenir de la correction. Les corrigés complets arrivent ensemble sur la page des résultats, avec la réécoute de chaque réplique. Ceux des questions ratées sont ouverts. La position se déduit des réponses (`aRepondre` dans `format.ts`). Cet ordre dispense de vérifier les répliques communes, mais l’énoncé d’une question ne doit pas répondre à une autre. `tests/corriges-ecoute.test.ts` contrôle tous les chapitres.
@@ -61,8 +61,12 @@ Au bilan, une réussite après erreur demande une autre question : la variante d
 Quand la consigne laisse plusieurs réponses naturelles, les accepter toutes ou nommer la construction attendue. Ne jamais compter comme fausse une phrase japonaise juste qui répond à la demande.
 
 - **Écritures.** `graphies.ts` déduit des réponses prévues leurs autres écritures : kanji ou kana groupe par groupe, 8時 pour 八時, 頃, 事, 出来, 時, 後, 綺麗. N’écrire dans les sources que la forme en kanji, sa lecture en kana et les autres formulations. Un kanji de même son mais d’un autre mot (飼って pour 買って) reste faux.
-- **Formulations.** Écrire chaque autre réponse en kanji et en kana dans `ateliers` et `reprises`, en kana seulement dans `produire` et `rappel`. Sans registre imposé, accepter la forme polie et la forme familière.
+- **Formulations.** Écrire chaque autre réponse en kanji et en kana dans `ateliers` et `reprises`. Dans `produire` et `rappel`, écrire chaque réponse avec ses lectures (｛食|た｝べた) : les kana et les mélanges en sont déduits. Un autre kanji du même mot s’ajoute comme une réponse de plus (｛見|み｝たくない / ｛観|み｝たくない) et n’est pas montré au corrigé. Sans registre imposé, accepter la forme polie et la forme familière.
 - **Construction imposée.** Si une autre tournure juste ferait manquer la règle, la consigne la cite ou l’écarte (« avec に, sans ため »), sans donner la forme à produire.
+
+## Champ de saisie
+
+`ChampJaponais.tsx` est le seul champ des phrases à écrire, dans les leçons guidées et dans les révisions N5 et N4. Il prend la place du trou, et les lectures des autres mots restent affichées. Les lettres latines deviennent des hiragana pendant la frappe, sauf quand un clavier compose. Entrée ne valide ni une conversion du clavier japonais, ni une touche restée enfoncée. Une lettre restée latine est signalée sans être notée. Un kanji inattendu est une réponse, donc une erreur. Les productions sans `ecritures` (N3) gardent leur champ séparé en hiragana.
 
 `tests/reponses-valides.test.ts` garde pour chaque cas des réponses à accepter et des réponses à refuser.
 

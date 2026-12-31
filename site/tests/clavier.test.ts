@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest'
-import { toucheDe, type Appui } from '../src/logique/clavier'
+import { entreeValide, toucheDe, type Appui } from '../src/logique/clavier'
 
 const touche = (code: string, key = '', plus: Partial<Appui> = {}) =>
   toucheDe({ code, key, repeat: false, metaKey: false, ctrlKey: false, altKey: false, ...plus })
@@ -19,4 +19,10 @@ it('laisse les autres touches, les raccourcis et une touche tenue', () => {
 })
 it('ignore les flèches du pavé numérique quand il ne donne pas de chiffres', () => {
   expect(touche('Numpad4', 'ArrowLeft')).toBeNull()
+})
+it('valide une réponse écrite avec Entrée, jamais pendant une conversion ni touche tenue', () => {
+  const entree = { key: 'Enter', keyCode: 13, isComposing: false, repeat: false }
+  expect(entreeValide(entree)).toBe(true)
+  // Safari termine la conversion avant d'envoyer la touche : seul le code 229 la trahit.
+  for (const e of [{ isComposing: true }, { keyCode: 229 }, { repeat: true }, { key: 'a' }]) expect(entreeValide({ ...entree, ...e })).toBe(false)
 })

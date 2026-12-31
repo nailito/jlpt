@@ -1,0 +1,16 @@
+/* Le trou où l'on écrit : le même dans les leçons guidées et dans les révisions. */
+[data-role="phrase"]:has(.champ-japonais) { font-size: 1.375rem; line-height: 1.8 }
+.champ-japonais { display: inline-flex; align-items: baseline; max-width: 100%; margin-inline: .12em }
+.champ-japonais input {
+  min-width: 0; max-width: 100%; min-height: 44px; box-sizing: border-box; padding: .08em .25em;
+  appearance: none; border: 0; border-bottom: 2px solid var(--action, var(--accent)); border-radius: .3em .3em 0 0;
+  background: var(--lavis, var(--clair)); color: var(--encre); caret-color: var(--action, var(--accent));
+  /* La taille vient de la phrase, toujours au-dessus de 16 px : l'iPhone n'agrandit pas la page à la saisie. */
+  font: inherit; text-align: center;
+}
+.champ-japonais input:focus { outline: 2px solid var(--action, var(--accent)); outline-offset: 1px; background: var(--papier) }
+.champ-japonais input[data-etat="juste"] { background: var(--fond-juste); border-color: var(--juste) }
+.champ-japonais input[data-etat="faux"] { background: var(--alerte); border-color: var(--danger) }
+.aide-saisie p { margin: .25rem 0 0; text-align: center }
+.aide-saisie .lu { min-height: 1.5em }
+.aide-saisie .aide { font-size: .8125rem; color: var(--secondaire); text-wrap: balance }
