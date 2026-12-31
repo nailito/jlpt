@@ -20,7 +20,7 @@ forme-dico|Sous quelle forme cherches-tu « écrire » dans le dictionnaire ?|�
 forme-te|Tu voudrais une photo de vous tous. Demande à un passant.|写真を撮ってください。|写真を撮りてください。|撮ります est du groupe 1 : り devient っ devant て.
 te-lien|Le soir, tu rentres chez toi et tu étudies.|家へ帰って、勉強します。|家へ帰りで、勉強します。|で relie après un nom ou un adjectif en な. Un verbe se met à la forme en て : 帰って.
 ku-ni-verbe|Demande à ton fils de bien nettoyer sa chambre.|部屋をきれいに掃除してください。|部屋をきれいな掃除してください。|きれいな décrirait un nom. Devant un verbe, il faut きれいに.
-naru|Ce magasin était cher. Ce n’est plus le cas.|この店は安くなりました。|この店は安いになりました。|Devant なる, 安い devient 安く, sans に.
+naru|Ce magasin était cher, il ne l’est plus. Raconte ce changement.|この店は安くなりました。|この店は安いになりました。|Devant なる, 安い devient 安く, sans に.
 tai|Hier, ce livre te faisait envie, mais il n’y en avait plus.|その本を買いたかったです。|その本を買いたいでした。|たい change comme un adjectif en い : au passé, たかった.
 ni-iku|À midi, ton frère revient à la maison pour manger.|弟はご飯を食べに帰ります。|弟はご飯を食べるに帰ります。|Devant に, on prend la forme en ます sans ます : 食べに.
 masenka-mashou|Ta voisine n’a rien pour écrire. Propose-lui ton stylo.|ペンを貸しましょうか。|ペンを貸しませんか。|ませんか l’inviterait à prêter un stylo. C’est toi qui proposes ton aide : ましょうか.

@@ -2,8 +2,8 @@
 hou-ga-ii|今日は ゆっくり 休んだ ほうが いいですよ|Tu ferais mieux de bien te reposer aujourd’hui.|Tu conseilles une action à ta collègue. 休む prend la forme en た devant ほうがいい, même si le repos est à venir.|
 sugiru|昨日は 遅くまで 働き すぎました|Hier, j’ai trop travaillé, jusque tard.|働きます perd ます devant すぎる. すぎました dit que tu as dépassé la limite raisonnable.|
 n-desu|仕事が 忙しくて あまり 寝ていない んです|C’est que je suis débordé de travail et que je dors peu.|んです présente la phrase comme l’explication de ta fatigue. Il suit la forme simple 寝ていない.|
-tsumori|夏休みは 富士山に 登る つもりです|Cet été, je compte gravir le mont Fuji.|Le projet est arrêté. つもり suit la forme du dictionnaire 登る.|
-you-to-omou|帰りに 温泉に 入ろう と思っています|Au retour, je pense me baigner dans une source chaude.|L’idée te tente, mais elle est moins ferme qu’avec つもり. 入る devient 入ろう devant と思っています.|
+tsumori|夏休みは 富士山に 登る つもりです|Cet été, je compte gravir le mont Fuji.|Le projet est arrêté. つもり suit la forme du dictionnaire 登る.|富士山に夏休みは登るつもりです
+you-to-omou|帰りに 温泉に 入ろう と思っています|Au retour, je pense me baigner dans une source chaude.|L’idée te tente, mais elle est moins ferme qu’avec つもり. 入る devient 入ろう devant と思っています.|温泉に帰りに入ろうと思っています
 ta-koto-ga-aru|前に 北海道の 山に 登った ことがあります|J’ai déjà gravi une montagne à Hokkaidō.|登ったことがあります raconte une expérience déjà vécue. 前に reste vague, il ne donne pas de date précise.|北海道の山に前に登ったことがあります
 koto-ni-suru|家族と 相談して 東京へ 引っ越す ことにしました|Après en avoir parlé avec ma famille, j’ai décidé de déménager à Tokyo.|ことにしました montre que la décision vient de toi. ことになりました la présenterait comme venue d’ailleurs.|
 connecteurs|東京は 仕事が 多いです。 それに、 友だちも 住んでいます|À Tokyo, il y a beaucoup de travail. En plus, des amis y habitent.|それに ajoute une seconde raison de partir. それで annoncerait une conséquence.|
@@ -31,7 +31,7 @@ ka-dou-ka|山田さんが 金曜日の 会議に 出られる かどうか 教�
 sou-da-apparence|黒い 雲が 多くて 雨に なり そうです|Il y a beaucoup de nuages noirs, on dirait qu’il va pleuvoir.|Tu juges d’après ce que tu vois. なります perd ます devant そうです.|
 sou-da-ouidire|天気予報に よると 夜から 雪が 降る そうです|D’après la météo, il neigera à partir de ce soir.|によると cite la source. L’information rapportée garde la forme complète 降る devant そうです.|天気予報によると雪が夜から降るそうです
 te-iku-kuru|部屋から かさを 取って きましょうか|Veux-tu que j’aille chercher un parapluie dans la chambre ?|取ってくる veut dire aller prendre quelque chose et revenir. ましょうか propose ton aide.|かさを部屋から取ってきましょうか
-hazu|田中さんは 会議の 時間を 知っている はずです|Tanaka devrait connaître l’heure de la réunion.|はず exprime ce que tu attends logiquement d’après tes informations. Il suit la forme simple 知っている.|
+hazu|田中さんは 会議の 時間を 知っている はずです|Tanaka devrait connaître l’heure de la réunion.|はず exprime ce que tu attends logiquement d’après tes informations. Il suit la forme simple 知っている.|会議の時間を田中さんは知っているはずです
 kamoshirenai|まだ 電車に 乗っている かもしれません|Il est peut-être encore dans le train.|かもしれません avance une simple possibilité, moins sûre qu’avec はずです.|電車にまだ乗っているかもしれません
 you-da|机に かばんが ない ので 来ていない ようです|Son sac n’est pas sur le bureau, il n’a pas l’air d’être arrivé.|ようです tire une conclusion d’un indice. L’absence du sac laisse penser qu’il n’est pas là.|かばんが机にないので来ていないようです
 tokoro|もしもし、 これから バスに 乗る ところです|Allô, je suis sur le point de prendre le bus.|乗るところ indique que tu vas monter. 乗っているところ te placerait déjà dans le bus, 乗ったところ juste après la montée.|もしもし、バスにこれから乗るところです

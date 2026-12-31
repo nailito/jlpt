@@ -18,6 +18,8 @@ const conditions: Record<string, [avant: string, apres: string]> = {
   // « 静かです » et « 静かでした » se terminent, « 静かで、 » relie. « だけど » veut dire « mais », pas « seulement ».
   '静かで': ['', '(?!す|した)'], '元気で': ['', '(?!す|した)'], '有名で': ['', '(?!す|した)'],
   'だけ': ['', '(?!ど)'],
+  // « 家でした » : la particule で, puis した.
+  'でした': ['(?<!家)', ''],
 }
 
 /** Les formes travaillées par chaque chapitre : en bleu la forme, en vert son pendant (négatif, humble, second point). */

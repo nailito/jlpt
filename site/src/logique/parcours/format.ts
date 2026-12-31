@@ -1,3 +1,5 @@
+import { graphies } from './graphies.ts'
+
 /** Les crochets délimitent les réponses, la barre sépare les variantes admises.
     Dans les textes, *mot* est mis en avant, ~mot~ prend la seconde couleur et ｛行|い｝ porte sa lecture. */
 export type RegleJournee = string
@@ -32,12 +34,12 @@ export function trous(demande: string, phrase: string, pourquoi: string, options
 /** Une seule forme entière entre crochets. Sa graphie sert aussi à la phrase enregistrée. */
 export function ecrire(demande: string, phrase: string, consigne: string, kana: string, pourquoi: string,
   erreurs: Record<string, string> = {}, variantes: string[] = []): QuestionJournee {
-  const reponses = [champs(phrase)[0][0], kana, ...variantes]
+  const reponses = graphies([champs(phrase)[0][0], kana, ...variantes], normaliserVerbe)
   return { type: 'ecrire', demande, phrase, consigne, reponses, pourquoi, ...selon(pourquoi, erreurs) }
 }
 
 // Accepter les kana étroits ou en katakana. Ne pas confondre deux kanji homophones.
-export const normaliserVerbe = (s: string) => s.normalize('NFKC').replace(/\s/g, '').replace(/[。.!?]+$/, '')
+export const normaliserVerbe = (s: string) => s.normalize('NFKC').replace(/\s/g, '').replace(/[。、.,!?]+$/, '')
   .replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96))
 
 export function construire(demande: string, mots: string, phrase: string, pourquoi: string, variantes: string[] = [], plus: Plus = {}): QuestionJournee {

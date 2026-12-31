@@ -59,4 +59,10 @@ Au bilan, une réussite après erreur demande une autre question : la variante d
 
 Quand la consigne laisse plusieurs réponses naturelles, les accepter toutes ou nommer la construction attendue. Ne jamais compter comme fausse une phrase japonaise juste qui répond à la demande.
 
+- **Écritures.** `graphies.ts` déduit des réponses prévues leurs autres écritures : kanji ou kana groupe par groupe, 8時 pour 八時, 頃, 事, 出来, 時, 後, 綺麗. N’écrire dans les sources que la forme en kanji, sa lecture en kana et les autres formulations. Un kanji de même son mais d’un autre mot (飼って pour 買って) reste faux.
+- **Formulations.** Écrire chaque autre réponse en kanji et en kana dans `ateliers` et `reprises`, en kana seulement dans `produire` et `rappel`. Sans registre imposé, accepter la forme polie et la forme familière.
+- **Construction imposée.** Si une autre tournure juste ferait manquer la règle, la consigne la cite ou l’écarte (« avec に, sans ため »), sans donner la forme à produire.
+
+`tests/reponses-valides.test.ts` garde pour chaque cas des réponses à accepter et des réponses à refuser.
+
 `versionParcours` dans `reprise.ts` numérote les places locales. L’augmenter si l’ordre ou le sens des questions change. Le nombre de séances dans `catalogue.ts` permet de conclure un chapitre dont les séances ont été finies sur plusieurs appareils.
