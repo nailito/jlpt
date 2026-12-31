@@ -8,6 +8,10 @@ import type { Entree, Question, Resultat, TypeBloc, TypeQuestion } from './types
 export const cleQuestion = (id: string) => `q:${id}`
 export const estQuestion = (cle: string) => cle.startsWith('q:')
 /** Fin d'une épreuve d'examen blanc (voir examen.ts). */
+/** Une phrase écrite en révision : « q:rappel:hodo-nai » ou « q:produire:hodo-nai ». La règle garde sa note à part. */
+export type Ecrit = 'rappel' | 'produire'
+export const cleEcrit = (phrase: Ecrit, regle: string) => `q:${phrase}:${regle}`
+export const estEcrit = (cle: string) => /^q:(rappel|produire):/.test(cle)
 export const estExamen = (cle: string) => cle.startsWith('examen:')
 export const idQuestion = (cle: string) => cle.slice(2)
 

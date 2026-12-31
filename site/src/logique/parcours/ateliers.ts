@@ -17,15 +17,18 @@ function permuter<T>(liste: T[], graine: number) {
 type Unite = Chapitre['unites'][number]
 const clavier = (c: Unite['saisie']) => ecrire(c.demande, c.phrase, c.consigne, c.kana, c.pourquoi, {}, c.autres)
 
-function composer({ mots, fr, pourquoi, autres }: Unite['constructions']['test'], graine: number) {
+type Construction = Unite['constructions']['test'] & { intrus?: { mot: string; pourquoi: string } }
+function composer({ mots, fr, pourquoi, autres, intrus }: Construction, graine: number) {
   const phrase = mots.join('') + '。'
-  const tuiles = permuter(mots, graine)
+  const tuiles = permuter(intrus ? [...mots, intrus.mot] : mots, graine)
   if ([phrase, ...autres].includes(tuiles.join('') + '。')) tuiles.reverse()
-  return construire(fr, tuiles.join(' '), phrase, pourquoi, autres)
+  return construire(fr, tuiles.join(' '), phrase, pourquoi, autres, intrus ? selon(pourquoi, { [intrus.mot]: intrus.pourquoi }) : {})
 }
 
-function comparer({ intention, juste, faux, pourquoi }: Unite['contraste'], justeEnPremier: boolean) {
-  return choix(intention, justeEnPremier ? [juste, faux] : [faux, juste], justeEnPremier ? 0 : 1, pourquoi)
+/** Le troisième choix est arrivé après les deux autres : il garde le rang 2, et seul l'affichage le mélange. */
+function comparer({ intention, juste, faux, pourquoi, tiers }: Unite['contraste'], justeEnPremier: boolean, graine: number) {
+  return choix(intention, [...(justeEnPremier ? [juste, faux] : [faux, juste]), tiers.jp], justeEnPremier ? 0 : 1, pourquoi, '', undefined,
+    { ordre: permuter([0, 1, 2], graine), ...selon(pourquoi, { 2: tiers.pourquoi }) })
 }
 
 function creer(c: Chapitre): Pilote {
@@ -46,7 +49,7 @@ function creer(c: Chapitre): Pilote {
     }, {
       titre: 'À toi de jouer',
       // Chaque reprise change de situation et teste encore la même chose.
-      exercices: [exercice('La nuance', id, comparer(u.piege, !(n & 1)), comparer(u.contraste, !(n & 2))),
+      exercices: [exercice('La nuance', id, comparer(u.piege, !(n & 1), n + 11), comparer(u.contraste, !(n & 2), n + 23)),
         exercice('Construire la phrase', id, composer(constructions.test, n), composer(constructions.reprise, n + 5))],
     })
     const interpretations = permuter(u.choix, n + 47)

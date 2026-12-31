@@ -6,7 +6,7 @@ import { accueilGuide } from '../logique/guide'
 import { adressePlacement } from '../logique/placement'
 import { reglesDuBloc } from '../logique/lecon-ratee'
 import { sansEcoute, seFaitALOreille } from '../logique/pauseEcoute'
-import { ADRESSE_TEST, CAUSES, composerSerie, effets, estQuestion, idQuestion, testFini } from '../logique/questions'
+import { ADRESSE_TEST, CAUSES, cleEcrit, composerSerie, effets, estQuestion, idQuestion, testFini, type Ecrit } from '../logique/questions'
 import type { Mot, PointGrammaire, Resultat, TypeBloc } from '../logique/types'
 import { AideExercice } from './AideExercice'
 import { NOMS_BLOCS } from './Aujourdhui'
@@ -230,6 +230,11 @@ function UnBloc({ encore }: { encore: () => void }) {
   const valider = (juste: boolean) => enregistrer(juste, effets(plan.type, question!, juste))
   /** Une question sur une carte : c'est la réponse qui la note, jamais la personne. */
   const noter = (juste: boolean) => enregistrer(juste, [{ element: e.cle, resultat: e.genre === 'tri' ? (juste ? 'connu' : 'a_apprendre') : juste ? 'su' : 'rate' }])
+  /** Une phrase écrite se note aussi à part : au N4, ratée, elle sera redemandée autrement un autre jour. */
+  const noterEcrit = (phrase: Ecrit) => (juste: boolean) => enregistrer(juste, [
+    ...(niveau === 4 ? [{ element: cleEcrit(phrase, e.cle.slice(5)), resultat: juste ? 'juste' as const : 'faux' as const }] : []),
+    { element: e.cle, resultat: juste ? 'su' : 'rate' },
+  ])
   /** Une question retirée laisse sa place à la suivante : la position ne suffit pas à les distinguer. */
   const vue = `${position} ${e.cle}`
   const test = { noter, continuer: () => void continuer() }
@@ -252,7 +257,7 @@ function UnBloc({ encore }: { encore: () => void }) {
             ? <VoirGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
             : <VoirMot key={vue} mot={motsParId.get(motDe(e.cle))!} {...test} />
           : e.rappel
-            ? <RappelGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
+            ? <RappelGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} phrase={e.rappel} {...test} noterEcrit={noterEcrit(e.rappel)} />
             : estGrammaire(e.cle)
               ? <TestGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
               : <TestMot key={vue} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} passerEcoute={passerEcoute} {...test} />}
@@ -263,13 +268,15 @@ function UnBloc({ encore }: { encore: () => void }) {
 }
 
 /** Une situation inédite à produire. Sans elle, la phrase à trou habituelle. */
-function RappelGrammaire({ point, ...commandes }: { point: PointGrammaire; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }) {
+function RappelGrammaire({ point, phrase, noterEcrit, ...commandes }: {
+  point: PointGrammaire; phrase: Ecrit; noterEcrit: (juste: boolean) => Promise<boolean>; noter: (juste: boolean) => Promise<boolean>; continuer: () => void
+}) {
   // Le contenu ne change plus une fois chargé ou en échec : l'exercice affiché reste le même jusqu'à la fin.
   const { contenu, erreur } = useGrammaire()
   if (!contenu && !erreur) return <p role="status">Chargement…</p>
-  const exercice = contenu?.regles[point.id]?.rappel
+  const exercice = contenu?.regles[point.id]?.[phrase]
   return exercice
-    ? <Produire exercice={exercice} cle={`rappel:${point.id}`} {...commandes} />
+    ? <Produire exercice={exercice} cle={`${phrase}:${point.id}`} {...commandes} noter={noterEcrit} />
     : <TestGrammaire point={point} {...commandes} />
 }
 

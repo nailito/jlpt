@@ -1,7 +1,7 @@
-import { baseDe, cleGrammaire, cleLire, estEcoute, estGrammaire, melangeFixe, type Carte } from './cartes'
+import { baseDe, cleGrammaire, cleLire, comparer, estEcoute, estGrammaire, melangeFixe, type Carte } from './cartes'
 import { jourDe } from './jours'
 import { dejaAcquis, type Niveau } from './niveaux'
-import { choisirQuestions, choisirTextes, cleQuestion, questionsTest } from './questions'
+import { choisirQuestions, choisirTextes, cleEcrit, cleQuestion, estEcrit, questionsTest, type Ecrit } from './questions'
 import type { Epreuve } from './epreuves'
 import type { Entree, Mot, PointGrammaire, Question, TypeBloc } from './types'
 
@@ -50,8 +50,8 @@ export interface Contexte {
   epreuve?: Epreuve
 }
 
-/** « rappel » : règle apprise en leçon et jamais révisée depuis, à produire au lieu de la reconnaître. */
-export type Element = { genre: 'voir' | 'question' | 'tri' | 'qcm'; cle: string; rappel?: true }
+/** « rappel » : la phrase à écrire, au lieu de reconnaître la règle. Voir phraseAEcrire. */
+export type Element = { genre: 'voir' | 'question' | 'tri' | 'qcm'; cle: string; rappel?: Ecrit }
 
 /** Une carte prévue plus tard dans la journée compte déjà, sauf si son délai est de moins d'un jour. */
 function estDue(c: Carte, maintenant: Date): boolean {
@@ -125,7 +125,7 @@ export function choisirBloc(c: Contexte): TypeBloc | null {
 export function tailleBloc(type: 'revisions' | 'tri', journal: Entree[]): number {
   const { depart, min, max } = TAILLES[type]
   const durees = journal
-    .filter((e) => e.typeBloc === type && e.resultat !== 'termine')
+    .filter((e) => e.typeBloc === type && e.resultat !== 'termine' && !estEcrit(e.element))
     .sort((a, b) => (a.date < b.date ? 1 : -1))
     .slice(0, 50)
     .map((e) => Math.min(e.duree, DUREE_MAX))
@@ -143,6 +143,24 @@ export function melanger<T>(liste: T[], hasard: () => number = Math.random): T[]
   return r
 }
 
+/**
+ * La phrase à écrire pour une règle due, ou undefined pour un QCM.
+ * Une règle apprise en leçon et jamais révisée : son rappel. Au N4, une phrase écrite ratée laisse la place à l'autre
+ * à une révision d'un autre jour, jusqu'à une réussite écrite. Les QCM faits entre-temps n'y changent rien.
+ */
+function phraseAEcrire({ cle, etat }: Carte, { grammaire, maintenant }: Contexte, ecrits: Map<string, Entree>): Ecrit | undefined {
+  if (!estGrammaire(cle)) return
+  if (etat === 'apprise') return 'rappel'
+  const regle = cle.slice(5), dernier = ecrits.get(regle)
+  if (dernier?.resultat !== 'faux' || grammaire.find((g) => g.id === regle)?.niveau !== 4) return
+  if (jourDe(new Date(dernier.date)) >= jourDe(maintenant)) return
+  return dernier.element === cleEcrit('rappel', regle) ? 'produire' : 'rappel'
+}
+
+/** La dernière phrase écrite de chaque règle. */
+const derniersEcrits = (journal: Entree[]) =>
+  new Map(journal.filter((e) => e.typeBloc === 'revisions' && estEcrit(e.element) && e.resultat !== 'termine').sort(comparer).map((e) => [e.element.split(':')[2], e]))
+
 const enQcm = (q: Question): Element => ({ genre: 'qcm', cle: cleQuestion(q.id) })
 
 export function composerBloc(type: TypeBloc, c: Contexte, hasard?: () => number): Element[] {
@@ -156,8 +174,11 @@ export function composerBloc(type: TypeBloc, c: Contexte, hasard?: () => number)
   if (type === 'lecture' || type === 'ecoute') return choisirTextes(type, c).map(enQcm)
   if (type === 'revisions') {
     // Une carte « apprise » n'est due que le lendemain de la leçon : le rappel n'a jamais lieu le jour même.
-    return cartesDues(c).slice(0, tailleBloc('revisions', c.journal))
-      .map((x) => ({ genre: 'question', cle: x.cle, ...(estGrammaire(x.cle) && x.etat === 'apprise' && { rappel: true as const }) }))
+    const ecrits = derniersEcrits(c.journal)
+    return cartesDues(c).slice(0, tailleBloc('revisions', c.journal)).map((x) => {
+      const rappel = phraseAEcrire(x, c, ecrits)
+      return { genre: 'question', cle: x.cle, ...(rappel && { rappel }) }
+    })
   }
   // Nouveautés en pause quand trop de cartes attendent.
   if (cartesDues(c).length > SEUIL_PAUSE) return []

@@ -18,7 +18,8 @@ export type QuestionJournee = Base & (
   | { type: 'ecrire'; consigne: string; reponses: string[] }
   | { type: 'trous'; choix: string[][] }
   | { type: 'construire'; mots: string[]; variantes: string[] }
-  | { type: 'choix'; choix: string[]; juste: number; preuve?: number }
+  /** Une réponse enregistrée est un rang dans « choix ». « ordre » ne change que l'affichage : ajouter un choix à la fin garde les réponses lisibles. */
+  | { type: 'choix'; choix: string[]; juste: number; preuve?: number; ordre?: number[] }
   | { type: 'pointer'; cible: string; juste: number; correction: string }
 )
 
@@ -42,7 +43,7 @@ export const normaliserVerbe = (s: string) => s.normalize('NFKC').replace(/\s/g,
 export function construire(demande: string, mots: string, phrase: string, pourquoi: string, variantes: string[] = [], plus: Plus = {}): QuestionJournee {
   return { type: 'construire', demande, mots: mots.split(' '), phrase, variantes, pourquoi, ...plus }
 }
-export function choix(demande: string, choix: string[], juste: number, pourquoi: string, phrase = '', traduction?: string, plus: Plus & { preuve?: number } = {}): QuestionJournee {
+export function choix(demande: string, choix: string[], juste: number, pourquoi: string, phrase = '', traduction?: string, plus: Plus & { preuve?: number; ordre?: number[] } = {}): QuestionJournee {
   return { type: 'choix', demande, choix, juste, pourquoi, phrase, traduction, ...plus }
 }
 export function pointer(demande: string, traduction: string, phrase: string, cible: string, juste: number, correction: string, pourquoi: string, plus: Plus = {}): QuestionJournee {
@@ -51,6 +52,9 @@ export function pointer(demande: string, traduction: string, phrase: string, cib
 export function ecoute(demande: string, options: string[], juste: number, preuve: number, pourquoi: string) {
   return choix(demande, options, juste, pourquoi, '', undefined, { preuve })
 }
+
+/** Des morceaux ne servent pas dans la phrase : la consigne doit le dire. */
+export const aIntrus = (q: Extract<QuestionJournee, { type: 'construire' }>) => q.mots.join('').length > q.phrase.length - 1
 
 export function champs(phrase: string) {
   return Array.from(phrase.matchAll(/\[([^\]]+)\]/g), m => m[1].split('/'))
@@ -121,6 +125,13 @@ export function solution(q: QuestionJournee, saisie: string[] = []) {
 export type Reponses = Record<string, string[]>
 export interface SessionJournee { page: number; rang: number; reponses: Reponses }
 
+/** Où ranger une réponse donnée après la première. Seul le premier essai d'une vraie variante peut compter comme une réussite :
+    ensuite, la correction a été lue. « r » : la variante. « v » : une autre question tirée à l'écran. « c » : une question déjà corrigée. */
+export function cleNouvelEssai(ex: Pick<ExerciceJournee, 'reprise'> & { id: string }, reponses: Reponses, variante = false) {
+  if (variante) return ex.id + 'v'
+  return ex.id + (ex.reprise && !Object.hasOwn(reponses, ex.id + 'r') ? 'r' : 'c')
+}
+
 /** La première réponse et la reprise ont des clés distinctes dans la place locale. */
 export function suivi(series: Record<number, ExerciceJournee[]>, bilan: number) {
   const exercices = Object.entries(series).flatMap(([page, liste]) =>
@@ -128,10 +139,15 @@ export function suivi(series: Record<number, ExerciceJournee[]>, bilan: number) 
 
   function resultats(reponses: Reponses) {
     return exercices.map(ex => {
-      const premier = reponses[ex.id], bis = reponses[ex.id + 'r']
-      const juste = !!premier && estJuste(ex.question, premier)
-      const acquis = juste || (!!bis && estJuste(ex.reprise ?? ex.question, bis))
-      return { ...ex, juste, acquis }
+      const bon = (suffixe: string, q = ex.question) => {
+        const rep = reponses[ex.id + suffixe]
+        return !!rep && estJuste(q, rep)
+      }
+      const juste = bon('')
+      const acquis = juste || (ex.reprise ? bon('r', ex.reprise) : bon('v'))
+      // Les places d'avant rangeaient aussi sous « r » la même question refaite.
+      const corrige = !acquis && (bon('c', ex.reprise) || (!ex.reprise && bon('r')))
+      return { ...ex, juste, acquis, corrige }
     })
   }
 
@@ -142,16 +158,24 @@ export function suivi(series: Record<number, ExerciceJournee[]>, bilan: number) 
       .map(x => ({ ...x, id: x.id + 'r', question: x.reprise! }))]
   }
 
+  /** Sur la page en cours, une phrase changée depuis n'a plus les mêmes morceaux : sa réponse ne veut plus rien dire, on la repose. */
+  function encoreLisibles(page: number, reponses: Reponses): Reponses {
+    const perimees = exercices.filter(ex => ex.page === page).flatMap(ex => ([['', ex.question], ['r', ex.reprise ?? ex.question], ['c', ex.reprise ?? ex.question]] as const)
+      .filter(([suffixe, q]) => q.type === 'construire' && reponses[ex.id + suffixe]?.some(m => !q.mots.includes(m))).map(([suffixe]) => ex.id + suffixe))
+    return perimees.length ? Object.fromEntries(Object.entries(reponses).filter(([cle]) => !perimees.includes(cle))) : reponses
+  }
+
   function reprendre(detail: unknown): SessionJournee {
     const s = detail as Partial<SessionJournee> | undefined
     const debut = { page: 2, rang: 0, reponses: {} }
     if (!s?.page || !Number.isInteger(s.page) || s.page < 2 || s.page >= bilan || !s.reponses
       || typeof s.reponses !== 'object' || !Object.values(s.reponses).every(r => Array.isArray(r) && r.every(v => typeof v === 'string'))) return debut
-    const file = fileJournee(s.page, s.reponses)
-    const premierVide = file.findIndex(x => !s.reponses![x.id])
+    const reponses = encoreLisibles(s.page, s.reponses)
+    const file = fileJournee(s.page, reponses)
+    const premierVide = file.findIndex(x => !reponses[x.id])
     const max = premierVide < 0 ? file.length : premierVide
     const rang = Number.isInteger(s.rang) && s.rang! >= 0 ? Math.min(s.rang!, max) : 0
-    return { page: s.page, rang, reponses: s.reponses }
+    return { page: s.page, rang, reponses }
   }
   return { exercices, resultats, fileJournee, reprendre }
 }

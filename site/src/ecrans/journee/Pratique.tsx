@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { autresHeures, autresPersonnes, dialogueFr, estJuste, normaliserVerbe, retourDe, sansLectures, solution, type QuestionJournee } from '../../logique/journee'
+import { aIntrus, autresHeures, autresPersonnes, dialogueFr, estJuste, normaliserVerbe, retourDe, sansLectures, solution, type QuestionJournee } from '../../logique/journee'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
 import { Signaler } from '../Signaler'
 import { Texte } from '../Texte'
@@ -15,7 +15,8 @@ type Props = {
   suivant: string
   /** Rang de la phrase à construire, page 16. */
   objectif?: string
-  corriger?: (rep: string[]) => void
+  /** `variante` : une question pas encore vue. */
+  corriger?: (rep: string[], variante: boolean) => void
   dialogue?: LeconGrammaire['dialogue']
   lire?: (i: number) => void
 }
@@ -142,6 +143,8 @@ function Corrigee({ question: q, reponse, bonne }: { question: Extract<QuestionJ
   </div>)}</>
 }
 
+const affichage = (q: Extract<QuestionJournee, { type: 'choix' }>) => q.ordre ?? q.choix.map((_, i) => i)
+
 function decrire(q: QuestionJournee, rep: string[]) {
   if (!rep.length) return ''
   if (q.type === 'choix') return q.choix[Number(rep[0])]
@@ -171,9 +174,10 @@ export function Pratique(props: Props) {
   const rep = tour ? nouvelle : props.reponse
   const valider = async (saisie: string[]) => {
     repondre(saisie)
+    const inedite = tour > 0 && tour <= autres.length
     // À la page 9, la bonne réponse change de place d'une série à l'autre.
-    if (page !== 9) corriger?.(saisie)
-    else if (estJuste(q, saisie) && question.type === 'pointer') corriger?.([String(question.juste)])
+    if (page !== 9) corriger?.(saisie, inedite)
+    else if (estJuste(q, saisie) && question.type === 'pointer') corriger?.([String(question.juste)], inedite)
   }
   const refaire = !rep || !corriger ? '' : page === 5 ? 'Essayer avec une autre heure' : page === 9 ? 'Essayer une autre série'
     : page && [2, 3, 7].includes(page) ? 'Refaire l’exercice' : estJuste(q, rep) ? '' : 'Réessayer'
@@ -208,7 +212,7 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
         {(modele === 4 || modele === 10) && phrase}
         {modele !== 10 && <p className={modele === 4 ? 'mj-demande' : 'mj-cible'}><Texte>{q.demande}</Texte></p>}
         {(pilote || page > 10) && phrase}
-        {q.choix.map((texte, i) => <button key={texte} className="mj-reponse" onClick={() => void repondre([String(i)])}><Texte>{texte}</Texte></button>)}
+        {affichage(q).map(i => <button key={i} className="mj-reponse" onClick={() => void repondre([String(i)])}><Texte>{q.choix[i]}</Texte></button>)}
       </> : q.type === 'pointer' ? <>
         {(pilote || [2, 4, 7].includes(page)) && <p className={modele === 4 ? 'mj-demande' : undefined}>{cite(q.traduction!)}</p>}
         {modele !== 4 && <p><Riche>{q.demande}</Riche></p>}
@@ -222,7 +226,7 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
       </> : <>
         {objectif && <p className="mj-note">{objectif}</p>}
         <p className={modele === 4 ? 'mj-demande' : 'mj-cible'}>{cite(q.demande)}</p>
-        <p>{pilote || modele === 4 ? 'Touche les morceaux dans le bon ordre.' : 'Remets les mots en ordre. Laisse les particules inutiles de côté.'}</p>
+        <p>{pilote && aIntrus(q) ? 'Touche les morceaux dans le bon ordre. Laisse de côté ce qui ne convient pas.' : pilote || modele === 4 ? 'Touche les morceaux dans le bon ordre.' : 'Remets les mots en ordre. Laisse les particules inutiles de côté.'}</p>
         <Composer question={q} {...champ} />
       </>}
       {erreur && <p role="alert">La réponse n’a pas été enregistrée. Réessaie.</p>}
@@ -246,8 +250,8 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
     <div ref={correction} tabIndex={-1} role="status" className="mj-resultat" data-juste={juste}>
       <p className="mj-verdict" data-etat={juste ? 'juste' : reponse.length ? 'faux' : undefined}>
         {(juste || reponse.length > 0) && <Signe etat={juste ? 'juste' : 'faux'} />}{juste ? 'Bonne réponse' : reponse.length ? 'Mauvaise réponse' : 'Voici la réponse'}</p>
-      {q.type === 'choix' ? <ul className="mj-choisis">{q.choix.map((texte, i) => {
-        const etat = i === q.juste ? 'juste' : reponse[0] === String(i) ? 'faux' : undefined
+      {q.type === 'choix' ? <ul className="mj-choisis">{affichage(q).map(i => {
+        const texte = q.choix[i], etat = i === q.juste ? 'juste' : reponse[0] === String(i) ? 'faux' : undefined
         return <li key={texte} data-etat={etat}>{etat && <Signe etat={etat} />}<span><Texte>{texte}</Texte></span>
           {etat && !juste && <small>{etat === 'juste' ? 'Bonne réponse' : 'Ta réponse'}</small>}</li>
       })}</ul> : q.type === 'pointer' ? <>

@@ -34,13 +34,19 @@ Les deux pilotes gardent leurs pages écrites à la main. Pour les autres chapit
 - `ateliers-n4.txt` contient la consigne au clavier, la réponse entre crochets, sa lecture suivie des autres réponses justes, puis les tuiles du mini-test et leurs autres ordres.
 - `reprises-n4.txt` donne la seconde question au clavier et l’intention du contraste grammatical.
 - `contrastes-n4.txt` propose une autre situation pour la reprise de ce contraste.
+- `nuances-n4.txt` ajoute à ces deux questions un troisième choix, faux pour une raison nette, avec son explication. Il garde le rang 2 dans `choix`, car une réponse enregistrée est un rang. `ordre` ne mélange que l’affichage.
 - `finales-n4.txt` contient les constructions de la dernière séance. Ensemble, elles racontent l’objectif annoncé.
+- `intrus-n4.txt` ajoute un morceau en trop à une construction finale. La phrase faite avec lui doit être fausse, sans discussion possible. Écarter par exemple います pour `te-aru` et より pour `hodo-nai`.
 - `ateliers-ecoute-n4.txt` indique la réplique à partir de 1, la question, la bonne réponse, deux interprétations concurrentes et l’indice décisif.
 - `lexique-n4.txt` associe forme écrite, lecture et sens. Une tuile composée conserve les lectures de ses mots. Quand une suite de kana change de sens selon ses voisins, ajouter une condition dans `moteur.ts`.
 
 La première ligne de chaque fichier rappelle l’ordre des champs. La reprise du mini-test à construire vient de l’exercice `ordre` de `lecons-grammaire-n4.txt`.
 
 Après une modification, lancer dans l’ordre `lectures.py` (avec sudachi, voir son en-tête), `lecons_grammaire.py`, `ateliers_n4.py`, puis `sons_parcours.py` avec Nemo. Relire les lignes nouvelles de `lectures.json` et les lectures annoncées par Nemo. L’assemblage s’arrête si un exemple ou une question au clavier donne déjà une phrase du mini-test.
+
+Au bilan, une réussite après erreur demande une autre question : la variante du mini-test, à son premier essai. La même question refaite après la correction donne « Corrigé, à revoir ». Elle quitte la liste à retravailler sans compter comme réussie.
+
+`rappel` et `produire`, dans `lecons-grammaire-n4.txt`, sont réservés aux révisions. Le premier rappel d’une règle est une phrase à écrire. Raté, il laisse la place à l’autre phrase à une révision d’un autre jour, et ainsi de suite jusqu’à une réussite écrite. Aucune des deux ne doit recopier une phrase de la leçon.
 
 Quand la consigne laisse plusieurs réponses naturelles, les accepter toutes ou nommer la construction attendue. Ne jamais compter comme fausse une phrase japonaise juste qui répond à la demande.
 

@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, it, expect } from 'vitest'
-import { champs, estJuste, retourDe, sansLectures, solution, type QuestionJournee, type Reponses } from '../src/logique/journee'
+import { aIntrus, champs, cleNouvelEssai, estJuste, retourDe, sansLectures, solution, type QuestionJournee, type Reponses } from '../src/logique/journee'
 import { aParcours, parcoursPour, seancesDe } from '../src/logique/parcours/moteur'
 import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
 
@@ -221,4 +221,99 @@ it.each([
 ])('%s accepte un autre ordre naturel pour %s', (id, mots, phrase) => {
   const q = parcoursPour(id).exercices.map(x => x.question).find(q => q.type === 'construire' && q.phrase === mots.replaceAll('/', '') + '。')!
   expect(q.type === 'construire' && q.variantes).toContain(phrase)
+})
+
+describe('bilan : première réponse, variante, correction', () => {
+  const p = parcoursPour('g4-2')
+  const trouver = (r: Reponses, id: string) => p.resultats(r).find(x => x.id === id)!
+  const avec = p.exercices.find(x => x.reprise)!, sans = p.exercices.find(x => !x.reprise)!
+  const bonne = (q: QuestionJournee) => bonnes(q)[0]
+  /** Répond encore, comme l'écran. */
+  const encore = (r: Reponses, ex: typeof avec, rep: string[]) => ({ ...r, [cleNouvelEssai(ex, r)]: rep })
+
+  it('la même question refaite est corrigée, jamais réussie', () => {
+    const r = encore({ [sans.id]: [] }, sans, bonne(sans.question))
+    expect(trouver(r, sans.id)).toMatchObject({ juste: false, acquis: false, corrige: true })
+    // Une place enregistrée avant ce changement.
+    expect(trouver({ [sans.id]: [], [sans.id + 'r']: bonne(sans.question) }, sans.id)).toMatchObject({ acquis: false, corrige: true })
+  })
+  it('la variante réussie du premier coup compte', () => {
+    const r = encore({ [avec.id]: [] }, avec, bonne(avec.reprise!))
+    expect(trouver(r, avec.id)).toMatchObject({ juste: false, acquis: true, corrige: false })
+  })
+  it('la variante ratée puis répétée est corrigée, et reste une seule ligne', () => {
+    let r = encore({ [avec.id]: [] }, avec, [])
+    expect(trouver(r, avec.id)).toMatchObject({ acquis: false, corrige: false })
+    r = encore(r, avec, bonne(avec.reprise!))
+    r = encore(r, avec, bonne(avec.reprise!))
+    expect(trouver(r, avec.id)).toMatchObject({ acquis: false, corrige: true })
+    expect(r[avec.id + 'r']).toEqual([])
+    expect(p.resultats(r).filter(x => x.acquis || x.corrige)).toHaveLength(1)
+    expect(p.fileJournee(avec.page, r).filter(x => x.id.startsWith(avec.id))).toHaveLength(2)
+  })
+})
+
+it('les cinq finales ont un morceau en trop, refusé et expliqué', () => {
+  const attendus: Record<string, string> = { 'koto-ni-suru': 'ことになりました', 'you-ni-naru': 'ようになりました', 'made-ni': 'まで', 'te-ageru-kureru': 'くれました', 'aida-ni': '間' }
+  const vus: Record<string, string> = {}
+  for (const l of lecons.filter(l => l.niveau === 4 && l.id !== 'g4-1' && l.id !== 'g4-21')) for (const { regle, question: q } of parcoursPour(l.id).pilote!.fin.exercices) {
+    if (q.type !== 'construire') continue
+    const bon = bonnes(q)[0], reste = q.mots.filter(m => !bon.includes(m))
+    expect(aIntrus(q), regle!).toBe(reste.length > 0)
+    if (!reste.length) continue
+    vus[regle!] = reste.join()
+    // À la place de n'importe quel morceau, ou ajouté n'importe où, il ne donne jamais une phrase acceptée.
+    for (let i = 0; i <= bon.length; i++) {
+      expect(estJuste(q, [...bon.slice(0, i), reste[0], ...bon.slice(i)])).toBe(false)
+      expect(estJuste(q, [...bon.slice(0, i), reste[0], ...bon.slice(i + 1)])).toBe(false)
+    }
+    const notes = retourDe(q, [...bon.slice(0, -1), reste[0]]).notes
+    expect(notes).toHaveLength(2)
+    expect(retourDe(q, bon).notes).toHaveLength(1)
+  }
+  expect(vus).toEqual(attendus)
+})
+
+it('chaque nuance a trois choix, mélangés à l’écran sans déplacer les réponses enregistrées', () => {
+  const places = [0, 0, 0]
+  let total = 0
+  for (const l of lecons.filter(l => l.niveau === 4 && l.id !== 'g4-1' && l.id !== 'g4-21')) for (const x of parcoursPour(l.id).exercices.filter(x => x.nom === 'La nuance')) {
+    for (const q of [x.question, x.reprise!]) {
+      if (q.type !== 'choix') throw Error(x.regle!)
+      expect(q.choix, x.regle!).toHaveLength(3)
+      expect([...q.ordre!].sort()).toEqual([0, 1, 2])
+      // Les deux premiers rangs sont ceux d'avant le troisième choix.
+      expect(q.juste).toBeLessThan(2)
+      expect(retourDe(q, ['2']).notes).toHaveLength(2)
+      expect(retourDe(q, [String(q.juste)]).notes).toHaveLength(1)
+      places[q.ordre!.indexOf(q.juste)]++
+      total++
+    }
+  }
+  expect(total).toBe(100)
+  for (const n of places) expect(n).toBeGreaterThan(20)
+})
+
+it('repose une construction dont la phrase a changé, sans toucher aux autres réponses', () => {
+  const p = parcoursPour('g4-18')
+  const ex = p.exercices.find(x => x.regle === 'hodo-nai' && x.nom === 'Construire la phrase')!
+  const nuance = p.exercices.find(x => x.regle === 'hodo-nai' && x.nom === 'La nuance')!
+  const s = p.reprendre({ page: ex.page, rang: 1, reponses: { [nuance.id]: ['0'], [ex.id]: ['今日は', '昨日', 'ほど', '暑くないです'] } })
+  expect(s).toEqual({ page: ex.page, rang: 1, reponses: { [nuance.id]: ['0'] } })
+})
+
+it('les phrases à écrire en révision ne recopient pas la leçon', () => {
+  const { regles }: ContenuGrammaire = lire('lecons-grammaire.json')
+  // Le lexique écrit les particules comme elles se prononcent.
+  const nue = (s: string) => s.replace(/[はわをおへえ、。！？「」…\s]/g, '')
+  for (const l of lecons.filter(l => l.niveau === 4)) {
+    const p = parcoursPour(l.id)
+    const enKana = (jp: string) => nue(p.motsDe(jp).map(m => p.lexique[m]?.[0] ?? m).join(''))
+    const vues = new Set([...l.dialogue.map(d => sansLectures(d.jp)), ...Object.values(p.exemples).flat().map(e => e.jp),
+      ...p.exercices.flatMap(x => [x.question, x.reprise]).flatMap(q => q && q.type !== 'choix' ? [solution(q)] : [])].map(enKana))
+    for (const id of l.regles) for (const e of [regles[id].produire, regles[id].rappel]) {
+      const phrase = nue(e.phrase.replace(/｛.+?\|(.+?)｝/g, '$1').replace('（　）', e.reponses[0]))
+      for (const v of vues) if (v.length > 3) expect(v.includes(phrase) || (phrase.includes(v) && v.length > phrase.length * .7), id + ' : ' + phrase + ' / ' + v).toBe(false)
+    }
+  }
 })

@@ -1,6 +1,6 @@
 import { cartesDues, choisirBloc, SEUIL_PAUSE, type Contexte } from './blocs'
 import { estEcoute, estGrammaire } from './cartes'
-import { COMPETENCES, competenceDe, ETATS, estExamen, estQuestion, idQuestion, noteTest, resultatTest, suisJePret, testFini, type Competence } from './questions'
+import { COMPETENCES, competenceDe, ETATS, estEcrit, estExamen, estQuestion, idQuestion, noteTest, resultatTest, suisJePret, testFini, type Competence } from './questions'
 import type { Question } from './types'
 
 /** Les trois épreuves du JLPT, dans l'ordre de l'examen. La lecture se passe avec la grammaire. */
@@ -26,7 +26,7 @@ export function contexteEpreuve(epreuve: Epreuve, c: Contexte): Contexte {
     mots: epreuve === 'grammaire' ? [] : c.mots,
     grammaire: epreuve === 'grammaire' ? c.grammaire : [],
     cartes: new Map([...c.cartes].filter(([cle]) => epreuveCarte(cle) === epreuve)),
-    journal: c.journal.filter((e) => e.element && (estQuestion(e.element) ? ids.has(idQuestion(e.element)) : !estExamen(e.element) && epreuveCarte(e.element) === epreuve)),
+    journal: c.journal.filter((e) => e.element && (estEcrit(e.element) ? epreuve === 'grammaire' : estQuestion(e.element) ? ids.has(idQuestion(e.element)) : !estExamen(e.element) && epreuveCarte(e.element) === epreuve)),
   }
 }
 

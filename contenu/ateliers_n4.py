@@ -48,7 +48,9 @@ def assembler(lire):
     reprises = lignes('reprises', 6)
     modeles = lignes('modeles', 3, plusieurs=True)
     contrastes = lignes('contrastes', 4)
+    nuances = lignes('nuances', 4)
     finales = lignes('finales', 4)
+    intrus = lignes('intrus', 2)
     ecoutes = lignes('ateliers-ecoute', 6)
     mots = lignes('lexique', 2)
 
@@ -76,11 +78,21 @@ def assembler(lire):
             preuve, question, *choix, indice = ecoutes.pop(ident)
             fin, objectif, raison, ordres_fin = finales.pop(ident)
             situation, juste, faux, pourquoi = map(aider, contrastes.pop(ident))
+            # Un troisième choix par situation, avec ce qui ne va pas.
+            tiers = [dict(jp=aider(jp), pourquoi=aider(p)) for jp, p in zip(*[iter(nuances.pop(ident))] * 2)]
+            for t, prises in zip(tiers, [(r['piege']['juste'], r['piege']['faux']), (juste, faux)]):
+                if meme(t['jp']) in {meme(p) for p in prises}:
+                    raise ValueError('Troisième choix en double : ' + ident)
             ordre = r['ordre']
             constructions = dict(
                 test=construction(groupes.split(), fr, r['quand'], ordres.split(';')),
                 reprise=construction(list(map(nu, ordre['morceaux'])), ordre['fr'], r['nuance'], [''.join(map(nu, a)) for a in ordre['autres']]),
                 finale=construction(fin.split(), objectif, aider(raison), ordres_fin.split(';')))
+            if ident in intrus:
+                mot, pourquoi_pas = intrus.pop(ident)
+                if mot in constructions['finale']['mots']:
+                    raise ValueError('Morceau en trop déjà dans la phrase : ' + ident)
+                constructions['finale']['intrus'] = dict(mot=mot, pourquoi=aider(pourquoi_pas))
             # Une phrase demandée au mini-test ne doit se lire ni dans les exemples ni au clavier de la séance.
             tests = [constructions['test'], constructions['reprise']]
             demandees = [r['piege']['juste'], juste] + [p for c in tests for p in [''.join(c['mots']), *c['autres']]]
@@ -98,11 +110,11 @@ def assembler(lire):
             for ex in [saisie, bis]:
                 phrases.append(ex[2].replace('[', '').replace(']', ''))
             for c in constructions.values():
-                phrases.extend(c['mots'] + [''.join(c['mots'])] + c['autres'])
+                phrases.extend(c['mots'] + [''.join(c['mots'])] + c['autres'] + ([c['intrus']['mot']] if 'intrus' in c else []))
             unites.append(dict(id=ident, titre=titre, saisie=clavier(*saisie), bis=clavier(*bis),
                                modeles=premiers, exemples=exemples, quand=r['quand'], nuance=r['nuance'],
-                               dire=r['dire'], piege=dict(r['piege'], intention=intention),
-                               contraste=dict(intention=situation, juste=juste, faux=faux, pourquoi=pourquoi),
+                               dire=r['dire'], piege=dict(r['piege'], intention=intention, tiers=tiers[0]),
+                               contraste=dict(intention=situation, juste=juste, faux=faux, pourquoi=pourquoi, tiers=tiers[1]),
                                preuve=int(preuve)-1, question=question, choix=choix, indice=aider(indice),
                                constructions=constructions))
         # Les tuiles sont lues morceau par morceau avec le lexique de la leçon.
@@ -110,7 +122,7 @@ def assembler(lire):
         objectif, *onglets = chapitres.pop(l['id'])
         resultat.append(dict(objectif=objectif, onglets=onglets, id=l['id'], titre=l['titre'], situation=l['situation'],
                              unites=unites, lexique=lexique))
-    if chapitres or ateliers or reprises or ecoutes or modeles or contrastes or finales:
+    if chapitres or ateliers or reprises or ecoutes or modeles or contrastes or nuances or finales or intrus:
         raise ValueError('Règles sans leçon')
     return resultat
 

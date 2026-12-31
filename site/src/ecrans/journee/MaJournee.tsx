@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { cleGrammaire } from '../../logique/cartes'
 import { apresLecon } from '../../logique/guide'
-import { estJuste, type Reponses, type SessionJournee } from '../../logique/journee'
+import { cleNouvelEssai, estJuste, type Reponses, type SessionJournee } from '../../logique/journee'
 import { prochaineGrammaire } from '../../logique/lecon-ratee'
 import { cleLecon, etatsLecons } from '../../logique/lecons'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
@@ -146,7 +146,7 @@ const exemplesEtapes: Record<number, string> = { 6: 'Et si tu quittais l’écol
 /** `reprise` : première page dont les erreurs se rejouent autrement qu'en fin de série. */
 function Resultats({ lignes, reprise }: { lignes: ReturnType<ParcoursLecon['resultats']>; reprise: number }) {
   return <>{lignes.map(x => <div className="mj-bilan" key={x.id}>
-    <span><Texte>{x.nom}</Texte></span><b data-acquis={x.acquis}>{x.juste ? 'Du premier coup' : !x.acquis ? 'À retravailler' : x.page < reprise ? 'Au second essai' : 'Réussi après reprise'}</b>
+    <span><Texte>{x.nom}</Texte></span><b data-acquis={x.corrige ? undefined : x.acquis}>{x.juste ? 'Du premier coup' : x.corrige ? 'Corrigé, à revoir' : !x.acquis ? 'À retravailler' : x.page < reprise ? 'Au second essai' : 'Réussi après reprise'}</b>
   </div>)}</>
 }
 
@@ -154,13 +154,14 @@ function Bilan({ P, reponses, reprendreErreur, seance }: { seance?: Seance; P: P
   const { pilote, titres, titreNu } = P
   const fin = titres.length - 2, reprise = pilote ? titres.length - 4 : 12
   const toutes = P.resultats(reponses).filter(x => !seance || (x.page >= seance.debut && x.page <= seance.fin)), lignes = toutes.filter(x => reponses[x.id])
-  const manques = lignes.filter(x => !x.acquis)
+  // Une question corrigée n'est pas réussie, mais la reposer encore n'apprendrait rien de plus : les révisions s'en chargent.
+  const manques = lignes.filter(x => !x.acquis && !x.corrige), corriges = lignes.filter(x => x.corrige).length
   // Les dernières phrases à construire réalisent l'objectif annoncé au début.
   const finales = toutes.filter(x => x.page === fin && x.question.type === 'construire').slice(-(pilote?.nbObjectifs ?? 3))
   const derniere = finales.at(-1)
   return <>
     <p data-guide-cible="bravo" className="mj-score"><strong>{lignes.filter(x => x.juste).length} / {lignes.length}</strong> du premier coup</p>
-    <p className="mj-note">Questions traitées · {lignes.length} sur {toutes.length}<br />Réussites après reprise · {lignes.filter(x => x.acquis && !x.juste).length}</p>
+    <p className="mj-note">Questions traitées · {lignes.length} sur {toutes.length}<br />Réussites sur une autre question · {lignes.filter(x => x.acquis && !x.juste).length}{corriges > 0 && <><br />Corrigées, à revoir · {corriges}</>}</p>
     {manques.length > 0 && <h2>À retravailler</h2>}
     {manques.map(x => <button key={x.id} className="mj-bilan" onClick={() => reprendreErreur(x.id)}><span><Texte>{x.nom}</Texte></span><b>Réessayer ›</b></button>)}
     <div className="mj-detail">{Array.from(new Set(lignes.map(x => x.page))).map(p => {
@@ -284,7 +285,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
   async function valider(saisie: string[], duree: number) {
     if (cible) {
       reessayer(saisie)
-      modifier({ ...etat, reponses: { ...reponses, [revision + 'r']: saisie } })
+      modifier({ ...etat, reponses: { ...reponses, [cleNouvelEssai(cible, reponses)]: saisie } })
       return
     }
     if (rep) return
@@ -330,7 +331,10 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
   const objectifs = serie.filter(x => x.question.type === 'construire').slice(-nbObjectifs)
   const rangObjectif = objectifs.findIndex(x => x.id === actuel?.id) + 1
   const pratique = (lire?: (i: number) => void) => actuel && <Pratique key={actuel.id} page={numero} id={cible?.reprise ? cible.id + 'r' : actuel.id} question={question!} reponse={rep} valider={valider}
-    corriger={cible || repetition || actuel.reprise ? undefined : saisie => modifier({ ...etat, reponses: { ...reponses, [actuel.id + 'r']: saisie } })}
+    corriger={cible || repetition || actuel.reprise ? undefined : (saisie, variante) => {
+      // Une réussite sur une autre question reste acquise.
+      if (!actuel.acquis) modifier({ ...etat, reponses: { ...reponses, [cleNouvelEssai(actuel, reponses, variante)]: saisie } })
+    }}
     objectif={numero !== final || question!.type !== 'construire' ? undefined : rate ? 'Nouvel essai' : cible ? 'Reprise ciblée'
       : rangObjectif ? 'Objectif de départ · ' + rangObjectif + ' sur ' + objectifs.length : undefined}
     dialogue={lecon.dialogue} lire={lire} suivant={apres}
@@ -357,7 +361,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
       {numero === bilan ? <>
         {libre && !Object.keys(reponses).length ? <p>Dialogue terminé.</p>
           : <Bilan seance={seance} P={P} reponses={reponses} reprendreErreur={id => { reessayer(undefined); revoir(id) }} />}
-        {(!seance || seance.fin === final) && <button className={tous.some(x => reponses[x.id] && !x.acquis) ? 'mj-encore' : 'mj-aller'} onClick={() => relire(true)}>Réécouter le dialogue</button>}
+        {(!seance || seance.fin === final) && <button className={tous.some(x => reponses[x.id] && !x.acquis && !x.corrige) ? 'mj-encore' : 'mj-aller'} onClick={() => relire(true)}>Réécouter le dialogue</button>}
         <div className="mj-sorties">
           {prochaineSeance && <Remplace vers={'#/lecon/' + lecon.id + '/suivre/' + (seances.indexOf(prochaineSeance) + 1)}>Suite · {prochaineSeance.titre}</Remplace>}
           {prochaine && <Remplace vers={'#/lecon/' + prochaine.id + '/suivre'}>Leçon suivante</Remplace>}
