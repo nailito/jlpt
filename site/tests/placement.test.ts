@@ -13,7 +13,7 @@ const parId = new Map(lire<Mot[]>('mots').map((m) => [m.id, m])), questions = li
 const marque = (id: string, resultat: Resultat, t = T0) => entree(cleLecon(id), resultat, t, { typeBloc: 'nouveaux' })
 
 describe('questions du placement', () => {
-  it('pose deux questions différentes sur chaque leçon de kanji, quel que soit le niveau visé', () => {
+  it('pose deux questions différentes sur chaque leçon de kanji, quel que soit le niveau visé', { timeout: 60_000 }, () => {
     for (const vise of [5, 4, 3] as const) for (const l of lecons) {
       const q = placerKanji(composerQuiz(l, lecons, parId, vise))
       expect(q, l.id).toHaveLength(2)

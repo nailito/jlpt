@@ -2,6 +2,7 @@ import { cleGrammaire, comparer } from './cartes'
 import { jourDe } from './jours'
 import { cleLecon, etatsLecons, prochaineLecon } from './lecons'
 import type { LeconGrammaire } from './lecons-grammaire'
+import { nombreSeances } from './parcours/catalogue'
 import type { Entree } from './types'
 
 /** Une réussite deux jours différents efface les erreurs d'avant, comme dans le carnet d'erreurs. */
@@ -34,7 +35,11 @@ export function leconRatee(lecons: LeconGrammaire[], journal: Entree[]): { lecon
     else parElement.set(e.element, [e])
   }
   for (const lecon of lecons) {
-    const depuis = (parElement.get(cleLecon(lecon.id)) ?? []).reduce((d, e) => (e.date > d ? e.date : d), '')
+    const propres = parElement.get(cleLecon(lecon.id)) ?? []
+    // Les séances finies sur plusieurs appareils peuvent compléter le chapitre sans entrée propre : la dernière compte.
+    const fins = propres.length || !etats.has(lecon.id) ? propres
+      : Array.from({ length: nombreSeances(lecon.id) }, (_, i) => parElement.get(cleLecon(lecon.id + '/' + (i + 1))) ?? []).flat()
+    const depuis = fins.reduce((d, e) => (e.date > d ? e.date : d), '')
     const seuil = etats.has(lecon.id) ? 2 : 1
     const regles = lecon.regles.filter((r) => compterErreurs((parElement.get(cleGrammaire(r)) ?? []).filter((e) => e.date > depuis).sort(comparer)) >= seuil)
     if (regles.length) return { lecon, regles }

@@ -1,0 +1,51 @@
+# règle | situation | formulation juste | formulation trompeuse | pourquoi. Second essai du mini-test, dans une autre situation.
+hou-ga-ii|Ton ami tousse. Conseille-lui de rester chez lui.|家にいたほうがいいですよ。|家にいてもいいですよ。|てもいい donne seulement la permission. たほうがいい donne un conseil.
+sugiru|Cette valise est trop lourde pour toi. Fais comprendre que c’est un problème.|このかばんは重すぎます。|このかばんはとても重いです。|とても veut dire « très ». すぎます ajoute que la limite est dépassée.
+n-desu|Explique à ton chef que tu ne te sens pas bien.|気分が悪いんです。|気分が悪いなんです。|悪い est un adjectif en い. Il se place directement devant んです, sans な.
+tsumori|Tu as renoncé à voyager cet été. C’est décidé.|夏休みは旅行しないつもりです。|夏休みは旅行しないかもしれません。|かもしれません laisse la question ouverte. つもり dit que la décision est prise.
+you-to-omou|Tu penses te mettre à la cuisine.|料理を習おうと思います。|料理を習うと思います。|Avec 習う, tu prédirais que quelqu’un va apprendre. 習おう dit ta propre intention.
+ta-koto-ga-aru|Tu connais Osaka : tu y es allé une fois dans ta vie.|大阪に行ったことがあります。|大阪に行くことがあります。|行くことがある veut dire « il m’arrive d’y aller ». 行ったことがある parle d’une expérience déjà vécue.
+koto-ni-suru|Ton école t’envoie étudier au Japon. Annonce-le sans dire que le choix vient de toi.|日本に留学することになりました。|日本に留学することにしました。|ことにしました dit que tu l’as choisi. ことになりました présente une décision venue d’ailleurs.
+connecteurs|On annonçait du soleil. Contre toute attente, il a plu.|天気予報は晴れでした。ところが、雨が降りました。|天気予報は晴れでした。それに、雨が降りました。|それに ajoute un point qui va dans le même sens. ところが annonce une surprise.
+potentiel|Tu voudrais sortir ce soir, mais ton travail t’en empêche.|今晩は出かけられません。|今晩は出かけません。|出かけません dit seulement que tu ne sors pas. 出かけられません dit que tu ne peux pas.
+you-ni-naru|Chaque jour, tu fais l’effort de te lever tôt.|早く起きるようにしています。|早く起きられるようになりました。|ようになりました dit que tu en es devenu capable. ようにしています parle d’un effort répété.
+node|Refuse poliment une invitation à cause de ton travail.|仕事があるので、行けません。|仕事があるのに、行けません。|のに annonce une suite surprenante. Ici, le travail est la raison du refus : ので.
+te-shimau|Tu as mangé le gâteau de ta sœur par erreur. Tu t’en veux.|妹のケーキを食べてしまいました。|妹のケーキを食べておきました。|ておく dirait que tu l’as mangé exprès, à l’avance. てしまう marque le regret.
+te-oku|Des amis arrivent ce soir. Tu ranges le salon en prévision.|部屋を片付けておきます。|部屋を片付けてみます。|てみる dit qu’on essaie pour voir. ておく dit qu’on se prépare.
+te-aru|Quelqu’un a affiché un plan au mur pour les visiteurs. Tu le constates.|地図がはってあります。|地図をはっています。|はっています dit que quelqu’un est en train de l’afficher. はってあります décrit le résultat voulu.
+made-ni|Demande à un collègue de rester à t’attendre, avec trois heures comme fin de l’attente.|三時まで待ってください。|三時までに待ってください。|L’attente dure jusqu’à trois heures. までに demande une action faite une seule fois.
+to-condition|Chaque fois qu’on ouvre cette porte, la lumière s’allume.|ドアを開けると、電気がつきます。|ドアを開けても、電気がつきます。|ても veut dire « même si ». と relie l’action à son effet automatique.
+to-iu|Tu as vu un film dont le titre est « Sora ». Ton ami ne le connaît pas.|「そら」という映画を見ました。|「そら」の映画を見ました。|の dirait « un film sur Sora ». という présente le nom du film.
+nara|Ton amie te dit qu’elle a envie de sushis. Conseille-lui un restaurant.|すしを食べるなら、駅前の店がいいですよ。|すしを食べたら、駅前の店がいいですよ。|食べたら place le conseil après le repas. なら reprend son envie pour la conseiller avant.
+yasui-nikui|L’écran est sombre. Tu distingues mal l’image.|画面が暗くて、見にくいです。|画面が暗くて、見やすいです。|やすい dit que c’est facile. Ici, on voit mal : にくい.
+shi|Dis que l’appartement est grand, et qu’en plus il est clair.|広いし、明るいです。|広いだし、明るいです。|広い est un adjectif en い. Il se place directement devant し, sans だ.
+tara|Demande à ton ami de t’aider une fois son repas terminé.|ご飯を食べたら、手伝ってください。|ご飯を食べると、手伝ってください。|Après と, on ne peut pas demander quelque chose. Après たら, si.
+te-mo|La fatigue ne t’arrête pas : tu continues ton travail.|疲れていても、仕事を続けます。|疲れていたら、仕事を続けます。|たら ferait de la fatigue la condition pour continuer. ても dit qu’elle ne change rien.
+ba|Pour voir la mer, il suffit de monter sur cette montagne.|この山に登れば、海が見えます。|この山に登っても、海が見えます。|ても dirait « même en y montant ». ば pose la condition à remplir.
+tara-ii|Ton ami a perdu son passeport. Conseille-lui d’en parler à la police.|警察に話したらいいですよ。|警察に話してもいいですよ。|てもいい donne la permission. たらいい propose une solution.
+nagara|Tu manges d’abord, puis tu étudies.|ご飯を食べてから、勉強します。|ご飯を食べながら、勉強します。|ながら dirait que tu fais les deux en même temps. てから place l’étude après le repas.
+tame-ni|Tu vas au Japon dans le but de voir un ami.|友だちに会うために、日本へ行きます。|友だちに会うように、日本へ行きます。|Voir ton ami est une action que tu décides : ために. ように vise plutôt un état ou une capacité.
+you-ni-but|Tu parles lentement pour que ta grand-mère comprenne.|祖母が分かるように、ゆっくり話します。|祖母が分かるために、ゆっくり話します。|Comprendre ne se décide pas, et cela dépend d’elle : ように.
+you-ni-iu|Ton médecin t’a demandé de ne plus fumer. Rapporte sa consigne.|医者はたばこを吸わないように言いました。|医者はたばこを吸わないと言いました。|Avec と, le médecin dirait que lui-même ne fume pas. ように rapporte sa consigne.
+ka-dou-ka|Tu n’as jamais mangé dans ce restaurant. Dis que tu ignores s’il est bon.|おいしいかどうか、分かりません。|おいしいですかどうか、分かりません。|Devant かどうか, on emploie la forme simple, sans です ni か.
+sou-da-apparence|Tu vois une valise énorme. À la regarder, elle semble lourde.|重そうです。|重いそうです。|重いそうです rapporte ce qu’on t’a dit. Pour ton impression visuelle, 重い perd son い.
+sou-da-ouidire|Ta sœur t’a dit que ce film était intéressant. Tu le répètes.|この映画はおもしろいそうです。|この映画はおもしろそうです。|おもしろそう donne ta propre impression. Pour rapporter ce qu’on t’a dit, おもしろい reste entier.
+te-iku-kuru|Annonce que tu continueras à étudier à partir de maintenant.|これからも勉強していきます。|今まで勉強してきました。|てきました va du passé jusqu’à maintenant. ていきます part de maintenant vers l’avenir.
+hazu|Cet hôtel est loin de la route. Tu t’attends donc à ce qu’il soit calme.|このホテルは静かなはずです。|このホテルは静かのはずです。|静か est un adjectif en な. Il garde な devant はず. の sert pour les noms.
+kamoshirenai|Il est possible que le train soit en retard. Tu n’as aucun indice précis.|電車が遅れるかもしれません。|電車が遅れるはずです。|はず dirait que tu as une bonne raison de t’y attendre. かもしれません avance une simple possibilité.
+you-da|Tu entends de la musique et des rires chez ton voisin. Tu en déduis qu’il fait une fête.|パーティーをしているようです。|パーティーをしているそうです。|そうです dirait que quelqu’un te l’a dit. ようです tire une conclusion de ce que tu entends.
+tokoro|On t’appelle juste avant que tu commences à manger.|これから食べるところです。|今、食べたところです。|食べたところ veut dire que tu viens de finir. 食べるところ te place juste avant.
+ta-bakari|Ton fils passe ses journées à jouer. Tu t’en plains.|息子は遊んでばかりいます。|息子は遊んだばかりです。|遊んだばかり veut dire qu’il vient de jouer. 遊んでばかり dit qu’il ne fait que ça.
+te-miru|Tu n’as jamais mangé ce plat. Tu veux voir quel goût il a.|この料理を食べてみます。|この料理を食べておきます。|ておく dirait que tu le manges à l’avance. てみる dit que tu essaies pour voir.
+hajimeru-owaru|Tout d’un coup, la pluie s’est mise à tomber.|急に雨が降り出しました。|急に雨が降り続けました。|続ける dirait que la pluie a continué. 出す marque un début soudain.
+noni|Ce sac a coûté cher, et il est déjà cassé. Tu es déçu.|高かったのに、もうこわれました。|高かったので、もうこわれました。|ので ferait du prix la cause de la casse. のに montre ta déception.
+hodo-nai|Dis que le train est plus rapide que le bus.|バスは電車ほど速くないです。|電車はバスほど速くないです。|Le plus rapide se place devant ほど. Ici, c’est le train.
+shika-nai|Il reste une seule place. Fais sentir que c’est trop peu.|席が一つしかありません。|席が一つだけあります。|だけ donne la quantité sans la juger. しか avec une négation montre que c’est peu.
+te-ageru-kureru|Tu as aidé ton petit frère à faire ses devoirs.|弟の宿題を手伝ってあげました。|弟は宿題を手伝ってくれました。|くれました dirait que ton frère t’a aidé. Le service part de toi : あげました.
+te-itadakemasen-ka|Demande à un passant, avec beaucoup de tact, de t’indiquer le chemin.|道を教えていただけませんか。|道を教えましょうか。|教えましょうか propose d’indiquer le chemin toi-même. いただけませんか demande ce service à l’autre.
+passif|Ton petit frère a mangé ton gâteau. Raconte-le de ton point de vue.|弟にケーキを食べられました。|弟がケーキを食べられました。|Avec が, c’est ton frère qui aurait perdu son gâteau. に désigne celui qui a mangé le tien.
+mama|Tu t’es endormi avec tes lunettes sur le nez.|めがねをかけたまま寝ました。|めがねをかけてから寝ました。|てから dirait que tu les as mises avant de dormir. まま dit que tu les as gardées.
+aida-ni|Tu as lu du début à la fin du trajet en train.|電車に乗っている間、本を読んでいました。|電車に乗る前に、本を読んでいました。|前に place la lecture avant le trajet. 間 couvre tout le temps passé dans le train.
+te-hoshii|Tu aimerais que ta fille étudie davantage.|娘にもっと勉強してほしいです。|娘ともっと勉強したいです。|したいです parle de ce que toi, tu veux faire. してほしい dit ce que tu attends d’elle.
+keigo-respect|Demande à un client à quelle heure il rentrera.|何時にお帰りになりますか。|何時にお帰りしますか。|お + する parle modestement de sa propre action. Pour l’action du client, il faut になる.
+keigo-humble|Dis à un client que tu as lu sa lettre.|お手紙を拝見しました。|お手紙をご覧になりました。|ご覧になる honore l’action d’un autre. Pour ta propre action, emploie 拝見する.

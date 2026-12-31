@@ -145,7 +145,7 @@ export default {
     },
     {
       titre: 'Faire ou laisser ?',
-      texte: 'La même forme peut dire « faire faire » ou « laisser faire ». Le contexte décide. Avec *てくれる*, tu présentes l’action comme une faveur : on te laisse faire. Pour demander la permission, termine par *てください*.',
+      texte: 'La même forme peut dire « faire faire » ou « laisser faire ». Le contexte décide. Avec le causatif suivi de *てくれる*, tu présentes la permission comme une faveur. Pour la demander, mets le causatif à la forme en *て* puis ajoute *ください*. Ainsi, ｛帰|かえ｝らせてください signifie « laissez-moi rentrer » et ｛帰|かえ｝ってください signifie « rentrez, s’il vous plaît ».',
       exemples: [
         { onglet: 'Obliger', jp: '母は毎日子どもに部屋を掃除させます。', fr: 'La mère *fait nettoyer* la chambre à son enfant tous les jours.', explication: 'Le ménage tous les jours : on comprend que l’enfant y est obligé.' },
         { onglet: 'Laisser', jp: '母は好きな本を読ませてくれました。', fr: 'Ma mère *me laissait lire* les livres que j’aimais.', explication: '*くれました* montre que c’était une faveur pour moi. On comprend une permission.' },
@@ -154,7 +154,7 @@ export default {
       ],
       exercices: [
         exercice('Demander la permission', 'causatif', forme('Laissez-moi rentrer tôt aujourd’hui.', '今日は早く[帰らせて]ください。', ['帰って', '帰られて', '帰らせて'], permission,
-          '｛帰|かえ｝らせる veut dire « laisser rentrer ». Avec てください, tu demandes la permission.', {
+          '｛帰|かえ｝らせる veut dire « laisser rentrer ». Le causatif ｛帰|かえ｝らせる donne ｛帰|かえ｝らせて devant ください pour demander cette permission.', {
             帰って: '｛帰|かえ｝ってください demande à l’autre de rentrer.', 帰られて: '｛帰|かえ｝られて ne demande aucune permission.',
           })),
       ],
@@ -278,14 +278,14 @@ export default {
   },
   comprehension: [
     exercice('Le réveil', 'nasai',
-      ecoute('Quelle est l’intention de la mère quand elle parle du réveil ?', ['Elle permet à son fils de se lever vite.', 'Elle demande à son fils de se lever vite.', 'Elle lui défend de se lever vite.'], 1, 1, 'Dans ｛起|お｝きなさい, なさい marque la consigne d’un parent à son enfant.'),
+      ecoute('Quelle est l’intention de la mère quand elle parle du réveil ?', ['Elle permet à son fils de se lever vite.', 'Elle donne à son fils l’ordre de se lever vite.', 'Elle lui défend de se lever vite.'], 1, 1, 'Dans ｛起|お｝きなさい, なさい marque la consigne d’un parent à son enfant.'),
       ecoute('Quel est le rôle du fils dans cette scène du matin ?', ['Il donne à sa mère l’ordre de se lever.', 'Il demande à sa mère la permission de se lever.', 'Il reçoit de sa mère l’ordre de se lever.'], 2, 1, 'なさい indique un ordre. ｛言|い｝われました signifie ici « on m’a dit ». Le fils rapporte la consigne reçue.')),
     exercice('Le piano', 'causatif-passif',
       ecoute('Que raconte la femme au sujet du piano ?', ['On l’obligeait à travailler le piano.', 'On la laissait travailler le piano.', 'Elle obligeait quelqu’un à travailler le piano.'], 0, 2, '｛練習|れんしゅう｝させられました met la femme du côté de la personne contrainte de travailler le piano.'),
       ecoute('Quel rôle la femme avait-elle dans les séances de piano ?', ['Elle imposait les séances à quelqu’un.', 'Elle subissait les séances imposées.', 'Elle décidait librement des séances.'], 1, 2, 'Avec させられました, elle subit la contrainte. Avec させました, elle ferait travailler quelqu’un d’autre.')),
     exercice('Les livres', 'causatif',
       ecoute('Quelle situation décrit-elle à propos de ses livres préférés ?', ['On les lui lisait à voix haute.', 'On l’obligeait à les lire.', 'On la laissait les lire.'], 2, 4, '｛読|よ｝ませてくれました indique qu’on lui permettait de lire. 読んでくれました signifierait que quelqu’un lisait pour elle.'),
-      ecoute('Qui lisait et qui donnait la permission ?', ['Elle lisait avec l’autorisation de ses parents.', 'Ses parents lisaient avec son autorisation.', 'Elle lisait sur ordre de ses parents.'], 0, 4, '読ませて présente la personne qu’on laisse lire. くれました indique que la femme bénéficiait de cette permission.')),
+      ecoute('Comment les choses se passaient-elles pour la lecture ?', ['Elle lisait avec l’autorisation de ses parents.', 'Ses parents lisaient avec son autorisation.', 'Elle lisait sur ordre de ses parents.'], 0, 4, '読ませて présente la personne qu’on laisse lire. くれました indique que la femme bénéficiait de cette permission.')),
     exercice('Les paroles du père', 'nasai',
       ecoute('Que fait le père quand il parle de mentir ?', ['Il demande si son fils a menti.', 'Il interdit à son fils de mentir.', 'Il accuse son fils d’avoir menti.'], 1, 5, '｛言|い｝いました rapporte les mots du père. Dans うそをつくな, な après le verbe interdit de mentir.'),
       ecoute('Comment reformuler les paroles du père ?', ['Tu n’as pas menti.', 'Tu n’es pas obligé de mentir.', 'Ne mens pas.'], 2, 5, 'つくな donne un ordre négatif. Ce n’est ni un constat ni une absence d’obligation.')),

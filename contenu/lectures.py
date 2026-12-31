@@ -4,7 +4,7 @@ Les phrases de vocabulaire du N5 et du N4 sont en kana, comme à l'examen. Une s
 ‹昨日|きのう›. Le site montre l'une ou l'autre selon ce que la personne sait lire (site/src/logique/ecriture.ts).
 
 Usage : uv run --with sudachipy --with sudachidict_core python contenu/lectures.py
-Entrée : les exercices et les fiches, tels que questions.py les fabrique, et les leçons de grammaire. Sortie : lectures.json, que questions.py relit.
+Entrée : les exercices et les fiches, tels que questions.py les fabrique, les leçons de grammaire et les ateliers N4. Sortie : lectures.json, que questions.py relit.
 À relancer quand questions.py dit qu'il manque des lectures. Relire ensuite les lignes nouvelles de lectures.json :
 l'outil se trompe parfois, et les corrections se mettent dans lectures-corrections.json.
 """
@@ -13,6 +13,7 @@ from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
+from ateliers_n4 import assembler as assembler_ateliers  # noqa: E402
 from lecons_grammaire import aider_lecons, tout_lire  # noqa: E402
 from questions import COURANTS, SORTIE, aider_mots, aider_points, aides, assembler, phrases_entieres, sans_lectures  # noqa: E402
 from sudachipy import dictionary, tokenizer  # noqa: E402
@@ -199,6 +200,7 @@ def main():
         lire(phrase)
     aider_mots(json.loads((SORTIE / "mots.json").read_text(encoding="utf-8")), lire)
     aider_lecons(*tout_lire(), lire)
+    assembler_ateliers(lire)
     (ICI / "lectures.json").write_text(json.dumps(table, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     print(len(table), "textes")
 

@@ -14,57 +14,44 @@ function permuter<T>(liste: T[], graine: number) {
   return copie
 }
 
-function clavier([base, demande, phrase, kana, pourquoi]: string[]) {
-  const consigne = base.startsWith('un ') ? 'Utilise ' + base + '.' : 'Complète à partir de *' + base + '*.'
-  const poli = /(?:ます|ました|ません|です)\]/.test(phrase)
-  const variantes: Record<string, string[]> = {
-    'いそがしいんです': ['忙しいのです', 'いそがしいのです'],
-    'やすみなんです': ['休みなのです', 'やすみなのです'],
-    'たべおわりました': ['食べおわりました'],
-    'よみおわりました': ['読みおわりました'],
-    'おかえりになりました': ['御帰りになりました'],
-    'ごらんになりました': ['御覧になりました'],
-    'おもちします': ['御持ちします'],
-  }
-  return ecrire(demande, phrase, consigne + (poli ? ' Termine à la forme polie.' : ''), kana, pourquoi, {}, variantes[kana])
-}
+type Unite = Chapitre['unites'][number]
+const clavier = (c: Unite['saisie']) => ecrire(c.demande, c.phrase, c.consigne, c.kana, c.pourquoi, {}, c.autres)
 
-function composer(mots: string[], fr: string, raison: string, graine: number, variantes: string[] = []) {
+function composer({ mots, fr, pourquoi, autres }: Unite['constructions']['test'], graine: number) {
   const phrase = mots.join('') + '。'
   const tuiles = permuter(mots, graine)
-  if ([phrase, ...variantes].includes(tuiles.join('') + '。')) tuiles.reverse()
-  return construire(fr, tuiles.join(' '), phrase, raison, variantes)
+  if ([phrase, ...autres].includes(tuiles.join('') + '。')) tuiles.reverse()
+  return construire(fr, tuiles.join(' '), phrase, pourquoi, autres)
+}
+
+function comparer({ intention, juste, faux, pourquoi }: Unite['contraste'], justeEnPremier: boolean) {
+  return choix(intention, justeEnPremier ? [juste, faux] : [faux, juste], justeEnPremier ? 0 : 1, pourquoi)
 }
 
 function creer(c: Chapitre): Pilote {
   const pages: Pilote['pages'] = [], comprehension: Pilote['comprehension'] = [], exercices: Pilote['fin']['exercices'] = []
   for (const u of c.unites) {
-    const { id, dire, piege } = u
+    const { id, dire, constructions } = u
     const n = [...id].reduce((v, s) => Math.imul(v, 31) + s.charCodeAt(0), 0)
     const propositions = permuter(dire.choix, n)
     const erreurs = Object.fromEntries(dire.raisons.map((r, i) => [propositions.indexOf(dire.choix[i + 1]), r]))
-    const options = n & 1 ? [piege.faux, piege.juste] : [piege.juste, piege.faux]
-    const contraste = choix(u.intention, options, options.indexOf(piege.juste), piege.pourquoi)
     const situation = choix(dire.situation, propositions, propositions.indexOf(dire.choix[0]), dire.pourquoi, '', undefined, selon(dire.pourquoi, erreurs))
-    const reponse = u.saisie[2].match(/\[(.+?)\]/)![1]
-    const modeles = u.exemples.filter(e => !e.jp.includes(reponse))
-    const premiere = modeles[0]
-    if (!premiere || u.exemples.length < 2) throw new Error('Modèles insuffisants pour ' + id)
-    const onglets = (liste: typeof modeles) => liste.map((e, i) => ({ ...e, onglet: 'Ex. ' + (i + 1) }))
+    const onglets = (liste: Unite['exemples']) => liste.map((e, i) => ({ ...e, onglet: 'Ex. ' + (i + 1) }))
     pages.push({
-      titre: u.titre, texte: u.quand, exemples: onglets([premiere]),
+      titre: u.titre, texte: u.quand, exemples: onglets(u.modeles),
       exercices: [exercice('Écrire la forme', id, clavier(u.saisie), clavier(u.bis))],
     }, {
-      titre: 'Quelle formulation choisir ?', texte: u.nuance, exemples: onglets(u.exemples.filter(e => e !== premiere)),
+      titre: 'Quelle formulation choisir ?', texte: u.nuance, exemples: onglets(u.exemples),
       exercices: [exercice('En situation', id, situation)],
     }, {
       titre: 'À toi de jouer',
-      exercices: [exercice('La nuance', id, contraste),
-        exercice('Construire la phrase', id, composer(u.groupes, u.fr, u.quand, n), clavier(u.bis))],
+      // Chaque reprise change de situation et teste encore la même chose.
+      exercices: [exercice('La nuance', id, comparer(u.piege, !(n & 1)), comparer(u.contraste, !(n & 2))),
+        exercice('Construire la phrase', id, composer(constructions.test, n), composer(constructions.reprise, n + 5))],
     })
     const interpretations = permuter(u.choix, n + 47)
     comprehension.push(exercice('Écoute · ' + (comprehension.length + 1), id, ecoute(u.question, interpretations, interpretations.indexOf(u.choix[0]), u.preuve, u.indice)))
-    exercices.push(exercice(u.titre, id, composer(u.morceaux, u.objectif, u.nuance, n + 2, u.autres)))
+    exercices.push(exercice(u.titre, id, composer(constructions.finale, n + 2)))
   }
   return {
     id: c.id, introduction: c.situation, objectif: c.objectif,

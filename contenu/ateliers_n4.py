@@ -1,22 +1,33 @@
-"""Assemble les ateliers guidés et leur lexique à partir des sources éditoriales."""
+"""Assemble les ateliers guidés et leur lexique à partir des sources éditoriales, après lecons_grammaire.py.
+
+Usage : python3 -I contenu/ateliers_n4.py
+Les lectures du japonais cité dans les consignes et les explications viennent de lectures.py.
+"""
 import json
 import re
+import sys
+from collections import defaultdict
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
 SITE = ICI.parent / 'site'
 SORTIE = SITE / 'src/logique/parcours/ateliers.json'
+sys.path.insert(0, str(ICI))
+from questions import aider_francais, lire_dans  # noqa: E402
 
 
-def lignes(nom, largeur):
-    resultat = {}
+def lignes(nom, largeur, plusieurs=False):
+    resultat = defaultdict(list) if plusieurs else {}
     for ligne in (ICI / (nom + '-n4.txt')).read_text().splitlines():
         if not ligne or ligne.startswith('#'):
             continue
         cle, *valeurs = ligne.split('|')
-        if len(valeurs) != largeur or cle in resultat:
+        if len(valeurs) != largeur or (cle in resultat and not plusieurs):
             raise ValueError(f'{nom} : {ligne}')
-        resultat[cle] = valeurs
+        if plusieurs:
+            resultat[cle].append(valeurs)
+        else:
+            resultat[cle] = valeurs
     return resultat
 
 
@@ -24,27 +35,34 @@ def nu(s):
     return re.sub(r'｛(.*?)\|.*?｝', r'\1', s).replace(' ', '')
 
 
-# Un deuxième contexte pour les fiches qui n’ont qu’un seul exemple.
-MODELES = {
-    'te-aru': ('机の上に本が置いてあります。', 'Un livre a été posé sur le bureau.', '置く devient 置いて. Le livre est toujours là.'),
-    'nagara': ('コーヒーを飲みながら、本を読みます。', 'Je lis en buvant un café.', 'La lecture est l’action principale. Le café l’accompagne.'),
-    'hodo-nai': ('弟は私ほど大きくないです。', 'Mon frère est moins grand que moi.', '私 donne la référence et 大きくない place le frère en dessous.'),
-    'shika-nai': ('母しか来ませんでした。', 'Seule ma mère est venue.', 'La fin négative exclut toutes les autres personnes.'),
-    'made-ni': ('夜まで本を読みます。', 'Je lis jusqu’au soir.', 'La lecture dure. Il n’y a pas de tâche à rendre.'),
-    'aida-ni': ('授業の間、静かにします。', 'Je reste silencieux pendant tout le cours.', 'Le silence dure du début à la fin.'),
-    'te-iku-kuru': ('人が増えてきました。', 'Le nombre de personnes a augmenté.', 'Le changement se poursuit jusqu’au moment où je parle.'),
-    'sou-da-apparence': ('雨が降りそうです。', 'On dirait qu’il va pleuvoir.', 'La base sans ます donne une impression visuelle.'),
-    'sou-da-ouidire': ('雨が降るそうです。', 'On m’a dit qu’il allait pleuvoir.', 'La forme du dictionnaire présente une information rapportée.'),
-}
+def meme(s):
+    """La phrase sans ponctuation ni crochets, pour repérer une question déjà lue ailleurs."""
+    return re.sub(r'[、。\[\]]', '', nu(s))
 
 
-def assembler():
+def assembler(lire):
+    aider = lambda s: aider_francais(s, lire)
     cours = json.loads((SITE / 'public/contenu/lecons-grammaire.json').read_text())
     chapitres = lignes('chapitres', 4)
-    ateliers = lignes('ateliers', 8)
+    ateliers = lignes('ateliers', 9)
     reprises = lignes('reprises', 6)
+    modeles = lignes('modeles', 3, plusieurs=True)
+    contrastes = lignes('contrastes', 4)
+    finales = lignes('finales', 4)
     ecoutes = lignes('ateliers-ecoute', 6)
     mots = lignes('lexique', 2)
+
+    def clavier(base, demande, phrase, lectures, pourquoi):
+        verbe, _, avec = base.partition('+')
+        consigne = f'Utilise {base}.' if base.startswith('un ') else f'Complète {base}.' if base.startswith('avec ') else f'Complète à partir de *{verbe}*{" " + avec if avec else ""}.'
+        if re.search(r'(?:ます|ました|ません|です)\]', phrase):
+            consigne += ' Termine à la forme polie.'
+        kana, *autres = lectures.split('/')
+        return dict(consigne=aider(consigne), demande=demande, phrase=phrase, kana=kana, autres=autres, pourquoi=aider(pourquoi))
+
+    def construction(tuiles, fr, pourquoi, autres):
+        return dict(mots=tuiles, fr=fr, pourquoi=pourquoi, autres=[a + '。' for a in autres if a])
+
     resultat = []
     for l in cours['lecons']:
         if l['niveau'] != 4 or l['id'] in ('g4-1', 'g4-21'):
@@ -53,42 +71,50 @@ def assembler():
         unites = []
         for ident in l['regles']:
             r = cours['regles'][ident]
-            titre, *saisie, groupes, fr = ateliers.pop(ident)
+            titre, *saisie, groupes, fr, ordres = ateliers.pop(ident)
             *bis, intention = reprises.pop(ident)
             preuve, question, *choix, indice = ecoutes.pop(ident)
-            exemples = []
-            for e in r['construire']:
-                jp = nu(e['jp']).replace('→', '、')
-                exemples.append(dict(jp=jp, fr=e['fr'], explication=e['schema']))
-                phrases.append(jp)
-            if ident in MODELES:
-                jp, fr_modele, explication = MODELES[ident]
-                exemples = [dict(jp=jp, fr=fr_modele, explication=explication)] + [
-                    e for e in exemples if e['jp'] != jp]
-                phrases.append(jp)
+            fin, objectif, raison, ordres_fin = finales.pop(ident)
+            situation, juste, faux, pourquoi = map(aider, contrastes.pop(ident))
+            ordre = r['ordre']
+            constructions = dict(
+                test=construction(groupes.split(), fr, r['quand'], ordres.split(';')),
+                reprise=construction(list(map(nu, ordre['morceaux'])), ordre['fr'], r['nuance'], [''.join(map(nu, a)) for a in ordre['autres']]),
+                finale=construction(fin.split(), objectif, aider(raison), ordres_fin.split(';')))
+            # Une phrase demandée au mini-test ne doit se lire ni dans les exemples ni au clavier de la séance.
+            tests = [constructions['test'], constructions['reprise']]
+            demandees = [r['piege']['juste'], juste] + [p for c in tests for p in [''.join(c['mots']), *c['autres']]]
+            deja = {meme(p) for p in demandees}
+            if deja & {meme(saisie[2]), meme(bis[2])} or len({meme(p) for p in demandees}) < len(demandees):
+                raise ValueError('Mini-test recopié : ' + ident)
+            premiers = [dict(jp=jp, fr=f, explication=aider(e)) for jp, f, e in modeles.pop(ident)]
+            exemples = [dict(jp=nu(e['jp']).replace('→', '、'), fr=e['fr'], explication=e['schema']) for e in r['construire']]
+            exemples = [e for e in exemples if meme(e['jp']) not in deja and e['jp'] not in {p['jp'] for p in premiers}]
+            if not exemples and len(premiers) > 2:
+                exemples = [premiers.pop()]
+            if len(premiers) < 2 or not exemples or deja & {meme(p['jp']) for p in premiers}:
+                raise ValueError('Exemples à revoir : ' + ident)
+            phrases.extend(e['jp'] for e in premiers + exemples)
             for ex in [saisie, bis]:
                 phrases.append(ex[2].replace('[', '').replace(']', ''))
-            ordre = r['ordre']
-            morceaux = list(map(nu, ordre['morceaux']))
-            for tuiles in [morceaux, groupes.split()]:
-                phrases.extend(tuiles + [''.join(tuiles)])
-            autres = [''.join(map(nu, a)) + '。' for a in ordre['autres']]
-            phrases.extend(autres)
-            unites.append(dict(id=ident, titre=titre, saisie=saisie, bis=bis,
-                               exemples=exemples, quand=r['quand'], nuance=r['nuance'],
-                               dire=r['dire'], piege=r['piege'], intention=intention,
-                               preuve=int(preuve)-1, question=question, choix=choix, indice=indice,
-                               groupes=groupes.split(), fr=fr, morceaux=morceaux,
-                               autres=autres, objectif=ordre['fr']))
+            for c in constructions.values():
+                phrases.extend(c['mots'] + [''.join(c['mots'])] + c['autres'])
+            unites.append(dict(id=ident, titre=titre, saisie=clavier(*saisie), bis=clavier(*bis),
+                               modeles=premiers, exemples=exemples, quand=r['quand'], nuance=r['nuance'],
+                               dire=r['dire'], piege=dict(r['piege'], intention=intention),
+                               contraste=dict(intention=situation, juste=juste, faux=faux, pourquoi=pourquoi),
+                               preuve=int(preuve)-1, question=question, choix=choix, indice=aider(indice),
+                               constructions=constructions))
         # Les tuiles sont lues morceau par morceau avec le lexique de la leçon.
         lexique = {m: v for m, v in mots.items() if any(m in s for s in phrases)}
         objectif, *onglets = chapitres.pop(l['id'])
         resultat.append(dict(objectif=objectif, onglets=onglets, id=l['id'], titre=l['titre'], situation=l['situation'],
                              unites=unites, lexique=lexique))
-    if chapitres or ateliers or reprises or ecoutes:
+    if chapitres or ateliers or reprises or ecoutes or modeles or contrastes or finales:
         raise ValueError('Règles sans leçon')
     return resultat
 
 
 if __name__ == '__main__':
-    SORTIE.write_text(json.dumps(assembler(), ensure_ascii=False, separators=(',', ':')) + '\n')
+    lire = lire_dans(json.loads((ICI / 'lectures.json').read_text(encoding='utf-8')))
+    SORTIE.write_text(json.dumps(assembler(lire), ensure_ascii=False, separators=(',', ':')) + '\n')

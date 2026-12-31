@@ -125,7 +125,7 @@ rappel: L'idée te vient à l'instant de te lever tôt demain. Transforme ｛起
 + る-verbe : よう | ｛食|た｝べる → ｛食|た｝べよう | manger
 + する、来る | しよう、｛来|こ｝よう | faire, venir
 + Cette forme + と思う | ｛早|はや｝く｛寝|ね｝ようと｛思|おも｝います。 | Je pense me coucher tôt.
-quand: と思います : l'idée vient de te venir. と思っています : tu y penses depuis un moment.
+quand: と思います : tu dis ton intention du moment. と思っています : tu y penses déjà depuis un certain temps.
 faux: ｛早|はや｝く｛寝|ね｝ましょうと｛思|おも｝います。 > ｛早|はや｝く｛寝|ね｝ようと｛思|おも｝います。 = Devant と思う, la forme simple : 寝よう.
 dire: Tu penses depuis un moment à changer de travail. | ｛仕事|しごと｝を｛変|か｝えようと｛思|おも｝っています。 = « Je pense changer de travail. » La forme en よう suivie de と思っています dit un projet que tu as en tête depuis un moment. | ｛仕事|しごと｝を｛変|か｝えましょうと｛思|おも｝っています。 = Cette phrase ne se dit pas. 変えましょう est la forme polie. Devant と思う, on met la forme simple : 変えよう. | ｛仕事|しごと｝を｛変|か｝えたと｛思|おも｝っています。 = « Je crois que quelqu'un a changé de travail. » 変えた est au passé : le changement serait déjà fait. Toi, tu y penses seulement.
 ordre: ｛来年|らいねん｝ / ｛留学|りゅうがく｝ / しよう / と｛思|おも｝っています = Je pense partir étudier à l'étranger l'an prochain.
@@ -182,7 +182,6 @@ quand: Cherche le lien entre les deux phrases : résultat, ajout, découverte ou
 faux: ｛雨|あめ｝です。それで、かさを｛持|も｝っていってください。 > ｛雨|あめ｝です。だから、かさを｛持|も｝っていってください。 = Après それで, pas de demande : un simple résultat.
 dire: Le bus n'est pas venu. Résultat, tu as marché. | バスが｛来|き｝ませんでした。それで、｛歩|ある｝きました。 = « Le bus n'est pas venu. Alors, j'ai marché. » それで, « alors », annonce le résultat de ce qui précède. | バスが｛来|き｝ませんでした。それに、｛歩|ある｝きました。 = « Le bus n'est pas venu. En plus, j'ai marché. » それに ajoute une deuxième chose du même genre. Marcher est ici le résultat, donc il faut それで. | バスが｛来|き｝ませんでした。ところが、｛歩|ある｝きました。 = « Le bus n'est pas venu. Or, surprise, j'ai marché. » ところが annonce une suite inattendue. Marcher quand le bus ne vient pas est logique, donc il faut それで.
 ordre: この｛店|みせ｝は / ｛安|やす｝いです。それに、 / とても / おいしいです = Ce restaurant n'est pas cher. En plus, c'est très bon.
-ou: この｛店|みせ｝は / とても / ｛安|やす｝いです。それに、 / おいしいです
 
 # g4-5 | Se mettre au sport | Une amie admire tes progrès.
 F: ｛毎朝|まいあさ｝｛走|はし｝っているんですか。 = Tu cours tous les matins ?
@@ -209,7 +208,8 @@ rappel: Tu annonces que tu pourras venir à la fête samedi. Transforme ｛来|�
 quand: Tu sais le faire, ou c'est possible. Le même sens que ことができる, en plus court. L'objet prend souvent が : 漢字が読めます.
 faux: ｛漢字|かんじ｝が｛読|よ｝むられます。 > ｛漢字|かんじ｝が｛読|よ｝めます。 = 読む est un う-verbe : む devient め.
 dire: Tu ne peux pas venir demain. | ｛明日|あした｝は｛来|こ｝られません。 = « Demain, je ne peux pas venir. » 来られる veut dire « pouvoir venir », et 来られません en est la négation. | ｛明日|あした｝は｛来|き｝ません。 = « Demain, je ne viens pas. » C'est correct, mais tu ne dis pas que c'est impossible : on peut croire que tu n'en as pas envie. Pour « pouvoir », il faut 来られません. | ｛明日|あした｝は｛来|く｝ることません。 = Cette phrase ne se dit pas. こと seul ne veut rien dire ici. Il manque ができ : 来ることができません, ou plus court, 来られません.
-ordre: ｛弟|おとうと｝は / ｛漢字|かんじ｝が / ｛百|ひゃく｝ / ｛書|か｝けます = Mon petit frère sait écrire cent kanji.
+ordre: ｛弟|おとうと｝は / ｛漢字|かんじ｝が / たくさん / ｛書|か｝けます = Mon petit frère sait écrire beaucoup de kanji.
+ou: ｛弟|おとうと｝は / たくさん / ｛漢字|かんじ｝が / ｛書|か｝けます
 
 * you-ni-naru | 2 4
 observer: ｛毎日|まいにち｝ = fréquence / ｛少|すこ｝しでも = même un peu / ｛走|はし｝る = action visée / ようにしている = effort régulier / んです = explication
@@ -265,7 +265,7 @@ ordre: ｛長|なが｝い / ｛本|ほん｝を / ｛読|よ｝んで / しま�
 F: パーティーの｛準備|じゅんび｝はどう？ = Où en est la fête ?
 M: ｛飲|の｝み｛物|もの｝はもう｛買|か｝ってあるよ。｛冷蔵庫|れいぞうこ｝に｛入|い｝れてある。 = Les boissons sont déjà achetées. Elles sont au frigo.
 F: ありがとう。｛部屋|へや｝は？ = Merci. Et la pièce ?
-M: ｛五時|ごじ｝までに｛掃除|そうじ｝しておくよ。 = Je la nettoie avant cinq heures.
+M: ｛五時|ごじ｝までに｛掃除|そうじ｝しておくよ。 = Je l'aurai nettoyée à cinq heures au plus tard.
 F: じゃ、｛私|わたし｝は｛料理|りょうり｝を｛作|つく｝っておくね。 = Alors moi, je prépare à manger.
 M: うん。みんな、｛九時|くじ｝までいるから、たくさん｛作|つく｝って。 = Oui. Tout le monde reste jusqu'à neuf heures, alors fais-en beaucoup.
 ? Où sont les boissons ? | Dans le réfrigérateur | Encore au magasin | Dans le salon
@@ -307,10 +307,10 @@ nuance: ｛五時|ごじ｝まで｛掃除|そうじ｝する : le ménage dure 
 produire: Tu prépares le petit-déjeuner avant que ton père se lève. Ajoute à ｛起|お｝きる la particule qui marque cette échéance. | ｛父|ちち｝が（　）、｛朝|あさ｝ご｛飯|はん｝を｛作|つく｝ります。 | おきるまでに | Une action à finir avant une limite : verbe du dictionnaire, puis までに.
 rappel: Tu lis sans arrêt en attendant que ton ami arrive. Assemble ｛来|く｝る et la particule de durée. | ｛友|とも｝だちが（　）、｛本|ほん｝を｛読|よ｝んで｛待|ま｝ちます。 | くるまで | La lecture dure jusqu'à son arrivée : まで, sans に.
 + Moment + まで | ｛五時|ごじ｝まで｛働|はたら｝きます。 | Je travaille jusqu'à cinq heures.
-+ Moment + までに | ｛五時|ごじ｝までに｛帰|かえ｝ります。 | Je rentre avant cinq heures.
++ Moment + までに | ｛五時|ごじ｝までに｛帰|かえ｝ります。 | Je rentre à cinq heures au plus tard.
 quand: まで : ça dure jusque-là. までに : une date limite, l'action se fait une fois.
 faux: ｛金曜日|きんようび｝まで｛本|ほん｝を｛返|かえ｝してください。 > ｛金曜日|きんようび｝までに｛本|ほん｝を｛返|かえ｝してください。 = Rendre un livre se fait une seule fois : までに.
-dire: Il faut donner la réponse avant lundi. | ｛月曜日|げつようび｝までに｛答|こた｝えてください。 = « Répondez avant lundi, au plus tard lundi. » までに donne une date limite : on le fait une fois, avant cette date. | ｛月曜日|げつようび｝まで｛答|こた｝えてください。 = « Continuez à répondre jusqu'à lundi. » まで sans に dit que l'action dure tout ce temps. On ne répond qu'une fois, donc il faut までに. | ｛月曜日|げつようび｝から｛答|こた｝えてください。 = « Répondez à partir de lundi. » から donne le début. Lundi est ici la limite, donc il faut までに.
+dire: Il faut donner la réponse lundi au plus tard. | ｛月曜日|げつようび｝までに｛答|こた｝えてください。 = « Répondez lundi au plus tard. » までに donne une date limite : on le fait une fois, ce jour-là ou avant. | ｛月曜日|げつようび｝まで｛答|こた｝えてください。 = « Continuez à répondre jusqu'à lundi. » まで sans に dit que l'action dure tout ce temps. On ne répond qu'une fois, donc il faut までに. | ｛月曜日|げつようび｝から｛答|こた｝えてください。 = « Répondez à partir de lundi. » から donne le début. Lundi est ici la limite, donc il faut までに.
 ordre: ｛母|はは｝が / ｛帰|かえ｝る / までに / ｛掃除|そうじ｝します = Je fais le ménage avant que ma mère rentre.
 
 # g4-8 | Demander son chemin | Tu cherches un restaurant.
@@ -430,7 +430,7 @@ rappel: Permets à quelqu’un de rentrer s’il a mal à la tête : ｛痛|い�
 quand: La condition la plus facile à employer : tout est possible après. « Si… » ou « une fois que… ».
 faux: ｛家|いえ｝に｛帰|かえ｝るなら、すぐ｛電話|でんわ｝します。 > ｛家|いえ｝に｛帰|かえ｝ったら、すぐ｛電話|でんわ｝します。 = Le coup de fil vient après le retour : たら.
 dire: Tu demandes à ton ami de t'appeler une fois arrivé. | ｛着|つ｝いたら、｛電話|でんわ｝してください。 = « Quand tu seras arrivé, appelle-moi. » たら veut dire « une fois que ». On peut demander quelque chose dans la suite de la phrase. | ｛着|つ｝くと、｛電話|でんわ｝してください。 = « Dès que tu arrives, automatiquement, appelle-moi. » と annonce une suite automatique. Après lui, on ne peut pas mettre une demande comme てください, donc il faut たら. | ｛着|つ｝いても、｛電話|でんわ｝してください。 = « Même si tu arrives, appelle-moi. » ても veut dire « même si ». Tu attends son appel justement parce qu'il est arrivé, donc il faut たら.
-ordre: お｛金|かね｝が / あったら / ｛車|くるま｝を / ｛買|か｝いたいです = Si j'avais de l'argent, j'achèterais une voiture.
+ordre: お｛金|かね｝が / あったら / ｛車|くるま｝を / ｛買|か｝いたいです = Si j'avais de l'argent, j'aimerais acheter une voiture.
 
 * te-mo | 2 3 6
 observer: ｛雨|あめ｝が = ce qui tombe / ｛降|ふ｝っても = même s’il pleut / ｛行|い｝く = j’y vais / よ = j’insiste
@@ -542,17 +542,17 @@ M: ｛山田|やまだ｝さんはいますか。 = Monsieur Yamada est là ?
 F: ｛今|いま｝、｛出|で｝かけています。いつ｛戻|もど｝るか｛分|わ｝かりません。 = Il est sorti. Je ne sais pas quand il revient.
 M: そうですか。じゃ、｛明日|あした｝の｛会議|かいぎ｝に｛来|こ｝られるかどうか、｛聞|き｝いてください。 = Ah. Alors, demandez-lui s'il peut venir à la réunion de demain.
 F: はい。ほかに｛何|なに｝かありますか。 = D'accord. Autre chose ?
-M: ｛三時|さんじ｝までに｛電話|でんわ｝するように｛伝|つた｝えてください。 = Dites-lui de m'appeler avant trois heures.
+M: ｛三時|さんじ｝までに｛電話|でんわ｝するように｛伝|つた｝えてください。 = Dites-lui de m'appeler à trois heures au plus tard.
 F: ｛分|わ｝かりました。｛電話|でんわ｝するように｛言|い｝っておきます。 = Compris. Je lui dirai de vous appeler.
-? Que doit faire Yamada ? | Appeler avant trois heures | Venir tout de suite | Écrire un message
+? Que doit faire Yamada ? | Appeler à trois heures au plus tard | Venir tout de suite | Écrire un message
 mots: 出かける 戻る 会議 電話 伝える
 expression: ｛会議|かいぎ｝に｛来|く｝る | venir à la réunion
-expression: ｛三時|さんじ｝までに｛電話|でんわ｝する | téléphoner avant trois heures
+expression: ｛三時|さんじ｝までに｛電話|でんわ｝する | téléphoner à trois heures au plus tard
 expression: ｛電話|でんわ｝するように｛伝|つた｝える | transmettre la demande d’appeler
 expression: いつ｛戻|もど｝るか｛分|わ｝からない | ne pas savoir quand quelqu’un revient
 
 * you-ni-iu | 5 6
-observer: ｛三時|さんじ｝までに = avant trois heures / ｛電話|でんわ｝する = l’action demandée / ように = en lui disant de / ｛伝|つた｝えてください = transmettez le message
+observer: ｛三時|さんじ｝までに = à trois heures au plus tard / ｛電話|でんわ｝する = l’action demandée / ように = en lui disant de / ｛伝|つた｝えてください = transmettez le message
 nuance: ように｛言|い｝う rapporte le contenu d’une demande. と｛言|い｝う cite plutôt des paroles telles qu’elles sont dites.
 produire: Rapporte avec ように que tu as demandé à ton ami d’attendre : ｛待|ま｝つ. | ｛友|とも｝だちに（　）｛頼|たの｝みました。 | まつように | La forme du dictionnaire précède ように.
 rappel: Le médecin t’a demandé de ne pas boire d’alcool. Rapporte-le avec ように : ｛飲|の｝む. | ｛医者|いしゃ｝にお｛酒|さけ｝を（　）｛言|い｝われました。 | のまないように | Une interdiction rapportée utilise ないように.
@@ -616,6 +616,7 @@ quand: Tu répètes ce que tu as lu ou entendu.
 faux: ｛明日|あした｝は｛休|やす｝みそうです。 > ｛明日|あした｝は｛休|やす｝みだそうです。 = Après un nom : だそうだ.
 dire: On t'a dit que Tanaka allait se marier. | ｛田中|たなか｝さんは｛結婚|けっこん｝するそうです。 = « Il paraît que Tanaka va se marier. » そうです, après la forme du dictionnaire, rapporte ce que l'on t'a dit. | ｛田中|たなか｝さんは｛結婚|けっこん｝しそうです。 = « Tanaka a l'air sur le point de se marier. » Après un verbe sans ます, そう dit ce que tu devines toi-même. On te l'a dit, donc il faut 結婚する. | ｛田中|たなか｝さんは｛結婚|けっこん｝したいです。 = « Tanaka veut se marier. » たい dit une envie. En plus, on ne l'emploie pas ainsi pour une autre personne, et rien ne montre que l'on te l'a dit.
 ordre: ｛母|はは｝に / よると / ｛祖母|そぼ｝は / ｛元気|げんき｝だそうです = D'après ma mère, ma grand-mère va bien.
+ou: ｛祖母|そぼ｝は / ｛母|はは｝に / よると / ｛元気|げんき｝だそうです
 
 * te-iku-kuru | 1 4 5
 observer: ｛私|わたし｝が = c’est moi qui / ｛取|と｝って = vais prendre / きます = puis je reviens
@@ -666,10 +667,11 @@ rappel: Dis poliment que cette personne est peut-être étudiante. | あの｛�
 + Forme simple + かもしれない | ｛雨|あめ｝が｛降|ふ｝るかもしれません。 | Il va peut-être pleuvoir.
 + Forme simple + でしょう、だろう | ｛明日|あした｝は｛晴|は｝れるでしょう。 | Il fera sans doute beau demain.
 + Adjectif en な, nom : sans だ | ｛病気|びょうき｝かもしれません。 | Il est peut-être malade.
-quand: かもしれない : c'est possible, sans plus. でしょう : tu en es presque sûr.
+quand: かもしれない : c'est possible, sans plus. でしょう : c'est probable.
 faux: ｛病気|びょうき｝だかもしれません。 > ｛病気|びょうき｝かもしれません。 = Pas de だ devant かもしれない.
 dire: Tu préviens que tu seras peut-être en retard. | ｛遅|おく｝れるかもしれません。 = « Je serai peut-être en retard. » かもしれません veut dire « peut-être ». | ｛遅|おく｝れるつもりです。 = « J'ai l'intention d'être en retard. » つもり veut dire que tu le fais exprès. Toi, tu préviens d'un risque. | ｛遅|おく｝れますかもしれません。 = Cette phrase ne se dit pas. Devant かもしれません, on met la forme simple, 遅れる, et jamais ます.
 ordre: ｛田中|たなか｝さんは / もう / ｛知|し｝っている / かもしれません = Tanaka est peut-être déjà au courant.
+ou: もう / ｛田中|たなか｝さんは / ｛知|し｝っている / かもしれません
 
 * you-da | 3 5
 observer: ｛部屋|へや｝に = dans la chambre / は = mise en contraste / いない = il n’est pas / ようです = il semble
@@ -683,6 +685,7 @@ quand: Tu déduis à partir d'un indice : un bruit, une lumière, une odeur. み
 faux: ｛夢|ゆめ｝ようです。 > ｛夢|ゆめ｝のようです。 = Entre un nom et よう, il faut の. みたい, lui, suit le nom directement.
 dire: Le matin, la route est mouillée. Tu en déduis qu'il a plu. | ｛雨|あめ｝が｛降|ふ｝ったようです。 = « On dirait qu'il a plu. » La route mouillée est ton indice, et ようです dit ce que tu en déduis. 降った est au passé : la pluie est déjà tombée. | ｛雨|あめ｝が｛降|ふ｝りそうです。 = « On dirait qu'il va pleuvoir. » 降りそう parle d'une pluie qui n'est pas encore tombée, par exemple devant de gros nuages noirs. Ici, la route est déjà mouillée : la pluie est passée, donc il faut 降った. | ｛雨|あめ｝が｛降|ふ｝るつもりです。 = « La pluie a l'intention de tomber. » つもり dit ce que quelqu'un a décidé de faire. La pluie ne décide de rien. En plus, 降る parle d'une pluie à venir, alors qu'elle est déjà tombée.
 ordre: ｛今日|きょう｝は / ｛夏|なつ｝ / みたいに / ｛暑|あつ｝いです = Il fait chaud comme en été, aujourd'hui.
+ou: ｛夏|なつ｝ / みたいに / ｛今日|きょう｝は / ｛暑|あつ｝いです
 
 # g4-16 | Au dernier moment | Ton amie t'attend à la gare.
 F: もしもし、｛今|いま｝どこ？ = Allô, tu es où ?
@@ -708,7 +711,7 @@ rappel: La séance va démarrer dans un instant. Transforme ｛始|はじ｝ま�
 + Forme en て + いるところ | ｛食|た｝べているところです。 | Je suis en train de manger.
 + Forme en た + ところ | ｛食|た｝べたところです。 | Je viens juste de manger.
 quand: Tu dis où tu en es, à cet instant : juste avant, pendant, ou juste après.
-faux: ｛去年|きょねん｝、｛日本|にほん｝に｛来|き｝たところです。 > ｛去年|きょねん｝、｛日本|にほん｝に｛来|き｝たばかりです。 = たところ : il y a quelques minutes. Pour l'an dernier : たばかり.
+faux: ｛去年|きょねん｝、｛日本|にほん｝に｛来|き｝たところです。 > ｛去年|きょねん｝、｛日本|にほん｝に｛来|き｝たばかりです。 = たところ : l'action vient tout juste de se terminer. Pour l'an dernier : たばかり.
 dire: On te téléphone pendant que tu prépares le dîner. | ｛晩|ばん｝ご｛飯|はん｝を｛作|つく｝っているところです。 = « Je suis en train de préparer le dîner. » ているところ veut dire « être en plein milieu de ». | ｛晩|ばん｝ご｛飯|はん｝を｛作|つく｝るところです。 = « J'allais préparer le dîner. » La forme du dictionnaire avec ところ veut dire « être sur le point de ». Tu as déjà commencé, donc il faut 作っている. | ｛晩|ばん｝ご｛飯|はん｝を｛作|つく｝ったところです。 = « Je viens de préparer le dîner. » La forme en た avec ところ veut dire « venir de finir ». Tu n'as pas fini, donc il faut 作っている.
 ordre: ｛今|いま｝から / ｛会議|かいぎ｝が / ｛始|はじ｝まる / ところです = La réunion est sur le point de commencer.
 ou: ｛会議|かいぎ｝が / ｛今|いま｝から / ｛始|はじ｝まる / ところです
@@ -806,6 +809,7 @@ quand: Tu compares deux choses : la première l'est moins que l'autre. Celle qui
 faux: ｛今日|きょう｝は｛昨日|きのう｝ほど｛寒|さむ｝いです。 > ｛今日|きょう｝は｛昨日|きのう｝ほど｛寒|さむ｝くないです。 = Pour comparer ainsi, ほど demande une négation.
 dire: Ton frère est plus grand que toi. | ｛私|わたし｝は｛兄|あに｝ほど｛背|せ｝が｛高|たか｝くないです。 = « Je ne suis pas aussi grand que mon frère. » ほど suivi d'une négation veut dire « pas aussi… que ». Le mot devant ほど est le plus grand. | ｛兄|あに｝は｛私|わたし｝ほど｛背|せ｝が｛高|たか｝くないです。 = « Mon frère n'est pas aussi grand que moi. » Les deux personnes sont échangées : c'est toi qui serais le plus grand. | ｛私|わたし｝は｛兄|あに｝より｛背|せ｝が｛高|たか｝いです。 = « Je suis plus grand que mon frère. » より veut dire « plus que ». C'est ton frère le plus grand, donc c'est le contraire.
 ordre: テストは / ｛思|おも｝った / ほど / ｛難|むずか｝しくなかったです = Le test n'était pas aussi difficile que je le pensais.
+ou: ｛思|おも｝った / ほど / テストは / ｛難|むずか｝しくなかったです
 
 * shika-nai | 4 6
 observer: ｛私|わたし｝たち = les seuls présents / しか = rien d'autre que / いなかった = verbe négatif obligatoire / よ = on l'apprend à l'autre

@@ -1,14 +1,15 @@
+# forme écrite | lecture prononcée | sens
 あ|あ|ah
 あげた|あげた|ai fait pour autrui
 あげました|あげました|ai rendu le service
 あったら|あったら|si on avait
 あの|あの|ce …-là (loin)
 あの人|あのひと|cette personne-là
-あり|あり|il y a
+あり|あり|il y a ; après て : déjà fait, laissé ainsi
 ありがとう|ありがとう|merci
-あります|あります|il y a
+あります|あります|il y a, avoir ; après て : déjà fait, laissé ainsi
 ありません|ありません|il n’y a pas
-ある|ある|être, avoir
+ある|ある|il y a, avoir ; après て : déjà fait, laissé ainsi
 あれ|あれ|cela, là-bas
 いい|いい|bon
 いいです|いいです|c’est bien, ça va
@@ -22,13 +23,13 @@
 いっしょに|いっしょに|ensemble
 いつ|いつ|quand
 いつも|いつも|toujours
-いない|いない|absent
+いない|いない|n’est pas là ; après て : pas (encore) fait
 いなかった|いなかった|il n’y avait personne
-いました|いました|était là
-います|います|être là
+いました|いました|était là ; après て : était en cours
+います|います|être là ; après て : en cours, état
 いらっしゃいませ|いらっしゃいませ|bienvenue
 いらっしゃる|いらっしゃる|être, aller, venir (honorifique)
-いる|いる|être là
+いる|いる|être là ; après て : en cours, état
 ううん|ううん|non
 うかがう|うかがう|demander, rendre visite (humble)
 うかがって|うかがって|demander ou rendre visite humblement
@@ -39,7 +40,7 @@
 お|お|préfixe de politesse
 おいし|おいし|bon
 おいしい|おいしい|bon
-おいしく|おいしく|bon
+おいしく|おいしく|bon (forme en く)
 おき|おき|en prévision
 おきます|おきます|faire en prévision
 おく|おく|faire à l’avance
@@ -63,8 +64,8 @@
 かまれ|かまれ|mordu
 かも|かも|peut-être
 かもしれません|かもしれません|peut-être
-から|から|à partir de
-が|が|sujet
+から|から|à partir de ; après une phrase : parce que
+が|が|sujet ; après une phrase : mais
 がんばります|がんばります|je ferai de mon mieux
 き|き|venir
 きました|きました|est venu
@@ -116,8 +117,8 @@
 すると|すると|et alors
 すれば|すれば|si on fait
 ずっと|ずっと|tout du long
-そう|そう|apparence ou information rapportée
-そうです|そうです|il semble, on dit
+そう|そう|on dirait, à ce qu’on voit
+そうです|そうです|il paraît, d’après ce qu’on m’a dit
 そうですね|そうですね|en effet
 その|その|ce …-là
 それ|それ|cela
@@ -134,7 +135,7 @@
 たばこ|たばこ|tabac, cigarette
 ため|ため|pour
 だ|だ|affirmation
-だから|だから|alors, c’est pourquoi
+だから|だから|c’est pourquoi ; en fin de phrase : parce que c’est
 だった|だった|était
 だったら|だったら|si c’est
 だれ|だれ|qui
@@ -144,13 +145,13 @@
 ています|ています|action en cours
 ている|ている|en train de
 ても|ても|même si
-で|で|cadre ou moyen
+で|で|lieu ou moyen ; aussi « et », pour lier
 できる|できる|pouvoir
 でした|でした|passé poli
 でしょう|でしょう|probablement
 です|です|fin polie
 ですね|ですね|n’est-ce pas
-では|では|alors
+では|でわ|alors ; après un lieu : à ; avec ない : ne… pas
 でも|でも|mais
 と|と|si, quand ou citation
 という|という|qui s’appelle
@@ -164,7 +165,7 @@
 どこ|どこ|où
 な|な|liaison
 ない|ない|terminaison négative
-なかった|なかった|il n’y avait pas
+なかった|なかった|il n’y avait pas ; après く : ne… pas, au passé
 なかったら|なかったら|si ce n’est pas
 ながら|ながら|tout en
 なくても|なくても|même sans
@@ -184,15 +185,14 @@
 にくい|にくい|difficile à
 ぬれていた|ぬれていた|était mouillé
 ね|ね|n’est-ce pas
-の|の|lien entre deux noms
+の|の|de ; « celui qui » ; en fin de phrase : question, explication
 ので|ので|comme, puisque
 のに|のに|alors que
 は|わ|thème
 はい|はい|oui
-はいらっしゃいます|わいらっしゃいます|est présent, forme respectueuse
 はず|はず|attente logique
 ば|ば|si
-ばかり|ばかり|venir de
+ばかり|ばかり|après た : venir de ; après un nom : ne… que
 ひいた|ひいた|attrapé
 ひどい|ひどい|affreux
 へ|え|direction
@@ -222,7 +222,7 @@
 みんな|みんな|tout le monde
 も|も|aussi
 もいいですか|もいいですか|est-ce permis ?
-もう|もう|déjà
+もう|もう|déjà ; avec une négation : ne… plus
 もうすぐ|もうすぐ|bientôt
 もしもし|もしもし|allô
 もらい|もらい|recevoir
@@ -237,7 +237,7 @@
 ようです|ようです|on dirait
 ように|ように|de manière à
 よかった|よかった|tant mieux
-よく|よく|souvent
+よく|よく|bien ; souvent
 よければ|よければ|si cela convient
 よさそう|よさそう|a l’air bien
 よると|よると|selon
@@ -328,7 +328,7 @@
 出かけました|でかけました|suis sorti
 出かける|でかける|sortir
 出し|だし|émettre
-出して|だして|sortir
+出して|だして|sortir ; remettre, rendre
 出しました|だしました|a commencé brusquement
 出た|でた|sorti
 出ました|でました|est apparu
@@ -372,7 +372,7 @@
 夜|よる|soir, nuit
 夢|ゆめ|rêve
 大きい|おおきい|grand
-大きく|おおきく|en grand
+大きく|おおきく|grand (forme en く) ; en grand
 大変|たいへん|difficile
 大好き|だいすき|qu'on adore
 大学|だいがく|université
@@ -394,7 +394,7 @@
 家|いえ|maison
 家族|かぞく|famille
 富士山|ふじさん|mont Fuji
-寒く|さむく|froid
+寒く|さむく|froid (forme en く)
 寝|ね|dormir
 寝た|ねた|dormi
 寝て|ねて|dormir
@@ -489,7 +489,7 @@
 来ます|きます|viens
 来ません|きません|ne vient pas
 来よう|こよう|venons
-来られる|こられる|pouvoir venir
+来られる|こられる|pouvoir venir ; au passif : subir une visite
 来る|くる|venir
 来れば|くれば|si on vient
 来年|らいねん|l'année prochaine
@@ -630,7 +630,7 @@
 走って|はしって|courir
 走りましょう|はしりましょう|courons
 走る|はしる|courir
-走れ|はしれ|cours ! (direct)
+走れ|はしれ|pouvoir courir (base de 走れる)
 走れる|はしれる|pouvoir courir
 起きた|おきた|me suis levé
 起きられない|おきられない|ne peux pas me lever
@@ -676,7 +676,7 @@
 降り出しました|ふりだしました|a commencé à tomber
 降る|ふる|tomber (pluie, neige)
 難し|むずかし|difficile
-難しく|むずかしく|difficile
+難しく|むずかしく|difficile (forme en く)
 雨|あめ|pluie
 雨が|あめが|la pluie
 雨が降りました|あめがふりました|il a plu
@@ -710,10 +710,160 @@
 駅前|えきまえ|devant la gare
 高|たか|cher
 高い|たかい|cher
-高く|たかく|cher
+高く|たかく|cher (forme en く)
 いらっしゃいます|いらっしゃいます|être là, forme respectueuse
 食べられる|たべられる|pouvoir manger ou être mangé
 言っておきます|いっておきます|je transmettrai le message
 一キロ|いちきろ|un kilomètre
 十キロ|じゅっきろ|dix kilomètres
 置いて|おいて|poser
+いいな|いいな|ce serait bien
+うかがっても|うかがっても|même demander : avec よろしい, puis-je…
+お持ちします|おもちします|je porte, j’apporte (humble)
+かどうか|かどうか|si… ou non
+ことになった|ことになった|il a été décidé que
+ことになりました|ことになりました|il a été décidé que
+ことにしました|ことにしました|j’ai décidé de
+した|した|ai fait (する au passé)
+しました|しました|ai fait (する au passé poli)
+します|します|fais (する, poli)
+すみませんが|すみませんが|excusez-moi, mais
+そうですか|そうですか|ah bon, je vois
+ためて|ためて|mettre de côté, économiser
+ですが|ですが|mais (après une phrase)
+できない|できない|ne pas savoir, ne pas pouvoir
+できました|できました|s’est créé, a ouvert
+ところが|ところが|mais, contre toute attente
+ならない|ならない|ne pas devenir
+もう一度|もういちど|encore une fois
+もう少し|もうすこし|un peu plus
+んですが|んですが|c’est que…, et (j’amène une demande)
+何が|なにが|qu’est-ce qui
+寝てばかり|ねてばかり|ne faire que dormir
+少しでも|すこしでも|ne serait-ce qu’un peu
+帰るか|かえるか|si ou quand on rentre
+戻るか|もどるか|si ou quand on revient
+日曜日でも|にちようびでも|même le dimanche
+来るか|くるか|si ou quand on vient
+置いたか|おいたか|où ou si on a posé
+肉ばかり|にくばかり|que de la viande
+遅くても|おそくても|au plus tard
+遊んでばかり|あそんでばかり|ne faire que s’amuser
+降っても|ふっても|même s’il pleut ou neige
+食べてみたい|たべてみたい|vouloir goûter
+飲んでも|のんでも|même en prenant (boire)
+働き|はたらき|travailler, base sans ます
+忙しくて|いそがしくて|être occupé, et
+あまり|あまり|pas beaucoup, avec une négation
+登る|のぼる|gravir
+帰りに|かえりに|sur le chemin du retour
+温泉|おんせん|source chaude
+入ろう|はいろう|entrer, forme de l’intention
+相談して|そうだんして|discuter pour prendre conseil
+多い|おおい|nombreux
+休まないで|やすまないで|sans se reposer
+五キロ|ごきろ|cinq kilomètres
+起きて|おきて|se lever
+混んでいた|こんでいた|était encombré
+急いでいて|いそいでいて|être pressé, et
+違う|ちがう|différent, mauvais
+乗って|のって|monter dans un véhicule
+片付けて|かたづけて|ranger
+お皿|おさら|assiette
+テーブル|テーブル|table
+並べて|ならべて|disposer
+きて|きて|venir, revenir après l’action
+次|つぎ|prochain
+信号|しんごう|feu de circulation
+左|ひだり|gauche
+ふじ|ふじ|Fuji, nom du restaurant
+探して|さがして|chercher
+持っていく|もっていく|emporter
+軽い|かるい|léger
+画面|がめん|écran
+明るくて|あかるくて|lumineux, et
+いちばん|いちばん|le plus
+中|なか|intérieur
+会いましょう|あいましょう|retrouvons-nous
+天気|てんき|temps qu’il fait
+悪くても|わるくても|même si c’est mauvais
+日本人|にほんじん|Japonais
+話せば|はなせば|si on parle
+話したい|はなしたい|vouloir parler
+何を|なにお|quoi, avec la particule を
+したら|したら|si on fait
+入る|はいる|entrer
+分かる|わかる|comprendre
+連絡する|れんらくする|contacter
+金曜日|きんようび|vendredi
+出られる|でられる|pouvoir assister
+黒い|くろい|noir
+雲|くも|nuage
+多くて|おおくて|nombreux, et
+なり|なり|devenir, base sans ます
+ましょうか|ましょうか|proposition d’aide
+しながら|しながら|en faisant
+さっき|さっき|tout à l’heure, il y a peu
+作った|つくった|a préparé
+カレー|カレー|curry
+切り方|きりかた|façon de couper
+サービス|サービス|service
+安くない|やすくない|pas bon marché
+メニュー|メニュー|menu
+魚|さかな|poisson
+重い|おもい|lourd
+運んで|はこんで|porter, transporter
+取られて|とられて|se faire voler
+困りました|こまりました|être embêté, au passé
+行って|いって|aller
+届いたら|とどいたら|si cela arrive, est livré
+いらっしゃいました|いらっしゃいました|est venu, forme respectueuse
+走らない|はしらない|ne pas courir
+暑|あつ|chaud, devant すぎる
+痛い|いたい|qui fait mal
+痛く|いたく|qui fait mal (forme en く)
+休む|やすむ|se reposer
+休んで|やすんで|se reposer, forme en て
+飲もう|のもう|boire, forme de l’intention
+飲む|のむ|boire
+会おう|あおう|rencontrer, forme de l’intention
+会う|あう|rencontrer, voir quelqu’un
+読んだ|よんだ|lu
+読む|よむ|lire
+歩けます|あるけます|peux marcher
+帰れます|かえれます|peux rentrer
+歌える|うたえる|pouvoir chanter
+歌って|うたって|chanter, forme en て
+寝る|ねる|dormir, se coucher
+起きました|おきました|me suis levé
+起きられる|おきられる|pouvoir se lever
+なくして|なくして|perdre, forme en て
+つけて|つけて|allumer, forme en て
+走り|はしり|courir, sans ます
+書いたら|かいたら|une fois écrit ; si on écrit
+買ったら|かったら|si on achète
+間に合いません|まにあいません|n’arrive pas à temps
+乗れば|のれば|si on monte dans
+着きます|つきます|arriver
+話し|はなし|parler, sans ます
+入らない|はいらない|ne pas entrer
+入った|はいった|entré
+おもしろ|おもしろ|intéressant, devant そう
+おもしろく|おもしろく|intéressant (forme en く)
+おなか|おなか|ventre
+すいて|すいて|se vider ; avec おなか : avoir faim
+作り|つくり|préparer, sans ます
+眠れません|ねむれません|ne peux pas dormir
+寒い|さむい|froid (température de l’air)
+一人|ひとり|une personne
+いません|いません|n’est pas là ; après て : pas (encore) fait
+開けて|あけて|ouvrir, forme en て
+笑われました|わらわれました|on s’est moqué de moi
+起こされました|おこされました|on m’a réveillé
+着た|きた|mis (un vêtement)
+消した|けした|éteint
+お送り|おおくり|envoyer (base humble)
+読んでも|よんでも|même en lisant
+走っても|はしっても|même en courant
+終わる|おわる|finir
+長く|ながく|long (forme en く)

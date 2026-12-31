@@ -302,9 +302,9 @@ export default {
       exercices: [
         exercice('Dire l’obligation', 'nakereba-naranai',
           ecrire('Je dois rendre le livre vendredi au plus tard.', '金曜日までに本を[返さなければ]なりません。', 'Transforme ｛返|かえ｝す pour exprimer l’obligation devant なりません.',
-            'かえさなければ', '返す devient 返さない. Remplace le い final par ければ pour obtenir 返さなければ.', { 返さない: 'Tu as trouvé la négation. Il reste à remplacer le い final.' }),
+            'かえさなければ', '返す devient 返さない. Devant なりません, tu peux dire 返さなければ ou 返さなくては.', { 返さない: 'Tu as trouvé la négation. Il reste à transformer sa terminaison.' }, ['返さなくては', 'かえさなくては']),
           ecrire('Je dois enlever mes chaussures.', 'くつを[脱がなければ]なりません。', 'Transforme ｛脱|ぬ｝ぐ pour exprimer l’obligation devant なりません.',
-            'ぬがなければ', '脱ぐ devient 脱がない. Remplace ない par なければ.')),
+            'ぬがなければ', '脱ぐ devient 脱がない. Devant なりません, remplace ない par なければ ou なくては.', {}, ['脱がなくては', 'ぬがなくては'])),
       ],
     },
     {
@@ -360,9 +360,9 @@ export default {
       exercices: [
         exercice('Former l’obligation', 'nakereba-naranai',
           ecrire('Demain, je dois me lever tôt.', '明日は早く[起きなければ]なりません。', 'Transforme ｛起|お｝きる pour compléter l’obligation devant なりません.',
-            'おきなければ', 'Pars de ｛起|お｝きない. Remplace ない par なければ. La phrase se termine par なりません.', { 起きなくても: 'なくても va avec いいです quand on a le choix.' }),
+            'おきなければ', 'Pars de ｛起|お｝きない. Devant なりません, remplace ない par なければ ou なくては.', { 起きなくても: 'なくても va avec いいです quand on a le choix.' }, ['起きなくては', 'おきなくては']),
           ecrire('Je dois rentrer à dix heures au plus tard.', '十時までに[帰らなければ]なりません。', 'Transforme ｛帰|かえ｝る pour compléter l’obligation devant なりません.',
-            'かえらなければ', '｛帰|かえ｝る donne ｛帰|かえ｝らない. Garde ら et remplace ない par なければ.')),
+            'かえらなければ', '｛帰|かえ｝る donne ｛帰|かえ｝らない. Garde ら et remplace ない par なければ ou なくては.', {}, ['帰らなくては', 'かえらなくては'])),
         exercice('Laisser le choix', 'nakereba-naranai',
           trous('Vous n’êtes pas obligé d’enlever vos chaussures.', 'くつを[脱がなくても]いいですよ。', '｛脱|ぬ｝がなくてもいいです : on peut garder ses chaussures.', ['脱がなくても', '脱いでも', '脱いでは', '脱がない'],
             { ...forme, ...selon('｛脱|ぬ｝がなくてもいいです : on peut garder ses chaussures.', {
@@ -396,10 +396,10 @@ export default {
   comprehension: [
     exercice('Dans la chambre', 'te-mo-ii',
       ecoute('Que dit la responsable au sujet du feu dans les chambres ?', ['Elle autorise à y utiliser du feu.', 'Elle interdit d’y utiliser du feu.', 'Elle conseille d’éviter le feu, sans l’interdire.'], 1, 1, 'Dans ｛使|つか｝ってはいけません, てはいけません exprime une interdiction. Un simple conseil laisserait le choix.'),
-      ecoute('Que fait la responsable quand elle dit 台所を使ってください ?', ['Elle demande au résident d’utiliser la cuisine.', 'Elle demande la permission d’utiliser la cuisine.', 'Elle interdit au résident d’utiliser la cuisine.'], 0, 1, 'Avec てください, elle demande à son interlocuteur d’agir. Pour demander la permission, elle dirait てもいいですか.')),
+      ecoute('À propos de la cuisine commune, que fait la responsable ?', ['Elle demande au résident d’utiliser la cuisine.', 'Elle demande la permission d’utiliser la cuisine.', 'Elle interdit au résident d’utiliser la cuisine.'], 0, 1, 'Avec てください, elle demande à son interlocuteur d’agir. Pour demander la permission, elle dirait てもいいですか.')),
     exercice('Le retour du soir', 'nakereba-naranai',
       ecoute('Quelle règle concerne le fait de rentrer tôt ?', ['Rentrer tôt est obligatoire.', 'Rentrer tôt est interdit.', 'Rentrer tôt est facultatif.'], 2, 3, '｛帰|かえ｝らなくてもいいです permet de ne pas rentrer tôt. On peut tout de même rentrer tôt.'),
-      ecoute('Un résident dit « Je suis obligé de rentrer tôt ». Quelle correction correspond à la réponse ?', ['Tu peux rentrer tôt, sans y être obligé.', 'Tu dois effectivement rentrer tôt.', 'Tu dois éviter de rentrer tôt.'], 0, 3, 'La question emploie なければなりませんか. La réponse en なくてもいいです retire cette obligation.')),
+      ecoute('Comment résumer la réponse de la responsable au sujet de l’heure de retour ?', ['Tu peux rentrer tôt, sans y être obligé.', 'Tu dois effectivement rentrer tôt.', 'Tu dois éviter de rentrer tôt.'], 0, 3, 'La question emploie なければなりませんか. La réponse en なくてもいいです retire cette obligation.')),
     exercice('À partir de dix heures', 'nakereba-naranai',
       ecoute('Quelle règle s’applique au silence à partir de dix heures du soir ?', ['Le silence est recommandé, sans être obligatoire.', 'Le silence est obligatoire.', 'Le silence est obligatoire seulement si on rentre tard.'], 1, 3, '｛静|しず｝かにする veut dire « rester silencieux ». C’est しなければなりません qui en fait une obligation, quelle que soit l’heure de ton retour.'),
       ecoute('Comment se combinent les deux règles du soir ?', ['Rentrer tôt et garder le silence après dix heures sont obligatoires.', 'Rentrer tôt est facultatif, garder le silence après dix heures est obligatoire.', 'Rentrer tôt est obligatoire, garder le silence après dix heures est facultatif.'], 1, 3, 'なくてもいい laisse le choix pour le retour. なければなりません impose le silence.')),

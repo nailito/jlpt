@@ -27,3 +27,7 @@ export const dialogues: Record<string, number[]> = {
   'g4-21': [0, 4.41, 9.16, 14.04, 15.60, 20.74, 25.01],
 }
 export const aParcours = (id: string) => Object.hasOwn(dialogues, id)
+
+/** Le journal peut être lu avant le chargement des exercices du chapitre. */
+const quatreSeances = new Set(['g4-2', 'g4-3', 'g4-7', 'g4-9', 'g4-11', 'g4-14', 'g4-15', 'g4-18', 'g4-21'])
+export const nombreSeances = (id: string) => id.startsWith('g4-') && aParcours(id) ? quatreSeances.has(id) ? 4 : 3 : 0

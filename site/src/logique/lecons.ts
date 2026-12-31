@@ -1,3 +1,4 @@
+import { nombreSeances } from './parcours/catalogue'
 import { melanger } from './blocs'
 import { cleLire, type Carte } from './cartes'
 import { dejaAcquis, lectureDonnee, viseEnLecon, type Niveau } from './niveaux'
@@ -24,7 +25,17 @@ export function etatsLecons(journal: Entree[]): Map<string, EtatLecon> {
   }
   const res = new Map<string, EtatLecon>()
   for (const [id, e] of dernier) if (e.resultat === 'connu') res.set(id, 'sue')
-  for (const id of faites) res.set(id, 'faite')
+  for (const id of faites) {
+    res.set(id, 'faite')
+    // Deux appareils hors ligne peuvent finir chacun une séance différente.
+    // La première séance sert de point d’entrée pour ne compter le chapitre qu’une fois.
+    if (!id.endsWith('/1')) continue
+    const chapitre = id.slice(0, -2)
+    const n = nombreSeances(chapitre)
+    if (n && Array.from({ length: n }, (_, i) => chapitre + '/' + (i + 1)).every(cle => faites.has(cle))) {
+      res.set(chapitre, 'faite')
+    }
+  }
   return res
 }
 
@@ -34,8 +45,10 @@ export function prochaineLecon<T extends { id: string; niveau: 5 | 4 | 3 }>(leco
   const rangs = new Map(lecons.map((l, i) => [l.id, i]))
   let derniere = -1, date = ''
   for (const e of journal) {
-    if (!estLecon(e.element) || !etats.has(e.element.slice(6))) continue
-    const rang = rangs.get(e.element.slice(6))
+    if (!estLecon(e.element)) continue
+    const id = e.element.slice(6).split('/')[0]
+    if (!etats.has(id)) continue
+    const rang = rangs.get(id)
     // Une leçon de l'autre sorte (kanji ou grammaire) ne compte pas ici.
     if (rang === undefined) continue
     // Tout un niveau peut être déclaré su au même moment : on part alors de sa dernière leçon.

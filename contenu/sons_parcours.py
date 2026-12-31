@@ -67,6 +67,10 @@ def main():
                 texte = texte.replace("来させ", "こさせ")
                 texte = texte.replace("降りそう", "ふりそう").replace("雨が降りました", "雨がふりました")
                 texte = texte.replace("十分しか", "じゅっぷんしか").replace("日本に来た", "にほんに来た")
+                for suite in ["人", "料理", "で"]:
+                    texte = texte.replace("日本" + suite, "にほん" + {"人": "じん", "料理": "りょうり"}.get(suite, suite))
+                # Sans pause, Nemo coupe « たくさんに / ほんじん ».
+                texte = texte.replace("たくさんにほんじん", "たくさん、にほんじん")
                 for ecrit, prononce in LECTURES.items():
                     texte = texte.replace(ecrit, prononce)
             partage = sum(t.get(cle) == lu for t in lecons.values()) > 1 and all(t.get(cle, lu) == lu for t in lecons.values())

@@ -1,0 +1,109 @@
+# règle | phrase | traduction | ce qu’il faut observer. Ces exemples précèdent la saisie : ils montrent la construction avec d’autres mots.
+hou-ga-ii|薬を買ったほうがいいです。|Tu ferais mieux d’acheter un médicament.|Pour conseiller d’agir, mets le verbe à la forme en た. 買う devient 買った.
+hou-ga-ii|今日は走らないほうがいいです。|Il vaut mieux ne pas courir aujourd’hui.|Pour déconseiller, mets le verbe à la forme en ない. 走る devient 走らない.
+sugiru|昨日は歩きすぎました。|Hier, j’ai trop marché.|歩きます perd ます devant すぎる.
+sugiru|この部屋は暑すぎます。|Il fait trop chaud dans cette pièce.|暑い perd son い devant すぎる.
+n-desu|頭が痛いんです。|C’est que j’ai mal à la tête.|Un adjectif en い se place tel quel devant んです.
+n-desu|明日はテストなんです。|C’est que demain, j’ai un examen.|Après un nom, ajoute な devant んです.
+tsumori|明日は家で休むつもりです。|Demain, je compte me reposer à la maison.|Pour ce que tu comptes faire, 休む reste à la forme du dictionnaire.
+tsumori|この映画は見ないつもりです。|Je n’ai pas l’intention de voir ce film.|Pour ce que tu comptes ne pas faire, 見る devient 見ない.
+you-to-omou|お茶を飲もうと思います。|Je pense boire du thé.|C’est la forme de l’intention. Dans 飲む, む devient もう.
+you-to-omou|友だちに会おうと思います。|Je pense voir un ami.|Dans 会う, le う final devient おう.
+ta-koto-ga-aru|日本料理を作ったことがあります。|J’ai déjà préparé de la cuisine japonaise.|Le verbe se met à la forme en た. 作る devient 作った.
+ta-koto-ga-aru|この本を読んだことがあります。|J’ai déjà lu ce livre.|Dans 読む, む devient んだ.
+koto-ni-suru|毎日走ることにしました。|J’ai décidé de courir tous les jours.|Pour une chose que tu choisis de faire, 走る reste à la forme du dictionnaire.
+koto-ni-suru|テレビを見ないことにしました。|J’ai décidé de ne pas regarder la télévision.|Pour une chose que tu choisis de ne pas faire, 見る devient 見ない.
+connecteurs|熱が出ました。それで、薬を飲みました。|J’ai eu de la fièvre. C’est pour ça que j’ai pris un médicament.|La seconde phrase est la conséquence de la première. それで veut dire « c’est pourquoi ».
+connecteurs|この店は安いです。それに、近いです。|Ce magasin est bon marché. En plus, il est proche.|La seconde phrase ajoute un point qui va dans le même sens. それに veut dire « en plus ».
+potentiel|駅まで歩けます。|Je peux aller à pied jusqu’à la gare.|Dans 歩く, く devient ける. À la forme polie, 歩ける donne 歩けます.
+potentiel|今日は早く帰れます。|Aujourd’hui, je peux rentrer tôt.|Dans 帰る, る devient れる. À la forme polie, 帰れる donne 帰れます.
+you-ni-naru|日本の歌が歌えるようになりました。|Maintenant, je sais chanter des chansons japonaises.|Une capacité nouvelle : le verbe est au potentiel. 歌う devient 歌える.
+you-ni-naru|早く寝るようにしています。|Je fais en sorte de me coucher tôt.|Un effort répété : 寝る reste à la forme du dictionnaire devant ようにしています.
+node|忙しいので、行きません。|Comme je suis occupé, je n’y vais pas.|Un adjectif en い se place tel quel devant ので.
+node|有名なので、人が多いです。|Comme c’est connu, il y a du monde.|有名 est un adjectif en な. Il garde な devant ので.
+node|テストなので、早く起きました。|Comme j’ai un examen, je me suis levé tôt.|Un nom prend aussi な devant ので.
+te-shimau|電車で寝てしまいました。|Je me suis endormi dans le train, sans le vouloir.|Le verbe se met à la forme en て. 寝る devient 寝て.
+te-shimau|切符をなくしてしまいました。|J’ai perdu mon billet, hélas.|Dans なくす, す devient して.
+te-oku|切符を取っておきます。|Je réserve les billets à l’avance.|Le verbe se met à la forme en て. 取る devient 取って.
+te-oku|薬を飲んでおきます。|Je prends le médicament par précaution.|Dans 飲む, む devient んで.
+te-aru|電気がつけてあります。|La lumière a été allumée exprès et elle l’est toujours.|つける devient つけて devant あります.
+te-aru|机の上に本が置いてあります。|Un livre a été posé sur le bureau et il y est toujours.|Dans 置く, く devient いて.
+made-ni|夜まで本を読みます。|Je lis jusqu’au soir.|La lecture dure jusqu’au soir. まで suffit.
+made-ni|九時までに寝ます。|Je me couche à neuf heures au plus tard.|On se couche une seule fois, avant la limite. Il faut までに.
+to-condition|橋を渡ると、駅があります。|Quand on traverse le pont, il y a la gare.|渡る reste à la forme du dictionnaire devant と. La suite est ce qu’on trouve à chaque fois.
+to-condition|お酒を飲むと、頭が痛くなります。|Quand je bois de l’alcool, j’ai mal à la tête.|飲む reste à la forme du dictionnaire. L’effet se répète à chaque fois.
+to-iu|これは「すし」という食べ物です。|C’est un plat qui s’appelle « sushi ».|という relie un nom à ce qu’il désigne.
+to-iu|この店は有名だと思います。|Je pense que ce magasin est connu.|Devant と思います, un adjectif en な ou un nom garde だ.
+nara|野菜なら、あの店が安いです。|Pour des légumes, ce magasin-là est bon marché.|Après un nom, ajoute directement なら.
+nara|本を読むなら、ここが静かです。|Si c’est pour lire, c’est calme ici.|Après un verbe, garde la forme du dictionnaire devant なら.
+yasui-nikui|この靴は走りやすいです。|On court bien avec ces chaussures.|走ります perd ます. やすい dit que l’action est facile.
+yasui-nikui|この道は歩きにくいです。|On marche mal sur ce chemin.|歩きます perd ます. にくい dit que l’action est difficile.
+shi|この店は近いし、安いです。|Ce magasin est proche, et en plus il est bon marché.|Un adjectif en い se place tel quel devant し.
+shi|祖母は元気だし、よく歩きます。|Ma grand-mère est en forme, et en plus elle marche beaucoup.|元気 est un adjectif en な. Il prend だ devant し.
+tara|仕事が終わったら、電話してください。|Une fois le travail fini, appelle-moi.|Prends la forme en た, 終わった, et ajoute ら.
+tara|名前を書いたら、出してください。|Une fois ton nom écrit, rends la feuille.|Dans 書く, く devient いた. Ajoute ら.
+te-mo|本を読んでも、分かりません。|Même en lisant le livre, je ne comprends pas.|Prends la forme en て de 読む, 読んで, et ajoute も.
+te-mo|走っても、間に合いません。|Même en courant, je n’arriverai pas à temps.|Dans 走る, る devient って. Ajoute も.
+ba|駅に行けば、分かります。|Si tu vas à la gare, tu comprendras.|Le son final passe de « u » à « e ». 行く donne 行け, puis ajoute ば.
+ba|バスに乗れば、早く着きます。|Si on prend le bus, on arrive vite.|乗る donne 乗れ, puis ajoute ば.
+tara-ii|何を買ったらいいですか。|Que devrais-je acheter ?|Prends la forme en た, 買った, et ajoute ら devant いいですか.
+tara-ii|名前をどこに書いたらいいですか。|Où devrais-je écrire mon nom ?|Dans 書く, く devient いた. Ajoute ら.
+nagara|コーヒーを飲みながら、本を読みます。|Je lis en buvant un café.|飲みます perd ます devant ながら. L’action principale, lire, vient à la fin.
+nagara|友だちと話しながら、待ちます。|J’attends en discutant avec un ami.|話します perd ます devant ながら.
+tame-ni|日本で働くために、日本語を勉強しています。|J’étudie le japonais pour travailler au Japon.|働く reste à la forme du dictionnaire devant ために.
+tame-ni|母に会うために、国へ帰ります。|Je rentre au pays pour voir ma mère.|会う reste à la forme du dictionnaire. Le but dépend de toi.
+you-ni-but|早く走れるように、毎日練習します。|Je m’entraîne tous les jours pour arriver à courir vite.|Le but est une capacité, donc le verbe est au potentiel. 走る devient 走れる.
+you-ni-but|早く起きられるように、早く寝ます。|Je me couche tôt pour arriver à me lever tôt.|起きる devient 起きられる au potentiel.
+you-ni-iu|子どもに早く寝るように言いました。|J’ai dit à mon enfant de se coucher tôt.|Ce qu’il faut faire reste à la forme du dictionnaire devant ように.
+you-ni-iu|弟に部屋に入らないように言いました。|J’ai dit à mon petit frère de ne pas entrer dans la chambre.|Ce qu’il ne faut pas faire prend la forme en ない. 入る devient 入らない.
+ka-dou-ka|弟が家にいるかどうか、分かりません。|Je ne sais pas si mon petit frère est à la maison.|Le verbe reste à la forme simple devant かどうか.
+ka-dou-ka|安いかどうか、分かりません。|Je ne sais pas si c’est bon marché.|Un adjectif en い se place tel quel devant かどうか.
+sou-da-apparence|雨が降りそうです。|On dirait qu’il va pleuvoir.|降ります perd ます devant そう. Tu juges d’après ce que tu vois.
+sou-da-apparence|この本はおもしろそうです。|Ce livre a l’air intéressant.|おもしろい perd son い devant そう.
+sou-da-ouidire|雨が降るそうです。|On m’a dit qu’il allait pleuvoir.|Le verbe garde sa forme du dictionnaire complète devant そう.
+sou-da-ouidire|田中さんは昨日休んだそうです。|Il paraît que Tanaka s’est absenté hier.|Un fait passé rapporté garde la forme en た devant そう.
+sou-da-ouidire|山田さんは学生だそうです。|Il paraît que Yamada est étudiant.|Un nom garde だ devant そう.
+te-iku-kuru|雨が降ってきました。|Voilà qu’il se met à pleuvoir.|降る devient 降って. Avec きました, le changement arrive jusqu’à toi.
+te-iku-kuru|おなかがすいてきました。|Je commence à avoir faim.|すく devient すいて. Le changement a commencé et tu le sens maintenant.
+hazu|田中さんは今、家にいるはずです。|Tanaka devrait être chez lui en ce moment.|Un verbe garde sa forme simple devant はず.
+hazu|今日はテストのはずです。|Normalement, il y a un examen aujourd’hui.|Un nom se relie à はず avec の.
+kamoshirenai|田中さんは分からないかもしれません。|Tanaka ne comprendra peut-être pas.|La forme simple précède かもしれません. Ici, c’est la forme en ない.
+kamoshirenai|明日は休みかもしれません。|Demain est peut-être un jour de congé.|Un nom se place sans だ devant かもしれません.
+you-da|だれか来たようです。|On dirait que quelqu’un est venu.|Un verbe garde sa forme simple devant よう.
+you-da|あの人は先生のようです。|Cette personne semble être professeur.|Un nom se relie à よう avec の.
+tokoro|今から寝るところです。|Je suis sur le point de dormir.|Avant l’action, le verbe est à la forme du dictionnaire.
+tokoro|今、名前を書いているところです。|Je suis en train d’écrire mon nom.|Pendant l’action, le verbe est à la forme en ている. 書く donne 書いている.
+tokoro|今、駅に着いたところです。|Je viens d’arriver à la gare.|Juste après l’action, le verbe est à la forme en た.
+ta-bakari|朝ご飯を食べたばかりです。|Je viens de prendre mon petit déjeuner.|食べる est à la forme en た devant ばかり.
+ta-bakari|大学に入ったばかりです。|Je viens d’entrer à l’université.|Dans 入る, る devient った.
+te-miru|この本を読んでみます。|Je vais lire ce livre, pour voir.|Le verbe se met à la forme en て. 読む devient 読んで.
+te-miru|日本語で話してみます。|Je vais essayer de parler en japonais.|Dans 話す, す devient して.
+hajimeru-owaru|子どもが歩き始めました。|L’enfant a commencé à marcher.|歩きます perd ます devant 始める, qui marque le début.
+hajimeru-owaru|料理を作り終わりました。|J’ai fini de préparer le repas.|作ります perd ます devant 終わる, qui marque la fin.
+noni|電話したのに、来ませんでした。|Je l’ai appelé, et pourtant il n’est pas venu.|Un verbe garde sa forme simple devant のに.
+noni|静かなのに、眠れません。|C’est calme, et pourtant je n’arrive pas à dormir.|静か est un adjectif en な. Il garde な devant のに.
+noni|夏なのに、寒いです。|C’est l’été, et pourtant il fait froid.|Un nom prend aussi な devant のに.
+hodo-nai|弟は私ほど大きくないです。|Mon petit frère est moins grand que moi.|私 sert de référence. 大きい devient 大きくない.
+hodo-nai|この本はあの本ほどおもしろくないです。|Ce livre est moins intéressant que l’autre.|あの本 sert de référence. おもしろい devient おもしろくない.
+hodo-nai|この店は駅前の店ほど有名ではないです。|Ce restaurant est moins connu que celui devant la gare.|駅前の店 sert de référence. Avec un adjectif en な, la négation est ではない.
+shika-nai|母しか来ませんでした。|Seule ma mère est venue.|しか suit la personne retenue. Le verbe est à la forme négative.
+shika-nai|肉しか食べません。|Il ne mange que de la viande.|食べる devient 食べません. La phrase veut pourtant dire qu’il mange de la viande.
+shika-nai|子どもが一人しかいません。|Il n’y a qu’un seul enfant.|しか suit aussi une quantité. La fin négative fait sentir que c’est peu.
+te-ageru-kureru|母が本を買ってくれました。|Ma mère m’a acheté un livre.|La personne qui aide porte が, et le service vient vers moi : くれました.
+te-ageru-kureru|友だちに本を貸してもらいました。|Un ami m’a prêté un livre.|La personne qui aide porte に. C’est moi qui reçois : もらいました.
+te-ageru-kureru|弟にお菓子を作ってあげました。|J’ai préparé des gâteaux pour mon petit frère.|Le service part de moi vers un autre : あげました.
+te-itadakemasen-ka|窓を開けていただけませんか。|Pourriez-vous ouvrir la fenêtre ?|Le verbe se met à la forme en て. 開ける devient 開けて.
+te-itadakemasen-ka|もう一度言っていただけませんか。|Pourriez-vous le dire encore une fois ?|Dans 言う, う devient って.
+passif|友だちに笑われました。|Un ami s’est moqué de moi.|Dans 笑う, う devient われる. に indique qui rit.
+passif|母に起こされました。|J’ai été réveillé par ma mère.|Dans 起こす, す devient される.
+mama|服を着たまま寝ました。|J’ai dormi tout habillé.|着る est à la forme en た. L’état dure pendant l’action suivante.
+mama|電気を消したまま入りました。|Je suis entré sans rallumer la lumière.|Dans 消す, す devient した. La lumière est restée éteinte.
+aida-ni|授業の間、静かにします。|Je reste silencieux pendant tout le cours.|Le silence dure du début à la fin. 間 suffit.
+aida-ni|母がいない間に、お菓子を食べました。|J’ai mangé des gâteaux pendant que ma mère n’était pas là.|L’action a lieu à un moment de l’absence. Il faut 間に.
+te-hoshii|友だちに歌ってほしいです。|Je voudrais que mon ami chante.|La personne qui agirait porte に. 歌う devient 歌って.
+te-hoshii|母に休んでほしいです。|Je voudrais que ma mère se repose.|休む devient 休んで. C’est elle qui se reposerait.
+keigo-respect|お客さんは写真をご覧になります。|Le client regarde les photos.|Pour honorer celui qui agit, 見る est remplacé par ご覧になる. Mets ensuite なる au temps voulu.
+keigo-respect|先生は本をお読みになります。|Le professeur lit un livre.|Pour beaucoup de verbes, prends la base en ます et entoure-la. 読みます donne お読みになる.
+keigo-humble|先生の写真を拝見します。|Je regarde les photos du professeur.|Pour parler modestement de ta propre action, 見る est remplacé par 拝見する.
+keigo-humble|明日、お電話します。|Je vous téléphonerai demain.|Le nom d’une action peut prendre お devant する. Tu agis pour l’autre.
+keigo-humble|ここでお待ちします。|Je vous attends ici.|Pour beaucoup de verbes, prends la base en ます et entoure-la. 待ちます donne お待ちする.

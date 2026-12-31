@@ -160,8 +160,10 @@ it('découpe les 23 chapitres N4 sans perdre de règle ni de page', () => {
     for (const x of p.exercices) {
       const q = x.question
       if (q.type === 'ecrire') {
-        const solution = q.reponses[0]
-        expect(p.exemples[x.page]?.some(e => e.jp.includes(solution))).not.toBe(true)
+        const exemples = p.exemples[x.page] ?? [], ecrites = [q, x.reprise].flatMap(e => e?.type === 'ecrire' ? [e.reponses[0]] : [])
+        const vues = ecrites.filter(m => exemples.some(e => e.jp.includes(m)))
+        // Deux formes en concurrence : les exemples montrent les deux, l'élève doit trancher.
+        expect(vues, x.regle!).toEqual(['connecteurs', 'made-ni', 'aida-ni'].includes(x.regle!) ? ecrites : [])
       } else if (q.type === 'construire') {
         expect([q.phrase, ...q.variantes]).not.toContain(q.mots.join('') + '。')
       }
@@ -180,4 +182,43 @@ it('découpe les 23 chapitres N4 sans perdre de règle ni de page', () => {
     expect(seances.at(-1)!.debut).toBe(page - 3)
   }
   expect(seancesDe('g5-1')).toEqual([])
+})
+
+it('ne recopie jamais au mini-test une phrase déjà lue dans la séance, et change de situation à la reprise', () => {
+  const nue = (s: string) => s.replace(/｛(.*?)\|.*?｝/g, '$1').replace(/[、。[\]]/g, '')
+  const phrases = (q: QuestionJournee) => q.type === 'construire' ? [q.phrase, ...q.variantes] : q.type === 'choix' ? [q.choix[q.juste]] : [q.phrase]
+  for (const l of lecons.filter(l => l.niveau === 4 && l.id !== 'g4-1' && l.id !== 'g4-21')) {
+    const p = parcoursPour(l.id)
+    for (const s of seancesDe(l.id).slice(0, -1)) {
+      const vues = new Set<string>()
+      for (let page = s.debut; page < s.fin; page++) {
+        for (const e of p.exemples[page] ?? []) vues.add(nue(e.jp))
+        for (const x of p.series[page]) if (x.question.type === 'ecrire') for (const q of [x.question, x.reprise!]) vues.add(nue(q.phrase))
+      }
+      for (const x of p.series[s.fin]) {
+        expect(x.reprise?.type, x.regle!).toBe(x.question.type)
+        const demandees = [x.question, x.reprise!].flatMap(phrases).map(nue)
+        expect(new Set(demandees).size, x.regle!).toBe(demandees.length)
+        for (const d of demandees) expect(vues.has(d), x.regle + ' : ' + d).toBe(false)
+      }
+    }
+  }
+})
+
+it.each([
+  ['g4-1', '返さなければ', '返さなくては'], ['g4-6', '暇なので', 'ひまですので'], ['g4-9', '行くなら', '行くのなら'],
+  ['g4-9', '便利だし', '便利ですし'], ['g4-12', '買うために', '買うため'], ['g4-13', '来るかどうか', '来るか来ないか'],
+  ['g4-16', '読んでいる', '読んでる'], ['g4-23', 'お持ちします', 'お持ちいたします'],
+])('%s accepte aussi bien %s que %s au clavier', (id, prevue, autre) => {
+  const questions = parcoursPour(id).exercices.flatMap(x => [x.question, x.reprise]).filter(q => q?.type === 'ecrire' && q.reponses[0] === prevue)
+  expect(questions.length).toBeGreaterThan(0)
+  for (const q of questions) expect(estJuste(q!, [autre])).toBe(true)
+})
+
+it.each([
+  ['g4-7', '七時/まで/ここで/待ちます', 'ここで七時まで待ちます。'],
+  ['g4-12', '家族の/ために/毎日/働きます', '毎日家族のために働きます。'],
+])('%s accepte un autre ordre naturel pour %s', (id, mots, phrase) => {
+  const q = parcoursPour(id).exercices.map(x => x.question).find(q => q.type === 'construire' && q.phrase === mots.replaceAll('/', '') + '。')!
+  expect(q.type === 'construire' && q.variantes).toContain(phrase)
 })

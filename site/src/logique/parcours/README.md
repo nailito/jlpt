@@ -30,9 +30,18 @@ Chaque mini-test clôt une séance avec son propre bilan. Le dialogue, les quest
 Les deux pilotes gardent leurs pages écrites à la main. Pour les autres chapitres, modifier les sources dans `contenu`.
 
 - `chapitres-n4.txt` donne un objectif concret et les trois moments du dialogue.
-- `ateliers-n4.txt` contient la consigne au clavier, la réponse entre crochets, sa lecture et les tuiles du mini-test.
-- `reprises-n4.txt` propose une seconde situation et précise l’intention du contraste grammatical.
+- `modeles-n4.txt` contient les deux ou trois exemples de la première page. Ils montrent la formation avec d’autres verbes que ceux demandés. Quand deux formes se font concurrence (それで et それに, まで et までに, 間 et 間に), les deux restent visibles et l’élève doit trancher.
+- `ateliers-n4.txt` contient la consigne au clavier, la réponse entre crochets, sa lecture suivie des autres réponses justes, puis les tuiles du mini-test et leurs autres ordres.
+- `reprises-n4.txt` donne la seconde question au clavier et l’intention du contraste grammatical.
+- `contrastes-n4.txt` propose une autre situation pour la reprise de ce contraste.
+- `finales-n4.txt` contient les constructions de la dernière séance. Ensemble, elles racontent l’objectif annoncé.
 - `ateliers-ecoute-n4.txt` indique la réplique à partir de 1, la question, la bonne réponse, deux interprétations concurrentes et l’indice décisif.
-- `lexique-n4.txt` associe forme écrite, lecture et sens. Une tuile composée conserve les lectures de ses mots.
+- `lexique-n4.txt` associe forme écrite, lecture et sens. Une tuile composée conserve les lectures de ses mots. Quand une suite de kana change de sens selon ses voisins, ajouter une condition dans `moteur.ts`.
 
-Après une modification, lancer `python3 -I contenu/ateliers_n4.py` puis `python3 -I contenu/sons_parcours.py` avec Nemo. Le premier assemble les exercices avec les fiches de grammaire dans `ateliers.json`. Vérifier que le premier exemple ne donne pas la forme à saisir et que les autres formes naturelles sont acceptées.
+La première ligne de chaque fichier rappelle l’ordre des champs. La reprise du mini-test à construire vient de l’exercice `ordre` de `lecons-grammaire-n4.txt`.
+
+Après une modification, lancer dans l’ordre `lectures.py` (avec sudachi, voir son en-tête), `lecons_grammaire.py`, `ateliers_n4.py`, puis `sons_parcours.py` avec Nemo. Relire les lignes nouvelles de `lectures.json` et les lectures annoncées par Nemo. L’assemblage s’arrête si un exemple ou une question au clavier donne déjà une phrase du mini-test.
+
+Quand la consigne laisse plusieurs réponses naturelles, les accepter toutes ou nommer la construction attendue. Ne jamais compter comme fausse une phrase japonaise juste qui répond à la demande.
+
+`versionParcours` dans `reprise.ts` numérote les places locales. L’augmenter si l’ordre ou le sens des questions change. Le nombre de séances dans `catalogue.ts` permet de conclure un chapitre dont les séances ont été finies sur plusieurs appareils.

@@ -32,6 +32,13 @@ describe('leçon mise en avant après une erreur', () => {
   it('finir la leçon ou réussir son test efface les erreurs d’avant', () => {
     for (const r of ['termine', 'connu'] as const) expect(id([sur('hazu', 'rate', 0), finie(r, 1)])).toBeUndefined()
   })
+  it('les séances finies sur deux appareils valent une leçon finie', () => {
+    const seances = [1, 2, 3, 4].map((n) => entree(cleLecon(deHazu.id + '/' + n), 'termine', T0 + n * JOUR, { typeBloc: 'grammaire' }))
+    expect(id([sur('hazu', 'rate', 0), ...seances])).toBeUndefined()
+    expect(id([sur('hazu', 'rate', 0), ...seances.slice(1)])).toBe(deHazu.id)
+    expect(id([...seances, sur('hazu', 'rate', 5)])).toBeUndefined()
+    expect(id([...seances, sur('hazu', 'rate', 5), sur('hazu', 'rate', 6)])).toBe(deHazu.id)
+  })
   it('déjà faite : il faut deux erreurs, dans deux exercices', () => {
     for (const r of ['termine', 'connu'] as const) {
       expect(id([finie(r, 0), sur('hazu', 'rate', 1)])).toBeUndefined()

@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { cleGrammaire } from '../../logique/cartes'
 import { apresLecon } from '../../logique/guide'
 import { estJuste, type Reponses, type SessionJournee } from '../../logique/journee'
@@ -6,6 +6,7 @@ import { prochaineGrammaire } from '../../logique/lecon-ratee'
 import { cleLecon, etatsLecons } from '../../logique/lecons'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
 import { parcoursPour, seancesDe } from '../../logique/parcours/moteur'
+import { seancesAnterieures, versionParcours } from '../../logique/parcours/reprise'
 import { useAcquis, useApplication, useProgression } from '../contexte'
 import { Guide, GuideBravo } from '../Guide'
 import { Remplace, sortirVers, Sortie, useRetour, useTitre } from '../navigation'
@@ -18,9 +19,6 @@ import { Pratique } from './Pratique'
 import './journee.css'
 
 const liste = ADRESSES.grammaire
-/** Version des places gardées. Les anciennes places des leçons à quatre étapes (2 ou aucune) ne sont pas relues. */
-// Les choix des deux pilotes ont changé. Une ancienne position de bouton ne peut pas valoir réponse au clavier.
-const versionParcours = (id: string) => id === 'g5-1' ? 3 : 4
 
 type ParcoursLecon = ReturnType<typeof parcoursPour>
 type Seance = ReturnType<typeof seancesDe>[number]
@@ -39,7 +37,7 @@ function etapesDe({ pilote, titres }: ParcoursLecon): Libres {
   }
 }
 
-function Accueil({ lecon, page, ancienne }: { lecon: LeconGrammaire; page?: number; ancienne: boolean }) {
+function Accueil({ lecon, page, ancienne, dejaFaites }: { lecon: LeconGrammaire; page?: number; ancienne: boolean; dejaFaites: string[] }) {
   const { progression, synchroniserMaintenant, grammaireParId } = useApplication()
   const { journal } = useProgression()
   const P = parcoursPour(lecon.id), { pilote } = P, libres = etapesDe(P)
@@ -55,7 +53,7 @@ function Accueil({ lecon, page, ancienne }: { lecon: LeconGrammaire; page?: numb
     } catch { echec(true) }
   }
   const seances = seancesDe(lecon.id)
-  const faite = (s: Seance) => !!etat || etats.has(s.cle)
+  const faite = (s: Seance) => !!etat || etats.has(s.cle) || dejaFaites.includes(s.cle)
   const active = seances.find(s => page && page >= s.debut && page <= s.fin) ?? seances.find(s => !faite(s)) ?? seances[0]
   const actuelle = page ? Object.values(libres).findIndex(([, fin]) => page <= fin) : 0
   return <div className="lecon mj mj-accueil" data-pilote={pilote?.id}>
@@ -100,23 +98,36 @@ function Accueil({ lecon, page, ancienne }: { lecon: LeconGrammaire; page?: numb
 interface Props { lecon: LeconGrammaire; lecons: LeconGrammaire[] }
 export default function MaJournee({ action, debut, ...props }: Props & { action: string; debut?: string }) {
   const { reglages, journal } = useProgression()
+  const { progression } = useApplication()
   useTitre(props.lecon.titre)
   const [places] = useState(() => lireToutesPlaces(reglages.repartirDe))
   // Un ajout au journal ne doit pas faire changer de séance pendant le bilan.
   const [auDepart] = useState(() => etatsLecons(journal))
   const place = places[props.lecon.id]
+  // Le premier découpage n'avait qu'une place par leçon : ce qui y était fini compte comme des séances faites.
+  const [dejaFaites] = useState(() => auDepart.has(props.lecon.id) ? [] : seancesAnterieures(props.lecon.id, place).filter(cle => !auDepart.has(cle)))
+  const notees = useRef(false)
+  useEffect(() => {
+    if (notees.current || !place) return
+    notees.current = true
+    for (const cle of dejaFaites) {
+      // Un échec d'enregistrement sera repris à la prochaine ouverture.
+      void progression.ajouter({ bloc: place.bloc, typeBloc: 'grammaire', element: cleLecon(cle), resultat: 'termine', duree: 0 }).catch(() => {})
+    }
+  }, [dejaFaites, place, progression])
   const P = parcoursPour(props.lecon.id), libres = etapesDe(P)
   const ancienne = !!place && place.parcours !== versionParcours(props.lecon.id)
   const libre = Object.hasOwn(libres, action) ? libres[action] : undefined
   const session = P.reprendre(ancienne ? undefined : place?.detail)
   if (!libre && (action !== 'suivre' || (!debut && (!place || ancienne)))) {
-    return <Accueil lecon={props.lecon} page={place && !ancienne ? session.page : undefined} ancienne={ancienne} />
+    return <Accueil lecon={props.lecon} page={place && !ancienne ? session.page : undefined} ancienne={ancienne} dejaFaites={dejaFaites} />
   }
   const seances = seancesDe(props.lecon.id)
   if (!libre && seances.length) {
     const enCours = place && !ancienne && seances.find(s => session.page >= s.debut && session.page <= s.fin)
-    const seance = seances[Number(debut) - 1] ?? (enCours || seances.find(s => !auDepart.has(s.cle)) || seances[0])
-    const sauvegarde = enCours === seance ? place : places[seance.cle]
+    const seance = seances[Number(debut) - 1] ?? (enCours || seances.find(s => !auDepart.has(s.cle) && !dejaFaites.includes(s.cle)) || seances[0])
+    const gardee = enCours === seance ? place : places[seance.cle]
+    const sauvegarde = gardee?.parcours === versionParcours(props.lecon.id) ? gardee : undefined
     const debutSeance = P.reprendre(sauvegarde?.detail)
     const initial = debutSeance.page >= seance.debut && debutSeance.page <= seance.fin
       ? debutSeance : { page: seance.debut, rang: 0, reponses: {} }
@@ -258,7 +269,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
         if (!seance || !restantes.length) await finir(lecon.id)
         if (seance) ecrirePlace(seance.cle, null)
         const places = lireToutesPlaces(reglages.repartirDe)
-        const autre = seances.map(s => places[s.cle]).filter(Boolean).sort((a, b) => b.date.localeCompare(a.date))[0]
+        const autre = seances.map(s => places[s.cle]).filter(p => p?.parcours === versionParcours(lecon.id)).sort((a, b) => b.date.localeCompare(a.date))[0]
         ecrirePlace(lecon.id, autre ?? null)
         if (apresLecon(guide.phase) !== guide.phase) {
           guide.changer(apresLecon(guide.phase))

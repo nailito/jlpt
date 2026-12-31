@@ -1,0 +1,51 @@
+# identifiant | phrase finale par groupes | traduction | explication | autres ordres naturels
+hou-ga-ii|今日は ゆっくり 休んだ ほうが いいですよ|Tu ferais mieux de bien te reposer aujourd’hui.|Tu conseilles une action à ta collègue. 休む prend la forme en た devant ほうがいい, même si le repos est à venir.|
+sugiru|昨日は 遅くまで 働き すぎました|Hier, j’ai trop travaillé, jusque tard.|働きます perd ます devant すぎる. すぎました dit que tu as dépassé la limite raisonnable.|
+n-desu|仕事が 忙しくて あまり 寝ていない んです|C’est que je suis débordé de travail et que je dors peu.|んです présente la phrase comme l’explication de ta fatigue. Il suit la forme simple 寝ていない.|
+tsumori|夏休みは 富士山に 登る つもりです|Cet été, je compte gravir le mont Fuji.|Le projet est arrêté. つもり suit la forme du dictionnaire 登る.|
+you-to-omou|帰りに 温泉に 入ろう と思っています|Au retour, je pense me baigner dans une source chaude.|L’idée te tente, mais elle est moins ferme qu’avec つもり. 入る devient 入ろう devant と思っています.|
+ta-koto-ga-aru|前に 北海道の 山に 登った ことがあります|J’ai déjà gravi une montagne à Hokkaidō.|登ったことがあります raconte une expérience déjà vécue. 前に reste vague, il ne donne pas de date précise.|北海道の山に前に登ったことがあります
+koto-ni-suru|家族と 相談して 東京へ 引っ越す ことにしました|Après en avoir parlé avec ma famille, j’ai décidé de déménager à Tokyo.|ことにしました montre que la décision vient de toi. ことになりました la présenterait comme venue d’ailleurs.|
+connecteurs|東京は 仕事が 多いです。 それに、 友だちも 住んでいます|À Tokyo, il y a beaucoup de travail. En plus, des amis y habitent.|それに ajoute une seconde raison de partir. それで annoncerait une conséquence.|
+potentiel|今は 休まないで 五キロ 走れます|Maintenant, j’arrive à courir cinq kilomètres sans m’arrêter.|La capacité s’exprime au potentiel. 走る devient 走れる, puis 走れます.|今は五キロ休まないで走れます
+you-ni-naru|毎朝 早く 起きて 走る ようにしています|Chaque matin, je m’efforce de me lever tôt et de courir.|ようにしています décrit un effort régulier. ようになりました parlerait d’un changement déjà obtenu.|
+node|すみません、 道が 混んでいた ので 遅れました|Excusez-moi, je suis en retard parce qu’il y avait des embouteillages.|ので suit la forme simple 混んでいた et donne la cause du retard, sur un ton adapté à une excuse.|
+te-shimau|急いでいて 違う バスに 乗って しまいました|Dans la précipitation, j’ai pris le mauvais bus sans le vouloir.|乗ってしまいました présente l’erreur comme involontaire et marque ton regret. 乗りました raconterait seulement le fait.|
+te-oku|みんなが 来る 前に 部屋を 片付けて おきます|Avant que tout le monde arrive, je rangerai la pièce.|片付けておきます annonce une tâche à faire en prévision de la fête. Le verbe se met en て devant おきます.|部屋をみんなが来る前に片付けておきます
+te-aru|お皿は もう テーブルの上に 並べて あります|Les assiettes sont déjà disposées sur la table.|並べてあります décrit le résultat d’une préparation. Quelqu’un a mis la table et tout est en place.|お皿はテーブルの上にもう並べてあります;もうお皿はテーブルの上に並べてあります
+made-ni|六時 までに ケーキを 買って きてください|Va acheter le gâteau et reviens avec, au plus tard à six heures.|までに fixe l’heure limite d’une tâche. まで indiquerait une action qui dure jusqu’à six heures.|ケーキを六時までに買ってきてください
+to-condition|次の 信号を 左に 曲がると レストランが 見えます|Quand tu tournes à gauche au prochain feu, tu vois le restaurant.|曲がると indique le geste, puis ce qu’on découvre à coup sûr. と suit la forme du dictionnaire.|
+to-iu|駅の 近くで ふじ という レストランを 探しています|Je cherche, près de la gare, un restaurant qui s’appelle Fuji.|という relie le nom propre ふじ au mot レストラン. Il présente un lieu que l’autre ne connaît peut-être pas.|ふじというレストランを駅の近くで探しています
+nara|旅行に 持っていく なら 軽い パソコンが いいです|Si c’est pour l’emporter en voyage, il vaut mieux un ordinateur léger.|なら reprend le besoin de ton ami et introduit ton conseil. 持っていく reste à la forme du dictionnaire.|
+yasui-nikui|この パソコンは 画面が 明るくて 見 やすいです|L’écran de cet ordinateur est lumineux et facile à lire.|見ます perd ます devant やすい, qui dit que l’action est facile. にくい dirait le contraire.|画面が明るくてこのパソコンは見やすいです
+shi|軽いし 安いし これが いちばん いいです|Il est léger, il est bon marché, c’est celui-ci le mieux.|Chaque し ajoute un argument en faveur de ce modèle. Un adjectif en い se place directement devant し.|安いし軽いしこれがいちばんいいです;これが軽いし安いしいちばんいいです;これが安いし軽いしいちばんいいです
+tara|雨が 降ったら 駅の 中で 会いましょう|S’il pleut, retrouvons-nous dans la gare.|降ったら pose la condition. La proposition ne vaut que si la pluie tombe, et たら accepte une invitation dans la suite.|
+te-mo|天気が 悪くても 約束の 時間に 駅へ 行きます|Même s’il fait mauvais, j’irai à la gare à l’heure convenue.|悪くても signale un obstacle qui ne change rien. 悪い devient 悪くて, puis on ajoute も.|天気が悪くても駅へ約束の時間に行きます;約束の時間に天気が悪くても駅へ行きます
+ba|日本人と たくさん 話せば 早く 覚えられます|Si tu parles beaucoup avec des Japonais, tu retiendras vite.|話せば donne la condition pour progresser. Le す final de 話す devient せ devant ば.|たくさん日本人と話せば早く覚えられます
+tara-ii|日本語を 上手に 話したいんですが、 何を したら いいですか|J’aimerais bien parler japonais. Que devrais-je faire ?|したらいいですか demande un conseil. んですが expose d’abord ta situation.|上手に日本語を話したいんですが、何をしたらいいですか
+nagara|料理を しながら 日本語の ニュースを 聞いたら どうですか|Et si tu écoutais les informations en japonais en cuisinant ?|La cuisine accompagne l’écoute. します perd ます devant ながら, et la même personne fait les deux actions.|日本語のニュースを料理をしながら聞いたらどうですか
+tame-ni|日本の 大学に 入る ために お金を ためています|J’économise pour entrer dans une université japonaise.|入るために présente un but que tu poursuis volontairement. ために suit la forme du dictionnaire.|お金を日本の大学に入るためにためています
+you-ni-but|大学の 授業が 分かる ように 日本語を 勉強しています|J’étudie le japonais pour arriver à comprendre les cours de l’université.|Comprendre est un résultat espéré, pas un geste que l’on décide. On emploie donc 分かるように et non ために.|日本語を大学の授業が分かるように勉強しています
+you-ni-iu|山田さんに 会議の 前に 連絡する ように 伝えてください|Dites à Yamada de me contacter avant la réunion.|連絡するように donne le contenu de la consigne, et 伝えてください demande de la transmettre. に marque la personne qui la recevra.|会議の前に連絡するように山田さんに伝えてください
+ka-dou-ka|山田さんが 金曜日の 会議に 出られる かどうか 教えてください|Dites-moi si Yamada pourra assister ou non à la réunion de vendredi.|かどうか intègre une question à deux réponses, oui ou non. Il suit la forme simple 出られる.|金曜日の会議に山田さんが出られるかどうか教えてください
+sou-da-apparence|黒い 雲が 多くて 雨に なり そうです|Il y a beaucoup de nuages noirs, on dirait qu’il va pleuvoir.|Tu juges d’après ce que tu vois. なります perd ます devant そうです.|
+sou-da-ouidire|天気予報に よると 夜から 雪が 降る そうです|D’après la météo, il neigera à partir de ce soir.|によると cite la source. L’information rapportée garde la forme complète 降る devant そうです.|天気予報によると雪が夜から降るそうです
+te-iku-kuru|部屋から かさを 取って きましょうか|Veux-tu que j’aille chercher un parapluie dans la chambre ?|取ってくる veut dire aller prendre quelque chose et revenir. ましょうか propose ton aide.|かさを部屋から取ってきましょうか
+hazu|田中さんは 会議の 時間を 知っている はずです|Tanaka devrait connaître l’heure de la réunion.|はず exprime ce que tu attends logiquement d’après tes informations. Il suit la forme simple 知っている.|
+kamoshirenai|まだ 電車に 乗っている かもしれません|Il est peut-être encore dans le train.|かもしれません avance une simple possibilité, moins sûre qu’avec はずです.|電車にまだ乗っているかもしれません
+you-da|机に かばんが ない ので 来ていない ようです|Son sac n’est pas sur le bureau, il n’a pas l’air d’être arrivé.|ようです tire une conclusion d’un indice. L’absence du sac laisse penser qu’il n’est pas là.|かばんが机にないので来ていないようです
+tokoro|もしもし、 これから バスに 乗る ところです|Allô, je suis sur le point de prendre le bus.|乗るところ indique que tu vas monter. 乗っているところ te placerait déjà dans le bus, 乗ったところ juste après la montée.|もしもし、バスにこれから乗るところです
+ta-bakari|さっき 仕事が 終わった ばかりです|Mon travail vient à peine de se terminer.|終わったばかり présente la fin du travail comme toute récente. ばかり suit ici la forme en た.|仕事がさっき終わったばかりです
+te-miru|私が 作った カレーを 食べて みてください|Goûte donc le curry que j’ai préparé.|食べてみてください invite ton ami à essayer pour se faire une idée. 食べる passe à la forme en て devant みる.|
+hajimeru-owaru|最近 野菜の 切り方を 習い 始めました|Je viens de commencer à apprendre à couper les légumes.|習い始めました situe le début de l’apprentissage. 習います perd ます devant 始める.|野菜の切り方を最近習い始めました
+noni|有名な 店な のに サービスが よくなかったです|C’est un restaurant réputé, et pourtant le service n’était pas bon.|のに oppose la réputation à ta déception. Le nom 店 prend な devant のに.|
+hodo-nai|新しい 店は 駅前の 店ほど 安くないです|Le nouveau restaurant n’est pas aussi bon marché que celui devant la gare.|ほど suit le restaurant qui sert de référence, et la phrase finit à la forme négative. Le nouveau est donc le plus cher des deux.|駅前の店ほど新しい店は安くないです
+shika-nai|メニューに 魚の 料理しか ありませんでした|Au menu, il n’y avait que des plats de poisson.|しか insiste sur le choix limité et demande une négation, ici ありませんでした. Il y avait bien des plats de poisson.|魚の料理しかメニューにありませんでした
+te-ageru-kureru|友だちに 重い 荷物を 運んで もらいました|J’ai pu compter sur un ami pour porter mes affaires lourdes.|Avec もらいました, tu es la personne qui reçoit le service. に marque l’ami qui l’a rendu.|重い荷物を友だちに運んでもらいました
+te-itadakemasen-ka|すみませんが、 この 机を いっしょに 持って いただけませんか|Excusez-moi, pourriez-vous porter ce bureau avec moi ?|持っていただけませんか demande un service avec tact. 持ってください serait plus direct.|すみませんが、いっしょにこの机を持っていただけませんか
+passif|電車の 中で 財布を 取られて 困りました|On m’a volé mon portefeuille dans le train et j’étais bien embêté.|Le passif 取られる montre que tu as subi le vol. L’objet volé garde を.|財布を電車の中で取られて困りました
+mama|部屋の 電気を つけた まま 出かけて しまいました|Je suis malheureusement sorti en laissant la lumière de l’appartement allumée.|つけたまま décrit l’état resté inchangé pendant ta sortie. まま suit la forme en た.|
+aida-ni|旅行に 行っている 間に 荷物が 届く かもしれません|Un colis arrivera peut-être pendant que je serai en voyage.|L’arrivée du colis est ponctuelle, à un moment du voyage. Il faut donc 間に. 間 seul couvrirait toute la durée.|荷物が旅行に行っている間に届くかもしれません
+te-hoshii|荷物が 届いたら 私の 部屋に 入れて ほしいんです|Si le colis arrive, je voudrais que tu le mettes dans mon appartement.|入れてほしい exprime ce que tu attends de ta voisine. 入れたい dirait que tu veux le faire toi-même.|
+keigo-respect|今日は こちらまで 電車で いらっしゃいましたか|Êtes-vous venu jusqu’ici en train aujourd’hui ?|Tu parles du visiteur. いらっしゃる remplace 来る pour honorer son action.|今日は電車でこちらまでいらっしゃいましたか
+keigo-humble|部長の 田中が すぐに まいります|Notre directeur, Tanaka, arrive tout de suite.|まいる remplace 来る pour une personne de ton entreprise. Devant un visiteur, tu dis aussi 田中 sans さん.|すぐに部長の田中がまいります
