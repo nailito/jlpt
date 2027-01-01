@@ -27,3 +27,15 @@ describe('Corrections des leçons guidées', () => {
     }))).toEqual([])
   })
 })
+
+describe('Corrections des leçons N3', () => {
+  const n3 = lecons.filter(l => l.niveau === 3)
+  it('explique la question sur le dialogue avec la réplique qui y répond', () => {
+    expect(n3).toHaveLength(30)
+    expect(n3.filter(({ question: q, dialogue }) => !q.repliques?.length || q.repliques.some(n => !dialogue[n]) || q.raisons?.length !== 2
+      || nu(q.pourquoi!).length < 60 || q.raisons.some(r => nu(r).length < 50)).map(l => l.id)).toEqual([])
+  })
+  it('explique l’ordre des morceaux de chaque phrase, à tous les niveaux', () => {
+    expect(Object.entries(regles).filter(([, r]) => nu(r.ordre.pourquoi).length < 60).map(([id]) => id)).toEqual([])
+  })
+})

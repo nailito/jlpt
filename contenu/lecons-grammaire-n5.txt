@@ -160,6 +160,7 @@ quand: を montre ce que tu manges, lis ou achètes. Il montre aussi le lieu que
 faux: ｛友|とも｝だちを｛会|あ｝います。 > ｛友|とも｝だちに｛会|あ｝います。 = 会う (rencontrer) prend に, pas を.
 dire: Tu sors de chez toi à huit heures. | ｛八時|はちじ｝に｛家|いえ｝を｛出|で｝ます。 = « Je sors de chez moi à huit heures. » Avec 出る, l'endroit que tu quittes prend を, et l'heure prend に. | ｛八時|はちじ｝に｛家|いえ｝で｛出|で｝ます。 = Cette phrase ne va pas. で indique l'endroit où l'on fait quelque chose, comme « manger à la maison ». Ici, tu quittes la maison, et avec 出る il faut を. | ｛八時|はちじ｝を｛家|いえ｝に｛出|で｝ます。 = Les deux petits mots sont échangés. L'heure prend に : 八時に. La maison que tu quittes prend を : 家を.
 ordre: ｛日本語|にほんご｝ / の / ｛本|ほん｝を / ｛読|よ｝みます = Je lis un livre en japonais.
+pourquoi: 日本語 donne la langue, et の le relie à 本 : « un livre en japonais ». を suit ce que tu lis, donc 本を passe juste avant 読みます, qui ferme la phrase.
 observer: パンを = le pain, ce qu'on mange / ｛食|た｝べます = je mange
 nuance: を suit ce sur quoi on agit, で suit le lieu où l'on agit. Avec ｛出|で｝ます, を marque le lieu qu'on quitte.
 produire: Au café, tu dis que tu lis un journal. Relie l'objet au verbe avec la bonne particule. | ｛新聞|しんぶん｝（　）｛読|よ｝みます。 | を | « Je lis un journal. » を suit la chose sur laquelle porte l’action : ce qu’on lit, mange ou achète. Ici, on lit le journal, donc ｛新聞|しんぶん｝を.
@@ -175,6 +176,7 @@ faux: ｛明日|あした｝に｛行|い｝きます。 > ｛明日|あした�
 dire: Ta sœur est dans sa chambre. | ｛姉|あね｝は｛部屋|へや｝にいます。 = « Ma sœur est dans sa chambre. » Avec いる, « se trouver », l'endroit prend に. | ｛姉|あね｝は｛部屋|へや｝でいます。 = Cette phrase ne va pas. で s'emploie quand on fait une action quelque part, comme « étudier dans sa chambre ». います dit seulement où elle se trouve, donc il faut に. | ｛姉|あね｝は｛部屋|へや｝をいます。 = Cette phrase ne se dit pas. を marque ce sur quoi on agit, comme le pain dans « manger du pain ». Une chambre où l'on se trouve prend に.
 ordre: ｛土曜日|どようび｝ / に / ｛友|とも｝だちに / ｛会|あ｝います = Je vois un ami samedi.
 ou: ｛友|とも｝だちに / ｛土曜日|どようび｝ / に / ｛会|あ｝います
+pourquoi: に suit le jour, 土曜日, puis la personne que tu retrouves, 友だちに. Tu peux commencer par l’un ou par l’autre. Le verbe 会います ferme toujours la phrase.
 observer: ｛六時|ろくじ｝ = l'heure / に = à ce moment-là / ｛起|お｝きます = je me lève
 nuance: に fixe un point : une heure, une présence, un but, une personne. で montre le lieu d'une action.
 produire: Tu donnes rendez-vous à une heure précise. Relie l'heure au verbe avec la bonne particule. | ｛三時|さんじ｝（　）｛会|あ｝います。 | に | « On se voit à trois heures. » に fixe un point précis dans le temps, comme « à » devant une heure. から voudrait dire « à partir de trois heures ».
@@ -187,6 +189,7 @@ quand: Il se passe quelque chose à cet endroit, ou tu te sers de quelque chose.
 faux: ｛部屋|へや｝に｛勉強|べんきょう｝します。 > ｛部屋|へや｝で｛勉強|べんきょう｝します。 = Étudier est une action : le lieu prend で.
 dire: Tu vas à l'école à vélo. | ｛自転車|じてんしゃ｝で｛学校|がっこう｝へ｛行|い｝きます。 = « Je vais à l'école à vélo. » で marque ce que tu utilises pour faire l'action : ici, le vélo. | ｛自転車|じてんしゃ｝に｛学校|がっこう｝へ｛行|い｝きます。 = Cette phrase ne va pas. Avec « aller », に marque l'endroit où tu arrives. Le vélo n'est pas ta destination, c'est ton moyen de transport, donc il faut で. | ｛自転車|じてんしゃ｝を｛学校|がっこう｝へ｛行|い｝きます。 = Cette phrase ne va pas. を marque ce sur quoi on agit, comme le pain dans « manger du pain ». Le vélo te sert à te déplacer, donc il faut で.
 ordre: この / ペン / で / ｛書|か｝いてください = Écrivez avec ce stylo, s'il vous plaît.
+pourquoi: この se place devant le nom : このペン, « ce stylo ». で suit l’objet dont on se sert : « avec ce stylo ». La demande, 書いてください, ferme la phrase.
 observer: ｛電車|でんしゃ｝ = le moyen / で = avec, au moyen de / ｛行|い｝きます = j'y vais
 nuance: で montre le moyen ou le lieu d’une action : ｛電車|でんしゃ｝で. に montre la destination : ｛学校|がっこう｝に｛行|い｝きます.
 produire: Tu expliques que tu rentres en taxi. Relie le véhicule au verbe avec la bonne particule. | タクシー（　）｛帰|かえ｝ります。 | で | « Je rentre en taxi. » で montre ce dont on se sert pour faire l’action. Le taxi est ton moyen de transport, donc タクシーで. タクシーに irait avec ｛乗|の｝ります, « monter dans ».

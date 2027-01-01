@@ -5,6 +5,7 @@ Entrées : lecons-grammaire-n5.txt, n4 et n3, lectures.json, grammaire.json et m
 Sortie : site/public/contenu/lecons-grammaire.json
 
 Une leçon : « # numéro | titre | situation », le dialogue « F: 文 = traduction », une question « ? demande | bon | faux | faux »,
+« corrigé: répliques qui donnent la réponse | pourquoi | raison du 1er faux | raison du 2e faux » (N3 : les dialogues N5 et N4 sont corrigés dans ateliers-ecoute),
 « mots: », des lignes « expression: japonais | traduction », puis ses règles « * identifiant | répliques du dialogue qui la montrent » avec :
 observer: morceau du dialogue = rôle / morceau suivant = rôle
 nuance: différence avec une construction proche
@@ -17,6 +18,7 @@ quand: quand l'employer
 faux: phrase fausse > phrase juste = pourquoi
 dire: situation | bon = pourquoi | faux = raison | faux = raison, chacun avec « la traduction », puis ce qui va ou ne va pas dans cette situation
 ordre: morceau / morceau = traduction, et « ou: » pour un autre ordre juste
+pourquoi: comment trouver l'ordre des morceaux. N5 et N4 : ici pour g5-1, g4-1 et g4-21, sinon la ligne « ordre » de corriges-n5.txt et corriges-n4.txt
 Le numéro (g5-1) retient les leçons faites et nomme l'audio : ne jamais le changer. L'ordre des leçons est celui du fichier.
 Les lectures des phrases s'écrivent ｛漢字|かんじ｝. Celles du japonais cité en français (schéma, quand, pourquoi, raisons) viennent de lectures.py.
 """
@@ -26,6 +28,7 @@ from pathlib import Path
 ICI = Path(__file__).resolve().parent
 D = ICI.parent / "site" / "public" / "contenu"
 sys.path.insert(0, str(ICI))
+from ateliers import lire_corriges  # noqa: E402
 from questions import Erreur, aider_francais, lire_dans  # noqa: E402
 
 
@@ -54,6 +57,9 @@ def lire(chemin, niveau, par_forme):
             elif tete == "?":
                 demande, *choix = couper(reste, " | ", 4)
                 l["question"] = dict(demande=demande, choix=choix)
+            elif tete == "corrigé:":
+                repliques, pourquoi, *raisons = couper(reste, " | ", 4)
+                l["question"] |= dict(repliques=[int(n) - 1 for n in repliques.split()], pourquoi=pourquoi, raisons=raisons)
             elif tete == "mots:":
                 for m in reste.split():
                     trouves = par_forme.get(m, [])
@@ -100,6 +106,8 @@ def lire(chemin, niveau, par_forme):
                 r["ordre"] = dict(morceaux=jp.split(" / "), autres=[], fr=fr)
             elif tete == "ou:":
                 r["ordre"]["autres"].append(reste.split(" / "))
+            elif tete == "pourquoi:":
+                r["ordre"]["pourquoi"] = reste
             else:
                 raise Erreur(f"{ident} : ligne inconnue : {x}")
         lecons.append(l)
@@ -111,6 +119,9 @@ def aider_lecons(lecons, regles, lire):
     for l in lecons:
         for x in l["dialogue"]:
             x["fr"] = aider_francais(x["fr"], lire)
+        if "pourquoi" in l["question"]:
+            l["question"]["pourquoi"] = aider_francais(l["question"]["pourquoi"], lire)
+            l["question"]["raisons"] = [aider_francais(x, lire) for x in l["question"]["raisons"]]
     for r in regles.values():
         for x in r["construire"]:
             x["schema"] = aider_francais(x["schema"], lire)
@@ -118,6 +129,7 @@ def aider_lecons(lecons, regles, lire):
         r["piege"]["pourquoi"] = aider_francais(r["piege"]["pourquoi"], lire)
         r["dire"]["situation"] = aider_francais(r["dire"]["situation"], lire)
         r["dire"]["pourquoi"] = aider_francais(r["dire"]["pourquoi"], lire)
+        r["ordre"]["pourquoi"] = aider_francais(r["ordre"]["pourquoi"], lire)
         r["dire"]["raisons"] = [aider_francais(x, lire) for x in r["dire"]["raisons"]]
 
 
@@ -129,6 +141,9 @@ def tout_lire():
     lecons, regles = [], {}
     for n in (5, 4, 3):
         l, r = lire(ICI / f"lecons-grammaire-n{n}.txt", n, par_forme)
+        if n > 3:
+            for nom, corrige in lire_corriges(n).items():
+                r[nom]["ordre"]["pourquoi"] = corrige["ordre"]
         lecons += l
         regles |= r
     return lecons, regles

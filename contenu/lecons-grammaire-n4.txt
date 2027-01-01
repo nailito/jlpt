@@ -24,6 +24,7 @@ faux: ｛入|はい｝るもいいですか。 > ｛入|はい｝ってもいい
 dire: Tu demandes si tu peux ouvrir la fenêtre. | ｛窓|まど｝を｛開|あ｝けてもいいですか。 = « Est-ce que je peux ouvrir la fenêtre ? » てもいいですか demande la permission de faire quelque chose. | ｛窓|まど｝を｛開|あ｝けてください。 = « Ouvrez la fenêtre, s'il vous plaît. » てください demande à l'autre de le faire. Toi, tu veux l'ouvrir toi-même et tu demandes si c'est permis. | ｛窓|まど｝を｛開|あ｝けるもいいですか。 = Cette phrase ne se dit pas. もいい doit suivre la forme en て, pas celle du dictionnaire : 開けてもいい.
 ordre: ここで / ｛写真|しゃしん｝を / ｛撮|と｝っては / いけません = Il est interdit de prendre des photos ici.
 ou: ｛写真|しゃしん｝を / ここで / ｛撮|と｝っては / いけません
+pourquoi: ここで dit où, et 写真を ce qu’on prend. Les deux passent avant le verbe, et tu peux les échanger. 撮っては est la forme en て suivie de は, et いけません ferme la phrase : « c’est interdit ».
 
 * nakereba-naranai | 3 4
 observer: ｛夜|よる｝は = quand / ｛早|はや｝く = tôt / ｛帰|かえ｝らなければ = « si l'on ne rentre pas » / なりません = cela ne va pas / か = question
@@ -37,6 +38,7 @@ quand: なければならない et なくてはいけない : une obligation. �
 faux: ｛明日|あした｝は｛休|やす｝みですから、きなくてもいいです。 > ｛明日|あした｝は｛休|やす｝みですから、こなくてもいいです。 = Pour dire « venir », pars de こない. Le début き de きます change devant ない.
 dire: Tu dois te lever tôt demain. | ｛明日|あした｝は｛早|はや｝く｛起|お｝きなければなりません。 = « Demain, je dois me lever tôt. » なければなりません veut dire « il faut », « je suis obligé de ». | ｛明日|あした｝は｛早|はや｝く｛起|お｝きなくてもいいです。 = « Demain, je ne suis pas obligé de me lever tôt. » なくてもいい veut dire que ce n'est pas nécessaire. C'est le contraire : tu y es obligé. | ｛明日|あした｝は｛早|はや｝く｛起|お｝きないければなりません。 = Cette phrase ne se dit pas. On ne garde pas ない entier devant ければ : son い tombe, et on dit 起きなければ.
 ordre: くつを / ｛脱|ぬ｝がなくても / いい / ですよ = Vous n'êtes pas obligé d'enlever vos chaussures.
+pourquoi: くつを est ce qu’on enlève, donc il passe avant le verbe. 脱がなくても veut dire « même si on n’enlève pas », et いい ajoute « c’est bien » : on a le choix. ですよ ferme la phrase.
 
 # g4-2 | Trop fatigué | Une collègue s'inquiète pour toi.
 F: どうしたんですか。 = Qu'est-ce qui t'arrive ?
@@ -938,6 +940,7 @@ faux: ｛先生|せんせい｝に｛説明|せつめい｝させました。 > 
 dire: Le père fait manger des légumes à son fils. | ｛父|ちち｝は｛息子|むすこ｝に｛野菜|やさい｝を｛食|た｝べさせます。 = « Le père fait manger des légumes à son fils. » 食べさせる veut dire « faire manger ». Celui qui agit prend に : 息子に. | ｛父|ちち｝は｛息子|むすこ｝に｛野菜|やさい｝を｛食|た｝べられます。 = « Le père se fait manger ses légumes par son fils. » 食べられる dit ici que le père subit l'action. Or c'est lui qui la demande, donc il faut 食べさせます. | ｛息子|むすこ｝は｛父|ちち｝に｛野菜|やさい｝を｛食|た｝べさせます。 = « Le fils fait manger des légumes à son père. » Le verbe est juste, mais les personnes sont échangées. Celui qui donne l'ordre prend は : 父は.
 ordre: ｛子|こ｝どもに / ｛部屋|へや｝を / ｛掃除|そうじ｝ / させます = Je fais ranger sa chambre à mon enfant.
 ou: ｛部屋|へや｝を / ｛子|こ｝どもに / ｛掃除|そうじ｝ / させます
+pourquoi: 子どもに montre qui fait l’action, et 部屋を ce qu’on range. Les deux passent avant le verbe, et tu peux les échanger. させます se colle à 掃除 et ferme la phrase : « je fais ranger ».
 
 * causatif-passif | 3
 observer: ｛私|わたし｝は = celle qui travaille / ｛毎日|まいにち｝ = quand / ピアノを = ce qu'elle travaille / ｛練習|れんしゅう｝させられました = on l'y obligeait
@@ -954,6 +957,7 @@ faux: ｛理由|りゆう｝を｛話|はな｝さされました。 > ｛理由
 dire: Enfant, on t'a obligé à apprendre le piano. | ピアノを｛習|なら｝わされました。 = « On m'a obligé à apprendre le piano. » 習わされる veut dire « être obligé d'apprendre » : tu le fais, mais c'est un autre qui l'a voulu. | ピアノを｛習|なら｝わせました。 = « J'ai fait apprendre le piano à quelqu'un. » 習わせる veut dire « faire apprendre ». C'est toi qui obligerais un autre, alors qu'on t'a obligé. | ピアノを｛習|なら｝いたかったです。 = « Je voulais apprendre le piano. » たかった dit une envie. On t'a forcé, donc c'est le contraire.
 ordre: ｛部長|ぶちょう｝に / お｛酒|さけ｝を / ｛飲|の｝ま / されました = Le chef m'a forcé à boire.
 ou: お｛酒|さけ｝を / ｛部長|ぶちょう｝に / ｛飲|の｝ま / されました
+pourquoi: 部長に montre qui a forcé, et お酒を ce qu’on a bu. Les deux passent avant le verbe, et tu peux les échanger. されました se colle à 飲ま et ferme la phrase : « on m’a forcé à boire ».
 
 * nasai | 2 6
 observer: ｛早|はや｝く = vite / ｛起|お｝き = verbe sans ます / なさい = consigne
@@ -967,6 +971,7 @@ quand: なさい : consigne d'un parent, d'un professeur ou d'un examen. L'impé
 faux: ｛先生|せんせい｝、｛座|すわ｝りなさい。 > ｛先生|せんせい｝、お｛座|すわ｝りください。 = Avec un professeur, なさい sonne comme un ordre donné de haut. Pour l'inviter à s'asseoir, on dit お座りください.
 dire: Un panneau interdit de fumer. | たばこを｛吸|す｝うな。 = « Défense de fumer. » な, après la forme du dictionnaire, interdit très directement. On le lit sur les panneaux. | たばこを｛吸|す｝え。 = « Fume ! » 吸え donne un ordre. Le panneau demanderait de fumer, alors qu'il l'interdit. | たばこを｛吸|す｝いなさい。 = « Fume, allez. » なさい donne aussi un ordre, comme un parent à son enfant. Pour interdire, il faut 吸うな.
 ordre: もう / ｛十時|じゅうじ｝だ / から / ｛寝|ね｝なさい = Il est déjà dix heures, alors va te coucher.
+pourquoi: もう, « déjà », se place devant l’heure : もう十時だ. から suit cette raison : « parce que ». L’ordre vient à la fin : 寝ます perd ます, puis なさい.
 
 # g4-22 | Pendant ton absence | Ta voisine te demande un service.
 F: ｛一週間|いっしゅうかん｝、｛旅行|りょこう｝に｛行|い｝くの。｛留守|るす｝の｛間|あいだ｝、｛花|はな｝に｛水|みず｝をやってほしいんだけど。 = Je pars une semaine. Je voudrais que tu arroses mes fleurs pendant mon absence.

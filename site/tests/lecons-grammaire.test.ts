@@ -64,7 +64,7 @@ describe('exercices', () => {
     }
   })
   it('accepte l’ordre prévu et les autres ordres justes, pas les autres', () => {
-    const ordre = { morceaux: ['あした', '駅で', '会います'], autres: [['駅で', 'あした', '会います']], fr: '' }
+    const ordre = { morceaux: ['あした', '駅で', '会います'], autres: [['駅で', 'あした', '会います']], fr: '', pourquoi: '' }
     expect(ordreJuste(ordre, ['あした', '駅で', '会います'])).toBe(true)
     expect(ordreJuste(ordre, ['駅で', 'あした', '会います'])).toBe(true)
     expect(ordreJuste(ordre, ['会います', 'あした', '駅で'])).toBe(false)

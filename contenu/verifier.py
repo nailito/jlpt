@@ -248,9 +248,9 @@ if len(voix) != len(mots) or voix != fichiers: erreurs.append(f"voix des mots : 
 g = json.loads((D / "lecons-grammaire.json").read_text(encoding="utf-8"))
 niveaux = {x["id"]: x["niveau"] for x in grammaire}
 # Le japonais cité en français a toutes ses lectures, sauf un mot déjà suivi de la sienne : 方（かた）.
-cites = [(x["id"], x[c]) for x in grammaire for c in ("titre", "formation", "explication")] + [(l["id"], x["fr"]) for l in g["lecons"] for x in l["dialogue"]]
+cites = [(x["id"], x[c]) for x in grammaire for c in ("titre", "formation", "explication")] + [(l["id"], x["fr"]) for l in g["lecons"] for x in l["dialogue"]] + [(l["id"], t) for l in g["lecons"] for t in (l["question"].get("pourquoi", ""), *l["question"].get("raisons", []))]
 for nom, x in g["regles"].items():
-    cites += [(nom, t) for t in [*(c["schema"] for c in x["construire"]), x["quand"], x["piege"]["pourquoi"], x["dire"]["situation"], x["dire"]["pourquoi"], *x["dire"]["raisons"]]]
+    cites += [(nom, t) for t in [*(c["schema"] for c in x["construire"]), x["quand"], x["piege"]["pourquoi"], x["dire"]["situation"], x["dire"]["pourquoi"], *x["dire"]["raisons"], x["ordre"].get("pourquoi", "")]]
 erreurs += [f"{nom} : kanji sans lecture : {t}" for nom, t in cites if re.search("[㐀-鿿]", re.sub("｛.+?｝|[㐀-鿿]（[ぁ-ゖ]{2,}）", "", t))]
 vues = collections.Counter(r for l in g["lecons"] for r in l["regles"])
 erreurs += [f"leçons de grammaire : {r} {vues[r]} fois" for r in niveaux if vues[r] != 1]
@@ -269,6 +269,12 @@ for l in g["lecons"]:
         erreurs.append(f"{i} : trois expressions distinctes et traduites attendues")
     textes += [t for e in expressions for t in (e["jp"], e["fr"])]
     if len(set(l["question"]["choix"])) != 3: erreurs.append(f"{i} : question sur le dialogue incomplète")
+    # Au N3, la correction montre la réplique qui répond, puis pourquoi chaque choix va ou non. Aux autres niveaux, voir ateliers-ecoute.
+    if l["niveau"] == 3:
+        q = l["question"]
+        if not q.get("repliques") or any(not 0 <= n < len(l["dialogue"]) for n in q["repliques"]): erreurs.append(f"{i} : réplique qui donne la réponse absente")
+        for t, minimum in [(q.get("pourquoi", ""), 60), *((t, 50) for t in q.get("raisons", ["", ""]))]:
+            if len(re.sub(r"｛(.+?)\|.+?｝", r"\1", t)) < minimum: erreurs.append(f"{i} : question sur le dialogue : explication trop courte : {t}")
     for nom in l["regles"]:
         x = g["regles"][nom]
         if niveaux.get(nom) != l["niveau"]: erreurs.append(f"{i} : {nom} n'est pas une règle N{l['niveau']}")
@@ -309,6 +315,7 @@ for l in g["lecons"]:
         if x["piege"]["faux"] == x["piege"]["juste"]: erreurs.append(f"{i} : {nom} : piège identique à la phrase juste")
         m = x["ordre"]["morceaux"]
         if len(m) < 4 or any(sorted(a) != sorted(m) or a == m for a in x["ordre"]["autres"]): erreurs.append(f"{i} : {nom} : morceaux incohérents")
+        if len(re.sub(r"｛(.+?)\|.+?｝", r"\1", x["ordre"].get("pourquoi", ""))) < 60: erreurs.append(f"{i} : {nom} : dire comment trouver l'ordre, en 60 caractères au moins")
         textes += [c["jp"] for c in x["construire"]] + [x["piege"]["faux"], x["piege"]["juste"], *x["dire"]["choix"], *m]
     nus = [t for t in textes if re.search("[㐀-鿿]", re.sub("｛.+?｝", "", t))]
     erreurs += [f"{i} : kanji sans lecture : {t}" for t in nus]

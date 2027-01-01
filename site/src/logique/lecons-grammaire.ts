@@ -6,6 +6,9 @@ import type { Entree, Question } from './types'
 /** Les phrases en japonais portent leurs lectures : ｛漢字|かんじ｝ (voir Japonais dans Texte.tsx). */
 export interface Replique { qui: 'F' | 'M'; jp: string; fr: string }
 
+/** Au N3, sa correction : les répliques qui donnent la réponse, pourquoi elle est juste, et une raison par mauvais choix. */
+export interface QuestionDialogue { demande: string; choix: string[]; repliques?: number[]; pourquoi?: string; raisons?: string[] }
+
 export interface LeconGrammaire {
   id: string
   niveau: 5 | 4 | 3
@@ -15,7 +18,7 @@ export interface LeconGrammaire {
   /** Fichier dans contenu/audio/, sans extension. */
   audio: string
   /** Sur le sens du dialogue. Le premier choix est le bon. */
-  question: { demande: string; choix: string[] }
+  question: QuestionDialogue
   regles: string[]
   mots: string[]
   expressions: { jp: string; fr: string }[]
@@ -46,8 +49,8 @@ export interface Regle {
   piege: { faux: string; juste: string; pourquoi: string }
   /** Une situation, et la bonne phrase en premier parmi trois. « pourquoi » explique la bonne, « raisons » chaque mauvais choix. */
   dire: { situation: string; choix: string[]; pourquoi: string; raisons: string[] }
-  /** Morceaux dans le bon ordre, et les autres ordres justes. */
-  ordre: { morceaux: string[]; autres: string[][]; fr: string }
+  /** Morceaux dans le bon ordre, les autres ordres justes, et comment trouver la place de chacun. */
+  ordre: { morceaux: string[]; autres: string[][]; fr: string; pourquoi: string }
 }
 
 export interface ContenuGrammaire { lecons: LeconGrammaire[]; regles: Record<string, Regle> }

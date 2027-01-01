@@ -1,4 +1,4 @@
-import { useRef, useState, type ReactNode } from 'react'
+import { useRef, useState } from 'react'
 import { melanger } from '../logique/blocs'
 import { cleGrammaire } from '../logique/cartes'
 import { composerExercices, melangerMorceaux, ordreJuste, type ContenuGrammaire, type Exercice, type LeconGrammaire, type Regle as TRegle } from '../logique/lecons-grammaire'
@@ -8,11 +8,12 @@ import { CarteTest, etapeTrou, type Etape } from './CarteTri'
 import { Composer } from './Composer'
 import { useApplication } from './contexte'
 import { CorrectionDire } from './CorrectionDire'
+import { CorrectionDialogue, CorrectionExpression, CorrectionPhrase } from './CorrectionLecon'
 import { CorrectionRegle } from './CorrectionRegle'
 import { Dialogue } from './Dialogue'
 import { Avancement, Flashcards, MotsLecon, useFile, type Position, type Reprise } from './Etapes'
 import { Produire } from './Produire'
-import { FicheLecon, Regle, Repliques } from './Regle'
+import { FicheLecon, Repliques } from './Regle'
 import { useDelai, useTouches } from './reponse'
 import { Signaler } from './Signaler'
 import { Japonais, Phrase, Texte } from './Texte'
@@ -34,7 +35,8 @@ export function EtapeDialogue({ lecon, suite, position, place, garder }: Proprie
       <Repliques lignes={lecon.dialogue} traduites={traduit} />
       {question
         ? (
-          <CarteTest etapes={[{ consigne: demande, choix: choix.map((c) => ({ cle: c, vue: c })) }]} noter={() => Promise.resolve(true)} continuer={suite} cle={`dialogue:${lecon.id}`} correction={traduire}>
+          <CarteTest etapes={[{ consigne: demande, choix: choix.map((c) => ({ cle: c, vue: c })) }]} noter={() => Promise.resolve(true)} continuer={suite} cle={`dialogue:${lecon.id}`}
+            correction={(choisi) => <>{traduire}<CorrectionDialogue question={lecon.question} dialogue={lecon.dialogue} choisi={choisi} /></>}>
             {() => <p className="demande-lecon">{demande}</p>}
           </CarteTest>
         )
@@ -121,10 +123,7 @@ function Expression({ lecon, rang, suite, position }: Proprietes & { rang: numbe
       <Avancement position={position} rang={lecon.mots.length} total={lecon.mots.length + 1} nom="Carte" />
       <CarteTest cle={`expression:${cible.jp.replace(/｛(.+?)\|.+?｝/g, '$1')}`} etapes={[{ consigne: 'Que signifie cette expression ?', choix }]}
         noter={() => Promise.resolve(true)} continuer={suite}
-        correction={(choisi) => {
-          const autre = autres.find((e) => e.fr === choisi)
-          return autre && <p><span lang="ja"><Japonais>{autre.jp}</Japonais></span> signifie « <Texte>{autre.fr}</Texte> ».</p>
-        }}>
+        correction={(choisi) => <CorrectionExpression cible={cible} autres={autres} choisi={choisi} />}>
         {() => <><p className="consigne">Que signifie cette expression ?</p><Phrase>{cible.jp}</Phrase></>}
       </CarteTest>
     </>
@@ -217,22 +216,9 @@ export function Exercices({ lecon, contenu, suite, noter, position, place, garde
 
 interface ProprietesExercice { exercice: Exercice; contenu: ContenuGrammaire; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }
 
-/** Après une phrase mal remise en ordre, la règle entière revient. Les autres corrections la contiennent déjà. */
-export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesExercice) {
-  const { grammaireParId } = useApplication()
-  const [rate, setRate] = useState(false)
+export function UnExercice({ exercice, contenu, ...commandes }: ProprietesExercice) {
   const regle = contenu.regles[exercice.regle]
-  const commandes = {
-    noter: async (juste: boolean) => {
-      const fait = await noter(juste)
-      if (fait) setRate(!juste)
-      return fait
-    },
-    continuer,
-  }
-  const rappel = rate && <Regle point={grammaireParId.get(exercice.regle)!} contenu={contenu} />
-
-  if (exercice.type === 'ordre') return <Ordre cle={`ordre:${exercice.regle}`} ordre={regle.ordre} rappel={rappel} {...commandes} />
+  if (exercice.type === 'ordre') return <Ordre regle={exercice.regle} ordre={regle.ordre} {...commandes} />
   if (exercice.type === 'trou') {
     const etape = etapeTrou(exercice.question)
     return (
@@ -253,9 +239,9 @@ export function UnExercice({ exercice, contenu, noter, continuer }: ProprietesEx
   )
 }
 
-interface ProprietesOrdre { cle: string; ordre: TRegle['ordre']; rappel: ReactNode; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }
+interface ProprietesOrdre { regle: string; ordre: TRegle['ordre']; noter: (juste: boolean) => Promise<boolean>; continuer: () => void }
 
-function Ordre({ cle, ordre, rappel, noter, continuer }: ProprietesOrdre) {
+function Ordre({ regle, ordre, noter, continuer }: ProprietesOrdre) {
   const [morceaux] = useState(() => melangerMorceaux(ordre))
   const [poses, setPoses] = useState<number[]>([])
   const [verdict, setVerdict] = useState<'juste' | 'faux' | 'passe' | null>(null)
@@ -282,9 +268,8 @@ function Ordre({ cle, ordre, rappel, noter, continuer }: ProprietesOrdre) {
       <p className="verdict" role="status">
         {corrige && <span data-resultat={verdict === 'juste' ? 'juste' : 'faux'}><strong>{{ juste: 'Juste', faux: 'Faux', passe: 'À apprendre' }[verdict]}</strong></span>}
       </p>
-      {corrige && verdict !== 'juste' && <p className="bonne-phrase" lang="ja"><Japonais>{`${ordre.morceaux.join('')}。`}</Japonais></p>}
-      {corrige && <Signaler cle={cle} choisi={poses.map((i) => morceaux[i]).join('')} choix={[ordre.morceaux.join('')]} />}
-      {rappel}
+      {corrige && <CorrectionPhrase regle={regle} ordre={ordre} donnee={poses.map((i) => morceaux[i])} juste={verdict === 'juste'} />}
+      {corrige && <Signaler cle={`ordre:${regle}`} choisi={poses.map((i) => morceaux[i]).join('')} choix={[ordre.morceaux.join('')]} />}
     </>
   )
 }
