@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { alternerRappels } from '../src/logique/blocs'
 import { cleGrammaire, creerCalcul, type Rejouer } from '../src/logique/cartes'
+import { separerTraduction } from '../src/logique/correction-mot'
 import { lireEntree } from '../src/logique/entree'
 import { cleLecon, prochaineLecon, type Lecon } from '../src/logique/lecons'
 import { composerExercices, formesExpliquees, marquerSueGrammaire, melangerMorceaux, ordreJuste, type ContenuGrammaire } from '../src/logique/lecons-grammaire'
@@ -67,6 +68,15 @@ describe('exercices', () => {
     expect(ordreJuste(ordre, ['あした', '駅で', '会います'])).toBe(true)
     expect(ordreJuste(ordre, ['駅で', 'あした', '会います'])).toBe(true)
     expect(ordreJuste(ordre, ['会います', 'あした', '駅で'])).toBe(false)
+  })
+  it('une phrase à écrire est traduite, puis sa règle est expliquée', () => {
+    for (const [id, r] of Object.entries(regles)) {
+      for (const { pourquoi } of [r.produire, r.rappel]) {
+        const { traduction, suite } = separerTraduction(pourquoi)
+        expect(traduction, `${id} : ${pourquoi}`).toMatch(/^«\s[^»]+[.!?…]\s»$/)
+        expect(suite.replace(/｛(.+?)\|.+?｝/g, '$1').length, `${id} : ${suite}`).toBeGreaterThanOrEqual(60)
+      }
+    }
   })
   it('« Que dis-tu ? » explique en entier la bonne phrase et chaque mauvais choix', () => {
     for (const [id, { dire }] of Object.entries(regles)) {

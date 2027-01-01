@@ -92,7 +92,7 @@ export function EtapeRegles({ lecon, contenu, suite, noter, position, place, gar
     return (
       <>
         {avancement}
-        <Produire key={id} exercice={contenu.regles[id].produire} cle={`produire:${id}`} noter={repondre}
+        <Produire key={id} exercice={contenu.regles[id].produire} regle={id} cle={`produire:${id}`} noter={repondre}
           continuer={() => (rang + 1 < lecon.regles.length ? aller(rang + 1, 'comprendre') : suite())} />
         {erreur && <p role="alert">La réponse n’a pas été enregistrée. Réessaie.</p>}
       </>

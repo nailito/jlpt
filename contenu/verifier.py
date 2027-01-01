@@ -286,6 +286,10 @@ for l in g["lecons"]:
             textes += [ex["consigne"], ex["phrase"], ex["pourquoi"]]
             if not ex["consigne"] or not ex["pourquoi"] or ex["phrase"].count("（　）") != 1:
                 erreurs.append(f"{i} : {nom} : {type_exercice} attend une consigne, un seul trou et une correction")
+            # La correction montre la traduction de la phrase, puis pourquoi c'est cette règle et comment construire la réponse.
+            explique = re.fullmatch(r"«\s[^»]+[.!?…]\s» (.+)", ex["pourquoi"])
+            if not explique or len(re.sub(r"｛(.+?)\|.+?｝", r"\1", explique[1])) < 60:
+                erreurs.append(f"{i} : {nom} : {type_exercice} : commencer par « la traduction. », puis expliquer la règle en 60 caractères au moins : {ex['pourquoi']}")
             solutions = ex["reponses"]
             if not solutions or len(set(solutions)) != len(solutions) or any(not re.fullmatch("[ぁ-ゖー]+", s) for s in solutions):
                 erreurs.append(f"{i} : {nom} : {type_exercice} attend des réponses distinctes en hiragana")

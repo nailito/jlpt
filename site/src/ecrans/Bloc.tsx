@@ -280,7 +280,7 @@ function RappelGrammaire({ point, phrase, noterEcrit, ...commandes }: {
   if (!contenu && !erreur) return <p role="status">Chargement…</p>
   const exercice = contenu?.regles[point.id]?.[phrase]
   return exercice
-    ? <Produire exercice={exercice} cle={`${phrase}:${point.id}`} {...commandes} noter={noterEcrit} />
+    ? <Produire exercice={exercice} regle={point.id} cle={`${phrase}:${point.id}`} {...commandes} noter={noterEcrit} />
     : <TestGrammaire point={point} {...commandes} />
 }
 

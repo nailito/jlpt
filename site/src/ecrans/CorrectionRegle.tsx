@@ -1,6 +1,7 @@
-import { exempleRegle, phraseRemplie, regleApprise } from '../logique/correction-mot'
+import { exempleRegle, phraseRemplie, regleApprise, separerTraduction } from '../logique/correction-mot'
 import { lireExplication } from '../logique/explication'
-import { formesExpliquees } from '../logique/lecons-grammaire'
+import { formesExpliquees, type Production } from '../logique/lecons-grammaire'
+import { reponsesMontrees } from '../logique/production'
 import type { Question } from '../logique/types'
 import { useApplication } from './contexte'
 import { AutreExemple, AutresReponses, DansLaPhrase, Partie, TaReponse } from './PartiesCorrection'
@@ -54,6 +55,23 @@ export function CorrectionRegle({ question: q, choisi, versLecon }: Proprietes &
       <DansLaPhrase jp={phraseRemplie(q)} fr={lireExplication(q).traduction!} pourquoi={q.pourquoi!} />
       {!juste && exemple && <AutreExemple {...exemple} />}
       {!juste && <AutresReponses question={q} choisi={choisi} />}
+    </div>
+  )
+}
+
+/** Après une phrase écrite : la réponse, la règle, la phrase traduite et pourquoi, puis la tournure proche à ne pas confondre. */
+export function CorrectionEcrite({ regle: id, exercice, donnee, solution }: { regle: string; exercice: Production; /** null après « Je ne sais pas ». */ donnee: string | null; /** La formulation reconnue, si la réponse est juste. */ solution?: string }) {
+  const { contenu } = useGrammaire()
+  const montrees = reponsesMontrees(exercice)
+  const { traduction, suite } = separerTraduction(exercice.pourquoi)
+  const nuance = contenu?.regles[id]?.nuance
+  return (
+    <div className="details-correction correction-en-parties">
+      {donnee && !solution && <Partie titre="Ta réponse"><p lang="ja" className="phrase-expliquee">{donnee}</p></Partie>}
+      <Partie titre="La bonne réponse"><p lang="ja" className="phrase-expliquee">{montrees.map((r, i) => <span key={r}>{i > 0 && '、'}<Japonais>{r}</Japonais></span>)}</p></Partie>
+      <LaRegle id={id} />
+      <DansLaPhrase jp={exercice.phrase.replace('（　）', `【${solution ?? montrees[0]}】`)} fr={traduction!} pourquoi={suite} />
+      {!solution && nuance && <Partie titre="Ne confonds pas"><p><Texte>{nuance}</Texte></p></Partie>}
     </div>
   )
 }

@@ -8,7 +8,7 @@ Une leçon : « # numéro | titre | situation », le dialogue « F: 文 = traduc
 « mots: », des lignes « expression: japonais | traduction », puis ses règles « * identifiant | répliques du dialogue qui la montrent » avec :
 observer: morceau du dialogue = rôle / morceau suivant = rôle
 nuance: différence avec une construction proche
-produire: consigne | phrase avec （　） | réponse / variante éventuelle | pourquoi
+produire: consigne | phrase avec （　） | réponse / variante éventuelle | « la traduction de la phrase. », puis pourquoi cette règle et comment construire la réponse
   N5 et N4 : la réponse porte ses kanji et leurs lectures. Une même réponse sous un autre kanji (｛見|み｝る / ｛観|み｝る) est une écriture de plus. N3 : hiragana
 rappel: même format, dans une nouvelle situation réservée aux révisions
 Ces cinq lignes portent toutes leurs lectures, même au milieu du français.

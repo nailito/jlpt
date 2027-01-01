@@ -142,7 +142,7 @@ describe('le clavier des leçons guidées', () => {
 })
 
 describe('le champ dans la phrase', () => {
-  const produire = (e: Production) => renderToStaticMarkup(createElement(Produire, { exercice: e, cle: 'x', noter: async () => true, continuer: () => {} }))
+  const produire = (e: Production) => renderToStaticMarkup(createElement(Produire, { exercice: e, regle: 'x', cle: 'x', noter: async () => true, continuer: () => {} }))
   const phraseDe = (html: string) => html.match(/<p data-role="phrase".*?<\/p>/)![0]
 
   it('prend la place du trou des 202 phrases, avec les lectures autour', () => {

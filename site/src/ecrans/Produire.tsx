@@ -1,16 +1,18 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import type { Production } from '../logique/lecons-grammaire'
-import { enHiragana, formulationAcceptee, jugeable, lisible, reponsesMontrees, saisieFinie } from '../logique/production'
+import { enHiragana, formulationAcceptee, jugeable, lisible, saisieFinie } from '../logique/production'
 import { AideSaisie, ChampJaponais } from './ChampJaponais'
-import { Partie } from './PartiesCorrection'
+import { CorrectionEcrite } from './CorrectionRegle'
 import { useDelai, useTouches } from './reponse'
 import { Signaler } from './Signaler'
-import { ContexteTrou, Japonais, Phrase, Texte } from './Texte'
+import { ContexteTrou, Phrase, Texte } from './Texte'
 import './explication.css'
 import './produire.css'
 
 interface Proprietes {
   exercice: Production
+  /** La règle demandée, pour l'expliquer dans la correction. */
+  regle: string
   /** Ce qui est posé, pour le signaler. Un exercice différent demande une autre `key`. */
   cle: string
   /** Enregistre dès la réponse. Faux si l'enregistrement a échoué. */
@@ -19,8 +21,8 @@ interface Proprietes {
 }
 
 /** Écrire soi-même le morceau qui manque : aucun choix n'est montré. */
-export function Produire({ exercice, cle, noter, continuer }: Proprietes) {
-  const { consigne, phrase, reponses, pourquoi } = exercice
+export function Produire({ exercice, regle, cle, noter, continuer }: Proprietes) {
+  const { consigne, phrase, reponses } = exercice
   /** N5 et N4 : on écrit dans le trou, en kana ou en kanji. */
   const dansLaPhrase = !!exercice.ecritures
   const [saisie, setSaisie] = useState('')
@@ -33,7 +35,6 @@ export function Produire({ exercice, cle, noter, continuer }: Proprietes) {
   const corrige = donnee !== undefined
   const solution = donnee && formulationAcceptee(donnee, exercice)
   const juste = !!solution
-  const montrees = reponsesMontrees(exercice)
   const pret = useDelai(corrige)
   const kana = enHiragana(saisie).trim()
 
@@ -90,14 +91,7 @@ export function Produire({ exercice, cle, noter, continuer }: Proprietes) {
       <p className="verdict" role="status">
         {corrige && <span data-resultat={juste ? 'juste' : 'faux'}><strong>{juste ? 'Juste' : donnee === null ? 'À apprendre' : 'Faux'}</strong></span>}
       </p>
-      {corrige && (
-        <div className="details-correction correction-en-parties">
-          {donnee && !juste && <Partie titre="Ta réponse"><p lang="ja" className="phrase-expliquee">{dansLaPhrase ? donnee : enHiragana(donnee)}</p></Partie>}
-          <Partie titre="La réponse"><p lang="ja" className="phrase-expliquee">{montrees.map((r, i) => <span key={r}>{i > 0 && '、'}<Japonais>{r}</Japonais></span>)}</p></Partie>
-          <Partie titre="La phrase"><p lang="ja" className="phrase-expliquee"><Japonais>{phrase.replace('（　）', solution || montrees[0])}</Japonais></p></Partie>
-          <Partie titre="Pourquoi"><p><Texte>{pourquoi}</Texte></p></Partie>
-        </div>
-      )}
+      {corrige && <CorrectionEcrite regle={regle} exercice={exercice} donnee={donnee && !dansLaPhrase ? enHiragana(donnee) : donnee} solution={solution || undefined} />}
       {corrige && <Signaler cle={cle} choisi={donnee ?? ''} choix={reponses} />}
     </>
   )
