@@ -15,7 +15,7 @@ export function suivreMisesAJour() {
   const essayer = () => {
     if (!prete || !peutRecharger({
       page: document.querySelector<HTMLElement>('main[data-page]')?.dataset.page,
-      fenetre: !!document.querySelector('dialog[open], [role="dialog"], [role="alertdialog"]'),
+      fenetre: !!document.querySelector('dialog[open], [role="dialog"], [role="alertdialog"], [data-lecon="en-cours"]'),
       saisie: !!document.activeElement?.matches('input, textarea, select'),
     })) return
     prete = false

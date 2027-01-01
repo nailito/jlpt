@@ -1,0 +1,228 @@
+import type { SerieConsolidation } from './types.ts'
+
+export default [
+  {
+    id: 'n5-soiree-amis',
+    niveau: 5,
+    titre: 'Une soirée chez des amis',
+    questions: [
+      {
+        id: 'n5-soiree-amis-gateau',
+        situation: 'Un beau gâteau fait maison t’attend sur la table. Tu voudrais féliciter la personne qui l’a préparé, mais tu ne sais pas de qui il s’agit.',
+        phrase: '（　）このケーキを｛作|つく｝りましたか。',
+        choix: [
+          { texte: 'だれは', juste: false, retour: 'Ici, tu cherches à identifier la personne qui a préparé le gâteau. Dans cette question, on dit だれが.' },
+          { texte: 'だれが', juste: true, retour: 'Oui. Tu cherches qui a fait l’action, et が suit cette personne inconnue.' },
+          { texte: 'だれを', juste: false, retour: 'を suit ce que l’on prépare. Ici, c’est déjà le gâteau : ケーキを. La personne qui prépare prend が.' },
+        ],
+        traduction: 'Qui a fait ce gâteau ?',
+        explication: 'Quand だれ, « qui », est la personne qui fait l’action, il est suivi de が. La réponse garde が : ｛森|もり｝さんが｛作|つく｝りました, « C’est Mori qui l’a fait ».',
+      },
+      {
+        id: 'n5-soiree-amis-fenetre',
+        situation: 'Tu as ouvert la fenêtre pour aérer le salon. Une amie demande « だれが｛窓|まど｝を｛開|あ｝けましたか。 » Tu lui dis simplement que c’est toi.',
+        phrase: 'すみません、（　）｛開|あ｝けました。',
+        choix: [
+          { texte: '｛私|わたし｝が', juste: true, retour: 'Oui. Ton amie cherche la personne qui a ouvert. « Moi » est la réponse à sa question, donc が.' },
+          { texte: '｛私|わたし｝は', juste: false, retour: '｛私|わたし｝は serait possible pour comparer ce que chacun a fait. Pour dire simplement « c’est moi qui ai ouvert », ｛私|わたし｝が est plus naturel.' },
+          { texte: '｛私|わたし｝も', juste: false, retour: 'も veut dire « moi aussi ». Une autre personne aurait donc ouvert, alors que tu étais seul à le faire.' },
+        ],
+        traduction: 'Pardon, c’est moi qui ai ouvert.',
+        explication: 'Pour répondre directement à だれが, remplace だれ par le nom de la personne ou par ｛私|わたし｝ et garde が.',
+      },
+      {
+        id: 'n5-soiree-amis-metier',
+        situation: 'Un invité regarde une photo de ta grande sœur et te demande : お｛姉|ねえ｝さんのお｛仕事|しごと｝は｛何|なん｝ですか。 Tu lui réponds.',
+        phrase: '（　）｛医者|いしゃ｝です。',
+        choix: [
+          { texte: '｛姉|あね｝が', juste: false, retour: '｛姉|あね｝が｛医者|いしゃ｝です dirait « c’est ma sœur qui est médecin ». Cela répond à « qui est médecin ? », alors que l’invité demande son métier.' },
+          { texte: '｛姉|あね｝も', juste: false, retour: '｛姉|あね｝も voudrait dire « ma sœur aussi est médecin ». Personne n’a encore parlé d’un autre médecin.' },
+          { texte: '｛姉|あね｝は', juste: true, retour: 'Oui. Vous parlez déjà de ta sœur. は la reprend, et le métier apporte l’information nouvelle.' },
+        ],
+        traduction: 'Ma grande sœur est médecin.',
+        explication: 'は annonce de qui on parle, puis vient l’information demandée. Comme on sait déjà de qui il s’agit, on peut aussi répondre seulement ｛医者|いしゃ｝です.',
+      },
+      {
+        id: 'n5-soiree-amis-animaux',
+        situation: 'On te demande si tu t’entends bien avec les animaux. Tu adores les chiens, mais pas les chats. Tu donnes les deux informations.',
+        phrase: '（　）、｛猫|ねこ｝は｛好|す｝きではありません。',
+        choix: [
+          { texte: '｛犬|いぬ｝は｛好|す｝きですが', juste: true, retour: 'Oui. Les deux は mettent les chiens et les chats face à face : les uns te plaisent, les autres non.' },
+          { texte: '｛犬|いぬ｝に｛好|す｝きですが', juste: false, retour: 'に ne marque pas ce que l’on aime. Avec ｛好|す｝きです, l’animal qui te plaît prend が, ou は si tu le compares à un autre.' },
+          { texte: '｛犬|いぬ｝が｛好|す｝きですが', juste: true, retour: 'Oui. が indique simplement ce que tu aimes. La comparaison arrive ensuite, avec ｛猫|ねこ｝は.' },
+        ],
+        traduction: 'J’aime les chiens, mais je n’aime pas les chats.',
+        explication: 'は et が conviennent tous les deux. ｛犬|いぬ｝が｛好|す｝きです est la façon la plus simple de dire ce que l’on aime. Avec ｛犬|いぬ｝は, tu prépares dès le début la comparaison avec les chats. Dans les deux réponses, le が après です veut dire « mais ».',
+      },
+    ],
+  },
+  {
+    id: 'n5-samedi-ville',
+    niveau: 5,
+    titre: 'Un samedi en ville',
+    questions: [
+      {
+        id: 'n5-samedi-ville-voisine',
+        situation: 'Tu sors de chez toi avec ta valise. Ta voisine te demande où tu vas. Ton train part dans une heure.',
+        phrase: 'これから（　）｛行|い｝きます。',
+        choix: [
+          { texte: '｛駅|えき｝へ', juste: true, retour: 'Oui. へ montre la direction : tu pars vers la gare.' },
+          { texte: '｛駅|えき｝で', juste: false, retour: 'で suit le lieu où une action se passe, comme attendre à la gare. Ici, la gare est l’endroit où tu te rends.' },
+          { texte: '｛駅|えき｝に', juste: true, retour: 'Oui. に montre le point d’arrivée : la gare est ta destination.' },
+        ],
+        traduction: 'Je vais à la gare.',
+        explication: 'Avec ｛行|い｝きます, へ et に conviennent tous les deux. へ fait penser à la direction, に au point d’arrivée. Dans cette phrase, les deux se traduisent de la même façon.',
+      },
+      {
+        id: 'n5-samedi-ville-rendez-vous',
+        situation: 'Cet après-midi, tu vois une amie. Vous avez choisi un petit café où vous allez discuter. Tu l’expliques à ton frère.',
+        phrase: '｛友|とも｝だちと（　）｛会|あ｝います。',
+        choix: [
+          { texte: '｛喫茶店|きっさてん｝へ', juste: false, retour: 'へ irait avec un déplacement, comme ｛喫茶店|きっさてん｝へ｛行|い｝きます. Ici, le verbe est « se voir », et le café est le lieu de la rencontre.' },
+          { texte: '｛喫茶店|きっさてん｝に', juste: false, retour: 'Avec ｛会|あ｝います, に suit la personne que l’on voit : ｛友|とも｝だちに｛会|あ｝います. On ne rencontre pas un café.' },
+          { texte: '｛喫茶店|きっさてん｝で', juste: true, retour: 'Oui. La rencontre se passe dans ce café, et で suit le lieu d’une action.' },
+        ],
+        traduction: 'Je retrouve une amie au café.',
+        explication: 'で suit le lieu où il se passe quelque chose. Pour dire que tu te rends au café, tu changerais de verbe : ｛喫茶店|きっさてん｝に｛行|い｝きます, ou ｛喫茶店|きっさてん｝へ｛行|い｝きます.',
+      },
+      {
+        id: 'n5-samedi-ville-telephone',
+        situation: 'Tu es assis au calme entre les rayons de livres. Ton ami t’écrit pour savoir où te trouver.',
+        phrase: '｛今|いま｝、（　）います。',
+        choix: [
+          { texte: '｛図書館|としょかん｝で', juste: false, retour: 'で demande une action, comme lire ou étudier. います dit seulement où tu te trouves, et le lieu prend alors に.' },
+          { texte: '｛図書館|としょかん｝に', juste: true, retour: 'Oui. います dit où se trouve une personne, et に marque cet endroit.' },
+          { texte: '｛図書館|としょかん｝へ', juste: false, retour: 'へ montre une direction. Tu n’es pas en route : tu es déjà sur place, et います ne parle pas d’un déplacement.' },
+        ],
+        traduction: 'En ce moment, je suis à la bibliothèque.',
+        explication: 'Pour dire où l’on est, on emploie le lieu, puis に, puis います. Si tu dis ce que tu y fais, le lieu prend で : ｛図書館|としょかん｝で｛本|ほん｝を｛読|よ｝みます.',
+      },
+      {
+        id: 'n5-samedi-ville-retour',
+        situation: 'La nuit tombe et il pleut. Ton ami te propose de marcher, mais tu as vu un arrêt juste à côté. Tu lui dis comment tu comptes rentrer chez toi.',
+        phrase: '｛今日|きょう｝は（　）｛帰|かえ｝ります。',
+        choix: [
+          { texte: 'バスに｛家|いえ｝で', juste: false, retour: 'Le bus est le moyen de transport, donc バスで. La maison est ta destination, donc ｛家|いえ｝に ou ｛家|いえ｝へ.' },
+          { texte: 'バスで｛家|いえ｝に', juste: true, retour: 'Oui. で suit le moyen de transport, et に suit l’endroit où tu arrives.' },
+          { texte: 'バスを｛家|いえ｝へ', juste: false, retour: '｛家|いえ｝へ convient, mais pas バスを. Avec ｛帰|かえ｝ります, le moyen de transport prend で.' },
+          { texte: 'バスで｛家|いえ｝へ', juste: true, retour: 'Oui. で suit le moyen de transport, et へ montre la direction de la maison.' },
+        ],
+        traduction: 'Aujourd’hui, je rentre à la maison en bus.',
+        explication: 'で répond à « comment ? » et suit le bus. Pour la maison, に et へ sont tous les deux naturels avec ｛帰|かえ｝ります.',
+      },
+    ],
+  },
+  {
+    id: 'n5-paquets',
+    niveau: 5,
+    titre: 'Des paquets à ouvrir',
+    questions: [
+      {
+        id: 'n5-paquets-frere',
+        situation: 'Ton petit frère adore les histoires de pirates. Tu lui as trouvé un roman, et il l’a ouvert hier. Tu le racontes à un collègue.',
+        phrase: '｛私|わたし｝は｛弟|おとうと｝に｛本|ほん｝を（　）。',
+        choix: [
+          { texte: 'もらいました', juste: false, retour: 'La phrase voudrait dire que tu as reçu le livre de ton petit frère. Ici, c’est lui qui l’a eu.' },
+          { texte: 'くれました', juste: false, retour: 'くれます raconte un cadeau qui vient vers toi ou tes proches. Comme c’est toi qui offres, il ne convient pas.' },
+          { texte: 'あげました', juste: true, retour: 'Oui. Le livre part de toi et va vers ton petit frère.' },
+        ],
+        traduction: 'J’ai offert un livre à mon petit frère.',
+        explication: 'Ici, ｛私|わたし｝は présente la personne qui offre le livre. Avec あげます, に indique à qui tu le donnes.',
+      },
+      {
+        id: 'n5-paquets-gants',
+        situation: 'Il neige, mais tu as les mains bien au chaud. Tes gants viennent de ta grand-mère, qui te les a envoyés la semaine dernière. Tu parles de son geste.',
+        phrase: '｛祖母|そぼ｝が｛私|わたし｝に｛手袋|てぶくろ｝を（　）。',
+        choix: [
+          { texte: 'くれました', juste: true, retour: 'Oui. Ta grand-mère est la personne qui offre, et le cadeau vient vers toi.' },
+          { texte: 'あげました', juste: false, retour: 'Le cadeau va bien de ta grand-mère à toi. Mais quand c’est toi qui le reçois, on ne dit pas あげます : il faut くれます.' },
+          { texte: 'もらいました', juste: false, retour: 'Avec もらいます, la personne suivie de が reçoit. La phrase dirait que ta grand-mère a reçu les gants de toi.' },
+        ],
+        traduction: 'Ma grand-mère m’a offert des gants.',
+        explication: 'Ici, la phrase part de la personne qui offre, et le cadeau arrive chez toi : くれます. En partant de toi, tu dirais ｛私|わたし｝は｛祖母|そぼ｝に｛手袋|てぶくろ｝をもらいました.',
+      },
+      {
+        id: 'n5-paquets-velo',
+        situation: 'Un voisin admire ton vélo tout neuf et te demande où tu l’as acheté. En fait, c’est un cadeau de ton père.',
+        phrase: 'この｛自転車|じてんしゃ｝は（　）。',
+        choix: [
+          { texte: '｛父|ちち｝がくれました', juste: true, retour: 'Oui. Tu parles du geste de ton père : il offre, et le vélo vient vers toi.' },
+          { texte: '｛父|ちち｝にくれました', juste: false, retour: 'に ferait de ton père la personne qui reçoit le vélo. Avec くれます, la personne qui offre prend が.' },
+          { texte: '｛父|ちち｝にもらいました', juste: true, retour: 'Oui. Tu racontes que tu as reçu le vélo. Avec もらいます, に suit la personne qui te l’a donné.' },
+          { texte: '｛父|ちち｝がもらいました', juste: false, retour: 'Avec もらいました, が désigne la personne qui a reçu le vélo. Ce serait donc ton père qui l’aurait reçu.' },
+        ],
+        traduction: 'Ce vélo, c’est mon père qui me l’a offert.',
+        explication: '｛父|ちち｝がくれました signifie « mon père me l’a offert ». ｛父|ちち｝にもらいました signifie « je l’ai reçu de mon père ». Tu peux aussi dire ｛父|ちち｝からもらいました.',
+      },
+      {
+        id: 'n5-paquets-bureau',
+        situation: 'Au travail, Yamada a apporté des fleurs pour Tanaka, qui fête ses trente ans. Tu connais peu ces deux collègues. Tu racontes la scène en commençant par Tanaka.',
+        phrase: '｛田中|たなか｝さんは｛山田|やまだ｝さんに｛花|はな｝を（　）。',
+        choix: [
+          { texte: 'あげました', juste: false, retour: 'La phrase dirait que Tanaka a offert les fleurs à Yamada. C’est l’inverse de ce qui s’est passé.' },
+          { texte: 'もらいました', juste: true, retour: 'Oui. Tanaka reçoit les fleurs, et に suit la personne qui les donne, Yamada.' },
+          { texte: 'くれました', juste: false, retour: 'Tanaka deviendrait la personne qui offre. En plus, くれます s’emploie quand le cadeau vient vers toi ou tes proches.' },
+        ],
+        traduction: 'Tanaka a reçu des fleurs de Yamada.',
+        explication: 'Regarde qui est suivi de は. Ici, c’est Tanaka, qui reçoit : もらいました. En commençant par Yamada, tu dirais ｛山田|やまだ｝さんは｛田中|たなか｝さんに｛花|はな｝をあげました.',
+      },
+    ],
+  },
+  {
+    id: 'n5-matin-soir',
+    niveau: 5,
+    titre: 'Du matin au soir',
+    questions: [
+      {
+        id: 'n5-matin-soir-chien',
+        situation: 'Tous les matins, ton chien t’attend devant la porte. Le petit déjeuner, c’est seulement au retour de votre promenade. Tu décris cette habitude.',
+        phrase: '｛犬|いぬ｝と（　）、｛朝|あさ｝ご｛飯|はん｝を｛食|た｝べます。',
+        choix: [
+          { texte: '｛散歩|さんぽ｝したから', juste: false, retour: 'Après la forme en た, から donne une raison : « parce que je me suis promené ». Tu veux raconter l’ordre de tes activités.' },
+          { texte: '｛散歩|さんぽ｝してから', juste: true, retour: 'Oui. てから insiste sur l’ordre : la promenade se termine, et le petit déjeuner vient seulement ensuite.' },
+          { texte: '｛散歩|さんぽ｝する｛前|まえ｝に', juste: false, retour: 'Tu mangerais avant de sortir. Or ton petit déjeuner attend le retour de la promenade.' },
+          { texte: '｛散歩|さんぽ｝したあとで', juste: true, retour: 'Oui. たあとで veut dire « après avoir fait ». La promenade est finie quand tu manges.' },
+        ],
+        traduction: 'Je me promène avec mon chien, et ensuite je prends mon petit déjeuner.',
+        explication: 'てから et たあとで conviennent tous les deux. てから met l’accent sur l’ordre, たあとで situe simplement le repas après la promenade. Attention à la forme : して devant から, した devant あとで.',
+      },
+      {
+        id: 'n5-matin-soir-bus',
+        situation: 'Tu cours jusqu’à l’arrêt avec une amie. Trop tard : vous voyez le bus s’éloigner au bout de la rue. Tu lui dis ce qui s’est passé.',
+        phrase: 'バスはもう（　）。',
+        choix: [
+          { texte: '｛出|で｝ました', juste: true, retour: 'Oui. Le départ a déjà eu lieu : もう et le passé vont bien ensemble.' },
+          { texte: '｛出|で｝ます', juste: false, retour: 'もう｛出|で｝ます dirait que le bus va partir d’un moment à l’autre. Vous auriez encore une chance, mais il est déjà loin.' },
+          { texte: '｛出|で｝ていません', juste: false, retour: 'Avec もう et une négation, on comprend plutôt que les bus ne circulent plus. Tu parles ici du départ d’un bus précis.' },
+        ],
+        traduction: 'Le bus est déjà parti.',
+        explication: 'もう suivi du passé dit qu’une chose est déjà faite. Si le bus était encore à l’arrêt, tu dirais まだ｛出|で｝ていません, « il n’est pas encore parti ».',
+      },
+      {
+        id: 'n5-matin-soir-cuisine',
+        situation: 'Ton ami t’appelle pour te proposer une balade. Les légumes cuisent et tu remues la sauce. Tu lui expliques pourquoi tu ne peux pas sortir tout de suite.',
+        phrase: 'すみません、｛今|いま｝、（　）。',
+        choix: [
+          { texte: '｛料理|りょうり｝をしました', juste: false, retour: 'Le passé présente la cuisine comme terminée. Or la sauce est encore sur le feu.' },
+          { texte: '｛料理|りょうり｝をします', juste: false, retour: 'Avec ｛今|いま｝, します annonce que tu vas t’y mettre. Ici, tu as déjà commencé.' },
+          { texte: '｛料理|りょうり｝をしています', juste: true, retour: 'Oui. Tu as commencé et tu n’as pas fini : ています montre l’action en cours.' },
+        ],
+        traduction: 'Désolé, je suis en train de cuisiner.',
+        explication: 'La forme en て suivie de います montre ici une action en cours. します parlerait plutôt d’une action à venir ou d’une habitude, et しました d’une action finie.',
+      },
+      {
+        id: 'n5-matin-soir-dents',
+        situation: 'Il est tard et ton lit t’attend. Il te reste une chose à faire dans la salle de bains. Tu décris cette habitude de chaque soir.',
+        phrase: '（　）、｛歯|は｝を｛磨|みが｝きます。',
+        choix: [
+          { texte: '｛寝|ね｝た｛前|まえ｝に', juste: false, retour: 'L’idée est la bonne, mais pas la forme. Devant ｛前|まえ｝に, le verbe reste à la forme du dictionnaire : ｛寝|ね｝る.' },
+          { texte: '｛寝|ね｝てから', juste: false, retour: 'Tu dormirais d’abord et tu te brosserais les dents ensuite. Ici, tu n’es pas encore au lit.' },
+          { texte: '｛寝|ね｝る｛前|まえ｝に', juste: true, retour: 'Oui. Le brossage vient en premier, et le verbe devant ｛前|まえ｝に est à la forme du dictionnaire.' },
+          { texte: '｛寝|ね｝たあとで', juste: false, retour: 'たあとで veut dire « après avoir fait ». Tu te brosserais les dents une fois ta nuit finie.' },
+        ],
+        traduction: 'Avant de dormir, je me brosse les dents.',
+        explication: 'Pour dire « avant de faire quelque chose », mets le verbe à la forme du dictionnaire devant ｛前|まえ｝に, même si tu racontes ta journée au passé. Tu peux aussi partir de l’autre action : ｛歯|は｝を｛磨|みが｝いてから｛寝|ね｝ます.',
+      },
+    ],
+  },
+] satisfies SerieConsolidation[]

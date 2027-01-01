@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, type CSSProperties, type ReactNode } from 'react'
+import { Fragment, lazy, Suspense, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { leconRatee } from '../logique/lecon-ratee'
 import { etatsLecons, prochaineLecon, type Lecon } from '../logique/lecons'
 import type { LeconGrammaire } from '../logique/lecons-grammaire'
@@ -16,11 +16,28 @@ import { Fleche } from './Transitions'
 import { ADRESSE_KANA, ADRESSES, lireToutesPlaces, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
 import './lecons-liste.css'
 
+const Consolidations = lazy(() => import('./Consolidations'))
+
 /** #/lecons : kanji et mots. #/lecons/grammaire : grammaire. #/lecons/kana : révision libre des kana. */
 export function Lecons() {
   const [, sorte] = useAdresse()
   const actuelle = sorte === 'grammaire' || sorte === 'kana' ? sorte : 'kanji'
   const onglet = (nom: typeof actuelle, adresse: string, texte: string) => <Remplace vers={adresse} aria-current={actuelle === nom ? 'page' : undefined}>{texte}</Remplace>
+  /** Situations à compléter, ouvertes depuis la grammaire sans changer d'adresse. */
+  const [situations, setSituations] = useState<5 | 4 | null>(null)
+  /** Le niveau quitté : la liste y revient, sur le lien qui a servi. */
+  const [quitte, setQuitte] = useState<5 | 4 | null>(null)
+  // Une autre sorte de leçon les ferme pour de bon.
+  useEffect(() => { if (actuelle !== 'grammaire') { setSituations(null); setQuitte(null) } }, [actuelle])
+  if (actuelle === 'grammaire' && situations) {
+    return (
+      <div className="lecons">
+        <Suspense fallback={<p role="status">Chargement…</p>}>
+          <Consolidations key={situations} niveau={situations} fermer={(n) => { setQuitte(n); setSituations(null) }} />
+        </Suspense>
+      </div>
+    )
+  }
   const haut = (
     <div className="haut-lecons">
       <div className="ligne">
@@ -36,7 +53,7 @@ export function Lecons() {
   )
   return (
     <div className="lecons">
-      {actuelle === 'kana' ? <Kana haut={haut} /> : <>{haut}{actuelle === 'grammaire' ? <DeGrammaire /> : <DeKanji />}</>}
+      {actuelle === 'kana' ? <Kana haut={haut} /> : <>{haut}{actuelle === 'grammaire' ? <DeGrammaire quitte={quitte} ouvrir={setSituations} /> : <DeKanji />}</>}
     </div>
   )
 }
@@ -51,13 +68,15 @@ function DeKanji() {
   )
 }
 
-function DeGrammaire() {
+interface Situations { quitte: 5 | 4 | null; ouvrir: (niveau: 5 | 4) => void }
+
+function DeGrammaire(situations: Situations) {
   const { grammaireParId } = useApplication()
   const { journal } = useProgression()
   const { contenu, ...charge } = useGrammaire()
   const ratee = useMemo(() => (contenu ? leconRatee(contenu.lecons, journal) : null), [contenu, journal])
   const regles = (l: LeconGrammaire) => <span className="regles" lang="ja">{l.regles.map((id) => <Regle key={id} titre={grammaireParId.get(id)!.titre} />)}</span>
-  return <Liste<LeconGrammaire> {...charge} sorte="grammaire" lecons={contenu?.lecons} grand={regles} petit={regles}
+  return <Liste<LeconGrammaire> {...charge} sorte="grammaire" lecons={contenu?.lecons} grand={regles} petit={regles} situations={situations}
     ratee={ratee && { lecon: ratee.lecon, raison: (faite) => (
       <>Tu as fait {faite ? 'deux erreurs' : 'une erreur'} sur {ratee.regles.map((id, i) => <Fragment key={id}>{i > 0 && ' et '}<span lang="ja"><Japonais>{grammaireParId.get(id)!.titre}</Japonais></span></Fragment>)}</>
     ) }} />
@@ -85,13 +104,21 @@ function SansLecon() {
 }
 
 interface Commune { id: string; niveau: Niveau; titre: string }
-interface Proprietes<T> { sorte: Sorte; lecons?: T[]; erreur: boolean; reessayer: () => void; grand: (l: T) => ReactNode; petit: (l: T) => ReactNode; ratee?: { lecon: T; raison: (faite: boolean) => ReactNode } | null }
+interface Proprietes<T> { sorte: Sorte; lecons?: T[]; erreur: boolean; reessayer: () => void; grand: (l: T) => ReactNode; petit: (l: T) => ReactNode; ratee?: { lecon: T; raison: (faite: boolean) => ReactNode } | null; situations?: Situations }
 
-function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, petit, ratee }: Proprietes<T>) {
+function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, petit, ratee, situations }: Proprietes<T>) {
   const { questions } = useApplication()
   const { journal, reglages } = useProgression()
   const acquis = useAcquis()
   const [choisi, setChoisi] = useVue<Niveau | null>('niveau', null)
+  const quitte = situations?.quitte
+  const lienSituations = useRef<HTMLButtonElement>(null)
+  const pret = !!lecons
+  useEffect(() => {
+    if (!quitte || !pret) return
+    setChoisi(quitte)
+    lienSituations.current?.focus()
+  }, [quitte, pret, setChoisi])
   if (erreur) return <><p role="alert">Les leçons n’ont pas pu se charger.</p><button type="button" className="secondaire" onClick={reessayer}>Réessayer</button></>
   if (!lecons) return <p role="status">Chargement…</p>
   const etats = etatsLecons(journal)
@@ -144,6 +171,12 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
           <span><strong>Sauter ce que tu sais</strong><span>{pluriel(aPlacer, 'leçon', 'leçons')} à vérifier, 1 ou 2 questions chacune</span></span>
           <Fleche />
         </a>
+      )}
+      {situations && niveau !== 3 && (
+        <button type="button" className="placement" ref={lienSituations} onClick={() => situations.ouvrir(niveau)}>
+          <span><strong>En situation</strong><span>4 questions de grammaire N{niveau} à partir de situations concrètes</span></span>
+          <Fleche />
+        </button>
       )}
       <ol className="liste-lecons" data-sorte={sorte} aria-label={`Leçons N${niveau}`}>
         {duNiveau(niveau).map((l) => {
