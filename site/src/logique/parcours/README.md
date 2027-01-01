@@ -77,3 +77,13 @@ Quand la consigne laisse plusieurs réponses naturelles, les accepter toutes ou 
 Les modules `g5-17.ts`, `g5-18.ts` et `g5-19.ts` complètent les ateliers lors du chargement. Chaque mini-test termine une séance. Une règle peut désormais occuper plusieurs séances. Expliquer chaque changement de kana avant de le demander, puis choisir un autre verbe pour la reprise.
 
 Dans `catalogue.ts`, `ordreSeances` donne les identifiants dans l’ordre pédagogique. Les liens et le journal utilisent ces identifiants stables. Pour ces trois chapitres, le dialogue garde l’identifiant 3. La migration de la version 5 à la version 6 conserve la position et les réponses dans les séances inchangées. Les séances réécrites reprennent au début et le journal reste intact.
+
+## Traductions en contexte
+
+Les fichiers `groupes-n4.ts` et `groupes-n5.ts` associent une expression à son sens dans une leçon. Chaque entrée donne le texte japonais, sa lecture phonétique, le sens en français et une courte explication. Pour les lectures dans l’explication, employer la notation `｛混|こ｝む`. Deux champs facultatifs permettent de préciser ce qui doit figurer juste avant et juste après l’expression.
+
+Dans « Un anniversaire », 母に signifie « de ma mère » devant 時計をもらいました et « à ma mère » devant 花をあげます. Les deux entrées partagent leur son. Le moteur réunit des mots entiers du lexique sans franchir la ponctuation. À position égale, il préfère l’expression la plus longue, puis le contexte le plus précis.
+
+Pendant un exercice, la bulle propose l’écoute des morceaux. Le sens de la construction et son explication deviennent accessibles dans le corrigé. Les mots isolés gardent leur fonctionnement habituel.
+
+Après un changement, régénérer les banques avec `python3 -I contenu/sons_parcours.py` puis vérifier les exemples réels et les interactions avec les tests `groupes.test.ts` et `traductions-parcours.test.ts`.

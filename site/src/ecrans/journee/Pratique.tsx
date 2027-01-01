@@ -5,7 +5,7 @@ import { jugeable, saisieFinie } from '../../logique/production'
 import { AideSaisie, ChampJaponais } from '../ChampJaponais'
 import { Signaler } from '../Signaler'
 import { Texte } from '../Texte'
-import { Aide, Lecture, Mots, Phrase, Riche, Son, useParcours, type Etat } from './Ecoute'
+import { Aide, AvantReponse, Lecture, Mots, Phrase, Riche, Son, useParcours, type Etat } from './Ecoute'
 
 type Props = {
   id: string
@@ -117,12 +117,25 @@ const Etiquette = ({ etat }: { etat: Etat }) => <small className="mj-etiquette" 
 
 /** La phrase remplie par la personne, ou la bonne. Seul ce qu'elle devait trouver est en couleur. */
 function Corrigee({ question: q, reponse, bonne }: { question: Extract<QuestionJournee, { type: 'trous' | 'construire' }>; reponse: string[]; bonne?: boolean }) {
+  const { pilote } = useParcours()
   const jp = solution(q, reponse)
   if (q.type === 'construire') return bonne
     ? <>{jp.split(/(?<=。)/).map((partie, i) => <div key={i} lang="ja" className="mj-jp"><Mots jp={partie} etat="juste" /><Son jp={partie} /></div>)}</>
     : <div lang="ja" className="mj-jp">{reponse.map(mot => <Mots key={mot} jp={mot} etat="faux" />)}</div>
   let i = -1
   const phrases = q.phrase.split(/(?<=。)/), sens = q.demande.split(/(?<=\.) /), sons = jp.split(/(?<=。)/)
+  // Dans le corrigé, les mots qui entourent une case peuvent former un seul groupe avec elle.
+  if (bonne && pilote && !q.phrase.includes('Rien')) return <>{phrases.map((phrase, n) => {
+    const parties = phrase.split(/\[([^\]]*)\]/).map((partie, k) => {
+      if (k % 2 === 0) return partie
+      const options = partie.split('/'), mot = reponse[++i]
+      return options.includes(mot) ? mot : options[0]
+    })
+    return <div key={n}>
+      <div lang="ja" className="mj-jp"><Mots jp={parties} couleur={false} /><Son jp={sons[n]} /></div>
+      {phrases.length > 1 && <div className="mj-petit-sens">{sens[n]}</div>}
+    </div>
+  })}</>
   return <>{phrases.map((phrase, n) => <div key={n}>
     <div lang="ja" className="mj-jp">{phrase.split(/\[([^\]]*)\]/).map((partie, k, tout) => {
       if (k % 2 === 0) return partie !== '。' && <Mots key={k} jp={partie} couleur={false} />
@@ -208,7 +221,7 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
     const champ = { page, saisie, changer, repondre }
     const complet = q.type === 'ecrire' ? !!normaliserVerbe(saisie[0] ?? '') : q.type === 'trous' ? q.choix.every((_, i) => saisie[i]) : modele === 4 ? saisie.length === 3 : saisie.length > 0
     const phrase = q.type === 'choix' && q.phrase && <><Phrase jp={q.phrase} couleur={!pilote} /><Aide /></>
-    return <fieldset className="mj-pratique" disabled={enCours}>
+    return <AvantReponse value={true}><fieldset className="mj-pratique" disabled={enCours}>
       {q.type === 'choix' ? <>
         {modele === 10 && <p className="mj-indication">{q.demande}</p>}
         {(modele === 4 || modele === 10) && phrase}
@@ -235,7 +248,7 @@ function Tentative({ id, page, question: q, reponse, valider, suite, suivant, en
       {(q.type === 'trous' || q.type === 'construire' || q.type === 'ecrire') && <button className="mj-aller" disabled={!complet} onClick={verifier}>Vérifier</button>}
       <button className="mj-passer" onClick={() => void repondre([])}>Je ne sais pas</button>
       {enchaine && <p className="mj-note mj-centre">Les corrigés arrivent après la dernière question.</p>}
-    </fieldset>
+    </fieldset></AvantReponse>
   }
   return <section className="mj-pratique">
     {q.type === 'choix' ? <>

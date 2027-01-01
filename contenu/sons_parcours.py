@@ -14,6 +14,7 @@ from sons_journee import fabriquer
 SOURCE = """
 import { champs, solution } from './src/logique/journee.ts'
 import { aParcours, parcoursPour } from './src/logique/parcours/moteur.ts'
+import { groupes } from './src/logique/parcours/groupes.ts'
 import {readFileSync} from 'node:fs'
 const ids = JSON.parse(readFileSync('public/contenu/lecons-grammaire.json')).lecons.map(l => l.id)
 const prises = {}
@@ -21,6 +22,12 @@ for (const id of ids) {
   if (!aParcours(id) || id === 'g5-1') continue
   const {lexique, exemples, exercices} = parcoursPour(id)
   const sons = prises[id] = Object.fromEntries(Object.entries(lexique).map(([m,[lu]])=>[m,lu]))
+  // La bulle d'une construction lit le groupe d'un trait. Une clé ne peut avoir
+  // qu'une prononciation par leçon, même si plusieurs sens coexistent.
+  for (const [expression, lecture] of groupes[id] ?? []) {
+    if (sons[expression] && sons[expression] !== lecture) throw Error(id + ' : lectures différentes pour ' + expression)
+    sons[expression] = lecture
+  }
   const ajouter = jp => { for(const s of jp.split(/(?<=。)/)) if(s) sons[s] = s }
   for(const ex of Object.values(exemples).flat()) ajouter(ex.jp)
   for(const ex of exercices) for (const q of [ex.question, ex.reprise]) {
@@ -37,6 +44,12 @@ for (const id of ids) {
 }
 console.log(JSON.stringify(prises))
 """
+# Isolés en kana, ces groupes perdent le う final ou font lire は comme une
+# particule (母に devient ワワニ). Les kanji lèvent l’ambiguïté pour Nemo.
+LIRE_EN_KANJI = {
+    "使う", "洗う", "八月", "母", "母に", "歯", "働か", "何という花", "上手に話したい",
+    "母ほど", "母ほど早く起きません", "母しか来ませんでした", "母がいない間に",
+}
 DOSSIER = CONTENU / "sons-parcours"
 INDEX = CONTENU / "sons-parcours.json"
 
@@ -62,9 +75,7 @@ def main():
     banques = {id_: {} for id_ in lecons}
     for id_, textes in lecons.items():
         for cle, lu in textes.items():
-            # Nemo lit つかう comme ツカア et 来させ comme キタサセ.
-            # En kana isolés, le moteur prend le は de はちがつ pour une particule.
-            texte = {"使う": "使う", "八月": "八月"}.get(cle, lu)
+            texte = cle if cle in LIRE_EN_KANJI else lu
             if cle == lu:
                 texte = texte.replace("来させ", "こさせ")
                 texte = texte.replace("降りそう", "ふりそう").replace("雨が降りました", "雨がふりました")

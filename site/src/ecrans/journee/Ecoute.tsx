@@ -1,4 +1,5 @@
 import { createContext, Fragment, useContext, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { grouper, type Element as Morceau } from '../../logique/parcours/groupes'
 import { parcoursPour } from '../../logique/parcours/moteur'
 import { dialogueFr, sansLectures } from '../../logique/journee'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
@@ -8,37 +9,47 @@ import { useSonsParcours } from '../useLecons'
 interface Lecteur {
   parcours: ReturnType<typeof parcoursPour>
   page: number
-  ouvrir: (mot: string, bouton: HTMLElement) => void
+  ouvrir: (morceau: Morceau, bouton: HTMLElement, avantReponse: boolean) => void
   ecouter: (jp: string, bouton: HTMLElement) => void
   arreter: () => void
   dialogue: { current: HTMLAudioElement | null }
   pret: boolean
 }
 const Contexte = createContext<Lecteur | null>(null)
+/** Un exercice sans réponse ne doit pas dévoiler le sens de la construction. */
+export const AvantReponse = createContext(false)
 
 export const useParcours = () => useContext(Contexte)!.parcours
 
 export function Ecoute({ page, lecon, children }: { page: number; lecon: LeconGrammaire; children: ReactNode }) {
   const parcours = parcoursPour(lecon.id)
-  const { lexique, sensDe } = parcours
   const { contenu, erreur, reessayer } = useSonsParcours(lecon.id)
   const extrait = useRef<HTMLAudioElement | null>(null)
   const joue = useRef<HTMLElement | null>(null)
   const dialogue = useRef<HTMLAudioElement | null>(null)
-  const [bulle, montrer] = useState<{ mot: string; bouton: HTMLElement }>()
+  const [bulle, montrer] = useState<{ morceau: Morceau; bouton: HTMLElement; avantReponse: boolean }>()
   const [echec, signaler] = useState(false)
   const boite = useRef<HTMLDivElement>(null)
   const cadre = useRef<HTMLDivElement>(null)
   const arreter = () => { extrait.current?.pause(); joue.current?.removeAttribute('data-joue') }
   useEffect(() => arreter, [])
 
-  // La bulle se place au-dessus du mot, sans jamais sortir de la leçon.
+  // Une validation au clavier peut remplacer la question sans clic extérieur.
+  useLayoutEffect(() => {
+    if (bulle && !bulle.bouton.isConnected) montrer(undefined)
+  })
+
+  // Choisir le côté où la bulle reste lisible sur un écran étroit.
   useLayoutEffect(() => {
     if (!bulle) return
     const b = boite.current!, zone = cadre.current!.getBoundingClientRect(), r = bulle.bouton.getBoundingClientRect()
     b.style.left = Math.max(0, Math.min(zone.width - b.offsetWidth, r.x + r.width / 2 - b.offsetWidth / 2 - zone.x)) + 'px'
-    b.style.top = (r.top > b.offsetHeight + 12 ? r.top - b.offsetHeight - 8 : r.bottom + 5) - zone.y + 'px'
-    b.querySelector('button')!.focus({ preventScroll: true })
+    const dessus = r.top - 12, dessous = window.innerHeight - r.bottom - 12
+    const enHaut = dessus >= b.offsetHeight || dessus > dessous
+    b.style.maxHeight = Math.max(100, enHaut ? dessus : dessous) + 'px'
+    b.style.top = (enHaut ? r.top - b.offsetHeight - 8 : r.bottom + 5) - zone.y + 'px'
+    b.scrollTop = 0
+    b.querySelector<HTMLButtonElement>('button:not(:disabled)')!.focus({ preventScroll: true })
     bulle.bouton.setAttribute('aria-expanded', 'true')
     const dehors = (e: Event) => {
       const cible = e.target as Element
@@ -67,20 +78,42 @@ export function Ecoute({ page, lecon, children }: { page: number; lecon: LeconGr
   return (
     <Contexte.Provider value={{
       parcours, page, ecouter, arreter, dialogue, pret: !!contenu,
-      ouvrir: (mot, bouton) => montrer(bulle?.bouton === bouton ? undefined : { mot, bouton }),
+      ouvrir: (morceau, bouton, avantReponse) => montrer(bulle?.bouton === bouton ? undefined : { morceau, bouton, avantReponse }),
     }}>
       <div className="mj-cadre" ref={cadre}>
         {children}
-        {bulle && <div className="mj-bulle" ref={boite} role="dialog" aria-label="Traduction">
-          <div><span lang="ja">{lexique[bulle.mot][0]}</span><br />{sensDe(page, bulle.mot)}</div>
-          <Son jp={bulle.mot} />
-          <button aria-label="Fermer" onClick={fermer}>×</button>
+        {bulle && <div className="mj-bulle" data-groupe={bulle.morceau.groupe && ''} ref={boite} role="dialog" aria-label="Traduction">
+          <Traduction {...bulle.morceau} avantReponse={bulle.avantReponse} fermer={fermer} />
         </div>}
         {erreur ? <p role="alert">Les sons n’ont pas chargé. <button className="mj-lien" onClick={reessayer}>Réessayer</button></p>
           : echec && <p role="alert">Lecture impossible. Relance l’écoute.</p>}
       </div>
     </Contexte.Provider>
   )
+}
+
+/** Ce que dit la bulle : un mot, ou un groupe puis chacun de ses mots. */
+export function Traduction({ mots, groupe, avantReponse, fermer }: Morceau & { avantReponse: boolean; fermer: () => void }) {
+  const { page, ecouter, pret, parcours: { lexique, sensDe } } = useContext(Contexte)!
+  const fermeture = <button aria-label="Fermer" onClick={fermer}>×</button>
+  if (!groupe) return <>
+    <div><span lang="ja">{lexique[mots[0]][0]}</span><br />{sensDe(page, mots[0])}</div>
+    <Son jp={mots[0]} />
+    {fermeture}
+  </>
+  const [expression, lecture, sens, explication] = groupe
+  // Une traduction isolée peut contredire le groupe (きました dans 降ってきました).
+  const connus = mots.filter(mot => lexique[mot])
+  return <>
+    <div><b lang="ja">{expression}</b>{!avantReponse && <><br /><span lang="ja">{lecture}</span><br /><Riche>{sens}</Riche></>}</div>
+    {!avantReponse && <Son jp={expression} />}
+    {fermeture}
+    {avantReponse ? <p>Le sens de l’ensemble s’affichera après ta réponse.</p> : <p><Riche>{explication}</Riche></p>}
+    {(avantReponse || connus.length > 1) && <div className="mj-mot-a-mot" role="group" aria-label="Écouter par morceau">
+      <small>Écouter par morceau</small>{connus.map((mot, i) =>
+      <button key={i} disabled={!pret} aria-label={'Écouter ' + mot} onClick={e => ecouter(mot, e.currentTarget)}>
+        <span lang="ja"><Lecture mot={mot} /></span></button>)}</div>}
+  </>
 }
 
 export function Son({ jp }: { jp: string }) {
@@ -113,15 +146,34 @@ export function Lecture({ mot }: { mot: string }) {
 /** Après la réponse : vert pour ce qui est juste, rouge pour ce qui est faux, et rien d'autre. */
 export type Etat = 'juste' | 'faux'
 
-/** Une phrase dont chaque mot se touche. Un signe de ponctuation reste collé au mot qui précède. */
-export function Mots({ jp, couleur = true, etat }: { jp: string; couleur?: boolean; etat?: Etat }) {
-  const { page, ouvrir, parcours: { lexique, motsDe, couleurDe } } = useContext(Contexte)!
-  return <>{jp.split(/(?<=[。、])/).map((partie, n) => {
-    const mots = motsDe(partie).map((mot, i) => lexique[mot]
-      ? <button key={i} className="mj-mot" lang="ja" data-couleur={couleur && !etat ? couleurDe(page, mot) : undefined} data-etat={etat}
-          onClick={e => ouvrir(mot, e.currentTarget)}><Lecture mot={mot} /></button>
-      : mot)
-    return <Fragment key={n}>{mots.slice(0, -2)}<span className="mj-uni">{mots.slice(-2)}</span></Fragment>
+/** Une phrase dont chaque mot, ou groupe de mots, se touche. Un signe de ponctuation reste collé au mot qui précède.
+    Dans un corrigé à trous, jp alterne les parties visibles et les réponses à surligner. */
+export function Mots({ jp, couleur = true, etat }: { jp: string | string[]; couleur?: boolean; etat?: Etat }) {
+  const { page, ouvrir, parcours: { pilote, lexique, motsDe, couleurDe } } = useContext(Contexte)!
+  const avantReponse = useContext(AvantReponse)
+  const teinte = (mot: string) => couleur && !etat ? couleurDe(page, mot) : undefined
+  const lignes = typeof jp === 'string' ? jp.split(/(?<=[。、])/).map(t => [t]) : [jp]
+  return <>{lignes.map((parties, n) => {
+    const decoupe = parties.map(t => motsDe(t)), mots = decoupe.flat()
+    const reponses = Array.isArray(jp) ? decoupe.flatMap((liste, i) => liste.map(() => i % 2 === 1)) : []
+    let position = 0
+    // Le sens d’un groupe vaut pour la phrase juste : une réponse fausse garde ses mots séparés.
+    const morceaux: Morceau[] = pilote && etat !== 'faux' ? grouper(pilote.id, mots) : mots.map(mot => ({ mots: [mot] }))
+    const vues = morceaux.map((m, i) => {
+      const debut = position
+      position += m.mots.length
+      const etatMot = (k: number) => reponses[debut + k] ? 'juste' : undefined
+      if (m.groupe) return <button key={i} className="mj-mot mj-groupe" lang="ja" data-etat={etat} onClick={e => ouvrir(m, e.currentTarget, avantReponse)}>
+        {m.mots.map((mot, k) => <span key={k} data-couleur={teinte(mot)} data-etat={etatMot(k)}><Lecture mot={mot} /></span>)}</button>
+      return lexique[m.mots[0]]
+        ? <button key={i} className="mj-mot" lang="ja" data-couleur={teinte(m.mots[0])} data-etat={etat ?? etatMot(0)}
+            onClick={e => ouvrir(m, e.currentTarget, avantReponse)}><Lecture mot={m.mots[0]} /></button>
+        : m.mots[0]
+    })
+    // Deux mots restent ensemble en fin de ligne. Un groupe, déjà long, ne retient que la ponctuation.
+    const dernier = morceaux.at(-1)
+    const fin = dernier && (dernier.groupe || (morceaux.at(-2)?.groupe && lexique[dernier.mots[0]])) ? -1 : -2
+    return <Fragment key={n}>{vues.slice(0, fin)}<span className="mj-uni">{vues.slice(fin)}</span></Fragment>
   })}</>
 }
 
@@ -142,7 +194,13 @@ export function Riche({ children }: { children: string }) {
   })}</>
 }
 
-export const Aide = () => <div className="mj-aide">Touche un mot souligné pour le traduire et l’écouter.</div>
+export function Aide() {
+  const { pilote } = useParcours()
+  const avantReponse = useContext(AvantReponse)
+  return <div className="mj-aide">{!pilote ? 'Touche un mot souligné pour le traduire et l’écouter.'
+    : avantReponse ? 'Touche les mots soulignés pour les écouter.'
+    : 'Touche un mot ou une expression pour en voir le sens et l’écouter.'}</div>
+}
 
 export function Conversation({ lecon, texte, partie, choisir, children }: {
   lecon: LeconGrammaire; texte: boolean; partie: number; choisir: (i: number) => void; children?: (lire: (i: number) => void) => ReactNode

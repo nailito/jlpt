@@ -56,23 +56,41 @@
   & .mj-grande { font-size: var(--jp-grande, var(--jp)); margin-top: .875rem }
   & .mj-pratique > .mj-jp:not(.mj-exercice, .mj-construite) { margin-top: 1rem }
   & .mj-pratique > div > .mj-jp:not(.mj-exercice) { margin-top: .75rem }
-  & .mj-uni { display: inline-flex; align-items: baseline; column-gap: 1px }
+  & .mj-uni { display: inline-flex; max-width: 100%; align-items: baseline; column-gap: 1px }
   & .mj-mot {
     display: inline-block; min-height: 44px; font-weight: 400; line-height: inherit; color: inherit;
     text-decoration: underline dotted var(--secondaire) 1px; text-underline-offset: 6px;
   }
-  & .mj-mot[data-couleur] { font-weight: 600; color: var(--action) }
-  & .mj-mot[data-couleur="vert"] { color: var(--compare) }
+  & :is(.mj-mot, .mj-groupe > span)[data-couleur] { font-weight: 600; color: var(--action) }
+  & :is(.mj-mot, .mj-groupe > span)[data-couleur="vert"] { color: var(--compare) }
+  /* Un groupe trop long passe à la ligne entre ses mots. Chaque mot porte alors le soulignement. */
+  & .mj-groupe { max-width: 100%; white-space: normal; text-align: start; text-decoration: none }
+  & .mj-groupe > span { display: inline-block; max-width: 100%; overflow-wrap: anywhere; text-decoration: underline dotted var(--secondaire) 1px; text-underline-offset: 6px }
   & .mj-mot:is(:hover, [aria-expanded="true"]) { color: var(--action) }
   & .mj-son { align-self: center; min-width: 40px; margin-left: 4px; border-radius: 50%; color: var(--action) }
   & .mj-son:is(:hover, [data-joue]) { background: var(--lavis) }
   & .mj-bulle {
-    position: absolute; z-index: 5; display: flex; align-items: center; gap: 8px; min-width: 190px; max-width: 100%;
+    position: absolute; z-index: 5; overflow-y: auto; display: flex; align-items: center; gap: 8px; min-width: 190px; max-width: 100%;
     padding: 8px 12px; border: 1px solid var(--filet); border-radius: 12px; background: var(--papier); color: var(--encre); box-shadow: 0 7px 22px #0002; font-size: .9375rem;
   }
   & .mj-bulle > div { flex: 1 }
   & .mj-bulle [lang="ja"] { font-size: 1.125rem }
-  & .mj-bulle > button:last-child { min-width: 34px; font-size: 1.3125rem; color: inherit }
+  & .mj-bulle > button:last-of-type { min-width: 34px; font-size: 1.3125rem; color: inherit }
+  & .mj-bulle[data-groupe] {
+    flex-wrap: wrap; width: min(100%, 21rem);
+    & > div:first-child { min-width: 0 }
+    & > div:first-child > b { font-weight: 600 }
+    & > p { flex: 1 0 100%; margin: 0; font-size: .875rem; color: var(--secondaire) }
+    & [lang="ja"] { white-space: normal; overflow-wrap: anywhere }
+    & p [lang="ja"] { font-size: inherit }
+  }
+  & .mj-mot-a-mot {
+    display: flex; flex: 1 0 100%; flex-wrap: wrap; gap: 4px 6px; padding-top: 6px; border-top: 1px solid var(--filet);
+    & button { min-width: 44px; max-width: 100%; min-height: 44px; padding: 2px 8px; border-radius: 9px; text-align: start }
+    & button:is(:hover, [data-joue]) { background: var(--lavis) }
+    & [lang="ja"] { font-size: 1rem }
+    & small { flex-basis: 100%; font-size: .75rem; line-height: 1.25; color: var(--secondaire) }
+  }
 
   /* Textes et boutons */
   & .mj-sens { margin: .3125rem 0 0; text-align: center }
@@ -187,7 +205,7 @@
   & .mj-resultat { margin-top: .625rem; font-size: .9375rem }
   & .mj-resultat b { font-weight: 600 }
   /* Vert : juste. Rouge : faux. La couleur des boutons ne sert jamais à corriger. */
-  & .mj-resultat :is(.mj-verdict, .mj-choisis li, .mj-case, .mj-mot, .mj-rien)[data-etat="juste"] { background: var(--fond-juste); color: var(--juste) }
+  & .mj-resultat :is(.mj-verdict, .mj-choisis li, .mj-case, .mj-mot, .mj-groupe > span, .mj-rien)[data-etat="juste"] { background: var(--fond-juste); color: var(--juste) }
   & .mj-resultat :is(.mj-verdict, .mj-choisis li, .mj-case, .mj-mot, .mj-rien)[data-etat="faux"] { background: var(--fond-faux); color: var(--faux) }
   & .mj-resultat .mj-case:not([data-etat]) { min-width: 0; margin: 0; border: 0; background: none; color: inherit }
   & .mj-resultat .mj-son { color: var(--secondaire) }
