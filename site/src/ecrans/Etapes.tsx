@@ -228,7 +228,7 @@ function Flashcard({ carte, lecons, niveau, noter, repondu, continuer }: Proprie
   const vise = viseEnLecon(useVise(), niveau)
   const [lu] = useState(() => mot !== null && lectureDonnee(mot, vise))
   // Les raisons sont dans la correction, à leur place.
-  const [etapes] = useState(() => (carte.genre === 'mot' ? etapesMot(carte.mot, questionsMot(carte.mot, mots, vise), mots) : etapesKanji(carte.kanji, choixKanji(carte.kanji, lecons), lecons)).map((e) => ({ ...e, raisons: undefined })))
+  const [etapes] = useState(() => (carte.genre === 'mot' ? etapesMot(carte.mot, questionsMot(carte.mot, mots, vise)) : etapesKanji(choixKanji(carte.kanji, lecons))))
   const [debut] = useState(() => Date.now())
   const [erreur, setErreur] = useState(false)
   const repondre = async (juste: boolean) => {

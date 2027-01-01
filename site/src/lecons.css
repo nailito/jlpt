@@ -208,7 +208,6 @@ main[data-page="lecon"]:has(:is([data-etape="dialogue"], [data-etape="mots"], [d
 .demande-lecon { font-size: 1.1875rem; line-height: 1.4; font-weight: 600; text-wrap: balance }
 .lecon > p[data-role="phrase"] { margin: 0; padding: 0; border: 0; font-size: 1.375rem; line-height: 1.8 }
 .lecon > figure[data-role="phrase"] { margin: 0 }
-.lecon > [data-role="raison"] { width: 100%; text-align: left }
 .lecon .choix-lecon rt { line-height: 1.2 }
 .rangee { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: .5rem; width: 100% }
 .phrase-posee { display: grid; width: 100%; min-height: 8.25rem; padding: .625rem; border-radius: 22px; box-shadow: inset 0 0 0 1px var(--trait) }

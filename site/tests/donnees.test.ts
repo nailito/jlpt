@@ -142,12 +142,26 @@ describe('synchronisation', () => {
     expect((await synchroniser(p, s.pour('autre'))).etat).toBe('ok')
     expect(p.etat.journal).toEqual([])
   })
+  it('change de compte sans rien demander quand tout est déjà envoyé, même après l’admin', async () => {
+    const p = await ouvrir(), ailleurs = await ouvrir()
+    await rep(ailleurs, 'su', 'mot:猫|ねこ')
+    await synchroniser(ailleurs, s.pour('perso'))
+    await rep(p, 'su'); await rep(p, 'su')
+    await synchroniser(p, s.pour('ancien'))
+    // La session de l'ancien compte s'est perdue sans « Se déconnecter » : sa copie est restée.
+    await synchroniser(p, s.pour(null))
+    expect(await synchroniser(p, { ...s.pour('admin'), admin: async () => true })).toEqual({ etat: 'admin' })
+    expect(await synchroniser(p, s.pour('perso'))).toEqual({ etat: 'ok', recues: 1, envoyees: 0 })
+    expect(p.etat.journal.map((e) => e.element)).toEqual(['mot:猫|ねこ'])
+    expect([s.lignes.filter((l) => l.user === 'ancien').length, s.lignes.filter((l) => l.user === 'perso').length]).toEqual([2, 1])
+  })
   it('retient qu’un autre compte est connecté, jusqu’à ce qu’il parte ou que l’appareil soit effacé', async () => {
     const p = await ouvrir()
     const bloque = () => p.base.lireMeta<boolean>('autreCompte')
     await rep(p, 'su')
     await synchroniser(p, s.pour('moi'))
     expect(await bloque()).toBeFalsy()
+    await rep(p, 'su')
     await synchroniser(p, s.pour('autre'))
     expect(await bloque()).toBe(true)
     await synchroniser(p, s.pour(null))
@@ -155,6 +169,7 @@ describe('synchronisation', () => {
     await synchroniser(p, s.pour('autre'))
     await synchroniser(p, s.pour('moi'))
     expect(await bloque()).toBeFalsy()
+    await rep(p, 'su')
     await synchroniser(p, s.pour('autre'))
     await p.effacer()
     expect(await bloque()).toBeFalsy()
@@ -345,13 +360,14 @@ describe('se déconnecter', () => {
     expect(p.etat.journal).toHaveLength(2)
     expect(p.etat.aEnvoyer).toBe(1)
   })
-  it('laisse partir un autre compte sans toucher à la progression présente, même hors ligne', async () => {
+  it('laisse partir un autre compte sans toucher aux réponses pas encore envoyées, même hors ligne', async () => {
     const p = await ouvrir()
     await rep(p, 'su')
     await synchroniser(p, s.pour('moi'))
+    await rep(p, 'su')
     const a = session('autre')
     expect((await quitter(p, a.distant, a.fermer)).etat).toBe('deconnecte')
-    expect(p.etat.journal).toHaveLength(1)
+    expect(p.etat.journal).toHaveLength(2)
 
     await synchroniser(p, s.pour('autre'))
     const b = session('autre')
@@ -359,7 +375,7 @@ describe('se déconnecter', () => {
     // Session expirée et pas de réseau : le premier appel échoue.
     const horsLigne: Distant = { ...b.distant, utilisateur: async () => { if (!vus++) throw new Error('Réseau coupé'); return b.distant.utilisateur() } }
     expect((await quitter(p, horsLigne, b.fermer)).etat).toBe('deconnecte')
-    expect(p.etat.journal).toHaveLength(1)
+    expect(p.etat.journal).toHaveLength(2)
     expect(await p.base.lireMeta('autreCompte')).toBeFalsy()
   })
   it('après une première connexion ratée, l’appareil vide n’appartient à personne', async () => {

@@ -1,6 +1,7 @@
 import { nombreSeances } from './parcours/catalogue'
 import { melanger } from './blocs'
 import { cleLire, type Carte } from './cartes'
+import { lecturesDuMot } from './lectures-mot'
 import { dejaAcquis, lectureDonnee, viseEnLecon, type Niveau } from './niveaux'
 import { fauxSens, finKana, motsSynonymes, parenteMots, sensCourt, seConfondent } from './proches'
 import type { Entree, Mot } from './types'
@@ -104,7 +105,7 @@ export function composerQuiz(l: Lecon, lecons: Lecon[], motsParId: Map<string, M
     }
     // Tout ce qui pourrait aussi être une bonne réponse est écarté.
     const jumeaux = tous.filter((m) => m.ecriture === mot.ecriture)
-    const lectures = new Set(jumeaux.map((m) => m.lecture))
+    const lectures = new Set(jumeaux.flatMap(lecturesDuMot))
     const fin = finKana(mot.ecriture)
     const valeur = type === 'lecture' ? (m: Mot) => m.lecture : (m: Mot) => m.ecriture
     // La terminaison en kana trahirait la réponse : on garde la même quand il y a assez de mots.

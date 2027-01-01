@@ -1,10 +1,12 @@
 import { cleLire, comparer, empreinte, estAcquise, estEcoute, type Carte } from './cartes'
-import homographes from './homographes.json'
 import { jourDe } from './jours'
+import { AUTRES_LECTURES } from './lectures-mot'
 import { lectureDonnee, type Niveau } from './niveaux'
 import { solutionAcceptee } from './production'
 import { cleQuestion, cleSaisie, estSaisie } from './questions'
 import type { Entree, Mot, Question } from './types'
+
+export { AUTRES_LECTURES, LECTURES_SEUL, aBesoinDunePhrase, lecturesDuMot, phraseIndice } from './lectures-mot'
 
 /**
  * Demander la lecture d'un mot : quatre choix au départ, puis à écrire quand l'historique dit que le mot est su.
@@ -118,26 +120,8 @@ export function prevoirSaisies(cartes: Map<string, Carte>, lectures: Map<string,
   return res
 }
 
-/**
- * Les autres lectures justes d'un mot, au même sens : 明日 se lit あした, あす ou みょうにち.
- * Relues à la main, et justes dans la phrase d'exemple du mot. Une lecture d'un autre sens n'y est pas : 一日, « une journée », n'est pas ついたち.
- */
-export const AUTRES_LECTURES: Record<string, string[]> = {
-  '開く|あく': ['ひらく'], '明後日|あさって': ['みょうごにち'], '明後日|みょうごにち': ['あさって'], '明日|あした': ['あす', 'みょうにち'], '明日|あす': ['あした', 'みょうにち'],
-  '暖かい|あたたかい': ['あったかい'], '温かい|あたたかい': ['あったかい'], '暖まる|あたたまる': ['あったまる'], '温まる|あたたまる': ['あったまる'],
-  '暖める|あたためる': ['あっためる'], '温める|あたためる': ['あっためる'], '家|いえ': ['うち'], '行く|いく': ['ゆく'], '行き|いき': ['ゆき'], '行き先|いきさき': ['ゆきさき'],
-  '一昨日|おととい': ['おとつい', 'いっさくじつ'], '昨日|きのう': ['さくじつ'], '今朝|けさ': ['こんちょう'], '魚|さかな': ['うお'], '背|せい': ['せ'],
-  '二十歳|はたち': ['にじゅっさい', 'にじっさい'], '本当|ほんとう': ['ほんと'], '本当|ほんと': ['ほんとう'], '毎月|まいつき': ['まいげつ'], '毎年|まいねん': ['まいとし'],
-  '難しい|むずかしい': ['むつかしい'], '夕飯|ゆうはん': ['ゆうめし'], '昨夜|ゆうべ': ['さくや'], '私|わたし': ['わたくし'], '私|わたくし': ['わたし'], '皆|みな': ['みんな'],
-  '工場|こうじょう': ['こうば'], '工場|こうば': ['こうじょう'], '湿気|しっけ': ['しっき'], '身体|しんたい': ['からだ'], '角|すみ': ['かど'], '埋める|うめる': ['うずめる'], '埋まる|うまる': ['うずまる'],
-  '管|くだ': ['かん'], '管|かん': ['くだ'], '故郷|こきょう': ['ふるさと'], '最中|さいちゅう': ['さなか'], '悪口|わるくち': ['わるぐち'], '他|た': ['ほか'], '梅雨|つゆ': ['ばいう'],
-  '停留所|ていりゅうじょ': ['ていりゅうしょ'], '何か|なにか': ['なんか'], '日本|にほん': ['にっぽん'], '年月|ねんげつ': ['としつき'], '博士|はかせ': ['はくし'], '腹痛|ふくつう': ['はらいた'],
-}
-
-/** Toutes les lectures acceptées pour un mot seul, la sienne d'abord. */
-export const lecturesDuMot = (mot: Mot): string[] => [mot.lecture, ...(AUTRES_LECTURES[mot.id] ?? [])]
-
-/** Celles du mot marqué dans une phrase, à la même forme : 【行きます】 se lit いきます ou ゆきます. */
+/** Les lectures acceptées du mot marqué dans une phrase, à la même forme : 【行きます】 se lit いきます ou ゆきます.
+ *  LECTURES_SEUL n'y sert pas : 【四】ばん se lit よん, et 【四月】 se lit しがつ. */
 export function lecturesDeQuestion(q: Question, mot: Mot): string[] {
   const bonne = q.choix[0], marque = /【(.+?)】/.exec(q.phrase)?.[1] ?? ''
   const racine = mot.ecriture.replace(/[ぁ-ゖ]+$/, ''), fin = mot.ecriture.slice(racine.length), suite = marque.slice(racine.length)
@@ -150,7 +134,3 @@ export function lecturesDeQuestion(q: Question, mot: Mot): string[] {
 }
 
 export const lectureJuste = (saisie: string, lectures: string[]) => solutionAcceptee(saisie, lectures) !== undefined
-
-/** 一日 ou 空 ont plusieurs lectures selon le sens : pour écrire la bonne, il faut une phrase. */
-const HOMOGRAPHES = new Set<string>(homographes)
-export const aBesoinDunePhrase = (mot: Mot) => HOMOGRAPHES.has(mot.ecriture)

@@ -16,7 +16,7 @@ mark[data-role="preuve"] { background: var(--fond-juste); color: inherit; border
 .choix-entendus strong { white-space: nowrap; font-size: .8125rem; margin-left: .375rem }
 .choix-entendus [data-etat="juste"] strong { color: var(--juste) }
 .choix-entendus [data-etat="faux"] strong { color: var(--danger) }
-main > .details-correction, .lecon > .details-correction { width: 100%; text-align: left }
+:is(main, .lecon, [data-role="carte"]) > .details-correction { width: 100%; text-align: left }
 [data-role="correction"] > :is([data-role="bonne-reponse"], [data-role="raison"], [data-role="explication"], ol) { margin-top: .75rem }
 [data-role="correction"] > :first-child { margin-top: 0 }
 [data-role="correction"] > .traduction { margin-top: .125rem }

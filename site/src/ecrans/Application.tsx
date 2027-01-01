@@ -123,7 +123,9 @@ export function Application({ progression, lie, bloque, mots, kanji, grammaire, 
     if (!distant) return Promise.resolve()
     file.current = file.current.then(async () => {
       setSynchro({ etat: 'en_cours' })
+      const copie = progression.appareil
       const resultat = await synchroniser(progression, distant)
+      if (progression.appareil !== copie) oublierReprises()
       setSynchro(resultat)
       setAcces((precedent) => choisirAcces(precedent, resultat.etat, estNeuf(progression.etat)))
     })

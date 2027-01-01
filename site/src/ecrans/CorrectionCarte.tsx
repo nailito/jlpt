@@ -1,6 +1,7 @@
 import { marquer } from '../logique/correction-mot'
 import { kanjiExpliques, phrasesMot, raisonsKanji } from '../logique/explication'
 import type { KanjiLecon, Lecon } from '../logique/lecons'
+import { AUTRES_LECTURES, LECTURES_SEUL } from '../logique/lectures-mot'
 import type { Mot } from '../logique/types'
 import { useApplication } from './contexte'
 import { LeMot } from './CorrectionMot'
@@ -20,14 +21,14 @@ function Prise({ choix, raisons, choisi, ja }: Proprietes) {
 }
 
 function Autres({ choix, raisons, choisi, ja }: Proprietes) {
-  return choisi !== choix[0] && (
+  return choisi !== choix[0] && choix.some((c, i) => i > 0 && c !== choisi) && (
     <Partie titre="Les autres choix">
       {choix.slice(1).map((c, i) => c !== choisi && <Ligne key={c} choix={c} raison={raisons[i]} ja={ja} />)}
     </Partie>
   )
 }
 
-/** Un mot dans une leçon : ta réponse si elle est fausse, le mot, ses kanji, sa phrase, puis les autres choix. Le même ordre que CorrectionMot. */
+/** Un mot dans une leçon ou en révision : ta réponse si elle est fausse, le mot, ses kanji, sa phrase, puis les autres choix. Le même ordre que CorrectionMot. */
 export function CorrectionCarteMot({ type, mot, choix, choisi }: { type: 'sens' | 'lecture' | 'ecriture'; mot: Mot; choix: string[]; choisi: string | null }) {
   const { mots, motsParId, kanji: fiches } = useApplication()
   const { contenu: lecons } = useFichesKanji()
@@ -37,9 +38,13 @@ export function CorrectionCarteMot({ type, mot, choix, choisi }: { type: 'sens' 
   return (
     <div className="details-correction correction-en-parties">
       <Prise {...parties} />
-      <LeMot appris={{ ecriture: mot.ecriture, lecture: mot.lecture, sens: mot.sens.join(', ') }} mot={mot} />
+      <LeMot appris={{ ecriture: mot.ecriture, lecture: mot.lecture, sens: mot.sens.join(', ') }} mot={mot}>
+        {AUTRES_LECTURES[mot.id] && <p>Il se lit aussi <span lang="ja">{AUTRES_LECTURES[mot.id].join('、')}</span>, avec le même sens.</p>}
+        {LECTURES_SEUL[mot.id] && <p>Seul, il se lit aussi <span lang="ja">{LECTURES_SEUL[mot.id].join('、')}</span>. Dans un mot composé, la lecture dépend du mot.</p>}
+        {mot.enKanji && <p>S’écrit parfois <span lang="ja">{mot.enKanji}</span>.</p>}
+      </LeMot>
       <LesKanji kanji={kanji} />
-      {mot.phrase && <DansLaPhrase jp={marquer(mot.phrase.lu ?? mot.phrase.jp, mot)} fr={mot.phrase.fr} />}
+      {mot.phrase && <DansLaPhrase jp={marquer(mot.phrase.lu ?? mot.phrase.jp, mot)} fr={mot.phrase.fr} tatoeba={mot.phrase.id} />}
       <Autres {...parties} />
     </div>
   )

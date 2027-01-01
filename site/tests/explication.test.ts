@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { autresChoix, kanjiExpliques, lecturesDansMot, lireExplication, morceauxEnOrdre, phrasesCles, phrasesMot, preuves, raisonsKanji, raisonsMot, surligner, traductionDe } from '../src/logique/explication'
+import { autresChoix, kanjiExpliques, lecturesDansMot, lireExplication, morceauxEnOrdre, phrasesCles, phrasesMot, preuves, raisonsKanji, surligner, traductionDe } from '../src/logique/explication'
 import type { Lecon } from '../src/logique/lecons'
 import type { Mot, Question } from '../src/logique/types'
 import { question } from './outils'
@@ -82,13 +82,14 @@ describe('autres corrections', () => {
   })
   it('dit ce qu’était chaque mauvais choix', () => {
     const manger: Mot = { ...mot('食べる', 'たべる'), sens: ['manger'] }, boire: Mot = { ...mot('飲む', 'のむ'), sens: ['boire'] }
-    expect(raisonsMot('sens', manger, ['manger', 'boire', 'inconnu'], [manger, boire])).toEqual(['se dit ｛飲む|のむ｝', ''])
-    expect(raisonsMot('lecture', manger, ['たべる', 'のむ'], [manger, boire])).toEqual(['c’est ｛飲む|のむ｝, boire'])
-    expect(raisonsMot('lecture', manger, ['たべる', 'いべる', 'ぬ'], [manger, boire])).toEqual(['食 ne se lit pas « い » dans ce mot', '食べる ne se lit pas ainsi'])
     expect(phrasesMot('lecture', manger, ['たべる', 'のむ', 'いべる'], [manger, boire])).toEqual(['c’est la lecture de ｛飲む|のむ｝, « boire ».', '食 ne se lit pas « い » dans ce mot. Ici, 食 se lit た.'])
+    expect(phrasesMot('lecture', manger, ['たべる', 'ぬ'], [manger, boire])).toEqual(['食べる ne se lit pas ainsi. Sa lecture est たべる.'])
+    const premier: Mot = { ...mot('一日', 'ついたち'), sens: ['le 1er du mois'] }, journee: Mot = { ...mot('一日', 'いちにち'), sens: ['une journée'] }
+    expect(phrasesMot('lecture', premier, ['ついたち', 'いちにち'], [premier, journee])).toEqual(['c’est l’autre lecture de 一日, pour « une journée ».'])
+    const quatre: Mot = { ...mot('四', 'よん'), sens: ['quatre'] }, nuit: Mot = { ...mot('夜', 'よ'), sens: ['nuit'] }
+    expect(phrasesMot('lecture', quatre, ['よん', 'よ'], [quatre, nuit])).toEqual(['四 ne se lit pas « よ » dans ce mot. Ici, 四 se lit よん.'])
     expect(phrasesMot('sens', manger, ['manger', 'boire', 'inconnu'], [manger, boire])).toEqual(['c’est le sens de ｛飲む|のむ｝.', 'c’est le sens d’un autre mot.'])
     expect(phrasesMot('ecriture', manger, ['食べる', '飲む'], [manger, boire])).toEqual(['ce mot se lit のむ et veut dire « boire ».'])
-    expect(raisonsMot('ecriture', manger, ['食べる', '飲む'], [manger, boire])).toEqual(['se lit のむ, boire'])
     const k = (kanji: string, sens: string) => ({ kanji, sens, on: [], kun: [], mots: [] })
     expect(raisonsKanji(k('水', 'eau'), ['eau', 'feu'], [{ id: 'l', niveau: 5, titre: 't', kanji: [k('水', 'eau'), k('火', 'feu')] }])).toEqual(['c’est 火'])
   })

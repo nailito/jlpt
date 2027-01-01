@@ -7,6 +7,8 @@ import { Japonais, Texte } from './Texte'
 /** Les morceaux communs à la correction d'un mot et à celle d'une règle. Chaque partie a son titre, toujours à la même place. */
 export const Partie = ({ titre, children }: { titre: string; children: ReactNode }) => <section><h2>{titre}</h2>{children}</section>
 
+export const LienTatoeba = ({ id }: { id: number }) => <a href={`https://tatoeba.org/fr/sentences/show/${id}`} target="_blank" rel="noreferrer">Tatoeba</a>
+
 interface Proprietes { question: Question; choisi: string | null }
 
 const Choix = ({ question, children }: { question: Question; children: string }) => <span lang="ja" className="choix-ja"><Japonais>{choixAvecKanji(question, children)}</Japonais></span>
@@ -24,10 +26,11 @@ export function TaReponse({ question: q, choisi }: Proprietes) {
   )
 }
 
-export const DansLaPhrase = ({ jp, fr, pourquoi }: { jp: string; fr: string; pourquoi?: string }) => (
+/** « tatoeba » : numéro de la phrase, pour mener à son auteur. */
+export const DansLaPhrase = ({ jp, fr, pourquoi, tatoeba }: { jp: string; fr: string; pourquoi?: string; tatoeba?: number }) => (
   <Partie titre="Dans la phrase">
     <p lang="ja" className="phrase-expliquee"><Japonais>{jp}</Japonais></p>
-    <p><Texte>{fr}</Texte></p>
+    <p><Texte>{fr}</Texte>{tatoeba && <> <LienTatoeba id={tatoeba} /></>}</p>
     {pourquoi && <p className="traduction"><Texte>{pourquoi}</Texte></p>}
   </Partie>
 )

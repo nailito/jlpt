@@ -3,6 +3,7 @@ import { choixAvecKanji } from '../logique/ecriture'
 import { kanjiExpliques, lireExplication } from '../logique/explication'
 import { avecLecture } from '../logique/niveaux'
 import type { Mot, Question } from '../logique/types'
+import type { ReactNode } from 'react'
 import { useApplication } from './contexte'
 import { Ecouter } from './Ecouter'
 import { Ecriture } from './Ecriture'
@@ -14,7 +15,7 @@ import { useFichesKanji } from './useLecons'
 interface Proprietes { question: Question; mot?: Mot; choisi: string | null }
 
 /** Le mot demandé, avec son sens ici, son audio, et pourquoi il a ces kanji. */
-export function LeMot({ appris, mot }: { appris: ReturnType<typeof motAppris>; mot?: Mot }) {
+export function LeMot({ appris, mot, children }: { appris: ReturnType<typeof motAppris>; mot?: Mot; children?: ReactNode }) {
   return (
     <Partie titre="Le mot">
       <div className="mot-appris">
@@ -24,6 +25,7 @@ export function LeMot({ appris, mot }: { appris: ReturnType<typeof motAppris>; m
       </div>
       {appris.emploi && <p><Texte>{appris.emploi}</Texte></p>}
       {mot?.pourquoi && <p className="traduction"><Texte>{mot.pourquoi}</Texte></p>}
+      {children}
     </Partie>
   )
 }

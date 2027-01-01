@@ -1,5 +1,6 @@
 import { melanger } from './blocs'
 import type { KanjiLecon, Lecon } from './lecons'
+import { lecturesDuMot } from './lectures-mot'
 import { lectureDonnee, type Niveau } from './niveaux'
 import { fauxSens, finKana, kanjiSynonymes, parenteKanji, sensCourt, troisProches } from './proches'
 import type { Mot } from './types'
@@ -69,7 +70,7 @@ function equilibrer(bonne: string, fausses: string[], hasard: () => number = Mat
 
 /** Des lectures fausses mais crédibles : un seul morceau de kanji change, les kana visibles restent en place. */
 function faussesLectures(mot: Mot, mots: Mot[], hasard?: () => number): string[] {
-  const vraies = new Set(mots.filter((m) => m.ecriture === mot.ecriture).map((m) => m.lecture))
+  const vraies = new Set(mots.filter((m) => m.ecriture === mot.ecriture).flatMap(lecturesDuMot))
   const { parts, lus } = morceaux(mot)
   const vise = melanger(lus, hasard)[0]
   const tous = reserve(mots)

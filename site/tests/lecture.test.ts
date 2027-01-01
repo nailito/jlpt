@@ -4,9 +4,11 @@ import { tailleBloc } from '../src/logique/blocs'
 import { creerCalcul, estAcquise, type Rejouer } from '../src/logique/cartes'
 import { lireEntree } from '../src/logique/entree'
 import { contexteEpreuve } from '../src/logique/epreuves'
-import { AUTRES_LECTURES, aBesoinDunePhrase, etatsLecture, lectureJuste, lecturesDeQuestion, lecturesDuMot, motAcquis, prevoirSaisies } from '../src/logique/lecture'
+import { AUTRES_LECTURES, LECTURES_SEUL, aBesoinDunePhrase, etatsLecture, lectureJuste, lecturesDeQuestion, lecturesDuMot, motAcquis, phraseIndice, prevoirSaisies } from '../src/logique/lecture'
 import { lectureDonnee } from '../src/logique/niveaux'
 import { lisible } from '../src/logique/production'
+import { sensCourt } from '../src/logique/proches'
+import { questionsMot } from '../src/logique/tri'
 import type { Entree, Mot, Question, Resultat } from '../src/logique/types'
 import { entree, JOUR, question, T0 } from './outils'
 
@@ -146,6 +148,72 @@ describe('lectures acceptées', () => {
       if (vus.has(m.ecriture)) expect(aBesoinDunePhrase(m), m.id).toBe(true)
       vus.set(m.ecriture, m)
       if (aBesoinDunePhrase(m)) expect(m.phrase, m.id).toBeDefined()
+    }
+  })
+})
+
+describe('mot isolé ou mot dans une phrase', () => {
+  const accepte = (id: string, saisie: string) => lectureJuste(saisie, lecturesDuMot(mot(id)))
+  const duCorpus = (id: string) => questions.find((q) => q.id === `lecture_kanji:${id}`)!
+  const NOMBRES = [['四', 'し', 'よん'], ['七', 'しち', 'なな'], ['九', 'く', 'きゅう']]
+
+  it('accepte les deux lectures d’un nombre seul, sur ses deux fiches', () => {
+    for (const [e, ...lectures] of NOMBRES) for (const fiche of lectures) {
+      for (const l of lectures) expect(accepte(`${e}|${fiche}`, l), `${e}|${fiche} lu ${l}`).toBe(true)
+      expect(phraseIndice(mot(`${e}|${fiche}`)), e).toBeUndefined()
+    }
+    expect(accepte('四|し', 'yon')).toBe(true)
+  })
+  it('refuse les lectures qui n’existent que dans un composé, et celles d’un autre sens', () => {
+    for (const [id, l] of [['四|し', 'よ'], ['四|よん', 'よっ'], ['七|なな', 'なの'], ['九|きゅう', 'ここの'], ['三|さん', 'み'], ['十|じゅう', 'とお'], ['十|とお', 'じゅう'],
+      ['人|ひと', 'にん'], ['人|ひと', 'じん'], ['人|にん', 'じん'], ['人|じん', 'ひと'], ['日|ひ', 'にち'], ['日|にち', 'ひ'], ['日|ひ', 'か'], ['月|つき', 'がつ'],
+      ['年|とし', 'ねん'], ['後|あと', 'ご'], ['数|かず', 'すう'], ['一日|いちにち', 'ついたち']]) expect(accepte(id, l), `${id} lu ${l}`).toBe(false)
+  })
+  it('n’ouvre une lecture que vers une autre fiche de même écriture et de même sens', () => {
+    for (const [id, l] of Object.entries(LECTURES_SEUL)) for (const x of l) {
+      const autre = mot(`${mot(id).ecriture}|${x}`)
+      expect(sensCourt(autre), id).toBe(sensCourt(mot(id)))
+      expect(LECTURES_SEUL[autre.id], autre.id).toContain(mot(id).lecture)
+    }
+  })
+  it('demande la lecture exacte du mot marqué dans les questions du corpus', () => {
+    const quatre = duCorpus('四|よん'), avril = duCorpus('四|し')
+    expect(quatre.phrase).toBe('【四】ばんの　バスに　のります。')
+    expect(avril.phrase).toBe('【四月】に　にほんへ　いきます。')
+    expect(lecturesDeQuestion(quatre, mot('四|よん'))).toEqual(['よん'])
+    expect(lecturesDeQuestion(avril, mot('四|し'))).toEqual(['しがつ'])
+    for (const l of ['し', 'よ']) expect(lectureJuste(l, lecturesDeQuestion(quatre, mot('四|よん'))), l).toBe(false)
+    for (const l of ['し', 'よん', 'よんがつ']) expect(lectureJuste(l, lecturesDeQuestion(avril, mot('四|し'))), l).toBe(false)
+    // Aucune question liée à ces nombres n’est élargie.
+    for (const id of Object.keys(LECTURES_SEUL)) {
+      const liees = questions.filter((q) => q.type === 'lecture_kanji' && q.lien === `mot:${id}`)
+      expect(liees.length, id).toBeGreaterThan(0)
+      for (const q of liees) expect(lecturesDeQuestion(q, mot(id)), q.id).toEqual([q.choix[0]])
+    }
+  })
+  it('délimite le mot demandé dans la phrase montrée', () => {
+    expect(phraseIndice(mot('十|じゅう'))).toBe('クラスに女の子が【十】人います。')
+    expect(phraseIndice(mot('人|ひと'))).toBe('外国の【人】と話しました。')
+    expect(phraseIndice(mot('人|にん'))).toBe('子どもが三【人】います。')
+    expect(phraseIndice(mot('日|にち'))).toBe('休みは二十五【日】からです。')
+    expect(phraseIndice(mot('日|ひ'))).toBe('天気のいい【日】は、外で昼ご飯を食べます。')
+    expect(phraseIndice(mot('上|かみ'))).toBe('会社の【上】半期の売り上げが増えた。')
+    expect(phraseIndice(mot('空く|すく'))).toBe('おなかが【空】きました。')
+  })
+  it('ne montre pas une phrase où le mot n’est que dans un composé, sauf s’il faut choisir entre deux sens', () => {
+    for (const id of ['二|に', '千|せん', '六|ろく', '徹底|てってい']) expect(phraseIndice(mot(id)), id).toBeUndefined()
+    // Collé à un autre kanji, mais bien seul.
+    for (const id of ['青い|あおい', '一生|いっしょう']) expect(phraseIndice(mot(id)), id).toBeDefined()
+    for (const m of mots.filter((x) => /[㐀-鿿々]/.test(x.ecriture) && x.lireDes !== 0 && aBesoinDunePhrase(x) && !LECTURES_SEUL[x.id])) {
+      expect(phraseIndice(m), m.id).toMatch(/^[^【】]*【[^【】]+】[^【】]*$/)
+      expect(phraseIndice(m)!.replace(/[【】]/g, ''), m.id).toBe(m.phrase!.jp)
+    }
+  })
+  it('ne propose jamais une lecture acceptée comme mauvais choix', { timeout: 60_000 }, () => {
+    for (const id of new Set([...Object.keys(AUTRES_LECTURES), ...Object.keys(LECTURES_SEUL)])) for (let i = 0; i < 10; i++) {
+      const [bonne, ...faux] = questionsMot(mot(id), mots, 3).lectures!
+      expect(bonne).toBe(mot(id).lecture)
+      expect(faux.filter((f) => lectureJuste(f, lecturesDuMot(mot(id)))), id).toEqual([])
     }
   })
 })

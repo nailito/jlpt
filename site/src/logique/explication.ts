@@ -1,4 +1,5 @@
 import type { KanjiLecon, Lecon } from './lecons'
+import { lecturesDuMot } from './lectures-mot'
 import { sensCourt } from './proches'
 import type { FicheKanji, Mot, Question, TypeQuestion } from './types'
 
@@ -135,15 +136,15 @@ export function surligner(ligne: string, passages: string[]): string {
 
 const ecrit = (m: Mot) => (m.ecriture === m.lecture ? m.ecriture : `｛${m.ecriture}|${m.lecture}｝`)
 
-/** Une lecture inventée ne change qu'un morceau du mot : on dit lequel. « corriger » : avec la bonne lecture de ce morceau. */
-function lectureInventee(mot: Mot, lecture: string, corriger = false): string {
+/** Une lecture inventée ne change qu'un morceau du mot : on dit lequel. On donne aussi la bonne lecture de ce morceau. */
+function lectureInventee(mot: Mot, lecture: string): string {
   const parts = mot.ecriture.match(/[㐀-鿿々]+|[^㐀-鿿々]+/g) ?? []
   const kanji = parts.filter((p) => /^[㐀-鿿々]/.test(p))
   const forme = new RegExp(`^${parts.map((p) => (kanji.includes(p) ? '(.+)' : p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).join('')}$`)
   const [bonne, fausse] = [mot.lecture.match(forme), lecture.match(forme)]
   const i = bonne && fausse ? kanji.findIndex((_, n) => bonne[n + 1] !== fausse[n + 1]) : -1
   const erreur = i < 0 ? `${mot.ecriture} ne se lit pas ainsi` : `${kanji[i]} ne se lit pas « ${fausse![i + 1]} » dans ce mot`
-  return !corriger ? erreur : i < 0 ? `${erreur}. Sa lecture est ${mot.lecture}.` : `${erreur}. Ici, ${kanji[i]} se lit ${bonne![i + 1]}.`
+  return i < 0 ? `${erreur}. Sa lecture est ${mot.lecture}.` : `${erreur}. Ici, ${kanji[i]} se lit ${bonne![i + 1]}.`
 }
 
 type TypeMot = 'sens' | 'lecture' | 'ecriture'
@@ -155,22 +156,18 @@ function motDuChoix(type: TypeMot, choix: string, mot: Mot, mots: Mot[]): Mot | 
   return trouves.find((x) => x.niveau === mot.niveau) ?? trouves[0]
 }
 
-/** La même chose en phrases entières, pour la correction d'une carte de leçon. */
+/** Ce qu'était chaque mauvais choix d'une question sur un mot, ou la mauvaise lecture écrite. */
 export function phrasesMot(type: TypeMot, mot: Mot, choix: string[], mots: Mot[]): string[] {
   return choix.slice(1).map((c) => {
+    // 一日 lu いちにち au lieu de ついたち : le même mot écrit, dans son autre sens.
+    const jumeau = type === 'lecture' ? mots.find((m) => m.ecriture === mot.ecriture && m.lecture === c) : undefined
+    if (jumeau) return `c’est l’autre lecture de ${mot.ecriture}, pour « ${sensCourt(jumeau)} ».`
+    // よ pour 四 : le début de sa lecture, pas celle de 夜.
+    if (type === 'lecture' && lecturesDuMot(mot).some((l) => l.startsWith(c))) return lectureInventee(mot, c)
     const m = motDuChoix(type, c, mot, mots)
-    if (type === 'lecture') return !m ? lectureInventee(mot, c, true) : m.ecriture === m.lecture ? `c’est un autre mot : « ${sensCourt(m)} ».` : `c’est la lecture de ${ecrit(m)}, « ${sensCourt(m)} ».`
+    if (type === 'lecture') return !m ? lectureInventee(mot, c) : m.ecriture === m.lecture ? `c’est un autre mot : « ${sensCourt(m)} ».` : `c’est la lecture de ${ecrit(m)}, « ${sensCourt(m)} ».`
     if (type === 'sens') return m ? `c’est le sens de ${ecrit(m)}.` : 'c’est le sens d’un autre mot.'
     return m ? `ce mot se lit ${m.lecture} et veut dire « ${sensCourt(m)} ».` : 'ce mot s’écrit avec d’autres kanji.'
-  })
-}
-
-/** Ce qu'était chaque mauvais choix d'une question sur un mot. Vide quand aucun mot du site n'a ce sens ou cette écriture. */
-export function raisonsMot(type: TypeMot, mot: Mot, choix: string[], mots: Mot[]): string[] {
-  return choix.slice(1).map((c) => {
-    const m = motDuChoix(type, c, mot, mots)
-    if (!m) return type === 'lecture' ? lectureInventee(mot, c) : ''
-    return { sens: `se dit ${ecrit(m)}`, lecture: `c’est ${ecrit(m)}, ${sensCourt(m)}`, ecriture: `se lit ${m.lecture}, ${sensCourt(m)}` }[type]
   })
 }
 

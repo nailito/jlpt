@@ -39,7 +39,13 @@ export async function synchroniser(p: Progression, distant: Distant): Promise<Re
     }
     // Il n'a pas de progression : l'appareil et ce qu'il contient ne deviennent pas les siens.
     if (await distant.admin?.()) return { etat: 'admin' }
-    const proprietaire = await p.base.lireMeta<string>('proprietaire')
+    let proprietaire = await p.base.lireMeta<string>('proprietaire')
+    if (proprietaire && proprietaire !== moi) {
+      // La session précédente a pu se perdre sans « Se déconnecter ». Tout est dans l'autre compte : sa copie laisse la place.
+      await p.effacer(true)
+      proprietaire = await p.base.lireMeta<string>('proprietaire')
+    }
+    // Il reste des réponses que l'autre compte n'a pas reçues : la personne décide.
     const autre = !!proprietaire && proprietaire !== moi
     // Gardé sur l'appareil : hors ligne, rien d'autre ne dirait qui est connecté.
     await p.base.ecrireMeta('autreCompte', autre)
