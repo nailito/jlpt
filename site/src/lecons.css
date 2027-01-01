@@ -121,7 +121,7 @@ main:is([data-page="lecons"], [data-page="lecon"]) :is(h1, h2, p) { margin: 0 }
 .flashcard .moyen { font-size: 2rem; line-height: 1.2 }
 .flashcard .lecture { font-size: 1.25rem; color: var(--accent) }
 .lecon [data-role="reponses"] { width: 100% }
-.flashcard .demande, .lecon .exemple { font-size: .875rem; color: var(--secondaire); line-height: 1.5 }
+.flashcard .demande { font-size: .875rem; color: var(--secondaire); line-height: 1.5 }
 
 /* Quiz */
 .enonce { font-size: 2.75rem; line-height: 1.25; display: grid; gap: .25rem }

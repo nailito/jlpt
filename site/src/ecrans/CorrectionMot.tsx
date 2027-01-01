@@ -14,7 +14,7 @@ import { useFichesKanji } from './useLecons'
 interface Proprietes { question: Question; mot?: Mot; choisi: string | null }
 
 /** Le mot demandé, avec son sens ici, son audio, et pourquoi il a ces kanji. */
-function LeMot({ appris, mot }: { appris: ReturnType<typeof motAppris>; mot?: Mot }) {
+export function LeMot({ appris, mot }: { appris: ReturnType<typeof motAppris>; mot?: Mot }) {
   return (
     <Partie titre="Le mot">
       <div className="mot-appris">

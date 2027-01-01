@@ -103,8 +103,8 @@ export function TestGrammaire({ point, ...commandes }: Commandes & { point: Poin
 interface Proprietes extends Commandes {
   /** Posées l'une après l'autre. Une erreur arrête la carte. */
   etapes: Etape[]
-  /** Sous le verdict. Une fonction reçoit la réponse donnée, null après « Je ne sais pas ». */
-  correction?: ReactNode | ((choisi: string | null) => ReactNode)
+  /** Sous le verdict. Une fonction reçoit la réponse donnée, null après « Je ne sais pas », et le rang de la question. */
+  correction?: ReactNode | ((choisi: string | null, rang: number) => ReactNode)
   /** Ce qui est posé, pour le signaler. */
   cle: string
   /** Ce qu'il faut retracer après une erreur. Absent si la carte ne montre pas de kanji à apprendre. */
@@ -174,7 +174,7 @@ export function CarteTest({ etapes, cle: signale, correction, retrace, passerEco
       {corrige && raison && <p data-role="raison"><Texte>{choisi!}</Texte> : <Texte>{raison}</Texte></p>}
       {retracer}
       {corrige && !juste && raisons && <div className="details-correction"><AutresChoix choix={choix.map((c) => c.cle)} raisons={raisons} choisi={choisi} /></div>}
-      {corrige && (typeof correction === 'function' ? correction(choisi) : correction)}
+      {corrige && (typeof correction === 'function' ? correction(choisi, rang) : correction)}
       {corrige && <Signaler cle={signale} choisi={choisi ?? ''} choix={saisie ?? choix.map((c) => c.cle)} />}
     </>
   )

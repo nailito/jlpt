@@ -56,7 +56,7 @@ export function lecturesDansMot(mot: Pick<Mot, 'ecriture' | 'lecture'>, kanji: R
 export interface KanjiExplique { fiche: KanjiLecon; autre?: Mot; ici?: string; lectures: string[] }
 
 /** Chaque kanji du mot demandé, avec un autre mot où il sert. */
-export function kanjiExpliques(q: Question, lecons: Lecon[], mots: Map<string, Mot>, kanji: Record<string, FicheKanji>): KanjiExplique[] {
+export function kanjiExpliques(q: Pick<Question, 'type' | 'lien'>, lecons: Lecon[], mots: Map<string, Mot>, kanji: Record<string, FicheKanji>): KanjiExplique[] {
   if (q.type !== 'lecture_kanji' && q.type !== 'orthographe') return []
   const mot = mots.get(q.lien?.replace(/^mot:/, '') ?? '')
   if (!mot) return []
@@ -135,22 +135,40 @@ export function surligner(ligne: string, passages: string[]): string {
 
 const ecrit = (m: Mot) => (m.ecriture === m.lecture ? m.ecriture : `｛${m.ecriture}|${m.lecture}｝`)
 
-/** Une lecture inventée ne change qu'un morceau du mot : on dit lequel. */
-function lectureInventee(mot: Mot, lecture: string): string {
+/** Une lecture inventée ne change qu'un morceau du mot : on dit lequel. « corriger » : avec la bonne lecture de ce morceau. */
+function lectureInventee(mot: Mot, lecture: string, corriger = false): string {
   const parts = mot.ecriture.match(/[㐀-鿿々]+|[^㐀-鿿々]+/g) ?? []
   const kanji = parts.filter((p) => /^[㐀-鿿々]/.test(p))
   const forme = new RegExp(`^${parts.map((p) => (kanji.includes(p) ? '(.+)' : p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).join('')}$`)
   const [bonne, fausse] = [mot.lecture.match(forme), lecture.match(forme)]
   const i = bonne && fausse ? kanji.findIndex((_, n) => bonne[n + 1] !== fausse[n + 1]) : -1
-  return i < 0 ? `${mot.ecriture} ne se lit pas ainsi` : `${kanji[i]} ne se lit pas « ${fausse![i + 1]} » dans ce mot`
+  const erreur = i < 0 ? `${mot.ecriture} ne se lit pas ainsi` : `${kanji[i]} ne se lit pas « ${fausse![i + 1]} » dans ce mot`
+  return !corriger ? erreur : i < 0 ? `${erreur}. Sa lecture est ${mot.lecture}.` : `${erreur}. Ici, ${kanji[i]} se lit ${bonne![i + 1]}.`
+}
+
+type TypeMot = 'sens' | 'lecture' | 'ecriture'
+
+/** Le mot qui a ce sens, cette lecture ou cette écriture, de préférence au même niveau. */
+function motDuChoix(type: TypeMot, choix: string, mot: Mot, mots: Mot[]): Mot | undefined {
+  const valeur = { sens: sensCourt, lecture: (m: Mot) => m.lecture, ecriture: (m: Mot) => m.ecriture }[type]
+  const trouves = mots.filter((m) => valeur(m) === choix)
+  return trouves.find((x) => x.niveau === mot.niveau) ?? trouves[0]
+}
+
+/** La même chose en phrases entières, pour la correction d'une carte de leçon. */
+export function phrasesMot(type: TypeMot, mot: Mot, choix: string[], mots: Mot[]): string[] {
+  return choix.slice(1).map((c) => {
+    const m = motDuChoix(type, c, mot, mots)
+    if (type === 'lecture') return !m ? lectureInventee(mot, c, true) : m.ecriture === m.lecture ? `c’est un autre mot : « ${sensCourt(m)} ».` : `c’est la lecture de ${ecrit(m)}, « ${sensCourt(m)} ».`
+    if (type === 'sens') return m ? `c’est le sens de ${ecrit(m)}.` : 'c’est le sens d’un autre mot.'
+    return m ? `ce mot se lit ${m.lecture} et veut dire « ${sensCourt(m)} ».` : 'ce mot s’écrit avec d’autres kanji.'
+  })
 }
 
 /** Ce qu'était chaque mauvais choix d'une question sur un mot. Vide quand aucun mot du site n'a ce sens ou cette écriture. */
-export function raisonsMot(type: 'sens' | 'lecture' | 'ecriture', mot: Mot, choix: string[], mots: Mot[]): string[] {
-  const valeur = { sens: sensCourt, lecture: (m: Mot) => m.lecture, ecriture: (m: Mot) => m.ecriture }[type]
+export function raisonsMot(type: TypeMot, mot: Mot, choix: string[], mots: Mot[]): string[] {
   return choix.slice(1).map((c) => {
-    const trouves = mots.filter((m) => valeur(m) === c)
-    const m = trouves.find((x) => x.niveau === mot.niveau) ?? trouves[0]
+    const m = motDuChoix(type, c, mot, mots)
     if (!m) return type === 'lecture' ? lectureInventee(mot, c) : ''
     return { sens: `se dit ${ecrit(m)}`, lecture: `c’est ${ecrit(m)}, ${sensCourt(m)}`, ecriture: `se lit ${m.lecture}, ${sensCourt(m)}` }[type]
   })

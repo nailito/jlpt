@@ -1,7 +1,6 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { melanger } from '../logique/blocs'
 import { cleLire } from '../logique/cartes'
-import { raisonsMot } from '../logique/explication'
 import { composerQuiz, type CarteFlash, type KanjiLecon, type Lecon, type QuestionLecon } from '../logique/lecons'
 import { fileApres, lirePlaceFile, lireRang } from '../logique/reprise'
 import { lectureDonnee, viseEnLecon, type Niveau } from '../logique/niveaux'
@@ -11,13 +10,13 @@ import type { Mot } from '../logique/types'
 import { Atelier, Trace } from './Atelier'
 import { CarteTest, etapesKanji, etapesMot } from './CarteTri'
 import { useApplication, useVise } from './contexte'
+import { CorrectionCarteKanji, CorrectionCarteMot } from './CorrectionCarte'
 import { Ecouter } from './Ecouter'
 import { Ecriture } from './Ecriture'
-import { AutresChoix } from './Explication'
 import { useDelai, useSuiteTrace, useTouches } from './reponse'
 import { useRetracer } from './Retracer'
 import { Signaler } from './Signaler'
-import { Exemple, MotEcrit, Texte } from './Texte'
+import { MotEcrit } from './Texte'
 import type { ContenuLecons } from './useLecons'
 
 export function Lectures({ fiche }: { fiche: KanjiLecon }) {
@@ -228,7 +227,8 @@ function Flashcard({ carte, lecons, niveau, noter, repondu, continuer }: Proprie
   const mot = carte.genre === 'mot' ? carte.mot : null
   const vise = viseEnLecon(useVise(), niveau)
   const [lu] = useState(() => mot !== null && lectureDonnee(mot, vise))
-  const [etapes] = useState(() => (carte.genre === 'mot' ? etapesMot(carte.mot, questionsMot(carte.mot, mots, vise), mots) : etapesKanji(carte.kanji, choixKanji(carte.kanji, lecons), lecons)))
+  // Les raisons sont dans la correction, à leur place.
+  const [etapes] = useState(() => (carte.genre === 'mot' ? etapesMot(carte.mot, questionsMot(carte.mot, mots, vise), mots) : etapesKanji(carte.kanji, choixKanji(carte.kanji, lecons), lecons)).map((e) => ({ ...e, raisons: undefined })))
   const [debut] = useState(() => Date.now())
   const [erreur, setErreur] = useState(false)
   const repondre = async (juste: boolean) => {
@@ -246,13 +246,12 @@ function Flashcard({ carte, lecons, niveau, noter, repondu, continuer }: Proprie
   const lecture = carte.genre === 'kanji' ? [...carte.kanji.on, ...carte.kanji.kun].join('、') : carte.mot.lecture === devant ? '' : carte.mot.lecture
   return (
     <>
-      <Ecriture mode="lu"><CarteTest etapes={etapes} cle={carte.genre === 'kanji' ? `kanji:${carte.kanji.kanji}` : cleLire(carte.mot.id)} retrace={{ bon: devant }} noter={repondre} continuer={continuer} correction={mot && (
-        <>
-          <Ecouter mot={mot} />
-          {mot.pourquoi && <p className="pourquoi"><Texte>{mot.pourquoi}</Texte></p>}
-          {mot.phrase && <p className="exemple"><Exemple de={mot.phrase} /><br />{mot.phrase.fr}</p>}
-        </>
-      )}>
+      <Ecriture mode="lu"><CarteTest etapes={etapes} cle={carte.genre === 'kanji' ? `kanji:${carte.kanji.kanji}` : cleLire(carte.mot.id)} retrace={{ bon: devant }} noter={repondre} continuer={continuer} correction={(choisi, rang) => {
+        const choix = etapes[rang].choix.map((c) => c.cle)
+        return carte.genre === 'mot'
+          ? <CorrectionCarteMot type={rang + 1 < etapes.length ? 'lecture' : 'sens'} mot={carte.mot} choix={choix} choisi={choisi} />
+          : <CorrectionCarteKanji fiche={carte.kanji} choix={choix} lecons={lecons} choisi={choisi} />
+      }}>
         {({ rang, corrige: retournee }) => (
           <div className="flashcard" data-genre={carte.genre} data-retournee={retournee}>
             <div className="face devant" aria-hidden={retournee}>
@@ -300,7 +299,6 @@ export function Quiz({ lecon, contenu, suite, position, place, garder }: Omit<Et
 
 /** `rapide` : rien à retracer après une erreur. */
 export function QuestionQuiz({ question: q, niveau, rapide, repondu, continuer }: { question: QuestionLecon; niveau: Niveau; rapide?: boolean; repondu: (juste: boolean) => void; continuer: () => void }) {
-  const { mots } = useApplication()
   /** Null : « Je ne sais pas ». */
   const [reponse, setReponse] = useState<{ choisi: string | null } | null>(null)
   // Nouvel ordre à chaque question, même quand la même revient.
@@ -338,11 +336,8 @@ export function QuestionQuiz({ question: q, niveau, rapide, repondu, continuer }
           ? <button key="suite" type="button" data-role="action-principale" autoFocus disabled={bloque} onClick={fin}>Continuer</button>
           : <button key="aide" type="button" className="secondaire" onClick={() => repondre(null)}>Je ne sais pas</button>}
       </div>
-      {corrige && !juste && <div className="details-correction">
-        {q.mot.pourquoi && <section><h2>Pourquoi ces kanji ?</h2><p><Texte>{q.mot.pourquoi}</Texte></p></section>}
-        <AutresChoix choix={q.choix} raisons={raisonsMot(q.type, q.mot, q.choix, mots)} choisi={null} />
-      </div>}
       {retracer}
+      {corrige && <CorrectionCarteMot type={q.type} mot={q.mot} choix={q.choix} choisi={choisi} />}
       {corrige && <Signaler cle={`${q.type}:${q.mot.id}`} choisi={choisi ?? ''} choix={q.choix} />}
     </>
   )
