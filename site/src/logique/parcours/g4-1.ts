@@ -5,11 +5,6 @@ const chaqueForme = { consigne: 'Choisis la forme qui convient dans chaque case.
 const fin = { consigne: 'Choisis la fin de phrase qui convient.' }
 const chaqueFin = { consigne: 'Choisis la fin qui convient dans chaque case.' }
 
-const permis = 'てもいいです donne la permission.'
-const interdit = 'てはいけません interdit.'
-const oblige = 'なければなりません exprime une obligation.'
-const libre = 'なくてもいいです dit que ce n’est pas obligatoire.'
-
 const lexique: Record<string, [string, string]> = {
   // Lieux et personnes
   部屋: ['へや', 'chambre'],
@@ -196,7 +191,7 @@ export default {
       exercices: [
         exercice('La forme en て', 'te-mo-ii',
           ecrire('Invitez un ami, s’il vous plaît.', '友だちを[呼んで]ください。', 'Écris ｛呼|よ｝ぶ (« inviter ») à la forme en て. ください est déjà écrit.',
-            'よんで', 'Comme dans ｛遊|あそ｝ぶ, le ぶ de ｛呼|よ｝ぶ devient んで. On obtient ｛呼|よ｝んで.', {
+            'よんで', 'Devant ください, le verbe se met à la forme en て. ｛呼|よ｝ぶ finit par ぶ, qui devient んで, comme dans ｛遊|あそ｝ぶ : ｛呼|よ｝んで.', {
               読んで: '｛読|よ｝んで se prononce aussi よんで, mais signifie « lire ». Ici, tu invites un ami.',
               呼って: 'La terminaison って convient à des verbes comme 使う. Ici, le verbe finit en ぶ.',
               呼ぶ: 'Tu as gardé la forme du dictionnaire.', 呼んて: 'Après ん, on écrit で dans cette forme.',
@@ -216,8 +211,8 @@ export default {
       ],
       exercices: [
         exercice('Demander la permission', 'te-mo-ii', construire('Est-ce que je peux ouvrir la fenêtre ?', '開ける 窓 いいですか を 開けても', '窓を開けてもいいですか。',
-          'Forme en て, puis もいいですか : ｛開|あ｝けてもいいですか demande la permission.', [],
-          selon('Forme en て, puis もいいですか : ｛開|あ｝けてもいいですか demande la permission.', { 開ける: '｛開|あ｝ける est la forme du dictionnaire. もいい suit toujours la forme en て.' }))),
+          'L’objet vient d’abord : ｛窓|まど｝を. ｛開|あ｝ける se met à la forme en て, ｛開|あ｝けて. もいいですか demande la permission : « est-ce que je peux ? ».', [],
+          selon('L’objet vient d’abord : ｛窓|まど｝を. ｛開|あ｝ける se met à la forme en て, ｛開|あ｝けて. もいいですか demande la permission : « est-ce que je peux ? ».', { 開ける: '｛開|あ｝ける est la forme du dictionnaire. もいい suit toujours la forme en て.' }))),
       ],
     },
     {
@@ -229,9 +224,9 @@ export default {
       ],
       exercices: [
         exercice('Qui agit ?', 'te-mo-ii', choix('Tu souhaites demander la permission de prendre une photo. Que dis-tu ?', ['写真を撮ってください。', '写真を撮ってもいいですか。', '写真を撮りますか。'], 1,
-          '｛撮|と｝ってもいいですか demande si tu as le droit de prendre la photo.', '', undefined,
-          selon('｛撮|と｝ってもいいですか demande si tu as le droit de prendre la photo.', {
-            0: 'Avec ｛撮|と｝ってください, tu demandes à l’autre de prendre la photo.', 2: '｛撮|と｝りますか demande à l’autre s’il va prendre une photo.' }))),
+          '« Est-ce que je peux prendre une photo ? » てもいいですか demande la permission de faire soi-même. ｛撮|と｝る devient ｛撮|と｝って.', '', undefined,
+          selon('« Est-ce que je peux prendre une photo ? » てもいいですか demande la permission de faire soi-même. ｛撮|と｝る devient ｛撮|と｝って.', {
+            0: '« Prenez une photo, s’il vous plaît. » てください demande à l’autre de prendre la photo. Toi, tu veux la prendre toi-même.', 2: '« Vous prenez une photo ? » ますか demande une information. Ce n’est pas une demande de permission : il faut てもいいですか.' }))),
       ],
     },
     {
@@ -244,9 +239,9 @@ export default {
         { onglet: 'Au dortoir', jp: '部屋で火を使ってはいけません。', fr: '~Il est interdit~ d’utiliser du feu dans les chambres.', explication: '｛部屋|へや｝で donne le lieu, ｛火|ひ｝を ce qu’on utilise.' },
       ],
       exercices: [
-        exercice('Interdire', 'te-mo-ii', trous('Il est interdit d’entrer dans la chambre.', '部屋に[入って][はいけません]。', 'Une interdiction se forme avec la forme en て et はいけません.',
+        exercice('Interdire', 'te-mo-ii', trous('Il est interdit d’entrer dans la chambre.', '部屋に[入って][はいけません]。', 'Le lieu où l’on entre prend に : ｛部屋|へや｝に. 入る se met à la forme en て, 入って, et はいけません interdit de le faire.',
           [['入る', '入って'], ['もいいです', 'はいけません']],
-          { consigne: 'Choisis la forme du verbe, puis la fin de phrase.', ...selon('Une interdiction se forme avec la forme en て et はいけません.', {
+          { consigne: 'Choisis la forme du verbe, puis la fin de phrase.', ...selon('Le lieu où l’on entre prend に : ｛部屋|へや｝に. 入る se met à la forme en て, 入って, et はいけません interdit de le faire.', {
             入る: '｛入|はい｝る doit d’abord passer à la forme en て.', もいいです: 'もいいです donnerait la permission d’entrer.' }) })),
       ],
     },
@@ -257,18 +252,18 @@ export default {
           ecrire('Vous pouvez passer la nuit ici.', 'ここに[泊まって]もいいですよ。', 'Écris ｛泊|と｝まる à la forme en て devant もいいですよ.',
             'とまって', '｛泊|と｝まる se conjugue comme ｛帰|かえ｝る. Le る devient って. Avec もいい, tu donnes ton accord.'),
           ecrire('Vous pouvez faire la cuisine ici.', 'ここで料理を[して]もいいですよ。', 'Écris する à la forme en て devant もいいですよ.',
-            'して', 'La forme en て de する est して. On obtient してもいいですよ.')),
+            'して', 'する est un verbe à part : sa forme en て est して. もいいですよ donne la permission : « vous pouvez ».')),
         exercice('Lire une règle', 'te-mo-ii',
-          choix('Que dit cette règle ?', ['Le soir, on peut inviter des amis.', 'Le soir, il faut inviter des amis.', 'Le soir, il est interdit d’inviter des amis.'], 2, interdit + ' Ici, l’interdiction porte sur ｛呼|よ｝ぶ, « inviter ».', '夜は友だちを呼んではいけません。', 'Le soir, il est interdit d’inviter des amis.'),
-          choix('Que dit cette règle ?', ['On peut utiliser la cuisine le soir.', 'Il est interdit d’utiliser la cuisine le soir.', 'Il faut utiliser la cuisine le soir.'], 0, permis + ' Ici, elle porte sur ｛使|つか｝う, « utiliser ».', '夜は台所を使ってもいいです。', 'Le soir, on peut utiliser la cuisine.')),
+          choix('Que dit cette règle ?', ['Le soir, on peut inviter des amis.', 'Le soir, il faut inviter des amis.', 'Le soir, il est interdit d’inviter des amis.'], 2, 'てはいけません après la forme en て interdit : « il ne faut pas ». Ici, ｛呼|よ｝んで vient de ｛呼|よ｝ぶ, « inviter ».', '夜は友だちを呼んではいけません。', 'Le soir, il est interdit d’inviter des amis.'),
+          choix('Que dit cette règle ?', ['On peut utiliser la cuisine le soir.', 'Il est interdit d’utiliser la cuisine le soir.', 'Il faut utiliser la cuisine le soir.'], 0, 'てもいいです après la forme en て donne la permission : « on peut ». Ici, ｛使|つか｝って vient de ｛使|つか｝う, « utiliser ».', '夜は台所を使ってもいいです。', 'Le soir, on peut utiliser la cuisine.')),
         exercice('も ou は', 'te-mo-ii',
           trous('On peut cuisiner dans la cuisine. Il est interdit de cuisiner dans les chambres.', '台所で料理をして[もいいです]。部屋で料理をして[はいけません]。', 'も va avec いいです pour permettre. は va avec いけません pour interdire.', ['はいけません', 'もいいです'], chaqueFin),
-          trous('Il est interdit d’entrer dans la chambre. On peut entrer dans la cuisine.', '部屋に入って[はいけません]。台所に入って[もいいです]。', 'はいけません interdit, もいいです permet.', ['もいいです', 'はいけません'],
-            { ...chaqueFin, ...selon('はいけません interdit, もいいです permet.', {
+          trous('Il est interdit d’entrer dans la chambre. On peut entrer dans la cuisine.', '部屋に入って[はいけません]。台所に入って[もいいです]。', 'Après la forme en て, はいけません interdit : « il ne faut pas ». もいいです permet : « on peut ». Le français donne l’ordre des deux.', ['もいいです', 'はいけません'],
+            { ...chaqueFin, ...selon('Après la forme en て, はいけません interdit : « il ne faut pas ». もいいです permet : « on peut ». Le français donne l’ordre des deux.', {
               '0:もいいです': 'もいいです permettrait d’entrer dans la chambre, alors que c’est interdit.', '1:はいけません': 'はいけません interdirait d’entrer dans la cuisine, alors que c’est permis.' }) })),
         exercice('Écrire une interdiction', 'te-mo-ii',
-          construire('Il est interdit de prendre des photos ici.', '撮っては ここで 撮っても いけません 写真を', 'ここで写真を撮ってはいけません。', '｛撮|と｝っては, puis いけません : l’interdiction arrive à la fin.', ['写真をここで撮ってはいけません。'],
-            selon('｛撮|と｝っては, puis いけません : l’interdiction arrive à la fin.', { 撮っても: '｛撮|と｝っても se combine avec いいです, pour permettre.' })),
+          construire('Il est interdit de prendre des photos ici.', '撮っては ここで 撮っても いけません 写真を', 'ここで写真を撮ってはいけません。', 'Le lieu de l’action vient d’abord, ここで, puis l’objet, ｛写真|しゃしん｝を. ｛撮|と｝って suivi de はいけません interdit de le faire.', ['写真をここで撮ってはいけません。'],
+            selon('Le lieu de l’action vient d’abord, ここで, puis l’objet, ｛写真|しゃしん｝を. ｛撮|と｝って suivi de はいけません interdit de le faire.', { 撮っても: '｛撮|と｝っても se combine avec いいです, pour permettre.' })),
           construire('Il est interdit de toucher ce tableau.', 'いけません 触っても この絵に 触っては', 'この絵に触ってはいけません。', 'Avec ｛触|さわ｝る, ce qu’on touche prend に. L’interdiction se forme avec ｛触|さわ｝っては et いけません.', [],
             selon('Avec ｛触|さわ｝る, ce qu’on touche prend に. L’interdiction se forme avec ｛触|さわ｝っては et いけません.', { 触っても: '｛触|さわ｝っても se combine avec いいです, pour permettre.' }))),
       ],
@@ -285,9 +280,9 @@ export default {
       exercices: [
         exercice('La forme en ない', 'nakereba-naranai',
           ecrire('Ce soir, je n’invite pas d’amis.', '今夜は友だちを[呼ばない]。', 'Écris ｛呼|よ｝ぶ à la forme négative neutre en ない.',
-            'よばない', 'Le ぶ passe à ば devant ない. Compare 呼んで et 呼ばない.', { 呼んで: 'Tu as produit la forme en て. Pour la négation, repars de 呼ぶ.' }),
+            'よばない', 'Devant ない, le dernier son d’un verbe du groupe 1 passe à « a » : « bu » devient « ba », donc ｛呼|よ｝ばない.', { 呼んで: 'Tu as produit la forme en て. Pour la négation, repars de 呼ぶ.' }),
           ecrire('Je n’utilise pas de feu.', '火を[使わない]。', 'Écris ｛使|つか｝う à la forme négative neutre en ない.',
-            'つかわない', 'En fin de verbe, う passe à わ devant ない. On dit 使わない.', { 使あない: 'Pour les verbes en う, on passe par わ.' })),
+            'つかわない', '｛使|つか｝う est du groupe 1 et finit par う. Devant ない, ce う devient わ, et non あ : ｛使|つか｝わない.', { 使あない: 'Pour les verbes en う, on passe par わ.' })),
       ],
     },
     {
@@ -350,8 +345,8 @@ export default {
       ],
       exercices: [
         exercice('Interdit ou au choix', 'nakereba-naranai', choix('Que peux-tu faire ?', ['Seulement garder tes chaussures', 'Seulement enlever tes chaussures', 'Garder tes chaussures ou les enlever'], 2,
-          libre + ' Les deux possibilités restent ouvertes.', 'くつを脱がなくてもいいです。', 'Tu n’es pas obligé d’enlever tes chaussures.',
-          selon(libre + ' Les deux possibilités restent ouvertes.', {
+          'なくてもいいです laisse le choix : « on n’est pas obligé ». ｛脱|ぬ｝ぐ devient ｛脱|ぬ｝がない, « ne pas enlever ». Les deux possibilités restent ouvertes.', 'くつを脱がなくてもいいです。', 'Tu n’es pas obligé d’enlever tes chaussures.',
+          selon('なくてもいいです laisse le choix : « on n’est pas obligé ». ｛脱|ぬ｝ぐ devient ｛脱|ぬ｝がない, « ne pas enlever ». Les deux possibilités restent ouvertes.', {
             0: 'Ce serait une interdiction : くつを｛脱|ぬ｝いではいけません.', 1: 'Ce serait une obligation : くつを｛脱|ぬ｝がなければなりません.' }))),
       ],
     },
@@ -360,31 +355,31 @@ export default {
       exercices: [
         exercice('Former l’obligation', 'nakereba-naranai',
           ecrire('Demain, je dois me lever tôt.', '明日は早く[起きなければ]なりません。', 'Transforme ｛起|お｝きる pour compléter l’obligation devant なりません.',
-            'おきなければ', 'Pars de ｛起|お｝きない. Devant なりません, remplace ない par なければ ou なくては.', { 起きなくても: 'なくても va avec いいです quand on a le choix.' }, ['起きなくては', 'おきなくては']),
+            'おきなければ', '｛起|お｝きる devient ｛起|お｝きない à la négation. Pour dire « je dois », on remplace ない par なければ ou なくては devant なりません.', { 起きなくても: 'なくても va avec いいです quand on a le choix.' }, ['起きなくては', 'おきなくては']),
           ecrire('Je dois rentrer à dix heures au plus tard.', '十時までに[帰らなければ]なりません。', 'Transforme ｛帰|かえ｝る pour compléter l’obligation devant なりません.',
-            'かえらなければ', '｛帰|かえ｝る donne ｛帰|かえ｝らない. Garde ら et remplace ない par なければ ou なくては.', {}, ['帰らなくては', 'かえらなくては'])),
+            'かえらなければ', '｛帰|かえ｝る est du groupe 1 : il devient ｛帰|かえ｝らない. Pour dire « je dois », on garde ら et on remplace ない par なければ ou なくては.', {}, ['帰らなくては', 'かえらなくては'])),
         exercice('Laisser le choix', 'nakereba-naranai',
-          trous('Vous n’êtes pas obligé d’enlever vos chaussures.', 'くつを[脱がなくても]いいですよ。', '｛脱|ぬ｝がなくてもいいです : on peut garder ses chaussures.', ['脱がなくても', '脱いでも', '脱いでは', '脱がない'],
-            { ...forme, ...selon('｛脱|ぬ｝がなくてもいいです : on peut garder ses chaussures.', {
+          trous('Vous n’êtes pas obligé d’enlever vos chaussures.', 'くつを[脱がなくても]いいですよ。', '｛脱|ぬ｝ぐ devient ｛脱|ぬ｝がない à la négation. なくてもいいです veut dire « pas obligé » : on peut garder ses chaussures.', ['脱がなくても', '脱いでも', '脱いでは', '脱がない'],
+            { ...forme, ...selon('｛脱|ぬ｝ぐ devient ｛脱|ぬ｝がない à la négation. なくてもいいです veut dire « pas obligé » : on peut garder ses chaussures.', {
               脱いでも: '｛脱|ぬ｝いでもいいです veut dire « vous pouvez les enlever ». Ici, on dit que ce n’est pas obligatoire.', 脱いでは: '｛脱|ぬ｝いでは va avec いけません, pour interdire.', 脱がない: 'Devant いいです, la négation prend la forme なくても.' }) }),
-          trous('Vous n’êtes pas obligé de venir demain.', '明日は[来なくても]いいですよ。', '｛来|こ｝なくてもいいです : la personne peut venir ou non.', ['来ては', '来ても', '来ない', '来なくても'],
-            { ...forme, ...selon('｛来|こ｝なくてもいいです : la personne peut venir ou non.', {
+          trous('Vous n’êtes pas obligé de venir demain.', '明日は[来なくても]いいですよ。', '来る devient 来ない à la négation. なくてもいいです veut dire « pas obligé » : la personne peut venir ou non.', ['来ては', '来ても', '来ない', '来なくても'],
+            { ...forme, ...selon('来る devient 来ない à la négation. なくてもいいです veut dire « pas obligé » : la personne peut venir ou non.', {
               来ても: '｛来|き｝てもいいです veut dire « vous pouvez venir ». Ici, on dit que ce n’est pas obligatoire.', 来ては: '｛来|き｝ては va avec いけません, pour interdire.', 来ない: 'Devant いいです, la négation prend la forme なくても.' }) })),
         exercice('Lire une règle', 'nakereba-naranai',
-          choix('Que dit cette règle ?', ['Le soir, il est interdit de cuisiner.', 'Le soir, on n’est pas obligé de cuisiner.', 'Le soir, il faut cuisiner.'], 0, interdit + ' « Pas obligé » serait しなくてもいいです.', '夜は料理をしてはいけません。', 'Le soir, il est interdit de cuisiner.'),
-          choix('Que dit cette règle ?', ['Le soir, il est interdit de cuisiner.', 'Le soir, il faut cuisiner.', 'Le soir, on n’est pas obligé de cuisiner.'], 2, libre + ' L’interdiction serait してはいけません.', '夜は料理をしなくてもいいです。', 'Le soir, on n’est pas obligé de cuisiner.')),
+          choix('Que dit cette règle ?', ['Le soir, il est interdit de cuisiner.', 'Le soir, on n’est pas obligé de cuisiner.', 'Le soir, il faut cuisiner.'], 0, 'てはいけません après la forme en て interdit : la cuisine est défendue le soir. « On n’est pas obligé » se dirait しなくてもいいです.', '夜は料理をしてはいけません。', 'Le soir, il est interdit de cuisiner.'),
+          choix('Que dit cette règle ?', ['Le soir, il est interdit de cuisiner.', 'Le soir, il faut cuisiner.', 'Le soir, on n’est pas obligé de cuisiner.'], 2, 'なくてもいいです laisse le choix : on peut cuisiner ou non. Une interdiction se dirait してはいけません, « il ne faut pas ».', '夜は料理をしなくてもいいです。', 'Le soir, on n’est pas obligé de cuisiner.')),
         exercice('Obligation ou choix', 'nakereba-naranai',
-          trous('Le soir, il faut être silencieux. On n’est pas obligé de rentrer tôt.', '夜は静かにしなくて[はいけません]。早く帰らなくて[もいいです]。', 'なくてはいけません oblige, なくてもいいです laisse le choix.', ['もいいです', 'はいけません'],
-            { ...chaqueFin, ...selon('なくてはいけません oblige, なくてもいいです laisse le choix.', {
+          trous('Le soir, il faut être silencieux. On n’est pas obligé de rentrer tôt.', '夜は静かにしなくて[はいけません]。早く帰らなくて[もいいです]。', 'Après なくて, la fin change tout. はいけません oblige : « il faut ». もいいです laisse le choix : « on n’est pas obligé ».', ['もいいです', 'はいけません'],
+            { ...chaqueFin, ...selon('Après なくて, la fin change tout. はいけません oblige : « il faut ». もいいです laisse le choix : « on n’est pas obligé ».', {
               '0:もいいです': 'しなくてもいいです rendrait le silence facultatif.', '1:はいけません': '｛帰|かえ｝らなくてはいけません obligerait à rentrer tôt.' }) }),
-          trous('On n’est pas obligé de rendre le livre aujourd’hui. Il faut rendre le livre vendredi.', '今日は本を返さなくて[もいいです]。金曜日に本を返さなくて[はいけません]。', 'なくてもいいです laisse le choix, なくてはいけません oblige.', ['はいけません', 'もいいです'],
-            { ...chaqueFin, ...selon('なくてもいいです laisse le choix, なくてはいけません oblige.', {
+          trous('On n’est pas obligé de rendre le livre aujourd’hui. Il faut rendre le livre vendredi.', '今日は本を返さなくて[もいいです]。金曜日に本を返さなくて[はいけません]。', 'Après なくて, la fin change tout. もいいです laisse le choix : « on n’est pas obligé ». はいけません oblige : « il faut ».', ['はいけません', 'もいいです'],
+            { ...chaqueFin, ...selon('Après なくて, la fin change tout. もいいです laisse le choix : « on n’est pas obligé ». はいけません oblige : « il faut ».', {
               '0:はいけません': '｛返|かえ｝さなくてはいけません obligerait à rendre le livre aujourd’hui.', '1:もいいです': '｛返|かえ｝さなくてもいいです rendrait le retour de vendredi facultatif.' }) })),
         exercice('Écrire une obligation', 'nakereba-naranai',
-          construire('Je dois rentrer tôt.', 'なりません 帰らなくても 早く 帰らなければ', '早く帰らなければなりません。', oblige + ' ｛早|はや｝く se place avant le verbe.', [],
-            selon(oblige + ' ｛早|はや｝く se place avant le verbe.', { 帰らなくても: '｛帰|かえ｝らなくても va avec いいです, quand on a le choix.' })),
-          construire('Je dois rendre le livre vendredi.', '返して 本を なりません 金曜日に 返さなければ', '金曜日に本を返さなければなりません。', oblige + ' ｛返|かえ｝さない devient ｛返|かえ｝さなければ.', ['本を金曜日に返さなければなりません。'],
-            selon(oblige + ' ｛返|かえ｝さない devient ｛返|かえ｝さなければ.', { 返して: 'L’obligation part de ｛返|かえ｝さない, pas de la forme en て.' }))),
+          construire('Je dois rentrer tôt.', 'なりません 帰らなくても 早く 帰らなければ', '早く帰らなければなりません。', '｛早|はや｝く, « tôt », se place devant le verbe. ｛帰|かえ｝る devient ｛帰|かえ｝らない, puis ｛帰|かえ｝らなければ. なりません dit que c’est obligatoire.', [],
+            selon('｛早|はや｝く, « tôt », se place devant le verbe. ｛帰|かえ｝る devient ｛帰|かえ｝らない, puis ｛帰|かえ｝らなければ. なりません dit que c’est obligatoire.', { 帰らなくても: '｛帰|かえ｝らなくても va avec いいです, quand on a le choix.' })),
+          construire('Je dois rendre le livre vendredi.', '返して 本を なりません 金曜日に 返さなければ', '金曜日に本を返さなければなりません。', 'Le moment vient d’abord : ｛金曜日|きんようび｝に. Puis l’objet : ｛本|ほん｝を. ｛返|かえ｝さない devient ｛返|かえ｝さなければ, et なりません dit que c’est obligatoire.', ['本を金曜日に返さなければなりません。'],
+            selon('Le moment vient d’abord : ｛金曜日|きんようび｝に. Puis l’objet : ｛本|ほん｝を. ｛返|かえ｝さない devient ｛返|かえ｝さなければ, et なりません dit que c’est obligatoire.', { 返して: 'L’obligation part de ｛返|かえ｝さない, pas de la forme en て.' }))),
       ],
     },
   ],
@@ -411,21 +406,21 @@ export default {
     titre: 'À toi d’expliquer les règles',
     exercices: [
       exercice('Permis et interdit', 'te-mo-ii',
-        trous('Vous pouvez inviter des amis. Mais il est interdit d’utiliser du feu.', '友だちを呼んで[もいいです]。でも、火を使って[はいけません]。', '｛呼|よ｝んでもいいです autorise les visites. ｛使|つか｝ってはいけません interdit le feu.', ['はいけません', 'もいいです'], chaqueFin),
-        trous('Vous pouvez prendre des photos. Mais il est interdit de toucher ce tableau.', '写真を撮って[もいいです]。でも、この絵に触って[はいけません]。', 'もいいです donne la permission. はいけません interdit.', ['もいいです', 'はいけません'], chaqueFin)),
+        trous('Vous pouvez inviter des amis. Mais il est interdit d’utiliser du feu.', '友だちを呼んで[もいいです]。でも、火を使って[はいけません]。', '｛呼|よ｝んでもいいです donne la permission d’inviter des amis. でも, « mais », annonce l’interdiction : ｛使|つか｝ってはいけません.', ['はいけません', 'もいいです'], chaqueFin),
+        trous('Vous pouvez prendre des photos. Mais il est interdit de toucher ce tableau.', '写真を撮って[もいいです]。でも、この絵に触って[はいけません]。', '｛撮|と｝ってもいいです donne la permission de prendre des photos. でも, « mais », annonce l’interdiction : ｛触|さわ｝ってはいけません.', ['もいいです', 'はいけません'], chaqueFin)),
       exercice('Choisir la bonne règle', 'nakereba-naranai',
-        choix('Un ami peut venir demain s’il le souhaite, mais rien ne l’y oblige. Que lui dis-tu ?', ['明日は来てはいけません。', '明日は来なければなりません。', '明日は来なくてもいいです。'], 2, libre, '', undefined,
-          selon(libre, { 0: '｛来|き｝てはいけません lui interdit de venir.', 1: '｛来|こ｝なければなりません l’oblige à venir.' })),
-        choix('Chez toi, tout le monde doit enlever ses chaussures. Que dis-tu ?', ['くつを脱がなければなりません。', 'くつを脱がなくてもいいです。', 'くつを脱いではいけません。'], 0, oblige, '', undefined,
-          selon(oblige, { 1: '｛脱|ぬ｝がなくてもいいです laisse le choix.', 2: '｛脱|ぬ｝いではいけません interdit de les enlever.' }))),
+        choix('Un ami peut venir demain s’il le souhaite, mais rien ne l’y oblige. Que lui dis-tu ?', ['明日は来てはいけません。', '明日は来なければなりません。', '明日は来なくてもいいです。'], 2, '« Tu n’es pas obligé de venir demain. » なくてもいいです laisse le choix : ton ami peut venir ou non. ｛来|く｝る devient ｛来|こ｝ない.', '', undefined,
+          selon('« Tu n’es pas obligé de venir demain. » なくてもいいです laisse le choix : ton ami peut venir ou non. ｛来|く｝る devient ｛来|こ｝ない.', { 0: '« Il ne faut pas que tu viennes demain. » てはいけません interdit. Or ton ami peut venir s’il le souhaite.', 1: '« Tu dois venir demain. » なければなりません oblige. Or rien n’oblige ton ami à venir.' })),
+        choix('Chez toi, tout le monde doit enlever ses chaussures. Que dis-tu ?', ['くつを脱がなければなりません。', 'くつを脱がなくてもいいです。', 'くつを脱いではいけません。'], 0, '« Il faut enlever ses chaussures. » なければなりません dit que c’est obligatoire. ｛脱|ぬ｝ぐ devient ｛脱|ぬ｝がない, puis ｛脱|ぬ｝がなければ.', '', undefined,
+          selon('« Il faut enlever ses chaussures. » なければなりません dit que c’est obligatoire. ｛脱|ぬ｝ぐ devient ｛脱|ぬ｝がない, puis ｛脱|ぬ｝がなければ.', { 1: '« On n’est pas obligé d’enlever ses chaussures. » なくてもいいです laisse le choix. Or chez toi, tout le monde doit les enlever.', 2: '« Il ne faut pas enlever ses chaussures. » てはいけません interdit de les enlever. Chez toi, c’est le contraire.' }))),
       exercice('Demander', 'te-mo-ii',
-        trous('Est-ce que je peux ouvrir la fenêtre ?', '窓を開けて[もいいですか]。', 'てもいいですか demande la permission d’agir soi-même.', ['ください', 'もいいですか', 'はいけません'], { ...fin,
-          ...selon('てもいいですか demande la permission d’agir soi-même.', { ください: 'Avec ください, tu demandes à l’autre d’ouvrir la fenêtre.', はいけません: 'はいけません interdit d’ouvrir la fenêtre.' }) }),
-        trous('Fermez la fenêtre, s’il vous plaît.', '窓を閉めて[ください]。', 'てください demande à l’autre d’agir.', ['もいいですか', 'はいけません', 'ください'], { ...fin,
-          ...selon('てください demande à l’autre d’agir.', { もいいですか: 'Avec もいいですか, tu demandes la permission de fermer la fenêtre toi-même.', はいけません: 'はいけません interdit de fermer la fenêtre.' }) })),
+        trous('Est-ce que je peux ouvrir la fenêtre ?', '窓を開けて[もいいですか]。', 'てもいいですか demande la permission de faire soi-même : « est-ce que je peux ? ». てください demanderait à l’autre d’ouvrir.', ['ください', 'もいいですか', 'はいけません'], { ...fin,
+          ...selon('てもいいですか demande la permission de faire soi-même : « est-ce que je peux ? ». てください demanderait à l’autre d’ouvrir.', { ください: 'Avec ください, tu demandes à l’autre d’ouvrir la fenêtre.', はいけません: 'はいけません interdit d’ouvrir la fenêtre.' }) }),
+        trous('Fermez la fenêtre, s’il vous plaît.', '窓を閉めて[ください]。', 'てください demande à l’autre d’agir : « fermez ». てもいいですか demanderait la permission de fermer toi-même.', ['もいいですか', 'はいけません', 'ください'], { ...fin,
+          ...selon('てください demande à l’autre d’agir : « fermez ». てもいいですか demanderait la permission de fermer toi-même.', { もいいですか: 'Avec もいいですか, tu demandes la permission de fermer la fenêtre toi-même.', はいけません: 'はいけません interdit de fermer la fenêtre.' }) })),
       exercice('Obligatoire et au choix', 'nakereba-naranai',
-        trous('À partir de dix heures, il faut être silencieux. Mais on n’est pas obligé de dormir.', '十時からは静かに[しなければ][なりません]。でも、[寝なくても][いいです]。', 'しなければなりません exprime l’obligation. ｛寝|ね｝なくてもいいです laisse le choix.', [['しなくても', 'しなければ', 'しては'], ['いいです', 'なりません'], ['寝なくても', '寝なければ'], ['なりません', 'いいです']],
-          { ...chaqueForme, ...selon('しなければなりません exprime l’obligation. ｛寝|ね｝なくてもいいです laisse le choix.', {
+        trous('À partir de dix heures, il faut être silencieux. Mais on n’est pas obligé de dormir.', '十時からは静かに[しなければ][なりません]。でも、[寝なくても][いいです]。', 'しなければなりません dit que c’est obligatoire : il faut être silencieux. ｛寝|ね｝なくてもいいです dit « pas obligé » : on peut rester éveillé.', [['しなくても', 'しなければ', 'しては'], ['いいです', 'なりません'], ['寝なくても', '寝なければ'], ['なりません', 'いいです']],
+          { ...chaqueForme, ...selon('しなければなりません dit que c’est obligatoire : il faut être silencieux. ｛寝|ね｝なくてもいいです dit « pas obligé » : on peut rester éveillé.', {
             しなくても: 'しなくても rendrait le silence facultatif.', しては: 'しては sert à interdire.', '1:いいです': 'La première phrase est une obligation : « ça va » ne convient pas.', 寝なければ: '｛寝|ね｝なければ prépare une obligation de dormir.', '3:なりません': 'La seconde phrase laisse le choix : « ça ne va pas » ne convient pas.' }) }),
         trous('Demain, il faut se lever tôt. Mais on n’est pas obligé de porter un costume.', '明日は早く[起きなければ][なりません]。でも、スーツを[着なくても][いいです]。', '｛起|お｝きなければなりません exprime l’obligation. ｛着|き｝なくてもいいです laisse le choix.', [['起きなければ', '起きなくても', '起きては'], ['なりません', 'いいです'], ['着なければ', '着なくても'], ['いいです', 'なりません']],
           { ...chaqueForme, ...selon('｛起|お｝きなければなりません exprime l’obligation. ｛着|き｝なくてもいいです laisse le choix.', {
@@ -436,20 +431,20 @@ export default {
         construire('Est-ce que je peux inviter un ami dans ma chambre ?', '友だちを 呼んでは いいですか 部屋に 呼んでも', '部屋に友だちを呼んでもいいですか。', '｛呼|よ｝んでもいいですか demande la permission. ｛部屋|へや｝に indique où l’ami va venir.', ['友だちを部屋に呼んでもいいですか。'],
           selon('｛呼|よ｝んでもいいですか demande la permission. ｛部屋|へや｝に indique où l’ami va venir.', { 呼んでは: '｛呼|よ｝んでは va avec いけません, pour interdire.' }))),
       exercice('Demander si c’est obligatoire', 'nakereba-naranai',
-        construire('Le soir, est-ce qu’il faut rentrer tôt ?', '帰らなければ か 夜は 帰らなくても なりません 早く', '夜は早く帰らなければなりませんか。', 'なければなりません, puis か : tu demandes si c’est obligatoire.', [],
-          selon('なければなりません, puis か : tu demandes si c’est obligatoire.', { 帰らなくても: '｛帰|かえ｝らなくても va avec いいです, quand on a le choix.' })),
-        construire('Le soir, est-ce qu’il faut être silencieux ?', 'なりません しても 夜は か しなければ 静かに', '夜は静かにしなければなりませんか。', 'しなければなりません, puis か : tu demandes si c’est obligatoire.', [],
-          selon('しなければなりません, puis か : tu demandes si c’est obligatoire.', { しても: 'しても va avec いいです, pour permettre.' }))),
+        construire('Le soir, est-ce qu’il faut rentrer tôt ?', '帰らなければ か 夜は 帰らなくても なりません 早く', '夜は早く帰らなければなりませんか。', 'Le moment vient d’abord, ｛夜|よる｝は, puis ｛早|はや｝く, « tôt », devant ｛帰|かえ｝らなければなりません, « il faut rentrer ». か en fait une question.', [],
+          selon('Le moment vient d’abord, ｛夜|よる｝は, puis ｛早|はや｝く, « tôt », devant ｛帰|かえ｝らなければなりません, « il faut rentrer ». か en fait une question.', { 帰らなくても: '｛帰|かえ｝らなくても va avec いいです, quand on a le choix.' })),
+        construire('Le soir, est-ce qu’il faut être silencieux ?', 'なりません しても 夜は か しなければ 静かに', '夜は静かにしなければなりませんか。', 'Le moment vient d’abord, ｛夜|よる｝は, puis ｛静|しず｝かに, « silencieusement », devant しなければなりません, « il faut être ». か en fait une question.', [],
+          selon('Le moment vient d’abord, ｛夜|よる｝は, puis ｛静|しず｝かに, « silencieusement », devant しなければなりません, « il faut être ». か en fait une question.', { しても: 'しても va avec いいです, pour permettre.' }))),
       exercice('Expliquer une interdiction', 'te-mo-ii',
-        construire('Il est interdit d’utiliser du feu dans les chambres.', '使っても 火を いけません 部屋で 使っては', '部屋で火を使ってはいけません。', '｛使|つか｝っては, puis いけません : utiliser du feu est interdit.', ['火を部屋で使ってはいけません。'],
-          selon('｛使|つか｝っては, puis いけません : utiliser du feu est interdit.', { 使っても: '｛使|つか｝っても va avec いいです, pour permettre.' })),
-        construire('Les amis n’ont pas le droit de passer la nuit ici.', '泊まっては ここに いけません 友だちは 泊まらなくても', '友だちはここに泊まってはいけません。', '｛泊|と｝まっては, puis いけません : passer la nuit ici est interdit.', ['ここに友だちは泊まってはいけません。'],
-          selon('｛泊|と｝まっては, puis いけません : passer la nuit ici est interdit.', { 泊まらなくても: '｛泊|と｝まらなくても va avec いいです : ce ne serait pas obligatoire.' }))),
+        construire('Il est interdit d’utiliser du feu dans les chambres.', '使っても 火を いけません 部屋で 使っては', '部屋で火を使ってはいけません。', 'Le lieu de l’action vient d’abord, ｛部屋|へや｝で, puis l’objet, 火を. ｛使|つか｝って suivi de はいけません interdit de le faire.', ['火を部屋で使ってはいけません。'],
+          selon('Le lieu de l’action vient d’abord, ｛部屋|へや｝で, puis l’objet, 火を. ｛使|つか｝って suivi de はいけません interdit de le faire.', { 使っても: '｛使|つか｝っても va avec いいです, pour permettre.' })),
+        construire('Les amis n’ont pas le droit de passer la nuit ici.', '泊まっては ここに いけません 友だちは 泊まらなくても', '友だちはここに泊まってはいけません。', '友だちは dit de qui on parle, et ここに où ils dormiraient. ｛泊|と｝まって suivi de はいけません interdit de le faire.', ['ここに友だちは泊まってはいけません。'],
+          selon('友だちは dit de qui on parle, et ここに où ils dormiraient. ｛泊|と｝まって suivi de はいけません interdit de le faire.', { 泊まらなくても: '｛泊|と｝まらなくても va avec いいです : ce ne serait pas obligatoire.' }))),
       exercice('Laisser le choix', 'nakereba-naranai',
-        construire('Vous n’êtes pas obligé de rentrer tôt.', 'いいです 帰っては 早く 帰らなくても', '早く帰らなくてもいいです。', libre + ' On peut rentrer tôt ou tard.', [],
-          selon(libre + ' On peut rentrer tôt ou tard.', { 帰っては: '｛帰|かえ｝っては va avec いけません, pour interdire.' })),
-        construire('Vous n’êtes pas obligé d’enlever vos chaussures.', '脱がなくても 脱いでは くつを いいです', 'くつを脱がなくてもいいです。', libre + ' On peut garder ses chaussures.', [],
-          selon(libre + ' On peut garder ses chaussures.', { 脱いでは: '｛脱|ぬ｝いでは va avec いけません, pour interdire.' }))),
+        construire('Vous n’êtes pas obligé de rentrer tôt.', 'いいです 帰っては 早く 帰らなくても', '早く帰らなくてもいいです。', 'なくてもいいです laisse le choix : « pas obligé ». ｛帰|かえ｝る devient ｛帰|かえ｝らない, et ｛早|はや｝く, « tôt », se place devant lui.', [],
+          selon('なくてもいいです laisse le choix : « pas obligé ». ｛帰|かえ｝る devient ｛帰|かえ｝らない, et ｛早|はや｝く, « tôt », se place devant lui.', { 帰っては: '｛帰|かえ｝っては va avec いけません, pour interdire.' })),
+        construire('Vous n’êtes pas obligé d’enlever vos chaussures.', '脱がなくても 脱いでは くつを いいです', 'くつを脱がなくてもいいです。', 'L’objet vient d’abord : くつを. ｛脱|ぬ｝ぐ devient ｛脱|ぬ｝がない, et なくてもいいです laisse le choix : on peut garder ses chaussures.', [],
+          selon('L’objet vient d’abord : くつを. ｛脱|ぬ｝ぐ devient ｛脱|ぬ｝がない, et なくてもいいです laisse le choix : on peut garder ses chaussures.', { 脱いでは: '｛脱|ぬ｝いでは va avec いけません, pour interdire.' }))),
     ],
   },
   nbObjectifs: 4,

@@ -24,6 +24,25 @@ Avant de publier une leçon, essayer de réussir chaque question sans comprendre
 - **Présentation.** Les couleurs, les longueurs des cases et les exemples ne doivent pas révéler la réponse. Les traductions superposées ont un fond opaque de jour comme de nuit.
 - **Après une erreur.** Faire réutiliser la règle sur un autre verbe ou dans une nouvelle situation. Conserver le résultat du premier essai.
 
+## Corrections
+
+Une correction s’adresse à quelqu’un qui ne savait pas : d’abord ce que la phrase veut dire, ensuite la règle, enfin ce qui fait que chaque choix va ou ne va pas. `Correction`, dans `ecrans/journee/Pratique.tsx`, affiche toujours les mêmes parties dans le même ordre :
+
+1. Ta réponse, avec l’explication de l’erreur quand elle est prévue (`faux` ou `retour`).
+2. La bonne réponse.
+3. Dans le dialogue, pour une question d’écoute : la réplique et sa traduction.
+4. La règle, reprise de `lecons-grammaire.json`. Sa construction n’est pas montrée, car ses exemples peuvent donner la réponse d’une question suivante.
+5. Pourquoi.
+6. Ne confonds pas, après une erreur. Pour un choix entre des phrases japonaises, cette partie devient « Les autres choix », repliés.
+
+Pour les chapitres assemblés, les explications sont dans `corriges-n4.txt` et `corriges-n5.txt`, un bloc par règle :
+
+- `clavier`, `reprise` : les deux formes à écrire. Dire ce que la phrase exprime, puis comment la forme se fabrique.
+- `mini-test`, `ordre`, `finale` : les trois phrases à construire. Dire pourquoi les morceaux vont dans cet ordre.
+- `piège` et `situation`, chacun avec `juste`, `faux` et `autre` : le premier et le second choix entre des phrases. Commencer par la traduction entre guillemets, ou par « Cette phrase ne se dit pas. » Relier ensuite la raison à la situation de la question.
+
+`ateliers.py` et `tests/corrections-lecons.test.ts` refusent une explication de moins de 60 caractères et un choix sans traduction ni raison.
+
 ## Séances de grammaire N5 et N4
 
 Chaque mini-test clôt une séance avec son propre bilan. Le dialogue, les questions d’écoute et les constructions finales constituent la dernière séance. Le journal conserve la clé du chapitre pour le test de dispense et les anciens résultats. Une séance terminée ajoute une entrée de la forme `lecon:g4-2/1`. Une fois toutes les séances faites, le chapitre est marqué terminé. Garder les clés et l’ordre des séances publiées ou prévoir une migration.
@@ -35,7 +54,8 @@ Chaque mini-test clôt une séance avec son propre bilan. Le dialogue, les quest
 - `ateliers-n4.txt` contient la consigne au clavier, la réponse entre crochets, sa lecture suivie des autres réponses justes, puis les tuiles du mini-test et leurs autres ordres.
 - `reprises-n4.txt` donne la seconde question au clavier et l’intention du contraste grammatical.
 - `contrastes-n4.txt` propose une autre situation pour la reprise de ce contraste.
-- `nuances-n4.txt` ajoute à ces deux questions un troisième choix, faux pour une raison nette, avec son explication. Il garde le rang 2 dans `choix`, car une réponse enregistrée est un rang. `ordre` ne mélange que l’affichage.
+- `nuances-n4.txt` ajoute à ces deux questions un troisième choix, faux pour une raison nette. Il garde le rang 2 dans `choix`, car une réponse enregistrée est un rang. `ordre` ne mélange que l’affichage.
+- `corriges-n4.txt` contient toutes les explications de ces exercices, règle par règle. Voir « Corrections ».
 - `finales-n4.txt` contient les constructions de la dernière séance. Ensemble, elles racontent l’objectif annoncé.
 - `intrus-n4.txt` ajoute un morceau en trop à une construction finale. La phrase faite avec lui doit être fausse, sans discussion possible. Écarter par exemple います pour `te-aru` et より pour `hodo-nai`.
 - `ateliers-ecoute-n4.txt` indique la réplique à partir de 1, la question, la bonne réponse, deux interprétations concurrentes et l’indice décisif.

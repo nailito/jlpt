@@ -45,7 +45,7 @@ const ecole = (quitter: boolean): Plus['retour'] => rep => {
   const f = faux(rep, ['に'], [quitter ? 'を' : 'に'])
   return { notes: f.some(Boolean) ? garder(['À quelle heure ? À huit heures. に suit 八時 pour indiquer l’heure.',
     quitter ? 'Tu quittes l’école. Avec 出ます, le lieu que tu quittes prend を.' : 'Où vas-tu ? À l’école. Avec 行きます, に indique la destination.'], f)
-    : [quitter ? 'に indique l’heure et を le lieu que tu quittes.' : 'Les deux に ont des rôles différents. Le premier indique l’heure, le second la destination.'] }
+    : [quitter ? 'に suit 八時 et indique l’heure. を suit 学校 : avec 出ます, c’est le lieu que tu quittes.' : 'Les deux に ont des rôles différents. Le premier suit 八時 et indique l’heure. Le second suit 学校 et indique où tu vas.'] }
 }
 
 const presence = (velo: boolean): Plus['retour'] => rep => {
@@ -56,7 +56,7 @@ const presence = (velo: boolean): Plus['retour'] => rep => {
   const f = faux(rep, ['に'], [verbe])
   return { notes: [f.some(Boolean) ? garder(['へ indique une direction. Ici, ' + sujet + ' est déjà à la gare. On garde に après 駅.',
     velo ? 'Pour un vélo, on utilise あります.' : 'Pour une personne, on utilise います.'], f).join(' ')
-    : 'La gare est le lieu où se trouve ' + sujet + '. On met donc に après 駅.'] }
+    : 'La gare est le lieu où se trouve ' + sujet + '. On met donc に après 駅. ' + (velo ? 'あります sert pour les choses, comme un vélo.' : 'います sert pour les personnes et les animaux.')] }
 }
 
 /** Page 9. Chaque phrase porte la raison de sa particule. */
@@ -123,8 +123,8 @@ const destination = 'Pour la destination, tu peux choisir に ou へ. Le moyen d
 const journal = 'Tu lis quoi ? Le journal. を suit ici le nom qui désigne ce que tu lis.'
 const cafe = 'Tu bois quoi ? Du café. を suit ici le nom qui désigne ce que tu bois.'
 const cafes = [usages[1], usages[2], usages[0]]
-const maison = 'Tu sors de quel lieu ? De chez toi. を vient juste après 家, la maison.'
-const gare = 'Tu sors de la gare. を suit 駅, le lieu que tu quittes.'
+const maison = 'Tu sors de quel lieu ? De chez toi. Avec 出ます, le lieu que tu quittes prend を : il vient juste après 家, la maison.'
+const gare = 'Tu sors de quel lieu ? De la gare. Avec 出ます, le lieu que tu quittes prend を : il vient juste après 駅, la gare.'
 const pont = 'Le pont est le chemin que tu empruntes. Place を après 橋, puis termine par le verbe 渡ります.'
 const rue = 'Cette rue est le chemin que tu suis. Place を après この道, puis ajoute 歩きます.'
 const marque = 'Dans cette phrase, que marque を ?'
@@ -132,9 +132,9 @@ const marque = 'Dans cette phrase, que marque を ?'
 export const series: Record<number, ExerciceJournee[]> = {
   2: [
     exercice('L’objet du verbe', 'o', pointer('Touche l’endroit où placer *を*.', 'Chaque matin, je lis un livre.', '毎朝[]本[]読みます。', 'を', 1,
-      '毎朝、本を読みます。', 'Tu lis quoi ? Un livre (本). On écrit donc 本を読みます.', {
+      '毎朝、本を読みます。', 'Tu lis quoi ? Un livre (本). を se place juste après ce que tu lis : 本を読みます. 毎朝, « chaque matin », reste seul.', {
         retour: rep => ({ titre: rep[0] === '1' ? 'Oui, juste après 本.' : rep[0] === '0' ? '毎朝 indique quand tu lis.' : 'On place を après 本.',
-          notes: ['Tu lis quoi ? Un livre (本). On écrit donc 本を読みます.'] }),
+          notes: ['Tu lis quoi ? Un livre (本). を se place juste après ce que tu lis : 本を読みます. 毎朝, « chaque matin », reste seul.'] }),
       })),
   ],
   3: [
@@ -209,48 +209,48 @@ export const series: Record<number, ExerciceJournee[]> = {
   ],
   13: [
     exercice('Le rôle de で', 'de',
-      choix('Quel rôle joue で dans cette phrase ?', rolesDe, 1, 'Le parc est le lieu où tu lis. 本を indique ce que tu lis.', '公園で本を読みます。', 'Je lis un livre au parc.'),
-      choix('Que marque で ici ?', [rolesDe[1], rolesDe[2], rolesDe[0]], 0, 'La bibliothèque est le lieu où tu étudies.', '図書館で勉強します。', 'J’étudie à la bibliothèque.')),
+      choix('Quel rôle joue で dans cette phrase ?', rolesDe, 1, 'で montre où tu fais une action. Le parc est le lieu où tu lis : 公園で. 本を indique ce que tu lis.', '公園で本を読みます。', 'Je lis un livre au parc.'),
+      choix('Que marque で ici ?', [rolesDe[1], rolesDe[2], rolesDe[0]], 0, 'で montre où tu fais une action. La bibliothèque est le lieu où tu étudies : 図書館で, puis le verbe 勉強します.', '図書館で勉強します。', 'J’étudie à la bibliothèque.')),
     exercice('L’outil', 'de',
-      trous('J’écris mon nom avec un stylo.', 'ペン[で]名前[を]書きます。', 'ペンで indique l’outil. 名前を désigne ce que tu écris.'),
-      trous('Je mange du riz avec des baguettes.', 'はし[で]ご飯[を]食べます。', 'Les baguettes prennent で. Le riz, ce que tu manges, prend を.')),
+      trous('J’écris mon nom avec un stylo.', 'ペン[で]名前[を]書きます。', 'で montre l’outil que tu utilises : ペンで, « avec un stylo ». を montre ce que tu écris : 名前を, « mon nom ».'),
+      trous('Je mange du riz avec des baguettes.', 'はし[で]ご飯[を]食べます。', 'で montre l’outil que tu utilises : はしで, « avec des baguettes ». を montre ce que tu manges : ご飯を, « du riz ».')),
     exercice('Le transport', 'de',
       trous('Je vais à la gare en taxi.', 'タクシー[で]駅[に/へ]行きます。', destination),
       trous('Je vais au bureau en train.', '電車[で]会社[に/へ]行きます。', destination)),
   ],
   15: [
     exercice('Le réveil', null,
-      ecoute('À quelle heure se lève-t-il ?', ['À sept heures', 'À six heures', 'À huit heures'], 1, 1, '六時に indique l’heure du réveil, six heures.'),
-      ecoute('Dans 六時に起きます, quel renseignement apporte 六時に ?', ['Le lieu', 'La fréquence', 'L’heure'], 2, 1, '六時に répond à 何時に, « à quelle heure ? ».')),
+      ecoute('À quelle heure se lève-t-il ?', ['À sept heures', 'À six heures', 'À huit heures'], 1, 1, '六時に veut dire « à six heures ». に suit l’heure précise, et 起きます veut dire « se lever ».'),
+      ecoute('Dans 六時に起きます, quel renseignement apporte 六時に ?', ['Le lieu', 'La fréquence', 'L’heure'], 2, 1, '六時に veut dire « à six heures ». Il répond à 何時に, « à quelle heure ? » : に suit ici une heure précise.')),
     exercice('Le trajet', null,
       ecoute('Comment va-t-il au bureau ?', ['En bus', 'À vélo', 'En train'], 2, 3, 'Sa collègue propose le bus. Il répond いいえ, puis précise 電車で, « en train ».'),
-      ecoute('Quel moyen de transport sa collègue suggère-t-elle ?', ['Le bus', 'Le train', 'La voiture'], 0, 2, 'Elle demande バスで行きますか, « Vous y allez en bus ? ».')),
+      ecoute('Quel moyen de transport sa collègue suggère-t-elle ?', ['Le bus', 'Le train', 'La voiture'], 0, 2, 'Elle demande バスで行きますか, « Vous y allez en bus ? ». で montre le moyen de transport : ici, le bus.')),
     exercice('Le matin', null,
       ecoute('Que raconte-t-il juste avant la question sur le déjeuner ?', ['Il lit un livre.', 'Il mange du pain.', 'Il dort.'], 0, 3, '電車の中で situe l’action dans le train. 本を読みます indique qu’il lit un livre.'),
-      ecoute('Où lit-il son livre ?', ['Au bureau', 'Dans le train', 'Au restaurant'], 1, 3, '電車の中で signifie « dans le train ».')),
+      ecoute('Où lit-il son livre ?', ['Au bureau', 'Dans le train', 'Au restaurant'], 1, 3, '電車の中で veut dire « dans le train ». の中 désigne l’intérieur, et で montre où il lit.')),
     exercice('Le déjeuner', null,
       ecoute('Où déjeune-t-il ?', ['Chez lui', 'Dans un restaurant près du bureau', 'À la gare'], 1, 5, '会社の近く signifie « près du bureau ». 食堂で indique le lieu du repas.'),
-      ecoute('Près de quel endroit se trouve le restaurant ?', ['Du bureau', 'De la gare', 'De chez lui'], 0, 5, 'Dans 会社の近く, 会社 désigne le bureau et 近く les environs.')),
+      ecoute('Près de quel endroit se trouve le restaurant ?', ['Du bureau', 'De la gare', 'De chez lui'], 0, 5, '会社の近く veut dire « près du bureau ». 会社 est le bureau, et 近く, « les environs », le suit avec の.')),
   ],
   16: [
     exercice('Heure et départ', 'o',
-      trous('À huit heures, je quitte la maison.', '八時[に]家[を]出ます。', '八時に indique quand tu pars. 家を indique le lieu que tu quittes.'),
-      trous('À neuf heures, je sors de la gare.', '九時[に]駅[を]出ます。', 'に marque l’heure, を le lieu que tu quittes.')),
+      trous('À huit heures, je quitte la maison.', '八時[に]家[を]出ます。', 'に suit l’heure : 八時に, « à huit heures ». Avec 出ます, le lieu que tu quittes prend を : 家を, « la maison ».'),
+      trous('À neuf heures, je sors de la gare.', '九時[に]駅[を]出ます。', 'に suit l’heure : 九時に, « à neuf heures ». Avec 出ます, le lieu que tu quittes prend を : 駅を, « la gare ».')),
     exercice('Heure et personne', 'ni',
       trous('À sept heures, je retrouve un ami.', '七時[に]友達[に]会います。', 'Le premier に indique l’heure. Le second introduit la personne que tu retrouves avec 会います.'),
-      trous('À neuf heures, je retrouve ma mère.', '九時[に]母[に]会います。', '九時に indique l’heure, 母に la personne que tu retrouves.')),
+      trous('À neuf heures, je retrouve ma mère.', '九時[に]母[に]会います。', 'Le premier に suit l’heure : 九時に, « à neuf heures ». Le second suit la personne que tu retrouves avec 会います : 母に.')),
     exercice('Lieu et personne', 'de',
       trous('J’attends un ami à la gare.', '駅[で]友達[を]待ちます。', 'Tu attends à la gare, donc 駅で. La personne que tu attends prend を avec 待ちます.'),
-      trous('J’attends ma mère au parc.', '公園[で]母[を]待ちます。', '公園で situe l’action. 母を indique la personne que tu attends.')),
+      trous('J’attends ma mère au parc.', '公園[で]母[を]待ちます。', 'で montre où tu attends : 公園で, « au parc ». Avec 待ちます, la personne que tu attends prend を : 母を.')),
     exercice('Le réveil', 'ni',
-      construire('Je me lève à sept heures.', '起きます に 七時 で を', '七時に起きます。', 'L’heure précède に. Termine la phrase par 起きます.'),
-      construire('Je me lève à six heures.', 'で 六時 起きます に を', '六時に起きます。', '六時に signifie « à six heures ».')),
+      construire('Je me lève à sept heures.', '起きます に 七時 で を', '七時に起きます。', 'L’heure vient d’abord, suivie de に : 七時に, « à sept heures ». Le verbe 起きます, « se lever », ferme toujours la phrase.'),
+      construire('Je me lève à six heures.', 'で 六時 起きます に を', '六時に起きます。', 'L’heure vient d’abord, suivie de に : 六時に, « à six heures ». Le verbe 起きます, « se lever », ferme toujours la phrase.')),
     exercice('Le petit déjeuner', 'o',
-      construire('Je bois un café.', 'を 飲みます に コーヒー で', 'コーヒーを飲みます。', 'Le café est ce que tu bois. On place を après コーヒー.'),
-      construire('Je bois de l’eau.', '水 飲みます で を に', '水を飲みます。', '水を désigne ce que tu bois.')),
+      construire('Je bois un café.', 'を 飲みます に コーヒー で', 'コーヒーを飲みます。', 'Tu bois quoi ? Du café. を suit ce que tu bois : コーヒーを. Le verbe 飲みます, « boire », ferme toujours la phrase.'),
+      construire('Je bois de l’eau.', '水 飲みます で を に', '水を飲みます。', 'Tu bois quoi ? De l’eau. を suit ce que tu bois : 水を. Le verbe 飲みます, « boire », ferme toujours la phrase.')),
     exercice('Le trajet à vélo', 'de',
-      construire('Je vais au bureau à vélo.', '会社 で 行きます 自転車 に を へ', '自転車で会社に行きます。', '自転車で indique le moyen. 会社に et 会社へ indiquent la destination. Les deux groupes peuvent changer de place.', ['自転車で会社へ行きます。', '会社に自転車で行きます。', '会社へ自転車で行きます。']),
-      construire('Je vais à l’école à vélo.', '自転車 行きます へ に 学校 で を', '自転車で学校に行きます。', '自転車で indique le moyen. 学校に et 学校へ indiquent la destination.', ['自転車で学校へ行きます。', '学校に自転車で行きます。', '学校へ自転車で行きます。'])),
+      construire('Je vais au bureau à vélo.', '会社 で 行きます 自転車 に を へ', '自転車で会社に行きます。', 'で montre le moyen de transport : 自転車で. に ou へ montre où tu vas : 会社に ou 会社へ. Les deux groupes peuvent changer de place.', ['自転車で会社へ行きます。', '会社に自転車で行きます。', '会社へ自転車で行きます。']),
+      construire('Je vais à l’école à vélo.', '自転車 行きます へ に 学校 で を', '自転車で学校に行きます。', 'で montre le moyen de transport : 自転車で. に ou へ montre où tu vas : 学校に ou 学校へ. Les deux groupes peuvent changer de place.', ['自転車で学校へ行きます。', '学校に自転車で行きます。', '学校へ自転車で行きます。'])),
   ],
 }
 

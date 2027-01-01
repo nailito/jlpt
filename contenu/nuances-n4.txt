@@ -1,51 +1,51 @@
-# règle | troisième choix du piège | pourquoi il ne va pas | troisième choix de la seconde situation | pourquoi il ne va pas. Les deux premiers choix viennent de « faux: » et de contrastes-n4.txt.
-hou-ga-ii|行かなくてもいいです。|なくてもいい dit seulement que ce n’est pas obligatoire. Pour déconseiller, il faut ないほうがいい.|家にいないほうがいいですよ。|いない est négatif : tu lui conseillerais de sortir.
-sugiru|このかばんは高くすぎます。|高い perd son い devant すぎる, sans le remplacer par く.|このかばんは重いすぎます。|重い perd son い devant すぎる.
-n-desu|今日は休みだんです。|Devant んです, だ devient な.|気分が悪いだんです。|Un adjectif en い se place directement devant んです, sans だ.
-tsumori|明日、雨が降ろうと思います。|降ろうと思います annonce aussi une intention. La pluie n’en a pas.|夏休みは旅行するつもりです。|するつもり dit le contraire : tu comptes voyager.
-you-to-omou|早く寝るようと思います。|寝る perd son る avant よう.|料理を習ようと思います。|習う est un う-verbe : う devient おう.
-ta-koto-ga-aru|昨日、その映画を見ることがあります。|見ることがある veut dire « il m’arrive de le voir ». Hier, c’est un fait passé.|大阪に行ったことにします。|たことにする veut dire « faire comme si ». Ici, le voyage a vraiment eu lieu.
-koto-ni-suru|お酒をやめるようになりました。|ようになる décrit un changement progressif. Ici, tu prends une décision.|日本に留学することがありました。|ことがありました dirait qu’il t’est arrivé d’étudier au Japon. Ici, on annonce une décision.
-connecteurs|雨です。それに、かさを持っていってください。|それに ajoute un autre point. Ici, la seconde phrase est une conséquence.|天気予報は晴れでした。それで、雨が降りました。|それで ferait de la pluie le résultat de la prévision.
-potentiel|漢字が読まれます。|読まれます est le passif : « les kanji sont lus ». Il ne dit pas ce que tu sais faire.|今晩は出かけなくてもいいです。|なくてもいい dit que rien ne t’oblige à sortir. Ici, tu voudrais sortir mais tu ne peux pas.
-you-ni-naru|日本語が話せるようにしました。|ようにする parle d’un effort ou d’un réglage. Une capacité acquise demande ようになる.|早く起きることになりました。|ことになりました annonce une décision, pas un effort répété.
-node|日曜日だので、休みです。|Devant ので, だ devient な.|仕事があるなので、行けません。|Un verbe se place directement devant ので. な ne sert qu’après un nom ou un adjectif en な.
-te-shimau|宿題をするしまいました。|しまう suit la forme en て : する devient して.|妹のケーキを食べてみました。|てみる dirait que tu l’as goûté pour voir. Le regret demande てしまう.
-te-oku|言葉を調べたおきます。|おく suit la forme en て, pas la forme en た.|部屋を片付けたことがあります。|たことがある parle d’une expérience passée. Ici, tu prépares la soirée.
-te-aru|窓が開けています。|ています ne décrit pas ici le résultat voulu. Avec 開ける, il parlerait de quelqu’un en train d’ouvrir.|地図をはっておきます。|ておきます annonce que tu vas l’afficher. Ici, le plan est déjà au mur.
-made-ni|金曜日から本を返してください。|から marque un début. Ici, vendredi est la limite.|三時に待ってください。|に seul désigne un moment précis. まで dit jusqu’à quand dure l’attente.
-to-condition|駅に着いても、電話してください。|ても veut dire « même si ». Ici, l’appel suit simplement l’arrivée.|ドアを開けるのに、電気がつきます。|のに annonce une suite contraire à l’attente. Ici, l’effet est toujours le même.
-to-iu|明日は雨なと思います。|Devant と思う, un nom garde だ. な ne convient pas ici.|「そら」と映画を見ました。|と seul voudrait dire « avec Sora ». という présente le nom du film.
-nara|京都へ行くと、新幹線が便利です。|と relie une action à son effet automatique. なら reprend le projet de l’autre pour le conseiller.|すしを食べても、駅前の店がいいですよ。|ても veut dire « même si ». なら reprend son envie.
-yasui-nikui|漢字の書くかたを教えてください。|かた suit la base de 書きます, donc 書き, et non 書く.|画面が暗くて、見るにくいです。|にくい suit 見ます sans ます : 見にくい.
-shi|静かなし、駅にも近いです。|Devant し, un adjectif en な prend だ, pas な.|広くし、明るいです。|広い garde son い devant し.
-tara|家に帰っても、すぐ電話します。|ても veut dire « même si ». Ici, l’appel suit le retour.|ご飯を食べながら、手伝ってください。|ながら demanderait de faire les deux en même temps. Ici, le repas passe d’abord.
-te-mo|高くて、買います。|高くて donnerait le prix comme une raison d’acheter. も ajoute « même si ».|疲れているので、仕事を続けます。|ので ferait de la fatigue la raison de continuer. Ici, tu continues malgré elle.
-ba|安くれば、買います。|安い perd son い, puis prend ければ, sans く.|この山に登るのに、海が見えます。|のに annonce une suite contraire à l’attente. Ici, monter est la condition pour voir la mer.
-tara-ii|明日晴れてもいいですね。|てもいい donnerait la permission au ciel. といい exprime ton souhait.|警察に話さなくてもいいですよ。|なくてもいい dirait que ce n’est pas nécessaire. Ici, tu le lui conseilles.
-nagara|母が料理してから、私は掃除します。|てから place ton ménage après la cuisine. Ici, tout se passe en même temps.|ご飯を食べる前に、勉強します。|前に inverse l’ordre : l’étude viendrait avant le repas.
-tame-ni|日本語が話せるのに、勉強します。|のに dirait que tu étudies bien que tu parles déjà japonais.|友だちに会ったために、日本へ行きます。|Après une forme en た, ために donne une cause passée. Pour un but, le verbe reste au dictionnaire.
-you-ni-but|よく見えるのに、大きく書きます。|のに dirait que tu écris en grand bien qu’on voie déjà bien.|祖母が分かるので、ゆっくり話します。|ので ferait de sa compréhension la cause. Ici, c’est le but.
-you-ni-iu|早く来るために言いました。|ために donne un but. Le contenu d’une consigne se rapporte avec ように.|医者はたばこを吸うように言いました。|吸うように rapporte la consigne inverse : le médecin demanderait de fumer.
-ka-dou-ka|いつ来ると、分かりません。|と ne sert pas à intégrer une question. Après いつ, il faut か.|おいしいどうか、分かりません。|Il manque le premier か : かどうか s’emploie en entier.
-sou-da-apparence|あの人はきれいだそうです。|きれいだそうです rapporte ce qu’on t’a dit. Ici, tu le vois toi-même.|重くそうです。|重い perd son い devant そう, sans le remplacer par く.
-sou-da-ouidire|明日は休みなそうです。|Pour rapporter une information, un nom garde だ devant そうです.|この映画はおもしろいだそうです。|Un adjectif en い se place directement devant そうです, sans だ.
-te-iku-kuru|すぐ戻りますから、パンを買ってみます。|てみる dit qu’on essaie pour voir. てくる dit que tu reviens avec le pain.|これからも勉強してきました。|てきました s’arrête au présent. Avec これから, on regarde vers l’avenir : ていきます.
-hazu|私は明日、京都へ行くようです。|ようです tire une conclusion d’un indice. On ne devine pas sa propre intention.|このホテルは静かだはずです。|Devant はず, un adjectif en な prend な, pas だ.
-kamoshirenai|病気なかもしれません。|Un nom se place directement devant かもしれない, sans な.|電車が遅れるそうです。|遅れるそうです dirait qu’on te l’a annoncé. Ici, personne ne t’a rien dit.
-you-da|夢だようです。|Devant よう, un nom prend の, pas だ.|パーティーをしているつもりです。|つもり parle d’une intention ou de ce que l’on croit de soi. Ici, tu déduis ce que fait ton voisin.
-tokoro|去年、日本に来るところです。|来るところ dirait que tu es sur le point de venir. Ici, c’est déjà fait.|今、食べているところです。|食べているところ te place au milieu du repas. Ici, il n’a pas commencé.
-ta-bakari|この車は買ってばかりです。|てばかり dirait qu’on ne fait qu’acheter. Un achat récent demande 買ったばかり.|息子は遊ぶところです。|遊ぶところ dirait qu’il est sur le point de jouer. Tu te plains d’une habitude.
-te-miru|立っておきましたが、立てませんでした。|ておく dirait que tu t’es levé à l’avance. Ici, tu n’as pas réussi à te lever.|この料理を食べてしまいます。|てしまう dirait que tu le finis en entier, ou que tu le regrettes. てみる dit que tu goûtes pour voir.
-hajimeru-owaru|本を読む始めました。|始める suit 読みます sans ます, pas la forme du dictionnaire.|急に雨が降り終わりました。|終わる marque une fin. 出す marque un début soudain.
-noni|雨なので、出かけましょう。|ので ferait de la pluie la raison de sortir. Ici, tu proposes de sortir malgré elle.|高かっただのに、もうこわれました。|Un adjectif en い se place directement devant のに, sans だ.
-hodo-nai|昨日は今日ほど寒くないです。|Les deux jours sont échangés : c’est hier qui serait le moins froid.|バスは電車ほど速いです。|Pour comparer ainsi, ほど demande une négation : 速くない.
-shika-nai|百円だけありません。|だけ suivi d’une négation dirait qu’il ne te manque que cent yens.|席が一つもありません。|一つも suivi d’une négation veut dire « pas une seule ». Ici, il en reste une.
-te-ageru-kureru|先生、手伝ってくれます。|てくれます dirait que c’est quelqu’un d’autre qui t’aide. Ici, c’est toi qui proposes ton aide.|弟に宿題を手伝ってもらいました。|てもらいました dirait que tu as reçu l’aide de ton frère. Ici, c’est toi qui l’as aidé.
-te-itadakemasen-ka|教えてあげませんか。|てあげませんか proposerait d’expliquer à quelqu’un d’autre. Ici, tu demandes l’explication pour toi.|道を教えてもいいですか。|てもいいですか demande la permission d’indiquer toi-même le chemin.
-passif|私は足を踏みました。|踏みました n’est pas au passif : c’est toi qui aurais marché sur un pied.|弟にケーキを食べました。|食べました n’est pas au passif. Il ne dit pas que ton frère a mangé le gâteau.
-mama|電気をつけるまま寝ました。|まま suit ici la forme en た : la lumière est déjà allumée.|めがねをかけながら寝ました。|ながら dirait que tu mettais tes lunettes tout en dormant. まま garde l’état obtenu.
-aida-ni|留守の前に、だれか来ました。|前に place la visite avant ton départ. Ici, elle a lieu pendant ton absence.|電車を降りてから、本を読んでいました。|降りてから place la lecture après le trajet. 間 couvre tout le temps passé dans le train.
-te-hoshii|弟は車がほしがっています。|ほしがる prend を, pas が.|娘にもっと勉強してあげたいです。|てあげたい dirait que c’est toi qui veux étudier pour elle.
-keigo-respect|私は明日おいでになります。|おいでになる honore aussi l’action d’un autre. Pour toi, emploie まいる.|何時にお帰りいたしますか。|お + いたす parle modestement de sa propre action. Pour le client, il faut になる.
-keigo-humble|先生が荷物を持ってまいります。|まいる est modeste. On ne l’emploie pas pour l’action du professeur.|お手紙を拝見になりました。|拝見 est modeste et va avec する. になる honore l’action d’un autre.
+# règle | troisième choix du piège | troisième choix de la seconde situation. Les deux premiers choix viennent de « faux: » et de contrastes-n4.txt, les explications de corriges-n4.txt.
+hou-ga-ii|行かなくてもいいです。|家にいないほうがいいですよ。
+sugiru|このかばんは高くすぎます。|このかばんは重いすぎます。
+n-desu|今日は休みだんです。|気分が悪いだんです。
+tsumori|明日、雨が降ろうと思います。|夏休みは旅行するつもりです。
+you-to-omou|早く寝るようと思います。|料理を習ようと思います。
+ta-koto-ga-aru|昨日、その映画を見ることがあります。|大阪に行ったことにします。
+koto-ni-suru|お酒をやめるようになりました。|日本に留学することがありました。
+connecteurs|雨です。それに、かさを持っていってください。|天気予報は晴れでした。それで、雨が降りました。
+potentiel|漢字が読まれます。|今晩は出かけなくてもいいです。
+you-ni-naru|日本語が話せるようにしました。|早く起きることになりました。
+node|日曜日だので、休みです。|仕事があるなので、行けません。
+te-shimau|宿題をするしまいました。|妹のケーキを食べてみました。
+te-oku|言葉を調べたおきます。|部屋を片付けたことがあります。
+te-aru|窓が開けています。|地図をはっておきます。
+made-ni|金曜日から本を返してください。|三時に待ってください。
+to-condition|駅に着いても、電話してください。|ドアを開けるのに、電気がつきます。
+to-iu|明日は雨なと思います。|「そら」と映画を見ました。
+nara|京都へ行くと、新幹線が便利です。|すしを食べても、駅前の店がいいですよ。
+yasui-nikui|漢字の書くかたを教えてください。|画面が暗くて、見るにくいです。
+shi|静かなし、駅にも近いです。|広くし、明るいです。
+tara|家に帰っても、すぐ電話します。|ご飯を食べながら、手伝ってください。
+te-mo|高くて、買います。|疲れているので、仕事を続けます。
+ba|安くれば、買います。|この山に登るのに、海が見えます。
+tara-ii|明日晴れてもいいですね。|警察に話さなくてもいいですよ。
+nagara|母が料理してから、私は掃除します。|ご飯を食べる前に、勉強します。
+tame-ni|日本語が話せるのに、勉強します。|友だちに会ったために、日本へ行きます。
+you-ni-but|よく見えるのに、大きく書きます。|祖母が分かるので、ゆっくり話します。
+you-ni-iu|早く来るために言いました。|医者はたばこを吸うように言いました。
+ka-dou-ka|いつ来ると、分かりません。|おいしいどうか、分かりません。
+sou-da-apparence|あの人はきれいだそうです。|重くそうです。
+sou-da-ouidire|明日は休みなそうです。|この映画はおもしろいだそうです。
+te-iku-kuru|すぐ戻りますから、パンを買ってみます。|これからも勉強してきました。
+hazu|私は明日、京都へ行くようです。|このホテルは静かだはずです。
+kamoshirenai|病気なかもしれません。|電車が遅れるそうです。
+you-da|夢だようです。|パーティーをしているつもりです。
+tokoro|去年、日本に来るところです。|今、食べているところです。
+ta-bakari|この車は買ってばかりです。|息子は遊ぶところです。
+te-miru|立っておきましたが、立てませんでした。|この料理を食べてしまいます。
+hajimeru-owaru|本を読む始めました。|急に雨が降り終わりました。
+noni|雨なので、出かけましょう。|高かっただのに、もうこわれました。
+hodo-nai|昨日は今日ほど寒くないです。|バスは電車ほど速いです。
+shika-nai|百円だけありません。|席が一つもありません。
+te-ageru-kureru|先生、手伝ってくれます。|弟に宿題を手伝ってもらいました。
+te-itadakemasen-ka|教えてあげませんか。|道を教えてもいいですか。
+passif|私は足を踏みました。|弟にケーキを食べました。
+mama|電気をつけるまま寝ました。|めがねをかけながら寝ました。
+aida-ni|留守の前に、だれか来ました。|電車を降りてから、本を読んでいました。
+te-hoshii|弟は車がほしがっています。|娘にもっと勉強してあげたいです。
+keigo-respect|私は明日おいでになります。|何時にお帰りいたしますか。
+keigo-humble|先生が荷物を持ってまいります。|お手紙を拝見になりました。

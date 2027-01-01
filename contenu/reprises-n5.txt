@@ -1,44 +1,44 @@
-# règle | mot de départ+construction attendue | intention | phrase à compléter | lecture/autres réponses justes | explication | intention du contraste au mini-test
-wa-desu|会社員|Ma grande sœur n’est pas employée de bureau.|姉は[会社員じゃありません]。|かいしゃいんじゃありません/会社員ではありません/かいしゃいんではありません/会社員じゃないです/かいしゃいんじゃないです/会社員ではないです/かいしゃいんではないです|Pour nier un nom, です devient じゃありません.|Tu es étudiant. Dis-le poliment.
-no|日本語|C’est un professeur de japonais.|[日本語の]先生です。|にほんごの|Le détail vient en premier. 先生 dit de qui on parle.|Tu montres un livre. Il est à toi.
-ka-ne-yo|時計|Vous regardez la même montre. « C’est une belle montre, n’est-ce pas ? »|いい[時計ですね]。|とけいですね/時計ですよね/とけいですよね|Vous voyez la montre tous les deux. ね cherche l’accord.|Tu demandes son nom à quelqu’un.
-kore-kono|かばん+avec *あれ* ou *あの*|Le sac qu’on voit là-bas est à mon père.|[あのかばん]は父のです。|あのかばん/あの鞄|Un nom suit : あれ devient あの.|Tu tiens un livre. Dis qu’il est à toi.
-wa-ga|あれ|On te demande lequel est ton sac. « C’est celui-là, là-bas. »|[あれが]私のかばんです。|あれが|あれ est la réponse à « lequel ? ». Il prend が.|On a sonné pendant que tu dormais. Demande qui est venu.
-masu|食べます+au passé|Ce matin, je n’ai pas mangé de pain.|今朝、パンは[食べませんでした]。|たべませんでした/食べなかったです/たべなかったです|ませんでした réunit la négation et le passé.|Hier, tu es allé à l’école.
-to-e|先生|J’ai parlé avec le professeur.|[先生と]話しました。|せんせいと|La personne avec qui tu parles prend と.|Ta petite sœur t’a accompagné au parc.
-mo|肉|Je ne mange pas de poisson. Pas de viande non plus.|魚は食べません。[肉も]食べません。|にくも|Avec un verbe négatif, も veut dire « non plus ».|Ton amie est étudiante. Tu l’es aussi.
-ga-suki|日本語+avec la bonne particule, autre que は|Je comprends un peu le japonais.|[日本語が]少し分かります。|にほんごが|Avec 分かる, ce qu’on comprend prend が.|La musique te plaît. Dis-le.
-aru-iru|花|Il y a des fleurs sur la table.|テーブルの上に[花があります]。|はながあります|Des fleurs sont des plantes : あります.|Tu aperçois un chat dans le jardin.
-ya-nado|雑誌+et ferme la liste d’exemples|Il y a des journaux, des magazines, etc.|新聞や[雑誌など]があります。|ざっしなど/雑誌とか/ざっしとか|など suit le dernier exemple et laisse la liste ouverte.|Ton père et ta mère sont venus, et personne d’autre.
-kara-made|六時|Le magasin est ouvert jusqu’à six heures.|店は[六時まで]です。|ろくじまで/6時まで|まで marque la fin.|Les cours commencent à neuf heures.
-i-adj|大きい|La chambre n’était pas grande.|部屋は[大きくなかった]です。|おおきくなかった|Négation et passé : い devient くなかった.|Hier, tu as eu froid dehors. Raconte le temps qu’il faisait.
-na-adj|元気+employé comme adjectif en な|Hier, ma mère n’était pas en forme.|昨日、母は[元気じゃなかった]です。|げんきじゃなかった/元気ではなかった/げんきではなかった|Un adjectif en な se nie comme un nom : じゃなかった.|La chambre est sale. Dis-le sans employer « sale ».
-yori-hou|魚+avec *ほう*|Je préfère le poisson à la viande.|肉より[魚のほうが]好きです。|さかなのほうが/魚の方が/さかなの方が|のほうが suit ce que tu préfères.|Le train va plus vite que le bus.
-ichiban|速い|C’est cette voiture la plus rapide.|この車が[いちばん速い]です。|いちばんはやい/一番速い/一番はやい/もっとも速い/もっともはやい|いちばん se place devant l’adjectif.|Ton ami préfère-t-il les chiens ou les chats ? Demande-le-lui.
-interrogatifs|店+avec *どんな* ou *どの*|Voici trois magasins. Dans lequel achètes-tu ?|[どの店]で買いますか。|どのみせ|Il faut choisir parmi trois magasins : どの.|Plusieurs bus attendent. Demande à ton ami lequel il prend.
-forme-dico|見ます|Comment cherches-tu « regarder » dans le dictionnaire ?|辞書では「[見る]」です。|みる|見ます est du groupe 2, malgré le son « i ». ます devient る.|Sous quelle forme cherches-tu « boire » dans le dictionnaire ?
-forme-te|聞く+à la forme en *て*|Écoutez cette chanson, s’il vous plaît.|この歌を[聞いて]ください。|きいて/聴いて|聞きます devient 聞いて.|Dis au chauffeur d’aller tout droit.
-te-lien|有名+avec la forme de liaison en *て* ou *で*|Ce professeur est connu et gentil.|この先生は[有名で]、親切です。|ゆうめいで|Un adjectif en な se relie avec で.|Ce restaurant n’est pas cher et on y mange bien.
-ku-ni-verbe|元気|Les enfants jouent avec entrain.|子どもは[元気に]遊びます。|げんきに/元気よく/げんきよく|Un adjectif en な prend に devant le verbe.|Tu te lèves tôt. Dis-le.
-naru|有名|Ce restaurant est devenu connu.|この店は[有名に]なりました。|ゆうめいに|Un adjectif en な prend に devant なる.|Hier, il faisait bon. Ce matin, le froid est arrivé.
-tai|歌う|Aujourd’hui, je n’ai pas envie de chanter.|今日は[歌いたくない]です。|うたいたくない|たい devient たくない, comme un adjectif en い.|Ce gâteau te fait envie.
-ni-iku|会う+avec *に*, sans *ため*|Je vais à Osaka voir un ami.|大阪へ友だちに[会いに]行きます。|あいに|会います perd ます. に donne le but du déplacement.|Tu pars à la librairie pour acheter un livre.
-masenka-mashou|帰る+pour entraîner l’autre, sans poser de question|Vous êtes tous les deux d’accord pour partir. « Bon, rentrons. »|じゃ、[帰りましょう]。|かえりましょう|L’autre est déjà d’accord : ましょう.|Tu vas au musée. Invite un ami à t’accompagner, en lui laissant le choix.
-forme-nai|来る+à la forme familière|À un ami : « Hier, Tanaka n’est pas venu. »|昨日、田中さんは[来なかった]。|こなかった|来る devient 来ない, lu « konai ». Au passé, ない devient なかった.|Un ami te demande si tu achètes ce sac. Tu ne le prends pas.
-forme-ta|休む+à la forme familière|À un ami : « Hier, je me suis reposé. »|昨日は[休んだ]。|やすんだ|休んで finit par で : il devient 休んだ.|Un ami te demande si tu as bu ton thé. C’est fait.
-te-kudasai|忘れる|N’oubliez pas votre médicament, s’il vous plaît.|薬を[忘れないで]ください。|わすれないで|Pour demander d’éviter une action, ない est suivi de で.|Le sol est mouillé. Demande qu’on n’entre pas.
-te-kara|脱ぐ+avec *から*|J’enlève mes chaussures, et seulement ensuite j’entre dans la pièce.|くつを[脱いでから]、部屋に入ります。|ぬいでから|脱ぐ devient 脱いで.|Tu dînes, et tu ne te couches qu’une fois le repas fini.
-mae-ato|終わる+avec *あとで*|Une fois le film fini, nous dînons.|映画が[終わったあとで]、食事をします。|おわったあとで/終わった後で|Le film est fini quand vous dînez. あとで suit la forme en た.|Hier soir, tu as lu un peu, puis tu t’es couché.
-te-iru|持つ|Mon grand frère a une voiture.|兄は車を[持っています]。|もっています/持ってます/もってます|Posséder est un état qui dure : ています.|Tu habites à Tokyo.
-mou-mada|読む|Je n’ai pas encore lu ce livre.|この本はまだ[読んでいません]。|よんでいません/読んでません/よんでません/読んでいないです/よんでいないです/読んでないです/よんでないです|まだ et ていません : ce n’est pas fait pour l’instant.|On t’invite à déjeuner. Tu as encore le ventre vide.
-kara-cause|静か+avec *から*|C’est calme ici, donc je dors bien.|ここは[静かですから]、よく寝ます。|しずかですから/静かだから/しずかだから|静か est un adjectif en な. Il lui faut です, ou だ, devant から.|Tu ne travailles pas aujourd’hui. La raison : c’est dimanche.
-kedo|有名+avec *けど*|Ce restaurant est connu, mais bon marché.|この店は[有名だけど]、安いです。|ゆうめいだけど/有名ですけど/ゆうめいですけど/有名だけれど/ゆうめいだけれど/有名だけれども/ゆうめいだけれども/有名ですけれど/ゆうめいですけれど/有名ですけれども/ゆうめいですけれども|Un adjectif en な garde だ, ou です, devant けど.|La maison est calme, mais loin de tout.
-goro-gurai|一週間+avec *ごろ* ou *ぐらい*|Le voyage dure environ une semaine.|旅行は[一週間ぐらい]です。|いっしゅうかんぐらい/一週間くらい/いっしゅうかんくらい/1週間ぐらい/1週間くらい|一週間 est une durée : ぐらい.|Ton attente a duré environ trois heures.
-toki|病気+avec *とき*|Quand je suis malade, je vais à l’hôpital.|[病気のとき]、病院へ行きます。|びょうきのとき/病気の時/病気のときに/びょうきのときに/病気のときは/びょうきのときは/病気のときには/びょうきのときには|病気 est un nom. Il prend の devant とき.|Tu éteins la lumière au moment de te coucher.
-tari|飲む+au passé|J’ai mangé des gâteaux, bu du thé, entre autres.|お菓子を食べたり、お茶を[飲んだりしました]。|のんだりしました|飲む devient 飲んだ, puis on ajoute り. しました termine la liste au passé.|Hier, tu as lu et regardé la télé, entre autres.
-ageru-morau|avec *あげる*, *くれる* ou *もらう*, au passé|J’ai reçu un sac de ma grande sœur.|姉にかばんを[もらいました]。|もらいました|Tu reçois, et celle qui donne prend に : もらう.|Un ami t’a offert un livre.
-nanika-nanimo|だれ|Personne n’a compris.|[だれも]分かりませんでした。|だれも/誰も|だれも et un verbe négatif : personne.|Tu as attendu tes invités pour rien.
-no-ga|教える+avec *の*|Enseigner le japonais est intéressant.|日本語を[教えるのは]おもしろいです。|おしえるのは/教えるのが/おしえるのが|の fait de l’action un nom. は en fait le thème.|Chanter te plaît beaucoup.
-koto-ga-dekiru|入る+avec *こと*|On ne peut pas entrer dans cette pièce.|この部屋には[入ることができません]。|はいることができません/入ることはできません/はいることはできません/入ることができないです/はいることができないです/入ることはできないです/はいることはできないです|こと suit la forme du dictionnaire. La négation se met sur できる.|Tu parles japonais. Dis que tu en es capable.
-amari-zenzen|忙しい|Aujourd’hui, je ne suis pas occupé du tout.|今日はぜんぜん[忙しくない]です。|いそがしくない|ぜんぜん demande ici une négation : い devient くない.|Le prix de ce sac te paraît raisonnable.
-dake|野菜|Je mange seulement des légumes.|[野菜だけ]食べます。|やさいだけ/野菜だけを/やさいだけを|だけ suit le nom qu’il limite.|À la boulangerie, tu veux un seul gâteau.
+# règle | mot de départ+construction attendue | intention | phrase à compléter | lecture/autres réponses justes | intention du contraste au mini-test
+wa-desu|会社員|Ma grande sœur n’est pas employée de bureau.|姉は[会社員じゃありません]。|かいしゃいんじゃありません/会社員ではありません/かいしゃいんではありません/会社員じゃないです/かいしゃいんじゃないです/会社員ではないです/かいしゃいんではないです|Tu es étudiant. Dis-le poliment.
+no|日本語|C’est un professeur de japonais.|[日本語の]先生です。|にほんごの|Tu montres un livre. Il est à toi.
+ka-ne-yo|時計|Vous regardez la même montre. « C’est une belle montre, n’est-ce pas ? »|いい[時計ですね]。|とけいですね/時計ですよね/とけいですよね|Tu demandes son nom à quelqu’un.
+kore-kono|かばん+avec *あれ* ou *あの*|Le sac qu’on voit là-bas est à mon père.|[あのかばん]は父のです。|あのかばん/あの鞄|Tu tiens un livre. Dis qu’il est à toi.
+wa-ga|あれ|On te demande lequel est ton sac. « C’est celui-là, là-bas. »|[あれが]私のかばんです。|あれが|On a sonné pendant que tu dormais. Demande qui est venu.
+masu|食べます+au passé|Ce matin, je n’ai pas mangé de pain.|今朝、パンは[食べませんでした]。|たべませんでした/食べなかったです/たべなかったです|Hier, tu es allé à l’école.
+to-e|先生|J’ai parlé avec le professeur.|[先生と]話しました。|せんせいと|Ta petite sœur t’a accompagné au parc.
+mo|肉|Je ne mange pas de poisson. Pas de viande non plus.|魚は食べません。[肉も]食べません。|にくも|Ton amie est étudiante. Tu l’es aussi.
+ga-suki|日本語+avec la bonne particule, autre que は|Je comprends un peu le japonais.|[日本語が]少し分かります。|にほんごが|La musique te plaît. Dis-le.
+aru-iru|花|Il y a des fleurs sur la table.|テーブルの上に[花があります]。|はながあります|Tu aperçois un chat dans le jardin.
+ya-nado|雑誌+et ferme la liste d’exemples|Il y a des journaux, des magazines, etc.|新聞や[雑誌など]があります。|ざっしなど/雑誌とか/ざっしとか|Ton père et ta mère sont venus, et personne d’autre.
+kara-made|六時|Le magasin est ouvert jusqu’à six heures.|店は[六時まで]です。|ろくじまで/6時まで|Les cours commencent à neuf heures.
+i-adj|大きい|La chambre n’était pas grande.|部屋は[大きくなかった]です。|おおきくなかった|Hier, tu as eu froid dehors. Raconte le temps qu’il faisait.
+na-adj|元気+employé comme adjectif en な|Hier, ma mère n’était pas en forme.|昨日、母は[元気じゃなかった]です。|げんきじゃなかった/元気ではなかった/げんきではなかった|La chambre est sale. Dis-le sans employer « sale ».
+yori-hou|魚+avec *ほう*|Je préfère le poisson à la viande.|肉より[魚のほうが]好きです。|さかなのほうが/魚の方が/さかなの方が|Le train va plus vite que le bus.
+ichiban|速い|C’est cette voiture la plus rapide.|この車が[いちばん速い]です。|いちばんはやい/一番速い/一番はやい/もっとも速い/もっともはやい|Ton ami préfère-t-il les chiens ou les chats ? Demande-le-lui.
+interrogatifs|店+avec *どんな* ou *どの*|Voici trois magasins. Dans lequel achètes-tu ?|[どの店]で買いますか。|どのみせ|Plusieurs bus attendent. Demande à ton ami lequel il prend.
+forme-dico|見ます|Comment cherches-tu « regarder » dans le dictionnaire ?|辞書では「[見る]」です。|みる|Sous quelle forme cherches-tu « boire » dans le dictionnaire ?
+forme-te|聞く+à la forme en *て*|Écoutez cette chanson, s’il vous plaît.|この歌を[聞いて]ください。|きいて/聴いて|Dis au chauffeur d’aller tout droit.
+te-lien|有名+avec la forme de liaison en *て* ou *で*|Ce professeur est connu et gentil.|この先生は[有名で]、親切です。|ゆうめいで|Ce restaurant n’est pas cher et on y mange bien.
+ku-ni-verbe|元気|Les enfants jouent avec entrain.|子どもは[元気に]遊びます。|げんきに/元気よく/げんきよく|Tu te lèves tôt. Dis-le.
+naru|有名|Ce restaurant est devenu connu.|この店は[有名に]なりました。|ゆうめいに|Hier, il faisait bon. Ce matin, le froid est arrivé.
+tai|歌う|Aujourd’hui, je n’ai pas envie de chanter.|今日は[歌いたくない]です。|うたいたくない|Ce gâteau te fait envie.
+ni-iku|会う+avec *に*, sans *ため*|Je vais à Osaka voir un ami.|大阪へ友だちに[会いに]行きます。|あいに|Tu pars à la librairie pour acheter un livre.
+masenka-mashou|帰る+pour entraîner l’autre, sans poser de question|Vous êtes tous les deux d’accord pour partir. « Bon, rentrons. »|じゃ、[帰りましょう]。|かえりましょう|Tu vas au musée. Invite un ami à t’accompagner, en lui laissant le choix.
+forme-nai|来る+à la forme familière|À un ami : « Hier, Tanaka n’est pas venu. »|昨日、田中さんは[来なかった]。|こなかった|Un ami te demande si tu achètes ce sac. Tu ne le prends pas.
+forme-ta|休む+à la forme familière|À un ami : « Hier, je me suis reposé. »|昨日は[休んだ]。|やすんだ|Un ami te demande si tu as bu ton thé. C’est fait.
+te-kudasai|忘れる|N’oubliez pas votre médicament, s’il vous plaît.|薬を[忘れないで]ください。|わすれないで|Le sol est mouillé. Demande qu’on n’entre pas.
+te-kara|脱ぐ+avec *から*|J’enlève mes chaussures, et seulement ensuite j’entre dans la pièce.|くつを[脱いでから]、部屋に入ります。|ぬいでから|Tu dînes, et tu ne te couches qu’une fois le repas fini.
+mae-ato|終わる+avec *あとで*|Une fois le film fini, nous dînons.|映画が[終わったあとで]、食事をします。|おわったあとで/終わった後で|Hier soir, tu as lu un peu, puis tu t’es couché.
+te-iru|持つ|Mon grand frère a une voiture.|兄は車を[持っています]。|もっています/持ってます/もってます|Tu habites à Tokyo.
+mou-mada|読む|Je n’ai pas encore lu ce livre.|この本はまだ[読んでいません]。|よんでいません/読んでません/よんでません/読んでいないです/よんでいないです/読んでないです/よんでないです|On t’invite à déjeuner. Tu as encore le ventre vide.
+kara-cause|静か+avec *から*|C’est calme ici, donc je dors bien.|ここは[静かですから]、よく寝ます。|しずかですから/静かだから/しずかだから|Tu ne travailles pas aujourd’hui. La raison : c’est dimanche.
+kedo|有名+avec *けど*|Ce restaurant est connu, mais bon marché.|この店は[有名だけど]、安いです。|ゆうめいだけど/有名ですけど/ゆうめいですけど/有名だけれど/ゆうめいだけれど/有名だけれども/ゆうめいだけれども/有名ですけれど/ゆうめいですけれど/有名ですけれども/ゆうめいですけれども|La maison est calme, mais loin de tout.
+goro-gurai|一週間+avec *ごろ* ou *ぐらい*|Le voyage dure environ une semaine.|旅行は[一週間ぐらい]です。|いっしゅうかんぐらい/一週間くらい/いっしゅうかんくらい/1週間ぐらい/1週間くらい|Ton attente a duré environ trois heures.
+toki|病気+avec *とき*|Quand je suis malade, je vais à l’hôpital.|[病気のとき]、病院へ行きます。|びょうきのとき/病気の時/病気のときに/びょうきのときに/病気のときは/びょうきのときは/病気のときには/びょうきのときには|Tu éteins la lumière au moment de te coucher.
+tari|飲む+au passé|J’ai mangé des gâteaux, bu du thé, entre autres.|お菓子を食べたり、お茶を[飲んだりしました]。|のんだりしました|Hier, tu as lu et regardé la télé, entre autres.
+ageru-morau|avec *あげる*, *くれる* ou *もらう*, au passé|J’ai reçu un sac de ma grande sœur.|姉にかばんを[もらいました]。|もらいました|Un ami t’a offert un livre.
+nanika-nanimo|だれ|Personne n’a compris.|[だれも]分かりませんでした。|だれも/誰も|Tu as attendu tes invités pour rien.
+no-ga|教える+avec *の*|Enseigner le japonais est intéressant.|日本語を[教えるのは]おもしろいです。|おしえるのは/教えるのが/おしえるのが|Chanter te plaît beaucoup.
+koto-ga-dekiru|入る+avec *こと*|On ne peut pas entrer dans cette pièce.|この部屋には[入ることができません]。|はいることができません/入ることはできません/はいることはできません/入ることができないです/はいることができないです/入ることはできないです/はいることはできないです|Tu parles japonais. Dis que tu en es capable.
+amari-zenzen|忙しい|Aujourd’hui, je ne suis pas occupé du tout.|今日はぜんぜん[忙しくない]です。|いそがしくない|Le prix de ce sac te paraît raisonnable.
+dake|野菜|Je mange seulement des légumes.|[野菜だけ]食べます。|やさいだけ/野菜だけを/やさいだけを|À la boulangerie, tu veux un seul gâteau.

@@ -1,44 +1,44 @@
-# identifiant | phrase finale par groupes | traduction | explication | autres ordres naturels (* : tous les ordres, le dernier groupe restant à la fin)
-wa-desu|はじめまして。 私 は マリー です|Enchantée. Je m’appelle Marie.|は annonce que tu parles de toi. です termine poliment.|
-no|私は 日本の 会社の 社員です|Je suis employée dans une entreprise japonaise.|Chaque détail précède le nom qu’il précise. 社員 vient à la fin : c’est ce que tu es.|
-ka-ne-yo|山田さんは 先生 です か|Et vous, Yamada, vous êtes professeur ?|L’ordre des mots ne change pas. か à la fin suffit à poser la question.|
-kore-kono|この 黒い かばんは だれの ですか|Ce sac noir, ici, est à qui ?|Un nom suit, donc il faut この. だれの demande à qui est le sac.|
-wa-ga|どれ が あなたの かさ ですか|Lequel est ton parapluie ?|どれ est ce que tu cherches. Il prend が.|
-masu|昨日は テレビを 見ません でした|Hier, je n’ai pas regardé la télé.|ません nie l’action et でした la place dans le passé.|テレビを昨日は見ませんでした
-to-e|弟と 山 へ 行きました|Je suis allé à la montagne avec mon petit frère.|と suit la personne qui t’accompagne, へ l’endroit où tu vas.|山へ弟と行きました
-mo|私 も 日本の 映画を 見ます|Moi aussi, je regarde des films japonais.|も prend la place de は pour dire « moi aussi ».|日本の映画を私も見ます
-ga-suki|私は 日本の 料理 が 好きです|J’aime la cuisine japonaise.|Avec 好き, ce qu’on aime prend が.|日本の料理が私は好きです
-aru-iru|銀行の 隣に スーパー が あります|À côté de la banque, il y a un supermarché.|Un supermarché est une chose : あります. Le lieu prend に.|スーパーが銀行の隣にあります
-ya-nado|肉 や 野菜 などが あります|Il y a de la viande, des légumes, etc.|や et など donnent des exemples et laissent la liste ouverte.|野菜や肉などがあります
-kara-made|店は 朝 八時 から 夜 九時 までです|Le magasin est ouvert de huit heures du matin à neuf heures du soir.|から suit l’heure d’ouverture, まで l’heure de fermeture.|
-i-adj|ご飯は とても おいしかった です|Les repas étaient très bons.|おいしい porte le passé. です reste là pour la politesse.|
-na-adj|海の 近くの きれい な ホテル でした|C’était un bel hôtel près de la mer.|きれい prend な devant ホテル. Le passé se met à la fin, sur です.|
-yori-hou|花 より 時計の ほうが いいです|Une montre, ce serait mieux que des fleurs.|より suit l’idée que tu écartes, のほうが celle que tu préfères.|時計のほうが花よりいいです
-ichiban|この 店の 中で 赤い 時計が いちばん 安いです|Dans ce magasin, c’est la montre rouge la moins chère.|の中で donne le groupe et いちばん désigne la première.|赤い時計がこの店の中でいちばん安いです
-interrogatifs|お母さんは どんな 花 が 好きですか|Quel genre de fleurs aime ta mère ?|どんな précède un nom et demande une description.|どんな花がお母さんは好きですか
-forme-dico|辞書を 見る 時間 が あります|J’ai le temps de regarder dans le dictionnaire.|見る garde la forme du dictionnaire devant 時間.|
-forme-te|すみません、 この 漢字を 読んで ください|Excusez-moi, lisez-moi ce kanji, s’il vous plaît.|読む devient 読んで devant ください.|
-te-lien|この 部屋は 新しくて 駅に 近い です|Cet appartement est neuf et proche de la gare.|新しい devient 新しくて pour relier la seconde qualité.|
-ku-ni-verbe|昨日 台所を きれいに 掃除しました|Hier, j’ai bien nettoyé la cuisine.|きれいに dit comment tu as nettoyé. Il décrit l’action.|台所を昨日きれいに掃除しました;昨日きれいに台所を掃除しました
-naru|来月 ここは 静か に なります|Le mois prochain, ce sera plus calme ici.|静か est un adjectif en な : il prend に devant なります.|ここは来月静かになります
-tai|来週 コンサートに 行き たい です|J’aimerais aller à un concert la semaine prochaine.|行きます perd ます devant たい.|コンサートに来週行きたいです
-ni-iku|土曜日 コンサートの 切符を 買いに 行きます|Samedi, je vais acheter les billets du concert.|買いに donne le but du déplacement.|コンサートの切符を土曜日買いに行きます;コンサートの切符を買いに土曜日行きます
-masenka-mashou|じゃ、 六時に 駅の 前で 会い ましょう|Alors, retrouvons-nous à six heures devant la gare.|Vous êtes d’accord pour sortir : ましょう.|じゃ、駅の前で六時に会いましょう
-forme-nai|昨日は 早く 寝 なかった|Hier, je ne me suis pas couché tôt.|寝る devient 寝ない, puis 寝なかった au passé.|
-forme-ta|家で 友だちと ゲームを した|J’ai joué à des jeux chez moi avec un ami.|した est le passé familier de する.|家でゲームを友だちとした;友だちと家でゲームをした;ゲームを家で友だちとした;友だちとゲームを家でした;ゲームを友だちと家でした
-te-kudasai|今日は 仕事に 行かない で ください|N’allez pas au travail aujourd’hui, s’il vous plaît.|行かないでください demande d’éviter l’action.|仕事に今日は行かないでください
-te-kara|朝ご飯を 食べて から 薬を 飲んでください|Prenez le médicament une fois le petit déjeuner terminé.|食べてから impose l’ordre : le repas d’abord.|薬を朝ご飯を食べてから飲んでください
-mae-ato|寝る 前に 電話して ください|Appelez-moi avant de dormir, s’il vous plaît.|前に suit la forme du dictionnaire 寝る.|
-te-iru|今 台所で 料理を して います|En ce moment, je suis en train de cuisiner.|しています montre l’action en cours.|台所で今料理をしています;今料理を台所でしています
-mou-mada|母は まだ 帰って いません|Ma mère n’est pas encore rentrée.|まだ et ていません : ce n’est pas fait pour l’instant.|まだ母は帰っていません
-kara-cause|電車が 止まりました から、 遅れます|Le train s’est arrêté, donc je serai en retard.|La cause vient d’abord, suivie de から.|
-kedo|急ぎました が、 まだ 駅に います|Je me suis dépêché, mais je suis encore à la gare.|が oppose tes efforts au résultat.|
-goro-gurai|あと 十五分 ぐらい 待って ください|Attends encore une quinzaine de minutes, s’il te plaît.|十五分 est ici une durée : ぐらい.|
-toki|子ども の とき 山へ 行きました|Enfant, j’allais à la montagne.|子ども est un nom : il prend の devant とき.|山へ子どものとき行きました
-tari|川で 遊んだり 花を 見たり しました|Je jouais dans la rivière, je regardais les fleurs, entre autres.|たり cite des exemples. しました termine la liste au passé.|花を見たり川で遊んだりしました
-ageru-morau|父が 新しい 自転車を くれました|Mon père m’a offert un nouveau vélo.|Le vélo vient vers toi et ton père prend が : くれる.|新しい自転車を父がくれました
-nanika-nanimo|母の 誕生日に 何か あげたい です|J’aimerais offrir quelque chose pour l’anniversaire de ma mère.|何か laisse le cadeau dans le vague.|何か母の誕生日にあげたいです
-no-ga|家族と 山を 歩く のが 好きです|J’aime marcher en montagne avec ma famille.|の fait de l’action un nom, que が relie à 好き.|山を家族と歩くのが好きです
-koto-ga-dekiru|私は 日本の 歌を 歌う ことができます|Je sais chanter des chansons japonaises.|歌う reste à la forme du dictionnaire devant ことができます.|日本の歌を私は歌うことができます
-amari-zenzen|私は 辛い 料理を あまり 食べません|Je ne mange pas beaucoup de plats épicés.|あまり et un verbe négatif : pas beaucoup.|私はあまり辛い料理を食べません;辛い料理を私はあまり食べません
-dake|今日は サラダ だけ 食べます|Aujourd’hui, je mange seulement une salade.|だけ suit ce que tu limites et prend ici la place de を.|サラダだけ今日は食べます
+# identifiant | phrase finale par groupes | traduction | autres ordres naturels (* : tous les ordres, le dernier groupe restant à la fin)
+wa-desu|はじめまして。 私 は マリー です|Enchantée. Je m’appelle Marie.|
+no|私は 日本の 会社の 社員です|Je suis employée dans une entreprise japonaise.|
+ka-ne-yo|山田さんは 先生 です か|Et vous, Yamada, vous êtes professeur ?|
+kore-kono|この 黒い かばんは だれの ですか|Ce sac noir, ici, est à qui ?|
+wa-ga|どれ が あなたの かさ ですか|Lequel est ton parapluie ?|
+masu|昨日は テレビを 見ません でした|Hier, je n’ai pas regardé la télé.|テレビを昨日は見ませんでした
+to-e|弟と 山 へ 行きました|Je suis allé à la montagne avec mon petit frère.|山へ弟と行きました
+mo|私 も 日本の 映画を 見ます|Moi aussi, je regarde des films japonais.|日本の映画を私も見ます
+ga-suki|私は 日本の 料理 が 好きです|J’aime la cuisine japonaise.|日本の料理が私は好きです
+aru-iru|銀行の 隣に スーパー が あります|À côté de la banque, il y a un supermarché.|スーパーが銀行の隣にあります
+ya-nado|肉 や 野菜 などが あります|Il y a de la viande, des légumes, etc.|野菜や肉などがあります
+kara-made|店は 朝 八時 から 夜 九時 までです|Le magasin est ouvert de huit heures du matin à neuf heures du soir.|
+i-adj|ご飯は とても おいしかった です|Les repas étaient très bons.|
+na-adj|海の 近くの きれい な ホテル でした|C’était un bel hôtel près de la mer.|
+yori-hou|花 より 時計の ほうが いいです|Une montre, ce serait mieux que des fleurs.|時計のほうが花よりいいです
+ichiban|この 店の 中で 赤い 時計が いちばん 安いです|Dans ce magasin, c’est la montre rouge la moins chère.|赤い時計がこの店の中でいちばん安いです
+interrogatifs|お母さんは どんな 花 が 好きですか|Quel genre de fleurs aime ta mère ?|どんな花がお母さんは好きですか
+forme-dico|辞書を 見る 時間 が あります|J’ai le temps de regarder dans le dictionnaire.|
+forme-te|すみません、 この 漢字を 読んで ください|Excusez-moi, lisez-moi ce kanji, s’il vous plaît.|
+te-lien|この 部屋は 新しくて 駅に 近い です|Cet appartement est neuf et proche de la gare.|
+ku-ni-verbe|昨日 台所を きれいに 掃除しました|Hier, j’ai bien nettoyé la cuisine.|台所を昨日きれいに掃除しました;昨日きれいに台所を掃除しました
+naru|来月 ここは 静か に なります|Le mois prochain, ce sera plus calme ici.|ここは来月静かになります
+tai|来週 コンサートに 行き たい です|J’aimerais aller à un concert la semaine prochaine.|コンサートに来週行きたいです
+ni-iku|土曜日 コンサートの 切符を 買いに 行きます|Samedi, je vais acheter les billets du concert.|コンサートの切符を土曜日買いに行きます;コンサートの切符を買いに土曜日行きます
+masenka-mashou|じゃ、 六時に 駅の 前で 会い ましょう|Alors, retrouvons-nous à six heures devant la gare.|じゃ、駅の前で六時に会いましょう
+forme-nai|昨日は 早く 寝 なかった|Hier, je ne me suis pas couché tôt.|
+forme-ta|家で 友だちと ゲームを した|J’ai joué à des jeux chez moi avec un ami.|家でゲームを友だちとした;友だちと家でゲームをした;ゲームを家で友だちとした;友だちとゲームを家でした;ゲームを友だちと家でした
+te-kudasai|今日は 仕事に 行かない で ください|N’allez pas au travail aujourd’hui, s’il vous plaît.|仕事に今日は行かないでください
+te-kara|朝ご飯を 食べて から 薬を 飲んでください|Prenez le médicament une fois le petit déjeuner terminé.|薬を朝ご飯を食べてから飲んでください
+mae-ato|寝る 前に 電話して ください|Appelez-moi avant de dormir, s’il vous plaît.|
+te-iru|今 台所で 料理を して います|En ce moment, je suis en train de cuisiner.|台所で今料理をしています;今料理を台所でしています
+mou-mada|母は まだ 帰って いません|Ma mère n’est pas encore rentrée.|まだ母は帰っていません
+kara-cause|電車が 止まりました から、 遅れます|Le train s’est arrêté, donc je serai en retard.|
+kedo|急ぎました が、 まだ 駅に います|Je me suis dépêché, mais je suis encore à la gare.|
+goro-gurai|あと 十五分 ぐらい 待って ください|Attends encore une quinzaine de minutes, s’il te plaît.|
+toki|子ども の とき 山へ 行きました|Enfant, j’allais à la montagne.|山へ子どものとき行きました
+tari|川で 遊んだり 花を 見たり しました|Je jouais dans la rivière, je regardais les fleurs, entre autres.|花を見たり川で遊んだりしました
+ageru-morau|父が 新しい 自転車を くれました|Mon père m’a offert un nouveau vélo.|新しい自転車を父がくれました
+nanika-nanimo|母の 誕生日に 何か あげたい です|J’aimerais offrir quelque chose pour l’anniversaire de ma mère.|何か母の誕生日にあげたいです
+no-ga|家族と 山を 歩く のが 好きです|J’aime marcher en montagne avec ma famille.|山を家族と歩くのが好きです
+koto-ga-dekiru|私は 日本の 歌を 歌う ことができます|Je sais chanter des chansons japonaises.|日本の歌を私は歌うことができます
+amari-zenzen|私は 辛い 料理を あまり 食べません|Je ne mange pas beaucoup de plats épicés.|私はあまり辛い料理を食べません;辛い料理を私はあまり食べません
+dake|今日は サラダ だけ 食べます|Aujourd’hui, je mange seulement une salade.|サラダだけ今日は食べます

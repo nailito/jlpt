@@ -61,7 +61,7 @@ rappel: Une amie va prendre des photos dans un musée où c’est mal vu, sans �
 + Forme en ない + ほうがいい | ｛行|い｝かないほうがいいです。 | Il vaut mieux ne pas y aller.
 quand: Un conseil assez direct, pour une situation précise.
 faux: ｛行|い｝かなかったほうがいいです。 > ｛行|い｝かないほうがいいです。 = La forme en た ne sert que pour l'affirmation.
-dire: Ton ami a de la fièvre. Tu lui conseilles d'aller à l'hôpital. | ｛病院|びょういん｝に｛行|い｝ったほうがいいですよ。 = « Tu ferais mieux d'aller à l'hôpital. » たほうがいい donne un conseil. | ｛病院|びょういん｝に｛行|い｝ったことがありますよ。 = « Je suis déjà allé à l'hôpital. » たことがある raconte une expérience passée. Ça ne dit pas à ton ami ce qu'il devrait faire. | ｛病院|びょういん｝に｛行|い｝ってほうがいいですよ。 = Cette phrase ne se dit pas. Pour un conseil, ほうがいい suit la forme en た, 行った, et pas la forme en て.
+dire: Ton ami a de la fièvre. Tu lui conseilles d'aller à l'hôpital. | ｛病院|びょういん｝に｛行|い｝ったほうがいいですよ。 = « Tu ferais mieux d'aller à l'hôpital. » たほうがいい donne un conseil, et c'est ce que tu veux faire pour ton ami. | ｛病院|びょういん｝に｛行|い｝ったことがありますよ。 = « Je suis déjà allé à l'hôpital. » たことがある raconte une expérience passée. Ça ne dit pas à ton ami ce qu'il devrait faire. | ｛病院|びょういん｝に｛行|い｝ってほうがいいですよ。 = Cette phrase ne se dit pas. Pour un conseil, ほうがいい suit la forme en た, 行った, et pas la forme en て.
 ordre: ｛今日|きょう｝は / ｛出|で｝かけない / ほうが / いいです = Il vaut mieux ne pas sortir aujourd'hui.
 
 * sugiru | 2 4
@@ -484,7 +484,7 @@ rappel: Un ami passe bientôt son examen. Dis-lui poliment que tu espères qu’
 + Forme du dictionnaire + といい | ｛明日|あした｝｛晴|は｝れるといいですね。 | J'espère qu'il fera beau demain.
 quand: たらいい : un conseil, demandé ou donné. といいですね : un souhait, on n'y peut rien.
 faux: ｛明日|あした｝｛晴|は｝れたほうがいいですね。 > ｛明日|あした｝｛晴|は｝れるといいですね。 = ほうがいい est un conseil. On ne conseille pas le ciel.
-dire: Tu ne sais pas où acheter ton billet. Tu demandes conseil. | どこで｛切符|きっぷ｝を｛買|か｝ったらいいですか。 = « Où est-ce que je devrais acheter mon billet ? » たらいいですか demande un conseil. | どこで｛切符|きっぷ｝を｛買|か｝ってもいいですか。 = « Où est-ce que j'ai le droit d'acheter mon billet ? » てもいいですか demande une permission. Tu ne cherches pas une autorisation, tu ne sais pas où aller. | どこで｛切符|きっぷ｝を｛買|か｝いましたか。 = « Où as-tu acheté le billet ? » La question porte sur le passé et sur l'autre personne. Toi, tu n'as pas encore ton billet.
+dire: Tu ne sais pas où acheter ton billet. Tu demandes conseil. | どこで｛切符|きっぷ｝を｛買|か｝ったらいいですか。 = « Où est-ce que je devrais acheter mon billet ? » たらいいですか demande un conseil : tu ne sais pas où aller. | どこで｛切符|きっぷ｝を｛買|か｝ってもいいですか。 = « Où est-ce que j'ai le droit d'acheter mon billet ? » てもいいですか demande une permission. Tu ne cherches pas une autorisation, tu ne sais pas où aller. | どこで｛切符|きっぷ｝を｛買|か｝いましたか。 = « Où as-tu acheté le billet ? » La question porte sur le passé et sur l'autre personne. Toi, tu n'as pas encore ton billet.
 ordre: ｛早|はや｝く / ｛元気|げんき｝に / なると / いいですね = J'espère que vous irez vite mieux.
 
 * nagara | 4 6

@@ -1,0 +1,561 @@
+# Les corrections des exercices de la leçon guidée, règle par règle. Voir « Corrections » dans site/src/logique/parcours/README.md.
+# clavier et reprise : les deux formes à écrire. mini-test, ordre et finale : les trois phrases à construire. piège et situation : la traduction du choix, puis ce qui va ou non.
+
+* wa-desu
+clavier : Tu dis le métier de Tanaka. 先生 est un nom, et un nom a besoin de です pour finir la phrase poliment. です joue ici le rôle de « est ».
+reprise : Ta grande sœur n’est pas employée de bureau : il faut nier un nom. です devient じゃありません, collé au nom. ではありません veut dire la même chose, en plus écrit.
+mini-test : は montre de qui tu parles : 私は, « moi ». Vient ensuite ce que tu es, フランス人, puis です pour finir. L’ordre est donc : la personne, は, l’information, です.
+ordre : は montre de qui tu parles : 母は, « ma mère ». Ce qu’elle est vient après, et です ferme la phrase. 大学の se place devant 先生, car il le précise.
+finale : は montre que tu parles de toi : 私は. Ton nom vient ensuite, et です termine la phrase poliment. はじめまして se dit toujours en premier.
+piège juste : « Je suis étudiant. » 学生 est un nom : です vient juste après et joue le rôle de « suis ». は montre que tu parles de toi.
+piège faux : Cette phrase ne se dit pas. ます finit seulement les verbes, comme 食べます. 学生 est un nom : après lui, c’est です.
+piège autre : « C’est mon étudiant. » の relie les deux mots : « l’étudiant de moi ». Pour dire ce que tu es, il faut は.
+situation juste : « Ma mère n’est pas médecin. » 医者 est un nom : pour le nier, です devient じゃありません. は montre que tu parles de ta mère.
+situation faux : Cette phrase ne se dit pas. ません nie un verbe, comme 食べません. 医者 est un nom : il lui faut じゃありません.
+situation autre : « Ce n’est pas le médecin de ma mère. » の relie 母 et 医者. Tu parlerais d’un médecin, et pas du métier de ta mère.
+
+* no
+clavier : の relie deux noms, comme « de » en français, mais dans l’ordre inverse : d’abord le propriétaire, 友だち, puis の, puis l’objet, 本.
+reprise : の relie aussi un nom à ce qui le précise. De quel professeur parles-tu ? Celui de japonais : 日本語の vient donc devant 先生.
+mini-test : Chaque の fait passer le détail devant : 私の友だち, « mon ami », puis 大学の先生, « professeur d’université ». は sépare la personne de ce qu’elle est.
+ordre : On va du plus large au plus précis : 車の会社, « une entreprise de voitures », puis 会社の社員, « un employé de cette entreprise ». 社員, le nom principal, vient à la fin.
+finale : Le nom principal vient à la fin : tu es 社員, « employé ». De quoi ? 会社の. Quelle entreprise ? 日本の. Chaque détail se place devant ce qu’il précise.
+piège juste : « C’est mon livre. » D’abord la personne à qui il est, 私, puis の, puis l’objet, 本. C’est l’ordre inverse de « le livre de moi ».
+piège faux : « C’est le moi du livre. » Les deux mots sont inversés : le propriétaire doit venir en premier, et l’objet en dernier.
+piège autre : « Je suis un livre. » は dirait ce que tu es. Pour relier le livre à son propriétaire, il faut の.
+situation juste : « C’est un magasin de fleurs. » Le dernier nom dit de quoi on parle : ici un magasin, 店. 花の précise lequel.
+situation faux : « Ce sont les fleurs du magasin. » Le dernier nom dit de quoi on parle : tu montrerais des fleurs. Toi, tu montres un magasin.
+situation autre : « Ce sont des fleurs et un magasin. » と met deux choses côte à côte. Ici, « fleurs » précise le magasin : il faut の.
+
+* ka-ne-yo
+clavier : Pour poser une question, on garde la phrase et on ajoute か à la fin : 医者です devient 医者ですか. Rien d’autre ne bouge.
+reprise : ね veut dire « n’est-ce pas ? ». Vous regardez la même montre : tu ne lui apprends rien, tu cherches son accord. よ servirait à lui apprendre quelque chose.
+mini-test : L’ordre est celui d’une phrase normale : 田中さんは, 大学生, です. Seul か, tout à la fin, en fait une question.
+ordre : 日本の précise 車, donc il vient devant. ね se met tout à la fin, après です : tu cherches l’accord de l’autre.
+finale : Tu gardes l’ordre normal : la personne avec は, son métier, puis です. か se met tout à la fin et change la phrase en question.
+piège juste : « Comment vous appelez-vous ? » Mot à mot : « votre nom est quoi ? ». 何 pose la question, et か à la fin la marque. お devant 名前 est poli.
+piège faux : Cette phrase ne se dit pas ici. よ sert à apprendre une nouvelle à l’autre. Or 何 montre que c’est toi qui cherches l’information.
+piège autre : Cette phrase ne se dit pas ici. ね cherche l’accord sur une chose que vous savez tous les deux. Toi, tu ne connais pas son nom.
+situation juste : « Mon père est médecin, tu sais. » Ton ami ne le sait pas : よ montre que tu lui apprends quelque chose d’utile.
+situation faux : « Mon père est médecin, n’est-ce pas ? » ね ferait comme si ton ami le savait déjà. Or il l’ignore : il faut よ.
+situation autre : « Est-ce que mon père est médecin ? » Tu demanderais à ton ami le métier de ton propre père. Toi, tu le connais et tu l’annonces.
+
+* kore-kono
+clavier : Il y a un nom juste après, 新聞 : « ce journal ». Devant un nom, on emploie この. これ veut dire « ceci » et reste toujours seul.
+reprise : Le sac est là-bas, loin de vous deux : あ. Et un nom suit, かばん : il faut あの, pas あれ, qui s’emploie seul.
+mini-test : あれ s’emploie seul et montre une chose au loin : « cela, là-bas ». は le suit. Puis vient ce que c’est : 田中さんの車, la voiture de Tanaka.
+ordre : その se place devant le nom, et l’adjectif 白い aussi : その白いかばん. Ce groupe prend は, puis vient la question : いくらですか, « c’est combien ? ».
+finale : この et 黒い se placent devant かばん : « ce sac noir ». は suit ce groupe. Puis だれの demande à qui il est, et か ferme la question.
+piège juste : « Ce livre est à moi. » Le livre est dans ta main : こ. Un nom suit, 本, donc c’est この. 私の veut dire « le mien ».
+piège faux : Cette phrase ne se dit pas. これ veut dire « ceci » et s’emploie tout seul. Devant le nom 本, il devient この.
+piège autre : Cette phrase ne se dit pas. ここ veut dire « ici » : c’est un lieu. Pour montrer un objet devant son nom, il faut この.
+situation juste : « À qui est ce parapluie ? » Le parapluie est près de ton amie : そ. Un nom suit, かさ, donc c’est その.
+situation faux : Cette phrase ne se dit pas. それ veut dire « cela » et s’emploie tout seul. Devant le nom かさ, il devient その.
+situation autre : « À qui est ce parapluie, près de moi ? » こ montre une chose proche de toi. Or le parapluie est à côté de ton amie : その.
+
+* wa-ga
+clavier : だれ, « qui », est justement ce que tu cherches : c’est l’information nouvelle. Le mot qui la porte prend が. だれ ne va jamais avec は.
+reprise : On te demande « lequel ? ». Ta réponse, « celui-là », est l’information nouvelle : elle prend が. Avec は, tu parlerais de ce sac sans répondre à la question.
+mini-test : On te demande « lequel ? », et ta réponse est これ : elle prend が. Le reste est déjà connu : on cherchait le sac de ta sœur, 妹のかばん.
+ordre : どれ, « lequel », est ce que tu cherches : il prend が. Ce qu’on sait déjà vient après : 先生の本. か ferme la question.
+finale : どれ, « lequel », est ce que tu cherches : il prend が, jamais は. Ce qu’on sait déjà vient après : あなたのかさ. か ferme la question.
+piège juste : « Qui est venu ? » Tu sais que quelqu’un est venu, mais pas qui. だれ porte ce que tu cherches : il prend が.
+piège faux : Cette phrase ne se dit pas. は présente quelqu’un de déjà connu. Or だれ est justement la personne que tu ne connais pas.
+piège autre : Cette phrase ne se dit pas. を suit une chose sur laquelle on agit. Ici, だれ est la personne qui a fait l’action de venir.
+situation juste : « C’est le sac blanc qui est au professeur. » « Lequel ? » : ta réponse, le sac blanc, est l’information nouvelle. Elle prend が.
+situation faux : « Le sac blanc, lui, est au professeur. » は parlerait du sac blanc comme si on l’avait déjà choisi. Ici, c’est la réponse : が.
+situation autre : « C’est le professeur au sac blanc. » Le dernier nom dit de quoi on parle. Tu parlerais d’un professeur, pas d’un sac.
+
+* masu
+clavier : Hier, c’est passé : ます devient ました. Le début du verbe, 飲み, ne change pas. C’est pareil pour « je », « tu » ou « nous ».
+reprise : Il faut dire deux choses à la fois : non, et au passé. ません dit « non ». Avec でした, il passe au passé : ませんでした.
+mini-test : Le moment vient en premier, 昨日, puis le lieu, 家で, puis l’objet, テレビを. Le verbe se met toujours à la fin, au passé : ました.
+ordre : De qui parles-tu ? 母は, au début. Quand ? 毎朝. Quoi ? パンを. Le verbe vient à la fin. ます suffit pour une habitude.
+finale : ません dit « non » et でした place l’action dans le passé. Les deux se suivent à la fin : 見ませんでした, « je n’ai pas regardé ».
+piège juste : « Hier, je suis allé à l’école. » 昨日 montre que c’est passé : ます devient ました. Le reste de la phrase ne change pas.
+piège faux : Cette phrase ne se dit pas. ます parle d’une habitude ou de plus tard. Avec 昨日, « hier », il faut le passé : ました.
+piège autre : « Hier, je ne suis pas allé à l’école. » ませんでした dit que l’action n’a pas eu lieu. Or tu y es allé.
+situation juste : « Je ne bois pas de café. » C’est une habitude : ます sert pour les habitudes, et sa négation est ません.
+situation faux : « Je n’ai pas bu de café. » ませんでした parle d’un moment passé. Ici, tu n’en bois jamais : c’est une habitude.
+situation autre : « Je bois du café. » ます dirait que tu en bois d’habitude. C’est le contraire : il faut ません.
+
+* to-e
+clavier : 海 est l’endroit où tu vas. へ montre la direction, comme « à » en français, et se lit « e ». に convient aussi avec 行きます.
+reprise : Parler se fait à deux. と veut dire « avec » et suit la personne qui fait l’action avec toi : 先生と.
+mini-test : 父と dit avec qui, 日本へ dit où. Chaque particule vient juste après son nom. Le moment, 来週, se met au début et le verbe à la fin.
+ordre : 友だちと, « avec un ami », et 公園へ, « au parc ». と suit la personne, へ suit le lieu. Le verbe se met à la fin.
+finale : と suit la personne qui t’accompagne, 弟, et へ suit l’endroit où tu vas, 山. Le verbe 行きました ferme la phrase.
+piège juste : « Je suis allé au parc avec ma petite sœur. » Elle t’accompagne : と, « avec ». Le parc est l’endroit où tu vas : へ.
+piège faux : Cette phrase ne se dit pas. を suit une chose sur laquelle on agit. Pour la personne qui va avec toi, il faut と.
+piège autre : « Ma petite sœur est allée au parc. » は parle seulement d’elle. Rien ne dit que tu étais là aussi : il faut と.
+situation juste : « Je rentre à la maison avec un ami. » と suit la personne, 友だち. へ suit l’endroit où vous allez, 家.
+situation faux : Cette phrase ne se dit pas. と et へ sont échangés : on rentrerait « vers l’ami » et « avec la maison ».
+situation autre : « Je rentre chez mon ami. » 友だちの家 est la maison de ton ami. Ici, c’est avec lui que tu rentres : il faut と.
+
+* mo
+clavier : も veut dire « aussi ». Il vient après la personne qu’on ajoute, 母, et prend la place de は : on ne dit jamais はも.
+reprise : Tu ajoutes la viande à la liste de ce que tu ne manges pas. Avec un verbe négatif, も veut dire « non plus ». Il prend la place de は.
+mini-test : も suit la personne qu’on ajoute : 弟も, « mon petit frère aussi ». Il prend la place de は. La suite ne change pas : コーヒーを飲みます.
+ordre : も peut suivre un moment : 昨日も, « hier aussi ». C’est le jour qu’on ajoute. Puis vient 雨 et, comme c’est passé, でした.
+finale : も prend la place de は après 私 : « moi aussi ». Ce que tu regardes vient ensuite avec を, et le verbe se met à la fin.
+piège juste : « Moi aussi, je suis étudiant. » Ton amie l’est, tu l’es aussi : も s’ajoute après 私, à la place de は.
+piège faux : Cette phrase ne se dit pas. も prend la place de は. On ne garde jamais les deux l’un à côté de l’autre.
+piège autre : « Je suis étudiant. » La phrase est juste, mais は parle seulement de toi. Il manque l’idée de « moi aussi » : も.
+situation juste : « Moi aussi, je vais au parc. » C’est toi qu’on ajoute à ton ami : も vient donc après 私.
+situation faux : Cette phrase ne se dit pas. も et は ne se suivent pas ainsi. も prend toute la place de は.
+situation autre : « Je vais aussi au parc. » Après 公園へ, も ajouterait le parc à d’autres lieux. Ici, c’est toi qu’on ajoute : 私も.
+
+* ga-suki
+clavier : 好き est un adjectif en japonais, pas un verbe : « être aimé ». Ce que tu aimes prend donc が, et pas を.
+reprise : 分かる veut dire « être compréhensible ». Ce que tu comprends, ici le japonais, prend donc が, et pas を.
+mini-test : 私は dit de qui on parle. テニスが dit ce que tu fais mal, car 下手, comme 上手 et 好き, demande が. L’adjectif vient à la fin.
+ordre : どんな se place devant le nom : どんな音楽, « quel genre de musique ». Ce qu’on aime prend が, puis viennent 好き et ですか.
+finale : 日本の précise 料理 : « la cuisine japonaise ». C’est ce que tu aimes, donc が. 好きです vient à la fin, et 私は au début.
+piège juste : « J’aime la musique. » 好き est un adjectif : ce que tu aimes prend が, comme si tu disais « la musique m’est chère ».
+piège faux : Cette phrase est à éviter. En français, « aimer » est un verbe. En japonais, 好き est un adjectif : il demande が, pas を.
+piège autre : Cette phrase ne se dit pas. の relie deux noms. Ici, 好き est un adjectif : ce qu’on aime prend が.
+situation juste : « Je voudrais un nouveau parapluie. » ほしい veut dire « que l’on voudrait avoir ». C’est un adjectif : la chose voulue prend が.
+situation faux : Cette phrase est à éviter. ほしい est un adjectif, comme 好き. La chose que tu voudrais avoir prend が, pas を.
+situation autre : « J’aime les parapluies neufs. » 好き dit un goût. Ton parapluie est cassé : tu en voudrais un, donc ほしい.
+
+* aru-iru
+clavier : Un enfant est une personne : « il y a » se dit います. 前に donne le lieu, et 子ども prend が, car on annonce qui est là.
+reprise : Des fleurs, comme tous les objets et les plantes, prennent あります. います est réservé aux personnes et aux animaux. Ce qui est là prend が.
+mini-test : Le lieu vient en premier avec に : 公園に. Puis qui est là, avec が : 子どもが. Le nombre, 三人, se met juste devant le verbe います.
+ordre : Le lieu vient en premier avec に : かばんの中に, « à l’intérieur du sac ». Puis ce qui s’y trouve, avec が. Un livre est une chose : あります.
+finale : Un supermarché est une chose : あります. Le lieu vient d’abord avec に : 銀行の隣に, « à côté de la banque ». Ce qui s’y trouve prend が.
+piège juste : « Il y a un chat dans le jardin. » Un chat est vivant et il bouge : います. Le lieu où il se trouve prend に.
+piège faux : Cette phrase ne se dit pas. あります sert pour les choses et les plantes. Un chat est un animal : il faut います.
+piège autre : Cette phrase ne se dit pas. で suit le lieu d’une action, comme jouer. Pour dire simplement où est le chat, il faut に.
+situation juste : « Il y a des œufs dans le réfrigérateur. » Des œufs sont des choses : あります. Le lieu où ils sont prend に.
+situation faux : Cette phrase ne se dit pas. います sert pour les personnes et les animaux. Des œufs sont des choses : il faut あります.
+situation autre : « Il y a les œufs du réfrigérateur. » の ferait de 冷蔵庫 un détail sur les œufs. Pour dire où ils sont, il faut に.
+
+* ya-nado
+clavier : や relie des exemples : tu as acheté d’autres choses encore, et など le confirme. と dirait que la liste est complète.
+reprise : など veut dire « et cætera ». Il suit le dernier exemple, 雑誌, et va avec や. Ensemble, ils disent que la liste continue.
+mini-test : Le lieu vient d’abord : 庭に. Puis les exemples : 花や木, et など après le dernier. が suit tout ce groupe, et あります finit la phrase.
+ordre : や relie les deux exemples : 肉や魚. など vient après le dernier. を suit ce groupe, car c’est tout ce que tu as acheté.
+finale : や se met entre les deux exemples, et など après le dernier : 肉や野菜など. Ce groupe prend が, puis あります.
+piège juste : « Seuls mon père et ma mère sont venus. » Il n’y a personne d’autre : la liste est complète, donc と. だけ, « seulement », le confirme.
+piège faux : Cette phrase se contredit. や laisse entendre que d’autres sont venus, alors que だけ dit « seulement eux ». Il faut と.
+piège autre : Cette phrase ne se dit pas. も veut dire « aussi » et ne relie pas ainsi deux noms. Pour « et », il faut と.
+situation juste : « Dans mon sac, il y a un livre, un stylo, entre autres. » や et など donnent des exemples : ton sac contient encore d’autres choses.
+situation faux : « Dans mon sac, il y a seulement un livre et un stylo. » だけ veut dire « seulement ». Or tu as bien d’autres choses.
+situation autre : « Dans mon sac, il y a un livre ou un stylo. » か veut dire « ou ». Or tu as les deux, et d’autres choses encore.
+
+* kara-made
+clavier : から veut dire « à partir de ». Il suit le moment où la banque ouvre : 八時から. まで donnerait l’heure où elle ferme.
+reprise : まで veut dire « jusqu’à ». Il suit le moment où le magasin ferme : 六時まで. から donnerait l’heure où il ouvre.
+mini-test : から suit le début, 十二時, et まで suit la fin, 一時. Le début vient d’abord. です ferme la phrase : « c’est de… à… ».
+ordre : から suit le départ, ここ, et まで suit l’arrivée, 駅. Puis vient la durée, 十分, devant le verbe かかります, « il faut ».
+finale : から suit l’heure d’ouverture, まで l’heure de fermeture. 朝 et 夜 se placent devant l’heure qu’ils précisent, et です ferme la phrase.
+piège juste : « L’école commence à neuf heures. » Mot à mot : « commence à partir de neuf heures ». から suit le début, sans autre particule.
+piège faux : Cette phrase ne se dit pas. から prend la place de に. Pour l’heure, on choisit l’un ou l’autre, jamais les deux.
+piège autre : Cette phrase ne se dit pas. まで veut dire « jusqu’à » : c’est une fin. Ici, les cours commencent, donc から.
+situation juste : « Je marche de l’hôtel jusqu’à la gare. » から suit le départ, ホテル, et まで suit l’arrivée, 駅.
+situation faux : « Je marche de la gare jusqu’à l’hôtel. » C’est le trajet inverse : から suit toujours le départ et まで l’arrivée.
+situation autre : « Je marche jusqu’à l’hôtel et jusqu’à la gare. » と relie deux arrivées. Or l’hôtel est ton départ : il faut から.
+
+* i-adj
+clavier : C’est fini, donc au passé. Avec un adjectif en い, c’est l’adjectif qui change : い devient かった. です reste là seulement pour la politesse.
+reprise : Il y a deux choses à dire : non, et au passé. D’abord la négation, 大きくない. Puis le passé : ない devient なかった.
+mini-test : 昨日の précise テスト : il vient devant. は suit ce dont tu parles. L’adjectif porte le passé, 難しかった, et です ferme la phrase.
+ordre : この se place devant かばん, et は suit. Puis l’adjectif : 高く et なかった disent ensemble « n’était pas cher ». です reste poli, sans changer.
+finale : ご飯は dit de quoi tu parles. とても, « très », se met devant l’adjectif. C’est おいしい qui passe au passé : おいしかった, puis です.
+piège juste : « Il faisait froid. » 寒い est un adjectif en い : c’est lui qui passe au passé, 寒かった. です ne change pas.
+piège faux : Cette phrase ne se dit pas. でした sert après un nom ou un adjectif en な. Avec 寒い, c’est l’adjectif qui change : 寒かった.
+piège autre : Cette phrase ne se dit pas. かった prend la place de い. On ne garde pas les deux : 寒かった.
+situation juste : « Cet hôtel n’était pas bien. » いい change de début : よくない pour « pas bien », puis よくなかった au passé.
+situation faux : Cette phrase ne se dit pas. いい est une exception : dans toutes ses autres formes, il commence par よ, donc よくなかった.
+situation autre : Cette phrase ne se dit pas. Le passé se met sur ない, qui devient なかった. です, lui, ne change pas.
+
+* na-adj
+clavier : きれい finit par い, mais c’est un adjectif en な. Devant un nom comme 花, il a besoin de な pour s’y attacher.
+reprise : 元気 est un adjectif en な : il se nie comme un nom, avec じゃない. Au passé, ない devient なかった : 元気じゃなかった.
+mini-test : ここは dit de quoi tu parles. 静か est un adjectif en な : il prend な devant 公園. です ferme la phrase.
+ordre : とても se met devant l’adjectif. 有名 est un adjectif en な : il prend な devant le nom 人. です ferme la phrase.
+finale : Tout ce qui décrit l’hôtel vient devant : 海の近くの, puis きれいな. ホテル vient après, et でした met la phrase au passé.
+piège juste : « Cette chambre n’est pas propre. » きれい est un adjectif en な : il se nie comme un nom, avec じゃない.
+piège faux : Cette phrase ne se dit pas. くない sert pour les adjectifs en い, comme 高い. きれい finit par い, mais c’est un adjectif en な.
+piège autre : Cette phrase ne se dit pas. ない ne se colle pas à un adjectif en な. Il faut じゃない : きれいじゃない.
+situation juste : « Hier, c’était dimanche. » 日曜日 est un nom. Au passé, c’est です qui change : でした.
+situation faux : Cette phrase ne se dit pas. かった vient d’un adjectif en い. 日曜日 est un nom : au passé, il prend でした.
+situation autre : Cette phrase ne se dit pas. です parle du présent. Hier, c’est passé : です devient でした.
+
+* yori-hou
+clavier : より veut dire « par rapport à ». Il suit celui qui sert de comparaison, ici le bus : « le taxi est plus cher que le bus ».
+reprise : のほうが veut dire « du côté de » et suit ce que tu préfères, 魚. より suit l’autre : 肉より, « par rapport à la viande ».
+mini-test : 妹は dit de qui tu parles. 私より veut dire « par rapport à moi ». Ce qu’elle fait bien prend が, 歌が, puis vient 上手です.
+ordre : 犬より, « par rapport aux chiens », vient d’abord. のほうが suit ce que tu préfères, 猫. 好きです vient à la fin.
+finale : より suit ce que tu écartes, 花. のほうが suit ce que tu préfères, 時計. L’adjectif いい vient à la fin : « c’est mieux ».
+piège juste : « Le train est plus rapide que le bus. » のほうが suit celui qui gagne, 電車. より suit l’autre, バス.
+piège faux : Cette phrase ne se dit pas. Un seul des deux peut gagner. Celui qui sert de comparaison prend より : バスより.
+piège autre : « Le bus est plus rapide que le train. » のほうが suit celui qui gagne : ici, ce serait le bus. C’est l’inverse.
+situation juste : « Le thé est moins cher que le café. » Le thé est le moins cher : c’est de lui que tu parles. Le café prend より.
+situation faux : « Le café est moins cher que le thé. » Les deux sont échangés : より doit suivre le café, qui sert de comparaison.
+situation autre : Cette phrase ne se dit pas. のほうが suit un seul des deux, celui qui gagne. L’autre prend より.
+
+* ichiban
+clavier : の中で veut dire « parmi ». Il donne le groupe dans lequel tu choisis : les animaux. いちばん dit ensuite lequel arrive en tête.
+reprise : いちばん veut dire « le plus ». Il se place devant l’adjectif, qui ne change pas de forme : いちばん速い, « la plus rapide ».
+mini-test : Le groupe vient d’abord : 日本の山の中で, « parmi les montagnes du Japon ». Puis la gagnante avec が, puis いちばん devant l’adjectif 高い.
+ordre : Le groupe vient d’abord : 家族の中で. Puis la personne, 父が. いちばん se place devant 背が高い, « grand de taille ».
+finale : Le groupe vient d’abord : この店の中で. Puis ce qui arrive en tête, 赤い時計が. いちばん se place devant l’adjectif, 安い.
+piège juste : « Entre les chiens et les chats, lesquels préfères-tu ? » Il n’y a que deux choix : on demande どちら, « lequel des deux ».
+piège faux : Cette phrase ne se dit pas. いちばん choisit parmi trois choses ou plus. Entre deux, どちら suffit.
+piège autre : Cette phrase ne se dit pas. どんな, « quel genre de », est toujours suivi d’un nom. Entre deux choix, on dit どちら.
+situation juste : « Dans la classe, c’est Tanaka qui est le plus grand. » Tu compares toute une classe : いちばん place Tanaka en tête.
+situation faux : Cette phrase n’est pas finie. 田中さんより veut dire « par rapport à Tanaka » : il manque celui qui serait plus grand.
+situation autre : Cette phrase ne va pas ici. のほうが compare deux personnes. Dans un groupe entier, il faut いちばん.
+
+* interrogatifs
+clavier : どんな demande comment est une chose : un film drôle, triste, long. どの demanderait d’en choisir un dans une liste que vous connaissez.
+reprise : Il y a trois magasins devant vous : tu demandes lequel. どの sert à choisir dans un groupe connu, et il se place devant un nom.
+mini-test : この漢字は dit de quoi tu parles. どうやって, « de quelle façon », se met devant le verbe. か ferme la question.
+ordre : 田中さんは dit de qui tu parles. どんな se place devant le nom 人 : « quel genre de personne ». ですか ferme la question.
+finale : どんな se place devant le nom : どんな花, « quel genre de fleurs ». Ce qu’on aime prend が, puis viennent 好き et ですか.
+piège juste : « Quel bus prends-tu ? » Les bus sont devant vous : ton ami doit en choisir un. Devant un nom, c’est どの.
+piège faux : Cette phrase ne se dit pas. どれ, « lequel », s’emploie tout seul. Devant le nom バス, il devient どの.
+piège autre : « Quel genre de bus prends-tu ? » どんな demande une description. Ici, tu veux savoir lequel, parmi ceux qui attendent.
+situation juste : « C’est quel genre de professeur ? » Tu veux une description : sévère, gentil, drôle. C’est le rôle de どんな.
+situation faux : « C’est quel professeur ? » どの demande d’en montrer un parmi plusieurs. Ici, il n’y en a qu’un, et tu veux qu’on le décrive.
+situation autre : Cette phrase ne se dit pas. どれ s’emploie tout seul. Devant le nom 先生, il faut どんな ou どの.
+
+* forme-dico
+clavier : La forme du dictionnaire est le verbe de base. 話します est du groupe 1 : on enlève ます, et le son « shi » devient « su ».
+reprise : 見ます est du groupe 2 : pour ce groupe, on remplace simplement ます par る. Attention, le son « i » avant ます fait penser au groupe 1, mais 見る est à retenir.
+mini-test : もう, « déjà », se met au début. Devant un nom comme 時間, le verbe prend la forme du dictionnaire : 寝る時間, « l’heure de dormir ».
+ordre : 本を読む se place devant 時間 : « le temps de lire un livre ». Devant un nom, le verbe garde la forme du dictionnaire. が suit 時間, puis ありません.
+finale : 辞書を見る se place devant 時間 : « le temps de regarder le dictionnaire ». Devant un nom, le verbe garde la forme du dictionnaire. が suit 時間, puis あります.
+piège juste : « Boire. » 飲みます est du groupe 1 : on enlève ます, et le son « mi » devient « mu ». On obtient 飲む.
+piège faux : Ce mot n’existe pas. On ajoute る seulement aux verbes du groupe 2. 飲みます est du groupe 1 : « mi » devient « mu ».
+piège autre : Ce mot n’existe pas. み ne reste pas devant む : c’est lui qui change. « mi » devient « mu », et on obtient 飲む.
+situation juste : « Écrire. » 書きます est du groupe 1 : on enlève ます, et le son « ki » devient « ku ». On obtient 書く.
+situation faux : Ce mot n’existe pas. On ajoute る seulement aux verbes du groupe 2. 書きます est du groupe 1 : « ki » devient « ku ».
+situation autre : Ce mot n’existe pas. む vient des verbes en み, comme 飲みます. Ici, le son est « ki » : il devient « ku ».
+
+* forme-te
+clavier : Devant ください, le verbe se met à la forme en て. 話します a le son « shi » avant ます : il reste, et on ajoute て.
+reprise : Devant ください, le verbe se met à la forme en て. 聞きます a le son « ki » avant ます : き devient い, puis て.
+mini-test : Le moment vient d’abord, 明日七時に, puis le lieu, ここへ. Le verbe se met à la forme en て, 来て, et ください ferme la demande.
+ordre : Le lieu vient d’abord, ここで, puis l’objet, くつを. Le verbe se met à la forme en て, 脱いで, et ください ferme la demande.
+finale : すみません attire l’attention. Puis vient l’objet, この漢字を. Le verbe 読む se met à la forme en て, 読んで, et ください ferme la demande.
+piège juste : « Allez tout droit, s’il vous plaît. » 行きます est une exception : き devient っ, et non い. On dit 行って.
+piège faux : Cette phrase ne se dit pas. D’habitude, き devient い, comme dans 書いて. Mais 行きます est la seule exception : 行って.
+piège autre : Cette phrase ne se dit pas. て ne s’ajoute pas à la forme du dictionnaire. 行く devient 行って.
+situation juste : « Prenez une photo, s’il vous plaît. » 撮ります est du groupe 1 : り devient っ devant て. On dit 撮って.
+situation faux : Cette phrase ne se dit pas. On ne remplace pas seulement ます par て. 撮ります est du groupe 1 : り devient っ.
+situation autre : Cette phrase ne se dit pas. んで vient des verbes en み, び et に, comme 読みます. Avec り, c’est って.
+
+* te-lien
+clavier : Pour dire « et » entre deux adjectifs, c’est le premier qui change. 古い est un adjectif en い : il perd い et prend くて.
+reprise : Pour dire « et » entre deux adjectifs, c’est le premier qui change. 有名 est un adjectif en な : il prend simplement で.
+mini-test : この公園は dit de quoi tu parles. Le premier adjectif relie, 静かで, et le second termine, 広いです. で veut dire ici « et ».
+ordre : La première action relie : 図書館へ行って, « je vais à la bibliothèque et ». La seconde termine la phrase : 本を借ります. L’ordre est celui des actions.
+finale : Le premier adjectif relie : 新しくて, « neuve et ». La seconde qualité termine : 駅に近い, « proche de la gare », puis です.
+piège juste : « Ce restaurant est bon marché et bon. » 安い est un adjectif en い : il perd い et prend くて pour dire « et ».
+piège faux : Cette phrase ne se dit pas. と veut dire « et » seulement entre deux noms. Entre deux adjectifs, le premier change : 安くて.
+piège autre : Cette phrase ne se dit pas. くて prend la place de い. On ne garde pas les deux : 安くて.
+situation juste : « Je rentre chez moi et j’étudie. » La première action se met à la forme en て, 帰って : elle se passe avant la seconde.
+situation faux : Cette phrase ne se dit pas. で relie après un nom ou un adjectif en な. Un verbe se met à la forme en て : 帰って.
+situation autre : Cette phrase ne se dit pas. て ne s’ajoute pas à la forme du dictionnaire. 帰る devient 帰って.
+
+* ku-ni-verbe
+clavier : 速い dit ici comment ton frère marche : il accompagne le verbe 歩きます. Devant un verbe, い devient く.
+reprise : 元気 dit ici comment les enfants jouent : il accompagne le verbe 遊びます. Un adjectif en な prend alors に, pas な.
+mini-test : 先生は, puis l’objet, 名前を. 小さく dit comment il a écrit : il se place juste devant le verbe 書きました. Devant un verbe, い devient く.
+ordre : もっと, « plus », vient devant 大きく. 大きく dit comment écrire : il se place devant 書いて. ください ferme la demande.
+finale : Le moment, 昨日, puis l’objet, 台所を. きれいに dit de quelle façon tu as nettoyé : il se place devant le verbe 掃除しました.
+piège juste : « Je me lève tôt. » 早い dit ici quand tu te lèves : il accompagne un verbe. い devient donc く : 早く.
+piège faux : Cette phrase ne se dit pas. に sert pour les adjectifs en な. 早い est un adjectif en い : い devient く.
+piège autre : Cette phrase ne se dit pas. 早い reste ainsi devant un nom, comme 早い電車. Devant un verbe, il devient 早く.
+situation juste : « Nettoie bien la chambre, s’il te plaît. » きれい est un adjectif en な. Devant un verbe, il prend に : « de façon propre ».
+situation faux : Cette phrase ne se dit pas. きれいな se place devant un nom, comme きれいな部屋. Devant un verbe, il faut きれいに.
+situation autre : Cette phrase ne se dit pas. く sert pour les adjectifs en い. きれい finit par い, mais c’est un adjectif en な : きれいに.
+
+* naru
+clavier : なる veut dire « devenir » : le chat était plus petit avant. Devant なる, l’adjectif en い change い en く : 大きくなりました, « est devenu grand ».
+reprise : なる veut dire « devenir » : avant, ce restaurant n’était pas connu. 有名 est un adjectif en な : devant なる, il prend に.
+mini-test : Le moment vient d’abord, 来月. 二十歳 est un nom : devant なる, il prend に. Mot à mot : « le mois prochain, je deviendrai vingt ans ».
+ordre : 春になって, « c’est devenu le printemps et », vient en premier : c’est ce qui arrive d’abord. Puis 暖かく devant なりました : « c’est devenu doux ».
+finale : Le moment, 来月, puis le lieu dont tu parles, ここは. 静か est un adjectif en な : il prend に devant なります, « devenir ».
+piège juste : « Il fait froid maintenant. » Mot à mot : « c’est devenu froid ». なる dit le changement. Devant lui, 寒い devient 寒く.
+piège faux : Cette phrase ne se dit pas. に sert après un nom ou un adjectif en な. 寒い est un adjectif en い : 寒く.
+piège autre : Cette phrase ne se dit pas. くて veut dire « et » : il annonce une suite. Devant なる, on s’arrête à く : 寒くなりました.
+situation juste : « Ce magasin est devenu moins cher. » なる raconte le changement : avant, il était cher. Devant なる, 安い devient 安く.
+situation faux : Cette phrase ne se dit pas. に sert après un nom ou un adjectif en な. 安い est un adjectif en い : 安く.
+situation autre : « Ce magasin est bon marché. » La phrase est juste, mais elle ne dit pas que le prix a changé. Il faut なりました.
+
+* tai
+clavier : たい dit ce que tu as envie de faire. Il prend la place de ます : 休みます devient 休みたい. です reste pour la politesse.
+reprise : 歌いたい veut dire « avoir envie de chanter ». たい change comme un adjectif en い : pour dire non, い devient くない, donc 歌いたくない.
+mini-test : 新しい se place devant 靴. を suit l’objet que tu veux acheter. Le verbe perd ます, 買い, puis たいです ferme la phrase.
+ordre : 冷たい se place devant 水. Avec たい, ce que tu désires peut prendre が ou を. Le verbe perd ます, 飲み, puis たいです.
+finale : Le moment vient d’abord, 来週, puis où tu veux aller, コンサートに. Le verbe perd ます, 行き, puis たいです dit l’envie.
+piège juste : « J’ai envie de manger. » たい dit l’envie de faire une action. Il prend la place de ます : 食べます devient 食べたい.
+piège faux : Cette phrase ne se dit pas. たい ne suit pas la forme du dictionnaire. On part de 食べます et on enlève ます.
+piège autre : Cette phrase ne se dit pas. たい ne suit pas la forme en て. On part de 食べます et on enlève ます.
+situation juste : « J’avais envie d’acheter ce livre. » C’était hier. たい change comme un adjectif en い : au passé, い devient かった.
+situation faux : Cette phrase ne se dit pas. たい est comme un adjectif en い : c’est lui qui passe au passé, たかった, et pas です.
+situation autre : « J’ai envie d’acheter ce livre. » たいです dit une envie d’aujourd’hui. La tienne, c’était hier : たかった.
+
+* ni-iku
+clavier : Nager est le but du déplacement. Le verbe perd ます, 泳ぎ, puis に dit « pour ». 行きます vient juste après.
+reprise : Voir ton ami est le but du voyage. 会います perd ます, puis に dit « pour » : 会いに行きます. 大阪へ donne le lieu.
+mini-test : 森さんは dit qui. Puis le but : お金を借りに, « pour emprunter de l’argent ». 来ました vient à la fin : Mori est déjà là.
+ordre : Le lieu vient d’abord, 駅へ. Puis le but : 友だちを迎えに, « pour aller chercher un ami ». 行きます ferme la phrase.
+finale : Le moment, 土曜日, puis le but : コンサートの切符を買いに, « pour acheter des billets de concert ». に relie ce but à 行きます.
+piège juste : « Je vais acheter un livre. » Acheter est le but du déplacement : 買います perd ます, puis に devant 行きます.
+piège faux : Cette phrase ne se dit pas. Devant ce に, on ne met pas la forme du dictionnaire. On part de 買います et on enlève ます.
+piège autre : « J’achète un livre, puis j’y vais. » La forme en て met l’achat avant le trajet. Or tu pars pour acheter.
+situation juste : « Mon petit frère rentre pour manger. » Manger est le but du retour : 食べます perd ます, puis に devant 帰ります.
+situation faux : Cette phrase ne se dit pas. Devant ce に, on ne met pas la forme du dictionnaire. On part de 食べます et on enlève ます.
+situation autre : « Mon petit frère mange, puis il rentre. » Il mangerait donc ailleurs, avant de rentrer. Or il rentre pour manger.
+
+* masenka-mashou
+clavier : ませんか invite l’autre en lui laissant le choix : « tu ne voudrais pas… ? ». 飲みます devient 飲みませんか. いっしょに veut dire « ensemble ».
+reprise : Vous êtes déjà d’accord : tu ne demandes plus, tu lances l’action. ましょう veut dire « allons-y ». 帰ります devient 帰りましょう.
+mini-test : Le moment, 日曜日, puis いっしょに, « ensemble ». Ce que vous ferez prend を, テニスを. ませんか ferme l’invitation.
+ordre : 少し, « un peu », puis le lieu, ここで. Le verbe perd ます, 休み, et ましょう propose de le faire ensemble.
+finale : じゃ, « bon », annonce la décision. Puis l’heure, 六時に, et le lieu, 駅の前で. 会い et ましょう ferment la phrase : c’est décidé.
+piège juste : « Tu ne veux pas y aller avec moi ? » ませんか invite en laissant l’autre libre de dire non.
+piège faux : « Vous y allez ensemble ? » ますか demande une information. Ce n’est pas une invitation : il faut ませんか.
+piège autre : « Vous y êtes allés ensemble ? » ました parle d’une sortie passée. Toi, tu invites pour plus tard.
+situation juste : « Je vous prête un stylo ? » ましょうか propose ton aide : c’est toi qui feras l’action de prêter.
+situation faux : « Vous ne voulez pas prêter un stylo ? » ませんか inviterait ta voisine à prêter. Or c’est toi qui as le stylo.
+situation autre : « Avez-vous envie de prêter un stylo ? » たいですか demande une envie. Ici, tu proposes ton aide : ましょうか.
+
+* forme-nai
+clavier : 話す est du groupe 1 : avant ない, le son « su » devient « sa », donc 話さない. 話せない existe, mais veut dire « ne pas pouvoir parler ».
+reprise : 来る est irrégulier : sa négation est 来ない, et 来 se lit こ. C’était hier, donc ない passe au passé : なかった.
+mini-test : 土曜日は dit de quel jour tu parles. 早く accompagne le verbe. 起きる est du groupe 2 : on enlève る et on ajoute ない.
+ordre : Le moment, 今日は. どこへも avec un verbe négatif veut dire « nulle part ». 行かない vient à la fin : « ku » devient « ka » avant ない.
+finale : Le moment, 昨日は, puis 早く, « tôt ». 寝る est du groupe 2 : 寝 puis ない. Au passé, ない devient なかった.
+piège juste : « Je ne l’achète pas. » 買う finit par う. Devant ない, ce う devient わ : 買わない. C’est vrai pour tous les verbes en う.
+piège faux : Cette forme n’existe pas. On attendrait « a » après « u », mais les verbes en う prennent わ devant ない : 買わない.
+piège autre : Cette forme n’existe pas. 買い sert devant ます. Devant ない, le verbe change de son : 買わない.
+situation juste : « Il n’y a pas de lait. » La négation de ある est une exception : c’est simplement ない.
+situation faux : Cette phrase ne se dit pas. D’après la règle, ある donnerait cette forme, mais c’est une exception : on dit seulement ない.
+situation autre : Cette phrase ne se dit pas. いない vient de いる, pour les personnes et les animaux. Le lait est une chose : ない.
+
+* forme-ta
+clavier : La forme en た est le passé familier. Elle se construit comme la forme en て : 話して donne 話した. Tu n’as que て à changer.
+reprise : La forme en た est le passé familier. 休む donne 休んで à la forme en て. Quand on a で, on obtient だ : 休んだ.
+mini-test : Le moment, 今朝, puis le lieu, 駅で. 会う prend に pour la personne : 先生に. Le passé familier de 会う est 会った.
+ordre : 友だちと, « avec un ami », puis l’objet, 映画を. 見る est du groupe 2 : on enlève る et on ajoute た.
+finale : Le lieu, 家で, puis avec qui, 友だちと, puis l’objet, ゲームを. する est irrégulier : son passé familier est した.
+piège juste : « Je l’ai bu. » 飲む donne 飲んで à la forme en て. Au passé familier, で devient だ : 飲んだ.
+piège faux : Cette forme n’existe pas. Après ん, le son est toujours adouci : で à la forme en て, donc だ au passé.
+piège autre : Cette forme n’existe pas. On ne remplace pas seulement ます par た. On part de la forme en て : 飲んで, donc 飲んだ.
+situation juste : « J’ai attendu une heure. » 待つ donne 待って à la forme en て, donc 待った au passé familier.
+situation faux : Cette phrase ne se dit pas. On ne remplace pas seulement ます par た. On part de la forme en て : 待って, donc 待った.
+situation autre : « J’attends une heure. » 待つ parle du présent ou de plus tard. Ton attente est finie : 待った.
+
+* te-kudasai
+clavier : Pour demander à quelqu’un de faire une action, on met le verbe à la forme en て, puis ください. 寝る est du groupe 2 : 寝て.
+reprise : Pour demander de ne pas faire, on part de la forme en ない : 忘れない. Puis on ajoute で et ください.
+mini-test : 冷たい se place devant 水, qui prend を. La demande est de ne pas faire : 飲まない, puis で, puis ください.
+ordre : もう一度 veut dire « encore une fois » : もう se place devant 一度. Le verbe se met à la forme en て, 言って, puis ください.
+finale : Le moment, 今日は, puis le but, 仕事に, « au travail ». La demande est de ne pas faire : 行かない, puis で, puis ください.
+piège juste : « N’entrez pas, s’il vous plaît. » Pour demander de ne pas faire : la forme en ない, 入らない, puis でください.
+piège faux : Cette phrase ne se dit pas. なくて ne va jamais devant ください. On garde ない et on ajoute で : 入らないで.
+piège autre : Cette phrase ne se dit pas. ください ne suit jamais ません. On part de 入らない et on ajoute で.
+situation juste : « Ne fumez pas ici, s’il vous plaît. » Pour demander de ne pas faire : la forme en ない, 吸わない, puis でください.
+situation faux : « Fumez ici, s’il vous plaît. » La forme en て demande de faire l’action. Toi, tu veux l’éviter : 吸わないで.
+situation autre : Cette phrase ne se dit pas. なくて ne va jamais devant ください. On garde ない et on ajoute で : 吸わないで.
+
+* te-kara
+clavier : てから veut dire « après avoir fait » : tu achètes d’abord le billet, et seulement ensuite tu montes. 買う devient 買って, puis から.
+reprise : てから insiste sur l’ordre : d’abord enlever les chaussures, ensuite entrer. 脱ぐ finit par ぐ : il devient 脱いで, puis から.
+mini-test : La première action vient d’abord : 歯を磨いて. から dit « après ». La seconde action, 寝ます, termine la phrase.
+ordre : La première action vient d’abord : 宿題をして. から dit « après ». La seconde action, 遊びます, termine la phrase.
+finale : La première action vient d’abord : 朝ご飯を食べて, puis から, « après ». La demande termine la phrase : 薬を飲んでください.
+piège juste : « Je mange, puis je me couche. » てから montre que le repas est fini avant. 食べる devient 食べて, puis から.
+piège faux : « J’ai mangé, donc je me couche. » Après 食べた, から veut dire « parce que ». Tu donnerais une raison, pas un ordre.
+piège autre : « Je mange, donc je me couche. » Après la forme du dictionnaire, から veut dire « parce que ». Il faut la forme en て.
+situation juste : « Je réponds après avoir demandé à ma mère. » Demander passe en premier : 聞いて, puis から. Répondre vient ensuite.
+situation faux : « J’ai demandé à ma mère, donc je réponds. » Après 聞いた, から veut dire « parce que ». Tu donnerais une raison.
+situation autre : « Je réponds, puis je demande à ma mère. » L’action devant てから passe en premier. Ici, l’ordre est inversé.
+
+* mae-ato
+clavier : Tu te laves les mains avant de manger : le repas n’a pas encore eu lieu. Devant 前に, le verbe reste à la forme du dictionnaire.
+reprise : Vous dînez après le film : il est déjà fini. Devant あとで, le verbe se met à la forme en た : 終わった.
+mini-test : La promenade est finie quand tu bois : 散歩した, à la forme en た, puis あとで. Ce que tu fais ensuite termine la phrase.
+ordre : Quand tu as étudié, tu n’étais pas encore au Japon : 来る reste à la forme du dictionnaire devant 前に. Ce que tu as fait vient après.
+finale : Quand l’autre t’appelle, tu ne dors pas encore : 寝る reste à la forme du dictionnaire devant 前に. La demande vient ensuite.
+piège juste : « Avant de me coucher, j’ai lu un livre. » En lisant, tu ne dormais pas encore : 寝る reste à la forme du dictionnaire.
+piège faux : Cette phrase ne se dit pas. 前に ne suit jamais la forme en た, même si tout est passé. Il faut 寝る.
+piège autre : Cette phrase ne se dit pas. 前に ne suit pas la forme en て. Il faut la forme du dictionnaire : 寝る.
+situation juste : « Je suis rentré après avoir fait les courses. » Les courses étaient finies : した, à la forme en た, puis あとで.
+situation faux : Cette phrase ne se dit pas. あとで demande une action déjà finie : il suit toujours la forme en た, donc した.
+situation autre : « Je suis rentré avant de faire les courses. » 前に mettrait le retour en premier. C’est l’inverse de ce que tu as fait.
+
+* te-iru
+clavier : 今 montre que l’action est en cours. 書く se met à la forme en て, 書いて, puis います : « je suis en train d’écrire ».
+reprise : Avoir une voiture est une situation qui dure. Le japonais dit alors ています : 持つ devient 持って, puis います.
+mini-test : De qui parles-tu ? 子どもたちは. Où ? 公園で, car jouer est une action. L’action est en cours : 遊んで, puis います.
+ordre : 妹は dit de qui tu parles. Elle a mis ce vêtement, et elle l’a toujours sur elle : 着ています. 赤い se place devant 服.
+finale : 今, « en ce moment », puis le lieu de l’action, 台所で, puis l’objet, 料理を. する devient して, puis います.
+piège juste : « J’habite à Tokyo. » Habiter est une situation qui dure : ています. 住む devient 住んで, puis います.
+piège faux : « Je vais habiter à Tokyo. » 住みます parle de plus tard. Tu y habites déjà : il faut 住んでいます.
+piège autre : « J’ai habité à Tokyo. » ました parle d’un moment passé. Or tu y habites encore.
+situation juste : « Il pleut en ce moment. » Tu vois la pluie tomber : l’action est en cours. 降る devient 降って, puis います.
+situation faux : « Il va pleuvoir. » 降ります annonce une pluie à venir. Or elle tombe déjà : 降っています.
+situation autre : « Il a plu. » 降りました dit que c’est fait. Or la pluie tombe encore : 降っています.
+
+* mou-mada
+clavier : もう veut dire « déjà ». L’achat est fait, donc le verbe se met au passé : 買いました.
+reprise : まだ veut dire « pas encore » avec ていません. La situation dure : jusqu’à maintenant, tu ne l’as pas lu. 読む devient 読んで.
+mini-test : 父は dit de qui tu parles. もう, « déjà », vient avant la suite. 会社へ dit où, et 行きました est au passé : c’est fait.
+ordre : 薬は dit de quoi tu parles : il est suivi de は, pas de を. もう, « déjà », se place devant le verbe au passé.
+finale : 母は dit de qui tu parles. まだ, « pas encore », va avec ていません : ta mère n’est toujours pas rentrée. 帰る devient 帰って.
+piège juste : « Je n’ai pas encore mangé. » まだ va avec ていません : la situation dure encore, puisque tu as toujours faim.
+piège faux : Cette phrase n’est pas naturelle. ませんでした parle d’un moment terminé. « Pas encore » dure jusqu’à maintenant : ていません.
+piège autre : « Je ne mange plus. » もう avec ていません veut dire « ne… plus ». Pour « pas encore », il faut まだ.
+situation juste : « Mon fils dort encore. » まだ avec ています dit que la situation continue : il dort toujours à dix heures.
+situation faux : « Mon fils s’est déjà couché. » もう avec ました dit que l’action est faite. Ici, c’est son sommeil qui continue.
+situation autre : Cette phrase ne se dit pas. まだ parle d’une situation qui dure, et ました d’une action finie. Il faut 寝ています.
+
+* kara-cause
+clavier : から vient après la raison, et la raison vient en premier. 雨 est un nom : il lui faut です, ou だ, avant から.
+reprise : から vient après la raison, qui se met en premier. 静か est un adjectif en な : il lui faut です, ou だ, avant から.
+mini-test : La raison vient en premier : 駅は近いですから. Puis ce que tu fais : 歩いて, « à pied », et 行きます à la fin.
+ordre : La raison vient en premier : 時間がないから. ない est une forme simple, から la suit directement. Ce que tu proposes vient après.
+finale : La raison vient en premier : 電車が止まりましたから. La conséquence termine la phrase : 遅れます, « je serai en retard ».
+piège juste : « C’est dimanche, donc je ne travaille pas. » から suit la raison. 日曜日 est un nom : il lui faut だ avant から.
+piège faux : « Je suis en congé à partir de dimanche. » Collé à un nom, から veut dire « à partir de ». Pour une raison, il faut だ.
+piège autre : Cette phrase ne se dit pas. Devant から, un nom prend だ ou です, jamais な.
+situation juste : « J’ai du travail, donc je n’y vais pas. » La raison vient d’abord, suivie de から. Le refus vient après.
+situation faux : « Je n’y vais pas, donc j’ai du travail. » から suit la raison. Ici, les deux idées sont échangées.
+situation autre : « J’ai du travail. Mais je n’y vais pas. » でも oppose les deux idées. Or ton travail explique ton refus : から.
+
+* kedo
+clavier : けど veut dire « mais » et vient à la fin de la première idée. 小さい est un adjectif en い : けど le suit directement.
+reprise : けど veut dire « mais ». 有名 est un adjectif en な : il lui faut だ, ou です, avant けど.
+mini-test : La première idée vient d’abord : 頭が痛いです. が, collé après です, veut dire « mais ». La seconde idée, 働きます, termine la phrase.
+ordre : La première idée vient d’abord : 古い. けど, « mais », la suit directement. Puis vient le bon côté : いい車です.
+finale : La première idée vient d’abord : 急ぎました. が, « mais », annonce que le résultat ne suit pas : まだ駅にいます.
+piège juste : « C’est calme, mais c’est loin. » 静か est un adjectif en な : il lui faut だ avant けど, « mais ».
+piège faux : Cette phrase ne se dit pas. Un adjectif en な ne se colle pas à けど. Il lui faut だ ou です.
+piège autre : Cette phrase ne se dit pas. な sert devant un nom. Devant けど, un adjectif en な prend だ ou です.
+situation juste : « J’ai étudié, mais je n’ai pas compris. » が oppose ton effort et le résultat : on attendait le contraire.
+situation faux : « J’ai étudié, donc je n’ai pas compris. » から ferait de ton travail la cause de l’échec. Il faut が, « mais ».
+situation autre : « J’ai étudié, mais j’ai compris. » Le résultat est à l’envers : tu n’as pas compris, donc ませんでした.
+
+* goro-gurai
+clavier : 八時 est une heure précise de la journée. Pour dire « vers », on ajoute ごろ, qui prend la place de に. À l’oral, ぐらい et くらい s’entendent aussi.
+reprise : Une semaine, 一週間, est une durée. Pour dire « environ », on ajoute ぐらい. ごろ ne va qu’avec un moment, comme une heure.
+mini-test : 毎日 vient en premier. 一時間 est une durée : ぐらい la suit, « environ une heure ». Le verbe 歩きます termine la phrase.
+ordre : 駅まで, « jusqu’à la gare », vient en premier. 十分 est ici une durée, « dix minutes » : ぐらい la suit. かかります veut dire « il faut ».
+finale : あと, « encore », se place devant la durée. 十五分 veut dire « quinze minutes » : ぐらい la suit. 待ってください ferme la demande.
+piège juste : « J’ai attendu environ trois heures. » 三時間 est une durée : le mot 間 le montre. « Environ » se dit alors ぐらい.
+piège faux : Cette phrase ne se dit pas. ごろ va avec un moment, comme 三時. Avec une durée, 三時間, il faut ぐらい.
+piège autre : « J’ai attendu jusqu’à trois heures. » 三時 est une heure de la journée, et まで marque la fin. La durée n’est pas donnée.
+situation juste : « Mes amis arrivent vers midi. » 十二時 est une heure de la journée : « vers » se dit ごろ, sans に.
+situation faux : Cette phrase ne se dit pas. 十二時間 veut dire « douze heures de temps ». L’heure de midi se dit 十二時.
+situation autre : Cette phrase ne se dit pas. まで veut dire « jusqu’à » : arriver ne dure pas jusqu’à midi. « Vers » se dit ごろ.
+
+* toki
+clavier : とき veut dire « quand ». Tu prends tes baguettes alors que tu n’as pas encore fini de manger : 食べる reste à la forme du dictionnaire.
+reprise : とき veut dire « quand », et c’est un nom. 病気 est aussi un nom : pour relier deux noms, il faut の.
+mini-test : 雨 est un nom : il prend の devant とき. は met ce moment en avant : « quand il pleut ». Ce que tu fais vient ensuite.
+ordre : 暇 est un adjectif en な : il garde な devant とき, comme devant un nom. Ce que tu fais, 本を読みます, vient ensuite.
+finale : 子ども est un nom : il prend の devant とき. 子どものとき veut dire « quand j’étais enfant ». Le passé se met à la fin : 行きました.
+piège juste : « Quand je me couche, j’éteins la lumière. » Tu éteins avant de dormir : 寝る n’est pas encore fait, donc pas de forme en た.
+piège faux : « Une fois couché, j’éteins la lumière. » 寝た dit que tu dors déjà. Or tu éteins avant.
+piège autre : Cette phrase ne se dit pas. とき ne suit pas la forme en て. Il faut une forme simple : 寝る.
+situation juste : « Quand je suis rentré, ma mère cuisinait. » Tu étais déjà arrivé en la voyant : 帰った, à la forme en た.
+situation faux : « Quand je rentrais, ma mère cuisinait. » 帰る dit que tu étais encore en chemin. Or tu avais déjà ouvert la porte.
+situation autre : Cette phrase ne se dit pas. とき ne suit pas 帰り. Il faut une forme simple : 帰る ou 帰った.
+
+* tari
+clavier : たり cite des activités parmi d’autres. On part de la forme en た, 走った, et on ajoute り. します termine la liste.
+reprise : たり cite des activités parmi d’autres. 飲む donne 飲んだ, puis on ajoute り. する termine la liste, ici au passé : しました.
+mini-test : Le jour, 土曜日は, puis les exemples : 寝たり, 友だちに会ったり. Chaque verbe prend たり. します ferme la liste.
+ordre : Chaque verbe prend たり : 歌ったり, 踊ったり. する ferme la liste. Il se met à la forme en て, して, pour relier la suite : 楽しかったです.
+finale : Le lieu, 川で, puis les exemples : 遊んだり, 花を見たり. Chaque verbe prend たり. しました ferme la liste au passé.
+piège juste : « J’ai lu, j’ai regardé la télé, entre autres. » Chaque verbe prend たり, et しました ferme la liste au passé.
+piège faux : Cette phrase n’est pas finie comme il faut. Le dernier verbe prend aussi たり, et する doit fermer la liste.
+piège autre : Cette phrase n’est pas finie comme il faut. C’est する qui ferme la liste. Comme c’était hier : しました.
+situation juste : « Je me promène, je prends des photos, entre autres. » Chaque verbe prend たり, et します ferme la liste.
+situation faux : Cette phrase ne se dit pas. り s’ajoute toujours à la forme en た : 散歩した devient 散歩したり.
+situation autre : « Je me promène, puis je prends des photos. » てから donne un ordre précis. Toi, tu cites juste des exemples.
+
+* ageru-morau
+clavier : Le parapluie vient vers toi, et c’est celle qui donne qui est le sujet : 母が. On emploie alors くれる, « me donner ».
+reprise : Cette fois, c’est toi le sujet : tu reçois. もらう veut dire « recevoir », et la personne qui donne prend に.
+mini-test : Celle qui donne prend が, 祖母が. Celui qui reçoit prend に, 私に. Le cadeau prend を. Il vient vers toi : くれました.
+ordre : 父にもらった, « que j’ai reçue de mon père », se place devant le nom 時計. Un verbe devant un nom se met à la forme simple.
+finale : Celui qui donne prend が : 父が. Le cadeau prend を : 自転車を. Il vient vers toi, donc くれました à la fin.
+piège juste : « Un ami m’a donné un livre. » Le livre vient vers toi, et celui qui donne est le sujet : くれました.
+piège faux : Cette phrase ne se dit pas. あげる dit qu’un cadeau part vers quelqu’un d’autre. Quand il vient vers toi, c’est くれる.
+piège autre : Cette phrase ne va pas ici. もらう veut dire « recevoir ». Or ton ami ne reçoit pas le livre : il te le donne.
+situation juste : « J’ai donné un gâteau à Tanaka. » Le gâteau part de toi vers quelqu’un d’autre : あげる. Tanaka prend に.
+situation faux : Cette phrase ne se dit pas. くれる dit que le cadeau vient vers toi. Ici, il part de toi : あげる.
+situation autre : « J’ai reçu un gâteau de Tanaka. » もらう veut dire « recevoir ». C’est toi qui as donné : あげる.
+
+* nanika-nanimo
+clavier : どこ veut dire « où ». Avec か, il devient « quelque part » : tu ne demandes pas un lieu précis, seulement si l’autre part.
+reprise : だれ veut dire « qui ». だれも avec un verbe négatif veut dire « personne ». だれか voudrait dire « quelqu’un ».
+mini-test : Le lieu vient d’abord : 隣の部屋に. だれか veut dire « quelqu’un ». Une personne est vivante : います à la fin.
+ordre : Le lieu vient d’abord : 箱の中には. 何も avec un verbe négatif veut dire « rien ». Une chose prend ありません.
+finale : Le moment vient d’abord : 母の誕生日に. 何か veut dire « quelque chose », sans dire quoi. あげたいです dit que tu as envie d’offrir.
+piège juste : « Personne n’est venu. » だれも va avec un verbe négatif, 来ませんでした. Ensemble, ils veulent dire « personne ».
+piège faux : Cette phrase ne se dit pas. だれも demande un verbe négatif. Avec 来ました, il faudrait だれか, « quelqu’un ».
+piège autre : « Quelqu’un n’est pas venu. » だれか veut dire « quelqu’un ». Toi, tu n’as vu personne : だれも.
+situation juste : « Est-ce qu’il y a quelque chose dans le réfrigérateur ? » 何か veut dire « quelque chose ». Tu ne sais pas s’il est vide.
+situation faux : Cette phrase ne se dit pas. 何も va avec un verbe négatif et veut dire « rien ». Pour « quelque chose », c’est 何か.
+situation autre : « Qu’est-ce qu’il y a dans le réfrigérateur ? » 何が demande quoi : tu saurais déjà qu’il y a quelque chose.
+
+* no-ga
+clavier : 好き demande un nom suivi de が. 泳ぐ est un verbe : の après lui en fait un nom, « le fait de nager ».
+reprise : 教える est un verbe. の en fait un nom, « le fait d’enseigner », et は en fait le thème : c’est de cela que tu parles.
+mini-test : 弟は dit de qui tu parles. 絵をかく, « dessiner », devient un nom avec の. Ce qu’on fait mal prend が, puis vient 下手です.
+ordre : 朝早く起きる, « se lever tôt le matin », devient un nom avec の. は en fait le thème, et 大変です dit ce que tu en penses.
+finale : 家族と山を歩く, « marcher en montagne avec ma famille », devient un nom avec の. Ce qu’on aime prend が, puis vient 好きです.
+piège juste : « J’aime chanter. » 好き demande un nom suivi de が. の transforme 歌う en nom : « le fait de chanter ».
+piège faux : Cette phrase ne se dit pas. が ne peut pas suivre directement un verbe. Il manque の pour en faire un nom.
+piège autre : Cette phrase ne se dit pas. が ne suit pas la forme en て. Il faut la forme du dictionnaire, puis の : 歌うの.
+situation juste : « J’aime voyager seul. » の transforme 旅行する en nom : « le fait de voyager ». が le relie à 好き.
+situation faux : Cette phrase ne se dit pas. が ne peut pas suivre directement un verbe. Il manque の pour en faire un nom.
+situation autre : Cette phrase ne se dit pas. の est mal placé : il vient après le verbe entier, 旅行するの.
+
+* koto-ga-dekiru
+clavier : できます veut dire « pouvoir, savoir faire ». Il lui faut un nom : こと après 作る veut dire « le fait de préparer ».
+reprise : 入る reste à la forme du dictionnaire devant こと. C’est できます qui dit non : ことができません, « on ne peut pas ».
+mini-test : Le lieu de l’action vient d’abord : 駅で. Puis ce qu’on achète, 切符を. 買う reste à la forme du dictionnaire devant ことができます.
+ordre : 私は, puis l’objet, 車を. 運転する reste à la forme du dictionnaire devant ことができます, qui ferme la phrase : « je sais conduire ».
+finale : 日本の se place devant 歌, qui prend を. Le verbe 歌う reste à la forme du dictionnaire devant ことができます.
+piège juste : « Je sais parler japonais. » できます demande un nom : こと après 話す veut dire « le fait de parler ».
+piège faux : Cette phrase ne se dit pas. が ne peut pas suivre directement un verbe. Il manque こと pour en faire un nom.
+piège autre : Cette phrase ne se dit pas. Devant こと, le verbe reste à la forme du dictionnaire : 話す. La politesse se met à la fin.
+situation juste : « On peut prendre le bus avec ce billet. » ことができます dit ce qui est possible. で montre avec quoi : ce billet.
+situation faux : « J’ai envie de prendre le bus avec ce billet. » たい dit une envie. Ton ami veut savoir si c’est possible.
+situation autre : Cette phrase ne se dit pas. Devant こと, il faut la forme du dictionnaire : 乗る, et non la forme en て.
+
+* amari-zenzen
+clavier : あまり veut dire « pas beaucoup ». Il demande toujours une négation après lui : 読みます devient 読みません.
+reprise : ぜんぜん veut dire « pas du tout » et va ici avec une négation. 忙しい est un adjectif en い : い devient くない.
+mini-test : 父は dit de qui tu parles, お酒を ce qu’il boit. あまり se place devant le verbe, qui est négatif : « pas beaucoup ».
+ordre : この本は dit de quoi tu parles. あまり se place devant l’adjectif, qui est négatif : おもしろくない, « pas très intéressant ».
+finale : 私は, puis l’objet, 辛い料理を. あまり se place devant le verbe, qui est négatif : 食べません, « je ne mange pas beaucoup ».
+piège juste : « Ce n’est pas très cher. » あまり demande une négation après lui. 高い est un adjectif en い : い devient くない.
+piège faux : Cette phrase ne se dit pas. あまり demande une négation après lui. Il faut 高くない.
+piège autre : Cette phrase ne se dit pas. 高い est un adjectif en い : pour le nier, い devient くない, sans じゃ.
+situation juste : « Je n’ai pas du tout d’argent. » ぜんぜん avec une négation veut dire « pas du tout » : zéro yen.
+situation faux : « Je n’ai pas beaucoup d’argent. » あまり dit qu’il t’en reste un peu. Toi, tu n’as plus rien : ぜんぜん.
+situation autre : Cette phrase ne se dit pas. Ici, ぜんぜん demande une négation après lui : ありません.
+
+* dake
+clavier : だけ veut dire « seulement » et vient après le mot qu’il limite : 一人だけ, « une seule personne ». います ne change pas.
+reprise : だけ veut dire « seulement ». Il suit ce que tu limites, 野菜, et prend ici la place de を.
+mini-test : この se place devant 本. だけ suit ce que tu limites : « ce livre seulement ». Le verbe reste affirmatif : 読みました.
+ordre : だけ suit le jour : 日曜日だけ, « seulement le dimanche ». 休む reste à la forme du dictionnaire devant ことができます.
+finale : 今日は vient en premier. だけ suit ce que tu limites, サラダ, et prend la place de を. Le verbe 食べます ferme la phrase.
+piège juste : « Un seul, s’il vous plaît. » だけ veut dire « seulement ». Il suit la quantité : 一つだけ.
+piège faux : Cette phrase ne se dit pas. En français, « seulement » vient souvent devant. だけ vient toujours après le mot qu’il limite.
+piège autre : Cette phrase ne se dit pas. 一つも va avec une négation et veut dire « pas un seul ». « Seulement » se dit だけ.
+situation juste : « Je parle seulement japonais. » だけ limite le mot juste avant lui : ici la langue, 日本語.
+situation faux : « Je suis le seul à parler japonais. » だけ limite le mot juste avant lui : ici 私, et non la langue.
+situation autre : « Je parle aussi japonais. » も veut dire « aussi » : tu parlerais encore d’autres langues. C’est le contraire.

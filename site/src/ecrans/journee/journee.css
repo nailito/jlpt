@@ -219,16 +219,22 @@
   & .mj-choisis li > small { flex: none; font-size: .8125rem; line-height: 1.4; color: inherit; font-weight: 500 }
   /* Une phrase entière ne tient pas toujours sur une ligne de téléphone. */
   & :is(.mj-reponse, .mj-choisis) [lang="ja"] { white-space: normal; word-break: auto-phrase; line-break: strict; line-height: 1.9 }
-  & .mj-compare { margin-top: .75rem }
-  & .mj-compare + .mj-compare { padding-top: .75rem; border-top: 1px solid var(--filet) }
-  & .mj-compare:last-of-type, & .mj-legende { margin-bottom: .75rem }
+  & .mj-legende { margin-bottom: .75rem }
+  /* Les parties d'une correction gardent partout les mêmes petits titres, et leurs phrases se lisent à gauche. */
+  & .correction-en-parties { margin-top: 1rem }
+  & .correction-en-parties h2 { font: inherit; font-size: .8125rem; font-weight: 600; letter-spacing: 0 }
+  & .correction-en-parties p { margin-top: 0 }
+  & .correction-en-parties [lang="ja"] { white-space: normal }
+  & .correction-en-parties .mj-jp { justify-content: flex-start }
+  & .correction-en-parties h2 + details { border-top: 0 }
+  & .correction-en-parties .mj-petit-sens { text-align: start }
   & .mj-etiquette { display: flex; align-items: center; gap: 6px; font-size: .875rem; font-weight: 600 }
   & .mj-etiquette[data-etat="juste"] { color: var(--juste) }
   & .mj-etiquette[data-etat="faux"] { color: var(--faux) }
   & .mj-legende { display: flex; justify-content: center; gap: 1.25rem }
   & .mj-resultat .mj-mot[data-etat] { padding-inline: .06em; border-radius: 6px; font-weight: 600 }
   & .mj-rien { align-self: center; padding: 2px 6px; border-radius: 6px; font: 600 .875rem "Avenir Next", "Helvetica Neue", sans-serif }
-  & .mj-preuve { margin-block: .875rem; padding-left: .75rem; border-left: 3px solid var(--filet) }
+  & .mj-preuve { padding-left: .75rem; border-left: 3px solid var(--filet) }
   & .mj-preuve small { font-size: .8125rem; color: var(--secondaire) }
   & .mj-preuve .mj-jp { margin-top: .5rem }
 

@@ -36,6 +36,26 @@ def lignes(nom, niveau, largeur, plusieurs=False):
     return resultat
 
 
+CORRIGES = ['clavier', 'reprise', 'mini-test', 'ordre', 'finale', *(f'{q} {c}' for q in ('piège', 'situation') for c in ('juste', 'faux', 'autre'))]
+# « Je suis étudiant. » 学生 est un nom : … Ou, quand le choix ne veut rien dire : Cette phrase ne se dit pas. ます finit…
+CHOIX_EXPLIQUE = re.compile(r'(?:«\s[^»]+\s»|(?:Cette phrase|Cette forme|Ce mot) [^«».]+\.) (.{30,})')
+
+
+def lire_corriges(niveau):
+    """Pourquoi chaque réponse va ou non, règle par règle. Une explication trop courte n'apprend rien : elle est refusée."""
+    resultat = {}
+    for bloc in (ICI / f'corriges-n{niveau}.txt').read_text().split('\n* ')[1:]:
+        ident, *suite = bloc.strip().splitlines()
+        champs = dict(l.split(' : ', 1) for l in suite)
+        if ident in resultat or list(champs) != CORRIGES or len(champs) != len(suite):
+            raise ValueError(f'corriges-n{niveau} : {ident}')
+        for cle, texte in champs.items():
+            if not (CHOIX_EXPLIQUE.fullmatch(texte) if ' ' in cle else len(texte) >= 60):
+                raise ValueError(f'corriges-n{niveau}, {ident}, {cle} : explication trop courte ou sans traduction')
+        resultat[ident] = champs
+    return resultat
+
+
 def nu(s):
     return re.sub(r'｛(.*?)\|.*?｝', r'\1', s).replace(' ', '')
 
@@ -61,14 +81,15 @@ def assembler(lire):
 def assembler_niveau(niveau, cours, lire):
     aider = lambda s: aider_francais(s, lire)
     chapitres = lignes('chapitres', niveau, (4, 5))
-    ateliers = lignes('ateliers', niveau, 9)
-    reprises = lignes('reprises', niveau, 6)
+    ateliers = lignes('ateliers', niveau, 8)
+    reprises = lignes('reprises', niveau, 5)
     modeles = lignes('modeles', niveau, 3, plusieurs=True)
     # Facultatifs : ils prennent la place des exemples de la fiche.
     remplacants = lignes('exemples', niveau, 3, plusieurs=True) if (ICI / f'exemples-n{niveau}.txt').exists() else {}
-    contrastes = lignes('contrastes', niveau, 4)
-    nuances = lignes('nuances', niveau, 4)
-    finales = lignes('finales', niveau, 4)
+    contrastes = lignes('contrastes', niveau, 3)
+    nuances = lignes('nuances', niveau, 2)
+    finales = lignes('finales', niveau, 3)
+    corriges = lire_corriges(niveau)
     intrus = lignes('intrus', niveau, 2)
     ecoutes = lignes('ateliers-ecoute', niveau, 6)
     mots = lignes('lexique', niveau, 2)
@@ -79,7 +100,7 @@ def assembler_niveau(niveau, cours, lire):
         if re.search(r'(?:ます|ました|ません|ませんか|ましょう|です|ですか|でした)\]', phrase):
             consigne += ' Termine à la forme polie.'
         kana, *autres = lectures.split('/')
-        return dict(consigne=aider(consigne), demande=demande, phrase=phrase, kana=kana, autres=autres, pourquoi=aider(pourquoi))
+        return dict(consigne=aider(consigne), demande=demande, phrase=phrase, kana=kana, autres=autres, pourquoi=pourquoi)
 
     def construction(tuiles, fr, pourquoi, autres):
         return dict(mots=tuiles, fr=fr, pourquoi=pourquoi, autres=[a + '。' for a in autres if a])
@@ -95,18 +116,19 @@ def assembler_niveau(niveau, cours, lire):
             titre, *saisie, groupes, fr, ordres = ateliers.pop(ident)
             *bis, intention = reprises.pop(ident)
             preuve, question, *choix, indice = ecoutes.pop(ident)
-            fin, objectif, raison, ordres_fin = finales.pop(ident)
-            situation, juste, faux, pourquoi = map(aider, contrastes.pop(ident))
-            # Un troisième choix par situation, avec ce qui ne va pas.
-            tiers = [dict(jp=aider(jp), pourquoi=aider(p)) for jp, p in zip(*[iter(nuances.pop(ident))] * 2)]
-            for t, prises in zip(tiers, [(r['piege']['juste'], r['piege']['faux']), (juste, faux)]):
-                if meme(t['jp']) in {meme(p) for p in prises}:
+            fin, objectif, ordres_fin = finales.pop(ident)
+            situation, juste, faux = map(aider, contrastes.pop(ident))
+            corrige = {cle: aider(texte) for cle, texte in corriges.pop(ident).items()}
+            comparaisons = []
+            for nom, ce_qu_on_veut, bon, mauvais, autre in zip(('piège', 'situation'), (intention, situation), (r['piege']['juste'], juste), (r['piege']['faux'], faux), map(aider, nuances.pop(ident))):
+                if meme(autre) in {meme(bon), meme(mauvais)}:
                     raise ValueError('Troisième choix en double : ' + ident)
+                comparaisons.append(dict(intention=ce_qu_on_veut, choix=[bon, mauvais, autre], raisons=[corrige[f'{nom} {c}'] for c in ('juste', 'faux', 'autre')]))
             ordre = r['ordre']
             constructions = dict(
-                test=construction(groupes.split(), fr, r['quand'], ordres_de(ordres, groupes.split())),
-                reprise=construction(list(map(nu, ordre['morceaux'])), ordre['fr'], r['nuance'], [''.join(map(nu, a)) for a in ordre['autres']]),
-                finale=construction(fin.split(), objectif, aider(raison), ordres_de(ordres_fin, fin.split())))
+                test=construction(groupes.split(), fr, corrige['mini-test'], ordres_de(ordres, groupes.split())),
+                reprise=construction(list(map(nu, ordre['morceaux'])), ordre['fr'], corrige['ordre'], [''.join(map(nu, a)) for a in ordre['autres']]),
+                finale=construction(fin.split(), objectif, corrige['finale'], ordres_de(ordres_fin, fin.split())))
             if ident in intrus:
                 mot, pourquoi_pas = intrus.pop(ident)
                 if mot in constructions['finale']['mots']:
@@ -136,10 +158,9 @@ def assembler_niveau(niveau, cours, lire):
                 phrases.append(ex[2].replace('[', '').replace(']', ''))
             for c in constructions.values():
                 phrases.extend(c['mots'] + [''.join(c['mots'])] + c['autres'] + ([c['intrus']['mot']] if 'intrus' in c else []))
-            unites.append(dict(id=ident, titre=titre, saisie=clavier(*saisie), bis=clavier(*bis),
+            unites.append(dict(id=ident, titre=titre, saisie=clavier(*saisie, corrige['clavier']), bis=clavier(*bis, corrige['reprise']),
                                modeles=premiers, exemples=exemples, quand=r['quand'], nuance=r['nuance'],
-                               dire=r['dire'], piege=dict(r['piege'], intention=intention, tiers=tiers[0]),
-                               contraste=dict(intention=situation, juste=juste, faux=faux, pourquoi=pourquoi, tiers=tiers[1]),
+                               dire=r['dire'], comparaisons=comparaisons,
                                preuve=int(preuve)-1, question=question, choix=choix, indice=aider(indice),
                                constructions=constructions))
         # Les tuiles sont lues morceau par morceau avec le lexique de la leçon.
@@ -149,7 +170,7 @@ def assembler_niveau(niveau, cours, lire):
         objectif, *onglets = chapitres.pop(l['id'])
         resultat.append(dict(objectif=objectif, onglets=onglets, id=l['id'], titre=l['titre'], situation=l['situation'],
                              unites=unites, lexique=lexique))
-    if chapitres or ateliers or reprises or ecoutes or modeles or contrastes or nuances or finales or intrus or remplacants:
+    if chapitres or ateliers or reprises or ecoutes or modeles or contrastes or nuances or finales or corriges or intrus or remplacants:
         raise ValueError('Règles sans leçon')
     return resultat
 

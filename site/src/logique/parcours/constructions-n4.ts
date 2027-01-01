@@ -57,7 +57,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'Il pleut. Tu demandes : « Est-ce que je peux emprunter ce parapluie ? »', phrase: 'このかさを[]。',
           consigne: 'Demande la permission à partir de *｛借|か｝りる*. Écris toute la fin de la question, à la forme polie.',
           reponse: '｛借|か｝りてもいいですか', autres: suite('｛借|か｝りて', 'もよいですか', 'もよろしいですか', 'もかまいませんか', 'も大丈夫ですか', 'もだいじょうぶですか', 'いいですか'),
-          pourquoi: '｛借|か｝りる devient ｛借|か｝りて, puis もいいですか demande la permission.',
+          pourquoi: '｛借|か｝りる est du groupe 2 : on enlève る et on ajoute て. もいいですか demande la permission : « est-ce que je peux ? ».',
           erreurs: {
             '｛借|か｝りて': 'Le verbe est bien formé. Il manque la demande de permission.', '｛借|か｝りてもいいです': 'Tu donnes la permission. Pour la demander, ajoute か.',
             '｛借|か｝りてください': 'Tu demandes à l’autre de l’emprunter. Ici, c’est toi qui veux le faire.', '｛借|か｝りるもいいですか': 'Mets d’abord ｛借|か｝りる à la forme en て.',
@@ -70,7 +70,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'Un panneau devant la rivière : « Il est interdit de nager ici. »', phrase: 'ここで[]。',
           consigne: 'Exprime l’interdiction à partir de *｛泳|およ｝ぐ*.' + POLI,
           reponse: '｛泳|およ｝いではいけません', autres: suite('｛泳|およ｝い', 'ではいけないです', 'ではなりません', 'ではだめです', 'じゃいけません', 'じゃいけないです', 'じゃだめです'),
-          pourquoi: '｛泳|およ｝ぐ devient ｛泳|およ｝いで, puis はいけません interdit l’action.',
+          pourquoi: '｛泳|およ｝ぐ finit par ぐ, qui devient いで à la forme en て : ｛泳|およ｝いで. はいけません interdit l’action : « il ne faut pas ».',
           erreurs: {
             '｛泳|およ｝いで': 'Le verbe est bien formé. Il manque l’interdiction.', '｛泳|およ｝いでもいいです': 'Cette phrase donne la permission. Ici, c’est interdit.',
             '｛泳|およ｝いてはいけません': 'ぐ garde ses deux petits traits à la forme en て : で.', '｛泳|およ｝がなければなりません': 'Cette phrase oblige à nager. Ici, c’est interdit.',
@@ -81,7 +81,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'Le bibliothécaire explique : « Il est interdit de manger dans la bibliothèque. »', phrase: '図書館で[]。',
           consigne: 'Exprime l’interdiction à partir de *｛食|た｝べる*.' + POLI,
           reponse: '｛食|た｝べてはいけません', autres: suite('｛食|た｝べ', 'てはいけないです', 'てはなりません', 'てはだめです', 'ちゃいけません', 'ちゃいけないです', 'ちゃだめです'),
-          pourquoi: '｛食|た｝べる devient ｛食|た｝べて, puis はいけません interdit l’action.',
+          pourquoi: '食べる est du groupe 2 : on enlève る et on ajoute て. はいけません interdit l’action : « il ne faut pas ».',
           erreurs: {
             '｛食|た｝べて': 'Le verbe est bien formé. Il manque l’interdiction.', '｛食|た｝べてもいいです': 'Cette phrase donne la permission. Ici, c’est interdit.',
             '｛食|た｝べなければなりません': 'Cette phrase oblige à manger. Ici, c’est interdit.', '｛食|た｝べません': 'Cette phrase dit que l’on ne mange pas, sans l’interdire.',
@@ -104,7 +104,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'Je dois marcher trente minutes jusqu’à la gare.', phrase: '駅まで三十分[]。',
           consigne: 'Exprime l’obligation à partir de *｛歩|ある｝く*.' + POLI,
           reponse: '｛歩|ある｝かなければなりません', autres: obligation('｛歩|ある｝か'),
-          pourquoi: '｛歩|ある｝かない perd い et prend ければ, puis なりません exprime l’obligation.',
+          pourquoi: '｛歩|ある｝く devient ｛歩|ある｝かない à la négation. On remplace ない par なければ, puis なりません dit que c’est obligatoire : « je dois ».',
           erreurs: {
             '｛歩|ある｝かなければ': 'Cette moitié dit « si je ne marche pas ». Il manque la fin qui exprime l’obligation.', '｛歩|ある｝かなくてもいいです': 'Cette phrase dit que tu n’es pas obligé de marcher.',
             '｛歩|ある｝いてはいけません': 'Cette phrase interdit de marcher.', '｛歩|ある｝きなければなりません': 'Pars de la forme négative : ｛歩|ある｝く donne ｛歩|ある｝かない.', '｛歩|ある｝きます': 'Cette phrase annonce l’action, sans dire qu’elle est obligatoire.',
@@ -176,7 +176,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'Hier, j’ai acheté trop de vêtements.', phrase: '昨日、服を[]。',
           consigne: 'Dis que tu as dépassé la mesure, à partir de *｛買|か｝う*. Termine au passé, à la forme polie.',
           reponse: '｛買|か｝いすぎました', autres: ['｛買|か｝い過ぎました', ...suite('｛買|か｝いすぎ', 'てしまいました', 'ちゃいました')],
-          pourquoi: '｛買|か｝います perd ます, puis すぎました : « j’ai trop acheté ».',
+          pourquoi: 'すぎる dit qu’on a dépassé la limite : « trop ». Il prend la place de ます : 買います donne 買いすぎました.',
           erreurs: {
             '｛買|か｝い': 'Cette base attend une fin : celle qui dit « trop », au passé.', '｛買|か｝いました': 'Cette phrase dit que tu as acheté, sans dire que c’est trop.',
             '｛買|か｝いすぎます': 'Cette fin parle du présent. Ici, c’était hier.', '｛買|か｝うすぎました': 'Devant すぎる, prends la base de ｛買|か｝います, sans ます.', '｛買|か｝ってすぎました': 'Devant すぎる, prends la base de ｛買|か｝います, sans ます.',
@@ -186,7 +186,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'Cette rivière est trop profonde pour les enfants.', phrase: 'この川は子どもには[]。',
           consigne: 'Dis que c’est excessif, à partir de *｛深|ふか｝い*.' + POLI,
           reponse: '｛深|ふか｝すぎます', autres: ['｛深|ふか｝過ぎます', '｛深|ふか｝すぎるんです'],
-          pourquoi: '｛深|ふか｝い perd い, puis すぎます : « trop profond ».',
+          pourquoi: 'すぎる dit qu’on dépasse la limite : « trop ». ｛深|ぶか｝い est un adjectif en い : il perd son い devant すぎます.',
           erreurs: {
             '｛深|ふか｝いです': 'Cette phrase dit que la rivière est profonde, sans dire qu’elle l’est trop.', '｛深|ふか｝いすぎます': 'L’adjectif perd son い devant すぎます.',
             '｛深|ふか｝くすぎます': 'L’adjectif perd simplement い : pas de く devant すぎます.', '｛深|ふか｝すぎました': 'Cette fin parle du passé. La rivière est toujours trop profonde.',
@@ -350,7 +350,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
         demande: 'Il a plu. Malheureusement, mes vêtements se sont salis.', phrase: '雨で服が[]。',
         consigne: 'Montre ton regret à partir de *｛汚|よご｝れる*. Termine au passé, à la forme polie.',
         reponse: '｛汚|よご｝れてしまいました', autres: ['｛汚|よご｝れちゃいました', '｛汚|よご｝れてしまったんです', '｛汚|よご｝れちゃったんです'],
-        pourquoi: '｛汚|よご｝れる devient ｛汚|よご｝れて, puis しまいました montre le regret.',
+        pourquoi: 'てしまいました montre ici que tu regrettes ce qui est arrivé. ｛汚|よご｝れる est du groupe 2 : on enlève る et on ajoute て.',
         erreurs: {
           '｛汚|よご｝れて': 'Le verbe est bien formé. Il manque la fin qui montre ton regret.', '｛汚|よご｝れました': 'Cette phrase raconte le fait, sans montrer ton regret.',
           '｛汚|よご｝れてしまいます': 'Cette fin parle du présent ou du futur. Ici, c’est déjà arrivé.', '｛汚|よご｝れしまいました': 'Mets le verbe à la forme en て devant しまいました.',
@@ -378,7 +378,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'Avant l’arrivée de mes amis, je vais mettre les boissons au frais.', phrase: '友だちが来る前に、飲み物を[]。',
           consigne: 'Montre que tu te prépares, à partir de *｛冷|ひ｝やす*.' + POLI,
           reponse: '｛冷|ひ｝やしておきます', autres: ['｛冷|ひ｝やして｛置|お｝きます', '｛冷|ひ｝やしときます', '｛冷|ひ｝やしておくつもりです'],
-          pourquoi: '｛冷|ひ｝やす devient ｛冷|ひ｝やして, puis おきます montre la préparation.',
+          pourquoi: 'ておきます dit que tu le fais à l’avance, pour être prêt. ｛冷|ひ｝やす finit par す, qui devient して : ｛冷|ひ｝やして.',
           erreurs: {
             '｛冷|ひ｝やして': 'Le verbe est bien formé. Il manque la fin qui montre la préparation.', '｛冷|ひ｝やします': 'Cette phrase annonce l’action, sans montrer que tu prépares la venue de tes amis.',
             '｛冷|ひ｝やしてあります': 'Cette phrase décrit un résultat déjà obtenu. Ici, tu vas le faire.', '｛冷|ひ｝やしおきます': 'Mets le verbe à la forme en て devant おきます.',
@@ -446,7 +446,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
         demande: 'Je pense que la santé est importante.', phrase: '健康は[]。',
         consigne: 'Donne ton avis à partir de *｛大切|たいせつ｝* et de *｛思|おも｝う*.' + POLI,
         reponse: '｛大切|たいせつ｝だと｛思|おも｝います', autres: ['｛大切|たいせつ｝だと｛思|おも｝っています', '｛大切|たいせつ｝だと｛思|おも｝ってます', '｛大切|たいせつ｝だと｛思|おも｝うんです'],
-        pourquoi: 'Après un nom ou un adjectif en な, mets だ devant と｛思|おも｝います.',
+        pourquoi: 'Devant と｛思|おも｝います, « je pense que », la phrase se met à une forme simple. ｛大切|たいせつ｝ est un adjectif en な : il lui faut だ.',
         erreurs: {
           '｛大切|たいせつ｝だ': 'Cette moitié dit « c’est important ». Il manque « je pense que ».', '｛大切|たいせつ｝と｛思|おも｝います': 'Il manque だ devant と.', '｛大切|たいせつ｝です': 'Cette phrase affirme un fait, sans dire que c’est ton avis.',
           '｛大切|たいせつ｝ですと｛思|おも｝います': 'Devant と｛思|おも｝います, prends la forme neutre だ, pas です.', '｛大切|たいせつ｝なと｛思|おも｝います': 'な relie l’adjectif à un nom. Devant と, mets だ.',
@@ -456,7 +456,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
         demande: 'Je pense que le prochain bus aura du retard.', phrase: '次のバスは[]。',
         consigne: 'Donne ton avis à partir de *｛遅|おく｝れる* et de *｛思|おも｝う*.' + POLI,
         reponse: '｛遅|おく｝れると｛思|おも｝います', autres: ['｛遅|おく｝れると｛思|おも｝っています', '｛遅|おく｝れると｛思|おも｝ってます', '｛遅|おく｝れると｛思|おも｝うんです'],
-        pourquoi: 'Un verbe se place à la forme neutre devant と｛思|おも｝います, sans だ.',
+        pourquoi: 'Devant と｛思|おも｝います, « je pense que », la phrase se met à une forme simple. ｛遅|おく｝れる est un verbe : il n’a pas besoin de だ.',
         erreurs: {
           '｛遅|おく｝れる': 'Cette moitié dit « il aura du retard ». Il manque « je pense que ».', '｛遅|おく｝れます': 'Cette phrase affirme un fait, sans dire que c’est ton avis.', '｛遅|おく｝れるだと｛思|おも｝います': 'だ suit un nom ou un adjectif en な, jamais un verbe.',
           '｛遅|おく｝れますと｛思|おも｝います': 'Devant と｛思|おも｝います, prends la forme neutre, sans ます.', '｛遅|おく｝れる｛思|おも｝います': 'Il manque と entre ton avis et ｛思|おも｝います.',
@@ -473,7 +473,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
         demande: 'Devant la machine, tu demandes : « Sur quel bouton devrais-je appuyer ? »', phrase: 'どのボタンを[]。',
         consigne: 'Demande conseil à partir de *｛押|お｝す*. Écris toute la fin de la question, à la forme polie.',
         reponse: '｛押|お｝したらいいですか', autres: ['｛押|お｝したらよいですか', '｛押|お｝したらいいんですか', '｛押|お｝したらいいでしょうか', '｛押|お｝せばいいですか', '｛押|お｝せばいいんですか', '｛押|お｝せばいいでしょうか', '｛押|お｝すといいですか'],
-        pourquoi: 'La forme en たら, puis いいですか : « si j’appuie, c’est bien ? »',
+        pourquoi: 'たらいいですか demande un conseil : « est-ce que je devrais… ? ». ｛押|お｝す devient ｛押|お｝した à la forme en た, puis on ajoute ら.',
         erreurs: {
           '｛押|お｝したら': 'Cette moitié dit « si j’appuie ». Il manque la demande de conseil.', '｛押|お｝したらいいです': 'Tu donnes le conseil. Pour le demander, ajoute か.',
           '｛押|お｝してもいいですか': 'Cette phrase demande la permission. Ici, tu demandes un conseil.', '｛押|お｝しますか': 'Cette phrase demande ce que l’autre va faire, sans demander conseil.',
@@ -483,7 +483,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
         demande: 'Tu prépares un voyage : « À quelle heure devrais-je partir ? »', phrase: '何時に[]。',
         consigne: 'Demande conseil à partir de *｛出発|しゅっぱつ｝する*. Écris toute la fin de la question, à la forme polie.',
         reponse: '｛出発|しゅっぱつ｝したらいいですか', autres: ['｛出発|しゅっぱつ｝したらよいですか', '｛出発|しゅっぱつ｝したらいいんですか', '｛出発|しゅっぱつ｝したらいいでしょうか', '｛出発|しゅっぱつ｝すればいいですか', '｛出発|しゅっぱつ｝すればいいんですか', '｛出発|しゅっぱつ｝すればいいでしょうか', '｛出発|しゅっぱつ｝するといいですか'],
-        pourquoi: 'する devient したら, puis いいですか demande un conseil.',
+        pourquoi: 'たらいいですか demande un conseil : « est-ce que je devrais… ? ». ｛出発|しゅっぱつ｝する devient ｛出発|しゅっぱつ｝した à la forme en た, puis on ajoute ら.',
         erreurs: {
           '｛出発|しゅっぱつ｝したら': 'Cette moitié dit « si je pars ». Il manque la demande de conseil.', '｛出発|しゅっぱつ｝したらいいです': 'Tu donnes le conseil. Pour le demander, ajoute か.',
           '｛出発|しゅっぱつ｝してもいいですか': 'Cette phrase demande la permission. Ici, tu demandes un conseil.', '｛出発|しゅっぱつ｝しますか': 'Cette phrase demande ce que l’autre va faire, sans demander conseil.',
@@ -565,7 +565,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'D’après le plan, le nouvel hôtel devrait être pratique.', phrase: '新しいホテルは[]。',
           consigne: 'Exprime une attente fondée sur une information sûre, à partir de *｛便利|べんり｝*.' + POLI,
           reponse: '｛便利|べんり｝なはずです', autres: ['｛便利|べんり｝な｛筈|はず｝です', '｛便利|べんり｝なはずなんです'],
-          pourquoi: 'Un adjectif en な garde な devant はず, puis です.',
+          pourquoi: 'はずです dit que tu as une bonne raison de le croire : ici, le plan. ｛便利|べんり｝ est un adjectif en な : il garde な devant はず.',
           erreurs: {
             '｛便利|べんり｝な': 'L’adjectif est à la bonne forme. Il manque l’attente fondée.', '｛便利|べんり｝です': 'Cette phrase affirme un fait, sans montrer que tu le déduis.', '｛便利|べんり｝はずです': 'Il manque な entre l’adjectif et はず.',
             '｛便利|べんり｝のはずです': 'の suit un nom. Après ｛便利|べんり｝, mets な.', '｛便利|べんり｝かもしれません': 'Cette phrase exprime une simple possibilité. Ici, tu as une information sûre.',
@@ -588,7 +588,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'On perdra peut-être le match de demain.', phrase: '明日の試合に[]。',
           consigne: 'Exprime une simple possibilité à partir de *｛負|ま｝ける*.' + POLI,
           reponse: '｛負|ま｝けるかもしれません', autres: ['｛負|ま｝けるかもしれないです', '｛負|ま｝けるかも知れないです'],
-          pourquoi: '｛負|ま｝ける reste à la forme neutre devant かもしれません.',
+          pourquoi: 'かもしれません veut dire « peut-être ». Le verbe reste à une forme simple devant lui : ｛負|ま｝ける, sans ます.',
           erreurs: {
             '｛負|ま｝ける': 'Le verbe est à la bonne forme. Il manque « peut-être ».', '｛負|ま｝けるかも': 'Entre amis, cela suffit. À la forme polie, termine par しれません.', '｛負|ま｝けます': 'Cette phrase affirme que vous perdrez.',
             '｛負|ま｝けるはずです': 'Cette phrase dit que tu as une bonne raison d’y croire. Ici, c’est seulement possible.', '｛負|ま｝けますかもしれません': 'Devant かもしれません, prends la forme neutre, sans ます.', '｛負|ま｝けるでしょう': 'Cette phrase dit « probablement ». Ici, c’est seulement possible.',
@@ -666,7 +666,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'Ma grande sœur est jeune mariée : elle s’est mariée le mois dernier seulement.', phrase: '姉は先月[]。',
           consigne: 'Montre que c’est encore récent, à partir de *｛結婚|けっこん｝する*.' + POLI,
           reponse: '｛結婚|けっこん｝したばかりです', autres: ['｛結婚|けっこん｝したばかりなんです', '｛結婚|けっこん｝したばっかりです', '｛結婚|けっこん｝したばっかりなんです'],
-          pourquoi: 'する devient した, puis ばかりです montre que c’est encore récent.',
+          pourquoi: 'たばかりです dit que c’est tout récent : « elle vient de se marier ». する devient した à la forme en た.',
           erreurs: {
             '｛結婚|けっこん｝した': 'Le verbe est à la bonne forme. Il manque la fin qui montre que c’est récent.', '｛結婚|けっこん｝しました': 'Cette phrase raconte le fait, sans montrer que c’est encore récent.',
             '｛結婚|けっこん｝するばかりです': 'Pour « venir de », mets la forme en た devant ばかり.', '｛結婚|けっこん｝してばかりです': 'Après la forme en て, ばかり dit qu’on ne fait que cela. Ici, mets la forme en た.', '｛結婚|けっこん｝したところです': 'ところ vise l’instant qui suit l’action. Un mois après, on emploie ばかり.',
@@ -696,7 +696,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
         demande: 'À la bibliothèque, je vais essayer ce dictionnaire, pour voir s’il me convient.', phrase: 'この辞書を[]。',
         consigne: 'Montre que tu essaies pour voir, à partir de *｛使|つか｝う*.' + POLI,
         reponse: '｛使|つか｝ってみます', autres: ['｛使|つか｝って｛見|み｝ます', '｛使|つか｝ってみるつもりです', '｛使|つか｝ってみようと｛思|おも｝います'],
-        pourquoi: '｛使|つか｝う devient ｛使|つか｝って, puis みます montre que tu fais un essai.',
+        pourquoi: 'てみます veut dire « essayer pour voir » : tu veux savoir si ce dictionnaire te convient. ｛使|つか｝う finit par う, qui devient って.',
         erreurs: {
           '｛使|つか｝って': 'Le verbe est bien formé. Il manque la fin qui montre l’essai.', '｛使|つか｝います': 'Cette phrase annonce que tu l’utilises, sans dire que c’est pour voir.', '｛使|つか｝いてみます': 'う devient って à la forme en て.',
           '｛使|つか｝おうとします': 'Cette phrase parle d’une tentative qui peut échouer. Ici, tu l’utilises pour te faire une idée.', '｛使|つか｝ってみました': 'Cette fin parle du passé. Ici, tu ne l’as pas encore essayé.',
@@ -775,7 +775,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
         demande: 'À l’hôtel, demande à l’employé s’il pourrait appeler un taxi.', phrase: 'すみません、タクシーを[]。',
         consigne: 'Demande ce service avec beaucoup de tact, à partir de *｛呼|よ｝ぶ*. Écris toute la fin de la question.',
         reponse: '｛呼|よ｝んでいただけませんか', autres: service('｛呼|よ｝んで', 'お｛呼|よ｝び'),
-        pourquoi: '｛呼|よ｝ぶ devient ｛呼|よ｝んで, puis いただけませんか pose la question avec tact.',
+        pourquoi: 'ていただけませんか est une demande très polie : « pourriez-vous… ? ». ｛呼|よ｝ぶ finit par ぶ, qui devient んで : ｛呼|よ｝んで.',
         erreurs: {
           '｛呼|よ｝んで': 'Le verbe est bien formé. Il manque la demande polie.', '｛呼|よ｝んでください': 'Cette demande est polie, mais directe. Ici, pose une question pleine de tact.', '｛呼|よ｝んでいただけません': 'Il manque か : sans lui, ce n’est plus une question.',
           '｛呼|よ｝んでいただきませんか': 'Ici, « pouvoir recevoir » se dit いただけ, avec け.', '｛呼|よ｝んでくれませんか': 'Cette question convient avec un proche. Ici, montre plus de tact.', '｛呼|よ｝んでもいいですか': 'Cette phrase demande si, toi, tu peux l’appeler.',
@@ -847,7 +847,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'La pluie s’est arrêtée à un moment où je travaillais.', phrase: '私が[]、雨がやみました。',
           consigne: 'Situe cet instant dans une durée, à partir de *｛働|はたら｝く*. L’activité est en cours.',
           reponse: '｛働|はたら｝いている｛間|あいだ｝に', autres: ['｛働|はたら｝いてる｛間|あいだ｝に', '｛働|はたら｝いていた｛間|あいだ｝に', '｛働|はたら｝いてた｛間|あいだ｝に'],
-          pourquoi: 'ている montre la durée, et ｛間|あいだ｝に place dedans un fait ponctuel.',
+          pourquoi: 'ている montre une action qui dure : ｛働|はたら｝いている. 間に, « pendant que », y place un fait qui arrive à un moment : la pluie s’arrête.',
           erreurs: {
             '｛働|はたら｝いている｛間|あいだ｝': 'Sans に, le second fait durerait tout le long. La pluie s’arrête une seule fois : ajoute に.', '｛働|はたら｝いている': 'L’activité est bien en cours. Il manque « pendant que ».',
             '｛働|はたら｝く｛間|あいだ｝に': 'Pour montrer l’activité en cours, mets le verbe à la forme en ている.', '｛働|はたら｝いているの｛間|あいだ｝に': 'の suit un nom. Après un verbe, mets directement ｛間|あいだ｝.', '｛働|はたら｝きながら': 'ながら demande une seule et même personne. Ici, c’est la pluie qui s’arrête.',
@@ -857,7 +857,7 @@ const chapitres: Record<string, { ajouts: Ajout[]; lexique: Lexique }> = {
           demande: 'Je suis resté debout tout le temps que le professeur parlait.', phrase: '先生が[]、ずっと立っていました。',
           consigne: 'Montre que les deux durent aussi longtemps, à partir de *｛話|はな｝す*. L’activité est en cours.',
           reponse: '｛話|はな｝している｛間|あいだ｝', autres: ['｛話|はな｝してる｛間|あいだ｝', '｛話|はな｝していた｛間|あいだ｝', '｛話|はな｝してた｛間|あいだ｝', '｛話|はな｝している｛間|あいだ｝は'],
-          pourquoi: 'Les deux durent du début à la fin : ｛間|あいだ｝, sans に.',
+          pourquoi: 'ずっと, « tout le temps », montre que tu es resté debout du début à la fin. On dit donc 間 seul, sans に.',
           erreurs: {
             '｛話|はな｝している｛間|あいだ｝に': 'Avec に, on attend un fait ponctuel. ずっと montre que tu es resté debout tout le long.', '｛話|はな｝している': 'L’activité est bien en cours. Il manque « pendant que ».',
             '｛話|はな｝す｛間|あいだ｝': 'Pour montrer l’activité en cours, mets le verbe à la forme en ている.', '｛話|はな｝しながら': 'ながら demande une seule et même personne. Ici, le professeur parle, et toi, tu restes debout.',

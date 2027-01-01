@@ -337,7 +337,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
   const nbObjectifs = pilote?.nbObjectifs ?? 3
   const objectifs = serie.filter(x => x.question.type === 'construire').slice(-nbObjectifs)
   const rangObjectif = objectifs.findIndex(x => x.id === actuel?.id) + 1
-  const pratique = (lire?: (i: number) => void) => actuel && <Pratique key={actuel.id} page={numero} id={cible?.reprise ? cible.id + 'r' : actuel.id} question={question!} reponse={rep} valider={valider}
+  const pratique = (lire?: (i: number) => void) => actuel && <Pratique key={actuel.id} page={numero} regle={actuel.regle} id={cible?.reprise ? cible.id + 'r' : actuel.id} question={question!} reponse={rep} valider={valider}
     corriger={cible || repetition || actuel.reprise ? undefined : (saisie, variante) => {
       // Une réussite sur une autre question reste acquise.
       if (!actuel.acquis) modifier({ ...etat, reponses: { ...reponses, [cleNouvelEssai(actuel, reponses, variante)]: saisie } })

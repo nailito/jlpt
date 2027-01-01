@@ -1,44 +1,44 @@
-# règle | troisième choix du piège | pourquoi il ne va pas | troisième choix de la seconde situation | pourquoi il ne va pas. Les deux premiers choix viennent de « faux: » et de contrastes-n5.txt.
-wa-desu|私の学生です。|« C’est mon étudiant. » の relierait les deux mots. は annonce que tu parles de toi.|母の医者じゃありません。|« Ce n’est pas le médecin de ma mère. » Il faut は pour parler de ta mère.
-no|私は本です。|« Je suis un livre. » は dirait ce que tu es. の relie le livre à son propriétaire.|花と店です。|« Des fleurs et un magasin. » と met les deux noms sur le même plan.
-ka-ne-yo|お名前は何ですね。|ね chercherait l’accord. Tu ne connais pas la réponse, donc il faut か.|父は医者ですか。|か demanderait à ton ami le métier de ton propre père.
-kore-kono|ここ本は私のです。|ここ désigne un lieu, « ici ». Devant un nom, il faut この.|このかさはだれのですか。|この montrerait un parapluie près de toi. Il est près d’elle : その.
-wa-ga|だれを来ましたか。|を marque ce sur quoi on agit. Ici, tu cherches qui a fait l’action.|白いかばんの先生です。|« C’est le professeur au sac blanc. » Le dernier mot dit de qui on parle.
-masu|昨日、学校へ行きませんでした。|ませんでした dirait que tu n’y es pas allé.|コーヒーは飲みます。|ます dirait que tu en bois.
-to-e|妹は公園へ行きました。|« Ma petite sœur est allée au parc. » は ne dit pas que tu étais avec elle.|友だちの家へ帰ります。|« Je rentre chez mon ami. » の ferait de la maison celle de ton ami.
-mo|私は学生です。|は parle de toi sans dire « aussi ».|私は公園へも行きます。|へも ajouterait le parc à d’autres lieux. Ici, c’est toi qui t’ajoutes à ton ami.
-ga-suki|音楽の好きです。|の relie deux noms. Avec 好き, ce qu’on aime prend が.|新しいかさが好きです。|« J’aime les parapluies neufs. » 好き dit un goût, ほしい dit ce que tu voudrais avoir.
-aru-iru|庭で猫がいます。|で marque le lieu d’une action. Pour dire où se trouve le chat, il faut に.|冷蔵庫の卵があります。|の ferait de ces œufs « les œufs du réfrigérateur ». Pour dire où ils sont, il faut に.
-ya-nado|父も母だけ来ました。|も veut dire « aussi ». Pour relier deux noms, il faut と.|かばんに本かペンがあります。|か veut dire « ou ». Tu as les deux dans ton sac.
-kara-made|学校は九時まで始まります。|まで marque une fin. Un début prend から.|ホテルと駅まで歩きます。|« Je marche jusqu’à l’hôtel et jusqu’à la gare. » Le départ prend から.
-i-adj|寒いかったです。|い disparaît devant かった : 寒かった.|このホテルはよくないでした。|Le passé se met sur よくない, qui devient よくなかった. です ne change pas.
-na-adj|この部屋はきれいないです。|きれい est un adjectif en な. Pour le nier, il faut じゃない.|昨日は日曜日です。|です est au présent. Hier est passé : でした.
-yori-hou|電車よりバスのほうが速いです。|のほうが suit celui qui gagne. Ici, le bus serait le plus rapide.|お茶のほうがコーヒーのほうが安いです。|Il n’y a qu’un gagnant. L’autre prend より.
-ichiban|犬と猫と、どんなが好きですか。|どんな est toujours suivi d’un nom. Entre deux choix, on dit どちら.|クラスの中で、田中さんのほうが背が高いです。|のほうが compare deux personnes. Dans un groupe, il faut いちばん.
-interrogatifs|どんなバスに乗りますか。|どんな demanderait le genre de bus. Pour choisir parmi ceux qui attendent : どの.|どれ先生ですか。|どれ s’emploie seul. Devant un nom, il faudrait どの ou どんな.
-forme-dico|飲みむ|み ne reste pas : c’est lui qui devient む.|書きむ|Seul le son « mi » devient « mu ». Ici, « ki » devient « ku ».
-forme-te|まっすぐ行くてください。|て ne se colle pas à la forme du dictionnaire. 行く devient 行って.|写真を撮んでください。|んで vient des verbes en み, び et に. り devient って.
-te-lien|この店は安いくて、おいしいです。|い disparaît devant くて : 安くて.|家へ帰るて、勉強します。|て ne se colle pas à la forme du dictionnaire. 帰る devient 帰って.
-ku-ni-verbe|早い起きます。|早い irait devant un nom. Devant un verbe, い devient く.|部屋をきれく掃除してください。|きれい finit par い, mais c’est un adjectif en な : きれいに.
-naru|寒くてなりました。|くて relie deux idées. Devant なる, il faut seulement く.|この店は安いです。|安いです décrit le prix sans dire qu’il a changé.
-tai|食べてたいです。|たい remplace ます. Il ne suit pas la forme en て.|その本を買いたいです。|たいです dit une envie d’aujourd’hui. Hier demande たかった.
-ni-iku|本を買って行きます。|« J’achète un livre, puis j’y vais. » L’achat viendrait avant le trajet.|弟はご飯を食べて帰ります。|« Il mange, puis il rentre. » Il mangerait ailleurs.
-masenka-mashou|いっしょに行きましたか。|« Vous y êtes allés ensemble ? » ました parle du passé.|ペンを貸したいですか。|« Avez-vous envie de prêter un stylo ? » たいですか demande une envie, ce n’est pas une aide.
-forme-nai|買いない|い ne reste pas devant ない : il devient わ.|牛乳はいない。|いない s’emploie pour les personnes et les animaux.
-forme-ta|飲みた|On ne remplace pas seulement ます par た. 飲んで devient 飲んだ.|一時間待つ。|待つ n’est pas au passé. Ton attente est finie.
-te-kudasai|入りませんでください。|ください ne suit jamais ません. Il faut 入らないで.|ここでたばこを吸わなくてください。|Devant ください, ない est suivi de で, sans changer : 吸わないで.
-te-kara|ご飯を食べるから、寝ます。|Ici, から voudrait dire « parce que ». Il faut la forme en て.|答えてから、母に聞きます。|L’action devant てから passe en premier. Tu répondrais avant de demander.
-mae-ato|寝て前に、本を読みました。|前に ne suit pas la forme en て. Il faut 寝る.|買い物をする前に、帰りました。|前に placerait le retour avant les courses.
-te-iru|東京に住みました。|ました parle du passé. Tu y habites encore.|今、雨が降りました。|降りました dirait que la pluie est tombée. Elle tombe encore.
-mou-mada|もう食べていません。|もう avec ていません veut dire « ne plus ». « Pas encore » se dit まだ.|息子はまだ寝ました。|まだ ne va pas avec ました. La situation dure : 寝ています.
-kara-cause|日曜日なから、休みです。|Devant から, un nom prend だ ou です, pas な.|仕事があります。でも、行きません。|でも oppose les deux idées. Ici, le travail explique ton refus.
-kedo|静かなけど、遠いです。|Devant けど, un adjectif en な prend だ ou です, pas な.|勉強しましたが、分かりました。|分かりました dirait que tu as compris.
-goro-gurai|三時まで待ちました。|三時まで donne l’heure de la fin, pas la durée.|友だちは十二時まで来ます。|まで marque une fin. Une heure approximative prend ごろ.
-toki|寝てとき、電気を消します。|とき ne suit pas la forme en て. Il faut 寝る.|家に帰りとき、母は料理をしていました。|とき demande une forme simple : 帰る ou 帰った.
-tari|本を読んだり、テレビを見たりです。|C’est する qui termine la liste, ici au passé : しました.|散歩してから、写真を撮ります。|てから donnerait un ordre précis. たり cite des exemples.
-ageru-morau|友だちが私に本をもらいました。|もらう a pour sujet la personne qui reçoit. Ici, c’est ton ami qui donne.|田中さんにケーキをもらいました。|もらう dirait que tu as reçu le gâteau.
-nanika-nanimo|だれか来ませんでした。|だれか désigne une personne non précisée. « Personne » se dit だれも avec un verbe négatif.|冷蔵庫に何がありますか。|何が demande quoi, comme si tu savais déjà qu’il n’est pas vide.
-no-ga|歌ってが好きです。|が ne suit pas la forme en て. Il faut 歌うの.|一人で旅行のするが好きです。|の se place après le verbe entier : 旅行するの.
-koto-ga-dekiru|日本語を話しますことができます。|こと suit la forme du dictionnaire, pas la forme polie.|この切符でバスに乗ってことができます。|Devant こと, il faut la forme du dictionnaire : 乗る.
-amari-zenzen|あまり高いじゃないです。|高い est un adjectif en い : pour le nier, い devient くない.|お金がぜんぜんあります。|ぜんぜん demande ici un verbe négatif : ありません.
-dake|一つもください。|も ne limite pas la quantité. « Seulement » se dit だけ.|日本語も話します。|も dirait que tu parles aussi d’autres langues.
+# règle | troisième choix du piège | troisième choix de la seconde situation. Les deux premiers choix viennent de « faux: » et de contrastes-n5.txt, les explications de corriges-n5.txt.
+wa-desu|私の学生です。|母の医者じゃありません。
+no|私は本です。|花と店です。
+ka-ne-yo|お名前は何ですね。|父は医者ですか。
+kore-kono|ここ本は私のです。|このかさはだれのですか。
+wa-ga|だれを来ましたか。|白いかばんの先生です。
+masu|昨日、学校へ行きませんでした。|コーヒーは飲みます。
+to-e|妹は公園へ行きました。|友だちの家へ帰ります。
+mo|私は学生です。|私は公園へも行きます。
+ga-suki|音楽の好きです。|新しいかさが好きです。
+aru-iru|庭で猫がいます。|冷蔵庫の卵があります。
+ya-nado|父も母だけ来ました。|かばんに本かペンがあります。
+kara-made|学校は九時まで始まります。|ホテルと駅まで歩きます。
+i-adj|寒いかったです。|このホテルはよくないでした。
+na-adj|この部屋はきれいないです。|昨日は日曜日です。
+yori-hou|電車よりバスのほうが速いです。|お茶のほうがコーヒーのほうが安いです。
+ichiban|犬と猫と、どんなが好きですか。|クラスの中で、田中さんのほうが背が高いです。
+interrogatifs|どんなバスに乗りますか。|どれ先生ですか。
+forme-dico|飲みむ|書きむ
+forme-te|まっすぐ行くてください。|写真を撮んでください。
+te-lien|この店は安いくて、おいしいです。|家へ帰るて、勉強します。
+ku-ni-verbe|早い起きます。|部屋をきれく掃除してください。
+naru|寒くてなりました。|この店は安いです。
+tai|食べてたいです。|その本を買いたいです。
+ni-iku|本を買って行きます。|弟はご飯を食べて帰ります。
+masenka-mashou|いっしょに行きましたか。|ペンを貸したいですか。
+forme-nai|買いない|牛乳はいない。
+forme-ta|飲みた|一時間待つ。
+te-kudasai|入りませんでください。|ここでたばこを吸わなくてください。
+te-kara|ご飯を食べるから、寝ます。|答えてから、母に聞きます。
+mae-ato|寝て前に、本を読みました。|買い物をする前に、帰りました。
+te-iru|東京に住みました。|今、雨が降りました。
+mou-mada|もう食べていません。|息子はまだ寝ました。
+kara-cause|日曜日なから、休みです。|仕事があります。でも、行きません。
+kedo|静かなけど、遠いです。|勉強しましたが、分かりました。
+goro-gurai|三時まで待ちました。|友だちは十二時まで来ます。
+toki|寝てとき、電気を消します。|家に帰りとき、母は料理をしていました。
+tari|本を読んだり、テレビを見たりです。|散歩してから、写真を撮ります。
+ageru-morau|友だちが私に本をもらいました。|田中さんにケーキをもらいました。
+nanika-nanimo|だれか来ませんでした。|冷蔵庫に何がありますか。
+no-ga|歌ってが好きです。|一人で旅行のするが好きです。
+koto-ga-dekiru|日本語を話しますことができます。|この切符でバスに乗ってことができます。
+amari-zenzen|あまり高いじゃないです。|お金がぜんぜんあります。
+dake|一つもください。|日本語も話します。

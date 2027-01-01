@@ -1,19 +1,24 @@
-import { readFileSync } from 'node:fs'
 import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it, vi } from 'vitest'
 import { cleNouvelEssai, dialogueFr, estJuste, sansLectures, type QuestionJournee, type Reponses } from '../src/logique/journee'
 import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
+import type { PointGrammaire } from '../src/logique/types'
 import { aParcours, parcoursPour, seancesDe } from '../src/logique/parcours/moteur'
 import { versionParcours } from '../src/logique/parcours/reprise'
 
-const { places } = vi.hoisted(() => ({ places: {} as Record<string, unknown> }))
+const { places, grammaire, points } = vi.hoisted(() => {
+  const lire = (nom: string) => JSON.parse(process.getBuiltinModule('node:fs').readFileSync('public/contenu/' + nom + '.json', 'utf8'))
+  return { places: {} as Record<string, unknown>, grammaire: lire('lecons-grammaire') as ContenuGrammaire,
+    points: new Map<string, PointGrammaire>(lire('grammaire').map((p: PointGrammaire) => [p.id, p])) }
+})
 vi.mock('../src/ecrans/useLecons', () => ({
   ADRESSES: { grammaire: '#/lecons/grammaire' }, lireToutesPlaces: () => places, ecrirePlace: () => {},
   useSonsParcours: () => ({ contenu: {}, erreur: false, reessayer: () => {} }),
+  useGrammaire: () => ({ contenu: grammaire, erreur: false }),
 }))
 vi.mock('../src/ecrans/contexte', () => ({
-  useApplication: () => ({ progression: {}, guide: { phase: 'fini' }, grammaireParId: new Map() }),
+  useApplication: () => ({ progression: {}, guide: { phase: 'fini' }, grammaireParId: points }),
   useProgression: () => ({ journal: [], reglages: {} }), useAcquis: () => new Set(),
 }))
 vi.mock('../src/ecrans/Guide', () => ({ Guide: () => null, GuideBravo: () => null }))
@@ -21,7 +26,7 @@ vi.mock('../src/ecrans/Regle', () => ({ TouteLaRegle: () => null }))
 vi.mock('../src/ecrans/navigation', () => ({ Sortie: () => null, Remplace: () => null, sortirVers: () => {}, useRetour: () => {}, useTitre: () => {} }))
 const { default: MaJournee } = await import('../src/ecrans/journee/MaJournee')
 
-const { lecons }: ContenuGrammaire = JSON.parse(readFileSync('public/contenu/lecons-grammaire.json', 'utf8'))
+const { lecons } = grammaire
 const guidees = lecons.filter(l => aParcours(l.id))
 const PILOTES = ['g5-1', 'g4-1', 'g4-21']
 
@@ -73,6 +78,7 @@ describe('Corrigés des questions d’écoute', () => {
       for (const x of p.fileJournee(page, reponses)) {
         const q = x.question
         if (q.type !== 'choix') throw Error(x.id)
+        if (x.regle) expect(vu).toContain(nu(grammaire.regles[x.regle].quand))
         for (const t of [q.demande, q.pourquoi, ...q.choix, lecon.dialogue[q.preuve!].jp, fr(q.preuve!)]) expect(vu).toContain(nu(t))
       }
     })

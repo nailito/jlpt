@@ -1,44 +1,44 @@
-# règle | situation | formulation juste | formulation trompeuse | pourquoi. Second essai du mini-test, dans une autre situation.
-wa-desu|On croit que ta mère est médecin. Corrige poliment.|母は医者じゃありません。|母は医者ません。|ません se colle à un verbe. 医者 est un nom : il faut じゃありません.
-no|Tu montres à un ami un magasin où l’on vend des fleurs.|花の店です。|店の花です。|Le dernier mot dit de quoi on parle. 店の花 désignerait les fleurs du magasin.
-ka-ne-yo|Ton ami cherche un médecin. Il ignore que ton père en est un.|父は医者ですよ。|父は医者ですね。|ね ferait comme si ton ami le savait déjà. よ lui apprend la nouvelle.
-kore-kono|Ton amie a un parapluie à côté d’elle. Demande-lui à qui il est.|そのかさはだれのですか。|それかさはだれのですか。|それ s’emploie seul. Devant かさ, il faut その.
-wa-ga|On te demande lequel de ces sacs est au professeur. C’est le blanc.|白いかばんが先生のです。|白いかばんは先生のです。|は parlerait du sac blanc comme d’un sujet déjà choisi. La réponse à « lequel ? » prend が.
-masu|On te propose un café. Tu n’en bois jamais.|コーヒーは飲みません。|コーヒーは飲みませんでした。|ませんでした parlerait d’un moment passé. Ici, c’est une habitude.
-to-e|Le soir, un ami et toi rentrez ensemble à la maison.|友だちと家へ帰ります。|友だちへ家と帰ります。|と suit la personne qui t’accompagne et へ l’endroit où tu vas. Ici, ils sont échangés.
-mo|Ton ami va au parc demain. Toi aussi.|私も公園へ行きます。|私もは公園へ行きます。|も et は ne se suivent jamais. も prend la place de は.
-ga-suki|Ton parapluie est cassé. Tu en voudrais un neuf.|新しいかさがほしいです。|新しいかさをほしいです。|ほしい est un adjectif. Ce qu’on veut prend が, pas を.
-aru-iru|Tu ouvres le réfrigérateur et tu y vois des œufs.|冷蔵庫に卵があります。|冷蔵庫に卵がいます。|Des œufs sont des choses : あります.
-ya-nado|Dans ton sac, tu as un livre, un stylo et bien d’autres choses.|かばんに本やペンなどがあります。|かばんに本とペンだけあります。|だけ veut dire « seulement ». Avec や et など, la liste reste ouverte.
-kara-made|Tu pars de l’hôtel à pied. Tu t’arrêtes à la gare.|ホテルから駅まで歩きます。|ホテルまで駅から歩きます。|から marque le départ et まで l’arrivée. Ici, le trajet serait inversé.
-i-adj|Tu n’as pas aimé cet hôtel.|このホテルはよくなかったです。|このホテルはいくなかったです。|いい commence par よ dans toutes ses autres formes : よくなかった.
-na-adj|On est lundi. Rappelle quel jour c’était hier.|昨日は日曜日でした。|昨日は日曜日かったです。|かった vient d’un adjectif en い. 日曜日 est un nom : au passé, です devient でした.
-yori-hou|Le thé coûte deux cents yens et le café trois cents.|お茶はコーヒーより安いです。|コーヒーはお茶より安いです。|より suit ce à quoi on compare. Ici, le café serait le moins cher.
-ichiban|Dans ta classe, personne n’est plus grand que Tanaka.|クラスの中で、田中さんがいちばん背が高いです。|クラスの中で、田中さんより背が高いです。|より ferait de Tanaka un point de comparaison. いちばん le place au premier rang.
-interrogatifs|Ton amie a un nouveau professeur. Demande-lui comment il est.|どんな先生ですか。|どの先生ですか。|どの demanderait de désigner un professeur parmi plusieurs. どんな demande de le décrire.
-forme-dico|Sous quelle forme cherches-tu « écrire » dans le dictionnaire ?|書く|書きる|書きます est du groupe 1 : « ki » devient « ku ».
-forme-te|Tu voudrais une photo de vous tous. Demande à un passant.|写真を撮ってください。|写真を撮りてください。|撮ります est du groupe 1 : り devient っ devant て.
-te-lien|Le soir, tu rentres chez toi et tu étudies.|家へ帰って、勉強します。|家へ帰りで、勉強します。|で relie après un nom ou un adjectif en な. Un verbe se met à la forme en て : 帰って.
-ku-ni-verbe|Demande à ton fils de bien nettoyer sa chambre.|部屋をきれいに掃除してください。|部屋をきれいな掃除してください。|きれいな décrirait un nom. Devant un verbe, il faut きれいに.
-naru|Ce magasin était cher, il ne l’est plus. Raconte ce changement.|この店は安くなりました。|この店は安いになりました。|Devant なる, 安い devient 安く, sans に.
-tai|Hier, ce livre te faisait envie, mais il n’y en avait plus.|その本を買いたかったです。|その本を買いたいでした。|たい change comme un adjectif en い : au passé, たかった.
-ni-iku|À midi, ton frère revient à la maison pour manger.|弟はご飯を食べに帰ります。|弟はご飯を食べるに帰ります。|Devant に, on prend la forme en ます sans ます : 食べに.
-masenka-mashou|Ta voisine n’a rien pour écrire. Propose-lui ton stylo.|ペンを貸しましょうか。|ペンを貸しませんか。|ませんか l’inviterait à prêter un stylo. C’est toi qui proposes ton aide : ましょうか.
-forme-nai|Un ami voudrait du lait. Il n’y en a pas chez toi.|牛乳はない。|牛乳はあらない。|La négation de ある est ない tout court.
-forme-ta|Raconte à un ami que ton attente a duré une heure.|一時間待った。|一時間待ちた。|待ちます est du groupe 1 : la forme en て est 待って, donc 待った.
-te-kudasai|Ton voisin sort une cigarette. Demande-lui de ne pas fumer ici.|ここでたばこを吸わないでください。|ここでたばこを吸ってください。|吸ってください lui demanderait de fumer. Pour éviter une action : 吸わないで.
-te-kara|Tu ne réponds qu’après avoir demandé à ta mère.|母に聞いてから、答えます。|母に聞いたから、答えます。|Après la forme en た, から veut dire « parce que ». Ici, tu donnes un ordre.
-mae-ato|Tu as fait des courses, puis tu es rentré.|買い物をしたあとで、帰りました。|買い物をするあとで、帰りました。|あとで suit la forme en た, jamais la forme du dictionnaire.
-te-iru|Tu regardes par la fenêtre : il pleut en ce moment.|今、雨が降っています。|今、雨が降ります。|降ります annoncerait la pluie à venir. Elle tombe déjà : 降っています.
-mou-mada|Il est dix heures. Ton fils n’est toujours pas réveillé.|息子はまだ寝ています。|息子はもう寝ました。|もう寝ました dirait qu’il s’est déjà couché. Ici, son sommeil continue : まだ寝ています.
-kara-cause|Tu refuses une sortie à cause de ton travail.|仕事がありますから、行きません。|行きませんから、仕事があります。|La raison se place devant から. Ici, les deux idées sont échangées.
-kedo|Malgré tes efforts, la leçon est restée obscure.|勉強しましたが、分かりませんでした。|勉強しましたから、分かりませんでした。|から ferait de ton travail la cause de l’échec. が oppose les deux faits.
-goro-gurai|Tes amis arrivent aux alentours de midi.|友だちは十二時ごろ来ます。|友だちは十二時間ごろ来ます。|十二時間 est une durée de douze heures. Midi se dit 十二時.
-toki|Tu as ouvert ta porte. Ta mère était en train de cuisiner.|家に帰ったとき、母は料理をしていました。|家に帰るとき、母は料理をしていました。|帰るとき te placerait encore en chemin. Tu es déjà rentré : 帰ったとき.
-tari|En voyage, tu te promènes, tu prends des photos, entre autres.|散歩したり、写真を撮ったりします。|散歩するり、写真を撮るりします。|り s’ajoute à la forme en た, jamais à celle du dictionnaire.
-ageru-morau|Tu as apporté un gâteau à Tanaka.|田中さんにケーキをあげました。|田中さんにケーキをくれました。|くれる va vers toi. Ici, le gâteau part de toi : あげる.
-nanika-nanimo|Tu ne sais pas si le réfrigérateur est vide. Renseigne-toi.|冷蔵庫に何かありますか。|冷蔵庫に何もありますか。|何も demande un verbe négatif. Pour « quelque chose », il faut 何か.
-no-ga|Voyager seul te plaît.|一人で旅行するのが好きです。|一人で旅行するが好きです。|が suit un nom. Il faut の pour faire de l’action un nom.
-koto-ga-dekiru|Un ami regarde son billet. Dis-lui qu’il est valable dans le bus.|この切符でバスに乗ることができます。|この切符でバスに乗りたいです。|たい dirait une envie. ことができる dit ce qu’il est possible de faire.
-amari-zenzen|Tu n’as pas un seul yen sur toi.|お金がぜんぜんありません。|お金があまりありません。|あまり dirait qu’il t’en reste un peu. Zéro, c’est ぜんぜん.
-dake|Le japonais est la seule langue que tu parles.|日本語だけ話します。|私だけ日本語を話します。|だけ limite le mot qui le précède. 私だけ dirait que personne d’autre ne parle japonais.
+# règle | situation | formulation juste | formulation trompeuse. Second essai du mini-test, dans une autre situation.
+wa-desu|On croit que ta mère est médecin. Corrige poliment.|母は医者じゃありません。|母は医者ません。
+no|Tu montres à un ami un magasin où l’on vend des fleurs.|花の店です。|店の花です。
+ka-ne-yo|Ton ami cherche un médecin. Il ignore que ton père en est un.|父は医者ですよ。|父は医者ですね。
+kore-kono|Ton amie a un parapluie à côté d’elle. Demande-lui à qui il est.|そのかさはだれのですか。|それかさはだれのですか。
+wa-ga|On te demande lequel de ces sacs est au professeur. C’est le blanc.|白いかばんが先生のです。|白いかばんは先生のです。
+masu|On te propose un café. Tu n’en bois jamais.|コーヒーは飲みません。|コーヒーは飲みませんでした。
+to-e|Le soir, un ami et toi rentrez ensemble à la maison.|友だちと家へ帰ります。|友だちへ家と帰ります。
+mo|Ton ami va au parc demain. Toi aussi.|私も公園へ行きます。|私もは公園へ行きます。
+ga-suki|Ton parapluie est cassé. Tu en voudrais un neuf.|新しいかさがほしいです。|新しいかさをほしいです。
+aru-iru|Tu ouvres le réfrigérateur et tu y vois des œufs.|冷蔵庫に卵があります。|冷蔵庫に卵がいます。
+ya-nado|Dans ton sac, tu as un livre, un stylo et bien d’autres choses.|かばんに本やペンなどがあります。|かばんに本とペンだけあります。
+kara-made|Tu pars de l’hôtel à pied. Tu t’arrêtes à la gare.|ホテルから駅まで歩きます。|ホテルまで駅から歩きます。
+i-adj|Tu n’as pas aimé cet hôtel.|このホテルはよくなかったです。|このホテルはいくなかったです。
+na-adj|On est lundi. Rappelle quel jour c’était hier.|昨日は日曜日でした。|昨日は日曜日かったです。
+yori-hou|Le thé coûte deux cents yens et le café trois cents.|お茶はコーヒーより安いです。|コーヒーはお茶より安いです。
+ichiban|Dans ta classe, personne n’est plus grand que Tanaka.|クラスの中で、田中さんがいちばん背が高いです。|クラスの中で、田中さんより背が高いです。
+interrogatifs|Ton amie a un nouveau professeur. Demande-lui comment il est.|どんな先生ですか。|どの先生ですか。
+forme-dico|Sous quelle forme cherches-tu « écrire » dans le dictionnaire ?|書く|書きる
+forme-te|Tu voudrais une photo de vous tous. Demande à un passant.|写真を撮ってください。|写真を撮りてください。
+te-lien|Le soir, tu rentres chez toi et tu étudies.|家へ帰って、勉強します。|家へ帰りで、勉強します。
+ku-ni-verbe|Demande à ton fils de bien nettoyer sa chambre.|部屋をきれいに掃除してください。|部屋をきれいな掃除してください。
+naru|Ce magasin était cher, il ne l’est plus. Raconte ce changement.|この店は安くなりました。|この店は安いになりました。
+tai|Hier, ce livre te faisait envie, mais il n’y en avait plus.|その本を買いたかったです。|その本を買いたいでした。
+ni-iku|À midi, ton frère revient à la maison pour manger.|弟はご飯を食べに帰ります。|弟はご飯を食べるに帰ります。
+masenka-mashou|Ta voisine n’a rien pour écrire. Propose-lui ton stylo.|ペンを貸しましょうか。|ペンを貸しませんか。
+forme-nai|Un ami voudrait du lait. Il n’y en a pas chez toi.|牛乳はない。|牛乳はあらない。
+forme-ta|Raconte à un ami que ton attente a duré une heure.|一時間待った。|一時間待ちた。
+te-kudasai|Ton voisin sort une cigarette. Demande-lui de ne pas fumer ici.|ここでたばこを吸わないでください。|ここでたばこを吸ってください。
+te-kara|Tu ne réponds qu’après avoir demandé à ta mère.|母に聞いてから、答えます。|母に聞いたから、答えます。
+mae-ato|Tu as fait des courses, puis tu es rentré.|買い物をしたあとで、帰りました。|買い物をするあとで、帰りました。
+te-iru|Tu regardes par la fenêtre : il pleut en ce moment.|今、雨が降っています。|今、雨が降ります。
+mou-mada|Il est dix heures. Ton fils n’est toujours pas réveillé.|息子はまだ寝ています。|息子はもう寝ました。
+kara-cause|Tu refuses une sortie à cause de ton travail.|仕事がありますから、行きません。|行きませんから、仕事があります。
+kedo|Malgré tes efforts, la leçon est restée obscure.|勉強しましたが、分かりませんでした。|勉強しましたから、分かりませんでした。
+goro-gurai|Tes amis arrivent aux alentours de midi.|友だちは十二時ごろ来ます。|友だちは十二時間ごろ来ます。
+toki|Tu as ouvert ta porte. Ta mère était en train de cuisiner.|家に帰ったとき、母は料理をしていました。|家に帰るとき、母は料理をしていました。
+tari|En voyage, tu te promènes, tu prends des photos, entre autres.|散歩したり、写真を撮ったりします。|散歩するり、写真を撮るりします。
+ageru-morau|Tu as apporté un gâteau à Tanaka.|田中さんにケーキをあげました。|田中さんにケーキをくれました。
+nanika-nanimo|Tu ne sais pas si le réfrigérateur est vide. Renseigne-toi.|冷蔵庫に何かありますか。|冷蔵庫に何もありますか。
+no-ga|Voyager seul te plaît.|一人で旅行するのが好きです。|一人で旅行するが好きです。
+koto-ga-dekiru|Un ami regarde son billet. Dis-lui qu’il est valable dans le bus.|この切符でバスに乗ることができます。|この切符でバスに乗りたいです。
+amari-zenzen|Tu n’as pas un seul yen sur toi.|お金がぜんぜんありません。|お金があまりありません。
+dake|Le japonais est la seule langue que tu parles.|日本語だけ話します。|私だけ日本語を話します。

@@ -1,0 +1,652 @@
+# Les corrections des exercices de la leçon guidée, règle par règle. Voir « Corrections » dans site/src/logique/parcours/README.md.
+# clavier et reprise : les deux formes à écrire. mini-test, ordre et finale : les trois phrases à construire. piège et situation : la traduction du choix, puis ce qui va ou non.
+
+* hou-ga-ii
+clavier : ほうがいい donne un conseil : « tu ferais mieux de… ». Pour conseiller de faire, le verbe se met à la forme en た, même si rien n’est encore fait : 寝た.
+reprise : Pour conseiller de ne pas faire, on garde la forme en ない devant ほうがいい. 飲む devient 飲まない : « mu » devient « ma ».
+mini-test : L’objet vient d’abord, 水を. Tu conseilles de faire l’action : 飲む se met à la forme en た, 飲んだ. ほうがいいです ferme le conseil.
+ordre : Le moment vient d’abord, 今日は. Tu conseilles de ne pas sortir : 出かける se met à la forme en ない. ほうがいいです ferme le conseil.
+finale : Le moment, 今日は, puis ゆっくり, « tranquillement », qui accompagne 休む. Pour conseiller de faire, 休む se met à la forme en た, même si le repos est à venir.
+piège juste : « Il vaut mieux ne pas y aller. » Tu déconseilles : le verbe se met à la forme en ない, 行かない, devant ほうがいい.
+piège faux : Cette phrase ne se dit pas. Devant ほうがいい, la forme en た sert seulement pour dire de faire. Pour déconseiller, on garde 行かない.
+piège autre : « Tu n’es pas obligé d’y aller. » なくてもいい laisse le choix à ton ami. Toi, tu lui déconseilles d’y aller : ないほうがいい.
+situation juste : « Tu ferais mieux de rester chez toi. » たほうがいい donne un conseil. いる se met à la forme en た : いた.
+situation faux : « Tu peux rester chez toi. » てもいい donne seulement la permission. Toi, tu lui conseilles de rester : たほうがいい.
+situation autre : « Tu ferais mieux de ne pas rester chez toi. » いない est négatif : tu lui conseillerais de sortir, alors qu’il tousse.
+
+* sugiru
+clavier : すぎる dit que tu as dépassé la limite : « trop ». Il prend la place de ます : 飲みます donne 飲みすぎました, « j’ai trop bu ».
+reprise : すぎる dit que tu as dépassé la limite : « trop ». 食べます perd ます, et il reste 食べ devant すぎました.
+mini-test : このスープは dit de quoi tu parles. 熱い perd son い devant すぎます : 熱すぎます, « trop chaud », donc difficile à boire.
+ordre : この問題は dit de quoi tu parles. 簡単 est un adjectif en な : il se colle à すぎます sans な, « trop facile ».
+finale : Le moment vient d’abord, 昨日は, puis 遅くまで, « jusque tard ». 働きます perd ます devant すぎました : « j’ai trop travaillé ».
+piège juste : « Ce sac est trop cher. » すぎる dit que le prix dépasse ta limite. 高い perd son い devant すぎます.
+piège faux : Cette phrase ne se dit pas. Le い de 高い doit tomber devant すぎます : 高すぎます.
+piège autre : Cette phrase ne se dit pas. 高い perd son い devant すぎます, mais rien ne le remplace : 高すぎます, sans く.
+situation juste : « Cette valise est trop lourde. » すぎます dit que c’est un problème : la limite est dépassée. 重い perd son い.
+situation faux : « Cette valise est très lourde. » とても dit seulement qu’elle est lourde. Pour dire que c’est trop pour toi, il faut すぎます.
+situation autre : Cette phrase ne se dit pas. Le い de 重い doit tomber devant すぎます : 重すぎます.
+
+* n-desu
+clavier : んです donne une explication : « c’est que… ». 忙しい est un adjectif en い : il se place directement devant んです.
+reprise : んです donne une explication : « c’est que… ». 休み est un nom : il lui faut な devant んです.
+mini-test : バスが vient d’abord : c’est lui qui a du retard. Le verbe se met à une forme simple, 遅れた, puis んです dit que tu expliques.
+ordre : Le moment vient d’abord : 昨日から, « depuis hier ». Puis ce que tu as : 熱がある, « avoir de la fièvre ». んです dit que tu expliques.
+finale : La cause vient d’abord : 仕事が忙しくて. あまり va avec une négation : 寝ていない, « je ne dors pas beaucoup ». んです explique ta fatigue.
+piège juste : « C’est que je suis en congé aujourd’hui. » 休み est un nom : il lui faut な devant んです.
+piège faux : Cette phrase ne se dit pas. 休み est un nom : il ne se colle pas à んです. Il manque な.
+piège autre : Cette phrase ne se dit pas. Devant んです, だ change et devient な : on dit 休みなんです.
+situation juste : « C’est que je ne me sens pas bien. » 悪い est un adjectif en い : il se place directement devant んです.
+situation faux : Cette phrase ne se dit pas. な sert après un nom ou un adjectif en な. 悪い est un adjectif en い : rien entre lui et んです.
+situation autre : Cette phrase ne se dit pas. Un adjectif en い ne prend jamais だ. 悪い se place directement devant んです.
+
+* tsumori
+clavier : つもり dit un projet déjà décidé. Ici, tu as décidé de ne pas acheter : 買う devient 買わない devant つもりです.
+reprise : つもり dit un projet déjà décidé. Ici, tu as décidé de ne pas y aller : 行く devient 行かない devant つもりです.
+mini-test : Le moment vient d’abord, 来月, puis où tu vas, 京都へ. 行く reste à la forme du dictionnaire devant つもりです, « je compte ».
+ordre : Le lieu de l’action vient d’abord, 大学で, puis l’objet, 日本語を. 勉強する reste à la forme du dictionnaire devant つもりです.
+finale : Le moment vient d’abord, 夏休みは, puis où tu montes, 富士山に. 登る reste à la forme du dictionnaire : つもりです dit que c’est décidé.
+piège juste : « On dirait qu’il va pleuvoir demain. » そうです donne ton impression devant les nuages. 降ります perd ます.
+piège faux : Cette phrase ne se dit pas. つもり dit ce que quelqu’un a décidé de faire. La pluie ne décide rien.
+piège autre : Cette phrase ne se dit pas. ようと思います dit aussi ce que l’on veut faire. La pluie ne veut rien.
+situation juste : « Je compte ne pas voyager pendant les vacances d’été. » C’est décidé : つもり. 旅行しない dit que tu as renoncé.
+situation faux : « Je ne voyagerai peut-être pas pendant les vacances d’été. » かもしれません laisse un doute. Or ta décision est prise : つもり.
+situation autre : « Je compte voyager pendant les vacances d’été. » C’est le contraire : tu as renoncé. Il faut しないつもり.
+
+* you-to-omou
+clavier : ようと思います dit ce que tu penses faire. 読む est du groupe 1 : « mu » devient « mo », puis on ajoute う, donc 読もう.
+reprise : ようと思います dit ce que tu penses faire. 買う est du groupe 1 : le son « u » devient « o », puis on ajoute う, donc 買おう.
+mini-test : Le lieu vient d’abord, 海で. 泳ぐ se met à la forme de l’intention, 泳ごう. と relie cette idée à 思います, « je pense ».
+ordre : Le moment vient d’abord, 来年. 留学する devient 留学しよう, l’intention. と思っています montre que tu y penses depuis un moment.
+finale : 帰りに, « sur le chemin du retour », vient d’abord, puis 温泉に. 入る devient 入ろう : c’est ton intention, et と思っています dit que tu y penses.
+piège juste : « Je pense me coucher tôt. » 寝る est du groupe 2 : on enlève る et on ajoute よう. Puis と思います.
+piège faux : Cette phrase ne se dit pas. ましょう est une forme polie. Devant と思います, il faut la forme simple : 寝よう.
+piège autre : Cette phrase ne se dit pas. 寝る est du groupe 2 : il perd る avant よう. On dit 寝よう.
+situation juste : « Je pense apprendre à cuisiner. » 習おう dit ton intention : « u » devient « o », puis on ajoute う.
+situation faux : « Je pense que quelqu’un apprend la cuisine. » と思います suit ici un simple fait. Ton intention se dit 習おう.
+situation autre : Cette phrase ne se dit pas. よう seul s’ajoute aux verbes du groupe 2. 習う est du groupe 1 : 習おう.
+
+* ta-koto-ga-aru
+clavier : たことがあります dit « j’ai déjà fait cela dans ma vie ». Le verbe se met à la forme en た : 乗る devient 乗った.
+reprise : たことがあります dit « j’ai déjà fait cela dans ma vie ». 飲む devient 飲んだ à la forme en た. C’est ce que tu places devant こと.
+mini-test : Le lieu vient d’abord, 日本に. Le verbe se met à la forme en た, 行った. ことがありません dit que cela n’est jamais arrivé.
+ordre : まだ, « encore », puis 一度も, « pas une seule fois », qui va avec une négation. 会った est à la forme en た devant ことがありません.
+finale : 前に, « avant », vient d’abord, puis le lieu, 北海道の山に. 登る se met à la forme en た : 登ったことがあります, « j’ai déjà gravi ».
+piège juste : « Hier, j’ai vu ce film. » Tu donnes une date précise, « hier » : le passé poli suffit, 見ました.
+piège faux : Cette phrase ne se dit pas. たことがあります parle d’une expérience, sans date précise comme « hier ». Ici, il faut 見ました.
+piège autre : Cette phrase ne se dit pas. ることがあります veut dire « il m’arrive de ». Hier, c’est un fait passé : 見ました.
+situation juste : « Je suis déjà allé à Osaka. » Tu parles d’une expérience de ta vie : 行った à la forme en た, puis ことがあります.
+situation faux : « Il m’arrive d’aller à Osaka. » Avec 行く, tu parles d’une habitude. Pour une expérience déjà vécue, il faut 行った.
+situation autre : « Je fais comme si j’étais allé à Osaka. » たことにする parle d’une chose inventée. Toi, tu y es vraiment allé.
+
+* koto-ni-suru
+clavier : ことにしました dit que tu as pris une décision. Tu as décidé de ne pas y aller : 行く devient 行かない devant こと.
+reprise : ことにしました dit que tu as pris une décision. Ici, c’est de ne pas faire : 食べる devient 食べない devant こと.
+mini-test : Le lieu vient d’abord, 大阪で. 働く reste à la forme du dictionnaire devant こと. になりました présente la décision comme venue d’ailleurs.
+ordre : Le moment, 今年は, puis où, 国へ. 帰らない dit ce que tu as décidé : ne pas rentrer. ことにしました montre que c’est ton choix.
+finale : D’abord ce qui s’est passé avant : 家族と相談して. Puis où, 東京へ, et la décision : 引っ越す, suivi de ことにしました, « j’ai décidé de ».
+piège juste : « J’ai décidé d’arrêter l’alcool. » ことにしました dit ton choix. やめる reste à la forme du dictionnaire.
+piège faux : « J’ai fait comme si j’avais arrêté l’alcool. » Avec la forme en た, tu ferais semblant. Pour décider, il faut やめる.
+piège autre : « J’en suis venu à arrêter l’alcool. » ようになりました décrit un changement petit à petit. Toi, tu as pris une décision.
+situation juste : « Il a été décidé que j’étudierais au Japon. » ことになりました montre que le choix ne vient pas de toi : c’est l’école.
+situation faux : « J’ai décidé d’étudier au Japon. » ことにしました dit que le choix est le tien. Ici, il vient de ton école.
+situation autre : « Il m’est arrivé d’étudier au Japon. » ことがありました raconte le passé. Toi, tu annonces une décision de ton école.
+
+* connecteurs
+clavier : それで veut dire « c’est pourquoi » : le train s’est arrêté, et le retard en est le résultat. それに veut dire « en plus ».
+reprise : それに veut dire « en plus ». Être bon marché s’ajoute à être pratique : ce sont deux bons points. Ce n’est pas un résultat.
+mini-test : La cause vient d’abord : la pluie. それで annonce le résultat, puis vient ce qui a changé : 試合が, et enfin 中止になりました, « a été annulé ».
+ordre : Le premier bon point vient d’abord : 安いです. それに, « en plus », en ajoute un second : とても, « très », devant おいしいです.
+finale : 東京は仕事が多いです donne une première raison. それに, « en plus », en ajoute une autre : 友だちも, « des amis aussi ».
+piège juste : « Il pleut. Alors prends un parapluie. » だから donne une raison, et on peut demander quelque chose juste après.
+piège faux : Cette phrase n’est pas naturelle. それで annonce un simple résultat, pas une demande. Devant ください, il faut だから.
+piège autre : « Il pleut. En plus, prends un parapluie. » それに ajoute un autre point. Or le parapluie est la conséquence de la pluie.
+situation juste : « La météo annonçait du beau temps. Or il a plu. » ところが annonce une surprise : c’est le contraire de ce qu’on attendait.
+situation faux : « La météo annonçait du beau temps. En plus, il a plu. » それに ajoute un point qui va dans le même sens. Ici, c’est l’inverse.
+situation autre : « La météo annonçait du beau temps. C’est pourquoi il a plu. » それで ferait de la prévision la cause de la pluie.
+
+* potentiel
+clavier : Le potentiel veut dire « pouvoir, savoir faire ». 泳ぐ est du groupe 1 : « gu » devient « ge », puis on ajoute ます, donc 泳げます.
+reprise : Le potentiel veut dire « pouvoir, savoir faire ». 書く est du groupe 1 : « ku » devient « ke », puis on ajoute ます, donc 書けます.
+mini-test : 私は, puis ce que tu sais parler : 日本語が. Avec le potentiel, on met souvent が. 話す devient 話せ, puis ます.
+ordre : 弟は, puis ce qu’il sait écrire : 漢字が. たくさん, « beaucoup », se place devant le verbe 書けます, « sait écrire ».
+finale : 今は, « maintenant », puis 休まないで, « sans me reposer », puis la distance, 五キロ. 走る devient 走れます : « je peux courir ».
+piège juste : « Je sais lire les kanji. » 読む est du groupe 1 : « mu » devient « me », donc 読めます.
+piège faux : Cette phrase ne se dit pas. られます sert pour les verbes du groupe 2. 読む est du groupe 1 : 読めます.
+piège autre : « Les kanji sont lus. » 読まれます est le passif : il ne dit pas ce que tu sais faire. Le potentiel est 読めます.
+situation juste : « Ce soir, je ne peux pas sortir. » 出かけられません est le potentiel négatif : tu voudrais, mais tu ne peux pas.
+situation faux : « Ce soir, je ne sors pas. » 出かけません dit seulement que tu ne sors pas. On ne sait pas que tu en es empêché.
+situation autre : « Ce soir, je ne suis pas obligé de sortir. » なくてもいい dit que rien ne t’oblige. Toi, tu voudrais sortir.
+
+* you-ni-naru
+clavier : ようになりました dit un progrès : « avant non, maintenant oui ». Savoir lire se dit 読める, le potentiel de 読む. Il se place devant ように.
+reprise : ようになりました dit un progrès : « avant non, maintenant oui ». Savoir nager se dit 泳げる, le potentiel de 泳ぐ.
+mini-test : 毎日 dit quand. 歩く reste à la forme du dictionnaire devant ように. しています dit que tu fais cet effort régulièrement.
+ordre : L’objet vient d’abord, 甘い物を. Tu veux l’éviter : 食べない, à la forme en ない. ようにしています dit que tu t’y efforces.
+finale : 毎朝, puis 早く起きて, « me lever tôt et », puis 走る, « courir ». ようにしています dit que tu fais cet effort chaque matin.
+piège juste : « J’ai fini par savoir parler japonais. » ようになりました dit un progrès. Savoir parler se dit 話せる.
+piège faux : « Il a été décidé que je saurais parler japonais. » ことになる annonce une décision. Or tu parles d’un progrès.
+piège autre : « J’ai fait en sorte de savoir parler japonais. » ようにする parle de l’effort. La capacité que tu as maintenant se dit avec なりました.
+situation juste : « Je m’efforce de me lever tôt. » ようにしています dit un effort que tu fais chaque jour.
+situation faux : « J’arrive maintenant à me lever tôt. » ようになりました dit que tu y es arrivé. Toi, tu parles de ton effort.
+situation autre : « Il a été décidé que je me lèverais tôt. » ことになりました annonce une décision, pas un effort de chaque jour.
+
+* node
+clavier : ので donne la raison : « comme… ». 暇 est un adjectif en な : il garde な devant ので.
+reprise : ので donne la raison : « comme… ». 雨 est un nom : il lui faut な devant ので, et non だ ni の.
+mini-test : La raison vient d’abord : 雨が降っている, « il est en train de pleuvoir ». ので la suit. Le résultat termine la phrase : 休みます.
+ordre : La raison vient d’abord. 静か est un adjectif en な : il garde な devant ので. Le résultat termine la phrase : よく眠れます.
+finale : すみません ouvre l’excuse. La raison vient ensuite : 道が混んでいた, à la forme simple, puis ので. Le résultat termine la phrase : 遅れました.
+piège juste : « Comme c’est dimanche, c’est fermé. » 日曜日 est un nom : il lui faut な devant ので.
+piège faux : Cette phrase ne se dit pas. Un nom ne se colle pas à ので. Il manque な : 日曜日なので.
+piège autre : Cette phrase ne se dit pas. Devant ので, だ change et devient な : on dit 日曜日なので.
+situation juste : « Comme j’ai du travail, je ne peux pas y aller. » ので donne ta raison sur un ton doux, ce qui va bien pour refuser.
+situation faux : « Alors que j’ai du travail, je ne peux pas y aller. » のに annonce une suite étonnante. Or ton travail explique ton refus.
+situation autre : Cette phrase ne se dit pas. な vient après un nom ou un adjectif en な. ある est un verbe : ので le suit directement.
+
+* te-shimau
+clavier : てしまいました montre ici que tu regrettes : tu as perdu ton portefeuille. 落とす devient 落として à la forme en て.
+reprise : てしまいました montre ici que tu regrettes d’avoir oublié. 忘れる est du groupe 2 : on enlève る et on ajoute て.
+mini-test : L’objet vient d’abord, ケーキを, puis 全部, « tout ». 食べて est à la forme en て. しまいました dit ici que c’est fini : il ne reste rien.
+ordre : 長い se place devant 本, qui prend を. 読む devient 読んで. しまいました dit ici que tu es allé jusqu’au bout.
+finale : 急いでいて, « comme j’étais pressé », vient d’abord. 違う, « différent », se place devant バス. 乗ってしまいました montre que tu regrettes cette erreur.
+piège juste : « J’ai fini mes devoirs. » てしまいました dit que c’est terminé. する se met à la forme en て : して.
+piège faux : « J’ai rangé mes devoirs. » Seul, しまう veut dire « ranger ». Pour « finir de faire », il lui faut して devant.
+piège autre : Cette phrase ne se dit pas. しまう ne suit pas la forme du dictionnaire. する devient して.
+situation juste : « J’ai malheureusement mangé le gâteau de ma sœur. » てしまいました montre que tu regrettes ton erreur.
+situation faux : « J’ai mangé le gâteau de ma sœur à l’avance. » ておく dirait que tu l’as fait exprès, pour te préparer.
+situation autre : « J’ai mangé le gâteau de ma sœur pour voir. » てみる dirait que tu voulais goûter. Ton regret se dit てしまう.
+
+* te-oku
+clavier : ておきます dit que tu le fais à l’avance, pour être prêt. 読む devient 読んで à la forme en て, puis おきます.
+reprise : ておきます dit que tu le fais à l’avance, pour être prêt. 買う devient 買って à la forme en て, puis おきます.
+mini-test : L’objet vient d’abord, 水を. 買う se met à la forme en て, 買って. おきます dit que tu le fais à l’avance.
+ordre : Le moment vient d’abord : 授業の前に, « avant le cours ». Puis l’objet, 新しい言葉を. 調べて et おきます disent que tu te prépares.
+finale : Le moment vient d’abord : みんなが来る前に, « avant que tous arrivent ». Puis l’objet, 部屋を. 片付けておきます : tu prépares la fête.
+piège juste : « Je cherche les mots à l’avance. » 調べる se met à la forme en て, 調べて, puis おきます.
+piège faux : Cette phrase ne se dit pas. おく ne suit pas la forme du dictionnaire. 調べる devient 調べて.
+piège autre : Cette phrase ne se dit pas. おく ne suit pas la forme en た. Il faut la forme en て : 調べて.
+situation juste : « Je range la pièce à l’avance. » ておきます dit que tu prépares la venue de tes amis.
+situation faux : « J’essaie de ranger la pièce, pour voir. » てみる dit qu’on essaie. Toi, tu te prépares : ておきます.
+situation autre : « J’ai déjà rangé la pièce dans ma vie. » たことがある parle d’une expérience. Toi, tu prépares ta soirée.
+
+* te-aru
+clavier : てあります dit que quelqu’un l’a fait exprès et que le résultat est encore là. 閉める, « fermer quelque chose », devient 閉めて.
+reprise : てあります dit que quelqu’un l’a fait exprès et que le résultat est encore là : le nom se lit toujours. 書く devient 書いて.
+mini-test : 飲み物が dit de quoi tu parles, et 冷蔵庫に où. 入れる, « mettre dedans », devient 入れて. あります dit que les boissons y sont toujours.
+ordre : 切符は, puis もう, « déjà », devant le verbe. 買ってあります : l’achat a été fait exprès, et les billets sont prêts.
+finale : お皿は, puis もう, « déjà », puis où : テーブルの上に. 並べてあります : quelqu’un les a mises exprès, et elles y sont encore.
+piège juste : « La fenêtre a été ouverte. » てある demande un verbe où quelqu’un agit : 開ける, « ouvrir quelque chose ».
+piège faux : Cette phrase ne se dit pas. 開く veut dire « s’ouvrir » : personne n’agit. てある demande 開ける, donc 開けて.
+piège autre : Cette phrase ne se dit pas. Avec 開けています, quelqu’un est en train d’ouvrir, et la fenêtre prendrait を. Le résultat se dit てあります.
+situation juste : « Un plan a été affiché. » はってあります dit que quelqu’un l’a mis exprès et qu’il est encore là.
+situation faux : « On est en train d’afficher un plan. » はっています montre l’action en cours. Or le plan est déjà au mur.
+situation autre : « J’affiche un plan à l’avance. » ておきます dit ce que tu fais toi-même pour te préparer. Or le plan est déjà au mur.
+
+* made-ni
+clavier : までに veut dire « au plus tard ». On rend un livre en une seule fois : demain est la dernière limite. まで seul veut dire « jusqu’à ».
+reprise : まで veut dire « jusqu’à ». Le travail dure, sans s’arrêter, et finit demain. までに irait avec une action faite en une seule fois.
+mini-test : まで, « jusqu’à », suit l’heure : 七時まで. ここで dit où tu attends. L’attente dure : le verbe 待ちます termine la phrase.
+ordre : 母が帰る, « ma mère rentre », vient d’abord. までに dit « au plus tard à ce moment-là ». 掃除します doit être fini avant.
+finale : 六時までに, « au plus tard à six heures », vient d’abord. Puis l’objet, ケーキを, et la demande : 買ってきてください, « va acheter et reviens ».
+piège juste : « Rends le livre au plus tard vendredi, s’il te plaît. » On rend un livre en une seule fois : までに.
+piège faux : Cette phrase ne se dit pas. まで demande une action qui dure. Rendre un livre se fait en une seule fois : までに.
+piège autre : Cette phrase ne convient pas. から marque un début, « à partir de vendredi ». Ici, vendredi est la dernière limite.
+situation juste : « Attends jusqu’à trois heures, s’il te plaît. » Attendre dure : まで dit quand l’attente se termine.
+situation faux : Cette phrase ne se dit pas. までに demande une action faite en une seule fois. Attendre dure : まで.
+situation autre : « Attends à trois heures, s’il te plaît. » に donne un moment précis, sans dire quand l’attente se termine.
+
+* to-condition
+clavier : と dit ce qui arrive à chaque fois : si tu tournes, tu vois la gare. 曲がる reste à la forme du dictionnaire devant と.
+reprise : と dit ce qui arrive à chaque fois : si tu vas tout droit, tu vois le pont. 行く reste à la forme du dictionnaire devant と.
+mini-test : 夜になる, « la nuit arrive », vient d’abord. と dit que la suite arrive à chaque fois. 寒く devant なります : « il se met à faire froid ».
+ordre : Le geste vient d’abord : このボタンを押す. と dit que l’effet suit toujours : ドアが開きます, « la porte s’ouvre ».
+finale : 次の, « prochain », se place devant 信号. Puis la direction, 左に, et le geste, 曲がると. Ce qu’on voit à coup sûr termine la phrase.
+piège juste : « Quand tu seras à la gare, appelle-moi. » Après たら, on peut demander quelque chose. 着く devient 着いた, puis ら.
+piège faux : Cette phrase ne se dit pas. Après と, on ne peut pas demander quelque chose. Il faut たら.
+piège autre : « Même si tu arrives à la gare, appelle-moi. » ても veut dire « même si ». Ici, l’appel suit simplement l’arrivée.
+situation juste : « Quand on ouvre la porte, la lumière s’allume. » と relie le geste à un effet qui est toujours le même.
+situation faux : « Même si on ouvre la porte, la lumière s’allume. » ても dit que la porte ne change rien. Or c’est elle qui allume.
+situation autre : « Alors qu’on ouvre la porte, la lumière s’allume. » のに montre une surprise. Ici, l’effet est normal.
+
+* to-iu
+clavier : Devant と思います, « je pense que », la phrase se met à une forme simple. 学生 est un nom : il lui faut だ.
+reprise : Devant と思います, « je pense que », la phrase se met à une forme simple. 静か est un adjectif en な : il lui faut だ.
+mini-test : Le nom propre vient d’abord, さくら. という veut dire « qui s’appelle » et le relie à 店. を知っていますか demande si l’autre le connaît.
+ordre : これは, puis 何という, « qui s’appelle comment », devant le nom 花. Mot à mot : « c’est une fleur qui s’appelle quoi ? ».
+finale : Le lieu vient d’abord : 駅の近くで. という, « qui s’appelle », relie le nom propre ふじ à レストラン. を探しています ferme la phrase.
+piège juste : « Je pense qu’il pleuvra demain. » 雨 est un nom : il lui faut だ devant と思います.
+piège faux : Cette phrase ne se dit pas. Un nom ne se colle pas à と思います. Il manque だ.
+piège autre : Cette phrase ne se dit pas. な se place devant un nom ou ので. Devant と思います, c’est だ.
+situation juste : « J’ai vu un film qui s’appelle “Sora”. » という présente un nom que l’autre ne connaît pas.
+situation faux : « J’ai vu le film de “Sora”. » の ne dit pas que c’est le titre. Pour donner un nom, il faut という.
+situation autre : « J’ai vu un film avec “Sora”. » と seul veut dire « avec ». Pour donner un nom, il faut という.
+
+* nara
+clavier : なら veut dire « si c’est ce que tu comptes faire ». L’autre parle d’aller à Tokyo, et tu le conseilles avant le départ : 行く reste au dictionnaire.
+reprise : なら veut dire « si c’est ce que tu comptes faire ». Tu conseilles un magasin avant l’achat : 買う reste à la forme du dictionnaire.
+mini-test : なら reprend ce dont on parle : 京都, « si c’est Kyoto ». Un nom se place directement devant なら. Le conseil suit : 秋がいいです.
+ordre : 漢字の se place devant 辞書. なら reprend ce dont on parle : « si c’est un dictionnaire ». Le conseil suit : これが便利です.
+finale : 旅行に持っていく, « emporter en voyage », est le projet de ton ami. なら le reprend, puis vient ton conseil : 軽いパソコンがいいです.
+piège juste : « Si tu vas à Kyoto, le Shinkansen est pratique. » なら reprend son projet, et ton conseil sert avant le départ.
+piège faux : « Une fois que tu seras à Kyoto, le Shinkansen est pratique. » たら place le conseil après l’arrivée : c’est trop tard.
+piège autre : « Chaque fois qu’on va à Kyoto, le Shinkansen est pratique. » と dit un effet qui arrive toujours. Pour conseiller, il faut なら.
+situation juste : « Si tu veux manger des sushis, le restaurant devant la gare est bien. » なら reprend son envie pour la conseiller.
+situation faux : « Une fois que tu auras mangé des sushis, le restaurant devant la gare est bien. » たら place ton conseil après le repas.
+situation autre : « Même si tu manges des sushis, le restaurant devant la gare est bien. » ても veut dire « même si ». Ce n’est pas un conseil sur son envie.
+
+* yasui-nikui
+clavier : にくい veut dire « difficile à » et やすい « facile à ». Ils prennent la place de ます : 使います devient 使いにくい.
+reprise : にくい veut dire « difficile à ». Il prend la place de ます : 読みます devient 読みにくい. やすい dirait au contraire que c’est facile.
+mini-test : この se place devant 本, et は dit de quoi tu parles. 読みます perd ます, puis やすいです : « facile à lire ».
+ordre : この薬は, puis la raison : 苦くて, « c’est amer et ». 飲みます perd ます, puis にくいです : « difficile à avaler ».
+finale : このパソコンは, puis la raison : 画面が明るくて, « l’écran est lumineux et ». 見ます perd ます, puis やすいです : « facile à voir ».
+piège juste : « Apprenez-moi comment écrire les kanji. » 書き方 est un nom, « la façon d’écrire ». 漢字 se relie à lui avec の.
+piège faux : Cette phrase ne se dit pas. 書き方 est un nom : 漢字 se relie à lui avec の, et non を.
+piège autre : Cette phrase ne se dit pas. 方 prend la place de ます : 書きます devient 書き方.
+situation juste : « L’écran est sombre, c’est difficile à voir. » にくい veut dire « difficile à ». 見ます perd ます.
+situation faux : « L’écran est sombre, c’est facile à voir. » やすい veut dire « facile à ». Ici, c’est le contraire.
+situation autre : Cette phrase ne se dit pas. にくい ne suit pas la forme du dictionnaire. 見ます perd ます : 見にくい.
+
+* shi
+clavier : し ajoute une raison : « c’est pratique, et en plus… ». 便利 est un adjectif en な : il lui faut だ devant し.
+reprise : し ajoute une raison : « c’est calme, et en plus… ». 静か est un adjectif en な : il lui faut だ devant し.
+mini-test : この店は dit de quoi tu parles. 安い est un adjectif en い : し le suit directement. Le second bon point termine la phrase : おいしいです.
+ordre : あの人は, puis deux raisons. 親切 est un adjectif en な : 親切だし. おもしろい est un adjectif en い : おもしろいし. Le résultat suit : 大好きです.
+finale : Chaque raison prend し : 軽いし, 安いし. Ensuite vient ton choix : これが, puis いちばん, « le plus », devant いいです.
+piège juste : « C’est calme, et en plus c’est près de la gare. » 静か est un adjectif en な : il lui faut だ devant し.
+piège faux : Cette phrase ne se dit pas. Un adjectif en な ne se colle pas à し. Il manque だ.
+piège autre : Cette phrase ne se dit pas. な se place devant un nom. Devant し, c’est だ : 静かだし.
+situation juste : « C’est grand, et en plus c’est clair. » 広い est un adjectif en い : し le suit directement.
+situation faux : Cette phrase ne se dit pas. Un adjectif en い ne prend jamais だ. On dit 広いし.
+situation autre : Cette phrase ne se dit pas. 広い garde son い devant し. く sert surtout devant un verbe.
+
+* tara
+clavier : たら dit ce que tu feras une fois l’autre action terminée : d’abord rentrer, ensuite téléphoner. 帰る devient 帰った, puis on ajoute ら.
+reprise : たら dit ce que tu feras une fois l’autre action terminée : d’abord arriver, ensuite téléphoner. 着く devient 着いた, puis on ajoute ら.
+mini-test : La condition vient d’abord : 雨が降ったら, « s’il pleut ». 降る devient 降った, puis ら. Ce que tu feras termine la phrase : 家にいます.
+ordre : La condition vient d’abord : お金があったら, « si j’avais de l’argent ». ある devient あった, puis ら. Ton envie termine la phrase.
+finale : La condition vient d’abord : 雨が降ったら, « s’il pleut ». Puis le lieu, 駅の中で, et la proposition, 会いましょう. Après たら, on peut proposer.
+piège juste : « Dès que je serai rentré, je téléphonerai. » L’appel vient après le retour : 帰った, à la forme en た, puis ら.
+piège faux : « Si tu comptes rentrer, je téléphone tout de suite. » なら reprend un projet. Or ton appel vient après le retour : たら.
+piège autre : « Même si je rentre, je téléphonerai tout de suite. » ても veut dire « même si ». Ici, l’appel suit simplement ton retour.
+situation juste : « Quand tu auras mangé, aide-moi. » Après たら, on peut demander quelque chose. 食べる devient 食べた, puis ら.
+situation faux : Cette phrase ne se dit pas. Après と, on ne peut pas demander quelque chose. Il faut たら.
+situation autre : « Aide-moi tout en mangeant. » ながら demande de faire les deux en même temps. Ici, le repas passe d’abord.
+
+* te-mo
+clavier : ても veut dire « même si » : la neige ne change rien, tu iras. 降る devient 降って à la forme en て, puis on ajoute も.
+reprise : ても veut dire « même si » : le médicament ne change rien. 飲む devient 飲んで à la forme en て, puis on ajoute も.
+mini-test : L’obstacle vient d’abord : 寒い devient 寒くて, puis も, « même s’il fait froid ». 外で, « dehors », se place devant 遊びます.
+ordre : L’obstacle vient d’abord : 友だちが来なくても, « même si mes amis ne viennent pas ». 来ない devient 来なくて, puis も. Ta décision termine la phrase.
+finale : L’obstacle vient d’abord : 天気が悪くても, « même s’il fait mauvais ». Puis l’heure, 約束の時間に, et le lieu, 駅へ. 行きます termine la phrase.
+piège juste : « Même si c’est cher, je l’achète. » ても dit que le prix ne change rien. 高い devient 高くて, puis も.
+piège faux : Cette phrase ne se dit pas. でも s’ajoute à un nom ou à un adjectif en な. 高い est un adjectif en い : 高くても.
+piège autre : « C’est cher, et je l’achète. » Sans も, on ne dit pas que le prix est un obstacle. Il faut 高くても.
+situation juste : « Même si je suis fatigué, je continue mon travail. » ても dit que la fatigue ne change rien.
+situation faux : « Si je suis fatigué, je continue mon travail. » たら ferait de la fatigue une condition. Or tu continues malgré elle.
+situation autre : « Comme je suis fatigué, je continue mon travail. » ので ferait de la fatigue la raison. Or tu continues malgré elle.
+
+* ba
+clavier : ば veut dire « si » : il suffit de se dépêcher pour arriver à temps. 急ぐ est du groupe 1 : « gu » devient « ge », puis on ajoute ば.
+reprise : ば veut dire « si » : il suffit de lire ce livre pour comprendre. 読む est du groupe 1 : « mu » devient « me », puis on ajoute ば.
+mini-test : 毎日, puis la condition : 練習する devient 練習すれば, « si tu t’entraînes ». Le résultat suit : 上手に devant なります, « tu deviendras bon ».
+ordre : La condition vient d’abord : 薬を飲めば, « si on prend le médicament ». « mu » devient « me », puis ば. すぐ, « vite », se place devant 治ります.
+finale : La condition vient d’abord : 日本人とたくさん話せば, « si tu parles beaucoup avec des Japonais ». Le résultat suit : 早く覚えられます, « tu peux retenir vite ».
+piège juste : « Si c’est bon marché, j’achète. » ば pose la condition. 安い perd son い et prend ければ.
+piège faux : Cette phrase ne se dit pas. Un adjectif en い ne se colle pas à ば. 安い devient 安ければ.
+piège autre : Cette phrase ne se dit pas. 安い perd son い et prend ければ, sans く : 安ければ.
+situation juste : « Si on monte sur cette montagne, on voit la mer. » ば pose la condition à remplir. 登る devient 登れば.
+situation faux : « Même si on monte sur cette montagne, on voit la mer. » ても dit que monter ne change rien. Or c’est justement la condition.
+situation autre : « Alors qu’on monte sur cette montagne, on voit la mer. » のに montre une surprise. Ici, monter est la condition.
+
+* tara-ii
+clavier : たらいいですか demande un conseil : « où est-ce que je devrais aller ? ». 行く devient 行った, puis on ajoute ら.
+reprise : たらいいですか demande un conseil : « à qui est-ce que je devrais demander ? ». 聞く devient 聞いた, puis on ajoute ら.
+mini-test : 仕事が早く終わる, « le travail finit tôt », est ce que tu souhaites. といいですね le suit : « j’espère que… ». Le verbe reste au dictionnaire.
+ordre : 早く, puis 元気になる, « aller mieux », est ce que tu souhaites. といいですね le suit : « j’espère que… ».
+finale : Ta situation vient d’abord : 日本語を上手に話したいんですが. Puis ta question : 何をしたらいいですか, « qu’est-ce que je devrais faire ? ».
+piège juste : « J’espère qu’il fera beau demain. » といいですね dit un souhait pour une chose que tu ne décides pas.
+piège faux : « Il vaudrait mieux faire beau demain. » たほうがいい donne un conseil à quelqu’un. On ne conseille pas le ciel.
+piège autre : « Il peut faire beau demain. » てもいい donne une permission. Toi, tu dis un souhait : といいですね.
+situation juste : « Tu devrais en parler à la police. » たらいいですよ donne un conseil. 話す devient 話した, puis ら.
+situation faux : « Tu peux en parler à la police. » てもいい donne seulement la permission. Toi, tu lui conseilles une solution : たらいい.
+situation autre : « Tu n’es pas obligé d’en parler à la police. » なくてもいい dit que ce n’est pas nécessaire. Toi, tu le lui conseilles.
+
+* nagara
+clavier : ながら dit que tu fais deux actions en même temps. Il prend la place de ます : 歩きます devient 歩きながら. L’action principale vient à la fin.
+reprise : ながら dit que tu fais deux actions en même temps. Il prend la place de ます : 見ます devient 見ながら. L’action principale, manger, vient à la fin.
+mini-test : L’action qui accompagne vient d’abord : ニュースを聞きながら. 聞きます perd ます devant ながら. L’action principale termine la phrase : 朝ご飯を食べます.
+ordre : L’action qui accompagne vient d’abord : 歌を歌いながら. 歌います perd ます devant ながら. L’action principale termine la phrase : 歩きます.
+finale : L’action qui accompagne vient d’abord : 料理をしながら. Puis 日本語のニュースを聞いたら. どうですか veut dire « et si tu… ? » : tu conseilles.
+piège juste : « Pendant que ma mère cuisine, je fais le ménage. » 間 convient, car ce sont deux personnes différentes.
+piège faux : Cette phrase ne se dit pas. Avec ながら, c’est la même personne qui fait les deux actions. Ici, vous êtes deux : 間.
+piège autre : « Une fois que ma mère a cuisiné, je fais le ménage. » てから place ton ménage après. Ici, tout se passe en même temps.
+situation juste : « Je mange, puis j’étudie. » てから dit que le repas est fini avant l’étude. 食べる devient 食べて.
+situation faux : « J’étudie en mangeant. » ながら dit que tu fais les deux en même temps. Ici, le repas passe d’abord.
+situation autre : « J’étudie avant de manger. » 前に met l’étude en premier. C’est l’ordre inverse de ce que tu fais.
+
+* tame-ni
+clavier : ために donne ton but : « pour voyager ». Voyager est une action que tu décides, donc ために. 旅行する reste à la forme du dictionnaire.
+reprise : ために donne ton but : « pour acheter une voiture ». C’est une action que tu décides, donc ために. 買う reste à la forme du dictionnaire.
+mini-test : 家族 est un nom : il lui faut の devant ために, « pour ma famille ». 毎日 dit quand, et 働きます termine la phrase.
+ordre : 健康 est un nom : il lui faut の devant ために, « pour ma santé ». 毎日 dit quand, et 歩いています termine la phrase.
+finale : Le but vient d’abord : 日本の大学に入る, « entrer dans une université japonaise ». ために le suit. Ce que tu fais pour cela termine la phrase.
+piège juste : « J’étudie pour savoir parler japonais. » 話せる dit une capacité. On ne la décide pas, on l’espère : ように.
+piège faux : Cette phrase ne se dit pas. ために demande une action que l’on décide. 話せる dit une capacité : ように.
+piège autre : « Alors que je sais parler japonais, j’étudie. » のに montre une surprise. Ici, savoir parler est ton but : ように.
+situation juste : « Je vais au Japon pour voir un ami. » Voir ton ami est une action que tu décides : ために.
+situation faux : Cette phrase n’est pas naturelle. ように vise un résultat que l’on ne décide pas. Voir ton ami, tu le décides : ために.
+situation autre : « Je vais au Japon parce que j’ai vu un ami. » Après la forme en た, ために donne une cause. Pour un but, il faut 会う.
+
+* you-ni-but
+clavier : ように dit le résultat que tu espères. Savoir parler est une capacité : 話す devient 話せる, au potentiel, devant ように.
+reprise : ように dit le résultat que tu espères. Savoir lire est une capacité : 読む devient 読める, au potentiel, devant ように.
+mini-test : 忘れない, « ne pas oublier », est le résultat espéré : il se place devant ように. Ce que tu fais pour cela suit : 名前を書きます.
+ordre : みんなが読める, « tout le monde peut lire », est le résultat espéré, devant ように. 大きく dit comment tu écris.
+finale : 大学の授業が分かる, « comprendre les cours de l’université », est le résultat espéré, devant ように. Ce que tu fais pour cela termine la phrase.
+piège juste : « J’écris en grand pour que ce soit bien visible. » Être visible ne se décide pas : c’est un résultat espéré, donc ように.
+piège faux : Cette phrase ne se dit pas. ために demande une action que l’on décide. 見える, « être visible », ne se décide pas : ように.
+piège autre : « Alors que ça se voit bien, j’écris en grand. » のに montre une surprise. Ici, être visible est ton but.
+situation juste : « Je parle lentement pour que ma grand-mère comprenne. » Comprendre ne se décide pas : c’est un résultat espéré, donc ように.
+situation faux : Cette phrase ne se dit pas. ために demande une action que tu décides toi-même. Comprendre dépend de ta grand-mère : ように.
+situation autre : « Comme ma grand-mère comprend, je parle lentement. » ので donne une raison. Ici, sa compréhension est ton but.
+
+* you-ni-iu
+clavier : ように言いました rapporte une consigne : « je lui ai dit de… ». Ici, c’est de ne pas faire : 忘れる devient 忘れない.
+reprise : ように言いました rapporte une consigne : « je lui ai dit de… ». Ici, c’est de ne pas faire : 行く devient 行かない.
+mini-test : La personne à qui tu demandes prend に : 母に. Puis la demande : 電話する, à la forme du dictionnaire, devant ように. 頼みました termine la phrase.
+ordre : La personne à qui tu demandes prend に : 弟に. Puis la demande : 窓を閉める, à la forme du dictionnaire, devant ように.
+finale : La personne prend に : 山田さんに. Puis le moment, 会議の前に, et la consigne, 連絡するように. 伝えてください veut dire « transmets-lui ».
+piège juste : « J’ai dit de venir tôt. » ように rapporte une consigne. Le verbe reste à la forme du dictionnaire : 来る.
+piège faux : Cette phrase ne se dit pas. ください ne va pas devant ように : on rapporte la consigne avec une forme simple, 来る.
+piège autre : « J’ai parlé dans le but de venir tôt. » ために donne un but. Une consigne se rapporte avec ように.
+situation juste : « Le médecin m’a dit de ne pas fumer. » ように rapporte sa consigne. Elle est négative : 吸わない.
+situation faux : « Le médecin a dit qu’il ne fumait pas. » と rapporte ce qu’il dit de lui-même. Sa consigne pour toi demande ように.
+situation autre : « Le médecin m’a dit de fumer. » 吸う rapporte la consigne inverse. Il faut la forme en ない : 吸わない.
+
+* ka-dou-ka
+clavier : かどうか veut dire « si oui ou non ». Tu ne sais pas si tu iras. Devant lui, le verbe se met à une forme simple : 行く.
+reprise : かどうか veut dire « si oui ou non ». Tu ne sais pas si ton frère viendra. Devant lui, le verbe se met à une forme simple : 来る.
+mini-test : いつ, « quand », ouvre la question. 帰る reste à une forme simple devant か. Avec un mot interrogatif, か suffit, sans どうか.
+ordre : どこに, « où », ouvre la question. 置いた est à la forme simple du passé devant か. Avec un mot interrogatif, か suffit, sans どうか.
+finale : La question vient d’abord : 山田さんが金曜日の会議に出られる, « Yamada peut venir à la réunion ». かどうか ajoute « si oui ou non ». 教えてください termine la phrase.
+piège juste : « Je ne sais pas quand il viendra. » いつ pose déjà la question : か suffit après le verbe.
+piège faux : Cette phrase ne se dit pas. かどうか veut dire « oui ou non ». Avec いつ, la réponse est un moment : か suffit.
+piège autre : Cette phrase ne se dit pas. と ne sert pas à mettre une question dans une phrase. Après いつ来る, il faut か.
+situation juste : « Je ne sais pas si c’est bon ou non. » La réponse est oui ou non : かどうか. おいしい reste à la forme simple.
+situation faux : Cette phrase ne se dit pas. Devant かどうか, il faut une forme simple, sans です ni か : おいしいかどうか.
+situation autre : Cette phrase ne se dit pas. Il manque le premier か. かどうか s’emploie toujours en entier.
+
+* sou-da-apparence
+clavier : そうです dit ce que tu devines en regardant : « on dirait qu’il va pleurer ». そう prend la place de ます : 泣きます devient 泣きそう.
+reprise : そうです dit ce que tu devines en regardant : « on dirait qu’il va tomber ». そう prend la place de ます : 落ちます devient 落ちそう.
+mini-test : この問題は dit de quoi tu parles. 難しい perd son い devant そうです : « a l’air difficile ». Tu ne l’as pas encore essayé.
+ordre : 荷物が, puis 今にも, « d’un instant à l’autre », devant le verbe. 落ちます perd ます devant そうです : tu le devines en regardant.
+finale : Ce que tu vois vient d’abord : 黒い雲が多くて, « il y a beaucoup de nuages noirs et ». Puis 雨になります perd ます devant そうです.
+piège juste : « Cette personne est belle. » Sa beauté se voit tout de suite : tu ne devines rien. です suffit.
+piège faux : Cette phrase ne se dit pas. そう sert à deviner d’après l’apparence. きれい se voit déjà : il n’y a rien à deviner.
+piège autre : « On dit que cette personne est belle. » だそうです rapporte ce qu’on t’a dit. Or tu la vois toi-même.
+situation juste : « Ça a l’air lourd. » Tu devines en regardant : 重い perd son い devant そうです.
+situation faux : « On dit que c’est lourd. » Avec 重い en entier, そうです rapporte ce qu’on t’a dit. Or tu devines en regardant.
+situation autre : Cette phrase ne se dit pas. 重い perd son い devant そう, et rien ne le remplace : 重そう, sans く.
+
+* sou-da-ouidire
+clavier : そうです rapporte ici ce qu’on t’a dit : « il paraît que ». によると donne la source. Le verbe garde sa forme simple entière : 晴れる.
+reprise : そうです rapporte ici ce qu’on t’a dit : « il paraît que ». Le verbe garde sa forme simple entière : 来る, sans rien enlever.
+mini-test : 明日は, puis ce qu’on t’a dit. 雨 est un nom : il lui faut だ devant そうです. Ensemble : « il paraît qu’il pleuvra ».
+ordre : La source vient d’abord : 母によると, « d’après ma mère ». 元気 est un adjectif en な : il lui faut だ devant そうです.
+finale : La source vient d’abord : 天気予報によると, « d’après la météo ». Puis 夜から雪が. 降る reste entier devant そうです, « il paraît que ».
+piège juste : « Il paraît que demain est un jour de congé. » 休み est un nom : il lui faut だ devant そうです.
+piège faux : Cette phrase ne se dit pas ici. Pour rapporter ce qu’on t’a dit, un nom garde だ devant そうです : 休みだそうです.
+piège autre : Cette phrase ne se dit pas. な se place devant un nom. Devant そうです, 休み prend だ.
+situation juste : « Il paraît que ce film est intéressant. » Tu rapportes l’avis de ta sœur : おもしろい reste entier devant そうです.
+situation faux : « Ce film a l’air intéressant. » Sans い, おもしろそう donne ta propre impression. Or c’est ta sœur qui te l’a dit.
+situation autre : Cette phrase ne se dit pas. Un adjectif en い ne prend jamais だ. On dit おもしろいそうです.
+
+* te-iku-kuru
+clavier : てきました dit un changement qui va du passé jusqu’à maintenant : « il s’est mis à faire de plus en plus chaud ». なる devient なって.
+reprise : てきました dit un changement qui va du passé jusqu’à maintenant : il y a de plus en plus de voitures. 増える devient 増えて.
+mini-test : L’objet vient d’abord, パンを. 買う se met à la forme en て. きます, « venir », dit que tu reviens ici après l’achat.
+ordre : 日本に住む, « qui vivent au Japon », se place devant 人. が suit. 増えてきました dit que leur nombre monte jusqu’à maintenant.
+finale : Le lieu vient d’abord : 部屋から, « de la chambre ». Puis l’objet, かさを. 取ってくる veut dire « aller chercher et revenir ». ましょうか propose ton aide.
+piège juste : « Je reviens tout de suite, je vais acheter du pain. » てきます dit que tu reviens ici après l’achat.
+piège faux : « Je reviens tout de suite, j’achète du pain en partant. » ていきます t’éloigne d’ici. Or tu dis que tu reviens : てきます.
+piège autre : « Je reviens tout de suite, j’essaie d’acheter du pain. » てみます dit qu’on essaie pour voir. Ton retour se dit てきます.
+situation juste : « Je continuerai à étudier. » ていきます part de maintenant et va vers l’avenir, comme これから, « à partir de maintenant ».
+situation faux : « J’ai étudié jusqu’à maintenant. » てきました va du passé jusqu’à maintenant. Toi, tu parles de la suite : ていきます.
+situation autre : Cette phrase ne se dit pas. これから regarde vers l’avenir, et てきました s’arrête à maintenant. Il faut ていきます.
+
+* hazu
+clavier : はずです dit que tu as une bonne raison de le croire : « il doit être ». 学生 est un nom : il lui faut の devant はず.
+reprise : はずです dit que tu as une bonne raison de le croire, ici la météo. 雨 est un nom : il lui faut の devant はず.
+mini-test : 母は, puis もう, « déjà », puis 家を. 出た est à la forme simple du passé devant はずです : tu as une bonne raison de le croire.
+ordre : かぎは dit de quoi tu parles, et 机の上に où. ある reste à la forme simple devant はずです : tu as une bonne raison de le croire.
+finale : 田中さんは, puis ce qu’il sait : 会議の時間を. 知っている est à la forme simple devant はずです, « il doit le savoir ».
+piège juste : « Demain, je compte aller à Kyoto. » C’est ton propre projet : つもり. 行く reste à la forme du dictionnaire.
+piège faux : « Demain, je devrais normalement aller à Kyoto. » はず dit ce que l’on déduit. Ta propre intention se dit つもり.
+piège autre : « On dirait que je vais à Kyoto demain. » ようです devine à partir d’un indice. Ton intention, tu la connais : つもり.
+situation juste : « Cet hôtel doit être calme. » Il est loin de la route : tu as une raison de le croire. 静か garde な.
+situation faux : Cette phrase ne se dit pas. の sert pour les noms. 静か est un adjectif en な : 静かなはずです.
+situation autre : Cette phrase ne se dit pas. Devant はず, un adjectif en な garde な, jamais だ.
+
+* kamoshirenai
+clavier : かもしれません veut dire « peut-être ». 来る est irrégulier : sa forme en ない est 来ない, et 来 se lit こ.
+reprise : かもしれません veut dire « peut-être ». Ici, tu n’iras peut-être pas : 行く devient 行かない, et se place directement devant.
+mini-test : 明日は dit de quel jour tu parles. 雪 est un nom : かもしれません le suit directement, sans だ. Ensemble : « il neigera peut-être ».
+ordre : 田中さんは, puis もう, « déjà ». 知っている, « il est au courant », est à la forme simple devant かもしれません, « peut-être ».
+finale : まだ, « encore », vient d’abord, puis où : 電車に. 乗っている est à la forme simple devant かもしれません : tu n’en as pas la certitude.
+piège juste : « Il est peut-être malade. » 病気 est un nom : かもしれません le suit directement.
+piège faux : Cette phrase ne se dit pas. 病気 est un nom, mais だ tombe devant かもしれません.
+piège autre : Cette phrase ne se dit pas. な tombe aussi devant かもしれません : 病気かもしれません.
+situation juste : « Le train sera peut-être en retard. » かもしれません dit une simple possibilité : tu n’as pas d’indice précis.
+situation faux : « Le train doit être en retard. » はず demande une bonne raison de le croire. Or tu n’as aucun indice.
+situation autre : « Il paraît que le train sera en retard. » そうです rapporte ce qu’on t’a dit. Or personne ne t’a rien dit.
+
+* you-da
+clavier : ようです dit ce que tu déduis d’un indice : « on dirait qu’il n’y a personne ». 留守 est un nom : il lui faut の devant よう.
+reprise : ようです dit ce que tu déduis d’un indice : « on dirait que c’est fermé ». 休み est un nom : il lui faut の devant よう.
+mini-test : だれか, « quelqu’un », vient d’abord. いる est à la forme simple devant ようです : tu le déduis d’un indice, par exemple un bruit.
+ordre : 今日は, puis la comparaison : 夏みたいに, « comme en été ». みたい suit le nom sans の. に le relie à 暑いです.
+finale : L’indice vient d’abord : 机にかばんがない, puis ので, « comme ». Ta conclusion termine la phrase : 来ていないようです, « on dirait qu’il n’est pas là ».
+piège juste : « C’est comme un rêve. » よう veut dire « comme ». 夢 est un nom : il lui faut の devant よう.
+piège faux : Cette phrase ne se dit pas. Un nom ne se colle pas à よう : il manque の. C’est みたい qui suit le nom directement.
+piège autre : Cette phrase ne se dit pas. 夢 est un nom : devant よう, il prend の, jamais だ.
+situation juste : « On dirait qu’il fait une fête. » ようです dit ce que tu déduis d’un indice : la musique et les rires.
+situation faux : « Il paraît qu’il fait une fête. » そうです rapporte ce qu’on t’a dit. Or tu le déduis toi-même de ce que tu entends.
+situation autre : « Il pense faire une fête. » つもり parle de ce que quelqu’un veut ou croit. Toi, tu déduis : ようです.
+
+* tokoro
+clavier : ているところです dit que tu es au milieu de l’action : « en train de ». 読む devient 読んで à la forme en て, puis いる.
+reprise : ているところです dit que tu es au milieu de l’action : « en train de ». 食べる devient 食べて à la forme en て, puis いる.
+mini-test : 今, puis d’où tu pars : 家を. Avec la forme en た, 出たところです veut dire « je viens tout juste de partir ».
+ordre : 今から, « à partir de maintenant », vient d’abord, puis 会議が. Avec la forme du dictionnaire, 始まるところです veut dire « sur le point de commencer ».
+finale : もしもし ouvre l’appel. これから, « maintenant », annonce la suite. Avec la forme du dictionnaire, 乗るところです veut dire « je suis sur le point de monter ».
+piège juste : « Je suis arrivé au Japon l’année dernière, c’est encore récent. » たばかり convient même si un an a passé.
+piège faux : Cette phrase ne se dit pas. たところ veut dire « à l’instant même ». Pour l’année dernière, il faut たばかり.
+piège autre : Cette phrase ne se dit pas. 来るところ dit que tu es sur le point de venir. Or tu es déjà là depuis un an.
+situation juste : « Je suis sur le point de manger. » 食べる, à la forme du dictionnaire, place ところ juste avant l’action.
+situation faux : « Je viens tout juste de manger. » 食べた place ところ juste après l’action. Or tu n’as pas commencé.
+situation autre : « Je suis en train de manger. » 食べている te place au milieu du repas. Or tu n’as pas commencé.
+
+* ta-bakari
+clavier : たばかりです dit que c’est tout récent pour toi : « je viens d’arriver ». 来る devient 来た, qui se lit きた.
+reprise : たばかりです dit que c’est tout récent pour toi : « je viens de l’acheter ». 買う devient 買った à la forme en た.
+mini-test : 昨日, puis ce que tu as commencé : 仕事を. 始めた est à la forme en た devant ばかりです : c’est tout récent.
+ordre : 先週 dit quand. 買ったばかり, « tout juste acheté », se relie au nom かばん avec の. です termine la phrase.
+finale : さっき, « tout à l’heure », vient d’abord, puis 仕事が. 終わった est à la forme en た devant ばかりです : c’est tout récent.
+piège juste : « Je viens d’acheter cette voiture. » たばかり dit que c’est tout récent : 買う se met à la forme en た.
+piège faux : Cette phrase ne se dit pas ici. Pour « venir de », ばかり demande la forme en た : 買った.
+piège autre : Cette phrase ne se dit pas. Après la forme en て, ばかり veut dire « ne faire que ». Un achat récent demande 買った.
+situation juste : « Mon fils ne fait que jouer. » てばかりいます dit qu’il fait toujours la même chose, et que cela t’agace.
+situation faux : « Mon fils vient de jouer. » 遊んだばかり parle d’une action toute récente. Toi, tu te plains d’une habitude.
+situation autre : « Mon fils est sur le point de jouer. » 遊ぶところ parle de ce qui va arriver. Toi, tu te plains d’une habitude.
+
+* te-miru
+clavier : てみます veut dire « essayer pour voir ». Tu veux savoir quel goût a ce thé. 飲む devient 飲んで à la forme en て.
+reprise : てみます veut dire « essayer pour voir ». Tu veux savoir quel goût a ce gâteau. 食べる devient 食べて à la forme en て.
+mini-test : この se place devant 靴, qui prend を. 履く se met à la forme en て, 履いて. みます dit que tu essaies pour voir si elles te vont.
+ordre : もう一度, « encore une fois », puis à qui : 先生に. 聞く se met à la forme en て, 聞いて. みます dit que tu essaies pour voir.
+finale : 私が作った, « que j’ai fait », se place devant カレー. 食べて est à la forme en て. みてください invite l’autre à essayer pour voir.
+piège juste : « J’ai essayé de me lever, mais je n’ai pas pu. » ようとする dit qu’on essaie, sans dire que c’est réussi.
+piège faux : Cette phrase ne se dit pas. Avec てみました, tu t’es levé pour voir : l’action est faite. Or tu n’as pas pu.
+piège autre : Cette phrase ne se dit pas. ておきました dit que tu t’es levé à l’avance. Or tu n’as pas pu te lever.
+situation juste : « Je vais goûter ce plat. » てみます dit que tu essaies pour voir quel goût il a.
+situation faux : « Je mange ce plat à l’avance. » ておきます dit que tu te prépares. Toi, tu veux découvrir son goût : てみます.
+situation autre : « Je vais finir ce plat. » てしまいます dit qu’on va jusqu’au bout. Toi, tu veux découvrir son goût : てみます.
+
+* hajimeru-owaru
+clavier : 終わる après un verbe veut dire « finir de ». Il prend la place de ます : 食べます devient 食べ終わりました, « j’ai fini de manger ».
+reprise : 終わる après un verbe veut dire « finir de ». Il prend la place de ます : 読みます devient 読み終わりました, « j’ai fini de lire ».
+mini-test : 雨が vient d’abord. 降ります perd ます devant 始めました, « a commencé à ». La pluie tombe maintenant.
+ordre : 作文を, puis 書きます perd ます devant 終わる, « finir de ». Avec たら, 終わったら veut dire « quand tu auras fini ». La demande suit : 出してください.
+finale : 最近, « récemment », vient d’abord. 切り方 veut dire « la façon de couper » : 野菜の se place devant. 習います perd ます devant 始めました, « ai commencé à ».
+piège juste : « J’ai commencé à lire un livre. » 始める prend la place de ます : 読みます devient 読み始めました.
+piège faux : Cette phrase ne se dit pas. 始める ne suit pas la forme en て. 読みます perd ます : 読み始めました.
+piège autre : Cette phrase ne se dit pas. 始める ne suit pas la forme du dictionnaire. 読みます perd ます : 読み始めました.
+situation juste : « Il s’est soudain mis à pleuvoir. » 出す après un verbe montre un début soudain, comme 急に, « tout d’un coup ».
+situation faux : « Il a soudain continué à pleuvoir. » 続ける veut dire « continuer à ». Ici, la pluie commence.
+situation autre : « Il a soudain fini de pleuvoir. » 終わる veut dire « finir de ». Ici, c’est le contraire : la pluie commence.
+
+* noni
+clavier : のに montre que tu es déçu : « alors qu’il a du temps, il ne vient pas ». 暇 est un adjectif en な : il garde な devant のに.
+reprise : のに montre une surprise : « alors que c’est un congé, je travaille ». 休み est un nom : il lui faut な devant のに.
+mini-test : 高い, adjectif en い, se place directement devant のに, « alors que c’est cher ». La déception termine la phrase : おいしくないです.
+ordre : 約束した, à la forme simple, se place devant のに, « alors qu’on avait rendez-vous ». Ce qui te déçoit termine la phrase : 友だちは来ませんでした.
+finale : 有名な se place devant 店. 店 est un nom : il lui faut な devant のに. La déception termine la phrase : サービスがよくなかったです.
+piège juste : « Il pleut, mais sortons. » が oppose simplement deux idées. Après lui, on peut proposer quelque chose.
+piège faux : Cette phrase ne se dit pas. Après のに, on raconte une surprise. On ne peut pas proposer : il faut が.
+piège autre : « Comme il pleut, sortons. » ので ferait de la pluie la raison de sortir. Or tu sors malgré elle : が.
+situation juste : « C’était cher, et pourtant c’est déjà cassé. » のに montre ta déception. 高かった se place directement devant lui.
+situation faux : « Comme c’était cher, c’est déjà cassé. » ので ferait du prix la cause. Or tu es déçu : のに.
+situation autre : Cette phrase ne se dit pas. Un adjectif en い ne prend jamais だ : 高かったのに.
+
+* hodo-nai
+clavier : ほど avec une négation veut dire « pas autant que ». あれほど : « pas autant que celui-là ». 高い devient 高くない.
+reprise : ほど avec une négation veut dire « pas autant que ». Ce film est donc plus court que l’autre. 長い devient 長くない.
+mini-test : 私は, puis la personne à qui tu te compares : 母, suivie de ほど. 早く accompagne le verbe, qui est négatif : 起きません.
+ordre : テストは, puis ta référence : 思ったほど, « autant que je le pensais ». Avec ほど, la phrase finit par une négation : 難しくなかったです.
+finale : 新しい店は, puis la référence : 駅前の店, suivie de ほど. La négation termine la phrase : 安くないです, « pas aussi bon marché ».
+piège juste : « Il fait moins froid aujourd’hui qu’hier. » ほど suit la référence, 昨日, et la phrase finit par une négation.
+piège faux : Cette phrase ne se dit pas. Ici, ほど demande une négation à la fin : 寒くないです.
+piège autre : « Il a fait moins froid hier qu’aujourd’hui. » Les deux jours sont échangés : c’est aujourd’hui le moins froid.
+situation juste : « Le bus n’est pas aussi rapide que le train. » Le train est la référence : ほど le suit. C’est donc lui le plus rapide.
+situation faux : « Le train n’est pas aussi rapide que le bus. » Les deux sont échangés : le bus serait le plus rapide.
+situation autre : Cette phrase ne se dit pas. Ici, ほど demande une négation à la fin : 速くないです.
+
+* shika-nai
+clavier : しか veut dire « ne… que » et va toujours avec une négation. Tu as bien dix minutes, mais c’est peu : あります devient ありません.
+reprise : しか veut dire « ne… que » et va toujours avec une négation. Tu bois bien du thé, et rien d’autre : 飲みます devient 飲みません.
+mini-test : しか, « ne… que », suit ce que tu limites : 水. Le verbe est toujours négatif après lui : 飲みません. Tu bois donc bien de l’eau.
+ordre : 朝は, puis ce que tu limites : コーヒー, suivi de しか. Le verbe est toujours négatif après lui : 飲みません.
+finale : メニューに dit où. しか suit ce que tu limites : 魚の料理. Le verbe est négatif, ありませんでした, mais il y avait bien du poisson.
+piège juste : « Je n’ai que cent yens. » しか va avec une négation. Tu as bien cent yens, mais c’est peu.
+piège faux : Cette phrase ne se dit pas. Après しか, le verbe est toujours négatif : ありません.
+piège autre : « Il manque seulement cent yens. » だけ avec une négation ne veut pas dire « ne… que ». Il faut しか.
+situation juste : « Il ne reste qu’une place. » しか avec une négation montre que c’est trop peu.
+situation faux : « Il y a seulement une place. » だけ donne le nombre, sans dire que c’est peu. しか montre ton avis.
+situation autre : « Il n’y a pas une seule place. » 一つも avec une négation veut dire « aucune ». Or il en reste une.
+
+* te-ageru-kureru
+clavier : Ton ami t’aide, et c’est lui le sujet : 友だちが. Le service vient vers toi, donc てくれました. 教える devient 教えて.
+reprise : Ta mère t’aide, et c’est elle le sujet : 母が. Le service vient vers toi, donc てくれました. 手伝う devient 手伝って.
+mini-test : Avec もらう, « recevoir », c’est toi le sujet. La personne qui t’aide prend に : 姉に. 手伝う se met à la forme en て.
+ordre : Avec もらう, « recevoir », c’est toi le sujet. La personne qui t’aide prend に : 母に. Puis l’objet, 服を, et 買って.
+finale : Avec もらう, « recevoir », c’est toi le sujet. L’ami qui t’aide prend に : 友だちに. Puis 重い荷物を, et 運んで à la forme en て.
+piège juste : « Professeur, je vais vous aider. » お手伝いします parle de ta propre action avec modestie : c’est poli.
+piège faux : « Professeur, je vais vous rendre le service de vous aider. » てあげます insiste sur ta faveur. C’est impoli envers un professeur.
+piège autre : « Professeur, on va m’aider. » てくれます dit que le service vient vers toi. Or c’est toi qui aides.
+situation juste : « J’ai aidé mon petit frère à faire ses devoirs. » Le service part de toi : てあげました.
+situation faux : « Mon petit frère m’a aidé à faire mes devoirs. » てくれました dit que le service vient vers toi. C’est l’inverse.
+situation autre : « Mon petit frère m’a aidé à faire mes devoirs. » てもらいました dit que c’est toi qui reçois l’aide. C’est l’inverse.
+
+* te-itadakemasen-ka
+clavier : ていただけませんか est une demande très polie : « pourriez-vous… ? ». 書く se met à la forme en て : く devient いて, donc 書いて.
+reprise : ていただけませんか est une demande très polie : « pourriez-vous… ? ». 待つ se met à la forme en て : つ devient って, donc 待って.
+mini-test : もう一度, « encore une fois », vient d’abord. 説明する se met à la forme en て, 説明して. いただけませんか rend la demande très polie.
+ordre : もう少し, « un peu plus », se place devant ゆっくり, « lentement ». 話す se met à la forme en て, 話して, puis いただけませんか.
+finale : すみませんが attire l’attention. Puis l’objet, この机を, et いっしょに, « ensemble ». 持つ devient 持って, puis いただけませんか, très poli.
+piège juste : « Pourriez-vous m’expliquer ? » いただけませんか vient de いただける, « pouvoir recevoir ». C’est très poli.
+piège faux : Cette phrase ne se dit pas ainsi. Pour « pourriez-vous », il faut いただけ, avec け, et non いただき.
+piège autre : « Et si tu lui expliquais ? » てあげませんか parle d’aider quelqu’un d’autre. Toi, tu demandes pour toi.
+situation juste : « Pourriez-vous m’indiquer le chemin ? » ていただけませんか demande un service avec beaucoup de politesse.
+situation faux : « Voulez-vous que je vous indique le chemin ? » ましょうか propose ton aide. Or c’est toi qui cherches ton chemin.
+situation autre : « Est-ce que je peux vous indiquer le chemin ? » てもいいですか demande une permission pour toi. Or tu cherches ton chemin.
+
+* passif
+clavier : Le passif dit ce que tu as subi : « on m’a grondé ». 叱る est du groupe 1 : « ru » devient « ra », puis れました. Celui qui gronde prend に.
+reprise : Le passif dit ce qu’on t’a fait : « on m’a appelé ». 呼ぶ est du groupe 1 : « bu » devient « ba », puis れました. Celui qui appelle prend に.
+mini-test : Celui qui fait l’action prend に : 犬に. Ce qui est touché garde を : 手を. かむ devient かまれました : c’est toi qui as subi.
+ordre : Celle qui fait l’action prend に : 母に. L’objet garde を : 日記を. 読む devient 読まれて, et しまいました montre que cela t’ennuie.
+finale : Le lieu vient d’abord : 電車の中で. Ce qu’on t’a pris garde を : 財布を. 取る devient 取られて, puis le résultat : 困りました.
+piège juste : « On m’a marché sur le pied. » C’est toi qui as subi : 私は. Ton pied garde を. 踏む devient 踏まれました.
+piège faux : Cette phrase n’est pas naturelle. En japonais, c’est toi qui subis, pas ton pied : 私は足を.
+piège autre : « J’ai marché sur un pied. » 踏みました n’est pas au passif : c’est toi qui marcherais sur quelqu’un.
+situation juste : « Mon petit frère m’a mangé mon gâteau. » Celui qui mange prend に, et le passif montre que cela t’ennuie.
+situation faux : « On a mangé le gâteau de mon petit frère. » Avec が, c’est lui qui aurait perdu son gâteau. Or il a mangé le tien : に.
+situation autre : Cette phrase ne se dit pas. 食べました n’est pas au passif : 弟に ne peut pas y montrer celui qui mange.
+
+* mama
+clavier : まま dit que rien n’a changé entre-temps : tu es entré avec tes chaussures. Elles étaient déjà mises : 履いた, à la forme en た.
+reprise : まま dit que rien n’a changé entre-temps : la fenêtre est restée ouverte. Elle l’était déjà : 開けた, à la forme en た.
+mini-test : Ce qui reste pareil vient d’abord : 窓を閉めた, à la forme en た, puis まま. Ce que tu as fait ensuite termine la phrase : 寝ました.
+ordre : Ce qui reste pareil vient d’abord : 窓を開けた, à la forme en た, puis まま. Ce que tu as fait ensuite termine la phrase : 出かけました.
+finale : Ce qui reste pareil vient d’abord : 部屋の電気をつけた, à la forme en た, puis まま. 出かけてしまいました montre que tu le regrettes.
+piège juste : « Je me suis endormi en laissant la lumière allumée. » La lumière l’était déjà : つけた, à la forme en た, puis まま.
+piège faux : « J’ai dormi tout en allumant la lumière. » ながら dit que tu fais deux actions en même temps. Or tu avais déjà allumé.
+piège autre : Cette phrase ne se dit pas. La lumière est déjà allumée : まま demande ici la forme en た, つけた.
+situation juste : « J’ai dormi avec mes lunettes sur le nez. » Elles étaient déjà mises et n’ont pas bougé : かけたまま.
+situation faux : « J’ai mis mes lunettes, puis j’ai dormi. » てから donne seulement l’ordre. まま dit que tu les as gardées.
+situation autre : « J’ai dormi tout en mettant mes lunettes. » ながら dit que tu fais les deux en même temps. Or elles étaient déjà mises.
+
+* aida-ni
+clavier : 間に veut dire « à un moment pendant ». Un appel arrive une fois, à un moment de ton sommeil : il faut に. 間 seul couvre toute la durée.
+reprise : 間 seul veut dire « pendant toute la durée ». ずっと, « sans arrêt », montre que tu as travaillé toutes les vacances. 間に parlerait d’un seul moment.
+mini-test : 授業 est un nom : il lui faut の devant 間. ずっと, « tout le temps », montre que cela a duré : 間 seul, sans に.
+ordre : 母が出かけている, « ma mère est sortie », vient d’abord. 間に dit que ton ménage se fait à un moment de son absence.
+finale : 旅行に行っている, « je suis en voyage », vient d’abord. 間に dit que le colis arrivera à un moment du voyage. かもしれません veut dire « peut-être ».
+piège juste : « Quelqu’un est venu pendant mon absence. » Venir arrive à un moment précis : 間に.
+piège faux : Cette phrase ne se dit pas. 間 seul demande une action qui dure tout le temps. Venir arrive à un moment : 間に.
+piège autre : « Quelqu’un est venu avant mon absence. » 前に veut dire « avant ». Or la visite a eu lieu pendant ton absence.
+situation juste : « J’ai lu pendant tout le trajet en train. » 間 seul couvre toute la durée, et 読んでいました dit que cela a duré.
+situation faux : « Avant de prendre le train, je lisais. » 前に place la lecture avant le trajet. Or tu as lu pendant.
+situation autre : « Après être descendu du train, je lisais. » 降りてから place la lecture après le trajet. Or tu as lu pendant.
+
+* te-hoshii
+clavier : てほしいです dit ce que tu veux que l’autre fasse : c’est lui qui attend, pas toi. 待つ devient 待って à la forme en て.
+reprise : てほしいです dit ce que tu veux que l’autre fasse : c’est lui qui vient. 来る devient 来て, qui se lit きて.
+mini-test : La personne qui doit agir prend に : 弟に. 早く, « tôt », se place devant 帰って. ほしいです dit que tu le souhaites.
+ordre : Le lieu, 部屋で, puis l’objet, たばこを. Tu veux que l’autre ne le fasse pas : 吸わない, puis で, puis ほしいです.
+finale : Le moment vient d’abord : 荷物が届いたら, « quand le colis arrivera ». Puis où, 私の部屋に. 入れてほしいんです dit ce que tu attends de ta voisine.
+piège juste : « Mon petit frère veut une voiture. » L’envie d’une autre personne se dit ほしがっています, et la chose voulue prend を.
+piège faux : Cette phrase n’est pas naturelle. ほしいです dit ta propre envie. Pour celle de ton frère, il faut ほしがっています.
+piège autre : Cette phrase ne se dit pas. Avec ほしがる, la chose voulue prend を, pas が.
+situation juste : « Je voudrais que ma fille étudie davantage. » てほしいです dit ce que tu attends d’elle. Elle prend に.
+situation faux : « J’ai envie d’étudier davantage avec ma fille. » たいです dit ce que tu veux faire toi-même. Or c’est elle qui doit étudier.
+situation autre : « J’ai envie d’étudier davantage pour ma fille. » てあげたい dit que c’est toi qui étudierais. Or c’est elle qui doit étudier.
+
+* keigo-respect
+clavier : Tu parles de l’action du professeur : tu l’honores. 見る est remplacé par ご覧になる, qui devient ご覧になりました au passé poli.
+reprise : Tu parles de l’action du professeur : tu l’honores. 帰ります perd ます, et on met お devant et になりました après.
+mini-test : 先生は dit de qui tu parles, お茶を ce qu’il boit. 召し上がる remplace 飲む et 食べる pour honorer l’action d’un autre.
+ordre : 部長は, puis もう, « déjà ». Pour honorer son action, 帰ります perd ます : お devant, になりました après.
+finale : 今日は, puis こちらまで, « jusqu’ici », et 電車で, « en train ». いらっしゃいました remplace 来ました pour honorer le visiteur. か pose la question.
+piège juste : « Je viendrai demain. » まいります remplace 来ます quand tu parles de toi avec modestie.
+piège faux : Cette phrase ne se dit pas. いらっしゃいます honore l’action d’un autre. On ne s’honore pas soi-même : まいります.
+piège autre : Cette phrase ne se dit pas. おいでになります honore aussi l’action d’un autre. Pour toi, c’est まいります.
+situation juste : « À quelle heure rentrerez-vous ? » Tu honores l’action du client : お, puis 帰り, puis になります.
+situation faux : Cette phrase ne se dit pas. お et します servent pour ta propre action. Pour celle du client, il faut になります.
+situation autre : Cette phrase ne se dit pas. お et いたします servent pour ta propre action. Pour celle du client, il faut になります.
+
+* keigo-humble
+clavier : Tu parles de ta propre action avec modestie. 見る est remplacé par 拝見する, qui devient 拝見しました au passé poli.
+reprise : Tu parles de ta propre action avec modestie. 持ちます perd ます, et on met お devant et します après : tu proposes ton aide.
+mini-test : 資料は, puis qui le fait : 私が. すぐに veut dire « tout de suite ». 送ります perd ます : お devant, します après. C’est ta propre action.
+ordre : 明日三時に dit quand. うかがう remplace 行く pour ta propre action : うかがって, puis も. よろしいですか demande la permission poliment.
+finale : 部長の se place devant 田中 : « Tanaka, le directeur ». Il est de ton entreprise : devant un visiteur, まいります remplace 来ます, et on ne dit pas さん.
+piège juste : « Le professeur porte les bagages. » Tu honores son action : お, puis 持ち, puis になります.
+piège faux : Cette phrase ne se dit pas. お et します servent pour ta propre action. Pour celle du professeur, il faut になります.
+piège autre : Cette phrase ne se dit pas. まいります est modeste : il sert pour toi, pas pour le professeur. Il faut お持ちになります.
+situation juste : « J’ai lu votre lettre. » 拝見しました remplace 見ました ou 読みました quand tu parles de toi avec modestie.
+situation faux : « Vous avez lu la lettre. » ご覧になりました honore l’action d’un autre. Or c’est toi qui as lu : 拝見しました.
+situation autre : Cette phrase ne se dit pas. になりました honore l’action d’un autre, et 拝見 est modeste. On dit 拝見しました.

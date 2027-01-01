@@ -10,10 +10,10 @@ import { Japonais, Texte } from './Texte'
 import { useGrammaire } from './useLecons'
 
 interface Proprietes { question: Question; versLecon?: boolean }
-interface ProprietesRegle { id?: string; /** Pour une question du test sans leçon. */ question?: Question; versLecon?: boolean }
+interface ProprietesRegle { id?: string; /** Pour une question du test sans leçon. */ question?: Question; versLecon?: boolean; /** Dans une leçon : ses exemples donneraient la réponse d'une question à venir. */ sansConstruction?: boolean }
 
 /** La règle demandée : son nom, son sens, quand l'employer et comment la construire. « versLecon » : hors d'un exercice en cours. */
-export function LaRegle({ id = '', question, versLecon }: ProprietesRegle) {
+export function LaRegle({ id = '', question, versLecon, sansConstruction }: ProprietesRegle) {
   const { grammaireParId } = useApplication()
   const { contenu, erreur } = useGrammaire()
   const point = grammaireParId.get(id)
@@ -28,7 +28,7 @@ export function LaRegle({ id = '', question, versLecon }: ProprietesRegle) {
         <p><Texte>{sens}</Texte></p>
       </div>
       {regle ? <p><Texte>{regle.quand}</Texte></p> : point && (contenu || erreur) && <p><Texte>{point.explication}</Texte></p>}
-      {regle && (
+      {regle && !sansConstruction && (
         <details>
           <summary>Comment la construire</summary>
           <div className="regle-simple">

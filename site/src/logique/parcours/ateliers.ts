@@ -27,10 +27,10 @@ function composer({ mots, fr, pourquoi, autres, intrus }: Construction, graine: 
   return construire(fr, tuiles.join(' '), phrase, pourquoi, autres, intrus ? selon(pourquoi, { [intrus.mot]: intrus.pourquoi }) : {})
 }
 
-/** Le troisième choix est arrivé après les deux autres : il garde le rang 2, et seul l'affichage le mélange. */
-function comparer({ intention, juste, faux, pourquoi, tiers }: Unite['contraste'], justeEnPremier: boolean, graine: number) {
-  return choix(intention, [...(justeEnPremier ? [juste, faux] : [faux, juste]), tiers.jp], justeEnPremier ? 0 : 1, pourquoi, '', undefined,
-    { ordre: permuter([0, 1, 2], graine), ...selon(pourquoi, { 2: tiers.pourquoi }) })
+/** « choix » : le juste, le faux, puis le troisième. Il est arrivé après les deux autres : il garde le rang 2, et seul l'affichage le mélange. */
+function comparer({ intention, choix: [juste, faux, tiers], raisons }: Unite['comparaisons'][number], justeEnPremier: boolean, graine: number) {
+  return choix(intention, [...(justeEnPremier ? [juste, faux] : [faux, juste]), tiers], justeEnPremier ? 0 : 1, raisons[0], '', undefined,
+    { ordre: permuter([0, 1, 2], graine), ...selon(raisons[0], { [justeEnPremier ? 1 : 0]: raisons[1], 2: raisons[2] }) })
 }
 
 function creer(c: Chapitre): Pilote {
@@ -51,7 +51,7 @@ function creer(c: Chapitre): Pilote {
     }, {
       titre: 'À toi de jouer',
       // Chaque reprise change de situation et teste encore la même chose.
-      exercices: [exercice('La nuance', id, comparer(u.piege, !(n & 1), n + 11), comparer(u.contraste, !(n & 2), n + 23)),
+      exercices: [exercice('La nuance', id, comparer(u.comparaisons[0], !(n & 1), n + 11), comparer(u.comparaisons[1], !(n & 2), n + 23)),
         exercice('Construire la phrase', id, composer(constructions.test, n), composer(constructions.reprise, n + 5))],
     })
     const interpretations = permuter(u.choix, n + 47)

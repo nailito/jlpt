@@ -20,12 +20,12 @@ const complements: Partial<Record<string, Complement>> = {
   'g5-15': {
     exercices: [ajout('no',
       phrase('Tu montres un bâtiment au loin : « C’est l’école de ma grande sœur. »', 'あれは[姉の学校]です。', 'Relie *｛学校|がっこう｝* et *｛姉|あね｝* dans le bon ordre.', 'あねのがっこう',
-        'La personne vient d’abord, puis の, puis la chose : ｛姉|あね｝の｛学校|がっこう｝.', [
+        '｛姉|あね｝, « ma grande sœur », vient d’abord, puis の, puis la chose : ｛学校|がっこう｝. Mot à mot : « l’école de ma grande sœur », mais dans l’ordre inverse.', [
           ['学校の姉 がっこうのあね', 'L’ordre est inversé : tu parles de la sœur de l’école. Ce que tu montres vient en dernier.'],
           ['姉学校 あねがっこう', 'Il manque の entre les deux noms.'], ['姉の あねの', 'Il manque ce que tu montres, à la fin du groupe.'],
         ]),
       phrase('Tu fais écouter un morceau à un ami : « C’est une chanson française. »', 'これは[フランスの歌]です。', 'Relie *｛歌|うた｝* et *フランス* dans le bon ordre.', 'ふらんすのうた',
-        'Le détail vient d’abord, puis の, puis la chose : フランスの｛歌|うた｝.', [
+        'フランス vient d’abord, puis の, puis la chose : ｛歌|うた｝. Le dernier mot dit de quoi on parle : ici, d’une chanson.', [
           ['歌のフランス うたのふらんす 歌のふらんす', 'L’ordre est inversé : tu parles de la France. Ce que tu présentes vient en dernier.'],
           ['フランス歌 ふらんすうた ふらんす歌', 'Il manque の entre les deux noms.'], ['フランスの ふらんすの', 'Il manque ce que tu présentes, à la fin du groupe.'],
         ]))],
@@ -34,13 +34,13 @@ const complements: Partial<Record<string, Complement>> = {
   'g5-2': {
     exercices: [ajout('ga-suki',
       phrase('Tu parles de tes goûts à une collègue : « J’aime les chats. »', '私は[猫が好きです]。', 'Utilise *｛猫|ねこ｝* et *｛好|す｝き*, à la forme polie. N’emploie pas は une seconde fois.', 'ねこがすきです',
-        'Ce qu’on aime prend が, puis viennent ｛好|す｝き et です.', [
+        'En japonais, ce que tu aimes prend が : ｛猫|ねこ｝が. Vient ensuite ｛好|す｝き, « aimé », puis です pour finir poliment.', [
           ['猫を好きです ねこをすきです', '｛好|す｝き n’est pas un verbe. Ce qu’on aime prend が, pas を.'],
           ['猫は好きです ねこはすきです', 'Cette phrase oppose les chats à d’autres animaux. Ici, は marque déjà « moi ».'],
           ['猫好きです ねこすきです', 'Il manque la particule après ｛猫|ねこ｝.'], ['猫が好き ねこがすき', 'Entre amis, cela suffit. À une collègue, termine à la forme polie.'], ['猫が ねこが', 'Il manque ce que tu en penses : continue la phrase.'],
         ]),
       phrase('On te demande une idée de cadeau : « Je voudrais un appareil photo. »', '私は[カメラがほしいです]。', 'Utilise *カメラ* et *ほしい*, à la forme polie. N’emploie pas は une seconde fois.', 'かめらがほしいです',
-        'Ce qu’on veut prend が, puis viennent ほしい et です.', [
+        'En japonais, ce que tu veux prend が : カメラが. Vient ensuite ほしい, « voulu », puis です pour finir poliment.', [
           ['カメラをほしいです かめらをほしいです カメラを欲しいです かめらを欲しいです', 'ほしい n’est pas un verbe. Ce qu’on veut prend が, pas を.'],
           ['カメラはほしいです かめらはほしいです', 'Cette phrase oppose l’appareil photo à autre chose. Ici, は marque déjà « moi ».'],
           ['カメラほしいです かめらほしいです', 'Il manque la particule après カメラ.'], ['カメラがほしい かめらがほしい', 'Entre amis, cela suffit. Ici, termine à la forme polie.'], ['カメラが かめらが', 'Il manque ton envie : continue la phrase.'],
@@ -51,27 +51,27 @@ const complements: Partial<Record<string, Complement>> = {
     exercices: [
       ajout('ya-nado',
         phrase('Tu décris ton bureau : « Dessus, il y a un stylo, une montre, etc. »', '机の上に[ペンや時計など]があります。', 'Cite *ペン*, puis *｛時計|とけい｝*. Termine par l’équivalent de « etc. ».', 'ぺんやとけいなど',
-          'や relie les exemples et など ferme la liste.', [
+          'や relie des exemples : « un stylo, une montre ». など, « etc. », ferme la liste. と dirait qu’il n’y a rien d’autre.', [
             ['ペンと時計 ぺんととけい', 'と donne une liste complète. Ici, il y a encore autre chose.'],
             ['ペンや時計 ぺんやとけい', 'や est juste. Il manque le mot qui ferme la liste, pour « etc. ».'],
             ['ペンと時計など ぺんととけいなど', 'と annonce une liste complète. Pour de simples exemples, emploie や.'],
             ['ペンや時計や ぺんやとけいや', 'や relie deux exemples. Après le dernier, il faut le mot pour « etc. ».'],
           ], ['ペンや時計とか', 'ぺんやとけいとか', 'ペンとか時計とか', 'ぺんとかとけいとか', 'ペンとか時計など', 'ぺんとかとけいなど']),
         phrase('Tu racontes tes courses : « J’ai acheté du thé, des gâteaux, etc. »', 'スーパーで[お茶やお菓子など]を買いました。', 'Cite *お｛茶|ちゃ｝*, puis *お｛菓子|かし｝*. Termine par l’équivalent de « etc. ».', 'おちゃやおかしなど',
-          'や relie les exemples et など ferme la liste.', [
+          'や relie des exemples : « du thé, des gâteaux ». など, « etc. », ferme la liste. と dirait que tu n’as rien acheté d’autre.', [
             ['お茶とお菓子 おちゃとおかし', 'と donne une liste complète. Ici, tu as acheté encore autre chose.'],
             ['お茶やお菓子 おちゃやおかし', 'や est juste. Il manque le mot qui ferme la liste, pour « etc. ».'],
             ['お茶とお菓子など おちゃとおかしなど', 'と annonce une liste complète. Pour de simples exemples, emploie や.'],
           ], ['お茶やお菓子とか', 'おちゃやおかしとか', 'お茶とかお菓子とか', 'おちゃとかおかしとか', 'お茶とかお菓子など', 'おちゃとかおかしなど'])),
       ajout('kara-made',
         phrase('Un camarade demande l’horaire du cours : « Il a lieu de deux heures à quatre heures. »', '授業は[二時から四時まで]です。', 'Utilise *｛二時|にじ｝* et *｛四時|よじ｝* pour donner le début et la fin.', 'にじからよじまで',
-          'から marque le début, まで marque la fin.', [
+          'から, « à partir de », suit l’heure du début : ｛二時|にじ｝から. まで, « jusqu’à », suit l’heure de la fin : ｛四時|よじ｝まで.', [
             ['二時まで四時から にじまでよじから 2時まで4時から', 'Les deux particules sont inversées. から suit le début, まで suit la fin.'],
             ['二時から四時 にじからよじ 2時から4時', 'Le début est juste. Il manque la particule de la fin.'], ['二時から にじから 2時から', 'Le début est juste. Ajoute maintenant la fin.'],
             ['二時と四時まで にじとよじまで', 'と veut dire « et ». Le début a sa propre particule.'], ['にじからしじまで', 'Quatre heures se dit ｛四時|よじ｝.'],
           ]),
         phrase('Tu expliques ton trajet : « Je marche de l’école jusqu’à la bibliothèque. »', '[学校から図書館まで]歩きます。', 'Utilise *｛学校|がっこう｝* et *｛図書館|としょかん｝* pour donner le départ et l’arrivée.', 'がっこうからとしょかんまで',
-          'から marque le départ, まで marque l’arrivée.', [
+          'から, « à partir de », suit le lieu du départ : ｛学校|がっこう｝から. まで, « jusqu’à », suit le lieu de l’arrivée : ｛図書館|としょかん｝まで.', [
             ['学校まで図書館から がっこうまでとしょかんから 図書館から学校まで としょかんからがっこうまで', 'Le trajet est inversé. Tu pars de l’école.'],
             ['学校から図書館 がっこうからとしょかん', 'Le départ est juste. Il manque la particule de l’arrivée.'], ['学校から がっこうから', 'Le départ est juste. Ajoute maintenant l’arrivée.'],
             ['学校から図書館に がっこうからとしょかんに 学校から図書館へ がっこうからとしょかんへ', 'Avec ｛歩|ある｝く, montre toute la distance parcourue : « jusqu’à ».'],
@@ -91,7 +91,7 @@ const complements: Partial<Record<string, Complement>> = {
             ['海より山ほうが うみよりやまほうが', 'Il manque の entre ｛山|やま｝ et ほう.'],
           ], ['海よりも山のほうが', 'うみよりもやまのほうが', '山のほうが海より', 'やまのほうがうみより', '山のほうが海よりも', 'やまのほうがうみよりも']),
         phrase('Tu conseilles un ami qui visite la ville : « Le vélo est plus pratique que le train. »', '[電車より自転車のほうが]便利です。', 'Compare *｛電車|でんしゃ｝* et *｛自転車|じてんしゃ｝* avec les mots qui veulent dire « plus que » et « du côté de ».', 'でんしゃよりじてんしゃのほうが',
-          'より suit ce qui perd la comparaison. のほうが suit ce qui gagne.', [
+          'より veut dire « plus que » et suit ce qui perd : ｛電車|でんしゃ｝. のほうが suit ce qui gagne : ｛自転車|じてんしゃ｝. Le vélo est donc le plus pratique.', [
             ['自転車より電車のほうが じてんしゃよりでんしゃのほうが', 'Tu dis l’inverse : le train gagne. のほうが suit ce qui est le plus pratique.'],
             ['電車より自転車が でんしゃよりじてんしゃが', 'On le dit aussi. Ici, ajoute les mots pour « du côté de » après ｛自転車|じてんしゃ｝.'],
             ['電車より でんしゃより', 'Il manque ce qui gagne.'], ['自転車のほうが じてんしゃのほうが 自転車の方が', 'Il manque ce à quoi tu compares le vélo.'],
@@ -99,27 +99,27 @@ const complements: Partial<Record<string, Complement>> = {
           ], ['電車よりも自転車のほうが', 'でんしゃよりもじてんしゃのほうが', '自転車のほうが電車より', 'じてんしゃのほうがでんしゃより', '自転車のほうが電車よりも', 'じてんしゃのほうがでんしゃよりも'])),
       ajout('ichiban',
         phrase('On te demande ta boisson préférée : « De toutes les boissons, c’est le thé que j’aime le plus. »', '[飲み物の中でお茶がいちばん]好きです。', 'Utilise *｛飲|の｝み｛物|もの｝* et *お｛茶|ちゃ｝*, avec les mots pour « parmi » et « le plus ».', 'のみもののなかでおちゃがいちばん',
-          'Le groupe prend の｛中|なか｝で, le gagnant prend が, puis vient いちばん.', [
+          'Le groupe vient d’abord : ｛飲|の｝み｛物|もの｝の｛中|なか｝で, « parmi les boissons ». Ce qui gagne prend が : お｛茶|ちゃ｝が. Puis いちばん, « le plus ».', [
             ['飲み物の中でお茶が のみもののなかでおちゃが', 'Il manque le mot pour « le plus ».'], ['お茶がいちばん おちゃがいちばん お茶が一番', 'Il manque le groupe : « parmi les boissons ».'],
             ['飲み物の中でお茶はいちばん のみもののなかでおちゃはいちばん', 'Le gagnant est l’information nouvelle : il prend が.'],
             ['飲み物よりお茶がいちばん のみものよりおちゃがいちばん', 'より compare deux choses. Ici, tu choisis dans un groupe.'],
             ['飲み物でお茶がいちばん のみものでおちゃがいちばん 飲み物ではお茶がいちばん のみものではおちゃがいちばん', 'On le dit aussi. Ici, emploie l’expression complète pour « parmi ».'],
           ], [...parmi('飲み物', 'お茶がいちばん', 'の中'), ...parmi('のみもの', 'おちゃがいちばん', 'のなか')]),
         phrase('Une amie veut éviter la chaleur : « Août est le mois le plus chaud de l’année. »', '[一年の中で八月がいちばん]暑いです。', 'Utilise *｛一年|いちねん｝* et *｛八月|はちがつ｝*, avec les mots pour « parmi » et « le plus ».', 'いちねんのなかではちがつがいちばん',
-          'Le groupe prend の｛中|なか｝で, le gagnant prend が, puis vient いちばん.', [
+          'Le groupe vient d’abord : ｛一年|いちねん｝の｛中|なか｝で, « dans l’année ». Ce qui gagne prend が : ｛八月|はちがつ｝が. Puis いちばん, « le plus ».', [
             ['一年の中で八月が いちねんのなかではちがつが', 'Il manque le mot pour « le plus ».'], ['八月がいちばん はちがつがいちばん 八月が一番', 'Il manque le groupe : « dans l’année ».'],
             ['一年の中で八月はいちばん いちねんのなかではちがつはいちばん', 'Le gagnant est l’information nouvelle : il prend が.'],
             ['一年で八月がいちばん いちねんではちがつがいちばん', 'On le dit aussi. Ici, emploie l’expression complète pour « parmi ».'],
           ], [...parmi('一年', '八月がいちばん', 'の中'), ...parmi('いちねん', 'はちがつがいちばん', 'のなか'), ...parmi('一年', '8月がいちばん', 'の中'), ...parmi('1年', '八月がいちばん', 'の中'), ...parmi('1年', '8月がいちばん', 'の中')])),
       ajout('interrogatifs',
         phrase('Tu découvres une machine au bureau : « Comment est-ce qu’on l’utilise ? »', 'この機械は[どうやって使いますか]。', 'Demande la manière, puis utilise *｛使|つか｝う* à la forme polie.', 'どうやってつかいますか',
-          'どうやって demande la manière et se place avant le verbe.', [
+          'どうやって veut dire « de quelle manière ». Il se place devant le verbe ｛使|つか｝います, et か termine la question.', [
             ['使いますか つかいますか', 'Tu demandes si on l’utilise. Il manque le mot pour « comment ».'], ['どうやって', 'Il manque le verbe et la question polie.'],
             ['どんな使いますか どんなつかいますか', 'どんな précède un nom. Devant un verbe, demande la manière autrement.'],
             ['どうやって使います どうやってつかいます', 'À la forme polie, ajoute か pour poser la question.'], ['どうですか', 'Tu demandes ce que l’autre en pense, pas comment faire.'],
           ], ['どう使いますか', 'どうつかいますか', 'どのように使いますか', 'どのようにつかいますか', 'どうやって使うんですか', 'どうやってつかうんですか', 'どうやって使うのですか', 'どうやってつかうのですか']),
         phrase('Tu es à la poste avec ta valise : « Comment est-ce qu’on envoie les bagages ? »', '荷物は[どうやって送りますか]。', 'Demande la manière, puis utilise *｛送|おく｝る* à la forme polie.', 'どうやっておくりますか',
-          'どうやって demande la manière et se place avant le verbe.', [
+          'どうやって veut dire « de quelle manière ». Il se place devant le verbe ｛送|おく｝ります, et か termine la question.', [
             ['送りますか おくりますか', 'Tu demandes si on les envoie. Il manque le mot pour « comment ».'], ['どうやって', 'Il manque le verbe et la question polie.'],
             ['どんな送りますか どんなおくりますか', 'どんな précède un nom. Devant un verbe, demande la manière autrement.'],
             ['どうやって送ります どうやっておくります', 'À la forme polie, ajoute か pour poser la question.'],
@@ -148,7 +148,7 @@ const complements: Partial<Record<string, Complement>> = {
           ])),
       ajout('ku-ni-verbe',
         phrase('On te trouve en forme ce matin : « Hier, je me suis couché tôt. »', '昨日は[早く寝ました]。', 'Utilise *｛早|はや｝い* et *｛寝|ね｝る*, au passé poli.', 'はやくねました',
-          'Devant un verbe, le い final de ｛早|はや｝い devient く.', [
+          '｛早|はや｝い dit ici quand tu t’es couché : il accompagne un verbe. Le い final devient alors く : ｛早|はや｝く｛寝|ね｝ました.', [
             ['早い寝ました はやいねました', 'Devant un verbe, l’adjectif en い change de fin.'], ['早いに寝ました はやいにねました 早に寝ました はやにねました', 'に convient aux adjectifs en な. Ici, l’adjectif finit en い.'],
             ['早く はやく', 'Le début est juste. Ajoute le verbe au passé poli.'], ['早く寝ます はやくねます', 'Hier, c’est le passé.'], ['早く寝た はやくねた', 'Le passé est juste. Termine à la forme polie.'],
             ['速く寝ました', '｛速|はや｝い parle de vitesse. « Tôt » s’écrit ｛早|はや｝い.'],
@@ -161,13 +161,13 @@ const complements: Partial<Record<string, Complement>> = {
           ])),
       ajout('naru',
         phrase('Tu regardes ton arbre avec plaisir : « Les pommes sont devenues rouges. »', 'りんごが[赤くなりました]。', 'Raconte le changement à partir de *｛赤|あか｝い*, au passé poli.', 'あかくなりました',
-          'Un adjectif en い prend く, puis なりました montre le changement.', [
+          'なりました veut dire « sont devenues » : avant, elles n’étaient pas rouges. Devant lui, ｛赤|あか｝い change son い en く.', [
             ['赤いなりました あかいなりました', 'Devant « devenir », le い final change.'], ['赤いになりました あかいになりました 赤になりました あかになりました', 'に convient aux noms et aux adjectifs en な. Pars ici de ｛赤|あか｝い.'],
             ['赤く あかく', 'Le début est juste. Ajoute le verbe « devenir » au passé poli.'], ['赤かったです あかかったです', 'Tu dis qu’elles étaient rouges. Il faut montrer le changement.'],
             ['赤くしました あかくしました', 'Ici, quelqu’un les a rendues rouges. Elles ont changé toutes seules.'], ['赤くなります あかくなります', 'Le changement est déjà fait : mets-le au passé.'], ['赤くなった あかくなった', 'Le passé est juste. Termine à la forme polie.'],
           ]),
         phrase('Un nouveau train dessert ton quartier : « Cette ville est devenue pratique. »', 'この町は[便利になりました]。', 'Raconte le changement à partir de *｛便利|べんり｝* (adjectif en な), au passé poli.', 'べんりになりました',
-          'Un adjectif en な prend に, puis なりました montre le changement.', [
+          'なりました veut dire « est devenue » : avant, elle n’était pas pratique. ｛便利|べんり｝ est un adjectif en な : il prend に.', [
             ['便利くなりました べんりくなりました', 'く convient aux adjectifs en い. ｛便利|べんり｝ est un adjectif en な.'], ['便利なりました べんりなりました', 'Il manque la particule entre l’adjectif et « devenir ».'],
             ['便利ななりました べんりななりました', 'な se place devant un nom. Devant « devenir », il faut une autre particule.'], ['便利に べんりに', 'Le début est juste. Ajoute le verbe « devenir » au passé poli.'],
             ['便利でした べんりでした', 'Tu dis qu’elle était pratique. Il faut montrer le changement.'], ['便利にしました べんりにしました', 'Ici, quelqu’un l’a rendue pratique. Dis ce que la ville est devenue.'],
@@ -199,23 +199,23 @@ const complements: Partial<Record<string, Complement>> = {
     exercices: [
       ajout('te-kudasai',
         phrase('Le patient reste debout : « Asseyez-vous sur la chaise, s’il vous plaît. »', 'いすに[座ってください]。', 'Fais une demande polie avec *｛座|すわ｝る*.', 'すわってください',
-          '｛座|すわ｝る donne ｛座|すわ｝って. ください en fait une demande polie.', [
+          '｛座|すわ｝る est du groupe 1 : son る devient って à la forme en て. ください en fait une demande polie.', [
             ['座てください すわてください', '｛座|すわ｝ります montre le groupe 1 : る devient って.'], ['座るください すわるください 座りください すわりください', 'ください suit la forme en て.'],
             ['座って すわって', 'À un ami, cela suffit. À un patient, ajoute la fin polie.'], ['座ります すわります', 'Cette phrase dit que toi, tu t’assieds. Il faut demander à l’autre de le faire.'], ['座らないでください すわらないでください', 'Tu demandes le contraire : de ne pas s’asseoir.'],
           ], ['座って下さい', 'お座りください', 'おすわりください', 'お座り下さい']),
         phrase('Tu remplis la fiche d’un patient : « Donnez-moi votre numéro de téléphone, s’il vous plaît. »', '電話番号を[教えてください]。', 'Fais une demande polie avec *｛教|おし｝える*.', 'おしえてください',
-          '｛教|おし｝える donne ｛教|おし｝えて. ください en fait une demande polie.', [
+          '｛教|おし｝える est du groupe 2 : on enlève る et on ajoute て. ください en fait une demande polie.', [
             ['教えるください おしえるください 教えください おしえください', 'ください suit la forme en て.'], ['教えってください おしえってください', 'Au groupe 2, il n’y a pas de petit っ.'],
             ['教えて おしえて', 'À un ami, cela suffit. À un patient, ajoute la fin polie.'], ['教えます おしえます', 'Cette phrase dit que toi, tu vas le donner. Il faut le demander à l’autre.'],
           ], ['教えて下さい', 'お教えください', 'おおしえください', 'お教え下さい'])),
       ajout('te-kudasai',
         phrase('Tu donnes un médicament qui endort : « Ne conduisez pas aujourd’hui, s’il vous plaît. »', '今日は車を[運転しないでください]。', 'Demande poliment de ne pas le faire, avec *｛運転|うんてん｝する*.', 'うんてんしないでください',
-          'する devient しない. Ajoute で, puis ください.', [
+          'Tu demandes de ne pas faire : する se met d’abord à la forme en ない, しない. On ajoute ensuite で, puis ください.', [
             ['運転しなくてください うんてんしなくてください', 'なくて relie deux idées. Pour demander de ne pas faire, garde ない et ajoute で.'], ['運転しないください うんてんしないください', 'Il manque で entre ない et ください.'],
             ['運転しないで うんてんしないで', 'À un ami, cela suffit. À un patient, ajoute la fin polie.'], ['運転しません うんてんしません', 'Cette phrase dit que toi, tu ne conduis pas.'], ['運転してください うんてんしてください', 'Tu demandes le contraire : de conduire.'],
           ], ['運転しないで下さい']),
         phrase('Le malade a besoin d’air : « Ne fermez pas la fenêtre de la chambre, s’il vous plaît. »', '部屋の窓を[閉めないでください]。', 'Demande poliment de ne pas le faire, avec *｛閉|し｝める*.', 'しめないでください',
-          '｛閉|し｝める devient ｛閉|し｝めない. Ajoute で, puis ください.', [
+          'Tu demandes de ne pas faire : ｛閉|し｝める se met d’abord à la forme en ない, ｛閉|し｝めない. On ajoute ensuite で, puis ください.', [
             ['閉めなくてください しめなくてください', 'なくて relie deux idées. Pour demander de ne pas faire, garde ない et ajoute で.'], ['閉めないください しめないください', 'Il manque で entre ない et ください.'],
             ['閉めないで しめないで', 'À un ami, cela suffit. Ici, ajoute la fin polie.'], ['閉めません しめません', 'Cette phrase dit que toi, tu ne la fermes pas.'], ['閉めてください しめてください', 'Tu demandes le contraire : de la fermer.'], ['閉まらないでください しまらないでください', '｛閉|し｝まる veut dire « se fermer ». Pars de ｛閉|し｝める.'],
           ], ['閉めないで下さい'])),
@@ -226,13 +226,13 @@ const complements: Partial<Record<string, Complement>> = {
   'g5-9': {
     exercices: [ajout('mou-mada',
       phrase('Un camarade t’appelle au sujet des devoirs : « Je ne les ai pas encore rendus. »', '宿題は[まだ出していません]。', 'Dis « pas encore », puis utilise *｛出|だ｝す* (« rendre ») à la forme polie.', 'まだだしていません',
-        'まだ avec ていません : la chose reste à faire.', [
+        'まだ veut dire « pas encore » avec ていません. ｛出|だ｝す, « rendre », devient ｛出|だ｝して : la chose reste à faire.', [
           ['出していません だしていません', 'Il manque le mot pour « pas encore ».'], ['まだ出しません まだだしません', 'Tu dis que tu ne vas pas les rendre tout de suite. Pour ce qui n’est pas fait, emploie la forme en て.'],
           ['まだ出しませんでした まだだしませんでした', 'Le passé négatif ferme l’histoire. Ici, tu peux encore les rendre.'], ['もう出していません もうだしていません', 'もう avec une négation veut dire « ne… plus ».'],
           ['まだ出しています まだだしています', 'Sans négation, tu dis que l’action continue.'], ['まだ', 'Il manque le verbe.'], ['まだ出していない まだだしていない まだ出してない まだだしてない', 'La forme est juste. Termine à la forme polie.'],
         ], ['まだ出してません', 'まだだしてません', 'まだ出していないです', 'まだだしていないです', 'まだ出してないです', 'まだだしてないです']),
       phrase('Ta mère t’appelle avant sa visite : « Je n’ai pas encore nettoyé la chambre. »', '部屋は[まだ掃除していません]。', 'Dis « pas encore », puis utilise *｛掃除|そうじ｝する* à la forme polie.', 'まだそうじしていません',
-        'まだ avec ていません : la chose reste à faire.', [
+        'まだ veut dire « pas encore » avec ていません. ｛掃除|そうじ｝する devient ｛掃除|そうじ｝して : la chose reste à faire.', [
           ['掃除していません そうじしていません', 'Il manque le mot pour « pas encore ».'], ['まだ掃除しません まだそうじしません', 'Tu dis que tu ne vas pas nettoyer tout de suite. Pour ce qui n’est pas fait, emploie la forme en て.'],
           ['まだ掃除しませんでした まだそうじしませんでした', 'Le passé négatif ferme l’histoire. Ici, tu peux encore nettoyer.'], ['もう掃除していません もうそうじしていません', 'もう avec une négation veut dire « ne… plus ».'],
           ['まだ掃除しています まだそうじしています', 'Sans négation, tu dis que tu es encore en train de nettoyer.'], ['まだ掃除していない まだそうじしていない まだ掃除してない まだそうじしてない', 'La forme est juste. Termine à la forme polie.'],
@@ -272,13 +272,13 @@ const complements: Partial<Record<string, Complement>> = {
           ], ['ペンを弟にあげました', 'ぺんをおとうとにあげました'])),
       ajout('nanika-nanimo',
         phrase('Tu expliques pourquoi tu as si faim : « Hier, je n’ai rien mangé. »', '昨日は[何も食べませんでした]。', 'Exprime « rien » à partir de *｛何|なに｝*, puis utilise *｛食|た｝べる* au temps demandé. Forme polie.', 'なにもたべませんでした',
-          '｛何|なに｝も veut dire « rien » avec un verbe à la négation.', [
+          '｛何|なに｝も veut dire « rien » et demande un verbe négatif. C’était hier : ｛食|た｝べます devient ｛食|た｝べませんでした.', [
             ['何も食べました なにもたべました', '｛何|なに｝も demande un verbe à la négation.'], ['何か食べませんでした なにかたべませんでした', '｛何|なに｝か veut dire « quelque chose ». Pour « rien », change le petit mot.'],
             ['何を食べませんでした なにをたべませんでした', 'Pour « rien », も remplace を.'], ['何もを食べませんでした なにもをたべませんでした', 'も remplace を : on ne garde pas les deux.'],
             ['食べませんでした たべませんでした', 'Il manque le mot pour « rien ».'], ['何も なにも', 'Il manque le verbe à la négation.'], ['何も食べません なにもたべません', 'Hier, c’est le passé.'], ['何も食べなかった なにもたべなかった', 'Le passé est juste. Termine à la forme polie.'],
           ], ['何も食べなかったです', 'なにもたべなかったです']),
         phrase('Tu racontes un cours très silencieux : « Dans la salle de classe, personne n’a parlé. »', '教室では[だれも話しませんでした]。', 'Exprime « personne » à partir de *だれ*, puis utilise *｛話|はな｝す* au temps demandé. Forme polie.', 'だれもはなしませんでした',
-          'だれも veut dire « personne » avec un verbe à la négation.', [
+          'だれも veut dire « personne » et demande un verbe négatif. Tu parles du passé : ｛話|はな｝します devient ｛話|はな｝しませんでした.', [
             ['だれも話しました だれもはなしました', 'だれも demande un verbe à la négation.'], ['だれか話しませんでした だれかはなしませんでした', 'だれか veut dire « quelqu’un ». Pour « personne », change le petit mot.'],
             ['だれが話しませんでした だれがはなしませんでした', 'Pour « personne », も remplace が.'], ['だれもが話しませんでした だれもがはなしませんでした', 'も remplace が : on ne garde pas les deux.'],
             ['話しませんでした はなしませんでした', 'Il manque le mot pour « personne ».'], ['だれも 誰も', 'Il manque le verbe à la négation.'], ['だれも話しません だれもはなしません', 'Le cours est passé : mets le verbe au passé.'], ['だれも話さなかった だれもはなさなかった', 'Le passé est juste. Termine à la forme polie.'],
@@ -290,7 +290,7 @@ const complements: Partial<Record<string, Complement>> = {
   'g5-13': {
     exercices: [ajout('no-ga',
       phrase('On t’interroge sur tes soirées : « J’aime écouter de la musique. »', '私は音楽を[聞くのが好きです]。', 'Utilise *｛聞|き｝く* et *｛好|す｝き*, à la forme polie. Transforme l’action en nom avec un seul kana.', 'きくのがすきです',
-        'の fait de l’action un nom. Ce qu’on aime prend ensuite が.', [
+        '｛聞|き｝く est un verbe. の après lui en fait un nom : « le fait d’écouter ». Ce qu’on aime prend ensuite が, puis ｛好|す｝きです.', [
           ['聞くが好きです きくがすきです', 'Un verbe ne reçoit pas directement が. Fais-en d’abord un nom.'], ['聞くの好きです きくのすきです', 'の est juste. Il manque la particule de ce qu’on aime.'],
           ['聞くのを好きです きくのをすきです', '｛好|す｝き n’est pas un verbe. Ce qu’on aime prend が.'], ['聞きのが好きです ききのがすきです 聞いてのが好きです きいてのがすきです 聞きますのが好きです ききますのがすきです', 'Devant の, emploie la forme du dictionnaire.'],
           ['聞くことが好きです きくことがすきです', 'On le dit aussi. Ici, transforme l’action avec un seul kana.'], ['聞くのが きくのが', 'Il manque ce que tu en penses.'], ['聞くのが好き きくのがすき', 'Entre amis, cela suffit. Ici, termine à la forme polie.'], ['聞きたいです ききたいです', 'Tu dis que tu en as envie maintenant, pas que tu aimes cela.'],
@@ -306,13 +306,13 @@ const complements: Partial<Record<string, Complement>> = {
   'g5-14': {
     exercices: [ajout('amari-zenzen',
       phrase('Un voisin te demande si tu te sers de ta voiture : « Je ne l’utilise pas beaucoup. »', '私は車を[あまり使いません]。', 'Exprime « pas beaucoup » avec le mot de la leçon, puis utilise *｛使|つか｝う* à la forme polie.', 'あまりつかいません',
-        'あまり et un verbe à la négation : « pas beaucoup ».', [
+        'あまり veut dire « pas beaucoup » et demande une négation après lui. ｛使|つか｝います devient donc ｛使|つか｝いません.', [
           ['あまり使います あまりつかいます', 'あまり demande ici un verbe à la négation.'], ['使いません つかいません', 'Tu dis que tu ne l’utilises pas. Il manque « beaucoup ».'],
           ['ぜんぜん使いません ぜんぜんつかいません 全然使いません', 'Tu dis « pas du tout ». Ici, tu l’utilises un peu.'], ['少し使います すこしつかいます', 'Tu affirmes : « je l’utilise un peu ». Emploie le mot qui va avec une négation.'],
           ['あまり', 'Il manque le verbe à la négation.'], ['あまり使わない あまりつかわない', 'Entre amis, cela suffit. Ici, termine à la forme polie.'], ['とても使いません とてもつかいません', 'とても renforce une qualité. Pour « pas beaucoup », emploie un autre mot.'],
         ], ['あまり使わないです', 'あまりつかわないです', 'あんまり使いません', 'あんまりつかいません', 'あんまり使わないです', 'あんまりつかわないです']),
       phrase('Tu rassures un camarade avant l’examen : « Cette question n’est pas du tout difficile. »', 'この問題は[ぜんぜん難しくないです]。', 'Exprime « pas du tout » avec le mot de la leçon, puis utilise *｛難|むずか｝しい* à la forme polie.', 'ぜんぜんむずかしくないです',
-        'ぜんぜん et une négation : « pas du tout ». ｛難|むずか｝しい devient ｛難|むずか｝しくない.', [
+        'ぜんぜん, avec une négation, veut dire « pas du tout ». ｛難|むずか｝しい est un adjectif en い : い devient くない.', [
           ['ぜんぜん難しいです ぜんぜんむずかしいです 全然難しいです', 'Pour « pas du tout », il manque la négation de l’adjectif.'], ['難しくないです むずかしくないです', 'La négation est juste. Il manque « du tout ».'],
           ['あまり難しくないです あまりむずかしくないです', 'Tu dis « pas très difficile ». Ici, c’est « pas du tout ».'], ['ぜんぜん難しいじゃないです ぜんぜんむずかしいじゃないです ぜんぜん難しくじゃないです ぜんぜんむずかしくじゃないです', 'Un adjectif en い se nie avec くない.'],
           ['ぜんぜん 全然', 'Il manque l’adjectif à la négation.'], ['ぜんぜん難しくない ぜんぜんむずかしくない 全然難しくない', 'Entre amis, cela suffit. Ici, termine à la forme polie.'],
