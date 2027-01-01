@@ -30,7 +30,7 @@ you-ni-iu|山田さんに 会議の 前に 連絡する ように 伝えてく�
 ka-dou-ka|山田さんが 金曜日の 会議に 出られる かどうか 教えてください|Dites-moi si Yamada pourra assister ou non à la réunion de vendredi.|かどうか intègre une question à deux réponses, oui ou non. Il suit la forme simple 出られる.|金曜日の会議に山田さんが出られるかどうか教えてください
 sou-da-apparence|黒い 雲が 多くて 雨に なり そうです|Il y a beaucoup de nuages noirs, on dirait qu’il va pleuvoir.|Tu juges d’après ce que tu vois. なります perd ます devant そうです.|
 sou-da-ouidire|天気予報に よると 夜から 雪が 降る そうです|D’après la météo, il neigera à partir de ce soir.|によると cite la source. L’information rapportée garde la forme complète 降る devant そうです.|天気予報によると雪が夜から降るそうです
-te-iku-kuru|部屋から かさを 取って きましょうか|Veux-tu que j’aille chercher un parapluie dans la chambre ?|取ってくる veut dire aller prendre quelque chose et revenir. ましょうか propose ton aide.|かさを部屋から取ってきましょうか
+te-iku-kuru|部屋から かさを 取って きましょうか|Tu veux que je te rapporte un parapluie de la chambre ?|取ってくる veut dire aller prendre quelque chose et revenir. ましょうか propose ton aide.|かさを部屋から取ってきましょうか
 hazu|田中さんは 会議の 時間を 知っている はずです|Tanaka devrait connaître l’heure de la réunion.|はず exprime ce que tu attends logiquement d’après tes informations. Il suit la forme simple 知っている.|会議の時間を田中さんは知っているはずです
 kamoshirenai|まだ 電車に 乗っている かもしれません|Il est peut-être encore dans le train.|かもしれません avance une simple possibilité, moins sûre qu’avec はずです.|電車にまだ乗っているかもしれません
 you-da|机に かばんが ない ので 来ていない ようです|Son sac n’est pas sur le bureau, il n’a pas l’air d’être arrivé.|ようです tire une conclusion d’un indice. L’absence du sac laisse penser qu’il n’est pas là.|かばんが机にないので来ていないようです
@@ -47,5 +47,5 @@ passif|電車の 中で 財布を 取られて 困りました|On m’a volé mo
 mama|部屋の 電気を つけた まま 出かけて しまいました|Je suis malheureusement sorti en laissant la lumière de l’appartement allumée.|つけたまま décrit l’état resté inchangé pendant ta sortie. まま suit la forme en た.|
 aida-ni|旅行に 行っている 間に 荷物が 届く かもしれません|Un colis arrivera peut-être pendant que je serai en voyage.|L’arrivée du colis est ponctuelle, à un moment du voyage. Il faut donc 間に. 間 seul couvrirait toute la durée.|荷物が旅行に行っている間に届くかもしれません
 te-hoshii|荷物が 届いたら 私の 部屋に 入れて ほしいんです|Si le colis arrive, je voudrais que tu le mettes dans mon appartement.|入れてほしい exprime ce que tu attends de ta voisine. 入れたい dirait que tu veux le faire toi-même.|
-keigo-respect|今日は こちらまで 電車で いらっしゃいましたか|Êtes-vous venu jusqu’ici en train aujourd’hui ?|Tu parles du visiteur. いらっしゃる remplace 来る pour honorer son action.|今日は電車でこちらまでいらっしゃいましたか
-keigo-humble|部長の 田中が すぐに まいります|Notre directeur, Tanaka, arrive tout de suite.|まいる remplace 来る pour une personne de ton entreprise. Devant un visiteur, tu dis aussi 田中 sans さん.|すぐに部長の田中がまいります
+keigo-respect|今日は こちらまで 電車で いらっしゃいましたか|Tu accueilles un visiteur. « Êtes-vous venu jusqu’ici en train aujourd’hui ? »|Tu parles du visiteur. いらっしゃる remplace 来る pour honorer son action.|今日は電車でこちらまでいらっしゃいましたか
+keigo-humble|部長の 田中が すぐに まいります|Tu rassures le visiteur. « Notre directeur, Tanaka, arrive tout de suite. »|まいる remplace 来る pour une personne de ton entreprise. Devant un visiteur, tu dis aussi 田中 sans さん.|すぐに部長の田中がまいります

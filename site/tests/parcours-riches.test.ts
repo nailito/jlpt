@@ -261,31 +261,88 @@ describe('bilan : première réponse, variante, correction', () => {
   })
 })
 
+it('reprend la finale de Préparer une fête après l’ajout de deux intrus', () => {
+  const p = parcoursPour('g4-7')
+  const reponses = { '13.0': ['みんなが', '来る', '前に', '部屋を', '片付けて', 'おきます'] }
+  const anciennePlace = { page: 13, rang: 1, reponses }
+  const s = p.reprendre(anciennePlace)
+  expect(s).toEqual(anciennePlace)
+  const file = p.fileJournee(s.page, s.reponses)
+  expect(file[0].juste).toBe(true)
+  expect(file[s.rang].regle).toBe('te-aru')
+  const q = file[s.rang].question
+  if (q.type !== 'construire') throw Error('te-aru')
+  expect(q.mots).toEqual(expect.arrayContaining(['あります', 'おきます']))
+  expect(estJuste(q, ['お皿は', 'もう', 'テーブルの上に', '並べて', 'おきます'])).toBe(false)
+})
+
 it('les finales choisies ont un morceau en trop, refusé et expliqué', () => {
   const attendus: Record<string, string> = {
     'ka-ne-yo': 'よ', 'kore-kono': 'これ', 'wa-ga': 'は', masu: 'ました', mo: 'は', 'ga-suki': 'を', 'aru-iru': 'います', 'i-adj': 'でした', 'yori-hou': 'いちばん',
     'forme-dico': '見ます', 'forme-te': '読む', 'te-lien': '新しいと', 'ku-ni-verbe': 'きれいな', tai: '行く', 'ni-iku': '買うに', 'forme-nai': 'ない', 'te-kudasai': '行って',
     'te-kara': '食べた', 'mou-mada': 'もう', 'kara-cause': 'けど', 'goro-gurai': 'ごろ', toki: 'な', tari: 'します', 'ageru-morau': 'もらいました', 'nanika-nanimo': '何も',
     'no-ga': 'が', 'amari-zenzen': '食べます', dake: 'も',
+    'hou-ga-ii': '休んで', sugiru: '働いて', 'n-desu': 'なんです', tsumori: '登ろう', 'you-to-omou': 'つもりです', 'ta-koto-ga-aru': '登る',
+    connecteurs: 'それで、', potentiel: '走ります', node: 'のに', 'te-shimau': 'おきました', 'te-oku': 'あります', 'te-aru': 'おきます',
+    'to-condition': '曲がっても', 'to-iu': 'の', nara: 'と', 'yasui-nikui': 'にくいです', shi: '安いのに', tara: '降ると', 'te-mo': '悪かったら',
+    ba: '話しても', 'tara-ii': 'しても', nagara: 'してから', 'tame-ni': '入った', 'you-ni-but': 'ので',
+    'you-ni-iu': 'と', 'ka-dou-ka': 'なら', 'sou-da-apparence': 'なる', 'sou-da-ouidire': '降った', 'te-iku-kuru': 'いきましょうか',
+    hazu: 'はずがありません', kamoshirenai: 'はずです', 'you-da': 'そうです', tokoro: '乗った', 'ta-bakari': 'だけです',
+    'te-miru': 'おいてください', 'hajimeru-owaru': '終わりました', noni: 'ので', 'hodo-nai': '安いです', 'shika-nai': '料理だけ',
+    'te-itadakemasen-ka': 'あげませんか', passif: '取って', mama: 'つけない', 'te-hoshii': '入れたいんです',
+    'keigo-respect': 'まいりましたか', 'keigo-humble': 'いらっしゃいます',
     'koto-ni-suru': 'ことになりました', 'you-ni-naru': 'ようになりました', 'made-ni': 'まで', 'te-ageru-kureru': 'くれました', 'aida-ni': '間',
   }
   const vus: Record<string, string> = {}
   for (const l of ateliers) for (const { regle, question: q } of parcoursPour(l.id).pilote!.fin.exercices) {
     if (q.type !== 'construire') continue
-    const bon = bonnes(q)[0], reste = q.mots.filter(m => !bon.includes(m))
+    const solutions = bonnes(q), bon = solutions[0], reste = q.mots.filter(m => !bon.includes(m))
     expect(aIntrus(q), regle!).toBe(reste.length > 0)
-    if (!reste.length) continue
-    vus[regle!] = reste.join()
-    // À la place de n'importe quel morceau, ou ajouté n'importe où, il ne donne jamais une phrase acceptée.
-    for (let i = 0; i <= bon.length; i++) {
-      expect(estJuste(q, [...bon.slice(0, i), reste[0], ...bon.slice(i)])).toBe(false)
-      expect(estJuste(q, [...bon.slice(0, i), reste[0], ...bon.slice(i + 1)])).toBe(false)
+    if (!reste.length && l.niveau === 5) continue
+    expect(reste, regle!).toHaveLength(1)
+    const [intrus] = reste
+    vus[regle!] = intrus
+    expect(estJuste(q, q.mots.filter(m => m !== intrus)), regle!).toBe(false)
+    for (const ordre of solutions) {
+      expect(ordre, regle!).not.toContain(intrus)
+      expect(retourDe(q, ordre).notes).toHaveLength(1)
+      // L'intrus est refusé avec une explication, qu'il remplace un morceau ou s'ajoute à la réponse.
+      for (let i = 0; i <= ordre.length; i++) {
+        const ajout = [...ordre.slice(0, i), intrus, ...ordre.slice(i)]
+        expect(estJuste(q, ajout)).toBe(false)
+        expect(retourDe(q, ajout).notes).toHaveLength(2)
+        if (i < ordre.length) {
+          const remplacement = [...ordre.slice(0, i), intrus, ...ordre.slice(i + 1)]
+          expect(estJuste(q, remplacement)).toBe(false)
+          expect(retourDe(q, remplacement).notes).toHaveLength(2)
+        }
+      }
     }
-    const notes = retourDe(q, [...bon.slice(0, -1), reste[0]]).notes
-    expect(notes).toHaveLength(2)
-    expect(retourDe(q, bon).notes).toHaveLength(1)
   }
   expect(vus).toEqual(attendus)
+})
+
+it.each([
+  ['nasai', '起きなさい', '起きるな', 'interdiction', 2],
+  ['nasai', 'つくな', 'つきなさい', 'mentir', 2],
+  ['causatif-passif', '練習させられました', '練習させました', 'ta mère', 6],
+  ['causatif-passif', '掃除させられました', '掃除させました', 'ton père', 6],
+] as const)('Des parents sévères, %s distingue %s de %s dans chaque ordre accepté', (regle, bon, intrus, indice, total) => {
+  const x = parcoursPour('g4-21').pilote!.fin.exercices.find(x => x.regle === regle && x.question.type === 'construire')!
+  const q = [x.question, x.reprise].find(q => q?.type === 'construire' && q.mots.includes(bon))
+  if (q?.type !== 'construire') throw Error(bon)
+  expect(aIntrus(q)).toBe(true)
+  expect(q.mots).toContain(intrus)
+  const ordres = bonnes(q)
+  expect(ordres).toHaveLength(total)
+  for (const ordre of ordres) {
+    expect(ordre).not.toContain(intrus)
+    expect(estJuste(q, ordre)).toBe(true)
+    const faux = ordre.map(m => m === bon ? intrus : m)
+    expect(estJuste(q, faux)).toBe(false)
+    expect(retourDe(q, faux).notes[0]).toContain(indice)
+    expect(retourDe(q, ordre).notes).toEqual([q.pourquoi])
+  }
 })
 
 it('chaque nuance a trois choix, mélangés à l’écran sans déplacer les réponses enregistrées', () => {

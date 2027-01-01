@@ -21,7 +21,9 @@ type Construction = Unite['constructions']['test'] & { intrus?: { mot: string; p
 function composer({ mots, fr, pourquoi, autres, intrus }: Construction, graine: number) {
   const phrase = mots.join('') + '。'
   const tuiles = permuter(intrus ? [...mots, intrus.mot] : mots, graine)
-  if ([phrase, ...autres].includes(tuiles.join('') + '。')) tuiles.reverse()
+  // Écarter l’intrus ne doit pas suffire pour trouver le bon ordre.
+  const sansIntrus = tuiles.filter(m => m !== intrus?.mot)
+  if ([phrase, ...autres].includes(sansIntrus.join('') + '。')) tuiles.reverse()
   return construire(fr, tuiles.join(' '), phrase, pourquoi, autres, intrus ? selon(pourquoi, { [intrus.mot]: intrus.pourquoi }) : {})
 }
 

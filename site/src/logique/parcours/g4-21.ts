@@ -4,6 +4,9 @@ const forme = (demande: string, phrase: string, options: string[] | string[][], 
   trous(demande, phrase, pourquoi, options, { consigne, ...cible(pourquoi, erreurs) })
 const sens = (demande: string, options: string[], juste: number, phrase: string, traduction: string, pourquoi: string, erreurs: Record<string, string>) =>
   choix(demande, options, juste, pourquoi, phrase, traduction, cible(pourquoi, erreurs))
+/** Une tuile en trop : la phrase faite avec elle se dit, mais contredit le français. */
+const avecIntrus = (demande: string, mots: string, phrase: string, pourquoi: string, variantes: string[], erreurs: Record<string, string>) =>
+  construire(demande, mots, phrase, pourquoi, variantes, cible(pourquoi, erreurs))
 /** Les groupes placés avant le verbe peuvent changer de place. */
 const ordres = (groupes: string[], fin: string): string[] => groupes.length
   ? groupes.flatMap((g, i) => ordres(groupes.filter((_, j) => j !== i), fin).map(suite => g + suite)) : [fin]
@@ -315,15 +318,23 @@ export default {
             させました: '｛掃除|そうじ｝させました dirait que j’ai fait nettoyer mon père.', して: 'Avec してくれました, c’est ma mère qui aurait joué.',
           })),
       exercice('Ce qu’on te disait', 'nasai',
-        construire('Ma mère m’a dit : lève-toi vite.', 'と 早く 母 起きなさい は 言いました', '母は早く起きなさいと言いました。',
-          '｛早|はや｝く｛起|お｝きなさい est la consigne. と la relie à ｛言|い｝いました.', ['早く起きなさいと母は言いました。']),
-        construire('Mon père m’a dit : ne mens pas.', 'つくな は うそ と 父 を 言いました', '父はうそをつくなと言いました。',
-          'うそをつくな est l’interdiction. と la relie à ｛言|い｝いました.', ['うそをつくなと父は言いました。'])),
+        avecIntrus('Ma mère m’a dit : lève-toi vite.', 'と 起きるな 早く 母 起きなさい は 言いました', '母は早く起きなさいと言いました。',
+          '｛早|はや｝く｛起|お｝きなさい est la consigne. と la relie à ｛言|い｝いました.', ['早く起きなさいと母は言いました。'], {
+            起きるな: 'Avec ｛早|はや｝く｛起|お｝きるな, ta mère te dirait de ne pas te lever tôt. Après un verbe à la forme du dictionnaire, な exprime une interdiction. Ici, elle te demande de te lever.',
+          }),
+        avecIntrus('Mon père m’a dit : ne mens pas.', 'つくな は うそ と 父 を つきなさい 言いました', '父はうそをつくなと言いました。',
+          'うそをつくな est l’interdiction. と la relie à ｛言|い｝いました.', ['うそをつくなと父は言いました。'], {
+            つきなさい: 'Avec うそをつきなさい, ton père te dirait de mentir. Ici, il te l’interdit.',
+          })),
       exercice('Ce qu’on t’imposait', 'causatif-passif',
-        construire('Tous les jours, ma mère m’obligeait à travailler le piano.', '練習させられました ピアノ に 毎日 を 母', '毎日母にピアノを練習させられました。',
-          'Ma mère me force, donc ｛母|はは｝に. Le verbe finit par させられました, car je subis cette obligation.', ordres(['毎日', '母に', 'ピアノを'], '練習させられました。').slice(1)),
-        construire('Tous les jours, mon père m’obligeait à nettoyer la chambre.', '父 を 毎日 掃除させられました 部屋 に', '毎日父に部屋を掃除させられました。',
-          'Mon père me force, donc ｛父|ちち｝に. Le verbe finit par させられました, car je subis cette obligation.', ordres(['毎日', '父に', '部屋を'], '掃除させられました。').slice(1))),
+        avecIntrus('Tous les jours, ma mère m’obligeait à travailler le piano.', '練習させられました ピアノ に 毎日 を 練習させました 母', '毎日母にピアノを練習させられました。',
+          'Ma mère me force, donc ｛母|はは｝に. Le verbe finit par させられました, car je subis cette obligation.', ordres(['毎日', '母に', 'ピアノを'], '練習させられました。').slice(1), {
+            練習させました: 'Avec ｛練習|れんしゅう｝させました, ce serait ta mère qui jouerait du piano à ta demande. Ici, c’est elle qui t’oblige à jouer.',
+          }),
+        avecIntrus('Tous les jours, mon père m’obligeait à nettoyer la chambre.', '父 掃除させました を 毎日 掃除させられました 部屋 に', '毎日父に部屋を掃除させられました。',
+          'Mon père me force, donc ｛父|ちち｝に. Le verbe finit par させられました, car je subis cette obligation.', ordres(['毎日', '父に', '部屋を'], '掃除させられました。').slice(1), {
+            掃除させました: 'Avec ｛掃除|そうじ｝させました, ce serait ton père qui nettoierait la chambre à ta demande. Ici, c’est lui qui t’oblige à la nettoyer.',
+          })),
       exercice('Ce qu’on te laissait faire', 'causatif',
         construire('Mais ma mère me laissait lire les livres que j’aimais.', '読ませて 好きな を でも 読んで 母 くれました 本 は', 'でも母は好きな本を読ませてくれました。',
           '｛読|よ｝ませてくれました veut dire « elle me laissait lire ». Avec ｛読|よ｝んでくれました, c’est elle qui lirait pour moi.', ['でも好きな本を母は読ませてくれました。']),
@@ -353,7 +364,7 @@ export default {
     ゲーム: ['げーむ', 'jeu vidéo'], パソコン: ['ぱそこん', 'ordinateur'], 掃除: ['そうじ', 'ménage'], 勉強: ['べんきょう', 'étude'],
     厳しかったです: ['きびしかったです', 'était sévère'], 嫌: ['いや', 'désagréable, qu’on n’aime pas'], 好きな: ['すきな', 'que l’on aime'],
     // Consignes, ordres et interdictions.
-    なさい: ['なさい', 'consigne, après le verbe sans ます'], 起きます: ['おきます', 'se lever'], 起き: ['おき', 'se lever, sans ます'], 起きなさい: ['おきなさい', 'lève-toi'], 洗いなさい: ['あらいなさい', 'lave'],
+    なさい: ['なさい', 'consigne, après le verbe sans ます'], 起きます: ['おきます', 'se lever'], 起き: ['おき', 'se lever, sans ます'], 起きなさい: ['おきなさい', 'lève-toi'], 起きるな: ['おきるな', 'ne te lève pas'], 洗いなさい: ['あらいなさい', 'lave'],
     お座りください: ['おすわりください', 'asseyez-vous, je vous en prie'], 座りなさい: ['すわりなさい', 'assieds-toi'], 座れ: ['すわれ', 'assieds-toi ! (direct)'], 座るな: ['すわるな', 'ne t’assieds pas'],
     片付け: ['かたづけ', 'ranger, sans ます'], 片付けて: ['かたづけて', 'ranger, forme en て'], 片付ける: ['かたづける', 'ranger'],
     し: ['し', 'faire, sans ます'], する: ['する', 'faire'], して: ['して', 'faire, forme en て'], しろ: ['しろ', 'fais ! (direct)'],
@@ -365,7 +376,7 @@ export default {
     // Faire faire, laisser faire.
     食べる: ['たべる', 'manger'], 食べ: ['たべ', 'manger, sans る'], 食べさせる: ['たべさせる', 'faire manger'], 食べさせます: ['たべさせます', 'faire manger'],
     書く: ['かく', 'écrire'], 書かない: ['かかない', 'ne pas écrire'], 書か: ['かか', 'écrire, base de la forme en ない'], 書かせる: ['かかせる', 'faire écrire'], 書かせます: ['かかせます', 'faire écrire'], 書かせました: ['かかせました', 'a fait écrire'],
-    掃除させます: ['そうじさせます', 'faire nettoyer'], 掃除させました: ['そうじさせました', 'a fait nettoyer'], 練習する: ['れんしゅうする', 's’exercer'], 練習させる: ['れんしゅうさせる', 'faire travailler'], 練習させます: ['れんしゅうさせます', 'faire travailler'],
+    掃除させます: ['そうじさせます', 'faire nettoyer'], 掃除させました: ['そうじさせました', 'a fait nettoyer'], 練習する: ['れんしゅうする', 's’exercer'], 練習させる: ['れんしゅうさせる', 'faire travailler'], 練習させます: ['れんしゅうさせます', 'faire travailler'], 練習させました: ['れんしゅうさせました', 'a fait travailler'],
     行かせます: ['いかせます', 'faire aller, envoyer'], 行かせて: ['いかせて', 'laisser aller, forme en て'], 飲ませます: ['のませます', 'faire boire'], 歌わせます: ['うたわせます', 'faire chanter'], 歌わせました: ['うたわせました', 'a fait chanter'],
     開けさせます: ['あけさせます', 'faire ouvrir'], 来させました: ['こさせました', 'a fait venir'], 読ませます: ['よませます', 'faire lire'], 読ませて: ['よませて', 'laisser lire, forme en て'],
     習わせます: ['ならわせます', 'faire apprendre'], 習あせます: ['ならあせます', 'forme incorrecte'], 帰らせて: ['かえらせて', 'laisser rentrer, forme en て'], 言わせて: ['いわせて', 'laisser dire, forme en て'],
@@ -386,10 +397,10 @@ export default {
     説明していただきました: ['せつめいしていただきました', 'a eu la gentillesse d’expliquer'], ください: ['ください', 's’il vous plaît'], くれました: ['くれました', 'on l’a fait pour moi'],
   },
   couleurs: [
-    ['なさい', '起きなさい', '洗いなさい', '走れ', '逃げろ', 'しろ', '来い',
-      '食べさせる', '食べさせます', '書かせる', '書かせます', '書かせました', '掃除させます', '掃除させました', '練習させる', '練習させます', '行かせます', '行かせて', '飲ませます', '歌わせます',
+    ['なさい', '起きなさい', '洗いなさい', 'つきなさい', '走れ', '逃げろ', 'しろ', '来い',
+      '食べさせる', '食べさせます', '書かせる', '書かせます', '書かせました', '掃除させます', '掃除させました', '練習させる', '練習させます', '練習させました', '行かせます', '行かせて', '飲ませます', '歌わせます',
       '開けさせます', '来させました', '読ませて', '洗わせます', '洗わせました'],
-    ['入るな', 'つくな', '吸うな', '練習させられる', '練習させられました', '掃除させられました', '食べさせられます', '食べさせられました', '飲まされる', '飲まされました', '歌わされました', '話させられました',
+    ['入るな', 'つくな', '起きるな', '吸うな', '練習させられる', '練習させられました', '掃除させられました', '食べさせられます', '食べさせられました', '飲まされる', '飲まされました', '歌わされました', '話させられました',
       '来させられました', '洗わされました', '持たされました'],
   ],
 } satisfies Pilote
