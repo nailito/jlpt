@@ -13,4 +13,3 @@
 .champ-japonais input[data-etat="faux"] { background: var(--alerte); border-color: var(--danger) }
 .aide-saisie p { margin: .25rem 0 0; text-align: center }
 .aide-saisie .lu { min-height: 1.5em }
-.aide-saisie .aide { font-size: .8125rem; color: var(--secondaire); text-wrap: balance }

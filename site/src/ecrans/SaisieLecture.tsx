@@ -54,11 +54,10 @@ export function SaisieLecture({ corrige, juste, inconnue, bloque, repondre, cont
         onKeyDown={(e) => { if (e.key === 'Enter' && (e.nativeEvent.isComposing || e.keyCode === 229 || e.repeat)) e.preventDefault() }}>
         <label htmlFor={id}>Sa lecture en hiragana</label>
         <input ref={champ} id={id} type="text" lang="ja" value={saisie} readOnly={corrige} autoFocus autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} enterKeyHint="done"
-          aria-describedby={`${id}-aide ${id}-lu`} aria-invalid={illisible || undefined} data-etat={!corrige || inconnue ? undefined : juste ? 'juste' : 'faux'}
+          aria-describedby={`${id}-lu`} aria-invalid={illisible || undefined} data-etat={!corrige || inconnue ? undefined : juste ? 'juste' : 'faux'}
           onChange={(e) => changer(e.target, (e.nativeEvent as InputEvent).isComposing)} onCompositionEnd={(e) => changer(e.currentTarget, false)} />
         {/* Certains claviers de téléphone composent aussi les lettres latines : la conversion se voit alors ici. La ligne est réservée. */}
         <p id={`${id}-lu`} className="lu">{!corrige && kana && kana !== saisie.trim() ? <>Lu : <span lang="ja">{kana}</span></> : '\u00a0'}</p>
-        <p id={`${id}-aide`} className="aide">Les lettres latines deviennent des hiragana : « kitte » donne <span lang="ja">きって</span>. Écris « di » pour <span lang="ja">ぢ</span>, « du » pour <span lang="ja">づ</span>.</p>
         {illisible && <p role="alert">Il reste des signes qui ne sont pas des kana. Corrige ta réponse avant de la vérifier.</p>}
         <div data-role="reponses">
           {corrige

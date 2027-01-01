@@ -70,11 +70,10 @@ export function Produire({ exercice, cle, noter, continuer }: Proprietes) {
         {dansLaPhrase ? <AideSaisie id={id} valeur={saisie} fini={corrige} illisible={illisible} /> : <>
           <label htmlFor={id}>Ta réponse en hiragana</label>
           <input id={id} type="text" lang="ja" value={saisie} readOnly={corrige} autoFocus autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} enterKeyHint="done"
-            aria-describedby={`${id}-aide ${id}-lu`} aria-invalid={illisible || undefined} data-etat={!corrige ? undefined : juste ? 'juste' : 'faux'}
+            aria-describedby={`${id}-lu`} aria-invalid={illisible || undefined} data-etat={!corrige ? undefined : juste ? 'juste' : 'faux'}
             onChange={(e) => ecrire(e.target.value)} />
           {/* Ce que les lettres latines donneront. La ligne est réservée : les boutons ne bougent pas. */}
           <p id={`${id}-lu`} className="lu">{kana && kana !== saisie.trim() ? <>Lu : <span lang="ja">{kana}</span></> : '\u00a0'}</p>
-          <p id={`${id}-aide`} className="aide">Sans clavier japonais, écris en lettres latines : « sakura » donne <span lang="ja">さくら</span>. Les particules <span lang="ja">は、を、へ</span> s’écrivent « ha », « wo », « he ».</p>
           {illisible && <p role="alert">Il reste des signes qui ne sont pas des kana. Corrige ta réponse avant de la vérifier.</p>}
         </>}
         <div data-role="reponses">

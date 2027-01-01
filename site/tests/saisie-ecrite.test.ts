@@ -157,9 +157,9 @@ describe('le champ dans la phrase', () => {
       expect(html, cle).toContain('Je ne sais pas')
     }
   })
-  it('a un nom, une aide et la même largeur pour toutes les réponses', () => {
+  it('a un nom et la même largeur pour toutes les réponses', () => {
     const html = produire(regles['te-itadakemasen-ka'].produire), id = html.match(/<input[^>]* id="([^"]+)"/)![1]
-    for (const suffixe of ['nom', 'aide', 'lu']) expect(html).toContain(`id="${id}-${suffixe}"`)
+    for (const suffixe of ['nom', 'lu']) expect(html).toContain(`id="${id}-${suffixe}"`)
     expect(html).toContain(`aria-labelledby="${id}-nom"`)
     const largeur = (e: Production) => phraseDe(produire(e)).match(/width:[^";]+/)![0]
     expect(largeur(regles['te-itadakemasen-ka'].produire)).toBe(largeur(regles.o.produire))
@@ -174,6 +174,6 @@ describe('le champ dans la phrase', () => {
     places['g4-1/1'] = { bloc: 'b', date: '2026-12-31T00:00:00Z', etape: 1, parcours: versionParcours('g4-1'), detail: { page: 2, rang: 0, reponses: {} } }
     const html = renderToStaticMarkup(createElement(MaJournee, { lecon, lecons, action: 'suivre', debut: '1' }))
     expect(html.match(/class="champ-japonais"/g)).toHaveLength(1)
-    expect(html).toContain('utilise les lettres latines')
+    expect(html).not.toContain('lettres latines')
   })
 })

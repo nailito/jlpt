@@ -16,7 +16,6 @@
 .produire input[data-etat="faux"] { background: var(--alerte); border: 2px solid var(--danger) }
 .produire p { margin: .25rem 0 0; text-align: center }
 .produire .lu { min-height: 1.5em }
-.produire .aide { font-size: .8125rem; color: var(--secondaire); text-wrap: balance }
 .produire [role="alert"] { color: var(--danger) }
 /* Dans un QCM, les boutons sont sur deux colonnes : ici, comme pour les autres réponses écrites. */
 [data-genre="qcm"] .produire [data-role="reponses"] { display: flex }
