@@ -60,7 +60,7 @@ export function Exemples({ id, page, indice, choisir }: { id: string; page: numb
   const onglets = <Onglets noms={liste.map(e => e.onglet)} actif={indice} choisir={choisir} dessins={dessin === 8 ? [chat, sac] : undefined} />
   return <section className="mj-exemples">
     <p><Riche>{lecons[page]}</Riche></p>
-    {schema && <ol className="mj-schema">{schema.map((etape, i) => <li key={i}><Riche>{etape}</Riche></li>)}</ol>}
+    {schema && <ol className="mj-schema" data-comparaison={schema.every(ligne => ligne.includes('→')) || undefined}>{schema.map((etape, i) => <li key={i}><Riche>{etape}</Riche></li>)}</ol>}
     {dessin === 3 || dessin === 11 ? liste.map((e, i) => <figure key={e.jp}>
       {dessin === 3 ? <Parc sortie={i === 1} /> : <Lieu action={i === 1} />}
       <div><Phrase jp={e.jp} /><figcaption><Riche>{e.fr}</Riche></figcaption></div>

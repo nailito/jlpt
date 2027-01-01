@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { cleLecon, etatsLecons, prochaineLecon } from '../src/logique/lecons'
 import { aParcours, nombreSeances } from '../src/logique/parcours/catalogue'
 import { parcoursPour, seancesDe } from '../src/logique/parcours/moteur'
-import { seancesAnterieures, versionParcours } from '../src/logique/parcours/reprise'
+import { placesDuParcours, seancesAnterieures, versionParcours } from '../src/logique/parcours/reprise'
 import { entree, JOUR, T0 } from './outils'
 
 const chapitres = [...Array.from({ length: 23 }, (_, i) => 'g4-' + (i + 1)), ...Array.from({ length: 18 }, (_, i) => 'g5-' + (i + 2))]
@@ -53,4 +53,44 @@ describe('reprise d’un pilote commencé avant le découpage', () => {
     expect(seancesAnterieures('g4-1', place('g4-1', seancesDe('g4-1')[1].debut, undefined, 2))).toEqual([])
     expect(seancesAnterieures('g4-2', place('g4-2', seancesDe('g4-2')[1].debut))).toEqual([])
   })
+})
+
+describe('découpage des conjugaisons N5', () => {
+  for (const id of ['g5-17', 'g5-18', 'g5-19']) {
+    const seances = seancesDe(id), dialogue = seances.at(-1)!
+    const ancienne = { etape: 8, date: new Date(T0).toISOString(), bloc: 'b', parcours: 5,
+      detail: { page: 9, rang: 0, reponses: { '9.0': [], '9.0c': ['1'] } } }
+
+    it(id + ' garde les clés du journal, y compris sur deux appareils', () => {
+      expect(dialogue.cle).toBe(id + '/3')
+      const journal = seances.map(s => faite(s.cle))
+      expect(etatsLecons(journal).get(id)).toBe('faite')
+      for (const e of journal) expect(etatsLecons(journal.filter(x => x !== e)).has(id)).toBe(false)
+      expect(etatsLecons([faite(id)]).get(id)).toBe('faite')
+      const p = parcoursPour(id)
+      for (const numero of [1, 2]) {
+        const s = seances.find(s => s.numero === numero)!
+        expect(p.series[s.debut][0].regle).toBe(p.regles[numero - 1])
+      }
+    })
+
+    it(id + ' reprend le dialogue déplacé sans rejouer la première question', () => {
+      const places = placesDuParcours(id, { [id]: ancienne, [dialogue.cle]: ancienne })
+      const page = dialogue.debut + 1
+      expect(places[id]).toEqual(places[dialogue.cle])
+      expect(places[id]).toMatchObject({ bloc: 'b', parcours: versionParcours(id), etape: page - 1 })
+      const p = parcoursPour(id), session = p.reprendre(places[id].detail)
+      expect(session.page).toBe(page)
+      expect(session.reponses).toEqual({ [page + '.0']: [], [page + '.0c']: ['1'] })
+      expect(p.aRepondre(page, session.reponses)).toBe(1)
+      expect(placesDuParcours(id, places)).toEqual(places)
+      expect(ancienne.detail.page).toBe(9)
+    })
+
+    it(id + ' ne transfère aucune réponse à une conjugaison différente', () => {
+      const avant = { ...ancienne, etape: 1, detail: { page: 2, rang: 0, reponses: { '2.0': ['話す'] } } }
+      const places = placesDuParcours(id, { [id]: avant })
+      expect(places[id].parcours).not.toBe(versionParcours(id))
+    })
+  }
 })

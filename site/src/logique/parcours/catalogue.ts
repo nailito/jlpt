@@ -48,4 +48,10 @@ export const aParcours = (id: string) => Object.hasOwn(dialogues, id)
 
 /** Le journal peut être lu avant le chargement des exercices du chapitre. */
 const quatreSeances = new Set(['g5-15', 'g5-3', 'g5-5', 'g5-6', 'g5-7', 'g5-8', 'g5-10', 'g4-2', 'g4-3', 'g4-7', 'g4-9', 'g4-11', 'g4-14', 'g4-15', 'g4-18', 'g4-21'])
-export const nombreSeances = (id: string) => id !== 'g5-1' && aParcours(id) ? quatreSeances.has(id) ? 4 : 3 : 0
+// Les clés 1 et 2 restent liées aux deux règles initiales et la clé 3 au dialogue.
+// Les séances supplémentaires ont leur propre clé, même quand elles sont placées avant les anciennes.
+export const ordreSeances: Partial<Record<string, number[]>> = {
+  'g5-18': [1, 4, 5, 6, 7, 2, 8, 3],
+  'g5-19': [4, 1, 5, 2, 6, 3],
+}
+export const nombreSeances = (id: string) => ordreSeances[id]?.length ?? (id !== 'g5-1' && aParcours(id) ? quatreSeances.has(id) ? 4 : 3 : 0)

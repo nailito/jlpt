@@ -4,7 +4,10 @@ import { suivi, type Pilote } from './format.ts'
 import dortoir from './g4-1.ts'
 import parents from './g4-21.ts'
 
-import { dialogues } from './catalogue.ts'
+import formesPolies from './g5-17.ts'
+import dictionnaireEtTe from './g5-18.ts'
+import negatifEtPasse from './g5-19.ts'
+import { dialogues, ordreSeances } from './catalogue.ts'
 export { aParcours } from './catalogue.ts'
 
 /** Une même suite de kana change de sens selon ses voisins : ces mots cèdent alors la place à un autre découpage. */
@@ -26,15 +29,15 @@ const conditions: Record<string, [avant: string, apres: string]> = {
 const cibles: Record<string, [string, string?]> = {
   'g5-15': ['は です でした', 'の か ね よ じゃありません じゃない'],
   'g5-16': ['この その あの これ それ あれ ここ あそこ', 'は が'],
-  'g5-17': ['見ました 見ません でした ました 食べました 食べます 食べません 食べませんでした 泳ぎました 泳ぎませんでした 読みました 読みませんでした 飲みます 飲みました 働きませんでした 勉強します しました', 'と へ'],
+  'g5-17': ['見ました 見ません でした ました 食べました 食べます 食べません 食べませんでした 泳ぎました 泳ぎませんでした 読みました 読みませんでした 飲みます 飲みました 働きませんでした 勉強します しました 行きません 買いません 買いました 働きません 話しませんでした 勉強しませんでした', 'と へ'],
   'g5-2': ['も', 'が'],
   'g5-3': ['あります います', 'や など から まで'],
   'g5-4': ['楽しかった よかった 寒かった 暑かった 難しかった おいしかった 高くない 古くない よくない 高くなかった 安くなかった 遠くなかった 大きくなかった', 'な でした じゃない じゃなかった じゃありませんでした'],
   'g5-5': ['より のほうが ほうが いちばん の中で', 'どんな どの どちら どうやって'],
-  'g5-18': ['飲む 食べる 読む 寝る 起きる 話す 見る する 来る', '見て 言って 書いて 休んで 閉めて 買って 遊んで 急いで 話して 聞いて 来て 脱いで 読んで'],
+  'g5-18': ['飲む 食べる 読む 寝る 起きる 話す 見る する 来る 急ぐ 待つ 買う 借りる いる 作る 入る 走る 死ぬ', '見て 言って 書いて 休んで 閉めて 買って 遊んで 急いで 話して 聞いて 来て 脱いで 読んで 起きて して 持って 座って 着て 切って 入って 呼んで 死んで 待って 返して 行って 遊んで'],
   'g5-6': ['広くて 静かで 赤くて 元気で 古くて 有名で 新しくて 食べて 起きて 行って 来て', 'きれいに 楽しく 親切に 静かに 短く 速く 元気に 小さく 大きく 安く 明るく 暗く 有名に 暖かく に'],
   'g5-7': ['見たい 行きたい 泳ぎたい 出かけたくない 行きたくない 行きたかった 休みたい 歌いたくない たい', '見に 遊びに 取りに 食べに 買い物に 泳ぎに 会いに 借りに 迎えに 買いに'],
-  'g5-19': ['行かない 行かなかった 飲まない 見ない 寝なかった 書かない 会わない 起きない 来ない 話さない 来なかった ない なかった', '行った あった 帰った 泳いだ 作った 食べた 見た 話した 休んだ 会った した'],
+  'g5-19': ['行かない 行かなかった 飲まない 見ない 寝なかった 書かない 会わない 起きない 来ない 話さない 来なかった ない なかった 出かけない 寝ない 勉強しない 読まない 帰らない 使わない 入らない 降りない いない 出かけなかった 乗らない 乗らなかった 使わなかった', '行った あった 帰った 泳いだ 作った 食べた 見た 話した 休んだ 会った した 来た 買った 返した 弾いた 選んだ 楽しんだ 洗った 呼んだ 着いた 使った'],
   'g5-8': ['ください 飲まないで 走らないで 話さないで 忘れないで 行かないで', 'から 前に あとで'],
   'g5-9': ['います', 'もう まだ いません'],
   'g5-10': ['から だから', 'が、 けど ごろ ぐらい'],
@@ -100,11 +103,16 @@ function preparer(pilote: Pilote, titre: string, temps: number[]) {
   }
 }
 
+// Les ateliers de conjugaison décomposent une même règle en plusieurs séances.
+const conjugaisons: Partial<Record<string, (base: Pilote) => Pilote>> = {
+  'g5-17': formesPolies, 'g5-18': dictionnaireEtTe, 'g5-19': negatifEtPasse,
+}
+
 const parcours = new Map<string, ReturnType<typeof preparer>>([
   ['g5-1', { ...journee, regles: ['o', 'ni', 'de'], pilote: undefined, temps: dialogues['g5-1'] }],
   [dortoir.id, preparer(dortoir, 'Les règles du dortoir', dialogues['g4-1'])],
   [parents.id, preparer(parents, 'Des parents sévères', dialogues['g4-21'])],
-  ...ateliers.map(({ titre, pilote }) => [pilote.id, preparer(pilote, titre, dialogues[pilote.id])] as const),
+  ...ateliers.map(({ titre, pilote }) => [pilote.id, preparer(conjugaisons[pilote.id]?.(pilote) ?? pilote, titre, dialogues[pilote.id])] as const),
 ])
 
 export function parcoursPour(id: string) {
@@ -125,7 +133,8 @@ export function seancesDe(id: string) {
   const bornes = pilote.pages.flatMap((p, i) => 'texte' in p ? [] : [i + 2])
   return [...bornes, pilote.pages.length + 4].map((fin, i) => {
     const titre = i === bornes.length ? 'Dialogue et mise en pratique' : noms[id]?.[i] ?? pilote.pages[debut - 2].titre
-    const seance = { cle: id + '/' + (i + 1), debut, fin, titre }
+    const numero = ordreSeances[id]?.[i] ?? i + 1
+    const seance = { cle: id + '/' + numero, numero, debut, fin, titre }
     debut = fin + 1
     return seance
   })

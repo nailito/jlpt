@@ -38,7 +38,7 @@ function chapitre(id: string) {
     for (const cle of Object.keys(places)) delete places[cle]
     places[id] = place
     if (seance) places[seance.cle] = place
-    return renderToStaticMarkup(createElement(MaJournee, { lecon, lecons, action: 'suivre', debut: String(seancesDe(id).length || 'debut') }))
+    return renderToStaticMarkup(createElement(MaJournee, { lecon, lecons, action: 'suivre', debut: String(seance?.numero ?? 'debut') }))
   }
   const fr = (i: number) => p.pilote ? lecon.dialogue[i].fr : dialogueFr[i]
   return { lecon, p, page, afficher, fr }

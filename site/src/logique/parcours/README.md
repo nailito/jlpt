@@ -71,3 +71,9 @@ Quand la consigne laisse plusieurs réponses naturelles, les accepter toutes ou 
 `tests/reponses-valides.test.ts` garde pour chaque cas des réponses à accepter et des réponses à refuser.
 
 `versionParcours` dans `reprise.ts` numérote les places locales. L’augmenter si l’ordre ou le sens des questions change. Le nombre de séances dans `catalogue.ts` permet de conclure un chapitre dont les séances ont été finies sur plusieurs appareils.
+
+## Conjugaisons N5
+
+Les modules `g5-17.ts`, `g5-18.ts` et `g5-19.ts` complètent les ateliers lors du chargement. Chaque mini-test termine une séance. Une règle peut désormais occuper plusieurs séances. Expliquer chaque changement de kana avant de le demander, puis choisir un autre verbe pour la reprise.
+
+Dans `catalogue.ts`, `ordreSeances` donne les identifiants dans l’ordre pédagogique. Les liens et le journal utilisent ces identifiants stables. Pour ces trois chapitres, le dialogue garde l’identifiant 3. La migration de la version 5 à la version 6 conserve la position et les réponses dans les séances inchangées. Les séances réécrites reprennent au début et le journal reste intact.

@@ -327,7 +327,9 @@
 .mj.lecon .mj-schema { display: grid; gap: 1.25rem; margin: .875rem 0 0; padding: 0; list-style: none; text-align: center }
 .mj.lecon .mj-schema li { display: block; position: relative; padding: .5rem .75rem; border-radius: 12px; background: var(--lavis) }
 .mj.lecon ol.mj-schema li::before { content: none }
-.mj.lecon ol.mj-schema li + li::before { content: "↓"; position: absolute; inset: -1.25rem 0 auto; color: var(--secondaire); font-size: .875rem; line-height: 1.25rem }
+/* Des exemples parallèles ne sont pas les étapes successives d’un même verbe. */
+.mj.lecon ol.mj-schema[data-comparaison] { gap: .375rem }
+.mj.lecon ol.mj-schema:not([data-comparaison]) li + li::before { content: "↓"; position: absolute; inset: -1.25rem 0 auto; color: var(--secondaire); font-size: .875rem; line-height: 1.25rem }
 .mj.lecon .mj-schema [lang="ja"] { white-space: normal }
 
 /* Les conjugaisons prennent plus de place que les particules. */

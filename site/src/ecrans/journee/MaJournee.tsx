@@ -6,7 +6,7 @@ import { prochaineGrammaire } from '../../logique/lecon-ratee'
 import { cleLecon, etatsLecons } from '../../logique/lecons'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
 import { parcoursPour, seancesDe } from '../../logique/parcours/moteur'
-import { seancesAnterieures, versionParcours } from '../../logique/parcours/reprise'
+import { placesDuParcours, seancesAnterieures, versionParcours } from '../../logique/parcours/reprise'
 import { useAcquis, useApplication, useProgression } from '../contexte'
 import { Guide, GuideBravo } from '../Guide'
 import { Remplace, sortirVers, Sortie, useRetour, useTitre } from '../navigation'
@@ -68,7 +68,7 @@ function Accueil({ lecon, page, ancienne, dejaFaites }: { lecon: LeconGrammaire;
       <h2>{seances.length} séances</h2>
       <ol>{seances.map((s, i) => <li key={s.cle} aria-current={active === s ? 'step' : undefined}>
         <i>{faite(s) ? '✓' : i + 1}</i>
-        <a className="mj-seance" href={adresse + '/suivre/' + (i + 1)}>
+        <a className="mj-seance" href={adresse + '/suivre/' + s.numero}>
           <b>{s.titre}</b><small>{faite(s) ? 'Terminée · ' : ''}{s.fin - s.debut + 2} pages · {i === seances.length - 1 ? 'Écoute et construction' : 'Mini-test et bilan'}</small>
         </a>
       </li>)}</ol>
@@ -82,7 +82,7 @@ function Accueil({ lecon, page, ancienne, dejaFaites }: { lecon: LeconGrammaire;
     </a>
     <details>
       <summary>Autres options</summary>
-      {page && <a href={adresse + '/suivre/' + (active ? seances.indexOf(active) + 1 : 'debut')} onClick={() => { ecrirePlace(lecon.id, null); if (active) ecrirePlace(active.cle, null) }}><b>Recommencer au début</b>Ta place actuelle sera oubliée.</a>}
+      {page && <a href={adresse + '/suivre/' + (active?.numero ?? 'debut')} onClick={() => { ecrirePlace(lecon.id, null); if (active) ecrirePlace(active.cle, null) }}><b>Recommencer au début</b>Ta place actuelle sera oubliée.</a>}
       {!etat && <a href={adresse + '/test'}><b>Passer le test</b>Une erreur maximum pour valider la leçon directement.</a>}
       <div><b>Travailler une seule étape</b>Sans modifier ta progression.
         <span className="mj-etapes">{Object.entries(libres).map(([cle, [, , nom]]) => <a key={cle} href={adresse + '/' + cle}>{nom}</a>)}</span></div>
@@ -100,7 +100,7 @@ export default function MaJournee({ action, debut, ...props }: Props & { action:
   const { reglages, journal } = useProgression()
   const { progression } = useApplication()
   useTitre(props.lecon.titre)
-  const [places] = useState(() => lireToutesPlaces(reglages.repartirDe))
+  const [places] = useState(() => placesDuParcours(props.lecon.id, lireToutesPlaces(reglages.repartirDe)))
   // Un ajout au journal ne doit pas faire changer de séance pendant le bilan.
   const [auDepart] = useState(() => etatsLecons(journal))
   const place = places[props.lecon.id]
@@ -125,7 +125,7 @@ export default function MaJournee({ action, debut, ...props }: Props & { action:
   const seances = seancesDe(props.lecon.id)
   if (!libre && seances.length) {
     const enCours = place && !ancienne && seances.find(s => session.page >= s.debut && session.page <= s.fin)
-    const seance = seances[Number(debut) - 1] ?? (enCours || seances.find(s => !auDepart.has(s.cle) && !dejaFaites.includes(s.cle)) || seances[0])
+    const seance = seances.find(s => s.numero === Number(debut)) ?? (enCours || seances.find(s => !auDepart.has(s.cle) && !dejaFaites.includes(s.cle)) || seances[0])
     const gardee = enCours === seance ? place : places[seance.cle]
     const sauvegarde = gardee?.parcours === versionParcours(props.lecon.id) ? gardee : undefined
     const debutSeance = P.reprendre(sauvegarde?.detail)
@@ -276,7 +276,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
         if (seance) await finir(seance.cle)
         if (!seance || !restantes.length) await finir(lecon.id)
         if (seance) ecrirePlace(seance.cle, null)
-        const places = lireToutesPlaces(reglages.repartirDe)
+        const places = placesDuParcours(lecon.id, lireToutesPlaces(reglages.repartirDe))
         const autre = seances.map(s => places[s.cle]).filter(p => p?.parcours === versionParcours(lecon.id)).sort((a, b) => b.date.localeCompare(a.date))[0]
         ecrirePlace(lecon.id, autre ?? null)
         if (apresLecon(guide.phase) !== guide.phase) {
@@ -371,7 +371,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
           : <Bilan seance={seance} P={P} reponses={reponses} reprendreErreur={id => { reessayer(undefined); revoir(id) }} />}
         {(!seance || seance.fin === final) && <button className={tous.some(x => reponses[x.id] && !x.acquis && !x.corrige) ? 'mj-encore' : 'mj-aller'} onClick={() => relire(true)}>Réécouter le dialogue</button>}
         <div className="mj-sorties">
-          {prochaineSeance && <Remplace vers={'#/lecon/' + lecon.id + '/suivre/' + (seances.indexOf(prochaineSeance) + 1)}>Suite · {prochaineSeance.titre}</Remplace>}
+          {prochaineSeance && <Remplace vers={'#/lecon/' + lecon.id + '/suivre/' + prochaineSeance.numero}>Suite · {prochaineSeance.titre}</Remplace>}
           {prochaine && <Remplace vers={'#/lecon/' + prochaine.id + '/suivre'}>Leçon suivante</Remplace>}
           <Sortie direct vers={libre || seance ? adresse : liste}>{libre || seance ? 'Retour à la leçon' : 'Toutes les leçons'}</Sortie>
         </div>

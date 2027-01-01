@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { describe, it, expect } from 'vitest'
 import { aIntrus, champs, cleNouvelEssai, estJuste, retourDe, sansLectures, solution, type QuestionJournee, type Reponses } from '../src/logique/journee'
 import { aParcours, parcoursPour, seancesDe } from '../src/logique/parcours/moteur'
+import { nombreSeances } from '../src/logique/parcours/catalogue'
 import type { ContenuGrammaire } from '../src/logique/lecons-grammaire'
 
 const lire = (nom: string) => JSON.parse(readFileSync('public/contenu/' + nom, 'utf8'))
@@ -158,7 +159,10 @@ it('découpe les 18 chapitres N5 et les 23 chapitres N4 sans perdre de règle ni
   expect([5, 4].map(n => riches.filter(l => l.niveau === n).length)).toEqual([18, 23])
   for (const l of riches) {
     const p = parcoursPour(l.id), seances = seancesDe(l.id)
-    expect(seances).toHaveLength(l.regles.length + 1)
+    expect(seances).toHaveLength(nombreSeances(l.id))
+    const traitees = seances.slice(0, -1).map(s => p.series[s.debut][0].regle)
+    expect([...new Set(traitees)]).toEqual(p.regles)
+    expect(seances.map(s => s.numero).sort((a, b) => a - b)).toEqual(seances.map((_, i) => i + 1))
     for (const x of p.exercices) {
       const q = x.question
       if (q.type === 'ecrire') {
@@ -176,7 +180,7 @@ it('découpe les 18 chapitres N5 et les 23 chapitres N4 sans perdre de règle ni
       expect(s.fin - s.debut + 2).toBeLessThanOrEqual(8)
       if (s !== seances.at(-1)) {
         expect(p.pilote!.pages[s.fin - 2]).not.toHaveProperty('texte')
-        expect(p.series[s.debut][0].regle).toBe(p.regles[seances.indexOf(s)])
+        expect(p.regles).toContain(p.series[s.debut][0].regle)
       }
       page = s.fin + 1
     }

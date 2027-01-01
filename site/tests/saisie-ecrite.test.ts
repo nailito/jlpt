@@ -106,7 +106,7 @@ describe('le clavier des leçons guidées', () => {
   const questions = lecons.filter(l => aParcours(l.id)).flatMap(l => parcoursPour(l.id).exercices)
     .flatMap(x => [x.question, x.reprise]).flatMap(q => q?.type === 'ecrire' ? [q] : [])
   it('peut juger chaque réponse prévue', () => {
-    expect(questions).toHaveLength(206)
+    expect(questions).toHaveLength(318)
     for (const q of questions) for (const r of q.reponses) {
       expect(jugeable(r), r).toBe(true)
       expect(estJuste(q, [saisieFinie(r)]), r).toBe(true)
