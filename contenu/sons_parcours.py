@@ -63,7 +63,8 @@ def main():
     for id_, textes in lecons.items():
         for cle, lu in textes.items():
             # Nemo lit つかう comme ツカア et 来させ comme キタサセ.
-            texte = "使う" if cle == "使う" else lu
+            # En kana isolés, le moteur prend le は de はちがつ pour une particule.
+            texte = {"使う": "使う", "八月": "八月"}.get(cle, lu)
             if cle == lu:
                 texte = texte.replace("来させ", "こさせ")
                 texte = texte.replace("降りそう", "ふりそう").replace("雨が降りました", "雨がふりました")

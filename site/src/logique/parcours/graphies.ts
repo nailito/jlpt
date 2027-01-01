@@ -5,16 +5,17 @@ const KANJI = /[一-龯々0-9]+/g
 /** Mots souvent écrits en kana, et leurs kanji. Chaque règle ne vaut qu’à l’endroit où le mot a ce sens. */
 const usages: [RegExp, string[]][] = [
   [/きれい/, ['綺麗', '奇麗']],
-  [/こと(?=[がはも])/, ['事']],
+  [/こと(?=[がはも]|に(?:し|なり)ました)/, ['事']],
   [/(?<=(?:こと|事)[がはも])でき/, ['出来']],
   [/(?<=[時じ])ごろ/, ['頃']],
   [/[くぐ]らい(?=に?$)/, ['位']],
   [/とき(?=(?:に|は|には)?$)/, ['時']],
   [/まえ(?=に$)/, ['前']],
   [/あと(?=で$)/, ['後']],
-  [/ほう(?=が$)/, ['方']],
+  [/ほう(?=が$)|(?<=の)ほう(?=が)/, ['方']],
   [/(?<=の)なか(?=では?$)/, ['中']],
-  [/(?<=の)うち(?=では?$)/, ['内']],
+  [/(?<=の)うち(?=で)/, ['内']],
+  [/^ぜんぜん/, ['全然']],
   [/いちばん/, ['一番']],
   [/もっとも/, ['最も']],
   [/^だれ/, ['誰']],
@@ -32,12 +33,17 @@ const usages: [RegExp, string[]][] = [
   [/いただ/, ['頂']],
   [/おっしゃ/, ['仰']],
   [/かもしれ/, ['かも知れ']],
+  [/ください/, ['下さい']],
+  [/(?<=[てで]も?|ほうが|方が|と|たら|ば)いい(?=$|ん?です|でしょう)/, ['良い']],
 ]
 const chiffres = '〇一二三四五六七八九'
 
 /** Lecture de chaque groupe de kanji, trouvée en superposant les deux écritures. */
 function lectures(ecrit: string, kana: string[]): string[] | undefined {
-  const motif = new RegExp('^' + ecrit.split(KANJI).join('([ぁ-ゖー]+)') + '$')
+  // Dans お教え下さい, 下 se lit くだ. L'aligner sur おしえてください
+  // donnerait à 下 la lecture てくだ et créerait la forme fautive お教えてください.
+  const motif = new RegExp('^' + ecrit.replace(KANJI, (mot, i) =>
+    mot === '下' && ecrit.slice(i + 1) === 'さい' ? '(くだ)' : '([ぁ-ゖー]+)') + '$')
   // 八時頃 se superpose aussi à はちじごろに : la lecture la plus courte est la sienne.
   return kana.flatMap(k => { const lu = k.match(motif); return lu ? [lu] : [] }).sort((a, b) => a[0].length - b[0].length)[0]?.slice(1)
 }

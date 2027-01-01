@@ -169,7 +169,7 @@ it('découpe les 18 chapitres N5 et les 23 chapitres N4 sans perdre de règle ni
         const exemples = p.exemples[x.page] ?? [], ecrites = [q, x.reprise].flatMap(e => e?.type === 'ecrire' ? [e.reponses[0]] : [])
         const vues = ecrites.filter(m => exemples.some(e => e.jp.includes(m)))
         // Deux formes en concurrence : les exemples montrent les deux, l'élève doit trancher.
-        expect(vues, x.regle!).toEqual(['connecteurs', 'made-ni', 'aida-ni', 'ageru-morau'].includes(x.regle!) ? ecrites : [])
+        expect(vues, x.regle!).toEqual(exemples.length > 0 && ['connecteurs', 'made-ni', 'aida-ni', 'ageru-morau'].includes(x.regle!) ? ecrites : [])
       } else if (q.type === 'construire') {
         expect([q.phrase, ...q.variantes]).not.toContain(q.mots.join('') + '。')
       }

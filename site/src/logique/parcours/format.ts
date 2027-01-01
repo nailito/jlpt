@@ -1,4 +1,4 @@
-import { enHiragana } from '../production.ts'
+import { normaliserConstruction } from '../production.ts'
 import { graphies } from './graphies.ts'
 
 /** Les crochets délimitent les réponses, la barre sépare les variantes admises.
@@ -40,7 +40,7 @@ export function ecrire(demande: string, phrase: string, consigne: string, kana: 
 }
 
 // Accepter les kana étroits, en katakana ou tapés en lettres latines. Ne pas confondre deux kanji homophones.
-export const normaliserVerbe = (s: string) => enHiragana(s).replace(/\s/g, '').replace(/[。、.,!?]+$/, '')
+export const normaliserVerbe = normaliserConstruction
 
 export function construire(demande: string, mots: string, phrase: string, pourquoi: string, variantes: string[] = [], plus: Plus = {}): QuestionJournee {
   return { type: 'construire', demande, mots: mots.split(' '), phrase, variantes, pourquoi, ...plus }
@@ -95,6 +95,18 @@ export interface Pilote {
   nbObjectifs: number
   lexique: Record<string, [string, string]>
   couleurs: [string[], string[]]
+}
+
+/** Ajouter les productions en fin de mini-test conserve les identifiants des réponses déjà enregistrées. */
+export function completerMiniTests(p: Pilote, exercices: ExerciceJournee[], lexique: Pilote['lexique'] = {}): Pilote {
+  const pages = [...p.pages]
+  for (const ex of exercices) {
+    const i = pages.findLastIndex(x => !('texte' in x) && x.exercices.some(e => e.regle === ex.regle))
+    if (i < 0) throw Error('Mini-test absent : ' + p.id + ', ' + ex.regle)
+    pages[i] = { ...pages[i], exercices: [...pages[i].exercices, ex] }
+  }
+  // Les mots déjà expliqués dans ce chapitre gardent leur sens et leur lecture.
+  return { ...p, pages, lexique: { ...lexique, ...p.lexique } }
 }
 
 /** Les clés peuvent viser le choix en entier ou une réponse dans une case précise. */

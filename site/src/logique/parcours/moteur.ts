@@ -1,3 +1,5 @@
+import completN4 from './constructions-n4.ts'
+import completN5 from './constructions-n5.ts'
 import { ateliers } from './ateliers.ts'
 import * as journee from '../journee.ts'
 import { suivi, type Pilote } from './format.ts'
@@ -69,7 +71,8 @@ const cibles: Record<string, [string, string?]> = {
     'まいる まいります 申す 申します いただく いただきます 拝見 うかがう うかがって うかがっても お持ち お持ちします お送り'],
 }
 
-function preparer(pilote: Pilote, titre: string, temps: number[]) {
+function preparer(base: Pilote, titre: string, temps: number[]) {
+  const pilote = base.id.startsWith('g5-') ? completN5(base) : completN4(base)
   const titres = ['', titre, ...pilote.pages.map(p => p.titre), pilote.dialogue.titre, 'Compréhension', pilote.fin.titre, titre]
   const series: typeof journee.series = {}
   const exemples: typeof journee.exemples = {}

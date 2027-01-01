@@ -66,8 +66,11 @@ export function solutionAcceptee(saisie: string, reponses: string[]): string | u
 
 export const productionJuste = (saisie: string, reponses: string[]) => solutionAcceptee(saisie, reponses) !== undefined
 
+/** Une virgule peut séparer les deux parties d’une énumération ou d’une comparaison. */
+export const normaliserConstruction = (t: string) => normaliser(t).replace(/(たり|だり|よりも?|のほうが|の方が|の(?:中|なか|うち|内)では?|くて|や)[、,](?=[ぁ-ゖ々〇0-9\p{Script=Han}])/gu, '$1')
+
 /** Peut-on juger cette saisie, kanji compris ? Un kanji inattendu est une réponse, une lettre restée latine une faute de frappe. */
-export const jugeable = (saisie: string) => /^[ぁ-ゖー々〇0-9\p{Script=Han}]+$/u.test(normaliser(saisie))
+export const jugeable = (saisie: string) => /^[ぁ-ゖー々〇0-9\p{Script=Han}]+$/u.test(normaliserConstruction(saisie))
 
 /** Ce qui a été écrit, une fois les dernières lettres latines converties. */
 export const saisieFinie = (saisie: string) => (/[a-zａ-ｚ]/i.test(saisie) ? enHiragana(saisie) : saisie).trim()
@@ -82,6 +85,6 @@ export const reponsesMontrees = ({ reponses, ecritures }: Production): string[] 
 export function formulationAcceptee(saisie: string, exercice: Production): string | undefined {
   const { reponses, ecritures } = exercice
   if (!ecritures) return solutionAcceptee(saisie, reponses)
-  const donnee = normaliser(saisie)
+  const donnee = normaliserConstruction(saisie)
   return donnee ? reponsesMontrees(exercice).find((r) => graphiesLues(r).has(donnee)) ?? ecritures.find((r) => graphiesLues(r).has(donnee)) : undefined
 }
