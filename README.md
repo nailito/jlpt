@@ -28,10 +28,15 @@ python3 -I contenu/lecons.py
 python3 -I contenu/synonymes.py
 python3 -I contenu/homographes.py
 python3 -I contenu/lecons_grammaire.py
+uv run --with sudachipy==0.7.0 --with sudachidict_core==20261015 python contenu/cartographier.py
 python3 -I contenu/audio.py
 uv run --with numpy python contenu/sons_mots.py
 python3 -I contenu/verifier.py
 ```
+
+Le script `contenu/cartographier.py` associe chaque phrase de grammaire aux mots du dictionnaire. Il lit les textes utilisés par le site avec Node 24, puis les analyse avec Sudachi. Relancer la commande après une modification des dialogues, des exemples, des phrases de révision ou des entrées du lexique (identifiant, écriture, lecture, niveau ou statut d’affixe). L’option `--verifier` compare le résultat au fichier versionné sans le modifier.
+
+Dans `site/src/donnees/lexique-grammaire.json`, les révisions sont indexées par question, les productions écrites par règle et les dialogues et exemples par chapitre puis par rang. Une liste vide signifie que l’analyse n’a identifié aucun mot avec assez de certitude. La présence d’un mot ne préjuge ni de sa maîtrise par l’élève ni de son rôle comme prérequis. Les phrases à trous sont analysées telles que l’élève les voit, sans la réponse. Les tests de niveau, les examens et les dialogues inédits d’évaluation sont exclus.
 
 Les phrases d'exemple des mots viennent de `contenu/phrases.txt`, écrites pour ce site, puis de Tatoeba pour les autres mots. Quand une phrase de Tatoeba est fausse ou mal choisie, en écrire une dans `phrases.txt`. Les mots de base et les mots courants du N3 oubliés par la liste d'origine sont au début de `preparer.py` : pour en ajouter un, écrire aussi son sens dans `traductions.json` et sa phrase dans `phrases.txt`.
 
