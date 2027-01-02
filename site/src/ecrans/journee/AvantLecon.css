@@ -1,0 +1,32 @@
+/* Mots à apprendre avant un chapitre. Les couleurs et les boutons viennent de .mj.lecon (journee.css) et de lecons.css.
+   Trois classes : ce fichier est chargé avant journee.css et doit quand même passer devant. */
+.mj.lecon.avant-lecon {
+  & h1 { margin-top: .75rem; font-size: 1.75rem }
+  & [lang="ja"] { white-space: normal; overflow-wrap: anywhere; line-break: strict }
+
+  /* Lire les mots */
+  & .al-mots { margin-top: 1rem; border-bottom: 1px solid var(--filet) }
+  & .al-mots li { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding-block: .625rem; border-top: 1px solid var(--filet) }
+  & .al-mots li > div { min-width: 0 }
+  & .al-mots p { margin: 0; font-size: 1.0625rem }
+  & .al-mots p[lang="ja"] { font-size: 1.625rem; line-height: 1.7 }
+  & .al-mots rt { font-size: .8125rem }
+  & .ecouter-mot { flex: none; color: var(--action) }
+  & .ecouter-mot:hover { background: var(--lavis) }
+  & .mj-aller { margin-top: 1.25rem }
+  & .al-dispense { margin-top: 1rem; font-size: .875rem; color: var(--secondaire); text-align: center }
+  & .al-dispense a { display: flex; align-items: center; justify-content: center; min-height: 44px; color: var(--action); font-weight: 500 }
+
+  /* Trouver le sens */
+  & .al-compteur p { margin-top: .5rem; font-size: .875rem; color: var(--secondaire); font-variant-numeric: tabular-nums }
+  & .al-compteur .mj-segments { margin: .375rem 0 0 }
+  & .al-demande { margin-top: 1.25rem; font: 500 1.0625rem/1.4 "Avenir Next", "Helvetica Neue", Arial, sans-serif; letter-spacing: 0; text-align: center }
+  & .al-question { display: grid; justify-items: center; gap: .25rem; margin-block: .5rem 1rem; text-align: center }
+  & .al-question p { margin: 0; font-size: clamp(2rem, 12cqw, 2.75rem); line-height: 1.6 }
+  & .al-question rt { font-size: 1rem }
+  & .verdict { margin-top: .5rem }
+  & .verdict [data-resultat="juste"] strong { color: var(--juste) }
+  & .verdict [data-resultat="faux"] strong { color: var(--danger) }
+  & > [data-role="signaler"] { display: block; margin: .75rem auto 0 }
+  & > [role="alert"] { color: var(--danger); text-align: center }
+}

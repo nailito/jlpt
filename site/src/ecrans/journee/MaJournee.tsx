@@ -7,12 +7,15 @@ import { cleLecon, etatsLecons } from '../../logique/lecons'
 import type { LeconGrammaire } from '../../logique/lecons-grammaire'
 import { parcoursPour, seancesDe } from '../../logique/parcours/moteur'
 import { placesDuParcours, seancesAnterieures, versionParcours } from '../../logique/parcours/reprise'
+import { sensAppris } from '../../logique/sens-appris'
+import { chapitreCommence, motsAvantLecon } from '../../logique/vocabulaire-grammaire'
 import { useAcquis, useApplication, useProgression } from '../contexte'
 import { Guide, GuideBravo } from '../Guide'
 import { Remplace, sortirVers, Sortie, useRetour, useTitre } from '../navigation'
 import { TouteLaRegle } from '../Regle'
 import { Japonais, Texte } from '../Texte'
 import { ADRESSES, ecrirePlace, lireToutesPlaces } from '../useLecons'
+import AvantLecon from './AvantLecon'
 import { Conversation, Ecoute, Phrase, Riche } from './Ecoute'
 import { Exemples, Pourquoi } from './Exemples'
 import { Corriges, Pratique } from './Pratique'
@@ -78,6 +81,14 @@ function Accueil({ lecon, page, ancienne, dejaFaites }: { lecon: LeconGrammaire;
   const seances = seancesDe(lecon.id)
   const faite = (s: Seance) => !!etat || etats.has(s.cle) || dejaFaites.includes(s.cle)
   const active = seances.find(s => page && page >= s.debut && page <= s.fin) ?? seances.find(s => !faite(s)) ?? seances[0]
+  const recommencer = () => {
+    // Réinitialiser la page sans effacer le fait que le chapitre a déjà été ouvert.
+    const debut = active?.debut ?? 2
+    const position = { bloc: crypto.randomUUID(), date: new Date().toISOString(), etape: debut - 1,
+      parcours: versionParcours(lecon.id), detail: { page: debut, rang: 0, reponses: {} } }
+    ecrirePlace(lecon.id, position)
+    if (active) ecrirePlace(active.cle, position)
+  }
   const actuelle = page ? Object.values(libres).findIndex(([, fin]) => page <= fin) : 0
   return <div className="lecon mj mj-accueil" data-pilote={pilote?.id}>
     <div className="mj-haut">
@@ -106,7 +117,7 @@ function Accueil({ lecon, page, ancienne, dejaFaites }: { lecon: LeconGrammaire;
     <EntreeOrale><a href={adresse + '/oral'}>Tester mon écoute</a></EntreeOrale>
     <details>
       <summary>Autres options</summary>
-      {page && <a href={adresse + '/suivre/' + (active?.numero ?? 'debut')} onClick={() => { ecrirePlace(lecon.id, null); if (active) ecrirePlace(active.cle, null) }}><b>Recommencer au début</b>Ta place actuelle sera oubliée.</a>}
+      {page && <a href={adresse + '/suivre/' + (active?.numero ?? 'debut')} onClick={recommencer}><b>Recommencer au début</b>Ta place actuelle sera oubliée.</a>}
       {!etat && <a href={adresse + '/test'}><b>Passer le test</b>Une erreur maximum pour valider la leçon directement.</a>}
       <div><b>Travailler une seule étape</b>Sans modifier ta progression.
         <span className="mj-etapes">{Object.entries(libres).map(([cle, [, , nom]]) => <a key={cle} href={adresse + '/' + cle}>{nom}</a>)}</span></div>
@@ -156,9 +167,9 @@ export default function MaJournee({ action, debut, ...props }: Props & { action:
     const debutSeance = P.reprendre(sauvegarde?.detail)
     const initial = debutSeance.page >= seance.debut && debutSeance.page <= seance.fin
       ? debutSeance : { page: seance.debut, rang: 0, reponses: {} }
-    return <Parcours {...props} seance={seance} initial={initial} blocInitial={sauvegarde?.bloc} />
+    return <Demarrer places={places} {...props} seance={seance} initial={initial} blocInitial={sauvegarde?.bloc} />
   }
-  return <Parcours key={action} {...props} libre={libre} initial={session} blocInitial={ancienne ? undefined : place?.bloc} />
+  return <Demarrer key={action} places={places} {...props} libre={libre} initial={session} blocInitial={ancienne ? undefined : place?.bloc} />
 }
 
 /** Ma journée : les boutons et les titres écrits page par page. */
@@ -207,6 +218,23 @@ function Bilan({ P, reponses, reprendreErreur, seance }: { seance?: Seance; P: P
 }
 
 interface Depart extends Props { seance?: Seance; initial: SessionJournee; blocInitial?: string; libre?: Libres[string] }
+
+/** Le parcours écrit sa place dès son montage. Attendre la fin de la préparation
+ * pour que quitter entre deux mots ne marque pas le chapitre comme commencé. */
+function Demarrer({ places, ...props }: Depart & { places: ReturnType<typeof lireToutesPlaces> }) {
+  const { journal } = useProgression()
+  const { mots, questions } = useApplication()
+  const [aApprendre, definirMots] = useState(() => {
+    if (props.libre || chapitreCommence(props.lecon.id, journal, places)) return []
+    // Ici chaque mot doit avoir été réussi. Ni la fin d'une leçon de kanji ni
+    // un niveau global ne prouvent qu'on a déjà trouvé le sens de ce mot.
+    return motsAvantLecon(props.lecon, mots, sensAppris({ journal, mots, questions }))
+  })
+  // Garder le groupe stable pendant une correction. À la prochaine ouverture
+  // on le recalcule à partir des réussites déjà enregistrées.
+  if (aApprendre.length) return <AvantLecon lecon={props.lecon} mots={aApprendre} fini={() => definirMots([])} />
+  return <Parcours {...props} />
+}
 
 function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart) {
   const P = parcoursPour(lecon.id), { pilote, titres, exemples } = P

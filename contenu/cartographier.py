@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 
@@ -30,12 +31,60 @@ def compact(objet):
     return json.dumps(objet, ensure_ascii=False, separators=(',', ':'))
 
 
+# Le découpage automatique hésite sur les kana et les auxiliaires. Ces fragments
+# ont été relus en contexte dans les dialogues et exemples du parcours guidé.
+# Fragment, mots à retirer, mots à ajouter. On conserve les autres mots trouvés.
+LECTURES_EN_CONTEXTE = [
+    ("かさです", "", "傘|かさ"),
+    ("かさが", "", "傘|かさ"),
+    ("かさは", "", "傘|かさ"),
+    ("かさと", "", "傘|かさ"),
+    ("かさを持", "", "傘|かさ"),
+    ("かさはだれ", "", "誰|だれ"),
+    ("どんな", "", "どんな|どんな"),
+    ("かぎを返", "", "鍵|かぎ"),
+    ("かぎがかけて", "掛ける|かける", "鍵|かぎ"),
+    ("はしでご飯", "", "箸|はし"),
+    ("おなかがすいて", "", "お腹|おなか 空く|すく"),
+    ("かぜをひいた", "", "風邪|かぜ"),
+    ("道が混んで", "", "込む|こむ"),
+    ("電気もついた", "", "点く|つく"),
+    ("お客さん", "", "客|きゃく"),
+    ("飲まされ", "", "飲む|のむ"),
+    ("歌わされ", "", "歌う|うたう"),
+    ("をあげま", "上げる|あげる", "あげる|あげる"),
+    ("そこで何を", "そこで|そこで", "そこ|そこ"),
+    ("「さくら」というレストラン", "桜|さくら", ""),
+    ("それなら", "それ|それ", ""),
+    ("何を", "何|なん", ""),
+    ("ええ？", "ええ|ええ", ""),
+    ("時間", "", "時間|じかん"),
+]
+
+
+def ajuster(texte, trouves, guide):
+    phrase = re.sub(r"｛([^|]+)\|[^｝]+｝", r"\1", texte)
+    corrections = [
+        ("かどうか", "どう|どう", ""),
+        ("ていただけ", "いただく|いただく", ""),
+        ("てもらえ", "もらう|もらう", ""),
+        ("電話をかけ", "掛ける|かける", "かける|かける"),
+    ]
+    if guide:
+        corrections.extend(LECTURES_EN_CONTEXTE)
+    for fragment, retirer, ajouter in corrections:
+        if fragment in phrase:
+            trouves = [m for m in trouves if m != retirer]
+            trouves.extend(m for m in ajouter.split() if m not in trouves)
+    return trouves
+
+
 def cartographier(phrases, mots):
     lexique = Lexique(mots)
     ids = {m['id'] for m in mots}
 
-    def reperer(texte):
-        trouves = lexique.reperer(texte)
+    def reperer(texte, guide=False):
+        trouves = ajuster(texte, lexique.reperer(texte), guide)
         if len(set(trouves)) != len(trouves) or not ids.issuperset(trouves):
             raise ValueError(f'Identifiants inconnus ou en double dans {texte} : {trouves}')
         return trouves
@@ -44,7 +93,7 @@ def cartographier(phrases, mots):
     # vide indique une phrase analysée sans correspondance assez sûre.
     return {
         'revisions': {cle: reperer(t) for cle, t in phrases['revisions'].items()},
-        'lecons': {cle: {partie: [reperer(t) for t in lignes] for partie, lignes in lecon.items()}
+        'lecons': {cle: {partie: [reperer(t, cle.startswith(('g5-', 'g4-'))) for t in lignes] for partie, lignes in lecon.items()}
                    for cle, lecon in phrases['lecons'].items()},
         'ecrits': {cle: {nom: reperer(t) for nom, t in textes.items()}
                    for cle, textes in phrases['ecrits'].items()},

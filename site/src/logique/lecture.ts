@@ -51,6 +51,8 @@ export function reponsesLecture({ journal, mots, questions, vise }: Donnees): Ma
       // Laissée vide dans un examen : elle ne dit rien.
       if (!juste && e.duree === 0) continue
     } else {
+      // Les cartes de préparation de grammaire donnent la lecture et testent uniquement le sens.
+      if (e.typeBloc === 'grammaire' && e.element.startsWith('mot:')) continue
       if (estEcoute(e.element) || !['su', 'connu', 'rate', 'a_apprendre'].includes(e.resultat) || fautes.has(`${e.date} ${e.element}`)) continue
       cle = e.element
       juste = e.resultat === 'su' || e.resultat === 'connu'
