@@ -16,6 +16,7 @@ import { Fleche } from './Transitions'
 import { ADRESSE_KANA, ADRESSES, lireToutesPlaces, useAdresse, useGrammaire, useLecons, type Sorte } from './useLecons'
 import './lecons-liste.css'
 
+const Conjugaisons = lazy(() => import('./Conjugaisons'))
 const Consolidations = lazy(() => import('./Consolidations'))
 
 /** #/lecons : kanji et mots. #/lecons/grammaire : grammaire. #/lecons/kana : révision libre des kana. */
@@ -112,6 +113,8 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
   const acquis = useAcquis()
   const [choisi, setChoisi] = useVue<Niveau | null>('niveau', null)
   const quitte = situations?.quitte
+  const [conjuguer, ouvrirVerbes] = useState(false)
+  const lienVerbes = useRef<HTMLButtonElement>(null)
   const lienSituations = useRef<HTMLButtonElement>(null)
   const pret = !!lecons
   useEffect(() => {
@@ -129,6 +132,12 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
   const enPlace = !!prochaine && !!places[prochaine.id]
   const duNiveau = (n: Niveau) => lecons.filter((l) => l.niveau === n)
   const niveau = choisi ?? prochaine?.niveau ?? 5
+  if (conjuguer) return <Suspense fallback={<p role="status">Chargement…</p>}>
+    <Conjugaisons fermer={() => {
+      ouvrirVerbes(false)
+      requestAnimationFrame(() => lienVerbes.current?.focus())
+    }} />
+  </Suspense>
   const aPlacer = leconsAPlacer(lecons, journal, niveau).length
   return (
     <>
@@ -172,6 +181,10 @@ function Liste<T extends Commune>({ sorte, lecons, erreur, reessayer, grand, pet
           <Fleche />
         </a>
       )}
+      {situations && <button type="button" className="placement" ref={lienVerbes} onClick={() => ouvrirVerbes(true)}>
+        <span><strong>Conjugaisons</strong><span>6 verbes à conjuguer, puis 3 phrases à compléter</span></span>
+        <Fleche />
+      </button>}
       {situations && niveau !== 3 && (
         <button type="button" className="placement" ref={lienSituations} onClick={() => situations.ouvrir(niveau)}>
           <span><strong>En situation</strong><span>4 questions de grammaire N{niveau} à partir de situations concrètes</span></span>

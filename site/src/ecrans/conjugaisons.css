@@ -1,0 +1,15 @@
+.conjugaisons { display: grid; gap: .875rem; min-width: 0 }
+.conjugaisons .cv-haut, .conjugaisons .cv-mot { display: flex; align-items: center; justify-content: space-between; gap: .75rem }
+.conjugaisons .cv-haut, .conjugaisons small { color: var(--secondaire); font-size: .9rem }
+.conjugaisons .cv-formes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem }
+.conjugaisons .cv-formes button { color: var(--encre); background: var(--clair); border-radius: .875rem; padding: .875rem .5rem }
+.conjugaisons .cv-formes [aria-pressed=true] { box-shadow: inset 0 0 0 2px var(--accent); background: var(--pastille); font-weight: 700 }
+.conjugaisons .cv-mot { justify-content: center; flex-wrap: wrap; padding: 1rem; border-radius: 1rem; background: var(--clair) }
+.conjugaisons ruby, .conjugaisons .cv-score { font-size: 2rem; font-weight: 600 }
+.conjugaisons rt { font-size: .9rem; font-weight: 400 }
+.conjugaisons [data-role=phrase] { text-align: center; overflow-wrap: anywhere }
+.conjugaisons progress { width: 100%; accent-color: var(--accent); height: .4rem }
+.conjugaisons .cv-correction { padding: .75rem 1rem; border-inline-start: 3px solid var(--danger); background: var(--clair); overflow-wrap: anywhere }
+.conjugaisons .cv-correction[data-juste=true] { border-color: var(--juste) }
+.conjugaisons li { margin-block: .75rem }
+.conjugaisons h2:focus { outline: none }
