@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { alternerRappels, apresReponse, choisirBloc, composerBloc, dureeMax, type Contexte, type Element } from '../logique/blocs'
 import { cleLire, estEcoute, estGrammaire, motDe } from '../logique/cartes'
 import { adresseEpreuve, conseiller, contexteEpreuve, epreuveDuHash, NOMS_EPREUVES } from '../logique/epreuves'
@@ -261,9 +261,9 @@ function UnBloc({ encore }: { encore: () => void }) {
             ? <VoirGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
             : <VoirMot key={vue} mot={motsParId.get(motDe(e.cle))!} {...test} />
           : e.rappel
-            ? <RappelGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} phrase={e.rappel} {...test} noterEcrit={noterEcrit(e.rappel)} />
+            ? <RappelGrammaire key={vue} contexte={complet} point={grammaireParId.get(e.cle.slice(5))!} phrase={e.rappel} {...test} noterEcrit={noterEcrit(e.rappel)} />
             : estGrammaire(e.cle)
-              ? <TestGrammaire key={vue} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
+              ? <QcmGrammaire key={vue} revision={plan.type === 'revisions' ? complet : undefined} point={grammaireParId.get(e.cle.slice(5))!} {...test} />
               : <TestMot key={vue} mot={motsParId.get(motDe(e.cle))!} oreille={estEcoute(e.cle)} indice={cartes.get(e.cle)?.difficile} aEcrire={aEcrire} passerEcoute={passerEcoute} {...test} />}
       {e.genre === 'voir' && <ToucheContinuer key={`touche ${vue}`} continuer={test.continuer} />}
       {erreur && <p role="alert">{erreur}</p>}
@@ -271,9 +271,28 @@ function UnBloc({ encore }: { encore: () => void }) {
   )
 }
 
+interface QuestionGrammaire {
+  point: PointGrammaire
+  noter: (juste: boolean) => Promise<boolean>
+  continuer: () => void
+}
+
+// Si le module est indisponible hors ligne, garder le tirage ordinaire.
+const RevisionGrammaire = lazy(() => import('./RevisionGrammaire').catch(() => ({
+  default: ({ point, noter, continuer }: QuestionGrammaire & { contexte: Contexte }) =>
+    <TestGrammaire point={point} noter={noter} continuer={continuer} />,
+})))
+
+function QcmGrammaire({ revision, ...props }: QuestionGrammaire & { revision?: Contexte }) {
+  if (!revision) return <TestGrammaire {...props} />
+  return <Suspense fallback={<p role="status">Chargement…</p>}>
+    <RevisionGrammaire contexte={revision} {...props} />
+  </Suspense>
+}
+
 /** Une situation inédite à produire. Sans elle, la phrase à trou habituelle. */
-function RappelGrammaire({ point, phrase, noterEcrit, ...commandes }: {
-  point: PointGrammaire; phrase: Ecrit; noterEcrit: (juste: boolean) => Promise<boolean>; noter: (juste: boolean) => Promise<boolean>; continuer: () => void
+function RappelGrammaire({ point, phrase, noterEcrit, contexte, ...commandes }: QuestionGrammaire & {
+  contexte: Contexte; phrase: Ecrit; noterEcrit: (juste: boolean) => Promise<boolean>
 }) {
   // Le contenu ne change plus une fois chargé ou en échec : l'exercice affiché reste le même jusqu'à la fin.
   const { contenu, erreur } = useGrammaire()
@@ -281,7 +300,7 @@ function RappelGrammaire({ point, phrase, noterEcrit, ...commandes }: {
   const exercice = contenu?.regles[point.id]?.[phrase]
   return exercice
     ? <Produire exercice={exercice} regle={point.id} cle={`${phrase}:${point.id}`} {...commandes} noter={noterEcrit} />
-    : <TestGrammaire point={point} {...commandes} />
+    : <QcmGrammaire revision={contexte} point={point} {...commandes} />
 }
 
 /** Règles ratées pendant l'exercice, avec leur leçon : trois au plus, les plus faciles. Les autres attendent dans Leçons. */

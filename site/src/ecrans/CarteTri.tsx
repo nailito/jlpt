@@ -85,9 +85,16 @@ export const etapeTrou = (q: Question): Etape => ({
 })
 
 /** Une phrase à trou sur une règle. */
-export function TestGrammaire({ point, ...commandes }: Commandes & { point: PointGrammaire }) {
+export function TestGrammaire({ point, choisir, ...commandes }: Commandes & {
+  point: PointGrammaire
+  choisir?: (phrases: Question[]) => Question
+}) {
   const { questions } = useApplication()
-  const [q] = useState<Question>(() => melanger(phrasesDe(cleGrammaire(point.id), questions))[0])
+  // Figer la question, même si sa correction ou une synchronisation change le vocabulaire appris.
+  const [q] = useState(() => {
+    const phrases = phrasesDe(cleGrammaire(point.id), questions)
+    return choisir ? choisir(phrases) : melanger(phrases)[0]
+  })
   return (
     <CarteTest {...commandes} etapes={[etapeTrou(q)]} cle={q.id} correction={(choisi) => <CorrectionRegle question={q} choisi={choisi} />}>
       {() => (
