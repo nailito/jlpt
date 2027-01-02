@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { cleGrammaire } from '../../logique/cartes'
 import { apresLecon } from '../../logique/guide'
 import { cleNouvelEssai, estJuste, type Reponses, type SessionJournee } from '../../logique/journee'
@@ -17,6 +17,7 @@ import { Conversation, Ecoute, Phrase, Riche } from './Ecoute'
 import { Exemples, Pourquoi } from './Exemples'
 import { Corriges, Pratique } from './Pratique'
 import './journee.css'
+import './oral.css'
 
 const liste = ADRESSES.grammaire
 
@@ -36,6 +37,28 @@ function etapesDe({ pilote, titres }: ParcoursLecon): Libres {
     exercices: [dialogue + 2, dialogue + 2, 'Exercices', buts[3]],
   }
 }
+
+function TestOral(p: { id: string; retour: string; fermer: () => void }) {
+  const [module, charger] = useState<typeof import('./EvaluationOrale') | null>()
+  const [essai, reessayer] = useState(0)
+  useEffect(() => {
+    let actif = true
+    import('./EvaluationOrale').then(m => { if (actif) charger(m) }, () => { if (actif) charger(null) })
+    return () => { actif = false }
+  }, [essai])
+  useRetour(!module, p.fermer)
+  if (module) return <module.default {...p} />
+  return <div className="lecon mj" data-lecon="en-cours">
+    <button className="mj-lien" onClick={p.fermer}>‹ {p.retour}</button>
+    {module === null
+      ? <p role="alert">Le test n’a pas pu se charger. <button className="mj-lien" onClick={() => { charger(undefined); reessayer(n => n + 1) }}>Réessayer</button></p>
+      : <p role="status">Chargement…</p>}
+  </div>
+}
+
+/** L'entrée du test d'écoute, toujours facultatif : un lien depuis le résumé, un bouton depuis le parcours. */
+const EntreeOrale = ({ children }: { children: ReactNode }) =>
+  <div className="oral-entree"><p>Écoute un autre dialogue et réponds à deux questions avant de lire le texte.</p>{children}</div>
 
 function Accueil({ lecon, page, ancienne, dejaFaites }: { lecon: LeconGrammaire; page?: number; ancienne: boolean; dejaFaites: string[] }) {
   const { progression, synchroniserMaintenant, grammaireParId } = useApplication()
@@ -80,6 +103,7 @@ function Accueil({ lecon, page, ancienne, dejaFaites }: { lecon: LeconGrammaire;
       {active ? (page ? 'Reprendre' : etat ? 'Refaire' : 'Commencer') + ' la séance ' + (seances.indexOf(active) + 1)
         : page ? 'Reprendre · Page ' + page : etat ? 'Refaire la leçon' : 'Commencer la leçon'}
     </a>
+    <EntreeOrale><a href={adresse + '/oral'}>Tester mon écoute</a></EntreeOrale>
     <details>
       <summary>Autres options</summary>
       {page && <a href={adresse + '/suivre/' + (active?.numero ?? 'debut')} onClick={() => { ecrirePlace(lecon.id, null); if (active) ecrirePlace(active.cle, null) }}><b>Recommencer au début</b>Ta place actuelle sera oubliée.</a>}
@@ -108,14 +132,15 @@ export default function MaJournee({ action, debut, ...props }: Props & { action:
   const [dejaFaites] = useState(() => auDepart.has(props.lecon.id) ? [] : seancesAnterieures(props.lecon.id, place).filter(cle => !auDepart.has(cle)))
   const notees = useRef(false)
   useEffect(() => {
-    if (notees.current || !place) return
+    if (action === 'oral' || notees.current || !place) return
     notees.current = true
     for (const cle of dejaFaites) {
       // Un échec d'enregistrement sera repris à la prochaine ouverture.
       void progression.ajouter({ bloc: place.bloc, typeBloc: 'grammaire', element: cleLecon(cle), resultat: 'termine', duree: 0 }).catch(() => {})
     }
-  }, [dejaFaites, place, progression])
+  }, [action, dejaFaites, place, progression])
   const P = parcoursPour(props.lecon.id), libres = etapesDe(P)
+  if (action === 'oral') return <TestOral id={props.lecon.id} retour="Retour au chapitre" fermer={() => sortirVers('#/lecon/' + props.lecon.id)} />
   const ancienne = !!place && place.parcours !== versionParcours(props.lecon.id)
   const libre = Object.hasOwn(libres, action) ? libres[action] : undefined
   const session = P.reprendre(ancienne ? undefined : place?.detail)
@@ -213,6 +238,10 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
   const titre = useRef<HTMLHeadingElement>(null)
   const vu = useRef<HTMLHeadingElement>(null)
   const verrou = useRef(false)
+  // Le test d'écoute prend la place de la page : l'ancien dialogue et ses aides disparaissent, le reste du parcours attend.
+  const [oral, tester] = useState(false)
+  const quittee = useRef<number | null>(null)
+  const entreeOrale = useRef<HTMLButtonElement>(null)
   const fini = page === bilan
   const tous = P.resultats(reponses).filter(x => !seance || (x.page >= seance.debut && x.page <= seance.fin))
   const cible = tous.find(x => x.id === revision)
@@ -255,6 +284,12 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
     titre.current?.focus({ preventScroll: true })
     window.scrollTo(0, 0)
   }, [numero, rang, revision])
+  useLayoutEffect(() => {
+    if (oral || quittee.current === null) return
+    window.scrollTo(0, quittee.current)
+    entreeOrale.current?.focus({ preventScroll: true })
+    quittee.current = null
+  }, [oral])
 
   function aller(p: number, r = 0) {
     if (repetition) {
@@ -350,6 +385,8 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
     <Texte>{relecture ? 'Retour au bilan' : repetition ? 'Retour aux résultats' : erreur ? 'Réessayer' : prochain}</Texte>
   </button>
   const refaire = !repetition && <button className="mj-encore" onClick={() => rejouer({ page, rang: 0, reponses: {} })}>{!pilote && numero === 4 ? 'Refaire les trois questions' : bilanEtape(numero) ? 'Refaire le mini-test' : 'Refaire cette étape'}</button>
+  const boutonOral = <EntreeOrale><button ref={entreeOrale} type="button" onClick={() => { quittee.current = window.scrollY; tester(true) }}>Tester mon écoute</button></EntreeOrale>
+  if (oral) return <TestOral id={lecon.id} retour={fini ? 'Retour au bilan' : 'Retour aux résultats'} fermer={() => tester(false)} />
   return <div className="lecon mj" data-lecon="en-cours" data-pilote={pilote?.id} data-journee={pilote ? undefined : numero}>
     <nav aria-label="Pages de la leçon">
       {repetition ? <button onClick={() => rejouer(undefined)}>‹ Résultats</button>
@@ -370,6 +407,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
         {libre && !Object.keys(reponses).length ? <p>Dialogue terminé.</p>
           : <Bilan seance={seance} P={P} reponses={reponses} reprendreErreur={id => { reessayer(undefined); revoir(id) }} />}
         {(!seance || seance.fin === final) && <button className={tous.some(x => reponses[x.id] && !x.acquis && !x.corrige) ? 'mj-encore' : 'mj-aller'} onClick={() => relire(true)}>Réécouter le dialogue</button>}
+        {(!seance || seance.fin === final) && boutonOral}
         <div className="mj-sorties">
           {prochaineSeance && <Remplace vers={'#/lecon/' + lecon.id + '/suivre/' + prochaineSeance.numero}>Suite · {prochaineSeance.titre}</Remplace>}
           {prochaine && <Remplace vers={'#/lecon/' + prochaine.id + '/suivre'}>Leçon suivante</Remplace>}
@@ -380,7 +418,7 @@ function Parcours({ lecon, lecons, initial, libre, blocInitial, seance }: Depart
         {numero === scene && <p><Texte>{pilote?.dialogue.consigne ?? 'Deux collègues discutent. Repère l’heure du réveil, le trajet et le déjeuner.'}</Texte></p>}
         <Conversation lecon={lecon} texte={numero === scene} partie={partie} choisir={choisirPartie}>{numero === scene ? undefined : actuel ? pratique : lire =>
           <Corriges page={numero} lignes={serie} reponses={reponses} statut={x => statut(x, pilote ? scene : 12)} dialogue={lecon.dialogue} lire={lire} />}</Conversation>
-        {numero === questions && !actuel && <>{bouton}{refaire}</>}
+        {numero === questions && !actuel && <>{bouton}{refaire}{boutonOral}</>}
         {numero === scene && <>{bouton}<div className="mj-credit mj-centre">Voix du dialogue · VOICEVOX Nemo</div></>}
       </> : actuel ? <>
         {!cible && exemples[numero] ? <>

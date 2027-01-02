@@ -2,6 +2,7 @@
 
 Usage : lancer le moteur, puis python3 -I contenu/audio.py
 Ne refait que les dialogues nouveaux ou modifiés, d'après contenu/audio.json.
+Les évaluations orales sont lues dans les modules TypeScript avec Node 24 ou plus.
 Moteur : https://github.com/VOICEVOX/voicevox_nemo_engine/releases (0.26.0, port 50121)
 Demande ffmpeg. Affiche la lecture de chaque réplique, à relire : le moteur peut mal lire un kanji.
 """
@@ -52,6 +53,10 @@ LECTURES = {
     "はい、何でもいいですよ": "はい、なんでもいいですよ", "二日会社へ": "二日、会社へ", "毎日会社へ行く形": "毎日、会社へ行く形",
     "何とかなるんですよ。それより": "ナントカ成るんですよ。それより", "明日までに何とかなりそう": "明日までにナントカ成りそう", "昨日までに何とかなりました": "昨日までにナントカ成りました",
     "びっくりした方も": "びっくりしたかたも", "農家の方によると": "農家のかたによると", "お探しの方を": "お探しのかたを", "山川商店の方から": "山川商店のかたから", "両方はいて": "両方、履いて",
+    # Évaluations orales N4 et N5.
+    "もう開いていますか": "もうあいていますか", "十時になると開きます": "十時になるとあきます",
+    "その間、犬の世話": "そのあいだ、犬の世話", "雪が降りましたから": "雪がふりましたから",
+    "カレーは辛いですか": "カレーはからいですか",
     # Dictées.
     "日本でいちばん高い山": "にほんでいちばん高い山", "夏は日本ほど": "夏はにほんほど", "日本人かと思うほど": "にほんじんかと思うほど", "日本での一人": "にほんでの一人",
     "雨が降りそうだから傘": "雨がふりそうだから傘", "ご利用の方は、こちらにお名前": "ご利用のかたは、こちらにお名前",
@@ -89,12 +94,29 @@ def nom(ident):
     return f"{h:08x}"
 
 
+def evaluations_orales():
+    """Un dialogue inédit par chapitre N4 et N5, distinct de la découverte guidée."""
+    source = """
+    import n4 from './src/logique/oral/n4.ts'
+    import n5 from './src/logique/oral/n5.ts'
+    console.log(JSON.stringify([...n4, ...n5]))
+    """
+    return json.loads(subprocess.check_output(
+        ["node", "--input-type=module", "-e", source], cwd=CONTENU.parents[1]))
+
+
 def dialogues():
-    """Questions d'écoute, puis dialogues des leçons de grammaire."""
+    """Questions d'écoute, dialogues des leçons de grammaire et évaluations orales."""
     questions = json.loads((CONTENU / "questions.json").read_text(encoding="utf-8"))
     lecons = json.loads((CONTENU / "lecons-grammaire.json").read_text(encoding="utf-8"))["lecons"]
-    return [q for q in questions if q.get("audio")] + [
-        dict(audio=l["audio"], niveau=l["niveau"], script="\n".join(f"{x['qui']}: {x['jp']}" for x in l["dialogue"])) for l in lecons]
+    niveaux = {l["id"]: l["niveau"] for l in lecons}
+
+    def dialogue(audio, niveau, lignes):
+        return dict(audio=audio, niveau=niveau, script="\n".join(f"{x['qui']}: {x['jp']}" for x in lignes))
+
+    return ([q for q in questions if q.get("audio")]
+            + [dialogue(l["audio"], l["niveau"], l["dialogue"]) for l in lecons]
+            + [dialogue("lecon-oral-" + e["id"], niveaux[e["id"]], e["repliques"]) for e in evaluations_orales()])
 
 
 def appeler(chemin, corps=None, **p):
@@ -106,7 +128,7 @@ def main():
     (CONTENU / "audio").mkdir(exist_ok=True)
     faits = json.loads(EMPREINTES.read_text()) if EMPREINTES.exists() else {}
     for q in dialogues():
-        if faits.get(q["audio"]) == empreinte(q):
+        if faits.get(q["audio"]) == empreinte(q) and (CONTENU / "audio" / f"{q['audio']}.mp3").is_file():
             continue
         print("==", q["audio"])
         sortie = io.BytesIO()
